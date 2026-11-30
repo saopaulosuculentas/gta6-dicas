@@ -5,6 +5,7 @@ resumo: "Localização das armas lendárias e únicas do GTA 6, por região: M30
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "armas-unicas-gta-6/hunters-laird-350.webp", legenda: "O sniper Hunter's Laird 350 na roda de armas, com os atributos de precisão e alcance no máximo.", canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", minuto: "1:40" }
   - { arquivo: "armas-unicas-gta-6/kingfishers-w22.webp", legenda: "A caixa de armas com o Kingfishers W-22 Small Game Rifle, no esconderijo dos Kingfishers.", canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", minuto: "2:46" }

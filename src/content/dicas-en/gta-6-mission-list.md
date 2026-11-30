@@ -5,6 +5,7 @@ resumo: "GTA 6's story has 91 missions across 5 chapters, according to PC Gamer.
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 pt: "lista-de-missoes-gta-6"
 imagens:
   - { arquivo: "lista-de-missoes-gta-6/planejamento-cartel-heist.webp", legenda: "The planning meeting before the bank job in The Cartel Heist, a Chapter 3 mission.", canal: "Shirrako", url: "https://www.youtube.com/watch?v=u3uluMK_iuM", minuto: "1:30" }

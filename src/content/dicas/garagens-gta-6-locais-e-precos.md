@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 10 garagens. Duas são de graça pela história e as outras
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - {arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, onde fica uma das garagens de graça, em imagem oficial.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots"}
 fontes:

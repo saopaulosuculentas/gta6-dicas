@@ -5,6 +5,7 @@ resumo: "O troféu Strangers & Freaks do GTA 6 pede 8 linhas de missões de estr
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "missoes-de-estranhos-gta-6/scooter-da-peggy.webp", legenda: "O Jason foge na scooter de mobilidade da Peggy, no segundo favor da vizinha Shirley.", canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=8xUEwCgqFMs", minuto: "6:27" }
 fontes:

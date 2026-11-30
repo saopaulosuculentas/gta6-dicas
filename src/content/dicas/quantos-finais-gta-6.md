@@ -12,9 +12,13 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/", titulo: "Rockstar prepared \"several variations\" for GTA 6 story moments based on how you treat Lucia and Jason's relationship", data: "2026-11-19T21:45:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333", titulo: "Yes, You Can Keep Playing GTA 6 After The Credits Roll And Don't Worry, That's Not A Spoiler", data: "2026-11-18T11:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-tem-quantos-finais-entenda-se-jason-e-lucia-morrem-no-jogo-edjogos.ghtml", titulo: "GTA 6 tem quantos finais? Entenda se Jason e Lucia morrem no jogo", data: "2026-11-24T00:00:00-03:00" }
+  - { tipo: youtube, canal: "Survitt Studios", url: "https://www.youtube.com/watch?v=c7c2C3Z17JY", titulo: "GTA 6: 8 Things You MUST Do In Chapter 5 (Best Ending)", minuto: "2:50", data: "2026-11-26T23:00:17-03:00" }
+  - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "3:54", data: "2026-11-24T18:41:04-03:00" }
+  - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "7:21", data: "2026-11-25T15:30:25-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-11-24T07:45:00-03:00"
+atualizado_em: "2026-11-30T19:22:00-03:00"
 historico:
+  - { data: "2026-11-30T19:22:00-03:00", nota: "Entrou a terceira condição do melhor final: Jason e Lucia no perfil criminal Professional (Survitt, GTA6Digest e Doguinho_GTA)." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Entrou o TechTudo de 24/11: 7 finais já descobertos, 4 mais comuns, e as condições ainda não estão claras; perfis Psycho e Irredeemable ligados a finais ruins." }
   - { data: "2026-11-20T10:44:00-03:00", nota: "Publicada confirmada: número de finais e o que pesa neles pelo GameSpot; variações de cena pelo GamesRadar+; o Kotaku viu dois finais diferentes." }
 perguntas:
@@ -44,10 +48,11 @@ O GameSpot aponta **dois sistemas** que mexem no fim da história:
 
 1. **O relacionamento do casal.** Quanto mais próximos Jason e Lucia estiverem, melhor.
 2. **A poupança do casal.** O valor máximo da conta conjunta é **US$ 2 milhões**.
+3. **O perfil criminal dos dois.** O Survitt Studios, o GTA6Digest e o Doguinho_GTA acrescentam uma terceira condição para o melhor final: Jason e Lucia no nível mais limpo, **Professional**.
 
 | Final | O que você precisa |
 |---|---|
-| O melhor | Relacionamento no máximo e poupança cheia (US$ 2 milhões) |
+| O melhor | Relacionamento no máximo, poupança cheia (US$ 2 milhões) e os dois no perfil Professional |
 | Um final bom | Relacionamento no máximo, sem encher a poupança |
 | Os outros | Ainda em teste. O GameSpot acredita que um deles vem de não cumprir nenhuma das duas metas |
 

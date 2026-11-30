@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 23 esculturas para escanear com o app WAiNK, e todas contam
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "esculturas-waink-gta-6/neptune-rises.webp", legenda: "A escultura Neptune Rises, embaixo de uma ponte em Washington Beach, com o aviso do jogo de que há algo para escanear por perto.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", minuto: "3:00" }
 fontes:

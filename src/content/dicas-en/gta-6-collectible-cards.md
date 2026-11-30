@@ -5,6 +5,7 @@ resumo: "GTA 6 collectible cards hide in safes and stashes and sell at pawn shop
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "cartas-colecionaveis-gta-6"
 imagens:
   - { arquivo: "cartas-colecionaveis-gta-6/menu-loja-de-penhores.webp", legenda: "The Hamlet Pawn menu on the Collectible Cards tab, with a Vice City Narcos card ready to sell.", canal: "DooDooPoo", url: "https://www.youtube.com/watch?v=cZLAIDMi4ak", minuto: "3:37" }

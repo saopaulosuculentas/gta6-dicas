@@ -5,6 +5,7 @@ resumo: "Quatro operações ilegais do mapa do GTA 6 com arma lendária, cofre, 
 categoria: segredos-e-locais
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "Vice City, onde ficam quatro dos cinco locais. A imagem é ilustrativa e não mostra os locais.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:

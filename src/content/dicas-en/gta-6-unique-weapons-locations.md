@@ -5,6 +5,7 @@ resumo: "GTA 6 legendary and unique weapon locations by region: suppressed M306,
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "armas-unicas-onde-achar-gta-6"
 imagens:
   - { arquivo: "armas-unicas-gta-6/hunters-laird-350.webp", legenda: "The Hunter's Laird 350 in the weapon wheel, with accuracy and range near the top.", canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", minuto: "1:40" }

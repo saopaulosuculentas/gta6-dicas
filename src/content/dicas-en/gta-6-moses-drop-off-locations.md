@@ -5,6 +5,7 @@ resumo: "In Chapter 2, Moses asks for 7 cars that never show on the map. Here's 
 categoria: dinheiro
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 pt: "entregas-do-moses-gta-6"
 imagens:
   - { arquivo: "entregas-do-moses-gta-6/waink-montagne-xl.webp", legenda: "The WAiNK scanner showing a car's lock, alarm, tracker and sell value.", canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", minuto: "3:20" }

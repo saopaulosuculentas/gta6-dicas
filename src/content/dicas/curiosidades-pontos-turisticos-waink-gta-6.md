@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 31 pontos turísticos e, segundo um guia em vídeo, 35 curi
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "curiosidades-pontos-turisticos-waink-gta-6/fingerpost.webp", legenda: "O Fingerpost, nas Permit Keys: a placa de madeira aponta para Vice City e Los Santos.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", minuto: "14:32" }
 fontes:

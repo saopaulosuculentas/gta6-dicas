@@ -11,14 +11,17 @@ imagens:
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-11-30T19:22:00-03:00"
 historico:
+  - { data: "2026-11-30T19:22:00-03:00", nota: "Added a pointer to the second patch (1.003), released November 30." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Published as unverified: Rockstar's seven fixes as reported by Kotaku. Version number and download size not yet confirmed by an English source we could read." }
 perguntas:
   - { p: "Did GTA 6 get an update?", r: "Yes. The first post-launch patch arrived on November 23, four days after release, with seven fixes listed in Rockstar's patch notes." }
   - { p: "Does the GTA 6 patch fix autosave?", r: "It fixes an issue that kept the game from autosaving correctly. Kotaku says that bug explains at least part of the complaints, but you should still save manually before you quit." }
   - { p: "Does the update fix error CE-108255-1?", r: "Rockstar doesn't mention that code in the notes. They only say several crash causes were fixed, and Kotaku says it's unclear whether this one is among them." }
 ---
+
+**Update, November 30:** the second patch, version 01.003.000, is out and it's much bigger. See [what update 1.003 changes](../gta-6-update-1-003-patch-notes/).
 
 **GTA 6 got its first post-launch patch on November 23**, four days after the game came out. Rockstar's patch notes list **seven fixes**: crashes, autosave, weather that wouldn't change, phone calls that never came, a wanted level you couldn't shake, the gym deadlift bar and partners holding on to your bags. Kotaku ran through the list and linked to the notes on Rockstar Support.
 

@@ -5,6 +5,7 @@ resumo: "No capítulo 2, o Moses pede 7 carros que não aparecem no mapa. Veja o
 categoria: dinheiro
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "entregas-do-moses-gta-6/waink-montagne-xl.webp", legenda: "O scanner do WAiNK mostrando trava, alarme, rastreador e valor de venda de um carro.", canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", minuto: "3:20" }
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, onde fica a oficina do Moses. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }

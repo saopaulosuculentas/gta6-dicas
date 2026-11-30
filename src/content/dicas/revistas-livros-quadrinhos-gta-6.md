@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 27 revistas, livros e quadrinhos para coletar. Cinco ficam 
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "revistas-livros-quadrinhos-gta-6/ashes-of-glory.webp", legenda: "O livro Ashes of Glory, pego no quarto da casa do Jason, com as opções de abrir, ler o texto, virar e devolver.", canal: "Christian Konopatzki", url: "https://www.youtube.com/watch?v=lZ_xgoJGC5Y", minuto: "0:27" }
 fontes:

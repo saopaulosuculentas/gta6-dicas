@@ -1,0 +1,33 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import { u } from '../lib/util';
+---
+
+<Pagina titulo="Suas dicas salvas" descricao="As dicas de GTA 6 que você salvou neste aparelho." alternativa={{ pt: u('/salvas/'), en: u('/en/saved/') }} noindex>
+  <p>As dicas que você salva no botão ☆ Salvar dica aparecem aqui. Elas ficam só neste aparelho e navegador: nada é enviado para a gente.</p>
+  <ul class="salvas" data-salvas></ul>
+  <p data-salvas-vazio hidden>Você ainda não salvou nenhuma dica. Abra uma dica e toque em ☆ Salvar dica.</p>
+</Pagina>
+
+<script>
+  const lista = document.querySelector<HTMLElement>('[data-salvas]')!;
+  const vazio = document.querySelector<HTMLElement>('[data-salvas-vazio]')!;
+  const en = document.documentElement.lang === 'en';
+  const ler = (): { u: string; t: string; ts: number }[] => { try { return JSON.parse(localStorage.getItem('favoritos') || '[]'); } catch { return []; } };
+  const pinta = () => {
+    const l = ler().filter((f) => f.u.startsWith('/en/') === en);
+    lista.innerHTML = '';
+    vazio.hidden = l.length > 0;
+    l.forEach((f) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a'); a.href = f.u; a.textContent = f.t;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'partilha__btn'; b.textContent = en ? 'Remove' : 'Tirar';
+      b.addEventListener('click', () => {
+        try { localStorage.setItem('favoritos', JSON.stringify(ler().filter((x) => x.u !== f.u))); } catch {}
+        pinta();
+      });
+      li.append(a, ' ', b); lista.append(li);
+    });
+  };
+  pinta();
+</script>

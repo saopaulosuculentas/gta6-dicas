@@ -5,6 +5,7 @@ resumo: "The GTA 6 Strangers & Freaks trophy asks for 8 stranger strands. Here a
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "missoes-de-estranhos-gta-6"
 imagens:
   - { arquivo: "missoes-de-estranhos-gta-6/scooter-da-peggy.webp", legenda: "Jason makes off on Peggy's mobility scooter during neighbor Shirley's second favor.", canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=8xUEwCgqFMs", minuto: "6:27" }

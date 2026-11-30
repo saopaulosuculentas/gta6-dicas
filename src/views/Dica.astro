@@ -8,6 +8,8 @@ import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
 import VideoNoPonto from '../components/VideoNoPonto.astro';
 import Figura from '../components/Figura.astro';
+import Compartilhar from '../components/Compartilhar.astro';
+import MaisLidas from '../components/MaisLidas.astro';
 import { SITE } from '../../site.config.mjs';
 import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
 import { T, PAGINAS, infoCategoria, prefixo } from '../lib/i18n';
@@ -27,6 +29,27 @@ const todas = await todasDicas(lang);
 const outras = todas.filter((x) => x.id !== dica.id && x.data.categoria === d.categoria).slice(0, 3);
 const endereco = new URL(linkDica(dica), Astro.site).href;
 const [capa, ...demais] = d.imagens;
+
+// texto pronto para compartilhar: título e, nos códigos, a sequência em setas
+const SETA: Record<string, string> = { cima: '↑', baixo: '↓', esquerda: '←', direita: '→' };
+const seq = (l?: readonly string[]) => (l ?? []).map((b) => SETA[b] ?? b.toUpperCase()).join(' ');
+const textoCodigo = d.codigo?.ps5 ? `${en ? 'PS5' : 'PS5'}: ${seq(d.codigo.ps5)}${d.codigo.xbox ? ` | Xbox: ${seq(d.codigo.xbox)}` : ''}` : '';
+const textoPartilha = textoCodigo ? `${d.titulo}
+${textoCodigo}` : d.titulo;
+
+// leia também: páginas com mais palavras em comum no título e no resumo
+const PARADAS = new Set(['gta', '6', 'gta6', 'no', 'na', 'do', 'da', 'de', 'e', 'o', 'a', 'os', 'as', 'como', 'para', 'com', 'um', 'uma', 'onde', 'que', 'em', 'the', 'in', 'to', 'of', 'and', 'how', 'for', 'a', 'an', 'you', 'your', 'on', 'is', 'all', 'it', 'its', 'what', 'where', 'get']);
+const palavras = (x: Dica) => new Set(`${x.data.titulo} ${x.data.resumo}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !PARADAS.has(w)));
+const minhas = palavras(dica);
+const jaMostradas = new Set([dica.id, ...outras.map((o) => o.id)]);
+const leia = todas
+  .filter((x) => !jaMostradas.has(x.id))
+  .map((x) => { const w = palavras(x); let c = 0; w.forEach((p) => minhas.has(p) && c++); return { x, c: c / Math.sqrt(w.size + 1) }; })
+  .filter((r) => r.c > 0)
+  .sort((a, b) => b.c - a.c)
+  .slice(0, 4)
+  .map((r) => r.x);
+const slugPagina = slugDe(dica);
 
 // versão na outra língua
 let alternativa: { pt?: string; en?: string } = {};
@@ -91,6 +114,7 @@ const jsonld = [
           <span>{t.atualizadoEm} <time datetime={d.atualizado_em.toISOString()}>{dataHora(d.atualizado_em, lang)}</time></span>
           <span>{d.plataformas.map((p) => (p === 'ps5' ? 'PS5' : 'Xbox Series')).join(en ? ' and ' : ' e ')}</span>
         </div>
+        <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} compacto />
       </header>
 
       {capa && <Figura imagem={capa} lang={lang} capa />}
@@ -105,13 +129,16 @@ const jsonld = [
               {d.codigo.texto && (<div><dt>{t.comoAtivar}</dt><dd>{d.codigo.texto}</dd></div>)}
             </dl>
             {d.efeito && <p class="efeito"><strong>{t.oQueFaz}</strong> {d.efeito}</p>}
+            {textoCodigo && <button type="button" class="partilha__btn copiar-codigo" data-copiar-codigo={textoCodigo}>{en ? 'Copy cheat' : 'Copiar código'}</button>}
           </section>
         )
       }
 
       {d.cortes.map((c) => <VideoNoPonto url={c.url} canal={c.canal ?? SITE.nome} titulo={c.titulo} />)}
 
-      <article class="texto"><Content /></article>
+      <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
+
+      <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={en ? 'Helped? Send it to a friend who is playing:' : 'Ajudou? Manda pra quem tá jogando:'} />
 
       {demais.map((im) => <Figura imagem={im} lang={lang} />)}
 
@@ -129,6 +156,15 @@ const jsonld = [
                 <p>{q.r}</p>
               </details>
             ))}
+          </section>
+        )
+      }
+
+      {
+        leia.length > 0 && (
+          <section class="secao" aria-labelledby="s-leia">
+            <div class="secao__cabeca"><h2 id="s-leia">{en ? 'Read next' : 'Leia também'}</h2></div>
+            <div class="grade">{leia.map((o) => <Cartao dica={o} />)}</div>
           </section>
         )
       }
@@ -177,7 +213,67 @@ const jsonld = [
           )
         }
       </div>
+      <MaisLidas lang={lang} atual={slugPagina} />
       <Anuncio formato="arranha" />
     </aside>
   </div>
 </Base>
+
+<script>
+  // copiar o código do cheat
+  document.querySelectorAll<HTMLButtonElement>('[data-copiar-codigo]').forEach((b) =>
+    b.addEventListener('click', () => {
+      navigator.clipboard?.writeText(b.dataset.copiarCodigo!).then(() => {
+        const antes = b.textContent;
+        b.textContent = document.documentElement.lang === 'en' ? 'Copied!' : 'Copiado!';
+        setTimeout(() => (b.textContent = antes), 1800);
+      });
+    }),
+  );
+
+  // checklist: marca as linhas das tabelas e guarda o progresso neste aparelho
+  const art = document.querySelector<HTMLElement>('[data-checklist]');
+  if (art) {
+    const chave = 'check:' + art.dataset.checklist;
+    const en = document.documentElement.lang === 'en';
+    let feitos: string[] = [];
+    try { feitos = JSON.parse(localStorage.getItem(chave) || '[]'); } catch {}
+    const linhas = [...art.querySelectorAll<HTMLTableRowElement>('table tbody tr')];
+    const idDe = (tr: HTMLTableRowElement) => (tr.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    const barra = document.createElement('div');
+    barra.className = 'checklist';
+    barra.innerHTML = `<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${en ? 'Clear' : 'Limpar'}</button>`;
+    const txt = barra.querySelector<HTMLElement>('.checklist__txt')!;
+    const fill = barra.querySelector<HTMLElement>('i')!;
+    const pinta = () => {
+      const n = linhas.filter((tr) => tr.classList.contains('feito')).length;
+      txt.textContent = en ? `Your progress: ${n} of ${linhas.length} (saved on this device)` : `Seu progresso: ${n} de ${linhas.length} (fica salvo neste aparelho)`;
+      fill.style.width = `${linhas.length ? (n / linhas.length) * 100 : 0}%`;
+    };
+    const salva = () => {
+      feitos = linhas.filter((tr) => tr.classList.contains('feito')).map(idDe);
+      try { localStorage.setItem(chave, JSON.stringify(feitos)); } catch {}
+      pinta();
+    };
+    linhas.forEach((tr) => {
+      const td = tr.querySelector('td');
+      if (!td) return;
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.className = 'checklist__cb';
+      cb.setAttribute('aria-label', en ? 'Mark as done' : 'Marcar como feito');
+      if (feitos.includes(idDe(tr))) { cb.checked = true; tr.classList.add('feito'); }
+      cb.addEventListener('change', () => { tr.classList.toggle('feito', cb.checked); salva(); });
+      td.prepend(cb);
+    });
+    if (linhas.length) {
+      art.prepend(barra);
+      barra.querySelector('button')!.addEventListener('click', () => {
+        art.querySelectorAll<HTMLInputElement>('.checklist__cb').forEach((c) => (c.checked = false));
+        linhas.forEach((tr) => tr.classList.remove('feito'));
+        salva();
+      });
+      pinta();
+    }
+  }
+</script>

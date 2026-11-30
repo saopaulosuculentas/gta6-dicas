@@ -5,6 +5,7 @@ resumo: "GTA 6's 100% is lighter than it looks: most items only need part of the
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "checklist-100-por-cento-gta-6"
 imagens:
   - { arquivo: "checklist-100-por-cento-gta-6/cofre-de-banco.webp", legenda: "Bags of marked bills inside a large bank vault, one of the 100% items.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", minuto: "5:00" }

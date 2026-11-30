@@ -5,6 +5,7 @@ resumo: "O modo história do GTA 6 tem 91 missões divididas em 5 capítulos, se
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "lista-de-missoes-gta-6/planejamento-cartel-heist.webp", legenda: "A reunião de planejamento do assalto da missão The Cartel Heist, no capítulo 3.", canal: "Shirrako", url: "https://www.youtube.com/watch?v=u3uluMK_iuM", minuto: "1:30" }
 fontes:

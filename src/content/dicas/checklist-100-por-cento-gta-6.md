@@ -5,6 +5,7 @@ resumo: "O 100% do GTA 6 é mais leve do que parece: boa parte só pede um peda�
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "checklist-100-por-cento-gta-6/cofre-de-banco.webp", legenda: "Sacolas de notas marcadas no cofre de um banco grande, um dos itens dos 100%.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", minuto: "5:00" }
   - { arquivo: "oficial/jason-e-lucia.webp", legenda: "Jason e Lucia em imagem oficial do GTA 6. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }

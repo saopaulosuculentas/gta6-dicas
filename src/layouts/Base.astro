@@ -119,6 +119,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
           <a href={pag('novidades')} aria-current={ativo(PAGINAS.novidades[lang])}>{t.novidades}</a>
+          <a class="menu__salvas" href={u(lang === 'en' ? '/en/saved/' : '/salvas/')} data-menu-salvas hidden aria-label={lang === 'en' ? 'Saved tips' : 'Dicas salvas'}>★ <span data-menu-salvas-n></span></a>
           <a class="idioma" href={linkOutra} hreflang={outra === 'en' ? 'en' : 'pt-BR'} lang={outra === 'en' ? 'en' : 'pt-BR'} aria-label={t.idioma}>
             <span aria-hidden="true">{lang === 'pt' ? 'PT' : 'EN'}</span> | <b>{outra === 'en' ? 'EN' : 'PT'}</b>
           </a>
@@ -189,6 +190,16 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           if (txt) { t.title = t.textContent; t.textContent = txt; }
         });
       })();
+    </script>
+  <script>
+      const pintaSalvas = () => {
+        let k = 0;
+        try { k = JSON.parse(localStorage.getItem('favoritos') || '[]').length; } catch {}
+        document.querySelectorAll<HTMLElement>('[data-menu-salvas]').forEach((a) => { a.hidden = k === 0; });
+        document.querySelectorAll<HTMLElement>('[data-menu-salvas-n]').forEach((s) => (s.textContent = String(k)));
+      };
+      pintaSalvas();
+      window.addEventListener('favoritos', pintaSalvas);
     </script>
   </body>
 </html>

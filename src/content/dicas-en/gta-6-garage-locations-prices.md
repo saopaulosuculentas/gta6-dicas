@@ -5,6 +5,7 @@ resumo: "GTA 6 has 10 garages. Two are free through the story and the rest cost 
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 pt: "garagens-gta-6-locais-e-precos"
 imagens:
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, home to one of the free garages, in an official image.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }

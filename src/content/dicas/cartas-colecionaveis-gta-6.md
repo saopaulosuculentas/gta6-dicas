@@ -5,6 +5,7 @@ resumo: "As cartas colecionáveis do GTA 6 ficam em cofres e esconderijos e são
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "cartas-colecionaveis-gta-6/menu-loja-de-penhores.webp", legenda: "O menu da loja de penhores de Hamlet, na aba Collectible Cards: a carta da coleção Vice City Narcos pronta para vender.", canal: "DooDooPoo", url: "https://www.youtube.com/watch?v=cZLAIDMi4ak", minuto: "3:37" }
 fontes:

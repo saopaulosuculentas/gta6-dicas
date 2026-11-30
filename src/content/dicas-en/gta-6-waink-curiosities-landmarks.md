@@ -5,6 +5,7 @@ resumo: "GTA 6 has 31 WAiNK landmarks and, per one video guide, 35 curiosities t
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "curiosidades-pontos-turisticos-waink-gta-6"
 imagens:
   - { arquivo: "curiosidades-pontos-turisticos-waink-gta-6/fingerpost.webp", legenda: "The Fingerpost in the Permit Keys: the wooden signpost points to Vice City and Los Santos.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", minuto: "14:32" }

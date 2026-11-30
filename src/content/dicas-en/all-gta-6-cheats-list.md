@@ -5,6 +5,7 @@ resumo: "GTA 6 has 61 cheats for PS5 and Xbox: money, ammo, armor, wanted level,
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "todos-os-codigos-gta-6-lista-completa"
 imagens:
   - { arquivo: "codigos-gta-6-como-usar/celular-do-jogo.webp", legenda: "The in-game phone, where you enter cheats.", canal: "GuideZone", url: "https://www.youtube.com/watch?v=jTQeLJf6uBA", minuto: "0:25" }

@@ -1,0 +1,90 @@
+---
+// Barra de compartilhar (WhatsApp primeiro) e salvar a dica. Funciona sem JavaScript para os links;
+// "Copiar link", "Salvar" e o compartilhar nativo do celular precisam de JavaScript.
+import type { Lang } from '../lib/i18n';
+interface Props { titulo: string; url: string; lang: Lang; texto?: string; chamada?: string; compacto?: boolean }
+const { titulo, url, lang, texto, chamada, compacto = false } = Astro.props;
+const en = lang === 'en';
+const msg = texto ?? titulo;
+const enc = encodeURIComponent;
+const redes = [
+  { id: 'whatsapp', nome: 'WhatsApp', href: `https://wa.me/?text=${enc(`${msg}\n${url}`)}` },
+  { id: 'telegram', nome: 'Telegram', href: `https://t.me/share/url?url=${enc(url)}&text=${enc(msg)}` },
+  { id: 'x', nome: 'X', href: `https://twitter.com/intent/tweet?text=${enc(msg)}&url=${enc(url)}` },
+  { id: 'facebook', nome: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}` },
+  ...(en ? [{ id: 'reddit', nome: 'Reddit', href: `https://www.reddit.com/submit?url=${enc(url)}&title=${enc(titulo)}` }] : []),
+];
+---
+
+<div class:list={['partilha', { 'partilha--compacta': compacto }]} data-partilha data-url={url} data-titulo={titulo} data-texto={msg} data-lang={lang}>
+  {chamada && <p class="partilha__chamada">{chamada}</p>}
+  <div class="partilha__botoes">
+    {redes.map((r) => (
+      <a class={`partilha__btn partilha__btn--${r.id}`} href={r.href} target="_blank" rel="noopener nofollow" data-rede={r.id}>{r.nome}</a>
+    ))}
+    <button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>{en ? 'Share' : 'Compartilhar'}</button>
+    <button type="button" class="partilha__btn" data-copiar-link>{en ? 'Copy link' : 'Copiar link'}</button>
+    <button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false">
+      <span data-salvar-txt>{en ? '☆ Save tip' : '☆ Salvar dica'}</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  const CHAVE = 'favoritos';
+  const ler = (): { u: string; t: string; ts: number }[] => {
+    try { return JSON.parse(localStorage.getItem(CHAVE) || '[]'); } catch { return []; }
+  };
+  const gravar = (l: unknown) => { try { localStorage.setItem(CHAVE, JSON.stringify(l)); } catch {} };
+  const evento = (nome: string, extra: Record<string, string>) => {
+    const g = (window as any).gtag;
+    if (typeof g === 'function') g('event', nome, extra);
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-partilha]').forEach((box) => {
+    const url = box.dataset.url!;
+    const titulo = box.dataset.titulo!;
+    const texto = box.dataset.texto!;
+    const en = box.dataset.lang === 'en';
+    const caminho = new URL(url).pathname;
+
+    box.querySelectorAll<HTMLAnchorElement>('[data-rede]').forEach((a) =>
+      a.addEventListener('click', () => evento('share', { method: a.dataset.rede!, item_id: caminho })),
+    );
+
+    const nativo = box.querySelector<HTMLButtonElement>('[data-nativo]')!;
+    if (navigator.share) {
+      nativo.hidden = false;
+      nativo.addEventListener('click', () => {
+        navigator.share({ title: titulo, text: texto, url }).then(() => evento('share', { method: 'nativo', item_id: caminho })).catch(() => {});
+      });
+    }
+
+    const copiar = box.querySelector<HTMLButtonElement>('[data-copiar-link]')!;
+    copiar.addEventListener('click', () => {
+      navigator.clipboard?.writeText(url).then(() => {
+        const antes = copiar.textContent;
+        copiar.textContent = en ? 'Link copied!' : 'Link copiado!';
+        setTimeout(() => (copiar.textContent = antes), 1800);
+        evento('share', { method: 'copiar', item_id: caminho });
+      });
+    });
+
+    const salvar = box.querySelector<HTMLButtonElement>('[data-salvar]')!;
+    const txt = salvar.querySelector<HTMLElement>('[data-salvar-txt]')!;
+    const pinta = () => {
+      const tem = ler().some((f) => f.u === caminho);
+      salvar.setAttribute('aria-pressed', String(tem));
+      txt.textContent = tem ? (en ? '★ Saved' : '★ Salva') : en ? '☆ Save tip' : '☆ Salvar dica';
+    };
+    pinta();
+    window.addEventListener('favoritos', pinta);
+    salvar.addEventListener('click', () => {
+      let l = ler();
+      if (l.some((f) => f.u === caminho)) l = l.filter((f) => f.u !== caminho);
+      else { l.unshift({ u: caminho, t: titulo, ts: Date.now() }); evento('salvar_dica', { item_id: caminho }); }
+      gravar(l.slice(0, 200));
+      window.dispatchEvent(new Event('favoritos'));
+    });
+  });
+</script>

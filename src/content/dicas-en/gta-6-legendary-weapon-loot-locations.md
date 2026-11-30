@@ -5,6 +5,7 @@ resumo: "Two GTA 6 robbery spots with a legendary assault rifle: a gated house j
 categoria: segredos-e-locais
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 pt: "locais-de-roubo-arma-lendaria-dinheiro-gta-6"
 imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "Vice City, home to both spots. This image is for illustration and doesn't show the locations.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }

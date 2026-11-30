@@ -36,7 +36,7 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (url) => !url.includes('/dica/exemplo'),
+      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/salvas/') && !url.includes('/en/saved/'),
       serialize(item) {
         const caminho = new URL(item.url).pathname.replace(SITE.provisorio.base, '');
         const ingles = caminho.startsWith('/en/');

@@ -5,6 +5,7 @@ resumo: "With the Special or Ultimate Edition, Wyman builds 5 classic cars from 
 categoria: segredos-e-locais
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 pt: "carros-classicos-wyman-gta-6"
 imagens:
   - { arquivo: "carros-classicos-wyman-gta-6/carro-classico-bandeira.webp", legenda: "One of Wyman's classic cars, with a flag paint job.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", minuto: "1:05" }

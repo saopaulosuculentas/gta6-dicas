@@ -2,13 +2,13 @@
 import Base from './Base.astro';
 import { u, langDaUrl } from '../lib/util';
 import { T, PAGINAS } from '../lib/i18n';
-interface Props { titulo: string; descricao: string; alternativa?: { pt?: string; en?: string } }
-const { titulo, descricao, alternativa } = Astro.props;
+interface Props { titulo: string; descricao: string; alternativa?: { pt?: string; en?: string }; noindex?: boolean }
+const { titulo, descricao, alternativa, noindex = false } = Astro.props;
 const lang = langDaUrl(Astro.url.pathname);
 const t = T[lang];
 ---
 
-<Base titulo={titulo} descricao={descricao} alternativa={alternativa}>
+<Base titulo={titulo} descricao={descricao} alternativa={alternativa} noindex={noindex}>
   <header class="cabeca-pagina miolo">
     <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
     <h1>{titulo}</h1>

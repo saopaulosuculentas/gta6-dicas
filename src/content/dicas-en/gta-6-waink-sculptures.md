@@ -5,6 +5,7 @@ resumo: "GTA 6 has 23 sculptures to scan with the WAiNK app, and every one count
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "esculturas-waink-gta-6"
 imagens:
   - { arquivo: "esculturas-waink-gta-6/neptune-rises.webp", legenda: "Neptune Rises under a bridge in Washington Beach, with the game's prompt that something scannable is nearby.", canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", minuto: "3:00" }

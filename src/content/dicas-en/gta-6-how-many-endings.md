@@ -12,9 +12,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/", titulo: "Rockstar prepared \"several variations\" for GTA 6 story moments based on how you treat Lucia and Jason's relationship", data: "2026-11-19T21:45:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333", titulo: "Yes, You Can Keep Playing GTA 6 After The Credits Roll And Don't Worry, That's Not A Spoiler", data: "2026-11-18T11:00:00-03:00" }
+  - { tipo: youtube, canal: "Survitt Studios", url: "https://www.youtube.com/watch?v=c7c2C3Z17JY", titulo: "GTA 6: 8 Things You MUST Do In Chapter 5 (Best Ending)", minuto: "2:50", data: "2026-11-26T23:00:17-03:00" }
+  - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "3:54", data: "2026-11-24T18:41:04-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-11-20T10:44:00-03:00"
+atualizado_em: "2026-11-30T19:22:00-03:00"
 historico:
+  - { data: "2026-11-30T19:22:00-03:00", nota: "Added the third best-ending condition: Jason and Lucia both on the Professional criminal profile (Survitt Studios and GTA6Digest)." }
   - { data: "2026-11-20T10:44:00-03:00", nota: "Published as confirmed: ending count and what drives it from GameSpot; scene variations from GamesRadar+; Kotaku saw two different endings." }
 perguntas:
   - { p: "How many endings does GTA 6 have?", r: "At least 4, based on reviewers and players who have finished it, as reported by GameSpot. Rockstar confirmed there's more than one." }
@@ -41,10 +44,11 @@ GameSpot points to **two late-game systems**:
 
 1. **The couple's relationship.** The closer Jason and Lucia are, the better.
 2. **The shared savings account.** It tops out at **$2 million**.
+3. **Both criminal profiles.** Survitt Studios and GTA6Digest add a third condition for the best ending: Jason and Lucia on the cleanest level, **Professional**.
 
 | Ending | What you need |
 |---|---|
-| The best one | Maxed-out relationship and full savings ($2 million) |
+| The best one | Maxed-out relationship, full savings ($2 million) and both on the Professional profile |
 | A good one | Maxed-out relationship without filling the savings |
 | The rest | Still being tested. GameSpot expects one of them comes from hitting neither goal |
 

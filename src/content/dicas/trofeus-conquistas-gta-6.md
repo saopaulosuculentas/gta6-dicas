@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 55 troféus no PS5, contando a platina. No Xbox, as conquis
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "trofeus-conquistas-gta-6/concessionaria-capital-offense.webp", legenda: "Uma concessionária com carro na vitrine, cenário do troféu Capital Offense.", canal: "PowerPyx", url: "https://www.youtube.com/watch?v=tsWwtBxLY5g", minuto: "0:45" }
 fontes:

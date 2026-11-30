@@ -41,6 +41,8 @@ const esquema = (_lang: 'pt' | 'en') =>
       atualizado_em: z.coerce.date(),
       historico: z.array(z.object({ data: z.coerce.date(), nota: z.string() })).default([]),
       destaque: z.boolean().default(false),
+      // liga a checklist: cada linha das tabelas ganha uma caixa para marcar, salva no aparelho do leitor
+      checklist: z.boolean().default(false),
       // perguntas e respostas curtas no fim da página (aparecem também para o Google)
       perguntas: z.array(z.object({ p: z.string().min(8), r: z.string().min(20) })).default([]),
       // cortes curtos do nosso canal que mostram a dica (links do YouTube)

@@ -5,6 +5,7 @@ resumo: "Onde achar os carros raros da lista de desejos do Randy no GTA 6: Bansh
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "carros-raros-gta-6/garagem-eclipse.webp", legenda: "Carro raro guardado numa garagem dupla: o alarme toca, mas a polícia não veio.", canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", minuto: "2:30" }
 fontes:

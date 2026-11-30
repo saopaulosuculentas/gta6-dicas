@@ -5,6 +5,7 @@ resumo: "O GTA 6 tem 61 códigos (cheats) para PS5 e Xbox: dinheiro, munição, 
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "codigos-gta-6-como-usar/celular-do-jogo.webp", legenda: "O celular do jogo, por onde se digitam os códigos.", canal: "GuideZone", url: "https://www.youtube.com/watch?v=jTQeLJf6uBA", minuto: "0:25" }
   - {arquivo: "oficial/jason-e-lucia.webp", legenda: "Jason e Lucia, os protagonistas do GTA 6, em imagem oficial.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots"}

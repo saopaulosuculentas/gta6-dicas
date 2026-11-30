@@ -5,6 +5,7 @@ resumo: "GTA 6 has 55 trophies on PS5, platinum included, and its Xbox achieveme
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "trofeus-conquistas-gta-6"
 imagens:
   - { arquivo: "trofeus-conquistas-gta-6/concessionaria-capital-offense.webp", legenda: "A car showroom with a convertible on display, the setting for the Capital Offense trophy.", canal: "PowerPyx", url: "https://www.youtube.com/watch?v=tsWwtBxLY5g", minuto: "0:45" }

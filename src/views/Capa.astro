@@ -22,6 +22,13 @@ const codigos = dicas.filter((d) => d.data.categoria === 'codigos');
 const guias = dicas.filter((d) => d.data.categoria === 'guias');
 const hoje = new Date().toDateString();
 const plantao = dicas.slice(0, 6);
+// para a caixa "novidades desde a sua última visita" (o navegador compara com a data da última visita)
+const recentes = [...dicas]
+  .sort((x, y) => y.data.descoberto_em.getTime() - x.data.descoberto_em.getTime())
+  .slice(0, 40)
+  .map((d) => ({ u: linkDica(d), t: d.data.titulo, ts: d.data.descoberto_em.getTime() }));
+const linkNovidades = u(PAGINAS.novidades[lang]);
+const linkSalvas = u(en ? '/en/saved/' : '/salvas/');
 const ultimas = dicas.slice(0, 12);
 const conta = (c: string) => dicas.filter((d) => d.data.categoria === c).length;
 // Páginas das buscas que mais sobem no Google Trends e no autocompletar (atualizar a cada rodada).
@@ -80,6 +87,12 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
           : 'Códigos, easter eggs, segredos e jeitos de ganhar dinheiro. Cada dica mostra o vídeo de onde saiu e um selo dizendo se já foi confirmada.'}
       </p>
       <Pesquisa lang={lang} modo="capa" />
+      <div class="voltou" data-voltou hidden>
+        <p class="voltou__txt" data-voltou-txt></p>
+        <ul data-voltou-lista></ul>
+        <p class="voltou__pe"><a href={linkNovidades}>{en ? 'See everything new' : 'Ver todas as novidades'}</a><a href={linkSalvas} data-voltou-salvas hidden></a></p>
+      </div>
+      <script type="application/json" id="recentes" set:html={JSON.stringify(recentes)}></script>
       <div class="numeros sobe">
         <div class="numero"><b>{dicas.length}</b><span>{en ? 'tips live' : 'dicas no ar'}</span></div>
         <div class="numero numero--menta"><b>{confirmadas}</b><span>{en ? 'confirmed' : 'confirmadas'}</span></div>
@@ -201,3 +214,52 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
 
   <div class="miolo"><Anuncio formato="faixa" /></div>
 </Base>
+
+<script>
+  // "Novidades desde a sua última visita": guarda a data da visita neste aparelho
+  const caixa = document.querySelector<HTMLElement>('[data-voltou]');
+  if (caixa) {
+    const en = document.documentElement.lang === 'en';
+    const lang = en ? 'en' : 'pt';
+    let base: number | null = null;
+    try {
+      const sess = sessionStorage.getItem('base:' + lang);
+      if (sess !== null) base = sess ? Number(sess) : null;
+      else {
+        const ultima = localStorage.getItem('visita:' + lang);
+        base = ultima ? Number(ultima) : null;
+        sessionStorage.setItem('base:' + lang, ultima ?? '');
+      }
+      localStorage.setItem('visita:' + lang, String(Date.now()));
+    } catch {}
+    let itens: { u: string; t: string; ts: number }[] = [];
+    try { itens = JSON.parse(document.getElementById('recentes')!.textContent || '[]'); } catch {}
+    let salvas: unknown[] = [];
+    try { salvas = JSON.parse(localStorage.getItem('favoritos') || '[]'); } catch {}
+    const novos = base ? itens.filter((i) => i.ts > base!) : [];
+    const txt = caixa.querySelector<HTMLElement>('[data-voltou-txt]')!;
+    const lista = caixa.querySelector<HTMLElement>('[data-voltou-lista]')!;
+    const linkS = caixa.querySelector<HTMLAnchorElement>('[data-voltou-salvas]')!;
+    if (novos.length) {
+      txt.textContent = en
+        ? `Welcome back! ${novos.length} new ${novos.length === 1 ? 'tip' : 'tips'} since your last visit:`
+        : `Que bom te ver de volta! ${novos.length} ${novos.length === 1 ? 'dica nova' : 'dicas novas'} desde a sua última visita:`;
+      novos.slice(0, 5).forEach((n) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = n.u; a.textContent = n.t;
+        li.append(a); lista.append(li);
+      });
+      caixa.hidden = false;
+    } else if (base) {
+      txt.textContent = en ? 'Welcome back! No new tips since your last visit yet.' : 'Que bom te ver de volta! Ainda não entrou dica nova desde a sua última visita.';
+      caixa.hidden = false;
+    }
+    if (salvas.length) {
+      linkS.textContent = en ? `Your saved tips (${salvas.length})` : `Suas dicas salvas (${salvas.length})`;
+      linkS.hidden = false;
+      caixa.hidden = false;
+      if (!txt.textContent) txt.textContent = en ? 'Welcome back!' : 'Que bom te ver de volta!';
+    }
+  }
+</script>

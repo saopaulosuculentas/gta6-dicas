@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-11-30T19:22:00-03:00"
 historico:
+  - { data: "2026-11-30T19:22:00-03:00", nota: "Entrou o aviso do segundo patch (1.003), de 30/11, com link para a página dele." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Publicada como confirmada: Kotaku e TechTudo trazem a mesma lista de sete correções da Rockstar. Versão e tamanho vêm do TechTudo." }
 perguntas:
   - { p: "O GTA 6 recebeu atualização?", r: "Sim. A primeira desde o lançamento saiu em 23 de novembro, para PS5 e Xbox Series X|S. Segundo o TechTudo, é a versão 01.002.002 no PS5 e 1.0.2.2 no Xbox." }
@@ -20,6 +21,8 @@ perguntas:
   - { p: "A atualização corrige o erro CE-108255-1?", r: "As notas não citam esse código. Elas falam em vários problemas que faziam o jogo fechar, e o Kotaku diz que não está claro se esse erro foi resolvido." }
   - { p: "Qual o tamanho da atualização do GTA 6?", r: "Segundo o TechTudo, 603,8 MB no PS5. No Xbox Series X|S o download chega a 1,6 GB." }
 ---
+
+**Atualização de 30/11:** já saiu o segundo patch, a versão 01.003.000, bem maior. Veja [o que mudou na atualização 1.003](../atualizacao-1-003-gta-6/).
 
 **O GTA 6 recebeu a primeira atualização em 23 de novembro**, quatro dias depois do lançamento. Ela saiu para PS5 e Xbox Series X|S e traz **sete correções**: travamentos, salvamento automático, clima que não mudava, ligações que não chegavam, nível de procurado que não sumia, a barra do levantamento terra da academia e o parceiro que não entregava as bolsas. A lista é a das notas da Rockstar, publicadas no site de suporte dela, e o Kotaku e o TechTudo trazem as mesmas sete.
 

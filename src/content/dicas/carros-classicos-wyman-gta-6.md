@@ -5,6 +5,7 @@ resumo: "Na edição especial ou Ultimate, o Wyman monta 5 carros clássicos com
 categoria: segredos-e-locais
 status: em-verificacao
 plataformas: [ps5, xbox]
+checklist: true
 imagens:
   - { arquivo: "carros-classicos-wyman-gta-6/carro-classico-bandeira.webp", legenda: "Um dos carros clássicos do Wyman, com pintura de bandeira.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", minuto: "1:05" }
   - { arquivo: "oficial/grassrivers.webp", legenda: "Interior de Leonida, onde ficam várias peças. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }

@@ -5,6 +5,7 @@ resumo: "Where to find the 10 rare cars on Randy's wish list in GTA 6: Banshee, 
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "carros-raros-lista-do-randy-gta-6"
 imagens:
   - { arquivo: "carros-raros-gta-6/garagem-eclipse.webp", legenda: "A rare car stashed in a double garage: the alarm goes off, but no cops showed up.", canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", minuto: "2:30" }

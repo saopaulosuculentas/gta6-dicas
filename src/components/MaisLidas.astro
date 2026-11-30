@@ -1,0 +1,29 @@
+---
+// "Mais lidas da semana": lista vinda do Analytics (dados/mais-lidas.json, atualizada a cada rodada).
+import maisLidas from '../../dados/mais-lidas.json';
+import { todasDicas, slugDe, linkDica } from '../lib/util';
+import type { Lang } from '../lib/i18n';
+interface Props { lang: Lang; atual?: string; limite?: number }
+const { lang, atual, limite = 6 } = Astro.props;
+const en = lang === 'en';
+const dicas = await todasDicas(lang);
+const porSlug = new Map(dicas.map((d) => [slugDe(d), d]));
+const lista = ((maisLidas as Record<string, string[]>)[lang] ?? [])
+  .filter((s) => s !== atual)
+  .map((s) => porSlug.get(s))
+  .filter(Boolean)
+  .slice(0, limite);
+---
+
+{
+  lista.length > 0 && (
+    <div class="caixa mais-lidas">
+      <h2>{en ? 'Most read this week' : 'Mais lidas da semana'}</h2>
+      <ol>
+        {lista.map((d) => (
+          <li><a href={linkDica(d!)}>{d!.data.titulo}</a></li>
+        ))}
+      </ol>
+    </div>
+  )
+}

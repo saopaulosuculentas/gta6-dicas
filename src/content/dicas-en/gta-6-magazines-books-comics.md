@@ -5,6 +5,7 @@ resumo: "GTA 6 has 27 magazines, books and comics to collect. Five are in Jason'
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
+checklist: true
 pt: "revistas-livros-quadrinhos-gta-6"
 imagens:
   - { arquivo: "revistas-livros-quadrinhos-gta-6/ashes-of-glory.webp", legenda: "Ashes of Glory, picked up in Jason's bedroom, with the options to open it, show the text, flip it or put it back.", canal: "Christian Konopatzki", url: "https://www.youtube.com/watch?v=lZ_xgoJGC5Y", minuto: "0:27" }
