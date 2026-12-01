@@ -4,6 +4,7 @@ import { u, todasDicas, linkDica, slugDe, type Dica } from './util';
 import populares from '../../dados/mais-buscados.json';
 import { nomeCategoria, type Categoria, type Lang } from './i18n';
 import type { Item } from './busca';
+import { todosVerbetes, linkVerbete, nomeTipo } from './enciclopedia';
 
 const semMarcacao = (s: string) =>
   s
@@ -60,5 +61,20 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
       };
     }),
   );
+  // verbetes da enciclopédia também entram na busca
+  for (const v of await todosVerbetes(lang)) {
+    const d = v.data;
+    const linhas = (v.body ?? '').split('\n').map((l) => l.trim()).filter((l) => l && !/^[|:\- ]+$/.test(l)).map(semMarcacao).filter(Boolean);
+    itens.push({
+      t: `${d.nome} (${lang === 'en' ? 'Encyclopedia' : 'Enciclopédia'})`,
+      r: d.resumo,
+      c: `${lang === 'en' ? 'Encyclopedia' : 'Enciclopédia'} · ${nomeTipo(d.tipo, lang)}`,
+      u: linkVerbete(v),
+      i: d.imagens[0] && u(`/img/${d.imagens[0].arquivo}`),
+      ok: d.status === 'confirmado',
+      b: d.apelidos.length ? [d.nome, ...d.apelidos] : [d.nome],
+      p: [{ l: [...d.ficha.map((f) => `${f.k}: ${f.v}`), ...linhas] }],
+    });
+  }
   return new Response(JSON.stringify(itens), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }

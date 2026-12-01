@@ -1,0 +1,11 @@
+---
+import Verbete from '../../views/Verbete.astro';
+import { todosVerbetes, type Verbete as V } from '../../lib/enciclopedia';
+
+export async function getStaticPaths() {
+  return (await todosVerbetes('pt')).map((verbete) => ({ params: { slug: verbete.id }, props: { verbete } }));
+}
+const { verbete } = Astro.props as { verbete: V };
+---
+
+<Verbete verbete={verbete} />

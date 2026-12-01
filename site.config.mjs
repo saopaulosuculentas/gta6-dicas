@@ -26,7 +26,10 @@ export const SITE = {
   // ID do Google AdSense. Vazio = nenhum anúncio é carregado.
   // Exemplo: 'ca-pub-1234567890123456'
   adsenseId: 'ca-pub-3340639341412766',
-  analyticsId: 'G-LT5SX099HQ',   // Google Analytics 4 (conta pardinhocortes)
+  analyticsId: 'G-LT5SX099HQ',
+  // Votação dos personagens (Supabase grátis, projeto macetesgta6-votos). A chave é pública por natureza:
+  // o banco só aceita as funções votar() e placar(), sem leitura nem escrita direta nas tabelas.
+  votos: { url: 'https://yzuxiarewygymabfhupl.supabase.co', chave: 'sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp' },   // Google Analytics 4 (conta pardinhocortes)
 
   // Números dos blocos de anúncio criados no painel do AdSense (opcional).
   // Vazio = só anúncios automáticos (ligados no painel em 22/11/2026), sem espaço reservado. Exemplo: { faixa: '1234567890', retangulo: '2345678901' }

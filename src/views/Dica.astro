@@ -10,6 +10,7 @@ import VideoNoPonto from '../components/VideoNoPonto.astro';
 import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import MaisLidas from '../components/MaisLidas.astro';
+import { verbetesDaDica, linkVerbete, linkEnc, TIPOS } from '../lib/enciclopedia';
 import { SITE } from '../../site.config.mjs';
 import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
 import { T, PAGINAS, infoCategoria, prefixo } from '../lib/i18n';
@@ -50,6 +51,7 @@ const leia = todas
   .slice(0, 4)
   .map((r) => r.x);
 const slugPagina = slugDe(dica);
+const naEnc = await verbetesDaDica(dica, lang, 6);
 
 // versão na outra língua
 let alternativa: { pt?: string; en?: string } = {};
@@ -213,6 +215,13 @@ const jsonld = [
           )
         }
       </div>
+      {naEnc.length > 0 && (
+        <div class="caixa na-enciclopedia">
+          <h2>{en ? 'In the encyclopedia' : 'Na enciclopédia'}</h2>
+          <ul>{naEnc.map((v) => <li><a href={linkVerbete(v)}><span aria-hidden="true">{TIPOS[v.data.tipo].icone}</span> {v.data.nome}</a></li>)}</ul>
+          <p><a href={linkEnc(lang)}>{en ? 'Full encyclopedia →' : 'Enciclopédia completa →'}</a></p>
+        </div>
+      )}
       <MaisLidas lang={lang} atual={slugPagina} />
       <Anuncio formato="arranha" />
     </aside>

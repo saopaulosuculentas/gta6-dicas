@@ -1,0 +1,143 @@
+---
+// Capa da enciclopédia: todos os verbetes por tipo, filtro na hora e o ranking dos personagens.
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { SITE } from '../../site.config.mjs';
+import { u } from '../lib/util';
+import { T, PAGINAS, type Lang } from '../lib/i18n';
+import { todosVerbetes, linkVerbete, linkEnc, nomeTipo, ORDEM_TIPOS, TIPOS, temVotacao, chaveVoto } from '../lib/enciclopedia';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const en = lang === 'en';
+const t = T[lang];
+const verbetes = await todosVerbetes(lang);
+const tipos = ORDEM_TIPOS.filter((tp) => verbetes.some((v) => v.data.tipo === tp));
+const personagens = verbetes.filter((v) => temVotacao(v)).map((v) => ({ k: chaveVoto(v), n: v.data.nome, u: linkVerbete(v) }));
+const titulo = en ? 'GTA 6 Encyclopedia: Characters, Places, Vehicles and More' : 'Enciclopédia do GTA 6: personagens, lugares, veículos e mais';
+const descricao = en
+  ? `Everything about GTA 6 in one place: ${verbetes.length} entries on characters, places, missions, vehicles, weapons, apps and brands, each with sources and the tips that go with it.`
+  : `Tudo sobre o GTA 6 num lugar só: ${verbetes.length} verbetes sobre personagens, lugares, missões, veículos, armas, apps e marcas, cada um com fonte e as dicas ligadas.`;
+const votos = (SITE as any).votos ?? {};
+const jsonld = [{
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: titulo,
+  description: descricao,
+  inLanguage: en ? 'en' : 'pt-BR',
+  hasPart: verbetes.slice(0, 200).map((v) => ({ '@type': 'Article', headline: v.data.nome, url: new URL(linkVerbete(v), Astro.site).href })),
+}];
+---
+
+<Base titulo={titulo} descricao={descricao} jsonld={jsonld} alternativa={{ pt: u('/enciclopedia/'), en: u('/en/wiki/') }}>
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+  <div class="miolo enc">
+    <header class="enc__cabeca">
+      <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> {en ? 'Encyclopedia' : 'Enciclopédia'}</nav>
+      <h1>{en ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</h1>
+      <p class="enc__intro">
+        {en
+          ? `Who is who, where everything is and how each system works in Leonida. ${verbetes.length} entries so far, with sources, updated after every round of videos and news.`
+          : `Quem é quem, onde fica cada coisa e como funciona cada sistema de Leonida. ${verbetes.length} verbetes até agora, com fonte, atualizados a cada rodada de vídeos e notícias.`}
+      </p>
+      <label class="enc__filtro">
+        <span class="so-leitor">{en ? 'Filter entries' : 'Filtrar verbetes'}</span>
+        <input type="search" data-enc-filtro placeholder={en ? 'Type a name: Lucia, Vice City, WAiNK…' : 'Digite um nome: Lucia, Vice City, WAiNK…'} autocomplete="off" />
+      </label>
+      <nav class="enc__tipos" aria-label={en ? 'Entry types' : 'Tipos de verbete'}>
+        {tipos.map((tp) => (
+          <a href={`#${tp}`}><span aria-hidden="true">{TIPOS[tp].icone}</span> {nomeTipo(tp, lang, true)} <b>{verbetes.filter((v) => v.data.tipo === tp).length}</b></a>
+        ))}
+      </nav>
+    </header>
+
+    {personagens.length > 0 && (
+      <section class="enc__ranking caixa" data-ranking data-url={votos.url} data-chave={votos.chave} data-lang={lang} hidden aria-labelledby="s-ranking">
+        <h2 id="s-ranking">{en ? 'Most loved characters (reader votes)' : 'Personagens mais amados (voto dos leitores)'}</h2>
+        <ol data-ranking-lista></ol>
+        <p class="enc__nota">{en ? 'Vote on each character page.' : 'Vote na página de cada personagem.'}</p>
+        <script type="application/json" data-ranking-dados set:html={JSON.stringify(personagens)}></script>
+      </section>
+    )}
+
+    <p class="enc__vazio" data-enc-vazio hidden>{en ? 'No entry with that name yet. Try the site search.' : 'Ainda não tem verbete com esse nome. Tente a busca do site.'}</p>
+
+    {tipos.map((tp) => (
+      <section class="enc__grupo" id={tp} data-enc-grupo aria-labelledby={`h-${tp}`}>
+        <h2 id={`h-${tp}`}><span aria-hidden="true">{TIPOS[tp].icone}</span> {nomeTipo(tp, lang, true)}</h2>
+        <ul class="enc__lista">
+          {verbetes.filter((v) => v.data.tipo === tp).map((v) => (
+            <li data-enc-item data-busca={[v.data.nome, ...v.data.apelidos].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}>
+              <a href={linkVerbete(v)}>
+                <strong>{v.data.nome}</strong>
+                <span>{v.data.resumo}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <Anuncio formato="artigo" />
+  </div>
+</Base>
+
+<script>
+  // filtro na hora, sem sair da página
+  const campo = document.querySelector<HTMLInputElement>('[data-enc-filtro]');
+  const vazio = document.querySelector<HTMLElement>('[data-enc-vazio]');
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+  campo?.addEventListener('input', () => {
+    const q = norm(campo.value);
+    let total = 0;
+    document.querySelectorAll<HTMLElement>('[data-enc-grupo]').forEach((g) => {
+      let n = 0;
+      g.querySelectorAll<HTMLElement>('[data-enc-item]').forEach((li) => {
+        const ok = !q || (li.dataset.busca ?? '').includes(q);
+        li.hidden = !ok;
+        if (ok) n++;
+      });
+      g.hidden = n === 0;
+      total += n;
+    });
+    if (vazio) vazio.hidden = total > 0;
+  });
+
+  // ranking ao vivo dos personagens
+  const box = document.querySelector<HTMLElement>('[data-ranking]');
+  if (box && box.dataset.url && box.dataset.chave && window.fetch) {
+    const en = box.dataset.lang === 'en';
+    const lista: { k: string; n: string; u: string }[] = JSON.parse(box.querySelector('[data-ranking-dados]')!.textContent || '[]');
+    fetch(`${box.dataset.url}/rest/v1/rpc/placar`, {
+      method: 'POST',
+      headers: { apikey: box.dataset.chave, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_personagens: lista.map((p) => p.k) }),
+    })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((linhas: { personagem: string; nota: number; total: number }[]) => {
+        const soma: Record<string, { pts: number; qtd: number; bons: number }> = {};
+        linhas.forEach((l) => {
+          const s = (soma[l.personagem] ??= { pts: 0, qtd: 0, bons: 0 });
+          const n = Number(l.total);
+          s.pts += l.nota * n; s.qtd += n; if (l.nota >= 4) s.bons += n;
+        });
+        const rank = lista
+          .map((p) => ({ ...p, ...(soma[p.k] ?? { pts: 0, qtd: 0, bons: 0 }) }))
+          .filter((p) => p.qtd > 0)
+          .sort((a, b) => b.pts / b.qtd - a.pts / a.qtd || b.qtd - a.qtd)
+          .slice(0, 10);
+        if (!rank.length) return;
+        const ol = box.querySelector<HTMLElement>('[data-ranking-lista]')!;
+        rank.forEach((p) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = p.u; a.textContent = p.n;
+          const s = document.createElement('span');
+          const pct = Math.round((p.bons / p.qtd) * 100);
+          s.textContent = en ? ` ${pct}% like or love · ${p.qtd} ${p.qtd === 1 ? 'vote' : 'votes'}` : ` ${pct}% gostam ou amam · ${p.qtd} ${p.qtd === 1 ? 'voto' : 'votos'}`;
+          li.append(a, s); ol.append(li);
+        });
+        box.hidden = false;
+      })
+      .catch(() => {});
+  }
+</script>

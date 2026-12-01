@@ -1,0 +1,179 @@
+---
+// Página de um verbete da enciclopédia, nas duas línguas.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Selo from '../components/Selo.astro';
+import Cartao from '../components/Cartao.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Figura from '../components/Figura.astro';
+import Compartilhar from '../components/Compartilhar.astro';
+import Votacao from '../components/Votacao.astro';
+import MaisLidas from '../components/MaisLidas.astro';
+import { u, dataHora, dataLonga, linkNoMinuto } from '../lib/util';
+import { T, PAGINAS } from '../lib/i18n';
+import {
+  todosVerbetes, langVerbete, linkVerbete, linkVerbeteSlug, linkEnc, nomeTipo, TIPOS, temVotacao, chaveVoto, dicasDoVerbete, type Verbete,
+} from '../lib/enciclopedia';
+
+interface Props { verbete: Verbete }
+const { verbete } = Astro.props;
+const lang = langVerbete(verbete);
+const en = lang === 'en';
+const t = T[lang];
+const d = verbete.data;
+const { Content } = await render(verbete);
+const endereco = new URL(linkVerbete(verbete), Astro.site).href;
+const [capa, ...demais] = d.imagens;
+const canais = [...new Set(d.fontes.map((f) => f.canal.trim()))];
+const temOficial = d.fontes.some((f) => f.tipo === 'oficial');
+const todos = await todosVerbetes(lang);
+const porSlug = new Map(todos.map((v) => [v.id, v]));
+const relacionados = d.relacionados.map((s) => porSlug.get(s)).filter((v): v is Verbete => Boolean(v));
+const mesmoTipo = todos.filter((v) => v.id !== verbete.id && v.data.tipo === d.tipo && !d.relacionados.includes(v.id)).slice(0, 8);
+const dicas = await dicasDoVerbete(verbete, 9);
+const tipoNome = nomeTipo(d.tipo, lang);
+const titulo = en ? `${d.nome} in GTA 6: ${tipoNome}` : `${d.nome} no GTA 6: ${tipoNome.toLowerCase()}`;
+const tituloSeo = d.titulo_seo ?? (en ? `${d.nome} (GTA 6): who, where and what to know` : `${d.nome} no GTA 6: quem é, onde fica e o que saber`).slice(0, 62);
+
+let alternativa: { pt?: string; en?: string } = {};
+if (en && d.pt) alternativa = { pt: linkVerbeteSlug(d.pt, 'pt') };
+if (!en) {
+  const versaoEn = (await todosVerbetes('en')).find((x) => x.data.pt === verbete.id);
+  if (versaoEn) alternativa = { en: linkVerbete(versaoEn) };
+}
+
+const jsonld = [
+  ...(d.perguntas.length
+    ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) }]
+    : []),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: titulo,
+    description: d.resumo,
+    about: { '@type': d.tipo === 'personagem' ? 'Person' : d.tipo === 'lugar' ? 'Place' : 'Thing', name: d.nome, alternateName: d.apelidos.length ? d.apelidos : undefined },
+    datePublished: d.descoberto_em.toISOString(),
+    dateModified: d.atualizado_em.toISOString(),
+    inLanguage: en ? 'en' : 'pt-BR',
+    mainEntityOfPage: endereco,
+    isPartOf: { '@type': 'CreativeWork', name: en ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6', url: new URL(linkEnc(lang), Astro.site).href },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: en ? 'Encyclopedia' : 'Enciclopédia', item: new URL(linkEnc(lang), Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: d.nome, item: endereco },
+    ],
+  },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={d.resumo} tipo="article" jsonld={jsonld} alternativa={alternativa} imagem={capa ? u(`/img/${capa.arquivo}`) : undefined}>
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+  <div class="miolo dica verbete">
+    <main>
+      <header class="dica__cabeca">
+        <nav class="trilho" aria-label={t.voceEsta}>
+          <a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span>
+          <a href={linkEnc(lang)}>{en ? 'Encyclopedia' : 'Enciclopédia'}</a> <span>/</span>
+          <a href={`${linkEnc(lang)}#${d.tipo}`}>{nomeTipo(d.tipo, lang, true)}</a>
+        </nav>
+        <p class="verbete__tipo"><span aria-hidden="true">{TIPOS[d.tipo].icone}</span> {tipoNome}</p>
+        <h1>{d.nome}</h1>
+        {d.apelidos.length > 0 && <p class="verbete__apelidos">{en ? 'Also known as' : 'Também chamado de'}: {d.apelidos.join(', ')}</p>}
+        <p class="dica__resumo">{d.resumo}</p>
+        <div class="dica__meta">
+          <Selo status={d.status} canais={canais.length} />
+          <span>{t.atualizadoEm} <time datetime={d.atualizado_em.toISOString()}>{dataHora(d.atualizado_em, lang)}</time></span>
+        </div>
+        <Compartilhar titulo={titulo} url={endereco} lang={lang} compacto />
+      </header>
+
+      {d.ficha.length > 0 && (
+        <dl class="ficha">
+          {d.ficha.map((f) => (<div><dt>{f.k}</dt><dd>{f.v}</dd></div>))}
+        </dl>
+      )}
+
+      {capa && <Figura imagem={capa} lang={lang} capa />}
+
+      {temVotacao(verbete) && <Votacao chave={chaveVoto(verbete)} nome={d.nome} lang={lang} />}
+
+      {d.spoiler && (
+        <p class="aviso-spoiler" role="note">{en ? '⚠ This entry has story spoilers, marked where they start.' : '⚠ Este verbete tem spoiler da história, marcado onde começa.'}</p>
+      )}
+
+      <article class="texto"><Content /></article>
+
+      {demais.map((im) => <Figura imagem={im} lang={lang} />)}
+
+      <Anuncio formato="artigo" />
+
+      {dicas.length > 0 && (
+        <section class="secao" aria-labelledby="s-dicas">
+          <div class="secao__cabeca"><h2 id="s-dicas">{en ? `Tips about ${d.nome}` : `Dicas sobre ${d.nome}`}</h2></div>
+          <div class="grade">{dicas.map((o) => <Cartao dica={o} />)}</div>
+        </section>
+      )}
+
+      {d.perguntas.length > 0 && (
+        <section class="perguntas" aria-labelledby="s-perguntas">
+          <h2 id="s-perguntas">{t.perguntas}</h2>
+          {d.perguntas.map((q) => (<details><summary>{q.p}</summary><p>{q.r}</p></details>))}
+        </section>
+      )}
+
+      <Compartilhar titulo={titulo} url={endereco} lang={lang} chamada={en ? 'Know someone who plays? Send it:' : 'Conhece alguém que joga? Manda pra ele:'} />
+
+      {(relacionados.length > 0 || mesmoTipo.length > 0) && (
+        <section class="secao" aria-labelledby="s-rel">
+          <div class="secao__cabeca"><h2 id="s-rel">{en ? 'Related entries' : 'Verbetes ligados'}</h2></div>
+          <ul class="verbetes-chips">
+            {[...relacionados, ...mesmoTipo].map((v) => (
+              <li><a href={linkVerbete(v)}><span aria-hidden="true">{TIPOS[v.data.tipo].icone}</span> {v.data.nome}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </main>
+
+    <aside class="lateral">
+      <div class="caixa">
+        <h2>{t.deOndeVeio}</h2>
+        <ul class="fontes">
+          {d.fontes.map((f) => (
+            <li>
+              <b>{f.canal}{f.tipo === 'oficial' ? t.fonteOficial : ''}</b>
+              <a href={f.tipo === 'youtube' ? linkNoMinuto(f.url, f.minuto) : f.url} target="_blank" rel="noopener nofollow">
+                {f.titulo ?? t.abrirFonte}{f.minuto ? ` (${t.minuto} ${f.minuto})` : ''}
+              </a>
+              <small>{dataLonga(f.data, lang)}</small>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div class="caixa">
+        <h2>{t.situacao}</h2>
+        {d.status === 'confirmado' ? (
+          <p><strong style="color: var(--menta)">{t.confirmado}.</strong> {temOficial ? t.confOficial : t.confN(canais.length)}</p>
+        ) : (
+          <p><strong style="color: var(--ambar)">{t.emVerificacao}.</strong> {t.verifTxt}</p>
+        )}
+        {d.historico.length > 0 && (
+          <ul class="historico">
+            {d.historico.map((h) => <li><time datetime={h.data.toISOString()}>{dataHora(h.data, lang)}</time>{h.nota}</li>)}
+          </ul>
+        )}
+      </div>
+      <div class="caixa">
+        <h2>{en ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</h2>
+        <p>{en ? `${todos.length} entries on characters, places, vehicles and more, updated every day.` : `${todos.length} verbetes sobre personagens, lugares, veículos e mais, atualizados todo dia.`}</p>
+        <p><a href={linkEnc(lang)}>{en ? 'Browse the encyclopedia →' : 'Abrir a enciclopédia →'}</a></p>
+      </div>
+      <MaisLidas lang={lang} />
+      <Anuncio formato="arranha" />
+    </aside>
+  </div>
+</Base>

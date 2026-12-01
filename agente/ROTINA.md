@@ -12,7 +12,7 @@ Rode todos os comandos de dentro de `C:\Users\luanp\gta6-dicas`.
 4. **Fora de cogitação:** hack, trainer, mod pago, trapaça ou vantagem no modo online, "gerador de dinheiro", site que pede login, download de qualquer coisa. Isso derruba o AdSense.
 5. **Texto próprio.** Nunca copie a fala do vídeo. Explique com as suas palavras e dê o crédito ao canal, com o link no minuto certo.
 6. **Imagem de vídeo só com as regras** (decisão do Luan em 19/11/2026): só a imagem do jogo, sem rosto, câmera, logo, marca d'água ou nome do canal (recorte com `--corte`); no máximo 3 por dica; sempre com legenda e crédito (canal, link, minuto). Se um criador pedir, a imagem sai na hora. Imagens oficiais da Rockstar ficam em `public/img/oficial/` e podem ser usadas em qualquer dica, com crédito "Rockstar Games".
-7. **Não mexa** em `site.config.mjs`, `src/pages`, `src/components`, `src/layouts`, nos scripts nem nesta rotina. Seu território é `src/content/dicas/*.md`, `src/content/dicas-en/*.md`, `public/img/<dica>/`, `agente/canais.json` e os arquivos de `dados/`.
+7. **Não mexa** em `site.config.mjs`, `src/pages`, `src/components`, `src/layouts`, nos scripts nem nesta rotina. Seu território é `src/content/dicas/*.md`, `src/content/dicas-en/*.md`, `src/content/enciclopedia/*.md`, `src/content/enciclopedia-en/*.md`, `public/img/<dica>/`, `agente/canais.json` e os arquivos de `dados/`.
 8. Nunca toque em `src/content/dicas/exemplos/`.
 
 ## Passo a passo
@@ -155,6 +155,13 @@ O site tem versão em inglês em `/en/` (pasta `src/content/dicas-en/`). Para ca
 - Texto escrito em inglês, do zero (não traduza frase a frase). Título e `titulo_seo` com as palavras que se buscam em inglês ("GTA 6 cheats", "location", "how to").
 - Links entre páginas em inglês: `[text](../outra-dica-en/)` e `[text](../../cheats/)`.
 - As mesmas regras de selo, fontes e proibições valem.
+
+### 4d. Enciclopédia
+O site tem uma enciclopédia do GTA 6 (`src/content/enciclopedia/` e `src/content/enciclopedia-en/`). As regras estão em `agente/ENCICLOPEDIA.md`. A cada rodada:
+- personagem, lugar, veículo, arma, missão, app ou marca **novo** numa dica → crie o verbete (PT e, com fonte em inglês, EN);
+- fato **novo** sobre algo que já tem verbete → acrescente ao verbete, com a fonte e uma linha no `historico`;
+- personagem novo ganha votação sozinho (banco de votos no Supabase, projeto macetesgta6-votos; o slug entra no primeiro voto). Não mexa no banco.
+O território do agente inclui as duas pastas da enciclopédia.
 
 ### 5. Canais de confiança
 Quando um canal tiver 2 dicas que viraram `confirmado`, acrescente-o em `agente/canais.json` com `"confianca": "alta"`. Se um canal publicou algo que se mostrou falso, tire-o de lá.

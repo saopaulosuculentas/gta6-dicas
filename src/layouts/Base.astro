@@ -119,6 +119,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
           <a href={pag('novidades')} aria-current={ativo(PAGINAS.novidades[lang])}>{t.novidades}</a>
+          <a href={u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')} aria-current={ativo(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'Wiki' : 'Enciclopédia'}</a>
           <a class="menu__salvas" href={u(lang === 'en' ? '/en/saved/' : '/salvas/')} data-menu-salvas hidden aria-label={lang === 'en' ? 'Saved tips' : 'Dicas salvas'}>★ <span data-menu-salvas-n></span></a>
           <a class="idioma" href={linkOutra} hreflang={outra === 'en' ? 'en' : 'pt-BR'} lang={outra === 'en' ? 'en' : 'pt-BR'} aria-label={t.idioma}>
             <span aria-hidden="true">{lang === 'pt' ? 'PT' : 'EN'}</span> | <b>{outra === 'en' ? 'EN' : 'PT'}</b>
@@ -157,6 +158,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           <ul>
             {cats.map((c) => <li><a href={linkCat(c)}>{nomeCategoria(c, lang)}</a></li>)}
             <li><a href={pag('novidades')}>{t.novidades}</a></li>
+            <li><a href={u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
           </ul>
         </div>

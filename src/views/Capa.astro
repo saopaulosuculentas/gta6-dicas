@@ -9,6 +9,7 @@ import SemCodigos from '../components/SemCodigos.astro';
 import Cortes from '../components/Cortes.astro';
 import Carrossel from '../components/Carrossel.astro';
 import Pesquisa from '../components/Pesquisa.astro';
+import { todosVerbetes, linkEnc } from '../lib/enciclopedia';
 import { SITE, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, hora, diaCurto, linkDica, slugDe } from '../lib/util';
 import { PAGINAS, infoCategoria, prefixo, type Lang, type Categoria } from '../lib/i18n';
@@ -29,6 +30,7 @@ const recentes = [...dicas]
   .map((d) => ({ u: linkDica(d), t: d.data.titulo, ts: d.data.descoberto_em.getTime() }));
 const linkNovidades = u(PAGINAS.novidades[lang]);
 const linkSalvas = u(en ? '/en/saved/' : '/salvas/');
+const nVerbetes = (await todosVerbetes(lang)).length;
 const ultimas = dicas.slice(0, 12);
 const conta = (c: string) => dicas.filter((d) => d.data.categoria === c).length;
 // Páginas das buscas que mais sobem no Google Trends e no autocompletar (atualizar a cada rodada).
@@ -92,6 +94,12 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
         <ul data-voltou-lista></ul>
         <p class="voltou__pe"><a href={linkNovidades}>{en ? 'See everything new' : 'Ver todas as novidades'}</a><a href={linkSalvas} data-voltou-salvas hidden></a></p>
       </div>
+      {nVerbetes > 0 && (
+        <a class="chamada-enc" href={linkEnc(lang)}>
+          <b>{en ? 'NEW · GTA 6 Encyclopedia' : 'NOVO · Enciclopédia do GTA 6'}</b>
+          <span>{en ? `${nVerbetes} entries: characters, places, vehicles, weapons, apps. Vote for your favorite character.` : `${nVerbetes} verbetes: personagens, lugares, veículos, armas, apps. Vote no seu personagem favorito.`}</span>
+        </a>
+      )}
       <script type="application/json" id="recentes" set:html={JSON.stringify(recentes)}></script>
       <div class="numeros sobe">
         <div class="numero"><b>{dicas.length}</b><span>{en ? 'tips live' : 'dicas no ar'}</span></div>

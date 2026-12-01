@@ -1,0 +1,58 @@
+---
+titulo: "GTA 6 UFO Assassin Easter Egg: Where to Get the 3 Unique Sniper Rifles"
+titulo_seo: "GTA 6 UFO Assassin: 3 Unique Sniper Rifle Locations"
+resumo: "At night in a Washington Beach parking garage, a man gets shot and a UFO shows up. The rooftops around it hold 3 unique rifles: Internal Affairs FF-SR, IAA SMS-01 and FIB SM-69. Here's the full route."
+categoria: easter-eggs
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "rifles-lendarios-atirador-ovni-gta-6"
+imagens:
+  - { arquivo: "rifles-lendarios-atirador-ovni-gta-6/rifle-fib-sm-69.webp", legenda: "A dead sniper on a Washington Beach rooftop, with the FIB SM-69 Sniper next to him.", canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", minuto: "3:24" }
+  - { arquivo: "rifles-lendarios-atirador-ovni-gta-6/video-da-abducao.webp", legenda: "The phone on the red building's roof shows the sniper just before he's taken.", canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", minuto: "1:50" }
+fontes:
+  - { tipo: youtube, canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", titulo: "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)", minuto: "0:37", data: "2026-11-29T22:53:58-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
+descoberto_em: "2026-11-30T20:05:00-03:00"
+atualizado_em: "2026-11-30T20:05:00-03:00"
+historico:
+  - { data: "2026-11-30T20:05:00-03:00", nota: "Published as confirmed: CovertMF, SubscribeForTacos and Robbin Rams show the same scene. All three rifle names were checked on the in-game screen." }
+perguntas:
+  - { p: "Where is the UFO sniper in GTA 6?", r: "On the top floor of a multi-story parking garage in Washington Beach, Vice City, at night. A man in a blue convertible gets shot, and a UFO appears over the tall red-lit building next door." }
+  - { p: "What are the legendary sniper rifles in GTA 6?", r: "Three unique sniper rifles: the Internal Affairs FF-SR Sniper, which comes suppressed, the IAA SMS-01 Sniper and the FIB SM-69 Sniper. Each one sits on a rooftop around the parking garage." }
+  - { p: "Do you keep the UFO sniper rifles?", r: "Yes. They're unique weapons and stay in your arsenal once you pick them up." }
+---
+
+**At night, in a Washington Beach parking garage, a man gets shot and a UFO shows up in the sky.** The snipers behind that scene are on the rooftops around it, and with them **3 unique sniper rifles**: the **Internal Affairs FF-SR**, the **IAA SMS-01** and the **FIB SM-69**. Each name shows on screen when you pick it up.
+
+CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF recorded it in Chapter 3 and isn't sure whether it appears earlier.
+
+## How to trigger it
+
+1. Go to **Washington Beach** in Vice City **at night**. SubscribeForTacos got there around **9:30 PM** in-game.
+2. Head to the **top floor of the multi-story parking garage**.
+3. A man in a **blue convertible** is on the phone, worried he's being watched, and **gets shot**.
+4. Right after, a **UFO** appears over the **tall red-lit building** next door and vanishes.
+5. Search the body and open the **trunk**: there's a little cash and some drugs, about **$1,600** in total, according to SubscribeForTacos and Robbin Rams.
+
+## The 3 rifles
+
+| Rifle | Where |
+|---|---|
+| **Internal Affairs FF-SR Sniper** (suppressed) | Roof of the **red building**. Go in through the **back**, up the ramp that wraps around it, and take the elevator. On the roof, skip the helipad: take the other stairs, follow the catwalk and look on the **north side**, facing the garage |
+| **IAA SMS-01 Sniper** | Roof of one of the neighboring buildings, next to a dead sniper and an open case |
+| **FIB SM-69 Sniper** | Roof of the other neighboring building, with another dead sniper |
+
+- On the red building there's **no body**: just a **chalk outline**, a photo and a **phone** with video of the sniper being **taken by the UFO**. There's also a **helicopter** on that roof.
+- On the other two roofs, each sniper has a **photo** of the person he was watching. The IAA sniper's photo shows the FIB sniper, and the FIB sniper's photo shows the man in the garage.
+- **Which rifle sits on which building differs between videos.** CovertMF got the IAA on the second building and the FIB on the third; SubscribeForTacos found them the other way around. Both buildings are a few minutes' walk from the red one, one of them across the street.
+
+## Tips
+
+- The fastest way between rooftops is the **helicopter** on the red building, or the **parachute** on the last building.
+- Who shot whom is **the channels' theory**: each tells a different version. The game only gives you the photos and the video.
+
+## See also
+
+- [Unique weapon locations](../gta-6-unique-weapons-locations/)
+- [Four Horsemen mystery](../gta-6-four-horsemen-mystery-knife/)

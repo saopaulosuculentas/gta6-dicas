@@ -12,9 +12,12 @@ fontes:
   - { tipo: youtube, canal: "Mercena GTA V", url: "https://www.youtube.com/watch?v=vGzZGXGDl0k", titulo: "GTA 6 - Localização SUPER CARRO GRÁTIS!!! BUGATTI VEYRON", minuto: "0:24", data: "2026-11-23T17:07:04-03:00" }
   - { tipo: youtube, canal: "Japeta", url: "https://www.youtube.com/watch?v=_Zbxh9aT4X4", titulo: "Como pegar o TRUFFADE THRAX (BUGATTI DIVO) O Carro Mais Rápido e Raro do GTA 6", minuto: "2:04", data: "2026-11-23T11:16:28-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=e2ZSHASkA5A", titulo: "GTA 6 - WARNING: Don't Make These Chapter 3 Mistakes - Best Missable Supercar, Bike, Clothes Unlock!", minuto: "3:56", data: "2026-11-23T21:30:09-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:50", data: "2026-11-29T21:32:11-03:00" }
+  - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "4:43", data: "2026-11-29T19:40:32-03:00" }
 descoberto_em: "2026-11-25T05:12:00-03:00"
-atualizado_em: "2026-11-25T09:05:00-03:00"
+atualizado_em: "2026-11-30T20:15:00-03:00"
 historico:
+  - { data: "2026-11-30T20:15:00-03:00", nota: "O TheGamingRevolution e o Its Shatter confirmam o código 8554013 e mostram a espera de uns 2 + 2 minutos até a mensagem de CantCloneThis89 depois da 10ª marca." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Entrou o RageGamingVideos: mostra o mesmo caminho pelas 10 marcas No Flusher, o código 8554013 e o registro de US$ 70 mil do Thrax do Andrew Node." }
   - { data: "2026-11-25T05:12:00-03:00", nota: "Publicada como confirmada: o Thrax do Andrew Node em Starfish Island, sem rastreador e com registro de US$ 70 mil, aparece no GameSpot e no vídeo do Mercena; o do autódromo, no GameSpot e no Japeta. O do Randy e o caminho pelos sinais No Flusher vêm só do GameSpot. Não ensinamos o atalho por falha do jogo que os dois citam." }
 perguntas:
@@ -50,6 +53,8 @@ A mansão fica em **Starfish Island**, no distrito de **Vice-Dale**. No mapa, é
 5. Vá à mansão em Starfish Island, abra a garagem e leve o **Thrax azul**.
 
 O RageGamingVideos mostra o mesmo caminho: as marcas de vaso sanitário riscado nas calçadas de Vice Beach, o código **8554013** e o registro de **US$ 70 mil**.
+
+**Depois da 10ª marca, espere.** O TheGamingRevolution e o Its Shatter mostram que o endereço não chega na hora: uns **2 minutos** depois, o grupo do No Flusher é fechado; mais uns **2 minutos** e chega a mensagem de **CantCloneThis89** com o ponto no mapa. Se o grupo perguntar se você é um clone, o TheGamingRevolution respondeu **não**.
 
 **Seguranças:** o Mercena mostra seguranças na mansão. Dá para entrar escondido ou na força, mas não deixe nenhum chamar a polícia. Ele esperou sobrar um segurança no portão, assobiou encostado nele e o nocauteou quando o portão abriu.
 

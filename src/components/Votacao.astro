@@ -1,0 +1,115 @@
+---
+// "Quanto você gosta?": 5 opções, um voto por personagem por aparelho (dá para trocar).
+// O placar vem do Supabase (funções votar e placar). Sem JavaScript, a caixa não aparece.
+import { SITE } from '../../site.config.mjs';
+import type { Lang } from '../lib/i18n';
+interface Props { chave: string; nome: string; lang: Lang }
+const { chave, nome, lang } = Astro.props;
+const en = lang === 'en';
+const OPCOES = en
+  ? [{ n: 5, e: '😍', t: 'Love' }, { n: 4, e: '🙂', t: 'Like' }, { n: 3, e: '😐', t: 'Meh' }, { n: 2, e: '🙄', t: 'Dislike' }, { n: 1, e: '😡', t: 'Hate' }]
+  : [{ n: 5, e: '😍', t: 'Amo' }, { n: 4, e: '🙂', t: 'Gosto' }, { n: 3, e: '😐', t: 'Tanto faz' }, { n: 2, e: '🙄', t: 'Não curto' }, { n: 1, e: '😡', t: 'Odeio' }];
+const votos = (SITE as any).votos ?? {};
+---
+
+<section class="voto" data-voto={chave} data-url={votos.url} data-chave={votos.chave} data-lang={lang} hidden aria-labelledby={`voto-${chave}`}>
+  <h2 id={`voto-${chave}`}>{en ? `How much do you like ${nome}?` : `Quanto você gosta de ${nome}?`}</h2>
+  <div class="voto__opcoes" role="group">
+    {OPCOES.map((o) => (
+      <button type="button" class="voto__btn" data-nota={o.n} aria-pressed="false">
+        <span class="voto__emoji" aria-hidden="true">{o.e}</span>
+        <span>{o.t}</span>
+      </button>
+    ))}
+  </div>
+  <div class="voto__placar" data-placar hidden>
+    {OPCOES.map((o) => (
+      <div class="voto__linha" data-linha={o.n}>
+        <span class="voto__rotulo">{o.e} {o.t}</span>
+        <span class="voto__barra"><i style="width:0%"></i></span>
+        <span class="voto__pct">0%</span>
+      </div>
+    ))}
+    <p class="voto__total" data-total></p>
+  </div>
+  <p class="voto__aviso" data-aviso>{en ? 'Vote to see what everyone else thinks.' : 'Vote para ver o que todo mundo acha.'}</p>
+</section>
+
+<script>
+  type Linha = { personagem: string; nota: number; total: number };
+  const aparelho = (): string => {
+    try {
+      let id = localStorage.getItem('aparelho');
+      if (!id) { id = crypto.randomUUID(); localStorage.setItem('aparelho', id); }
+      return id;
+    } catch { return crypto.randomUUID(); }
+  };
+  const chamar = async (url: string, chave: string, fn: string, corpo: unknown): Promise<Linha[]> => {
+    const r = await fetch(`${url}/rest/v1/rpc/${fn}`, {
+      method: 'POST',
+      headers: { apikey: chave, 'Content-Type': 'application/json' },
+      body: JSON.stringify(corpo),
+    });
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-voto]').forEach((box) => {
+    const personagem = box.dataset.voto!;
+    const url = box.dataset.url;
+    const chave = box.dataset.chave;
+    const en = box.dataset.lang === 'en';
+    if (!url || !chave || !window.fetch) return;
+    box.hidden = false;
+    const memoria = `voto:${personagem}`;
+    let meu = 0;
+    try { meu = Number(localStorage.getItem(memoria) || 0); } catch {}
+    const btns = [...box.querySelectorAll<HTMLButtonElement>('[data-nota]')];
+    const placar = box.querySelector<HTMLElement>('[data-placar]')!;
+    const aviso = box.querySelector<HTMLElement>('[data-aviso]')!;
+    const totalEl = box.querySelector<HTMLElement>('[data-total]')!;
+
+    const pinta = (linhas: Linha[]) => {
+      const conta: Record<number, number> = {};
+      linhas.forEach((l) => (conta[l.nota] = Number(l.total)));
+      const total = Object.values(conta).reduce((a, b) => a + b, 0);
+      box.querySelectorAll<HTMLElement>('[data-linha]').forEach((el) => {
+        const n = Number(el.dataset.linha);
+        const pct = total ? Math.round(((conta[n] || 0) / total) * 100) : 0;
+        el.querySelector<HTMLElement>('i')!.style.width = `${pct}%`;
+        el.querySelector<HTMLElement>('.voto__pct')!.textContent = `${pct}%`;
+        el.classList.toggle('meu', n === meu);
+      });
+      const gostam = total ? Math.round((((conta[5] || 0) + (conta[4] || 0)) / total) * 100) : 0;
+      totalEl.textContent = en
+        ? `${total} ${total === 1 ? 'vote' : 'votes'} · ${gostam}% like or love`
+        : `${total} ${total === 1 ? 'voto' : 'votos'} · ${gostam}% gostam ou amam`;
+      placar.hidden = false;
+      aviso.hidden = true;
+    };
+    const marca = () => btns.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.nota) === meu)));
+    marca();
+    if (meu) chamar(url, chave, 'placar', { p_personagens: [personagem] }).then(pinta).catch(() => {});
+
+    btns.forEach((b) =>
+      b.addEventListener('click', async () => {
+        const nota = Number(b.dataset.nota);
+        btns.forEach((x) => (x.disabled = true));
+        try {
+          const linhas = await chamar(url, chave, 'votar', { p_personagem: personagem, p_aparelho: aparelho(), p_nota: nota });
+          meu = nota;
+          try { localStorage.setItem(memoria, String(nota)); } catch {}
+          marca();
+          pinta(linhas);
+          const g = (window as any).gtag;
+          if (typeof g === 'function') g('event', 'votar_personagem', { item_id: personagem, nota });
+        } catch {
+          aviso.textContent = en ? "Couldn't save your vote. Try again in a moment." : 'Não deu para gravar o voto. Tente de novo daqui a pouco.';
+          aviso.hidden = false;
+        } finally {
+          btns.forEach((x) => (x.disabled = false));
+        }
+      }),
+    );
+  });
+</script>

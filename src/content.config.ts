@@ -80,4 +80,54 @@ const dicasEn = defineCollection({
   schema: esquema('en'),
 });
 
-export const collections = { dicas, dicasEn };
+// ---------- Enciclopédia do GTA 6: um verbete por personagem, lugar, veículo, arma, missão, empresa, app...
+export const TIPOS_VERBETE = ['personagem', 'lugar', 'veiculo', 'arma', 'missao', 'empresa', 'app', 'atividade', 'colecionavel', 'radio', 'animal', 'item', 'sistema'] as const;
+
+const esquemaVerbete = z
+  .object({
+    nome: z.string().min(2).max(70),
+    // título que aparece no Google (até 62 letras). Vazio = "<nome> no GTA 6: ..."
+    titulo_seo: z.string().max(62).optional(),
+    resumo: z.string().min(40).max(220),
+    tipo: z.enum(TIPOS_VERBETE),
+    status: z.enum(['confirmado', 'em-verificacao']),
+    // outros nomes e grafias (entram na busca)
+    apelidos: z.array(z.string()).default([]),
+    // ficha rápida (caixa ao lado): campo e valor
+    ficha: z.array(z.object({ k: z.string().min(2), v: z.string().min(1) })).default([]),
+    // o texto tem spoiler da história: a página mostra um aviso antes
+    spoiler: z.boolean().default(false),
+    // votação "quanto você gosta" (vale por padrão para personagens)
+    votacao: z.boolean().optional(),
+    // outros verbetes ligados (nome do arquivo, sem .md)
+    relacionados: z.array(z.string()).default([]),
+    // dicas ligadas à mão (nome do arquivo da dica, sem .md); as outras são achadas pelos termos
+    dicas: z.array(z.string()).default([]),
+    // palavras que, se aparecerem numa dica, ligam a dica a este verbete (o nome já conta)
+    termos: z.array(z.string()).default([]),
+    fontes: z.array(fonte).min(1),
+    imagens: z
+      .array(z.object({ arquivo: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+\.(webp|jpg)$/), legenda: z.string().min(10), canal: z.string(), url: z.string().url(), minuto: z.string().regex(/^(\d{1,2}:)?\d{1,2}:\d{2}$/).optional() }))
+      .max(3)
+      .default([]),
+    perguntas: z.array(z.object({ p: z.string().min(8), r: z.string().min(20) })).default([]),
+    descoberto_em: z.coerce.date(),
+    atualizado_em: z.coerce.date(),
+    historico: z.array(z.object({ data: z.coerce.date(), nota: z.string() })).default([]),
+    // só nos verbetes em inglês: nome do arquivo da versão em português
+    pt: z.string().optional(),
+  })
+  .refine(
+    (d) => {
+      if (d.status !== 'confirmado') return true;
+      const oficial = d.fontes.some((f) => f.tipo === 'oficial');
+      const canais = new Set(d.fontes.map((f) => f.canal.trim().toLowerCase()));
+      return oficial || canais.size >= 2;
+    },
+    { message: 'status "confirmado" exige 2 canais diferentes nas fontes (ou 1 fonte oficial)' },
+  );
+
+const verbetes = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia' }), schema: esquemaVerbete });
+const verbetesEn = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia-en' }), schema: esquemaVerbete });
+
+export const collections = { dicas, dicasEn, verbetes, verbetesEn };

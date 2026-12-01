@@ -11,9 +11,12 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=e2ZSHASkA5A", titulo: "GTA 6 - WARNING: Don't Make These Chapter 3 Mistakes - Best Missable Supercar, Bike, Clothes Unlock!", minuto: "3:56", data: "2026-11-23T21:30:09-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:50", data: "2026-11-29T21:32:11-03:00" }
+  - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "4:43", data: "2026-11-29T19:40:32-03:00" }
 descoberto_em: "2026-11-25T05:12:00-03:00"
-atualizado_em: "2026-11-25T09:05:00-03:00"
+atualizado_em: "2026-11-30T20:15:00-03:00"
 historico:
+  - { data: "2026-11-30T20:15:00-03:00", nota: "TheGamingRevolution and Its Shatter confirm the 8554013 code and show the roughly 2 + 2 minute wait for CantCloneThis89's message after the 10th mark." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Now confirmed: RageGamingVideos shows the same No Flusher route, the 8554013 code and Andrew Node's $70,000 registration." }
   - { data: "2026-11-25T05:12:00-03:00", nota: "Published as unverified: for now this comes from GameSpot only. Andrew Node's Thrax on Starfish Island has no tracker and costs $70,000 to register. Randy's, the route through the No Flusher signs and the random one near Boone Speedway also come from GameSpot. We don't teach the glitch shortcut GameSpot mentions." }
 perguntas:
@@ -47,6 +50,8 @@ The mansion is on **Starfish Island**, in the **Vice-Dale** district. On the map
 3. Once you have all 10, open a **shed in Ocean Beach** with the code **8554013**.
 4. Inside the shed there's a **laptop** with **Andrew Node's address**.
 5. Go to the mansion on Starfish Island, open the garage and take the **blue Thrax**.
+
+**After the 10th mark, wait.** TheGamingRevolution and Its Shatter show the address doesn't arrive right away: about **2 minutes** later the No Flusher group gets shut down, and about **2 minutes** after that a message from **CantCloneThis89** arrives with the map marker. When the group asked whether he was a clone, TheGamingRevolution answered **no**.
 
 **Not enough cash to register it?** Park it in one of your [garages](../gta-6-garage-locations-prices/), where it won't disappear, until you've saved up the $70,000.
 
