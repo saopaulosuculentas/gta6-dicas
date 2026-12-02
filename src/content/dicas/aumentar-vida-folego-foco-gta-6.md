@@ -13,9 +13,12 @@ fontes:
   - { tipo: youtube, canal: "Projeto S", url: "https://www.youtube.com/watch?v=g_zmiKVh-J0", titulo: "GTA 6 - MISSÃO SECRETA - EXPERIMENTO SECRETO NO ESGOTO! (EASTER EGG)", minuto: "0:25", data: "2026-11-23T10:00:11-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", titulo: "How To Complete The Project Rumba Secret In GTA 6", data: "2026-11-25T16:10:00-03:00" }
+  - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=S94qsR5yYB0", titulo: "GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg", minuto: "0:15", data: "2026-12-01T20:44:04-03:00" }
+  - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-26T04:07:00-03:00"
+atualizado_em: "2026-12-02T04:36:00-03:00"
 historico:
+  - { data: "2026-12-02T04:36:00-03:00", nota: "O IGN deu o nome do lugar do parkour do cogumelo (Rushwood Logging) e a tatuagem de prêmio. O RageGamingVideos mostrou os prêmios dos estandes de tiro: foco máximo e três armas exclusivas." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entrou o Project Rumba, que aumenta o foco para sempre (GameSpot e WhizL mostram o caminho; o bônus é do GameSpot)." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o Arekkz Gaming e o Hayashii mostram os mesmos 5 segredos e os bônus de cada um. O esgoto também aparece no Projeto S, e o PowerPyx confirma o nome da missão (The Final Flush, no Frank's Waffles)." }
 perguntas:
@@ -38,6 +41,7 @@ O Arekkz Gaming e o Hayashii mostram os mesmos cinco. **O bônus vale só para o
 | Morango do Kyle | Fôlego máximo | Do capítulo 2 (às vezes antes) |
 | Parkour do cogumelo | Fôlego máximo | A qualquer momento |
 | Esgoto dos No Flushers | Fôlego máximo | A qualquer momento |
+| Ouro nos estandes de tiro | Foco máximo (2 vezes) e armas exclusivas | A qualquer momento |
 
 ## 1. Aliens: todos os atributos
 
@@ -72,13 +76,13 @@ O resto dessa história está em [Hulk vermelho](../hulk-vermelho-gta-6/).
 
 ## 4. Parkour do cogumelo: fôlego máximo
 
-Numa **obra ao lado de um lago no norte do mapa**:
+Na **Rushwood Logging**, uma madeireira à beira do **lago Talaloco**, no norte do mapa, segundo o IGN:
 
-1. Atrás de uns homens, dentro de um **contêiner amarelo**, tem uma **caixa misteriosa com um olho**. Use e **coma o cogumelo**.
+1. Atrás de uns homens, dentro de um **contêiner amarelo**, tem uma **caixa colorida e misteriosa com olhos**. Use e **coma o cogumelo**. O IGN descreve a caixa com três olhos.
 2. Siga até **puxar a alavanca** de energia.
 3. Siga a **luz roxa**. Na bifurcação, vá para a **direita**, na direção da luz, e não para o corredor escuro.
-4. Na sala de **parkour**, se cair, você recomeça. Use pulos com corrida. Na água o fôlego não desce, mas desvie das águas-vivas.
-5. No fim, você vê **você mesmo** no contêiner. **Pule** em você: fôlego máximo.
+4. Na sala de **parkour**, se cair, você recomeça. Use pulos com corrida e pule de contêiner em contêiner: qualquer vão derruba você. A fileira de **churrasqueiras** dá para pular por cima. Na água o fôlego não desce, mas desvie das águas-vivas.
+5. No fim, você vê **você mesmo** no contêiner. **Pule** em você: fôlego máximo e, segundo o IGN, uma **tatuagem** nova.
 
 ## 5. Esgoto dos No Flushers: fôlego máximo
 
@@ -95,6 +99,18 @@ Numa **obra ao lado de um lago no norte do mapa**:
 ## 6. Project Rumba: foco
 
 Depois dos bunkers do presidente Russo, uma cadeira leva você a uma instalação secreta em loop. No fim, segundo o GameSpot, o foco sobe **para sempre** e libera a tatuagem **Brainwash**. Passo a passo em [Project Rumba](../project-rumba-gta-6/).
+
+## 7. Estandes de tiro: foco
+
+Segundo o RageGamingVideos, tirar **ouro em todos os desafios** dos dois estandes de tiro aumenta o foco máximo **duas vezes** e libera armas que não aparecem na loja de outro jeito:
+
+| Estande | Ouros | Prêmio |
+|---|---|---|
+| **Griffin**, a noroeste de Vice City | 18 (3 níveis por desafio) | Foco máximo maior e a **Pocketblast DSG**, uma SMG tática com luneta e silenciador, à venda na loja do estande |
+| **Rogers Ranch**, a nordeste de Port Gellhorn | 24 (4 níveis por desafio) | Foco máximo maior e o fuzil **Nightmare KZ-59**, com pintura de zumbi |
+| **Os dois juntos** | 42 | O **Hillinger M306 TMR**, versão de elite do rifle tático, que ele considera o melhor do jogo |
+
+Dicas do canal: compre a arma e coloque o **maior pente** possível, porque recarregar é o que mais faz perder ouro. Beba **refrigerante** entre as tentativas para encher o foco (no Griffin, a máquina do prédio principal vende). No Rogers Ranch, acertar sem errar sobe um **combo**: use o foco logo no começo. Os nomes das armas foram conferidos na tela do jogo.
 
 ## Veja também
 

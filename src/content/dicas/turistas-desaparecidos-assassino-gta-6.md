@@ -3,28 +3,31 @@ titulo: "Turistas desaparecidos no GTA 6: como achar os 3 corpos e o assassino d
 titulo_seo: "GTA 6 turistas desaparecidos: missão do assassino"
 resumo: "A missão escondida dos turistas desaparecidos começa nos cartazes do Starlet Motel, no capítulo 2. Veja onde ficam o galpão, os 3 corpos e como termina o caso do assassino."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "turistas-desaparecidos-assassino-gta-6/sala-da-investigacao.webp", legenda: "Uma das salas da investigação dos turistas desaparecidos.", canal: "I.Eat.Games.", url: "https://www.youtube.com/watch?v=zVYs8kleLg8", minuto: "2:30" }
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, onde começa a investigação. A imagem é ilustrativa e não mostra a missão.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-turistas-desaparecidos-edjogos.ghtml", titulo: "GTA 6 | Turistas desaparecidos de Port Gellhorn: como resolver o mistério", data: "2026-11-23T00:00:00-03:00" }
+  - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=ZLG6TsGYrjU", titulo: "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!", minuto: "1:26", data: "2026-12-01T16:11:03-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-02T04:27:00-03:00"
 historico:
+  - { data: "2026-12-02T04:27:00-03:00", nota: "O MrBossFTW mostrou o mesmo caso e virou a 2ª fonte. Entraram o final com o casal, o perigo de voltar à caverna e o relato da quarta foto." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Publicada em verificação, com o guia do TechTudo." }
 perguntas:
   - { p: "Como começar a missão dos turistas desaparecidos no GTA 6?", r: "A partir do capítulo 2, com Jason e Lucia morando no Starlet Motel, examine os cartazes de desaparecidos na recepção do motel. Depois vá ao galpão abandonado do outro lado da garagem do Moses, em Port Gellhorn." }
   - { p: "Onde ficam os corpos dos turistas no GTA 6?", r: "São três: embaixo do piso de uma casa abandonada no parque de trailers, no porta-malas de um carro antigo com rabo de peixe no ferro-velho e dentro de um carro meio afundado ao lado de uma árvore grande na beira da água." }
-  - { p: "Quem é o assassino dos turistas no GTA 6?", r: "É Alvan West, o homem que atende a linha de denúncia dos cartazes. Ele captura um dos protagonistas, e o confronto final é numa mina abandonada." }
+  - { p: "Quem é o assassino dos turistas no GTA 6?", r: "É Alvan West, o homem que atende a linha de denúncia dos cartazes. Se você for sozinho, ele captura o protagonista e o confronto final é numa mina abandonada. Se for com Jason e Lucia juntos, o parceiro mata o assassino no galpão." }
   - { p: "Dá para prender o assassino vivo?", r: "Não. Segundo o TechTudo, não há como levá-lo vivo, e se você demorar ele pode usar um ataque fatal." }
+  - { p: "O que acontece se voltar à caverna do assassino no GTA 6?", r: "Uma voz chama o personagem, uma figura puxa você para o buraco no fundo da caverna e a queda mata. O MrBossFTW mostrou isso com o Jason e com a Lucia." }
 ---
 
 Os **turistas desaparecidos** de Port Gellhorn são uma missão escondida do GTA 6: ela não aparece como missão da história e começa nos **cartazes de desaparecidos** da recepção do **Starlet Motel**. Você investiga um esconderijo, acha **três corpos** e chega ao assassino.
 
-O passo a passo abaixo segue o guia do TechTudo, publicado em 23/11. Ainda é uma fonte só, por isso a página está em verificação.
+O passo a passo segue o guia do TechTudo, publicado em 23/11, e o vídeo do MrBossFTW, que mostra o caso inteiro e mais três jeitos diferentes de terminar.
 
 **Atenção: o fim da missão tem spoiler.**
 
@@ -60,11 +63,15 @@ A cada corpo, aperte o botão que aparece para **denunciar**: o personagem liga 
 
 Depois dos três corpos, a linha de denúncia liga pedindo ajuda com uma possível **nova vítima**, e o objetivo vira **voltar à sala de troféus** do galpão.
 
-Para seguir, você precisa estar **sozinho**, só com o Jason ou só com a Lucia, sem o outro por perto.
+Aqui o caso se divide:
+
+- **Indo sozinho** (só o Jason ou só a Lucia), você tem o final normal, descrito abaixo.
+- **Indo com os dois juntos**, o final muda. Veja "Final com o casal" mais abaixo.
+- **Ignorando a ligação**, o caso pode ganhar uma quarta vítima. Veja "A quarta foto".
 
 ## 5. O assassino (spoiler)
 
-No galpão você conhece **Alvan West**, o homem que cuidava da linha de denúncia. Ele é o assassino. O personagem que foi até lá é capturado, e o outro recebe uma mensagem para ir a uma **mina abandonada**.
+No galpão você conhece **Alvan West**, o homem que cuidava da linha de denúncia. Ele é o assassino. O personagem que foi até lá é capturado, e o outro recebe uma mensagem para ir a uma **mina abandonada**. O MrBossFTW chama o lugar de caverna, no norte de Leonida.
 
 Na mina acontece o confronto final:
 
@@ -72,6 +79,25 @@ Na mina acontece o confronto final:
 - Não demore: se a luta se arrastar, ele pode usar um **ataque fatal**.
 
 O TechTudo não cita recompensa nem o local exato da mina.
+
+## Final com o casal
+
+O MrBossFTW voltou à sala de troféus com **Jason e Lucia juntos**. Um deles entra, o Alvan West ataca e dopa, e o outro, que ficou de fora, **entra e mata o assassino** ali mesmo. Não tem sequestro nem ida à caverna: o caso termina no galpão, com os dois conversando sobre o que aconteceu.
+
+## Não volte à caverna
+
+Depois do final normal, voltar sozinho à caverna onde foi a luta é uma armadilha. No fundo há um **buraco enorme**, parecido com um poço. Uma voz chama o personagem pelo nome, uma figura aparece e **puxa você para dentro**, e a queda mata. O MrBossFTW testou com o Jason e com a Lucia e morreu nas duas vezes. Granadas no buraco não revelaram nada.
+
+## A quarta foto (relato)
+
+O MrBossFTW repassa um relato de um jogador no Reddit, que ele mesmo não gravou:
+
+1. Ache os três corpos e **ignore** a ligação que pede para voltar à sala de troféus.
+2. Siga a história. O jogador do relato achou os corpos no começo do capítulo 2 e só recebeu a nova ligação no **capítulo 4**.
+3. Chega uma foto nova pela linha de denúncia, mostrando a área da **roda-gigante de Port Gellhorn**.
+4. No local há um quarto corpo. Segundo o relato, é o **Zach**, o hóspede esquisito do Starlet Motel.
+
+Como ninguém mostrou isso em vídeo, trate como não confirmado.
 
 ## Veja também
 

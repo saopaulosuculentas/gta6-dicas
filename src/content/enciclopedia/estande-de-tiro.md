@@ -11,8 +11,9 @@ ficha:
   - { k: "Desafios", v: "12, com 42 medalhas" }
   - { k: "Troféu", v: "The Shootist (ouro em todos)" }
   - { k: "No 100%", v: "42 de 42 medalhas de ouro" }
+  - { k: "Prêmio dos 42 ouros", v: "Rifle Hillinger M306 TMR" }
 relacionados: ["ammu-nation", "balsero", "port-gellhorn", "conspiracist-type-9", "lanca-foguetes"]
-dicas: ["guia-platina-gta-6", "lanca-foguetes-onde-achar-gta-6", "checklist-100-por-cento-gta-6"]
+dicas: ["aumentar-vida-folego-foco-gta-6", "guia-platina-gta-6", "lanca-foguetes-onde-achar-gta-6", "checklist-100-por-cento-gta-6"]
 termos: ["estande de tiro", "Griffin Shooting Range", "Rogers Ranch", "The Shootist"]
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
@@ -23,9 +24,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-achievements-list/", data: "2026-11-18T08:30:04-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-02T04:37:00-03:00"
 historico:
+  - { data: "2026-12-02T04:37:00-03:00", nota: "Entraram os prêmios das medalhas de ouro (foco máximo e três armas exclusivas), segundo o RageGamingVideos." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Onde tem estande de tiro no GTA 6?", r: "São dois: o Griffin Shooting Range, em Balsero, a oeste de Vice City, e o Rogers Ranch, no nordeste de Port Gellhorn." }
@@ -47,6 +50,16 @@ Do outro lado da rua do Griffin fica o trailer com o **lança-foguetes** e a pis
 - **The Shootist:** ouro em todos os desafios dos estandes. Veja o [guia da platina](../../dica/guia-platina-gta-6/).
 - **Master of None:** o estande é uma das 9 atividades.
 - **100%:** pede as **42 medalhas de ouro**, um dos cinco itens que exigem tudo. Veja a [lista dos 100%](../../dica/checklist-100-por-cento-gta-6/).
+
+## Prêmios das medalhas de ouro
+
+Segundo o RageGamingVideos, os ouros também dão **foco máximo** e armas exclusivas (nomes conferidos na tela):
+
+- **Griffin (18 ouros):** foco máximo maior e a SMG tática **Pocketblast DSG** à venda.
+- **Rogers Ranch (24 ouros):** mais foco máximo e o fuzil **Nightmare KZ-59**.
+- **Os 42 ouros:** o **Hillinger M306 TMR**, versão de elite do rifle tático.
+
+Cada desafio também libera uma pintura de arma. Mais detalhes em [como aumentar vida, fôlego e foco](../../dica/aumentar-vida-folego-foco-gta-6/).
 
 ## Códigos ligados
 

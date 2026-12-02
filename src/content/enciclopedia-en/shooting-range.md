@@ -13,7 +13,7 @@ ficha:
   - { k: "Trophy", v: "The Shootist (gold in every challenge)" }
   - { k: "100%", v: "42 of 42 gold medals" }
 relacionados: ["ammu-nation", "balsero", "port-gellhorn", "conspiracist-type-9", "rocket-launcher", "black-eagle-m306"]
-dicas: ["gta-6-platinum-trophy-guide-roadmap", "gta-6-rocket-launcher-location", "gta-6-100-percent-completion-checklist"]
+dicas: ["gta-6-permanent-health-stamina-focus-boosts", "gta-6-platinum-trophy-guide-roadmap", "gta-6-rocket-launcher-location", "gta-6-100-percent-completion-checklist"]
 termos: ["shooting range", "Griffin Shooting Range", "Rogers Ranch", "The Shootist"]
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
@@ -25,9 +25,11 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "4:33", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-02T04:37:00-03:00"
 historico:
+  - { data: "2026-12-02T04:37:00-03:00", nota: "Added the gold medal rewards (max focus and three exclusive weapons), according to RageGamingVideos." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in Balsero, on the west side of Vice City, and Rogers Ranch in northeast Port Gellhorn." }
@@ -53,6 +55,16 @@ Right across the street from the Griffin range, a trailer hides a cellar with a 
 - **The Shootist:** gold in every shooting range challenge, 42 in all. See the [platinum guide](../../tip/gta-6-platinum-trophy-guide-roadmap/).
 - **Master of None:** the shooting range is one of the 9 activities.
 - **100%:** all **42 gold medals**, one of only five items that need everything. See the [100% checklist](../../tip/gta-6-100-percent-completion-checklist/).
+
+## Gold medal rewards
+
+According to RageGamingVideos, golds also raise your **max focus** and unlock exclusive weapons (names checked on screen):
+
+- **Griffin (18 golds):** higher max focus and the **Pocketblast DSG** tactical SMG for sale.
+- **Rogers Ranch (24 golds):** more max focus and the **Nightmare KZ-59** assault rifle.
+- **All 42 golds:** the **Hillinger M306 TMR**, an elite version of the tactical rifle.
+
+Each challenge also unlocks a weapon wrap. More in [permanent health, stamina and focus boosts](../../tip/gta-6-permanent-health-stamina-focus-boosts/).
 
 ## Cheats
 

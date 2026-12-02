@@ -12,9 +12,11 @@ fontes:
   - { tipo: youtube, canal: "AFGuidesHD", url: "https://www.youtube.com/watch?v=PBJrv7NWsMQ", titulo: "GTA 6 - Secret Nuclear Bunker Party To Survive The End of the World", minuto: "2:43", data: "2026-11-24T01:26:35-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "1:05", data: "2026-11-24T16:41:10-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-02T04:34:00-03:00"
 historico:
+  - { data: "2026-12-02T04:34:00-03:00", nota: "O Typical Gamer mostrou o prêmio (US$ 10 mil e o Dubsta dourado), a venda do carro ao Randy, o furacão imediato ao ir embora e outro jeito de entrar na 2ª invasão." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o GameSpot e o AFGuidesHD mostram as duas invasões (minas, drones, mensagem do Freddie), a festa e a tempestade. O caminho de entrada (trator, esgoto e caixa d'água) e os furacões depois vêm do GameSpot." }
 perguntas:
   - { p: "Como liberar o furacão no GTA 6?", r: "Invada duas vezes o bunker do Freddie, no norte de Leonard County. Na segunda, ele te recebe para uma festa, um alerta de furacão aparece na TV e, a partir daí, furacões podem acontecer a qualquer momento." }
@@ -47,6 +49,7 @@ Pode levar **alguns dias de jogo**. Não fique esperando ali: siga jogando. Quan
 
 1. Agora tem **minas perto do portão** e o caminho antigo está fechado.
 2. Dê a volta por fora do complexo até a **caixa d'água**. Suba um nível e pule no telhado logo abaixo, ou suba até o topo e entre de **paraquedas**. Cuidado com as minas.
+   - **Outro jeito:** o Typical Gamer usou o trator para empurrar uma **caçamba** até o **portão** e pulou a cerca por cima dela.
 3. Derrube os **drones** no caminho até a porta.
 4. A maçaneta dá **choque**, mas desta vez o Freddie abre a porta e sai com uns amigos.
 
@@ -55,6 +58,8 @@ Pode levar **alguns dias de jogo**. Não fique esperando ali: siga jogando. Quan
 - O Freddie mostra o bunker, que ele diz ser **à prova de enchente e de bomba nuclear**, faz um drink e te chama para o **podcast** dele.
 - Um **alerta de furacão** aparece na TV. Ele lacra a porta e pergunta se você fica ou vai embora.
 - No vídeo do AFGuidesHD, a Lucia **ganha dinheiro e o carro do Freddie**. Segundo o GameSpot, ao sair dá para levar o **Dubsta** dele.
+- O Typical Gamer ficou para a festa e saiu com **US$ 10.000** e o **Dubsta dourado** do Freddie. Depois entregou o carro ao [Randy](../carros-raros-lista-do-randy-gta-6/) por **US$ 14.500**, mais **US$ 5.000 de bônus** por estar sem nenhum arranhão.
+- Se você **escolher ir embora** quando o alerta aparece, o Freddie ainda te dá dinheiro, e o **furacão começa na hora**, segundo o Typical Gamer.
 - Lá fora, o céu fecha e o vento aperta. O parceiro pode mandar mensagem perguntando se está tudo bem.
 
 ## Troféu

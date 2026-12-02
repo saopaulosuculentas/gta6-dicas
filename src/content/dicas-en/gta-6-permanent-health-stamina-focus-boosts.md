@@ -12,9 +12,12 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=f_tiqbq2qp8", titulo: "GTA 6 - 5 Easter Eggs That Give PERMANENT Stat Boosts! (All Locations Walkthrough)", minuto: "0:00", data: "2026-11-22T18:00:38-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", titulo: "How To Complete The Project Rumba Secret In GTA 6", data: "2026-11-25T16:10:00-03:00" }
+  - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=S94qsR5yYB0", titulo: "GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg", minuto: "0:15", data: "2026-12-01T20:44:04-03:00" }
+  - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-26T04:07:00-03:00"
+atualizado_em: "2026-12-02T04:36:00-03:00"
 historico:
+  - { data: "2026-12-02T04:36:00-03:00", nota: "IGN named the mushroom parkour location (Rushwood Logging) and the tattoo reward. RageGamingVideos showed the shooting range rewards: max focus and three exclusive weapons." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Project Rumba, which permanently boosts focus (route shown by GameSpot and WhizL; the boost per GameSpot)." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as unverified: the five secrets and the boost each one gives come from Arekkz Gaming's video. PowerPyx only confirms the name of the sewer mission (The Final Flush, at Frank's Waffles). We still need a second source for the rest." }
 perguntas:
@@ -71,13 +74,13 @@ The rest of this story is in [the Red Hulk](../gta-6-red-hulk/).
 
 ## 4. Mushroom parkour: max stamina
 
-It's at a **construction site next to a lake in the north of the map**:
+It's at **Rushwood Logging**, a logging site by **Lake Talaloco** in the north of the map, according to IGN:
 
-1. Behind some men, inside a **yellow container**, there's a **mystery box with an eye** on it. Use it and **eat the mushroom**.
+1. Behind some men, inside a **yellow container**, there's a **colorful mystery box with eyes** on it. Use it and **eat the mushroom**. IGN describes the box as having three eyes.
 2. Keep going until you **pull the power lever**.
 3. Follow the **purple light**. At the fork, go **right**, toward the light, not down the dark hallway.
-4. In the **parkour** room, if you fall you start over. Use running jumps. Your stamina doesn't drain in the water, but stay away from the jellyfish.
-5. At the end you see **yourself** in the container. **Jump** on yourself: max stamina.
+4. In the **parkour** room, if you fall you start over. Use running jumps and jump between every container: even the smallest gap drops you. You can hop over the row of **barbecues**. Your stamina doesn't drain in the water, but stay away from the jellyfish.
+5. At the end you see **yourself** in the container. **Jump** on yourself: max stamina and, according to IGN, a new **tattoo**.
 
 ## 5. No Flushers sewer: max stamina
 
@@ -94,6 +97,18 @@ This is the **The Final Flush** mission, which also counts for the **Strangers &
 ## Project Rumba: focus
 
 After President Russo's bunkers, a chair sends you into a looping secret facility. At the end, according to GameSpot, your focus goes up **permanently** and the **Brainwash** tattoo unlocks. Full steps in [Project Rumba](../gta-6-project-rumba/).
+
+## Shooting ranges: focus
+
+According to RageGamingVideos, getting **gold on every challenge** at both shooting ranges raises your max focus **twice** and unlocks weapons the store won't sell you otherwise:
+
+| Range | Golds | Reward |
+|---|---|---|
+| **Griffin**, northwest of Vice City | 18 (3 difficulties per challenge) | Higher max focus and the **Pocketblast DSG**, a tactical SMG with a scope and suppressor, sold at the range store |
+| **Rogers Ranch**, northeast of Port Gellhorn | 24 (4 difficulties per challenge) | Higher max focus and the **Nightmare KZ-59** assault rifle, with a zombie wrap |
+| **Both ranges** | 42 | The **Hillinger M306 TMR**, an elite version of the tactical rifle that he rates as the best in the game |
+
+His tips: buy your own weapon and fit the **biggest magazine** you can, since reloading is what costs you gold. Drink **soda** between attempts to refill focus (at Griffin, the vending machine in the main building sells it). At Rogers Ranch, hitting without missing builds a **combo**, so pop focus early. Weapon names were checked on the in-game screen.
 
 ## See also
 

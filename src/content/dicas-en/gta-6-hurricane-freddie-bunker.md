@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "AFGuidesHD", url: "https://www.youtube.com/watch?v=PBJrv7NWsMQ", titulo: "GTA 6 - Secret Nuclear Bunker Party To Survive The End of the World", minuto: "2:43", data: "2026-11-24T01:26:35-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "1:05", data: "2026-11-24T16:41:10-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-02T04:34:00-03:00"
 historico:
+  - { data: "2026-12-02T04:34:00-03:00", nota: "Typical Gamer showed the reward ($10,000 and the gold Dubsta), the sale to Randy, the instant hurricane if you leave, and another way into the second break-in." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as confirmed: GameSpot and AFGuidesHD both show the two break-ins (mines, drones, Freddie's text), the party and the storm. The way in (tractor, sewer and water tower) and the hurricanes afterward come from GameSpot." }
 perguntas:
   - { p: "How do you unlock hurricanes in GTA 6?", r: "Break into Freddie's bunker twice, in northern Leonard County. The second time he invites you to a party, a hurricane alert comes on TV, and from then on hurricanes can hit at any time." }
@@ -48,6 +50,7 @@ It can take **a few in-game days**. Don't wait around: keep playing. When he tex
 
 1. Now there are **mines near the gate**, and the old route is closed.
 2. Go around the outside of the compound to the **water tower**. Climb one level and jump onto the roof just below, or climb to the top and **parachute** in. Watch out for mines.
+   - **Another way in:** Typical Gamer used the tractor to push a **dumpster** up to the **gate** and jumped the fence from on top of it.
 3. Take down the **drones** on your way to the door.
 4. The door handle gives you a **shock**, but this time Freddie opens the door and comes out with some friends.
 
@@ -56,6 +59,8 @@ It can take **a few in-game days**. Don't wait around: keep playing. When he tex
 - Freddie shows you around the bunker, which he says is **flood-proof and nuke-proof**, makes you a drink and invites you onto his **podcast**.
 - A **hurricane alert** comes on TV. He seals the door and asks whether you're staying or leaving.
 - In AFGuidesHD's video, Lucia **gets money and Freddie's car**. According to GameSpot, you can take his **Dubsta** when you leave.
+- Typical Gamer stayed for the party and walked out with **$10,000** and Freddie's **gold Dubsta**. He later delivered it to [Randy](../gta-6-rare-car-locations-randy/) for **$14,500**, plus a **$5,000 bonus** for bringing it in without a scratch.
+- If you **choose to leave** when the alert comes on, Freddie still hands you some cash, and the **hurricane starts right away**, according to Typical Gamer.
 - Outside, the sky goes dark and the wind picks up. Your partner may text to check that you're okay.
 
 ## Trophy

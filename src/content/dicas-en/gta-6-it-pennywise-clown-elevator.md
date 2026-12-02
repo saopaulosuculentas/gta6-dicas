@@ -1,0 +1,47 @@
+---
+titulo: "GTA 6 IT Easter Egg: Where to Find the Pennywise Clown Elevator"
+titulo_seo: "GTA 6 IT Easter Egg: Pennywise Clown Elevator"
+resumo: "Between 2 and 4 AM at the Haymarket building, west of Ocean Beach, the balloon-filled elevator leads to a jump scare with an armed clown. Here's how to get there and what happens."
+categoria: easter-eggs
+status: em-verificacao
+plataformas: [ps5, xbox]
+pt: "palhaco-elevador-it-pennywise-gta-6"
+imagens:
+  - { arquivo: "palhaco-elevador-it-pennywise-gta-6/elevador-baloes.webp", legenda: "The right-hand elevator, decorated with balloons, in the Haymarket lobby.", canal: "IGN", url: "https://www.youtube.com/watch?v=Rjv6QvoWq_A", minuto: "0:34" }
+  - { arquivo: "palhaco-elevador-it-pennywise-gta-6/haymarket.webp", legenda: "The Haymarket entrance at night, with traffic cones out front.", canal: "IGN", url: "https://www.youtube.com/watch?v=Rjv6QvoWq_A", minuto: "0:19" }
+fontes:
+  - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=Rjv6QvoWq_A", titulo: "GTA 6: How to Find the IT (Pennywise) Easter Egg", minuto: "0:11", data: "2026-12-01T20:39:30-03:00" }
+descoberto_em: "2026-12-02T04:30:00-03:00"
+atualizado_em: "2026-12-02T04:30:00-03:00"
+historico:
+  - { data: "2026-12-02T04:30:00-03:00", nota: "Published as unverified: IGN shows the full route. The building name (Haymarket) and the map marker were checked on the in-game screen." }
+perguntas:
+  - { p: "Where is the IT clown in GTA 6?", r: "At the Haymarket building, west of Ocean Beach in Vice Beach. Go into the lobby, turn left and take the right-hand elevator, the one full of balloons." }
+  - { p: "What time does the Pennywise easter egg happen in GTA 6?", r: "According to IGN, between 2 and 4 AM in-game." }
+  - { p: "Does the elevator clown actually attack?", r: "It's a jump scare. The balloons drop, the lights go out, and when they come back the elevator carries on to the top floor." }
+---
+
+**GTA 6 has an easter egg for Stephen King's IT.** At a building in Vice Beach, an elevator full of balloons takes Jason or Lucia up to the roof, and something waits on the way. IGN shows the route. It's the only English-language source so far, so the page is marked as unverified. Spanish- and Portuguese-language channels show the same elevator.
+
+## Where and when
+
+- **Building:** the **Haymarket**, **west of Ocean Beach** in Vice Beach County. The name is in big letters out front, and there are traffic cones by the entrance, like it's under repair.
+- **Time:** between **2 and 4 AM** in-game, according to IGN.
+
+## How to trigger it
+
+1. Walk into the Haymarket lobby and turn **left**.
+2. There are two elevators. The left one is **out of order**, with a sign and a **red balloon** next to it.
+3. Take the **elevator on the right**, decorated with floating **balloons**.
+4. Press the button for the **roof** and watch.
+
+## What happens
+
+- On the way up, the balloons pop and the lights go out.
+- In the dark comes the **jump scare** that gives the easter egg its name.
+- When the lights come back, the doors open on the top floor, with a nice view over Vice City from the roof.
+
+## See also
+
+- [Haunted hotel (Silent Hill)](../gta-6-haunted-hotel-silent-hill/)
+- [GTA 6 easter eggs list](../gta-6-easter-eggs-list/)

@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-localizacao-carros-randy-edjogos.ghtml", titulo: "GTA 6 | Localização dos carros do Randy: saiba onde encontrar e dicas", data: "2026-11-23T00:02:00-03:00" }
   - { tipo: youtube, canal: "LOOKY", url: "https://www.youtube.com/watch?v=lQ0nkBfu4Go", titulo: "12 véhicules Ultras Rares et SECRETS GTA 6 (Localisations)", minuto: "5:38", data: "2026-11-23T15:17:25-03:00" }
+  - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-23T20:10:00-03:00"
+atualizado_em: "2026-12-02T04:34:00-03:00"
 historico:
+  - { data: "2026-12-02T04:34:00-03:00", nota: "O Typical Gamer mostrou que o Dubsta da lista é o do Freddie, entregue por US$ 14.500 mais US$ 5.000 de bônus." }
   - { data: "2026-11-23T20:10:00-03:00", nota: "Entraram, pelo TechTudo e em verificação: o Invetero Coquette D10 em Waxman Island, segundos locais do Paragon, do Tempesta e do Banshee, Toros, Furia e Vitello à noite na NINE1NINE, o caminho no menu, o pagamento a partir de US$ 30 mil e os 8 carros ainda sem local. O carro da mansão da Flamingo Parkway aparece como Vitello no TechTudo e como Vacca nos vídeos. Nomes de rua corrigidos: Flamingo Parkway, Tequesta Retreat e Galerina St. Pista do LOOKY para o Grotti ItaliRSX." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o Nerpah mostra os mesmos carros, locais e horários do How to Everything. Nome da delegacia corrigido para Crosstown (NW 9th Street). Entraram as faixas de horário do Toros (18h30 a 19h30) e do Banshee (3h a 4h), a missão Dale Mamba, o aviso de que o clonador não abre o Mamba GT e o de que dano diminui o pagamento do Randy." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Publicada em verificação: locais dos carros da lista do Randy pelo How to Everything; registro de carro raro pelo DPJ." }
@@ -93,6 +95,8 @@ Não entre pelo portão. Vá pela esquerda e pule a **cerca viva**. Você fica e
 ## Os 8 carros ainda sem local certo
 
 Segundo o TechTudo, estes também estão na lista, mas ainda não têm ponto fixo conhecido: **Truffade Thrax, Grotti ItaliRSX, Bravado HFR, Buckingham Windsor, Gallivanter Baller, Ocelot Jugular, Benefactor Dubsta V8 e Buckingham Jubilee**. A dica é conversar com o Randy e ficar de olho no trânsito e nos estacionamentos.
+
+**O Dubsta tem jeito garantido:** é o Dubsta dourado do Freddie, que você leva depois da festa no [bunker do furacão](../bunker-freddie-furacao-gta-6/). O Typical Gamer entregou ao Randy por **US$ 14.500**, mais **US$ 5.000** de bônus por estar inteiro.
 
 Uma pista para o **Grotti ItaliRSX**: o canal francês LOOKY achou um, personalizado, na garagem de uma mansão em **Vespucci Island** (5:38 do vídeo). A porta da garagem não abre, então ele teve que forçar a entrada. O vídeo não dá o endereço, e não dá para saber se é o mesmo carro que o Randy aceita.
 
