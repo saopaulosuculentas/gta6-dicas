@@ -15,3 +15,5 @@ Cota do Google: cerca de 9 pedidos por dia. Uma linha por dia: o que foi pedido,
 
 - 03/12/2026 ~11:30–11:45: 6 pedidos (EN e PT da La Llorona, da Karen e do canavial), todos aceitos. Painel mostrava 242 páginas indexadas, 149 não indexadas, 2.876 cliques na busca. E-mails de noindex: só 404, /salvas/ e /en/saved/ (de propósito).
 - 03/12/2026 ~14:20: +2 pedidos (total 8 no dia): EN gta-6-safe-codes (já indexada; pedido de novo rastreio pela lista completa) e PT senha-do-cofre-gta-6 ("URL is unknown to Google"), ambos aceitos.
+
+- 03/12 ~15:20: +3 pedidos (total 11 no dia): EN gta-6-stunt-jump-locations, gta-6-kitty-litter-lab-locations, gta-6-meditation-spots (todas "URL is unknown to Google", aceitas). PT das 3 ficou para amanhã (cota).
