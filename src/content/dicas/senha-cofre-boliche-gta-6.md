@@ -1,6 +1,6 @@
 ---
 titulo: "Senha do cofre do boliche no GTA 6: 0300 (Kingpin Bowling)"
-titulo_seo: "Senha do cofre do boliche no GTA 6 (Kingpin Bowling)"
+titulo_seo: "Senha do cofre do boliche GTA 6: 0300 (Kingpin Bowling)"
 descricao_seo: "A senha do cofre do boliche Kingpin Bowling, onde ela está anotada, como abrir sem a senha e a escopeta única que não pode ficar para trás."
 resumo: "A senha do cofre do Kingpin Bowling no GTA 6 é 0300. Veja onde ela fica anotada, como abrir com explosivo e qual escopeta única pegar na mesa de sinuca."
 categoria: segredos-e-locais

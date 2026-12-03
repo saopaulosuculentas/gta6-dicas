@@ -1,6 +1,6 @@
 ---
 titulo: "Sonho do alien no GTA 6: como descobrir a senha do laboratório secreto"
-titulo_seo: "Sonho do alien no GTA 6: a senha do laboratório"
+titulo_seo: "Senha do sonho da Lucia e do Jason no GTA 6 (sonho do alien)"
 resumo: "Depois da abdução, o personagem levado sonha com ovos alienígenas, vacas e um teclado. As barras de luz do sonho formam a senha do laboratório, e o jogo marca o local no índice."
 categoria: easter-eggs
 status: confirmado

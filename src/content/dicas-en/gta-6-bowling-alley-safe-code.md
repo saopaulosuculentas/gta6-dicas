@@ -1,6 +1,6 @@
 ---
 titulo: "GTA 6 Bowling Alley Safe Code: 0300 (Kingpin Bowling)"
-titulo_seo: "GTA 6 Bowling Alley Safe Code: Kingpin Bowling"
+titulo_seo: "GTA 6 Bowling Alley Safe Code: 0300 (Kingpin Bowling)"
 resumo: "The Kingpin Bowling safe code in GTA 6 is 0300. See where it's written down, how to blow the safe open and which unique shotgun to take from the pool table."
 categoria: segredos-e-locais
 status: confirmado

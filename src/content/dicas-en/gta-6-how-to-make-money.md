@@ -48,6 +48,8 @@ WiLLiSGaming, who already got past chapter 2, warns that **your cash goes back t
 
 ## How much each method pays
 
+Want to know how long until you can afford a garage or a car? Add up your plan in the [GTA 6 money calculator](../gta-6-money-calculator/).
+
 | Method | Payout shown | Source |
 |---|---|---|
 | Pilot Pete's drops (chapter 4) | $10,000 to $20,000 | PC Gamer |

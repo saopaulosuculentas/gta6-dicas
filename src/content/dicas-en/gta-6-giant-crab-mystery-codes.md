@@ -1,6 +1,6 @@
 ---
 titulo: "GTA 6 Giant Crab Mystery: Computer Password, Safe Code and Reward"
-titulo_seo: "GTA 6 Giant Crab Mystery: Password and Safe Code"
+titulo_seo: "GTA 6 Giant Crab Safe Code 00072 and CLEAVES Password"
 resumo: "The giant crab mystery is in a lab in Mariana County. The computer password is CLEAVES, the safe code is 00072 and the boathouse code is 0212. The reward is a stash bag for Brian and the Crabshack VF5 SMG."
 categoria: easter-eggs
 status: confirmado

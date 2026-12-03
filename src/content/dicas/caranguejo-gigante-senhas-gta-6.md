@@ -1,6 +1,6 @@
 ---
 titulo: "Caranguejo gigante do GTA 6: senha do computador, código do cofre e a recompensa"
-titulo_seo: "Caranguejo gigante GTA 6: senha, cofre e recompensa"
+titulo_seo: "Senha do cofre do caranguejo GTA 6: 00072 e CLEAVES"
 resumo: "O mistério do caranguejo gigante fica num laboratório em Mariana County. A senha do computador é CLEAVES, o cofre abre com 00072 e a casa de barcos, com 0212. O prêmio é a bolsa do Brian e a Crabshack VF5."
 categoria: easter-eggs
 status: confirmado

@@ -74,6 +74,8 @@ O depósito só funciona depois que a conta abre, na missão Buck Me do capítul
 
 ## Quanto rende cada jeito
 
+Quer saber quanto falta para comprar uma garagem ou um carro? Some o seu plano na [calculadora de dinheiro do GTA 6](../calculadora-de-dinheiro-gta-6/).
+
 | Jeito | Quanto rendeu no vídeo | Quem mostrou |
 |---|---|---|
 | Ataque de gangue (bolsa de espólios) | US$ 2.130 | Ikoma Games |

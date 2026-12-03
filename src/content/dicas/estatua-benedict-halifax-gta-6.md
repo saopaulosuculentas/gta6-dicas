@@ -1,8 +1,8 @@
 ---
 titulo: "Dar ou não a estátua para o Benedict Halifax no GTA 6?"
-titulo_seo: "Dar ou recusar a estátua no GTA 6? (Benedict Halifax)"
-descricao_seo: "Dar ou recusar a estátua em Dubious Provenance? Veja o que cada escolha faz, se muda o final do jogo e por que vale entregar logo."
-resumo: "Pode dar a estátua para o Benedict Halifax na missão Dubious Provenance, do capítulo 3. Recusar só atrasa: a missão termina igual e você acaba voltando a Capri para entregar."
+titulo_seo: "Dar ou recusar a estátua no GTA 6? O que acontece depois"
+descricao_seo: "Dê a estátua ao Halifax: recusar faz perder o relógio e pode travar as partes 2 e 3. O que vem depois, confiar ou não e matar ou poupar."
+resumo: "Pode dar a estátua para o Benedict Halifax. Ele foge com ela e você recupera de qualquer jeito, mas recusar faz perder o relógio dele e pode travar as partes 2 e 3 da missão."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -12,18 +12,23 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/", titulo: "Should you give the statue to Benedict Halifax in GTA 6?", data: "2026-11-19T18:56:00-03:00" }
   - { tipo: youtube, canal: "Vice City Standard", url: "https://www.youtube.com/watch?v=gQfSs2VAaTI", titulo: "GTA 6 - Should You TRUST Benedict Halifax With the STATUE?!", minuto: "3:13", data: "2026-11-19T23:36:20-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
+  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/dubious-provenance", titulo: "Dubious Provenance - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T09:24:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-benedict-halifax-character/", titulo: "GTA 6 Benedict Halifax (Character)", data: "2026-11-20T23:02:00-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-11-20T10:47:00-03:00"
+atualizado_em: "2026-12-03T15:27:00-03:00"
 historico:
+  - { data: "2026-12-03T15:27:00-03:00", nota: "Acrescentado o que acontece depois da escolha, pelo passo a passo da GTABase conferido com a PowerPyx: o relógio que dá para perder, as partes 2 e 3, confiar ou não, a perseguição, matar ou poupar e as recompensas." }
   - { data: "2026-11-20T10:47:00-03:00", nota: "Publicada confirmada: o que acontece em cada escolha pelo PC Gamer; o vídeo do Vice City Standard mostra a cena, o relógio dado como garantia e o aviso Give/Reject; o GameSpot levanta a dúvida sobre o final." }
 perguntas:
-  - { p: "Devo dar a estátua para o Halifax no GTA 6?", r: "Pode dar. Segundo o PC Gamer, a missão termina do mesmo jeito nas duas escolhas, e recusar só faz você voltar a Capri depois para entregar." }
-  - { p: "Em qual missão aparece o Benedict Halifax?", r: "Na Dubious Provenance, a 4ª missão do capítulo 3. Ela começa pela estátua no armário do apartamento de Bayside, depois da visita do Cal." }
-  - { p: "O que o Halifax dá em troca da estátua?", r: "Um relógio de garantia, o Crowex Chronograph de 1972, que ele deixa com você enquanto avalia a peça." }
-  - { p: "Dar a estátua muda o final do GTA 6?", r: "Não se sabe. O GameSpot acha possível que essa escolha pese no fim, mas nada foi confirmado." }
+  - { p: "Devo dar a estátua para o Halifax no GTA 6?", r: "Pode dar. No fim você recupera a estátua de qualquer jeito. Dar na primeira vez é o único jeito de ganhar o relógio Crowex dele, e a missão já segue para a parte 2." }
+  - { p: "O que acontece se der a estátua para o Benedict?", r: "Ele deixa o relógio com você, tenta ficar com a estátua e some. Você acha o Halifax no motel Sweet Bay Inn, persegue de jet ski e pega a estátua de volta no fim da parte 3." }
+  - { p: "O que acontece se recusar a estátua?", r: "Ela fica com você e aparece um objetivo opcional de ligar para o Halifax depois. Se nunca ligar, o resto da Dubious Provenance some no fim do capítulo 3, e você perde o relógio e a recompensa final." }
+  - { p: "Confiar ou não no Halifax no motel?", r: "Tanto faz. Confiar pausa a missão até você voltar à loja de antiguidades. Não confiar leva você à loja com ele na hora. Os dois caminhos terminam na mesma perseguição." }
+  - { p: "Matar ou poupar o Halifax no GTA 6?", r: "Você escolhe. Segundo a GTABase, isso só muda o seu Perfil Criminal, e a estátua volta para você nos dois casos." }
+  - { p: "Dar a estátua muda o final do GTA 6?", r: "Não. A PowerPyx diz que a escolha não muda o resultado da história, porque a estátua sempre acaba voltando para você." }
 ---
 
-Pode dar a estátua para o **Benedict Halifax**. Segundo o PC Gamer, a missão **termina do mesmo jeito** nas duas escolhas. Recusar só deixa tudo mais demorado, porque você vai ter de voltar a Capri depois e entregar a estátua de qualquer forma.
+**Sim, dê a estátua para o Benedict Halifax.** No fim ela volta para você em qualquer escolha, mas dar na primeira vez é o único jeito de ganhar o **relógio Crowex** dele. Se recusar e nunca ligar de volta, **as partes 2 e 3 da missão somem no fim do capítulo 3**. Isso vem do passo a passo da GTABase, e a PowerPyx e o PC Gamer confirmam que o resultado é o mesmo.
 
 A escolha aparece na missão **Dubious Provenance**, a 4ª do capítulo 3. Os nomes de missões e itens estão em inglês, como saíram nos sites. No jogo em português podem aparecer traduzidos.
 
@@ -43,17 +48,30 @@ Na hora da decisão, a tela fica cinza e aparecem duas opções. No vídeo do Vi
 
 | Escolha | O que acontece |
 |---|---|
-| Dar (Give) | O Halifax deixa com você um relógio de garantia e some por um tempo. Você precisa ligar para ele várias vezes até achá-lo de novo |
-| Recusar (Reject) | A estátua fica com você, mas a missão não anda. Para seguir, você volta a Capri depois e entrega a estátua para ele |
+| Dar (Give) | O Halifax deixa com você o **relógio Crowex** como garantia e some. A missão segue para a parte 2 |
+| Recusar (Reject) | A estátua fica com você e aparece um objetivo opcional de **ligar para o Halifax depois** e entregar. Se nunca ligar, as partes 2 e 3 somem no fim do capítulo 3 |
 
-O relógio que ele oferece é um **Crowex Chronograph de 1972**, que ele chama de peça muito valiosa. Na mesma conversa, ele diz que a estátua parece ser uma **Vênus de bronze** rara, se for verdadeira.
+O relógio só é oferecido **na primeira vez**, então quem recusa perde. A GTABase chama de **Crowex Octane "Bobby Ambrose"**, e dá para usar em Acessórios > Relógios, no guarda-roupa. Na conversa, o Halifax também diz que a estátua parece ser uma **Vênus de bronze** rara, se for verdadeira.
+
+## O que acontece depois de dar a estátua
+
+Resumindo: o Halifax é um golpista. Ele tenta ficar com a estátua, e o resto da missão é para pegar de volta. O passo a passo da GTABase, conferido com a PowerPyx:
+
+1. **Entre na loja de antiguidades.** O Halifax nunca liga de volta, então volte a Capri e espere a Evelyn sair. Pelos fundos é mais discreto: suba a escada, pule no telhado mais baixo e entre pela janela acima do ar-condicionado. Olhe a gaveta da mesa no canto norte.
+2. **Ache o Halifax no motel.** A gaveta dá o endereço do motel ao lado. Ele está no **quarto 111 do Sweet Bay Inn**.
+3. **Confiar ou não.** Confiar pausa a missão de novo até você voltar à loja depois. Não confiar leva você à loja com ele, onde ele apaga a Evelyn e foge. **Os dois terminam na mesma perseguição.**
+4. **A casa da Maryam.** A Evelyn liga com um endereço no noroeste da cidade.
+5. **A perseguição.** O Halifax foge de barco e o Jason vai atrás num Seashark (jet ski). Pule no barco dele, depois siga a pé e de bicicleta. Quando ele joga spray de pimenta no Jason, o jogo passa para a Lucia: use o Foco e atire na perna dele.
+6. **Matar ou poupar.** A estátua volta para você e aí você escolhe se atira ou poupa o Halifax. Segundo a GTABase, isso só muda o seu [Perfil Criminal](../perfil-criminal-honra-gta-6/).
+
+**Não saia sem o saque:** cerca de **2.000 a 2.500 dólares** em joias e dinheiro no contêiner, mais o **Hustler '32** parado ali, que dá para guardar ou [vender](../como-vender-carro-gta-6/).
 
 ## Por que vale dar logo
 
-O resultado é o mesmo nas duas escolhas. Recusar só acrescenta uma viagem de volta a Capri. Se o seu objetivo é avançar na história, entregue a estátua na primeira vez e depois ligue para o Halifax até ele atender.
+A estátua volta para você de qualquer jeito. Dar na primeira vez é o único jeito de ganhar o relógio e faz a história andar. Se recusar, lembre de ligar para o Halifax antes do fim do capítulo 3, ou perde o resto da missão.
 
 ## A escolha muda o final?
 
-Ainda não se sabe. O GameSpot cita a decisão de confiar no Halifax como uma das que **talvez** pesem no fim da história, mas sem confirmação. O que já se sabe sobre os finais está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/).
+Não. A PowerPyx diz que a escolha **não muda o resultado da história**, porque a estátua sempre volta para você. O que já se sabe sobre os finais está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/).
 
-Outra escolha da história em que a cena seguinte quase não muda é a de [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/), no capítulo 1.
+Outra escolha da história em que a cena seguinte quase não muda é a de [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/), no capítulo 1. A posição da missão na história está na [lista de missões](../lista-de-missoes-gta-6/).
