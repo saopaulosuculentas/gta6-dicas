@@ -21,3 +21,7 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 - Dexter: óculos escuros na caixa amarela do telhado (Arekkz 27:23), faca e baú com dinheiro, Surfside Drive (MrDalekJD 21:48).
 - Meteoritos novos: dentro do "S" da ilha do SOS e na base submarina embaixo de uma boia grande (MrDalekJD 37:20, Treyten 0:24).
 - Palhaço de It, parte 2 (MrDalekJD 31:23): depósito com cartaz "Smile, you're on camera", bebida no altar e salto de paraquedas.
+
+## Pista de 03/12 (conferir na imprensa antes de usar)
+
+- Manchete vista no "Today's News" do X em 03/12: "GTA VI Fan PC Port Project Shuts Down After Founder's Arrest". Pode atualizar `gta-6-pc-build-vazada-cyberleek` (PT) e `gta-6-pc-leak-cyberleek-port` (EN). Só entra com fonte de imprensa (GameSpot, GamesRadar+, IGN...), como notícia, sem link nem nome de repositório. **Inglês primeiro.**
