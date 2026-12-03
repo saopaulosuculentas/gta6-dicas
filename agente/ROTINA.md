@@ -150,7 +150,9 @@ Escolha um quadro que mostre o que a dica diz (o local, o item, o resultado na t
 `imagens:` e a linha `  - { arquivo: "nome-da-dica/nome-curto.webp", legenda: "o que aparece", canal: "Canal", url: "https://www.youtube.com/watch?v=...", minuto: "4:12" }`.
 Sem quadro bom, use uma imagem oficial: `{ arquivo: "oficial/vice-city-1.webp", legenda: "...", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }`.
 
-### 4c. Versão em inglês
+### 4c. Versão em inglês (prioridade desde 03/12/2026)
+**Inglês primeiro** (decisão do Luan em 03/12/2026: o público que busca em inglês é bem maior). Em cada rodada, escreva a versão em inglês ANTES da portuguesa, e na hora de escolher temas dê preferência ao que tem fonte em inglês. Nas sobras do `dados/proxima-rodada.md`, faça primeiro as que podem sair em inglês.
+
 O site tem versão em inglês em `/en/` (pasta `src/content/dicas-en/`). Para cada dica nova que tenha **fonte em inglês** (vídeo de canal que fala inglês ou site da lista `imprensa` em inglês), escreva também a versão em inglês:
 - Nome do arquivo em inglês, no jeito que o americano busca: `gta-6-jet-ski-dog-location.md`.
 - Campo `pt: "nome-da-dica-em-portugues"` liga as duas versões.

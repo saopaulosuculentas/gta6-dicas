@@ -1,7 +1,8 @@
 ---
-titulo: "Senha do cofre no GTA 6: como descobrir o código e abrir o cofre nos roubos"
-titulo_seo: "Senha do cofre no GTA 6: como descobrir e abrir"
-resumo: "Cada cofre do GTA 6 tem a sua senha. Algumas são fixas: boliche 0300, Motel La Cascara 6969 e Brooks Boatworks 6823. Veja como achar as outras com o modo foco ou ameaçando um funcionário."
+titulo: "Todas as senhas de cofre do GTA 6: lista completa e como descobrir as outras"
+titulo_seo: "Todas as senhas de cofre do GTA 6 (lista completa)"
+descricao_seo: "Todas as senhas de cofre e de teclado do GTA 6 confirmadas numa tabela, com o lugar e o que cada uma abre, e como achar as senhas que mudam."
+resumo: "Todas as senhas de cofre e de teclado do GTA 6 confirmadas até agora numa tabela: boliche 0300, La Cascara 6969, Brooks Boatworks 6823, Hotel Marbelle 955214 e mais, e como achar as que mudam."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -20,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-03T14:00:00-03:00"
 historico:
+  - { data: "2026-12-03T14:00:00-03:00", nota: "Virou a lista completa: tabela no começo com todas as senhas de cofre e de teclado confirmadas nas nossas outras páginas (17 lugares), cada uma com o link do guia." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entraram as senhas fixas das joalherias do Yasmani (1680, 6815 e 0104, do PowerPyx), com link para a página delas." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Acrescentadas as senhas fixas do Motel La Cascara (6969: ConCon, GosuNoob e outros) e do Brooks Boatworks (6823: ConCon e RaidAway), com links para as páginas próprias, e o código 92665 do notebook do capítulo 3." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Correção: a página dizia que toda senha de roubo era sorteada. Segundo o PC Gamer, muitas são fixas, como a do Kingpin Bowling (0300, também no GamesRadar+)." }
@@ -35,6 +37,32 @@ perguntas:
 ---
 
 **No GTA 6 cada cofre tem a sua senha.** Nas missões da história o jogo já te dá o código. Nos **roubos**, você descobre o número no local ou numa pista que pode estar em outro esconderijo. Muitas têm **4 números**. Há dois jeitos, explicados pelo PC Gamer e vistos em vídeo pelo MrDalekJD, pelo Arekkz Gaming e pelo Combo Infinito.
+
+## Todas as senhas do GTA 6 achadas até agora
+
+Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a passo. Se uma senha fixa não funcionar no seu jogo, procure o bilhete no próprio lugar.
+
+| Lugar | Senha | O que abre | Guia |
+| --- | --- | --- | --- |
+| Boliche Kingpin Bowling | **0300** | Cofre do roubo | [Cofre do boliche](../senha-cofre-boliche-gta-6/) |
+| Motel La Cascara, Port Gellhorn | **6969** | Cofre do roubo | [Motel La Cascara](../senha-cofre-motel-la-cascara-gta-6/) |
+| Brooks Boatworks, Port Gellhorn | **6823** | Cofre do roubo | [Brooks Boatworks](../senha-cofre-brooks-boatworks-gta-6/) |
+| Casa de Empeño (Yasmani) | **1680** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
+| Richardson Jewelry (Yasmani) | **6815** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
+| Donovan Banks & Co. (Yasmani) | **0104** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
+| Chatfield Storage, Waxman Island | **5800** | Cofre ao lado do Emerus roxo | [Emerus roxo](../emerus-roxo-gratis-chatfield-gta-6/) |
+| Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
+| Laboratório do caranguejo, Mariana County | **CLEAVES**, **00072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
+| Cabana do lago Talaloco | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
+| Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |
+| Depósito do Brian, South Key Lento | **7700** | Teclado do depósito | [Onde vender itens roubados](../onde-vender-itens-roubados-gta-6/) |
+| Notebook do apartamento (capítulo 3) | **Muffins, Queen, 15** | Notebook, que dá **92665** para um depósito em La Perle | [Notebook do capítulo 3](../senha-notebook-capitulo-3-gta-6/) |
+| Bunkers do presidente | **010317**, **085355** | Porta do bunker da ilha e alçapão da árvore | [Bunker secreto e tanque](../tanque-gratis-bunker-secreto-gta-6/) |
+| Instalação do Project Rumba | **09-06-07**; **President, Russo, 0612** | Teclado da sala de controle; senha do computador | [Project Rumba](../project-rumba-gta-6/) |
+| Laboratório alienígena, South Point Airfield | Muda a cada jogo | Teclado do laboratório (a senha aparece no sonho do alien) | [Laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/) |
+| Galpão abandonado perto da casa do Jason | Sem senha | Gire o analógico direito até a trava quebrar | [Galpão do começo](../galpao-dinheiro-fuzil-inicio-gta-6/) |
+
+O resto desta página explica como achar uma senha que não está na lista.
 
 ## Jeito 1: achar a senha anotada
 

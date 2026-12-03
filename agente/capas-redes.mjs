@@ -29,6 +29,14 @@ const r = capa(1920, 384, `
 <text x="960" y="170" text-anchor="middle" font-family="Impact, Arial Narrow, sans-serif" font-size="96" fill="#f4efe6">MACETES <tspan fill="url(#s)">GTA 6</tspan></text>
 <text x="960" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#d9d2e3">Senhas, easter eggs e segredos conferidos no vídeo · macetesgta6.com.br</text>`);
 
+// X em inglês (desde 03/12/2026 o perfil é em inglês)
+const xEn = capa(1500, 500, `
+<text x="1420" y="150" text-anchor="end" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="7" fill="#ffb347">CHECKED ON GAMEPLAY VIDEO</text>
+<text x="1420" y="265" text-anchor="end" font-family="Impact, Arial Narrow, sans-serif" font-size="104" fill="#f4efe6">GTA 6 SAFE CODES,</text>
+<text x="1420" y="370" text-anchor="end" font-family="Impact, Arial Narrow, sans-serif" font-size="104" fill="url(#s)">EASTER EGGS &amp; SECRETS</text>
+<text x="1420" y="440" text-anchor="end" font-family="Arial, sans-serif" font-size="34" fill="#d9d2e3">macetesgta6.com.br/en</text>`);
+
 await sharp(Buffer.from(x)).png().toFile('redes/capa-x.png');
+await sharp(Buffer.from(xEn)).png().toFile('redes/capa-x-en.png');
 await sharp(Buffer.from(r)).png().toFile('redes/capa-reddit.png');
 console.log('redes/capa-x.png e redes/capa-reddit.png gerados');

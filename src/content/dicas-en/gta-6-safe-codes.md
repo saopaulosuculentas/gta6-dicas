@@ -1,7 +1,8 @@
 ---
-titulo: "GTA 6 Safe Codes: How to Find the Combination and Open Safes in Robberies"
-titulo_seo: "GTA 6 Safe Codes: How to Find the Combination"
-resumo: "Every GTA 6 safe has its own code, and some are fixed: bowling alley 0300, La Cascara Motel 6969 and Brooks Boatworks 6823. Find the rest with Focus mode or by threatening an employee."
+titulo: "All GTA 6 Safe Codes and Keypad Codes: Full List and How to Find the Rest"
+titulo_seo: "All GTA 6 Safe Codes and Keypad Codes (Full List)"
+descricao_seo: "Every confirmed GTA 6 safe and keypad code in one table, with where each one is and what it opens, plus how to find the codes that change."
+resumo: "Every GTA 6 safe and keypad code confirmed so far in one table: bowling alley 0300, La Cascara 6969, Brooks Boatworks 6823, Marbelle Hotel 955214 and more, plus how to find any code that isn't fixed."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -19,20 +20,48 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-03T14:00:00-03:00"
 historico:
+  - { data: "2026-12-03T14:00:00-03:00", nota: "Turned into the full list: a table at the top with every safe and keypad code confirmed on our other pages (17 places), each with a link to its guide." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the fixed codes for Yasmani's jewelry stores (1680, 6815 and 0104, from PowerPyx), with a link to their page." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Added the fixed codes for La Cascara Motel (6969: ConCon, GosuNoob and others) and Brooks Boatworks (6823: ConCon and RaidAway), with links to their own pages, plus the 92665 code from the Chapter 3 laptop." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Correction: this page said every robbery code was randomized. PC Gamer says many are fixed, such as Kingpin Bowling (0300, also at GamesRadar+)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmed: MrDalekJD shows that Focus highlights notes with safe codes, and Arekkz Gaming shows clerks handing over the combination at gunpoint." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: PC Gamer." }
 perguntas:
+  - { p: "What are all the safe codes in GTA 6?", r: "The fixed ones confirmed so far: Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, Yasmani's stores 1680, 6815 and 0104, Chatfield Storage 5800 and the Marbelle Hotel 955214. The table on this page has the keypad codes too." }
   - { p: "What is the safe code in GTA 6?", r: "No single code opens them all. Each safe has its own, and many robbery codes are fixed: Kingpin Bowling is 0300, La Cascara Motel is 6969 and Brooks Boatworks is 6823. In story missions the game gives it to you." }
   - { p: "How do you find a safe code in GTA 6?", r: "Use Focus mode (L3 and R3) to spot the note with the code, often on a board in the back office or on a knocked-out guard. Or aim at an employee and pick Safe Code." }
   - { p: "How do you know if a store has a safe in GTA 6?", r: "Select it on your map. It shows whether it has a safe, the security level and the approximate value of the goods. Some clerks will also tell you about the safe if you threaten them." }
 ---
 
 **There's no single safe code in GTA 6.** In story missions the game gives you the combination. In **robberies**, you find it on the spot or through a clue that may be in another hideout. Many are **4 digits**. PC Gamer explains the two ways, and MrDalekJD and Arekkz Gaming both cover them in their beginner videos.
+
+## Every GTA 6 code found so far
+
+Each code below comes from one of our guides, where you'll find the sources and the step by step. If a fixed code doesn't work in your game, look for the note on the spot.
+
+| Place | Code | What it opens | Guide |
+| --- | --- | --- | --- |
+| Kingpin Bowling | **0300** | Robbery safe | [Bowling alley safe](../gta-6-bowling-alley-safe-code/) |
+| La Cascara Motel, Port Gellhorn | **6969** | Robbery safe | [La Cascara Motel](../gta-6-la-cascara-motel-safe-code/) |
+| Brooks Boatworks, Port Gellhorn | **6823** | Robbery safe | [Brooks Boatworks](../gta-6-brooks-boatworks-safe-code/) |
+| Casa de Empeño (Yasmani) | **1680** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
+| Richardson Jewelry (Yasmani) | **6815** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
+| Donovan Banks & Co. (Yasmani) | **0104** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
+| Chatfield Storage, Waxman Island | **5800** | Safe next to the purple Emerus | [Purple Drank Emerus](../gta-6-purple-drank-emerus-chatfield-safe-code/) |
+| Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
+| Giant crab lab, Mariana County | **CLEAVES**, **00072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
+| Cabin at Lake Talaloco | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
+| 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
+| Brian's lockup, South Key Lento | **7700** | Lockup keypad | [Fence locations](../gta-6-fence-locations/) |
+| Chapter 3 apartment laptop | **Muffins, Queen, 15** | Laptop, which gives **92665** for a La Perle lock-up | [Chapter 3 laptop](../gta-6-chapter-3-laptop-password/) |
+| President's bunkers | **010317**, **085355** | Island bunker door and tree hatch | [Secret bunker and tank](../gta-6-free-tank-secret-bunker/) |
+| Project Rumba facility | **09-06-07**; **President, Russo, 0612** | Control room keypad; computer password | [Project Rumba](../gta-6-project-rumba/) |
+| Alien lab, South Point Airfield | Changes per game | Lab keypad (the code is in the alien dream) | [Alien lab](../gta-6-alien-lab-code-2314/) |
+| Abandoned warehouse near Jason's house | No code | Turn the right stick to break the lock | [Early money warehouse](../gta-6-early-money-warehouse/) |
+
+The rest of this page explains how to find a code that isn't on the list.
 
 ## Option 1: find it written down
 
