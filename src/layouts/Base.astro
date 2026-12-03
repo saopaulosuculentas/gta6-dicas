@@ -32,6 +32,7 @@ const organizacao = {
   name: SITE.nome,
   url: new URL(u('/'), Astro.site).href,
   logo: { '@type': 'ImageObject', url: new URL(u('/logo-512.png'), Astro.site).href, width: 512, height: 512 },
+  ...(SITE.redes?.x ? { sameAs: [SITE.redes.x] } : {}),
 };
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
 const abs = (p: string) => new URL(p, Astro.site).href;
@@ -160,6 +161,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
             <li><a href={pag('novidades')}>{t.novidades}</a></li>
             <li><a href={u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
+            {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{lang === 'en' ? 'Follow us on X' : 'Siga no X'}</a></li>}
           </ul>
         </div>
         <div>

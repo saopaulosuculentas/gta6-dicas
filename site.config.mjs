@@ -19,6 +19,8 @@ export const SITE = {
 
   // Endereço do canal de cortes no YouTube (aparece no rodapé e nas dicas com corte).
   canalCortes: 'https://www.youtube.com/@vice_cortes_gtavi_clips',
+  // Perfis do site nas redes (rodapé e dados para o Google). Vazio = não aparece.
+  redes: { x: 'https://x.com/macetesgta6' },
 
   // Endereço provisório (GitHub Pages) usado enquanto "dominio" estiver vazio.
   provisorio: { site: 'https://saopaulosuculentas.github.io', base: '/gta6-dicas' },
