@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-03T14:00:00-03:00"
+atualizado_em: "2026-12-03T15:04:00-03:00"
 historico:
+  - { data: "2026-12-03T15:04:00-03:00", nota: "Entrou a senha 1999 da porta do laboratório de Kitty Litter em Balsero, com link para o novo guia dos laboratórios." }
   - { data: "2026-12-03T14:00:00-03:00", nota: "Virou a lista completa: tabela no começo com todas as senhas de cofre e de teclado confirmadas nas nossas outras páginas (17 lugares), cada uma com o link do guia." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entraram as senhas fixas das joalherias do Yasmani (1680, 6815 e 0104, do PowerPyx), com link para a página delas." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Acrescentadas as senhas fixas do Motel La Cascara (6969: ConCon, GosuNoob e outros) e do Brooks Boatworks (6823: ConCon e RaidAway), com links para as páginas próprias, e o código 92665 do notebook do capítulo 3." }
@@ -58,6 +59,7 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Depósito do Brian, South Key Lento | **7700** | Teclado do depósito | [Onde vender itens roubados](../onde-vender-itens-roubados-gta-6/) |
 | Notebook do apartamento (capítulo 3) | **Muffins, Queen, 15** | Notebook, que dá **92665** para um depósito em La Perle | [Notebook do capítulo 3](../senha-notebook-capitulo-3-gta-6/) |
 | Bunkers do presidente | **010317**, **085355** | Porta do bunker da ilha e alçapão da árvore | [Bunker secreto e tanque](../tanque-gratis-bunker-secreto-gta-6/) |
+| Laboratório de Kitty Litter, Balsero | **1999** | Porta da garagem do laboratório (missões do Tyrone) | [Laboratórios de Kitty Litter](../laboratorios-kitty-litter-gta-6/) |
 | Instalação do Project Rumba | **09-06-07**; **President, Russo, 0612** | Teclado da sala de controle; senha do computador | [Project Rumba](../project-rumba-gta-6/) |
 | Laboratório alienígena, South Point Airfield | Muda a cada jogo | Teclado do laboratório (a senha aparece no sonho do alien) | [Laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/) |
 | Galpão abandonado perto da casa do Jason | Sem senha | Gire o analógico direito até a trava quebrar | [Galpão do começo](../galpao-dinheiro-fuzil-inicio-gta-6/) |

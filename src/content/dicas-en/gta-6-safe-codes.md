@@ -20,9 +20,10 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-03T14:00:00-03:00"
+atualizado_em: "2026-12-03T15:04:00-03:00"
 historico:
-  - { data: "2026-12-03T14:00:00-03:00", nota: "Turned into the full list: a table at the top with every safe and keypad code confirmed on our other pages (17 places), each with a link to its guide." }
+  - { data: "2026-12-03T15:04:00-03:00", nota: "Added the 1999 door code of the Kitty Litter lab in Balsero, with a link to the new labs guide." }
+  - { data: "2026-12-03T14:00:00-03:00", nota: "Turned into the full list: a table at the top with every safe and keypad code confirmed on our other pages (18 places), each with a link to its guide." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the fixed codes for Yasmani's jewelry stores (1680, 6815 and 0104, from PowerPyx), with a link to their page." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Added the fixed codes for La Cascara Motel (6969: ConCon, GosuNoob and others) and Brooks Boatworks (6823: ConCon and RaidAway), with links to their own pages, plus the 92665 code from the Chapter 3 laptop." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Correction: this page said every robbery code was randomized. PC Gamer says many are fixed, such as Kingpin Bowling (0300, also at GamesRadar+)." }
@@ -57,6 +58,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Brian's lockup, South Key Lento | **7700** | Lockup keypad | [Fence locations](../gta-6-fence-locations/) |
 | Chapter 3 apartment laptop | **Muffins, Queen, 15** | Laptop, which gives **92665** for a La Perle lock-up | [Chapter 3 laptop](../gta-6-chapter-3-laptop-password/) |
 | President's bunkers | **010317**, **085355** | Island bunker door and tree hatch | [Secret bunker and tank](../gta-6-free-tank-secret-bunker/) |
+| Kitty Litter lab, Balsero | **1999** | Lab garage door (Tyrone's labs) | [Kitty Litter labs](../gta-6-kitty-litter-lab-locations/) |
 | Project Rumba facility | **09-06-07**; **President, Russo, 0612** | Control room keypad; computer password | [Project Rumba](../gta-6-project-rumba/) |
 | Alien lab, South Point Airfield | Changes per game | Lab keypad (the code is in the alien dream) | [Alien lab](../gta-6-alien-lab-code-2314/) |
 | Abandoned warehouse near Jason's house | No code | Turn the right stick to break the lock | [Early money warehouse](../gta-6-early-money-warehouse/) |
