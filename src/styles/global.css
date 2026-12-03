@@ -695,3 +695,9 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .chamada-enc b { color: var(--rosa); letter-spacing: .04em; font-size: .85rem; }
 .chamada-enc span { color: var(--papel); }
 .chamada-enc:hover { border-color: var(--ambar); }
+
+/* atalho para a lista completa de senhas, nas páginas de senha */
+.ir-hub { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .4rem 1rem; margin: 1.6rem 0; padding: .9rem 1.1rem; border: 1px solid var(--linha); border-left: 4px solid var(--ambar); border-radius: var(--raio); background: var(--placa); color: var(--papel); text-decoration: none; }
+.ir-hub span { color: var(--nevoa); }
+.ir-hub strong { color: var(--ambar); }
+.ir-hub:hover strong, .ir-hub:focus-visible strong { text-decoration: underline; }

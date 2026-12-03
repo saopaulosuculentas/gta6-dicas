@@ -51,6 +51,11 @@ const leia = todas
   .slice(0, 4)
   .map((r) => r.x);
 const slugPagina = slugDe(dica);
+// páginas de senha apontam para a lista completa (o que entra é o que a tabela da lista linka)
+const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes' } as const;
+const hub = todas.find((x) => slugDe(x) === HUB[lang]);
+const linkadasPeloHub = new Set([...(hub?.body ?? '').matchAll(/\]\(\.\.\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]));
+const mostraHub = hub && slugPagina !== HUB[lang] && linkadasPeloHub.has(slugPagina);
 const naEnc = await verbetesDaDica(dica, lang, 6);
 
 // versão na outra língua
@@ -139,6 +144,13 @@ const jsonld = [
       {d.cortes.map((c) => <VideoNoPonto url={c.url} canal={c.canal ?? SITE.nome} titulo={c.titulo} />)}
 
       <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
+
+      {mostraHub && hub && (
+        <a class="ir-hub" href={linkDica(hub)}>
+          <span>{en ? 'Every safe and keypad code in one table' : 'Todas as senhas de cofre numa tabela só'}</span>
+          <strong>{en ? 'See all GTA 6 safe codes →' : 'Ver todas as senhas do GTA 6 →'}</strong>
+        </a>
+      )}
 
       <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={en ? 'Helped? Send it to a friend who is playing:' : 'Ajudou? Manda pra quem tá jogando:'} />
 
