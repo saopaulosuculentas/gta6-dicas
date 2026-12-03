@@ -25,3 +25,5 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 ## Pista de 03/12 (conferir na imprensa antes de usar)
 
 - Manchete vista no "Today's News" do X em 03/12: "GTA VI Fan PC Port Project Shuts Down After Founder's Arrest". Pode atualizar `gta-6-pc-build-vazada-cyberleek` (PT) e `gta-6-pc-leak-cyberleek-port` (EN). Só entra com fonte de imprensa (GameSpot, GamesRadar+, IGN...), como notícia, sem link nem nome de repositório. **Inglês primeiro.**
+
+- 03/12 15:40: pista do "port de PC encerrado após prisão do fundador" CONFERIDA: nenhuma matéria (PC Gamer, VGC, TechPowerUp, Insider Gaming) fala em prisão; o que há é o Project Leonida derrubado e o líder saindo, que a página gta-6-pc-leak-cyberleek-port já cobre desde 25/11. Não publicar a "prisão".
