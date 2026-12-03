@@ -1,6 +1,7 @@
 ---
 titulo: "Como vender carro no GTA 6 (Moses, Randy e registro)"
 titulo_seo: "Como vender carro no GTA 6: Moses, Randy e registro"
+descricao_seo: "Onde vender carro no GTA 6 (Pay 'n' Spray, Moses e Randy), quanto cada um paga, como registrar o carro que vai ficar e como tirar do pátio."
 resumo: "No GTA 6 você vende carro roubado na Pay 'n' Spray (até 3 por dia), para o Moses ou para o Randy. Veja quanto rende, como registrar para ficar com o carro e como tirar do pátio."
 categoria: dinheiro
 status: confirmado

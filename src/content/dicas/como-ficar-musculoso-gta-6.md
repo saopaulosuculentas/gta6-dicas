@@ -1,6 +1,7 @@
 ---
 titulo: "Como ficar musculoso no GTA 6: academia, treinos e o app de fitness"
 titulo_seo: "Como ficar musculoso no GTA 6 (academia e treino)"
+descricao_seo: "Como ficar musculoso no GTA 6: aparelhos da academia, repetições e peso, saco de pancada, o app de fitness e o que comer depois do treino."
 resumo: "No GTA 6 o Jason e a Lucia ganham músculo treinando: na academia ou nos aparelhos de casa. O app de fitness do celular mostra o nível de força, de cárdio e a janela de treino."
 categoria: dicas
 status: confirmado

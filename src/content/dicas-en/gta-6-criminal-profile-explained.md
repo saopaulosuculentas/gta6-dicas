@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Criminal Profile Explained: The Honor System and All 5 Levels"
 titulo_seo: "GTA 6 Criminal Profile Explained: All 5 Levels"
+descricao_seo: "All 5 criminal profile levels in GTA 6, what each one gives you, why Irredeemable is permanent and how to stay Professional while robbing."
 resumo: "GTA 6's criminal profile tracks how many people you kill. There are 5 levels, from Professional to Irredeemable, each with its own bonus. Jason and Lucia have separate profiles, and the last one sticks."
 categoria: guias
 status: confirmado

@@ -1,6 +1,7 @@
 ---
 titulo: "Where to Find Helicopters and Planes in GTA 6 Without the Cops"
 titulo_seo: "GTA 6 Helicopter and Plane Locations (No Wanted Level)"
+descricao_seo: "Free helicopters and planes in GTA 6 with no wanted level: airfields, Vice City helipads, the crop duster and the spots to avoid."
 resumo: "Airfields and helipads marked on the GTA 6 map almost always have a free plane or helicopter, and nobody calls the cops. Here are the spots you can read on the map in the video."
 categoria: segredos-e-locais
 status: em-verificacao

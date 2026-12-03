@@ -101,7 +101,7 @@ const jsonld = [
 ];
 ---
 
-<Base titulo={d.titulo} tituloSeo={d.titulo_seo} descricao={d.resumo} tipo="article" jsonld={jsonld} noindex={dica.id.startsWith('exemplos/')} alternativa={alternativa} imagem={capa ? u(`/img/${capa.arquivo}`) : undefined}>
+<Base titulo={d.titulo} tituloSeo={d.titulo_seo} descricao={d.descricao_seo ?? d.resumo} tipo="article" jsonld={jsonld} noindex={dica.id.startsWith('exemplos/')} alternativa={alternativa} imagem={capa ? u(`/img/${capa.arquivo}`) : undefined}>
   <div class="miolo"><Anuncio formato="faixa" /></div>
   <div class="miolo dica">
     <main>

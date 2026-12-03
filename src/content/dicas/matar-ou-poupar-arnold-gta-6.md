@@ -1,6 +1,7 @@
 ---
 titulo: "Matar ou poupar o Arnold no GTA 6: o que acontece"
 titulo_seo: "Matar ou poupar o Arnold no GTA 6: o que acontece"
+descricao_seo: "Matar ou poupar o Arnold em Hey Arnold!? O que cada escolha muda no perfil criminal, se a cena seguinte muda e a consequência mais para frente."
 resumo: "Na missão Hey Arnold!, do capítulo 1, poupar o Arnold deixa o perfil criminal mais limpo e matar puxa para o lado violento. A cena seguinte quase não muda. Veja como fazer cada escolha."
 categoria: guias
 status: confirmado

@@ -1,6 +1,7 @@
 ---
 titulo: "How to Sell Cars in GTA 6 (Moses, Randy and Car Registration)"
 titulo_seo: "How to Sell Cars in GTA 6: Moses, Randy and Registering"
+descricao_seo: "Where to sell cars in GTA 6 (Pay 'n' Spray, Moses, Randy), how much each pays, how to register a car you keep and get it out of impound."
 resumo: "Sell stolen cars at a Pay 'n' Spray (3 a day), to Moses or to Randy. Here's what they pay, how to register a car you want to keep, and how to get one out of the impound."
 categoria: dinheiro
 status: confirmado

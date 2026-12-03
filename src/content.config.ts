@@ -23,6 +23,8 @@ const esquema = (_lang: 'pt' | 'en') =>
       titulo: z.string().min(10).max(95),
       // título que aparece no Google (até 60 letras). Vazio = usa o título da página.
       titulo_seo: z.string().max(62).optional(),
+      // descrição que aparece no Google (até 160 letras). Vazio = usa o resumo.
+      descricao_seo: z.string().min(70).max(160).optional(),
       resumo: z.string().min(40).max(220),
       categoria: z.enum(['codigos', 'easter-eggs', 'segredos-e-locais', 'dinheiro', 'dicas', 'guias']),
       status: z.enum(['confirmado', 'em-verificacao']),

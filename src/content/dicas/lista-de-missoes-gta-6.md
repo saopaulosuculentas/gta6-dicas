@@ -1,6 +1,7 @@
 ---
 titulo: "Lista de missões do GTA 6: todos os capítulos e quantas missões tem"
 titulo_seo: "Lista de missões do GTA 6: capítulos e quantas são"
+descricao_seo: "As 91 missões do GTA 6 na ordem, capítulo por capítulo, com resumo curto sem spoiler, as missões com escolha e como achar a próxima."
 resumo: "O modo história do GTA 6 tem 91 missões divididas em 5 capítulos, segundo o PC Gamer. Veja o nome de cada uma, na ordem, com um resumo curto e sem spoiler."
 categoria: guias
 status: em-verificacao

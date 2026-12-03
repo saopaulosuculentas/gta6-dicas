@@ -1,6 +1,7 @@
 ---
 titulo: "Dar ou não a estátua para o Benedict Halifax no GTA 6?"
-titulo_seo: "Benedict Halifax no GTA 6: dar a estátua ou não?"
+titulo_seo: "Dar ou recusar a estátua no GTA 6? (Benedict Halifax)"
+descricao_seo: "Dar ou recusar a estátua em Dubious Provenance? Veja o que cada escolha faz, se muda o final do jogo e por que vale entregar logo."
 resumo: "Pode dar a estátua para o Benedict Halifax na missão Dubious Provenance, do capítulo 3. Recusar só atrasa: a missão termina igual e você acaba voltando a Capri para entregar."
 categoria: guias
 status: confirmado

@@ -1,6 +1,7 @@
 ---
 titulo: "Should You Give the Statue to Benedict Halifax in GTA 6?"
-titulo_seo: "Benedict Halifax in GTA 6: Give Him the Statue or Not?"
+titulo_seo: "GTA 6: Give Benedict Halifax the Statue or Reject It?"
+descricao_seo: "Give or reject the statue in Dubious Provenance? What each choice does, whether it changes the ending and why it pays to hand it over right away."
 resumo: "Go ahead and give Benedict Halifax the statue in Dubious Provenance, Chapter 3. Refusing only slows you down: the mission plays out the same and you end up handing it over anyway."
 categoria: guias
 status: confirmado

@@ -1,6 +1,7 @@
 ---
 titulo: "Mandy no GTA 6: onde fica a casa dela e como cobrar o aluguel"
-titulo_seo: "Mandy no GTA 6: onde fica a casa e a missão do aluguel"
+titulo_seo: "Onde fica a casa da Mandy no GTA 6 e a missão do aluguel"
+descricao_seo: "Onde fica a casa da Mandy no GTA 6, como achar pelo índice, o passo a passo para cobrar o aluguel e o que sai da pia dela."
 resumo: "A casa da Mandy fica perto da casa do Jason: procure o carro verde na entrada e a bandeira dos EUA. Veja como achar pelo índice e o passo a passo da missão Pipework."
 categoria: guias
 status: confirmado

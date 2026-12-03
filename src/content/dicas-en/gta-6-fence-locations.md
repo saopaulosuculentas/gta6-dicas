@@ -1,6 +1,7 @@
 ---
 titulo: "All GTA 6 Fence Locations: Where to Sell Stolen Goods"
 titulo_seo: "GTA 6 Fence Locations: Where to Sell Stolen Goods"
+descricao_seo: "All 5 GTA 6 fences and 2 car buyers: what each pays best for, Brian's lockup code, cash now or later, and what to do if your partner keeps the bags."
 resumo: "GTA 6 has 5 fences for drugs, jewelry and marked bills, plus 2 car buyers. Each fence pays best for a different item, and some only pay after you leave."
 categoria: dinheiro
 status: confirmado

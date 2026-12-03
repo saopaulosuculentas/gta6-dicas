@@ -1,6 +1,7 @@
 ---
 titulo: "Dá para repetir missão no GTA 6?"
 titulo_seo: "Dá para repetir missão no GTA 6? Veja o que fazer"
+descricao_seo: "Não dá para repetir missão concluída no GTA 6, mas existe um jeito: o save manual. Veja como usar os 15 espaços e reiniciar a missão atual."
 resumo: "Não. O GTA 6 não deixa jogar de novo uma missão concluída. O único jeito é carregar um save manual feito antes dela. Durante a missão, dá para reiniciar pelo menu."
 categoria: guias
 status: confirmado

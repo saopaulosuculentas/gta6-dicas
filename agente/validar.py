@@ -110,6 +110,8 @@ def main():
                 avisos.append(f"{nome}: parece ter texto em português numa dica em inglês")
         if len(str(d.get("titulo_seo", ""))) > 62:
             erros.append(f"{nome}: 'titulo_seo' com mais de 62 letras")
+        if d.get("descricao_seo") is not None and not 70 <= len(str(d["descricao_seo"])) <= 160:
+            erros.append(f"{nome}: 'descricao_seo' precisa ter de 70 a 160 letras")
         if "[exemplo]" in str(d.get("titulo", "")).lower():
             erros.append(f"{nome}: dica de exemplo fora da pasta exemplos/")
         k = ("en:" if ingles else "") + chave(str(d.get("titulo", "")))

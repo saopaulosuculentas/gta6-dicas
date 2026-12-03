@@ -1,6 +1,7 @@
 ---
 titulo: "How to Steal ATMs in GTA 6: Winch Pickup, Sticky Bombs and Up to $100K an Hour"
 titulo_seo: "How to Steal ATMs in GTA 6 With a Winch"
+descricao_seo: "Steal ATMs in GTA 6 with a winch pickup: where to install the winch, step by step, how much each one pays and how to keep the cash from the cops."
 resumo: "You can rip ATMs out of walls with a winch pickup and blow them open. Here's where to install the winch, what to unlock first, how much they pay and how to get away from the cops."
 categoria: dinheiro
 status: confirmado

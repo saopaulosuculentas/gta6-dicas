@@ -1,6 +1,7 @@
 ---
 titulo: "Garagens do GTA 6: todos os locais, preços e como comprar"
 titulo_seo: "Garagens do GTA 6: locais, preços e como comprar"
+descricao_seo: "As 10 garagens do GTA 6 com local e preço, quais saem de graça pela história, a garagem do GTA+ e um carro raro que vale guardar."
 resumo: "O GTA 6 tem 10 garagens. Duas são de graça pela história e as outras custam de US$ 4.000 a US$ 40.000. Compre pelo app Vice City Real Estate do celular ou indo até o local."
 categoria: guias
 status: em-verificacao

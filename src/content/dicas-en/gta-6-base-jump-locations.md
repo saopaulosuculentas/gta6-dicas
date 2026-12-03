@@ -1,6 +1,7 @@
 ---
 titulo: "All GTA 6 Base Jump Locations and How to Complete Them"
 titulo_seo: "GTA 6 Base Jump Locations and How to Complete Them"
+descricao_seo: "GTA 6 base jump locations found so far, how to land in the ring, the mistakes that fail a jump and what to do before you start."
 resumo: "GTA 6 has 25 base jump challenges, mostly on Vice City skyscrapers. Here are the spots found so far and how to land in the ring without failing."
 categoria: guias
 status: confirmado

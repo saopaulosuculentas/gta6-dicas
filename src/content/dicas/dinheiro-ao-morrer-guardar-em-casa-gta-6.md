@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6: você perde o dinheiro quando morre? Como guardar em casa e não perder nada"
 titulo_seo: "Perde dinheiro ao morrer no GTA 6? Como guardar"
+descricao_seo: "Morrer ou ser preso no GTA 6 zera a carteira. Veja como guardar dinheiro em casa e no banco, quanto levar e quando o risco é maior."
 resumo: "Sim: no GTA 6, morrer ou ser preso zera o dinheiro da carteira. O que está no estoque da casa ou no banco fica a salvo. O banco libera no capítulo 1, e o depósito é só no caixa eletrônico."
 categoria: dicas
 status: confirmado

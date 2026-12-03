@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 UFO House Easter Egg: Where the San Andreas House Is and How to Get In"
 titulo_seo: "GTA 6 UFO House Location (San Andreas Easter Egg)"
+descricao_seo: "Where the San Andreas UFO house is in Bellville, why the front door is fake, how to get in through the garage and what's waiting inside."
 resumo: "The UFO house Rockstar teased in the San Andreas remaster is in GTA 6, in Bellville, Leonard County. The front door is fake, but you can break in through the garage."
 categoria: easter-eggs
 status: confirmado

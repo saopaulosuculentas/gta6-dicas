@@ -1,6 +1,7 @@
 ---
 titulo: "Quantos finais tem o GTA 6 e do que eles dependem"
 titulo_seo: "Quantos finais tem o GTA 6 e o que muda o final"
+descricao_seo: "Quantos finais o GTA 6 tem, o que decide qual você vê (relacionamento e poupança) e se dá para ver outro final, sem spoiler da história."
 resumo: "O GTA 6 tem pelo menos 4 finais, segundo quem já zerou. O melhor pede o casal no topo do relacionamento e US$ 2 milhões na poupança. Veja o que pesa, sem spoiler da história."
 categoria: guias
 status: confirmado
