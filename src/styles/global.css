@@ -399,7 +399,7 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
   .plantao { transform: none; }
   .trilhas { grid-template-columns: 1fr 1fr; }
   .trilha { grid-column: span 1; min-height: 150px; }
-  .dica { grid-template-columns: 1fr; gap: 30px; }
+  .dica { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .duas { grid-template-columns: 1fr; gap: 10px; }
   .anuncio--arranha { display: none; }
   .lateral { position: static; }

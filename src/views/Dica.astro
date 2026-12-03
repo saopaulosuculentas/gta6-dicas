@@ -10,6 +10,7 @@ import VideoNoPonto from '../components/VideoNoPonto.astro';
 import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import MaisLidas from '../components/MaisLidas.astro';
+import CalculadoraDinheiro from '../components/CalculadoraDinheiro.astro';
 import { verbetesDaDica, linkVerbete, linkEnc, TIPOS } from '../lib/enciclopedia';
 import { SITE } from '../../site.config.mjs';
 import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
@@ -56,6 +57,8 @@ const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes' } as const;
 const hub = todas.find((x) => slugDe(x) === HUB[lang]);
 const linkadasPeloHub = new Set([...(hub?.body ?? '').matchAll(/\]\(\.\.\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]));
 const mostraHub = hub && slugPagina !== HUB[lang] && linkadasPeloHub.has(slugPagina);
+const CALC = { pt: 'calculadora-de-dinheiro-gta-6', en: 'gta-6-money-calculator' } as const;
+const mostraCalc = slugPagina === CALC[lang];
 const naEnc = await verbetesDaDica(dica, lang, 6);
 
 // versão na outra língua
@@ -142,6 +145,8 @@ const jsonld = [
       }
 
       {d.cortes.map((c) => <VideoNoPonto url={c.url} canal={c.canal ?? SITE.nome} titulo={c.titulo} />)}
+
+      {mostraCalc && <CalculadoraDinheiro lang={lang} />}
 
       <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
 

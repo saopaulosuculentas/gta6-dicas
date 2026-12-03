@@ -1,0 +1,192 @@
+---
+// Calculadora de dinheiro do GTA 6: soma o que cada atividade paga (faixa mínima e máxima das fontes
+// publicadas nas nossas páginas) e diz quantas vezes falta para chegar a um objetivo.
+// Os valores ficam aqui e na tabela da própria página da calculadora: mude os dois juntos.
+import { u } from '../lib/util';
+interface Props { lang: 'pt' | 'en' }
+const { lang } = Astro.props;
+const en = lang === 'en';
+const L = (e: string, p: string) => (en ? e : p);
+const dica = (eSlug: string, pSlug: string) => u(en ? `en/tip/${eSlug}/` : `dica/${pSlug}/`);
+
+// min/max por vez; max: quantas vezes dá para fazer (0 = sem limite); custo: valor que sai do bolso
+const ATIV = [
+  { id: 'caixa', nome: L('Store register holdup (early game)', 'Assalto ao caixa de loja (começo do jogo)'), min: 600, max: 1000, link: dica('gta-6-how-to-rob-stores', 'como-roubar-loja-gta-6') },
+  { id: 'carro', nome: L('Everyday stolen car sold to Moses (Chapter 2)', 'Carro comum roubado vendido ao Moses (capítulo 2)'), min: 1000, max: 3000, link: dica('gta-6-how-to-sell-cars', 'como-vender-carro-gta-6') },
+  { id: 'lab', nome: L('Kitty Litter lab for Tyrone', 'Laboratório de Kitty Litter para o Tyrone'), min: 2000, max: 2500, limite: 20, link: dica('gta-6-kitty-litter-lab-locations', 'laboratorios-kitty-litter-gta-6') },
+  { id: 'spin', nome: L('Spin On This (Tyrone\'s last mission)', 'Spin On This (última missão do Tyrone)'), min: 10000, max: 10000, limite: 1, link: dica('gta-6-kitty-litter-lab-locations', 'laboratorios-kitty-litter-gta-6') },
+  { id: 'derby', nome: L('Demolition derby win, Ambrosia Raceway', 'Vitória no derby de demolição, Ambrosia Raceway'), min: 3800, max: 6300, link: dica('gta-6-how-to-make-money', 'como-ganhar-dinheiro-gta-6') },
+  { id: 'crim', nome: L('Robbing other criminals mid-escape', 'Roubar outros criminosos em fuga'), min: 1000, max: 15000, link: dica('gta-6-how-to-make-money', 'como-ganhar-dinheiro-gta-6') },
+  { id: 'fundo', nome: L('Store robbery through the back (Chapter 3)', 'Roubo de loja pelos fundos (capítulo 3)'), min: 6000, max: 15000, link: dica('gta-6-how-to-make-money', 'como-ganhar-dinheiro-gta-6') },
+  { id: 'pete', nome: L('Pilot Pete\'s drops (Chapter 4)', 'Entregas aéreas do piloto Pete (capítulo 4)'), min: 10000, max: 20000, link: dica('gta-6-how-to-make-money', 'como-ganhar-dinheiro-gta-6') },
+  { id: 'cofre', nome: L('Bank vault, vault only (Chapter 4)', 'Cofre de banco, só o cofre (capítulo 4)'), min: 80000, max: 100000, link: dica('gta-6-how-to-rob-bank-vaults', 'como-roubar-cofre-de-banco-gta-6') },
+  { id: 'gavetas', nome: L('Drawers and small safe on a vault job', 'Gavetas e cofre pequeno no mesmo roubo'), min: 25000, max: 50000, link: dica('gta-6-how-to-rob-bank-vaults', 'como-roubar-cofre-de-banco-gta-6') },
+  { id: 'dica', nome: L('Yasmani\'s tip for a vault job (cost)', 'Dica do Yasmani para o roubo de banco (custo)'), min: -10000, max: -10000, link: dica('gta-6-how-to-rob-bank-vaults', 'como-roubar-cofre-de-banco-gta-6') },
+];
+const OBJ = [
+  { v: 4000, n: 'Mitchel Auto Center' },
+  { v: 9500, n: 'Persistence Road Garage' },
+  { v: 12000, n: '7th Avenue Garage' },
+  { v: 12500, n: L('Scooter Bros Premium (impound app)', 'Scooter Bros Premium (app do pátio)') },
+  { v: 16800, n: "Store 'N' Bolt" },
+  { v: 21600, n: 'Wyatt Motors' },
+  { v: 30000, n: 'Vela Rota Drive Garage' },
+  { v: 34000, n: 'Bonita Court Garage' },
+  { v: 40000, n: 'Atlantic Court Garage' },
+];
+---
+<section class="calc" data-calc data-lang={lang}>
+  <h2 class="calc__tit">{L('GTA 6 money calculator', 'Calculadora de dinheiro do GTA 6')}</h2>
+  <p class="calc__sub">{L('Pick a goal, set how many times you plan to do each job and see what you can expect. Amounts are the low and high figures reported by our sources.', 'Escolha um objetivo, diga quantas vezes vai fazer cada atividade e veja quanto pode esperar. Os valores são o mínimo e o máximo que as nossas fontes viram.')}</p>
+
+  <label class="calc__obj">
+    <span>{L('Goal', 'Objetivo')}</span>
+    <select data-obj>
+      <option value="0">{L('No goal, just add it up', 'Sem objetivo, só somar')}</option>
+      {OBJ.map((o) => <option value={o.v}>{o.n}</option>)}
+      <option value="livre">{L('Other amount…', 'Outro valor…')}</option>
+    </select>
+    <input type="number" min="0" step="500" inputmode="numeric" data-livre hidden placeholder={L('Amount in $', 'Valor em US$')} aria-label={L('Goal amount', 'Valor do objetivo')} />
+  </label>
+
+  <label class="calc__obj">
+    <span>{L('Cash you already have', 'Dinheiro que você já tem')}</span>
+    <input type="number" min="0" step="100" inputmode="numeric" value="0" data-tenho aria-label={L('Cash you already have', 'Dinheiro que você já tem')} />
+  </label>
+
+  <div class="calc__lista">
+    {ATIV.map((a) => (
+      <div class="calc__item" data-item data-min={a.min} data-max={a.max} data-nome={a.nome} data-limite={a.limite ?? undefined}>
+        <a href={a.link}>{a.nome}</a>
+        <span class="calc__faixa" data-faixa></span>
+        <span class="calc__qtd">
+          <button type="button" data-menos aria-label={L('One less', 'Um a menos')}>−</button>
+          <input type="number" min="0" max={a.limite ?? 999} value="0" inputmode="numeric" data-qtd aria-label={a.nome} />
+          <button type="button" data-mais aria-label={L('One more', 'Um a mais')}>+</button>
+        </span>
+      </div>
+    ))}
+  </div>
+
+  <div class="calc__res" aria-live="polite">
+    <div><span>{L('You can expect', 'Você deve juntar')}</span><strong data-total>—</strong></div>
+    <div data-falta-box hidden><span data-falta-txt></span><strong data-falta></strong></div>
+    <div class="calc__barra" data-barra hidden><i></i></div>
+    <ul class="calc__precisa" data-precisa hidden></ul>
+  </div>
+  <button type="button" class="calc__zerar" data-zerar>{L('Reset', 'Zerar')}</button>
+</section>
+
+<style>
+  .calc { margin: 1.4rem 0 1.8rem; padding: 1.1rem 1.1rem 1rem; border: 1px solid var(--linha); border-top: 4px solid var(--menta); border-radius: var(--raio); background: var(--placa); }
+  .calc__tit { margin: 0 0 .3rem; font-family: var(--f-titulo); font-size: 1.6rem; letter-spacing: .02em; }
+  .calc__sub { margin: 0 0 1rem; color: var(--nevoa); font-size: .95rem; }
+  .calc__obj { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin-bottom: .7rem; }
+  .calc__obj span { min-width: 11rem; font-weight: 600; }
+  .calc select, .calc input[type='number'] { background: var(--tinta); color: var(--papel); border: 1px solid var(--linha); border-radius: 8px; padding: .45rem .6rem; font: inherit; }
+  .calc select { max-width: 100%; }
+  .calc__lista { display: grid; gap: .35rem; margin: 1rem 0; }
+  .calc__item { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: .3rem .8rem; padding: .45rem .6rem; border-radius: 8px; background: var(--asfalto); }
+  .calc__item a { color: var(--papel); }
+  .calc__faixa { color: var(--ambar); font-variant-numeric: tabular-nums; font-size: .9rem; white-space: nowrap; }
+  .calc__qtd { display: inline-flex; align-items: center; gap: .25rem; }
+  .calc__qtd input { width: 3.6rem; text-align: center; }
+  .calc__qtd button { width: 2rem; height: 2rem; border-radius: 8px; border: 1px solid var(--linha); background: var(--placa-2); color: var(--papel); font-size: 1.1rem; cursor: pointer; }
+  .calc__qtd button:hover, .calc__qtd button:focus-visible { border-color: var(--menta); }
+  .calc__res { display: grid; gap: .45rem; padding: .8rem .9rem; border-radius: 10px; background: var(--tinta); }
+  .calc__res > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; }
+  .calc__res strong { color: var(--menta); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .calc__barra { height: 8px; border-radius: 99px; background: var(--linha); overflow: hidden; }
+  .calc__barra i { display: block; height: 100%; width: 0; background: var(--por-do-sol); transition: width .25s; }
+  .calc__precisa { margin: .2rem 0 0; padding-left: 1.1rem; color: var(--nevoa); font-size: .92rem; }
+  .calc__precisa b { color: var(--papel); }
+  .calc__zerar { margin-top: .7rem; background: none; border: 1px solid var(--linha); color: var(--nevoa); border-radius: 8px; padding: .35rem .8rem; cursor: pointer; }
+  @media (max-width: 640px) {
+    .calc__item { grid-template-columns: minmax(0, 1fr) auto; }
+    .calc__faixa { white-space: normal; font-size: .82rem; }
+    .calc__item a { grid-column: 1 / -1; }
+    .calc__obj span { min-width: 0; width: 100%; }
+  }
+</style>
+
+<script>
+  for (const el of document.querySelectorAll<HTMLElement>('[data-calc]')) {
+    const en = el.dataset.lang === 'en';
+    const fmt = (n: number) => (n < 0 ? '−' : '') + (en ? '$' : 'US$ ') + Math.abs(Math.round(n)).toLocaleString(en ? 'en-US' : 'pt-BR');
+    const faixa = (a: number, b: number) => (a === b ? fmt(a) : `${fmt(a)} ${en ? 'to' : 'a'} ${fmt(b)}`);
+    const chave = 'calc:' + (en ? 'en' : 'pt');
+    const itens = [...el.querySelectorAll<HTMLElement>('[data-item]')];
+    const sel = el.querySelector<HTMLSelectElement>('[data-obj]')!;
+    const livre = el.querySelector<HTMLInputElement>('[data-livre]')!;
+    const tenho = el.querySelector<HTMLInputElement>('[data-tenho]')!;
+    const $ = (s: string) => el.querySelector<HTMLElement>(s)!;
+
+    for (const it of itens) {
+      const min = +it.dataset.min!, max = +it.dataset.max!;
+      it.querySelector<HTMLElement>('[data-faixa]')!.textContent = faixa(min, max) + (en ? ' each' : ' cada');
+      const q = it.querySelector<HTMLInputElement>('[data-qtd]')!;
+      const muda = (d: number) => { q.value = String(Math.min(+q.max || 999, Math.max(0, (+q.value || 0) + d))); conta(); };
+      it.querySelector('[data-menos]')!.addEventListener('click', () => muda(-1));
+      it.querySelector('[data-mais]')!.addEventListener('click', () => muda(1));
+      q.addEventListener('input', conta);
+    }
+    sel.addEventListener('change', () => { livre.hidden = sel.value !== 'livre'; conta(); });
+    livre.addEventListener('input', conta);
+    tenho.addEventListener('input', conta);
+    $('[data-zerar]').addEventListener('click', () => {
+      itens.forEach((it) => (it.querySelector<HTMLInputElement>('[data-qtd]')!.value = '0'));
+      tenho.value = '0'; sel.value = '0'; livre.hidden = true; livre.value = ''; conta();
+    });
+
+    // volta o que a pessoa tinha preenchido da última vez neste aparelho
+    try {
+      const s = JSON.parse(localStorage.getItem(chave) || 'null');
+      if (s) {
+        itens.forEach((it, i) => (it.querySelector<HTMLInputElement>('[data-qtd]')!.value = String(s.q?.[i] ?? 0)));
+        tenho.value = String(s.t ?? 0); sel.value = s.o ?? '0'; livre.value = s.l ?? ''; livre.hidden = sel.value !== 'livre';
+      }
+    } catch {}
+
+    function conta() {
+      let lo = +tenho.value || 0, hi = lo;
+      const q = itens.map((it) => {
+        const n = Math.max(0, +it.querySelector<HTMLInputElement>('[data-qtd]')!.value || 0);
+        lo += n * +it.dataset.min!; hi += n * +it.dataset.max!;
+        return n;
+      });
+      $('[data-total]').textContent = faixa(lo, hi);
+      const alvo = sel.value === 'livre' ? +livre.value || 0 : +sel.value;
+      const box = $('[data-falta-box]'), barra = $('[data-barra]'), lista = $('[data-precisa]');
+      box.hidden = barra.hidden = lista.hidden = !alvo;
+      if (alvo) {
+        const falta = alvo - lo; // conta pelo pior caso
+        barra.querySelector('i')!.style.width = Math.min(100, Math.max(0, (lo / alvo) * 100)) + '%';
+        if (falta <= 0) {
+          $('[data-falta-txt]').textContent = en ? 'Goal reached even with the lowest payouts' : 'Objetivo batido mesmo com os pagamentos mais baixos';
+          $('[data-falta]').textContent = '✓';
+          lista.hidden = true;
+        } else {
+          $('[data-falta-txt]').textContent = en ? 'Still missing (worst case)' : 'Ainda falta (no pior caso)';
+          $('[data-falta]').textContent = fmt(falta);
+          lista.innerHTML = '';
+          const cab = document.createElement('li');
+          cab.textContent = en ? 'To cover the rest with a single job, you would need:' : 'Para cobrir o resto com uma atividade só, seriam:';
+          cab.style.listStyle = 'none'; cab.style.marginLeft = '-1.1rem';
+          lista.append(cab);
+          for (const it of itens) {
+            const min = +it.dataset.min!, max = +it.dataset.max!;
+            if (min <= 0 || it.dataset.limite) continue; // custo ou coisa que só dá para fazer poucas vezes
+            const a = Math.ceil(falta / max), b = Math.ceil(falta / min);
+            const li = document.createElement('li');
+            const b1 = document.createElement('b');
+            b1.textContent = a === b ? String(a) : `${a}–${b}`;
+            li.append(b1, ' × ' + it.dataset.nome);
+            lista.append(li);
+          }
+        }
+      }
+      try { localStorage.setItem(chave, JSON.stringify({ q, t: +tenho.value || 0, o: sel.value, l: livre.value })); } catch {}
+    }
+    conta();
+  }
+</script>

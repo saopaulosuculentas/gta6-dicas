@@ -1,0 +1,74 @@
+---
+titulo: "GTA 6 Money Calculator: What Each Job Pays and How Many You Need for Your Goal"
+titulo_seo: "GTA 6 Money Calculator: Payouts and How Many Jobs You Need"
+descricao_seo: "Free GTA 6 money calculator: add up what labs, derbies, robberies and bank vaults pay, and see how many jobs you need for a garage or any goal."
+resumo: "A GTA 6 money calculator: set how many labs, derbies, robberies or bank vaults you plan to do and see the low and high total, plus how many more you need to afford a garage or any amount."
+categoria: dinheiro
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "calculadora-de-dinheiro-gta-6"
+fontes:
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/", titulo: "GTA 6: The fastest ways to make money", data: "2026-11-18T15:00:00-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-break-into-bank-vaults-in-gta-6/", titulo: "How To Open Bank Vaults In GTA 6", data: "2026-11-25T17:27:00-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-garage-locations-and-prices-in-gta-6/", titulo: "All Garage Locations And Prices In GTA 6", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "3:48", data: "2026-11-19T09:16:55-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:00", data: "2026-11-18T21:36:13-03:00" }
+  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+descoberto_em: "2026-12-03T15:12:00-03:00"
+atualizado_em: "2026-12-03T15:12:00-03:00"
+historico:
+  - { data: "2026-12-03T15:12:00-03:00", nota: "Published: calculator with the payouts already confirmed on our money, robbery, vault, car and Kitty Litter pages, and the garage prices from GameSpot." }
+perguntas:
+  - { p: "What pays the most money in GTA 6?", r: "Bank vaults, from Chapter 4. GameSpot puts the vault alone at $80,000 to $100,000 in marked bills, plus $25,000 to $50,000 from the drawers and small safe. Yasmani's tip for the job costs $10,000." }
+  - { p: "How much does the demolition derby pay in GTA 6?", r: "$3,800 to $6,300 per win at Ambrosia Raceway, according to PC Gamer. The oval pays less and the figure-eight more, and you can repeat it." }
+  - { p: "How much do you get for a stolen car in GTA 6?", r: "An everyday car sold to Moses in Chapter 2 usually brings in one to a few thousand dollars. Rare cars are worth much more: a Progen Emerus was valued at $30,000." }
+  - { p: "How much money do I need for a garage in GTA 6?", r: "Garages cost from $4,000 (Mitchel Auto Center) to $40,000 (Atlantic Court Garage in Ocean Beach), according to GameSpot. The calculator shows how many jobs it takes to get there." }
+  - { p: "Does the calculator know exactly what I'll get?", r: "No. Payouts in GTA 6 change with the job, the car and the chapter, so the calculator always shows the lowest and highest amounts our sources reported, and counts what's missing using the lowest." }
+---
+
+The calculator above adds up what each money job in GTA 6 pays and tells you **how many more** you'd need to afford a garage, the impound app or any amount you type in. It remembers what you filled in, on this device, for next time.
+
+GTA 6 rarely pays a fixed amount, so every job shows a **low and a high figure**, the ones our sources actually saw. What's missing is always worked out with the **low figure**, so you won't come up short.
+
+## What each job pays
+
+| Job | Pays | When | Source |
+| --- | --- | --- | --- |
+| [Store register holdup](../gta-6-how-to-rob-stores/) | $600 to $1,000 | From the start | KultZ, KhrazeGaming |
+| [Everyday stolen car to Moses](../gta-6-how-to-sell-cars/) | $1,000 to $3,000 | Chapter 2 | PC Gamer |
+| [Kitty Litter lab](../gta-6-kitty-litter-lab-locations/) | $2,000 to $2,500 each | Chapter 3 | PowerPyx |
+| Spin On This, Tyrone's last mission | $10,000, once | Chapter 3 | GTABase, PC Gamer |
+| Demolition derby win, Ambrosia Raceway | $3,800 to $6,300 | Chapter 2 on | PC Gamer |
+| Robbing other criminals mid-escape | $1,000 to $15,000 | Chapter 2 on | PC Gamer |
+| Store robbery through the back | $6,000 to $15,000 | Chapter 3 | PC Gamer |
+| Pilot Pete's drops | $10,000 to $20,000 | Chapter 4 | PC Gamer |
+| [Bank vault](../gta-6-how-to-rob-bank-vaults/), vault only | $80,000 to $100,000 | Chapter 4 | GameSpot |
+| Drawers and small safe on the same job | $25,000 to $50,000 | Chapter 4 | GameSpot |
+| Yasmani's tip for a vault job | costs $10,000 | Chapter 4 | GameSpot |
+
+More ways to earn, step by step, are in [how to make money in GTA 6](../gta-6-how-to-make-money/).
+
+## Goals in the calculator
+
+| Goal | Price |
+| --- | --- |
+| Mitchel Auto Center | $4,000 |
+| Persistence Road Garage | $9,500 |
+| 7th Avenue Garage | $12,000 |
+| Scooter Bros Premium (impound app) | $12,500 |
+| Store 'N' Bolt | $16,800 |
+| Wyatt Motors | $21,600 |
+| Vela Rota Drive Garage | $30,000 |
+| Bonita Court Garage | $34,000 |
+| Atlantic Court Garage | $40,000 |
+
+Garage prices are from GameSpot, and where each one is sits in [garage locations and prices](../gta-6-garage-locations-prices/). If your goal isn't on the list, pick **Other amount** and type it in.
+
+## Before you count on it
+
+- **Bank vault cash comes as marked bills.** You need the **Dye Pack Jammer** first, and you still have to sell the bills to a fence. Yasmani pays the most for them.
+- **Your cash goes back to zero when Chapter 2 starts**, according to WiLLiSGaming. Only the $5,000 in family savings carries over, so don't save up in Chapter 1 for something you'll buy later.
+- **Some jobs only happen a few times.** Spin On This pays once, and there are only about 20 Kitty Litter labs, so the calculator leaves them out of the "how many more" list.
+- **Costs eat into small jobs.** A respray after a store robbery costs $200, which is a big chunk of what one register pays.
