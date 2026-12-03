@@ -452,6 +452,12 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 .texto table { width: 100%; border-collapse: collapse; margin: 0 0 1.2em; font-size: 0.98rem; }
 .texto th { text-align: left; font-family: var(--f-titulo); font-size: 1.15rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ambar); padding: 8px 12px; border-bottom: 2px solid var(--linha); }
 .texto td { padding: 9px 12px; border-bottom: 1px dashed var(--linha); vertical-align: top; }
+/* no celular, tabela larga rola para o lado em vez de cortar a última coluna */
+@media (max-width: 640px) {
+  .texto table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .texto th, .texto td { padding: 8px 9px; }
+  .texto td:first-child { min-width: 7.5rem; }
+}
 .texto tr:last-child td { border-bottom: 0; }
 
 /* ---------- seletor de idioma ---------- */
