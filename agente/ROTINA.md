@@ -17,6 +17,9 @@ Rode todos os comandos de dentro de `C:\Users\luanp\gta6-dicas`.
 
 ## Passo a passo
 
+### 0. O que já foi combinado
+Se existir `dados/proxima-rodada.md`, leia antes de tudo e faça os itens aprovados pelo Luan nesta rodada. Ao terminar um item, apague a linha dele.
+
 ### 1. Achar e transcrever
 ```
 python agente/coletar.py --max 10

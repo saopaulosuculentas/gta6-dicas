@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=PNEG4i6sxh0", titulo: "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)", minuto: "5:01", data: "2026-12-01T11:00:30-03:00" }
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-02T04:40:00-03:00"
+atualizado_em: "2026-12-03T11:17:00-03:00"
 historico:
+  - { data: "2026-12-03T11:17:00-03:00", nota: "Added cargo ships and freight trains with containers, plus three more rare cars (Black Widow, Burning Cipher and Penumbra), per Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Published as confirmed: SubscribeForTacos and Zancudo both show yellow containers opening with the cutting tool and holding weapons, cash and cars. Weapon and watch names checked on the in-game screen." }
 perguntas:
   - { p: "How do you open shipping containers in GTA 6?", r: "With the cutting tool, which you get in Chapter 3 during the mission Meet the Heders. The ones you can open are the smaller yellow containers with a padlock." }
@@ -52,6 +54,21 @@ According to Zancudo:
 - **Construction site east of Port Gellhorn:** a yellow container holds the **Chrome Street Blazer**. The other containers on the site are worth checking too.
 - **Draper Island, by the docks:** the **Obsidian Sovereign** motorcycle, a one-off.
 - **On the coast:** the **Cuban Hermes**, an Albany Hermes. First, shove the **red container** blocking the door out of the way with a car.
+
+Unknown Player found the same Cuban Hermes in **southwest Draper Island** and used the **forklift** parked next to it to move the blocking container. He lists three more rare cars:
+
+- **Port of Vice City:** the **Progen Black Widow**, one of the fastest cars in the game, unlocked and with no tracker. This container has the most security. He gets there by jet ski from Ocean Beach and climbs a ladder.
+- **Port Gellhorn:** a rare Übermacht variant, the **Burning Cipher**.
+- **Gellhorn Raceway:** a blue **Drake Penumbra**.
+- Also on Draper Island, a container behind a green dumpster holds modded weapons, body armor, flashbangs and the **Boomer** grenade launcher.
+
+## Cargo ships and freight trains
+
+Unknown Player shows two more places with containers to open. The ones you can open are the **orange ones with the Scoop logo**, which glow in focus mode.
+
+- **Cargo ships** (the ones with colorful containers, not white ones): always carry **two** containers to open, one at the front and one at the back, at deck level. Mostly narcotics, sometimes jewelry or weapons. Knock out the captain first, or he calls the cops and speeds the ship up. The Port Gellhorn and Draper Bay waters are full of them, and the Wild Hog Point airfield has a Buzzard helicopter.
+- **Freight trains:** on the line from Port Gellhorn down to Vice City. Park a car on the tracks and the train stops for about 30 seconds, with no police call. Each one has **two containers** and **two cars with wooden crates**.
+- Containers on land only open **once**. Ships and trains keep respawning.
 
 ## Cash tip
 

@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", titulo: "How To Complete The Project Rumba Secret In GTA 6", data: "2026-11-25T16:10:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=S94qsR5yYB0", titulo: "GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg", minuto: "0:15", data: "2026-12-01T20:44:04-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "0:37", data: "2026-12-02T14:00:13-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-02T04:36:00-03:00"
+atualizado_em: "2026-12-03T11:16:00-03:00"
 historico:
+  - { data: "2026-12-03T11:16:00-03:00", nota: "Added the Mill Station Radar Base lab, which gives max health plus the Boomer grenade launcher and a Super 400 shotgun (Arekkz Gaming and MrDalekJD), and the iguana bet for max focus (MrDalekJD report)." }
   - { data: "2026-12-02T04:36:00-03:00", nota: "IGN named the mushroom parkour location (Rushwood Logging) and the tattoo reward. RageGamingVideos showed the shooting range rewards: max focus and three exclusive weapons." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Project Rumba, which permanently boosts focus (route shown by GameSpot and WhizL; the boost per GameSpot)." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as unverified: the five secrets and the boost each one gives come from Arekkz Gaming's video. PowerPyx only confirms the name of the sewer mission (The Final Flush, at Frank's Waffles). We still need a second source for the rest." }
@@ -40,6 +43,8 @@ The five secrets and their boosts come from Arekkz Gaming's video. PowerPyx conf
 | Kyle's strawberry | Max stamina | From Chapter 2 |
 | Mushroom parkour | Max stamina | Any time |
 | No Flushers sewer | Max stamina | Any time |
+| Mill Station Radar Base lab | Max health, a grenade launcher and a scoped shotgun | Any time |
+| Iguana bet (report) | Max focus | Any time |
 
 ## 1. Aliens: every stat
 
@@ -109,6 +114,21 @@ According to RageGamingVideos, getting **gold on every challenge** at both shoot
 | **Both ranges** | 42 | The **Hillinger M306 TMR**, an elite version of the tactical rifle that he rates as the best in the game |
 
 His tips: buy your own weapon and fit the **biggest magazine** you can, since reloading is what costs you gold. Drink **soda** between attempts to refill focus (at Griffin, the vending machine in the main building sells it). At Rogers Ranch, hitting without missing builds a **combo**, so pop focus early. Weapon names were checked on the in-game screen.
+
+## Mill Station Radar Base: max health
+
+Arekkz Gaming and MrDalekJD both show a guarded drug lab, the **Mill Station Radar Base**, in the swamp **north of Watson Bay and the Grassrivers**. Unlike the other drugs in the game, the experimental one here **raises your max health for good**.
+
+1. Follow the fence along the road toward the gate. Just before it there's a **hole in the fence**. There's usually a guard at the gate.
+2. Bring **good guns, ammo and body armor**: the base is packed with enemies.
+3. **Go up the stairs** of the main building. The upstairs room has cash in a **wall vent** and the **Boomer** grenade launcher on a crate.
+4. Head back down, through the **double doors** under the stairs, and turn left into the **lab**. Careful: the vials catch fire if you shoot them.
+5. In the **small side room with a big chair**, grab the **experimental drug** (a syringe) from the cart next to the chair and use it. The character you're playing gets the max health boost right away.
+6. In the next room, by the roof access, there's a custom **Super 400** shotgun with a scope and stock.
+
+## Iguana bet: focus (report)
+
+According to MrDalekJD, some rednecks run a shooting range near **Port Gellhorn**. Hit their fixed targets and they'll bet you **$250** on who can shoot the most iguanas. Win and you keep the cash and your **max focus** goes up for good. So far only he has shown it.
 
 ## See also
 

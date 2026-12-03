@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=PNEG4i6sxh0", titulo: "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)", minuto: "5:01", data: "2026-12-01T11:00:30-03:00" }
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-02T04:40:00-03:00"
+atualizado_em: "2026-12-03T11:17:00-03:00"
 historico:
+  - { data: "2026-12-03T11:17:00-03:00", nota: "Acrescentados os navios de carga e os trens de carga com contêineres e mais três carros raros (Black Widow, Burning Cipher e Penumbra), segundo o Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Publicada como confirmada: SubscribeForTacos e Zancudo mostram que os contêineres amarelos abrem com a ferramenta de corte e guardam armas, dinheiro e carros. Nomes das armas e do relógio conferidos na tela do jogo." }
 perguntas:
   - { p: "Como abrir os contêineres no GTA 6?", r: "Com a ferramenta de corte, que você ganha no capítulo 3, na missão Meet the Heders. Os que dão para abrir são os contêineres amarelos menores, com cadeado." }
@@ -51,6 +53,21 @@ Segundo o Zancudo:
 - **Obra a leste de Port Gellhorn:** um contêiner amarelo guarda o **Chrome Street Blazer**. Os outros contêineres da obra também valem a visita.
 - **Draper Island, nas docas:** a moto **Obsidian Sovereign**, peça única.
 - **No litoral:** o **Cuban Hermes**, um Albany Hermes. Antes, empurre com um carro o **contêiner vermelho** que bloqueia a porta.
+
+O Unknown Player achou o mesmo Cuban Hermes no **sudoeste de Draper Island** e usou a **empilhadeira** que fica ao lado para tirar o contêiner da frente. Ele cita mais três carros raros:
+
+- **Porto de Vice City:** o **Progen Black Widow**, um dos carros mais rápidos do jogo, destrancado e sem rastreador. É o contêiner com mais seguranças. Ele chega de jet ski, saindo de Ocean Beach, e sobe por uma escada.
+- **Port Gellhorn:** uma versão rara do Übermacht, o **Burning Cipher**.
+- **Gellhorn Raceway:** um **Drake Penumbra** azul.
+- Ainda em Draper Island, outro contêiner atrás de uma caçamba verde guarda armas modificadas, colete, granadas de luz e o lança-granadas **Boomer**.
+
+## Navios de carga e trens
+
+O Unknown Player mostra mais dois lugares com contêineres para abrir. Os que abrem são os **laranja com a marca Scoop**, que brilham no modo foco.
+
+- **Navios de carga** (os de contêineres coloridos, não os de contêineres brancos): sempre têm **dois** contêineres para abrir, um na frente e um atrás, no nível do convés. Quase sempre há drogas, às vezes joias e armas. Deixe o capitão fora de combate antes, senão ele chama a polícia e acelera o navio. A região de Port Gellhorn e Draper Bay tem muitos navios, e o aeródromo de Wild Hog Point tem um helicóptero Buzzard.
+- **Trens de carga:** na linha que vai de Port Gellhorn a Vice City. Pare um carro nos trilhos e o trem para por uns 30 segundos, sem chamar a polícia. Cada um tem **dois contêineres** e **dois vagões com caixotes de madeira**.
+- Os contêineres em terra só abrem **uma vez**. Navios e trens voltam a aparecer.
 
 ## Dica de dinheiro
 

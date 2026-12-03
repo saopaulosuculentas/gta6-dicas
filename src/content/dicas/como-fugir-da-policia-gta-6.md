@@ -29,9 +29,11 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "4:38", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
+  - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-03T11:11:00-03:00"
 historico:
+  - { data: "2026-12-03T11:11:00-03:00", nota: "Acrescentada a seção das três trocas de roupa na mesma fuga, com a seta branca e preta e o colete que tira a jaqueta (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige um erro em que não dava para perder o nível de procurado (Kotaku e TechTudo). Link para a página da atualização." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Furar sinal vermelho na frente da viatura não deu nada (Milo). Oficina de personalização recusa carro conhecido numa área de busca, com o aviso na tela (Elanip). Fuga de cinco estrelas de barco pela costa, com o combate acessível ligado (JuiceHead)." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Acrescentados os 5 tipos de estrela e a cor da área de busca (MrBossFTW), o tapa no celular de quem vai chamar a polícia (MrBossFTW), a repintura por US$ 200 (Mr Lawrence) e o aviso de que não dá para começar missão procurado (Bombastic)." }
@@ -157,6 +159,16 @@ Carro roubado continua roubado até você registrar. Veja [como roubar carro no 
 5. Coloque ou tire óculos e boné.
 6. Guarde a arma e, se estiver com a Lucia, separe a dupla.
 7. Espere a pressão baixar antes de voltar à região.
+
+## Até três trocas de roupa na mesma fuga
+
+O JorRaptor mostra um jeito de ter várias trocas guardadas para a mesma perseguição:
+
+- **A seta muda de cor:** enquanto a polícia te vê, a seta no mapa fica **branca**. Quando ela perde você de vista, fica **preta**. É nessa hora que a troca de roupa funciona.
+- **O colete conta como troca:** use uma camiseta com **jaqueta por cima**. Vestir o **colete à prova de balas** tira a jaqueta, e o jogo conta isso como troca de traje.
+- **Três trocas:** com um traje de academia no porta-malas que também tenha jaqueta, a ordem é: colete (tira a jaqueta), tirar o traje de academia, colete de novo (tira a jaqueta do traje normal).
+- **Arma longa nas costas** entrega você. Para esse truque, fique só com pistola com silenciador.
+- Depois de sumir, o JorRaptor chama um **RydeMe** e pede para o motorista correr. Fora da área vermelha, ele pula a viagem.
 
 ## As estrelas não sumiam de jeito nenhum?
 

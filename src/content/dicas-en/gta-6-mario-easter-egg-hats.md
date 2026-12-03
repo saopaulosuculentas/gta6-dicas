@@ -12,9 +12,12 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536", titulo: "GTA 6 Includes A Mario And Luigi Easter Egg", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=4W5aSkPq5Cg", titulo: "GTA 6 - Secret Mario Easter Egg Location (Free Jason & Lucia Hats)", minuto: "0:42", data: "2026-11-22T22:34:54-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=GByO53W1-fI", titulo: "GTA 6 - How to Get the Mario and Luigi Hat Easter Egg", minuto: "0:00", data: "2026-11-23T16:08:44-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "16:39", data: "2026-12-02T14:00:13-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "28:22", data: "2026-12-02T19:08:35-03:00" }
 descoberto_em: "2026-11-23T20:10:00-03:00"
-atualizado_em: "2026-11-23T20:10:00-03:00"
+atualizado_em: "2026-12-03T11:16:00-03:00"
 historico:
+  - { data: "2026-12-03T11:16:00-03:00", nota: "Added the table step (cash and something to smoke before climbing) and the route up the planks, per Arekkz Gaming and MrDalekJD." }
   - { data: "2026-11-23T20:10:00-03:00", nota: "Published as confirmed: Kotaku went there and got the hats, and the TheGamingRevolution and IGN videos show the same block and the J and L caps." }
 perguntas:
   - { p: "Where is the Mario easter egg in GTA 6?", r: "In the old brick and stone ruins in the woods southwest of Moreau, Lummox County, north of Vice City. The block floats near the top of one of the tallest walls." }
@@ -35,9 +38,10 @@ perguntas:
 
 The block is see-through and hangs in the air **near the top of one of the tallest parts of the ruin**. Kotaku's writer couldn't spot it from the ground. It only showed up once he climbed the ruins the same way xGarbett did.
 
-1. Get to the ruins.
-2. Climb to the top of the walls.
-3. Look for a faint cube floating above you.
+1. Get to the ruins. According to Arekkz Gaming, it's a **ruined paper mill** and one of the **31 landmarks** you can scan with WAiNK.
+2. Go left past the graffiti wall. On a **small table**, which glows in focus mode, there's a little box with **cash** and something to **smoke**. Arekkz Gaming and MrDalekJD both use it before climbing, and it leaves your character very relaxed. Both of them only see the block after that.
+3. Go back to the table and climb up on the left: along the low wall, the tarp and the **half-broken planks**, all the way to the top.
+4. Look for a faint cube floating above you.
 
 ## Breaking it
 
