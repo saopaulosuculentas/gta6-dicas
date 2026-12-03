@@ -12,11 +12,15 @@ fontes:
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "0:23", data: "2026-11-24T18:41:04-03:00" }
   - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "0:51", data: "2026-11-25T15:30:25-03:00" }
   - { tipo: youtube, canal: "LARPonomics", url: "https://www.youtube.com/watch?v=-10CeUaf7ds", titulo: "GTA 6 FREEZES Your Checking, Then Tells You to Empty It. DON'T.", minuto: "0:00", data: "2026-11-25T06:31:44-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
+  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/protective-custody", titulo: "Protective Custody - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-03T15:32:00-03:00"
 historico:
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Entrou a escolha Proceed ou Postpone na porta do Abe, pelo PC Gamer e pela GTABase, e o link para a página completa do Mattia." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada com o que aparece em dois canais ou mais (Survitt Studios, GTA6Digest e Doguinho_GTA). O que acontece com a conta corrente divide as fontes, e a página mostra os dois lados." }
 perguntas:
+  - { p: "Proceed ou Postpone no encontro com o Abe no GTA 6?", r: "Postpone (adiar), a não ser que já tenha feito tudo desta lista. Proceed começa o final, cerca de uma hora sem poder salvar, até os créditos. Postpone devolve você ao mundo aberto com o Meet Abe ainda no mapa." }
   - { p: "Dá para repetir missão no GTA 6?", r: "Não. O jogo não tem replay de missão nem escolha de capítulo, e guarda um único salvamento automático, que é sobrescrito a cada missão. Use os 15 espaços de salvamento manual." }
   - { p: "O que fazer antes de Meet with Abe no GTA 6?", r: "Pague os US$ 150 mil do advogado pelo app BuckMe, faça um salvamento manual, confira o relacionamento e os dois perfis criminais, compre colete e, por último, passe o resto do dinheiro para a poupança. Depois de assinar, a história vai direto até os créditos." }
   - { p: "Vale a pena ajudar no elevador no capítulo 5?", r: "Sim. Ajudar abre uma corrida contra o relógio até o hospital, com bônus para quem chega a tempo sem bater. Recusar encerra a missão ali e você perde a cena extra." }
@@ -42,6 +46,8 @@ Numa missão do capítulo 5, alguém pede ajuda num elevador e aparecem dois bot
 
 - **Ajudar:** abre uma **corrida contra o relógio até o hospital**, de 3 a 4 minutos. Chegar a tempo dá bônus; o GTA6Digest diz que o bônus máximo vai para quem chega **sem bater**.
 - **Recusar:** a missão acaba ali e você **perde a cena extra**.
+
+A explicação completa, com spoilers, está em [ajudar ou não o Mattia](../ajudar-mattia-vc-baby-gta-6/).
 
 ## 4. Não compre munição antes de Operation Savage Glory
 
@@ -83,6 +89,17 @@ Entrar em **Meet with Abe** e assinar é o **ponto sem volta**: as duas últimas
 6. Por último, passe o **resto da conta corrente para a poupança**.
 
 **Atenção, a conta corrente:** o Survitt e o GTA6Digest contam relatos de jogadores que perderam a conta corrente ao assinar. O LARPonomics analisou 12 partidas e diz que ela fica **congelada por um trecho** e o dinheiro **volta igual** depois. Nos dois casos, o conselho é o mesmo: pague o advogado, guarde o resto na poupança e **não torre** o dinheiro em compras.
+
+## Proceed ou Postpone na porta do Abe
+
+Quando você vai encontrar o Abe, a Lucia para na porta e o jogo pergunta: **Proceed** (seguir) ou **Postpone** (adiar). Segundo o PC Gamer e a GTABase:
+
+| Escolha | O que acontece |
+|---|---|
+| Proceed | Vocês entram e o final começa: a **Protective Custody** e depois a última missão, uma atrás da outra. O PC Gamer diz que leva **cerca de uma hora** e **não dá para salvar** no meio |
+| Postpone | Você volta ao mundo aberto. O ícone **Meet Abe** continua no mapa, e dá para começar o final quando quiser |
+
+**Escolha Postpone** até fazer tudo o que está acima. O PC Gamer lembra que um dos finais só é possível se você voltar com **US$ 2 milhões na poupança**, então o *momento* em que você segue faz diferença. Mesmo assim, escolhas dentro do final ainda decidem qual final você vê.
 
 ## 10. Na escolha final, não aceite a segunda opção
 

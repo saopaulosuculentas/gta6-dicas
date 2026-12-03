@@ -74,4 +74,4 @@ A estátua volta para você de qualquer jeito. Dar na primeira vez é o único j
 
 Não. A PowerPyx diz que a escolha **não muda o resultado da história**, porque a estátua sempre volta para você. O que já se sabe sobre os finais está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/).
 
-Outra escolha da história em que a cena seguinte quase não muda é a de [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/), no capítulo 1. A posição da missão na história está na [lista de missões](../lista-de-missoes-gta-6/).
+Outra escolha da história em que a cena seguinte quase não muda é a de [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/), no capítulo 1. Mais para a frente você também escolhe se vai [ligar para a Valentina ou esperar](../ligar-para-valentina-ou-esperar-gta-6/) e se vai [ajudar o Mattia](../ajudar-mattia-vc-baby-gta-6/). A posição da missão na história está na [lista de missões](../lista-de-missoes-gta-6/).

@@ -12,11 +12,15 @@ fontes:
   - { tipo: youtube, canal: "Survitt Studios", url: "https://www.youtube.com/watch?v=c7c2C3Z17JY", titulo: "GTA 6: 8 Things You MUST Do In Chapter 5 (Best Ending)", minuto: "0:48", data: "2026-11-26T23:00:17-03:00" }
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "0:23", data: "2026-11-24T18:41:04-03:00" }
   - { tipo: youtube, canal: "LARPonomics", url: "https://www.youtube.com/watch?v=-10CeUaf7ds", titulo: "GTA 6 FREEZES Your Checking, Then Tells You to Empty It. DON'T.", minuto: "0:00", data: "2026-11-25T06:31:44-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
+  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/protective-custody", titulo: "Protective Custody - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-03T15:32:00-03:00"
 historico:
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Added the Proceed or Postpone choice at Abe's office from PC Gamer and GTABase, and a link to the full Mattia page." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed with what both Survitt Studios and GTA6Digest show. What happens to your checking account splits the sources, and the page gives both sides." }
 perguntas:
+  - { p: "Should you proceed or postpone when you meet Abe in GTA 6?", r: "Postpone, unless everything on this list is done. Proceed starts the finale, about an hour with no saving, and runs to the credits. Postpone sends you back to free roam with Meet Abe still on the map." }
   - { p: "Can you replay missions in GTA 6?", r: "No. There's no mission replay or chapter select, and the game keeps a single autosave that gets overwritten after every mission. Use the 15 manual save slots." }
   - { p: "What should you do before Meet with Abe in GTA 6?", r: "Pay the $150,000 lawyer fee through the BuckMe app, make a manual save, check your relationship and both criminal profiles, buy body armor and, last of all, move the rest of your money into savings. Once you sign, the story runs straight to the credits." }
   - { p: "Should you help in the elevator in Chapter 5?", r: "Yes. Helping starts a timed drive to the hospital, with a bonus for arriving in time without crashing. Refusing ends the mission there and you miss the extra scene." }
@@ -42,6 +46,8 @@ In one Chapter 5 mission, someone asks for help in an elevator and you get two b
 
 - **Help:** starts a **timed drive to the hospital**, roughly 3 to 4 minutes. Making it in time pays a bonus; GTA6Digest says the top bonus goes to players who arrive **without crashing**.
 - **Refuse:** the mission ends there and you **miss the extra scene**.
+
+The full breakdown, with spoilers, is in [should you help Mattia](../gta-6-help-mattia-vc-baby/).
 
 ## 4. Don't buy ammo before Operation Savage Glory
 
@@ -81,6 +87,17 @@ Starting **Meet with Abe** and signing is the **point of no return**: the last t
 6. Last of all, move the **rest of your checking account into savings**.
 
 **Heads-up on checking:** Survitt and GTA6Digest pass on player reports of losing the checking balance when you sign. LARPonomics went through 12 playthroughs and says the account is **frozen for a stretch** and the money **comes back exactly** afterwards. Either way the advice is the same: pay the lawyer, put the rest in savings and **don't blow it** on purchases.
+
+## Proceed or Postpone at Abe's door
+
+When you go to meet Abe, Lucia stops at the door and the game asks you to **Proceed** or **Postpone**. According to PC Gamer and GTABase:
+
+| Choice | What happens |
+|---|---|
+| Proceed | You walk in and the finale starts: **Protective Custody** and then the last mission, back to back. PC Gamer says it takes **about an hour** and you **can't save** during it |
+| Postpone | You go back to free roam. The **Meet Abe** icon stays on the map, so you can start the finale whenever you want |
+
+**Pick Postpone** until everything above is done. PC Gamer points out that one of the endings is only possible if you come back with **$2 million in savings**, so *when* you proceed matters. Even then, choices inside the finale still decide which ending you get.
 
 ## 10. In the final choice, don't take the second option
 

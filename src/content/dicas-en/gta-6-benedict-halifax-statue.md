@@ -75,4 +75,4 @@ You get the statue back either way. Giving it the first time is the only way to 
 
 No. PowerPyx says the choice has **no impact on the story outcome**, because you always end up with the statue again. What's known about the endings is in [how many endings GTA 6 has](../gta-6-how-many-endings/).
 
-Another story choice where the next scene barely changes is whether to [kill or spare Arnold](../gta-6-kill-or-spare-arnold/) in Chapter 1. Where the mission sits in the story is in the [mission list](../gta-6-mission-list/).
+Another story choice where the next scene barely changes is whether to [kill or spare Arnold](../gta-6-kill-or-spare-arnold/) in Chapter 1. Later on you also choose whether to [call Valentina or wait](../gta-6-call-valentina-or-wait/) and whether to [help Mattia](../gta-6-help-mattia-vc-baby/). Where the mission sits in the story is in the [mission list](../gta-6-mission-list/).
