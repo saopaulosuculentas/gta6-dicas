@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contacto | Macetes GTA 6</title><meta name="description" content="Escríbele a Macetes GTA 6: correcciones, sugerencias de guías y pedidos de creadores."><link rel="canonical" href="https://macetesgta6.com.br/es/contacto/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><meta property="og:type" content="website"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="Contacto"><meta property="og:description" content="Escríbele a Macetes GTA 6: correcciones, sugerencias de guías y pedidos de creadores."><meta property="og:url" content="https://macetesgta6.com.br/es/contacto/"><meta property="og:locale" content="es_LA"><meta property="og:image" content="https://macetesgta6.com.br/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Contacto"><meta name="twitter:description" content="Escríbele a Macetes GTA 6: correcciones, sugerencias de guías y pedidos de creadores."><meta name="twitter:image" content="https://macetesgta6.com.br/og.png"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/contato/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/contact/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/contacto/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/contact/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (Español)" href="/es/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><link rel="stylesheet" href="/_astro/Base.d3MWA34l.css"></head><body><header class="topo"><div class="miolo"><a class="marca" href="/es/" aria-label="Macetes GTA 6, página de inicio"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Secciones"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Buscar</button><a href="/es/trucos/">Trucos</a><a href="/es/easter-eggs/">Easter eggs</a><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a><a href="/es/dinero/">Dinero</a><a href="/es/consejos/">Consejos</a><a href="/es/guias/">Guías</a><a href="/es/novedades/">Novedades</a><a class="menu__salvas" href="/es/guardados/" data-menu-salvas hidden aria-label="Guías guardadas">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/contato/" hreflang="pt-BR" lang="pt-BR" aria-label="Idioma: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/en/contact/" hreflang="en" lang="en" aria-label="Idioma: English" title="English"><b>EN</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Última revisión: <strong>4 dic, 10:13 BRT</strong></span><span><strong>41</strong> guías publicadas</span><span><strong>38</strong> confirmadas</span><span><strong>396</strong> videos y directos revisados</span></div></div></header><header class="cabeca-pagina miolo"><nav class="trilho" aria-label="Estás en"><a href="/es/">Inicio</a> <span>/</span> <span>Contacto</span></nav><h1>Contacto</h1></header><main class="miolo texto" style="padding-bottom: 40px"><p>Escríbenos cuando:</p><ul><li>una guía está mal o deja de funcionar después de una actualización del juego;</li><li>encontraste un truco, easter egg o secreto que todavía no está aquí (manda el video);</li><li>eres el creador de un video o imagen que acreditamos y quieres cambiar el crédito o que lo quitemos.</li></ul><p>Correo: <a href="mailto:pardinhocortes@gmail.com">pardinhocortes@gmail.com</a></p><p>Las correcciones y los pedidos de creadores se responden primero. Los pedidos de retiro se atienden en menos de 24 horas.</p></main><dialog class="janela-busca" aria-label="Buscar"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Cerrar la búsqueda">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;es&quot;,&quot;indice&quot;:&quot;/es/search.json&quot;,&quot;termos&quot;:[&quot;trucos&quot;,&quot;dinero infinito&quot;,&quot;casa de Mandy&quot;,&quot;lista de misiones&quot;,&quot;autos de Randy&quot;,&quot;animales legendarios&quot;,&quot;meteorito&quot;,&quot;armas únicas&quot;,&quot;helicóptero&quot;,&quot;ovni&quot;,&quot;estatua&quot;,&quot;capítulo 3&quot;,&quot;DaCity&quot;,&quot;munición infinita&quot;,&quot;chaleco&quot;,&quot;nivel de búsqueda&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;¿Buscas algo específico? ¿O estás perdido?&quot;,&quot;chamada&quot;:&quot;Busca aquí&quot;,&quot;exemplo&quot;:&quot;Arma, auto, caja fuerte, misión...&quot;,&quot;buscar&quot;:&quot;Buscar&quot;,&quot;limpar&quot;:&quot;Borrar&quot;,&quot;mais&quot;:&quot;Lo más buscado&quot;,&quot;maisNota&quot;:&quot;en Google&quot;,&quot;tambem&quot;:&quot;También buscan&quot;,&quot;recentes&quot;:&quot;Tus últimas búsquedas&quot;,&quot;esquecer&quot;:&quot;Borrar&quot;,&quot;perdido&quot;:&quot;¿Estás perdido? Empieza por una sección&quot;,&quot;sugestoes&quot;:&quot;Sugerencias&quot;,&quot;tudo&quot;:&quot;Todo&quot;,&quot;confirmadas&quot;:&quot;Solo confirmadas&quot;,&quot;carregando&quot;:&quot;Buscando...&quot;,&quot;um&quot;:&quot;1 resultado&quot;,&quot;varios&quot;:&quot;{n} resultados&quot;,&quot;parcial&quot;:&quot;Nada con todas las palabras. Estos son los más parecidos:&quot;,&quot;correcao&quot;:&quot;Mostrando resultados para \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.&quot;,&quot;erro&quot;:&quot;La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.&quot;,&quot;melhor&quot;:&quot;Mejor resultado&quot;,&quot;confirmado&quot;:&quot;Confirmado&quot;,&quot;verificacao&quot;:&quot;En verificación&quot;,&quot;verMais&quot;:&quot;Ver más resultados&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">¿Buscas algo específico? ¿O estás perdido? <span class="sol">Busca aquí</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Arma, auto, caja fuerte, misión..." aria-label="¿Buscas algo específico? ¿O estás perdido? Busca aquí" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Borrar" hidden>×</button><button class="pesquisa__botao" type="submit">Buscar</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Tus últimas búsquedas <button type="button" data-esquecer>Borrar</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Lo más buscado <small>en Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="trucos" data-nav><i aria-hidden="true">1</i>trucos</button></li><li><button type="button" data-termo="dinero infinito" data-nav><i aria-hidden="true">2</i>dinero infinito</button></li><li><button type="button" data-termo="casa de Mandy" data-nav><i aria-hidden="true">3</i>casa de Mandy</button></li><li><button type="button" data-termo="lista de misiones" data-nav><i aria-hidden="true">4</i>lista de misiones</button></li><li><button type="button" data-termo="autos de Randy" data-nav><i aria-hidden="true">5</i>autos de Randy</button></li><li><button type="button" data-termo="animales legendarios" data-nav><i aria-hidden="true">6</i>animales legendarios</button></li><li><button type="button" data-termo="meteorito" data-nav><i aria-hidden="true">7</i>meteorito</button></li><li><button type="button" data-termo="armas únicas" data-nav><i aria-hidden="true">8</i>armas únicas</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">También buscan</p><div class="pesquisa__chips"><button type="button" data-termo="helicóptero" data-nav>helicóptero</button><button type="button" data-termo="ovni" data-nav>ovni</button><button type="button" data-termo="estatua" data-nav>estatua</button><button type="button" data-termo="capítulo 3" data-nav>capítulo 3</button><button type="button" data-termo="DaCity" data-nav>DaCity</button><button type="button" data-termo="munición infinita" data-nav>munición infinita</button><button type="button" data-termo="chaleco" data-nav>chaleco</button><button type="button" data-termo="nivel de búsqueda" data-nav>nivel de búsqueda</button></div></div><nav class="pesquisa__bloco" aria-label="¿Estás perdido? Empieza por una sección"><p class="pesquisa__rotulo">¿Estás perdido? Empieza por una sección</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/es/trucos/" data-nav>Trucos</a><a href="/es/easter-eggs/" data-nav>Easter eggs</a><a href="/es/secretos-y-ubicaciones/" data-nav>Secretos y ubicaciones</a><a href="/es/dinero/" data-nav>Dinero</a><a href="/es/consejos/" data-nav>Consejos</a><a href="/es/guias/" data-nav>Guías</a><a href="/es/novedades/" data-nav>Novedades</a></div></nav></div><div data-achados hidden><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Sugerencias"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Ver más resultados</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.CWvNG-sb.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Sitio independiente de fans. Cada guía muestra de dónde salió y si más de una fuente ya la confirmó.</p><p>Sin relación con Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus dueños.</p></div><div><h2>Secciones</h2><ul><li><a href="/es/trucos/">Trucos</a></li><li><a href="/es/easter-eggs/">Easter eggs</a></li><li><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a></li><li><a href="/es/dinero/">Dinero</a></li><li><a href="/es/consejos/">Consejos</a></li><li><a href="/es/guias/">Guías</a></li><li><a href="/es/novedades/">Novedades</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Síguenos en X</a></li></ul></div><div><h2>El sitio</h2><ul><li><a href="/es/como-verificamos/">Cómo verificamos</a></li><li><a href="/es/acerca-de/">Acerca de</a></li><li><a href="/es/contacto/">Contacto</a></li><li><a href="/es/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/contato/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/contact/" hreflang="en" lang="en">English</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Texto propio; los videos insertados pertenecen a sus creadores.</div></div></footer><script>(function(){const lingua = "es";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html>

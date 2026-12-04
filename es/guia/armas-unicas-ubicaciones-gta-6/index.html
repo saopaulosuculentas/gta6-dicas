@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Armas legendarias de GTA 6: ubicaciones (armas únicas)</title><meta name="description" content="Ubicaciones de las armas legendarias y únicas de GTA 6 por región: M306 con silenciador, KZ59 dorada, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, rifles de francotirador y más."><link rel="canonical" href="https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"><meta property="og:description" content="Ubicaciones de las armas legendarias y únicas de GTA 6 por región: M306 con silenciador, KZ59 dorada, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, rifles de francotirador y más."><meta property="og:url" content="https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/"><meta property="og:locale" content="es_LA"><meta property="og:image" content="https://macetesgta6.com.br/img/armas-unicas-gta-6/hunters-laird-350.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"><meta name="twitter:description" content="Ubicaciones de las armas legendarias y únicas de GTA 6 por región: M306 con silenciador, KZ59 dorada, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, rifles de francotirador y más."><meta name="twitter:image" content="https://macetesgta6.com.br/img/armas-unicas-gta-6/hunters-laird-350.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/armas-unicas-onde-achar-gta-6/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/tip/gta-6-unique-weapons-locations/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/tip/gta-6-unique-weapons-locations/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (Español)" href="/es/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué son las armas únicas en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Variantes especiales de armas con diseños y accesorios propios, escondidas por el mapa, entregadas en misiones o vendidas en armerías. No se pueden modificar. BennyCentral cuenta 130, mientras que WiLLiSGaming habla de cientos."}},{"@type":"Question","name":"¿Puedo recuperar un arma única perdida en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cuando tomas una, el juego dice que si la pierdes, todas tus armas se pueden recuperar en el armario de Ammu-Nation. Los lanzagranadas y lanzacohetes normales que encuentras no cuentan: los pierdes al morir."}},{"@type":"Question","name":"¿Cómo consigo el revólver de Donnie en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Al final del Capítulo 1, después de la misión Swamp, llevas el auto de Donnie lejos para destruirlo. Abre primero el maletero: el revólver H&L 38 está adentro. Si destruyes el auto, el arma se pierde."}},{"@type":"Question","name":"¿Dónde consigo un rifle de francotirador al inicio de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"El Hunter's Laird 350 sale de un evento aleatorio cerca de Grassrivers, al oeste de la autopista a Hamlet. El Kingfishers Laird 350 está en el Manatee Motel, justo al sur de Hamlet. También hay un francotirador único en una cabaña del pantano de Pelican Valley y uno normal en lo alto de la torre de radio de Key Lento."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora","description":"Ubicaciones de las armas legendarias y únicas de GTA 6 por región: M306 con silenciador, KZ59 dorada, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, rifles de francotirador y más.","datePublished":"2026-11-19T19:18:00.000Z","dateModified":"2026-11-24T09:55:00.000Z","inLanguage":"es","mainEntityOfPage":"https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/","image":"https://macetesgta6.com.br/img/armas-unicas-gta-6/hunters-laird-350.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://macetesgta6.com.br/es/"},{"@type":"ListItem","position":2,"name":"Secretos y ubicaciones","item":"https://macetesgta6.com.br/es/secretos-y-ubicaciones/"},{"@type":"ListItem","position":3,"name":"Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora","item":"https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/"}]}</script><link rel="stylesheet" href="/_astro/Base.d3MWA34l.css"><style>.calc[data-astro-cid-olwsh67u]{border:1px solid var(--linha);border-top:4px solid var(--menta);border-radius:var(--raio);background:var(--placa);margin:1.4rem 0 1.8rem;padding:1.1rem 1.1rem 1rem}.calc__tit[data-astro-cid-olwsh67u]{font-family:var(--f-titulo);letter-spacing:.02em;margin:0 0 .3rem;font-size:1.6rem}.calc__sub[data-astro-cid-olwsh67u]{color:var(--nevoa);margin:0 0 1rem;font-size:.95rem}.calc__obj[data-astro-cid-olwsh67u]{flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-bottom:.7rem;display:flex}.calc__obj[data-astro-cid-olwsh67u] span[data-astro-cid-olwsh67u]{min-width:11rem;font-weight:600}.calc[data-astro-cid-olwsh67u] select[data-astro-cid-olwsh67u],.calc[data-astro-cid-olwsh67u] input[data-astro-cid-olwsh67u][type=number]{background:var(--tinta);color:var(--papel);border:1px solid var(--linha);font:inherit;border-radius:8px;padding:.45rem .6rem}.calc[data-astro-cid-olwsh67u] select[data-astro-cid-olwsh67u]{max-width:100%}.calc__lista[data-astro-cid-olwsh67u]{gap:.35rem;margin:1rem 0;display:grid}.calc__item[data-astro-cid-olwsh67u]{background:var(--asfalto);border-radius:8px;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:.3rem .8rem;padding:.45rem .6rem;display:grid}.calc__item[data-astro-cid-olwsh67u] a[data-astro-cid-olwsh67u]{color:var(--papel)}.calc__faixa[data-astro-cid-olwsh67u]{color:var(--ambar);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.9rem}.calc__qtd[data-astro-cid-olwsh67u]{align-items:center;gap:.25rem;display:inline-flex}.calc__qtd[data-astro-cid-olwsh67u] input[data-astro-cid-olwsh67u]{text-align:center;width:3.6rem}.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]{border:1px solid var(--linha);background:var(--placa-2);width:2rem;height:2rem;color:var(--papel);cursor:pointer;border-radius:8px;font-size:1.1rem}.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]:hover,.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]:focus-visible{border-color:var(--menta)}.calc__res[data-astro-cid-olwsh67u]{background:var(--tinta);border-radius:10px;gap:.45rem;padding:.8rem .9rem;display:grid}.calc__res[data-astro-cid-olwsh67u]>div[data-astro-cid-olwsh67u]{flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem;display:flex}.calc__res[data-astro-cid-olwsh67u] strong[data-astro-cid-olwsh67u]{color:var(--menta);font-variant-numeric:tabular-nums;font-size:1.15rem}.calc__barra[data-astro-cid-olwsh67u]{background:var(--linha);border-radius:99px;height:8px;overflow:hidden}.calc__barra[data-astro-cid-olwsh67u] i[data-astro-cid-olwsh67u]{background:var(--por-do-sol);width:0;height:100%;transition:width .25s;display:block}.calc__precisa[data-astro-cid-olwsh67u]{color:var(--nevoa);margin:.2rem 0 0;padding-left:1.1rem;font-size:.92rem}.calc__precisa[data-astro-cid-olwsh67u] b[data-astro-cid-olwsh67u]{color:var(--papel)}.calc__zerar[data-astro-cid-olwsh67u]{border:1px solid var(--linha);color:var(--nevoa);cursor:pointer;background:0 0;border-radius:8px;margin-top:.7rem;padding:.35rem .8rem}@media (width<=640px){.calc__item[data-astro-cid-olwsh67u]{grid-template-columns:minmax(0,1fr) auto}.calc__faixa[data-astro-cid-olwsh67u]{white-space:normal;font-size:.82rem}.calc__item[data-astro-cid-olwsh67u] a[data-astro-cid-olwsh67u]{grid-column:1/-1}.calc__obj[data-astro-cid-olwsh67u] span[data-astro-cid-olwsh67u]{width:100%;min-width:0}}
+</style></head><body><header class="topo"><div class="miolo"><a class="marca" href="/es/" aria-label="Macetes GTA 6, página de inicio"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Secciones"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Buscar</button><a href="/es/trucos/">Trucos</a><a href="/es/easter-eggs/">Easter eggs</a><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a><a href="/es/dinero/">Dinero</a><a href="/es/consejos/">Consejos</a><a href="/es/guias/">Guías</a><a href="/es/novedades/">Novedades</a><a class="menu__salvas" href="/es/guardados/" data-menu-salvas hidden aria-label="Guías guardadas">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/dica/armas-unicas-onde-achar-gta-6/" hreflang="pt-BR" lang="pt-BR" aria-label="Idioma: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/en/tip/gta-6-unique-weapons-locations/" hreflang="en" lang="en" aria-label="Idioma: English" title="English"><b>EN</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Última revisión: <strong>4 dic, 10:13 BRT</strong></span><span><strong>41</strong> guías publicadas</span><span><strong>38</strong> confirmadas</span><span><strong>396</strong> videos y directos revisados</span></div></div></header><div class="miolo"></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="Estás en"><a href="/es/">Inicio</a> <span>/</span> <a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a></nav><h1>Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora</h1><p class="dica__resumo">Ubicaciones de las armas legendarias y únicas de GTA 6 por región: M306 con silenciador, KZ59 dorada, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, rifles de francotirador y más.</p><div class="dica__meta"><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado · 16 fuentes</span><span>Actualizado el <time datetime="2026-11-24T09:55:00.000Z">24 nov, 06:55 BRT</time></span><span>PS5 y Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/" data-titulo="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora" data-texto="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora" data-lang="es"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F&amp;text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`),p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/armas-unicas-gta-6/hunters-laird-350.webp" alt="El Hunter's Laird 350 en la rueda de armas, con precisión y alcance cerca del máximo." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>El Hunter&#39;s Laird 350 en la rueda de armas, con precisión y alcance cerca del máximo.<span>Imagen: KhrazeGaming · <a href="https://www.youtube.com/watch?v=LHDZV2JouEY&amp;t=100s" target="_blank" rel="noopener nofollow">ver el video (1:40)</a></span></figcaption></figure><article class="texto" data-checklist="es:armas-unicas-ubicaciones-gta-6"><p>GTA 6 tiene <strong>armas únicas</strong>: variantes especiales con diseños y accesorios propios que al inicio no podrías pagar. BennyCentral dice que hay <strong>130</strong> repartidas por Leonida, mientras que WiLLiSGaming habla de “cientos”. Algunas están cerca del inicio del juego.</p>
+<p>Cuando tomas una, el juego te dice que es una <strong>variante de arma única</strong> y que, si la pierdes, se puede <strong>recuperar en el armario de armas</strong> de Ammu-Nation. WiLLiSGaming y YOUNG DIRK lo confirman: las armas únicas sobreviven a la muerte y vuelven desde el armario o desde el maletero de tu auto. Mira cómo guardar armas en el maletero.</p>
+<p>No todas las armas únicas están escondidas: algunas se <strong>venden en armerías</strong> (mira la sección cerca del final). Y si quieres una ruta del inicio que junte armas y dinero en un solo viaje, mira la guía de objetos secretos del inicio de GTA 6.</p>
+<h2 id="ubicaciones-rápidas-por-región">Ubicaciones rápidas por región</h2>
+<table>
+<thead>
+<tr>
+<th>Región</th>
+<th>Arma</th>
+<th>Dónde está</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Key Lento</td>
+<td>Francotirador del fanático de las armas</td>
+<td>Casa del coleccionista de armas</td>
+</tr>
+<tr>
+<td>Key Lento</td>
+<td>Escopeta única</td>
+<td>Baño de la casa verde junto a la estatua del león marino</td>
+</tr>
+<tr>
+<td>Mar cerca de Key Lento</td>
+<td>Drug Mule KZ-59</td>
+<td>Debajo de un barco hundido</td>
+</tr>
+<tr>
+<td>Mariana County</td>
+<td>Assassin Nipper .38</td>
+<td>Escotilla de un barco en el islote del sur</td>
+</tr>
+<tr>
+<td>Mariana County</td>
+<td>Smuggler Gorse 425</td>
+<td>Naufragio en la isla de arena</td>
+</tr>
+<tr>
+<td>Mariana County</td>
+<td>Turnt Nipper .38</td>
+<td>Planeador en un árbol, Bobcat Bight</td>
+</tr>
+<tr>
+<td>Vice City (Little Cuba)</td>
+<td><a href="../pistola-de-lucia-prologo-gta-6/">Low Point Nipper .38</a></td>
+<td>Techo de Payday Loans, ventilación redonda (solo Lucia)</td>
+</tr>
+<tr>
+<td>Mariana County</td>
+<td>Cuchillo de combate</td>
+<td>Misma isla que el planeador</td>
+</tr>
+<tr>
+<td>Mariana County</td>
+<td>Crabshack VF5</td>
+<td>Cobertizo del cangrejo gigante</td>
+</tr>
+<tr>
+<td>Bobcat Key</td>
+<td>KZ59 dorada</td>
+<td>Palmer Fishing Warehouse</td>
+</tr>
+<tr>
+<td>Watson Bay</td>
+<td>Rifle con silenciador</td>
+<td>Casa de seguridad de Watson Bay</td>
+</tr>
+<tr>
+<td>Grassrivers</td>
+<td>Hunter’s Laird 350</td>
+<td>Evento aleatorio al oeste de la autopista a Hamlet</td>
+</tr>
+<tr>
+<td>Grassrivers</td>
+<td>Kingfishers W-22</td>
+<td>Chozas de pesca, Wetman Bay</td>
+</tr>
+<tr>
+<td>Pelican Valley</td>
+<td>Swamp Bait y Cruel Huntsman SM69</td>
+<td>Cabaña del pantano</td>
+</tr>
+<tr>
+<td>Pelican Valley</td>
+<td>Kingfishers Laird 350</td>
+<td>Manatee Motel</td>
+</tr>
+<tr>
+<td>Hamlet</td>
+<td>Marabunta Grande KZ59</td>
+<td>Deshuesadero Nova Auto</td>
+</tr>
+<tr>
+<td>Hamlet</td>
+<td>Marabunta Grand Hobo</td>
+<td>Almacén detrás de la casa de empeño</td>
+</tr>
+<tr>
+<td>Capítulo 1</td>
+<td>H&amp;L 38 de Donnie</td>
+<td>Maletero del auto, antes de destruirlo</td>
+</tr>
+<tr>
+<td>Vice-Dale</td>
+<td>Cockroach Extreme</td>
+<td>Bodega de almacenamiento arriba de Tequesta</td>
+</tr>
+<tr>
+<td>Balsero</td>
+<td>Conspiracist Type 9</td>
+<td>Búnker frente al Griffin Shooting Range</td>
+</tr>
+<tr>
+<td>Balsero</td>
+<td><a href="../rifle-black-eagle-m306-ubicacion-gta-6/">Black Eagle Import M306</a></td>
+<td>Almacén de la tienda Black Eagle</td>
+</tr>
+<tr>
+<td>Little Cuba</td>
+<td>Guardian ES 18</td>
+<td>Patio de contenedores del puerto</td>
+</tr>
+<tr>
+<td>Norte de Little Cuba</td>
+<td>Rifle de asalto legendario Guardian Brothers</td>
+<td>Casa cerrada (sin verificar)</td>
+</tr>
+<tr>
+<td>Vespucci Island</td>
+<td>Rifle de asalto legendario</td>
+<td>Oficina de la mansión (sin verificar)</td>
+</tr>
+<tr>
+<td>Port Gellhorn</td>
+<td>Clunker 556</td>
+<td>Brooks Boatworks: oficina arriba de la escalera exterior del edificio pequeño</td>
+</tr>
+<tr>
+<td>Port Gellhorn</td>
+<td>Scrapper VF5C</td>
+<td>Caseta en el techo del La Cascara Motel</td>
+</tr>
+<tr>
+<td>Port Gellhorn</td>
+<td>Gutterland Moreland 850</td>
+<td>Mesa de billar del Kingpin Bowling</td>
+</tr>
+<tr>
+<td>Port Gellhorn</td>
+<td>Arma dorada</td>
+<td>Brooks Boatworks</td>
+</tr>
+<tr>
+<td>Cerca de Ambrosia</td>
+<td>Stoner K17</td>
+<td>Mesita de noche de un motel</td>
+</tr>
+<tr>
+<td>Extremo norte</td>
+<td>Dirty Drifter</td>
+<td>Maletero de un auto debajo del mirador de Bonanza</td>
+</tr>
+</tbody>
+</table>
+<p>Los detalles de cada una están abajo. Los nombres que solo se escucharon en una narración pueden escribirse un poco distinto en el juego.</p>
+<h2 id="cómo-reconocer-un-arma-única">Cómo reconocer un arma única</h2>
+<ul>
+<li><strong>Ícono amarillo en el mapa.</strong> Según WiLLiSGaming, aparece un pequeño <strong>ícono amarillo de arma</strong> en el mapa cuando estás cerca de un arma única. Arekkz Gaming lo llama un ícono de arma dorada, y dentro de las armerías aparece en el minimapa.</li>
+<li><strong>Sin modificaciones.</strong> OutlawGarry pensaba que un arma <strong>azul</strong> es tuya y se puede personalizar, mientras que una <strong>amarilla</strong> es única y no, pero no estaba seguro. Arekkz Gaming y BennyCentral ahora dicen lo mismo: las variantes de armas <strong>no se pueden modificar</strong>. Lo que encuentras es lo que hay, por eso las que vienen con mira y silenciador son tan útiles al inicio.</li>
+<li><strong>No todo es único.</strong> Los lanzagranadas y lanzacohetes que encuentras tirados son armas normales: si mueres con ellos, los pierdes (WiLLiSGaming). El francotirador SM-69 de la torre de radio de Key Lento y los rifles Duke 5.56 de los escondites también son normales, según Arekkz Gaming, Rodwenn y RageGamingVideos. Guárdalos en el maletero.</li>
+</ul>
+<p>Varios lugares ya los mostró más de un canal: el Kingfishers W-22, el francotirador del motel del tigre, las armas de la cabaña del pantano, la Conspiracist Type 9, la pistola del planeador, la Crabshack VF5, el rifle M306 y la KZ59 dorada del almacén de pesca. Cuando un lugar lo mostró un solo canal, el texto dice quién.</p>
+<h2 id="francotirador-hunters-laird-350-evento-aleatorio">Francotirador Hunter’s Laird 350 (evento aleatorio)</h2>
+<p>KhrazeGaming lo llama tu primer francotirador “amarillo” (raro): <strong>precisión y alcance de primer nivel</strong> con una mira de largo alcance ya puesta.</p>
+<ol>
+<li>Ve al lado oeste de la autopista a <strong>Hamlet</strong>, cerca de <strong>Grassrivers</strong>, en un cruce.</li>
+<li>Vas a escuchar un <strong>disparo</strong> cerca. Si no sabes de dónde viene, presiona <strong>L3 + R3</strong> (focus) para ver el origen del sonido.</li>
+<li>Encontrarás a <strong>dos tipos</strong> (uno se llama Todd) con el francotirador en el suelo.</li>
+<li>Síguele la corriente: toma la camioneta que está más adelante en el camino y llévalos al <strong>hospital</strong>.</li>
+<li>En el hospital, uno de ellos <strong>te da el rifle</strong> para siempre.</li>
+</ol>
+<h2 id="kingfishers-w-22-small-game-rifle-casi-silencioso">Kingfishers W-22 Small Game Rifle (casi silencioso)</h2>
+<p>Un rifle de caza menor con mira y silenciador que casi no hace ruido. Los disparos a la cabeza tumban a los enemigos al instante, así que es ideal para el sigilo. KhrazeGaming y WiLLiSGaming consiguieron este rifle.</p>
+<ol>
+<li>Al inicio, <strong>Donnie</strong> te cuenta de una oportunidad de robo en un <strong>complejo de los Kingfishers</strong> en Grassrivers.</li>
+<li>Lleva potencia de fuego: WiLLiSGaming cuenta <strong>20 o más enemigos</strong> ahí. KhrazeGaming recomienda llegar <strong>en bote</strong> y eliminar a los enemigos del muelle desde lejos.</li>
+<li>Entra al edificio <strong>más cercano al agua</strong>, una de las chozas de pesca de la pandilla.</li>
+<li>Una <strong>caja de armas</strong> sobre un escritorio tiene el rifle.</li>
+<li>Para escapar, WiLLiSGaming toma uno de los botes de atrás y se va por el río.</li>
+</ol>
+<p>Arekkz Gaming, BennyCentral y RageGamingVideos fueron por el mismo rifle. Arekkz y Benny llaman al lugar <strong>Wetman Bay</strong>: una isla pequeña con un muellecito y las chozas de pesca de la pandilla. Entra por el muelle y el rifle está en un estuche dentro de la <strong>cabaña principal</strong>; Benny dice que está en el <strong>mesón de la cocina</strong>. Arekkz avisa que los disparos al cuerpo hacen muy poco daño, así que apunta a la cabeza.</p>
+<p>También hay un extra. Según RageGamingVideos, detrás del <strong>pequeño cobertizo rojo de los muelles</strong> hay un rifle <strong>Duke 5.56</strong> con mira apoyado en la pared. No es único, pero es gratis. Guárdalo en el maletero y se queda contigo.</p>
+<p>Limpia también el resto del complejo: los ladrillos de droga de ahí se venden a unos $350 cada uno en el depósito de Brian.</p>
+<h2 id="rifle-black-eagle-import-m306-almacén-de-black-eagle">Rifle Black Eagle Import M306 (almacén de Black Eagle)</h2>
+<p>Es el hallazgo favorito de WiLLiSGaming: un rifle de tirador con mira y silenciador. Está en un <strong>almacén de Black Eagle</strong>, parte de una de las cadenas de armerías del juego. No muestra dónde está el almacén en el mapa.</p>
+<ol>
+<li><strong>Guarda antes.</strong> Los empleados no están armados, pero llaman a la policía. Cuando la policía rodea el edificio, el arma queda fuera de tu alcance. Él necesitó el almacén para él solo durante unos 10 a 20 minutos.</li>
+<li>Juega con <strong>Lucia</strong>. El rifle está en una sala a la que solo se llega por un <strong>hueco estrecho</strong>, y Jason es demasiado grande para pasar.</li>
+<li>Al entrar al almacén, ve a la <strong>izquierda</strong>. El hueco está detrás de una pequeña abertura en la madera. Él usó <strong>cobertura (R1 en PS5)</strong> para pasar apretado.</li>
+<li>El rifle está en un <strong>estuche</strong> adentro. Sal por el mismo hueco.</li>
+</ol>
+<p>A WiLLiSGaming le tomó de 5 a 10 minutos entrar, y dice que no sabe si hay otra forma. El mismo almacén tiene un <strong>lanzacohetes</strong>, y una caja fuerte en la oficina a la derecha de la entrada tiene una <strong>Desert Eagle</strong> de Black Eagle. El código que circula en internet no le funcionó. Vexies la abrió después, usando un código para la puerta y otro para la caja fuerte. Solo escuchamos esos números en la narración, así que quedan fuera de esta página hasta revisarlos en pantalla.</p>
+<h3 id="otra-forma-de-entrar-el-montacargas-arekkz-gaming">Otra forma de entrar: el montacargas (Arekkz Gaming)</h3>
+<p>Arekkz Gaming mostró dónde está el almacén y una forma de entrar a la sala sin el hueco. Está al lado de la <strong>armería Black Eagle</strong>, siguiendo la calle desde el <strong>Griffin Shooting Range</strong>, el mismo campo de tiro de la Conspiracist Type 9 (mira abajo), así que puedes tomar las dos en un solo viaje. El almacén es el edificio grande a la derecha de la tienda.</p>
+<ol>
+<li>Cúbrete la cara (pañuelo, gorra o máscara) antes de entrar para que la policía no te identifique.</li>
+<li>Salta la cerca. Hay <strong>tres trabajadores</strong> en la planta baja: apúntales y amenázalos hasta que los tres estén de rodillas. Quédate cerca o van a huir y llamar a la policía. No subas: la gente de arriba solo te nota si subes.</li>
+<li>Pasa las rejas hasta el depósito del fondo. Ahí hay un <strong>montacargas</strong>: hazle un puente.</li>
+<li>Tres <strong>palés</strong> bloquean la sala oculta. Alinea las horquillas debajo de cada uno, levanta con el <strong>stick izquierdo</strong>, muévelo fuera del camino y bájalo empujando el stick hacia abajo. Alinear las horquillas requiere un poco de práctica.</li>
+<li>Sin los tres palés, la sala se abre: el M306 está en la esquina, junto con un <strong>lanzacohetes</strong>.</li>
+</ol>
+<p>Según Arekkz, el M306 es semiautomático, tiene mira con zoom y silenciador, unas 20 balas por cargador, y tumba a casi cualquier enemigo de un disparo.</p>
+<p>Vexies también movió los palés con el montacargas y se llevó el rifle, marcando el almacén justo debajo del espacio entre la I y la D de LEONIDA. Para la ruta completa con captura, mira la <a href="../rifle-black-eagle-m306-ubicacion-gta-6/">ubicación del Black Eagle M306</a>.</p>
+<h2 id="revólver-swamp-bait-y-francotirador-cruel-huntsman-sm69-cabaña-del-pantano">Revólver Swamp Bait y francotirador Cruel Huntsman SM69 (cabaña del pantano)</h2>
+<p>Dos armas únicas en un solo viaje, según WiLLiSGaming. Están en una <strong>cabaña abandonada en medio del pantano de Pelican Valley</strong>, cerca de los Keys. Solo entra: el revólver <strong>Swamp Bait</strong> y el francotirador <strong>Cruel Huntsman SM69</strong> están ahí.</p>
+<p>No vayas de noche. Si un <strong>caimán</strong> te agarra en el agua, te mata de una vez.</p>
+<p>Millzaa visitó la misma cabaña. Ubica la casita, que no tiene nombre en el mapa, <strong>justo al sur de Hamlet</strong>, y hay que cruzar un poco de río para llegar. Adentro hay caimanes destazados, un cuchillo de carnicero en la mesa y un cuerpo. El francotirador está <strong>en el suelo</strong> con la mira ya puesta. El revólver <strong>Swamp Bait</strong> no está a la vista: Millzaa lo vio haciendo zoom con <strong>Focus</strong>. También hay un video en el suelo que muestra lo que le pasó al dueño de la cabaña.</p>
+<h2 id="carabina-cockroach-extreme-y-lanzagranadas-dvatek-gl40">Carabina Cockroach Extreme y lanzagranadas Dvatek GL40</h2>
+<p>WiLLiSGaming encontró las dos en Vice City, en la zona de Vice-Dale (él dice “Dale County”), en el <strong>depósito del fondo de una tienda donde cualquiera puede entrar</strong>.</p>
+<ol>
+<li>Entra a la tienda y ve al depósito.</li>
+<li>Derriba la <strong>pared de papel higiénico</strong>.</li>
+<li>La carabina <strong>Cockroach Extreme</strong> y el lanzagranadas <strong>Dvatek GL40</strong> están detrás.</li>
+</ol>
+<p>La carabina es única. El lanzagranadas no, así que lo pierdes si mueres.</p>
+<p>Vexies precisa la ubicación en una <strong>bodega de almacenamiento justo arriba de Tequesta, en Vice-Dale County</strong>, con una puerta que parece pintada pero se abre. WiLLiSGaming la describe como el depósito de una tienda, y los dos encontraron las armas detrás de una pared de rollos de papel. También hay comida, chaleco, granadas y una caja fuerte con una carta coleccionable.</p>
+<h2 id="smg-conspiracist-type-9-deshuesadero">SMG Conspiracist Type 9 (deshuesadero)</h2>
+<p>WiLLiSGaming encontró la <strong>Conspiracist Type 9</strong>, una SMG única, en un <strong>deshuesadero al oeste de Vice City</strong>, en la SR-120 cerca de Omega Pkwy, con Buckskin Swamp al oeste. Él dice “Mariana County” en voz alta, pero el mapa de su video pone el deshuesadero entre Kelly County y Vice-Dale County. El nombre del arma aparece en pantalla. El mismo deshuesadero tiene un lanzacohetes. Él sugiere esperar al <strong>Capítulo 2</strong>, cuando la historia te lleva a esa zona de todas formas.</p>
+<ol>
+<li>Salta la cerca del deshuesadero.</li>
+<li>Busca una <strong>casa rodante llena de antenas</strong>.</li>
+<li>Por detrás hay una <strong>puerta de búnker</strong>. Adentro hay un hombre muerto y un contenedor de armas con la SMG.</li>
+<li>Ahí abajo también hay <strong>granadas</strong> y un <strong>lanzacohetes</strong>. Guarda los cohetes para cuando de verdad los necesites: el lanzacohetes no es único y lo pierdes al morir.</li>
+</ol>
+<p>Millzaa, Rodwenn y BennyCentral encontraron la misma SMG y dan un punto de referencia más fácil. El deshuesadero es un <strong>parque de tráileres justo enfrente del Griffin Shooting Range</strong>, un campo de tiro en Balsero. En el mapa, Millzaa lo describe “entre la D y la A” de la palabra LEONIDA.</p>
+<ol>
+<li>Párate frente al campo de tiro, cruza la calle y trepa la cerca.</li>
+<li>Entra al tráiler. WiLLiSGaming menciona una puerta de búnker atrás; Rodwenn y Millzaa muestran una <strong>escotilla en el piso</strong> que baja a un sótano.</li>
+<li>Ahí abajo, la Conspiracist Type 9 está en un estuche junto al lanzacohetes, granadas y objetos de curación.</li>
+</ol>
+<p>Según BennyCentral, es una pistola ametralladora y va en tu espacio de pistola.</p>
+<h2 id="revólver-hl-38-de-donnie-se-puede-perder">Revólver H&amp;L 38 de Donnie (se puede perder)</h2>
+<p>DPJ avisa que es fácil perderlo para siempre.</p>
+<ol>
+<li>Cerca del final del Capítulo 1, después de la misión <strong>Swamp</strong> (con Brian), tienes que empacar las cosas de Donnie en su tráiler.</li>
+<li>Las cargas en su auto y lo llevas a un lugar apartado para <strong>destruirlo</strong>.</li>
+<li><strong>Antes de destruirlo,</strong> abre el <strong>maletero</strong>: el revólver está adentro.</li>
+</ol>
+<p>Si destruyes el auto primero, el arma se va con él.</p>
+<h2 id="francotirador-del-motel-del-tigre-manatee-motel">Francotirador del motel del tigre (Manatee Motel)</h2>
+<p>Cuatro canales ya mostraron este motel, con un <strong>tigre</strong> suelto y un francotirador como premio.</p>
+<ul>
+<li><strong>BennyCentral</strong> describe un francotirador con diseño personalizado, quitado a los <strong>Kingfishers</strong>, en un <strong>motel abandonado en Pelican Valley</strong>. Viene completamente equipado.</li>
+<li><strong>OutlawGarry</strong> llama al lugar <strong>Manatee Motel</strong> y dice que está siguiendo el camino desde <strong>Key Lento</strong>, donde empieza el juego. En su video, un grupo de cazadores tenía un tigre encerrado, se soltó y atacó a todos.</li>
+<li><strong>Millzaa</strong> encontró el motel marcado en el mapa como un evento. Lo ubica <strong>justo al sur de Hamlet</strong>, a una milla de la casa de Jason. En el mapa de su video, es el borde norte de Pelican Valley, al otro lado del agua.</li>
+<li><strong>Rodwenn</strong> fue al mismo lugar y tomó el francotirador de la habitación siguiente a la izquierda.</li>
+</ul>
+<p>Esta página antes decía que la zona dependía de a quién le preguntaras (Pelican Valley o cerca de Key Lento). El mapa de Millzaa lo resuelve: el motel está en el norte de Pelican Valley, justo debajo de Hamlet, y el camino desde Key Lento te lleva ahí.</p>
+<ol>
+<li>Cuando llegues, el <strong>tigre</strong> está atacando. Espera a que él y el hombre herido caigan, o dispárale tú.</li>
+<li>Saquea las habitaciones y los cuerpos para conseguir dinero. OutlawGarry encontró una <strong>caja fuerte con $1,000</strong> y se fue con unos <strong>$3,300</strong> en total. La caja fuerte del fondo le dio a Millzaa <strong>$917</strong> y a Rodwenn un poco más de $1,000. También hay una pistola de bengalas y algunos objetos de curación.</li>
+<li>Toma el francotirador del estuche de armas de la <strong>habitación de al lado</strong>. OutlawGarry encontró <strong>dos francotiradores</strong>, uno de ellos amarillo (único). Millzaa también tomó <strong>$640</strong> en drogas en esa habitación.</li>
+<li>Vete rápido o prepárate para pelear: en el video de OutlawGarry alguien llamó a la policía, y en el de Millzaa llegó un grupo armado justo después.</li>
+</ol>
+<p>Antes, ningún video dejaba claro el nombre del arma. Ahora está resuelto: la pantalla de Millzaa muestra <strong>Kingfishers Laird 350</strong> junto con el aviso de variante única, y Rodwenn y BennyCentral dicen el mismo nombre. Rodwenn agrega que viene con su propio diseño, una mira y una mejora de culata. No lo confundas con el Hunter’s Laird 350 del evento aleatorio.</p>
+<h2 id="francotirador-en-lo-alto-de-la-torre-de-radio">Francotirador en lo alto de la torre de radio</h2>
+<p>Arekkz Gaming encontró un francotirador con mira en lo alto de una <strong>torre de radio de la zona inicial</strong>, cerca de la tienda de ropa.</p>
+<ol>
+<li>Sube las escaleras hasta la <strong>plataforma superior</strong>.</li>
+<li>Pasa la puerta de arriba y sube la <strong>escalera de mano</strong>: el francotirador está ahí.</li>
+<li>Más arriba hay un <strong>paracaídas</strong> para saltar.</li>
+</ol>
+<p>Ya sabemos cuál es la torre. Es la de <strong>Key Lento</strong>, a unas 0.36 millas de la casa de Jason, según Millzaa. Arekkz dice que está cerca del tráiler de Donnie y cuenta como uno de los 31 puntos de referencia del juego, así que escanéala con tu teléfono antes de subir. Millzaa, Arekkz y BennyCentral llaman al arma <strong>SM-69</strong>.</p>
+<p>Ojo: este francotirador es un arma <strong>normal</strong>, no una variante única. Arekkz y Rodwenn señalan que lo pierdes si mueres. En la misma subida encuentras <strong>2 cartas coleccionables</strong> y el paracaídas de arriba, que solo funciona una vez. Mira las guías de cartas coleccionables y paracaídas.</p>
+<p>El primer video no dejaba claro si es la misma torre del <a href="../easter-egg-torre-de-radio-gta-6/">easter egg de la torre de radio</a>. Por las ubicaciones, no lo es: la torre del huevo está cerca de Hamlet, mientras que esta está en Key Lento.</p>
+<h2 id="la-pistola-del-planeador-estrellado-turnt-nipper-38">La pistola del planeador estrellado (Turnt Nipper .38)</h2>
+<p>Milo encontró un <strong>planeador con hélice atascado en un árbol</strong> en una isla pequeña del sur. <strong>Dispara a las cuerdas</strong> que lo sostienen y cae, con una <strong>pistola única</strong> adentro. El video ubica la isla “justo al norte de Mariana County”, pero no muestra el lugar exacto.</p>
+<p>Arekkz Gaming y BennyCentral fueron al mismo planeador y completan los detalles. En la pantalla de Arekkz el arma aparece como <strong>Turnt Nipper .38 Pistol</strong>, con su propia calcomanía y una mira de punto rojo ya puesta. Benny describe el diseño como de bebida energética.</p>
+<ol>
+<li>Ve a <strong>Bobcat Bight</strong>, al final de la franja de arena. El planeador está en una isla pequeña, así que lleva un bote o una moto de agua.</li>
+<li>Sube desde la playa hasta los <strong>pinos</strong>. El planeador destrozado cuelga de las ramas con un montón de cuerdas.</li>
+<li>Dispara a todas las cuerdas. Arekkz usó un rifle con cargador grande, porque la última cuerda se balancea y cuesta varios intentos.</li>
+<li>Cuando cae el planeador, la pistola está adentro o en el suelo justo al lado.</li>
+</ol>
+<h2 id="smg-crabshack-vf5">SMG Crabshack VF5</h2>
+<p>Es la recompensa del misterio del cangrejo gigante en Mariana County. YOUNG DIRK la muestra <strong>en el suelo justo al entrar al cobertizo</strong>, con la mira ya puesta, y va a tu armario de armas. RageGamingVideos y Millzaa agregan que también tiene una <strong>linterna táctica</strong> y un diseño de riesgo biológico. La solución completa, con los tres códigos, está en <a href="../cangrejo-gigante-codigos-gta-6/">el misterio del cangrejo gigante</a>.</p>
+<h2 id="rifle-marabunta-grande-kz59-deshuesadero-nova-auto-hamlet">Rifle Marabunta Grande KZ59 (deshuesadero Nova Auto, Hamlet)</h2>
+<p>Solo BennyCentral lo mostró hasta ahora, y el nombre viene de su narración. Es un rifle de asalto dorado grabado con diseños de la pandilla M7.</p>
+<ol>
+<li>Ve al deshuesadero <strong>Nova Auto</strong> en <strong>Hamlet</strong>.</li>
+<li>Trepa el muro desde el <strong>contenedor de basura</strong> y elimina a la pandilla M7 del patio.</li>
+<li>El rifle está en un estuche sobre el <strong>banco de trabajo bajo el cobertizo</strong>.</li>
+<li>En el garaje, la caja fuerte del cuarto del fondo se abre con <strong>777</strong>, que está escrito justo encima.</li>
+<li>Un botón en la pared abre la persiana del garaje. Sal en el <strong>lowrider</strong> que hay adentro: Benny dice que no tiene rastreador.</li>
+</ol>
+<h2 id="kz59-dorada-en-el-palmer-fishing-warehouse-bobcat-key">KZ59 dorada en el Palmer Fishing Warehouse (Bobcat Key)</h2>
+<p>BennyCentral y Arekkz Gaming mostraron este rifle. Es otra KZ59 dorada con grabados finos; el nombre completo no se entiende en la narración, así que no lo ponemos. Arekkz no dice el nombre del lugar, pero describe un almacén de pesca de una pandilla con la misma distribución: computadora con el código abajo, rifle y caja fuerte arriba.</p>
+<ol>
+<li>Ve al <strong>Palmer Fishing Warehouse</strong> en <strong>Bobcat Key</strong>.</li>
+<li>Ábrete paso entre la pandilla y sube a la <strong>oficina</strong>: el rifle está en un estuche.</li>
+<li>La computadora de abajo te da el código de la caja fuerte de la oficina. BennyCentral leyó un número distinto al de Arekkz y Vexies, y no revisamos en pantalla cuál es el correcto: <strong>léelo en la computadora de tu propia partida</strong>. La caja fuerte le dio a Arekkz de $3,000 a $5,000, y él cree que se vuelve a llenar después de unos días.</li>
+<li>La ruta de Arekkz es por el agua, junto al puente: sube por el pequeño muelle de atrás, que sirve como puerta trasera al edificio principal. Debajo de las escaleras hay un <strong>lanzagranadas</strong> (no es único: guárdalo en el maletero) y arriba un <strong>reloj de lujo</strong> sobre la mesa que se vende bien en la casa de empeño.</li>
+</ol>
+<p>Vexies hizo el mismo robo <strong>rodeando el portón por la izquierda</strong>, tomó el lanzagranadas abajo y encontró el rifle dorado arriba, cerca de un reloj de oro. El almacén de la izquierda tiene más cosas para robar, y un bote atrás facilita la huida.</p>
+<h2 id="francotirador-del-fanático-de-las-armas-key-lento">Francotirador del fanático de las armas (Key Lento)</h2>
+<p>Según BennyCentral, una casa sobre pilotes en Key Lento, muy parecida a la de Jason, es de un fanático de las armas de fuego. Sube las escaleras de atrás y fuerza la puerta. El dueño está en casa y te ataca. El francotirador único, con un diseño patriótico, está en un estuche sobre el mesón de la cocina, y los dormitorios tienen chaleco, una ametralladora y un rifle de asalto. Benny marca la casa en su mapa pero no dice el nombre de la calle.</p>
+<p>Vexies encontró el mismo botín en una casa de Key Lento con piscina cerca, escalera exterior y un dueño armado: un francotirador único, chaleco sobre la cama y una ametralladora en el dormitorio. Parece la misma casa. Hay <strong>botes atrás</strong> por si llega la policía.</p>
+<h2 id="escopeta-marabunta-grand-hobo-detrás-de-la-casa-de-empeño-de-hamlet">Escopeta Marabunta Grand Hobo (detrás de la casa de empeño de Hamlet)</h2>
+<p>RageGamingVideos encontró esta escopeta legendaria de doble cañón grabada al visitar la <strong>casa de empeño de Hamlet</strong> de noche. Detrás de la tienda había un auto con el maletero abierto, sangre en el suelo y gritos en el edificio de al lado. Sigue el rastro de sangre por una puerta hasta un almacén: la escopeta está en un estuche a la vista, con algo de dinero. Tú decides si te ocupas de lo que hay en la sala de al lado. Él no está seguro de si es un evento aleatorio o si siempre pasa ahí.</p>
+<h2 id="rifle-negro-y-dorado-con-silenciador-mansión-vigilada-al-sur-de-grassrivers">Rifle negro y dorado con silenciador (mansión vigilada al sur de Grassrivers)</h2>
+<p>Arekkz Gaming mostró este lugar. Es un rifle de asalto totalmente automático, negro y dorado, lleno de accesorios y con silenciador. El nombre en su narración no se entiende, así que no lo ponemos.</p>
+<ol>
+<li>Ve a la <strong>mansión vigilada</strong> marcada como oportunidad ilegal en el borde del pantano, justo al sur de Grassrivers.</li>
+<li>Lleva un arma y, si tienes, chaleco y medicinas. Hay guardias por toda la casa, y cuando uno te ve los demás salen en masa. Con silenciador puedes intentar no ser detectado.</li>
+<li>Entra por el <strong>lado izquierdo</strong>, junto al río, donde hay un lugar fácil para saltar.</li>
+<li>Ve al <strong>piso de arriba</strong>. La habitación de la esquina del fondo tiene una caja de <strong>bombas adhesivas</strong>, y el rifle está justo detrás de ti.</li>
+<li>Pasando la cocina hay un <strong>reloj de lujo</strong>, y la computadora muestra el código de la caja fuerte; la caja fuerte le dio a Arekkz unos <strong>$3,000</strong>. Lee el código en la computadora de tu propia partida.</li>
+</ol>
+<h2 id="rifle-con-silenciador-en-la-casa-de-seguridad-de-watson-bay">Rifle con silenciador en la casa de seguridad de Watson Bay</h2>
+<p>Vexies encontró un <strong>rifle de asalto único con silenciador</strong> en la operación ilegal de <strong>Watson Bay</strong>, que tiene mucha seguridad.</p>
+<ol>
+<li>Rodea por atrás, manteniéndote a la izquierda, hasta llegar a una <strong>lona azul</strong> que puedes trepar.</li>
+<li>Lleva chaleco y curación: apenas sobrevivieron al tiroteo.</li>
+<li>El rifle está <strong>arriba</strong>. La casa también tiene un reloj, unos $5,000 en mercancía y una caja fuerte, con el código en la laptop.</li>
+<li>Escapa en el <strong>vehículo especial del garaje</strong>.</li>
+</ol>
+<p>Puede ser la misma mansión del rifle negro y dorado de Arekkz. Todavía no comparamos los dos mapas, así que aparecen por separado.</p>
+<h2 id="escopeta-y-pistola-con-silenciador-en-los-barcos-naufragados-cerca-de-mile-zero-air-station">Escopeta y pistola con silenciador en los barcos naufragados (cerca de Mile Zero Air Station)</h2>
+<p>Los mostró Arekkz Gaming y después Vexies. Puedes tomar las dos desde el inicio, con Jason.</p>
+<ul>
+<li><strong>Escopeta:</strong> en el grupo de islitas cerca de <strong>Mile Zero Air Station</strong> y el puerto de Southwind, ve a la isla con la parte de arena. En el extremo norte, el lado verde, hay un pequeño barco naufragado, y la escopeta está en el suelo al lado. Él dice que dispara casi como una semiautomática.</li>
+<li><strong>Pistola Nipper .38 con silenciador:</strong> en la punta de la isla puntiaguda al sur del mismo grupo hay otro barco naufragado. Súbete y abre el <strong>compartimento oculto</strong> con el aviso en pantalla: la pistola está adentro. Arekkz la llama Assassin Nipper .38. Solo tiene unas 8 balas, pero es silenciosa y gratis (solo un silenciador cuesta unos $1,000 en la tienda).</li>
+</ul>
+<p><strong>Ya hay dos canales que lo respaldan:</strong> Vexies tomó las dos armas de los mismos naufragios y usa los mismos nombres, <strong>Smuggler Gorse 425</strong> y <strong>Assassin Nipper .38</strong>. WAiNK llama al barco de la pistola <em>derelict spy vessel</em> (barco espía abandonado). La ruta completa está en la guía de la Assassin Nipper .38 y la Smuggler Gorse 425.</p>
+<h2 id="pistola-de-ráfaga-en-el-patio-de-contenedores-de-little-cuba">Pistola de ráfaga en el patio de contenedores de Little Cuba</h2>
+<p>Solo Arekkz Gaming mostró esta. Es una pistola de ráfaga plateada, dorada y de marfil; en su narración la llama <strong>Guardian ES 18</strong>.</p>
+<ol>
+<li>Ve a la actividad ilegal del <strong>patio de contenedores</strong> junto al puerto, en la zona de Little Cuba de Vice City.</li>
+<li>Para entrar sin ruido, ve a la izquierda del portón principal, trepa la basura cerca del puente y pasa por el hueco del alambre de púas.</li>
+<li>El edificio del centro del patio tiene unos 5 o 6 enemigos. Usa silenciador o derribos no letales, pero espera una pelea.</li>
+<li>Al fondo del edificio, junto a la puerta, hay un <strong>estuche de armas</strong> con la pistola. También hay una caja fuerte, pero Arekkz no encontró el código.</li>
+<li>El botón del portón está a la izquierda del guardia de la entrada. Ábrelo si quieres el <strong>muscle car rojo</strong> del patio: él dice que Moses paga $12,000 por él.</li>
+</ol>
+<h2 id="rifle-clunker-556-port-gellhorn-sin-pelear">Rifle Clunker 556 (Port Gellhorn, sin pelear)</h2>
+<p>Lo mostraron Arekkz Gaming y ConCon. Es un rifle que ya viene lleno de accesorios, y puedes llevártelo sin pelear. El lugar es <strong>Brooks Boatworks</strong>: en el video de ConCon la pantalla dice <strong>Clunker 556 Assault Rifle</strong> cuando lo toma de un escritorio en la oficina de los monitores, arriba de la escalera exterior del edificio pequeño. Es la misma sala del mapa en la pared con los códigos de las cajas fuertes. Es fácil de conseguir al inicio del Capítulo 2, cuando se une Lucia.</p>
+<ol>
+<li>Ve a la oportunidad de robo junto al puente del puerto en <strong>Port Gellhorn</strong>.</li>
+<li>Estaciónate afuera del almacén, junto a las <strong>cercas con lona azul</strong>, a la vuelta de la entrada principal, para que nadie te vea.</li>
+<li>Salta la cerca de lona azul, corre pasando el almacén y entra por el <strong>hueco de la cerca siguiente</strong>.</li>
+<li>Avanza despacio hasta la <strong>caseta pequeña</strong> marcada: el rifle está adentro.</li>
+<li>Si quieres, llévate el <strong>camión naranja</strong> del patio: es muy bueno fuera de la carretera y también se vende.</li>
+</ol>
+<h2 id="smg-scrapper-vf5c-la-cascara-motel-port-gellhorn">SMG Scrapper VF5C (La Cascara Motel, Port Gellhorn)</h2>
+<p>La mostraron GosuNoob y ConCon en el Capítulo 2. Es una SMG militar compacta que está <strong>sobre una mesa en la caseta del techo</strong> del La Cascara Motel, al lado de la caja fuerte 6969. La ruta al techo está en la guía del código de la caja fuerte del La Cascara Motel.</p>
+<h2 id="escopeta-de-la-casa-del-león-marino-key-lento">Escopeta de la casa del león marino (Key Lento)</h2>
+<p>La mostró Vexies, con <strong>7.7 de daño</strong>, más que las escopetas de tienda con las que la comparó.</p>
+<ol>
+<li>Busca <strong>Nifty Threads Islandwear</strong> en el mapa y sigue la calle hasta el final.</li>
+<li>Busca la <strong>estatua del león marino</strong> y entra a la <strong>casa verde a su derecha</strong>. Espera hombres armados adentro.</li>
+<li>Sigue derecho, toma la puerta de la izquierda y luego dobla a la izquierda hacia el <strong>baño</strong>: la escopeta está al fondo.</li>
+<li>Toma el botiquín y la adrenalina al salir. Hay un bote gratis afuera.</li>
+</ol>
+<h2 id="rifle-drug-mule-kz-59-barco-hundido">Rifle Drug Mule KZ-59 (barco hundido)</h2>
+<p>También de Vexies. Sal del sur de Key Lento en bote o nadando y ve <strong>a la derecha de las dos masas de tierra</strong> marcadas en el video. Bucea hasta el <strong>barco hundido</strong>, activa Focus y mira <strong>debajo del casco</strong>. La misma inmersión dio <strong>$3,600 en mercancía</strong>. El equipo de buceo ayuda, pero Vexies lo logró sin él.</p>
+<h2 id="cuchillo-de-combate-isla-del-planeador">Cuchillo de combate (isla del planeador)</h2>
+<p>En la <strong>misma isla de la Turnt Nipper .38</strong>, Vexies sigue hasta el otro extremo y, a la izquierda de una pequeña división en la tierra, gira y abre una tapa. Adentro hay un <strong>cuchillo de combate único</strong> que también se puede lanzar. En la narración el nombre suena como <em>Soldier’s Combat Knife</em>.</p>
+<h2 id="pistola-stoner-k17-motel-de-ambrosia">Pistola Stoner K17 (motel de Ambrosia)</h2>
+<p>Una <strong>pistola totalmente automática</strong>, según Vexies.</p>
+<ol>
+<li>Ve al motel con el letrero grande marcado <strong>justo arriba de Ambrosia</strong>.</li>
+<li>Entra a la habitación donde todos están <strong>desmayados</strong>.</li>
+<li>La pistola está en la <strong>mesita de noche de la derecha</strong>.</li>
+<li>La habitación también tiene una caja fuerte con una carta coleccionable.</li>
+</ol>
+<h2 id="escopeta-dirty-drifter-bonanza-extremo-norte">Escopeta Dirty Drifter (Bonanza, extremo norte)</h2>
+<p>Una escopeta recortada de doble cañón que mostró Vexies. Ve al <strong>campamento del mirador de Bonanza</strong>, en la parte de arriba del mapa, toma el coleccionable y mira hacia abajo con binoculares. Baja hasta el <strong>auto</strong> que veas y abre el <strong>maletero</strong>.</p>
+<h2 id="escopeta-gutterland-moreland-850-kingpin-bowling">Escopeta Gutterland Moreland 850 (Kingpin Bowling)</h2>
+<p>PC Gamer la encontró sobre la <strong>mesa de billar de la sala principal</strong> del boliche de Port Gellhorn. Mira también la guía del código de la caja fuerte del boliche.</p>
+<h2 id="armas-doradas-en-los-escondites-de-kolt--associates-port-gellhorn">Armas doradas en los escondites de Kolt &amp; Associates (Port Gellhorn)</h2>
+<p>RaidAway encontró dos, durante oportunidades de robo que puedes hacer con tu pareja:</p>
+<ul>
+<li><strong>Escondite de Kolt &amp; Associates cerca del tráiler de Dunk:</strong> un rifle de asalto dorado que aparece con Focus cuando estás adentro.</li>
+<li><strong>Brooks Boatworks, noroeste de Port Gellhorn:</strong> otra arma dorada, pasando la entrada estrecha.</li>
+</ul>
+<p>Ninguna de las dos armas se nombra en la narración.</p>
+<h2 id="armas-únicas-que-puedes-comprar">Armas únicas que puedes comprar</h2>
+<p>Cada armería vende una o dos variantes exclusivas, marcadas con el ícono de arma dorada. Chuck’s Tackle &amp; Shot en Key Lento tiene la <strong>Mahi Nipper .38</strong> por <strong>$1,160</strong>, y Big Shots en Hamlet tiene <strong>The Silver 1922</strong> por <strong>$2,210</strong>: Arekkz Gaming y BennyCentral muestran los mismos precios. La lista completa, con paquetes, está en la guía de armas únicas de las armerías de GTA 6.</p>
+<h2 id="consejo">Consejo</h2>
+<p>Según KhrazeGaming, <strong>los escondites enemigos se renuevan</strong> cada pocos días del juego y vuelven a tener mercancía y armas. Para comprar y personalizar todo lo demás, mira la lista de armas de GTA 6.</p>
+</article><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/es/guia/armas-unicas-ubicaciones-gta-6/" data-titulo="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora" data-texto="Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora" data-lang="es"><p class="partilha__chamada">¿Te sirvió? Pásaselo a quien esté jugando:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F&amp;text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Armas%20legendarias%20y%20%C3%BAnicas%20de%20GTA%206%3A%20todas%20las%20ubicaciones%20encontradas%20hasta%20ahora&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Farmas-unicas-ubicaciones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><figure class="figura"><img src="/img/armas-unicas-gta-6/kingfishers-w22.webp" alt="La caja de armas con el Kingfishers W-22 Small Game Rifle en el escondite de los Kingfishers." width="1200" height="675" loading="lazy" decoding="async"><figcaption>La caja de armas con el Kingfishers W-22 Small Game Rifle en el escondite de los Kingfishers.<span>Imagen: KhrazeGaming · <a href="https://www.youtube.com/watch?v=LHDZV2JouEY&amp;t=166s" target="_blank" rel="noopener nofollow">ver el video (2:46)</a></span></figcaption></figure><figure class="figura"><img src="/img/armas-unicas-gta-6/carro-do-donnie.webp" alt="El auto de Donnie en el bosque: abre el maletero antes de destruirlo." width="1200" height="675" loading="lazy" decoding="async"><figcaption>El auto de Donnie en el bosque: abre el maletero antes de destruirlo.<span>Imagen: DPJ · <a href="https://www.youtube.com/watch?v=PiywNTMtbKE&amp;t=110s" target="_blank" rel="noopener nofollow">ver el video (1:50)</a></span></figcaption></figure><figure class="video"><div class="video__moldura"><button class="video__botao" type="button" data-video="LHDZV2JouEY" data-inicio="23" aria-label="Reproducir el video de KhrazeGaming desde 0:23"><span class="video__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"></path></svg></span><b>Ver en el minuto 0:23</b><small>Canal KhrazeGaming</small></button></div><figcaption>&quot;How To Get Legendary WEAPONS &amp; Make Money Early in GTA 6!&quot;, de KhrazeGaming. El video pertenece a su creador y se reproduce directo desde YouTube.</figcaption></figure><script>
+  document.querySelectorAll('.video__botao').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&start=' + (b.dataset.inicio || 0);
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = b.getAttribute('aria-label');
+      b.replaceWith(f);
+    });
+  });
+</script><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Preguntas rápidas</h2><details><summary>¿Qué son las armas únicas en GTA 6?</summary><p>Variantes especiales de armas con diseños y accesorios propios, escondidas por el mapa, entregadas en misiones o vendidas en armerías. No se pueden modificar. BennyCentral cuenta 130, mientras que WiLLiSGaming habla de cientos.</p></details><details><summary>¿Puedo recuperar un arma única perdida en GTA 6?</summary><p>Sí. Cuando tomas una, el juego dice que si la pierdes, todas tus armas se pueden recuperar en el armario de Ammu-Nation. Los lanzagranadas y lanzacohetes normales que encuentras no cuentan: los pierdes al morir.</p></details><details><summary>¿Cómo consigo el revólver de Donnie en GTA 6?</summary><p>Al final del Capítulo 1, después de la misión Swamp, llevas el auto de Donnie lejos para destruirlo. Abre primero el maletero: el revólver H&amp;L 38 está adentro. Si destruyes el auto, el arma se pierde.</p></details><details><summary>¿Dónde consigo un rifle de francotirador al inicio de GTA 6?</summary><p>El Hunter&#39;s Laird 350 sale de un evento aleatorio cerca de Grassrivers, al oeste de la autopista a Hamlet. El Kingfishers Laird 350 está en el Manatee Motel, justo al sur de Hamlet. También hay un francotirador único en una cabaña del pantano de Pelican Valley y uno normal en lo alto de la torre de radio de Key Lento.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Lee también</h2></div><div class="grade"><a class="cartao" href="/es/guia/rifle-black-eagle-m306-ubicacion-gta-6/"><div class="cartao__img"><img src="/img/rifle-black-eagle-m306-onde-achar-gta-6/pegando-m306.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Ubicación del Black Eagle Import M306 en GTA 6 (rifle con silenciador gratis)</h3><p>El Black Eagle Import M306 TMR está escondido en el almacén al lado de la armería Black Eagle, cerca del Griffin Shooting Range. Aquí están las dos formas de entrar a la sala.</p><div class="cartao__pe"><time datetime="2026-11-22T13:40:00.000Z" data-relativo>22 nov, 10:40 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/como-ganar-dinero-gta-6/"><div class="cartao__img"><img src="/img/oficial/ambrosia.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Dinero</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Cómo ganar dinero rápido en GTA 6: los mejores métodos al inicio y al final</h3><p>Las formas más rápidas de ganar dinero en GTA 6: buceo en naufragios con Kenton (hasta $4,000), Dog Island, los paquetes de Donnie, robar a otros criminales, vender autos robados y el derby de Ambrosia.</p><div class="cartao__pe"><time datetime="2026-11-20T14:09:00.000Z" data-relativo>20 nov, 11:09 BRT</time><span>16 fuentes</span></div></a><a class="cartao" href="/es/guia/truco-pelotas-explosivas-gta-6/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Trucos</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Truco de pelotas explosivas en GTA 6</h3><p>El truco de pelotas explosivas de GTA 6 es Abajo, Arriba, Izquierda, Izquierda, Derecha, Abajo, Abajo, Arriba, Derecha. Las pelotas explotan al impactar. Se desbloquea con 20 golpes explosivos.</p><div class="cartao__pe"><time datetime="2026-11-25T12:39:00.000Z" data-relativo>25 nov, 09:39 BRT</time><span>2 fuentes</span></div></a><a class="cartao" href="/es/guia/estatua-benedict-halifax-gta-6/"><div class="cartao__img"><img src="/img/estatua-benedict-halifax-gta-6/escolha-estatua.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>¿Debes darle la estatua a Benedict Halifax en GTA 6?</h3><p>Dale la estatua a Benedict Halifax. Huye con ella, lo persigues y la recuperas igual, pero rechazarla te hace perder su reloj y puede bloquear las partes 2 y 3 de la misión.</p><div class="cartao__pe"><time datetime="2026-12-03T18:27:00.000Z" data-relativo>3 dic, 15:27 BRT</time><span>5 fuentes</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">Más en Secretos y ubicaciones</h2></div><div class="grade"><a class="cartao" href="/es/guia/pistola-de-lucia-prologo-gta-6/"><div class="cartao__img"><img src="/img/pistola-da-lucia-prologo-gta-6/nipper-no-telhado.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Pistola de Lucia del prólogo en GTA 6: la Low Point Nipper .38 en el techo de Payday Loans</h3><p>La pistola que Lucia tira a un techo tras el robo a Payday Loans en el prólogo sigue ahí. Vuelve a la tienda en Little Cuba con Lucia, sube al techo y toma la Low Point Nipper .38 de una ventilación redonda.</p><div class="cartao__pe"><time datetime="2026-12-04T13:10:00.000Z" data-relativo>4 dic, 10:10 BRT</time><span>4 fuentes</span></div></a><a class="cartao" href="/es/guia/animales-legendarios-gta-6/"><div class="cartao__img"><img src="/img/animais-lendarios-gta-6/pantera-no-binoculo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Los 9 animales legendarios de GTA 6: ubicaciones, pistas y recompensas de Snapmatic</h3><p>Bret Vogel paga mucho por 9 animales únicos de Snapmatic, de $6,400 a $28,250 cada uno. Aquí están la pista, dónde encontrar cada animal, qué arma llevar y cuánto paga. Solo aparecen tras la pista de Bret.</p><div class="cartao__pe"><time datetime="2026-12-04T13:00:00.000Z" data-relativo>4 dic, 10:00 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/truffade-thrax-ubicacion-gta-6/"><div class="cartao__img"><img src="/img/truffade-thrax-onde-achar-gta-6/thrax-andrew-node.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Dónde encontrar el Truffade Thrax en GTA 6, el auto más rápido: ubicaciones y costo de registro</h3><p>El Truffade Thrax es el auto de serie más rápido de GTA 6. Aquí está dónde encontrar el de Andrew Node, el que puedes registrar, además del de Randy y el que puede aparecer por suerte cerca de Boone Speedway.</p><div class="cartao__pe"><time datetime="2026-11-30T23:15:00.000Z" data-relativo>30 nov, 20:15 BRT</time><span>4 fuentes</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>Fuentes</h2><ul class="fontes"><li><b>KhrazeGaming</b><a href="https://www.youtube.com/watch?v=LHDZV2JouEY&amp;t=23s" target="_blank" rel="noopener nofollow">How To Get Legendary WEAPONS &amp; Make Money Early in GTA 6! (minuto 0:23)</a><small>18 de noviembre de 2026</small></li><li><b>DPJ</b><a href="https://www.youtube.com/watch?v=PiywNTMtbKE&amp;t=64s" target="_blank" rel="noopener nofollow">GTA 6 - How to Get DONNIE&#39;S REVOLVER! (Secret Unique Weapon Location) (minuto 1:04)</a><small>18 de noviembre de 2026</small></li><li><b>BennyCentral</b><a href="https://www.youtube.com/watch?v=zzJrBYsV39Y&amp;t=24s" target="_blank" rel="noopener nofollow">GTA 6 - 23 HUGE Tips You NEED to Know on Day 1 (minuto 0:24)</a><small>19 de noviembre de 2026</small></li><li><b>Arekkz Gaming</b><a href="https://www.youtube.com/watch?v=8xUEwCgqFMs&amp;t=22s" target="_blank" rel="noopener nofollow">GTA 6 - The First 10 Things You Should Do! (Free Weapons, Money &amp; Upgrades) (minuto 0:22)</a><small>19 de noviembre de 2026</small></li><li><b>Milo</b><a href="https://www.youtube.com/watch?v=k8aMwoTczx8" target="_blank" rel="noopener nofollow">12 Secrets YOU MISSED in GTA 6! (minuto 0:00)</a><small>19 de noviembre de 2026</small></li><li><b>WiLLiSGaming</b><a href="https://www.youtube.com/watch?v=nOAb73vyEPw&amp;t=23s" target="_blank" rel="noopener nofollow">GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations! (minuto 0:23)</a><small>19 de noviembre de 2026</small></li><li><b>OutlawGarry</b><a href="https://www.youtube.com/watch?v=--Z00PnQy3g&amp;t=111s" target="_blank" rel="noopener nofollow">FREE LEGENDARY SNIPER RIFLE in GTA 6! Secret Weapon! (minuto 1:51)</a><small>19 de noviembre de 2026</small></li><li><b>YOUNG DIRK</b><a href="https://www.youtube.com/watch?v=HYgYjWxjkws&amp;t=173s" target="_blank" rel="noopener nofollow">How To Make $10,000 in 3 Minutes in GTA 6! + Legendary Weapon Location! (minuto 2:53)</a><small>18 de noviembre de 2026</small></li><li><b>Millzaa</b><a href="https://www.youtube.com/watch?v=GDOev2tWm78&amp;t=475s" target="_blank" rel="noopener nofollow">Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns (minuto 7:55)</a><small>19 de noviembre de 2026</small></li><li><b>Rodwenn</b><a href="https://www.youtube.com/watch?v=MFODY60097U&amp;t=254s" target="_blank" rel="noopener nofollow">DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000) (minuto 4:14)</a><small>19 de noviembre de 2026</small></li><li><b>Arekkz Gaming</b><a href="https://www.youtube.com/watch?v=5ap9-onXybw&amp;t=546s" target="_blank" rel="noopener nofollow">GTA 6 - 7 Secret Items, Weapons &amp; Hidden Money You Won&#39;t Want to Miss! (minuto 9:06)</a><small>19 de noviembre de 2026</small></li><li><b>BennyCentral</b><a href="https://www.youtube.com/watch?v=od4yuK67yhk&amp;t=1220s" target="_blank" rel="noopener nofollow">GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons &amp; Fast Money) (minuto 20:20)</a><small>19 de noviembre de 2026</small></li><li><b>RageGamingVideos</b><a href="https://www.youtube.com/watch?v=TCS0gEjVTig&amp;t=96s" target="_blank" rel="noopener nofollow">GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks &amp; More! (minuto 1:36)</a><small>19 de noviembre de 2026</small></li><li><b>Arekkz Gaming</b><a href="https://www.youtube.com/watch?v=NsJ4RIdL0x8&amp;t=64s" target="_blank" rel="noopener nofollow">GTA 6 - 9 Secret &amp; GOLD Weapons You NEED To Get! (All Unique  Locations) (minuto 1:04)</a><small>20 de noviembre de 2026</small></li><li><b>Vexies</b><a href="https://www.youtube.com/watch?v=WH8IfSdpB0w&amp;t=73s" target="_blank" rel="noopener nofollow">15 Secret Weapons NOBODY Told Me About (GTA 6) (minuto 1:13)</a><small>21 de noviembre de 2026</small></li><li><b>RaidAway</b><a href="https://www.youtube.com/watch?v=e2FT03MGNxI&amp;t=572s" target="_blank" rel="noopener nofollow">GTA 6 Easy Money Guide – Hidden Cash &amp; Loot Locations (minuto 9:32)</a><small>20 de noviembre de 2026</small></li><li><b>GosuNoob</b><a href="https://www.youtube.com/watch?v=7XPFqmXu6mk&amp;t=378s" target="_blank" rel="noopener nofollow">GTA 6 La Cascara Motel Key Valuables &amp; Safe Code (minuto 6:18)</a><small>22 de noviembre de 2026</small></li><li><b>ConCon</b><a href="https://www.youtube.com/watch?v=MkQCwZT5vC8&amp;t=135s" target="_blank" rel="noopener nofollow">How to get the Safe Code for Bowling Alley, Brooks Boatworks &amp; La Cascara Motel ► GTA 6 (minuto 2:15)</a><small>21 de noviembre de 2026</small></li><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/" target="_blank" rel="noopener nofollow">GTA 6 Bowling Alley safe code</a><small>21 de noviembre de 2026</small></li></ul></div><div class="caixa"><h2>Estado</h2><p><strong style="color: var(--menta)">Confirmado.</strong> La información aparece en 16 fuentes distintas.</p><ul class="historico"><li><time datetime="2026-11-24T09:55:00.000Z">24 nov, 06:55 BRT</time>El Clunker 556 ahora tiene dos canales (ConCon): está en la oficina de Brooks Boatworks. Agregamos la Scrapper VF5C en el La Cascara Motel (GosuNoob y ConCon).</li><li><time datetime="2026-11-23T23:00:00.000Z">23 nov, 20:00 BRT</time>Dos lugares nuevos sin verificar de TikTok: el rifle de asalto Guardian Brothers al norte de Little Cuba y el rifle legendario en la mansión de Vespucci Island. Detalles en la guía de botín de armas legendarias.</li><li><time datetime="2026-11-22T13:40:00.000Z">22 nov, 10:40 BRT</time>Video de Vexies: tabla por región, escopeta de la casa del león marino, Drug Mule KZ-59, cuchillo de combate, Watson Bay, Stoner K17 y Dirty Drifter, además de una segunda fuente para los barcos naufragados y la ubicación del Cockroach Extreme. También la Gutterland Moreland 850 (PC Gamer) y las armas doradas de Kolt (RaidAway).</li><li><time datetime="2026-11-21T14:33:00.000Z">21 nov, 11:33 BRT</time>Nuevo video de Arekkz Gaming: dónde está el almacén del M306 (tienda Black Eagle cerca del Griffin Shooting Range) y la ruta del montacargas, una segunda fuente para la KZ59 dorada del almacén de pesca, y cuatro lugares nuevos (rifle de la mansión al sur de Grassrivers, escopeta y Nipper .38 de los barcos naufragados, pistola de ráfaga del patio de contenedores de Little Cuba y el Clunker 556 de Port Gellhorn). Quitamos el código de la caja fuerte del almacén de pesca: los dos canales escucharon números distintos y puede cambiar entre partidas.</li><li><time datetime="2026-11-20T14:00:00.000Z">20 nov, 11:00 BRT</time>Agregamos el nombre Kingfishers Laird 350 y la ubicación del Manatee Motel (Millzaa y Rodwenn), la Turnt Nipper .38 del planeador en Bobcat Bight (Arekkz Gaming y BennyCentral), el W-22 en Wetman Bay, segundas fuentes para la cabaña del pantano y el tráiler del Griffin Shooting Range, tres armas de BennyCentral, la escopeta de RageGamingVideos y la nota de que las armas únicas no se pueden modificar. Enlazamos las guías de la armería y de objetos secretos del inicio.</li><li><time datetime="2026-11-19T21:18:00.000Z">19 nov, 18:18 BRT</time>Corregimos la ubicación del deshuesadero (el mapa del video lo muestra al oeste de Vice City, en la SR-120) y nombramos el arma: Conspiracist Type 9.</li><li><time datetime="2026-11-19T20:03:00.000Z">19 nov, 17:03 BRT</time>Ahora confirmado: WiLLiSGaming y YOUNG DIRK también muestran que las armas únicas se quedan contigo. Agregamos el Black Eagle M306, las armas de la cabaña del pantano, el Cockroach Extreme, la SMG del deshuesadero, el Manatee Motel (OutlawGarry) y el ícono amarillo del mapa.</li><li><time datetime="2026-11-19T19:18:00.000Z">19 nov, 16:18 BRT</time>Publicado sin verificar: cada ubicación viene de un canal (KhrazeGaming, DPJ, BennyCentral, Arekkz Gaming y Milo).</li></ul></div><div class="caixa mais-lidas"><h2>Lo más leído de la semana</h2><ol><li><a href="/es/guia/meteorito-ubicacion-vender-gta-6/">Meteorito en GTA 6: dónde encontrarlo y dónde venderlo</a></li><li><a href="/es/guia/sueno-alienigena-gta-6/">Sueño alienígena de GTA 6: cómo conseguir el código del laboratorio secreto</a></li><li><a href="/es/guia/cangrejo-gigante-codigos-gta-6/">Misterio del cangrejo gigante de GTA 6: contraseña, código de la caja fuerte y recompensa</a></li><li><a href="/es/guia/laboratorio-alienigena-codigo-2314-gta-6/">Laboratorio alienígena secreto de GTA 6: ubicación, código del teclado y cómo liberar al alien</a></li><li><a href="/es/guia/casa-ovni-gta-6/">Easter egg de la casa OVNI en GTA 6: dónde está la casa de San Andreas y cómo entrar</a></li><li><a href="/es/guia/lista-de-misiones-gta-6/">Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay</a></li></ol></div></aside></div><dialog class="janela-busca" aria-label="Buscar"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Cerrar la búsqueda">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;es&quot;,&quot;indice&quot;:&quot;/es/search.json&quot;,&quot;termos&quot;:[&quot;trucos&quot;,&quot;dinero infinito&quot;,&quot;casa de Mandy&quot;,&quot;lista de misiones&quot;,&quot;autos de Randy&quot;,&quot;animales legendarios&quot;,&quot;meteorito&quot;,&quot;armas únicas&quot;,&quot;helicóptero&quot;,&quot;ovni&quot;,&quot;estatua&quot;,&quot;capítulo 3&quot;,&quot;DaCity&quot;,&quot;munición infinita&quot;,&quot;chaleco&quot;,&quot;nivel de búsqueda&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;¿Buscas algo específico? ¿O estás perdido?&quot;,&quot;chamada&quot;:&quot;Busca aquí&quot;,&quot;exemplo&quot;:&quot;Arma, auto, caja fuerte, misión...&quot;,&quot;buscar&quot;:&quot;Buscar&quot;,&quot;limpar&quot;:&quot;Borrar&quot;,&quot;mais&quot;:&quot;Lo más buscado&quot;,&quot;maisNota&quot;:&quot;en Google&quot;,&quot;tambem&quot;:&quot;También buscan&quot;,&quot;recentes&quot;:&quot;Tus últimas búsquedas&quot;,&quot;esquecer&quot;:&quot;Borrar&quot;,&quot;perdido&quot;:&quot;¿Estás perdido? Empieza por una sección&quot;,&quot;sugestoes&quot;:&quot;Sugerencias&quot;,&quot;tudo&quot;:&quot;Todo&quot;,&quot;confirmadas&quot;:&quot;Solo confirmadas&quot;,&quot;carregando&quot;:&quot;Buscando...&quot;,&quot;um&quot;:&quot;1 resultado&quot;,&quot;varios&quot;:&quot;{n} resultados&quot;,&quot;parcial&quot;:&quot;Nada con todas las palabras. Estos son los más parecidos:&quot;,&quot;correcao&quot;:&quot;Mostrando resultados para \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.&quot;,&quot;erro&quot;:&quot;La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.&quot;,&quot;melhor&quot;:&quot;Mejor resultado&quot;,&quot;confirmado&quot;:&quot;Confirmado&quot;,&quot;verificacao&quot;:&quot;En verificación&quot;,&quot;verMais&quot;:&quot;Ver más resultados&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">¿Buscas algo específico? ¿O estás perdido? <span class="sol">Busca aquí</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Arma, auto, caja fuerte, misión..." aria-label="¿Buscas algo específico? ¿O estás perdido? Busca aquí" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Borrar" hidden>×</button><button class="pesquisa__botao" type="submit">Buscar</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Tus últimas búsquedas <button type="button" data-esquecer>Borrar</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Lo más buscado <small>en Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="trucos" data-nav><i aria-hidden="true">1</i>trucos</button></li><li><button type="button" data-termo="dinero infinito" data-nav><i aria-hidden="true">2</i>dinero infinito</button></li><li><button type="button" data-termo="casa de Mandy" data-nav><i aria-hidden="true">3</i>casa de Mandy</button></li><li><button type="button" data-termo="lista de misiones" data-nav><i aria-hidden="true">4</i>lista de misiones</button></li><li><button type="button" data-termo="autos de Randy" data-nav><i aria-hidden="true">5</i>autos de Randy</button></li><li><button type="button" data-termo="animales legendarios" data-nav><i aria-hidden="true">6</i>animales legendarios</button></li><li><button type="button" data-termo="meteorito" data-nav><i aria-hidden="true">7</i>meteorito</button></li><li><button type="button" data-termo="armas únicas" data-nav><i aria-hidden="true">8</i>armas únicas</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">También buscan</p><div class="pesquisa__chips"><button type="button" data-termo="helicóptero" data-nav>helicóptero</button><button type="button" data-termo="ovni" data-nav>ovni</button><button type="button" data-termo="estatua" data-nav>estatua</button><button type="button" data-termo="capítulo 3" data-nav>capítulo 3</button><button type="button" data-termo="DaCity" data-nav>DaCity</button><button type="button" data-termo="munición infinita" data-nav>munición infinita</button><button type="button" data-termo="chaleco" data-nav>chaleco</button><button type="button" data-termo="nivel de búsqueda" data-nav>nivel de búsqueda</button></div></div><nav class="pesquisa__bloco" aria-label="¿Estás perdido? Empieza por una sección"><p class="pesquisa__rotulo">¿Estás perdido? Empieza por una sección</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/es/trucos/" data-nav>Trucos</a><a href="/es/easter-eggs/" data-nav>Easter eggs</a><a href="/es/secretos-y-ubicaciones/" data-nav>Secretos y ubicaciones</a><a href="/es/dinero/" data-nav>Dinero</a><a href="/es/consejos/" data-nav>Consejos</a><a href="/es/guias/" data-nav>Guías</a><a href="/es/novedades/" data-nav>Novedades</a></div></nav></div><div data-achados hidden><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Sugerencias"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Ver más resultados</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.CWvNG-sb.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Sitio independiente de fans. Cada guía muestra de dónde salió y si más de una fuente ya la confirmó.</p><p>Sin relación con Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus dueños.</p></div><div><h2>Secciones</h2><ul><li><a href="/es/trucos/">Trucos</a></li><li><a href="/es/easter-eggs/">Easter eggs</a></li><li><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a></li><li><a href="/es/dinero/">Dinero</a></li><li><a href="/es/consejos/">Consejos</a></li><li><a href="/es/guias/">Guías</a></li><li><a href="/es/novedades/">Novedades</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Síguenos en X</a></li></ul></div><div><h2>El sitio</h2><ul><li><a href="/es/como-verificamos/">Cómo verificamos</a></li><li><a href="/es/acerca-de/">Acerca de</a></li><li><a href="/es/contacto/">Contacto</a></li><li><a href="/es/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/dica/armas-unicas-onde-achar-gta-6/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/tip/gta-6-unique-weapons-locations/" hreflang="en" lang="en">English</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Texto propio; los videos insertados pertenecen a sus creadores.</div></div></footer><script>(function(){const lingua = "es";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table tbody tr`)],o=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),s=document.createElement(`div`);s.className=`checklist`,s.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let c=s.querySelector(`.checklist__txt`),l=s.querySelector(`i`),u=()=>{let e=a.filter(e=>e.classList.contains(`feito`)).length;c.textContent=n?`Your progress: ${e} of ${a.length} (saved on this device)`:r?`Tu progreso: ${e} de ${a.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${a.length} (fica salvo neste aparelho)`,l.style.width=`${a.length?e/a.length*100:0}%`},d=()=>{i=a.filter(e=>e.classList.contains(`feito`)).map(o);try{localStorage.setItem(t,JSON.stringify(i))}catch{}u()};a.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(o(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),d()}),t.prepend(a)}),a.length&&(e.prepend(s),s.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),a.forEach(e=>e.classList.remove(`feito`)),d()}),u())}</script>

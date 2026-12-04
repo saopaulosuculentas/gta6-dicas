@@ -1,0 +1,695 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lista de misiones de GTA 6: todos los capítulos y misiones</title><meta name="description" content="La historia de GTA 6 tiene 91 misiones en 5 capítulos, según PC Gamer. Aquí está cada misión en orden, con una nota corta y sin spoilers sobre cada una."><link rel="canonical" href="https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay"><meta property="og:description" content="La historia de GTA 6 tiene 91 misiones en 5 capítulos, según PC Gamer. Aquí está cada misión en orden, con una nota corta y sin spoilers sobre cada una."><meta property="og:url" content="https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/"><meta property="og:locale" content="es_LA"><meta property="og:image" content="https://macetesgta6.com.br/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay"><meta name="twitter:description" content="La historia de GTA 6 tiene 91 misiones en 5 capítulos, según PC Gamer. Aquí está cada misión en orden, con una nota corta y sin spoilers sobre cada una."><meta name="twitter:image" content="https://macetesgta6.com.br/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/lista-de-missoes-gta-6/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/tip/gta-6-mission-list/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/tip/gta-6-mission-list/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (Español)" href="/es/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuántas misiones tiene GTA 6?","acceptedAnswer":{"@type":"Answer","text":"91 misiones de historia, según la lista de PC Gamer, repartidas en 5 capítulos."}},{"@type":"Question","name":"¿Cuántos capítulos tiene GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Cinco: Just Like Paradise, Paradise Lost, T**s Ass Drug Money, Vice City, Baby y Top of the World, Ma."}},{"@type":"Question","name":"¿Cuál es el capítulo más largo de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"El capítulo 3, con 26 misiones. El capítulo 5 es el más corto, con 7, y termina con la misión final."}},{"@type":"Question","name":"¿Cuál es la primera misión de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Prologue, que empieza con Lucia en prisión. Jason aparece en la segunda, Gone Fishing."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay","description":"La historia de GTA 6 tiene 91 misiones en 5 capítulos, según PC Gamer. Aquí está cada misión en orden, con una nota corta y sin spoilers sobre cada una.","datePublished":"2026-11-19T19:11:00.000Z","dateModified":"2026-11-20T13:55:00.000Z","inLanguage":"es","mainEntityOfPage":"https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/","image":"https://macetesgta6.com.br/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://macetesgta6.com.br/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://macetesgta6.com.br/es/guias/"},{"@type":"ListItem","position":3,"name":"Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay","item":"https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/"}]}</script><link rel="stylesheet" href="/_astro/Base.d3MWA34l.css"><style>.calc[data-astro-cid-olwsh67u]{border:1px solid var(--linha);border-top:4px solid var(--menta);border-radius:var(--raio);background:var(--placa);margin:1.4rem 0 1.8rem;padding:1.1rem 1.1rem 1rem}.calc__tit[data-astro-cid-olwsh67u]{font-family:var(--f-titulo);letter-spacing:.02em;margin:0 0 .3rem;font-size:1.6rem}.calc__sub[data-astro-cid-olwsh67u]{color:var(--nevoa);margin:0 0 1rem;font-size:.95rem}.calc__obj[data-astro-cid-olwsh67u]{flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-bottom:.7rem;display:flex}.calc__obj[data-astro-cid-olwsh67u] span[data-astro-cid-olwsh67u]{min-width:11rem;font-weight:600}.calc[data-astro-cid-olwsh67u] select[data-astro-cid-olwsh67u],.calc[data-astro-cid-olwsh67u] input[data-astro-cid-olwsh67u][type=number]{background:var(--tinta);color:var(--papel);border:1px solid var(--linha);font:inherit;border-radius:8px;padding:.45rem .6rem}.calc[data-astro-cid-olwsh67u] select[data-astro-cid-olwsh67u]{max-width:100%}.calc__lista[data-astro-cid-olwsh67u]{gap:.35rem;margin:1rem 0;display:grid}.calc__item[data-astro-cid-olwsh67u]{background:var(--asfalto);border-radius:8px;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:.3rem .8rem;padding:.45rem .6rem;display:grid}.calc__item[data-astro-cid-olwsh67u] a[data-astro-cid-olwsh67u]{color:var(--papel)}.calc__faixa[data-astro-cid-olwsh67u]{color:var(--ambar);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.9rem}.calc__qtd[data-astro-cid-olwsh67u]{align-items:center;gap:.25rem;display:inline-flex}.calc__qtd[data-astro-cid-olwsh67u] input[data-astro-cid-olwsh67u]{text-align:center;width:3.6rem}.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]{border:1px solid var(--linha);background:var(--placa-2);width:2rem;height:2rem;color:var(--papel);cursor:pointer;border-radius:8px;font-size:1.1rem}.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]:hover,.calc__qtd[data-astro-cid-olwsh67u] button[data-astro-cid-olwsh67u]:focus-visible{border-color:var(--menta)}.calc__res[data-astro-cid-olwsh67u]{background:var(--tinta);border-radius:10px;gap:.45rem;padding:.8rem .9rem;display:grid}.calc__res[data-astro-cid-olwsh67u]>div[data-astro-cid-olwsh67u]{flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem;display:flex}.calc__res[data-astro-cid-olwsh67u] strong[data-astro-cid-olwsh67u]{color:var(--menta);font-variant-numeric:tabular-nums;font-size:1.15rem}.calc__barra[data-astro-cid-olwsh67u]{background:var(--linha);border-radius:99px;height:8px;overflow:hidden}.calc__barra[data-astro-cid-olwsh67u] i[data-astro-cid-olwsh67u]{background:var(--por-do-sol);width:0;height:100%;transition:width .25s;display:block}.calc__precisa[data-astro-cid-olwsh67u]{color:var(--nevoa);margin:.2rem 0 0;padding-left:1.1rem;font-size:.92rem}.calc__precisa[data-astro-cid-olwsh67u] b[data-astro-cid-olwsh67u]{color:var(--papel)}.calc__zerar[data-astro-cid-olwsh67u]{border:1px solid var(--linha);color:var(--nevoa);cursor:pointer;background:0 0;border-radius:8px;margin-top:.7rem;padding:.35rem .8rem}@media (width<=640px){.calc__item[data-astro-cid-olwsh67u]{grid-template-columns:minmax(0,1fr) auto}.calc__faixa[data-astro-cid-olwsh67u]{white-space:normal;font-size:.82rem}.calc__item[data-astro-cid-olwsh67u] a[data-astro-cid-olwsh67u]{grid-column:1/-1}.calc__obj[data-astro-cid-olwsh67u] span[data-astro-cid-olwsh67u]{width:100%;min-width:0}}
+</style></head><body><header class="topo"><div class="miolo"><a class="marca" href="/es/" aria-label="Macetes GTA 6, página de inicio"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Secciones"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Buscar</button><a href="/es/trucos/">Trucos</a><a href="/es/easter-eggs/">Easter eggs</a><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a><a href="/es/dinero/">Dinero</a><a href="/es/consejos/">Consejos</a><a href="/es/guias/">Guías</a><a href="/es/novedades/">Novedades</a><a class="menu__salvas" href="/es/guardados/" data-menu-salvas hidden aria-label="Guías guardadas">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/dica/lista-de-missoes-gta-6/" hreflang="pt-BR" lang="pt-BR" aria-label="Idioma: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/en/tip/gta-6-mission-list/" hreflang="en" lang="en" aria-label="Idioma: English" title="English"><b>EN</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Última revisión: <strong>4 dic, 10:13 BRT</strong></span><span><strong>41</strong> guías publicadas</span><span><strong>38</strong> confirmadas</span><span><strong>396</strong> videos y directos revisados</span></div></div></header><div class="miolo"></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="Estás en"><a href="/es/">Inicio</a> <span>/</span> <a href="/es/guias/">Guías</a></nav><h1>Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay</h1><p class="dica__resumo">La historia de GTA 6 tiene 91 misiones en 5 capítulos, según PC Gamer. Aquí está cada misión en orden, con una nota corta y sin spoilers sobre cada una.</p><div class="dica__meta"><span class="selo selo--em-verificacao">En verificación · 2 fuentes</span><span>Actualizado el <time datetime="2026-11-20T13:55:00.000Z">20 nov, 10:55 BRT</time></span><span>PS5 y Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/" data-titulo="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay" data-texto="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay" data-lang="es"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F&amp;text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`),p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp" alt="La reunión de planeación antes del golpe al banco en The Cartel Heist, una misión del capítulo 3." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>La reunión de planeación antes del golpe al banco en The Cartel Heist, una misión del capítulo 3.<span>Imagen: Shirrako · <a href="https://www.youtube.com/watch?v=u3uluMK_iuM&amp;t=90s" target="_blank" rel="noopener nofollow">ver el video (1:30)</a></span></figcaption></figure><article class="texto" data-checklist="es:lista-de-misiones-gta-6"><p>La historia principal de GTA 6 tiene <strong>91 misiones</strong> repartidas en <strong>5 capítulos</strong>, según la lista que armó PC Gamer. El capítulo 3 es el más grande, con 26 misiones, mientras que el capítulo 5 tiene solo 7 y cierra el juego.</p>
+<p>PC Gamer dejó <strong>3 nombres de misiones</strong> fuera de la lista para evitar spoilers: una del capítulo 1, la última del capítulo 4 y el final. Las notas de abajo tampoco revelan nada importante.</p>
+<h2 id="misiones-por-capítulo">Misiones por capítulo</h2>
+<table>
+<thead>
+<tr>
+<th>Capítulo</th>
+<th>Nombre</th>
+<th>Misiones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Just Like Paradise</td>
+<td>22</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Paradise Lost</td>
+<td>11</td>
+</tr>
+<tr>
+<td>3</td>
+<td>T**s Ass Drug Money</td>
+<td>26</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Vice City, Baby</td>
+<td>25</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Top of the World, Ma</td>
+<td>7</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>91</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Aquí solo cuentan las misiones de historia. Las misiones de extraños, las actividades secundarias y los eventos aleatorios del mapa no forman parte de esta lista.</p>
+<h2 id="capítulo-1-just-like-paradise-22-misiones">Capítulo 1: Just Like Paradise (22 misiones)</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Qué pasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Prologue</td>
+<td>Lucia se sienta con su consejera en la prisión.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gone Fishing</td>
+<td>Jason y Donnie hacen un trabajo de contrabando.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Gear Up</td>
+<td>Jason consigue un arma larga.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Just A Scratch</td>
+<td>Jason manda a arreglar su Ganado.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Lab Fees</td>
+<td>Jason va a cobrar la renta.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Unwanted Attention</td>
+<td>Cal y Jason manejan hasta Hamlet.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Pipework</td>
+<td>Jason se encarga de una reparación.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Hey Arnold!</td>
+<td>Brian, Jason y Cal persiguen a un intermediario.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Island Dreams</td>
+<td>Jason sale a bucear.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Feng Shui</td>
+<td>Jason y Cal mueven unos muebles.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Coming Home</td>
+<td>Lucia llega.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Buck Me</td>
+<td>Jason y Lucia visitan un banco.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Clean Up After Donnie</td>
+<td>Jason va por un paquete.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Down to Earth</td>
+<td>Jason y Lucia pasan una carga de contrabando.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Clear Skies</td>
+<td>Jason y Donnie les caen a unos motociclistas.</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Day Release</td>
+<td>Mattia, Jason y Lucia salen de noche.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Swamped</td>
+<td>Jason, Brian y Lorrie conocen a los Kingfishers.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>(nombre oculto)</td>
+<td>PC Gamer lo ocultó por spoilers.</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Recalibration</td>
+<td>Jason y Lucia pasan tiempo con Cal.</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Tourist Trap</td>
+<td>Jason y Lucia se encargan de una recogida.</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Home Sweet Home</td>
+<td>Lucia regresa.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Discharge Time</td>
+<td>Lucia va a ver cómo está Jason.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capítulo-2-paradise-lost-11-misiones">Capítulo 2: Paradise Lost (11 misiones)</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Qué pasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>What’s in the Bag?</td>
+<td>Llegada a Port Gellhorn.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ambulance Chaser</td>
+<td>Lucia se deshace de una ambulancia.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Just Moved In</td>
+<td>Lucia va de compras.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Girls’ Trip</td>
+<td>Lucia hace una nueva amiga.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Moses</td>
+<td>Lucia consigue una ganzúa para autos (slim jim).</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Daily Driver</td>
+<td>Lucia roba un auto.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Slam Dunk</td>
+<td>Dunk y Lucia trabajan juntos.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Breakfast Run</td>
+<td>Jason y Lucia salen por waffles.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Coffee Break</td>
+<td>Jason y Lucia hacen planes.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Afternoon Delight</td>
+<td>Jason y Lucia visitan un club nocturno.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Checking Out</td>
+<td>Jason y Lucia se preparan para lo que sigue.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capítulo-3-ts-ass-drug-money-26-misiones">Capítulo 3: T**s Ass Drug Money (26 misiones)</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Qué pasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Welcome to Vice City</td>
+<td>Jason y Lucia conocen a Dre’Quan.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Dealer’s Choice</td>
+<td>Jason cierra un trato de droga.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Meet the Heders</td>
+<td>Jason y Lucia tienen una cita doble.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Dubious Provenance</td>
+<td>Una visita a una tienda de antigüedades.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Mami Knows Best</td>
+<td>Lucia conoce a un pariente.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>South Leonida Real Estate</td>
+<td>Lucia choca con M7.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Tyrone</td>
+<td>Jason le pide trabajo a Tyrone.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Here, Kitty Kitty</td>
+<td>Jason busca a Charles.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Car Services</td>
+<td>Lucia roba otro auto.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Top Billing</td>
+<td>Jason, Lucia y Dre’Quan van a un concierto.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Boobie Time</td>
+<td>Jason trabaja como chofer de Boobie.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>First Impressions</td>
+<td>Jason y Lucia conocen a Raul.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Caught Slipping</td>
+<td>Jason y Lucia detienen un robo.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Crosstown Traffic</td>
+<td>Lucia sigue a un pandillero.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Credit Check</td>
+<td>Raul lleva a Jason y Lucia a su base.</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Steal the Zorruso for Randy</td>
+<td>Jason y Lucia se llevan un auto de lujo.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Sinfrontera National Bank</td>
+<td>Jason y Lucia preparan un golpe.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Security Expert</td>
+<td>Jason y Lucia conocen a Nicole.</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Ride or Die</td>
+<td>Jason respalda a Dre’Quan.</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Company Property</td>
+<td>Jason y Lucia ayudan a mover un cargamento de armas.</td>
+</tr>
+<tr>
+<td>21</td>
+<td>The Missing Link</td>
+<td>Lucia va a una pelea de gallos.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Safe Word</td>
+<td>Lucia aprende una habilidad nueva.</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Cooties</td>
+<td>Lucia graba un video musical.</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Bricked Up</td>
+<td>Jason y Lucia hacen un trabajo para Boobie.</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Hidden Charges</td>
+<td>Jason y Lucia se encargan de la preparación.</td>
+</tr>
+<tr>
+<td>26</td>
+<td>The Cartel Heist</td>
+<td>Jason y Lucia asaltan un banco.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capítulo-4-vice-city-baby-25-misiones">Capítulo 4: Vice City, Baby (25 misiones)</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Qué pasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ocean Beach</td>
+<td>Jason y Lucia arrancan su propia operación.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Another Life</td>
+<td>Lucia recuerda su pasado.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Company Cars</td>
+<td>Jason y Lucia consiguen autos nuevos.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Lawyer Up</td>
+<td>Jason y Lucia conocen a un abogado.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Party Hard</td>
+<td>Jason y Lucia cuidan a una celebridad.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Heavy Lifting</td>
+<td>Jason y Lucia hacen una entrega.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Photo/Shoot</td>
+<td>Jason, Lucia y Dre’Quan hacen una sesión de fotos.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Making Gainz</td>
+<td>Lucia conoce mejor a alguien.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Watch It</td>
+<td>Jason y Dre’Quan conocen al dueño de un club.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Cash Injections</td>
+<td>Lucia ayuda a un socio.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Amateur Hour</td>
+<td>Lucia respalda a Cisco en un enfrentamiento con un director.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Dirty Work</td>
+<td>Lucia y Jason abren nuevas puertas.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Too Much Baggage</td>
+<td>Jason trabaja como maletero en el aeropuerto.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Adventures in Babysitting</td>
+<td>Jason hace de seguridad en un club nocturno.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Fresh Evidence</td>
+<td>Jason y Dre’Quan roban material para chantaje.</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Power Play</td>
+<td>Jason junta información.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Child’s Play</td>
+<td>Jason y Lucia ayudan a un conocido.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Headliners</td>
+<td>The Dimez dan un show en VYB.</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Close Surveillance</td>
+<td>Jason vuela un dron espía.</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Delivery Method</td>
+<td>Jason se infiltra.</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Team Building</td>
+<td>Lucia demuestra lo que puede hacer.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Fully Catered</td>
+<td>Jason y Lucia roban un vehículo.</td>
+</tr>
+<tr>
+<td>23</td>
+<td>VCIA Takedown</td>
+<td>Arranca el gran golpe.</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Sunset</td>
+<td>Jason y Lucia buscan respuestas.</td>
+</tr>
+<tr>
+<td>25</td>
+<td>(nombre oculto)</td>
+<td>PC Gamer lo ocultó por spoilers.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capítulo-5-top-of-the-world-ma-7-misiones">Capítulo 5: Top of the World, Ma (7 misiones)</h2>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Qué pasa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bird in the Hand</td>
+<td>Jason y Lucia dan una vuelta.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Taking Liberties</td>
+<td>Se arma un nuevo plan.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>VC Baby</td>
+<td>Alguien pide ayuda.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Doggie Bag</td>
+<td>Una búsqueda de contrabando.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Operation Savage Glory</td>
+<td>Se recupera un cargamento.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Protective Custody</td>
+<td>La pareja se une.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>(nombre oculto)</td>
+<td>El final.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Aviso de spoiler:</strong> según PC Gamer, <strong>Taking Liberties</strong>, la segunda misión del capítulo 5, tiene un cameo de <strong>Niko Bellic</strong>, de GTA 4. No vamos a decir qué pasa.</p>
+<h2 id="misiones-con-decisión">Misiones con decisión</h2>
+<p>Algunas misiones se detienen a la mitad y te piden decidir algo. Hasta ahora las guías han cubierto tres, y en cada una la misión termina en el mismo lugar elijas lo que elijas.</p>
+<table>
+<thead>
+<tr>
+<th>Capítulo</th>
+<th>Misión</th>
+<th>La decisión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hey Arnold! (N.º 8)</td>
+<td>Matar o perdonar a Arnold al final de la persecución. GamesRadar+ dice que cuenta para tu perfil criminal y que la siguiente escena es idéntica.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>El robo de Delights</td>
+<td>Frankie pregunta si Jason sabe bailar, y tienes unos dos segundos para responder. PC Gamer dice que el robo pasa de todas formas.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dubious Provenance (N.º 4)</td>
+<td>Darle la estatua a Benedict Halifax o quedártela. PC Gamer dice que negarte solo retrasa las cosas, porque igual terminas manejando de vuelta a Capri para dársela. Mira <a href="../estatua-benedict-halifax-gta-6/">la estatua de Benedict Halifax</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>Sobre el trabajo de Delights: PC Gamer lo ubica en el capítulo 2, en Port Gellhorn, pero no dice el nombre de la misión. Según la lista, lo más probable es que sea la N.º 10, <strong>Afternoon Delight</strong>, la única misión del capítulo 2 en la que Jason y Lucia visitan un club nocturno.</p>
+<h2 id="cómo-encontrar-la-siguiente-misión">Cómo encontrar la siguiente misión</h2>
+<p>Si la siguiente misión no aparece enseguida, abre el índice del juego y revisa la pestaña de misiones.</p>
+<p>Varias de estas misiones también dan un trofeo al terminarlas, como Gone Fishing, Breakfast Run y The Cartel Heist.</p>
+</article><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/es/guia/lista-de-misiones-gta-6/" data-titulo="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay" data-texto="Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay" data-lang="es"><p class="partilha__chamada">¿Te sirvió? Pásaselo a quien esté jugando:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F&amp;text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Lista%20de%20misiones%20de%20GTA%206%3A%20todos%20los%20cap%C3%ADtulos%20y%20cu%C3%A1ntas%20misiones%20hay&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Flista-de-misiones-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Preguntas rápidas</h2><details><summary>¿Cuántas misiones tiene GTA 6?</summary><p>91 misiones de historia, según la lista de PC Gamer, repartidas en 5 capítulos.</p></details><details><summary>¿Cuántos capítulos tiene GTA 6?</summary><p>Cinco: Just Like Paradise, Paradise Lost, T**s Ass Drug Money, Vice City, Baby y Top of the World, Ma.</p></details><details><summary>¿Cuál es el capítulo más largo de GTA 6?</summary><p>El capítulo 3, con 26 misiones. El capítulo 5 es el más corto, con 7, y termina con la misión final.</p></details><details><summary>¿Cuál es la primera misión de GTA 6?</summary><p>Prologue, que empieza con Lucia en prisión. Jason aparece en la segunda, Gone Fishing.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Lee también</h2></div><div class="grade"><a class="cartao" href="/es/guia/autos-raros-lista-de-randy-gta-6/"><div class="cartao__img"><img src="/img/carros-raros-gta-6/garagem-eclipse.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy</h3><p>Dónde encontrar los 10 autos raros de la lista de Randy en GTA 6: Banshee, Tempesta, Infernus, Vacca, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros y Growler, con horarios y cómo robar cada uno.</p><div class="cartao__pe"><time datetime="2026-11-23T23:20:00.000Z" data-relativo>23 nov, 20:20 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/entregas-de-moses-gta-6/"><div class="cartao__img"><img src="/img/entregas-do-moses-gta-6/waink-montagne-xl.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Dinero</span><span class="selo selo--em-verificacao">En verificación</span></div><h3>Entregas de Moses en GTA 6: ubicación de los 7 autos y la recompensa secreta del Sultan</h3><p>En el Capítulo 2, Moses pide 7 autos que nunca aparecen en el mapa. Aquí está dónde encontrar cada uno, cómo venderle sin perder dinero y el auto totalmente personalizado que te da al final.</p><div class="cartao__pe"><time datetime="2026-11-25T12:27:00.000Z" data-relativo>25 nov, 09:27 BRT</time><span>2 fuentes</span></div></a><a class="cartao" href="/es/guia/easter-egg-torre-de-radio-gta-6/"><div class="cartao__img"><img src="/img/ovo-de-pascoa-torre-de-radio-gta-6/subida-torre.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Easter eggs</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Easter egg de la torre de radio en GTA 6: dónde está el huevo y qué pasa si lo lanzas</h3><p>En lo alto de la torre de radio más alta de GTA 6 hay un nido con un huevo de Pascua de verdad. La subida dura unos seis minutos, y lanzar el huevo desde arriba activa una escena secreta.</p><div class="cartao__pe"><time datetime="2026-11-20T14:01:00.000Z" data-relativo>20 nov, 11:01 BRT</time><span>6 fuentes</span></div></a><a class="cartao" href="/es/guia/rifle-black-eagle-m306-ubicacion-gta-6/"><div class="cartao__img"><img src="/img/rifle-black-eagle-m306-onde-achar-gta-6/pegando-m306.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secretos y ubicaciones</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Ubicación del Black Eagle Import M306 en GTA 6 (rifle con silenciador gratis)</h3><p>El Black Eagle Import M306 TMR está escondido en el almacén al lado de la armería Black Eagle, cerca del Griffin Shooting Range. Aquí están las dos formas de entrar a la sala.</p><div class="cartao__pe"><time datetime="2026-11-22T13:40:00.000Z" data-relativo>22 nov, 10:40 BRT</time><span>3 fuentes</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">Más en Guías</h2></div><div class="grade"><a class="cartao" href="/es/guia/estatua-benedict-halifax-gta-6/"><div class="cartao__img"><img src="/img/estatua-benedict-halifax-gta-6/escolha-estatua.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>¿Debes darle la estatua a Benedict Halifax en GTA 6?</h3><p>Dale la estatua a Benedict Halifax. Huye con ella, lo persigues y la recuperas igual, pero rechazarla te hace perder su reloj y puede bloquear las partes 2 y 3 de la misión.</p><div class="cartao__pe"><time datetime="2026-12-03T18:27:00.000Z" data-relativo>3 dic, 15:27 BRT</time><span>5 fuentes</span></div></a><a class="cartao" href="/es/guia/como-usar-trucos-gta-6/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Cómo usar trucos en GTA 6 en PS5 y Xbox (y por qué no funcionan)</h3><p>Los trucos de GTA 6 solo funcionan después de terminar la historia. Cada uno se desbloquea con un reto y lo escribes en el teléfono del juego mientras mantienes L1 y R1 (LB y RB en Xbox).</p><div class="cartao__pe"><time datetime="2026-11-25T12:39:00.000Z" data-relativo>25 nov, 09:39 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/trucos-gta-6-lista-completa/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Todos los trucos de GTA 6: lista completa de 61 códigos y cómo desbloquear cada uno</h3><p>GTA 6 tiene 61 trucos para PS5 y Xbox: dinero, munición, chaleco, nivel de búsqueda, clima, vehículos y filtros. Aquí está cada secuencia conocida y el reto que la desbloquea.</p><div class="cartao__pe"><time datetime="2026-11-25T12:39:00.000Z" data-relativo>25 nov, 09:39 BRT</time><span>4 fuentes</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>Fuentes</h2><ul class="fontes"><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/" target="_blank" rel="noopener nofollow">Abrir la fuente</a><small>18 de noviembre de 2026</small></li><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/" target="_blank" rel="noopener nofollow">In the GTA 6 Delights robbery mission, help or don&#39;t help Frankie and Mario?</a><small>19 de noviembre de 2026</small></li><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/" target="_blank" rel="noopener nofollow">Should you give the statue to Benedict Halifax in GTA 6?</a><small>19 de noviembre de 2026</small></li><li><b>GamesRadar+</b><a href="https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/" target="_blank" rel="noopener nofollow">Should you spare Arnold in GTA 6?</a><small>19 de noviembre de 2026</small></li><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/" target="_blank" rel="noopener nofollow">Is Niko Bellic in GTA 6?</a><small>20 de noviembre de 2026</small></li></ul></div><div class="caixa"><h2>Estado</h2><p><strong style="color: var(--ambar)">En verificación.</strong> Por ahora solo una fuente lo mostró. Si otra lo confirma, el sello cambia; si resulta falso, la guía se retira.</p><ul class="historico"><li><time datetime="2026-11-20T13:55:00.000Z">20 nov, 10:55 BRT</time>Se agregó una nota con aviso de spoiler: Niko Bellic aparece en Taking Liberties, la segunda misión del capítulo 5, según PC Gamer. Se enlazó la página de Niko.</li><li><time datetime="2026-11-20T13:48:00.000Z">20 nov, 10:48 BRT</time>Nueva sección de misiones con decisión: Hey Arnold! (GamesRadar+), el robo de Delights, muy probablemente Afternoon Delight (PC Gamer), y Dubious Provenance con Benedict Halifax (PC Gamer), cada una enlazada a su guía. Sigue sin verificar: la lista completa solo viene de PC Gamer.</li><li><time datetime="2026-11-19T19:11:00.000Z">19 nov, 16:11 BRT</time>Publicado sin verificar: lista de capítulos y misiones de PC Gamer, con 3 nombres que el sitio ocultó para evitar spoilers.</li></ul></div><div class="caixa mais-lidas"><h2>Lo más leído de la semana</h2><ol><li><a href="/es/guia/meteorito-ubicacion-vender-gta-6/">Meteorito en GTA 6: dónde encontrarlo y dónde venderlo</a></li><li><a href="/es/guia/sueno-alienigena-gta-6/">Sueño alienígena de GTA 6: cómo conseguir el código del laboratorio secreto</a></li><li><a href="/es/guia/cangrejo-gigante-codigos-gta-6/">Misterio del cangrejo gigante de GTA 6: contraseña, código de la caja fuerte y recompensa</a></li><li><a href="/es/guia/laboratorio-alienigena-codigo-2314-gta-6/">Laboratorio alienígena secreto de GTA 6: ubicación, código del teclado y cómo liberar al alien</a></li><li><a href="/es/guia/casa-ovni-gta-6/">Easter egg de la casa OVNI en GTA 6: dónde está la casa de San Andreas y cómo entrar</a></li><li><a href="/es/guia/estatua-benedict-halifax-gta-6/">¿Debes darle la estatua a Benedict Halifax en GTA 6?</a></li></ol></div></aside></div><dialog class="janela-busca" aria-label="Buscar"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Cerrar la búsqueda">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;es&quot;,&quot;indice&quot;:&quot;/es/search.json&quot;,&quot;termos&quot;:[&quot;trucos&quot;,&quot;dinero infinito&quot;,&quot;casa de Mandy&quot;,&quot;lista de misiones&quot;,&quot;autos de Randy&quot;,&quot;animales legendarios&quot;,&quot;meteorito&quot;,&quot;armas únicas&quot;,&quot;helicóptero&quot;,&quot;ovni&quot;,&quot;estatua&quot;,&quot;capítulo 3&quot;,&quot;DaCity&quot;,&quot;munición infinita&quot;,&quot;chaleco&quot;,&quot;nivel de búsqueda&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;¿Buscas algo específico? ¿O estás perdido?&quot;,&quot;chamada&quot;:&quot;Busca aquí&quot;,&quot;exemplo&quot;:&quot;Arma, auto, caja fuerte, misión...&quot;,&quot;buscar&quot;:&quot;Buscar&quot;,&quot;limpar&quot;:&quot;Borrar&quot;,&quot;mais&quot;:&quot;Lo más buscado&quot;,&quot;maisNota&quot;:&quot;en Google&quot;,&quot;tambem&quot;:&quot;También buscan&quot;,&quot;recentes&quot;:&quot;Tus últimas búsquedas&quot;,&quot;esquecer&quot;:&quot;Borrar&quot;,&quot;perdido&quot;:&quot;¿Estás perdido? Empieza por una sección&quot;,&quot;sugestoes&quot;:&quot;Sugerencias&quot;,&quot;tudo&quot;:&quot;Todo&quot;,&quot;confirmadas&quot;:&quot;Solo confirmadas&quot;,&quot;carregando&quot;:&quot;Buscando...&quot;,&quot;um&quot;:&quot;1 resultado&quot;,&quot;varios&quot;:&quot;{n} resultados&quot;,&quot;parcial&quot;:&quot;Nada con todas las palabras. Estos son los más parecidos:&quot;,&quot;correcao&quot;:&quot;Mostrando resultados para \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.&quot;,&quot;erro&quot;:&quot;La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.&quot;,&quot;melhor&quot;:&quot;Mejor resultado&quot;,&quot;confirmado&quot;:&quot;Confirmado&quot;,&quot;verificacao&quot;:&quot;En verificación&quot;,&quot;verMais&quot;:&quot;Ver más resultados&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">¿Buscas algo específico? ¿O estás perdido? <span class="sol">Busca aquí</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Arma, auto, caja fuerte, misión..." aria-label="¿Buscas algo específico? ¿O estás perdido? Busca aquí" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Borrar" hidden>×</button><button class="pesquisa__botao" type="submit">Buscar</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Tus últimas búsquedas <button type="button" data-esquecer>Borrar</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Lo más buscado <small>en Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="trucos" data-nav><i aria-hidden="true">1</i>trucos</button></li><li><button type="button" data-termo="dinero infinito" data-nav><i aria-hidden="true">2</i>dinero infinito</button></li><li><button type="button" data-termo="casa de Mandy" data-nav><i aria-hidden="true">3</i>casa de Mandy</button></li><li><button type="button" data-termo="lista de misiones" data-nav><i aria-hidden="true">4</i>lista de misiones</button></li><li><button type="button" data-termo="autos de Randy" data-nav><i aria-hidden="true">5</i>autos de Randy</button></li><li><button type="button" data-termo="animales legendarios" data-nav><i aria-hidden="true">6</i>animales legendarios</button></li><li><button type="button" data-termo="meteorito" data-nav><i aria-hidden="true">7</i>meteorito</button></li><li><button type="button" data-termo="armas únicas" data-nav><i aria-hidden="true">8</i>armas únicas</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">También buscan</p><div class="pesquisa__chips"><button type="button" data-termo="helicóptero" data-nav>helicóptero</button><button type="button" data-termo="ovni" data-nav>ovni</button><button type="button" data-termo="estatua" data-nav>estatua</button><button type="button" data-termo="capítulo 3" data-nav>capítulo 3</button><button type="button" data-termo="DaCity" data-nav>DaCity</button><button type="button" data-termo="munición infinita" data-nav>munición infinita</button><button type="button" data-termo="chaleco" data-nav>chaleco</button><button type="button" data-termo="nivel de búsqueda" data-nav>nivel de búsqueda</button></div></div><nav class="pesquisa__bloco" aria-label="¿Estás perdido? Empieza por una sección"><p class="pesquisa__rotulo">¿Estás perdido? Empieza por una sección</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/es/trucos/" data-nav>Trucos</a><a href="/es/easter-eggs/" data-nav>Easter eggs</a><a href="/es/secretos-y-ubicaciones/" data-nav>Secretos y ubicaciones</a><a href="/es/dinero/" data-nav>Dinero</a><a href="/es/consejos/" data-nav>Consejos</a><a href="/es/guias/" data-nav>Guías</a><a href="/es/novedades/" data-nav>Novedades</a></div></nav></div><div data-achados hidden><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Sugerencias"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Ver más resultados</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.CWvNG-sb.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Sitio independiente de fans. Cada guía muestra de dónde salió y si más de una fuente ya la confirmó.</p><p>Sin relación con Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus dueños.</p></div><div><h2>Secciones</h2><ul><li><a href="/es/trucos/">Trucos</a></li><li><a href="/es/easter-eggs/">Easter eggs</a></li><li><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a></li><li><a href="/es/dinero/">Dinero</a></li><li><a href="/es/consejos/">Consejos</a></li><li><a href="/es/guias/">Guías</a></li><li><a href="/es/novedades/">Novedades</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Síguenos en X</a></li></ul></div><div><h2>El sitio</h2><ul><li><a href="/es/como-verificamos/">Cómo verificamos</a></li><li><a href="/es/acerca-de/">Acerca de</a></li><li><a href="/es/contacto/">Contacto</a></li><li><a href="/es/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/dica/lista-de-missoes-gta-6/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/tip/gta-6-mission-list/" hreflang="en" lang="en">English</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Texto propio; los videos insertados pertenecen a sus creadores.</div></div></footer><script>(function(){const lingua = "es";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table tbody tr`)],o=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),s=document.createElement(`div`);s.className=`checklist`,s.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let c=s.querySelector(`.checklist__txt`),l=s.querySelector(`i`),u=()=>{let e=a.filter(e=>e.classList.contains(`feito`)).length;c.textContent=n?`Your progress: ${e} of ${a.length} (saved on this device)`:r?`Tu progreso: ${e} de ${a.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${a.length} (fica salvo neste aparelho)`,l.style.width=`${a.length?e/a.length*100:0}%`},d=()=>{i=a.filter(e=>e.classList.contains(`feito`)).map(o);try{localStorage.setItem(t,JSON.stringify(i))}catch{}u()};a.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(o(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),d()}),t.prepend(a)}),a.length&&(e.prepend(s),s.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),a.forEach(e=>e.classList.remove(`feito`)),d()}),u())}</script>
