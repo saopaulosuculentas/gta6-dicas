@@ -86,7 +86,7 @@ You can hunt **any animal** you find, or take requests from **Bret**, Jason's ol
 
 - Bret's hunting missions open up in **Chapter 2**, in **Lummox County**, and they're **Jason only**.
 - He asks for tougher and tougher animals and pays more each time.
-- There are **legendary animals**, and they're worth more.
+- There are **legendary animals**, and they're worth more. See [all 9 legendary animals](../gta-6-legendary-animals-locations/).
 - A single kill pays **anywhere from hundreds to thousands of dollars**.
 
 For gear, the index sorts Ammu-Nation stores by speciality, and one of them is **Hunting**, per GamesRadar+. Hunting a unique animal for Bret unlocks the **Fair Game** trophy.

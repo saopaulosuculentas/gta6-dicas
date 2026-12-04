@@ -89,7 +89,7 @@ Você pode caçar **qualquer animal** que encontrar, ou fazer as encomendas do *
 
 - As missões de caça do Bret aparecem no **capítulo 2**, em **Lummox County**, e são **só para o Jason**.
 - O Bret pede animais cada vez mais difíceis e paga cada vez mais.
-- O jogo tem **animais lendários**, que valem mais.
+- O jogo tem **animais lendários**, que valem mais. Veja [os 9 animais lendários](../animais-lendarios-gta-6/).
 - Um animal rende **de centenas a milhares de dólares**, conforme a presa.
 
 Para a arma, o índice tem lojas Ammu-Nation com a especialidade **Hunting** (caça), segundo o GamesRadar+. Caçar um animal único para o Bret dá o troféu **Fair Game**.

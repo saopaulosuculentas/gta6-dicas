@@ -19,16 +19,18 @@ fontes:
   - { tipo: youtube, canal: "Optimus", url: "https://www.youtube.com/watch?v=lc_CU1qt1qo", titulo: "Rockstar Just Shut Down A GTA6 PC Port (Leonida)", minuto: "1:14", data: "2026-11-24T18:15:24-03:00" }
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=1sD3O9fe3Gw", titulo: "GTA 6 News - The PC Port Is Playable… and Rockstar Is Coming!", minuto: "3:01", data: "2026-11-24T10:38:22-03:00" }
   - { tipo: youtube, canal: "ApTreX", url: "https://www.youtube.com/watch?v=WyJ5S9xHj50", titulo: "GTA 6 PC PORT IS FINALLY PLAYABLE! (BUT THERE'S A CATCH)", minuto: "2:42", data: "2026-11-25T04:00:10-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
 descoberto_em: "2026-11-24T11:50:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-04T10:05:00-03:00"
 historico:
+  - { data: "2026-12-04T10:05:00-03:00", nota: "Update: Take-Two's December 1 takedown notices mention its own 'commercial release' on PC (PC Gamer). Still no date." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Update: Project Leonida was taken down and its creator quit (GamesRadar+ and Optimus); a private group says it can walk around the map with broken graphics (WiLLiSGaming and ApTreX). Still no playable public build." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Published as news: the executable leak and project status come from GameSpot and GamesRadar+; the stages and fake clips from Code Bear's fact check. No download links or instructions." }
 perguntas:
   - { p: "Can you play GTA 6 on PC yet?", r: "No. As of November 25 there's no playable, public PC version. The most-cited project, Project Leonida, was taken down, and a private group claims it can walk around the map with broken graphics and low frame rates, unverified." }
   - { p: "What did Cyberleek release?", r: "The executable (.exe) for the Xbox build they had already leaked. It was the missing file needed to start the game, and it came out on November 23." }
   - { p: "Is it safe to download GTA 6 for PC?", r: "No. There's no playable version to download, so every GTA 6 PC download is fake or unfinished, and many carry malware. It's also piracy." }
-  - { p: "When is the official GTA 6 PC release?", r: "Rockstar hasn't announced one. According to GameSpot, rumors point to early 2027." }
+  - { p: "When is the official GTA 6 PC release?", r: "There's no date. In its December 1 takedown notices, Take-Two mentioned its own commercial PC release, according to PC Gamer, so a PC version is coming. According to GameSpot, rumors point to early 2027." }
   - { p: "How can you play GTA 6 on PC officially?", r: "Through Remote Play, streaming from your own Xbox Series X|S or PS5 to your PC or phone. You need the console and the game." }
 ---
 
@@ -81,7 +83,7 @@ There's also the legal side: this is **piracy**. According to Code Bear, Take-Tw
 
 ## What about an official PC version?
 
-Rockstar **hasn't announced** one or given a date. According to GameSpot, rumors point to **early 2027**, a short gap by Rockstar standards. GamesRadar+ expects the official version within a year or two, as with GTA 5 and Red Dead Redemption 2.
+**It's coming, but there's no date.** On December 1, Take-Two sent takedown notices to the GitHub projects trying to recompile the leaked build (11 repositories, which hit more than 7,000 copies). According to PC Gamer, the notices say those projects came "prior to Take-Two's commercial release", the first time Take-Two has put in writing that a PC version will exist. There is still no announcement or date. According to GameSpot, rumors point to **early 2027**, a short gap by Rockstar standards. GamesRadar+ expects the official version within a year or two, as with GTA 5 and Red Dead Redemption 2.
 
 ## The official way to play on PC today: Remote Play
 

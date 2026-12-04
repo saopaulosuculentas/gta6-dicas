@@ -18,14 +18,16 @@ fontes:
   - { tipo: youtube, canal: "Digital Foundry", url: "https://www.youtube.com/watch?v=F3lxGD8HX2k", titulo: "Grand Theft Auto 6 - Xbox Series X|S Versions Finally Revealed - DF Tech Review", minuto: "4:47", data: "2026-11-18T10:36:39-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-hacker-releases-full-xbox-build-and-pc-modders-are-already-trying-to-get-it-running/", titulo: "GTA 6 Hacker Releases Full Xbox Build, And PC Modders Are Already Trying To Get It Running", data: "2026-11-24T08:23:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-24T11:50:00-03:00"
+atualizado_em: "2026-12-04T10:05:00-03:00"
 historico:
+  - { data: "2026-12-04T10:05:00-03:00", nota: "Update: Take-Two's December 1 takedown notices mention its own commercial PC release (PC Gamer). No date." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Added the Cyberleek leaked build news (not playable) and Microsoft confirming Xbox Remote Play." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: platforms from PlayStation, Xbox and Rockstar Support; Game Pass answer from the official Xbox FAQ." }
 perguntas:
   - { p: "Is GTA 6 on PS4?", r: "No. PlayStation says GTA 6 is only playable on PS5 consoles and won't be available on PS4." }
-  - { p: "Can you play GTA 6 on PC?", r: "Not right now. Rockstar lists only PS5 and Xbox Series X|S, and no PC version has been announced. The clips of it running on PC come from a leaked build that isn't playable yet." }
+  - { p: "Can you play GTA 6 on PC?", r: "Not right now. Rockstar lists only PS5 and Xbox Series X|S. A PC version has no date yet, though Take-Two mentioned its commercial PC release on December 1. The clips of it running on PC come from a leaked build that isn't playable yet." }
   - { p: "Is GTA 6 on Game Pass?", r: "No. Xbox says you have to buy the game. Game Pass members can only spend their monthly cloud hours streaming a copy they own." }
   - { p: "Can you play GTA 6 on Xbox One?", r: "Only through Xbox Cloud Gaming, with the game purchased and cloud playtime available. It doesn't install or run natively on Xbox One." }
 ---
@@ -42,7 +44,7 @@ You can't play GTA 6 on PC or PS4, and it isn't on Game Pass. The game runs on *
 | Xbox Series S | Yes |
 | PS4 | No |
 | Xbox One | Cloud streaming only |
-| PC | No version announced (the leaked build isn't playable) |
+| PC | Coming, no date (Take-Two mentioned it on Dec 1) |
 | Game Pass | Not included |
 
 ## PS4: no
@@ -62,9 +64,9 @@ Rockstar says the streamed version uses **Xbox Series S graphics settings**, and
 
 The official Xbox FAQ answers this one directly: GTA 6 isn't available with Game Pass, and players must purchase it. Windows Central's Xbox review lists Game Pass as "No" too. Nothing has been announced about it joining the service later.
 
-## PC: not announced
+## PC: coming, but no date
 
-Rockstar's support page only lists PS5 and Xbox Series X|S. On launch day, Kotaku still described a PC port as only a rumor, so there's no official version or date. Rockstar does say the game supports Remote Play on PlayStation and Xbox, which streams from a console you already own. According to GameSpot, Microsoft has now confirmed Xbox Remote Play support.
+There's still no announcement or date, but in takedown notices sent on December 1, Take-Two referred to its own "commercial release" of GTA 6 on PC, according to PC Gamer. So a PC version is planned. Rockstar's support page only lists PS5 and Xbox Series X|S. On launch day, Kotaku still described a PC port as only a rumor, so there's no official version or date. Rockstar does say the game supports Remote Play on PlayStation and Xbox, which streams from a console you already own. According to GameSpot, Microsoft has now confirmed Xbox Remote Play support.
 
 **What about the videos of GTA 6 running on PC?** On November 23, the leaker Cyberleek released the executable for the leaked Xbox build, and fan groups are trying to get it running. So far it only boots to a black screen or shows the menus. It isn't playable, and every "GTA 6 PC" download is fake or unfinished. Full story in [GTA 6 on PC: the Cyberleek leak explained](../gta-6-pc-leak-cyberleek-port/).
 

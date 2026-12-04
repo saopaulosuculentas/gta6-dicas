@@ -19,3 +19,5 @@ Cota do Google: cerca de 9 pedidos por dia. Uma linha por dia: o que foi pedido,
 - 03/12 ~15:20: +3 pedidos (total 11 no dia): EN gta-6-stunt-jump-locations, gta-6-kitty-litter-lab-locations, gta-6-meditation-spots (todas "URL is unknown to Google", aceitas). PT das 3 ficou para amanhã (cota).
 
 - FILA PARA 04/12 (cota renova): prioridade 1 = páginas reescritas que já ranqueiam: EN gta-6-benedict-halifax-statue e PT estatua-benedict-halifax-gta-6 (agora com o que vem depois, confiar ou não, matar ou poupar). Depois: EN gta-6-call-valentina-or-wait, gta-6-help-mattia-vc-baby, gta-6-money-calculator, gta-6-best-cars, gta-6-best-guns; PT pontos-de-meditacao-gta-6, laboratorios-kitty-litter-gta-6, saltos-acrobaticos-gta-6. Restantes (PT calculadora, melhores-carros, melhores-armas, valentina, mattia) no dia 05/12.
+
+- **04/12/2026 13:05** · pedidas: 0 · já indexadas: 1 (EN gta-6-benedict-halifax-statue, "Page is indexed") · falharam: 1 · o pedido de novo rastreio da estátua EN deu "Quota Exceeded" já no 1º; a cota conta 24 h corridas e os 11 pedidos de 03/12 foram das 11:30 às 15:20. A fila de 04/12 continua igual, para depois das 15:30.
