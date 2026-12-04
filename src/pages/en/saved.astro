@@ -3,7 +3,7 @@ import Pagina from '../../layouts/Pagina.astro';
 import { u } from '../../lib/util';
 ---
 
-<Pagina titulo="Your saved tips" descricao="The GTA 6 tips you saved on this device." alternativa={{ pt: u('/salvas/'), en: u('/en/saved/') }} noindex>
+<Pagina titulo="Your saved tips" descricao="The GTA 6 tips you saved on this device." alternativa={{ pt: u('/salvas/'), en: u('/en/saved/'), es: u('/es/guardados/') }} noindex>
   <p>Tips you save with the ☆ Save tip button show up here. They stay on this device and browser only: nothing is sent to us.</p>
   <ul class="salvas" data-salvas></ul>
   <p data-salvas-vazio hidden>You haven't saved any tips yet. Open a tip and tap ☆ Save tip.</p>
@@ -15,7 +15,7 @@ import { u } from '../../lib/util';
   const en = document.documentElement.lang === 'en';
   const ler = (): { u: string; t: string; ts: number }[] => { try { return JSON.parse(localStorage.getItem('favoritos') || '[]'); } catch { return []; } };
   const pinta = () => {
-    const l = ler().filter((f) => f.u.startsWith('/en/') === en);
+    const l = ler().filter((f) => f.u.startsWith('/en/'));
     lista.innerHTML = '';
     vazio.hidden = l.length > 0;
     l.forEach((f) => {

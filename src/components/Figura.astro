@@ -9,9 +9,9 @@ interface Props {
   capa?: boolean;
 }
 const { imagem, lang, capa = false } = Astro.props;
-const credito = lang === 'en' ? `Image: ${imagem.canal}` : `Imagem: ${imagem.canal}`;
+const credito = lang === 'en' ? `Image: ${imagem.canal}` : lang === 'es' ? `Imagen: ${imagem.canal}` : `Imagem: ${imagem.canal}`;
 const ehVideo = /youtube\.com|youtu\.be/.test(imagem.url);
-const ver = ehVideo ? (lang === 'en' ? 'watch the video' : 'ver o vídeo') : (lang === 'en' ? 'see the source' : 'ver a fonte');
+const ver = ehVideo ? ({ en: 'watch the video', es: 'ver el video', pt: 'ver o vídeo' } as const)[lang] : ({ en: 'see the source', es: 'ver la fuente', pt: 'ver a fonte' } as const)[lang];
 ---
 
 <figure class={`figura${capa ? ' figura--capa' : ''}`}>

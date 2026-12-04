@@ -1,5 +1,5 @@
 ---
-// Página de seção (Códigos, Easter eggs...), nas duas línguas.
+// Página de seção (Códigos, Easter eggs...), nas três línguas.
 import Base from '../layouts/Base.astro';
 import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
@@ -12,12 +12,13 @@ import { T, PAGINAS, infoCategoria, prefixo, type Lang, type Categoria } from '.
 interface Props { lang: Lang; categoria: Categoria }
 const { lang, categoria } = Astro.props;
 const en = lang === 'en';
+const es = lang === 'es';
 const t = T[lang];
 const c = infoCategoria(categoria, lang);
 const dicas = (await todasDicas(lang)).filter((d) => d.data.categoria === categoria);
 const ehCodigos = categoria === 'codigos';
 const aqui = u(`${prefixo(lang)}/${c.slug}/`);
-const alternativa = { pt: u(`/${categoria}/`), en: u(`/en/${infoCategoria(categoria, 'en').slug}/`) };
+const alternativa = { pt: u(`/${categoria}/`), en: u(`/en/${infoCategoria(categoria, 'en').slug}/`), es: u(`/es/${infoCategoria(categoria, 'es').slug}/`) };
 
 const jsonld = [
   {
@@ -53,7 +54,7 @@ const jsonld = [
       {
         ehCodigos && (
           <section class="secao">
-            {dicas.length ? <TabelaCodigos dicas={dicas} /> : !en && <SemCodigos />}
+            {dicas.length ? <TabelaCodigos dicas={dicas} /> : lang === 'pt' && <SemCodigos />}
           </section>
         )
       }
@@ -71,8 +72,8 @@ const jsonld = [
               </div>
             ) : (
               <div class="aviso">
-                <h3>{en ? 'Nothing here yet' : 'Nada confirmado aqui ainda'}</h3>
-                <p>{en ? 'This page fills up as finds show up in videos and streams, always with the source.' : 'Esta página enche conforme as descobertas aparecem em vídeos e lives, sempre com a fonte.'}</p>
+                <h3>{en ? 'Nothing here yet' : es ? 'Todavía no hay nada aquí' : 'Nada confirmado aqui ainda'}</h3>
+                <p>{en ? 'This page fills up as finds show up in videos and streams, always with the source.' : es ? 'Esta página se llena a medida que aparecen hallazgos en videos y directos, siempre con la fuente.' : 'Esta página enche conforme as descobertas aparecem em vídeos e lives, sempre com a fonte.'}</p>
               </div>
             )}
           </section>
@@ -80,7 +81,7 @@ const jsonld = [
       }
       {ehCodigos && dicas.length > 0 && <Anuncio formato="artigo" />}
       {
-        ehCodigos && !en && (
+        ehCodigos && lang === 'pt' && (
           <section class="secao texto">
             <h2>Como usar código no GTA 6</h2>
             <p>
@@ -117,6 +118,27 @@ const jsonld = [
             <p>
               <strong>Confirmed</strong> means the cheat showed up in two independent sources or came from Rockstar itself.
               <strong>Unverified</strong> means only one source has published it so far, so it may change.
+            </p>
+          </section>
+        )
+      }
+      {
+        ehCodigos && es && (
+          <section class="secao texto">
+            <h2>Cómo usar trucos en GTA 6</h2>
+            <p>
+              Primero termina la historia principal: ningún truco funciona antes de eso. Luego abre el teléfono con Arriba en la cruceta, mantén L1 y R1
+              (LB y RB en Xbox) y escribe la combinación en la cruceta. Cada truco también hay que desbloquearlo con su propio desafío, y usar cualquiera
+              desactiva los trofeos y el guardado hasta que salgas del juego.
+            </p>
+            <p>
+              La lista completa está en <a href={linkSlug('trucos-gta-6-lista-completa', 'es')}>todos los trucos de GTA 6</a>, y el paso a paso en
+              <a href={linkSlug('como-usar-trucos-gta-6', 'es')}>cómo usar y desbloquear los trucos</a>.
+            </p>
+            <h2>Qué significa cada sello</h2>
+            <p>
+              <strong>Confirmado</strong> quiere decir que el truco apareció en dos fuentes independientes o vino de la propia Rockstar.
+              <strong>En verificación</strong> quiere decir que, por ahora, solo una fuente lo publicó, así que puede cambiar.
             </p>
           </section>
         )

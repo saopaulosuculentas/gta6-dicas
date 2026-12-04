@@ -1,0 +1,16 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { SITE } from '../../../site.config.mjs';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Contacto" descricao={`Escríbele a ${SITE.nome}: correcciones, sugerencias de guías y pedidos de creadores.`} alternativa={{ pt: u('/contato/'), en: u('/en/contact/') }}>
+  <p>Escríbenos cuando:</p>
+  <ul>
+    <li>una guía está mal o deja de funcionar después de una actualización del juego;</li>
+    <li>encontraste un truco, easter egg o secreto que todavía no está aquí (manda el video);</li>
+    <li>eres el creador de un video o imagen que acreditamos y quieres cambiar el crédito o que lo quitemos.</li>
+  </ul>
+  {SITE.emailContato && <p>Correo: <a href={`mailto:${SITE.emailContato}`}>{SITE.emailContato}</a></p>}
+  <p>Las correcciones y los pedidos de creadores se responden primero. Los pedidos de retiro se atienden en menos de 24 horas.</p>
+</Pagina>

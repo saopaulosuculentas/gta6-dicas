@@ -45,7 +45,7 @@ Segundo o GamesRadar+, o requisito é **perder um nível de procurado de 3 estre
 
 - Nenhum código funciona antes de zerar a história principal (91 missões, segundo o PC Gamer). Depois disso aparece a opção Códigos na aba Progresso do menu, com o que já foi liberado.
 - Ativar qualquer código desliga os troféus e também o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer. Salve antes.
-- Por enquanto só o GamesRadar+ mostrou esta sequência. O PC Gamer lista o código, mas sem a sequência. Por isso o selo é "Em verificação".
+- O GamesRadar+ e o Kotaku trazem a mesma sequência, por isso o selo é "Confirmado". O PC Gamer lista o código, mas sem a sequência.
 - Não confunda com o [código de heat](../codigo-nivel-de-heat-gta-6/): as duas sequências começam iguais e só mudam nos dois últimos toques.
 - Nas listas publicadas não há código para tirar as estrelas. Para isso, veja [como fugir da polícia no GTA 6](../como-fugir-da-policia-gta-6/).
 

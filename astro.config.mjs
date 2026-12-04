@@ -7,9 +7,11 @@ import { SITE, temDominio } from './site.config.mjs';
 // O Google usa essa data para saber quais páginas mudaram e voltar a ler primeiro.
 // Seções em inglês: endereço -> código interno da categoria
 const CAT_EN = { cheats: 'codigos', 'easter-eggs': 'easter-eggs', 'secrets-and-locations': 'segredos-e-locais', money: 'dinheiro', tips: 'dicas', guides: 'guias' };
+// Seções em espanhol
+const CAT_ES = { trucos: 'codigos', 'easter-eggs': 'easter-eggs', 'secretos-y-ubicaciones': 'segredos-e-locais', dinero: 'dinheiro', consejos: 'dicas', guias: 'guias' };
 const atualizacoes = {};
 const categoriaDe = {};
-for (const [pasta, prefixo] of [['./src/content/dicas/', ''], ['./src/content/dicas-en/', 'en:']]) {
+for (const [pasta, prefixo] of [['./src/content/dicas/', ''], ['./src/content/dicas-en/', 'en:'], ['./src/content/dicas-es/', 'es:']]) {
   const url = new URL(pasta, import.meta.url);
   let arquivos = [];
   try { arquivos = readdirSync(url); } catch { continue; }
@@ -27,7 +29,7 @@ const maisRecente = (lista) => (lista.length ? new Date(Math.max(...lista.map((d
 const geral = maisRecente(Object.values(atualizacoes));
 const porCategoria = {};
 for (const [slug, data] of Object.entries(atualizacoes)) {
-  (porCategoria[categoriaDe[slug]] ??= []).push(data);
+  (porCategoria[(slug.match(/^(en|es):/)?.[0] ?? '') + categoriaDe[slug]] ??= []).push(data);
 }
 
 export default defineConfig({
@@ -36,12 +38,17 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/salvas/') && !url.includes('/en/saved/'),
+      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/'),
       serialize(item) {
         const caminho = new URL(item.url).pathname.replace(SITE.provisorio.base, '');
         const ingles = caminho.startsWith('/en/');
-        const dica = ingles ? (caminho.match(/^\/en\/tip\/([^/]+)\//)?.[1] && 'en:' + caminho.match(/^\/en\/tip\/([^/]+)\//)[1]) : caminho.match(/\/dica\/([^/]+)\//)?.[1];
-        const categoria = ingles ? CAT_EN[caminho.match(/^\/en\/([^/]+)\/$/)?.[1]] : caminho.match(/^\/([^/]+)\/$/)?.[1];
+        const espanhol = caminho.startsWith('/es/');
+        const pasta = ingles ? 'tip' : espanhol ? 'guia' : 'dica';
+        const pre = ingles ? 'en:' : espanhol ? 'es:' : '';
+        const slugDica = caminho.match(new RegExp(`^${ingles ? '/en' : espanhol ? '/es' : ''}/${pasta}/([^/]+)/`))?.[1];
+        const dica = slugDica && pre + slugDica;
+        const secao = caminho.match(ingles || espanhol ? /^\/e[ns]\/([^/]+)\/$/ : /^\/([^/]+)\/$/)?.[1];
+        const categoria = secao && (ingles ? CAT_EN[secao] && 'en:' + CAT_EN[secao] : espanhol ? CAT_ES[secao] && 'es:' + CAT_ES[secao] : secao);
         if (dica && atualizacoes[dica]) {
           item.lastmod = atualizacoes[dica].toISOString();
           item.priority = 0.8;
@@ -50,11 +57,11 @@ export default defineConfig({
           item.lastmod = maisRecente(porCategoria[categoria]).toISOString();
           item.priority = 0.9;
           item.changefreq = 'hourly';
-        } else if (caminho === '/' || caminho === '' || caminho === '/en/') {
+        } else if (caminho === '/' || caminho === '' || caminho === '/en/' || caminho === '/es/') {
           if (geral) item.lastmod = geral.toISOString();
           item.priority = 1.0;
           item.changefreq = 'hourly';
-        } else if (caminho === '/novidades/' || caminho === '/en/news/') {
+        } else if (caminho === '/novidades/' || caminho === '/en/news/' || caminho === '/es/novedades/') {
           if (geral) item.lastmod = geral.toISOString();
           item.changefreq = 'hourly';
         }

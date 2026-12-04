@@ -18,7 +18,7 @@ const lista = ((maisLidas as Record<string, string[]>)[lang] ?? [])
 {
   lista.length > 0 && (
     <div class="caixa mais-lidas">
-      <h2>{en ? 'Most read this week' : 'Mais lidas da semana'}</h2>
+      <h2>{en ? 'Most read this week' : lang === 'es' ? 'Lo más leído de la semana' : 'Mais lidas da semana'}</h2>
       <ol>
         {lista.map((d) => (
           <li><a href={linkDica(d!)}>{d!.data.titulo}</a></li>

@@ -63,6 +63,33 @@ const FRASES = {
     verificacao: 'Unverified',
     verMais: 'Show more results',
   },
+  es: {
+    pergunta: '¿Buscas algo específico? ¿O estás perdido?',
+    chamada: 'Busca aquí',
+    exemplo: 'Arma, auto, caja fuerte, misión...',
+    buscar: 'Buscar',
+    limpar: 'Borrar',
+    mais: 'Lo más buscado',
+    maisNota: 'en Google',
+    tambem: 'También buscan',
+    recentes: 'Tus últimas búsquedas',
+    esquecer: 'Borrar',
+    perdido: '¿Estás perdido? Empieza por una sección',
+    sugestoes: 'Sugerencias',
+    tudo: 'Todo',
+    confirmadas: 'Solo confirmadas',
+    carregando: 'Buscando...',
+    um: '1 resultado',
+    varios: '{n} resultados',
+    parcial: 'Nada con todas las palabras. Estos son los más parecidos:',
+    correcao: 'Mostrando resultados para "{q}".',
+    nada: 'No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.',
+    erro: 'La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.',
+    melhor: 'Mejor resultado',
+    confirmado: 'Confirmado',
+    verificacao: 'En verificación',
+    verMais: 'Ver más resultados',
+  },
 } as const;
 
 const f = FRASES[lang];
@@ -71,7 +98,7 @@ const { mais, tambem } = populares[lang];
 const cats = Object.keys(CATEGORIAS) as Categoria[];
 const config = {
   lang,
-  indice: u(lang === 'en' ? '/en/search.json' : '/busca.json'),
+  indice: u(lang === 'pt' ? '/busca.json' : `/${lang}/search.json`),
   termos: [...mais, ...tambem],
   frases: f,
 };
@@ -161,7 +188,7 @@ const id = `pesquisa-${modo}`;
 
   for (const caixa of document.querySelectorAll<HTMLElement>('[data-pesquisa]')) {
     const { lang, indice, termos, frases } = JSON.parse(caixa.dataset.pesquisa!) as {
-      lang: 'pt' | 'en';
+      lang: 'pt' | 'en' | 'es';
       indice: string;
       termos: string[];
       frases: Record<string, string>;

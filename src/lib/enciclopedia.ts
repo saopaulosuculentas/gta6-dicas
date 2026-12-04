@@ -38,6 +38,8 @@ export const temVotacao = (v: Verbete) => v.data.votacao ?? v.data.tipo === 'per
 export const chaveVoto = (v: Verbete) => (langVerbete(v) === 'en' ? v.data.pt ?? v.id : v.id);
 
 export async function todosVerbetes(lang: Lang = 'pt'): Promise<Verbete[]> {
+  // a enciclopédia ainda não tem versão em espanhol
+  if (lang === 'es') return [];
   const lista = (await getCollection(lang === 'en' ? 'verbetesEn' : 'verbetes')) as Verbete[];
   return lista.sort((a, b) => a.data.nome.localeCompare(b.data.nome, lang === 'en' ? 'en' : 'pt-BR'));
 }

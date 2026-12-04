@@ -1,8 +1,11 @@
-// Textos fixos do site nas duas línguas e nomes/endereços das seções.
+// Textos fixos do site nas três línguas e nomes/endereços das seções.
 // As dicas em português ficam em src/content/dicas/ e as em inglês em src/content/dicas-en/.
 import { CATEGORIAS } from '../../site.config.mjs';
 
-export type Lang = 'pt' | 'en';
+export type Lang = 'pt' | 'en' | 'es';
+export const LANGS: Lang[] = ['pt', 'en', 'es'];
+/** Escolhe o texto da língua: tr(lang, { pt: '...', en: '...', es: '...' }). */
+export const tr = <V,>(lang: Lang, v: Record<Lang, V>): V => v[lang];
 export type Categoria = keyof typeof CATEGORIAS;
 
 /** Seções em inglês: mesmo código interno (categoria), endereço e textos próprios. */
@@ -51,25 +54,77 @@ export const CATEGORIAS_EN: Record<Categoria, { slug: string; nome: string; titu
   },
 };
 
-export const nomeCategoria = (c: Categoria, lang: Lang) => (lang === 'en' ? CATEGORIAS_EN[c].nome : CATEGORIAS[c].nome);
-export const slugCategoria = (c: Categoria, lang: Lang) => (lang === 'en' ? CATEGORIAS_EN[c].slug : c);
-export const infoCategoria = (c: Categoria, lang: Lang) => (lang === 'en' ? CATEGORIAS_EN[c] : { slug: c, ...CATEGORIAS[c] });
+/** Seções em espanhol. */
+export const CATEGORIAS_ES: Record<Categoria, { slug: string; nome: string; titulo: string; descricao: string; chamada: string }> = {
+  codigos: {
+    slug: 'trucos',
+    nome: 'Trucos',
+    titulo: 'Trucos de GTA 6 para PS5 y Xbox: todos los códigos y cómo activarlos',
+    descricao: 'Todos los trucos de GTA 6 para PS5 y Xbox Series: dinero, munición infinita, chaleco, nivel de búsqueda, clima y vehículos, con la combinación de botones.',
+    chamada: 'Combinaciones de botones, qué hace cada una y cómo desbloquearla.',
+  },
+  'easter-eggs': {
+    slug: 'easter-eggs',
+    nome: 'Easter eggs',
+    titulo: 'Easter eggs de GTA 6: todos los secretos encontrados',
+    descricao: 'Todos los easter eggs de GTA 6 encontrados hasta ahora: Bigfoot, la torre de radio, el laboratorio alienígena y más, con la ubicación exacta y el video que lo encontró.',
+    chamada: 'Referencias, bromas escondidas y misterios en Leonida.',
+  },
+  'segredos-e-locais': {
+    slug: 'secretos-y-ubicaciones',
+    nome: 'Secretos y ubicaciones',
+    titulo: 'Ubicaciones secretas de GTA 6: armas raras, vehículos y lugares ocultos',
+    descricao: 'Armas raras, vehículos escondidos, misiones secretas y lugares ocultos del mapa de GTA 6, con cómo llegar y el video de origen.',
+    chamada: 'Armas raras, vehículos escondidos y rincones del mapa que pocos vieron.',
+  },
+  dinheiro: {
+    slug: 'dinero',
+    nome: 'Dinero',
+    titulo: 'Cómo ganar dinero rápido en GTA 6',
+    descricao: 'Las formas más rápidas de ganar dinero en el modo historia de GTA 6, probadas en video, con cuánto paga cada una.',
+    chamada: 'Formas de llenar la cartera en el modo historia.',
+  },
+  dicas: {
+    slug: 'consejos',
+    nome: 'Consejos',
+    titulo: 'Consejos y guías prácticas de GTA 6',
+    descricao: 'Consejos prácticos de GTA 6: cómo ponerte musculoso, robar un avión, escapar de la policía, guardar la partida y más.',
+    chamada: 'Cómo hacer las cosas: gimnasio, policía, aviones, guardar.',
+  },
+  guias: {
+    slug: 'guias',
+    nome: 'Guías',
+    titulo: 'Guías de GTA 6: respuestas directas',
+    descricao: 'Respuestas directas sobre GTA 6: todos los trucos, todos los easter eggs, garajes, consejos para empezar y más.',
+    chamada: 'Respuestas directas a lo que la gente busca.',
+  },
+};
+
+const CATS_POR_LANG = { en: CATEGORIAS_EN, es: CATEGORIAS_ES } as const;
+export const nomeCategoria = (c: Categoria, lang: Lang) => (lang === 'pt' ? CATEGORIAS[c].nome : CATS_POR_LANG[lang][c].nome);
+export const slugCategoria = (c: Categoria, lang: Lang) => (lang === 'pt' ? c : CATS_POR_LANG[lang][c].slug);
+export const infoCategoria = (c: Categoria, lang: Lang) => (lang === 'pt' ? { slug: c, ...CATEGORIAS[c] } : CATS_POR_LANG[lang][c]);
 export const categoriaPorSlugEn = (slug: string) => (Object.keys(CATEGORIAS_EN) as Categoria[]).find((c) => CATEGORIAS_EN[c].slug === slug);
 
-/** Prefixo dos endereços: '' em português, '/en' em inglês. */
-export const prefixo = (lang: Lang) => (lang === 'en' ? '/en' : '');
+/** Prefixo dos endereços: '' em português, '/en' em inglês, '/es' em espanhol. */
+export const prefixo = (lang: Lang) => (lang === 'pt' ? '' : `/${lang}`);
 /** Pasta da dica no endereço. */
-export const pastaDica = (lang: Lang) => (lang === 'en' ? 'tip' : 'dica');
+export const pastaDica = (lang: Lang) => ({ pt: 'dica', en: 'tip', es: 'guia' })[lang];
+/** Código da língua para o Google (hreflang) e para o atributo lang. */
+export const HREFLANG: Record<Lang, string> = { pt: 'pt-BR', en: 'en', es: 'es' };
+/** Rótulo curto no seletor de idioma. */
+export const SIGLA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+export const NOME_LINGUA: Record<Lang, string> = { pt: 'Português', en: 'English', es: 'Español' };
 
 /** Páginas fixas: endereço em cada língua. */
 export const PAGINAS = {
-  inicio: { pt: '/', en: '/en/' },
-  novidades: { pt: '/novidades/', en: '/en/news/' },
-  sobre: { pt: '/sobre/', en: '/en/about/' },
-  contato: { pt: '/contato/', en: '/en/contact/' },
-  privacidade: { pt: '/politica-de-privacidade/', en: '/en/privacy-policy/' },
-  termos: { pt: '/termos/', en: '/en/terms/' },
-  verificamos: { pt: '/como-verificamos/', en: '/en/how-we-verify/' },
+  inicio: { pt: '/', en: '/en/', es: '/es/' },
+  novidades: { pt: '/novidades/', en: '/en/news/', es: '/es/novedades/' },
+  sobre: { pt: '/sobre/', en: '/en/about/', es: '/es/acerca-de/' },
+  contato: { pt: '/contato/', en: '/en/contact/', es: '/es/contacto/' },
+  privacidade: { pt: '/politica-de-privacidade/', en: '/en/privacy-policy/', es: '/es/politica-de-privacidad/' },
+  termos: { pt: '/termos/', en: '/en/terms/', es: '/es/terminos/' },
+  verificamos: { pt: '/como-verificamos/', en: '/en/how-we-verify/', es: '/es/como-verificamos/' },
 } as const;
 
 export const T = {
@@ -196,5 +251,67 @@ export const T = {
     seq: (c: string) => `${c} sequence`,
     idioma: 'Language',
     outraLingua: 'Português',
+  },
+  es: {
+    htmlLang: 'es',
+    ogLocale: 'es_LA',
+    tituloPadrao: 'Trucos, easter eggs y secretos de GTA 6 para PS5 y Xbox',
+    inicio: 'Inicio',
+    buscar: 'Buscar',
+    fecharBusca: 'Cerrar la búsqueda',
+    novidades: 'Novedades',
+    voceEsta: 'Estás en',
+    secoes: 'Secciones',
+    oSite: 'El sitio',
+    comoVerificamos: 'Cómo verificamos',
+    sobre: 'Acerca de',
+    contato: 'Contacto',
+    privacidade: 'Política de privacidad',
+    termos: 'Términos de uso',
+    canalCortes: 'Nuestro canal de clips',
+    ultimaChecagem: 'Última revisión',
+    agenteComeca: 'Agente de revisión',
+    agenteComecaTxt: 'empieza con el lanzamiento, 19/11',
+    dicaNoAr: 'guía publicada',
+    dicasNoAr: 'guías publicadas',
+    confirmada: 'confirmada',
+    confirmadas: 'confirmadas',
+    videosLidos: 'videos y directos revisados',
+    rodapeSobre: 'Sitio independiente de fans. Cada guía muestra de dónde salió y si más de una fuente ya la confirmó.',
+    rodapeMarca: 'Sin relación con Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus dueños.',
+    rodapeFim: 'Texto propio; los videos insertados pertenecen a sus creadores.',
+    confirmado: 'Confirmado',
+    emVerificacao: 'En verificación',
+    fonte: 'fuente',
+    fontes: 'fuentes',
+    atualizadoEm: 'Actualizado el',
+    noCelular: 'En el teléfono del juego',
+    comoAtivar: 'Cómo activarlo',
+    oQueFaz: 'Qué hace:',
+    perguntas: 'Preguntas rápidas',
+    maisEm: 'Más en',
+    deOndeVeio: 'Fuentes',
+    fonteOficial: ' (fuente oficial)',
+    abrirFonte: 'Abrir la fuente',
+    minuto: 'minuto',
+    situacao: 'Estado',
+    confOficial: 'La información viene de una fuente oficial.',
+    confN: (n: number) => `La información aparece en ${n} fuentes distintas.`,
+    verifTxt: 'Por ahora solo una fuente lo mostró. Si otra lo confirma, el sello cambia; si resulta falso, la guía se retira.',
+    verNoMinuto: (m: string) => `Ver en el minuto ${m}`,
+    verNoVideo: 'Ver el video',
+    canal: 'Canal',
+    tocarVideo: (c: string, m?: string) => `Reproducir el video de ${c}${m ? ` desde ${m}` : ''}`,
+    legendaVideo: (c: string, t?: string) => `${t ? `"${t}", de ${c}.` : `Video de ${c}.`} El video pertenece a su creador y se reproduce directo desde YouTube.`,
+    lerSelo: 'Cómo leer el sello',
+    seloConf: 'la misma guía se vio funcionando en 2 o más canales o sitios distintos, o vino de la propia Rockstar.',
+    seloVerif: 'por ahora solo una fuente lo mostró. Puede cambiar.',
+    buscaCodigo: 'Buscar truco: armas, vida, auto...',
+    buscaCodigoAria: 'Buscar truco',
+    semSeq: (c: string) => `Todavía sin combinación para ${c}`,
+    nadaCodigo: 'Ningún truco con ese nombre. Prueba otra palabra.',
+    seq: (c: string) => `Combinación en ${c}`,
+    idioma: 'Idioma',
+    outraLingua: 'Español',
   },
 } as const;

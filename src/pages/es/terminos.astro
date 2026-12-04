@@ -1,0 +1,32 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { SITE } from '../../../site.config.mjs';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Términos de uso" descricao={`Términos de uso de ${SITE.nome}.`} alternativa={{ pt: u('/termos/'), en: u('/en/terms/') }}>
+  <p>Última actualización: 4 de diciembre de 2026.</p>
+
+  <h2>Qué ofrece el sitio</h2>
+  <p>Información sobre GTA 6: trucos, easter eggs, secretos y consejos. El contenido es gratis y pensado para el modo historia.</p>
+
+  <h2>Úsalo con criterio</h2>
+  <p>
+    Revisamos cada guía antes de publicarla y mostramos la fuente, pero el juego recibe actualizaciones y una guía puede dejar de funcionar. En GTA 6,
+    usar un truco desactiva los trofeos, los logros y el guardado hasta que salgas del juego. Guarda tu partida antes de probar cualquier cosa.
+  </p>
+  <p>No publicamos ni apoyamos trampas en el modo online. Rockstar puede suspender tu cuenta por eso.</p>
+
+  <h2>Derechos</h2>
+  <p>
+    Los textos de este sitio son nuestros. Puedes citar un fragmento con un enlace a la página. Los videos insertados pertenecen a sus creadores y se
+    reproducen directo desde YouTube. Las imágenes tomadas de videos de gameplay llevan el crédito del creador y se quitan si lo pide. Grand Theft Auto,
+    GTA y los nombres relacionados son marcas de Take-Two Interactive y Rockstar Games, con las que no tenemos relación.
+  </p>
+
+  <h2>Anuncios y enlaces</h2>
+  <p>El sitio muestra anuncios y puede tener enlaces de afiliado, siempre identificados. No somos responsables del contenido de sitios de terceros.</p>
+
+  <h2>Cambios</h2>
+  <p>Estos términos pueden actualizarse. La fecha de arriba muestra la versión vigente.</p>
+</Pagina>

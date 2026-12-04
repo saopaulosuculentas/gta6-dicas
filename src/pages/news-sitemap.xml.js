@@ -14,7 +14,7 @@ const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
 
 export async function GET(context) {
   const agora = Date.now();
-  const dicas = [...(await todasDicas('pt')), ...(await todasDicas('en'))]
+  const dicas = [...(await todasDicas('pt')), ...(await todasDicas('en')), ...(await todasDicas('es'))]
     .filter((d) => !d.id.startsWith('exemplos/'))
     .filter((d) => {
       const t = d.data.descoberto_em.getTime();

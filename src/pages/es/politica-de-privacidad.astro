@@ -1,0 +1,60 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { SITE } from '../../../site.config.mjs';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Política de privacidad" descricao={`Qué datos usa ${SITE.nome}, para qué y cómo los controlas.`} alternativa={{ pt: u('/politica-de-privacidade/'), en: u('/en/privacy-policy/') }}>
+  <p>Última actualización: 4 de diciembre de 2026.</p>
+
+  <h2>Qué recoge el sitio por su cuenta</h2>
+  <p>
+    Nada que te identifique. No hay cuentas, comentarios ni formularios que nos envíen datos. Solo guardamos en tu dispositivo tu elección de consola
+    (PS5 o Xbox) en la tabla de trucos, las guías que guardas, tu progreso en las listas y tus últimas 5 búsquedas en el sitio. Eso nunca sale de tu
+    navegador, y lo que escribes en la búsqueda no nos llega. Para borrar tus búsquedas, usa el botón "Borrar" de la propia búsqueda.
+  </p>
+
+  <h2>Anuncios de Google</h2>
+  <p>
+    El sitio muestra anuncios a través de Google AdSense. Google y sus socios usan cookies e identificadores para mostrar anuncios según tus visitas a
+    este y otros sitios, y para medir el resultado de esos anuncios.
+  </p>
+  <ul>
+    <li>Puedes desactivar los anuncios personalizados en <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+    <li>Mira cómo usa Google los datos de los sitios asociados en <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
+  </ul>
+
+  <h2>Estadísticas de visitas (Google Analytics)</h2>
+  <p>
+    Usamos Google Analytics para contar cuántas personas visitan el sitio, qué páginas se leen más y de dónde vienen las visitas (búsqueda, redes
+    sociales, acceso directo). Usa cookies y recibe datos como el tipo de dispositivo, el navegador y la región aproximada. No usamos estos datos para
+    identificar a nadie. Puedes bloquearlo con el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a>
+    o en la configuración de cookies de tu navegador.
+  </p>
+  <p>
+    Para visitantes del Espacio Económico Europeo, el Reino Unido y Suiza, Analytics solo usa cookies con consentimiento. Cuando tu navegador indica una
+    zona horaria europea, no se carga hasta que des tu consentimiento o Google indique que la regla no se aplica. Si lo rechazas, queda apagado y sus
+    cookies en este sitio se borran.
+  </p>
+
+  <h2>Videos de YouTube</h2>
+  <p>
+    Los videos solo cargan cuando haces clic para verlos, y usan el modo de privacidad mejorada de YouTube (youtube-nocookie.com). Desde ese clic se
+    aplican las reglas de privacidad de YouTube.
+  </p>
+
+  <h2>Fuentes tipográficas y alojamiento</h2>
+  <p>
+    Las fuentes vienen de Google Fonts y las páginas se entregan por un servicio de alojamiento. Como en cualquier sitio web, estos servicios reciben la
+    dirección IP de tu dispositivo para poder entregar el contenido.
+  </p>
+
+  <h2>Tus derechos</h2>
+  <p>
+    Puedes pedir información, corrección o eliminación de cualquier dato personal que tengamos sobre ti. Como el sitio no guarda datos personales, en la
+    práctica esto vale para los mensajes que nos envíes desde la <a href={u('/es/contacto/')}>página de contacto</a>.
+  </p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si algo cambia, esta página se actualiza y la fecha de arriba también.</p>
+</Pagina>

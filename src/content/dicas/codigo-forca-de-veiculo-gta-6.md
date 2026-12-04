@@ -44,7 +44,7 @@ Segundo o GamesRadar+, o requisito é **matar 25 inimigos (ou pedestres) com um 
 
 - Nenhum código funciona antes de zerar a história principal (91 missões, segundo o PC Gamer). Depois disso aparece a opção Códigos na aba Progresso do menu, com o que já foi liberado.
 - Ativar qualquer código desliga os troféus e também o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer. Salve antes.
-- Por enquanto só o GamesRadar+ mostrou a sequência, por isso o selo é "Em verificação".
+- O GamesRadar+ e o Kotaku trazem a mesma sequência, por isso o selo é "Confirmado".
 - Ela é quase igual à da força de ataque: muda só o sétimo toque (aqui é esquerda; lá é baixo).
 
 Veja também [como usar e desbloquear os códigos do GTA 6](../codigos-gta-6-como-usar/) e a [lista completa dos 61 códigos](../todos-os-codigos-gta-6-lista-completa/).

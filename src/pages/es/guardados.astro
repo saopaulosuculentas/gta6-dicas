@@ -1,0 +1,32 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Tus guías guardadas" descricao="Las guías de GTA 6 que guardaste en este dispositivo." alternativa={{ pt: u('/salvas/'), en: u('/en/saved/'), es: u('/es/guardados/') }} noindex>
+  <p>Las guías que guardas con el botón ☆ Guardar guía aparecen aquí. Se quedan solo en este dispositivo y navegador: no nos llega nada.</p>
+  <ul class="salvas" data-salvas></ul>
+  <p data-salvas-vazio hidden>Todavía no guardaste ninguna guía. Abre una guía y toca ☆ Guardar guía.</p>
+</Pagina>
+
+<script>
+  const lista = document.querySelector<HTMLElement>('[data-salvas]')!;
+  const vazio = document.querySelector<HTMLElement>('[data-salvas-vazio]')!;
+  const ler = (): { u: string; t: string; ts: number }[] => { try { return JSON.parse(localStorage.getItem('favoritos') || '[]'); } catch { return []; } };
+  const pinta = () => {
+    const l = ler().filter((f) => f.u.startsWith('/es/'));
+    lista.innerHTML = '';
+    vazio.hidden = l.length > 0;
+    l.forEach((f) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a'); a.href = f.u; a.textContent = f.t;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'partilha__btn'; b.textContent = 'Quitar';
+      b.addEventListener('click', () => {
+        try { localStorage.setItem('favoritos', JSON.stringify(ler().filter((x) => x.u !== f.u))); } catch {}
+        pinta();
+      });
+      li.append(a, ' ', b); lista.append(li);
+    });
+  };
+  pinta();
+</script>

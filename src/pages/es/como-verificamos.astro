@@ -1,0 +1,48 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { SITE } from '../../../site.config.mjs';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Cómo verificamos" descricao={`Cómo ${SITE.nome} encuentra, revisa y publica trucos, easter eggs y secretos de GTA 6.`} alternativa={{ pt: u('/como-verificamos/'), en: u('/en/how-we-verify/') }}>
+  <p>
+    Internet está lleno de "trucos de GTA 6" que no funcionan. Nuestra regla es simple: solo se publica lo que alguien mostró funcionando en el juego,
+    y siempre ves quién lo mostró.
+  </p>
+
+  <h2>De dónde salen las guías</h2>
+  <p>
+    Seguimos videos y directos de GTA 6 en YouTube varias veces al día. Un programa de IA lee las transcripciones, separa las partes que hablan de
+    trucos, secretos, easter eggs y dinero, y cuando un detalle solo aparece en pantalla (una combinación de botones, un punto del mapa) revisa la
+    imagen en ese momento.
+  </p>
+  <p>
+    También seguimos lo que publica Rockstar Games y los artículos de los grandes medios de videojuegos. Una fuente oficial vale sola. Un artículo de
+    prensa cuenta como una fuente y necesita una segunda antes de recibir el sello de confirmado.
+  </p>
+  <p>
+    Las guías en español usan las mismas fuentes que nuestras ediciones en inglés y portugués, y muchas de ellas están en inglés: el video de cada
+    página se abre en el minuto exacto. El texto lo escribimos nosotros, y el crédito del hallazgo es de quien lo encontró.
+  </p>
+
+  <h2>Qué significa cada sello</h2>
+  <ul>
+    <li><strong>Confirmado:</strong> la misma información apareció en al menos dos fuentes independientes (canales o grandes medios), o vino de la propia Rockstar Games.</li>
+    <li><strong>En verificación:</strong> por ahora solo una fuente lo mostró. Lo publicamos para que no te lo pierdas, pero puede cambiar.</li>
+  </ul>
+  <p>Si una guía en verificación resulta falsa, se retira. Si una guía confirmada cambia después de una actualización, la página se corrige y el cambio queda en su historial.</p>
+
+  <h2>Lo que nunca publicamos</h2>
+  <ul>
+    <li>Rumores, "filtraciones" y listas de trucos publicadas antes del lanzamiento.</li>
+    <li>Programas de trampa, mods pagos y cualquier cosa que dé ventaja en el modo online.</li>
+    <li>"Generadores de dinero" y sitios que piden los datos de tu cuenta. Son estafas.</li>
+    <li>Códigos que no pudimos leer con certeza. Nada de adivinar.</li>
+  </ul>
+
+  <h2>Imágenes</h2>
+  <p>
+    Algunas páginas muestran una imagen del video de gameplay en el que se basan, con el crédito del creador y un enlace al video en ese momento.
+    Solo usamos la imagen del juego, nunca la cara ni el logo del creador. Si eres el creador y quieres que la quitemos, <a href={u('/es/contacto/')}>escríbenos</a>.
+  </p>
+</Pagina>

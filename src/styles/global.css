@@ -464,6 +464,7 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 .menu a.idioma { margin-left: 6px; border: 1px solid var(--linha); color: var(--nevoa); font-size: 0.78rem; letter-spacing: 0.06em; }
 .menu a.idioma b { color: var(--ambar); font-weight: 700; }
 .menu a.idioma:hover { border-color: var(--ambar); }
+.menu a.idioma--junto { margin-left: 0; }
 
 /* ---------- imagens do jogo (quadros de vídeo com crédito) ---------- */
 .figura { margin: 22px 0; border-radius: var(--raio); overflow: hidden; border: 1px solid var(--linha); background: var(--placa); }

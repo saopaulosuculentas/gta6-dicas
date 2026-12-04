@@ -1,0 +1,28 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import { SITE } from '../../../site.config.mjs';
+import { u } from '../../lib/util';
+---
+
+<Pagina titulo="Acerca de" descricao={`Qué es ${SITE.nome}, quién lo hace y cómo se mantiene el sitio.`} alternativa={{ pt: u('/sobre/'), en: u('/en/about/') }}>
+  <p>
+    {SITE.nome} es un sitio independiente de fans con un solo tema: trucos, easter eggs, secretos y consejos de GTA 6, escritos de forma simple y sin relleno.
+    Nació en portugués de Brasil, tiene una edición en inglés y esta edición en español cubre los mismos hallazgos para quienes juegan en español.
+  </p>
+  <h2>Por qué existe este sitio</h2>
+  <p>
+    Los descubrimientos de GTA 6 están repartidos en cientos de videos, directos y artículos. Los juntamos en un solo lugar, mostramos de dónde salió
+    cada uno y separamos lo que ya está confirmado de lo que, por ahora, solo mostró una fuente.
+  </p>
+  <h2>Cómo se mantiene el sitio</h2>
+  <p>
+    El sitio es gratis y se mantiene con anuncios. Los anuncios están identificados y nunca deciden lo que publicamos. Si algún día usamos enlaces de
+    afiliado, estarán marcados.
+  </p>
+  <h2>Sin relación con Rockstar</h2>
+  <p>
+    Este es un sitio de fans. No tenemos ninguna relación con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto, GTA y los nombres del juego
+    son marcas de sus dueños.
+  </p>
+  <p>Mira también <a href={u('/es/como-verificamos/')}>cómo verificamos cada guía</a>.</p>
+</Pagina>

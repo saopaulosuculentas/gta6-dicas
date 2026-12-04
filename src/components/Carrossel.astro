@@ -3,21 +3,22 @@
 import { u, linkSlug, langDaUrl } from '../lib/util';
 const lang = langDaUrl(Astro.url.pathname);
 const en = lang === 'en';
+const es = lang === 'es';
 
 const SLIDES = [
-  { img: 'vice-city-1', lugar: 'Vice City', pt: ['easter-eggs-gta-6-lista', 'Os easter eggs já encontrados'], en: ['gta-6-easter-eggs-list', 'Every easter egg found so far'] },
-  { img: 'grassrivers', lugar: 'Grassrivers', pt: ['missao-skunk-ape-rifle-sniper-gta-6', 'A missão secreta do Skunk Ape'], en: ['gta-6-skunk-ape-mission-sniper-rifle', 'The secret Skunk Ape mission'] },
-  { img: 'vice-city-2', lugar: 'Vice City', pt: ['como-invadir-aeroporto-roubar-aviao-gta-6', 'Como roubar um avião no aeroporto'], en: ['gta-6-airport-steal-plane', 'How to steal a plane at the airport'] },
-  { img: 'ambrosia', lugar: 'Ambrosia', pt: ['como-ganhar-dinheiro-gta-6', 'Como ganhar dinheiro rápido'], en: ['gta-6-how-to-make-money', 'How to make money fast'] },
-  { img: 'leonida-keys', lugar: 'Leonida Keys', pt: ['cachorro-jet-ski-ilha-dos-cachorros-gta-6', 'O cachorro do jet ski e a ilha dos cachorros'], en: ['gta-6-jet-ski-dog-location', 'The jet ski dog and Dog Island'] },
-  { img: 'mount-kalaga', lugar: 'Mount Kalaga', pt: ['paraquedas-gta-6-onde-pegar', 'Onde pegar paraquedas'], en: ['gta-6-parachute-location', 'Where to get a parachute'] },
-  { img: 'port-gellhorn', lugar: 'Port Gellhorn', pt: ['garagens-gta-6-locais-e-precos', 'Todas as garagens e preços'], en: ['gta-6-garage-locations-prices', 'Every garage and price'] },
-  { img: 'jason-e-lucia', lugar: 'Jason & Lucia', pt: ['todos-os-codigos-gta-6-lista-completa', 'Todos os 61 códigos do jogo'], en: ['all-gta-6-cheats-list', 'All 61 cheats in the game'] },
+  { img: 'vice-city-1', lugar: 'Vice City', pt: ['easter-eggs-gta-6-lista', 'Os easter eggs já encontrados'], en: ['gta-6-easter-eggs-list', 'Every easter egg found so far'], es: ['easter-eggs-gta-6-lista', 'Todos los easter eggs encontrados'] },
+  { img: 'grassrivers', lugar: 'Grassrivers', pt: ['missao-skunk-ape-rifle-sniper-gta-6', 'A missão secreta do Skunk Ape'], en: ['gta-6-skunk-ape-mission-sniper-rifle', 'The secret Skunk Ape mission'], es: ['armas-unicas-ubicaciones-gta-6', 'Todas las armas únicas y dónde están'] },
+  { img: 'vice-city-2', lugar: 'Vice City', pt: ['como-invadir-aeroporto-roubar-aviao-gta-6', 'Como roubar um avião no aeroporto'], en: ['gta-6-airport-steal-plane', 'How to steal a plane at the airport'], es: ['helicoptero-avion-donde-conseguir-gta-6', 'Dónde conseguir helicóptero y avión'] },
+  { img: 'ambrosia', lugar: 'Ambrosia', pt: ['como-ganhar-dinheiro-gta-6', 'Como ganhar dinheiro rápido'], en: ['gta-6-how-to-make-money', 'How to make money fast'], es: ['como-ganar-dinero-gta-6', 'Cómo ganar dinero rápido'] },
+  { img: 'leonida-keys', lugar: 'Leonida Keys', pt: ['cachorro-jet-ski-ilha-dos-cachorros-gta-6', 'O cachorro do jet ski e a ilha dos cachorros'], en: ['gta-6-jet-ski-dog-location', 'The jet ski dog and Dog Island'], es: ['animales-legendarios-gta-6', 'Los 9 animales legendarios'] },
+  { img: 'mount-kalaga', lugar: 'Mount Kalaga', pt: ['paraquedas-gta-6-onde-pegar', 'Onde pegar paraquedas'], en: ['gta-6-parachute-location', 'Where to get a parachute'], es: ['antes-de-terminar-capitulo-3-gta-6', 'Qué hacer antes de terminar el capítulo 3'] },
+  { img: 'port-gellhorn', lugar: 'Port Gellhorn', pt: ['garagens-gta-6-locais-e-precos', 'Todas as garagens e preços'], en: ['gta-6-garage-locations-prices', 'Every garage and price'], es: ['autos-raros-lista-de-randy-gta-6', 'Los autos raros de la lista de Randy'] },
+  { img: 'jason-e-lucia', lugar: 'Jason & Lucia', pt: ['todos-os-codigos-gta-6-lista-completa', 'Todos os 61 códigos do jogo'], en: ['all-gta-6-cheats-list', 'All 61 cheats in the game'], es: ['trucos-gta-6-lista-completa', 'Todos los trucos del juego'] },
 ] as const;
-const credito = en ? 'Official image: Rockstar Games' : 'Imagem oficial: Rockstar Games';
+const credito = en ? 'Official image: Rockstar Games' : es ? 'Imagen oficial: Rockstar Games' : 'Imagem oficial: Rockstar Games';
 ---
 
-<section class="carrossel miolo" aria-roledescription={en ? 'carousel' : 'carrossel'} aria-label={en ? 'GTA 6 official images' : 'Imagens oficiais do GTA 6'} data-carrossel>
+<section class="carrossel miolo" aria-roledescription={en ? 'carousel' : es ? 'carrusel' : 'carrossel'} aria-label={en ? 'GTA 6 official images' : es ? 'Imágenes oficiales de GTA 6' : 'Imagens oficiais do GTA 6'} data-carrossel>
   <div class="carrossel__trilho" tabindex="0">
     {
       SLIDES.map((s, i) => {
@@ -35,9 +36,9 @@ const credito = en ? 'Official image: Rockstar Games' : 'Imagem oficial: Rocksta
     }
   </div>
   <div class="carrossel__controles">
-    <button type="button" data-ant aria-label={en ? 'Previous image' : 'Imagem anterior'}>‹</button>
+    <button type="button" data-ant aria-label={en ? 'Previous image' : es ? 'Imagen anterior' : 'Imagem anterior'}>‹</button>
     <div class="carrossel__pontos">{SLIDES.map((_, i) => <span data-ponto={i} class={i === 0 ? 'ativo' : ''}></span>)}</div>
-    <button type="button" data-prox aria-label={en ? 'Next image' : 'Próxima imagem'}>›</button>
+    <button type="button" data-prox aria-label={en ? 'Next image' : es ? 'Imagen siguiente' : 'Próxima imagem'}>›</button>
   </div>
   <p class="carrossel__credito">{credito}</p>
 </section>

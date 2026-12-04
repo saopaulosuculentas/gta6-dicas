@@ -12,7 +12,7 @@ Rode todos os comandos de dentro de `C:\Users\luanp\gta6-dicas`.
 4. **Fora de cogitação:** hack, trainer, mod pago, trapaça ou vantagem no modo online, "gerador de dinheiro", site que pede login, download de qualquer coisa. Isso derruba o AdSense.
 5. **Texto próprio.** Nunca copie a fala do vídeo. Explique com as suas palavras e dê o crédito ao canal, com o link no minuto certo.
 6. **Imagem de vídeo só com as regras** (decisão do Luan em 19/11/2026): só a imagem do jogo, sem rosto, câmera, logo, marca d'água ou nome do canal (recorte com `--corte`); no máximo 3 por dica; sempre com legenda e crédito (canal, link, minuto). Se um criador pedir, a imagem sai na hora. Imagens oficiais da Rockstar ficam em `public/img/oficial/` e podem ser usadas em qualquer dica, com crédito "Rockstar Games".
-7. **Não mexa** em `site.config.mjs`, `src/pages`, `src/components`, `src/layouts`, nos scripts nem nesta rotina. Seu território é `src/content/dicas/*.md`, `src/content/dicas-en/*.md`, `src/content/enciclopedia/*.md`, `src/content/enciclopedia-en/*.md`, `public/img/<dica>/`, `agente/canais.json` e os arquivos de `dados/`.
+7. **Não mexa** em `site.config.mjs`, `src/pages`, `src/components`, `src/layouts`, nos scripts nem nesta rotina. Seu território é `src/content/dicas/*.md`, `src/content/dicas-en/*.md`, `src/content/dicas-es/*.md`, `src/content/enciclopedia/*.md`, `src/content/enciclopedia-en/*.md`, `public/img/<dica>/`, `agente/canais.json` e os arquivos de `dados/`.
 8. Nunca toque em `src/content/dicas/exemplos/`.
 
 ## Passo a passo
@@ -160,6 +160,16 @@ O site tem versão em inglês em `/en/` (pasta `src/content/dicas-en/`). Para ca
 - Texto escrito em inglês, do zero (não traduza frase a frase). Título e `titulo_seo` com as palavras que se buscam em inglês ("GTA 6 cheats", "location", "how to").
 - Links entre páginas em inglês: `[text](../outra-dica-en/)` e `[text](../../cheats/)`.
 - As mesmas regras de selo, fontes e proibições valem.
+
+### 4c2. Versão em espanhol (desde 04/12/2026)
+O site tem versão em espanhol em `/es/` (pasta `src/content/dicas-es/`, endereço `/es/guia/<slug>/`). O primeiro lote (41 páginas) foi traduzido das versões em inglês; o mapa inglês → espanhol está em `dados/es-mapa.json`.
+- Toda dica nova que ganhar versão em inglês ganha também a espanhola, traduzida da inglesa (mesmas fontes, mesmas imagens, mesmo selo). Acrescente o par em `dados/es-mapa.json`.
+- Campo `pt: "nome-da-dica-em-portugues"` (o mesmo da versão inglesa) liga as três versões. Não existe campo `en:`.
+- Nome do arquivo no jeito que se busca em espanhol: `truco-dinero-gta-6.md`, `armas-unicas-ubicaciones-gta-6.md`.
+- Espanhol neutro da América Latina, com "tú", frases curtas. Termos: "trucos" (códigos), "auto", "nivel de búsqueda", "chaleco", "munición", "ubicación". Nomes do jogo (missões, lugares, veículos, armas) ficam como aparecem na tela.
+- Links só para páginas que existem em espanhol: `[texto](../outra-guia/)` e `[texto](../../dinero/)`. Seções: trucos, easter-eggs, secretos-y-ubicaciones, dinero, consejos, guias. Se a página de destino ainda não existe em espanhol, deixe o texto sem link.
+- Quando sobrar tempo numa rodada, traduza mais uma página das mais lidas que ainda não tem espanhol.
+- A enciclopédia ainda não tem versão em espanhol.
 
 ### 4d. Enciclopédia
 O site tem uma enciclopédia do GTA 6 (`src/content/enciclopedia/` e `src/content/enciclopedia-en/`). As regras estão em `agente/ENCICLOPEDIA.md`. A cada rodada:

@@ -17,7 +17,7 @@ const fonte = z.object({
   data: z.coerce.date(),
 });
 
-const esquema = (_lang: 'pt' | 'en') =>
+const esquema = (_lang: 'pt' | 'en' | 'es') =>
   z
     .object({
       titulo: z.string().min(10).max(95),
@@ -54,7 +54,7 @@ const esquema = (_lang: 'pt' | 'en') =>
         .array(z.object({ arquivo: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+\.(webp|jpg)$/), legenda: z.string().min(10), canal: z.string(), url: z.string().url(), minuto: z.string().regex(/^(\d{1,2}:)?\d{1,2}:\d{2}$/).optional() }))
         .max(3)
         .default([]),
-      // só nas dicas em inglês: nome do arquivo da versão em português (liga as duas versões para o Google)
+      // só nas dicas em inglês e espanhol: nome do arquivo da versão em português (liga as duas versões para o Google)
       pt: z.string().optional(),
     })
     .refine(
@@ -80,6 +80,12 @@ const dicas = defineCollection({
 const dicasEn = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/dicas-en' }),
   schema: esquema('en'),
+});
+
+// Versão em espanhol: texto escrito em espanhol. Campo "pt" aponta a versão em português.
+const dicasEs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/dicas-es' }),
+  schema: esquema('es'),
 });
 
 // ---------- Enciclopédia do GTA 6: um verbete por personagem, lugar, veículo, arma, missão, empresa, app...
@@ -132,4 +138,4 @@ const esquemaVerbete = z
 const verbetes = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia' }), schema: esquemaVerbete });
 const verbetesEn = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia-en' }), schema: esquemaVerbete });
 
-export const collections = { dicas, dicasEn, verbetes, verbetesEn };
+export const collections = { dicas, dicasEn, dicasEs, verbetes, verbetesEn };

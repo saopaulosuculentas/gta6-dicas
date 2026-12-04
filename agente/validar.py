@@ -1,4 +1,4 @@
-"""Confere as dicas antes de publicar (português e inglês). Se aparecer ERRO, não publique: conserte e rode de novo.
+"""Confere as dicas antes de publicar (português, inglês e espanhol). Se aparecer ERRO, não publique: conserte e rode de novo.
 
 Uso:  python agente/validar.py
 """
@@ -12,6 +12,7 @@ import yaml
 from comum import BRT, DICAS, RAIZ, utf8
 
 DICAS_EN = RAIZ / "src" / "content" / "dicas-en"
+DICAS_ES = RAIZ / "src" / "content" / "dicas-es"
 IMG = RAIZ / "public" / "img"
 
 CATEGORIAS = {"codigos", "easter-eggs", "segredos-e-locais", "dinheiro", "dicas", "guias"}
@@ -37,11 +38,13 @@ def main():
     utf8()
     erros, avisos, vistos_titulo, vistos_codigo = [], [], {}, {}
     agora = datetime.datetime.now(BRT) + datetime.timedelta(minutes=10)
-    arquivos = sorted(DICAS.glob("*.md")) + sorted(DICAS_EN.glob("*.md"))
+    arquivos = sorted(DICAS.glob("*.md")) + sorted(DICAS_EN.glob("*.md")) + sorted(DICAS_ES.glob("*.md"))
     slugs_pt = {a.stem for a in DICAS.glob("*.md")}
     for arq in arquivos:
-        ingles = arq.parent == DICAS_EN
-        nome = ("en/" if ingles else "") + arq.name
+        espanhol = arq.parent == DICAS_ES
+        ingles = arq.parent == DICAS_EN or espanhol
+        pre = "es/" if espanhol else "en/" if ingles else ""
+        nome = pre + arq.name
         texto = arq.read_text(encoding="utf-8")
         if not texto.startswith("---") or texto.count("---") < 2:
             erros.append(f"{nome}: falta o cabeçalho entre ---")
@@ -106,20 +109,20 @@ def main():
         if ingles:
             if d.get("pt") and d["pt"] not in slugs_pt:
                 erros.append(f"{nome}: 'pt' aponta para '{d['pt']}', que não existe em src/content/dicas/")
-            if re.search(r"\b(não|você|também|código|então)\b", corpo):
-                avisos.append(f"{nome}: parece ter texto em português numa dica em inglês")
+            if re.search(r"\b(não|você|também|então)\b" if espanhol else r"\b(não|você|também|código|então)\b", corpo):
+                avisos.append(f"{nome}: parece ter texto em português numa dica traduzida")
         if len(str(d.get("titulo_seo", ""))) > 62:
             erros.append(f"{nome}: 'titulo_seo' com mais de 62 letras")
         if d.get("descricao_seo") is not None and not 70 <= len(str(d["descricao_seo"])) <= 160:
             erros.append(f"{nome}: 'descricao_seo' precisa ter de 70 a 160 letras")
         if "[exemplo]" in str(d.get("titulo", "")).lower():
             erros.append(f"{nome}: dica de exemplo fora da pasta exemplos/")
-        k = ("en:" if ingles else "") + chave(str(d.get("titulo", "")))
+        k = pre + chave(str(d.get("titulo", "")))
         if k in vistos_titulo:
             erros.append(f"{nome}: título quase igual ao de {vistos_titulo[k]}")
         vistos_titulo[k] = nome
         if cod.get("ps5"):
-            s = ("en:" if ingles else "") + " ".join(cod["ps5"])
+            s = pre + " ".join(cod["ps5"])
             if s in vistos_codigo:
                 erros.append(f"{nome}: mesma sequência de botões de {vistos_codigo[s]} (é a mesma dica?)")
             vistos_codigo[s] = nome

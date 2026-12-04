@@ -10,6 +10,7 @@ import { T, PAGINAS, nomeCategoria, type Lang } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const en = lang === 'en';
+const es = lang === 'es';
 const t = T[lang];
 const dicas = await todasDicas(lang);
 const dias = new Map<string, Dica[]>();
@@ -17,18 +18,18 @@ for (const d of dicas) {
   const dia = dataLonga(d.data.atualizado_em, lang);
   dias.set(dia, [...(dias.get(dia) ?? []), d]);
 }
-const alternativa = { pt: u(PAGINAS.novidades.pt), en: u(PAGINAS.novidades.en) };
+const alternativa = { pt: u(PAGINAS.novidades.pt), en: u(PAGINAS.novidades.en), es: u(PAGINAS.novidades.es) };
 ---
 
 <Base
-  titulo={en ? 'Latest GTA 6 finds: what came in last' : 'Novidades: o que entrou por último'}
-  descricao={en ? 'Timeline of everything found in GTA 6: cheats, easter eggs and secrets, in the order they showed up.' : 'Linha do tempo de tudo que foi descoberto no GTA 6: códigos, easter eggs e segredos, na ordem em que apareceram.'}
+  titulo={en ? 'Latest GTA 6 finds: what came in last' : es ? 'Novedades de GTA 6: lo último que entró' : 'Novidades: o que entrou por último'}
+  descricao={en ? 'Timeline of everything found in GTA 6: cheats, easter eggs and secrets, in the order they showed up.' : es ? 'Línea de tiempo de todo lo descubierto en GTA 6: trucos, easter eggs y secretos, en el orden en que aparecieron.' : 'Linha do tempo de tudo que foi descoberto no GTA 6: códigos, easter eggs e segredos, na ordem em que apareceram.'}
   alternativa={alternativa}
 >
   <header class="cabeca-pagina miolo">
     <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{t.novidades}</span></nav>
     <h1>{t.novidades}</h1>
-    <p>{en ? 'Everything that was added or changed on the site, newest first.' : 'Tudo que entrou ou mudou no site, do mais novo para o mais antigo.'}</p>
+    <p>{en ? 'Everything that was added or changed on the site, newest first.' : es ? 'Todo lo que entró o cambió en el sitio, de lo más nuevo a lo más viejo.' : 'Tudo que entrou ou mudou no site, do mais novo para o mais antigo.'}</p>
   </header>
   <div class="miolo"><Anuncio formato="faixa" /></div>
   <div class="miolo duas">

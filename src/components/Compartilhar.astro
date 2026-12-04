@@ -5,6 +5,7 @@ import type { Lang } from '../lib/i18n';
 interface Props { titulo: string; url: string; lang: Lang; texto?: string; chamada?: string; compacto?: boolean }
 const { titulo, url, lang, texto, chamada, compacto = false } = Astro.props;
 const en = lang === 'en';
+const es = lang === 'es';
 const msg = texto ?? titulo;
 const enc = encodeURIComponent;
 const redes = [
@@ -22,10 +23,10 @@ const redes = [
     {redes.map((r) => (
       <a class={`partilha__btn partilha__btn--${r.id}`} href={r.href} target="_blank" rel="noopener nofollow" data-rede={r.id}>{r.nome}</a>
     ))}
-    <button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>{en ? 'Share' : 'Compartilhar'}</button>
-    <button type="button" class="partilha__btn" data-copiar-link>{en ? 'Copy link' : 'Copiar link'}</button>
+    <button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>{en ? 'Share' : es ? 'Compartir' : 'Compartilhar'}</button>
+    <button type="button" class="partilha__btn" data-copiar-link>{en ? 'Copy link' : es ? 'Copiar enlace' : 'Copiar link'}</button>
     <button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false">
-      <span data-salvar-txt>{en ? '☆ Save tip' : '☆ Salvar dica'}</span>
+      <span data-salvar-txt>{en ? '☆ Save tip' : es ? '☆ Guardar guía' : '☆ Salvar dica'}</span>
     </button>
   </div>
 </div>
@@ -46,6 +47,7 @@ const redes = [
     const titulo = box.dataset.titulo!;
     const texto = box.dataset.texto!;
     const en = box.dataset.lang === 'en';
+    const es = box.dataset.lang === 'es';
     const caminho = new URL(url).pathname;
 
     box.querySelectorAll<HTMLAnchorElement>('[data-rede]').forEach((a) =>
@@ -64,7 +66,7 @@ const redes = [
     copiar.addEventListener('click', () => {
       navigator.clipboard?.writeText(url).then(() => {
         const antes = copiar.textContent;
-        copiar.textContent = en ? 'Link copied!' : 'Link copiado!';
+        copiar.textContent = en ? 'Link copied!' : es ? '¡Enlace copiado!' : 'Link copiado!';
         setTimeout(() => (copiar.textContent = antes), 1800);
         evento('share', { method: 'copiar', item_id: caminho });
       });
@@ -75,7 +77,7 @@ const redes = [
     const pinta = () => {
       const tem = ler().some((f) => f.u === caminho);
       salvar.setAttribute('aria-pressed', String(tem));
-      txt.textContent = tem ? (en ? '★ Saved' : '★ Salva') : en ? '☆ Save tip' : '☆ Salvar dica';
+      txt.textContent = tem ? (en ? '★ Saved' : es ? '★ Guardada' : '★ Salva') : en ? '☆ Save tip' : es ? '☆ Guardar guía' : '☆ Salvar dica';
     };
     pinta();
     window.addEventListener('favoritos', pinta);

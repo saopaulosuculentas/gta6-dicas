@@ -64,5 +64,35 @@
       "unique weapons": "gta-6-unique-weapons-locations",
       "money": "gta-6-how-to-make-money"
     }
+  },
+  "es": {
+    "mais": [
+      "trucos",
+      "dinero infinito",
+      "casa de Mandy",
+      "lista de misiones",
+      "autos de Randy",
+      "animales legendarios",
+      "meteorito",
+      "armas únicas"
+    ],
+    "tambem": [
+      "helicóptero",
+      "ovni",
+      "estatua",
+      "capítulo 3",
+      "DaCity",
+      "munición infinita",
+      "chaleco",
+      "nivel de búsqueda"
+    ],
+    "respostas": {
+      "trucos": "trucos-gta-6-lista-completa",
+      "claves": "trucos-gta-6-lista-completa",
+      "dinero": "como-ganar-dinero-gta-6",
+      "armas únicas": "armas-unicas-ubicaciones-gta-6",
+      "DaCity": "cuando-vender-dacity-gta-6",
+      "animales legendarios": "animales-legendarios-gta-6"
+    }
   }
 }

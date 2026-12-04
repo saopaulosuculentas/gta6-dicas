@@ -17,6 +17,7 @@ import { PAGINAS, infoCategoria, prefixo, type Lang, type Categoria } from '../l
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const en = lang === 'en';
+const es = lang === 'es';
 const dicas = await todasDicas(lang);
 const confirmadas = dicas.filter((d) => d.data.status === 'confirmado').length;
 const codigos = dicas.filter((d) => d.data.categoria === 'codigos');
@@ -29,7 +30,7 @@ const recentes = [...dicas]
   .slice(0, 40)
   .map((d) => ({ u: linkDica(d), t: d.data.titulo, ts: d.data.descoberto_em.getTime() }));
 const linkNovidades = u(PAGINAS.novidades[lang]);
-const linkSalvas = u(en ? '/en/saved/' : '/salvas/');
+const linkSalvas = u(en ? '/en/saved/' : es ? '/es/guardados/' : '/salvas/');
 const nVerbetes = (await todosVerbetes(lang)).length;
 const ultimas = dicas.slice(0, 12);
 const conta = (c: string) => dicas.filter((d) => d.data.categoria === c).length;
@@ -57,6 +58,17 @@ const EM_ALTA: Record<Lang, string[]> = {
     'gta-6-parrot-money-strange-noises',
     'gta-6-mandy-house-rent-mission',
   ],
+  es: [
+    'trucos-gta-6-lista-completa',
+    'como-ganar-dinero-gta-6',
+    'cuando-vender-dacity-gta-6',
+    'animales-legendarios-gta-6',
+    'pistola-de-lucia-prologo-gta-6',
+    'mandy-casa-alquiler-gta-6',
+    'meteorito-ubicacion-vender-gta-6',
+    'estatua-benedict-halifax-gta-6',
+    'lista-de-misiones-gta-6',
+  ],
 };
 const emAlta = EM_ALTA[lang].map((s) => dicas.find((d) => slugDe(d) === s)).filter((d): d is (typeof dicas)[number] => Boolean(d));
 const cat = (c: Categoria) => u(`${prefixo(lang)}/${infoCategoria(c, lang).slug}/`);
@@ -65,20 +77,22 @@ const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE.nome,
-  description: en ? 'GTA 6 cheats, easter eggs, secrets and money tips for PS5 and Xbox.' : SITE.descricao,
+  description: en ? 'GTA 6 cheats, easter eggs, secrets and money tips for PS5 and Xbox.' : es ? 'Trucos, easter eggs, secretos y consejos de dinero de GTA 6 para PS5 y Xbox.' : SITE.descricao,
   url: new URL(u(PAGINAS.inicio[lang]), Astro.site).href,
-  inLanguage: en ? 'en' : 'pt-BR',
+  inLanguage: en ? 'en' : es ? 'es' : 'pt-BR',
 };
-const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
+const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en), es: u(PAGINAS.inicio.es) };
 ---
 
-<Base jsonld={jsonld} alternativa={alternativa} titulo={en ? 'GTA 6 Cheats, Easter Eggs and Secrets (PS5 and Xbox)' : undefined} tituloSeo={en ? 'GTA 6 Cheats, Easter Eggs and Secrets' : undefined}>
+<Base jsonld={jsonld} alternativa={alternativa} titulo={en ? 'GTA 6 Cheats, Easter Eggs and Secrets (PS5 and Xbox)' : es ? 'Trucos, easter eggs y secretos de GTA 6 (PS5 y Xbox)' : undefined} tituloSeo={en ? 'GTA 6 Cheats, Easter Eggs and Secrets' : es ? 'Trucos, easter eggs y secretos de GTA 6' : undefined}>
   <section class="capa miolo">
     <div>
-      <span class="olho sobe">{en ? 'GTA 6, checked against gameplay' : 'GTA 6 em português'}</span>
+      <span class="olho sobe">{en ? 'GTA 6, checked against gameplay' : es ? 'GTA 6 en español' : 'GTA 6 em português'}</span>
       {
         en ? (
           <h1 class="sobe">Every GTA 6 cheat and secret, <span class="sol">checked</span> before it goes live</h1>
+        ) : es ? (
+          <h1 class="sobe">Cada truco y secreto de GTA 6, <span class="sol">revisado</span> antes de publicarse</h1>
         ) : (
           <h1 class="sobe">Todo código do GTA 6, <span class="sol">conferido</span> antes de ir ao ar</h1>
         )
@@ -86,13 +100,15 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
       <p class="lide sobe">
         {en
           ? 'Cheats, easter eggs, secrets and ways to make money. Every tip shows the video it came from and a badge saying whether it has been confirmed.'
+          : es
+          ? 'Trucos, easter eggs, secretos y formas de ganar dinero. Cada guía muestra el video de donde salió y un sello que dice si ya está confirmada.'
           : 'Códigos, easter eggs, segredos e jeitos de ganhar dinheiro. Cada dica mostra o vídeo de onde saiu e um selo dizendo se já foi confirmada.'}
       </p>
       <Pesquisa lang={lang} modo="capa" />
       <div class="voltou" data-voltou hidden>
         <p class="voltou__txt" data-voltou-txt></p>
         <ul data-voltou-lista></ul>
-        <p class="voltou__pe"><a href={linkNovidades}>{en ? 'See everything new' : 'Ver todas as novidades'}</a><a href={linkSalvas} data-voltou-salvas hidden></a></p>
+        <p class="voltou__pe"><a href={linkNovidades}>{en ? 'See everything new' : es ? 'Ver todas las novedades' : 'Ver todas as novidades'}</a><a href={linkSalvas} data-voltou-salvas hidden></a></p>
       </div>
       {nVerbetes > 0 && (
         <a class="chamada-enc" href={linkEnc(lang)}>
@@ -102,13 +118,13 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
       )}
       <script type="application/json" id="recentes" set:html={JSON.stringify(recentes)}></script>
       <div class="numeros sobe">
-        <div class="numero"><b>{dicas.length}</b><span>{en ? 'tips live' : 'dicas no ar'}</span></div>
-        <div class="numero numero--menta"><b>{confirmadas}</b><span>{en ? 'confirmed' : 'confirmadas'}</span></div>
-        <div class="numero numero--ambar"><b>{dicas.length - confirmadas}</b><span>{en ? 'unverified' : 'em verificação'}</span></div>
+        <div class="numero"><b>{dicas.length}</b><span>{en ? 'tips live' : es ? 'guías publicadas' : 'dicas no ar'}</span></div>
+        <div class="numero numero--menta"><b>{confirmadas}</b><span>{en ? 'confirmed' : es ? 'confirmadas' : 'confirmadas'}</span></div>
+        <div class="numero numero--ambar"><b>{dicas.length - confirmadas}</b><span>{en ? 'unverified' : es ? 'en verificación' : 'em verificação'}</span></div>
       </div>
     </div>
     <aside class="plantao sobe" aria-labelledby="plantao-t">
-      <h2 id="plantao-t">{en ? 'Live feed' : 'Plantão'} <small>{en ? 'what came in last' : 'o que entrou por último'}</small></h2>
+      <h2 id="plantao-t">{en ? 'Live feed' : es ? 'Al minuto' : 'Plantão'} <small>{en ? 'what came in last' : es ? 'lo último que entró' : 'o que entrou por último'}</small></h2>
       {
         plantao.length ? (
           <ol>
@@ -122,7 +138,7 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
             ))}
           </ol>
         ) : (
-          <p class="vazio">{en ? 'Nothing published yet.' : 'Nada publicado ainda.'}</p>
+          <p class="vazio">{en ? 'Nothing published yet.' : es ? 'Nada publicado todavía.' : 'Nada publicado ainda.'}</p>
         )
       }
     </aside>
@@ -138,7 +154,7 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
         emAlta.length > 0 && (
           <section class="secao" aria-labelledby="s-emalta">
             <div class="secao__cabeca">
-              <h2 id="s-emalta">{en ? 'Trending now' : 'Em alta agora'}</h2>
+              <h2 id="s-emalta">{en ? 'Trending now' : es ? 'Lo más buscado' : 'Em alta agora'}</h2>
             </div>
             <div class="grade">
               {emAlta.slice(0, 6).map((d) => (
@@ -151,18 +167,18 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
 
       <section class="secao" aria-labelledby="s-codigos">
         <div class="secao__cabeca">
-          <h2 id="s-codigos">{en ? 'Cheats' : 'Códigos'}</h2>
-          {codigos.length > 0 && <a href={cat('codigos')}>{en ? `See all ${codigos.length} cheats →` : `Ver os ${codigos.length} códigos →`}</a>}
+          <h2 id="s-codigos">{en ? 'Cheats' : es ? 'Trucos' : 'Códigos'}</h2>
+          {codigos.length > 0 && <a href={cat('codigos')}>{en ? `See all ${codigos.length} cheats →` : es ? `Ver los ${codigos.length} trucos →` : `Ver os ${codigos.length} códigos →`}</a>}
         </div>
-        {codigos.length ? <TabelaCodigos dicas={codigos.slice(0, 6)} /> : !en && <SemCodigos />}
+        {codigos.length ? <TabelaCodigos dicas={codigos.slice(0, 6)} /> : lang === 'pt' && <SemCodigos />}
       </section>
 
       {
         guias.length > 0 && (
           <section class="secao" aria-labelledby="s-guias">
             <div class="secao__cabeca">
-              <h2 id="s-guias">{en ? 'Straight answers' : 'Respostas diretas'}</h2>
-              <a href={cat('guias')}>{en ? 'All guides →' : 'Todos os guias →'}</a>
+              <h2 id="s-guias">{en ? 'Straight answers' : es ? 'Respuestas directas' : 'Respostas diretas'}</h2>
+              <a href={cat('guias')}>{en ? 'All guides →' : es ? 'Todas las guías →' : 'Todos os guias →'}</a>
             </div>
             <div class="guias">
               {guias.slice(0, 9).map((g, i) => (
@@ -176,14 +192,14 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
         )
       }
 
-      {!en && <Cortes limite={4} />}
+      {lang === 'pt' && <Cortes limite={4} />}
 
       {
         ultimas.length > 0 && (
           <section class="secao" aria-labelledby="s-ultimas">
             <div class="secao__cabeca">
-              <h2 id="s-ultimas">{en ? 'Latest finds' : 'Últimas descobertas'}</h2>
-              <a href={u(PAGINAS.novidades[lang])}>{en ? 'Timeline →' : 'Linha do tempo →'}</a>
+              <h2 id="s-ultimas">{en ? 'Latest finds' : es ? 'Últimos hallazgos' : 'Últimas descobertas'}</h2>
+              <a href={u(PAGINAS.novidades[lang])}>{en ? 'Timeline →' : es ? 'Línea de tiempo →' : 'Linha do tempo →'}</a>
             </div>
             <div class="grade">
               {ultimas.map((d, i) => (
@@ -203,7 +219,7 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
   <div class="fita" role="presentation"></div>
 
   <section class="secao miolo" aria-labelledby="s-trilhas">
-    <div class="secao__cabeca"><h2 id="s-trilhas">{en ? 'By topic' : 'Por assunto'}</h2></div>
+    <div class="secao__cabeca"><h2 id="s-trilhas">{en ? 'By topic' : es ? 'Por tema' : 'Por assunto'}</h2></div>
     <div class="trilhas">
       {
         (Object.keys(CATEGORIAS) as Categoria[]).map((c, i) => (
@@ -212,7 +228,7 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
               <h3>{infoCategoria(c, lang).nome}</h3>
               <p>{infoCategoria(c, lang).chamada}</p>
             </div>
-            <span class="trilha__conta">{conta(c) === 0 ? (en ? 'coming soon' : 'em breve') : `${conta(c)} ${conta(c) === 1 ? (en ? 'tip' : 'dica') : (en ? 'tips' : 'dicas')}`}</span>
+            <span class="trilha__conta">{conta(c) === 0 ? (en ? 'coming soon' : es ? 'pronto' : 'em breve') : `${conta(c)} ${conta(c) === 1 ? (en ? 'tip' : es ? 'guía' : 'dica') : (en ? 'tips' : es ? 'guías' : 'dicas')}`}</span>
             <span class="trilha__n" aria-hidden="true">0{i + 1}</span>
           </a>
         ))
@@ -228,7 +244,8 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
   const caixa = document.querySelector<HTMLElement>('[data-voltou]');
   if (caixa) {
     const en = document.documentElement.lang === 'en';
-    const lang = en ? 'en' : 'pt';
+    const es = document.documentElement.lang === 'es';
+    const lang = en ? 'en' : es ? 'es' : 'pt';
     let base: number | null = null;
     try {
       const sess = sessionStorage.getItem('base:' + lang);
@@ -251,6 +268,8 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
     if (novos.length) {
       txt.textContent = en
         ? `Welcome back! ${novos.length} new ${novos.length === 1 ? 'tip' : 'tips'} since your last visit:`
+        : es
+        ? `¡Qué bueno verte de nuevo! ${novos.length} ${novos.length === 1 ? 'guía nueva' : 'guías nuevas'} desde tu última visita:`
         : `Que bom te ver de volta! ${novos.length} ${novos.length === 1 ? 'dica nova' : 'dicas novas'} desde a sua última visita:`;
       novos.slice(0, 5).forEach((n) => {
         const li = document.createElement('li');
@@ -260,14 +279,14 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en) };
       });
       caixa.hidden = false;
     } else if (base) {
-      txt.textContent = en ? 'Welcome back! No new tips since your last visit yet.' : 'Que bom te ver de volta! Ainda não entrou dica nova desde a sua última visita.';
+      txt.textContent = en ? 'Welcome back! No new tips since your last visit yet.' : es ? '¡Qué bueno verte de nuevo! Todavía no entró ninguna guía nueva desde tu última visita.' : 'Que bom te ver de volta! Ainda não entrou dica nova desde a sua última visita.';
       caixa.hidden = false;
     }
     if (salvas.length) {
-      linkS.textContent = en ? `Your saved tips (${salvas.length})` : `Suas dicas salvas (${salvas.length})`;
+      linkS.textContent = en ? `Your saved tips (${salvas.length})` : es ? `Tus guías guardadas (${salvas.length})` : `Suas dicas salvas (${salvas.length})`;
       linkS.hidden = false;
       caixa.hidden = false;
-      if (!txt.textContent) txt.textContent = en ? 'Welcome back!' : 'Que bom te ver de volta!';
+      if (!txt.textContent) txt.textContent = en ? 'Welcome back!' : es ? '¡Qué bueno verte de nuevo!' : 'Que bom te ver de volta!';
     }
   }
 </script>

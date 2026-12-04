@@ -35,6 +35,7 @@ const lista = (s: string) => new Set(s.split(' '));
 const IGNORAR = {
   pt: lista('gta gta6 vi 6 o a os as um uma de do da dos das no na nos nas em e ou para pra por com que qual quais quero queria preciso me eu como onde fica ficam tem ta esta achar encontrar acho pego pegar localizacao jogo'),
   en: lista('gta gta6 vi 6 the a an of in on at to for with and or is are i me my do does can how where wheres what which find get location game want need'),
+  es: lista('gta gta6 vi 6 el la los las un una unos unas de del al en y o para por con que cual cuales quiero necesito me yo como donde esta estan hay encontrar consigo conseguir ubicacion juego se'),
 };
 
 // Outros jeitos de escrever a mesma coisa
@@ -118,7 +119,7 @@ function recortar(linha: string, bate: (p: string) => boolean): string {
   return `${ini ? '…' : ''}${linha.slice(ini, fim).trim()}${fim < linha.length ? '…' : ''}`;
 }
 
-export function criarBusca(itens: Item[], lang: 'pt' | 'en') {
+export function criarBusca(itens: Item[], lang: 'pt' | 'en' | 'es') {
   const paginas = itens.map((item) => ({
     item,
     titulo: normalizar(item.t),

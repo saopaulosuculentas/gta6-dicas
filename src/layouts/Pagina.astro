@@ -2,7 +2,7 @@
 import Base from './Base.astro';
 import { u, langDaUrl } from '../lib/util';
 import { T, PAGINAS } from '../lib/i18n';
-interface Props { titulo: string; descricao: string; alternativa?: { pt?: string; en?: string }; noindex?: boolean }
+interface Props { titulo: string; descricao: string; alternativa?: { pt?: string; en?: string; es?: string }; noindex?: boolean }
 const { titulo, descricao, alternativa, noindex = false } = Astro.props;
 const lang = langDaUrl(Astro.url.pathname);
 const t = T[lang];

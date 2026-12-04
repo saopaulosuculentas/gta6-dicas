@@ -1,5 +1,5 @@
 ---
-// Página de uma dica, nas duas línguas.
+// Página de uma dica, nas três línguas.
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Selo from '../components/Selo.astro';
@@ -13,13 +13,14 @@ import MaisLidas from '../components/MaisLidas.astro';
 import CalculadoraDinheiro from '../components/CalculadoraDinheiro.astro';
 import { verbetesDaDica, linkVerbete, linkEnc, TIPOS } from '../lib/enciclopedia';
 import { SITE } from '../../site.config.mjs';
-import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
-import { T, PAGINAS, infoCategoria, prefixo } from '../lib/i18n';
+import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, slugPt, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
+import { T, PAGINAS, LANGS, HREFLANG, infoCategoria, prefixo, tr, type Lang } from '../lib/i18n';
 
 interface Props { dica: Dica }
 const { dica } = Astro.props;
 const lang = langDe(dica);
 const en = lang === 'en';
+const L = <V,>(v: Record<Lang, V>) => tr(lang, v);
 const t = T[lang];
 const d = dica.data;
 const { Content } = await render(dica);
@@ -53,20 +54,25 @@ const leia = todas
   .map((r) => r.x);
 const slugPagina = slugDe(dica);
 // páginas de senha apontam para a lista completa (o que entra é o que a tabela da lista linka)
-const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes' } as const;
+const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes', es: '' } as const;
 const hub = todas.find((x) => slugDe(x) === HUB[lang]);
 const linkadasPeloHub = new Set([...(hub?.body ?? '').matchAll(/\]\(\.\.\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]));
 const mostraHub = hub && slugPagina !== HUB[lang] && linkadasPeloHub.has(slugPagina);
-const CALC = { pt: 'calculadora-de-dinheiro-gta-6', en: 'gta-6-money-calculator' } as const;
+const CALC = { pt: 'calculadora-de-dinheiro-gta-6', en: 'gta-6-money-calculator', es: '' } as const;
 const mostraCalc = slugPagina === CALC[lang];
 const naEnc = await verbetesDaDica(dica, lang, 6);
 
 // versão na outra língua
-let alternativa: { pt?: string; en?: string } = {};
-if (en && d.pt) alternativa = { pt: linkSlug(d.pt, 'pt') };
-if (!en) {
-  const versaoEn = (await todasDicas('en')).find((x) => x.data.pt === slugDe(dica));
-  if (versaoEn) alternativa = { en: linkDica(versaoEn) };
+// versões da mesma dica nas outras línguas, ligadas pelo slug em português
+const alternativa: Partial<Record<Lang, string>> = {};
+const raiz = slugPt(dica);
+if (raiz) {
+  for (const l of LANGS) {
+    if (l === lang) continue;
+    if (l === 'pt') { if ((await todasDicas('pt')).some((x) => slugDe(x) === raiz)) alternativa.pt = linkSlug(raiz, 'pt'); continue; }
+    const v = (await todasDicas(l)).find((x) => x.data.pt === raiz);
+    if (v) alternativa[l] = linkDica(v);
+  }
 }
 
 const perguntas = d.perguntas.length
@@ -86,7 +92,7 @@ const jsonld = [
     description: d.resumo,
     datePublished: d.descoberto_em.toISOString(),
     dateModified: d.atualizado_em.toISOString(),
-    inLanguage: en ? 'en' : 'pt-BR',
+    inLanguage: HREFLANG[lang],
     mainEntityOfPage: endereco,
     ...(capa ? { image: new URL(u(`/img/${capa.arquivo}`), Astro.site).href } : {}),
     author: { '@type': 'Organization', name: SITE.nome, url: new URL(u(PAGINAS.sobre[lang]), Astro.site).href },
@@ -122,7 +128,7 @@ const jsonld = [
         <div class="dica__meta">
           <Selo status={d.status} canais={n} />
           <span>{t.atualizadoEm} <time datetime={d.atualizado_em.toISOString()}>{dataHora(d.atualizado_em, lang)}</time></span>
-          <span>{d.plataformas.map((p) => (p === 'ps5' ? 'PS5' : 'Xbox Series')).join(en ? ' and ' : ' e ')}</span>
+          <span>{d.plataformas.map((p) => (p === 'ps5' ? 'PS5' : 'Xbox Series')).join(L({ pt: ' e ', en: ' and ', es: ' y ' }))}</span>
         </div>
         <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} compacto />
       </header>
@@ -131,7 +137,7 @@ const jsonld = [
 
       {
         d.codigo && (
-          <section class="bloco-codigo" aria-label={en ? 'Cheat' : 'Código'}>
+          <section class="bloco-codigo" aria-label={L({ pt: 'Código', en: 'Cheat', es: 'Truco' })}>
             <dl>
               {d.codigo.ps5 && (<div><dt>PS5</dt><dd><Botoes console="ps5" seq={d.codigo.ps5} /></dd></div>)}
               {d.codigo.xbox && (<div><dt>Xbox Series</dt><dd><Botoes console="xbox" seq={d.codigo.xbox} /></dd></div>)}
@@ -139,7 +145,7 @@ const jsonld = [
               {d.codigo.texto && (<div><dt>{t.comoAtivar}</dt><dd>{d.codigo.texto}</dd></div>)}
             </dl>
             {d.efeito && <p class="efeito"><strong>{t.oQueFaz}</strong> {d.efeito}</p>}
-            {textoCodigo && <button type="button" class="partilha__btn copiar-codigo" data-copiar-codigo={textoCodigo}>{en ? 'Copy cheat' : 'Copiar código'}</button>}
+            {textoCodigo && <button type="button" class="partilha__btn copiar-codigo" data-copiar-codigo={textoCodigo}>{L({ pt: 'Copiar código', en: 'Copy cheat', es: 'Copiar truco' })}</button>}
           </section>
         )
       }
@@ -152,12 +158,12 @@ const jsonld = [
 
       {mostraHub && hub && (
         <a class="ir-hub" href={linkDica(hub)}>
-          <span>{en ? 'Every safe and keypad code in one table' : 'Todas as senhas de cofre numa tabela só'}</span>
-          <strong>{en ? 'See all GTA 6 safe codes →' : 'Ver todas as senhas do GTA 6 →'}</strong>
+          <span>{L({ pt: 'Todas as senhas de cofre numa tabela só', en: 'Every safe and keypad code in one table', es: 'Todos los códigos de cajas fuertes en una tabla' })}</span>
+          <strong>{L({ pt: 'Ver todas as senhas do GTA 6 →', en: 'See all GTA 6 safe codes →', es: 'Ver todos los códigos de GTA 6 →' })}</strong>
         </a>
       )}
 
-      <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={en ? 'Helped? Send it to a friend who is playing:' : 'Ajudou? Manda pra quem tá jogando:'} />
+      <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={L({ pt: 'Ajudou? Manda pra quem tá jogando:', en: 'Helped? Send it to a friend who is playing:', es: '¿Te sirvió? Pásaselo a quien esté jugando:' })} />
 
       {demais.map((im) => <Figura imagem={im} lang={lang} />)}
 
@@ -182,7 +188,7 @@ const jsonld = [
       {
         leia.length > 0 && (
           <section class="secao" aria-labelledby="s-leia">
-            <div class="secao__cabeca"><h2 id="s-leia">{en ? 'Read next' : 'Leia também'}</h2></div>
+            <div class="secao__cabeca"><h2 id="s-leia">{L({ pt: 'Leia também', en: 'Read next', es: 'Lee también' })}</h2></div>
             <div class="grade">{leia.map((o) => <Cartao dica={o} />)}</div>
           </section>
         )
@@ -251,7 +257,7 @@ const jsonld = [
     b.addEventListener('click', () => {
       navigator.clipboard?.writeText(b.dataset.copiarCodigo!).then(() => {
         const antes = b.textContent;
-        b.textContent = document.documentElement.lang === 'en' ? 'Copied!' : 'Copiado!';
+        b.textContent = ({ en: 'Copied!', es: '¡Copiado!' } as Record<string, string>)[document.documentElement.lang] ?? 'Copiado!';
         setTimeout(() => (b.textContent = antes), 1800);
       });
     }),
@@ -262,18 +268,19 @@ const jsonld = [
   if (art) {
     const chave = 'check:' + art.dataset.checklist;
     const en = document.documentElement.lang === 'en';
+    const es = document.documentElement.lang === 'es';
     let feitos: string[] = [];
     try { feitos = JSON.parse(localStorage.getItem(chave) || '[]'); } catch {}
     const linhas = [...art.querySelectorAll<HTMLTableRowElement>('table tbody tr')];
     const idDe = (tr: HTMLTableRowElement) => (tr.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     const barra = document.createElement('div');
     barra.className = 'checklist';
-    barra.innerHTML = `<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${en ? 'Clear' : 'Limpar'}</button>`;
+    barra.innerHTML = `<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${en ? 'Clear' : es ? 'Borrar' : 'Limpar'}</button>`;
     const txt = barra.querySelector<HTMLElement>('.checklist__txt')!;
     const fill = barra.querySelector<HTMLElement>('i')!;
     const pinta = () => {
       const n = linhas.filter((tr) => tr.classList.contains('feito')).length;
-      txt.textContent = en ? `Your progress: ${n} of ${linhas.length} (saved on this device)` : `Seu progresso: ${n} de ${linhas.length} (fica salvo neste aparelho)`;
+      txt.textContent = en ? `Your progress: ${n} of ${linhas.length} (saved on this device)` : es ? `Tu progreso: ${n} de ${linhas.length} (se guarda en este dispositivo)` : `Seu progresso: ${n} de ${linhas.length} (fica salvo neste aparelho)`;
       fill.style.width = `${linhas.length ? (n / linhas.length) * 100 : 0}%`;
     };
     const salva = () => {
@@ -287,7 +294,7 @@ const jsonld = [
       const cb = document.createElement('input');
       cb.type = 'checkbox';
       cb.className = 'checklist__cb';
-      cb.setAttribute('aria-label', en ? 'Mark as done' : 'Marcar como feito');
+      cb.setAttribute('aria-label', en ? 'Mark as done' : es ? 'Marcar como hecho' : 'Marcar como feito');
       if (feitos.includes(idDe(tr))) { cb.checked = true; tr.classList.add('feito'); }
       cb.addEventListener('change', () => { tr.classList.toggle('feito', cb.checked); salva(); });
       td.prepend(cb);

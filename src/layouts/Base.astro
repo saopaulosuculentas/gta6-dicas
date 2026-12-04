@@ -4,7 +4,7 @@ import Pesquisa from '../components/Pesquisa.astro';
 import Analytics from '../components/Analytics.astro';
 import { SITE, INDEXAR, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '../lib/util';
-import { T, PAGINAS, nomeCategoria, slugCategoria, prefixo, type Categoria } from '../lib/i18n';
+import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
 interface Props {
   titulo?: string;
@@ -15,13 +15,13 @@ interface Props {
   jsonld?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
   /** endereços da mesma página na outra língua (já com u()). Sem a outra versão, o seletor leva para a capa. */
-  alternativa?: { pt?: string; en?: string };
+  alternativa?: Partial<Record<Lang, string>>;
   /** imagem de capa da página (já com u()); sem ela usa a imagem padrão do site */
   imagem?: string;
 }
 const lang = langDaUrl(Astro.url.pathname);
 const t = T[lang];
-const { titulo, tituloSeo, descricao = lang === 'en' ? 'GTA 6 cheats, easter eggs, secrets and money tips for PS5 and Xbox, checked against gameplay videos before going live.' : SITE.descricao, tipo = 'website', jsonld, noindex = false, alternativa = {}, imagem: imagemPagina } = Astro.props;
+const { titulo, tituloSeo, descricao = tr(lang, { pt: SITE.descricao, en: 'GTA 6 cheats, easter eggs, secrets and money tips for PS5 and Xbox, checked against gameplay videos before going live.', es: 'Trucos, easter eggs, secretos y consejos de dinero de GTA 6 para PS5 y Xbox, revisados en videos de gameplay antes de publicarse.' }), tipo = 'website', jsonld, noindex = false, alternativa = {}, imagem: imagemPagina } = Astro.props;
 const tituloBase = tituloSeo ?? titulo;
 // o nome do site só entra no título quando cabe (o Google corta por volta de 60 letras)
 const tituloPagina = tituloBase ? (tituloBase.length <= 42 ? `${tituloBase} | ${SITE.nome}` : tituloBase) : t.tituloPadrao;
@@ -37,9 +37,12 @@ const organizacao = {
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
 const abs = (p: string) => new URL(p, Astro.site).href;
 // versões da página: a atual e, se existir, a da outra língua
-const versoes: { pt?: string; en?: string } = { ...alternativa, [lang]: Astro.url.pathname };
-const outra = lang === 'en' ? 'pt' : 'en';
-const linkOutra = versoes[outra] ?? u(PAGINAS.inicio[outra]);
+const versoes: Partial<Record<Lang, string>> = { ...alternativa, [lang]: Astro.url.pathname };
+const outras = LANGS.filter((l) => l !== lang);
+const linkLingua = (l: Lang) => versoes[l] ?? u(PAGINAS.inicio[l]);
+const temEnc = lang !== 'es';
+const linkEnc = u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/');
+const linkSalvas = u(tr(lang, { pt: '/salvas/', en: '/en/saved/', es: '/es/guardados/' }));
 const dicas = await todasDicas(lang);
 const confirmadas = dicas.filter((d) => d.data.status === 'confirmado').length;
 const caminho = Astro.url.pathname;
@@ -78,13 +81,12 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
     <meta name="twitter:title" content={titulo ?? SITE.nome} />
     <meta name="twitter:description" content={descricao} />
     <meta name="twitter:image" content={imagem} />
-    {versoes.pt && <link rel="alternate" hreflang="pt-BR" href={abs(versoes.pt)} />}
-    {versoes.en && <link rel="alternate" hreflang="en" href={abs(versoes.en)} />}
+    {LANGS.map((l) => versoes[l] && <link rel="alternate" hreflang={HREFLANG[l]} href={abs(versoes[l]!)} />)}
     {versoes.pt && versoes.en && <link rel="alternate" hreflang="x-default" href={abs(versoes.en)} />}
     {SITE.googleVerificacao && <meta name="google-site-verification" content={SITE.googleVerificacao} />}
     {SITE.bingVerificacao && <meta name="msvalidate.01" content={SITE.bingVerificacao} />}
     <link rel="icon" type="image/svg+xml" href={u('/favicon.svg')} />
-    <link rel="alternate" type="application/rss+xml" title={lang === 'en' ? `${SITE.nome} (English)` : SITE.nome} href={u(lang === 'en' ? '/en/rss.xml' : '/rss.xml')} />
+    <link rel="alternate" type="application/rss+xml" title={lang === 'pt' ? SITE.nome : `${SITE.nome} (${NOME_LINGUA[lang]})`} href={u(`${prefixo(lang)}/rss.xml`)} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -109,7 +111,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
     }
     <header class="topo">
       <div class="miolo">
-        <a class="marca" href={pag('inicio')} aria-label={`${SITE.nome}, ${lang === 'en' ? 'home page' : 'página inicial'}`}>
+        <a class="marca" href={pag('inicio')} aria-label={`${SITE.nome}, ${tr(lang, { pt: 'página inicial', en: 'home page', es: 'página de inicio' })}`}>
           <span class="marca__letreiro">Macetes</span>
           <span class="marca__tag">GTA 6</span>
         </a>
@@ -120,11 +122,13 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
           <a href={pag('novidades')} aria-current={ativo(PAGINAS.novidades[lang])}>{t.novidades}</a>
-          <a href={u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')} aria-current={ativo(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'Wiki' : 'Enciclopédia'}</a>
-          <a class="menu__salvas" href={u(lang === 'en' ? '/en/saved/' : '/salvas/')} data-menu-salvas hidden aria-label={lang === 'en' ? 'Saved tips' : 'Dicas salvas'}>★ <span data-menu-salvas-n></span></a>
-          <a class="idioma" href={linkOutra} hreflang={outra === 'en' ? 'en' : 'pt-BR'} lang={outra === 'en' ? 'en' : 'pt-BR'} aria-label={t.idioma}>
-            <span aria-hidden="true">{lang === 'pt' ? 'PT' : 'EN'}</span> | <b>{outra === 'en' ? 'EN' : 'PT'}</b>
-          </a>
+          {temEnc && <a href={linkEnc} aria-current={ativo(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'Wiki' : 'Enciclopédia'}</a>}
+          <a class="menu__salvas" href={linkSalvas} data-menu-salvas hidden aria-label={tr(lang, { pt: 'Dicas salvas', en: 'Saved tips', es: 'Guías guardadas' })}>★ <span data-menu-salvas-n></span></a>
+          {outras.map((l, i) => (
+            <a class={`idioma${i > 0 ? ' idioma--junto' : ''}`} href={linkLingua(l)} hreflang={HREFLANG[l]} lang={HREFLANG[l]} aria-label={`${t.idioma}: ${NOME_LINGUA[l]}`} title={NOME_LINGUA[l]}>
+              <b>{SIGLA[l]}</b>
+            </a>
+          ))}
         </nav>
       </div>
       <div class="faixa">
@@ -159,9 +163,9 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           <ul>
             {cats.map((c) => <li><a href={linkCat(c)}>{nomeCategoria(c, lang)}</a></li>)}
             <li><a href={pag('novidades')}>{t.novidades}</a></li>
-            <li><a href={u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>
+            {temEnc && <li><a href={linkEnc}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>}
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
-            {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{lang === 'en' ? 'Follow us on X' : 'Siga no X'}</a></li>}
+            {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{tr(lang, { pt: 'Siga no X', en: 'Follow us on X', es: 'Síguenos en X' })}</a></li>}
           </ul>
         </div>
         <div>
@@ -172,7 +176,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
             <li><a href={pag('contato')}>{t.contato}</a></li>
             <li><a href={pag('privacidade')}>{t.privacidade}</a></li>
             <li><a href={pag('termos')}>{t.termos}</a></li>
-            <li><a href={linkOutra} hreflang={outra === 'en' ? 'en' : 'pt-BR'}>{t.outraLingua}</a></li>
+            {outras.map((l) => <li><a href={linkLingua(l)} hreflang={HREFLANG[l]} lang={HREFLANG[l]}>{NOME_LINGUA[l]}</a></li>)}
           </ul>
         </div>
       </div>
@@ -181,14 +185,16 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
       </div>
     </footer>
 
-    <script is:inline define:vars={{ ingles: lang === 'en' }}>
+    <script is:inline define:vars={{ lingua: lang }}>
       // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
       (function () {
         var agora = Date.now();
         document.querySelectorAll('time[data-relativo]').forEach(function (t) {
           var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
           if (isNaN(min) || min < 0) return;
-          var txt = ingles
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
             ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
             : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
           if (txt) { t.title = t.textContent; t.textContent = txt; }
