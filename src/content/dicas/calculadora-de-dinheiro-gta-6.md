@@ -6,6 +6,8 @@ resumo: "Uma calculadora de dinheiro do GTA 6: diga quantos laboratórios, derby
 categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
+imagens:
+  - { arquivo: "calculadora-de-dinheiro-gta-6/buckme-poupanca.webp", legenda: "No BuckMe, o celular do jogo, dá para mandar dinheiro da conta corrente para a poupança da família.", canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", minuto: "1:21" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/", titulo: "GTA 6: The fastest ways to make money", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-break-into-bank-vaults-in-gta-6/", titulo: "How To Open Bank Vaults In GTA 6", data: "2026-11-25T17:27:00-03:00" }

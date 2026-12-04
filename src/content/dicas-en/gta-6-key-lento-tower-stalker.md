@@ -6,6 +6,9 @@ categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "homem-da-torre-key-lento-gta-6"
+imagens:
+  - { arquivo: "homem-da-torre-key-lento-gta-6/rifle-no-alto-da-torre.webp", legenda: "At the top of the Key Lento tower with the sniper rifle.", canal: "gameranx", url: "https://www.youtube.com/watch?v=Qcs8zj9NPlA", minuto: "4:10" }
+  - { arquivo: "homem-da-torre-key-lento-gta-6/mira-no-pedestre.webp", legenda: "Aiming at people below: one of them will stare back.", canal: "gameranx", url: "https://www.youtube.com/watch?v=Qcs8zj9NPlA", minuto: "4:17" }
 fontes:
   - { tipo: youtube, canal: "gameranx", url: "https://www.youtube.com/watch?v=Qcs8zj9NPlA", titulo: "GTA 6: Top 20 Secrets & Easter Eggs", minuto: "4:00", data: "2026-11-30T15:45:08-03:00" }
   - { tipo: youtube, canal: "ItssMrO", url: "https://www.youtube.com/watch?v=HnCk2Cg9hQc", titulo: "LIVE GTA 6 CHEAT CODES | PS5 PRO", minuto: "16:05", data: "2026-12-01T22:00:17-03:00" }

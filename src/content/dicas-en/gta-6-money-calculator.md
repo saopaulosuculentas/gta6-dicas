@@ -7,6 +7,8 @@ categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "calculadora-de-dinheiro-gta-6"
+imagens:
+  - { arquivo: "calculadora-de-dinheiro-gta-6/buckme-poupanca.webp", legenda: "In BuckMe, the in-game phone app, you can move money from checking into Family Savings.", canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", minuto: "1:21" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/", titulo: "GTA 6: The fastest ways to make money", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-break-into-bank-vaults-in-gta-6/", titulo: "How To Open Bank Vaults In GTA 6", data: "2026-11-25T17:27:00-03:00" }

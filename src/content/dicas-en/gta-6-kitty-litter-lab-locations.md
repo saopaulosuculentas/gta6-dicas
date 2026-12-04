@@ -8,6 +8,8 @@ status: confirmado
 plataformas: [ps5, xbox]
 pt: "laboratorios-kitty-litter-gta-6"
 checklist: true
+imagens:
+  - { arquivo: "laboratorios-kitty-litter-gta-6/van-spin-on-this.webp", legenda: "The blue and white Spin On This van outside a lab in Rockridge.", canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=cGWbzbiTIPI", minuto: "2:43" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/", titulo: "All GTA 6 Kitty Litter lab locations", data: "2026-11-24T13:29:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }

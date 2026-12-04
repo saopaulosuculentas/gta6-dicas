@@ -6,6 +6,8 @@ resumo: "Os melhores carros do GTA 6 para cada uso: os cinco mais rápidos em ra
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
+imagens:
+  - { arquivo: "melhores-carros-gta-6/emerus-pay-n-spray.webp", legenda: "O Emerus roxo na Pay 'N' Spray de Waxman Island: registrar custa 29.900 dólares.", canal: "Espresso and More Espresso", url: "https://www.youtube.com/watch?v=hKrleeQfMhg", minuto: "2:02" }
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-cars/", titulo: "Top fastest cars in GTA 6 and how to get them", data: "2026-11-27T13:14:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/gta-6-cars/", titulo: "All the best GTA 6 cars and how to get them", data: "2026-11-26T12:53:00-03:00" }

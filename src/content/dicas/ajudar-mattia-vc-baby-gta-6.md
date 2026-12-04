@@ -6,6 +6,8 @@ resumo: "Ajude o Mattia. Isso libera a corrida até o hospital da VC Baby, um b�
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
+imagens:
+  - { arquivo: "ajudar-mattia-vc-baby-gta-6/corrida-hospital.webp", legenda: "A corrida até o hospital St. Vitus na missão VC Baby.", canal: "WITS Gaming", url: "https://www.youtube.com/watch?v=ZDqz9UBYgBU", minuto: "9:03" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/", titulo: "Should you help Mattia or not in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/vc-baby", titulo: "VC Baby - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }

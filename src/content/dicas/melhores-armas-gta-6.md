@@ -6,6 +6,8 @@ resumo: "As melhores armas para comprar no GTA 6, tipo por tipo, com as escolhas
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
+imagens:
+  - { arquivo: "melhores-armas-gta-6/armario-de-armas.webp", legenda: "O armário de armas com as variantes de uma submetralhadora e os atributos de cada uma.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=Jza3XbSmJIw", minuto: "1:41" }
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/best-guns-in-gta-6-and-all-guns-to-buy/", titulo: "Best Guns In GTA 6 And All Guns To Buy", data: "2026-11-20T17:43:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6", titulo: "GTA 6 Best Guns to Buy: 5 Weapons Worth the Money", data: "2026-11-30T12:00:00-03:00" }

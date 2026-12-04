@@ -6,6 +6,9 @@ categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "karen-assassina-condominio-lake-bonner-gta-6"
+imagens:
+  - { arquivo: "karen-assassina-condominio-lake-bonner-gta-6/quadro-de-avisos.webp", legenda: "Inside Karen's house: a board full of final notices and photos of the victims.", canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", minuto: "17:25" }
+  - { arquivo: "karen-assassina-condominio-lake-bonner-gta-6/conteiner-cortado.webp", legenda: "The container near the construction site only opens with the cutting tool.", canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", minuto: "16:55" }
 fontes:
   - { tipo: youtube, canal: "Leonida Daily", url: "https://www.youtube.com/watch?v=7CKmCAGZ5Ko", titulo: "11 NEW Secrets & Easter Eggs In GTA 6! (Second Serial Killer Found)", minuto: "0:27", data: "2026-11-28T08:13:39-03:00" }
   - { tipo: youtube, canal: "Jackknife Finnegan", url: "https://www.youtube.com/watch?v=YSqbSoUT9Ng", titulo: "GTA 6 Killer Karen (HOA Serial Killer) – All 4 Clue Locations", minuto: "0:00", data: "2026-12-02T15:52:15-03:00" }

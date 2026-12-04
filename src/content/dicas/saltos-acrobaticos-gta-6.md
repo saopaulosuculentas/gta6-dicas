@@ -7,6 +7,8 @@ categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
+imagens:
+  - { arquivo: "saltos-acrobaticos-gta-6/salto-key-lento.webp", legenda: "Salto acrobático na ponte de Key Lento.", canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=qBVzHjqIE_0", minuto: "2:21" }
 fontes:
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/map/?feature=stunt-jumps", titulo: "All GTA 6 Stunt Jump Locations (130)", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-stunt-jump-locations", titulo: "GTA 6 All Stunt Jump Locations", data: "2026-11-23T01:13:00-03:00" }

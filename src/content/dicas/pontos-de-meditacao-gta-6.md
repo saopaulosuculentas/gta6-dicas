@@ -7,6 +7,8 @@ categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
+imagens:
+  - { arquivo: "pontos-de-meditacao-gta-6/meditando-na-praia.webp", legenda: "Meditando na praia do Smooth Sand Meditation, a oeste de Capri.", canal: "PowerPyx", url: "https://www.youtube.com/watch?v=uIQRGbXrQGM", minuto: "2:03" }
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-meditation-spot-locations", titulo: "GTA 6 All Meditation Spot Locations", data: "2026-11-18T09:25:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards", titulo: "How to Meditate in GTA 6: All Meditation Locations and Rewards", data: "2026-11-26T12:00:00-03:00" }

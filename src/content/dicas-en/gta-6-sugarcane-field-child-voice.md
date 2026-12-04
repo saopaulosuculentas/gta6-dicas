@@ -6,6 +6,9 @@ categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "canavial-vozes-de-crianca-gta-6"
+imagens:
+  - { arquivo: "canavial-vozes-de-crianca-gta-6/canavial-de-noite.webp", legenda: "Inside the sugarcane field at night, with only the flashlight, following the voice.", canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", minuto: "8:29" }
+  - { arquivo: "canavial-vozes-de-crianca-gta-6/lanterna-na-cana.webp", legenda: "The cane is taller than your character, so the voice switches sides with every step.", canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", minuto: "8:11" }
 fontes:
   - { tipo: youtube, canal: "Dynasty", url: "https://www.youtube.com/watch?v=W05Xwm55gsA", titulo: "GTA 6 Easter Eggs – SECRET Ghost Child Lures Jason Into a Cornfield! (Random Encounter)", minuto: "0:42", data: "2026-11-28T01:21:05-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=8rCoHmcP4U4", titulo: "Don't Go Into the Cornfield at 3AM in GTA 6 (Easter Egg)", minuto: "0:12", data: "2026-11-27T23:55:33-03:00" }

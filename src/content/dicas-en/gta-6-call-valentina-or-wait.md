@@ -7,6 +7,8 @@ categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "ligar-para-valentina-ou-esperar-gta-6"
+imagens:
+  - { arquivo: "ligar-para-valentina-ou-esperar-gta-6/ligacao-valentina.webp", legenda: "Calling Valentina back in the parking lot.", canal: "WoW Quests", url: "https://www.youtube.com/watch?v=CmPsWIhrALw", minuto: "0:21" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/", titulo: "Should you call Valentina or wait in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/", titulo: "GTA 6 Call Valentina Back Walkthrough", data: "2026-11-21T13:43:00-03:00" }
