@@ -66,6 +66,7 @@ Nem toda arma única fica escondida: algumas são **vendidas nas lojas de armas*
 | Mariana County | [Assassin Nipper .38](../smuggler-gorse-assassin-nipper-onde-achar-gta-6/) | Compartimento do barco, na ilhota do sul |
 | Mariana County | [Smuggler Gorse 425](../smuggler-gorse-assassin-nipper-onde-achar-gta-6/) | Barco na ilha com faixa de areia |
 | Mariana County | Turnt Nipper .38 | Planador preso na árvore, em Bobcat Bight |
+| Vice City (Little Cuba) | [Low Point Nipper .38](../pistola-da-lucia-prologo-gta-6/) | Telhado da Payday Loans, saída de ar redonda (só com a Lucia) |
 | Mariana County | Faca de combate | Mesma ilha do planador |
 | Mariana County | Crabshack VF5 | Casa de barcos do caranguejo gigante |
 | Bobcat Key | KZ59 dourado | Palmer Fishing Warehouse |

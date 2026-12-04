@@ -65,6 +65,7 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Mariana County | [Assassin Nipper .38](../gta-6-smuggler-gorse-assassin-nipper-location/) | Boat hatch on the southern islet |
 | Mariana County | [Smuggler Gorse 425](../gta-6-smuggler-gorse-assassin-nipper-location/) | Wreck on the sandy island |
 | Mariana County | Turnt Nipper .38 | Glider in a tree, Bobcat Bight |
+| Vice City (Little Cuba) | [Low Point Nipper .38](../gta-6-lucia-prologue-gun-low-point-nipper/) | Payday Loans roof, round vent (Lucia only) |
 | Mariana County | Combat knife | Same island as the glider |
 | Mariana County | Crabshack VF5 | Giant crab boathouse |
 | Bobcat Key | Gold KZ59 | Palmer Fishing Warehouse |

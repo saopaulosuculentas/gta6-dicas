@@ -6,7 +6,6 @@ Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele
 
 - 2 vídeos transcritos e ainda não lidos, já em `feitos/`: Leonida Daily `I1pNWf9_tJY`, DPJ `m8touRIwKkQ` (carros de Velozes e Furiosos). Lidos em 03/12: Swrve (o carro de Jurassic Park entrou na lista) e Dynasty `M1TPTuxcmuQ` (bola gigante indestrutível no Mount Kalaga, 1 canal só).
 - Senha 36782 da garagem do Red Apple Orchard (Zancudo `y1ddBdreVA4` 5:17): só narrada, a imagem é de outro canal (EverythingGaming). Só publicar se achar o número na tela.
-- Pistola da Lucia no prólogo, Lowpoint Nipper .38 (RageGamingVideos `L7HEPLM2eMI` 11:24, Millzaa `ucDAx-Yltg0` 20:13 e MrDalekJD `zqeATur5aBE` 19:33: telhado da Payday Loan em Little Cuba, ventilação redonda perto dos ar-condicionados): conferir o nome no quadro; com três canais pode sair confirmada.
 - Tony Montana: só falta uma 2ª fonte em inglês para a página EN virar confirmada. Palhaço de It: idem.
 
 ## Sobrou da rodada de 03/12 (1 canal só, sem compromisso)
@@ -27,3 +26,11 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 - Manchete vista no "Today's News" do X em 03/12: "GTA VI Fan PC Port Project Shuts Down After Founder's Arrest". Pode atualizar `gta-6-pc-build-vazada-cyberleek` (PT) e `gta-6-pc-leak-cyberleek-port` (EN). Só entra com fonte de imprensa (GameSpot, GamesRadar+, IGN...), como notícia, sem link nem nome de repositório. **Inglês primeiro.**
 
 - 03/12 15:40: pista do "port de PC encerrado após prisão do fundador" CONFERIDA: nenhuma matéria (PC Gamer, VGC, TechPowerUp, Insider Gaming) fala em prisão; o que há é o Project Leonida derrubado e o líder saindo, que a página gta-6-pc-leak-cyberleek-port já cobre desde 25/11. Não publicar a "prisão".
+
+## Sobrou da rodada de 04/12 (1 canal só, sem compromisso)
+
+- PlayStationGrenade `dq2lolT7Lcw`: bandeira dos EUA levada ao topo da montanha (0:15, fogos e águia que solta dinheiro); influencer da praia atacada por gaivotas (2:52); "sereio" que dá buff permanente se ajudar com a fantasia (4:22); influencer engolida pela cobra no Everglades (4:58). Procurar 2º canal.
+- Ikoma Games `QzJnHQQMwAM`: 17 tatuagens de revista (contam para o troféu Longa Estrada). Pode completar `revistas-livros-quadrinhos-gta-6`.
+- Kloud GTA `N8p0u0BYtQM`: 21 veículos raros, comparar com a lista do Randy.
+- GamesRadar+ de 03–04/12 sem página no site: One-Eyed Willie's (personalização única), Pegassi Toros para o Randy, "Should you pay into the family savings", "Donnie or Brian". VGC bloqueia leitura automática.
+- A transcrição desta rodada parou em 10 de 17 vídeos (o YouTube limitou os pedidos). Os 7 restantes voltam na próxima coleta.
