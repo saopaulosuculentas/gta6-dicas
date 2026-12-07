@@ -9,6 +9,7 @@ import Anuncio from '../components/Anuncio.astro';
 import VideoNoPonto from '../components/VideoNoPonto.astro';
 import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
+import BarraSocial from '../components/BarraSocial.astro';
 import MaisLidas from '../components/MaisLidas.astro';
 import CalculadoraDinheiro from '../components/CalculadoraDinheiro.astro';
 import { verbetesDaDica, linkVerbete, linkEnc, TIPOS } from '../lib/enciclopedia';
@@ -164,6 +165,7 @@ const jsonld = [
       )}
 
       <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={L({ pt: 'Ajudou? Manda pra quem tá jogando:', en: 'Helped? Send it to a friend who is playing:', es: '¿Te sirvió? Pásaselo a quien esté jugando:' })} />
+      <BarraSocial post={raiz ? `d:${raiz}` : `d:${lang}:${slugPagina}`} lang={lang} />
 
       {demais.map((im) => <Figura imagem={im} lang={lang} />)}
 

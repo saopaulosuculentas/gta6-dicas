@@ -4,6 +4,8 @@ import Pesquisa from '../components/Pesquisa.astro';
 import Analytics from '../components/Analytics.astro';
 import { SITE, INDEXAR, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '../lib/util';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_CONTA } from '../lib/rotas-conta';
 import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
 interface Props {
@@ -52,6 +54,8 @@ const blocos = [organizacao, ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jso
 const cats = Object.keys(CATEGORIAS) as Categoria[];
 const linkCat = (c: Categoria) => u(`${prefixo(lang)}/${slugCategoria(c, lang)}/`);
 const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
+// contas e mural: config pública lida pelo src/lib/conta.ts; sem ela tudo de conta fica escondido
+const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, chave: SITE.votos.chave, turnstile: SITE.contas.turnstile || undefined, google: Boolean(SITE.contas.google) }) : undefined;
 ---
 
 <!doctype html>
@@ -101,7 +105,7 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
     }
     {blocos.map((b) => <script type="application/ld+json" set:html={JSON.stringify(b)} />)}
   </head>
-  <body>
+  <body data-contas={cfgContas} data-base={u('/').replace(/\/$/, '')}>
     {
       temExemplo && (
         <div class="demo">
@@ -121,6 +125,8 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
             {t.buscar}
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
+          <a href={linkAba('itens', lang)} aria-current={[linkAba('itens', lang), linkAba('lojas', lang), linkAba('mapa', lang)].includes(caminho) ? 'page' : undefined}>{tr(lang, { pt: 'Roupas', en: 'Clothes', es: 'Ropa' })}</a>
+          {SITE.contas?.ligado && <a href={u(ROTAS_CONTA.mural[lang])} aria-current={caminho === u(ROTAS_CONTA.mural[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Mural', en: 'Feed', es: 'Muro' })}</a>}
           <a href={pag('novidades')} aria-current={ativo(PAGINAS.novidades[lang])}>{t.novidades}</a>
           {temEnc && <a href={linkEnc} aria-current={ativo(lang === 'en' ? '/en/wiki/' : '/enciclopedia/')}>{lang === 'en' ? 'Wiki' : 'Enciclopédia'}</a>}
           <a class="menu__salvas" href={linkSalvas} data-menu-salvas hidden aria-label={tr(lang, { pt: 'Dicas salvas', en: 'Saved tips', es: 'Guías guardadas' })}>★ <span data-menu-salvas-n></span></a>
@@ -163,6 +169,9 @@ const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
           <ul>
             {cats.map((c) => <li><a href={linkCat(c)}>{nomeCategoria(c, lang)}</a></li>)}
             <li><a href={pag('novidades')}>{t.novidades}</a></li>
+            <li><a href={linkAba('itens', lang)}>{tr(lang, { pt: 'Roupas do GTA 6', en: 'GTA 6 clothes', es: 'Ropa de GTA 6' })}</a></li>
+            <li><a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores', es: 'Tiendas' })}</a></li>
+            <li><a href={linkAba('mapa', lang)}>{tr(lang, { pt: 'Mapa das lojas', en: 'Store map', es: 'Mapa de tiendas' })}</a></li>
             {temEnc && <li><a href={linkEnc}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>}
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
             {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{tr(lang, { pt: 'Siga no X', en: 'Follow us on X', es: 'Síguenos en X' })}</a></li>}

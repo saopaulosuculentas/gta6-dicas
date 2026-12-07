@@ -1,0 +1,1939 @@
+{
+ "_nota": "Traduções da seção Roupas e Lojas. Chave = texto em inglês que vem da pesquisa (campo vende). agente/estilo_montar.py avisa o que faltar.",
+ "vende": {
+  "50+ signature tattoos designed by FAILE": {
+   "pt": "Mais de 50 tatuagens exclusivas criadas pela dupla FAILE",
+   "es": "Más de 50 tatuajes exclusivos creados por el dúo FAILE"
+  },
+  "American Traditional tattoos, piercings": {
+   "pt": "Tatuagens no estilo tradicional americano e piercings",
+   "es": "Tatuajes de estilo tradicional americano y piercings"
+  },
+  "anime tattoos, grillz": {
+   "pt": "Tatuagens de anime e grillz",
+   "es": "Tatuajes de anime y grillz"
+  },
+  "barber and unisex cuts, Jason signature facial hair, cornrows": {
+   "pt": "Cortes de barbearia e unissex, barbas exclusivas do Jason e tranças nagô",
+   "es": "Cortes de barbería y unisex, barbas exclusivas de Jason y trenzas pegadas"
+  },
+  "barber cuts, Jason signature facial hair, box braids": {
+   "pt": "Cortes de barbearia, barbas exclusivas do Jason e box braids",
+   "es": "Cortes de barbería, barbas exclusivas de Jason y box braids"
+  },
+  "barber cuts, buzz-cut designs, cornrows": {
+   "pt": "Cortes de barbearia, desenhos na máquina e tranças nagô",
+   "es": "Cortes de barbería, diseños rapados y trenzas pegadas"
+  },
+  "barber cuts, line-design buzz cuts, curly bobs": {
+   "pt": "Cortes de barbearia, máquina com risco e chanel cacheado",
+   "es": "Cortes de barbería, rapados con líneas y bob rizado"
+  },
+  "barber haircuts, bleached and flat-top styles": {
+   "pt": "Cortes de barbearia, cabelo descolorido e flat-top",
+   "es": "Cortes de barbería, pelo decolorado y flat-top"
+  },
+  "bargain clothing, footwear, accessories": {
+   "pt": "Roupa barata, calçados e acessórios",
+   "es": "Ropa barata, calzado y accesorios"
+  },
+  "basketball and football jerseys, flat-brim caps, visors, baseball jackets": {
+   "pt": "Camisas de basquete e futebol americano, bonés de aba reta, viseiras e jaquetas de beisebol",
+   "es": "Camisetas de básquet y fútbol americano, gorras de visera plana, viseras y chaquetas de béisbol"
+  },
+  "black & gray realistic tattoos": {
+   "pt": "Tatuagens realistas em preto e cinza",
+   "es": "Tatuajes realistas en negro y gris"
+  },
+  "boutique wear: slim-fit and tailored shirts, linen shirts, camisoles, sneakers": {
+   "pt": "Roupa de butique: camisas slim e sob medida, camisas de linho, regatas de alcinha e tênis",
+   "es": "Ropa de boutique: camisas slim y a medida, camisas de lino, camisolas de tirantes y zapatillas"
+  },
+  "braids, curls, makeup, nails": {
+   "pt": "Tranças, cachos, maquiagem e unhas",
+   "es": "Trenzas, rizos, maquillaje y uñas"
+  },
+  "braids, waves, makeup, nails": {
+   "pt": "Tranças, ondas, maquiagem e unhas",
+   "es": "Trenzas, ondas, maquillaje y uñas"
+  },
+  "branded sportswear, basketball gear, leggings, athletic trainers": {
+   "pt": "Roupa esportiva de marca, equipamento de basquete, leggings e tênis de treino",
+   "es": "Ropa deportiva de marca, equipación de básquet, mallas y zapatillas de entrenamiento"
+  },
+  "casual cotton clothes, denim jackets, caps, jewelry": {
+   "pt": "Roupa casual de algodão, jaquetas jeans, bonés e joias",
+   "es": "Ropa casual de algodón, chaquetas vaqueras, gorras y joyas"
+  },
+  "cheap vintage clothes, footwear, accessories": {
+   "pt": "Roupa vintage barata, calçados e acessórios",
+   "es": "Ropa vintage barata, calzado y accesorios"
+  },
+  "choppy cuts, hair colours, makeup": {
+   "pt": "Cortes repicados, tintura de cabelo e maquiagem",
+   "es": "Cortes desfilados, tintes de pelo y maquillaje"
+  },
+  "clubwear, suit jackets, polos, dress shorts, watches": {
+   "pt": "Roupa de balada, paletós, camisas polo, bermudas sociais e relógios",
+   "es": "Ropa de fiesta, americanas, polos, bermudas de vestir y relojes"
+  },
+  "denim, jeans, baseball caps, everyday clothes": {
+   "pt": "Jeans, calças jeans, bonés e roupa do dia a dia",
+   "es": "Denim, vaqueros, gorras de béisbol y ropa de diario"
+  },
+  "discount sneakers, canvas shoes, combat boots, clogs, slippers, flip-flops": {
+   "pt": "Tênis em promoção, sapatilhas de lona, coturnos, tamancos, pantufas e chinelos",
+   "es": "Zapatillas en oferta, zapatillas de lona, botas militares, zuecos, pantuflas y chanclas"
+  },
+  "exclusive streetwear, skate wear, ski masks, bandanas": {
+   "pt": "Streetwear exclusivo, roupa de skate, balaclavas e bandanas",
+   "es": "Streetwear exclusivo, ropa de skate, pasamontañas y pañuelos"
+  },
+  "geometric, blackwork and mandala tattoos": {
+   "pt": "Tatuagens geométricas, blackwork e mandalas",
+   "es": "Tatuajes geométricos, blackwork y mandalas"
+  },
+  "graphic hoodies, long sleeves, street caps": {
+   "pt": "Moletons estampados, camisetas de manga longa e bonés de rua",
+   "es": "Sudaderas estampadas, camisetas de manga larga y gorras urbanas"
+  },
+  "hair": {
+   "pt": "Cabelo",
+   "es": "Pelo"
+  },
+  "hair, makeup": {
+   "pt": "Cabelo e maquiagem",
+   "es": "Pelo y maquillaje"
+  },
+  "hair, makeup, nails": {
+   "pt": "Cabelo, maquiagem e unhas",
+   "es": "Pelo, maquillaje y uñas"
+  },
+  "hair, makeup, nails; Jason standard facial hair": {
+   "pt": "Cabelo, maquiagem e unhas; barbas comuns do Jason",
+   "es": "Pelo, maquillaje y uñas; barbas comunes de Jason"
+  },
+  "high-end dress shoes, boots, sandals": {
+   "pt": "Sapatos sociais de grife, botas e sandálias",
+   "es": "Zapatos de vestir de lujo, botas y sandalias"
+  },
+  "high-end hair, makeup, nails": {
+   "pt": "Cabelo, maquiagem e unhas de alto padrão",
+   "es": "Pelo, maquillaje y uñas de alta gama"
+  },
+  "high-end swimwear, bikinis, casual wear": {
+   "pt": "Moda praia de grife, biquínis e roupa casual",
+   "es": "Bañadores de lujo, bikinis y ropa casual"
+  },
+  "hunting gear, weapons, face coverings": {
+   "pt": "Equipamento de caça, armas e coberturas para o rosto",
+   "es": "Equipo de caza, armas y prendas para cubrir la cara"
+  },
+  "illustrative fine-art tattoos": {
+   "pt": "Tatuagens ilustrativas, estilo arte",
+   "es": "Tatuajes ilustrativos de estilo artístico"
+  },
+  "lettering tattoos": {
+   "pt": "Tatuagens de letras (lettering)",
+   "es": "Tatuajes de letras (lettering)"
+  },
+  "luxury suits, satin shirts, loafers, brogues, Chelsea boots": {
+   "pt": "Ternos de luxo, camisas de cetim, mocassins, sapatos brogue e botas Chelsea",
+   "es": "Trajes de lujo, camisas de satén, mocasines, zapatos brogue y botas Chelsea"
+  },
+  "neo-traditional tattoos, hand tattoos, 26 piercings": {
+   "pt": "Tatuagens neotradicionais, tatuagens de mão e 26 piercings",
+   "es": "Tatuajes neotradicionales, tatuajes de mano y 26 piercings"
+  },
+  "new school tattoos, grillz": {
+   "pt": "Tatuagens new school e grillz",
+   "es": "Tatuajes new school y grillz"
+  },
+  "old school patchwork tattoos, grillz": {
+   "pt": "Tatuagens old school em patchwork e grillz",
+   "es": "Tatuajes old school en patchwork y grillz"
+  },
+  "running and activewear, sweatpants, running sneakers": {
+   "pt": "Roupa de corrida e de academia, calças de moletom e tênis de corrida",
+   "es": "Ropa para correr y de gimnasio, pantalones de chándal y zapatillas de running"
+  },
+  "sandals, cheap trainers, sunglasses, accessories": {
+   "pt": "Sandálias, tênis baratos, óculos de sol e acessórios",
+   "es": "Sandalias, zapatillas baratas, gafas de sol y accesorios"
+  },
+  "signature hairstyles, Jason facial hair, makeup, nails, buzz-cut designs": {
+   "pt": "Penteados exclusivos, barbas do Jason, maquiagem, unhas e desenhos na máquina",
+   "es": "Peinados exclusivos, barbas de Jason, maquillaje, uñas y diseños rapados"
+  },
+  "sneakers, retro high tops, basketball shoes, caps, slides": {
+   "pt": "Tênis, tênis retrô de cano alto, tênis de basquete, bonés e chinelos slide",
+   "es": "Zapatillas, zapatillas retro de caña alta, zapatillas de básquet, gorras y chanclas"
+  },
+  "souvenirs, summer clothes, Goodtime Gear merch": {
+   "pt": "Lembrancinhas, roupa de verão e produtos Goodtime Gear",
+   "es": "Recuerdos, ropa de verano y productos Goodtime Gear"
+  },
+  "souvenirs, summer clothes, accessories": {
+   "pt": "Lembrancinhas, roupa de verão e acessórios",
+   "es": "Recuerdos, ropa de verano y accesorios"
+  },
+  "souvenirs, summer clothes, swimwear": {
+   "pt": "Lembrancinhas, roupa de verão e moda praia",
+   "es": "Recuerdos, ropa de verano y bañadores"
+  },
+  "souvenirs, summer clothes, swimwear, accessories": {
+   "pt": "Lembrancinhas, roupa de verão, moda praia e acessórios",
+   "es": "Recuerdos, ropa de verano, bañadores y accesorios"
+  },
+  "souvenirs, summer wear, swimwear, accessories": {
+   "pt": "Lembrancinhas, roupa de verão, moda praia e acessórios",
+   "es": "Recuerdos, ropa de verano, bañadores y accesorios"
+  },
+  "stick and poke tattoos": {
+   "pt": "Tatuagens feitas à mão (stick and poke)",
+   "es": "Tatuajes a mano (stick and poke)"
+  },
+  "streetwear, bandanas, ski masks, hockey masks": {
+   "pt": "Streetwear, bandanas, balaclavas e máscaras de hóquei",
+   "es": "Streetwear, pañuelos, pasamontañas y máscaras de hockey"
+  },
+  "streetwear, graphic tees, hoodies": {
+   "pt": "Streetwear, camisetas estampadas e moletons",
+   "es": "Streetwear, camisetas estampadas y sudaderas"
+  },
+  "thrift clothes, footwear, accessories, ski masks": {
+   "pt": "Roupa de brechó, calçados, acessórios e balaclavas",
+   "es": "Ropa de segunda mano, calzado, accesorios y pasamontañas"
+  },
+  "weapons, 3 Hole ski masks (US$ 41), neck gaiters": {
+   "pt": "Armas, balaclavas de 3 furos (US$ 41) e bandanas tubulares",
+   "es": "Armas, pasamontañas de 3 agujeros (US$ 41) y bragas de cuello"
+  },
+  "weapons, Reel Neck Gaiter masks (US$ 35), neckwear": {
+   "pt": "Armas, máscaras tubulares Reel Neck Gaiter (US$ 35) e peças de pescoço",
+   "es": "Armas, bragas de cuello Reel Neck Gaiter (US$ 35) y prendas de cuello"
+  },
+  "weapons, body armor, bandanas, outfits on mannequins, parachute": {
+   "pt": "Armas, colete, bandanas, roupas nos manequins e paraquedas",
+   "es": "Armas, chaleco, pañuelos, ropa en los maniquíes y paracaídas"
+  },
+  "weapons, face coverings": {
+   "pt": "Armas e coberturas para o rosto",
+   "es": "Armas y prendas para cubrir la cara"
+  },
+  "weapons, hockey masks, outdoor apparel": {
+   "pt": "Armas, máscaras de hóquei e roupa para o mato",
+   "es": "Armas, máscaras de hockey y ropa de exterior"
+  },
+  "weapons, masks": {
+   "pt": "Armas e máscaras",
+   "es": "Armas y máscaras"
+  },
+  "weapons, neck gaiters (US$ 35-40)": {
+   "pt": "Armas e bandanas tubulares (US$ 35 a 40)",
+   "es": "Armas y bragas de cuello (US$ 35 a 40)"
+  },
+  "weapons, patterned bandanas (US$ 23)": {
+   "pt": "Armas e bandanas estampadas (US$ 23)",
+   "es": "Armas y pañuelos estampados (US$ 23)"
+  },
+  "weapons, patterned bandanas (US$ 23), neck gaiters (US$ 35-40)": {
+   "pt": "Armas, bandanas estampadas (US$ 23) e bandanas tubulares (US$ 35 a 40)",
+   "es": "Armas, pañuelos estampados (US$ 23) y bragas de cuello (US$ 35 a 40)"
+  },
+  "weapons, workwear, neck gaiters and camo face coverings (US$ 35-40)": {
+   "pt": "Armas, roupa de trabalho, bandanas tubulares e coberturas camufladas para o rosto (US$ 35 a 40)",
+   "es": "Armas, ropa de trabajo, bragas de cuello y prendas de camuflaje para la cara (US$ 35 a 40)"
+  }
+ },
+ "exclusivo": {
+  "edição Ultimate": {
+   "pt": "Exclusiva da edição Ultimate",
+   "en": "Ultimate Edition exclusive",
+   "es": "Exclusiva de la edición Ultimate"
+  },
+  "Goodtime Gear: edição Ultimate (a loja é aberta a todos)": {
+   "pt": "A coleção Goodtime Gear é da edição Ultimate; a loja é aberta a todos",
+   "en": "The Goodtime Gear collection is Ultimate Edition; the store is open to everyone",
+   "es": "La colección Goodtime Gear es de la edición Ultimate; la tienda está abierta a todos"
+  }
+ },
+ "fatos": {
+  "As lojas ficam na aba Estilo (icone de camisa) do Indice do ": {
+   "pt": "As lojas ficam na aba Estilo do Índice do mapa, separadas em casual e rua, esportiva, social, lembrancinhas e praia, brechó, calçados, tatuagem e salão. Só aparecem as lojas que você já descobriu: a névoa do mapa esconde o resto.",
+   "en": "Stores are listed in the Style tab of the map Index, split into Casual & Street, Sportswear, Formal, Souvenir & Swimwear, Thrift, Footwear, Tattoos and Hair & Beauty. Only stores you have discovered show up: the map fog hides the rest.",
+   "es": "Las tiendas están en la pestaña Estilo del Índice del mapa, separadas en casual y calle, deportiva, formal, recuerdos y playa, segunda mano, calzado, tatuajes y peluquería. Solo aparecen las que ya descubriste: la niebla del mapa oculta el resto."
+  },
+  "Sao 67 lojas de roupa em 5 estilos (Casual & Street 17, Spor": {
+   "pt": "São 67 lojas de roupa em 5 estilos (17 casuais, 11 esportivas, 10 sociais, 24 de lembrancinhas e praia e 5 brechós), mais 17 lojas de calçados.",
+   "en": "There are 67 clothing stores in 5 styles (17 Casual & Street, 11 Sportswear, 10 Formal, 24 Souvenir & Swimwear and 5 Thrift), plus 17 footwear stores.",
+   "es": "Hay 67 tiendas de ropa en 5 estilos (17 casuales, 11 deportivas, 10 formales, 24 de recuerdos y playa y 5 de segunda mano), más 17 zapaterías."
+  },
+  "Lummox County nao tem loja de roupa; a maioria fica em Vice-": {
+   "pt": "Lummox County não tem loja de roupa; a maioria fica em Vice-Dale County.",
+   "en": "Lummox County has no clothing stores; most of them are in Vice-Dale County.",
+   "es": "Lummox County no tiene tiendas de ropa; la mayoría está en Vice-Dale County."
+  },
+  "A Rockstar disse que o jogo tem mais de 700 lojas e todas ab": {
+   "pt": "A Rockstar disse que o jogo tem mais de 700 lojas e que todas abrem 24 horas, todos os dias.",
+   "en": "Rockstar said the game has over 700 stores and all of them are open 24 hours a day, every day.",
+   "es": "Rockstar dijo que el juego tiene más de 700 tiendas y que todas abren las 24 horas, todos los días."
+  },
+  "Lojas da mesma rede vendem as mesmas pecas (muda so a quanti": {
+   "pt": "Lojas da mesma rede vendem as mesmas peças (muda só quanto fica exposto), então basta visitar uma filial de cada rede.",
+   "en": "Stores in the same chain sell the same items (only how much is on display changes), so one branch of each chain is enough.",
+   "es": "Las tiendas de la misma cadena venden las mismas prendas (solo cambia cuánto se exhibe), así que basta con visitar una sucursal de cada cadena."
+  },
+  "Cada rede de roupa tem pecas proprias e quase todo salao tem": {
+   "pt": "Cada rede tem peças próprias e quase todo salão tem pelo menos um corte exclusivo, a maioria para a Lucia. Vale passear por várias lojas.",
+   "en": "Each chain has its own items and almost every salon has at least one exclusive cut, mostly for Lucia. It pays to visit several stores.",
+   "es": "Cada cadena tiene prendas propias y casi todas las peluquerías tienen al menos un corte exclusivo, la mayoría para Lucia. Vale la pena recorrer varias tiendas."
+  },
+  "Ha 6 redes casuais, 3 esportivas, 2 formais e 3 de calcados;": {
+   "pt": "São 6 redes casuais, 3 esportivas, 2 sociais e 3 de calçados; as 24 lojas de lembrancinhas e praia têm as peças mais diferentes, fora das marcas.",
+   "en": "There are 6 casual chains, 3 sportswear, 2 formal and 3 footwear chains; the 24 souvenir and beach shops have the most unusual, non-brand items.",
+   "es": "Hay 6 cadenas casuales, 3 deportivas, 2 formales y 3 de calzado; las 24 tiendas de recuerdos y playa tienen las prendas más distintas, fuera de las marcas."
+  },
+  "Para comprar: chegue na arara ou expositor e interaja. O men": {
+   "pt": "Para comprar, vá até a arara ou o expositor e interaja. O menu mostra o preço e se você já tem a peça, deixa provar antes e escolher entre só comprar ou comprar e vestir. Troque para Jason ou Lucia antes de entrar.",
+   "en": "To buy, walk up to a rack or display and interact. The menu shows the price and whether you already own it, lets you try it on and choose between buying or buying and wearing. Switch to Jason or Lucia before you go in.",
+   "es": "Para comprar, acércate al perchero o al expositor e interactúa. El menú muestra el precio y si ya tienes la prenda, te deja probarla y elegir entre solo comprar o comprar y ponértela. Cambia a Jason o a Lucia antes de entrar."
+  },
+  "Comprar sem vestir manda a peca direto para o guarda-roupa (": {
+   "pt": "Comprar sem vestir manda a peça direto para o guarda-roupa (quadrado no PS5), sem trocar a roupa do personagem.",
+   "en": "Buying without wearing sends the item straight to the wardrobe (Square on PS5) without changing your outfit.",
+   "es": "Comprar sin ponértela manda la prenda directo al armario (cuadrado en PS5), sin cambiar la ropa del personaje."
+  },
+  "A maioria das lojas de roupa tem provador, onde voce troca p": {
+   "pt": "A maioria das lojas de roupa tem provador, onde você troca para peças que já tem e monta looks sem voltar para casa.",
+   "en": "Most clothing stores have a changing room where you can switch to items you already own and build outfits without going home.",
+   "es": "La mayoría de las tiendas tiene probador, donde te cambias a prendas que ya tienes y armas looks sin volver a casa."
+  },
+  "O guarda-roupa da casa tem as abas Outfits, Tops, Bottoms, F": {
+   "pt": "O guarda-roupa de casa tem as abas Outfits, Tops, Bottoms, Footwear e Accessories. Para salvar um look: Outfits > Saved Outfits > espaço vazio > Save Current Outfit. Dá para renomear.",
+   "en": "The home wardrobe has Outfits, Tops, Bottoms, Footwear and Accessories tabs. To save a look: Outfits > Saved Outfits > empty slot > Save Current Outfit. You can rename it.",
+   "es": "El armario de casa tiene las pestañas Outfits, Tops, Bottoms, Footwear y Accessories. Para guardar un look: Outfits > Saved Outfits > espacio vacío > Save Current Outfit. Puedes renombrarlo."
+  },
+  "Da para guardar ate 5 looks no porta-malas de cada veiculo (": {
+   "pt": "Dá para guardar até 5 looks no porta-malas de cada veículo (Add to Trunk: quadrado no PS5, X no Xbox) e trocar de roupa na rua.",
+   "en": "You can store up to 5 outfits in each vehicle’s trunk (Add to Trunk: Square on PS5, X on Xbox) and change clothes on the street.",
+   "es": "Puedes guardar hasta 5 looks en el maletero de cada vehículo (Add to Trunk: cuadrado en PS5, X en Xbox) y cambiarte en la calle."
+  },
+  "O PowerPyx diz que da para salvar 15 looks favoritos.": {
+   "pt": "O guarda-roupa salva 15 looks favoritos.",
+   "en": "The wardrobe saves 15 favorite outfits.",
+   "es": "El armario guarda 15 looks favoritos."
+  },
+  "Algumas Ammu-Nation e algumas oficinas de carro (mod shops) ": {
+   "pt": "Algumas Ammu-Nation e algumas oficinas de carro também vendem roupa; no mapa, procure o ícone de camisa na lista de serviços.",
+   "en": "Some Ammu-Nations and some car mod shops also sell clothes; on the map, look for the shirt icon in the services list.",
+   "es": "Algunas Ammu-Nation y algunos talleres de coches también venden ropa; en el mapa, busca el icono de camiseta en la lista de servicios."
+  },
+  "Trocar a roupa inteira tira o 'calor' ligado a roupa; trocar": {
+   "pt": "Trocar a roupa inteira tira o “calor” ligado à roupa; trocar só boné ou óculos ajuda pouco se a polícia já conhece sua aparência. Trocar pelo porta-malas baixa mais.",
+   "en": "Changing your whole outfit removes the heat tied to your clothes; swapping just a cap or glasses barely helps once the police know your look. Changing from the trunk lowers it more.",
+   "es": "Cambiarte de ropa entera quita el “calor” ligado a la ropa; cambiar solo la gorra o las gafas ayuda poco si la policía ya conoce tu aspecto. Cambiarte desde el maletero lo baja más."
+  },
+  "Mascara: equipe pela roda de itens (L1/LB, depois R1/RB para": {
+   "pt": "Máscara: equipe pela roda de itens (L1/LB e depois R1/RB em Items), espaço Neckwear, Put On. Se ficar no pescoço, aperte direcional para cima para mudar o jeito de usar e cobrir o rosto.",
+   "en": "Mask: equip it from the item wheel (L1/LB, then R1/RB for Items), Neckwear slot, Put On. If it sits on your neck, press D-pad Up to change the wear style and cover your face.",
+   "es": "Máscara: equípala desde la rueda de objetos (L1/LB y luego R1/RB en Items), espacio Neckwear, Put On. Si queda en el cuello, pulsa arriba en la cruceta para cambiar el modo de uso y taparte la cara."
+  },
+  "O Raul da uma mascara/disfarce especial antes do assalto ao ": {
+   "pt": "O Raul dá um disfarce especial antes do assalto ao banco do cartel, no capítulo 2; ele não é vendido em loja.",
+   "en": "Raul gives you a special disguise before the cartel bank heist in chapter 2; it isn’t sold in stores.",
+   "es": "Raul te da un disfraz especial antes del asalto al banco del cártel, en el capítulo 2; no se vende en tiendas."
+  },
+  "Mascara de luchador: premio de uma luta no quintal em Hamlet": {
+   "pt": "A máscara de luchador é prêmio de uma luta no quintal, em Hamlet, contra “The Gentrifier”.",
+   "en": "The luchador mask is the prize for a backyard fight in Hamlet against “The Gentrifier”.",
+   "es": "La máscara de luchador es el premio de una pelea en un patio de Hamlet contra “The Gentrifier”."
+  },
+  "Com Jason e Lucia juntos voce compra para os dois; comprar r": {
+   "pt": "Com Jason e Lucia juntos você compra para os dois, e comprar roupa para o parceiro dá pontos de relacionamento.",
+   "en": "With Jason and Lucia together you can shop for both, and buying clothes for your partner gives relationship points.",
+   "es": "Con Jason y Lucia juntos compras para los dos, y comprarle ropa a tu pareja da puntos de relación."
+  },
+  "Ao roubar uma loja de roupa, da para levar uma roupa tempora": {
+   "pt": "Ao roubar uma loja de roupa, dá para levar uma roupa temporária, que some quando você troca.",
+   "en": "When you rob a clothing store you can take a temporary outfit, which disappears once you change.",
+   "es": "Al robar una tienda de ropa puedes llevarte un conjunto temporal, que desaparece cuando te cambias."
+  },
+  "Desafio Well Dressed: gastar mais de US$ 5.000 em roupa. Vis": {
+   "pt": "O desafio Well Dressed pede gastar mais de US$ 5.000 em roupa. Visitar as 67 lojas não é preciso para os 100%.",
+   "en": "The Well Dressed challenge asks you to spend over $5,000 on clothes. Visiting all 67 stores isn’t needed for 100%.",
+   "es": "El desafío Well Dressed pide gastar más de US$ 5.000 en ropa. No hace falta visitar las 67 tiendas para el 100%."
+  },
+  "Brechos sao os mais baratos (selecao menor); lojas formais p": {
+   "pt": "Os brechós são os mais baratos, com menos opções; lojas sociais podem custar alguns milhares de dólares.",
+   "en": "Thrift stores are the cheapest, with a smaller selection; formal stores can cost a few thousand dollars.",
+   "es": "Las tiendas de segunda mano son las más baratas, con menos opciones; las formales pueden costar algunos miles de dólares."
+  },
+  "Edicao Ultimate: Stock 305 (roupa), Electric Fang Tattoo e S": {
+   "pt": "Edição Ultimate: Stock 305 (roupa), Electric Fang Tattoo e Sara's Unisex Salon são exclusivos e liberam no capítulo 1; a coleção Goodtime Gear fica na The Wonder Whale (Key Lento) e o pacote Vice City Style aparece no guarda-roupa no capítulo 4.",
+   "en": "Ultimate Edition: Stock 305 (clothes), Electric Fang Tattoo and Sara's Unisex Salon are exclusive and unlock in chapter 1; the Goodtime Gear collection is at The Wonder Whale (Key Lento) and the Vice City Style pack shows up in the wardrobe in chapter 4.",
+   "es": "Edición Ultimate: Stock 305 (ropa), Electric Fang Tattoo y Sara's Unisex Salon son exclusivos y se desbloquean en el capítulo 1; la colección Goodtime Gear está en The Wonder Whale (Key Lento) y el pack Vice City Style aparece en el armario en el capítulo 4."
+  },
+  "Vintage Vice City Pack (separado da Ultimate): no capitulo 3": {
+   "pt": "Vintage Vice City Pack (separado da Ultimate): no capítulo 3, vá ao Ocean View Hotel, em Vice Beach, e pegue o '55 Vapid Stanier; as roupas aparecem no guarda-roupa.",
+   "en": "Vintage Vice City Pack (separate from Ultimate): in chapter 3, go to the Ocean View Hotel in Vice Beach and take the '55 Vapid Stanier; the clothes show up in your wardrobe.",
+   "es": "Vintage Vice City Pack (aparte de la Ultimate): en el capítulo 3, ve al Ocean View Hotel en Vice Beach y llévate el '55 Vapid Stanier; la ropa aparece en el armario."
+  },
+  "Espelho do banheiro de casa: so raspa ou encurta cabelo e ba": {
+   "pt": "O espelho do banheiro de casa só raspa ou encurta cabelo e barba (Jason) e muda maquiagem e cabelo básico (Lucia); penteado novo, só no salão.",
+   "en": "The bathroom mirror at home only shaves or trims hair and beard (Jason) and changes makeup and basic hair (Lucia); new hairstyles need a salon.",
+   "es": "El espejo del baño de casa solo rapa o recorta pelo y barba (Jason) y cambia maquillaje y pelo básico (Lucia); para un peinado nuevo, peluquería."
+  },
+  "No salao, o menu separa cortes Signature e Standard. Corte p": {
+   "pt": "No salão o menu separa cortes Signature e Standard. O corte comum do Jason fica entre US$ 34 e 66 e o da Lucia entre US$ 52 e 95; tintura de US$ 35 a 45. No Sara's vai de US$ 38 (Crew Cut) a US$ 71 (Beachy Waves).",
+   "en": "At the salon, the menu splits Signature and Standard cuts. Jason’s standard cuts cost $34–66 and Lucia’s $52–95; dye costs $35–45. At Sara's prices go from $38 (Crew Cut) to $71 (Beachy Waves).",
+   "es": "En la peluquería el menú separa cortes Signature y Standard. El corte común de Jason cuesta entre US$ 34 y 66 y el de Lucia entre US$ 52 y 95; el tinte, de US$ 35 a 45. En Sara's va de US$ 38 (Crew Cut) a US$ 71 (Beachy Waves)."
+  },
+  "Corte comprado nao fica salvo: para voltar a um penteado, co": {
+   "pt": "Corte comprado não fica salvo: para voltar a um penteado, é preciso comprar de novo.",
+   "en": "Haircuts aren’t saved: to go back to a hairstyle you have to buy it again.",
+   "es": "Los cortes no se guardan: para volver a un peinado hay que comprarlo otra vez."
+  },
+  "Unhas so em 8 saloes de beleza (Sara's, Gabriel Wexler, Oomp": {
+   "pt": "Unhas só em 8 salões de beleza: Sara's, Gabriel Wexler, Oomph!, Hair By Clair, A Better You, Onyx, Fabiola's e Salon Belle.",
+   "en": "Nails are only at 8 beauty salons: Sara's, Gabriel Wexler, Oomph!, Hair By Clair, A Better You, Onyx, Fabiola's and Salon Belle.",
+   "es": "Uñas solo en 8 salones de belleza: Sara's, Gabriel Wexler, Oomph!, Hair By Clair, A Better You, Onyx, Fabiola's y Salon Belle."
+  },
+  "No estudio de tatuagem voce escolhe a parte do corpo e as ab": {
+   "pt": "No estúdio de tatuagem você escolhe a parte do corpo e as abas Signature, Standard e Award. Signature é exclusiva daquele estúdio; Award se libera com tatuagens de revistas achadas no mapa. Provar é de graça.",
+   "en": "At a tattoo parlor you pick a body part and the Signature, Standard and Award tabs. Signature is exclusive to that parlor; Award fills up with tattoos from magazines found around the map. Trying on is free.",
+   "es": "En el estudio de tatuajes eliges la parte del cuerpo y las pestañas Signature, Standard y Award. Signature es exclusiva de ese estudio; Award se llena con tatuajes de revistas encontradas en el mapa. Probar es gratis."
+  },
+  "Jason e Lucia tem tatuagens signature diferentes em cada est": {
+   "pt": "Jason e Lucia têm tatuagens exclusivas diferentes em cada estúdio; a mais cara vista custa US$ 14.700 (Sky Battle, Lucia, Dominion Ink) e a mais barata US$ 45 (Happy Days, Electric Fang).",
+   "en": "Jason and Lucia have different signature tattoos at each parlor; the most expensive seen costs $14,700 (Sky Battle, Lucia, Dominion Ink) and the cheapest $45 (Happy Days, Electric Fang).",
+   "es": "Jason y Lucia tienen tatuajes exclusivos distintos en cada estudio; el más caro visto cuesta US$ 14.700 (Sky Battle, Lucia, Dominion Ink) y el más barato US$ 45 (Happy Days, Electric Fang)."
+  },
+  "Tatuagem: ha 11 estudios (8 em Vice-Dale, 2 em Kelly, 1 em M": {
+   "pt": "São 11 estúdios de tatuagem (8 em Vice-Dale, 2 em Kelly e 1 em Mariana). Tirar uma tatuagem custa US$ 250 e não devolve o valor pago; grillz só na Dominion Ink e na Inkomplete Tattoo Co.",
+   "en": "There are 11 tattoo parlors (8 in Vice-Dale, 2 in Kelly and 1 in Mariana). Removing a tattoo costs $250 and doesn’t refund what you paid; grillz are only at Dominion Ink and Inkomplete Tattoo Co.",
+   "es": "Hay 11 estudios de tatuajes (8 en Vice-Dale, 2 en Kelly y 1 en Mariana). Quitar un tatuaje cuesta US$ 250 y no devuelve lo pagado; grillz solo en Dominion Ink e Inkomplete Tattoo Co."
+  },
+  "Tudo o que você compra vai para o guarda-roupa das casas seg": {
+   "pt": "Tudo o que você compra vai para o guarda-roupa das casas seguras, onde você monta e troca de roupa.",
+   "en": "Everything you buy goes to the wardrobe in your safehouses, where you put together outfits and change clothes.",
+   "es": "Todo lo que compras va al armario de las casas seguras, donde armas tus atuendos y te cambias de ropa."
+  },
+  "O guarda-roupa salva até 15 looks favoritos por personagem. ": {
+   "pt": "O guarda-roupa salva até 15 looks favoritos por personagem. Guias de fãs falam em 10, então confira no menu.",
+   "en": "The wardrobe saves up to 15 favorite outfits per character. Fan guides say 10, so check the menu.",
+   "es": "El armario guarda hasta 15 atuendos favoritos por personaje. Algunas guías de fans hablan de 10, así que revisa el menú."
+  },
+  "Dá para guardar looks no porta-malas de um carro registrado ": {
+   "pt": "Dá para guardar looks no porta-malas de um carro registrado e trocar de roupa longe de casa. O carro do Jason já vem registrado.",
+   "en": "You can store outfits in the trunk of a registered car and change clothes away from home. Jason's car is already registered.",
+   "es": "Puedes guardar atuendos en la cajuela de un auto registrado y cambiarte lejos de casa. El auto de Jason ya viene registrado."
+  },
+  "Não existe menu para trocar o look inteiro andando: só no gu": {
+   "pt": "Não existe menu para trocar o look inteiro andando: só no guarda-roupa de casa, no provador de loja ou no porta-malas do carro (segure o botão de equipamento e vá em itens > roupas).",
+   "en": "There's no menu to change your whole outfit on the go: only at the home wardrobe, a store fitting room or a car trunk (hold the equipment button and go to items > clothes).",
+   "es": "No hay un menú para cambiar todo el atuendo sobre la marcha: solo en el armario de casa, el probador de una tienda o la cajuela del auto (mantén el botón de equipo y ve a objetos > ropa)."
+  },
+  "Cabem até 5 looks no porta-malas: no menu de looks salvos do": {
+   "pt": "Cabem até 5 looks no porta-malas: no menu de looks salvos do guarda-roupa, segure Quadrado (PS5) ou X (Xbox) para mandar o look para o carro. Compras novas não vão sozinhas para o porta-malas.",
+   "en": "The trunk holds up to 5 outfits: in the wardrobe's saved outfits menu, hold Square (PS5) or X (Xbox) to send an outfit to the car. New purchases don't go to the trunk on their own.",
+   "es": "En la cajuela caben hasta 5 atuendos: en el menú de atuendos guardados del armario, mantén Cuadrado (PS5) o X (Xbox) para mandar el atuendo al auto. Las compras nuevas no van solas a la cajuela."
+  },
+  "A maioria das lojas de roupa tem provador: ali você mistura ": {
+   "pt": "A maioria das lojas de roupa tem provador: ali você mistura peças novas com as que já tem, organiza looks e manda look para o porta-malas sem voltar para casa.",
+   "en": "Most clothing stores have a fitting room: there you can mix new items with the ones you own, organize outfits and send an outfit to the trunk without going home.",
+   "es": "La mayoría de las tiendas de ropa tiene probador: ahí combinas prendas nuevas con las que ya tienes, organizas atuendos y mandas uno a la cajuela sin volver a casa."
+  },
+  "Além de peças soltas, as lojas vendem conjuntos prontos (ex.": {
+   "pt": "Além de peças soltas, as lojas vendem conjuntos prontos (ex.: Cuban Shirt and Denim Shorts por US$ 52 na Bargain World; Big Shots Tactical Gear por US$ 96).",
+   "en": "Besides single items, stores sell ready-made outfits (e.g. Cuban Shirt and Denim Shorts for $52 at Bargain World; Big Shots Tactical Gear for $96).",
+   "es": "Además de prendas sueltas, las tiendas venden conjuntos listos (ej.: Cuban Shirt and Denim Shorts por US$ 52 en Bargain World; Big Shots Tactical Gear por US$ 96)."
+  },
+  "As grifes têm várias filiais: Nola (Capri, Peacock Bay, Ocea": {
+   "pt": "As grifes têm várias filiais: Nola (Capri, Peacock Bay, Ocean Beach, Decor District), Ferruccio Tucci e Callus (Capri, Ocean Beach, Decor District, Waning Sands), This/That (Ocean Beach, Decor District, Waning Sands), Slinger (Downtown, Peacock Bay, Ocean Beach, Decor District), Mid (Ocean Beach, Waning Sands), De'Luge Swimwear (Ocean Beach, Vice Beach). Ocean Beach tem quase todas.",
+   "en": "Brands have several locations: Nola (Capri, Peacock Bay, Ocean Beach, Decor District), Ferruccio Tucci and Callus (Capri, Ocean Beach, Decor District, Waning Sands), This/That (Ocean Beach, Decor District, Waning Sands), Slinger (Downtown, Peacock Bay, Ocean Beach, Decor District), Mid (Ocean Beach, Waning Sands), De'Luge Swimwear (Ocean Beach, Vice Beach). Ocean Beach has almost all of them.",
+   "es": "Las marcas tienen varias sucursales: Nola (Capri, Peacock Bay, Ocean Beach, Decor District), Ferruccio Tucci y Callus (Capri, Ocean Beach, Decor District, Waning Sands), This/That (Ocean Beach, Decor District, Waning Sands), Slinger (Downtown, Peacock Bay, Ocean Beach, Decor District), Mid (Ocean Beach, Waning Sands), De'Luge Swimwear (Ocean Beach, Vice Beach). Ocean Beach tiene casi todas."
+  },
+  "Na loja dá para provar a peça no personagem antes de pagar e": {
+   "pt": "Na loja dá para provar a peça no personagem antes de pagar e escolher entre comprar ou comprar e já vestir.",
+   "en": "In the store you can try an item on your character before paying and choose between buying it or buying and wearing it.",
+   "es": "En la tienda puedes probarle la prenda al personaje antes de pagar y elegir entre comprarla o comprarla y ponértela."
+  },
+  "Cada look salvo pode ganhar nome, montado com palavras pront": {
+   "pt": "Cada look salvo pode ganhar nome, montado com palavras prontas como \"clubbing\" ou \"hunting\".",
+   "en": "Each saved outfit can get a name, built from preset words like \"clubbing\" or \"hunting\".",
+   "es": "Cada atuendo guardado puede tener nombre, armado con palabras predefinidas como \"clubbing\" o \"hunting\"."
+  },
+  "Trocar de roupa libera logo no começo, depois da perseguição": {
+   "pt": "Trocar de roupa libera logo no começo, depois da perseguição com o Brian e da festa na piscina, ainda só com o Jason. A Lucia ganha os looks dela quando vira personagem jogável.",
+   "en": "Changing clothes unlocks early on, after the chase with Brian and the pool party, with Jason only at first. Lucia gets her outfits once she becomes playable.",
+   "es": "Cambiarte de ropa se desbloquea al principio, después de la persecución con Brian y la fiesta en la piscina, todavía solo con Jason. Lucia recibe sus atuendos cuando se vuelve jugable."
+  },
+  "Óculos, bonés e outros acessórios trocam em qualquer lugar p": {
+   "pt": "Óculos, bonés e outros acessórios trocam em qualquer lugar pela roda de itens, sem ir ao guarda-roupa.",
+   "en": "Glasses, caps and other accessories can be swapped anywhere from the item wheel, no wardrobe needed.",
+   "es": "Lentes, gorras y otros accesorios se cambian en cualquier lugar desde la rueda de objetos, sin ir al armario."
+  },
+  "A opção de estilo de uso muda como a peça fica no corpo: cam": {
+   "pt": "A opção de estilo de uso muda como a peça fica no corpo: camisa aberta ou abotoada, camisa para dentro da calça, capuz levantado, boné virado para trás.",
+   "en": "The wear style option changes how an item sits on the body: shirt open or buttoned, shirt tucked in, hood up, cap backward.",
+   "es": "La opción de estilo de uso cambia cómo queda la prenda: camisa abierta o abotonada, camisa fajada, capucha puesta, gorra hacia atrás."
+  },
+  "A polícia anota a roupa que você usava: ela vira um dos ícon": {
+   "pt": "A polícia anota a roupa que você usava: ela vira um dos ícones de Heat no canto da tela. Trocar de roupa apaga esse ícone na hora.",
+   "en": "The police take note of what you were wearing: it becomes one of the Heat icons in the corner of the screen. Changing clothes clears that icon right away.",
+   "es": "La policía registra la ropa que llevabas: se vuelve uno de los íconos de Heat en la esquina de la pantalla. Cambiarte de ropa borra ese ícono al instante."
+  },
+  "Máscara ou pano no rosto evita que a polícia registre o seu ": {
+   "pt": "Máscara ou pano no rosto evita que a polícia registre o seu rosto. Andar mascarado na rua chama atenção.",
+   "en": "A mask or cloth over your face keeps the police from logging your face. Walking around masked draws attention.",
+   "es": "Una máscara o un paño en la cara evita que la policía registre tu rostro. Andar enmascarado por la calle llama la atención."
+  },
+  "A Ammu-Nation também vende roupa pronta de manequim (camufla": {
+   "pt": "A Ammu-Nation também vende roupa pronta de manequim (camuflado, tático), de US$ 59 a US$ 96 no guia do GamesRadar+.",
+   "en": "Ammu-Nation also sells ready-made mannequin outfits (camo, tactical), from $59 to $96 according to the GamesRadar+ guide.",
+   "es": "Ammu-Nation también vende conjuntos listos de maniquí (camuflaje, táctico), de US$ 59 a US$ 96 según la guía de GamesRadar+."
+  },
+  "Cada loja e cada salão tem peças e cortes que só existem ali": {
+   "pt": "Cada loja e cada salão tem peças e cortes que só existem ali. Nos salões, os exclusivos ficam na aba Signature, que muda de salão para salão.",
+   "en": "Each store and salon has items and cuts found only there. At salons, the exclusives are in the Signature tab, which changes from salon to salon.",
+   "es": "Cada tienda y cada peluquería tiene prendas y cortes que solo existen ahí. En las peluquerías, los exclusivos están en la pestaña Signature, que cambia de una a otra."
+  },
+  "Jason e Lucia têm peças diferentes, e nem toda loja vende pa": {
+   "pt": "Jason e Lucia têm peças diferentes, e nem toda loja vende para os dois. Joias também mudam: correntes grossas para o Jason, colares e correntes de cintura para a Lucia.",
+   "en": "Jason and Lucia have different items, and not every store sells to both. Jewelry differs too: thick chains for Jason, necklaces and waist chains for Lucia.",
+   "es": "Jason y Lucia tienen prendas distintas, y no todas las tiendas venden para los dos. Las joyas también cambian: cadenas gruesas para Jason, collares y cadenas de cintura para Lucia."
+  },
+  "Com os dois juntos na loja, você compra para os dois. Compra": {
+   "pt": "Com os dois juntos na loja, você compra para os dois. Comprar roupa para o parceiro ajuda no relacionamento.",
+   "en": "With both of them in the store, you can buy for both. Buying clothes for your partner helps the relationship.",
+   "es": "Con los dos juntos en la tienda, compras para ambos. Comprarle ropa a tu pareja ayuda a la relación."
+  },
+  "O Jason muda barba; a Lucia muda maquiagem e unhas. Os dois ": {
+   "pt": "O Jason muda barba; a Lucia muda maquiagem e unhas. Os dois mudam cabelo, tatuagem, piercing e grillz.",
+   "en": "Jason can change his beard; Lucia can change makeup and nails. Both can change hair, tattoos, piercings and grillz.",
+   "es": "Jason puede cambiar la barba; Lucia, el maquillaje y las uñas. Los dos pueden cambiar cabello, tatuajes, piercings y grillz."
+  },
+  "A Lucia faz maquiagem nos salões, cada um com opções própria": {
+   "pt": "A Lucia faz maquiagem nos salões, cada um com opções próprias. Ex.: Classic Vinewood no Hair by Clair (Capri); Celestial e Smoky Bronze no Salon Belle (Rockridge).",
+   "en": "Lucia gets makeup at salons, each with its own options. E.g. Classic Vinewood at Hair by Clair (Capri); Celestial and Smoky Bronze at Salon Belle (Rockridge).",
+   "es": "Lucia se maquilla en las peluquerías, cada una con opciones propias. Ej.: Classic Vinewood en Hair by Clair (Capri); Celestial y Smoky Bronze en Salon Belle (Rockridge)."
+  },
+  "A maquiagem da Lucia borra se ela passa muito tempo acordada": {
+   "pt": "A maquiagem da Lucia borra se ela passa muito tempo acordada; aparece mais nas cenas da história.",
+   "en": "Lucia's makeup smudges if she stays awake too long; it shows most in story cutscenes.",
+   "es": "El maquillaje de Lucia se corre si pasa mucho tiempo despierta; se nota más en las escenas de la historia."
+  },
+  "Unhas só para a Lucia, nos salões. Quem tem o Vintage Vice C": {
+   "pt": "Unhas só para a Lucia, nos salões. Quem tem o Vintage Vice City Pack ganha a aba Special Nails com a Glossy Red Stars; o Salon Belle (Rockridge) tem a Brown Tortoiseshell, curta ou longa. O Fabiola's Unisex Salon também tem manicure com unhas exclusivas.",
+   "en": "Nails are Lucia only, at salons. Owners of the Vintage Vice City Pack get the Special Nails tab with Glossy Red Stars; Salon Belle (Rockridge) has Brown Tortoiseshell, short or long. Fabiola's Unisex Salon also has a manicure with exclusive nails.",
+   "es": "Las uñas son solo para Lucia, en las peluquerías. Quien tiene el Vintage Vice City Pack obtiene la pestaña Special Nails con Glossy Red Stars; Salon Belle (Rockridge) tiene Brown Tortoiseshell, cortas o largas. Fabiola's Unisex Salon también tiene manicura con uñas exclusivas."
+  },
+  "Piercings ficam nos estúdios de tatuagem, no menu de piercin": {
+   "pt": "Piercings ficam nos estúdios de tatuagem, no menu de piercing, para os dois. A lista é a mesma em todos os estúdios testados; a Lucia tem bem mais opções (orelha, nariz, septo, sobrancelha, rosto).",
+   "en": "Piercings are at tattoo parlors, in the piercing menu, for both characters. The list is the same at every parlor tested; Lucia has far more options (ear, nose, septum, eyebrow, face).",
+   "es": "Los piercings están en los estudios de tatuaje, en el menú de piercing, para los dos. La lista es la misma en todos los estudios probados; Lucia tiene muchas más opciones (oreja, nariz, septum, ceja, cara)."
+  },
+  "Grillz (joia nos dentes) também ficam nos estúdios de tatuag": {
+   "pt": "Grillz (joia nos dentes) também ficam nos estúdios de tatuagem, numa aba própria, com o mesmo preço para Jason e Lucia. Vão de US$ 1.260 (parcial de ouro) a US$ 22.000 (ouro com diamante).",
+   "en": "Grillz (jewelry for your teeth) are also at tattoo parlors, in their own tab, at the same price for Jason and Lucia. They range from $1,260 (partial gold) to $22,000 (gold with diamonds).",
+   "es": "Los grillz (joyas para los dientes) también están en los estudios de tatuaje, en su propia pestaña, con el mismo precio para Jason y Lucia. Van de US$ 1.260 (parcial de oro) a US$ 22.000 (oro con diamantes)."
+  },
+  "Joia acima de US$ 1.000 só se paga com o dinheiro do banco, ": {
+   "pt": "Joia acima de US$ 1.000 só se paga com o dinheiro do banco, não com o da carteira.",
+   "en": "Jewelry over $1,000 can only be paid with bank money, not cash in your wallet.",
+   "es": "Las joyas de más de US$ 1.000 solo se pagan con el dinero del banco, no con el de la cartera."
+  },
+  "Tatuagens ficam nos estúdios da aba Estilo do índice do mapa": {
+   "pt": "Tatuagens ficam nos estúdios da aba Estilo do índice do mapa; cada estúdio tem desenhos próprios. Há tatuagens de casal, como o par \"In this Life...\" e \"...and the next\".",
+   "en": "Tattoos are at the parlors listed in the Style tab of the map Index; each parlor has its own designs. There are couple tattoos, like the \"In this Life...\" and \"...and the next\" pair.",
+   "es": "Los tatuajes están en los estudios de la pestaña Estilo del índice del mapa; cada estudio tiene diseños propios. Hay tatuajes de pareja, como el par \"In this Life...\" y \"...and the next\"."
+  },
+  "Revistas escondidas pelo mapa liberam estilos: escaneie com ": {
+   "pt": "Revistas escondidas pelo mapa liberam estilos: escaneie com o WAiNK do celular e depois escolha o estilo no salão (Magazine Styles) ou no estúdio de tatuagem. Há revistas de cabelo, barba, maquiagem e tatuagem.",
+   "en": "Magazines hidden around the map unlock styles: scan them with WAiNK on your phone, then pick the style at a salon (Magazine Styles) or tattoo parlor. There are hair, beard, makeup and tattoo magazines.",
+   "es": "Las revistas escondidas por el mapa desbloquean estilos: escanéalas con WAiNK en el celular y luego elige el estilo en la peluquería (Magazine Styles) o en el estudio de tatuaje. Hay revistas de cabello, barba, maquillaje y tatuajes."
+  },
+  "São 28 estilos de revista de cabelo, barba e maquiagem; 7 de": {
+   "pt": "São 28 estilos de revista de cabelo, barba e maquiagem; 7 deles são penteados da Lucia.",
+   "en": "There are 28 magazine styles for hair, beard and makeup; 7 of them are Lucia's hairstyles.",
+   "es": "Hay 28 estilos de revista de cabello, barba y maquillaje; 7 de ellos son peinados de Lucia."
+  },
+  "Cabelo e barba não crescem sozinhos. O espelho de casa só ra": {
+   "pt": "Cabelo e barba não crescem sozinhos. O espelho de casa só raspa ou encurta; para ter cabelo comprido de novo, só no salão.",
+   "en": "Hair and beards don't grow back on their own. The mirror at home can only shave or shorten; to get long hair again, you have to go to a salon.",
+   "es": "El cabello y la barba no crecen solos. El espejo de casa solo rasura o recorta; para volver a tener el pelo largo, solo en la peluquería."
+  },
+  "Dá para derrubar óculos ou boné de um pedestre (até de polic": {
+   "pt": "Dá para derrubar óculos ou boné de um pedestre (até de policial), pegar e usar. Para não perder, salve no guarda-roupa.",
+   "en": "You can knock glasses or a cap off a pedestrian (even a cop), pick them up and wear them. To keep them, save them in the wardrobe.",
+   "es": "Puedes tirarle los lentes o la gorra a un peatón (incluso a un policía), recogerlos y usarlos. Para no perderlos, guárdalos en el armario."
+  },
+  "Ao assaltar uma loja de roupa, dá para sair com uma roupa te": {
+   "pt": "Ao assaltar uma loja de roupa, dá para sair com uma roupa temporária, que some quando você troca.",
+   "en": "When you rob a clothing store, you can leave with a temporary outfit that disappears when you change.",
+   "es": "Al asaltar una tienda de ropa, puedes salir con un atuendo temporal que desaparece cuando te cambias."
+  },
+  "O Chapéu de Caubói Legítimo é um só no bazar. O Arekkz Gamin": {
+   "pt": "O Chapéu de Caubói Legítimo é um só no bazar. O Arekkz Gaming diz que, comprado, dá para usar nos dois pelo guarda-roupa; o TJRH diz que vale só para um personagem.",
+   "en": "There's only one Genuine Cowboy Hat at the garage sale. Arekkz Gaming says that once bought, both characters can use it through the wardrobe; TJRH says it only works for one character.",
+   "es": "En la venta de garaje hay un solo Sombrero de Vaquero Legítimo. Arekkz Gaming dice que, una vez comprado, los dos lo pueden usar desde el armario; TJRH dice que sirve solo para un personaje."
+  }
+ },
+ "looks": {
+  "Niko Bellic (GTA IV)": {
+   "nome": {
+    "pt": "Niko Bellic (GTA IV)",
+    "en": "Niko Bellic (GTA IV)",
+    "es": "Niko Bellic (GTA IV)"
+   },
+   "pecas": [
+    {
+     "pt": "calça de agasalho preta com faixa branca",
+     "en": "black track pants with a white stripe",
+     "es": "pantalón deportivo negro con franja blanca"
+    },
+    {
+     "pt": "blusa meio-zíper cinza (por baixo da jaqueta)",
+     "en": "gray half-zip top (under the jacket)",
+     "es": "sudadera gris de medio cierre (debajo de la chaqueta)"
+    },
+    {
+     "pt": "jaqueta bomber marrom",
+     "en": "brown bomber jacket",
+     "es": "chaqueta bomber café"
+    },
+    {
+     "pt": "botas de couro marrom-escuro",
+     "en": "dark brown leather boots",
+     "es": "botas de cuero café oscuro"
+    },
+    {
+     "pt": "cabelo Buzz Cut castanho-escuro + barba Smart Stubble",
+     "en": "dark brown Buzz Cut hair + Smart Stubble beard",
+     "es": "cabello Buzz Cut castaño oscuro + barba Smart Stubble"
+    }
+   ],
+   "dica": {
+    "pt": "A peça-chave é a calça preta com listra branca da Eris; a jaqueta é parecida, não idêntica. Feche com cabelo raspado e barba rala castanha.",
+    "en": "The key piece is the black pants with the white stripe from Eris; the jacket is similar, not identical. Finish with a buzz cut and light brown stubble.",
+    "es": "La prenda clave es el pantalón negro con franja blanca de Eris; la chaqueta es parecida, no idéntica. Complétalo con el pelo rapado y barba corta castaña."
+   }
+  },
+  "Caubói estilo Arthur Morgan (Red Dead 2)": {
+   "nome": {
+    "pt": "Caubói estilo Arthur Morgan (Red Dead 2)",
+    "en": "Arthur Morgan-style cowboy (Red Dead 2)",
+    "es": "Vaquero al estilo Arthur Morgan (Red Dead 2)"
+   },
+   "pecas": [
+    {
+     "pt": "Chapéu de Caubói Legítimo (Genuine Cowboy Hat), US$ 35",
+     "en": "Genuine Cowboy Hat, $35",
+     "es": "Sombrero de Vaquero Legítimo (Genuine Cowboy Hat), US$ 35"
+    },
+    {
+     "pt": "camisa de flanela velha xadrez vermelho e preto",
+     "en": "worn red and black plaid flannel shirt",
+     "es": "camisa de franela gastada a cuadros rojos y negros"
+    },
+    {
+     "pt": "jaqueta bomber envelhecida marrom-escura (Weathered Twin Pocket Bomber)",
+     "en": "dark brown weathered bomber jacket (Weathered Twin Pocket Bomber)",
+     "es": "chaqueta bomber desgastada café oscuro (Weathered Twin Pocket Bomber)"
+    },
+    {
+     "pt": "jeans (Regular Fit Patched ou Regular Fit)",
+     "en": "jeans (Regular Fit Patched or Regular Fit)",
+     "es": "jeans (Regular Fit Patched o Regular Fit)"
+    },
+    {
+     "pt": "botas de trabalho de couro marrom",
+     "en": "brown leather work boots",
+     "es": "botas de trabajo de cuero café"
+    },
+    {
+     "pt": "cabelo Long Slick Back",
+     "en": "Long Slick Back hair",
+     "es": "cabello Long Slick Back"
+    }
+   ],
+   "dica": {
+    "pt": "Chapéu do bazar, jeans gasto da Bargain World e bota de trabalho da Callus. Na parte de cima, flanela, bomber marrom ou camisa jeans surrada da Hamlet Thrift.",
+    "en": "Hat from the garage sale, worn jeans from Bargain World and work boots from Callus. On top, go with flannel, the brown bomber or a beat-up denim shirt from Hamlet Thrift.",
+    "es": "Sombrero de la venta de garaje, jeans gastados de Bargain World y botas de trabajo de Callus. Arriba, franela, la bomber café o una camisa de mezclilla gastada de Hamlet Thrift."
+   }
+  },
+  "Cowgirl de Red Dead": {
+   "nome": {
+    "pt": "Cowgirl de Red Dead",
+    "en": "Red Dead cowgirl",
+    "es": "Vaquera de Red Dead"
+   },
+   "pecas": [
+    {
+     "pt": "Chapéu de Caubói Legítimo, US$ 35",
+     "en": "Genuine Cowboy Hat, $35",
+     "es": "Sombrero de Vaquero Legítimo, US$ 35"
+    },
+    {
+     "pt": "camisa Worn Casual Shirt (branca ou xadrez cinza e vermelho)",
+     "en": "Worn Casual Shirt (white or gray and red plaid)",
+     "es": "camisa Worn Casual Shirt (blanca o a cuadros grises y rojos)"
+    },
+    {
+     "pt": "botas de caubói com pesponto, cobra e couro marrom, US$ 59",
+     "en": "stitched snakeskin and brown leather cowboy boots, $59",
+     "es": "botas vaqueras con pespunte, piel de serpiente y cuero café, US$ 59"
+    },
+    {
+     "pt": "short jeans desfiado azul médio",
+     "en": "medium blue frayed denim shorts",
+     "es": "short de mezclilla deshilachado azul medio"
+    },
+    {
+     "pt": "cabelo Tousled Lob and Bangs",
+     "en": "Tousled Lob and Bangs hair",
+     "es": "cabello Tousled Lob and Bangs"
+    }
+   ],
+   "dica": {
+    "pt": "Quase tudo sai da Hamlet Thrift, então é um dos looks mais baratos (cerca de US$ 170). O short jeans pode ser qualquer um parecido.",
+    "en": "Almost everything comes from Hamlet Thrift, so this is one of the cheapest outfits (about $170). Any similar pair of denim shorts works.",
+    "es": "Casi todo sale de Hamlet Thrift, así que es uno de los atuendos más baratos (unos US$ 170). Sirve cualquier short de mezclilla parecido."
+   }
+  },
+  "Terno todo preto (John Wick / Sr. Smith)": {
+   "nome": {
+    "pt": "Terno todo preto (John Wick / Sr. Smith)",
+    "en": "All-black suit (John Wick / Mr. Smith)",
+    "es": "Traje todo negro (John Wick / Sr. Smith)"
+   },
+   "pecas": [
+    {
+     "pt": "calça Relaxed Pressed Crease preta, US$ 629",
+     "en": "black Relaxed Pressed Crease pants, $629",
+     "es": "pantalón Relaxed Pressed Crease negro, US$ 629"
+    },
+    {
+     "pt": "blazer preto (Single-Breasted da Ferruccio Tucci, US$ 640, ou Peaked Lapel da This/That)",
+     "en": "black blazer (Single-Breasted from Ferruccio Tucci, $640, or Peaked Lapel from This/That)",
+     "es": "blazer negro (Single-Breasted de Ferruccio Tucci, US$ 640, o Peaked Lapel de This/That)"
+    },
+    {
+     "pt": "camisa social preta (Slim Fit da Nola, US$ 249, ou de cetim da Ferruccio Tucci)",
+     "en": "black dress shirt (Slim Fit from Nola, $249, or satin from Ferruccio Tucci)",
+     "es": "camisa de vestir negra (Slim Fit de Nola, US$ 249, o de satén de Ferruccio Tucci)"
+    },
+    {
+     "pt": "sapato social preto (Wingtip: Callus US$ 450 ou verniz Ferruccio Tucci)",
+     "en": "black dress shoes (Wingtip: Callus $450, or patent leather from Ferruccio Tucci)",
+     "es": "zapatos de vestir negros (Wingtip: Callus US$ 450, o de charol de Ferruccio Tucci)"
+    }
+   ],
+   "dica": {
+    "pt": "Tudo preto, do blazer ao sapato. A Ferruccio Tucci concentra quase tudo; no guarda-roupa, ajuste o estilo de uso para a camisa ficar por dentro do paletó.",
+    "en": "All black, from blazer to shoes. Ferruccio Tucci has almost everything; in the wardrobe, change the wear style so the shirt sits inside the jacket.",
+    "es": "Todo negro, del blazer a los zapatos. Ferruccio Tucci tiene casi todo; en el armario, ajusta el estilo de uso para que la camisa quede dentro del saco."
+   }
+  },
+  "Sra. Smith (vestido de gala preto)": {
+   "nome": {
+    "pt": "Sra. Smith (visual de gala preto)",
+    "en": "Mrs. Smith (black evening look)",
+    "es": "Sra. Smith (look de gala negro)"
+   },
+   "pecas": [
+    {
+     "pt": "body de gola alta sem manga preto (Sleeveless Turtleneck Bodysuit), US$ 565",
+     "en": "black sleeveless turtleneck bodysuit (Sleeveless Turtleneck Bodysuit), $565",
+     "es": "body negro de cuello alto sin mangas (Sleeveless Turtleneck Bodysuit), US$ 565"
+    },
+    {
+     "pt": "saia lápis preta (Tailored Pencil Skirt)",
+     "en": "black pencil skirt (Tailored Pencil Skirt)",
+     "es": "falda lápiz negra (Tailored Pencil Skirt)"
+    },
+    {
+     "pt": "sandália Twisted Strap Stilettos, croco preto, US$ 2.149",
+     "en": "Twisted Strap Stilettos, black croc, $2,149",
+     "es": "sandalias Twisted Strap Stilettos, cocodrilo negro, US$ 2.149"
+    },
+    {
+     "pt": "cabelo Straight Lob + maquiagem Pop Star",
+     "en": "Straight Lob hair + Pop Star makeup",
+     "es": "cabello Straight Lob + maquillaje Pop Star"
+    }
+   ],
+   "dica": {
+    "pt": "Par do terno preto do Jason. O body fica no fundo da Ferruccio Tucci, onde também há versões em vermelho e roxo.",
+    "en": "Pairs with Jason's black suit. The bodysuit is at the back of Ferruccio Tucci, which also has it in red and purple.",
+    "es": "Hace pareja con el traje negro de Jason. El body está al fondo de Ferruccio Tucci, donde también hay versiones en rojo y morado."
+   }
+  },
+  "Gótica": {
+   "nome": {
+    "pt": "Gótica",
+    "en": "Goth",
+    "es": "Gótica"
+   },
+   "pecas": [
+    {
+     "pt": "jaqueta de couro Classic Distressed Leather Jacket",
+     "en": "Classic Distressed Leather Jacket",
+     "es": "chaqueta de cuero Classic Distressed Leather Jacket"
+    },
+    {
+     "pt": "blusa de tela manga longa preta, US$ 110",
+     "en": "black long-sleeve mesh top, $110",
+     "es": "blusa de malla negra de manga larga, US$ 110"
+    },
+    {
+     "pt": "jeans de cintura alta desgastado",
+     "en": "distressed high-waisted jeans",
+     "es": "jeans de tiro alto desgastados"
+    },
+    {
+     "pt": "bota plataforma de couro",
+     "en": "leather platform boots",
+     "es": "botas de plataforma de cuero"
+    },
+    {
+     "pt": "argola grande prata, US$ 45",
+     "en": "large silver hoop earrings, $45",
+     "es": "arracadas grandes plateadas, US$ 45"
+    },
+    {
+     "pt": "piercings: septo, argolas e brincos no alto da orelha",
+     "en": "piercings: septum, hoops and upper-ear studs",
+     "es": "piercings: septum, aros y aretes en la parte alta de la oreja"
+    },
+    {
+     "pt": "cabelo Shoulder-length Textured Bob rosa ou vermelho + maquiagem Goth Garnet",
+     "en": "pink or red Shoulder-length Textured Bob hair + Goth Garnet makeup",
+     "es": "cabello Shoulder-length Textured Bob rosa o rojo + maquillaje Goth Garnet"
+    }
+   ],
+   "dica": {
+    "pt": "A base é a jaqueta de couro sobre a blusa de tela preta da Suburban. A maquiagem Goth Garnet sozinha já muda o visual.",
+    "en": "The base is the leather jacket over the black mesh top from Suburban. The Goth Garnet makeup alone already changes the look.",
+    "es": "La base es la chaqueta de cuero sobre la blusa de malla negra de Suburban. El maquillaje Goth Garnet por sí solo ya cambia el look."
+   }
+  },
+  "Operador tático": {
+   "nome": {
+    "pt": "Operador tático",
+    "en": "Tactical operator",
+    "es": "Operador táctico"
+   },
+   "pecas": [
+    {
+     "pt": "colete à prova de balas preto, US$ 250",
+     "en": "black bulletproof vest, $250",
+     "es": "chaleco antibalas negro, US$ 250"
+    },
+    {
+     "pt": "bota tática leve (preta ou cinza)",
+     "en": "light tactical boots (black or gray)",
+     "es": "botas tácticas ligeras (negras o grises)"
+    },
+    {
+     "pt": "Lucia: camisa tática meio-zíper camuflada cinza, US$ 45",
+     "en": "Lucia: gray camo half-zip tactical shirt, $45",
+     "es": "Lucia: camisa táctica de medio cierre con camuflaje gris, US$ 45"
+    },
+    {
+     "pt": "Jason: camiseta preta lisa, US$ 27, e boné Army Cap preto, US$ 17",
+     "en": "Jason: plain black T-shirt, $27, and black Army Cap, $17",
+     "es": "Jason: camiseta negra lisa, US$ 27, y gorra Army Cap negra, US$ 17"
+    },
+    {
+     "pt": "Jason: calça Hinterland Logger, US$ 80",
+     "en": "Jason: Hinterland Logger pants, $80",
+     "es": "Jason: pantalón Hinterland Logger, US$ 80"
+    },
+    {
+     "pt": "Lucia: gorro Rib Knit Beanie",
+     "en": "Lucia: Rib Knit Beanie",
+     "es": "Lucia: gorro Rib Knit Beanie"
+    },
+    {
+     "pt": "bandana de pescoço (neck gaiter), US$ 35",
+     "en": "neck gaiter, $35",
+     "es": "bandana para el cuello (neck gaiter), US$ 35"
+    },
+    {
+     "pt": "atalho: conjunto pronto Big Shots Tactical Gear (calça cargo, camiseta, boné e bota), US$ 96",
+     "en": "shortcut: Big Shots Tactical Gear ready-made outfit (cargo pants, T-shirt, cap and boots), $96",
+     "es": "atajo: conjunto listo Big Shots Tactical Gear (pantalón cargo, camiseta, gorra y botas), US$ 96"
+    }
+   ],
+   "dica": {
+    "pt": "Quase tudo numa loja só, a Iron and Oak. Puxe a bandana sobre o rosto para o visual de forças especiais (e para esconder o rosto da polícia).",
+    "en": "Almost everything is in one store, Iron and Oak. Pull the gaiter over your face for the special forces look (and to hide your face from the police).",
+    "es": "Casi todo está en una sola tienda, Iron and Oak. Sube la bandana sobre la cara para el look de fuerzas especiales (y para ocultar tu cara de la policía)."
+   }
+  },
+  "Rico de berço (old money)": {
+   "nome": {
+    "pt": "Rico de berço (old money)",
+    "en": "Old money",
+    "es": "Rico de cuna (old money)"
+   },
+   "pecas": [
+    {
+     "pt": "Jason: camisa Slim Fit de cetim bordô, US$ 279",
+     "en": "Jason: burgundy satin Slim Fit shirt, $279",
+     "es": "Jason: camisa Slim Fit de satén color vino, US$ 279"
+    },
+    {
+     "pt": "Jason: blazer Peaked Lapel risca de giz taupe, US$ 420",
+     "en": "Jason: taupe pinstripe Peaked Lapel blazer, $420",
+     "es": "Jason: blazer Peaked Lapel de rayas finas color taupe, US$ 420"
+    },
+    {
+     "pt": "Jason: calça Loose Linen risca de giz taupe, US$ 395",
+     "en": "Jason: taupe pinstripe Loose Linen pants, $395",
+     "es": "Jason: pantalón Loose Linen de rayas finas color taupe, US$ 395"
+    },
+    {
+     "pt": "Jason: mocassim Horsebit marrom e branco, US$ 879",
+     "en": "Jason: brown and white Horsebit loafers, $879",
+     "es": "Jason: mocasines Horsebit café y blanco, US$ 879"
+    },
+    {
+     "pt": "Lucia: blazer e bermuda de alfaiataria creme e marrom risca de giz",
+     "en": "Lucia: cream and brown pinstripe tailored blazer and shorts",
+     "es": "Lucia: blazer y bermuda de sastre crema y café de rayas finas"
+    },
+    {
+     "pt": "Lucia: sandália Ankle Strap croco preta",
+     "en": "Lucia: black croc Ankle Strap sandals",
+     "es": "Lucia: sandalias Ankle Strap de cocodrilo negro"
+    },
+    {
+     "pt": "Lucia: cabelo Bun and Forehead Curl",
+     "en": "Lucia: Bun and Forehead Curl hair",
+     "es": "Lucia: cabello Bun and Forehead Curl"
+    }
+   ],
+   "dica": {
+    "pt": "Duas lojas resolvem: Nola e This/That. Use tons de risca de giz diferentes para o casal combinar sem ficar igual.",
+    "en": "Two stores cover it: Nola and This/That. Use different pinstripe shades so the couple matches without looking identical.",
+    "es": "Con dos tiendas basta: Nola y This/That. Usa tonos de rayas finas distintos para que la pareja combine sin ir igual."
+   }
+  },
+  "Anos 80 do Vintage Vice City Pack": {
+   "nome": {
+    "pt": "Anos 80 do Vintage Vice City Pack",
+    "en": "80s look from the Vintage Vice City Pack",
+    "es": "Años 80 del Vintage Vice City Pack"
+   },
+   "pecas": [
+    {
+     "pt": "roupas anos 80 do pacote (Jason e Lucia)",
+     "en": "80s clothes from the pack (Jason and Lucia)",
+     "es": "ropa ochentera del paquete (Jason y Lucia)"
+    },
+    {
+     "pt": "penteados anos 80",
+     "en": "80s hairstyles",
+     "es": "peinados de los 80"
+    },
+    {
+     "pt": "unhas Glossy Red Stars (Lucia)",
+     "en": "Glossy Red Stars nails (Lucia)",
+     "es": "uñas Glossy Red Stars (Lucia)"
+    }
+   ],
+   "dica": {
+    "pt": "Bônus de pré-venda: libera no capítulo 3 depois de pegar o '55 Vapid Stanier no Ocean View Hotel. As roupas vão para o guarda-roupa; cabelo e unhas você aplica à parte no salão.",
+    "en": "Pre-order bonus: unlocks in Chapter 3 after you pick up the '55 Vapid Stanier at the Ocean View Hotel. The clothes go to the wardrobe; hair and nails are applied separately at the salon.",
+    "es": "Bono de preventa: se desbloquea en el capítulo 3 después de recoger el '55 Vapid Stanier en el Ocean View Hotel. La ropa va al armario; el peinado y las uñas se aplican aparte en la peluquería."
+   }
+  },
+  "Tony Montana (Scarface)": {
+   "nome": {
+    "pt": "Tony Montana (Scarface)",
+    "en": "Tony Montana (Scarface)",
+    "es": "Tony Montana (Scarface)"
+   },
+   "pecas": [
+    {
+     "pt": "camisa havaiana vermelha de tigre (Red Tiger Print Hawaiian Shirt), do porta-malas do carro do easter egg",
+     "en": "red tiger Hawaiian shirt (Red Tiger Print Hawaiian Shirt), from the trunk of the easter egg car",
+     "es": "camisa hawaiana roja de tigre (Red Tiger Print Hawaiian Shirt), de la cajuela del auto del easter egg"
+    },
+    {
+     "pt": "calça Loose Linen (marfim; ou risca de giz taupe, US$ 395)",
+     "en": "Loose Linen pants (ivory, or taupe pinstripe, $395)",
+     "es": "pantalón Loose Linen (marfil, o de rayas finas color taupe, US$ 395)"
+    },
+    {
+     "pt": "corrente Classic Curb Chain dourada, US$ 240",
+     "en": "gold Classic Curb Chain, $240",
+     "es": "cadena Classic Curb Chain dorada, US$ 240"
+    },
+    {
+     "pt": "sapato Wingtip Brogues preto de verniz",
+     "en": "black patent leather Wingtip Brogues",
+     "es": "zapatos Wingtip Brogues negros de charol"
+    },
+    {
+     "pt": "cabelo Textured Bed Head",
+     "en": "Textured Bed Head hair",
+     "es": "cabello Textured Bed Head"
+    },
+    {
+     "pt": "versão de terno: camisa cubana bordô (US$ 210) e blazer Peaked Lapel risca de giz taupe (US$ 420)",
+     "en": "suit version: burgundy Cuban shirt ($210) and taupe pinstripe Peaked Lapel blazer ($420)",
+     "es": "versión de traje: camisa cubana color vino (US$ 210) y blazer Peaked Lapel de rayas finas color taupe (US$ 420)"
+    }
+   ],
+   "dica": {
+    "pt": "Pegue a camisa vermelha no porta-malas do Albany Cereza Manana (easter egg do Scarface) e complete com calça de linho clara e corrente de ouro da This/That. Para o Tony de terno, a This/That tem blazer e calça risca de giz.",
+    "en": "Grab the red shirt from the trunk of the Albany Cereza Manana (Scarface easter egg) and add light linen pants and a gold chain from This/That. For suited-up Tony, This/That has a pinstripe blazer and pants.",
+    "es": "Toma la camisa roja de la cajuela del Albany Cereza Manana (easter egg de Scarface) y complétala con pantalón de lino claro y cadena de oro de This/That. Para el Tony de traje, This/That tiene blazer y pantalón de rayas finas."
+   }
+  },
+  "Elvira (Scarface)": {
+   "nome": {
+    "pt": "Elvira (Scarface)",
+    "en": "Elvira (Scarface)",
+    "es": "Elvira (Scarface)"
+   },
+   "pecas": [
+    {
+     "pt": "vestido Scoop Neck Side Slit azul-gelo, US$ 375",
+     "en": "ice blue Scoop Neck Side Slit dress, $375",
+     "es": "vestido Scoop Neck Side Slit azul hielo, US$ 375"
+    },
+    {
+     "pt": "salto branco (qualquer)",
+     "en": "white heels (any)",
+     "es": "tacones blancos (cualquiera)"
+    }
+   ],
+   "dica": {
+    "pt": "Par do Tony Montana de terno: vestido azul-gelo e salto branco.",
+    "en": "Pairs with suited-up Tony Montana: ice blue dress and white heels.",
+    "es": "Hace pareja con el Tony Montana de traje: vestido azul hielo y tacones blancos."
+   }
+  },
+  "Heisenberg (Breaking Bad)": {
+   "nome": {
+    "pt": "Heisenberg (Breaking Bad)",
+    "en": "Heisenberg (Breaking Bad)",
+    "es": "Heisenberg (Breaking Bad)"
+   },
+   "pecas": [
+    {
+     "pt": "camisa Slim Fit bege risca de giz, US$ 135",
+     "en": "beige pinstripe Slim Fit shirt, $135",
+     "es": "camisa Slim Fit beige de rayas finas, US$ 135"
+    },
+    {
+     "pt": "óculos Square Navigators prata, US$ 99",
+     "en": "silver Square Navigators glasses, $99",
+     "es": "lentes Square Navigators plateados, US$ 99"
+    },
+    {
+     "pt": "calça Relaxed Pressed Crease de cetim ostra, US$ 745",
+     "en": "oyster satin Relaxed Pressed Crease pants, $745",
+     "es": "pantalón Relaxed Pressed Crease de satén color ostra, US$ 745"
+    },
+    {
+     "pt": "bota Chelsea camurça marrom, US$ 870",
+     "en": "brown suede Chelsea boots, $870",
+     "es": "botas Chelsea de gamuza café, US$ 870"
+    },
+    {
+     "pt": "jaqueta Canvas Chore Jacket bege (já vem no guarda-roupa)",
+     "en": "beige Canvas Chore Jacket (already in the wardrobe)",
+     "es": "chaqueta Canvas Chore Jacket beige (ya viene en el armario)"
+    }
+   ],
+   "dica": {
+    "pt": "A jaqueta de lona não é vendida: já está no guarda-roupa do Jason. Cabeça raspada e cavanhaque em qualquer barbeiro. A calça de cetim é a parte cara.",
+    "en": "The canvas jacket isn't sold: it's already in Jason's wardrobe. Get a shaved head and goatee at any barber. The satin pants are the expensive part.",
+    "es": "La chaqueta de lona no se vende: ya está en el armario de Jason. Cabeza rapada y candado en cualquier barbería. El pantalón de satén es lo caro."
+   }
+  },
+  "James Bond": {
+   "nome": {
+    "pt": "James Bond",
+    "en": "James Bond",
+    "es": "James Bond"
+   },
+   "pecas": [
+    {
+     "pt": "cabelo Short Slick Back (aba Signature) com mechas castanhas",
+     "en": "Short Slick Back hair (Signature tab) with brown highlights",
+     "es": "cabello Short Slick Back (pestaña Signature) con mechas castañas"
+    },
+    {
+     "pt": "camisa Slim Fit branca, gola aberta",
+     "en": "white Slim Fit shirt, open collar",
+     "es": "camisa Slim Fit blanca, cuello abierto"
+    },
+    {
+     "pt": "terno Fitted Suit",
+     "en": "Fitted Suit",
+     "es": "traje Fitted Suit"
+    },
+    {
+     "pt": "sapato Brogues",
+     "en": "Brogues shoes",
+     "es": "zapatos Brogues"
+    }
+   ],
+   "dica": {
+    "pt": "Terno ajustado da Ferruccio Tucci com camisa branca da Nola e o cabelo penteado para trás do Hair by Clair.",
+    "en": "Fitted suit from Ferruccio Tucci with a white shirt from Nola and the slicked-back hair from Hair by Clair.",
+    "es": "Traje ajustado de Ferruccio Tucci con camisa blanca de Nola y el peinado hacia atrás de Hair by Clair."
+   }
+  },
+  "Brian O'Conner (Velozes e Furiosos)": {
+   "nome": {
+    "pt": "Brian O'Conner (Velozes e Furiosos)",
+    "en": "Brian O'Conner (Fast & Furious)",
+    "es": "Brian O'Conner (Rápidos y furiosos)"
+   },
+   "pecas": [
+    {
+     "pt": "cabelo Messy Fringe Side Swept loiro-claro + barba Five O'Clock Shadow",
+     "en": "light blond Messy Fringe Side Swept hair + Five O'Clock Shadow beard",
+     "es": "cabello Messy Fringe Side Swept rubio claro + barba Five O'Clock Shadow"
+    },
+    {
+     "pt": "camiseta Crew Neck preta (pode já estar no guarda-roupa)",
+     "en": "black Crew Neck T-shirt (may already be in the wardrobe)",
+     "es": "camiseta Crew Neck negra (puede que ya esté en el armario)"
+    },
+    {
+     "pt": "jeans Regular Fit",
+     "en": "Regular Fit jeans",
+     "es": "jeans Regular Fit"
+    },
+    {
+     "pt": "relógio Takio Digital Sports Watch",
+     "en": "Takio Digital Sports Watch",
+     "es": "reloj Takio Digital Sports Watch"
+    }
+   ],
+   "dica": {
+    "pt": "Visual simples: o que pesa é o cabelo loiro bagunçado do Crosstown Cutz. O carro parecido é o Maibatsu 97 Penumbra FF, numa garagem de Vespucci Island.",
+    "en": "A simple look: what sells it is the messy blond hair from Crosstown Cutz. The lookalike car is the Maibatsu 97 Penumbra FF, in a garage on Vespucci Island.",
+    "es": "Look sencillo: lo que importa es el cabello rubio despeinado de Crosstown Cutz. El auto parecido es el Maibatsu 97 Penumbra FF, en un garaje de Vespucci Island."
+   }
+  },
+  "Casual de Leonida": {
+   "nome": {
+    "pt": "Casual de Leonida",
+    "en": "Leonida casual",
+    "es": "Casual de Leonida"
+   },
+   "pecas": [
+    {
+     "pt": "camisa de tricô",
+     "en": "knit shirt",
+     "es": "camisa de punto"
+    },
+    {
+     "pt": "calça verde",
+     "en": "green pants",
+     "es": "pantalón verde"
+    },
+    {
+     "pt": "sapato à escolha",
+     "en": "shoes of your choice",
+     "es": "zapatos a tu gusto"
+    }
+   ],
+   "dica": {
+    "pt": "Esporte fino colorido, bem Flórida. O sapato dá para comprar em loja de roupa ou de calçado.",
+    "en": "Colorful smart casual, very Florida. You can buy the shoes at a clothing store or a footwear store.",
+    "es": "Elegante informal y colorido, muy Florida. Los zapatos se compran en tiendas de ropa o de calzado."
+   }
+  },
+  "Roqueiro": {
+   "nome": {
+    "pt": "Roqueiro",
+    "en": "Rocker",
+    "es": "Rockero"
+   },
+   "pecas": [
+    {
+     "pt": "camiseta vintage e jaqueta",
+     "en": "vintage T-shirt and jacket",
+     "es": "camiseta vintage y chaqueta"
+    },
+    {
+     "pt": "jeans",
+     "en": "jeans",
+     "es": "jeans"
+    },
+    {
+     "pt": "botas ou slip-on estilo Vans",
+     "en": "boots or Vans-style slip-ons",
+     "es": "botas o slip-on estilo Vans"
+    },
+    {
+     "pt": "fone de ouvido",
+     "en": "headphones",
+     "es": "audífonos"
+    }
+   ],
+   "dica": {
+    "pt": "Brechó para a parte de cima, jeans qualquer e fone de ouvido da loja de eletrônicos para fechar.",
+    "en": "Thrift store for the top half, any jeans, and headphones from the electronics store to finish it off.",
+    "es": "Tienda de segunda mano para la parte de arriba, cualquier jeans y audífonos de la tienda de electrónica para completar."
+   }
+  },
+  "Grunge": {
+   "nome": {
+    "pt": "Grunge",
+    "en": "Grunge",
+    "es": "Grunge"
+   },
+   "pecas": [
+    {
+     "pt": "calça jeans larga",
+     "en": "baggy jeans",
+     "es": "jeans holgados"
+    },
+    {
+     "pt": "top de bandana",
+     "en": "bandana top",
+     "es": "top de bandana"
+    },
+    {
+     "pt": "slip-on estilo Vans",
+     "en": "Vans-style slip-ons",
+     "es": "slip-on estilo Vans"
+    }
+   ],
+   "dica": {
+    "pt": "Jeans largo da Mid com qualquer top; o de bandana do brechó Aline's é o destaque.",
+    "en": "Baggy jeans from Mid with any top; the bandana top from Aline's thrift store is the standout.",
+    "es": "Jeans holgados de Mid con cualquier top; el de bandana de la tienda de segunda mano Aline's es el que destaca."
+   }
+  },
+  "Jeans com jeans (double denim)": {
+   "nome": {
+    "pt": "Jeans com jeans (double denim)",
+    "en": "Double denim",
+    "es": "Mezclilla con mezclilla (double denim)"
+   },
+   "pecas": [
+    {
+     "pt": "jeans Straight raw indigo",
+     "en": "raw indigo Straight jeans",
+     "es": "jeans Straight raw indigo"
+    },
+    {
+     "pt": "camiseta Slinger Graphic azul-meia-noite",
+     "en": "midnight blue Slinger Graphic T-shirt",
+     "es": "camiseta Slinger Graphic azul medianoche"
+    },
+    {
+     "pt": "jaqueta jeans Long Sleeve Trucker (dark faded ou raw indigo, US$ 150)",
+     "en": "Long Sleeve Trucker denim jacket (dark faded or raw indigo, $150)",
+     "es": "chaqueta de mezclilla Long Sleeve Trucker (dark faded o raw indigo, US$ 150)"
+    },
+    {
+     "pt": "tênis azul e branco (Stock 305) ou azul-marinho e preto",
+     "en": "blue and white sneakers (Stock 305) or navy and black",
+     "es": "tenis azul y blanco (Stock 305) o azul marino y negro"
+    },
+    {
+     "pt": "boné Heat azul-meia-noite",
+     "en": "midnight blue Heat cap",
+     "es": "gorra Heat azul medianoche"
+    },
+    {
+     "pt": "atalho: conjunto pronto Denim Shirt & Slim Fit Jeans, US$ 320",
+     "en": "shortcut: Denim Shirt & Slim Fit Jeans ready-made outfit, $320",
+     "es": "atajo: conjunto listo Denim Shirt & Slim Fit Jeans, US$ 320"
+    }
+   ],
+   "dica": {
+    "pt": "A loja de jeans tem tudo, e o GamesRadar+ diz que ela vende o conjunto jeans pronto também para a Lucia. O GamesRadar+ grafou a loja como Slater; os vídeos mostram Slinger.",
+    "en": "The denim store has everything, and GamesRadar+ says it also sells the ready-made denim outfit for Lucia. GamesRadar+ spelled the store as Slater; the videos show Slinger.",
+    "es": "La tienda de jeans tiene todo, y GamesRadar+ dice que también vende el conjunto de mezclilla listo para Lucia. GamesRadar+ escribió el nombre de la tienda como Slater; los videos muestran Slinger."
+   }
+  },
+  "Esportivo vermelho (academia)": {
+   "nome": {
+    "pt": "Esportivo vermelho (academia)",
+    "en": "Red sporty (gym)",
+    "es": "Deportivo rojo (gimnasio)"
+   },
+   "pecas": [
+    {
+     "pt": "camiseta de treino vermelho-escuro",
+     "en": "dark red training T-shirt",
+     "es": "camiseta de entrenamiento rojo oscuro"
+    },
+    {
+     "pt": "boné vermelho-escuro e branco",
+     "en": "dark red and white cap",
+     "es": "gorra rojo oscuro y blanco"
+    },
+    {
+     "pt": "bermuda vermelho-escuro e preta",
+     "en": "dark red and black shorts",
+     "es": "bermuda rojo oscuro y negro"
+    },
+    {
+     "pt": "chinelo slide preto",
+     "en": "black slides",
+     "es": "sandalias tipo slide negras"
+    },
+    {
+     "pt": "meia preta (no guarda-roupa, em calçados)",
+     "en": "black socks (in the wardrobe, under footwear)",
+     "es": "calcetines negros (en el armario, en calzado)"
+    },
+    {
+     "pt": "óculos preto e roxo",
+     "en": "black and purple glasses",
+     "es": "lentes negros y morados"
+    },
+    {
+     "pt": "fone de ouvido preto",
+     "en": "black headphones",
+     "es": "audífonos negros"
+    }
+   ],
+   "dica": {
+    "pt": "Quase tudo na Eris, a loja esportiva de vários andares da Sahara Arena. A meia se põe no guarda-roupa, na aba de calçados.",
+    "en": "Almost everything is at Eris, the multi-floor sportswear store at Sahara Arena. Socks are added in the wardrobe, under the footwear tab.",
+    "es": "Casi todo está en Eris, la tienda deportiva de varios pisos de Sahara Arena. Los calcetines se ponen en el armario, en la pestaña de calzado."
+   }
+  },
+  "Boy band anos 90": {
+   "nome": {
+    "pt": "Boy band anos 90",
+    "en": "90s boy band",
+    "es": "Boy band de los 90"
+   },
+   "pecas": [
+    {
+     "pt": "suéter Adorn Zip Neck bordô e creme",
+     "en": "burgundy and cream Adorn Zip Neck sweater",
+     "es": "suéter Adorn Zip Neck color vino y crema"
+    },
+    {
+     "pt": "calça cargo Slim Second-hand oliva",
+     "en": "olive Slim Second-hand cargo pants",
+     "es": "pantalón cargo Slim Second-hand verde oliva"
+    },
+    {
+     "pt": "tênis de skate Low-top preto e gum",
+     "en": "black and gum Low-top skate shoes",
+     "es": "tenis de skate Low-top negro y suela gum"
+    },
+    {
+     "pt": "boné Always Late cinza, virado para trás",
+     "en": "gray Always Late cap, worn backward",
+     "es": "gorra Always Late gris, hacia atrás"
+    },
+    {
+     "pt": "cabelo Crew Cut and Light Spikes com ombré platinado (revista)",
+     "en": "Crew Cut and Light Spikes hair with platinum ombré (magazine)",
+     "es": "cabello Crew Cut and Light Spikes con ombré platinado (revista)"
+    }
+   ],
+   "dica": {
+    "pt": "Vire o boné para trás no estilo de uso. O cabelo com pontas loiras vem de uma revista escondida.",
+    "en": "Turn the cap backward with the wear style option. The blond-tipped hair comes from a hidden magazine.",
+    "es": "Pon la gorra hacia atrás con el estilo de uso. El cabello con puntas rubias sale de una revista escondida."
+   }
+  },
+  "Basquete de rua": {
+   "nome": {
+    "pt": "Basquete de rua",
+    "en": "Streetball",
+    "es": "Básquet callejero"
+   },
+   "pecas": [
+    {
+     "pt": "boné LS Pounder",
+     "en": "LS Pounder cap",
+     "es": "gorra LS Pounder"
+    },
+    {
+     "pt": "camisa Rivers Nine",
+     "en": "Rivers Nine jersey",
+     "es": "camiseta Rivers Nine"
+    },
+    {
+     "pt": "bermuda de basquete",
+     "en": "basketball shorts",
+     "es": "short de básquet"
+    },
+    {
+     "pt": "tênis Eris Rook 1 Black High Elite",
+     "en": "Eris Rook 1 Black High Elite sneakers",
+     "es": "tenis Eris Rook 1 Black High Elite"
+    },
+    {
+     "pt": "cabelo Skinny Box Braids + barba",
+     "en": "Skinny Box Braids hair + beard",
+     "es": "cabello Skinny Box Braids + barba"
+    }
+   ],
+   "dica": {
+    "pt": "Toda a roupa sai da End Zone; o tênis vem da Eris.",
+    "en": "All the clothes come from End Zone; the sneakers come from Eris.",
+    "es": "Toda la ropa sale de End Zone; los tenis vienen de Eris."
+   }
+  },
+  "Mauricinho de clube (preppy)": {
+   "nome": {
+    "pt": "Mauricinho de clube (preppy)",
+    "en": "Country club preppy",
+    "es": "Fresa de club (preppy)"
+   },
+   "pecas": [
+    {
+     "pt": "Jason: polo Rib Knit",
+     "en": "Jason: Rib Knit polo",
+     "es": "Jason: polo Rib Knit"
+    },
+    {
+     "pt": "Jason: calça Relaxed Creased taupe",
+     "en": "Jason: taupe Relaxed Creased pants",
+     "es": "Jason: pantalón Relaxed Creased color taupe"
+    },
+    {
+     "pt": "Jason: tênis Classic Tennis branco e gum",
+     "en": "Jason: white and gum Classic Tennis shoes",
+     "es": "Jason: tenis Classic Tennis blanco y suela gum"
+    },
+    {
+     "pt": "Lucia: blusa frente única branca + cardigã taupe",
+     "en": "Lucia: white halter top + taupe cardigan",
+     "es": "Lucia: top halter blanco + cárdigan color taupe"
+    },
+    {
+     "pt": "Lucia: saia pregueada xadrez oliva",
+     "en": "Lucia: olive plaid pleated skirt",
+     "es": "Lucia: falda plisada a cuadros verde oliva"
+    },
+    {
+     "pt": "Lucia: tênis Sessanta Nove branco",
+     "en": "Lucia: white Sessanta Nove sneakers",
+     "es": "Lucia: tenis Sessanta Nove blancos"
+    }
+   ],
+   "dica": {
+    "pt": "Clima de clube de tênis: tênis branco nos dois, da Callus.",
+    "en": "Tennis club vibe: white sneakers on both, from Callus.",
+    "es": "Ambiente de club de tenis: tenis blancos en los dos, de Callus."
+   }
+  },
+  "Praia: camisa cubana laranja e short jeans": {
+   "nome": {
+    "pt": "Praia: camisa cubana laranja e short jeans",
+    "en": "Beach: orange Cuban shirt and denim shorts",
+    "es": "Playa: camisa cubana naranja y short de mezclilla"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto Cuban Shirt and Denim Shorts, US$ 52",
+     "en": "Cuban Shirt and Denim Shorts ready-made outfit, $52",
+     "es": "conjunto listo Cuban Shirt and Denim Shorts, US$ 52"
+    }
+   ],
+   "dica": {
+    "pt": "Conjunto pronto e barato para dia de sol: camisa cubana laranja leve com short jeans.",
+    "en": "A cheap ready-made outfit for sunny days: a light orange Cuban shirt with denim shorts.",
+    "es": "Conjunto listo y barato para un día de sol: camisa cubana naranja ligera con short de mezclilla."
+   }
+  },
+  "Torcedora: camisa dos Manatees e short rosa": {
+   "nome": {
+    "pt": "Torcedora: camisa dos Manatees e short rosa",
+    "en": "Fan gear: Manatees jersey and pink shorts",
+    "es": "Aficionada: camiseta de los Manatees y short rosa"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto Manatees Jersey and Shorts, US$ 325",
+     "en": "Manatees Jersey and Shorts ready-made outfit, $325",
+     "es": "conjunto listo Manatees Jersey and Shorts, US$ 325"
+    }
+   ],
+   "dica": {
+    "pt": "Conjunto esportivo rosa da Eris; chama atenção no meio dos pedestres.",
+    "en": "Pink sporty set from Eris; it stands out among pedestrians.",
+    "es": "Conjunto deportivo rosa de Eris; llama la atención entre los peatones."
+   }
+  },
+  "Dia a dia discreto: blusa de um ombro e jeans com tachas": {
+   "nome": {
+    "pt": "Dia a dia discreto: blusa de um ombro e jeans com tachas",
+    "en": "Low-key everyday: one-shoulder top and studded jeans",
+    "es": "Día a día discreto: blusa de un hombro y jeans con estoperoles"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto One Shoulder Top and Studded Jeans, US$ 377",
+     "en": "One Shoulder Top and Studded Jeans ready-made outfit, $377",
+     "es": "conjunto listo One Shoulder Top and Studded Jeans, US$ 377"
+    }
+   ],
+   "dica": {
+    "pt": "Visual neutro para não chamar atenção.",
+    "en": "A neutral look that keeps you from standing out.",
+    "es": "Look neutro para no llamar la atención."
+   }
+  },
+  "Festa: minivestido de cobra e botas": {
+   "nome": {
+    "pt": "Festa: minivestido de cobra e botas",
+    "en": "Party: snakeskin mini dress and boots",
+    "es": "Fiesta: minivestido de serpiente y botas"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto Snakeskin Mini Dress and Boots, US$ 4.249",
+     "en": "Snakeskin Mini Dress and Boots ready-made outfit, $4,249",
+     "es": "conjunto listo Snakeskin Mini Dress and Boots, US$ 4.249"
+    }
+   ],
+   "dica": {
+    "pt": "O conjunto mais caro da lista, para a noite. Ruim para briga ou fuga.",
+    "en": "The most expensive outfit on the list, made for nights out. Bad for fights or getaways.",
+    "es": "El conjunto más caro de la lista, para la noche. Malo para peleas o escapes."
+   }
+  },
+  "Praia tropical (estilo Tommy de bermuda)": {
+   "nome": {
+    "pt": "Praia tropical (estilo Tommy de bermuda)",
+    "en": "Tropical beach (Tommy style, with shorts)",
+    "es": "Playa tropical (estilo Tommy con bermuda)"
+   },
+   "pecas": [
+    {
+     "pt": "camisa Hawaiian Shirt (Teal Palms), US$ 25",
+     "en": "Hawaiian Shirt (Teal Palms), $25",
+     "es": "camisa Hawaiian Shirt (Teal Palms), US$ 25"
+    },
+    {
+     "pt": "bermuda Heat Classic Track Shorts azul-meia-noite, US$ 45",
+     "en": "midnight blue Heat Classic Track Shorts, $45",
+     "es": "bermuda Heat Classic Track Shorts azul medianoche, US$ 45"
+    }
+   ],
+   "dica": {
+    "pt": "A camisa de palmeiras lembra a do Tommy Vercetti; aqui vai com bermuda no lugar do jeans.",
+    "en": "The palm tree shirt looks like Tommy Vercetti's; here it goes with shorts instead of jeans.",
+    "es": "La camisa de palmeras recuerda a la de Tommy Vercetti; aquí va con bermuda en lugar de jeans."
+   }
+  },
+  "Praia florida barata": {
+   "nome": {
+    "pt": "Praia florida barata",
+    "en": "Cheap floral beach look",
+    "es": "Playa floreada barata"
+   },
+   "pecas": [
+    {
+     "pt": "camisa Hawaiian Shirt preta e cinza florida, US$ 23",
+     "en": "black and gray floral Hawaiian Shirt, $23",
+     "es": "camisa Hawaiian Shirt floreada negra y gris, US$ 23"
+    },
+    {
+     "pt": "calça Beige Pocket Utility Cargos",
+     "en": "Beige Pocket Utility Cargos pants",
+     "es": "pantalón Beige Pocket Utility Cargos"
+    }
+   ],
+   "dica": {
+    "pt": "Opção barata e relaxada para praia.",
+    "en": "A cheap, relaxed option for the beach.",
+    "es": "Opción barata y relajada para la playa."
+   }
+  },
+  "Miami tradicional: camisa de jacaré e calça de linho": {
+   "nome": {
+    "pt": "Miami tradicional: camisa de jacaré e calça de linho",
+    "en": "Classic Miami: gator shirt and linen pants",
+    "es": "Miami clásico: camisa de caimán y pantalón de lino"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto Gator Shirt & Linen Pants, US$ 2.229",
+     "en": "Gator Shirt & Linen Pants ready-made outfit, $2,229",
+     "es": "conjunto listo Gator Shirt & Linen Pants, US$ 2.229"
+    }
+   ],
+   "dica": {
+    "pt": "Conjunto pronto da Nola com cara de Miami clássica.",
+    "en": "Ready-made outfit from Nola with a classic Miami feel.",
+    "es": "Conjunto listo de Nola con aire de Miami clásico."
+   }
+  },
+  "Yakuza": {
+   "nome": {
+    "pt": "Yakuza",
+    "en": "Yakuza",
+    "es": "Yakuza"
+   },
+   "pecas": [
+    {
+     "pt": "camisa Slim Fit preta, US$ 249",
+     "en": "black Slim Fit shirt, $249",
+     "es": "camisa Slim Fit negra, US$ 249"
+    },
+    {
+     "pt": "blazer Single Breasted taupe",
+     "en": "taupe Single Breasted blazer",
+     "es": "blazer Single Breasted color taupe"
+    }
+   ],
+   "dica": {
+    "pt": "Blazer taupe aberto sobre a camisa preta; look que viralizou no X.",
+    "en": "Open taupe blazer over the black shirt; this look went viral on X.",
+    "es": "Blazer taupe abierto sobre la camisa negra; un look que se hizo viral en X."
+   }
+  },
+  "Casal motoqueiro da madrugada": {
+   "nome": {
+    "pt": "Casal motoqueiro da madrugada",
+    "en": "Late-night biker couple",
+    "es": "Pareja motociclista de madrugada"
+   },
+   "pecas": [
+    {
+     "pt": "Jason: jaqueta Racing Patches preta",
+     "en": "Jason: black Racing Patches jacket",
+     "es": "Jason: chaqueta Racing Patches negra"
+    },
+    {
+     "pt": "Jason: camiseta Crew Neck branca",
+     "en": "Jason: white Crew Neck T-shirt",
+     "es": "Jason: camiseta Crew Neck blanca"
+    },
+    {
+     "pt": "Jason: óculos Thick Wrap preto",
+     "en": "Jason: black Thick Wrap glasses",
+     "es": "Jason: lentes Thick Wrap negros"
+    },
+    {
+     "pt": "Lucia: camiseta AAA Tiger branca",
+     "en": "Lucia: white AAA Tiger T-shirt",
+     "es": "Lucia: camiseta AAA Tiger blanca"
+    },
+    {
+     "pt": "Lucia: calça Baggy Jeans de couro preto (Ultimate)",
+     "en": "Lucia: black leather Baggy Jeans (Ultimate)",
+     "es": "Lucia: pantalón Baggy Jeans de cuero negro (Ultimate)"
+    },
+    {
+     "pt": "Lucia: sandália Pearl Block Heel preta",
+     "en": "Lucia: black Pearl Block Heel sandals",
+     "es": "Lucia: sandalias Pearl Block Heel negras"
+    },
+    {
+     "pt": "Lucia: óculos Double Bar Aviators prata",
+     "en": "Lucia: silver Double Bar Aviators",
+     "es": "Lucia: lentes Double Bar Aviators plateados"
+    }
+   ],
+   "dica": {
+    "pt": "Preto, couro e camiseta branca nos dois; a paleta é que faz o par.",
+    "en": "Black, leather and a white T-shirt on both; the color palette is what ties the pair together.",
+    "es": "Negro, cuero y camiseta blanca en los dos; la paleta es lo que hace la pareja."
+   }
+  },
+  "Kit pronto de casa (camiseta e short)": {
+   "nome": {
+    "pt": "Kit pronto de casa (camiseta e short)",
+    "en": "Ready-made house set (T-shirt and shorts)",
+    "es": "Conjunto listo para casa (camiseta y short)"
+   },
+   "pecas": [
+    {
+     "pt": "conjunto pronto Winged Lightning T-Shirt & Shorts, US$ 55",
+     "en": "Winged Lightning T-Shirt & Shorts ready-made outfit, $55",
+     "es": "conjunto listo Winged Lightning T-Shirt & Shorts, US$ 55"
+    }
+   ],
+   "dica": {
+    "pt": "Um dos conjuntos mais baratos, disponível cedo nas Keys.",
+    "en": "One of the cheapest ready-made outfits, available early in the Keys.",
+    "es": "Uno de los conjuntos más baratos, disponible temprano en los Keys."
+   }
+  }
+ },
+ "exclusivos": {
+  "Camisa azul havaiana do Tommy Vercetti": {
+   "item": {
+    "pt": "Camisa havaiana azul do Tommy Vercetti",
+    "en": "Tommy Vercetti's blue Hawaiian shirt",
+    "es": "Camisa hawaiana azul de Tommy Vercetti"
+   },
+   "como_pegar": {
+    "pt": "Prêmio do portal secreto para a Vice City do PS2: torre de Key Lento, 12 subestações na ordem de LIFE IS PASSING ME BY e Reactor 2 da usina entre 19h e 6h. No Malibu Club de 2002, suba a escada e fale com o Kent Paul para voltar com a camisa. Segundo a Shacknews, vem uma camisa para o Jason e outra para a Lucia.",
+    "en": "Reward from the secret portal to PS2-era Vice City: the Key Lento tower, the 12 substations in the order of LIFE IS PASSING ME BY, and the power plant's Reactor 2 between 7 p.m. and 6 a.m. At the 2002 Malibu Club, go up the stairs and talk to Kent Paul to come back with the shirt. According to Shacknews, there is one shirt for Jason and another for Lucia.",
+    "es": "Premio del portal secreto a la Vice City de PS2: la torre de Key Lento, las 12 subestaciones en el orden de LIFE IS PASSING ME BY y el Reactor 2 de la planta entre las 19:00 y las 6:00. En el Malibu Club de 2002, sube la escalera y habla con Kent Paul para volver con la camisa. Según Shacknews, hay una camisa para Jason y otra para Lucia."
+   }
+  },
+  "Camisa havaiana do Tony Montana (Red Tiger Print Hawaiian Shirt)": {
+   "item": {
+    "pt": "Camisa havaiana do Tony Montana (Red Tiger Print Hawaiian Shirt)",
+    "en": "Tony Montana's Hawaiian shirt (Red Tiger Print Hawaiian Shirt)",
+    "es": "Camisa hawaiana de Tony Montana (Red Tiger Print Hawaiian Shirt)"
+   },
+   "como_pegar": {
+    "pt": "Easter egg do Scarface: depois da cena no Bobby Hurricane (Vice Beach, entre 12h e 13h), ache o Albany Cereza Manana em Waxman Island e abra o porta-malas. A camisa vai para o guarda-roupa.",
+    "en": "Scarface easter egg: after the scene at Bobby Hurricane (Vice Beach, between 12 p.m. and 1 p.m.), find the Albany Cereza Manana on Waxman Island and open the trunk. The shirt goes to your wardrobe.",
+    "es": "Easter egg de Scarface: después de la escena en Bobby Hurricane (Vice Beach, entre las 12:00 y las 13:00), encuentra el Albany Cereza Manana en Waxman Island y abre la cajuela. La camisa va al armario."
+   }
+  },
+  "Bonés com J (Jason) e L (Lucia), estilo Mario e Luigi": {
+   "item": {
+    "pt": "Bonés com J (Jason) e L (Lucia), estilo Mario e Luigi",
+    "en": "J (Jason) and L (Lucia) caps, Mario and Luigi style",
+    "es": "Gorras con J (Jason) y L (Lucia), estilo Mario y Luigi"
+   },
+   "como_pegar": {
+    "pt": "Quebre o bloco invisível nas ruínas de tijolo do mato de Moreau, em Lummox County (perto da MacAlister Gold Mine). Pule embaixo dele ou atire.",
+    "en": "Break the invisible block in the brick ruins in the Moreau scrubland, in Lummox County (near the MacAlister Gold Mine). Jump under it or shoot it.",
+    "es": "Rompe el bloque invisible en las ruinas de ladrillo del monte de Moreau, en Lummox County (cerca de la MacAlister Gold Mine). Salta debajo de él o dispárale."
+   }
+  },
+  "Chapéu de Caubói Legítimo (chapéu do Arthur Morgan)": {
+   "item": {
+    "pt": "Chapéu de Caubói Legítimo (chapéu do Arthur Morgan)",
+    "en": "Genuine Cowboy Hat (Arthur Morgan's hat)",
+    "es": "Sombrero de Vaquero Legítimo (sombrero de Arthur Morgan)"
+   },
+   "como_pegar": {
+    "pt": "Compre por US$ 35 no bazar de garagem de Port Gellhorn (casa azul com bandeira dos EUA), a partir do capítulo 2.",
+    "en": "Buy it for $35 at the Port Gellhorn garage sale (blue house with a US flag), from Chapter 2 on.",
+    "es": "Cómpralo por US$ 35 en la venta de garaje de Port Gellhorn (casa azul con bandera de EE. UU.), a partir del capítulo 2."
+   }
+  },
+  "Roupas, penteados e unhas anos 80 (Vintage Vice City Pack)": {
+   "item": {
+    "pt": "Roupas, penteados e unhas anos 80 (Vintage Vice City Pack)",
+    "en": "80s clothes, hairstyles and nails (Vintage Vice City Pack)",
+    "es": "Ropa, peinados y uñas de los 80 (Vintage Vice City Pack)"
+   },
+   "como_pegar": {
+    "pt": "Bônus de pré-venda. No capítulo 3, pegue o '55 Vapid Stanier no Ocean View Hotel: roupas no guarda-roupa, penteados na seção Special dos salões, unhas Glossy Red Stars na aba Special Nails.",
+    "en": "Pre-order bonus. In Chapter 3, pick up the '55 Vapid Stanier at the Ocean View Hotel: clothes go to the wardrobe, hairstyles to the Special section at salons, Glossy Red Stars nails to the Special Nails tab.",
+    "es": "Bono de preventa. En el capítulo 3, recoge el '55 Vapid Stanier en el Ocean View Hotel: la ropa va al armario, los peinados a la sección Special de las peluquerías y las uñas Glossy Red Stars a la pestaña Special Nails."
+   }
+  },
+  "Vice City Style (roupas, tatuagens, cabelo e barba)": {
+   "item": {
+    "pt": "Vice City Style (roupas, tatuagens, cabelo e barba)",
+    "en": "Vice City Style (clothes, tattoos, hair and beard)",
+    "es": "Vice City Style (ropa, tatuajes, cabello y barba)"
+   },
+   "como_pegar": {
+    "pt": "Edição Ultimate, capítulo 4: roupas no guarda-roupa, tatuagens na seção Special dos estúdios, cabelo e barba no Sara's Unisex Salon.",
+    "en": "Ultimate Edition, Chapter 4: clothes in the wardrobe, tattoos in the Special section at tattoo parlors, hair and beard at Sara's Unisex Salon.",
+    "es": "Edición Ultimate, capítulo 4: ropa en el armario, tatuajes en la sección Special de los estudios, cabello y barba en Sara's Unisex Salon."
+   }
+  },
+  "Loja Stock 305 (roupa de rua e skate)": {
+   "item": {
+    "pt": "Loja Stock 305 (roupa de rua e skate)",
+    "en": "Stock 305 store (streetwear and skate)",
+    "es": "Tienda Stock 305 (ropa urbana y de skate)"
+   },
+   "como_pegar": {
+    "pt": "Edição Ultimate, capítulo 1. Fica em Stockyard, Vice City (índice: Estilo > Casual & Street). Sem a Ultimate, não dá para entrar.",
+    "en": "Ultimate Edition, Chapter 1. It's in Stockyard, Vice City (Index: Style > Casual & Street). Without the Ultimate Edition, you can't go in.",
+    "es": "Edición Ultimate, capítulo 1. Está en Stockyard, Vice City (índice: Estilo > Casual & Street). Sin la Ultimate, no puedes entrar."
+   }
+  },
+  "Vice City Merch (roupas do Macca the Gator)": {
+   "item": {
+    "pt": "Vice City Merch (roupas do Macca the Gator)",
+    "en": "Vice City Merch (Macca the Gator clothes)",
+    "es": "Vice City Merch (ropa de Macca the Gator)"
+   },
+   "como_pegar": {
+    "pt": "Edição Ultimate, capítulo 1: manequins da loja The Wonder Whale, em Key Lento (índice: Estilo > Souvenir & Swimwear).",
+    "en": "Ultimate Edition, Chapter 1: mannequins at The Wonder Whale store in Key Lento (Index: Style > Souvenir & Swimwear).",
+    "es": "Edición Ultimate, capítulo 1: maniquíes de la tienda The Wonder Whale, en Key Lento (índice: Estilo > Souvenir & Swimwear)."
+   }
+  },
+  "Sara's Unisex Salon (barba do Jason, maquiagem e unhas da Lucia exclusivas)": {
+   "item": {
+    "pt": "Sara's Unisex Salon (barba do Jason, maquiagem e unhas da Lucia exclusivas)",
+    "en": "Sara's Unisex Salon (exclusive beards for Jason, makeup and nails for Lucia)",
+    "es": "Sara's Unisex Salon (barba de Jason, maquillaje y uñas de Lucia exclusivos)"
+   },
+   "como_pegar": {
+    "pt": "Edição Ultimate. Salão em Hamlet; os visuais exclusivos chegam no capítulo 2 e mais no 4.",
+    "en": "Ultimate Edition. Salon in Hamlet; the exclusive looks arrive in Chapter 2, with more in Chapter 4.",
+    "es": "Edición Ultimate. Peluquería en Hamlet; los looks exclusivos llegan en el capítulo 2 y más en el 4."
+   }
+  },
+  "Electric Fang Tattoo Parlor (mais de 50 tatuagens do coletivo FAILE)": {
+   "item": {
+    "pt": "Electric Fang Tattoo Parlor (mais de 50 tatuagens do coletivo FAILE)",
+    "en": "Electric Fang Tattoo Parlor (50+ tattoos by the FAILE collective)",
+    "es": "Electric Fang Tattoo Parlor (más de 50 tatuajes del colectivo FAILE)"
+   },
+   "como_pegar": {
+    "pt": "Edição Ultimate, capítulo 1. Fica em Stockyard (índice: Estilo > Tattoos).",
+    "en": "Ultimate Edition, Chapter 1. It's in Stockyard (Index: Style > Tattoos).",
+    "es": "Edición Ultimate, capítulo 1. Está en Stockyard (índice: Estilo > Tattoos)."
+   }
+  },
+  "Desconto de 10% em roupas, cabeleireiro e tatuagem (GTA+)": {
+   "item": {
+    "pt": "Desconto de 10% em roupas, cabeleireiro e tatuagem (GTA+)",
+    "en": "10% off clothes, hair and tattoos (GTA+)",
+    "es": "10% de descuento en ropa, peluquería y tatuajes (GTA+)"
+   },
+   "como_pegar": {
+    "pt": "Assinatura GTA+ ativa e console online. As lojas participantes têm um ícone amarelo no índice do mapa.",
+    "en": "Requires an active GTA+ membership and your console online. Participating stores have a yellow icon in the map Index.",
+    "es": "Requiere una suscripción GTA+ activa y la consola en línea. Las tiendas participantes tienen un ícono amarillo en el índice del mapa."
+   }
+  },
+  "Relógios de luxo colecionáveis (linha Crow X)": {
+   "item": {
+    "pt": "Relógios de luxo colecionáveis (linha Crow X)",
+    "en": "Collectible luxury watches (Crow X line)",
+    "es": "Relojes de lujo coleccionables (línea Crow X)"
+   },
+   "como_pegar": {
+    "pt": "Não se compram: ficam escondidos pelo mapa. Depois de achar, aparecem entre os relógios do guarda-roupa.",
+    "en": "They can't be bought: they're hidden around the map. Once found, they show up among the watches in your wardrobe.",
+    "es": "No se compran: están escondidos por el mapa. Cuando los encuentras, aparecen entre los relojes del armario."
+   }
+  },
+  "Camiseta e boné Mr. Enigma e Pee-wee's": {
+   "item": {
+    "pt": "Camiseta e boné Mr. Enigma e Pee-wee's",
+    "en": "Mr. Enigma and Pee-wee's T-shirt and cap",
+    "es": "Camiseta y gorra Mr. Enigma y Pee-wee's"
+   },
+   "como_pegar": {
+    "pt": "Ache o post do Pee-wee's no Snapmatic, escaneie com o WAiNK os 4 outdoors do Pee-wee's e fale com o gerente do restaurante Pee-wee's em Bellville. Vá de manhã (antes do meio-dia, segundo o DogManX); só um personagem precisa buscar e os dois ganham a camiseta e o boné.",
+    "en": "Find the Pee-wee's post on Snapmatic, scan the 4 Pee-wee's billboards with WAiNK and talk to the manager at the Pee-wee's restaurant in Bellville. Go in the morning (before noon, according to DogManX); only one character needs to pick it up and both get the T-shirt and cap.",
+    "es": "Encuentra la publicación de Pee-wee's en Snapmatic, escanea con WAiNK los 4 espectaculares de Pee-wee's y habla con el gerente del restaurante Pee-wee's en Bellville. Ve en la mañana (antes del mediodía, según DogManX); solo un personaje tiene que ir y los dos reciben la camiseta y la gorra."
+   }
+  },
+  "Camiseta e boné do Rusty Anchor": {
+   "item": {
+    "pt": "Camiseta e boné do Rusty Anchor",
+    "en": "Rusty Anchor T-shirt and cap",
+    "es": "Camiseta y gorra del Rusty Anchor"
+   },
+   "como_pegar": {
+    "pt": "Capítulo 1, perdível: depois de Day Release, aceite o convite do Cal para o Rusty Anchor (missão Ring the Bell) antes de Swamped e leve o Cal para casa. A camiseta branca e o boné ficam de graça nos fundos do bar.",
+    "en": "Chapter 1, missable: after Day Release, accept Cal's invite to the Rusty Anchor (mission Ring the Bell) before Swamped and take Cal home. The white T-shirt and cap are free at the back of the bar.",
+    "es": "Capítulo 1, se puede perder: después de Day Release, acepta la invitación de Cal al Rusty Anchor (misión Ring the Bell) antes de Swamped y lleva a Cal a casa. La camiseta blanca y la gorra están gratis al fondo del bar."
+   }
+  },
+  "Óculos aviador do Donnie": {
+   "item": {
+    "pt": "Óculos aviador do Donnie",
+    "en": "Donnie's aviator glasses",
+    "es": "Lentes de aviador de Donnie"
+   },
+   "como_pegar": {
+    "pt": "Na missão Don Gone, na estante perto do banheiro do trailer do Donnie. Pegue antes de sair; depois passe no guarda-roupa para resgatar.",
+    "en": "In the mission Don Gone, on the shelf near the bathroom in Donnie's trailer. Grab them before leaving, then stop by the wardrobe to claim them.",
+    "es": "En la misión Don Gone, en el estante cerca del baño del tráiler de Donnie. Tómalos antes de salir; después pasa por el armario para recuperarlos."
+   }
+  },
+  "Óculos de sol da Lucia no iate": {
+   "item": {
+    "pt": "Óculos de sol da Lucia no iate",
+    "en": "Lucia's sunglasses on the yacht",
+    "es": "Lentes de sol de Lucia en el yate"
+   },
+   "como_pegar": {
+    "pt": "Em Day Release, no deque do meio do iate do Matthew, fale com o casal perto da grade da escada antes de sair da festa.",
+    "en": "In Day Release, on the middle deck of Matthew's yacht, talk to the couple near the stair railing before you leave the party.",
+    "es": "En Day Release, en la cubierta del medio del yate de Matthew, habla con la pareja junto al barandal de la escalera antes de salir de la fiesta."
+   }
+  },
+  "Jaqueta da Andy (para a Lucia)": {
+   "item": {
+    "pt": "Jaqueta da Andy (para a Lucia)",
+    "en": "Andy's jacket (for Lucia)",
+    "es": "Chaqueta de Andy (para Lucia)"
+   },
+   "como_pegar": {
+    "pt": "Capítulo 1, perdível: no fim da missão Home Sweet Home, ligue para a Andy pedindo carona e chegue ao carro dela sem ser visto.",
+    "en": "Chapter 1, missable: at the end of the mission Home Sweet Home, call Andy for a ride and reach her car without being seen.",
+    "es": "Capítulo 1, se puede perder: al final de la misión Home Sweet Home, llama a Andy para pedirle que te lleve y llega a su auto sin que te vean."
+   }
+  },
+  "Colar personalizado da Lucia": {
+   "item": {
+    "pt": "Colar personalizado da Lucia",
+    "en": "Lucia's custom necklace",
+    "es": "Collar personalizado de Lucia"
+   },
+   "como_pegar": {
+    "pt": "Capítulo 1, perdível: depois de Feng Shui aparece a tarefa Buy Lucia necklace para o Jason comprar um colar de presente (US$ 475 no vídeo do Arekkz). No capítulo 2 ele pode ir parar no penhor; pague US$ 900 para recuperar antes de avançar a história.",
+    "en": "Chapter 1, missable: after Feng Shui, the Buy Lucia necklace task appears so Jason can buy her a necklace as a gift ($475 in Arekkz's video). In Chapter 2 it can end up at the pawn shop; pay $900 to get it back before moving the story forward.",
+    "es": "Capítulo 1, se puede perder: después de Feng Shui aparece la tarea Buy Lucia necklace para que Jason compre un collar de regalo (US$ 475 en el video de Arekkz). En el capítulo 2 puede terminar en la casa de empeño; paga US$ 900 para recuperarlo antes de avanzar en la historia."
+   }
+  },
+  "Óculos aviador com a bandeira dos EUA": {
+   "item": {
+    "pt": "Óculos aviador com a bandeira dos EUA",
+    "en": "US flag aviator glasses",
+    "es": "Lentes de aviador con la bandera de EE. UU."
+   },
+   "como_pegar": {
+    "pt": "Numa cabana sobre os bancos de areia das Leonida Keys, à direita da base militar.",
+    "en": "In a shack on the sandbars of the Leonida Keys, to the right of the military base.",
+    "es": "En una cabaña sobre los bancos de arena de los Leonida Keys, a la derecha de la base militar."
+   }
+  },
+  "Máscara de luchador": {
+   "item": {
+    "pt": "Máscara de luchador",
+    "en": "Luchador mask",
+    "es": "Máscara de luchador"
+   },
+   "como_pegar": {
+    "pt": "Vença o Gentrifier na luta do Backyard Wrestling, em Hamlet, e pegue a máscara no trailer dele. Ela ajuda a esconder o rosto nos crimes.",
+    "en": "Beat the Gentrifier in the Backyard Wrestling match in Hamlet and take the mask from his trailer. It helps hide your face during crimes.",
+    "es": "Vence al Gentrifier en la lucha de Backyard Wrestling, en Hamlet, y toma la máscara de su tráiler. Ayuda a ocultar tu cara en los crímenes."
+   }
+  },
+  "Relógio Croc Submerge": {
+   "item": {
+    "pt": "Relógio Croc Submerge",
+    "en": "Croc Submerge watch",
+    "es": "Reloj Croc Submerge"
+   },
+   "como_pegar": {
+    "pt": "No robô do depósito da Level Headed Machining (perto da NW 17th Street): guarde a arma, mire nele e faça o gesto; ele abre um compartimento com o relógio.",
+    "en": "At the robot in the Level Headed Machining warehouse (near NW 17th Street): holster your weapon, aim at it and do the gesture; it opens a compartment with the watch.",
+    "es": "En el robot del depósito de Level Headed Machining (cerca de NW 17th Street): guarda el arma, apúntale y haz el gesto; abre un compartimento con el reloj."
+   }
+  },
+  "Tatuagens de luta livre (cinturão no Jason, Luchadora na Lucia)": {
+   "item": {
+    "pt": "Tatuagens de luta livre (cinturão no Jason, Luchadora na Lucia)",
+    "en": "Wrestling tattoos (championship belt on Jason, Luchadora on Lucia)",
+    "es": "Tatuajes de lucha libre (cinturón en Jason, Luchadora en Lucia)"
+   },
+   "como_pegar": {
+    "pt": "Escaneie a revista no sofá ao lado do ringue do Backyard Wrestling (Grisset Avenue, Hamlet) e aplique no estúdio, categoria Awards.",
+    "en": "Scan the magazine on the couch next to the Backyard Wrestling ring (Grisset Avenue, Hamlet) and apply it at a tattoo parlor, in the Awards category.",
+    "es": "Escanea la revista en el sofá junto al ring de Backyard Wrestling (Grisset Avenue, Hamlet) y aplícala en el estudio, categoría Awards."
+   }
+  }
+ }
+}

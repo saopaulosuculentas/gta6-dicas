@@ -1,0 +1,110 @@
+---
+// Mural estilo rede social com as NOSSAS publicações. Novos = estático (vai no HTML); Em alta e Comunidade
+// vêm do banco (mural_em_alta, mural_comunidade) e são montados no navegador. Ninguém publica post próprio:
+// a pessoa curte, descurte, sobe e reposta com um comentário curto.
+import Base from '../layouts/Base.astro';
+import PostMural from '../components/PostMural.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ROTAS_CONTA } from '../lib/rotas-conta';
+import { postsMural } from '../lib/muralPosts';
+import { SITE } from '../../site.config.mjs';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const ligado = Boolean(SITE.contas?.ligado);
+const novos = (await postsMural(lang)).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 30);
+const titulo = L({ pt: 'Mural', en: 'Feed', es: 'Muro' });
+const alt = { pt: u(ROTAS_CONTA.mural.pt), en: u(ROTAS_CONTA.mural.en), es: u(ROTAS_CONTA.mural.es) };
+---
+
+<Base titulo={titulo} tituloSeo={L({ pt: 'Mural do GTA 6: dicas em alta e da comunidade', en: 'GTA 6 Feed: Trending Tips and Community Picks', es: 'Muro de GTA 6: trucos en tendencia y de la comunidad' })} descricao={L({ pt: 'As dicas de GTA 6 mais novas, as que estão em alta e as que a comunidade repostou.', en: 'The newest GTA 6 tips, the trending ones and the ones the community reposted.', es: 'Los trucos de GTA 6 más nuevos, los que están en tendencia y los que la comunidad reposteó.' })} alternativa={alt} noindex={!ligado}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <p>{L({ pt: 'Curta, suba e reposte as dicas que te ajudaram. O que mais sobe vai para o Em alta.', en: 'Like, boost and repost the tips that helped you. What gets boosted the most goes to Trending.', es: 'Dale me gusta, sube y repostea los trucos que te ayudaron. Lo que más sube va a Tendencias.' })}</p>
+  </header>
+
+  <main class="miolo mural" data-mural>
+    <div class="mural__barra">
+      <div class="troca" role="tablist" data-abas-mural hidden>
+        <button type="button" role="tab" data-aba="novos" aria-pressed="true">{L({ pt: 'Novos', en: 'New', es: 'Nuevos' })}</button>
+        <button type="button" role="tab" data-aba="alta" aria-pressed="false">{L({ pt: 'Em alta', en: 'Trending', es: 'Tendencias' })}</button>
+        <button type="button" role="tab" data-aba="comunidade" aria-pressed="false">{L({ pt: 'Comunidade', en: 'Community', es: 'Comunidad' })}</button>
+      </div>
+      <a class="mural__conta" data-minha-conta href={u(ROTAS_CONTA.entrar[lang])} hidden>{L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })}</a>
+    </div>
+
+    <div class="mural-lista" data-lista="novos">
+      {novos.map((p, i) => (
+        <>
+          <PostMural lang={lang} post={p} />
+          {i === 5 && <Anuncio formato="artigo" />}
+        </>
+      ))}
+    </div>
+    <div class="mural-lista" data-lista="alta" hidden></div>
+    <div class="mural-lista" data-lista="comunidade" hidden></div>
+    <p class="conta-msg" data-vazio hidden>{L({ pt: 'Ainda não tem nada aqui. Seja o primeiro a subir uma dica!', en: 'Nothing here yet. Be the first to boost a tip!', es: 'Todavía no hay nada aquí. ¡Sé el primero en subir un truco!' })}</p>
+    <button type="button" class="botao-conta botao-conta--fantasma" data-mais hidden>{L({ pt: 'Carregar mais', en: 'Load more', es: 'Cargar más' })}</button>
+    <PostMural lang={lang} />
+  </main>
+</Base>
+
+<script>
+  import { configuracao, rpc, talvezLogado, sessao, rota, langPagina } from '../lib/conta';
+  import { postsDoSite, cartao, ligaCartoes, ligaDenuncias, type Repost } from '../lib/muralCliente';
+
+  const raiz = document.querySelector<HTMLElement>('[data-mural]');
+  if (raiz && configuracao()) {
+    const lang = langPagina();
+    const $ = <E extends HTMLElement = HTMLElement>(s: string) => raiz.querySelector<E>(s)!;
+    $('[data-abas-mural]').hidden = false;
+    ligaDenuncias(raiz);
+
+    const conta = $<HTMLAnchorElement>('[data-minha-conta]');
+    conta.hidden = false;
+    if (talvezLogado()) sessao().then((s) => { if (s) { conta.href = rota('conta'); conta.textContent = { pt: 'Minha conta', en: 'My account', es: 'Mi cuenta' }[lang]; } }).catch(() => {});
+
+    const listas = { novos: $('[data-lista="novos"]'), alta: $('[data-lista="alta"]'), comunidade: $('[data-lista="comunidade"]') };
+    const vazio = $('[data-vazio]');
+    const mais = $<HTMLButtonElement>('[data-mais]');
+    let carregado = { alta: false, comunidade: false };
+    let maisAntigo: string | null = null;
+
+    const comunidade = async () => {
+      const site = await postsDoSite();
+      const lote = await rpc<(Repost & { post: string })[]>('mural_comunidade', { p_limite: 30, p_antes: maisAntigo });
+      lote.forEach((r) => { const p = site.get(r.post); if (p) listas.comunidade.append(cartao(p, r)); });
+      if (lote.length) maisAntigo = lote[lote.length - 1].criado_em;
+      mais.hidden = lote.length < 30;
+      ligaCartoes(listas.comunidade);
+    };
+
+    const abre = async (aba: keyof typeof listas) => {
+      raiz.querySelectorAll('[data-aba]').forEach((x) => x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.aba === aba)));
+      (Object.keys(listas) as (keyof typeof listas)[]).forEach((k) => (listas[k].hidden = k !== aba));
+      mais.hidden = true;
+      vazio.hidden = true;
+      try {
+        if (aba === 'alta' && !carregado.alta) {
+          carregado.alta = true;
+          const [site, top] = await Promise.all([postsDoSite(), rpc<{ post: string }[]>('mural_em_alta', { p_limite: 30 })]);
+          top.forEach((x) => { const p = site.get(x.post); if (p) listas.alta.append(cartao(p)); });
+          ligaCartoes(listas.alta);
+        }
+        if (aba === 'comunidade' && !carregado.comunidade) { carregado.comunidade = true; await comunidade(); }
+        else if (aba === 'comunidade') mais.hidden = !maisAntigo;
+      } catch { /* sem rede: a lista fica vazia */ }
+      vazio.hidden = aba === 'novos' || listas[aba].children.length > 0;
+      if (location.hash.slice(1) !== aba) history.replaceState(null, '', aba === 'novos' ? location.pathname : `#${aba}`);
+    };
+
+    raiz.querySelectorAll<HTMLButtonElement>('[data-aba]').forEach((b) => b.addEventListener('click', () => abre(b.dataset.aba as keyof typeof listas)));
+    mais.addEventListener('click', () => { mais.disabled = true; comunidade().finally(() => (mais.disabled = false)); });
+    const inicial = location.hash.slice(1);
+    if (inicial === 'alta' || inicial === 'comunidade') abre(inicial);
+  }
+</script>

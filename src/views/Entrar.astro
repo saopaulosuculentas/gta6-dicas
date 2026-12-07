@@ -1,0 +1,170 @@
+---
+// Entrar / criar conta: Google ou e-mail e senha, com Cloudflare Turnstile (o Supabase confere o token).
+// Fica fora do Google (noindex) e só funciona com SITE.contas.ligado.
+import Pagina from '../layouts/Pagina.astro';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_CONTA } from '../lib/rotas-conta';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const alt = { pt: u(ROTAS_CONTA.entrar.pt), en: u(ROTAS_CONTA.entrar.en), es: u(ROTAS_CONTA.entrar.es) };
+const termos = u(L({ pt: '/termos/', en: '/en/terms/', es: '/es/terminos/' }));
+const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-policy/', es: '/es/politica-de-privacidad/' }));
+---
+
+<Pagina titulo={L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })} descricao={L({ pt: 'Entre para curtir, subir e repostar as dicas do Macetes GTA 6.', en: 'Sign in to like, boost and repost Macetes GTA 6 tips.', es: 'Entra para dar me gusta, subir y repostear los trucos de Macetes GTA 6.' })} alternativa={alt} noindex>
+  <div class="conta-caixa" data-entrar>
+    <p class="aviso" data-desligado>{L({ pt: 'As contas ainda não estão abertas. Volte em breve!', en: 'Accounts are not open yet. Check back soon!', es: 'Las cuentas aún no están abiertas. ¡Vuelve pronto!' })}</p>
+    <div data-ligado hidden>
+      <p>{L({ pt: 'Com uma conta você curte, descurte, sobe e reposta as nossas dicas no seu perfil.', en: 'With an account you can like, dislike, boost and repost our tips to your profile.', es: 'Con una cuenta puedes dar me gusta, no me gusta, subir y repostear nuestros trucos en tu perfil.' })}</p>
+
+      <button type="button" class="botao-google" data-google hidden>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+        {L({ pt: 'Entrar com Google', en: 'Continue with Google', es: 'Continuar con Google' })}
+      </button>
+      <p class="conta-ou" data-ou hidden><span>{L({ pt: 'ou com e-mail', en: 'or with email', es: 'o con correo' })}</span></p>
+
+      <div class="troca" role="group" aria-label={L({ pt: 'Escolha', en: 'Choose', es: 'Elige' })}>
+        <button type="button" data-modo="entrar" aria-pressed="true">{L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })}</button>
+        <button type="button" data-modo="criar" aria-pressed="false">{L({ pt: 'Criar conta', en: 'Create account', es: 'Crear cuenta' })}</button>
+      </div>
+
+      <form class="conta-form" data-form novalidate>
+        <label data-so-criar hidden>{L({ pt: 'Nome que aparece no mural', en: 'Name shown on the feed', es: 'Nombre que aparece en el muro' })}
+          <input name="nome" maxlength="40" autocomplete="nickname" />
+        </label>
+        <label>{L({ pt: 'E-mail', en: 'Email', es: 'Correo' })}
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label>{L({ pt: 'Senha', en: 'Password', es: 'Contraseña' })}
+          <input type="password" name="senha" required minlength="8" autocomplete="current-password" />
+        </label>
+        <div class="conta-robo" data-turnstile></div>
+        <button type="submit" class="botao-conta" data-enviar>{L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })}</button>
+        <button type="button" class="conta-link" data-esqueci>{L({ pt: 'Esqueci a senha', en: 'Forgot password', es: 'Olvidé la contraseña' })}</button>
+      </form>
+      <p class="conta-msg" data-msg role="status" hidden></p>
+      <p class="conta-letra">
+        {L({ pt: 'Ao criar a conta você aceita os', en: 'By creating an account you accept the', es: 'Al crear la cuenta aceptas los' })} <a href={termos}>{L({ pt: 'Termos', en: 'Terms', es: 'Términos' })}</a>
+        {L({ pt: 'e a', en: 'and the', es: 'y la' })} <a href={privacidade}>{L({ pt: 'Política de Privacidade', en: 'Privacy Policy', es: 'Política de Privacidad' })}</a>.
+        {L({ pt: 'A gente nunca publica nada no seu nome sem você clicar.', en: 'We never post anything in your name unless you click.', es: 'Nunca publicamos nada en tu nombre sin que hagas clic.' })}
+      </p>
+    </div>
+  </div>
+</Pagina>
+
+<script>
+  import { configuracao, cliente, sessao, rota, voltaSegura, langPagina, erroLegivel } from '../lib/conta';
+  declare global { interface Window { aoTurnstile?: () => void; turnstile?: { render: (el: HTMLElement, o: Record<string, unknown>) => string; reset: (id?: string) => void } } }
+
+  const raiz = document.querySelector<HTMLElement>('[data-entrar]');
+  const cfg = configuracao();
+  if (raiz && cfg) {
+    const lang = langPagina();
+    const T = (o: Record<'pt' | 'en' | 'es', string>) => o[lang];
+    const $ = <E extends HTMLElement = HTMLElement>(s: string) => raiz.querySelector<E>(s)!;
+    $('[data-desligado]').hidden = true;
+    $('[data-ligado]').hidden = false;
+    const volta = voltaSegura(new URLSearchParams(location.search).get('volta'), rota('conta'));
+    const retorno = `${location.origin}${rota('entrar')}?volta=${encodeURIComponent(volta)}`;
+    const msg = $('[data-msg]');
+    const diz = (t: string, erro = false) => { msg.textContent = t; msg.hidden = false; msg.classList.toggle('conta-msg--erro', erro); };
+
+    // já entrou (ou voltou do Google com ?code=): segue para onde estava
+    sessao().then((s) => { if (s) location.replace(volta); }).catch(() => {});
+
+    // anti-robô
+    let token = '';
+    let widget: string | undefined;
+    if (cfg.turnstile) {
+      window.aoTurnstile = () => {
+        widget = window.turnstile!.render($('[data-turnstile]'), {
+          sitekey: cfg.turnstile, theme: 'dark', language: lang === 'pt' ? 'pt-br' : lang,
+          callback: (t: string) => (token = t), 'expired-callback': () => (token = ''), 'error-callback': () => (token = ''),
+        });
+      };
+      const s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=aoTurnstile&render=explicit';
+      s.async = true;
+      document.head.append(s);
+    }
+    const novoToken = () => { token = ''; if (widget) window.turnstile?.reset(widget); };
+    const semToken = () => {
+      if (cfg.turnstile && !token) { diz(T({ pt: 'Espere a verificação anti-robô terminar (o quadrinho acima).', en: 'Wait for the bot check above to finish.', es: 'Espera a que termine la verificación anti-bots de arriba.' }), true); return true; }
+      return false;
+    };
+
+    // Google
+    if (cfg.google) {
+      $('[data-google]').hidden = false;
+      $('[data-ou]').hidden = false;
+      $('[data-google]').addEventListener('click', async () => {
+        const s = await cliente();
+        const { error } = await s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: retorno } });
+        if (error) diz(erroLegivel(error.message, lang), true);
+      });
+    }
+
+    // entrar x criar
+    let modo: 'entrar' | 'criar' = 'entrar';
+    const form = $<HTMLFormElement>('[data-form]');
+    const senha = form.elements.namedItem('senha') as HTMLInputElement;
+    raiz.querySelectorAll<HTMLButtonElement>('[data-modo]').forEach((b) =>
+      b.addEventListener('click', () => {
+        modo = b.dataset.modo as typeof modo;
+        raiz.querySelectorAll('[data-modo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        $('[data-so-criar]').hidden = modo !== 'criar';
+        $('[data-esqueci]').hidden = modo === 'criar';
+        senha.autocomplete = modo === 'criar' ? 'new-password' : 'current-password';
+        $('[data-enviar]').textContent = modo === 'criar' ? T({ pt: 'Criar conta', en: 'Create account', es: 'Crear cuenta' }) : T({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' });
+        msg.hidden = true;
+      }),
+    );
+
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const email = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
+      const nome = (form.elements.namedItem('nome') as HTMLInputElement).value.trim();
+      if (!/^\S+@\S+\.\S+$/.test(email)) return diz(T({ pt: 'Digite um e-mail válido.', en: 'Enter a valid email.', es: 'Escribe un correo válido.' }), true);
+      if (senha.value.length < 8) return diz(T({ pt: 'A senha precisa ter 8 ou mais caracteres.', en: 'Password needs 8+ characters.', es: 'La contraseña necesita 8 o más caracteres.' }), true);
+      if (semToken()) return;
+      const botao = $<HTMLButtonElement>('[data-enviar]');
+      botao.disabled = true;
+      try {
+        const s = await cliente();
+        const captchaToken = token || undefined;
+        if (modo === 'criar') {
+          const { data, error } = await s.auth.signUp({ email, password: senha.value, options: { captchaToken, emailRedirectTo: retorno, data: nome ? { full_name: nome } : undefined } });
+          if (error) throw error;
+          if (data.session) return location.replace(volta);
+          diz(T({ pt: 'Conta criada! Abra o e-mail que mandamos e toque no link para confirmar.', en: 'Account created! Open the email we sent and tap the link to confirm.', es: '¡Cuenta creada! Abre el correo que te enviamos y toca el enlace para confirmar.' }));
+          form.reset();
+        } else {
+          const { error } = await s.auth.signInWithPassword({ email, password: senha.value, options: { captchaToken } });
+          if (error) throw error;
+          location.replace(volta);
+        }
+      } catch (e) {
+        diz(erroLegivel(String((e as Error).message), lang), true);
+      } finally {
+        botao.disabled = false;
+        novoToken();
+      }
+    });
+
+    $('[data-esqueci]').addEventListener('click', async () => {
+      const email = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
+      if (!/^\S+@\S+\.\S+$/.test(email)) return diz(T({ pt: 'Digite seu e-mail acima e toque de novo em "Esqueci a senha".', en: 'Type your email above and tap "Forgot password" again.', es: 'Escribe tu correo arriba y toca de nuevo "Olvidé la contraseña".' }), true);
+      if (semToken()) return;
+      try {
+        const s = await cliente();
+        const { error } = await s.auth.resetPasswordForEmail(email, { redirectTo: `${location.origin}${rota('conta')}?nova-senha=1`, captchaToken: token || undefined });
+        if (error) throw error;
+        diz(T({ pt: 'Se esse e-mail tiver conta, mandamos um link para criar uma senha nova.', en: 'If that email has an account, we sent a link to set a new password.', es: 'Si ese correo tiene cuenta, te enviamos un enlace para crear una contraseña nueva.' }));
+      } catch (e) {
+        diz(erroLegivel(String((e as Error).message), lang), true);
+      } finally { novoToken(); }
+    });
+  }
+</script>

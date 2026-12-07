@@ -37,6 +37,10 @@ export const SITE = {
   // Vazio = só anúncios automáticos (ligados no painel em 22/11/2026), sem espaço reservado. Exemplo: { faixa: '1234567890', retangulo: '2345678901' }
   adsBlocos: {},
 
+  // Contas e mural (mesmo projeto Supabase dos votos). Desligado = barra social, entrar e mural ficam escondidos.
+  // turnstile = site key do Cloudflare Turnstile (pública). google = provedor Google ligado no Supabase Auth.
+  contas: { ligado: false, turnstile: '', google: false },
+
   // Links de afiliado (ganho além do AdSense). Vazio = bloco não aparece.
   // Exemplo: { nome: 'Controle DualSense', nota: 'O controle padrão do PS5', url: 'https://...' }
   afiliados: [],

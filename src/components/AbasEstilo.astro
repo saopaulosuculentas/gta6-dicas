@@ -1,0 +1,17 @@
+---
+// Abas da seção Roupas e Lojas: Itens, Lojas, Mapa (iguais nas 3 línguas).
+import { linkAba, type Aba } from '../lib/estilo';
+import { tr, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; ativa: Aba }
+const { lang, ativa } = Astro.props;
+const NOMES: Record<Aba, Record<Lang, string>> = {
+  itens: { pt: 'Itens', en: 'Items', es: 'Prendas' },
+  lojas: { pt: 'Lojas', en: 'Stores', es: 'Tiendas' },
+  mapa: { pt: 'Mapa', en: 'Map', es: 'Mapa' },
+};
+const abas: Aba[] = ['itens', 'lojas', 'mapa'];
+---
+
+<nav class="abas-estilo" aria-label={tr(lang, { pt: 'Roupas e lojas', en: 'Clothes and stores', es: 'Ropa y tiendas' })}>
+  {abas.map((a) => <a href={linkAba(a, lang)} aria-current={a === ativa ? 'page' : undefined}>{NOMES[a][lang]}</a>)}
+</nav>

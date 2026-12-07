@@ -1,0 +1,24 @@
+---
+import BarraSocial from './BarraSocial.astro';
+import Selo from './Selo.astro';
+import { tr, type Lang } from '../lib/i18n';
+import type { PostMural } from '../lib/muralPosts';
+interface Props { lang: Lang; post?: PostMural }
+const { lang, post } = Astro.props;
+---
+
+<article class="post" data-post={post?.id ?? ''}>
+  <p class="post__repost" data-repost hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5" /></svg>
+    <a data-quem href="#"></a> <span>{tr(lang, { pt: 'repostou', en: 'reposted', es: 'reposteó' })}</span> · <time data-quando></time>
+    <button type="button" class="post__denunciar" data-denunciar hidden>{tr(lang, { pt: 'Denunciar', en: 'Report', es: 'Denunciar' })}</button>
+  </p>
+  <p class="post__comentario" data-comentario hidden></p>
+  <a class="post__corpo" href={post?.u ?? '#'} data-link>
+    {post?.img ? <img src={post.img} alt="" width="600" height="338" loading="lazy" decoding="async" data-img /> : <img alt="" width="600" height="338" loading="lazy" decoding="async" data-img hidden />}
+    <span class="post__topo"><span class="etiqueta" data-cat>{post?.c}</span>{post && <Selo status={post.s as 'confirmado'} />}</span>
+    <h3 data-titulo>{post?.t}</h3>
+    <p data-resumo>{post?.r}</p>
+  </a>
+  <BarraSocial post={post?.id ?? ''} lang={lang} compacta />
+</article>

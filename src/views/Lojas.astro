@@ -1,0 +1,178 @@
+---
+// Aba Lojas: todas as lojas de roupa, calçado, salão e tatuagem do GTA 6 que as nossas fontes mostraram.
+import Base from '../layouts/Base.astro';
+import AbasEstilo from '../components/AbasEstilo.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug, linkNoMinuto } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, NOME_PERSONAGEM, COR_TIPO, svgIcone, contaPor, pecasDaLoja, linkAba, alternativasAba, linkLojaNoMapa } from '../lib/estilo';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const lojas = [...ESTILO.lojas].sort((a, b) => a.nome.localeCompare(b.nome));
+const contagem = contaPor(lojas);
+const tipos = TIPOS_LOJA.filter((x) => contagem[x]);
+const enderecos = lojas.reduce((n, l) => n + Math.max(l.bairros.length, 1), 0);
+const titulo = tr(lang, { pt: 'Lojas de roupa do GTA 6', en: 'GTA 6 Clothing Stores', es: 'Tiendas de ropa de GTA 6' });
+const tituloSeo = tr(lang, {
+  pt: 'Lojas do GTA 6: roupa, salão e tatuagem (lista)',
+  en: 'GTA 6 Stores: Clothing, Salons & Tattoo Shops',
+  es: 'Tiendas de GTA 6: ropa, peluquerías y tatuajes',
+});
+const descricao = tr(lang, {
+  pt: `Lista das lojas de roupa, calçado, salão e tatuagem do GTA 6: o que cada uma vende, em que bairro fica e a fonte. ${lojas.length} lojas até agora.`,
+  en: `Every GTA 6 clothing, footwear, salon and tattoo store we have confirmed: what each one sells, where it is and the source. ${lojas.length} stores so far.`,
+  es: `Las tiendas de ropa, calzado, peluquería y tatuajes de GTA 6: qué vende cada una, en qué barrio está y la fuente. ${lojas.length} tiendas hasta ahora.`,
+});
+const perguntas = [
+  {
+    p: tr(lang, { pt: 'Onde ficam as lojas de roupa no GTA 6?', en: 'Where are the clothing stores in GTA 6?', es: '¿Dónde están las tiendas de ropa en GTA 6?' }),
+    r: tr(lang, {
+      pt: 'No mapa do jogo, abra o Índice e vá na aba Estilo: ela marca lojas de roupa, salões e estúdios de tatuagem. Nesta página e no nosso mapa você vê o que cada uma vende.',
+      en: 'Open the Index on the in-game map and go to the Style tab: it marks clothing stores, salons and tattoo parlors. This page and our map show what each one sells.',
+      es: 'En el mapa del juego, abre el Índice y ve a la pestaña Estilo: marca tiendas de ropa, peluquerías y estudios de tatuaje. En esta página y en nuestro mapa ves qué vende cada una.',
+    }),
+  },
+  {
+    p: tr(lang, { pt: 'As lojas do GTA 6 fecham à noite?', en: 'Do GTA 6 stores close at night?', es: '¿Las tiendas de GTA 6 cierran de noche?' }),
+    r: tr(lang, {
+      pt: 'Não. Segundo a Rockstar, as lojas do jogo ficam abertas 24 horas, todos os dias.',
+      en: 'No. According to Rockstar, the game’s stores are open 24 hours a day, every day.',
+      es: 'No. Según Rockstar, las tiendas del juego abren las 24 horas, todos los días.',
+    }),
+  },
+  {
+    p: tr(lang, { pt: 'Onde comprar máscara no GTA 6?', en: 'Where do you buy a mask in GTA 6?', es: '¿Dónde comprar una máscara en GTA 6?' }),
+    r: tr(lang, {
+      pt: 'A opção confirmada por mais de uma fonte é a bandana, vendida na Ammu-Nation. Os detalhes estão no guia de lojas de máscara, roupa e tatuagem.',
+      en: 'The option confirmed by more than one source is the bandana, sold at Ammu-Nation. Details are in our mask, clothes and tattoo shops guide.',
+      es: 'La opción confirmada por más de una fuente es el pañuelo, que se vende en Ammu-Nation. Los detalles están en la guía de tiendas de máscaras, ropa y tatuajes.',
+    }),
+  },
+];
+const aqui = new URL(linkAba('lojas', lang), Astro.site).href;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: titulo, item: aqui },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: titulo,
+    numberOfItems: lojas.length,
+    itemListElement: lojas.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.nome, url: `${aqui}#${l.id}` })),
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+// o guia de máscara, roupa e tatuagem existe em português e inglês
+const guiaLojas = lang === 'en' ? linkSlug('gta-6-mask-clothes-tattoo-barber-shops', 'en') : linkSlug('lojas-mascara-roupa-tatuagem-cabelo-gta-6', 'pt');
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alternativasAba('lojas')}>
+  <header class="cabeca-pagina miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <p>
+      {tr(lang, {
+        pt: `Roupa, calçado, salão e tatuagem: ${lojas.length} lojas e ${enderecos} endereços conferidos nas nossas fontes, com o que cada uma vende. A lista cresce a cada rodada de checagem.`,
+        en: `Clothes, shoes, salons and tattoos: ${lojas.length} stores and ${enderecos} locations checked against our sources, with what each one sells. The list grows with every check.`,
+        es: `Ropa, calzado, peluquerías y tatuajes: ${lojas.length} tiendas y ${enderecos} direcciones revisadas en nuestras fuentes, con lo que vende cada una. La lista crece con cada revisión.`,
+      })}
+    </p>
+    <AbasEstilo lang={lang} ativa="lojas" />
+  </header>
+
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+
+  <main class="miolo estilo">
+    <div class="filtros" data-filtro="lista-lojas" hidden>
+      <label class="filtros__busca">
+        <span class="so-leitor">{t.buscar}</span>
+        <input type="search" data-f-busca placeholder={tr(lang, { pt: 'Buscar loja, bairro ou peça', en: 'Search store, area or item', es: 'Buscar tienda, barrio o prenda' })} />
+      </label>
+      <div class="filtros__chips" role="group" aria-label={tr(lang, { pt: 'Tipo de loja', en: 'Store type', es: 'Tipo de tienda' })}>
+        <button type="button" data-f="tipo" data-v="" aria-pressed="true">{tr(lang, { pt: 'Todas', en: 'All', es: 'Todas' })} <b>{lojas.length}</b></button>
+        {tipos.map((x) => (
+          <button type="button" data-f="tipo" data-v={x} aria-pressed="false" style={`--cor:${COR_TIPO[x]}`}>
+            <Fragment set:html={svgIcone(x)} />{NOME_TIPO_LOJA[x][lang]} <b>{contagem[x]}</b>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <ul class="lojas" id="lista-lojas">
+      {lojas.map((l, i) => {
+        const pecas = pecasDaLoja(l.id);
+        const canais = new Set(l.fontes.map((f) => f.canal)).size;
+        return (
+          <>
+            <li class="loja" id={l.id} data-item data-tipo={l.tipo} data-nome={l.nome.toLowerCase()} data-busca={[l.nome, ...l.bairros, l.condado ?? '', l.vende[lang], ...pecas.map((p) => p.nome)].join(' ').toLowerCase()} style={`--cor:${COR_TIPO[l.tipo]}`}>
+              <div class="loja__topo">
+                <span class="loja__icone"><Fragment set:html={svgIcone(l.tipo)} /></span>
+                <div>
+                  <h2 class="loja__nome">{l.nome}</h2>
+                  <p class="loja__tipo">{NOME_TIPO_LOJA[l.tipo][lang]}{l.bairros.length > 1 && <> · {l.bairros.length} {tr(lang, { pt: 'endereços', en: 'locations', es: 'direcciones' })}</>}</p>
+                </div>
+                <Selo status={l.status} canais={canais} />
+              </div>
+              <p class="loja__vende">{l.vende[lang]}</p>
+              {l.exclusivo && <p class="loja__exclusivo">★ {l.exclusivo[lang]}</p>}
+              {l.bairros.length > 0 && <ul class="loja__bairros">{l.bairros.map((b) => <li>{b}</li>)}</ul>}
+              <p class="loja__meta">
+                <span>{NOME_PERSONAGEM[l.personagem][lang]}</span>
+                {pecas.length > 0 && <a href={`${linkAba('itens', lang)}#loja=${l.id}`}>{pecas.length} {tr(lang, { pt: 'peças no catálogo', en: 'items in the catalog', es: 'prendas en el catálogo' })}</a>}
+                {l.pos.length > 0 ? (
+                  <a href={linkLojaNoMapa(l.id, lang)}>{tr(lang, { pt: 'Ver no mapa', en: 'See on the map', es: 'Ver en el mapa' })} →</a>
+                ) : (
+                  <span class="loja__semlocal">{tr(lang, { pt: 'Local no mapa em verificação', en: 'Map location being checked', es: 'Ubicación en el mapa en verificación' })}</span>
+                )}
+              </p>
+              <details class="loja__fontes">
+                <summary>{tr(lang, { pt: 'Fontes', en: 'Sources', es: 'Fuentes' })} ({l.fontes.length})</summary>
+                <ul>
+                  {l.fontes.map((f) => (
+                    <li><a href={linkNoMinuto(f.url, f.minuto)} target="_blank" rel="noopener nofollow">{f.canal}</a>{f.titulo && <> · {f.titulo}</>}{f.minuto && <> · {f.minuto}</>}</li>
+                  ))}
+                </ul>
+              </details>
+            </li>
+            {i === 5 && <li class="loja loja--anuncio" aria-hidden="true"><Anuncio formato="grade" /></li>}
+          </>
+        );
+      })}
+    </ul>
+    <p class="aviso" data-f-vazio="lista-lojas" hidden>{tr(lang, { pt: 'Nenhuma loja com esse filtro ainda.', en: 'No store matches that filter yet.', es: 'Ninguna tienda coincide con ese filtro todavía.' })}</p>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{tr(lang, { pt: 'Como achar as lojas no jogo', en: 'How to find stores in the game', es: 'Cómo encontrar las tiendas en el juego' })}</h2>
+      <p>
+        {tr(lang, {
+          pt: 'Abra o mapa, entre no Índice e escolha a aba Estilo. Ela marca as lojas de roupa, os salões e os estúdios de tatuagem que você já descobriu. Lojas que ainda estão na névoa do mapa só aparecem quando você passa perto.',
+          en: 'Open the map, go to the Index and pick the Style tab. It marks the clothing stores, salons and tattoo parlors you have already found. Stores still under the map fog only show up once you get close.',
+          es: 'Abre el mapa, entra en el Índice y elige la pestaña Estilo. Marca las tiendas de ropa, las peluquerías y los estudios de tatuaje que ya descubriste. Las tiendas que siguen bajo la niebla del mapa solo aparecen cuando pasas cerca.',
+        })}
+      </p>
+      <p>
+        {tr(lang, { pt: 'Veja todas no', en: 'See them all on the', es: 'Míralas todas en el' })} <a href={linkAba('mapa', lang)}>{tr(lang, { pt: 'mapa das lojas', en: 'store map', es: 'mapa de tiendas' })}</a>
+        {tr(lang, { pt: ' e as peças no ', en: ' and the items in the ', es: ' y las prendas en el ' })}<a href={linkAba('itens', lang)}>{tr(lang, { pt: 'catálogo de roupas', en: 'clothes catalog', es: 'catálogo de ropa' })}</a>.
+        {lang !== 'es' && <> {tr(lang, { pt: 'Máscaras, tatuagem e cabelo têm um guia próprio:', en: 'Masks, tattoos and hair have their own guide:', es: '' })} <a href={guiaLojas}>{tr(lang, { pt: 'onde comprar máscara, roupa, tatuagem e cabelo', en: 'where to buy masks, clothes, tattoos and haircuts', es: '' })}</a>.</>}
+      </p>
+      <h2>{tr(lang, { pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+    </section>
+  </main>
+</Base>
+
+<script>
+  import { ligaFiltros } from '../lib/filtro';
+  ligaFiltros();
+</script>

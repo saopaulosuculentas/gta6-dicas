@@ -1,0 +1,80 @@
+---
+// Perfil público de quem tem conta: reposts (com comentário) e curtidas. Montado no navegador a partir de ?u=usuario.
+// noindex: o que a pessoa escreve não vai para o Google nem fica perto de anúncio no HTML.
+import Pagina from '../layouts/Pagina.astro';
+import PostMural from '../components/PostMural.astro';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_CONTA } from '../lib/rotas-conta';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const alt = { pt: u(ROTAS_CONTA.perfil.pt), en: u(ROTAS_CONTA.perfil.en), es: u(ROTAS_CONTA.perfil.es) };
+---
+
+<Pagina titulo={L({ pt: 'Perfil', en: 'Profile', es: 'Perfil' })} descricao={L({ pt: 'Reposts e curtidas no mural do Macetes GTA 6.', en: 'Reposts and likes on the Macetes GTA 6 feed.', es: 'Reposts y me gusta en el muro de Macetes GTA 6.' })} alternativa={alt} noindex>
+  <div class="perfil" data-perfil>
+    <p class="aviso" data-desligado>{L({ pt: 'O mural ainda não está aberto. Volte em breve!', en: 'The feed is not open yet. Check back soon!', es: 'El muro aún no está abierto. ¡Vuelve pronto!' })}</p>
+    <p data-nao-achei hidden>{L({ pt: 'Não achamos esse perfil.', en: 'We could not find that profile.', es: 'No encontramos ese perfil.' })}</p>
+    <header class="perfil__cabeca" data-cabeca hidden>
+      <span class="perfil__avatar" data-avatar aria-hidden="true"></span>
+      <div><h2 data-nome></h2><p><span data-usuario></span> · <span data-desde></span></p></div>
+    </header>
+    <div class="troca" role="group" data-abas hidden>
+      <button type="button" data-aba="reposts" aria-pressed="true">{L({ pt: 'Reposts', en: 'Reposts', es: 'Reposts' })} <b data-n-reposts></b></button>
+      <button type="button" data-aba="curtidas" aria-pressed="false">{L({ pt: 'Curtidas', en: 'Likes', es: 'Me gusta' })} <b data-n-curtidas></b></button>
+    </div>
+    <div class="mural-lista" data-lista="reposts"></div>
+    <div class="mural-lista" data-lista="curtidas" hidden></div>
+    <p class="conta-msg" data-vazio hidden>{L({ pt: 'Nada por aqui ainda.', en: 'Nothing here yet.', es: 'Nada por aquí todavía.' })}</p>
+  </div>
+  <PostMural lang={lang} />
+</Pagina>
+
+<script>
+  import { configuracao, rpc, langPagina } from '../lib/conta';
+  import { postsDoSite, cartao, ligaCartoes, ligaDenuncias, type Repost } from '../lib/muralCliente';
+
+  type Perfil = { usuario: string; nome: string; criado_em: string; reposts: { id: number; post: string; comentario: string | null; criado_em: string }[]; curtidas: string[] };
+  const raiz = document.querySelector<HTMLElement>('[data-perfil]');
+  if (raiz && configuracao()) {
+    const lang = langPagina();
+    const $ = <E extends HTMLElement = HTMLElement>(s: string) => raiz.querySelector<E>(s)!;
+    $('[data-desligado]').hidden = true;
+    const usuario = (new URLSearchParams(location.search).get('u') || '').toLowerCase().replace(/[^a-z0-9_]/g, '');
+    (async () => {
+      const [p] = usuario ? await rpc<Perfil[]>('mural_perfil', { p_usuario: usuario }).catch(() => []) : [];
+      if (!p) { $('[data-nao-achei]').hidden = false; return; }
+      document.title = `${p.nome} (@${p.usuario}) | Macetes GTA 6`;
+      $('[data-cabeca]').hidden = false;
+      $('[data-abas]').hidden = false;
+      $('[data-avatar]').textContent = (p.nome || p.usuario).trim().charAt(0).toUpperCase();
+      $('[data-nome]').textContent = p.nome;
+      $('[data-usuario]').textContent = `@${p.usuario}`;
+      const desde = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : lang, { month: 'long', year: 'numeric' }).format(new Date(p.criado_em));
+      $('[data-desde]').textContent = { pt: `no mural desde ${desde}`, en: `on the feed since ${desde}`, es: `en el muro desde ${desde}` }[lang];
+
+      const site = await postsDoSite();
+      const rp = p.reposts.filter((r) => site.has(r.post));
+      const cu = p.curtidas.filter((id) => site.has(id));
+      $('[data-n-reposts]').textContent = String(rp.length);
+      $('[data-n-curtidas]').textContent = String(cu.length);
+      const listaR = $('[data-lista="reposts"]');
+      const listaC = $('[data-lista="curtidas"]');
+      rp.forEach((r) => listaR.append(cartao(site.get(r.post)!, { ...r, usuario: p.usuario, nome: p.nome } as Repost)));
+      cu.forEach((id) => listaC.append(cartao(site.get(id)!)));
+      ligaCartoes(raiz);
+      ligaDenuncias(raiz);
+      const vazio = () => { $('[data-vazio]').hidden = (listaR.hidden ? cu.length : rp.length) > 0; };
+      vazio();
+      raiz.querySelectorAll<HTMLButtonElement>('[data-aba]').forEach((b) =>
+        b.addEventListener('click', () => {
+          raiz.querySelectorAll('[data-aba]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          listaR.hidden = b.dataset.aba !== 'reposts';
+          listaC.hidden = b.dataset.aba !== 'curtidas';
+          vazio();
+        }),
+      );
+    })();
+  }
+</script>

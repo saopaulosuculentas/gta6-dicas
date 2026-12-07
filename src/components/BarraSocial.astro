@@ -1,0 +1,46 @@
+---
+// Barra do mural: curtir, descurtir, subir (empurra para o "Em alta") e repostar no perfil.
+// Só aparece com contas ligadas (SITE.contas.ligado). Os números são públicos; agir exige conta.
+// A lógica fica em src/lib/barra.ts. post="" serve de molde (<template>) para o mural criar barras no navegador.
+// post = id que não muda entre línguas: "d:<slug em português>" para dicas, "l:<id>" para looks.
+import { tr, type Lang } from '../lib/i18n';
+interface Props { post: string; lang: Lang; compacta?: boolean }
+const { post, lang, compacta = false } = Astro.props;
+const R = {
+  curtir: tr(lang, { pt: 'Curtir', en: 'Like', es: 'Me gusta' }),
+  descurtir: tr(lang, { pt: 'Descurtir', en: 'Dislike', es: 'No me gusta' }),
+  subir: tr(lang, { pt: 'Subir', en: 'Boost', es: 'Subir' }),
+  repostar: tr(lang, { pt: 'Repostar', en: 'Repost', es: 'Repostear' }),
+  comentario: tr(lang, { pt: 'Comentário (opcional, até 280 letras)', en: 'Comment (optional, up to 280 characters)', es: 'Comentario (opcional, hasta 280 letras)' }),
+  enviar: tr(lang, { pt: 'Repostar no meu perfil', en: 'Repost to my profile', es: 'Repostear en mi perfil' }),
+  desfazer: tr(lang, { pt: 'Tirar do perfil', en: 'Remove from profile', es: 'Quitar del perfil' }),
+};
+---
+
+<div class:list={['barra', { 'barra--compacta': compacta }]} data-barra={post} data-lang={lang} hidden>
+  <button type="button" data-acao="curtir" aria-pressed="false" title={R.curtir}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 14h5v6h6v-6h5L12 4Z" /></svg><span class="so-leitor">{R.curtir}</span><b data-n="curtidas">0</b>
+  </button>
+  <button type="button" data-acao="descurtir" aria-pressed="false" title={R.descurtir}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 10h5V4h6v6h5l-8 10Z" /></svg><span class="so-leitor">{R.descurtir}</span><b data-n="descurtidas">0</b>
+  </button>
+  <button type="button" data-acao="subir" aria-pressed="false" title={R.subir}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M6 19l6-6 6 6" /></svg><span>{R.subir}</span><b data-n="subidas">0</b>
+  </button>
+  <button type="button" data-acao="repostar" aria-pressed="false" title={R.repostar}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5" /></svg><span>{R.repostar}</span><b data-n="reposts">0</b>
+  </button>
+  <form class="barra__repost" data-form hidden>
+    <label><span class="so-leitor">{R.comentario}</span><textarea name="c" maxlength="280" rows="2" placeholder={R.comentario}></textarea></label>
+    <div>
+      <button type="submit" class="botao-conta">{R.enviar}</button>
+      <button type="button" class="botao-conta botao-conta--fantasma" data-desfazer hidden>{R.desfazer}</button>
+    </div>
+  </form>
+  <p class="barra__aviso" data-aviso hidden></p>
+</div>
+
+<script>
+  import { ligaBarras } from '../lib/barra';
+  ligaBarras([...document.querySelectorAll<HTMLElement>('[data-barra]:not([data-barra=""])')]);
+</script>

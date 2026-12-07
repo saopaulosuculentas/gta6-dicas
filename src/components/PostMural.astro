@@ -1,0 +1,11 @@
+---
+// Cartão de uma publicação no mural. Sem "post" vira o molde (<template id="modelo-post">) que o navegador
+// preenche para o Em alta, a Comunidade e o perfil (src/lib/muralCliente.ts). Miolo em PostMuralCorpo.astro.
+import Corpo from './PostMuralCorpo.astro';
+import type { Lang } from '../lib/i18n';
+import type { PostMural } from '../lib/muralPosts';
+interface Props { lang: Lang; post?: PostMural }
+const { lang, post } = Astro.props;
+---
+
+{post ? <Corpo lang={lang} post={post} /> : <template id="modelo-post"><Corpo lang={lang} /></template>}

@@ -1,0 +1,163 @@
+---
+// Aba Mapa: mapa de Leonida (pôster oficial da Rockstar, em ladrilhos) com um pino por endereço de loja.
+// Leaflet só carrega nesta página. Sem JavaScript, a lista lateral aparece inteira.
+import Base from '../layouts/Base.astro';
+import AbasEstilo from '../components/AbasEstilo.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const lojas = [...ESTILO.lojas].sort((a, b) => a.nome.localeCompare(b.nome));
+// um ponto por endereço
+const pontos = lojas.flatMap((l) => l.pos.map((p, i) => ({ id: `${l.id}-${i}`, loja: l.id, nome: l.nome, tipo: l.tipo, bairro: p.bairro ?? l.bairros[i] ?? '', x: p.x, y: p.y, aprox: Boolean(p.aprox), vende: l.vende[lang], link: ancoraLoja(l.id, lang), status: l.status })));
+const contagem = contaPor(lojas);
+const tipos = TIPOS_LOJA.filter((x) => contagem[x]);
+const titulo = tr(lang, { pt: 'Mapa das lojas do GTA 6', en: 'GTA 6 Store Map', es: 'Mapa de tiendas de GTA 6' });
+const tituloSeo = tr(lang, { pt: 'Mapa das lojas do GTA 6: roupa, salão e tatuagem', en: 'GTA 6 Map: Clothing Stores, Salons & Tattoos', es: 'Mapa de GTA 6: tiendas de ropa, peluquerías y tatuajes' });
+const descricao = tr(lang, {
+  pt: 'Mapa interativo de Leonida com as lojas de roupa, calçado, salão e tatuagem do GTA 6. Filtre por tipo, busque pelo nome e veja o que cada loja vende.',
+  en: 'Interactive Leonida map with GTA 6 clothing, footwear, salon and tattoo stores. Filter by type, search by name and see what each store sells.',
+  es: 'Mapa interactivo de Leonida con las tiendas de ropa, calzado, peluquería y tatuajes de GTA 6. Filtra por tipo, busca por nombre y mira qué vende cada tienda.',
+});
+const textos = {
+  verLoja: tr(lang, { pt: 'Ver loja', en: 'View store', es: 'Ver tienda' }),
+  emVerif: tr(lang, { pt: 'em verificação', en: 'being checked', es: 'en verificación' }),
+  aprox: tr(lang, { pt: 'Posição aproximada: centro do bairro', en: 'Approximate spot: center of the area', es: 'Ubicación aproximada: centro del barrio' }),
+  tipos: Object.fromEntries(tipos.map((x) => [x, NOME_TIPO_LOJA[x][lang]])),
+};
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(linkAba('mapa', lang), Astro.site).href },
+  ],
+};
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alternativasAba('mapa')}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <AbasEstilo lang={lang} ativa="mapa" />
+  </header>
+
+  <main class="mapa-lojas miolo">
+    <aside class="mapa-lojas__lado">
+      <div class="filtros filtros--coluna" data-filtro="lista-mapa" hidden>
+        <label class="filtros__busca">
+          <span class="so-leitor">{t.buscar}</span>
+          <input type="search" data-f-busca placeholder={tr(lang, { pt: 'Buscar loja ou bairro', en: 'Search store or area', es: 'Buscar tienda o barrio' })} />
+        </label>
+        <div class="filtros__chips" role="group">
+          <button type="button" data-f="tipo" data-v="" aria-pressed="true">{tr(lang, { pt: 'Todas', en: 'All', es: 'Todas' })} <b>{lojas.length}</b></button>
+          {tipos.map((x) => (
+            <button type="button" data-f="tipo" data-v={x} aria-pressed="false" style={`--cor:${COR_TIPO[x]}`}><Fragment set:html={svgIcone(x)} />{NOME_TIPO_LOJA[x][lang]} <b>{contagem[x]}</b></button>
+          ))}
+        </div>
+      </div>
+      <ul class="mapa-lojas__lista" id="lista-mapa">
+        {lojas.map((l) => (
+          <li data-item data-tipo={l.tipo} data-nome={l.nome.toLowerCase()} data-busca={[l.nome, ...l.bairros].join(' ').toLowerCase()} style={`--cor:${COR_TIPO[l.tipo]}`}>
+            <button type="button" data-ir={l.id} disabled={l.pos.length === 0}>
+              <span class="loja__icone"><Fragment set:html={svgIcone(l.tipo)} /></span>
+              <span>
+                <strong>{l.nome}</strong>
+                <small>{NOME_TIPO_LOJA[l.tipo][lang]}{l.bairros.length > 0 && <> · {l.bairros.length > 1 ? `${l.bairros.length} ${tr(lang, { pt: 'endereços', en: 'locations', es: 'direcciones' })}` : l.bairros[0]}</>}{l.pos.length === 0 && <> · {textos.emVerif}</>}</small>
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p class="aviso" data-f-vazio="lista-mapa" hidden>{tr(lang, { pt: 'Nenhuma loja com esse filtro.', en: 'No store matches that filter.', es: 'Ninguna tienda coincide.' })}</p>
+    </aside>
+    <div class="mapa-lojas__mapa">
+      <div id="mapa-leonida" role="application" aria-label={titulo} data-pontos={JSON.stringify(pontos)} data-icones={JSON.stringify(ICONE_TIPO)} data-cores={JSON.stringify(COR_TIPO)} data-textos={JSON.stringify(textos)} data-base={u('/mapa/leonida')}></div>
+      <p class="mapa-lojas__credito">
+        {tr(lang, { pt: 'Mapa: Rockstar Games (pôster oficial de Leonida). Pinos e lojas: Macetes GTA 6, com fonte em cada loja.', en: 'Map: Rockstar Games (official Leonida poster). Pins and stores: Macetes GTA 6, with a source for every store.', es: 'Mapa: Rockstar Games (póster oficial de Leonida). Pines y tiendas: Macetes GTA 6, con fuente en cada tienda.' })}
+        {' '}<strong>{pontos.length}</strong> {tr(lang, { pt: 'pinos no mapa', en: 'pins on the map', es: 'pines en el mapa' })}.
+      </p>
+    </div>
+  </main>
+
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+  <section class="miolo secao texto">
+    <h2>{tr(lang, { pt: 'Como usar o mapa', en: 'How to use the map', es: 'Cómo usar el mapa' })}</h2>
+    <p>{tr(lang, {
+      pt: 'Arraste para mover, use a roda do mouse ou os dedos para aproximar e toque num pino para ver o que a loja vende. Os botões de tipo escondem o resto. Por enquanto cada pino fica no bairro da loja, segundo as fontes; o ponto exato entra conforme a gente confere em vídeo. Lojas sem bairro conhecido aparecem só na lista.',
+      en: 'Drag to move, use the mouse wheel or pinch to zoom and tap a pin to see what the store sells. The type buttons hide the rest. For now each pin sits in the store’s area, per our sources; exact spots come in as we check them on video. Stores with no known area only show in the list.',
+      es: 'Arrastra para moverte, usa la rueda del ratón o los dedos para acercar y toca un pin para ver qué vende la tienda. Los botones de tipo ocultan el resto. Por ahora cada pin está en el barrio de la tienda, según las fuentes; el punto exacto entra a medida que lo revisamos en video. Las tiendas sin barrio conocido solo aparecen en la lista.',
+    })}</p>
+    <p>{tr(lang, { pt: 'Quer a lista completa com fontes? Veja a aba', en: 'Want the full list with sources? See the', es: '¿Quieres la lista completa con fuentes? Mira la pestaña' })} <a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores tab', es: 'Tiendas' })}</a>.</p>
+  </section>
+</Base>
+
+<script>
+  import 'leaflet/dist/leaflet.css';
+  import L from 'leaflet';
+  import { ligaFiltros } from '../lib/filtro';
+
+  type Ponto = { id: string; loja: string; nome: string; tipo: string; bairro: string; x: number; y: number; aprox: boolean; vende: string; link: string; status: string };
+  const el = document.getElementById('mapa-leonida');
+  if (el) {
+    const pontos: Ponto[] = JSON.parse(el.dataset.pontos || '[]');
+    const icones: Record<string, string> = JSON.parse(el.dataset.icones || '{}');
+    const cores: Record<string, string> = JSON.parse(el.dataset.cores || '{}');
+    const tx = JSON.parse(el.dataset.textos || '{}');
+    // ladrilhos: quadrado de 4096 px (zoom 4), miolo do pôster deslocado (ver agente/mapa_tiles.py)
+    const DESLOC = { x: 743, y: 225 };
+    const ZNAT = 4;
+    const mapa = L.map(el, { crs: L.CRS.Simple, minZoom: 1, maxZoom: 6, zoomSnap: 0.5, attributionControl: false });
+    const p2l = (x: number, y: number) => mapa.unproject([x + DESLOC.x, y + DESLOC.y], ZNAT);
+    const limites = L.latLngBounds(p2l(0, 0), p2l(2609, 3645));
+    L.tileLayer(`${el.dataset.base}/{z}/{x}/{y}.webp`, { minZoom: 1, maxZoom: 6, maxNativeZoom: ZNAT, tileSize: 256, noWrap: true, bounds: L.latLngBounds(mapa.unproject([0, 0], ZNAT), mapa.unproject([4096, 4096], ZNAT)) }).addTo(mapa);
+    mapa.fitBounds(limites);
+    mapa.setMaxBounds(limites.pad(0.25));
+
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const porLoja = new Map<string, L.Marker[]>();
+    const camada = L.layerGroup().addTo(mapa);
+    const todos: { p: Ponto; m: L.Marker }[] = [];
+    pontos.forEach((p) => {
+      const icone = L.divIcon({
+        className: 'pino',
+        html: `<span style="--cor:${cores[p.tipo]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icones[p.tipo]}</svg></span>`,
+        iconSize: [30, 30],
+        iconAnchor: [15, 15],
+        popupAnchor: [0, -14],
+      });
+      const m = L.marker(p2l(p.x, p.y), { icon: icone, title: p.nome, keyboard: true });
+      m.bindPopup(
+        `<p class="pino__tipo">${esc(tx.tipos[p.tipo] ?? '')}${p.bairro ? ' · ' + esc(p.bairro) : ''}</p><h3>${esc(p.nome)}</h3><p>${esc(p.vende)}</p>${p.status !== 'confirmado' ? `<p class="pino__verif">${esc(tx.emVerif)}</p>` : ''}${p.aprox ? `<p class="pino__aprox">${esc(tx.aprox)}</p>` : ''}<a href="${p.link}">${esc(tx.verLoja)} →</a>`,
+        { className: 'balao-loja', maxWidth: 260 },
+      );
+      m.addTo(camada);
+      todos.push({ p, m });
+      porLoja.set(p.loja, [...(porLoja.get(p.loja) ?? []), m]);
+    });
+
+    // a lista manda no mapa: o que some da lista some do mapa
+    const lista = document.getElementById('lista-mapa')!;
+    const sincroniza = () => {
+      const visiveis = new Set([...lista.querySelectorAll<HTMLElement>('[data-item]:not([hidden]) [data-ir]')].map((b) => b.dataset.ir));
+      todos.forEach(({ p, m }) => (visiveis.has(p.loja) ? camada.addLayer(m) : camada.removeLayer(m)));
+    };
+    new MutationObserver(sincroniza).observe(lista, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
+
+    const vai = (loja: string) => {
+      const ms = porLoja.get(loja);
+      if (!ms?.length) return;
+      if (ms.length === 1) { mapa.setView(ms[0].getLatLng(), Math.max(mapa.getZoom(), 4)); ms[0].openPopup(); }
+      else mapa.fitBounds(L.latLngBounds(ms.map((m) => m.getLatLng())).pad(0.3));
+      if (window.matchMedia('(max-width: 900px)').matches) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    lista.querySelectorAll<HTMLButtonElement>('[data-ir]').forEach((b) => b.addEventListener('click', () => vai(b.dataset.ir!)));
+    ligaFiltros();
+    const alvo = location.hash.slice(1);
+    if (alvo && porLoja.has(alvo)) vai(alvo);
+  }
+</script>

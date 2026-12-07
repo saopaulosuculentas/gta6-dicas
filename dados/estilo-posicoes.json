@@ -1,0 +1,826 @@
+{
+ "a-better-you": [
+  {
+   "x": 1747,
+   "y": 1424,
+   "bairro": "Belville",
+   "aprox": true
+  }
+ ],
+ "au-courant": [
+  {
+   "x": 1767,
+   "y": 2358,
+   "bairro": "Peacock Bay",
+   "aprox": true
+  }
+ ],
+ "aline-s-thrift-store": [
+  {
+   "x": 1810,
+   "y": 1685,
+   "bairro": "La Perle",
+   "aprox": true
+  }
+ ],
+ "alpha-sports": [
+  {
+   "x": 1870,
+   "y": 1955,
+   "bairro": "Downtown",
+   "aprox": true
+  },
+  {
+   "x": 2320,
+   "y": 1908,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 1976,
+   "y": 1140,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "bargain-world": [
+  {
+   "x": 760,
+   "y": 1268,
+   "bairro": "Port Gellhorn",
+   "aprox": true
+  }
+ ],
+ "barnacle-beauties": [
+  {
+   "x": 1497,
+   "y": 3100,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "beach-please": [
+  {
+   "x": 2290,
+   "y": 1780,
+   "bairro": "Vice Beach",
+   "aprox": true
+  }
+ ],
+ "bellissima-hair-salon": [
+  {
+   "x": 1545,
+   "y": 1822,
+   "bairro": "Balsero",
+   "aprox": true
+  }
+ ],
+ "big-shots": [
+  {
+   "x": 1475,
+   "y": 2537,
+   "bairro": "Hamlet",
+   "aprox": true
+  }
+ ],
+ "billie-s-key-lento-gift-shop": [
+  {
+   "x": 1478,
+   "y": 3118,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "black-spot-tattoo": [
+  {
+   "x": 2301,
+   "y": 1926,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  }
+ ],
+ "blood-sugar-tattoo": [
+  {
+   "x": 1458,
+   "y": 1273,
+   "bairro": "Ambrosia",
+   "aprox": true
+  }
+ ],
+ "callus": [
+  {
+   "x": 703,
+   "y": 1922,
+   "bairro": "Capri",
+   "aprox": true
+  },
+  {
+   "x": 1945,
+   "y": 1565,
+   "bairro": "Decor District",
+   "aprox": true
+  },
+  {
+   "x": 2323,
+   "y": 1871,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 1957,
+   "y": 1158,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "captain-starlings-barber-shop": [
+  {
+   "x": 1439,
+   "y": 1291,
+   "bairro": "Ambrosia",
+   "aprox": true
+  }
+ ],
+ "chuck-s-tackle-shot": [
+  {
+   "x": 1500,
+   "y": 3063,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "clip-fade": [
+  {
+   "x": 1932,
+   "y": 1630,
+   "bairro": "Stockyard",
+   "aprox": true
+  }
+ ],
+ "coastal-souvenirs": [
+  {
+   "x": 2347,
+   "y": 1944,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  }
+ ],
+ "coquina-box": [
+  {
+   "x": 1851,
+   "y": 1973,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "crosstown-cutz": [
+  {
+   "x": 1860,
+   "y": 1810,
+   "bairro": "Crosstown",
+   "aprox": true
+  }
+ ],
+ "de-luge-swimwear": [
+  {
+   "x": 2269,
+   "y": 1899,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  }
+ ],
+ "dock-ring-souvenirs": [
+  {
+   "x": 1873,
+   "y": 1918,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "dollar-domain": [
+  {
+   "x": 1526,
+   "y": 1840,
+   "bairro": "Balsero",
+   "aprox": true
+  }
+ ],
+ "dominion-ink": [
+  {
+   "x": 1897,
+   "y": 1991,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "dr-froogal": [
+  {
+   "x": 1913,
+   "y": 1648,
+   "bairro": "Stockyard",
+   "aprox": true
+  }
+ ],
+ "drip-drops": [
+  {
+   "x": 1791,
+   "y": 1703,
+   "bairro": "La Perle",
+   "aprox": true
+  }
+ ],
+ "electric-fang-tattoo": [
+  {
+   "x": 1935,
+   "y": 1593,
+   "bairro": "Stockyard",
+   "aprox": true
+  }
+ ],
+ "endzone": [
+  {
+   "x": 1819,
+   "y": 1946,
+   "bairro": "Downtown",
+   "aprox": true
+  },
+  {
+   "x": 2369,
+   "y": 1877,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 2328,
+   "y": 1610,
+   "bairro": "Washington Beach",
+   "aprox": true
+  }
+ ],
+ "eris": [
+  {
+   "x": 1925,
+   "y": 1882,
+   "bairro": "Sahara Arena",
+   "aprox": true
+  }
+ ],
+ "fabiola-s-unisex-salon": [
+  {
+   "x": 1732,
+   "y": 1813,
+   "bairro": "Rockridge",
+   "aprox": true
+  }
+ ],
+ "ferruccio-tucci": [
+  {
+   "x": 684,
+   "y": 1940,
+   "bairro": "Capri",
+   "aprox": true
+  },
+  {
+   "x": 2303,
+   "y": 1970,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 1926,
+   "y": 1583,
+   "bairro": "Decor District",
+   "aprox": true
+  },
+  {
+   "x": 1979,
+   "y": 1103,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "flip-flop-house": [
+  {
+   "x": 1524,
+   "y": 3136,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "freedom-tattoo": [
+  {
+   "x": 741,
+   "y": 1286,
+   "bairro": "Port Gellhorn",
+   "aprox": true
+  }
+ ],
+ "gabriel-wexler": [
+  {
+   "x": 2288,
+   "y": 1847,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  }
+ ],
+ "gellhorn-outfitters": [
+  {
+   "x": 763,
+   "y": 1231,
+   "bairro": "Port Gellhorn",
+   "aprox": true
+  }
+ ],
+ "gifts-a-gogo": [
+  {
+   "x": 2271,
+   "y": 1798,
+   "bairro": "Vice Beach",
+   "aprox": true
+  }
+ ],
+ "hair-by-clair": [
+  {
+   "x": 706,
+   "y": 1885,
+   "bairro": "Capri",
+   "aprox": true
+  }
+ ],
+ "hamlet-thrift": [
+  {
+   "x": 1456,
+   "y": 2555,
+   "bairro": "Hamlet",
+   "aprox": true
+  }
+ ],
+ "hyper-ink": [
+  {
+   "x": 1755,
+   "y": 1950,
+   "bairro": "Little Cuba",
+   "aprox": true
+  }
+ ],
+ "iron-oak": [
+  {
+   "x": 1959,
+   "y": 1666,
+   "bairro": "Stockyard",
+   "aprox": true
+  }
+ ],
+ "island-gifts": [
+  {
+   "x": 1919,
+   "y": 1924,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "jackson-firearms": [
+  {
+   "x": 1548,
+   "y": 1785,
+   "bairro": "Balsero",
+   "aprox": true
+  }
+ ],
+ "key-lento-kahuna": [
+  {
+   "x": 1446,
+   "y": 3091,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "knick-knack-paddle-shack": [
+  {
+   "x": 1853,
+   "y": 2017,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "kurt-s-barber-shop": [
+  {
+   "x": 1478,
+   "y": 2500,
+   "bairro": "Hamlet",
+   "aprox": true
+  }
+ ],
+ "larry-s-lagoon": [
+  {
+   "x": 2293,
+   "y": 1743,
+   "bairro": "Vice Beach",
+   "aprox": true
+  }
+ ],
+ "layin-ink": [
+  {
+   "x": 1502,
+   "y": 2573,
+   "bairro": "Hamlet",
+   "aprox": true
+  }
+ ],
+ "leroy-s": [
+  {
+   "x": 1546,
+   "y": 3069,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "little-cuba-souvenir-store": [
+  {
+   "x": 1736,
+   "y": 1968,
+   "bairro": "Little Cuba",
+   "aprox": true
+  }
+ ],
+ "lori-scott-hair-beauty": [
+  {
+   "x": 1113,
+   "y": 2603,
+   "bairro": "Watson Bay",
+   "aprox": true
+  }
+ ],
+ "lost-mines-souvenirs": [
+  {
+   "x": 730,
+   "y": 1958,
+   "bairro": "Capri",
+   "aprox": true
+  }
+ ],
+ "mid": [
+  {
+   "x": 2389,
+   "y": 1933,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 2003,
+   "y": 1176,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "nifty-threads-island-wear": [
+  {
+   "x": 1480,
+   "y": 3162,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "nola": [
+  {
+   "x": 652,
+   "y": 1913,
+   "bairro": "Capri",
+   "aprox": true
+  },
+  {
+   "x": 1748,
+   "y": 2376,
+   "bairro": "Peacock Bay",
+   "aprox": true
+  },
+  {
+   "x": 2248,
+   "y": 1938,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 1948,
+   "y": 1528,
+   "bairro": "Decor District",
+   "aprox": true
+  }
+ ],
+ "onyx-salon": [
+  {
+   "x": 1972,
+   "y": 1601,
+   "bairro": "Decor District",
+   "aprox": true
+  }
+ ],
+ "oomph": [
+  {
+   "x": 2309,
+   "y": 1628,
+   "bairro": "Washington Beach",
+   "aprox": true
+  }
+ ],
+ "pearl-house-hair-salon": [
+  {
+   "x": 787,
+   "y": 1304,
+   "bairro": "Port Gellhorn",
+   "aprox": true
+  }
+ ],
+ "phil-s-ammu-nation": [
+  {
+   "x": 1653,
+   "y": 2397,
+   "bairro": "Southside",
+   "aprox": true
+  }
+ ],
+ "podium-sports": [
+  {
+   "x": 1634,
+   "y": 2415,
+   "bairro": "Southside",
+   "aprox": true
+  },
+  {
+   "x": 1790,
+   "y": 2188,
+   "bairro": "Tequesta",
+   "aprox": true
+  },
+  {
+   "x": 1838,
+   "y": 1894,
+   "bairro": "Downtown",
+   "aprox": true
+  },
+  {
+   "x": 2355,
+   "y": 1834,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 1925,
+   "y": 1131,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "quickscope": [
+  {
+   "x": 1939,
+   "y": 1980,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "richardson-hunting-supplies": [
+  {
+   "x": 1005,
+   "y": 2292,
+   "bairro": "Big Pine",
+   "aprox": true
+  }
+ ],
+ "salon-belle": [
+  {
+   "x": 1713,
+   "y": 1831,
+   "bairro": "Rockridge",
+   "aprox": true
+  }
+ ],
+ "salon-perez": [
+  {
+   "x": 1758,
+   "y": 1913,
+   "bairro": "Little Cuba",
+   "aprox": true
+  }
+ ],
+ "sara-s-unisex-salon": [
+  {
+   "x": 1424,
+   "y": 2528,
+   "bairro": "Hamlet",
+   "aprox": true
+  }
+ ],
+ "sea-swell-gifts": [
+  {
+   "x": 1798,
+   "y": 1985,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "slinger": [
+  {
+   "x": 1656,
+   "y": 2360,
+   "bairro": "Southside",
+   "aprox": true
+  },
+  {
+   "x": 1770,
+   "y": 2321,
+   "bairro": "Peacock Bay",
+   "aprox": true
+  },
+  {
+   "x": 1771,
+   "y": 2206,
+   "bairro": "Tequesta",
+   "aprox": true
+  },
+  {
+   "x": 1905,
+   "y": 1881,
+   "bairro": "Downtown",
+   "aprox": true
+  },
+  {
+   "x": 1894,
+   "y": 1556,
+   "bairro": "Decor District",
+   "aprox": true
+  },
+  {
+   "x": 2346,
+   "y": 1990,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  }
+ ],
+ "souvenir-shop": [
+  {
+   "x": 1572,
+   "y": 1858,
+   "bairro": "Balsero",
+   "aprox": true
+  }
+ ],
+ "starboard-souvenirs": [
+  {
+   "x": 1896,
+   "y": 2037,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "stock-305": [
+  {
+   "x": 1881,
+   "y": 1621,
+   "bairro": "Stockyard",
+   "aprox": true
+  }
+ ],
+ "suburban": [
+  {
+   "x": 1792,
+   "y": 1910,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "sunshine-sally-s": [
+  {
+   "x": 1962,
+   "y": 1935,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "telegraphe": [
+  {
+   "x": 1814,
+   "y": 2035,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "the-inked-mermaid": [
+  {
+   "x": 1465,
+   "y": 3039,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "the-wonder-whale": [
+  {
+   "x": 1566,
+   "y": 3125,
+   "bairro": "Key Lento",
+   "aprox": true
+  }
+ ],
+ "this-that": [
+  {
+   "x": 1994,
+   "y": 1534,
+   "bairro": "Decor District",
+   "aprox": true
+  },
+  {
+   "x": 2242,
+   "y": 1863,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 2025,
+   "y": 1109,
+   "bairro": "Waning Sands",
+   "aprox": true
+  }
+ ],
+ "twa-ponya-tattoo": [
+  {
+   "x": 1813,
+   "y": 1648,
+   "bairro": "La Perle",
+   "aprox": true
+  }
+ ],
+ "urban-legendz": [
+  {
+   "x": 1841,
+   "y": 1828,
+   "bairro": "Crosstown",
+   "aprox": true
+  }
+ ],
+ "vice-city-firearms": [
+  {
+   "x": 1645,
+   "y": 1978,
+   "bairro": "Salton",
+   "aprox": true
+  }
+ ],
+ "vice-style": [
+  {
+   "x": 1857,
+   "y": 1855,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "whs": [
+  {
+   "x": 1782,
+   "y": 1986,
+   "bairro": "Little Cuba",
+   "aprox": true
+  },
+  {
+   "x": 1950,
+   "y": 2022,
+   "bairro": "Downtown",
+   "aprox": true
+  },
+  {
+   "x": 2412,
+   "y": 1888,
+   "bairro": "Ocean Beach",
+   "aprox": true
+  },
+  {
+   "x": 709,
+   "y": 1259,
+   "bairro": "Port Gellhorn",
+   "aprox": true
+  }
+ ],
+ "washed-ashore-souvenirs": [
+  {
+   "x": 1763,
+   "y": 1959,
+   "bairro": "Downtown",
+   "aprox": true
+  }
+ ],
+ "waves": [
+  {
+   "x": 2317,
+   "y": 1816,
+   "bairro": "Vice Beach",
+   "aprox": true
+  }
+ ],
+ "woodhatch": [
+  {
+   "x": 752,
+   "y": 1891,
+   "bairro": "Capri",
+   "aprox": true
+  }
+ ]
+}

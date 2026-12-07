@@ -1,0 +1,115 @@
+---
+// Minha conta: usuário e nome do mural, senha nova (link do e-mail), sair e excluir a conta (LGPD).
+import Pagina from '../layouts/Pagina.astro';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_CONTA } from '../lib/rotas-conta';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const alt = { pt: u(ROTAS_CONTA.conta.pt), en: u(ROTAS_CONTA.conta.en), es: u(ROTAS_CONTA.conta.es) };
+---
+
+<Pagina titulo={L({ pt: 'Minha conta', en: 'My account', es: 'Mi cuenta' })} descricao={L({ pt: 'Seu perfil no mural do Macetes GTA 6.', en: 'Your profile on the Macetes GTA 6 feed.', es: 'Tu perfil en el muro de Macetes GTA 6.' })} alternativa={alt} noindex>
+  <div class="conta-caixa" data-conta>
+    <p class="aviso" data-desligado>{L({ pt: 'As contas ainda não estão abertas. Volte em breve!', en: 'Accounts are not open yet. Check back soon!', es: 'Las cuentas aún no están abiertas. ¡Vuelve pronto!' })}</p>
+    <p data-fora hidden>{L({ pt: 'Você não entrou na sua conta.', en: 'You are not signed in.', es: 'No has iniciado sesión.' })} <a data-link-entrar href="#">{L({ pt: 'Entrar ou criar conta', en: 'Sign in or create an account', es: 'Entrar o crear cuenta' })}</a></p>
+
+    <form class="conta-form" data-nova-senha hidden>
+      <h2>{L({ pt: 'Crie sua senha nova', en: 'Set your new password', es: 'Crea tu contraseña nueva' })}</h2>
+      <label>{L({ pt: 'Senha nova', en: 'New password', es: 'Contraseña nueva' })} <input type="password" name="senha" minlength="8" required autocomplete="new-password" /></label>
+      <button type="submit" class="botao-conta">{L({ pt: 'Salvar senha', en: 'Save password', es: 'Guardar contraseña' })}</button>
+    </form>
+
+    <div data-dentro hidden>
+      <p class="conta-email">{L({ pt: 'Conta:', en: 'Account:', es: 'Cuenta:' })} <b data-email></b></p>
+      <form class="conta-form" data-perfil>
+        <label>{L({ pt: 'Usuário (aparece como @usuario)', en: 'Username (shown as @username)', es: 'Usuario (aparece como @usuario)' })}
+          <input name="usuario" required minlength="3" maxlength="20" pattern="[a-z0-9_]{3,20}" autocomplete="username" spellcheck="false" />
+        </label>
+        <label>{L({ pt: 'Nome', en: 'Name', es: 'Nombre' })} <input name="nome" required maxlength="40" /></label>
+        <button type="submit" class="botao-conta">{L({ pt: 'Salvar', en: 'Save', es: 'Guardar' })}</button>
+      </form>
+      <p class="conta-acoes">
+        <a data-meu-perfil href="#">{L({ pt: 'Ver meu perfil', en: 'View my profile', es: 'Ver mi perfil' })}</a>
+        <a data-link-mural href="#">{L({ pt: 'Ir para o mural', en: 'Go to the feed', es: 'Ir al muro' })}</a>
+        <button type="button" class="conta-link" data-sair>{L({ pt: 'Sair', en: 'Sign out', es: 'Salir' })}</button>
+      </p>
+      <details class="conta-perigo">
+        <summary>{L({ pt: 'Excluir minha conta', en: 'Delete my account', es: 'Eliminar mi cuenta' })}</summary>
+        <p>{L({ pt: 'Apaga a conta, o perfil, as curtidas, as subidas e os reposts. Não dá para desfazer.', en: 'Deletes your account, profile, likes, boosts and reposts. This cannot be undone.', es: 'Borra la cuenta, el perfil, los me gusta, las subidas y los reposts. No se puede deshacer.' })}</p>
+        <button type="button" class="botao-perigo" data-excluir>{L({ pt: 'Sim, excluir para sempre', en: 'Yes, delete forever', es: 'Sí, eliminar para siempre' })}</button>
+      </details>
+    </div>
+    <p class="conta-msg" data-msg role="status" hidden></p>
+  </div>
+</Pagina>
+
+<script>
+  import { configuracao, cliente, sessao, rpc, rota, linkEntrar, langPagina, erroLegivel } from '../lib/conta';
+
+  const raiz = document.querySelector<HTMLElement>('[data-conta]');
+  if (raiz && configuracao()) {
+    const lang = langPagina();
+    const T = (o: Record<'pt' | 'en' | 'es', string>) => o[lang];
+    const $ = <E extends HTMLElement = HTMLElement>(s: string) => raiz.querySelector<E>(s)!;
+    $('[data-desligado]').hidden = true;
+    const msg = $('[data-msg]');
+    const diz = (t: string, erro = false) => { msg.textContent = t; msg.hidden = false; msg.classList.toggle('conta-msg--erro', erro); };
+    $<HTMLAnchorElement>('[data-link-entrar]').href = linkEntrar();
+    $<HTMLAnchorElement>('[data-link-mural]').href = rota('mural');
+
+    (async () => {
+      const s = await sessao().catch(() => null);
+      if (!s) { $('[data-fora]').hidden = false; return; }
+      if (new URLSearchParams(location.search).has('nova-senha')) $('[data-nova-senha]').hidden = false;
+      $('[data-dentro]').hidden = false;
+      $('[data-email]').textContent = s.user.email ?? '';
+      const form = $<HTMLFormElement>('[data-perfil]');
+      const campo = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+      const pintaPerfil = (usuario: string) => { $<HTMLAnchorElement>('[data-meu-perfil]').href = `${rota('perfil')}?u=${encodeURIComponent(usuario)}`; };
+      try {
+        const [p] = await rpc<{ usuario: string; nome: string }[]>('mural_meu_perfil');
+        if (p) { campo('usuario').value = p.usuario; campo('nome').value = p.nome; pintaPerfil(p.usuario); }
+      } catch (e) { diz(erroLegivel(String((e as Error).message), lang), true); }
+
+      campo('usuario').addEventListener('input', () => { campo('usuario').value = campo('usuario').value.toLowerCase().replace(/[^a-z0-9_]/g, ''); });
+      form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        try {
+          await rpc('mural_salvar_perfil', { p_usuario: campo('usuario').value, p_nome: campo('nome').value.trim() });
+          pintaPerfil(campo('usuario').value);
+          diz(T({ pt: 'Salvo!', en: 'Saved!', es: '¡Guardado!' }));
+        } catch (e) { diz(erroLegivel(String((e as Error).message), lang), true); }
+      });
+
+      $<HTMLFormElement>('[data-nova-senha]').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const senha = ($<HTMLFormElement>('[data-nova-senha]').elements.namedItem('senha') as HTMLInputElement).value;
+        if (senha.length < 8) return diz(T({ pt: 'A senha precisa ter 8 ou mais caracteres.', en: 'Password needs 8+ characters.', es: 'La contraseña necesita 8 o más caracteres.' }), true);
+        const { error } = await (await cliente()).auth.updateUser({ password: senha });
+        if (error) return diz(erroLegivel(error.message, lang), true);
+        $('[data-nova-senha]').hidden = true;
+        history.replaceState(null, '', location.pathname);
+        diz(T({ pt: 'Senha nova salva.', en: 'New password saved.', es: 'Contraseña nueva guardada.' }));
+      });
+
+      $('[data-sair]').addEventListener('click', async () => {
+        await (await cliente()).auth.signOut();
+        location.href = `${document.body.dataset.base || ''}/`;
+      });
+
+      $('[data-excluir]').addEventListener('click', async () => {
+        const b = $<HTMLButtonElement>('[data-excluir]');
+        b.disabled = true;
+        try {
+          await rpc('mural_excluir_conta');
+          await (await cliente()).auth.signOut({ scope: 'local' }).catch(() => {});
+          try { localStorage.removeItem('macetes-conta'); } catch {}
+          $('[data-dentro]').hidden = true;
+          diz(T({ pt: 'Sua conta foi excluída. Valeu por ter participado!', en: 'Your account was deleted. Thanks for being here!', es: 'Tu cuenta fue eliminada. ¡Gracias por participar!' }));
+        } catch (e) { b.disabled = false; diz(erroLegivel(String((e as Error).message), lang), true); }
+      });
+    })();
+  }
+</script>

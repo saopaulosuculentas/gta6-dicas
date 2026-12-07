@@ -1,0 +1,234 @@
+---
+// Aba Itens: catálogo de peças de roupa, cabelo, maquiagem e tatuagem do GTA 6, com a loja que vende.
+// Embaixo: como funciona a roupa no jogo e looks prontos.
+import BarraSocial from '../components/BarraSocial.astro';
+import Base from '../layouts/Base.astro';
+import AbasEstilo from '../components/AbasEstilo.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug, linkNoMinuto } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ESTILO, TIPOS_PECA, NOME_TIPO_PECA, NOME_PERSONAGEM, COR_TIPO, svgIcone, contaPor, lojaPorId, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const pecas = [...ESTILO.pecas].sort((a, b) => a.nome.localeCompare(b.nome));
+const contagem = contaPor(pecas);
+const tipos = TIPOS_PECA.filter((x) => contagem[x]);
+const looks = ESTILO.looks;
+const sistema = ESTILO.sistema;
+const exclusivos = ESTILO.exclusivos ?? [];
+const brl = new Intl.NumberFormat(tr(lang, { pt: 'pt-BR', en: 'en-US', es: 'es' }), { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+const titulo = tr(lang, { pt: 'Roupas do GTA 6', en: 'GTA 6 Clothes', es: 'Ropa de GTA 6' });
+const tituloSeo = tr(lang, {
+  pt: 'Roupas do GTA 6: peças, onde comprar e looks',
+  en: 'GTA 6 Clothes List: Items, Where to Buy & Outfits',
+  es: 'Ropa de GTA 6: prendas, dónde comprar y looks',
+});
+const descricao = tr(lang, {
+  pt: 'Catálogo de roupas do GTA 6 para Jason e Lucia: cada peça com a loja que vende e a fonte, como funciona o guarda-roupa e looks prontos para montar.',
+  en: 'GTA 6 clothes catalog for Jason and Lucia: every item with the store that sells it and the source, how the wardrobe works and outfits ready to recreate.',
+  es: 'Catálogo de ropa de GTA 6 para Jason y Lucia: cada prenda con la tienda que la vende y la fuente, cómo funciona el armario y looks listos para armar.',
+});
+const perguntas = [
+  {
+    p: tr(lang, { pt: 'Como trocar de roupa no GTA 6?', en: 'How do you change clothes in GTA 6?', es: '¿Cómo cambiar de ropa en GTA 6?' }),
+    r: tr(lang, {
+      pt: 'Compre a peça numa loja da aba Estilo do Índice do mapa. O que você compra fica guardado no guarda-roupa das casas do personagem, onde dá para trocar o visual depois.',
+      en: 'Buy the item at a store from the Style tab of the map Index. What you buy is kept in the wardrobe at your character’s safehouses, where you can change outfits later.',
+      es: 'Compra la prenda en una tienda de la pestaña Estilo del Índice del mapa. Lo que compras queda en el armario de las casas del personaje, donde puedes cambiar de look después.',
+    }),
+  },
+  {
+    p: tr(lang, { pt: 'Jason e Lucia usam as mesmas roupas?', en: 'Do Jason and Lucia share clothes?', es: '¿Jason y Lucia usan la misma ropa?' }),
+    r: tr(lang, {
+      pt: 'Não. Cada um tem o próprio guarda-roupa e as lojas mostram peças diferentes para cada personagem. Use o filtro Jason / Lucia do catálogo.',
+      en: 'No. Each one has their own wardrobe and stores show different items for each character. Use the Jason / Lucia filter in the catalog.',
+      es: 'No. Cada uno tiene su propio armario y las tiendas muestran prendas distintas para cada personaje. Usa el filtro Jason / Lucia del catálogo.',
+    }),
+  },
+];
+const aqui = new URL(linkAba('itens', lang), Astro.site).href;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: titulo, item: aqui },
+    ],
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+const dicasLigadas = lang === 'es'
+  ? []
+  : lang === 'en'
+    ? [{ slug: 'gta-6-arthur-morgan-hat', t: 'Arthur Morgan’s hat' }, { slug: 'gta-6-mario-easter-egg-hats', t: 'Mario hats easter egg' }, { slug: 'gta-6-hair-growth-weight-system', t: 'Hair growth and weight' }]
+    : [{ slug: 'chapeu-arthur-morgan-gta-6', t: 'Chapéu do Arthur Morgan' }, { slug: 'scarface-tony-montana-gta-6', t: 'Visual do Scarface' }, { slug: 'easter-egg-mario-chapeus-gta-6', t: 'Chapéus do Mario' }, { slug: 'cabelo-cresce-peso-corpo-gta-6', t: 'Cabelo que cresce e peso' }];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alternativasAba('itens')}>
+  <header class="cabeca-pagina miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <p>
+      {tr(lang, {
+        pt: 'Peças de roupa, cabelo, maquiagem e tatuagem de Jason e Lucia, cada uma com a loja que vende e de onde veio a informação. O catálogo cresce a cada rodada de checagem.',
+        en: 'Clothes, hair, makeup and tattoos for Jason and Lucia, each with the store that sells it and where the info came from. The catalog grows with every check.',
+        es: 'Ropa, pelo, maquillaje y tatuajes de Jason y Lucia, cada uno con la tienda que lo vende y de dónde salió el dato. El catálogo crece con cada revisión.',
+      })}
+    </p>
+    <AbasEstilo lang={lang} ativa="itens" />
+  </header>
+
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+
+  <main class="miolo estilo">
+    {
+      pecas.length > 0 ? (
+        <>
+          <div class="filtros" data-filtro="lista-pecas" hidden>
+            <label class="filtros__busca">
+              <span class="so-leitor">{t.buscar}</span>
+              <input type="search" data-f-busca placeholder={tr(lang, { pt: 'Buscar peça ou loja', en: 'Search item or store', es: 'Buscar prenda o tienda' })} />
+            </label>
+            <div class="filtros__chips" role="group">
+              <button type="button" data-f="personagem" data-v="" aria-pressed="true">{tr(lang, { pt: 'Todos', en: 'All', es: 'Todos' })}</button>
+              <button type="button" data-f="personagem" data-v="lucia" aria-pressed="false">Lucia</button>
+              <button type="button" data-f="personagem" data-v="jason" aria-pressed="false">Jason</button>
+            </div>
+            <div class="filtros__chips" role="group">
+              <button type="button" data-f="tipo" data-v="" aria-pressed="true">{tr(lang, { pt: 'Tudo', en: 'All', es: 'Todo' })} <b>{pecas.length}</b></button>
+              {tipos.map((x) => <button type="button" data-f="tipo" data-v={x} aria-pressed="false">{NOME_TIPO_PECA[x][lang]} <b>{contagem[x]}</b></button>)}
+            </div>
+            <label class="filtros__ordem">
+              {tr(lang, { pt: 'Ordem', en: 'Sort', es: 'Orden' })}
+              <select data-f-ordem>
+                <option value="nome">A–Z</option>
+                <option value="loja">{tr(lang, { pt: 'Por loja', en: 'By store', es: 'Por tienda' })}</option>
+              </select>
+            </label>
+            <p class="filtros__conta"><span data-f-conta="lista-pecas">{pecas.length}</span> {tr(lang, { pt: 'peças', en: 'items', es: 'prendas' })}</p>
+          </div>
+          <ul class="pecas" id="lista-pecas">
+            {pecas.map((p) => {
+              const lojas = p.lojas.map(lojaPorId).filter(Boolean);
+              return (
+                <li class="peca" data-item data-tipo={p.tipo} data-personagem={p.personagem === 'ambos' ? 'jason lucia' : p.personagem} data-lojas={p.lojas.join(' ')} data-nome={p.nome.toLowerCase()} data-loja={(lojas[0]?.nome ?? 'zzz').toLowerCase()} data-busca={[p.nome, ...lojas.map((l) => l!.nome)].join(' ').toLowerCase()}>
+                  <div class="peca__topo">
+                    <span class="peca__tipo">{NOME_TIPO_PECA[p.tipo][lang]} · {NOME_PERSONAGEM[p.personagem][lang]}</span>
+                    <button type="button" class="peca__salvar" data-salvar={p.id} aria-pressed="false" aria-label={tr(lang, { pt: 'Salvar peça', en: 'Save item', es: 'Guardar prenda' })}>☆</button>
+                  </div>
+                  <h2 class="peca__nome">{p.nome}</h2>
+                  <p class="peca__lojas">
+                    {lojas.length ? lojas.map((l, i) => <>{i > 0 && ', '}<a href={ancoraLoja(l!.id, lang)} style={`--cor:${COR_TIPO[l!.tipo]}`}>{l!.nome}</a></>) : tr(lang, { pt: 'Loja em verificação', en: 'Store being checked', es: 'Tienda en verificación' })}
+                    {p.preco != null && <span class="peca__preco">{brl.format(p.preco)}</span>}
+                  </p>
+                  <p class="peca__rodape">
+                    <Selo status={p.status} />
+                    <a href={linkNoMinuto(p.fontes[0].url, p.fontes[0].minuto)} target="_blank" rel="noopener nofollow">{p.fontes[0].canal}</a>
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+          <p class="aviso" data-f-vazio="lista-pecas" hidden>{tr(lang, { pt: 'Nenhuma peça com esse filtro ainda.', en: 'No item matches that filter yet.', es: 'Ninguna prenda coincide con ese filtro todavía.' })}</p>
+        </>
+      ) : (
+        <div class="aviso">
+          <h2>{tr(lang, { pt: 'Catálogo em montagem', en: 'Catalog in progress', es: 'Catálogo en preparación' })}</h2>
+          <p>{tr(lang, { pt: 'As peças entram aqui conforme aparecem nos menus das lojas em vídeos e guias, sempre com a fonte. Enquanto isso, veja as lojas e o mapa.', en: 'Items come in as they show up in store menus in videos and guides, always with the source. Meanwhile, check the stores and the map.', es: 'Las prendas entran aquí a medida que aparecen en los menús de las tiendas en videos y guías, siempre con la fuente. Mientras tanto, mira las tiendas y el mapa.' })}</p>
+        </div>
+      )
+    }
+
+    <Anuncio formato="artigo" />
+
+    {
+      looks.length > 0 && (
+        <section class="secao" id="looks">
+          <div class="secao__cabeca"><h2>{tr(lang, { pt: 'Looks prontos', en: 'Outfits to recreate', es: 'Looks listos' })}</h2></div>
+          <div class="looks">
+            {looks.map((k) => (
+              <article class="look" id={`look-${k.id}`}>
+                <p class="look__quem">{NOME_PERSONAGEM[k.personagem][lang]}</p>
+                <h3>{k.nome[lang]}</h3>
+                <p>{k.dica[lang]}</p>
+                <ul>
+                  {k.pecas.map((x) => {
+                    const l = lojaPorId(x.loja);
+                    return <li>{x.peca[lang]}{l && <> · <a href={ancoraLoja(l.id, lang)}>{l.nome}</a></>}</li>;
+                  })}
+                </ul>
+                <p class="look__rodape"><Selo status={k.status} canais={new Set(k.fontes.map((f) => f.canal)).size} /> <a href={linkNoMinuto(k.fontes[0].url, k.fontes[0].minuto)} target="_blank" rel="noopener nofollow">{k.fontes[0].canal}</a></p>
+                <BarraSocial post={`l:${k.id}`} lang={lang} compacta />
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      exclusivos.length > 0 && (
+        <section class="secao" id="exclusivos">
+          <div class="secao__cabeca"><h2>{tr(lang, { pt: 'Roupas exclusivas e secretas', en: 'Exclusive and secret clothing', es: 'Ropa exclusiva y secreta' })}</h2></div>
+          <p class="secao__sub">{tr(lang, { pt: 'Peças que não ficam na prateleira: prêmio de segredo, bônus de edição ou item escondido no mapa.', en: 'Items you will not find on a shelf: secret rewards, edition bonuses or items hidden on the map.', es: 'Prendas que no están en la tienda: premios secretos, bonos de edición u objetos escondidos en el mapa.' })}</p>
+          <div class="looks">
+            {exclusivos.map((x) => (
+              <article class="look look--exclusivo" id={`exclusivo-${x.id}`}>
+                <h3>{x.item[lang]}</h3>
+                <p>{x.como[lang]}</p>
+                <p class="look__rodape"><Selo status={x.status} canais={new Set(x.fontes.map((f) => f.canal)).size} /> <a href={linkNoMinuto(x.fontes[0].url, x.fontes[0].minuto)} target="_blank" rel="noopener nofollow">{x.fontes[0].canal}</a></p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="secao texto">
+      <h2>{tr(lang, { pt: 'Como funciona a roupa no GTA 6', en: 'How clothing works in GTA 6', es: 'Cómo funciona la ropa en GTA 6' })}</h2>
+      {
+        sistema.length > 0 ? (
+          <ul>{sistema.map((f) => <li>{f.texto[lang]} <small>({[...new Set(f.fontes.map((x) => x.canal))].join(', ')}{f.status !== 'confirmado' && <> · <em>{tr(lang, { pt: 'em verificação', en: 'unverified', es: 'en verificación' })}</em></>})</small></li>)}</ul>
+        ) : (
+          <p>{tr(lang, {
+            pt: 'As lojas de roupa, os salões e os estúdios de tatuagem aparecem na aba Estilo do Índice do mapa e abrem 24 horas. Cada personagem tem o próprio guarda-roupa.',
+            en: 'Clothing stores, salons and tattoo parlors show up in the Style tab of the map Index and are open 24 hours. Each character has their own wardrobe.',
+            es: 'Las tiendas de ropa, las peluquerías y los estudios de tatuaje aparecen en la pestaña Estilo del Índice del mapa y abren las 24 horas. Cada personaje tiene su propio armario.',
+          })}</p>
+        )
+      }
+      {dicasLigadas.length > 0 && (
+        <>
+          <h2>{tr(lang, { pt: 'Guias de visual', en: 'Style guides', es: 'Guías de estilo' })}</h2>
+          <ul>{dicasLigadas.map((d) => <li><a href={linkSlug(d.slug, lang)}>{d.t}</a></li>)}</ul>
+        </>
+      )}
+      <h2>{tr(lang, { pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+    </section>
+  </main>
+</Base>
+
+<script>
+  import { ligaFiltros } from '../lib/filtro';
+  ligaFiltros();
+  // estrela de salvar: guarda os ids das peças no aparelho
+  const CHAVE = 'roupas-salvas';
+  let salvas: string[] = [];
+  try { salvas = JSON.parse(localStorage.getItem(CHAVE) || '[]'); } catch {}
+  document.querySelectorAll<HTMLButtonElement>('[data-salvar]').forEach((b) => {
+    const id = b.dataset.salvar!;
+    const pinta = () => { const on = salvas.includes(id); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★' : '☆'; };
+    pinta();
+    b.addEventListener('click', () => {
+      salvas = salvas.includes(id) ? salvas.filter((x) => x !== id) : [...salvas, id];
+      try { localStorage.setItem(CHAVE, JSON.stringify(salvas)); } catch {}
+      pinta();
+    });
+  });
+</script>
