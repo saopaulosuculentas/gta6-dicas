@@ -1,1 +1,0 @@
-import{t as e}from"./barra.CiUPiTD6.js";e([...document.querySelectorAll(`[data-barra]:not([data-barra=""])`)]);
