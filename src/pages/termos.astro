@@ -2,10 +2,13 @@
 import Pagina from '../layouts/Pagina.astro';
 import { SITE } from '../../site.config.mjs';
 import { u } from '../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
 ---
 
 <Pagina titulo="Termos de uso" descricao={`Regras de uso do ${SITE.nome}.`} alternativa={{ en: u('/en/terms/'), es: u('/es/terminos/') }}>
-  <p>Última atualização: 19 de novembro de 2026.</p>
+  <p>Última atualização: 7 de dezembro de 2026.</p>
 
   <h2>O que o site oferece</h2>
   <p>
@@ -25,6 +28,19 @@ import { u } from '../lib/util';
     tocam direto do YouTube. As imagens tiradas de vídeos de gameplay levam o crédito do criador e saem do ar se ele pedir. Grand Theft Auto, GTA e nomes relacionados são marcas da Take-Two Interactive e da Rockstar Games, com as quais
     não temos vínculo.
   </p>
+
+  {contas && (
+    <>
+      <h2>Conta e mural</h2>
+      <ul>
+        <li>Uma conta por pessoa, para quem tem 13 anos ou mais.</li>
+        <li>No mural você reage às nossas publicações. O comentário do repost não pode ter ofensa, palavrão, discurso de ódio, conteúdo sexual, spam, link, dado pessoal de outra pessoa, pirataria nem trapaça no modo online.</li>
+        <li>Não use robô ou automação para curtir, subir ou repostar. Existe um limite de ações por minuto.</li>
+        <li>Reposts com 3 denúncias ficam escondidos até a gente revisar. Podemos tirar reposts e suspender contas que quebrem estas regras.</li>
+        <li>Você responde pelo que escreve e pode excluir a conta quando quiser, em Minha conta.</li>
+      </ul>
+    </>
+  )}
 
   <h2>Anúncios e links</h2>
   <p>

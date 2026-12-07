@@ -2,14 +2,18 @@
 import Pagina from '../layouts/Pagina.astro';
 import { SITE } from '../../site.config.mjs';
 import { u } from '../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
+const comGoogle = Boolean(SITE.contas?.google);
 ---
 
 <Pagina titulo="Política de privacidade" descricao={`Quais dados o ${SITE.nome} usa, para quê, e como você controla isso.`} alternativa={{ en: u('/en/privacy-policy/'), es: u('/es/politica-de-privacidad/') }}>
-  <p>Última atualização: 22 de novembro de 2026.</p>
+  <p>Última atualização: 7 de dezembro de 2026.</p>
 
   <h2>O que o site coleta por conta própria</h2>
   <p>
-    Nada que identifique você. O site não tem cadastro, comentário nem formulário de envio de dados. Guardamos no seu aparelho só duas
+    {contas ? 'Sem conta, nada que identifique você.' : 'Nada que identifique você. O site não tem cadastro, comentário nem formulário de envio de dados.'} Guardamos no seu aparelho só duas
     coisas: a sua escolha de console (PS5 ou Xbox) na tabela de códigos e as suas 5 últimas buscas no site. Elas não saem do seu navegador,
     e o que você digita na busca não é enviado para nós. Para apagar as buscas, use o botão "Limpar" na própria busca.
   </p>
@@ -50,10 +54,25 @@ import { u } from '../lib/util';
     recebem o endereço IP do seu aparelho para conseguir entregar o conteúdo.
   </p>
 
+  {contas && (
+    <>
+      <h2>Conta e mural (só se você criar conta)</h2>
+      <ul>
+        {comGoogle && <li><b>Entrar com Google:</b> o Google nos passa seu e-mail, seu nome e um código da conta. Não recebemos sua senha nem acesso a mais nada da sua conta Google.</li>}
+        {comEmail && <li><b>E-mail e senha:</b> a senha fica guardada cifrada pelo nosso provedor de banco de dados (Supabase). Nem nós vemos a senha.</li>}
+        <li><b>O que guardamos:</b> e-mail, o @usuário e o nome que você escolhe, a data de criação, suas curtidas, descurtidas, subidas, reposts (com o comentário) e denúncias, e o horário de cada ação, que serve para o limite contra robôs.</li>
+        <li><b>O que fica público:</b> seu nome, seu @usuário, seus reposts com comentário e suas curtidas aparecem no seu perfil e no mural. O e-mail nunca aparece.</li>
+        <li><b>Onde fica:</b> no Supabase, só para fazer a conta e o mural funcionarem. Não vendemos esses dados nem usamos para anúncio.</li>
+        <li><b>No seu aparelho:</b> a sessão fica guardada no navegador para você não ter que entrar toda vez. "Sair" apaga.</li>
+        <li><b>Excluir:</b> em Minha conta, "Excluir minha conta" apaga a conta, o perfil e tudo o que você fez no mural, na hora.</li>
+        <li><b>Base legal (LGPD):</b> execução do serviço que você pediu ao criar a conta (art. 7º, V).</li>
+      </ul>
+    </>
+  )}
+
   <h2>Seus direitos (LGPD)</h2>
   <p>
-    Você pode pedir informação, correção ou exclusão de qualquer dado pessoal que tenhamos sobre você. Como o site não guarda dados pessoais,
-    na prática isso se aplica às mensagens que você enviar pela página de <a href={u('/contato/')}>contato</a>.
+    Você pode pedir informação, correção ou exclusão de qualquer dado pessoal que tenhamos sobre você. {contas ? 'Quem tem conta muda o nome e exclui tudo sozinho em Minha conta; para o resto, use a página de ' : 'Como o site não guarda dados pessoais, na prática isso se aplica às mensagens que você enviar pela página de '}<a href={u('/contato/')}>contato</a>.
   </p>
 
   <h2>Mudanças nesta política</h2>

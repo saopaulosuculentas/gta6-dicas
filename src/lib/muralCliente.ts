@@ -50,7 +50,7 @@ export function cartao(p: PostMural, repost?: Repost): HTMLElement {
 }
 
 export const ligaCartoes = (raiz: HTMLElement) =>
-  ligaBarras([...raiz.querySelectorAll<HTMLElement>('[data-barra]:not([data-barra=""])')]);
+  ligaBarras([...raiz.querySelectorAll<HTMLElement>('[data-barra]:not([data-barra=""]):not([data-ligada])')], true);
 
 /** Botão Denunciar dos reposts (3 denúncias escondem o repost até revisão). */
 export function ligaDenuncias(raiz: HTMLElement) {

@@ -38,8 +38,10 @@ export const SITE = {
   adsBlocos: {},
 
   // Contas e mural (mesmo projeto Supabase dos votos). Desligado = barra social, entrar e mural ficam escondidos.
-  // turnstile = site key do Cloudflare Turnstile (pública). google = provedor Google ligado no Supabase Auth.
-  contas: { ligado: false, turnstile: '', google: false },
+  // turnstile = site key do Cloudflare Turnstile (pública, vazio = sem). google = provedor Google ligado no Supabase Auth.
+  // email = cadastro com e-mail e senha. smtp = o Supabase tem envio de e-mail próprio (Brevo/Resend): só com ele dá para
+  // confirmar e-mail e recuperar senha (o envio padrão do Supabase só manda para a equipe). Sem smtp, a confirmação fica desligada no painel.
+  contas: { ligado: true, turnstile: '', google: false, email: true, smtp: false },
 
   // Links de afiliado (ganho além do AdSense). Vazio = bloco não aparece.
   // Exemplo: { nome: 'Controle DualSense', nota: 'O controle padrão do PS5', url: 'https://...' }

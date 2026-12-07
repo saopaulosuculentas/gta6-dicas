@@ -71,16 +71,18 @@ function liga(b: HTMLElement) {
   });
 }
 
-/** Mostra e liga as barras. Os números só são buscados quando a barra chega perto da tela. */
-export function ligaBarras(barras: HTMLElement[]) {
+/** Mostra e liga as barras. Na página da dica os números só são buscados quando a barra chega perto da tela;
+ *  nas listas do mural e do perfil (imediato = true, até 60 cartões) já vêm junto. */
+export function ligaBarras(barras: HTMLElement[], imediato = false) {
   if (!barras.length || !configuracao()) return;
   barras.forEach(liga);
-  const pendentes = new Set(barras);
+  const busca = (bs: HTMLElement[]) => estaLogado().finally(() => carrega(bs.map((v) => v.dataset.barra!)).catch(() => {}));
+  if (imediato || !('IntersectionObserver' in window)) { busca(barras); return; }
   const obs = new IntersectionObserver((ents) => {
     const vistos = ents.filter((x) => x.isIntersecting).map((x) => x.target as HTMLElement);
     if (!vistos.length) return;
-    vistos.forEach((v) => { obs.unobserve(v); pendentes.delete(v); });
-    estaLogado().finally(() => carrega(vistos.map((v) => v.dataset.barra!)).catch(() => {}));
+    vistos.forEach((v) => obs.unobserve(v));
+    busca(vistos);
   }, { rootMargin: '400px' });
-  pendentes.forEach((b) => obs.observe(b));
+  barras.forEach((b) => obs.observe(b));
 }

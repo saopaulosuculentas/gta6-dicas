@@ -25,6 +25,7 @@ const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-poli
       </button>
       <p class="conta-ou" data-ou hidden><span>{L({ pt: 'ou com e-mail', en: 'or with email', es: 'o con correo' })}</span></p>
 
+      <div data-bloco-email hidden>
       <div class="troca" role="group" aria-label={L({ pt: 'Escolha', en: 'Choose', es: 'Elige' })}>
         <button type="button" data-modo="entrar" aria-pressed="true">{L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })}</button>
         <button type="button" data-modo="criar" aria-pressed="false">{L({ pt: 'Criar conta', en: 'Create account', es: 'Crear cuenta' })}</button>
@@ -40,10 +41,12 @@ const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-poli
         <label>{L({ pt: 'Senha', en: 'Password', es: 'Contraseña' })}
           <input type="password" name="senha" required minlength="8" autocomplete="current-password" />
         </label>
+        <p class="conta-letra" data-aviso-senha hidden>{L({ pt: 'Guarde bem a senha: por enquanto não dá para recuperar por e-mail.', en: 'Keep your password safe: for now it cannot be recovered by email.', es: 'Guarda bien la contraseña: por ahora no se puede recuperar por correo.' })}</p>
         <div class="conta-robo" data-turnstile></div>
         <button type="submit" class="botao-conta" data-enviar>{L({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' })}</button>
         <button type="button" class="conta-link" data-esqueci>{L({ pt: 'Esqueci a senha', en: 'Forgot password', es: 'Olvidé la contraseña' })}</button>
       </form>
+      </div>
       <p class="conta-msg" data-msg role="status" hidden></p>
       <p class="conta-letra">
         {L({ pt: 'Ao criar a conta você aceita os', en: 'By creating an account you accept the', es: 'Al crear la cuenta aceptas los' })} <a href={termos}>{L({ pt: 'Termos', en: 'Terms', es: 'Términos' })}</a>
@@ -77,7 +80,7 @@ const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-poli
     // anti-robô
     let token = '';
     let widget: string | undefined;
-    if (cfg.turnstile) {
+    if (cfg.turnstile && cfg.email) {
       window.aoTurnstile = () => {
         widget = window.turnstile!.render($('[data-turnstile]'), {
           sitekey: cfg.turnstile, theme: 'dark', language: lang === 'pt' ? 'pt-br' : lang,
@@ -95,10 +98,15 @@ const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-poli
       return false;
     };
 
+    // e-mail e senha só com SMTP próprio configurado (SITE.contas.email)
+    $('[data-bloco-email]').hidden = !cfg.email;
+    // sem envio de e-mail próprio não dá para mandar link de senha nova
+    if (!cfg.smtp) $('[data-esqueci]').hidden = true;
+
     // Google
     if (cfg.google) {
       $('[data-google]').hidden = false;
-      $('[data-ou]').hidden = false;
+      $('[data-ou]').hidden = !cfg.email;
       $('[data-google]').addEventListener('click', async () => {
         const s = await cliente();
         const { error } = await s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: retorno } });
@@ -115,7 +123,8 @@ const privacidade = u(L({ pt: '/politica-de-privacidade/', en: '/en/privacy-poli
         modo = b.dataset.modo as typeof modo;
         raiz.querySelectorAll('[data-modo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
         $('[data-so-criar]').hidden = modo !== 'criar';
-        $('[data-esqueci]').hidden = modo === 'criar';
+        $('[data-esqueci]').hidden = modo === 'criar' || !cfg.smtp;
+        $('[data-aviso-senha]').hidden = modo !== 'criar' || Boolean(cfg.smtp);
         senha.autocomplete = modo === 'criar' ? 'new-password' : 'current-password';
         $('[data-enviar]').textContent = modo === 'criar' ? T({ pt: 'Criar conta', en: 'Create account', es: 'Crear cuenta' }) : T({ pt: 'Entrar', en: 'Sign in', es: 'Entrar' });
         msg.hidden = true;

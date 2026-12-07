@@ -4,7 +4,7 @@
 import type { SupabaseClient, Session } from '@supabase/supabase-js';
 import { ROTAS_CONTA, type RotaConta } from './rotas-conta';
 
-type Cfg = { url: string; chave: string; turnstile?: string; google?: boolean };
+type Cfg = { url: string; chave: string; turnstile?: string; google?: boolean; email?: boolean; smtp?: boolean };
 let cfg: Cfg | null = null;
 let cli: Promise<SupabaseClient> | null = null;
 

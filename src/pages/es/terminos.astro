@@ -2,10 +2,13 @@
 import Pagina from '../../layouts/Pagina.astro';
 import { SITE } from '../../../site.config.mjs';
 import { u } from '../../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
 ---
 
 <Pagina titulo="Términos de uso" descricao={`Términos de uso de ${SITE.nome}.`} alternativa={{ pt: u('/termos/'), en: u('/en/terms/') }}>
-  <p>Última actualización: 4 de diciembre de 2026.</p>
+  <p>Última actualización: 7 de diciembre de 2026.</p>
 
   <h2>Qué ofrece el sitio</h2>
   <p>Información sobre GTA 6: trucos, easter eggs, secretos y consejos. El contenido es gratis y pensado para el modo historia.</p>
@@ -23,6 +26,19 @@ import { u } from '../../lib/util';
     reproducen directo desde YouTube. Las imágenes tomadas de videos de gameplay llevan el crédito del creador y se quitan si lo pide. Grand Theft Auto,
     GTA y los nombres relacionados son marcas de Take-Two Interactive y Rockstar Games, con las que no tenemos relación.
   </p>
+
+  {contas && (
+    <>
+      <h2>Cuenta y muro</h2>
+      <ul>
+        <li>Una cuenta por persona, para mayores de 13 años.</li>
+        <li>En el muro reaccionas a nuestras publicaciones. El comentario del repost no puede tener insultos, groserías, discurso de odio, contenido sexual, spam, enlaces, datos personales de otras personas, piratería ni trampas en el modo online.</li>
+        <li>No uses bots ni automatización para dar me gusta, subir o repostear. Hay un límite de acciones por minuto.</li>
+        <li>Los reposts con 3 denuncias quedan ocultos hasta que los revisemos. Podemos quitar reposts y suspender cuentas que rompan estas reglas.</li>
+        <li>Respondes por lo que escribes y puedes eliminar tu cuenta cuando quieras, en Mi cuenta.</li>
+      </ul>
+    </>
+  )}
 
   <h2>Anuncios y enlaces</h2>
   <p>El sitio muestra anuncios y puede tener enlaces de afiliado, siempre identificados. No somos responsables del contenido de sitios de terceros.</p>

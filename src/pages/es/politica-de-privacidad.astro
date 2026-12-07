@@ -2,14 +2,18 @@
 import Pagina from '../../layouts/Pagina.astro';
 import { SITE } from '../../../site.config.mjs';
 import { u } from '../../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
+const comGoogle = Boolean(SITE.contas?.google);
 ---
 
 <Pagina titulo="Política de privacidad" descricao={`Qué datos usa ${SITE.nome}, para qué y cómo los controlas.`} alternativa={{ pt: u('/politica-de-privacidade/'), en: u('/en/privacy-policy/') }}>
-  <p>Última actualización: 4 de diciembre de 2026.</p>
+  <p>Última actualización: 7 de diciembre de 2026.</p>
 
   <h2>Qué recoge el sitio por su cuenta</h2>
   <p>
-    Nada que te identifique. No hay cuentas, comentarios ni formularios que nos envíen datos. Solo guardamos en tu dispositivo tu elección de consola
+    {contas ? 'Sin cuenta, nada que te identifique.' : 'Nada que te identifique. No hay cuentas, comentarios ni formularios que nos envíen datos.'} Solo guardamos en tu dispositivo tu elección de consola
     (PS5 o Xbox) en la tabla de trucos, las guías que guardas, tu progreso en las listas y tus últimas 5 búsquedas en el sitio. Eso nunca sale de tu
     navegador, y lo que escribes en la búsqueda no nos llega. Para borrar tus búsquedas, usa el botón "Borrar" de la propia búsqueda.
   </p>
@@ -49,10 +53,24 @@ import { u } from '../../lib/util';
     dirección IP de tu dispositivo para poder entregar el contenido.
   </p>
 
+  {contas && (
+    <>
+      <h2>Cuenta y muro (solo si creas una cuenta)</h2>
+      <ul>
+        {comGoogle && <li><b>Continuar con Google:</b> Google nos pasa tu correo, tu nombre y un código de la cuenta. No recibimos tu contraseña ni acceso a nada más de tu cuenta de Google.</li>}
+        {comEmail && <li><b>Correo y contraseña:</b> la contraseña se guarda cifrada en nuestro proveedor de base de datos (Supabase). Ni nosotros la vemos.</li>}
+        <li><b>Qué guardamos:</b> tu correo, el @usuario y el nombre que eliges, la fecha de creación, tus me gusta, no me gusta, subidas, reposts (con el comentario) y denuncias, y la hora de cada acción, que sirve para el límite contra bots.</li>
+        <li><b>Qué es público:</b> tu nombre, tu @usuario, tus reposts con comentario y tus me gusta aparecen en tu perfil y en el muro. El correo nunca aparece.</li>
+        <li><b>Dónde se guarda:</b> en Supabase, solo para que funcionen la cuenta y el muro. No vendemos estos datos ni los usamos para anuncios.</li>
+        <li><b>En tu dispositivo:</b> la sesión queda guardada en el navegador para que no tengas que entrar cada vez. "Salir" la borra.</li>
+        <li><b>Eliminar:</b> en Mi cuenta, "Eliminar mi cuenta" borra la cuenta, el perfil y todo lo que hiciste en el muro, al instante.</li>
+      </ul>
+    </>
+  )}
+
   <h2>Tus derechos</h2>
   <p>
-    Puedes pedir información, corrección o eliminación de cualquier dato personal que tengamos sobre ti. Como el sitio no guarda datos personales, en la
-    práctica esto vale para los mensajes que nos envíes desde la <a href={u('/es/contacto/')}>página de contacto</a>.
+    Puedes pedir información, corrección o eliminación de cualquier dato personal que tengamos sobre ti. {contas ? 'Quien tiene cuenta cambia el nombre y borra todo por su cuenta en Mi cuenta; para lo demás, usa la ' : 'Como el sitio no guarda datos personales, en la práctica esto vale para los mensajes que nos envíes desde la '}<a href={u('/es/contacto/')}>página de contacto</a>.
   </p>
 
   <h2>Cambios en esta política</h2>

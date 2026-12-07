@@ -55,7 +55,7 @@ const cats = Object.keys(CATEGORIAS) as Categoria[];
 const linkCat = (c: Categoria) => u(`${prefixo(lang)}/${slugCategoria(c, lang)}/`);
 const pag = (k: keyof typeof PAGINAS) => u(PAGINAS[k][lang]);
 // contas e mural: config pública lida pelo src/lib/conta.ts; sem ela tudo de conta fica escondido
-const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, chave: SITE.votos.chave, turnstile: SITE.contas.turnstile || undefined, google: Boolean(SITE.contas.google) }) : undefined;
+const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, chave: SITE.votos.chave, turnstile: SITE.contas.turnstile || undefined, google: Boolean(SITE.contas.google), email: Boolean(SITE.contas.email), smtp: Boolean(SITE.contas.smtp) }) : undefined;
 ---
 
 <!doctype html>

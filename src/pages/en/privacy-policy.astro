@@ -2,14 +2,18 @@
 import Pagina from '../../layouts/Pagina.astro';
 import { SITE } from '../../../site.config.mjs';
 import { u } from '../../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
+const comGoogle = Boolean(SITE.contas?.google);
 ---
 
 <Pagina titulo="Privacy policy" descricao={`What data ${SITE.nome} uses, why, and how you control it.`} alternativa={{ pt: u('/politica-de-privacidade/'), es: u('/es/politica-de-privacidad/') }}>
-  <p>Last updated: November 22, 2026.</p>
+  <p>Last updated: December 7, 2026.</p>
 
   <h2>What the site collects on its own</h2>
   <p>
-    Nothing that identifies you. There are no accounts, comments or forms that send us data. We store only two things on your device: your
+    {contas ? 'Without an account, nothing that identifies you.' : 'Nothing that identifies you. There are no accounts, comments or forms that send us data.'} We store only two things on your device: your
     console choice (PS5 or Xbox) in the cheats table and your last 5 searches on the site. They never leave your browser, and what you type
     in the search box is not sent to us. To delete your searches, use the "Clear" button in the search itself.
   </p>
@@ -49,10 +53,24 @@ import { u } from '../../lib/util';
     in order to deliver the content.
   </p>
 
+  {contas && (
+    <>
+      <h2>Account and feed (only if you create an account)</h2>
+      <ul>
+        {comGoogle && <li><b>Continue with Google:</b> Google shares your email, your name and an account ID with us. We never get your password or access to anything else in your Google account.</li>}
+        {comEmail && <li><b>Email and password:</b> your password is stored encrypted by our database provider (Supabase). Not even we can see it.</li>}
+        <li><b>What we store:</b> your email, the @username and name you choose, the creation date, your likes, dislikes, boosts, reposts (with the comment) and reports, and the time of each action, used for the anti-bot limit.</li>
+        <li><b>What is public:</b> your name, @username, reposts with comments and likes show on your profile and on the feed. Your email never shows.</li>
+        <li><b>Where it lives:</b> on Supabase, only to run accounts and the feed. We do not sell this data or use it for ads.</li>
+        <li><b>On your device:</b> your session is kept in the browser so you do not have to sign in every time. "Sign out" removes it.</li>
+        <li><b>Deleting:</b> in My account, "Delete my account" removes your account, profile and everything you did on the feed, right away.</li>
+      </ul>
+    </>
+  )}
+
   <h2>Your rights</h2>
   <p>
-    You can ask for information about, correction of, or deletion of any personal data we hold about you. Since the site stores no personal data,
-    in practice this applies to messages you send through the <a href={u('/en/contact/')}>contact page</a>.
+    You can ask for information about, correction of, or deletion of any personal data we hold about you. {contas ? 'Account holders can change their name and delete everything themselves in My account; for anything else, use the ' : 'Since the site stores no personal data, in practice this applies to messages you send through the '}<a href={u('/en/contact/')}>contact page</a>.
   </p>
 
   <h2>Changes to this policy</h2>

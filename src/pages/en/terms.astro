@@ -2,10 +2,13 @@
 import Pagina from '../../layouts/Pagina.astro';
 import { SITE } from '../../../site.config.mjs';
 import { u } from '../../lib/util';
+// textos de conta e mural só aparecem com SITE.contas.ligado
+const contas = Boolean(SITE.contas?.ligado);
+const comEmail = Boolean(SITE.contas?.email);
 ---
 
 <Pagina titulo="Terms of use" descricao={`Terms of use for ${SITE.nome}.`} alternativa={{ pt: u('/termos/'), es: u('/es/terminos/') }}>
-  <p>Last updated: November 19, 2026.</p>
+  <p>Last updated: December 7, 2026.</p>
 
   <h2>What the site offers</h2>
   <p>Information about GTA 6: cheats, easter eggs, secrets and tips. The content is free and meant for story mode.</p>
@@ -23,6 +26,19 @@ import { u } from '../../lib/util';
     straight from YouTube. Images taken from gameplay videos are credited to the creator and removed on request. Grand Theft Auto, GTA and
     related names are trademarks of Take-Two Interactive and Rockstar Games, with which we have no affiliation.
   </p>
+
+  {contas && (
+    <>
+      <h2>Account and feed</h2>
+      <ul>
+        <li>One account per person, for ages 13 and up.</li>
+        <li>On the feed you react to our posts. Repost comments may not contain insults, swearing, hate speech, sexual content, spam, links, other people's personal data, piracy or online cheating.</li>
+        <li>Do not use bots or automation to like, boost or repost. There is a limit on actions per minute.</li>
+        <li>Reposts with 3 reports are hidden until we review them. We may remove reposts and suspend accounts that break these rules.</li>
+        <li>You are responsible for what you write and can delete your account at any time in My account.</li>
+      </ul>
+    </>
+  )}
 
   <h2>Ads and links</h2>
   <p>The site shows ads and may contain affiliate links, always labeled. We are not responsible for the content of third-party sites.</p>
