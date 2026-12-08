@@ -87,6 +87,7 @@ def main() -> None:
     # peças e looks: só entram com tradução pronta em dados/estilo-traducoes.json ("pecas_tipo" não precisa: nome fica como no jogo)
     ids = {x['id'] for x in lojas}
     por_nome = {x['nome'].lower(): x['id'] for x in lojas}
+    fotos = json.loads((RAIZ / 'dados/estilo-fotos.json').read_text(encoding='utf-8')) if (RAIZ / 'dados/estilo-fotos.json').exists() else {}
     pecas = []
     for p in looks_in.get('pecas', []):
         if not p.get('nome') or not p.get('fontes'):
@@ -99,6 +100,9 @@ def main() -> None:
             'lojas': [loja] if loja in ids else [], 'preco': p.get('preco'),
             'status': status(fontes, p.get('status', 'confirmado')), 'fontes': fontes,  # sem status pedido: vale a regra dos 2 canais
         })
+        foto = fotos.get(pecas[-1]['id'])  # quadro do jogo conferido (agente/fotos_pecas.py)
+        if foto:
+            pecas[-1]['foto'] = foto
     looks = []
     for k in looks_in.get('looks', []):
         if k['nome'] in FORA:

@@ -1,0 +1,3729 @@
+{
+ "_leia": [
+  "Curadoria dos pontos do mapa de Leonida. Chave = nome do arquivo da dica em português (sem .md), ou 'verbete:<arquivo>' para verbete da enciclopédia.",
+  "Cada ponto: categoria, bairro (nome em BAIRROS de agente/estilo_posicoes.py ou em LUGARES de agente/mapa_pontos.py), titulo e resumo em pt/en/es (texto próprio, curto).",
+  "Opcional: x e y (pixels do pôster, miolo 2609 x 3645) e aprox: false quando a dica der o ponto exato. Sem x/y, o pino vai no bairro, em espiral.",
+  "Só entra ponto de dica com status confirmado e nada marcado como 'em verificação' dentro dela. Depois rode: python agente/mapa_pontos.py"
+ ],
+ "_sem_ponto": {
+  "ajudar-mattia-vc-baby-gta-6": "Escolha numa missão da história, sem lugar no mapa livre.",
+  "antes-de-terminar-capitulo-1-gta-6": "Lista do que fazer antes do fim do capítulo; os lugares citados já têm ponto por outras dicas.",
+  "antes-de-terminar-capitulo-3-gta-6": "Lista do capítulo; Growler, Halifax e o porto já têm ponto pelas dicas próprias.",
+  "antes-de-terminar-capitulo-5-gta-6": "Lista do capítulo, sem lugar fixo.",
+  "armas-gratis-viatura-policia-gta-6": "Vale para qualquer viatura; não há ponto fixo.",
+  "atores-dublagem-elenco-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "atualizacao-1-003-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "atualizacao-gta-6-patch-notas": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "aviao-caindo-evento-aleatorio-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "banco-caixa-eletronico-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "cabelo-cresce-peso-corpo-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "calculadora-de-dinheiro-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "checklist-100-por-cento-gta-6": "Lista do 100%, sem lugar fixo.",
+  "codigo-bolas-explosivas-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-colete-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-dinheiro-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-escavadeira-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-filtro-dollhouse-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-foco-ilimitado-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-forca-de-ataque-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-forca-de-veiculo-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-mudar-clima-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-municao-infinita-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-municao-maxima-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-nivel-de-heat-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-nivel-de-procurado-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigo-sem-recarga-gta-6": "Código de trapaça, sem lugar no mapa.",
+  "codigos-gta-6-como-usar": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-abastecer-consertar-carro-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-aumentar-o-foco-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-consertar-casa-do-jason-gta-6": "A casa do Jason já tem ponto.",
+  "como-ficar-musculoso-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-fugir-da-policia-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-guardar-armas-no-carro-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-pegar-colete-gta-6": "As lojas de armas já estão no mapa de estilo.",
+  "como-roubar-carro-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-roubar-cofre-de-banco-gta-6": "A dica não diz quais bancos nem onde ficam.",
+  "como-roubar-loja-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "como-salvar-o-jogo-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "controles-classicos-gta-5-no-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "controles-gta-6-o-que-mudou": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "dicas-para-iniciantes-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "dinheiro-ao-morrer-guardar-em-casa-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "equipamentos-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "erro-ce-108255-1-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "fazer-carinho-animais-gta-6": "Animais soltos pelo mapa, sem ponto fixo.",
+  "fim-do-mapa-gta-6": "É a borda do mapa, sem ponto.",
+  "gta-6-classificacao-indicativa-idade": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-continuar-jogando-depois-do-final": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-dublado-em-portugues": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-fps-ps5-pro-series-s": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-game-pass": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-horario-de-lancamento-brasil": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-pc-build-vazada-cyberleek": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-preco-edicoes-brasil": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-roda-no-ps4-xbox-one-pc": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-tamanho-download": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-tem-modo-online": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "gta-6-travando-como-resolver": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "hulk-vermelho-gta-6": "As fontes não dizem onde fica a fazenda do Kyle.",
+  "indice-do-mapa-como-achar-missoes-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "ligar-para-valentina-ou-esperar-gta-6": "Escolha da história, sem lugar.",
+  "lojas-mascara-roupa-tatuagem-cabelo-gta-6": "As lojas já estão no mapa de estilo.",
+  "matar-ou-poupar-arnold-gta-6": "Escolha numa missão da história, sem lugar no mapa livre.",
+  "melhores-armas-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "melhores-carros-gta-6": "Carros citados por uma fonte só ficaram fora; Thrax e Penumbra já têm ponto.",
+  "melhores-configuracoes-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "missoes-de-estranhos-gta-6": "Os começos com lugar já têm ponto pelas dicas próprias; Kyle, Yago, Pete e Papa Audacity sem lugar nas fontes.",
+  "niko-bellic-gta-6": "Aparição na história, sem lugar no mapa livre.",
+  "o-que-acontece-quando-e-preso-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "perfil-criminal-honra-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "personagens-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "piloto-automatico-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "primeira-pessoa-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "project-rumba-gta-6": "Começa dentro do bunker do tanque, que já tem ponto.",
+  "quando-vender-moeda-dacity-gta-6": "Momento de uma missão, sem lugar.",
+  "quantas-copias-gta-6-vendeu": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "quanto-tempo-para-zerar-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "quantos-finais-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "radios-musicas-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "recuperar-carro-patio-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "relacionamento-jason-lucia-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "repetir-missao-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "roubar-caixa-eletronico-guincho-gta-6": "Vale para qualquer caixa eletrônico; a picape com guincho é relato de um canal só.",
+  "seis-estrelas-procurado-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "senha-do-cofre-gta-6": "Lista; cada cofre com lugar já tem ponto pela dica própria.",
+  "senhas-joalherias-yasmani-gta-6": "A dica não diz onde ficam as três joalherias.",
+  "snapmatic-gta-6-como-usar": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "sonho-do-alien-gta-6": "O lugar é o laboratório alienígena, que já tem ponto.",
+  "todos-os-codigos-gta-6-lista-completa": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "trair-lucia-namorar-mandy-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+  "trofeus-conquistas-gta-6": "Lista de troféus; os que têm lugar já têm ponto pelas dicas próprias.",
+  "viagem-rapida-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa."
+ },
+ "apartamento-dexter-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Washington Island",
+   "titulo": {
+    "pt": "Prédio do Dexter",
+    "en": "Dexter's apartment building",
+    "es": "Edificio de Dexter"
+   },
+   "resumo": {
+    "pt": "Réplica do prédio de Dexter Morgan; a porta é trancada, mas o telhado guarda o kit do assassino.",
+    "en": "A replica of Dexter Morgan's building; the door is locked, but the roof holds his kill kit.",
+    "es": "Réplica del edificio de Dexter Morgan; la puerta está cerrada, pero en la azotea está su kit."
+   }
+  },
+  {
+   "categoria": "easter-egg",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Sala de plástico do Dexter",
+    "en": "Dexter's plastic kill room",
+    "es": "Sala de plástico de Dexter"
+   },
+   "resumo": {
+    "pt": "Garagem de uma casa no litoral com as paredes forradas de plástico, como na série.",
+    "en": "A beach house garage with plastic-lined walls, just like the show.",
+    "es": "Garaje de una casa en la costa con las paredes forradas de plástico, como en la serie."
+   }
+  }
+ ],
+ "casa-do-ovni-san-andreas-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Belville",
+   "titulo": {
+    "pt": "Casa do OVNI de San Andreas",
+    "en": "San Andreas UFO house",
+    "es": "Casa del OVNI de San Andreas"
+   },
+   "resumo": {
+    "pt": "A casa da pista de 2021; entre pela garagem para ver o mural, o meteorito e uma carta.",
+    "en": "The house from the 2021 teaser; enter through the garage for the mural, a meteorite and a card.",
+    "es": "La casa de la pista de 2021; entra por el garaje para ver el mural, un meteorito y una carta."
+   }
+  }
+ ],
+ "disco-voador-abducao-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Leste de Port Gellhorn",
+   "titulo": {
+    "pt": "Abdução do disco voador",
+    "en": "UFO abduction",
+    "es": "Abducción del platillo volador"
+   },
+   "resumo": {
+    "pt": "De madrugada, um carro com pisca-alerta na estrada da mata indica a cena e o troféu.",
+    "en": "Late at night, a car with hazard lights on the forest road starts the scene and the trophy.",
+    "es": "De madrugada, un coche con intermitentes en la carretera del bosque inicia la escena y el trofeo."
+   }
+  }
+ ],
+ "laboratorio-alienigena-codigo-2314-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "South Point Airfield",
+   "titulo": {
+    "pt": "Laboratório alienígena",
+    "en": "Alien lab",
+    "es": "Laboratorio alienígena"
+   },
+   "resumo": {
+    "pt": "Embaixo de um prédio abandonado do aeródromo; a senha vem do sonho depois da abdução.",
+    "en": "Under an abandoned airfield building; the code comes from the dream after the abduction.",
+    "es": "Bajo un edificio abandonado del aeródromo; la clave sale del sueño tras la abducción."
+   }
+  }
+ ],
+ "easter-egg-mario-chapeus-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Moreau",
+   "titulo": {
+    "pt": "Bloco do Mario",
+    "en": "Mario block",
+    "es": "Bloque de Mario"
+   },
+   "resumo": {
+    "pt": "Nas ruínas de tijolo do mato a sudoeste de Moreau; quebre o bloco e ganhe os bonés J e L.",
+    "en": "In the brick ruins in the woods southwest of Moreau; break the block for the J and L caps.",
+    "es": "En las ruinas de ladrillo al suroeste de Moreau; rompe el bloque y gana las gorras J y L."
+   }
+  }
+ ],
+ "easter-egg-satanas-inferno-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Ritual do inferno (Satanás)",
+    "en": "Hell ritual (Satan)",
+    "es": "Ritual del infierno (Satanás)"
+   },
+   "resumo": {
+    "pt": "Casa no norte da cidade, de madrugada; vença o chefe e leve escopeta única e mais vida.",
+    "en": "A house in the north of town, late at night; beat the boss for a unique shotgun and more health.",
+    "es": "Casa al norte de la ciudad, de madrugada; vence al jefe y llévate una escopeta única y más vida."
+   }
+  }
+ ],
+ "canavial-vozes-de-crianca-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Belville",
+   "titulo": {
+    "pt": "Canavial da voz de criança",
+    "en": "Cornfield child voice",
+    "es": "Cañaveral de la voz infantil"
+   },
+   "resumo": {
+    "pt": "De noite, nos canaviais ao norte de Bellville, uma voz chama você para dentro da plantação.",
+    "en": "At night, in the cane fields north of Bellville, a child's voice calls you into the crop.",
+    "es": "De noche, en los cañaverales al norte de Bellville, una voz te llama a la plantación."
+   }
+  }
+ ],
+ "caranguejo-gigante-senhas-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Pelican Valley",
+   "titulo": {
+    "pt": "Laboratório do caranguejo gigante",
+    "en": "Giant crab lab",
+    "es": "Laboratorio del cangrejo gigante"
+   },
+   "resumo": {
+    "pt": "Senhas CLEAVES, 00072 e 0212; o prêmio é a Crabshack VF5 e uma bolsa de dinheiro.",
+    "en": "Codes CLEAVES, 00072 and 0212; the reward is the Crabshack VF5 and a cash bag.",
+    "es": "Claves CLEAVES, 00072 y 0212; el premio es la Crabshack VF5 y una bolsa de dinero."
+   }
+  }
+ ],
+ "farol-assombrado-navio-fantasma-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Little Hardin Island",
+   "titulo": {
+    "pt": "Farol assombrado",
+    "en": "Haunted lighthouse",
+    "es": "Faro embrujado"
+   },
+   "resumo": {
+    "pt": "Depois da meia-noite, dois fantasmas brigam no alto do farol; as pistas levam à faca amaldiçoada.",
+    "en": "After midnight two ghosts fight atop the lighthouse; the clues lead to a cursed knife.",
+    "es": "Pasada la medianoche, dos fantasmas pelean en el faro; las pistas llevan al cuchillo maldito."
+   }
+  }
+ ],
+ "homem-da-torre-key-lento-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "O homem da torre",
+    "en": "The tower stalker",
+    "es": "El hombre de la torre"
+   },
+   "resumo": {
+    "pt": "Do alto da torre Badger R&D, mire nas pessoas: uma delas passa a caçar você.",
+    "en": "From the top of the Badger R&D tower, aim at people below: one of them starts hunting you.",
+    "es": "Desde la torre Badger R&D, apunta a la gente: uno de ellos empieza a perseguirte."
+   }
+  }
+ ],
+ "hotel-assombrado-silent-hill-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Marbelle Hotel assombrado",
+    "en": "Haunted Marbelle Hotel",
+    "es": "Marbelle Hotel embrujado"
+   },
+   "resumo": {
+    "pt": "Hotel fechado de três andares; uma porta abre sozinha e o mapa vira noite com neblina.",
+    "en": "A closed three-story hotel; a door opens by itself and the map turns to foggy night.",
+    "es": "Hotel cerrado de tres plantas; una puerta se abre sola y el mapa se vuelve noche con niebla."
+   }
+  }
+ ],
+ "karen-assassina-condominio-lake-bonner-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Waning Sands",
+   "titulo": {
+    "pt": "Karen de Lake Bonner",
+    "en": "Lake Bonner Karen",
+    "es": "Karen de Lake Bonner"
+   },
+   "resumo": {
+    "pt": "No condomínio com lago no meio, depois da meia-noite há quatro vítimas e a casa da Karen.",
+    "en": "In the lakeside subdivision, after midnight there are four victims and Karen's house.",
+    "es": "En la urbanización del lago, pasada la medianoche hay cuatro víctimas y la casa de Karen."
+   }
+  }
+ ],
+ "misterio-quatro-cavaleiros-faca-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Manifest Canyon",
+   "titulo": {
+    "pt": "Monumento dos quatro cavalos",
+    "en": "Four horses monument",
+    "es": "Monumento de los cuatro caballos"
+   },
+   "resumo": {
+    "pt": "Última pista do mistério dos Quatro Cavaleiros, perto da SR 73; também é escultura do WAiNK.",
+    "en": "The last clue of the Four Horsemen mystery, near SR 73; it is also a WAiNK sculpture.",
+    "es": "Última pista del misterio de los Cuatro Jinetes, cerca de la SR 73; también es escultura WAiNK."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Lago Talaloco",
+   "titulo": {
+    "pt": "Cabana do lago Talaloco (7304)",
+    "en": "Talaloco lake cabin (7304)",
+    "es": "Cabaña del lago Talaloco (7304)"
+   },
+   "resumo": {
+    "pt": "Quarto trancado da cabana no lado oeste do lago: faca Talaloco e cerca de US$ 67 mil em joias.",
+    "en": "Locked room in the cabin on the west shore: the Talaloco knife and about $67K in jewelry.",
+    "es": "Cuarto cerrado de la cabaña al oeste del lago: cuchillo Talaloco y unos US$ 67 mil en joyas."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Dalton Island",
+   "titulo": {
+    "pt": "Túneis com símbolos",
+    "en": "Tunnels with symbols",
+    "es": "Túneles con símbolos"
+   },
+   "resumo": {
+    "pt": "Túneis com os mesmos símbolos do mistério e uma porta de bronze que ninguém abriu ainda.",
+    "en": "Tunnels with the mystery's symbols and a bronze door nobody has opened yet.",
+    "es": "Túneles con los símbolos del misterio y una puerta de bronce que nadie ha abierto aún."
+   }
+  }
+ ],
+ "mulher-fantasma-la-llorona-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Lummox County",
+   "titulo": {
+    "pt": "La Llorona",
+    "en": "La Llorona",
+    "es": "La Llorona"
+   },
+   "resumo": {
+    "pt": "De madrugada, nas estradas secundárias de Lummox, uma névoa verde apaga o motor do carro.",
+    "en": "Late at night on Lummox back roads, a green fog kills your engine.",
+    "es": "De madrugada, en las carreteras secundarias de Lummox, una niebla verde apaga el motor."
+   }
+  }
+ ],
+ "ovo-de-pascoa-torre-de-radio-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Ovo na torre de rádio",
+    "en": "Egg on the radio tower",
+    "es": "Huevo en la torre de radio"
+   },
+   "resumo": {
+    "pt": "No ninho do topo da torre mais alta do mapa; lá em cima também há base jump.",
+    "en": "In the nest atop the tallest tower on the map; there is a base jump up there too.",
+    "es": "En el nido de la torre más alta del mapa; arriba también hay salto base."
+   }
+  }
+ ],
+ "palhaco-elevador-it-pennywise-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Vice Beach",
+   "titulo": {
+    "pt": "Palhaço do elevador (It)",
+    "en": "Elevator clown (It)",
+    "es": "Payaso del ascensor (It)"
+   },
+   "resumo": {
+    "pt": "Prédio Haymarket, a oeste de Ocean Beach, entre 2h e 4h: o elevador de balões leva ao susto.",
+    "en": "Haymarket building, west of Ocean Beach, 2-4 AM: the balloon elevator leads to the scare.",
+    "es": "Edificio Haymarket, al oeste de Ocean Beach, de 2 a 4 h: el ascensor de globos lleva al susto."
+   }
+  }
+ ],
+ "pe-grande-grassrivers-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Grassrivers",
+   "titulo": {
+    "pt": "Efígie do pé grande",
+    "en": "Bigfoot effigy",
+    "es": "Efigie del pie grande"
+   },
+   "resumo": {
+    "pt": "Figura de tronco e cipó no mangue; ao examinar, o personagem apaga.",
+    "en": "A figure made of logs and vines in the mangrove; examining it knocks you out.",
+    "es": "Figura de troncos y lianas en el manglar; al examinarla, el personaje se desmaya."
+   }
+  }
+ ],
+ "portal-vice-city-ps2-easter-egg-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Torre do portal da Vice City do PS2",
+    "en": "PS2 Vice City portal tower",
+    "es": "Torre del portal de la Vice City de PS2"
+   },
+   "resumo": {
+    "pt": "A torre do sul que inicia o caminho das 12 subestações até o portal do Malibu Club.",
+    "en": "The southern tower that starts the 12-substation route to the Malibu Club portal.",
+    "es": "La torre del sur que inicia la ruta de las 12 subestaciones hasta el portal del Malibu Club."
+   }
+  }
+ ],
+ "rifles-lendarios-atirador-ovni-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Atirador e OVNI: 3 rifles únicos",
+    "en": "Sniper and UFO: 3 unique rifles",
+    "es": "Francotirador y OVNI: 3 rifles únicos"
+   },
+   "resumo": {
+    "pt": "À noite, num estacionamento; os terraços em volta guardam três rifles de precisão únicos.",
+    "en": "At night in a parking lot; the rooftops around it hold three unique sniper rifles.",
+    "es": "De noche, en un estacionamiento; las azoteas de alrededor guardan tres rifles únicos."
+   }
+  }
+ ],
+ "scarface-tony-montana-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Cena do Scarface (Bobby Hurricane)",
+    "en": "Scarface scene (Bobby Hurricane)",
+    "es": "Escena de Scarface (Bobby Hurricane)"
+   },
+   "resumo": {
+    "pt": "Entre meio-dia e 13h, a cena libera a submetralhadora Little Friend W-10.",
+    "en": "Between noon and 1 PM the scene unlocks the Little Friend W-10 SMG.",
+    "es": "Entre el mediodía y la 1 p. m. la escena desbloquea el subfusil Little Friend W-10."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Waxman Island",
+   "titulo": {
+    "pt": "Carro do Tony Montana",
+    "en": "Tony Montana's car",
+    "es": "Coche de Tony Montana"
+   },
+   "resumo": {
+    "pt": "Albany Cereza Manana ao lado de uma rampa de barcos, com a camisa havaiana no porta-malas.",
+    "en": "An Albany Cereza Manana by a boat ramp, with the Hawaiian shirt in the trunk.",
+    "es": "Albany Cereza Manana junto a una rampa de barcos, con la camisa hawaiana en el maletero."
+   }
+  }
+ ],
+ "chapeu-arthur-morgan-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Chapéu do Arthur Morgan",
+    "en": "Arthur Morgan's hat",
+    "es": "Sombrero de Arthur Morgan"
+   },
+   "resumo": {
+    "pt": "Bazar de garagem perto de Wild Hog Point: o Chapéu de Caubói Legítimo custa US$ 35.",
+    "en": "A yard sale near Wild Hog Point: the Genuine Cowboy Hat costs $35.",
+    "es": "Venta de garaje cerca de Wild Hog Point: el Sombrero de Vaquero Auténtico cuesta US$ 35."
+   }
+  }
+ ],
+ "easter-eggs-gta-6-lista": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Barco do Michael",
+    "en": "Michael's boat",
+    "es": "Barco de Michael"
+   },
+   "resumo": {
+    "pt": "O barco no quintal da casa do Jason é o do GTA 5, com o mapa de Los Santos no GPS.",
+    "en": "The boat in Jason's yard is the GTA 5 one, with the Los Santos map still on its GPS.",
+    "es": "El barco del patio de Jason es el de GTA 5, con el mapa de Los Santos en el GPS."
+   }
+  },
+  {
+   "categoria": "easter-egg",
+   "bairro": "Gloriana Key",
+   "titulo": {
+    "pt": "Estátua do Kraken",
+    "en": "Kraken statue",
+    "es": "Estatua del Kraken"
+   },
+   "resumo": {
+    "pt": "No fundo do mar logo abaixo de Gloriana Key, um polvo gigante agarra um barco.",
+    "en": "On the seabed just south of Gloriana Key, a giant octopus grabs a boat.",
+    "es": "En el fondo del mar, justo al sur de Gloriana Key, un pulpo gigante atrapa un barco."
+   },
+   "x": 2137,
+   "y": 2395
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Depósito da torre de vigia (69185)",
+    "en": "Lookout tower shed (69185)",
+    "es": "Depósito de la torre de vigilancia (69185)"
+   },
+   "resumo": {
+    "pt": "O bilhete no topo da torre dá o código do depósito, cheio de coisas de caçador de OVNI.",
+    "en": "The note atop the tower gives the shed code; inside is a UFO hunter's stash.",
+    "es": "La nota de lo alto de la torre da el código del depósito, lleno de cosas de cazador de ovnis."
+   }
+  }
+ ],
+ "tanque-gratis-bunker-secreto-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Downtown",
+   "titulo": {
+    "pt": "Homem do memorial (bunkers do Russo)",
+    "en": "Memorial man (Russo bunkers)",
+    "es": "Hombre del memorial (búnkeres de Russo)"
+   },
+   "resumo": {
+    "pt": "No memorial do leste do centro, de dia, começa a missão escondida que termina num tanque.",
+    "en": "At the memorial east of downtown, by day, starts the hidden mission that ends with a tank.",
+    "es": "En el memorial al este del centro, de día, empieza la misión oculta que termina en un tanque."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Little Cuba",
+   "titulo": {
+    "pt": "Apartamento da bandeira de Cuba",
+    "en": "Apartment with the Cuban flag",
+    "es": "Apartamento de la bandera cubana"
+   },
+   "resumo": {
+    "pt": "O apartamento cheio de pistas que aponta os dois bunkers.",
+    "en": "The clue-filled apartment that points to the two bunkers.",
+    "es": "El apartamento lleno de pistas que señala los dos búnkeres."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Waning Sands",
+   "titulo": {
+    "pt": "Bunker da Shark Tooth Island",
+    "en": "Shark Tooth Island bunker",
+    "es": "Búnker de Shark Tooth Island"
+   },
+   "resumo": {
+    "pt": "Ilha isolada logo ao norte de Waning Sands: cofre 2975 com a pistola lendária Russo's 1922.",
+    "en": "An isolated island just north of Waning Sands: safe 2975 holds the legendary Russo's 1922.",
+    "es": "Isla aislada al norte de Waning Sands: la caja 2975 guarda la pistola legendaria Russo's 1922."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Big Pine",
+   "titulo": {
+    "pt": "Bunker do tanque (085355)",
+    "en": "Tank bunker (085355)",
+    "es": "Búnker del tanque (085355)"
+   },
+   "resumo": {
+    "pt": "Escotilha na mata a oeste de Big Pine; no fim, um tanque que volta sempre.",
+    "en": "A hatch in the woods west of Big Pine; at the end, a tank that always comes back.",
+    "es": "Escotilla en el bosque al oeste de Big Pine; al final, un tanque que siempre vuelve."
+   }
+  }
+ ],
+ "bunker-freddie-furacao-gta-6": [
+  {
+   "categoria": "segredo",
+   "bairro": "North Leonard County",
+   "titulo": {
+    "pt": "Bunker do Freddie",
+    "en": "Freddie's bunker",
+    "es": "Búnker de Freddie"
+   },
+   "resumo": {
+    "pt": "Complexo com minas e drones; invadir duas vezes libera os furacões.",
+    "en": "A compound with mines and drones; breaking in twice unlocks hurricanes.",
+    "es": "Complejo con minas y drones; entrar dos veces desbloquea los huracanes."
+   }
+  }
+ ],
+ "turistas-desaparecidos-assassino-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Turistas desaparecidos",
+    "en": "Missing tourists",
+    "es": "Turistas desaparecidos"
+   },
+   "resumo": {
+    "pt": "Começa nos cartazes da recepção do Starlet Motel, a partir do capítulo 2.",
+    "en": "Starts with the posters at the Starlet Motel front desk, from chapter 2.",
+    "es": "Empieza en los carteles de la recepción del Starlet Motel, desde el capítulo 2."
+   }
+  }
+ ],
+ "missao-skunk-ape-rifle-sniper-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Cartaz do Kirk (Skunk Ape)",
+    "en": "Kirk's poster (Skunk Ape)",
+    "es": "Cartel de Kirk (Skunk Ape)"
+   },
+   "resumo": {
+    "pt": "Um dos cartazes fica no bar Rusty Anchor; ligue para o número e comece a Skunk Apeology 101.",
+    "en": "One poster is in the Rusty Anchor bar; call the number to start Skunk Apeology 101.",
+    "es": "Uno de los carteles está en el bar Rusty Anchor; llama y empieza Skunk Apeology 101."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Cottonmouth Lake",
+   "titulo": {
+    "pt": "Caçada ao Skunk Ape",
+    "en": "Skunk Ape hunt",
+    "es": "Caza del Skunk Ape"
+   },
+   "resumo": {
+    "pt": "Encontro com o Kirk para a caçada de helicóptero; o prêmio é um sniper camuflado.",
+    "en": "Meet Kirk for the helicopter hunt; the reward is a camo sniper rifle.",
+    "es": "Cita con Kirk para la caza en helicóptero; el premio es un rifle camuflado."
+   }
+  }
+ ],
+ "aumentar-vida-folego-foco-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Corsair Key",
+   "titulo": {
+    "pt": "Banheiro dos No Flushers (Dr. Merle)",
+    "en": "No Flushers restroom (Dr. Merle)",
+    "es": "Baño de los No Flushers (Dr. Merle)"
+   },
+   "resumo": {
+    "pt": "Escaneie o QR do banheiro público para começar The Final Flush e ganhar fôlego.",
+    "en": "Scan the QR code in the public restroom to start The Final Flush and gain stamina.",
+    "es": "Escanea el QR del baño público para empezar The Final Flush y ganar aliento."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Grassrivers",
+   "titulo": {
+    "pt": "Mill Station Radar Base",
+    "en": "Mill Station Radar Base",
+    "es": "Mill Station Radar Base"
+   },
+   "resumo": {
+    "pt": "Laboratório armado no pântano ao norte de Watson Bay: droga que aumenta a vida e o lança-granadas Boomer.",
+    "en": "An armed swamp lab north of Watson Bay: a drug that raises max health and the Boomer launcher.",
+    "es": "Laboratorio armado en el pantano al norte de Watson Bay: droga que sube la vida y el lanzagranadas Boomer."
+   }
+  },
+  {
+   "categoria": "easter-egg",
+   "bairro": "Lago Talaloco",
+   "titulo": {
+    "pt": "Parkour do cogumelo (Rushwood)",
+    "en": "Mushroom parkour (Rushwood)",
+    "es": "Parkour del hongo (Rushwood)"
+   },
+   "resumo": {
+    "pt": "Na madeireira Rushwood, a caixa com olhos leva a um parkour que dá fôlego máximo.",
+    "en": "At Rushwood Logging, the box with eyes leads to a parkour that raises max stamina.",
+    "es": "En la maderera Rushwood, la caja con ojos lleva a un parkour que da aliento máximo."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Griffin Shooting Range",
+    "en": "Griffin Shooting Range",
+    "es": "Griffin Shooting Range"
+   },
+   "resumo": {
+    "pt": "Estande de tiro: ouro nos desafios aumenta o foco e libera a Pocketblast DSG.",
+    "en": "Shooting range: gold in every challenge raises focus and unlocks the Pocketblast DSG.",
+    "es": "Campo de tiro: oro en los desafíos sube el foco y desbloquea la Pocketblast DSG."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Rogers Ranch",
+    "en": "Rogers Ranch",
+    "es": "Rogers Ranch"
+   },
+   "resumo": {
+    "pt": "Estande de tiro a nordeste de Port Gellhorn; ouro em tudo dá foco e o fuzil Nightmare KZ-59.",
+    "en": "Shooting range northeast of Port Gellhorn; all golds give focus and the Nightmare KZ-59.",
+    "es": "Campo de tiro al noreste de Port Gellhorn; todo en oro da foco y el fusil Nightmare KZ-59."
+   }
+  }
+ ],
+ "armas-unicas-onde-achar-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Sniper do colecionador",
+    "en": "Gun collector's sniper",
+    "es": "Francotirador del coleccionista"
+   },
+   "resumo": {
+    "pt": "Casa sobre palafitas com dono armado: sniper único, colete e metralhadora.",
+    "en": "A stilt house with an armed owner: unique sniper, body armor and a machine gun.",
+    "es": "Casa sobre pilotes con dueño armado: francotirador único, chaleco y ametralladora."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Escopeta da casa do leão-marinho",
+    "en": "Sea lion house shotgun",
+    "es": "Escopeta de la casa del león marino"
+   },
+   "resumo": {
+    "pt": "Escopeta única no banheiro da casa verde ao lado da estátua do leão-marinho.",
+    "en": "A unique shotgun in the bathroom of the green house by the sea lion statue.",
+    "es": "Escopeta única en el baño de la casa verde junto a la estatua del león marino."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Drug Mule KZ-59 (naufrágio)",
+    "en": "Drug Mule KZ-59 (shipwreck)",
+    "es": "Drug Mule KZ-59 (naufragio)"
+   },
+   "resumo": {
+    "pt": "Embaixo de um barco afundado no mar perto de Key Lento; use o foco para achar.",
+    "en": "Under a sunken boat off Key Lento; use focus to spot it.",
+    "es": "Bajo un barco hundido frente a Key Lento; usa el foco para verlo."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Bobcat Key",
+   "titulo": {
+    "pt": "Pistola do planador (Turnt Nipper .38)",
+    "en": "Glider pistol (Turnt Nipper .38)",
+    "es": "Pistola del planeador (Turnt Nipper .38)"
+   },
+   "resumo": {
+    "pt": "Planador preso numa árvore em Bobcat Bight; atire nas cordas. Na ilha há também uma faca.",
+    "en": "A glider stuck in a tree at Bobcat Bight; shoot the ropes. A knife is on the same island.",
+    "es": "Planeador atrapado en un árbol en Bobcat Bight; dispara a las cuerdas. En la isla hay un cuchillo."
+   },
+   "x": 690,
+   "y": 2190
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Bobcat Key",
+   "titulo": {
+    "pt": "KZ59 dourado (Palmer Fishing)",
+    "en": "Gold KZ59 (Palmer Fishing)",
+    "es": "KZ59 dorado (Palmer Fishing)"
+   },
+   "resumo": {
+    "pt": "Fuzil dourado no armazém de peixe Palmer Fishing Warehouse.",
+    "en": "A gold rifle in the Palmer Fishing Warehouse.",
+    "es": "Fusil dorado en el almacén de pescado Palmer Fishing Warehouse."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Watson Bay",
+   "titulo": {
+    "pt": "Fuzil do esconderijo Watson Bay",
+    "en": "Watson Bay hideout rifle",
+    "es": "Fusil del escondite Watson Bay"
+   },
+   "resumo": {
+    "pt": "Fuzil único com silenciador na operação ilegal Watson Bay, de segurança alta.",
+    "en": "A unique suppressed rifle in the high-security Watson Bay illegal operation.",
+    "es": "Fusil único con silenciador en la operación ilegal Watson Bay, de seguridad alta."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Grassrivers",
+   "titulo": {
+    "pt": "Hunter's Laird 350 (evento do Todd)",
+    "en": "Hunter's Laird 350 (Todd's event)",
+    "es": "Hunter's Laird 350 (evento de Todd)"
+   },
+   "resumo": {
+    "pt": "Evento a oeste da rodovia para Hamlet: leve os caçadores ao hospital e ganhe o rifle.",
+    "en": "An event west of the highway to Hamlet: take the hunters to hospital to get the rifle.",
+    "es": "Evento al oeste de la autopista a Hamlet: lleva a los cazadores al hospital y gana el rifle."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Wetman Bay",
+   "titulo": {
+    "pt": "Kingfishers W-22",
+    "en": "Kingfishers W-22",
+    "es": "Kingfishers W-22"
+   },
+   "resumo": {
+    "pt": "Rifle de caça com silenciador nos barracos de pesca de uma ilhota com inimigos.",
+    "en": "A suppressed hunting rifle in the fishing shacks of an enemy-held islet.",
+    "es": "Rifle de caza con silenciador en las chozas de pesca de un islote con enemigos."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Pelican Valley",
+   "titulo": {
+    "pt": "Cabana do pântano: Swamp Bait e Cruel Huntsman",
+    "en": "Swamp cabin: Swamp Bait and Cruel Huntsman",
+    "es": "Cabaña del pantano: Swamp Bait y Cruel Huntsman"
+   },
+   "resumo": {
+    "pt": "Cabana com jacarés na varanda: sniper no chão e o revólver achado com o foco.",
+    "en": "A cabin with gators on the porch: sniper on the floor, revolver found with focus.",
+    "es": "Cabaña con caimanes en el porche: francotirador en el suelo y revólver con el foco."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Pelican Valley",
+   "titulo": {
+    "pt": "Manatee Motel (Kingfishers Laird 350)",
+    "en": "Manatee Motel (Kingfishers Laird 350)",
+    "es": "Manatee Motel (Kingfishers Laird 350)"
+   },
+   "resumo": {
+    "pt": "Motel no norte de Pelican Valley, logo ao sul de Hamlet: cofre, droga e sniper único.",
+    "en": "A motel in north Pelican Valley, just south of Hamlet: safe, drugs and a unique sniper.",
+    "es": "Motel al norte de Pelican Valley, al sur de Hamlet: caja fuerte, droga y francotirador único."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Marabunta Grande KZ59 (Nova Auto)",
+    "en": "Marabunta Grande KZ59 (Nova Auto)",
+    "es": "Marabunta Grande KZ59 (Nova Auto)"
+   },
+   "resumo": {
+    "pt": "Fuzil único no ferro-velho Nova Auto.",
+    "en": "A unique rifle at the Nova Auto junkyard.",
+    "es": "Fusil único en el desguace Nova Auto."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Marabunta Grand Hobo",
+    "en": "Marabunta Grand Hobo",
+    "es": "Marabunta Grand Hobo"
+   },
+   "resumo": {
+    "pt": "Escopeta lendária no galpão atrás da loja de penhores, à noite.",
+    "en": "A legendary shotgun in the warehouse behind the pawn shop, at night.",
+    "es": "Escopeta legendaria en el almacén detrás de la casa de empeños, de noche."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Tequesta",
+   "titulo": {
+    "pt": "Depósito acima de Tequesta",
+    "en": "Stockroom north of Tequesta",
+    "es": "Depósito al norte de Tequesta"
+   },
+   "resumo": {
+    "pt": "Porta que parece pintada na parede; armas únicas, colete e cofre com carta.",
+    "en": "A door that looks painted on the wall; unique guns, armor and a safe with a card.",
+    "es": "Puerta que parece pintada en la pared; armas únicas, chaleco y caja con carta."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Little Cuba",
+   "titulo": {
+    "pt": "Guardian ES 18 (estaleiro)",
+    "en": "Guardian ES 18 (shipyard)",
+    "es": "Guardian ES 18 (astillero)"
+   },
+   "resumo": {
+    "pt": "Pistola de rajada na oportunidade ilegal do estaleiro do porto.",
+    "en": "A burst pistol at the port shipyard illegal opportunity.",
+    "es": "Pistola de ráfaga en la oportunidad ilegal del astillero del puerto."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Ambrosia",
+   "titulo": {
+    "pt": "Stoner K17 (motel)",
+    "en": "Stoner K17 (motel)",
+    "es": "Stoner K17 (motel)"
+   },
+   "resumo": {
+    "pt": "Pistola única no criado-mudo de um motel de placa grande logo acima de Ambrosia.",
+    "en": "A unique pistol in a nightstand of a big-sign motel just north of Ambrosia.",
+    "es": "Pistola única en la mesita de un motel de cartel grande al norte de Ambrosia."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Bonanza",
+   "titulo": {
+    "pt": "Dirty Drifter (mirante)",
+    "en": "Dirty Drifter (lookout)",
+    "es": "Dirty Drifter (mirador)"
+   },
+   "resumo": {
+    "pt": "Do acampamento do mirante, desça até o carro: a escopeta está no porta-malas.",
+    "en": "From the lookout camp, go down to the car: the shotgun is in the trunk.",
+    "es": "Desde el campamento del mirador, baja al coche: la escopeta está en el maletero."
+   }
+  },
+  {
+   "categoria": "arma",
+   "bairro": "Grassrivers",
+   "titulo": {
+    "pt": "Fuzil do casarão vigiado",
+    "en": "Guarded mansion rifle",
+    "es": "Fusil de la mansión vigilada"
+   },
+   "resumo": {
+    "pt": "Fuzil preto e dourado com silenciador no casarão na beira do pântano, ao sul de Grassrivers.",
+    "en": "A black-and-gold suppressed rifle at the swamp-side mansion south of Grassrivers.",
+    "es": "Fusil negro y dorado con silenciador en la mansión junto al pantano, al sur de Grassrivers."
+   }
+  }
+ ],
+ "smuggler-gorse-assassin-nipper-onde-achar-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Southwind",
+   "titulo": {
+    "pt": "Assassin Nipper e Smuggler Gorse",
+    "en": "Assassin Nipper and Smuggler Gorse",
+    "es": "Assassin Nipper y Smuggler Gorse"
+   },
+   "resumo": {
+    "pt": "Duas armas lendárias em barcos naufragados nas ilhotas perto da Mile Zero Air Station.",
+    "en": "Two legendary guns in shipwrecks on the islets near Mile Zero Air Station.",
+    "es": "Dos armas legendarias en barcos naufragados en los islotes cerca de Mile Zero Air Station."
+   }
+  }
+ ],
+ "pistola-da-lucia-prologo-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Little Cuba",
+   "titulo": {
+    "pt": "Pistola da Lucia (Payday Loans)",
+    "en": "Lucia's pistol (Payday Loans)",
+    "es": "Pistola de Lucía (Payday Loans)"
+   },
+   "resumo": {
+    "pt": "No telhado da Payday Loans, numa saída de ar redonda; só com a Lucia.",
+    "en": "On the Payday Loans roof, in a round vent; Lucia only.",
+    "es": "En el tejado de Payday Loans, en una salida de aire redonda; solo con Lucía."
+   }
+  }
+ ],
+ "lanca-foguetes-onde-achar-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Lança-foguetes do trailer",
+    "en": "Trailer rocket launcher",
+    "es": "Lanzacohetes del tráiler"
+   },
+   "resumo": {
+    "pt": "Porão de um trailer em frente ao Griffin Shooting Range, com a Conspiracist Type 9.",
+    "en": "A trailer basement across from Griffin Shooting Range, with the Conspiracist Type 9.",
+    "es": "Sótano de un tráiler frente al Griffin Shooting Range, con la Conspiracist Type 9."
+   }
+  }
+ ],
+ "rifle-black-eagle-m306-onde-achar-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Black Eagle Import M306",
+    "en": "Black Eagle Import M306",
+    "es": "Black Eagle Import M306"
+   },
+   "resumo": {
+    "pt": "Rifle com silenciador no armazém ao lado da loja Black Eagle.",
+    "en": "A suppressed rifle in the warehouse next to the Black Eagle store.",
+    "es": "Rifle con silenciador en el almacén junto a la tienda Black Eagle."
+   }
+  }
+ ],
+ "itens-secretos-inicio-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Torre Badger R&D: sniper, cartas e paraquedas",
+    "en": "Badger R&D tower: sniper, cards and parachute",
+    "es": "Torre Badger R&D: francotirador, cartas y paracaídas"
+   },
+   "resumo": {
+    "pt": "A uns 600 m da casa do Jason: SM-69 no alto, duas cartas e um paraquedas de uso único.",
+    "en": "About 600 m from Jason's house: SM-69 at the top, two cards and a one-use parachute.",
+    "es": "A unos 600 m de la casa de Jason: SM-69 arriba, dos cartas y un paracaídas de un uso."
+   }
+  }
+ ],
+ "carro-paul-walker-eclipse-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Vespucci Island",
+   "titulo": {
+    "pt": "Carro do Paul Walker (Penumbra FF)",
+    "en": "Paul Walker's car (Penumbra FF)",
+    "es": "Coche de Paul Walker (Penumbra FF)"
+   },
+   "resumo": {
+    "pt": "O Eclipse verde de Velozes e Furiosos numa garagem dupla, placa HAD YOU.",
+    "en": "The green Fast & Furious Eclipse in a double garage, plate HAD YOU.",
+    "es": "El Eclipse verde de Rápidos y Furiosos en un garaje doble, matrícula HAD YOU."
+   }
+  }
+ ],
+ "grotti-itali-rsx-onde-achar-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Vespucci Island",
+   "titulo": {
+    "pt": "Grotti Itali RSX",
+    "en": "Grotti Itali RSX",
+    "es": "Grotti Itali RSX"
+   },
+   "resumo": {
+    "pt": "Garagem na ponta norte da ilha; tem rastreador avançado e pede o clonador de chave.",
+    "en": "A garage on the north tip of the island; it has an advanced tracker and needs the key cloner.",
+    "es": "Garaje en la punta norte de la isla; tiene rastreador avanzado y pide el clonador de llave."
+   }
+  }
+ ],
+ "emerus-roxo-gratis-chatfield-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Waxman Island",
+   "titulo": {
+    "pt": "Emerus roxo (Chatfield Storage)",
+    "en": "Purple Emerus (Chatfield Storage)",
+    "es": "Emerus morado (Chatfield Storage)"
+   },
+   "resumo": {
+    "pt": "Supercarro destrancado e sem rastreador nas docas, com pistola lendária e cofre 5800.",
+    "en": "An unlocked, tracker-free supercar at the docks, with a legendary pistol and safe 5800.",
+    "es": "Superdeportivo sin cerrar ni rastreador en los muelles, con pistola legendaria y caja 5800."
+   }
+  }
+ ],
+ "truffade-thrax-onde-achar-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Starfish Island",
+   "titulo": {
+    "pt": "Truffade Thrax do Andrew Node",
+    "en": "Andrew Node's Truffade Thrax",
+    "es": "Truffade Thrax de Andrew Node"
+   },
+   "resumo": {
+    "pt": "O carro mais rápido do jogo, numa mansão; sem rastreador, registro de US$ 70 mil.",
+    "en": "The fastest car in the game, in a mansion; no tracker, $70K to register.",
+    "es": "El coche más rápido del juego, en una mansión; sin rastreador, registro de US$ 70 mil."
+   }
+  },
+  {
+   "categoria": "segredo",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Galpão das marcas No Flusher (8554013)",
+    "en": "No Flusher marks shed (8554013)",
+    "es": "Galpón de las marcas No Flusher (8554013)"
+   },
+   "resumo": {
+    "pt": "Com as marcas escaneadas, o código abre o galpão com o endereço do Thrax.",
+    "en": "With the marks scanned, the code opens the shed with the Thrax's address.",
+    "es": "Con las marcas escaneadas, el código abre el galpón con la dirección del Thrax."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Dalton Island",
+   "titulo": {
+    "pt": "Thrax do Randy (Dalton Island Club)",
+    "en": "Randy's Thrax (Dalton Island Club)",
+    "es": "Thrax de Randy (Dalton Island Club)"
+   },
+   "resumo": {
+    "pt": "Thrax para entregar ao Randy, no clube do sul da ilha.",
+    "en": "A Thrax to deliver to Randy, at the club in the south of the island.",
+    "es": "Un Thrax para entregar a Randy, en el club del sur de la isla."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Boone Speedway",
+   "titulo": {
+    "pt": "Thrax do autódromo",
+    "en": "Speedway Thrax",
+    "es": "Thrax del autódromo"
+   },
+   "resumo": {
+    "pt": "Carro exposto perto da placa do Boone Speedway que muda a cada carregamento; às vezes é um Thrax.",
+    "en": "A display car by the Boone Speedway sign that changes each load; sometimes it is a Thrax.",
+    "es": "Coche expuesto junto al cartel del Boone Speedway que cambia al cargar; a veces es un Thrax."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Waxman Island",
+   "titulo": {
+    "pt": "Balsa para Dalton Island",
+    "en": "Ferry to Dalton Island",
+    "es": "Ferry a Dalton Island"
+   },
+   "resumo": {
+    "pt": "No porto sul de Waxman Island, a balsa até a ilha de resort custa US$ 50.",
+    "en": "At the south port of Waxman Island, the ferry to the resort island costs $50.",
+    "es": "En el puerto sur de Waxman Island, el ferry a la isla resort cuesta US$ 50."
+   }
+  }
+ ],
+ "carros-raros-lista-do-randy-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Bravado Banshee (Sweet Bay Inn)",
+    "en": "Bravado Banshee (Sweet Bay Inn)",
+    "es": "Bravado Banshee (Sweet Bay Inn)"
+   },
+   "resumo": {
+    "pt": "Na frente do Sweet Bay Inn, entre 3h e 4h.",
+    "en": "In front of the Sweet Bay Inn, between 3 and 4 AM.",
+    "es": "Frente al Sweet Bay Inn, entre las 3 y las 4 h."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Pegassi Infernus (delegacia)",
+    "en": "Pegassi Infernus (police station)",
+    "es": "Pegassi Infernus (comisaría)"
+   },
+   "resumo": {
+    "pt": "7º andar do estacionamento da delegacia de Crosstown, a qualquer hora.",
+    "en": "7th floor of the Crosstown police parking garage, any time.",
+    "es": "7.º piso del aparcamiento de la comisaría de Crosstown, a cualquier hora."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Waning Sands",
+   "titulo": {
+    "pt": "Pegassi Vitello (mansão)",
+    "en": "Pegassi Vitello (mansion)",
+    "es": "Pegassi Vitello (mansión)"
+   },
+   "resumo": {
+    "pt": "Mansão na Flamingo Parkway, a leste de Bellville.",
+    "en": "A mansion on Flamingo Parkway, east of Bellville.",
+    "es": "Mansión en Flamingo Parkway, al este de Bellville."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Bravado Gauntlet Hellfire (M7)",
+    "en": "Bravado Gauntlet Hellfire (M7)",
+    "es": "Bravado Gauntlet Hellfire (M7)"
+   },
+   "resumo": {
+    "pt": "Ferro-velho M7, a leste do Boone Speedway.",
+    "en": "M7 junkyard, east of the Boone Speedway.",
+    "es": "Desguace M7, al este del Boone Speedway."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Leaf Links",
+   "titulo": {
+    "pt": "Mamba GT (mansão de Leaf Links)",
+    "en": "Mamba GT (Leaf Links mansion)",
+    "es": "Mamba GT (mansión de Leaf Links)"
+   },
+   "resumo": {
+    "pt": "Mansão com segurança pesada; a chave fica numa tigela atrás do sofá.",
+    "en": "A heavily guarded mansion; the key is in a bowl behind the sofa.",
+    "es": "Mansión muy vigilada; la llave está en un cuenco tras el sofá."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Ascot Paragon (Banana Hole)",
+    "en": "Ascot Paragon (Banana Hole)",
+    "es": "Ascot Paragon (Banana Hole)"
+   },
+   "resumo": {
+    "pt": "Na frente do bar Banana Hole, na Shore Drive, por volta das 18h.",
+    "en": "In front of the Banana Hole bar on Shore Drive, around 6 PM.",
+    "es": "Frente al bar Banana Hole, en Shore Drive, hacia las 18 h."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Peacock Estates",
+   "titulo": {
+    "pt": "Furia (Palomino Lane)",
+    "en": "Furia (Palomino Lane)",
+    "es": "Furia (Palomino Lane)"
+   },
+   "resumo": {
+    "pt": "Mansão na Palomino Lane, a qualquer hora.",
+    "en": "A mansion on Palomino Lane, any time.",
+    "es": "Mansión en Palomino Lane, a cualquier hora."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Tequesta Retreat",
+   "titulo": {
+    "pt": "Pegassi Toros (Pegassi Residence)",
+    "en": "Pegassi Toros (Pegassi Residence)",
+    "es": "Pegassi Toros (Pegassi Residence)"
+   },
+   "resumo": {
+    "pt": "Entrada do Pegassi Residence, entre 18h30 e 19h30.",
+    "en": "At the Pegassi Residence entrance, 6:30-7:30 PM.",
+    "es": "Entrada del Pegassi Residence, entre las 18:30 y las 19:30."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Pfister Growler (Fig Street)",
+    "en": "Pfister Growler (Fig Street)",
+    "es": "Pfister Growler (Fig Street)"
+   },
+   "resumo": {
+    "pt": "Último andar do estacionamento da Fig Street, por volta das 17h.",
+    "en": "Top floor of the Fig Street parking garage, around 5 PM.",
+    "es": "Último piso del aparcamiento de Fig Street, hacia las 17 h."
+   }
+  }
+ ],
+ "conteineres-amarelos-ferramenta-de-corte-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Port Vice City",
+   "titulo": {
+    "pt": "Progen Black Widow (contêiner)",
+    "en": "Progen Black Widow (container)",
+    "es": "Progen Black Widow (contenedor)"
+   },
+   "resumo": {
+    "pt": "Contêiner amarelo no porto, o mais vigiado; abre com a ferramenta de corte do capítulo 3.",
+    "en": "A yellow container at the port, the most guarded one; opens with the chapter 3 cutting tool.",
+    "es": "Contenedor amarillo en el puerto, el más vigilado; se abre con la herramienta de corte del cap. 3."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Draper Island",
+   "titulo": {
+    "pt": "Cuban Hermes (contêiner)",
+    "en": "Cuban Hermes (container)",
+    "es": "Cuban Hermes (contenedor)"
+   },
+   "resumo": {
+    "pt": "No sudoeste da ilha; tire o contêiner vermelho da frente com a empilhadeira.",
+    "en": "In the southwest of the island; move the red container away with the forklift.",
+    "es": "Al suroeste de la isla; aparta el contenedor rojo con la carretilla."
+   }
+  }
+ ],
+ "senha-notebook-capitulo-3-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "La Perle",
+   "titulo": {
+    "pt": "Growler rosa da Vanessa (92665)",
+    "en": "Vanessa's pink Growler (92665)",
+    "es": "Growler rosa de Vanessa (92665)"
+   },
+   "resumo": {
+    "pt": "Garagem ao lado do Auntie's Place; o código sai do notebook do apartamento.",
+    "en": "A garage next to Auntie's Place; the code comes from the apartment notebook.",
+    "es": "Garaje junto a Auntie's Place; el código sale del portátil del apartamento."
+   }
+  },
+  {
+   "categoria": "propriedade",
+   "bairro": "Bayside",
+   "titulo": {
+    "pt": "Apartamento 201 (capítulo 3)",
+    "en": "Apartment 201 (chapter 3)",
+    "es": "Apartamento 201 (capítulo 3)"
+   },
+   "resumo": {
+    "pt": "A casa do capítulo 3; o notebook do quarto abre com Muffins, Queen, 15.",
+    "en": "The chapter 3 home; the bedroom notebook opens with Muffins, Queen, 15.",
+    "es": "La casa del capítulo 3; el portátil del cuarto se abre con Muffins, Queen, 15."
+   }
+  }
+ ],
+ "primeiro-aviao-e-helicoptero-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Southwind",
+   "titulo": {
+    "pt": "Hidroaviões e helicóptero livres",
+    "en": "Free seaplanes and helicopter",
+    "es": "Hidroaviones y helicóptero libres"
+   },
+   "resumo": {
+    "pt": "Perto da Sherwin Boatworks e do Chicki's Tiki Bar; dá para levar sem estrela.",
+    "en": "Near Sherwin Boatworks and Chicki's Tiki Bar; you can take them with no wanted stars.",
+    "es": "Cerca de Sherwin Boatworks y Chicki's Tiki Bar; se pueden llevar sin estrellas."
+   }
+  }
+ ],
+ "base-militar-gta-6-como-entrar": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Mile Zero Air Station",
+   "titulo": {
+    "pt": "Base militar Mile Zero",
+    "en": "Mile Zero military base",
+    "es": "Base militar Mile Zero"
+   },
+   "resumo": {
+    "pt": "Jatos, tanques e helicópteros; a entrada mais fácil é a rampa do salto no canto sudeste.",
+    "en": "Jets, tanks and helicopters; the easiest way in is the stunt ramp in the southeast corner.",
+    "es": "Cazas, tanques y helicópteros; la entrada más fácil es la rampa del salto en la esquina sureste."
+   }
+  }
+ ],
+ "como-pegar-tanque-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Mile Zero Air Station",
+   "titulo": {
+    "pt": "Tanque Rhino",
+    "en": "Rhino tank",
+    "es": "Tanque Rhino"
+   },
+   "resumo": {
+    "pt": "Fileira de tanques no sul da base; entrar num dá o troféu Challenging Tank.",
+    "en": "A row of tanks in the south of the base; getting in one gives the Challenging Tank trophy.",
+    "es": "Fila de tanques al sur de la base; subir a uno da el trofeo Challenging Tank."
+   }
+  }
+ ],
+ "como-invadir-aeroporto-roubar-aviao-gta-6": [
+  {
+   "categoria": "veiculo",
+   "bairro": "VCIA",
+   "titulo": {
+    "pt": "Aeroporto VCIA (jatos)",
+    "en": "VCIA airport (jets)",
+    "es": "Aeropuerto VCIA (aviones)"
+   },
+   "resumo": {
+    "pt": "Dá para roubar avião, mas entrar já rende 3 estrelas; decole rápido e voe baixo.",
+    "en": "You can steal a plane, but entering gives 3 stars; take off fast and fly low.",
+    "es": "Puedes robar un avión, pero entrar da 3 estrellas; despega rápido y vuela bajo."
+   }
+  }
+ ],
+ "galpao-dinheiro-fuzil-inicio-gta-6": [
+  {
+   "categoria": "dinheiro",
+   "bairro": "South Vice-Dale",
+   "titulo": {
+    "pt": "Galpão abandonado com dinheiro",
+    "en": "Abandoned warehouse with cash",
+    "es": "Galpón abandonado con dinero"
+   },
+   "resumo": {
+    "pt": "Galpão vermelho perto da pedreira, sem tiroteio: bolsa de dinheiro, fuzil, droga e uma carta.",
+    "en": "A red warehouse by the quarry, no shootout: cash bag, rifle, drugs and a card.",
+    "es": "Galpón rojo cerca de la cantera, sin tiroteo: bolsa de dinero, fusil, droga y una carta."
+   }
+  }
+ ],
+ "dinheiro-do-papagaio-loja-de-bebidas-gta-6": [
+  {
+   "categoria": "dinheiro",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Papagaio da Three Sheets",
+    "en": "Three Sheets parrot",
+    "es": "Loro de Three Sheets"
+   },
+   "resumo": {
+    "pt": "Loja de bebidas ao norte da Pay 'n' Spray; o papagaio revela o esconderijo de dinheiro.",
+    "en": "A liquor store north of the Pay 'n' Spray; the parrot reveals the cash stash.",
+    "es": "Licorería al norte del Pay 'n' Spray; el loro revela el escondite de dinero."
+   }
+  }
+ ],
+ "cachorro-jet-ski-ilha-dos-cachorros-gta-6": [
+  {
+   "categoria": "dinheiro",
+   "bairro": "Gambit Bay",
+   "titulo": {
+    "pt": "Cachorro do jet ski",
+    "en": "Jet ski dog",
+    "es": "Perro de la moto acuática"
+   },
+   "resumo": {
+    "pt": "Nade sem barco no meio da baía: o cachorro leva você à ilha onde se desenterra uns US$ 1.200.",
+    "en": "Swim boatless in the middle of the bay: the dog takes you to an island with about $1,200.",
+    "es": "Nada sin barco en medio de la bahía: el perro te lleva a una isla con unos US$ 1.200."
+   }
+  }
+ ],
+ "tesouro-fundo-do-mar-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Loja de mergulho do Kenton",
+    "en": "Kenton's dive shop",
+    "es": "Tienda de buceo de Kenton"
+   },
+   "resumo": {
+    "pt": "Na praia de Key Lento; libera os naufrágios e compra os tesouros que você trouxer.",
+    "en": "On Key Lento beach; unlocks the shipwrecks and buys the treasure you bring.",
+    "es": "En la playa de Key Lento; desbloquea los naufragios y compra los tesoros."
+   }
+  }
+ ],
+ "onde-vender-itens-roubados-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Depósito do Brian (7700)",
+    "en": "Brian's storage unit (7700)",
+    "es": "Depósito de Brian (7700)"
+   },
+   "resumo": {
+    "pt": "Primeiro receptador, em South Key Lento; a porta abre com 7700.",
+    "en": "First fence, in South Key Lento; the door code is 7700.",
+    "es": "Primer perista, en South Key Lento; la puerta abre con 7700."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Trailer do Donnie",
+    "en": "Donnie's trailer",
+    "es": "Tráiler de Donnie"
+   },
+   "resumo": {
+    "pt": "Receptador do capítulo 1, depois de Clean Up After Donnie.",
+    "en": "Chapter 1 fence, after Clean Up After Donnie.",
+    "es": "Perista del capítulo 1, tras Clean Up After Donnie."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Dunk (receptador)",
+    "en": "Dunk (fence)",
+    "es": "Dunk (perista)"
+   },
+   "resumo": {
+    "pt": "Receptador de Port Gellhorn, liberado em Slam Dunk, no capítulo 2.",
+    "en": "Port Gellhorn fence, unlocked in Slam Dunk, chapter 2.",
+    "es": "Perista de Port Gellhorn, desde Slam Dunk, capítulo 2."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "La Perle",
+   "titulo": {
+    "pt": "Tyrone (receptador)",
+    "en": "Tyrone (fence)",
+    "es": "Tyrone (perista)"
+   },
+   "resumo": {
+    "pt": "Receptador de La Perle, liberado em Here, Kitty Kitty, no capítulo 3.",
+    "en": "La Perle fence, unlocked in Here, Kitty Kitty, chapter 3.",
+    "es": "Perista de La Perle, desde Here, Kitty Kitty, capítulo 3."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Little Cuba",
+   "titulo": {
+    "pt": "Yasmani (receptador)",
+    "en": "Yasmani (fence)",
+    "es": "Yasmani (perista)"
+   },
+   "resumo": {
+    "pt": "Receptador de Little Cuba, liberado em Boobie Time, no capítulo 3.",
+    "en": "Little Cuba fence, unlocked in Boobie Time, chapter 3.",
+    "es": "Perista de Little Cuba, desde Boobie Time, capítulo 3."
+   }
+  }
+ ],
+ "como-vender-carro-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Moses (Watkins Auto Parts)",
+    "en": "Moses (Watkins Auto Parts)",
+    "es": "Moses (Watkins Auto Parts)"
+   },
+   "resumo": {
+    "pt": "Compra e registra carros a partir do capítulo 2; o primeiro registro é de graça.",
+    "en": "Buys and registers cars from chapter 2; the first registration is free.",
+    "es": "Compra y registra coches desde el capítulo 2; el primer registro es gratis."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Randy (Leonida Auto World)",
+    "en": "Randy (Leonida Auto World)",
+    "es": "Randy (Leonida Auto World)"
+   },
+   "resumo": {
+    "pt": "Comprador de carros de luxo e da lista de raros, a partir do capítulo 3.",
+    "en": "Buyer of luxury cars and the rare car list, from chapter 3.",
+    "es": "Comprador de coches de lujo y de la lista de raros, desde el capítulo 3."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "La Perle",
+   "titulo": {
+    "pt": "Pay 'n' Spray de La Perle",
+    "en": "La Perle Pay 'n' Spray",
+    "es": "Pay 'n' Spray de La Perle"
+   },
+   "resumo": {
+    "pt": "Conserta, pinta, registra e compra o carro.",
+    "en": "Repairs, resprays, registers and buys your car.",
+    "es": "Repara, pinta, registra y compra el coche."
+   }
+  }
+ ],
+ "laboratorios-kitty-litter-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "La Perle",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "La Perle",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Decor District",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Rockridge",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Rockridge",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Rockridge",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Rockridge",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Tequesta",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "VCIA",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Salton",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Salton",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Little Cuba",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "resumo": {
+    "pt": "Um dos laboratórios que o Tyrone paga para explodir, no capítulo 3.",
+    "en": "One of the labs Tyrone pays you to blow up, in chapter 3.",
+    "es": "Uno de los laboratorios que Tyrone paga por volar, en el capítulo 3."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Laboratório de Kitty Litter (1999)",
+    "en": "Kitty Litter lab (1999)",
+    "es": "Laboratorio de Kitty Litter (1999)"
+   },
+   "resumo": {
+    "pt": "Garagem do outro lado do rio; a senha 1999 está num outdoor.",
+    "en": "A garage across the river; the 1999 code is on a billboard.",
+    "es": "Garaje al otro lado del río; la clave 1999 está en un cartel."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Grayson",
+   "titulo": {
+    "pt": "Spin On This (lanchonete)",
+    "en": "Spin On This (diner)",
+    "es": "Spin On This (cafetería)"
+   },
+   "resumo": {
+    "pt": "Missão final do Tyrone, numa lanchonete perto de Grayson.",
+    "en": "Tyrone's final job, at a diner near Grayson.",
+    "es": "Trabajo final de Tyrone, en una cafetería cerca de Grayson."
+   }
+  }
+ ],
+ "senha-cofre-boliche-gta-6": [
+  {
+   "categoria": "segredo",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Cofre do Kingpin Bowling (0300)",
+    "en": "Kingpin Bowling safe (0300)",
+    "es": "Caja del Kingpin Bowling (0300)"
+   },
+   "resumo": {
+    "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterland Moreland 850.",
+    "en": "A Kolt & Associates bowling alley; the Gutterland Moreland 850 shotgun is on the pool table.",
+    "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterland Moreland 850."
+   }
+  }
+ ],
+ "senha-cofre-brooks-boatworks-gta-6": [
+  {
+   "categoria": "segredo",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Cofre do Brooks Boatworks (6823)",
+    "en": "Brooks Boatworks safe (6823)",
+    "es": "Caja de Brooks Boatworks (6823)"
+   },
+   "resumo": {
+    "pt": "Estaleiro no noroeste da cidade; o mapa da parede dá as senhas e lá está o fuzil Clunker 556.",
+    "en": "A boatyard in the northwest of town; the wall map has the codes and the Clunker 556 rifle is there.",
+    "es": "Astillero al noroeste; el mapa de la pared da las claves y allí está el fusil Clunker 556."
+   }
+  }
+ ],
+ "senha-cofre-motel-la-cascara-gta-6": [
+  {
+   "categoria": "segredo",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Cofre do Motel La Cascara (6969)",
+    "en": "La Cascara Motel safe (6969)",
+    "es": "Caja del Motel La Cascara (6969)"
+   },
+   "resumo": {
+    "pt": "Cofre no alto do motel, perto da ponte; no terraço fica a Scrapper VF5C.",
+    "en": "A safe at the top of the motel, by the bridge; the Scrapper VF5C is on the roof.",
+    "es": "Caja en lo alto del motel, junto al puente; en la azotea está la Scrapper VF5C."
+   }
+  }
+ ],
+ "meteorito-onde-achar-vender-gta-6": [
+  {
+   "categoria": "colecionavel",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Meteorito do Mount Kalaga",
+    "en": "Mount Kalaga meteorite",
+    "es": "Meteorito del Mount Kalaga"
+   },
+   "resumo": {
+    "pt": "Acampamento destruído na encosta leste da montanha; venda na loja de penhores.",
+    "en": "A wrecked camp on the east slope of the mountain; sell it at a pawn shop.",
+    "es": "Campamento destruido en la ladera este; véndelo en una casa de empeños."
+   }
+  }
+ ],
+ "revistas-livros-quadrinhos-gta-6": [
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Revista RX-Men (loja 24/7)",
+    "en": "RX-Men magazine (24/7 store)",
+    "es": "Revista RX-Men (tienda 24/7)"
+   },
+   "resumo": {
+    "pt": "Na prateleira da loja 24/7 a leste da avenida principal; outras 5 leituras ficam na casa do Jason.",
+    "en": "On the 24/7 store rack east of the main avenue; 5 more reads are in Jason's house.",
+    "es": "En el estante de la tienda 24/7 al este de la avenida; otras 5 lecturas están en casa de Jason."
+   }
+  }
+ ],
+ "cartas-colecionaveis-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Hamlet Pawn (compra cartas)",
+    "en": "Hamlet Pawn (buys cards)",
+    "es": "Hamlet Pawn (compra cartas)"
+   },
+   "resumo": {
+    "pt": "A primeira loja de penhores: compra cartas, dobrões e meteoritos.",
+    "en": "The first pawn shop: buys cards, doubloons and meteorites.",
+    "es": "La primera casa de empeños: compra cartas, doblones y meteoritos."
+   }
+  }
+ ],
+ "outdoors-peewees-enigma-gta-6": [
+  {
+   "categoria": "colecionavel",
+   "bairro": "Balsero",
+   "titulo": {
+    "pt": "Outdoor do Peewees (Vice-Dale)",
+    "en": "Peewees billboard (Vice-Dale)",
+    "es": "Cartel de Peewees (Vice-Dale)"
+   },
+   "resumo": {
+    "pt": "Na rampa de acesso à US-10, no oeste de Balsero.",
+    "en": "On the US-10 on-ramp, west Balsero.",
+    "es": "En la rampa de acceso a la US-10, al oeste de Balsero."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Big Pine",
+   "titulo": {
+    "pt": "Outdoor do Peewees (Mariana)",
+    "en": "Peewees billboard (Mariana)",
+    "es": "Cartel de Peewees (Mariana)"
+   },
+   "resumo": {
+    "pt": "No canteiro central da US-82, na divisa com Grassrivers.",
+    "en": "In the US-82 median, by the Grassrivers border.",
+    "es": "En la mediana de la US-82, junto a Grassrivers."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Grayson",
+   "titulo": {
+    "pt": "Outdoor do Peewees (Lummox)",
+    "en": "Peewees billboard (Lummox)",
+    "es": "Cartel de Peewees (Lummox)"
+   },
+   "resumo": {
+    "pt": "Em cima da US-628, no sudoeste de Lummox.",
+    "en": "Above US-628, southwest Lummox.",
+    "es": "Sobre la US-628, al suroeste de Lummox."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Waning Sands",
+   "titulo": {
+    "pt": "Outdoor do Peewees (Leonard)",
+    "en": "Peewees billboard (Leonard)",
+    "es": "Cartel de Peewees (Leonard)"
+   },
+   "resumo": {
+    "pt": "Entre a linha de trem e a SR-27, no noroeste de Waning Sands.",
+    "en": "Between the railroad and SR-27, northwest Waning Sands.",
+    "es": "Entre el tren y la SR-27, al noroeste de Waning Sands."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Belville",
+   "titulo": {
+    "pt": "Peewees de Belville (prêmio)",
+    "en": "Belville Peewees (reward)",
+    "es": "Peewees de Belville (premio)"
+   },
+   "resumo": {
+    "pt": "Com os 4 outdoors escaneados, busque aqui o boné e a camiseta.",
+    "en": "With all 4 billboards scanned, collect the cap and T-shirt here.",
+    "es": "Con los 4 carteles escaneados, recoge aquí la gorra y la camiseta."
+   }
+  }
+ ],
+ "esculturas-waink-gta-6": [
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Escultura: The Wonder Whale",
+    "en": "Sculpture: The Wonder Whale",
+    "es": "Escultura: The Wonder Whale"
+   },
+   "resumo": {
+    "pt": "Baleia colorida na Sunbelt Hwy com a Lemon St.",
+    "en": "Colorful whale at Sunbelt Hwy and Lemon St.",
+    "es": "Ballena de colores en Sunbelt Hwy con Lemon St."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Escultura: Fatal Incursion Plaque",
+    "en": "Sculpture: Fatal Incursion Plaque",
+    "es": "Escultura: Fatal Incursion Plaque"
+   },
+   "resumo": {
+    "pt": "Memorial no parque da praia, na ponta sudoeste da ilha.",
+    "en": "Memorial in the beach park at the island's southwest tip.",
+    "es": "Memorial en el parque de la playa, en la punta suroeste."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Escultura: Triangler Sculpture",
+    "en": "Sculpture: Triangler Sculpture",
+    "es": "Escultura: Triangler Sculpture"
+   },
+   "resumo": {
+    "pt": "Marlim dentro da água, a nordeste da casa do Jason.",
+    "en": "A marlin in the water, northeast of Jason's house.",
+    "es": "Marlín dentro del agua, al noreste de la casa de Jason."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Shoeless Keys",
+   "titulo": {
+    "pt": "Escultura: Grassrivers Visitor Center Statue",
+    "en": "Sculpture: Grassrivers Visitor Center Statue",
+    "es": "Escultura: Grassrivers Visitor Center Statue"
+   },
+   "resumo": {
+    "pt": "Estátua na frente do centro de visitantes de Grassrivers.",
+    "en": "Statue in front of the Grassrivers visitor center.",
+    "es": "Estatua frente al centro de visitantes de Grassrivers."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Salton Memorial Island",
+   "titulo": {
+    "pt": "Escultura: Blanco Memorial",
+    "en": "Sculpture: Blanco Memorial",
+    "es": "Escultura: Blanco Memorial"
+   },
+   "resumo": {
+    "pt": "Monumento no centro da ilha.",
+    "en": "Monument in the middle of the island.",
+    "es": "Monumento en el centro de la isla."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Bayside",
+   "titulo": {
+    "pt": "Escultura: Mão com pássaro",
+    "en": "Sculpture: Hand with bird",
+    "es": "Escultura: Mano con pájaro"
+   },
+   "resumo": {
+    "pt": "Mão gigante no parque à beira d'água.",
+    "en": "Giant hand in the waterfront park.",
+    "es": "Mano gigante en el parque junto al agua."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Peacock Bay",
+   "titulo": {
+    "pt": "Escultura: Colossus",
+    "en": "Sculpture: Colossus",
+    "es": "Escultura: Colossus"
+   },
+   "resumo": {
+    "pt": "Estátua de bronze com fonte.",
+    "en": "Bronze statue with a fountain.",
+    "es": "Estatua de bronce con fuente."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Bayside",
+   "titulo": {
+    "pt": "Escultura: FLAM Gummies",
+    "en": "Sculpture: FLAM Gummies",
+    "es": "Escultura: FLAM Gummies"
+   },
+   "resumo": {
+    "pt": "Ursinhos de goma gigantes na água, na frente da Panos Plaza.",
+    "en": "Giant gummy bears in the water by Panos Plaza.",
+    "es": "Ositos de goma gigantes en el agua frente a Panos Plaza."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Decor District",
+   "titulo": {
+    "pt": "Escultura: Arma vermelha",
+    "en": "Sculpture: Red gun",
+    "es": "Escultura: Pistola roja"
+   },
+   "resumo": {
+    "pt": "Estátua de uma arma apontada para um mural no chão.",
+    "en": "A huge gun statue aimed at a floor mural.",
+    "es": "Estatua de una pistola apuntando a un mural en el suelo."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Escultura: Large Lure",
+    "en": "Sculpture: Large Lure",
+    "es": "Escultura: Large Lure"
+   },
+   "resumo": {
+    "pt": "Isca de pesca gigante no parque da ponta sul.",
+    "en": "Giant fishing lure in the south-tip park.",
+    "es": "Señuelo gigante en el parque de la punta sur."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Downtown",
+   "titulo": {
+    "pt": "Escultura: Leonida Snow",
+    "en": "Sculpture: Leonida Snow",
+    "es": "Escultura: Leonida Snow"
+   },
+   "resumo": {
+    "pt": "No parque da Mariner's Hwy com a Catalan Blvd.",
+    "en": "In the park at Mariner's Hwy and Catalan Blvd.",
+    "es": "En el parque de Mariner's Hwy con Catalan Blvd."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Escultura: Neptune Rises",
+    "en": "Sculpture: Neptune Rises",
+    "es": "Escultura: Neptune Rises"
+   },
+   "resumo": {
+    "pt": "Netuno embaixo da ponte Flamingo Parkway.",
+    "en": "Neptune under the Flamingo Parkway bridge.",
+    "es": "Neptuno bajo el puente Flamingo Parkway."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Tequesta",
+   "titulo": {
+    "pt": "Escultura: Pixel Fountain",
+    "en": "Sculpture: Pixel Fountain",
+    "es": "Escultura: Pixel Fountain"
+   },
+   "resumo": {
+    "pt": "Fonte de cubos na Catalan Blvd com a South Ave.",
+    "en": "Cube fountain at Catalan Blvd and South Ave.",
+    "es": "Fuente de cubos en Catalan Blvd con South Ave."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Escultura: Princess Robot Bubblegum",
+    "en": "Sculpture: Princess Robot Bubblegum",
+    "es": "Escultura: Princess Robot Bubblegum"
+   },
+   "resumo": {
+    "pt": "Três estátuas na frente do Y Hotel.",
+    "en": "Three statues in front of the Y Hotel.",
+    "es": "Tres estatuas frente al Y Hotel."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Escultura: Vice Museum of Art",
+    "en": "Sculpture: Vice Museum of Art",
+    "es": "Escultura: Vice Museum of Art"
+   },
+   "resumo": {
+    "pt": "Escultura de emoji na frente do museu.",
+    "en": "Emoji sculpture in front of the museum.",
+    "es": "Escultura de emoji frente al museo."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Escultura: The Grand Turkey of Capri",
+    "en": "Sculpture: The Grand Turkey of Capri",
+    "es": "Escultura: The Grand Turkey of Capri"
+   },
+   "resumo": {
+    "pt": "Peru gigante no parque à beira d'água.",
+    "en": "Giant turkey in the waterfront park.",
+    "es": "Pavo gigante en el parque junto al agua."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Buckskin Swamp",
+   "titulo": {
+    "pt": "Escultura: Buckskin Swamp Totem",
+    "en": "Sculpture: Buckskin Swamp Totem",
+    "es": "Escultura: Buckskin Swamp Totem"
+   },
+   "resumo": {
+    "pt": "Totem numa ilhota; vá de barco ou nadando.",
+    "en": "A totem on an islet; go by boat or swim.",
+    "es": "Tótem en un islote; ve en barco o nadando."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Gellhorn",
+   "titulo": {
+    "pt": "Escultura: Monument of Leonida",
+    "en": "Sculpture: Monument of Leonida",
+    "es": "Escultura: Monument of Leonida"
+   },
+   "resumo": {
+    "pt": "Pilar de pedra com bandeira na beira de um penhasco.",
+    "en": "Stone pillar with a flag on a cliff edge.",
+    "es": "Pilar de piedra con bandera al borde de un acantilado."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Thrillbilly Mud Club",
+   "titulo": {
+    "pt": "Escultura: Thrillbilly Mascot",
+    "en": "Sculpture: Thrillbilly Mascot",
+    "es": "Escultura: Thrillbilly Mascot"
+   },
+   "resumo": {
+    "pt": "Boneco de pneus ao lado da pista de lama.",
+    "en": "A tire figure by the mud track.",
+    "es": "Muñeco de neumáticos junto a la pista de barro."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Escultura: Junkyard T-Rex",
+    "en": "Sculpture: Junkyard T-Rex",
+    "es": "Escultura: Junkyard T-Rex"
+   },
+   "resumo": {
+    "pt": "Dinossauro de calotas perto da cabana de caça do Bret.",
+    "en": "A hubcap dinosaur near Bret's hunting cabin.",
+    "es": "Dinosaurio de tapacubos cerca de la cabaña de caza de Bret."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Lago Talaloco",
+   "titulo": {
+    "pt": "Escultura: Mother Rushwood",
+    "en": "Sculpture: Mother Rushwood",
+    "es": "Escultura: Mother Rushwood"
+   },
+   "resumo": {
+    "pt": "Estátua de madeira ao lado de um pátio de contêineres.",
+    "en": "Wooden statue by a container yard.",
+    "es": "Estatua de madera junto a un patio de contenedores."
+   }
+  }
+ ],
+ "curiosidades-pontos-turisticos-waink-gta-6": [
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "WAiNK: Christmas House",
+    "en": "WAiNK: Christmas House",
+    "es": "WAiNK: Christmas House"
+   },
+   "resumo": {
+    "pt": "Casa de Natal na rua mais a oeste de Key Lento.",
+    "en": "A Christmas house on Key Lento's westernmost street.",
+    "es": "Casa navideña en la calle más al oeste de Key Lento."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "WAiNK: Plunge Masters Deep Sea Chalet",
+    "en": "WAiNK: Plunge Masters Deep Sea Chalet",
+    "es": "WAiNK: Plunge Masters Deep Sea Chalet"
+   },
+   "resumo": {
+    "pt": "Escaneie o mural atrás do galpão da Plunge Masters.",
+    "en": "Scan the mural behind the Plunge Masters shed.",
+    "es": "Escanea el mural detrás del galpón de Plunge Masters."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Abismo Key",
+   "titulo": {
+    "pt": "WAiNK: Abismo Key Carcass",
+    "en": "WAiNK: Abismo Key Carcass",
+    "es": "WAiNK: Abismo Key Carcass"
+   },
+   "resumo": {
+    "pt": "Esqueleto de criatura na praia, com um meteorito perto.",
+    "en": "A creature skeleton on the beach, with a meteorite nearby.",
+    "es": "Esqueleto de criatura en la playa, con un meteorito cerca."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Permit Keys",
+   "titulo": {
+    "pt": "WAiNK: Derelict Spy Vessel",
+    "en": "WAiNK: Derelict Spy Vessel",
+    "es": "WAiNK: Derelict Spy Vessel"
+   },
+   "resumo": {
+    "pt": "Navio encalhado na ilha mais a sudeste; vá de barco.",
+    "en": "A beached ship on the southeasternmost island; go by boat.",
+    "es": "Barco encallado en la isla más al sureste; ve en barco."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Permit Keys",
+   "titulo": {
+    "pt": "WAiNK: Beach Party Site",
+    "en": "WAiNK: Beach Party Site",
+    "es": "WAiNK: Beach Party Site"
+   },
+   "resumo": {
+    "pt": "Festa de praia abandonada na ilha central.",
+    "en": "An abandoned beach party on the central island.",
+    "es": "Fiesta de playa abandonada en la isla central."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Permit Keys",
+   "titulo": {
+    "pt": "WAiNK: Fingerpost",
+    "en": "WAiNK: Fingerpost",
+    "es": "WAiNK: Fingerpost"
+   },
+   "resumo": {
+    "pt": "Placa com as cidades dos GTA antigos, escondida no mangue.",
+    "en": "A signpost to the old GTA cities, hidden in the mangrove.",
+    "es": "Poste con las ciudades de los GTA antiguos, oculto en el manglar."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Goose Key",
+   "titulo": {
+    "pt": "WAiNK: Goose Key Carcass",
+    "en": "WAiNK: Goose Key Carcass",
+    "es": "WAiNK: Goose Key Carcass"
+   },
+   "resumo": {
+    "pt": "Carcaça no litoral nordeste da base militar, com meteorito; área restrita.",
+    "en": "A carcass on the base's northeast shore, with a meteorite; restricted area.",
+    "es": "Cadáver en la costa noreste de la base, con meteorito; zona restringida."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Shoeless Keys",
+   "titulo": {
+    "pt": "WAiNK: Desert Island Piano",
+    "en": "WAiNK: Desert Island Piano",
+    "es": "WAiNK: Desert Island Piano"
+   },
+   "resumo": {
+    "pt": "Piano de cauda numa ilhota ao sul de Cottonmouth Lake e Gambit Bay.",
+    "en": "A grand piano on an islet south of Cottonmouth Lake and Gambit Bay.",
+    "es": "Piano de cola en un islote al sur de Cottonmouth Lake y Gambit Bay."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Wetman Bay",
+   "titulo": {
+    "pt": "WAiNK: Dead Sharks",
+    "en": "WAiNK: Dead Sharks",
+    "es": "WAiNK: Dead Sharks"
+   },
+   "resumo": {
+    "pt": "Praia cheia de tubarões mortos nas ilhas do sul.",
+    "en": "A beach full of dead sharks on the southern islands.",
+    "es": "Playa llena de tiburones muertos en las islas del sur."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Wetman Bay",
+   "titulo": {
+    "pt": "WAiNK: Wetman Bay Carcass",
+    "en": "WAiNK: Wetman Bay Carcass",
+    "es": "WAiNK: Wetman Bay Carcass"
+   },
+   "resumo": {
+    "pt": "A terceira carcaça, com meteorito, na ilha ao norte dos tubarões.",
+    "en": "The third carcass, with a meteorite, on the island north of the sharks.",
+    "es": "El tercer cadáver, con meteorito, en la isla al norte de los tiburones."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "WAiNK: Badger R&D Tower",
+    "en": "WAiNK: Badger R&D Tower",
+    "es": "WAiNK: Badger R&D Tower"
+   },
+   "resumo": {
+    "pt": "Ponto turístico: a torre de rádio ao sul da marina do Brian.",
+    "en": "Landmark: the radio tower south of Brian's marina.",
+    "es": "Lugar de interés: la torre de radio al sur del puerto de Brian."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Maroon Key",
+   "titulo": {
+    "pt": "WAiNK: Thicc Herbie",
+    "en": "WAiNK: Thicc Herbie",
+    "es": "WAiNK: Thicc Herbie"
+   },
+   "resumo": {
+    "pt": "O dirigível da missão Hey, Arnold; escaneie de longe, do Abismo Key State Park.",
+    "en": "The Hey, Arnold blimp; scan it from afar, from Abismo Key State Park.",
+    "es": "El dirigible de Hey, Arnold; escanéalo de lejos, desde Abismo Key State Park."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Riquezas Keys",
+   "titulo": {
+    "pt": "WAiNK: Riquezas Key Radome",
+    "en": "WAiNK: Riquezas Key Radome",
+    "es": "WAiNK: Riquezas Key Radome"
+   },
+   "resumo": {
+    "pt": "Radome na ponta sul das Riquezas Keys.",
+    "en": "Radome on the south tip of the Riquezas Keys.",
+    "es": "Radomo en la punta sur de las Riquezas Keys."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Gloriana Key",
+   "titulo": {
+    "pt": "WAiNK: Aqua Stadium",
+    "en": "WAiNK: Aqua Stadium",
+    "es": "WAiNK: Aqua Stadium"
+   },
+   "resumo": {
+    "pt": "Ponto turístico em Gloriana Key.",
+    "en": "A landmark on Gloriana Key.",
+    "es": "Lugar de interés en Gloriana Key."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Fleeca Field",
+   "titulo": {
+    "pt": "WAiNK: Fleeca Field",
+    "en": "WAiNK: Fleeca Field",
+    "es": "WAiNK: Fleeca Field"
+   },
+   "resumo": {
+    "pt": "O estádio de Rockridge é ponto turístico.",
+    "en": "Rockridge's stadium is a landmark.",
+    "es": "El estadio de Rockridge es un lugar de interés."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "West Vice-Dale County",
+   "titulo": {
+    "pt": "WAiNK: Letreiro de Vice City",
+    "en": "WAiNK: Vice City sign",
+    "es": "WAiNK: Letrero de Vice City"
+   },
+   "resumo": {
+    "pt": "Ponto turístico no oeste de Vice-Dale County.",
+    "en": "A landmark in west Vice-Dale County.",
+    "es": "Lugar de interés al oeste de Vice-Dale County."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "WAiNK: Halloween House",
+    "en": "WAiNK: Halloween House",
+    "es": "WAiNK: Halloween House"
+   },
+   "resumo": {
+    "pt": "Casa de Halloween no centro de Capri.",
+    "en": "A Halloween house in central Capri.",
+    "es": "Casa de Halloween en el centro de Capri."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Watson Bay",
+   "titulo": {
+    "pt": "WAiNK: Celeiro disco voador",
+    "en": "WAiNK: UFO barn",
+    "es": "WAiNK: Granero platillo volador"
+   },
+   "resumo": {
+    "pt": "Celeiro em forma de disco voador numa casa azul-clara da Kingston Rd.",
+    "en": "A UFO-shaped barn at a light-blue house on Kingston Rd.",
+    "es": "Granero con forma de ovni en una casa celeste de Kingston Rd."
+   }
+  }
+ ],
+ "pontos-de-meditacao-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Meditação: Jason's House",
+    "en": "Meditation: Jason's House",
+    "es": "Meditación: Jason's House"
+   },
+   "resumo": {
+    "pt": "Varanda da casa do Jason; só no capítulo 1.",
+    "en": "Jason's porch; chapter 1 only.",
+    "es": "Porche de la casa de Jason; solo en el capítulo 1."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Meditação: Smooth Sand",
+    "en": "Meditation: Smooth Sand",
+    "es": "Meditación: Smooth Sand"
+   },
+   "resumo": {
+    "pt": "Ilhota de areia na costa oeste de Capri.",
+    "en": "A sand islet off Capri's west coast.",
+    "es": "Islote de arena en la costa oeste de Capri."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Buckskin Swamp",
+   "titulo": {
+    "pt": "Meditação: Swamp",
+    "en": "Meditation: Swamp",
+    "es": "Meditación: Swamp"
+   },
+   "resumo": {
+    "pt": "Deque ao lado de uma torre de observação.",
+    "en": "A deck by an observation tower.",
+    "es": "Muelle junto a una torre de observación."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Emerald Springs",
+   "titulo": {
+    "pt": "Meditação: Worn Stone",
+    "en": "Meditation: Worn Stone",
+    "es": "Meditación: Worn Stone"
+   },
+   "resumo": {
+    "pt": "Margem do rio Emerald, no Camp Moonflower.",
+    "en": "Emerald river bank, at Camp Moonflower.",
+    "es": "Orilla del río Emerald, en Camp Moonflower."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Manifest Canyon",
+   "titulo": {
+    "pt": "Meditação: Red Rocks",
+    "en": "Meditation: Red Rocks",
+    "es": "Meditación: Red Rocks"
+   },
+   "resumo": {
+    "pt": "Perto de onde os trilhos cruzam a estrada.",
+    "en": "Near where the tracks cross the road.",
+    "es": "Cerca de donde las vías cruzan la carretera."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Moreau",
+   "titulo": {
+    "pt": "Meditação: Water Wheel",
+    "en": "Meditation: Water Wheel",
+    "es": "Meditación: Water Wheel"
+   },
+   "resumo": {
+    "pt": "Roda d'água da fábrica de papel Lawton Co., no sul de Moreau.",
+    "en": "The Lawton Co. paper mill water wheel, south Moreau.",
+    "es": "Rueda de agua de la papelera Lawton Co., al sur de Moreau."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Meditação: Jutting Cliff",
+    "en": "Meditation: Jutting Cliff",
+    "es": "Meditación: Jutting Cliff"
+   },
+   "resumo": {
+    "pt": "Ao lado de uma torre de frente para uma mina.",
+    "en": "By a tower facing a mine.",
+    "es": "Junto a una torre frente a una mina."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Lago Talaloco",
+   "titulo": {
+    "pt": "Meditação: Waterfall",
+    "en": "Meditation: Waterfall",
+    "es": "Meditación: Waterfall"
+   },
+   "resumo": {
+    "pt": "A noroeste de Tallaloko, de frente para uma cachoeira.",
+    "en": "Northwest of Tallaloko, facing a waterfall.",
+    "es": "Al noroeste de Tallaloko, frente a una cascada."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Vinewood Beach",
+   "titulo": {
+    "pt": "Meditação: Seaside",
+    "en": "Meditation: Seaside",
+    "es": "Meditación: Seaside"
+   },
+   "resumo": {
+    "pt": "Pedras na praia a leste de Waning Sands.",
+    "en": "Rocks on the beach east of Waning Sands.",
+    "es": "Rocas en la playa al este de Waning Sands."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Meditação: Ascent",
+    "en": "Meditation: Ascent",
+    "es": "Meditación: Ascent"
+   },
+   "resumo": {
+    "pt": "Círculo de pedras no topo; aparece por último e pede Jason e Lucia.",
+    "en": "Stone circle at the summit; appears last and needs Jason and Lucia.",
+    "es": "Círculo de piedras en la cima; aparece al final y pide a Jason y Lucía."
+   }
+  }
+ ],
+ "animais-lendarios-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Belpoint",
+   "titulo": {
+    "pt": "Animal lendário: Pantera",
+    "en": "Legendary animal: Panther",
+    "es": "Animal legendario: Pantera"
+   },
+   "resumo": {
+    "pt": "Estrada principal de Belpoint Island; 8.600 a 15.000 dólares.",
+    "en": "Main road of Belpoint Island; $8,600-15,000.",
+    "es": "Carretera principal de Belpoint Island; 8.600 a 15.000 dólares."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Pelican Valley",
+   "titulo": {
+    "pt": "Animal lendário: Urso-negro",
+    "en": "Legendary animal: Black bear",
+    "es": "Animal legendario: Oso negro"
+   },
+   "resumo": {
+    "pt": "Estrada de terra em laço logo ao sul de Hamlet.",
+    "en": "The looped dirt road just south of Hamlet.",
+    "es": "Camino de tierra en lazo al sur de Hamlet."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Cottonmouth Lake",
+   "titulo": {
+    "pt": "Animal lendário: Jacaré",
+    "en": "Legendary animal: Alligator",
+    "es": "Animal legendario: Caimán"
+   },
+   "resumo": {
+    "pt": "Entre Wetman Bay e Cottonmouth Lake; até 28.250 dólares.",
+    "en": "Between Wetman Bay and Cottonmouth Lake; up to $28,250.",
+    "es": "Entre Wetman Bay y Cottonmouth Lake; hasta 28.250 dólares."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Leaf Links",
+   "titulo": {
+    "pt": "Animal lendário: Jacaré do golfe",
+    "en": "Legendary animal: Golf course alligator",
+    "es": "Animal legendario: Caimán del golf"
+   },
+   "resumo": {
+    "pt": "Perto do buraco 4 do Leaf Links.",
+    "en": "Near hole 4 of Leaf Links.",
+    "es": "Cerca del hoyo 4 de Leaf Links."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Belville",
+   "titulo": {
+    "pt": "Animal lendário: Coiote",
+    "en": "Legendary animal: Coyote",
+    "es": "Animal legendario: Coyote"
+   },
+   "resumo": {
+    "pt": "Fazendas ao norte de Belville.",
+    "en": "Farms north of Belville.",
+    "es": "Granjas al norte de Belville."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Howe Dairy",
+   "titulo": {
+    "pt": "Animal lendário: Raposa branca",
+    "en": "Legendary animal: White fox",
+    "es": "Animal legendario: Zorro blanco"
+   },
+   "resumo": {
+    "pt": "Perto da Howe Dairy, no norte de Emerald Springs.",
+    "en": "Near Howe Dairy, north Emerald Springs.",
+    "es": "Cerca de Howe Dairy, al norte de Emerald Springs."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Wild Hog Point",
+   "titulo": {
+    "pt": "Animal lendário: Javali",
+    "en": "Legendary animal: Boar",
+    "es": "Animal legendario: Jabalí"
+   },
+   "resumo": {
+    "pt": "Perto da antiga estação de radar de Wild Hog Point.",
+    "en": "Near the old Wild Hog Point radar station.",
+    "es": "Cerca de la antigua estación de radar de Wild Hog Point."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Buckskin Swamp",
+   "titulo": {
+    "pt": "Animal lendário: Jacaré do pântano",
+    "en": "Legendary animal: Swamp alligator",
+    "es": "Animal legendario: Caimán del pantano"
+   },
+   "resumo": {
+    "pt": "No meio do Buckskin Swamp.",
+    "en": "In the middle of Buckskin Swamp.",
+    "es": "En medio de Buckskin Swamp."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Grayson",
+   "titulo": {
+    "pt": "Animal lendário: Cervo",
+    "en": "Legendary animal: Deer",
+    "es": "Animal legendario: Ciervo"
+   },
+   "resumo": {
+    "pt": "Perto da costa, a nordeste de Grayson.",
+    "en": "Near the coast, northeast of Grayson.",
+    "es": "Cerca de la costa, al noreste de Grayson."
+   }
+  }
+ ],
+ "pesca-e-caca-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Bret (compra caça)",
+    "en": "Bret (buys game)",
+    "es": "Bret (compra caza)"
+   },
+   "resumo": {
+    "pt": "Caçador de Lummox que compra os animais do seu porta-malas; missões no capítulo 2, com o Jason.",
+    "en": "Lummox hunter who buys animals from your trunk; jobs in chapter 2, as Jason.",
+    "es": "Cazador de Lummox que compra los animales de tu maletero; misiones en el capítulo 2, con Jason."
+   }
+  }
+ ],
+ "locais-de-base-jump-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Downtown",
+   "titulo": {
+    "pt": "Base jump: Maven Residences Building",
+    "en": "Base jump: Maven Residences Building",
+    "es": "Salto base: Maven Residences Building"
+   },
+   "resumo": {
+    "pt": "Desafio de base jump no alto do prédio; pouse no anel.",
+    "en": "A base jump challenge from the rooftop; land in the ring.",
+    "es": "Desafío de salto base desde la azotea; aterriza en el anillo."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Base jump: Crimson Palms Condominiums",
+    "en": "Base jump: Crimson Palms Condominiums",
+    "es": "Salto base: Crimson Palms Condominiums"
+   },
+   "resumo": {
+    "pt": "Desafio de base jump no alto do prédio; pouse no anel.",
+    "en": "A base jump challenge from the rooftop; land in the ring.",
+    "es": "Desafío de salto base desde la azotea; aterriza en el anillo."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Tequesta",
+   "titulo": {
+    "pt": "Base jump: Rico Huxley Hotel",
+    "en": "Base jump: Rico Huxley Hotel",
+    "es": "Salto base: Rico Huxley Hotel"
+   },
+   "resumo": {
+    "pt": "Desafio de base jump no alto do prédio; pouse no anel.",
+    "en": "A base jump challenge from the rooftop; land in the ring.",
+    "es": "Desafío de salto base desde la azotea; aterriza en el anillo."
+   }
+  }
+ ],
+ "saltos-acrobaticos-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Salto acrobático: Key Lento Bridge",
+    "en": "Stunt jump: Key Lento Bridge",
+    "es": "Salto acrobático: Key Lento Bridge"
+   },
+   "resumo": {
+    "pt": "Emende os dois saltos da ponte de Key Lento.",
+    "en": "Chain both Key Lento Bridge jumps.",
+    "es": "Encadena los dos saltos del puente de Key Lento."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "South Point Airfield",
+   "titulo": {
+    "pt": "Salto acrobático: Southpoint Airfield",
+    "en": "Stunt jump: Southpoint Airfield",
+    "es": "Salto acrobático: Southpoint Airfield"
+   },
+   "resumo": {
+    "pt": "Aterrisse a mais de 65 mph num veículo pessoal.",
+    "en": "Land above 65 mph in a personal vehicle.",
+    "es": "Aterriza a más de 65 mph en un vehículo personal."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "VCIA",
+   "titulo": {
+    "pt": "Salto acrobático: VCIA",
+    "en": "Stunt jump: VCIA",
+    "es": "Salto acrobático: VCIA"
+   },
+   "resumo": {
+    "pt": "Três saltos no aeroporto: portão norte, estacionamento e terminal.",
+    "en": "Three airport jumps: north gate, parking and concourse.",
+    "es": "Tres saltos en el aeropuerto: puerta norte, aparcamiento y terminal."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Salto acrobático: Ocean Beach",
+    "en": "Stunt jump: Ocean Beach",
+    "es": "Salto acrobático: Ocean Beach"
+   },
+   "resumo": {
+    "pt": "Vários saltos nos estacionamentos e na marina de Ocean Beach.",
+    "en": "Several jumps in Ocean Beach parking garages and marina.",
+    "es": "Varios saltos en aparcamientos y en el puerto deportivo de Ocean Beach."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Dalton Island",
+   "titulo": {
+    "pt": "Salto acrobático: Dalton Island Sculpture Park",
+    "en": "Stunt jump: Dalton Island Sculpture Park",
+    "es": "Salto acrobático: Dalton Island Sculpture Park"
+   },
+   "resumo": {
+    "pt": "Pouse a mais de 350 pés ouvindo a Dirty South Classics.",
+    "en": "Land over 350 ft while listening to Dirty South Classics.",
+    "es": "Aterriza a más de 350 pies escuchando Dirty South Classics."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Waning Sands",
+   "titulo": {
+    "pt": "Salto acrobático: Thundergolf / Lake Bonner",
+    "en": "Stunt jump: Thundergolf / Lake Bonner",
+    "es": "Salto acrobático: Thundergolf / Lake Bonner"
+   },
+   "resumo": {
+    "pt": "Mortais e saltos nas obras de Lake Bonner e no Thundergolf.",
+    "en": "Flips and jumps at the Lake Bonner works and Thundergolf.",
+    "es": "Volteretas y saltos en las obras de Lake Bonner y Thundergolf."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Lake Leonida",
+   "titulo": {
+    "pt": "Salto acrobático: Lake Leonida Lock",
+    "en": "Stunt jump: Lake Leonida Lock",
+    "es": "Salto acrobático: Lake Leonida Lock"
+   },
+   "resumo": {
+    "pt": "Saltos nas eclusas ao sul e a oeste do Lake Leonida.",
+    "en": "Jumps at the locks south and west of Lake Leonida.",
+    "es": "Saltos en las esclusas al sur y oeste del Lake Leonida."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Richard Barebone State Park",
+   "titulo": {
+    "pt": "Salto acrobático: Richard Barebone Overpass",
+    "en": "Stunt jump: Richard Barebone Overpass",
+    "es": "Salto acrobático: Richard Barebone Overpass"
+   },
+   "resumo": {
+    "pt": "Dois saltos no viaduto a mais de 70 mph.",
+    "en": "Two overpass jumps above 70 mph.",
+    "es": "Dos saltos en el paso elevado a más de 70 mph."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Millport",
+   "titulo": {
+    "pt": "Salto acrobático: Millport Harbor",
+    "en": "Stunt jump: Millport Harbor",
+    "es": "Salto acrobático: Millport Harbor"
+   },
+   "resumo": {
+    "pt": "Aterrisse a mais de 75 mph.",
+    "en": "Land above 75 mph.",
+    "es": "Aterriza a más de 75 mph."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Salto acrobático: Mount Kalaga Visitor Center",
+    "en": "Stunt jump: Mount Kalaga Visitor Center",
+    "es": "Salto acrobático: Mount Kalaga Visitor Center"
+   },
+   "resumo": {
+    "pt": "Saltos do centro de visitantes e do mirante do parque.",
+    "en": "Jumps at the park visitor center and lookout.",
+    "es": "Saltos del centro de visitantes y del mirador del parque."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "MacAlister Gold Mine",
+   "titulo": {
+    "pt": "Salto acrobático: Macalister Gold Mine",
+    "en": "Stunt jump: Macalister Gold Mine",
+    "es": "Salto acrobático: Macalister Gold Mine"
+   },
+   "resumo": {
+    "pt": "Dê um mortal duplo para trás.",
+    "en": "Do a double backflip.",
+    "es": "Haz un doble mortal hacia atrás."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Bonanza",
+   "titulo": {
+    "pt": "Salto acrobático: Bonanza Harbor",
+    "en": "Stunt jump: Bonanza Harbor",
+    "es": "Salto acrobático: Bonanza Harbor"
+   },
+   "resumo": {
+    "pt": "Pule por cima da cabana de pesca.",
+    "en": "Jump over the fishing shack.",
+    "es": "Salta por encima de la cabaña de pesca."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Moreau",
+   "titulo": {
+    "pt": "Salto acrobático: Moreau Broken Bridge",
+    "en": "Stunt jump: Moreau Broken Bridge",
+    "es": "Salto acrobático: Moreau Broken Bridge"
+   },
+   "resumo": {
+    "pt": "Saltos da ponte quebrada e do monte de carvão de Moreau.",
+    "en": "Jumps at Moreau's broken bridge and coal mound.",
+    "es": "Saltos del puente roto y del montón de carbón de Moreau."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Manifest Canyon",
+   "titulo": {
+    "pt": "Salto acrobático: Manifest Canyon Trail",
+    "en": "Stunt jump: Manifest Canyon Trail",
+    "es": "Salto acrobático: Manifest Canyon Trail"
+   },
+   "resumo": {
+    "pt": "Emende os saltos da trilha do cânion.",
+    "en": "Chain the canyon trail jumps.",
+    "es": "Encadena los saltos del sendero del cañón."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Howe Dairy",
+   "titulo": {
+    "pt": "Salto acrobático: Howe Dairy",
+    "en": "Stunt jump: Howe Dairy",
+    "es": "Salto acrobático: Howe Dairy"
+   },
+   "resumo": {
+    "pt": "Pule o celeiro ouvindo a Gloriana Blues Radio.",
+    "en": "Jump the barn while listening to Gloriana Blues Radio.",
+    "es": "Salta el granero escuchando Gloriana Blues Radio."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Draper Island",
+   "titulo": {
+    "pt": "Salto acrobático: Draper Island",
+    "en": "Stunt jump: Draper Island",
+    "es": "Salto acrobático: Draper Island"
+   },
+   "resumo": {
+    "pt": "Dois saltos na ilha, um deles na Axiom House.",
+    "en": "Two jumps on the island, one at Axiom House.",
+    "es": "Dos saltos en la isla, uno en Axiom House."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Gellhorn Raceway",
+   "titulo": {
+    "pt": "Salto acrobático: Gellhorn International Raceway",
+    "en": "Stunt jump: Gellhorn International Raceway",
+    "es": "Salto acrobático: Gellhorn International Raceway"
+   },
+   "resumo": {
+    "pt": "Mortal para trás por cima do autódromo.",
+    "en": "Backflip over the raceway.",
+    "es": "Mortal hacia atrás sobre el autódromo."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Thrillbilly Mud Club",
+   "titulo": {
+    "pt": "Salto acrobático: Mud Club Pond",
+    "en": "Stunt jump: Mud Club Pond",
+    "es": "Salto acrobático: Mud Club Pond"
+   },
+   "resumo": {
+    "pt": "Aterrisse num Vapid Marshall.",
+    "en": "Land in a Vapid Marshall.",
+    "es": "Aterriza en un Vapid Marshall."
+   }
+  }
+ ],
+ "como-ganhar-dinheiro-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Gellhorn Raceway",
+   "titulo": {
+    "pt": "Corridas do Gellhorn Raceway",
+    "en": "Gellhorn Raceway races",
+    "es": "Carreras del Gellhorn Raceway"
+   },
+   "resumo": {
+    "pt": "Alugue o carro por uns US$ 500 e ganhe até US$ 4.000 por vitória.",
+    "en": "Rent a car for about $500 and win up to $4,000.",
+    "es": "Alquila el coche por unos US$ 500 y gana hasta US$ 4.000."
+   }
+  },
+  {
+   "categoria": "atividade",
+   "bairro": "Ambrosia Raceway",
+   "titulo": {
+    "pt": "Derby do Ambrosia Raceway",
+    "en": "Ambrosia Raceway derby",
+    "es": "Derbi del Ambrosia Raceway"
+   },
+   "resumo": {
+    "pt": "Derby de demolição a partir do capítulo 2: de US$ 3.800 a 6.300 por vitória.",
+    "en": "Demolition derby from chapter 2: $3,800-6,300 per win.",
+    "es": "Derbi de demolición desde el capítulo 2: de US$ 3.800 a 6.300 por victoria."
+   }
+  }
+ ],
+ "guia-platina-gta-6": [
+  {
+   "categoria": "atividade",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Bar do terraço do Ocean View",
+    "en": "Ocean View rooftop bar",
+    "es": "Bar de la azotea del Ocean View"
+   },
+   "resumo": {
+    "pt": "Peça um Apple Martini e beba olhando a vista: troféu In The Beginning.",
+    "en": "Order an Apple Martini and drink it by the view: In The Beginning trophy.",
+    "es": "Pide un Apple Martini y bébelo mirando la vista: trofeo In The Beginning."
+   }
+  }
+ ],
+ "casa-do-jason-o-que-fazer-gta-6": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Casa do Jason",
+    "en": "Jason's house",
+    "es": "Casa de Jason"
+   },
+   "resumo": {
+    "pt": "Primeiro esconderijo: dinheiro sob o piso, cama que salva, academia, pesca e basquete.",
+    "en": "First safehouse: cash under the floor, a bed to save, gym, fishing and basketball.",
+    "es": "Primer escondite: dinero bajo el suelo, cama para guardar, gimnasio, pesca y baloncesto."
+   }
+  }
+ ],
+ "como-personalizar-carro-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Coastal Auto Care (oficina do Joey)",
+    "en": "Coastal Auto Care (Joey's shop)",
+    "es": "Coastal Auto Care (taller de Joey)"
+   },
+   "resumo": {
+    "pt": "Primeira oficina de personalização, perto da casa do Jason.",
+    "en": "The first customization shop, near Jason's house.",
+    "es": "El primer taller de personalización, cerca de la casa de Jason."
+   }
+  }
+ ],
+ "recursos-escondidos-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Hamlet",
+   "titulo": {
+    "pt": "Zeke's Gadgets",
+    "en": "Zeke's Gadgets",
+    "es": "Zeke's Gadgets"
+   },
+   "resumo": {
+    "pt": "Loja de eletrônicos: fone de ouvido para ouvir rádio a pé e capinha de celular.",
+    "en": "Electronics store: headphones to listen to radio on foot and phone cases.",
+    "es": "Tienda de electrónica: auriculares para oír la radio a pie y fundas de móvil."
+   }
+  }
+ ],
+ "detonado-capitulo-1-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "Boone Speedway",
+   "titulo": {
+    "pt": "Pay 'n' Spray de Hamlet",
+    "en": "Hamlet Pay 'n' Spray",
+    "es": "Pay 'n' Spray de Hamlet"
+   },
+   "resumo": {
+    "pt": "A Pay 'n' Spray atrás do Boone Speedway, usada na missão do carro do pátio.",
+    "en": "The Pay 'n' Spray behind the Boone Speedway, used in the impound car mission.",
+    "es": "El Pay 'n' Spray detrás del Boone Speedway, usado en la misión del coche del depósito."
+   }
+  }
+ ],
+ "bonus-edicao-ultimate-como-pegar-gta-6": [
+  {
+   "categoria": "servico",
+   "bairro": "North Leonard County",
+   "titulo": {
+    "pt": "One-Eyed Willie's (Ultimate)",
+    "en": "One-Eyed Willie's (Ultimate)",
+    "es": "One-Eyed Willie's (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Oficina de fora de estrada da edição Ultimate, ao norte do Lake Leonida.",
+    "en": "Ultimate Edition off-road shop, north of Lake Leonida.",
+    "es": "Taller todoterreno de la edición Ultimate, al norte del Lake Leonida."
+   }
+  },
+  {
+   "categoria": "servico",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Rideout Customs (Ultimate)",
+    "en": "Rideout Customs (Ultimate)",
+    "es": "Rideout Customs (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Oficina de interiores, rodas e estilo donk da edição Ultimate.",
+    "en": "Ultimate Edition shop for interiors, wheels and donk style.",
+    "es": "Taller de interiores, llantas y estilo donk de la edición Ultimate."
+   }
+  },
+  {
+   "categoria": "propriedade",
+   "bairro": "Watson Bay",
+   "titulo": {
+    "pt": "Paradise Garage (Ultimate)",
+    "en": "Paradise Garage (Ultimate)",
+    "es": "Paradise Garage (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Garagem com armário de armas que vem com o Dominator Buggy da edição Ultimate.",
+    "en": "A garage with a gun locker that comes with the Ultimate Edition Dominator Buggy.",
+    "es": "Garaje con armero que viene con el Dominator Buggy de la edición Ultimate."
+   }
+  },
+  {
+   "categoria": "propriedade",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Bonita Court Garage (Ultimate)",
+    "en": "Bonita Court Garage (Ultimate)",
+    "es": "Bonita Court Garage (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Garagem ao norte de Washington Beach, liberada ao pegar o '55 Stanier no Ocean View Hotel.",
+    "en": "A garage north of Washington Beach, unlocked by taking the '55 Stanier at the Ocean View Hotel.",
+    "es": "Garaje al norte de Washington Beach, desbloqueado al tomar el Stanier del 55 en el Ocean View Hotel."
+   }
+  },
+  {
+   "categoria": "veiculo",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Lancha Shitzu Squalo (Ultimate)",
+    "en": "Shitzu Squalo boat (Ultimate)",
+    "es": "Lancha Shitzu Squalo (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Num canal ao sul de Washington Beach, perto do Y Hotel, com caixa de armas.",
+    "en": "In a canal south of Washington Beach, near the Y Hotel, with a weapons crate.",
+    "es": "En un canal al sur de Washington Beach, cerca del Y Hotel, con caja de armas."
+   }
+  },
+  {
+   "categoria": "dinheiro",
+   "bairro": "Southside",
+   "titulo": {
+    "pt": "PTT Youngin$ Compound (Ultimate)",
+    "en": "PTT Youngin$ Compound (Ultimate)",
+    "es": "PTT Youngin$ Compound (Ultimate)"
+   },
+   "resumo": {
+    "pt": "Invasão de esconderijo de gangue que rende dinheiro e contrabando.",
+    "en": "A gang hideout raid that pays cash and contraband.",
+    "es": "Asalto a un escondite de banda que da dinero y contrabando."
+   }
+  }
+ ],
+ "gta-plus-gta-6-o-que-libera": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Crosstown",
+   "titulo": {
+    "pt": "Garagem do GTA+",
+    "en": "GTA+ garage",
+    "es": "Garaje de GTA+"
+   },
+   "resumo": {
+    "pt": "Garagem de uma vaga exclusiva de quem assina o GTA+.",
+    "en": "A one-car garage exclusive to GTA+ members.",
+    "es": "Garaje de una plaza exclusivo de GTA+."
+   }
+  }
+ ],
+ "murais-1010-grotti-cheetah-gta-6": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Tequesta",
+   "titulo": {
+    "pt": "Garagem do 1010 (senha 1010)",
+    "en": "1010 garage (code 1010)",
+    "es": "Garaje del 1010 (clave 1010)"
+   },
+   "resumo": {
+    "pt": "No sudoeste de Tequesta; com as 5 fotos dos murais, guarda o '95 Grotti Cheetah.",
+    "en": "In southwest Tequesta; with the 5 mural photos it holds the '95 Grotti Cheetah.",
+    "es": "Al suroeste de Tequesta; con las 5 fotos de los murales guarda el Grotti Cheetah del 95."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Downtown",
+   "titulo": {
+    "pt": "Mural 1010: Compliance Theater",
+    "en": "1010 mural: Compliance Theater",
+    "es": "Mural 1010: Compliance Theater"
+   },
+   "resumo": {
+    "pt": "Prédio da Piker Financial Services, na Mariner's Highway.",
+    "en": "Piker Financial Services building, on Mariner's Highway.",
+    "es": "Edificio de Piker Financial Services, en Mariner's Highway."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Downtown",
+   "titulo": {
+    "pt": "Mural 1010: Extraction Service",
+    "en": "1010 mural: Extraction Service",
+    "es": "Mural 1010: Extraction Service"
+   },
+   "resumo": {
+    "pt": "New Quay Plaza, na Catalan Boulevard, logo ao norte do primeiro.",
+    "en": "New Quay Plaza on Catalan Boulevard, just north of the first.",
+    "es": "New Quay Plaza, en Catalan Boulevard, al norte del primero."
+   }
+  },
+  {
+   "categoria": "colecionavel",
+   "bairro": "Rockridge",
+   "titulo": {
+    "pt": "Mural 1010: Loophole Architecture",
+    "en": "1010 mural: Loophole Architecture",
+    "es": "Mural 1010: Loophole Architecture"
+   },
+   "resumo": {
+    "pt": "Prédio na Northbrook Drive; fotografe o estádio do outro lado da rua.",
+    "en": "A building on Northbrook Drive; photograph the stadium across the street.",
+    "es": "Edificio en Northbrook Drive; fotografía el estadio de enfrente."
+   }
+  }
+ ],
+ "antes-de-terminar-capitulo-2-gta-6": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Port Gellhorn",
+   "titulo": {
+    "pt": "Starlet Motel (capítulo 2)",
+    "en": "Starlet Motel (chapter 2)",
+    "es": "Starlet Motel (capítulo 2)"
+   },
+   "resumo": {
+    "pt": "Esconderijo do capítulo 2; é lacrado quando você pega a mala no quarto.",
+    "en": "The chapter 2 safehouse; it is boarded up once you take the bag from the room.",
+    "es": "Escondite del capítulo 2; se cierra al tomar la maleta del cuarto."
+   }
+  }
+ ],
+ "antes-de-terminar-capitulo-4-gta-6": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Washington Beach",
+   "titulo": {
+    "pt": "Y Hotel (capítulo 4)",
+    "en": "Y Hotel (chapter 4)",
+    "es": "Y Hotel (capítulo 4)"
+   },
+   "resumo": {
+    "pt": "Hotel do capítulo 4, com motorista grátis; não pague para trazer o carro.",
+    "en": "The chapter 4 hotel, with a free valet; don't pay to bring your car.",
+    "es": "Hotel del capítulo 4, con chófer gratis; no pagues por traer el coche."
+   }
+  },
+  {
+   "categoria": "missao",
+   "bairro": "Millport",
+   "titulo": {
+    "pt": "Bad Driver (Andrea)",
+    "en": "Bad Driver (Andrea)",
+    "es": "Bad Driver (Andrea)"
+   },
+   "resumo": {
+    "pt": "Trabalho em Millport que some se você começar Power Play.",
+    "en": "A Millport job that disappears once you start Power Play.",
+    "es": "Trabajo en Millport que desaparece si empiezas Power Play."
+   }
+  }
+ ],
+ "estatua-benedict-halifax-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Antiquário do Halifax",
+    "en": "Halifax's antique shop",
+    "es": "Anticuario de Halifax"
+   },
+   "resumo": {
+    "pt": "Missão Dubious Provenance, do capítulo 3: a estátua e o relógio do Halifax.",
+    "en": "Dubious Provenance, chapter 3: Halifax's statue and watch.",
+    "es": "Misión Dubious Provenance, capítulo 3: la estatua y el reloj de Halifax."
+   }
+  }
+ ],
+ "mandy-gta-6-casa-aluguel": [
+  {
+   "categoria": "missao",
+   "bairro": "Key Lento",
+   "titulo": {
+    "pt": "Casa da Mandy (Pipework)",
+    "en": "Mandy's house (Pipework)",
+    "es": "Casa de Mandy (Pipework)"
+   },
+   "resumo": {
+    "pt": "Perto da casa do Jason: carro verde na entrada e bandeira dos EUA.",
+    "en": "Near Jason's house: green car in the driveway and a US flag.",
+    "es": "Cerca de la casa de Jason: coche verde en la entrada y bandera de EE. UU."
+   }
+  }
+ ],
+ "verbete:ambrosia": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Ambrosia",
+   "titulo": {
+    "pt": "Garagem Store 'N' Bolt",
+    "en": "Store 'N' Bolt garage",
+    "es": "Garaje Store 'N' Bolt"
+   },
+   "resumo": {
+    "pt": "Garagem à venda em Ambrosia.",
+    "en": "A garage for sale in Ambrosia.",
+    "es": "Garaje en venta en Ambrosia."
+   }
+  },
+  {
+   "categoria": "propriedade",
+   "bairro": "Ambrosia",
+   "titulo": {
+    "pt": "Garagem Wyatt Motors",
+    "en": "Wyatt Motors garage",
+    "es": "Garaje Wyatt Motors"
+   },
+   "resumo": {
+    "pt": "Garagem à venda em Ambrosia.",
+    "en": "A garage for sale in Ambrosia.",
+    "es": "Garaje en venta en Ambrosia."
+   }
+  }
+ ],
+ "verbete:bellville": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Belville",
+   "titulo": {
+    "pt": "Persistence Road Garage",
+    "en": "Persistence Road Garage",
+    "es": "Persistence Road Garage"
+   },
+   "resumo": {
+    "pt": "Garagem de Bellville por US$ 9.500.",
+    "en": "Bellville garage for $9,500.",
+    "es": "Garaje de Bellville por US$ 9.500."
+   }
+  }
+ ],
+ "verbete:capri": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Vela Rota Drive Garage",
+    "en": "Vela Rota Drive Garage",
+    "es": "Vela Rota Drive Garage"
+   },
+   "resumo": {
+    "pt": "Garagem de Capri por US$ 30.000.",
+    "en": "Capri garage for $30,000.",
+    "es": "Garaje de Capri por US$ 30.000."
+   }
+  }
+ ],
+ "verbete:ocean-beach": [
+  {
+   "categoria": "propriedade",
+   "bairro": "Ocean Beach",
+   "titulo": {
+    "pt": "Atlantic Court Garage",
+    "en": "Atlantic Court Garage",
+    "es": "Atlantic Court Garage"
+   },
+   "resumo": {
+    "pt": "Garagem de Ocean Beach por US$ 40.000.",
+    "en": "Ocean Beach garage for $40,000.",
+    "es": "Garaje de Ocean Beach por US$ 40.000."
+   }
+  }
+ ],
+ "verbete:vice-beach": [
+  {
+   "categoria": "veiculo",
+   "bairro": "Vice Beach",
+   "titulo": {
+    "pt": "Heliponto de Vice Beach",
+    "en": "Vice Beach helipad",
+    "es": "Helipuerto de Vice Beach"
+   },
+   "resumo": {
+    "pt": "Heliponto na ponta norte de Vice Beach.",
+    "en": "A helipad at the north tip of Vice Beach.",
+    "es": "Helipuerto en la punta norte de Vice Beach."
+   }
+  }
+ ],
+ "verbete:corridas-de-drone": [
+  {
+   "categoria": "atividade",
+   "bairro": "Vice Beach",
+   "titulo": {
+    "pt": "Top Fun Drones de Vice Beach",
+    "en": "Vice Beach Top Fun Drones",
+    "es": "Top Fun Drones de Vice Beach"
+   },
+   "resumo": {
+    "pt": "Um dos 14 locais de corrida de drone contra o relógio.",
+    "en": "One of the 14 timed drone race sites.",
+    "es": "Uno de los 14 lugares de carreras de drones contra reloj."
+   }
+  }
+ ],
+ "verbete:corridas": [
+  {
+   "categoria": "atividade",
+   "bairro": "Thrillbilly Mud Club",
+   "titulo": {
+    "pt": "Thrillbilly Mud Club",
+    "en": "Thrillbilly Mud Club",
+    "es": "Thrillbilly Mud Club"
+   },
+   "resumo": {
+    "pt": "Pista de lama com corridas de terra.",
+    "en": "A mud track with dirt races.",
+    "es": "Pista de barro con carreras de tierra."
+   }
+  }
+ ],
+ "paraquedas-gta-6-onde-pegar": [
+  {
+   "categoria": "atividade",
+   "bairro": "Mount Kalaga",
+   "titulo": {
+    "pt": "Paraquedas do pico do Kalaga",
+    "en": "Kalaga summit parachute",
+    "es": "Paracaídas de la cima del Kalaga"
+   },
+   "resumo": {
+    "pt": "No pico mais alto do parque nacional há um paraquedas grátis.",
+    "en": "A free parachute on the national park's highest peak.",
+    "es": "Un paracaídas gratis en el pico más alto del parque nacional."
+   }
+  }
+ ],
+ "easter-egg-jogos-mortais-hyde-island-gta-6": [
+  {
+   "categoria": "easter-egg",
+   "bairro": "Hyde Island",
+   "titulo": {
+    "pt": "Caçada da Hyde Island (Jogos Mortais)",
+    "en": "Hyde Island hunt (Saw)",
+    "es": "Cacería de Hyde Island (Saw)"
+   },
+   "resumo": {
+    "pt": "Desça na ilha e vire caça de um atirador; vença e leve o rifle Island Poacher FF-50 e uns US$ 30 mil.",
+    "en": "Land on the island and become a sniper's prey; win to take the Island Poacher FF-50 and about $30K.",
+    "es": "Baja en la isla y conviértete en presa de un tirador; gana y llévate el rifle Island Poacher FF-50 y unos US$ 30 mil."
+   }
+  }
+ ],
+ "tunel-secreto-prisao-codigo-garagem-gta-6": [
+  {
+   "categoria": "arma",
+   "bairro": "Leonida State Prison",
+   "titulo": {
+    "pt": "Túnel da prisão: Convict Kalinga .50",
+    "en": "Prison tunnel: Convict Kalinga .50",
+    "es": "Túnel de la prisión: Convict Kalinga .50"
+   },
+   "resumo": {
+    "pt": "Garagem abandonada ao lado da prisão com um túnel de fuga, a pistola única e o código 120113.",
+    "en": "An abandoned garage next to the prison hides an escape tunnel, the unique pistol and code 120113.",
+    "es": "Un garaje abandonado junto a la prisión esconde un túnel de fuga, la pistola única y el código 120113."
+   }
+  }
+ ],
+ "missao-secreta-capri-prisao-escopeta-cpd-gta-6": [
+  {
+   "categoria": "missao",
+   "bairro": "Capri",
+   "titulo": {
+    "pt": "Missão secreta da polícia de Capri",
+    "en": "Capri police secret mission",
+    "es": "Misión secreta de la policía de Capri"
+   },
+   "resumo": {
+    "pt": "Renda-se à polícia de Capri para abrir a cadeia escondida e pegar a escopeta CPD Moreland 850.",
+    "en": "Surrender to Capri police to reach the hidden jail and grab the CPD Moreland 850 shotgun.",
+    "es": "Ríndete a la policía de Capri para llegar a la cárcel oculta y llevarte la escopeta CPD Moreland 850."
+   }
+  }
+ ]
+}

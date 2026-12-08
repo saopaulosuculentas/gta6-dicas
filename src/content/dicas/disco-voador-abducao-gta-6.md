@@ -27,6 +27,7 @@ perguntas:
   - { p: "Como ganhar o troféu A verdade está lá fora no GTA 6?", r: "Vendo a cena da abdução até o fim. Você segue a luz pela mata, ajuda a mulher abduzida e depois é levado também. O troféu aparece em seguida." }
   - { p: "O disco voador não apareceu. O que fazer?", r: "Segundo o PowerPyx, o evento é aleatório: se o carro com pisca-alerta não estiver lá, vá embora e volte depois, sempre depois das 2h da manhã." }
   - { p: "O que acontece depois da abdução no GTA 6?", r: "A tela fica branca e você acorda em outro lugar, às vezes dias depois. Mais tarde, quem foi levado tem um sonho que mostra a senha do laboratório alienígena." }
+cortes: [{ url: "https://www.youtube.com/watch?v=0GLpkAfYhWU", titulo: "O GTA 6 TEM ISSO: um disco voador que te abduz" }]
 ---
 
 O disco voador do GTA 6 aparece **de noite** (o PowerPyx e o GameSpot falam em depois das 2h) num trecho de mata a **leste de Port Gellhorn**, em **Kelly County**. Se você chegar e houver um **carro com pisca-alerta** parado na estrada, a cena acontece: uma mulher é abduzida, você ajuda, e no fim **você também é levado**. É assim que se ganha o troféu **"A verdade está lá fora"**, referência a Arquivo X. Vários canais mostraram a mesma cena, e o GameSpot publicou o passo a passo. Depois vêm o [sonho do alien](../sonho-do-alien-gta-6/) e o [laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/).

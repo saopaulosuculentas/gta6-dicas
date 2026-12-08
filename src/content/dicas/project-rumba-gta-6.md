@@ -1,24 +1,28 @@
 ---
 titulo: "Project Rumba no GTA 6: o segredo do bunker que aumenta o foco para sempre, passo a passo"
 titulo_seo: "Project Rumba no GTA 6: passo a passo e senhas"
-resumo: "Depois dos bunkers do presidente Russo, uma cadeira leva você a uma instalação secreta em loop. Veja as senhas 09-06-07 e 0612, a ordem das escolhas, a pistola Duke 1922 e o bônus de foco no fim."
+resumo: "Depois dos bunkers do presidente Russo, uma cadeira leva você a uma instalação secreta em loop. Veja as senhas 09-06-07 e 0612, a ordem das escolhas, a pistola Brainwasher 1922 e o bônus de foco no fim."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "project-rumba-gta-6/relogio-da-recepcao.webp", legenda: "O relógio da recepção, que leva do passado ao presente dentro do Project Rumba.", canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", minuto: "8:20" }
+  - { arquivo: "project-rumba-gta-6/brainwasher-1922.webp", legenda: "No fim do programa, a pistola Brainwasher 1922 aparece ao lado da TV da sala de lavagem cerebral.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=423s", minuto: "7:03" }
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", titulo: "How To Complete The Project Rumba Secret In GTA 6", data: "2026-11-25T16:10:00-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", titulo: "GTA 6: The MK-Ultra Mystery SOLVED! (Full Walkthrough)", minuto: "0:00", data: "2026-11-21T19:19:05-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=358s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "5:58", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=Xcv4Hi5NWao&t=4568s", titulo: "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)", minuto: "1:16:08", data: "2026-12-03T10:53:45-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-07T20:08:00-03:00"
 historico:
+  - { data: "2026-12-07T20:08:00-03:00", nota: "Acrescentada a pistola lendária Brainwasher 1922, que aparece ao lado da TV depois do fim (nome conferido no quadro do MrDalekJD; o Typical Gamer pegou a mesma). A Duke 1922 do loop 4 é uma pistola comum." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Publicada como confirmada: o GameSpot e o WhizL mostram o mesmo caminho dentro da instalação, as senhas e o prêmio." }
 perguntas:
   - { p: "Como começar o Project Rumba no GTA 6?", r: "Termine os dois bunkers do presidente Russo. Depois volte ao segundo bunker, aperte o botão do console e volte ao corredor perto da escotilha: a sala de condicionamento estará aberta. Sente na cadeira." }
   - { p: "Qual a senha do teclado do Project Rumba?", r: "09-06-07, no teclado à direita da recepção. Os números vêm das camas que sobraram no dormitório." }
   - { p: "Qual a senha do computador do Project Rumba?", r: "President, Russo e 0612. Depois escolha Open Your Eyes, Find the Source e só no fim Break the Cycle." }
-  - { p: "O que ganha no Project Rumba?", r: "Um aumento permanente de foco e a tatuagem Brainwash para o Jason e a Lucia. No caminho você pega a pistola Duke 1922." }
+  - { p: "O que ganha no Project Rumba?", r: "Um aumento permanente de foco e a tatuagem Brainwash para o Jason e a Lucia. E a pistola lendária Brainwasher 1922, que aparece ao lado da TV quando você sai do programa." }
 ---
 
 **O Project Rumba é a continuação do segredo dos bunkers do presidente Russo.** Uma cadeira de condicionamento leva você a uma instalação secreta que se repete em **loop**, e um relógio deixa você viajar entre o **passado** (tudo limpo e iluminado) e o **presente** (tudo em ruínas). No fim, você ganha **foco para sempre** e a tatuagem **Brainwash**.
@@ -58,7 +62,7 @@ O relógio da recepção é a sua máquina do tempo. Use ele sempre que precisar
 1. Passe pelo Russo para começar outro loop e entre no **laboratório**. Atenda o telefone.
 2. Vá ao **presente** pelo relógio e volte ao laboratório.
 3. Na parede da direita tem uma **foto do seu personagem**. Olhe para ela com **L2** e dê zoom com **R2** até a tela ficar **vermelha**.
-4. Abaixe a câmera: tem uma caixa com a **pistola Duke 1922**. Pegue.
+4. Abaixe a câmera: tem uma caixa com a **pistola Duke 1922**. Pegue, mas saiba que, segundo o MrDalekJD, essa é uma 1922 comum. A lendária vem no fim.
 
 ## Loop 5: o fim
 
@@ -68,6 +72,14 @@ O relógio da recepção é a sua máquina do tempo. Use ele sempre que precisar
 4. Ligue o **modo foco** e acerte um ponto crítico.
 
 Você sai da simulação com um **aumento permanente de foco** e a tatuagem **Brainwash** liberada para o Jason e a Lucia.
+
+## Depois do fim: a pistola Brainwasher 1922
+
+Quando você sai do programa e volta à **sala de lavagem cerebral**, a pistola lendária **Brainwasher 1922** está **ao lado da TV** com a espiral. O jogo mostra "+ Brainwasher 1922" ao pegar. O MrDalekJD e o Typical Gamer pegaram a mesma arma.
+
+- **Pegue antes de subir a escada do bunker.** O MrDalekJD avisa que ela pode sumir, e aí não volta mais.
+- É diferente da Duke 1922 do loop 4, que é uma pistola comum.
+- Outras armas que somem se você não pegar na hora estão em [armas únicas](../armas-unicas-onde-achar-gta-6/).
 
 ## Veja também
 

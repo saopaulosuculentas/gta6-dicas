@@ -38,6 +38,7 @@ export type Peca = {
   preco: number | null;
   status: Status;
   fontes: Fonte[];
+  foto?: { img: string; canal: string; url: string; minuto: string };
 };
 
 export type Look = {

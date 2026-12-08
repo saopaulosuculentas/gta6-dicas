@@ -739,6 +739,8 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .filtros__chips button svg { width: 16px; height: 16px; color: var(--cor, var(--papel)); }
 .filtros__chips button b { font-size: 0.82rem; color: var(--nevoa); font-weight: 600; }
 .filtros__chips button:hover { border-color: var(--cor, var(--rosa)); }
+.filtros__chips--sub { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--linha); }
+.filtros__chips--sub[hidden] { display: none; }
 .filtros__chips button[aria-pressed='true'] { background: var(--papel); color: var(--tinta); border-color: var(--papel); }
 .filtros__chips button[aria-pressed='true'] svg { color: var(--tinta); }
 .filtros__chips button[aria-pressed='true'] b { color: #5a516b; }
@@ -777,6 +779,10 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .loja__fontes a { color: var(--nevoa); }
 
 .peca { display: flex; flex-direction: column; gap: 6px; }
+.peca__foto { margin: -4px -4px 4px; position: relative; border-radius: calc(var(--raio) - 4px); overflow: hidden; background: #0b0710; aspect-ratio: 16 / 9; }
+.peca__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.peca__foto figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 8px 4px; font-size: 0.68rem; color: #d9d2e4; background: linear-gradient(transparent, rgba(5, 3, 8, 0.85)); }
+.peca__foto figcaption a { color: #d9d2e4 !important; font-weight: 500 !important; }
 .peca__topo { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .peca__tipo { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--nevoa); }
 .peca__salvar { background: none; border: 0; color: var(--ambar); font-size: 1.35rem; line-height: 1; cursor: pointer; padding: 0 2px; }
@@ -819,6 +825,10 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 }
 .pino span:hover { transform: scale(1.15); }
 .pino svg { width: 18px; height: 18px; }
+/* mapa afastado: pinos menores (classe posta pelo script do mapa conforme o zoom) */
+.mapa-longe .pino span { transform: scale(0.55); border-width: 3px; }
+.mapa-longe .pino span:hover { transform: scale(0.8); }
+.mapa-medio .pino span { transform: scale(0.75); }
 .balao-loja .leaflet-popup-content-wrapper, .balao-loja .leaflet-popup-tip { background: var(--placa); color: var(--papel); border: 1px solid var(--linha); }
 .balao-loja .leaflet-popup-content { margin: 12px 14px; font-size: 0.9rem; line-height: 1.4; }
 .balao-loja h3 { font-size: 1.35rem; margin: 0 0 6px; text-transform: uppercase; line-height: 1; }

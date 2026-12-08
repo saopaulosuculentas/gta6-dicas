@@ -12,14 +12,15 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=-NVWgFahF6Q", titulo: "30 Secrets & Easter Eggs In GTA 6! #2", minuto: "5:38", data: "2026-11-22T20:18:41-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-07T20:09:00-03:00"
 historico:
+  - { data: "2026-12-07T20:09:00-03:00", nota: "Nome da escopeta conferido no quadro de um vídeo novo do MrDalekJD: Hellspawn Comshot 12. Ele avisa que é preciso pegar a arma no trono ao lado, senão ela se perde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou o GameSpot como mais uma fonte do caminho para o inferno e do bônus de vida." }
   - { data: "2026-11-23T20:15:00-03:00", nota: "Publicada confirmada: MrDalekJD (guia completo) e T5G mostram a mesma casa de Port Gellhorn, o ritual e a luta com o Satanás." }
 perguntas:
   - { p: "Onde fica a casa do Satanás no GTA 6?", r: "No norte de Port Gellhorn, nas ruas ao norte da Gellhorn Avenue, de frente para a Draper Bay, ao norte do roubo Stash House. É uma casa amarela de um andar, com o quintal cheio de entulho." }
   - { p: "Que horas abre a garagem do ritual no GTA 6?", r: "Entre meia-noite e 4 da manhã. Com a garagem aberta há luz vermelha e música alta. Se estiver fechada, afaste-se uns 1 km e volte na hora seguinte." }
-  - { p: "O que ganha ao vencer o Satanás no GTA 6?", r: "Segundo o MrDalekJD, uma escopeta única vermelha embaixo do trono, a camiseta Circles of Hell, tatuagens novas e um aumento de vida que não se perde." }
+  - { p: "O que ganha ao vencer o Satanás no GTA 6?", r: "Segundo o MrDalekJD, a escopeta única Hellspawn Comshot 12 (pegue no trono ao lado antes de sair), a camiseta Circles of Hell, tatuagens novas e um aumento de vida que não se perde." }
 ---
 
 Uma das missões escondidas mais malucas do GTA 6 começa numa garagem de **Port Gellhorn**, de madrugada. Dois metaleiros convidam você para um ritual, e o ritual vira uma fase no **inferno**, no estilo do jogo *Doom*, com ondas de demônios e uma luta contra o próprio **Satanás**. Quem vence leva uma **escopeta única**, roupa, tatuagens e **mais vida para sempre**.
@@ -76,7 +77,7 @@ No fim da fase você fica de frente para o **Satanás**, e uma barra de vida de 
 
 Você acorda na manhã seguinte **sentado no trono** do Satanás. Segundo o MrDalekJD:
 
-- **Escopeta única vermelha** embaixo do trono. O nome na legenda automática do vídeo não ficou claro, então não escrevemos.
+- **Escopeta única Hellspawn Comshot 12**, a mesma que você usa no inferno, num **trono menor ao lado** do seu. Pegue com a mão antes de ir embora: vencer a luta não coloca a arma no inventário, e quem sai andando perde a escopeta (MrDalekJD, num vídeo de 06/12, 3:16; o nome aparece na tela).
 - **Camiseta Circles of Hell**, que o personagem já acorda vestindo.
 - **Tatuagens exclusivas** no estúdio de tatuagem: uma no peito, uma nas costas, uma no braço esquerdo e uma na perna esquerda, todas com tema do inferno.
 - **Mais vida máxima, para sempre.** Ao levantar do trono, veja no canto de cima à esquerda: a vida máxima sobe um pouco. Diferente do que você ganha [malhando](../como-ficar-musculoso-gta-6/), esse aumento não se perde.

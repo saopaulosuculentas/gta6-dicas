@@ -62,6 +62,8 @@ def main():
                 erros.append(f"{nome}: falta '{campo}'")
         if d.get("categoria") not in CATEGORIAS:
             erros.append(f"{nome}: categoria '{d.get('categoria')}' não existe")
+        if len(str(d.get('titulo', ''))) > 95:
+            erros.append(f"{nome}: título com {len(str(d.get('titulo')))} letras (máximo 95; o build quebra)")
         fontes = d.get("fontes") or []
         canais = {str(f.get("canal", "")).strip().lower() for f in fontes}
         oficial = any(f.get("tipo") == "oficial" for f in fontes)

@@ -29,6 +29,7 @@ perguntas:
   - { p: "O perfil Irredeemable é permanente no GTA 6?", r: "Sim. Você chega nele ficando tempo demais no Psycho, e depois não sai mais. Quando aparece uma rachadura no ícone do Psycho, falta pouco. Os outros quatro níveis sobem e descem." }
   - { p: "Como manter o perfil Professional no GTA 6?", r: "Use só a violência necessária, derrube inimigos sem matar, com tiro na perna ou no soco, e evite ser visto. Não mate policiais nem civis à toa." }
   - { p: "Onde ver o perfil criminal no GTA 6?", r: "Durante o jogo, segure o direcional para a direita, como mostra o JorRaptor. Também dá para ver no menu, na parte de Jason e Lucia: escolha o personagem e o perfil aparece na ficha dele." }
+cortes: [{ url: "https://www.youtube.com/watch?v=7uvDpYxTVMc", titulo: "O GTA 6 TEM ISSO: A FICHA CRIMINAL DO PERSONAGEM" }]
 ---
 
 O perfil criminal do GTA 6 é o sistema que mede **como você trata as pessoas**, parecido com a honra do Red Dead Redemption 2. Ele depende quase só de **quantas pessoas você mata**. Deixar inimigos fora de combate sem matar segura o perfil lá em cima; matar policiais, civis e animais indefesos derruba. **Jason e Lucia têm cada um o seu perfil**, e os dois **começam no Hardened**, segundo o GameSpot. Jogar sem matar sobe para o Professional; matar muito desce para Violent, depois Psycho e, por fim, Irredeemable.

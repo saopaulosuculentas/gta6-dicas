@@ -12,11 +12,10 @@ Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele
 
 Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalekJD `zqeATur5aBE`, Typical Gamer `Xcv4Hi5NWao`, Treyten `jCjMX7fHPLA`, MaxMRM `A0ApbJBdbRY`.
 
-- Easter egg de Jogos Mortais (Arekkz 18:46): de noite, com a Lucia, ilha caçada por um homem com cachorro; prêmio rifle .50 Island Poacher FF50 + US$ 20 mil + US$ 10 mil no BuckMe. Procurar 2º canal.
 - Esqueleto de leviatã no fundo do mar perto de Watson Bay (Arekkz 3:47) e vila de gnomos no sudoeste de Lummox, de noite (Arekkz 14:52).
 - Cofre da base submarina, código 80085 (MrDalekJD 6:18): só falado, conferir na tela.
 - Martha e Lyle, os Bonnie e Clyde (MrDalekJD 25:07): cabana em Bonanza, revólver HNL .38 no porta-malas e Martha's 1922 na lareira.
-- Nomes de armas do Project Rumba: Typical Gamer e MrDalekJD dizem Brainwasher 1922 (o site diz Duke 1922) e fuzil Cold War 5.56 no hangar do tanque. Conferir no quadro antes de trocar.
+- Fuzil Cold War 5.56 no hangar do tanque (MrDalekJD zqeATur5aBE 11:13): conferir no quadro antes de pôr na página do tanque. (A Brainwasher 1922 já entrou no Project Rumba em 07/12.)
 - Dexter: óculos escuros na caixa amarela do telhado (Arekkz 27:23), faca e baú com dinheiro, Surfside Drive (MrDalekJD 21:48).
 - Meteoritos novos: dentro do "S" da ilha do SOS e na base submarina embaixo de uma boia grande (MrDalekJD 37:20, Treyten 0:24).
 - Palhaço de It, parte 2 (MrDalekJD 31:23): depósito com cartaz "Smile, you're on camera", bebida no altar e salto de paraquedas.
@@ -34,3 +33,12 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 - Kloud GTA `N8p0u0BYtQM`: 21 veículos raros, comparar com a lista do Randy.
 - GamesRadar+ de 03–04/12 sem página no site: One-Eyed Willie's (personalização única), Pegassi Toros para o Randy, "Should you pay into the family savings", "Donnie or Brian". VGC bloqueia leitura automática.
 - A transcrição desta rodada parou em 10 de 17 vídeos (o YouTube limitou os pedidos). Os 7 restantes voltam na próxima coleta.
+
+## Sobrou da rodada de 07/12 (1 canal só, sem compromisso)
+
+- Carros à prova de bala (Caspahz `BFi48UNo5Q8` 0:15): Bourbon Windsor no estúdio San4San/Sound4Sound em Stockyard e Oruzo com pneus blindados na garagem de Peacock Estates. O GamesRadar+ ("How to get bulletproof cars in GTA 6") cita o Bourbon Windsor e o Gauntlet do Hog Stars em Ambrosia, mas diz que os pneus do Windsor furam; a página do GamesRadar+ não abriu na leitura automática. Página nova PT/EN se der para ler a matéria. **Inglês primeiro.**
+- Tempesta do Raul de presente do Randy + garagem Domestic Timbers grátis depois da última entrega do capítulo 4 (Caspahz 5:08). Pode completar `carros-raros-lista-do-randy-gta-6` com 2º canal.
+- Referências de Red Dead no GTA 6 (MrBossFTW `f7pnQl1baIk`): placas de New Austin, livro do Flaco Hernandez na marina do Brian, placa da Appleseed Timber no Crossroads Inn, carroça de Saint Denis no Red Apple Orchard, casinha de cachorro igual à mansão Braithwaite em Capri, Adler Creek em Lummox. Página-lista PT/EN se aparecer 2ª fonte.
+- Ficaram sem transcrição: MrRoflWaffles `S8yKQ5ZooHU` (17 veículos secretos), Nobreza Games `Y_QFjBnustw` (Liberty City, longo), Nerpah `IymEFW4NtRM` (como liberar todos os códigos).
+- Página EN/ES do túnel da prisão e da missão secreta de Capri estão em verificação: falta 2ª fonte em inglês (a PT já é confirmada com canal em espanhol e coreano).
+

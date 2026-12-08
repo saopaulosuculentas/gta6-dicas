@@ -13,7 +13,7 @@ import { ESTILO, TIPOS_PECA, NOME_TIPO_PECA, NOME_PERSONAGEM, COR_TIPO, svgIcone
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = T[lang];
-const pecas = [...ESTILO.pecas].sort((a, b) => a.nome.localeCompare(b.nome));
+const pecas = [...ESTILO.pecas].sort((a, b) => Number(Boolean(b.foto)) - Number(Boolean(a.foto)) || a.nome.localeCompare(b.nome)); // com foto primeiro
 const contagem = contaPor(pecas);
 const tipos = TIPOS_PECA.filter((x) => contagem[x]);
 const looks = ESTILO.looks;
@@ -117,6 +117,12 @@ const dicasLigadas = lang === 'es'
               const lojas = p.lojas.map(lojaPorId).filter(Boolean);
               return (
                 <li class="peca" data-item data-tipo={p.tipo} data-personagem={p.personagem === 'ambos' ? 'jason lucia' : p.personagem} data-lojas={p.lojas.join(' ')} data-nome={p.nome.toLowerCase()} data-loja={(lojas[0]?.nome ?? 'zzz').toLowerCase()} data-busca={[p.nome, ...lojas.map((l) => l!.nome)].join(' ').toLowerCase()}>
+                  {p.foto && (
+                    <figure class="peca__foto">
+                      <img src={u(p.foto.img)} alt={p.nome} loading="lazy" decoding="async" width="640" height="360" />
+                      <figcaption>{tr(lang, { pt: 'Imagem:', en: 'Image:', es: 'Imagen:' })} <a href={linkNoMinuto(p.foto.url, p.foto.minuto)} target="_blank" rel="noopener nofollow">{p.foto.canal} ({p.foto.minuto})</a></figcaption>
+                    </figure>
+                  )}
                   <div class="peca__topo">
                     <span class="peca__tipo">{NOME_TIPO_PECA[p.tipo][lang]} · {NOME_PERSONAGEM[p.personagem][lang]}</span>
                     <button type="button" class="peca__salvar" data-salvar={p.id} aria-pressed="false" aria-label={tr(lang, { pt: 'Salvar peça', en: 'Save item', es: 'Guardar prenda' })}>☆</button>

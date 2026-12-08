@@ -1,25 +1,29 @@
 ---
 titulo: "GTA 6 Project Rumba: The Bunker Secret That Permanently Boosts Focus, Step by Step"
 titulo_seo: "GTA 6 Project Rumba Walkthrough and Codes"
-resumo: "After President Russo's bunkers, a chair sends you into a looping secret facility. Here are the 09-06-07 and 0612 codes, the order of the choices, the Duke 1922 pistol and the focus boost at the end."
+resumo: "After President Russo's bunkers, a chair sends you into a looping secret facility. Here are the 09-06-07 and 0612 codes, the order of the choices, the Brainwasher 1922 pistol and the focus boost at the end."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "project-rumba-gta-6"
 imagens:
   - { arquivo: "project-rumba-gta-6/relogio-da-recepcao.webp", legenda: "The reception clock that moves you between past and present inside Project Rumba.", canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", minuto: "8:20" }
+  - { arquivo: "project-rumba-gta-6/brainwasher-1922.webp", legenda: "At the end of the program, the Brainwasher 1922 pistol sits next to the TV in the brainwashing room.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=423s", minuto: "7:03" }
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", titulo: "How To Complete The Project Rumba Secret In GTA 6", data: "2026-11-25T16:10:00-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", titulo: "GTA 6: The MK-Ultra Mystery SOLVED! (Full Walkthrough)", minuto: "0:00", data: "2026-11-21T19:19:05-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=358s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "5:58", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=Xcv4Hi5NWao&t=4568s", titulo: "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)", minuto: "1:16:08", data: "2026-12-03T10:53:45-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-07T20:08:00-03:00"
 historico:
+  - { data: "2026-12-07T20:08:00-03:00", nota: "Added the legendary Brainwasher 1922 pistol, which shows up next to the TV after the ending (name checked on MrDalekJD's frame; Typical Gamer got the same one). The Duke 1922 from loop 4 is a regular pistol." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Published as confirmed: GameSpot and WhizL show the same route through the facility, the codes and the reward." }
 perguntas:
   - { p: "How do you start Project Rumba in GTA 6?", r: "Finish both of President Russo's bunkers. Then go back to the second bunker, press the console button and return to the hallway near the hatch: the conditioning room will be open. Sit in the chair." }
   - { p: "What is the Project Rumba keypad code?", r: "09-06-07, on the keypad to the right of reception. The numbers come from the beds left standing in the dormitory." }
   - { p: "What is the Project Rumba computer password?", r: "President, Russo and 0612. Then pick Open Your Eyes, Find the Source and, only at the end, Break the Cycle." }
-  - { p: "What do you get for Project Rumba?", r: "A permanent focus boost and the Brainwash tattoo for both Jason and Lucia. Along the way you pick up the Duke 1922 pistol." }
+  - { p: "What do you get for Project Rumba?", r: "A permanent focus boost and the Brainwash tattoo for both Jason and Lucia. Plus the legendary Brainwasher 1922 pistol, which appears next to the TV when you leave the program." }
 ---
 
 **Project Rumba is the follow-up to the President Russo bunker secret.** A conditioning chair sends you into a secret facility that **loops**, and a clock lets you travel between the **past** (clean and well lit) and the **present** (in ruins). At the end you get a **permanent focus boost** and the **Brainwash** tattoo.
@@ -59,7 +63,7 @@ The reception clock is your time machine. Use it whenever you need to switch era
 1. Walk past Russo to start another loop and go into the **laboratory**. Answer the phone.
 2. Travel to the **present** via the clock and go back to the lab.
 3. On the right wall is a **photo of your character**. Look at it with **L2** and zoom with **R2** until the screen turns **red**.
-4. Pan down: there's a case with the **Duke 1922 pistol**. Take it.
+4. Pan down: there's a case with the **Duke 1922 pistol**. Take it, but MrDalekJD says this one is a regular 1922. The legendary one comes at the end.
 
 ## Loop 5: the end
 
@@ -69,6 +73,14 @@ The reception clock is your time machine. Use it whenever you need to switch era
 4. Use **focus mode** and hit a critical spot.
 
 You leave the simulation with a **permanent focus boost** and the **Brainwash** tattoo unlocked for Jason and Lucia.
+
+## After the ending: the Brainwasher 1922 pistol
+
+Once you leave the program and you're back in the **brainwashing room**, the legendary **Brainwasher 1922** pistol is sitting **next to the TV** with the spiral. The game shows "+ Brainwasher 1922" when you grab it. MrDalekJD and Typical Gamer both picked up the same gun.
+
+- **Grab it before you climb out of the bunker.** MrDalekJD warns it can despawn, and then it's gone for good.
+- It's not the same as the Duke 1922 from loop 4, which is a regular pistol.
+- More guns you can miss for good are in [unique weapons](../gta-6-unique-weapons-locations/).
 
 ## See also
 

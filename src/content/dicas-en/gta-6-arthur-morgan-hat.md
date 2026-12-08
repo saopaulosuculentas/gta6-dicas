@@ -8,18 +8,22 @@ plataformas: [ps5, xbox]
 pt: "chapeu-arthur-morgan-gta-6"
 imagens:
   - { arquivo: "chapeu-arthur-morgan-gta-6/chapeu-bazar.webp", legenda: "Lucia tries on the Genuine Cowboy Hat at the yard sale: $35, brown leather, with the Ferris wheel in the background.", canal: "IGN", url: "https://www.youtube.com/watch?v=HAIx2b9ThL8", minuto: "1:13" }
+  - { arquivo: "chapeu-arthur-morgan-gta-6/chapeu-minigolfe.webp", legenda: "On a rooftop at the Wild West mini golf course, Jason picks up the Genuine Cowboy Hat for free from a crate.", canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=f7pnQl1baIk&t=486s", minuto: "8:06" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/", titulo: "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected", data: "2026-11-19T14:05:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=HAIx2b9ThL8", titulo: "How to Find Arthur Morgan's Hat in GTA 6 | Red Dead Redemption 2 Easter Egg", minuto: "1:00", data: "2026-11-19T21:56:03-03:00" }
+  - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=f7pnQl1baIk&t=470s", titulo: "ALL Red Dead Redemption Easter Eggs, Secrets & References You Can Find In GTA 6!", minuto: "7:50", data: "2026-12-07T14:01:33-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-11-20T10:47:00-03:00"
+atualizado_em: "2026-12-07T20:05:00-03:00"
 historico:
+  - { data: "2026-12-07T20:05:00-03:00", nota: 'Second spot added: MrBossFTW grabbed the hat for free on a rooftop at the Wild West mini golf course, playing as Jason. Only one channel has shown this spot so far.' }
   - { data: "2026-11-20T10:47:00-03:00", nota: "Published as confirmed: location from PC Gamer; the house, price and buttons shown in IGN's video." }
 perguntas:
   - { p: "Where is Arthur Morgan's hat in GTA 6?", r: "At a yard sale in Port Gellhorn, Kelly County, next to Wild Hog Point. The house is blue with a tall American flag out front." }
   - { p: "How much is Arthur's hat in GTA 6?", r: "IGN's video shows a $35 price tag. PC Gamer mentioned $5, but bring $35 to be safe." }
   - { p: "What is Arthur Morgan's hat called in GTA 6?", r: "Genuine Cowboy Hat, in brown leather." }
-  - { p: "Can Jason wear Arthur Morgan's hat?", r: "Unknown so far. In the footage, Lucia is the one who buys and wears it." }
+  - { p: "Can Jason wear Arthur Morgan's hat?", r: "Yes. In MrBossFTW's video, Jason picks up the Genuine Cowboy Hat on the mini golf rooftop and puts it on right away." }
+  - { p: "Can you get Arthur Morgan's hat for free?", r: "According to MrBossFTW, yes: it sits on a crate on a rooftop at the Wild West mini golf course (Frontier Adventure Golf). Only one channel has shown this spot so far." }
 ---
 
 Arthur Morgan's hat from Red Dead Redemption 2 is for sale at a **yard sale in Port Gellhorn**, in **Kelly County**. In GTA 6 it's called the **Genuine Cowboy Hat**, and it costs **$35** in IGN's footage of the purchase.
@@ -49,10 +53,21 @@ IGN says the yard sale only shows up **from Chapter 2 onward**. Before that, you
 
 PC Gamer wrote that it only paid **$5**. In IGN's video, though, the tag clearly reads **$35**, and IGN tells you to bring that much. Carry $35 so the trip isn't wasted.
 
+## The free spot: the Wild West mini golf course
+
+MrBossFTW found a second spot, which he says is a guaranteed spawn, unlike the yard sale he had trouble getting to show up. It's the **Wild West mini golf course (Frontier Adventure Golf)**, the same one with the chihuahua from the [easter eggs list](../gta-6-easter-eggs-list/).
+
+1. Head to the mini golf course, the Old West town with a windmill, a water tower and a "Gun Smiths" sign.
+2. Climb onto the **roof of one of the buildings** (in the video he goes up over the barrels and the wooden wall).
+3. The hat sits on a **crate** next to some paint cans. Walk up and press the prompt (**Triangle** on PS5 in the video).
+4. You get **"+ Genuine Cowboy Hat"** and your character puts it on, **for free**.
+
+Only one channel has shown this spot so far. If the hat isn't on the roof, the Port Gellhorn yard sale still works. MrBossFTW also spotted **black and pink versions** of the same hat on pedestrians around Ocean Beach, but he says the genuine one is the mini golf hat.
+
 ## Why it's Arthur's hat
 
 IGN's video puts the hat side by side with a shot of Arthur in Red Dead Redemption 2: same brown leather, same braided band around the crown. IGN's take is that it's just missing some wear and tear. PC Gamer says that seen from the back, there's no mistaking it.
 
 ## Who can wear it
 
-In IGN's footage, **Lucia** is the one who tries it on and buys it. None of the sources show Jason wearing it. Other clothing and accessory shops are in [mask, clothes, tattoo and barber shops](../gta-6-mask-clothes-tattoo-barber-shops/), and more nods to other Rockstar games are in the [easter eggs list](../gta-6-easter-eggs-list/).
+In IGN's footage, **Lucia** is the one who tries it on and buys it. MrBossFTW grabbed it at the mini golf course as **Jason** and it went straight on his head, so both of them can wear it. Other clothing and accessory shops are in [mask, clothes, tattoo and barber shops](../gta-6-mask-clothes-tattoo-barber-shops/), and more nods to other Rockstar games are in the [easter eggs list](../gta-6-easter-eggs-list/).

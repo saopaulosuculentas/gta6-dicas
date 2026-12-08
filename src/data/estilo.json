@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T18:51:30-03:00",
+ "atualizado": "2026-12-07T21:00:27-03:00",
  "lojas": [
   {
    "id": "slinger",
@@ -5038,7 +5038,13 @@
      "minuto": "1:00",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/long-sleeve-cuban-shirt-burgundy-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "1:00"
+   }
   },
   {
    "id": "long-sleeve-cuban-shirt-black-jason",
@@ -5057,7 +5063,13 @@
      "minuto": "17:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/long-sleeve-cuban-shirt-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "17:41"
+   }
   },
   {
    "id": "peaked-lapel-blazer-taupe-pinstripe-jason",
@@ -5084,7 +5096,13 @@
      "minuto": "14:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/peaked-lapel-blazer-taupe-pinstripe-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "1:08"
+   }
   },
   {
    "id": "loose-linen-pants-taupe-pinstripe-jason",
@@ -5111,7 +5129,13 @@
      "minuto": "14:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/loose-linen-pants-taupe-pinstripe-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "1:12"
+   }
   },
   {
    "id": "peaked-lapel-blazer-black-jason",
@@ -5130,7 +5154,13 @@
      "minuto": "9:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/peaked-lapel-blazer-black-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "9:40"
+   }
   },
   {
    "id": "classic-curb-chain-gold-jason",
@@ -5183,7 +5213,13 @@
      "minuto": "1:22",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/classic-curb-chain-silver-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "1:22"
+   }
   },
   {
    "id": "fine-curb-chain-silver-jason",
@@ -5202,7 +5238,13 @@
      "minuto": "1:22",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/fine-curb-chain-silver-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "1:22"
+   }
   },
   {
    "id": "cuban-link-bracelet-silver-gold-jason",
@@ -5221,7 +5263,13 @@
      "minuto": "4:22",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/cuban-link-bracelet-silver-gold-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "4:22"
+   }
   },
   {
    "id": "scoop-neck-side-slit-dress-icy-blue-lucia",
@@ -5240,7 +5288,13 @@
      "minuto": "1:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/scoop-neck-side-slit-dress-icy-blue-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "1:41"
+   }
   },
   {
    "id": "slim-fit-long-sleeve-shirt-light-beige-pinstripe-jason",
@@ -5266,7 +5320,13 @@
      "titulo": "Best GTA 6 Jason customizations based on famous characters",
      "data": "2026-12-03T09:46:34-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-fit-long-sleeve-shirt-light-beige-pinstripe-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "2:00"
+   }
   },
   {
    "id": "square-navigators-silver-clear-jason",
@@ -5292,7 +5352,13 @@
      "titulo": "Best GTA 6 Jason customizations based on famous characters",
      "data": "2026-12-03T09:46:34-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/square-navigators-silver-clear-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "2:10"
+   }
   },
   {
    "id": "henley-t-shirt-white-jason",
@@ -5311,7 +5377,13 @@
      "minuto": "22:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/henley-t-shirt-white-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "22:21"
+   }
   },
   {
    "id": "always-late-cap-light-gray-heather-melange-jason",
@@ -5330,7 +5402,13 @@
      "minuto": "16:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/always-late-cap-light-gray-heather-melange-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "16:40"
+   }
   },
   {
    "id": "backless-halter-neck-top-white-lucia",
@@ -5349,7 +5427,13 @@
      "minuto": "19:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/backless-halter-neck-top-white-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "19:40"
+   }
   },
   {
    "id": "rib-knit-button-cardigan-warm-taupe-lucia",
@@ -5368,7 +5452,13 @@
      "minuto": "19:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/rib-knit-button-cardigan-warm-taupe-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "19:40"
+   }
   },
   {
    "id": "bomber-jacket-marrom-jason",
@@ -5437,7 +5527,13 @@
      "minuto": "3:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/single-breasted-blazer-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "3:20"
+   }
   },
   {
    "id": "slim-fit-long-sleeve-shirt-black-satin-jason",
@@ -5458,7 +5554,13 @@
      "minuto": "9:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-fit-long-sleeve-shirt-black-satin-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "wingtip-brogues-black-patent-leather-jason",
@@ -5487,7 +5589,13 @@
      "minuto": "9:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/wingtip-brogues-black-patent-leather-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "24:00"
+   }
   },
   {
    "id": "relaxed-pressed-crease-pants-oyster-satin-jason",
@@ -5543,7 +5651,13 @@
      "titulo": "Best GTA 6 Jason customizations based on famous characters",
      "data": "2026-12-03T09:46:34-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/chelsea-boots-brown-suede-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "2:21"
+   }
   },
   {
    "id": "chelsea-boots-black-leather-jason",
@@ -5572,7 +5686,13 @@
      "minuto": "19:00",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/chelsea-boots-black-leather-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "8:40"
+   }
   },
   {
    "id": "rib-knit-polo-shirt-jason",
@@ -5593,7 +5713,13 @@
      "minuto": "20:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/rib-knit-polo-shirt-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "20:41"
+   }
   },
   {
    "id": "sleeveless-turtleneck-bodysuit-black-lucia",
@@ -5622,7 +5748,13 @@
      "minuto": "9:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/sleeveless-turtleneck-bodysuit-black-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "18:20"
+   }
   },
   {
    "id": "tailored-pencil-skirt-black-lucia",
@@ -5643,7 +5775,13 @@
      "minuto": "9:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/tailored-pencil-skirt-black-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "9:01"
+   }
   },
   {
    "id": "wide-leg-dress-pants-black-pinstripe-lucia",
@@ -5664,7 +5802,13 @@
      "minuto": "18:30",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/wide-leg-dress-pants-black-pinstripe-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "18:30"
+   }
   },
   {
    "id": "edgy-cat-eye-shades-black-lucia",
@@ -5685,7 +5829,13 @@
      "minuto": "18:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/edgy-cat-eye-shades-black-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "18:20"
+   }
   },
   {
    "id": "pointed-toe-court-shoes-black-patent-leather-lucia",
@@ -5714,7 +5864,13 @@
      "minuto": "18:40",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pointed-toe-court-shoes-black-patent-leather-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "bangle-set-gold-lucia",
@@ -5743,7 +5899,13 @@
      "minuto": "5:24",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/bangle-set-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "24:41"
+   }
   },
   {
    "id": "interlink-hoop-earrings-gold-lucia",
@@ -5764,7 +5926,13 @@
      "minuto": "5:43",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/interlink-hoop-earrings-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "5:43"
+   }
   },
   {
    "id": "slim-fit-long-sleeve-shirt-black-jason",
@@ -5785,7 +5953,13 @@
      "minuto": "3:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-fit-long-sleeve-shirt-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "3:41"
+   }
   },
   {
    "id": "slim-fit-long-sleeve-shirt-burgundy-satin-jason",
@@ -5814,7 +5988,13 @@
      "minuto": "13:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-fit-long-sleeve-shirt-burgundy-satin-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "8:21"
+   }
   },
   {
    "id": "slim-fit-long-sleeve-shirt-white-jason",
@@ -5906,7 +6086,13 @@
      "minuto": "5:10",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/triple-chronograph-watch-gold-chain-link-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "5:10"
+   }
   },
   {
    "id": "classic-analog-watch-golden-black-jason",
@@ -5927,7 +6113,13 @@
      "minuto": "16:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/classic-analog-watch-golden-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "16:21"
+   }
   },
   {
    "id": "single-breasted-blazer-cream-and-brown-pinstripe-lucia",
@@ -5948,7 +6140,13 @@
      "minuto": "13:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/single-breasted-blazer-cream-and-brown-pinstripe-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "13:41"
+   }
   },
   {
    "id": "pressed-crease-chino-shorts-cream-and-brown-pinstripe-lucia",
@@ -5969,7 +6167,13 @@
      "minuto": "13:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pressed-crease-chino-shorts-cream-and-brown-pinstripe-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "13:41"
+   }
   },
   {
    "id": "twisted-strap-stilettos-black-patent-crocodile-lucia",
@@ -5998,7 +6202,13 @@
      "minuto": "9:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/twisted-strap-stilettos-black-patent-crocodile-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "7:41"
+   }
   },
   {
    "id": "knee-high-leather-boots-black-patent-crocodile-lucia",
@@ -6027,7 +6237,13 @@
      "minuto": "17:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/knee-high-leather-boots-black-patent-crocodile-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "4:22"
+   }
   },
   {
    "id": "pearl-block-heel-sandals-black-lucia",
@@ -6048,7 +6264,13 @@
      "minuto": "15:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pearl-block-heel-sandals-black-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "15:41"
+   }
   },
   {
    "id": "drop-earrings-diamond-lucia",
@@ -6077,7 +6299,13 @@
      "minuto": "5:43",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/drop-earrings-diamond-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "7:41"
+   }
   },
   {
    "id": "dainty-charm-bracelet-set-gold-rose-gold-lucia",
@@ -6106,7 +6334,13 @@
      "minuto": "5:24",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/dainty-charm-bracelet-set-gold-rose-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "21:40"
+   }
   },
   {
    "id": "oval-shades-gold-and-blue-lucia",
@@ -6135,7 +6369,13 @@
      "minuto": "24:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/oval-shades-gold-and-blue-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "12:20"
+   }
   },
   {
    "id": "octagonal-shades-tortoiseshell-and-purple-lucia",
@@ -6156,7 +6396,13 @@
      "minuto": "9:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/octagonal-shades-tortoiseshell-and-purple-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "wingtip-brogues-black-leather-jason",
@@ -6193,7 +6439,13 @@
      "minuto": "22:42",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/wingtip-brogues-black-leather-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "1:22"
+   }
   },
   {
    "id": "leather-work-boots-dark-brown-jason",
@@ -6214,7 +6466,13 @@
      "minuto": "11:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/leather-work-boots-dark-brown-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "11:41"
+   }
   },
   {
    "id": "leather-work-boots-light-brown-jason",
@@ -6235,7 +6493,13 @@
      "minuto": "12:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/leather-work-boots-light-brown-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "12:41"
+   }
   },
   {
    "id": "classic-tennis-shoes-white-leather-and-gum-jason",
@@ -6256,7 +6520,13 @@
      "minuto": "20:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/classic-tennis-shoes-white-leather-and-gum-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "20:21"
+   }
   },
   {
    "id": "sessanta-nove-tennis-shoes-white-lucia",
@@ -6277,7 +6547,13 @@
      "minuto": "20:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/sessanta-nove-tennis-shoes-white-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "20:21"
+   }
   },
   {
    "id": "s-n-high-boots-brown-suede-lucia",
@@ -6327,7 +6603,13 @@
      "minuto": "24:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/knee-high-leather-boots-burgundy-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "24:21"
+   }
   },
   {
    "id": "large-hoop-earrings-silver-lucia",
@@ -6356,7 +6638,13 @@
      "minuto": "5:43",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/large-hoop-earrings-silver-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "4:00"
+   }
   },
   {
    "id": "large-hoop-earrings-rose-gold-lucia",
@@ -6377,7 +6665,13 @@
      "minuto": "5:43",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/large-hoop-earrings-rose-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "5:43"
+   }
   },
   {
    "id": "cropped-denim-jacket-light-pink-lucia",
@@ -6398,7 +6692,13 @@
      "minuto": "12:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/cropped-denim-jacket-light-pink-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "12:20"
+   }
   },
   {
    "id": "baggy-jeans-blossom-pink-lucia",
@@ -6427,7 +6727,13 @@
      "minuto": "15:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/baggy-jeans-blossom-pink-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "12:20"
+   }
   },
   {
    "id": "halter-neck-crop-top-bright-green-lucia",
@@ -6469,7 +6775,13 @@
      "minuto": "25:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-classic-cargos-medium-faded-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "25:20"
+   }
   },
   {
    "id": "pleated-mini-skirt-gray-olive-plaid-lucia",
@@ -6490,7 +6802,13 @@
      "minuto": "19:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pleated-mini-skirt-gray-olive-plaid-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "19:40"
+   }
   },
   {
    "id": "sovereign-pendant-silver-jason",
@@ -6511,7 +6829,13 @@
      "minuto": "1:42",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/sovereign-pendant-silver-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "1:42"
+   }
   },
   {
    "id": "bead-choker-lucia",
@@ -6532,7 +6856,13 @@
      "minuto": "2:01",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/bead-choker-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "2:01"
+   }
   },
   {
    "id": "calca-jeans-larga-lucia",
@@ -6601,7 +6931,13 @@
      "minuto": "1:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/mesh-long-sleeve-top-black-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "4:00"
+   }
   },
   {
    "id": "hinterland-logger-pants-jason",
@@ -6622,7 +6958,13 @@
      "minuto": "4:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/hinterland-logger-pants-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "4:21"
+   }
   },
   {
    "id": "hinterland-gilet-black-jason",
@@ -6643,7 +6985,13 @@
      "minuto": "6:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/hinterland-gilet-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "6:41"
+   }
   },
   {
    "id": "rimless-metal-shades-platinum-and-teal-lucia",
@@ -6693,7 +7041,13 @@
      "minuto": "16:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/adorn-zip-neck-sweater-burgundy-and-cream-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "16:00"
+   }
   },
   {
    "id": "rib-knit-beanie-lucia",
@@ -6714,7 +7068,13 @@
      "minuto": "4:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/rib-knit-beanie-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "4:21"
+   }
   },
   {
    "id": "slinger-regular-fit-jeans-dark-faded-indigo-jason",
@@ -6756,7 +7116,13 @@
      "minuto": "8:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slinger-regular-fit-jeans-black-overdye-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "8:21"
+   }
   },
   {
    "id": "slinger-straight-jeans-light-faded-indigo-jason",
@@ -6777,7 +7143,13 @@
      "minuto": "10:02",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slinger-straight-jeans-light-faded-indigo-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "10:02"
+   }
   },
   {
    "id": "slinger-cut-offs-dark-faded-black-jason",
@@ -6819,7 +7191,13 @@
      "minuto": "21:01",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/long-sleeve-trucker-jacket-raw-indigo-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "21:01"
+   }
   },
   {
    "id": "weathered-twin-pocket-bomber-dark-brown-jason",
@@ -6908,7 +7286,13 @@
      "minuto": "1:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/ankle-cushion-logger-boots-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "25:20"
+   }
   },
   {
    "id": "leather-racer-jacket-chestnut-jason",
@@ -6946,7 +7330,13 @@
      "minuto": "19:00",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/worn-leather-jeans-dark-brown-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "19:00"
+   }
   },
   {
    "id": "nagasaki-racer-jacket-black-white-and-blue-lucia",
@@ -6965,7 +7355,13 @@
      "minuto": "13:42",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/nagasaki-racer-jacket-black-white-and-blue-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "13:42"
+   }
   },
   {
    "id": "distressed-high-waist-jeans-lucia",
@@ -7003,7 +7399,13 @@
      "minuto": "4:22",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/heavy-cuban-link-bracelet-silver-black-gold-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "4:22"
+   }
   },
   {
    "id": "heavy-skull-link-bracelet-silver-black-gold-jason",
@@ -7022,7 +7424,13 @@
      "minuto": "4:42",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/heavy-skull-link-bracelet-silver-black-gold-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "4:42"
+   }
   },
   {
    "id": "old-flannel-shirt-red-and-black-plaid-jason",
@@ -7064,7 +7472,13 @@
      "minuto": "6:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/old-flannel-shirt-black-and-beige-plaid-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "6:41"
+   }
   },
   {
    "id": "slim-second-hand-cargos-distressed-olive-jason",
@@ -7085,7 +7499,13 @@
      "minuto": "16:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slim-second-hand-cargos-distressed-olive-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "16:00"
+   }
   },
   {
    "id": "slim-second-hand-cargos-earthy-digital-camo-jason",
@@ -7127,7 +7547,13 @@
      "minuto": "22:21",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pre-loved-slim-fit-jeans-dark-faded-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "22:21"
+   }
   },
   {
    "id": "classic-distressed-leather-jacket-lucia",
@@ -7232,7 +7658,13 @@
      "minuto": "2:40",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/worn-casual-shirt-white-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "2:40"
+   }
   },
   {
    "id": "worn-casual-shirt-gray-red-plaid-lucia",
@@ -7253,7 +7685,13 @@
      "minuto": "11:20",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/worn-casual-shirt-gray-red-plaid-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "11:20"
+   }
   },
   {
    "id": "stitch-detail-cowboy-boots-snakeskin-and-brown-leather-lucia",
@@ -7282,7 +7720,13 @@
      "minuto": "11:20",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/stitch-detail-cowboy-boots-snakeskin-and-brown-leather-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "3:00"
+   }
   },
   {
    "id": "distressed-denim-shirt-medium-faded-indigo-jason",
@@ -7303,7 +7747,13 @@
      "minuto": "11:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/distressed-denim-shirt-medium-faded-indigo-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "11:41"
+   }
   },
   {
    "id": "second-hand-boot-cut-jeans-faded-dark-indigo-lucia",
@@ -7345,7 +7795,13 @@
      "minuto": "20:00",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pre-loved-denim-shorts-light-bleach-wash-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "20:00"
+   }
   },
   {
    "id": "woven-cord-bracelet-tan-blue-ambos",
@@ -7458,7 +7914,13 @@
      "minuto": "6:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/cuffed-denim-shorts-light-faded-indigo-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "6:21"
+   }
   },
   {
    "id": "small-pendant-choker-black-lucia",
@@ -7479,7 +7941,13 @@
      "minuto": "1:42",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/small-pendant-choker-black-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "1:42"
+   }
   },
   {
    "id": "small-double-pendant-black-and-silver-lucia",
@@ -7508,7 +7976,13 @@
      "minuto": "2:01",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/small-double-pendant-black-and-silver-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "4:00"
+   }
   },
   {
    "id": "assorted-thrift-rings-silver-15-gold-18-lucia",
@@ -7537,7 +8011,13 @@
      "minuto": "3:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/assorted-thrift-rings-silver-15-gold-18-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "6:02"
+   }
   },
   {
    "id": "round-shades-tortoiseshell-and-brown-jason",
@@ -7558,7 +8038,13 @@
      "minuto": "23:22",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/round-shades-tortoiseshell-and-brown-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "23:22"
+   }
   },
   {
    "id": "backlot-city-crop-tank-black-lucia",
@@ -7579,7 +8065,13 @@
      "minuto": "13:58",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/backlot-city-crop-tank-black-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "13:58"
+   }
   },
   {
    "id": "quarter-zip-tactical-shirt-gray-camo-lucia",
@@ -7617,7 +8109,13 @@
      "minuto": "3:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/body-armor-black-ambos.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "3:40"
+   }
   },
   {
    "id": "body-armor-brown-jason",
@@ -7636,7 +8134,13 @@
      "minuto": "13:01",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/body-armor-brown-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "13:01"
+   }
   },
   {
    "id": "lightweight-tactical-boots-black-ambos",
@@ -7655,7 +8159,13 @@
      "minuto": "3:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/lightweight-tactical-boots-black-ambos.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "3:40"
+   }
   },
   {
    "id": "lightweight-tactical-boots-gray-jason",
@@ -7693,7 +8203,13 @@
      "minuto": "4:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/basic-jersey-t-shirt-faded-black-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "4:01"
+   }
   },
   {
    "id": "army-cap-black-jason",
@@ -7712,7 +8228,13 @@
      "minuto": "4:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/army-cap-black-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "4:01"
+   }
   },
   {
    "id": "neck-gaiter-black-ambos",
@@ -7733,7 +8255,13 @@
      "minuto": "4:40",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/neck-gaiter-black-ambos.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "4:40"
+   }
   },
   {
    "id": "neck-gaiter-dark-olive-jason",
@@ -7752,7 +8280,13 @@
      "minuto": "13:01",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/neck-gaiter-dark-olive-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "13:01"
+   }
   },
   {
    "id": "calca-de-agasalho-preta-com-faixa-branca-jason",
@@ -7831,7 +8365,13 @@
      "minuto": "6:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/eris-rise-low-origins-white-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "6:41"
+   }
   },
   {
    "id": "eris-elite-long-sleeve-top-black-space-dye-melange-jason",
@@ -7852,7 +8392,13 @@
      "minuto": "25:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/eris-elite-long-sleeve-top-black-space-dye-melange-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "25:20"
+   }
   },
   {
    "id": "classic-tennis-shoes-white-and-gray-heel-tab-jason",
@@ -7930,7 +8476,13 @@
      "minuto": "5:41",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/basketball-shorts-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "5:41"
+   }
   },
   {
    "id": "low-top-skate-shoes-black-and-gum-jason",
@@ -7972,7 +8524,13 @@
      "minuto": "13:01",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/baseball-cap-olive-camo-and-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "13:01"
+   }
   },
   {
    "id": "beaded-choker-walnut-black-pink-lucia",
@@ -8001,7 +8559,13 @@
      "minuto": "2:01",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/beaded-choker-walnut-black-pink-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "6:02"
+   }
   },
   {
    "id": "cowrie-shell-necklace-lucia",
@@ -8022,7 +8586,13 @@
      "minuto": "2:01",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/cowrie-shell-necklace-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "2:01"
+   }
   },
   {
    "id": "braided-leather-bracelet-light-chestnut-walnut-jason",
@@ -8043,7 +8613,13 @@
      "minuto": "3:43",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/braided-leather-bracelet-light-chestnut-walnut-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "3:43"
+   }
   },
   {
    "id": "rope-chain-gunmetal-silver-gold-jason",
@@ -8064,7 +8640,13 @@
      "minuto": "0:58",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/rope-chain-gunmetal-silver-gold-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "0:58"
+   }
   },
   {
    "id": "classic-cuban-chain-silver-3-900-gold-5-600-jason",
@@ -8085,7 +8667,13 @@
      "minuto": "1:00",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/classic-cuban-chain-silver-3-900-gold-5-600-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "1:00"
+   }
   },
   {
    "id": "paperclip-chain-necklace-lucia",
@@ -8106,7 +8694,13 @@
      "minuto": "2:40",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/paperclip-chain-necklace-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "2:40"
+   }
   },
   {
    "id": "fishbone-choker-silver-4-300-gold-7-500-lucia",
@@ -8127,7 +8721,13 @@
      "minuto": "2:40",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/fishbone-choker-silver-4-300-gold-7-500-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "2:40"
+   }
   },
   {
    "id": "cuban-shirt-black-botanical-jason",
@@ -8148,7 +8748,13 @@
      "minuto": "9:40",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/cuban-shirt-black-botanical-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "9:40"
+   }
   },
   {
    "id": "wide-brim-sun-hat-dark-brown-straw-lucia",
@@ -8169,7 +8775,13 @@
      "minuto": "7:20",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/wide-brim-sun-hat-dark-brown-straw-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "7:20"
+   }
   },
   {
    "id": "curved-wrap-shades-black-jason",
@@ -8198,7 +8810,13 @@
      "minuto": "17:41",
      "data": "2026-12-01T01:21:03-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/curved-wrap-shades-black-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=nI65gzNjVC4",
+    "minuto": "7:00"
+   }
   },
   {
    "id": "cropped-thick-fur-jacket-leopard-print-lucia",
@@ -8268,7 +8886,13 @@
      "minuto": "3:40",
      "data": "2026-12-04T13:18:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slinger-straight-jeans-raw-indigo-jason.webp",
+    "canal": "Mr Lawrence",
+    "url": "https://www.youtube.com/watch?v=CAau-FNIqvQ",
+    "minuto": "3:40"
+   }
   },
   {
    "id": "slinger-graphic-t-shirt-midnight-blue-jason",
@@ -8289,7 +8913,13 @@
      "minuto": "4:08",
      "data": "2026-12-04T13:18:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slinger-graphic-t-shirt-midnight-blue-jason.webp",
+    "canal": "Mr Lawrence",
+    "url": "https://www.youtube.com/watch?v=CAau-FNIqvQ",
+    "minuto": "4:08"
+   }
   },
   {
    "id": "ripstop-track-jacket-windbreaker-black-jason",
@@ -8331,7 +8961,13 @@
      "minuto": "0:21",
      "data": "2026-12-04T13:18:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/slides-black-and-white-jason.webp",
+    "canal": "Mr Lawrence",
+    "url": "https://www.youtube.com/watch?v=CAau-FNIqvQ",
+    "minuto": "0:21"
+   }
   },
   {
    "id": "heat-baseball-cap-midnight-blue-jason",
@@ -8352,7 +8988,13 @@
      "minuto": "4:41",
      "data": "2026-12-04T13:18:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/heat-baseball-cap-midnight-blue-jason.webp",
+    "canal": "Mr Lawrence",
+    "url": "https://www.youtube.com/watch?v=CAau-FNIqvQ",
+    "minuto": "4:41"
+   }
   },
   {
    "id": "classic-cuban-chain-silver-jason",
@@ -8381,7 +9023,13 @@
      "minuto": "1:00",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/classic-cuban-chain-silver-jason.webp",
+    "canal": "Mr Lawrence",
+    "url": "https://www.youtube.com/watch?v=CAau-FNIqvQ",
+    "minuto": "1:41"
+   }
   },
   {
    "id": "fishing-shades-black-and-blue-jason",
@@ -8569,7 +9217,13 @@
      "minuto": "9:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/partial-grill-set-gold-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "full-grill-set-gold-window-ambos",
@@ -8588,7 +9242,13 @@
      "minuto": "9:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/full-grill-set-gold-window-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "full-grill-set-gold-panels-ambos",
@@ -8607,7 +9267,13 @@
      "minuto": "9:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/full-grill-set-gold-panels-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "9:21"
+   }
   },
   {
    "id": "full-grill-set-pink-bejeweled-ambos",
@@ -8626,7 +9292,13 @@
      "minuto": "10:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/full-grill-set-pink-bejeweled-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "10:21"
+   }
   },
   {
    "id": "full-grill-set-gold-and-diamond-ambos",
@@ -8653,7 +9325,13 @@
      "minuto": "10:21",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/full-grill-set-gold-and-diamond-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "0:00"
+   }
   },
   {
    "id": "full-gold-grills-lucia",
@@ -8710,7 +9388,13 @@
      "minuto": "8:20",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/earlobe-studs-silver-180-gold-375-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "8:20"
+   }
   },
   {
    "id": "nose-ring-and-stud-silver-jason",
@@ -8737,7 +9421,13 @@
      "minuto": "3:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/nose-ring-and-stud-silver-jason.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "8:41"
+   }
   },
   {
    "id": "right-brow-bar-silver-ambos",
@@ -8764,7 +9454,13 @@
      "minuto": "8:41",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/right-brow-bar-silver-ambos.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "8:00"
+   }
   },
   {
    "id": "septum-ring-and-studs-silver-lucia",
@@ -8791,7 +9487,13 @@
      "minuto": "3:01",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/septum-ring-and-studs-silver-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "7:40"
+   }
   },
   {
    "id": "earlobe-thick-hoops-pale-gold-lucia",
@@ -8810,7 +9512,13 @@
      "minuto": "6:02",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/earlobe-thick-hoops-pale-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "6:02"
+   }
   },
   {
    "id": "earlobe-thick-hoop-set-gold-lucia",
@@ -8829,7 +9537,13 @@
      "minuto": "6:22",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/earlobe-thick-hoop-set-gold-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "6:22"
+   }
   },
   {
    "id": "medusa-stud-silver-lucia",
@@ -8848,7 +9562,13 @@
      "minuto": "7:20",
      "data": "2026-12-04T17:00:01-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/medusa-stud-silver-lucia.webp",
+    "canal": "Grand Theft Guides",
+    "url": "https://www.youtube.com/watch?v=Rj2alOXiKqA",
+    "minuto": "7:20"
+   }
   },
   {
    "id": "spiky-twin-buns-lucia",
@@ -8876,7 +9596,13 @@
      "minuto": "3:05",
      "data": "2026-12-04T16:43:49-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/spiky-twin-buns-lucia.webp",
+    "canal": "TJRH",
+    "url": "https://www.youtube.com/watch?v=fz4s_op_PWs",
+    "minuto": "3:05"
+   }
   },
   {
    "id": "goddess-box-braids-lucia",
@@ -8932,7 +9658,13 @@
      "minuto": "14:21",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/bun-and-forehead-curl-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "14:21"
+   }
   },
   {
    "id": "wavy-high-ponytail-and-braids-lucia",
@@ -9017,7 +9749,13 @@
      "minuto": "10:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/straight-lob-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "5:02"
+   }
   },
   {
    "id": "shoulder-length-textured-bob-lucia",
@@ -9036,7 +9774,13 @@
      "minuto": "2:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/shoulder-length-textured-bob-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "2:00"
+   }
   },
   {
    "id": "tousled-lob-and-bangs-lucia",
@@ -9173,7 +9917,13 @@
      "minuto": "10:20",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/long-wavy-ear-tuck-jason.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "10:20"
+   }
   },
   {
    "id": "classic-vinewood-lucia",
@@ -9302,7 +10052,13 @@
      "minuto": "10:00",
      "data": "2026-12-02T18:00:15-03:00"
     }
-   ]
+   ],
+   "foto": {
+    "img": "/img/roupas/pop-star-lucia.webp",
+    "canal": "Arekkz Gaming",
+    "url": "https://www.youtube.com/watch?v=lgNaPzgwnic",
+    "minuto": "10:00"
+   }
   },
   {
    "id": "glossy-red-stars-lucia",

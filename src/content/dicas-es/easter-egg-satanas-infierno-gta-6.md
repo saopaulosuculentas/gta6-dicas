@@ -13,14 +13,15 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=-NVWgFahF6Q", titulo: "30 Secrets & Easter Eggs In GTA 6! #2", minuto: "5:38", data: "2026-11-22T20:18:41-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-07T20:09:00-03:00"
 historico:
+  - { data: "2026-12-07T20:09:00-03:00", nota: "Nombre de la escopeta comprobado en un cuadro de un video nuevo de MrDalekJD: Hellspawn Comshot 12. Avisa que hay que recogerla del trono de al lado o se pierde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Agregamos GameSpot como otra fuente para el camino al infierno y la mejora de salud." }
   - { data: "2026-11-23T20:15:00-03:00", nota: "Publicado como confirmado: la guía completa de MrDalekJD y T5G muestran la misma casa de Port Gellhorn, el ritual y la pelea contra Satanás." }
 perguntas:
   - { p: "¿Dónde está la casa del easter egg de Satanás en GTA 6?", r: "En el norte de Port Gellhorn, en las calles al norte de Gellhorn Avenue con vista a Draper Bay, al norte del robo de la Stash House. Es una casa amarilla desteñida de un piso con el jardín lleno de chatarra." }
   - { p: "¿Por qué el garaje está cerrado en el easter egg de Satanás de GTA 6?", r: "Solo se abre entre la medianoche y las 4 a. m., y no en todas las horas. Si está cerrado, aléjate entre media milla y una milla y vuelve a la hora siguiente." }
-  - { p: "¿Qué ganas por vencer a Satanás en GTA 6?", r: "Según MrDalekJD: una escopeta roja única debajo del trono, una camiseta Circles of Hell, nuevos diseños de tatuajes y una pequeña mejora permanente de la salud máxima." }
+  - { p: "¿Qué ganas por vencer a Satanás en GTA 6?", r: "Según MrDalekJD: la escopeta única Hellspawn Comshot 12 (recógela del trono de al lado antes de irte), una camiseta Circles of Hell, nuevos diseños de tatuajes y una pequeña mejora permanente de la salud máxima." }
 ---
 
 Una de las misiones ocultas más locas de GTA 6 empieza en un garaje de **Port Gellhorn** en plena madrugada. Dos metaleros te invitan a un ritual, el ritual te manda al **infierno** para un recorrido estilo Doom entre oleadas de demonios, y termina con una pelea contra el mismísimo **Satanás**. Si ganas, te llevas una **escopeta única**, un atuendo, tatuajes y **una mejora permanente de salud**.
@@ -77,7 +78,7 @@ Al final quedas cara a cara con **Satanás**, y aparece una barra de salud de je
 
 Despiertas a la mañana siguiente **sentado en el trono de Satanás**. Según MrDalekJD:
 
-- Una **escopeta roja única** debajo del trono. El nombre no se entendía en los subtítulos automáticos, así que no lo ponemos.
+- La escopeta única **Hellspawn Comshot 12**, la misma que usas en el infierno, en un **trono más pequeño junto al tuyo**. Recógela a mano antes de irte: ganar la pelea no la pone en tu inventario, y si te vas caminando la pierdes (MrDalekJD, en un video del 6/12, 3:16; el nombre aparece en pantalla).
 - Una camiseta **Circles of Hell**, que tu personaje ya lleva puesta.
 - **Diseños de tatuajes exclusivos** en el estudio de tatuajes: uno en el pecho, la espalda, el brazo izquierdo y la pierna izquierda, todos con tema del infierno.
 - **Un aumento permanente de la salud máxima.** Míralo arriba a la izquierda cuando te levantes del trono. A diferencia de la salud que ganas en el gimnasio, esta mejora nunca se pierde.

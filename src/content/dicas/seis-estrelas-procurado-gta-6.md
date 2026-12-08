@@ -20,6 +20,7 @@ perguntas:
   - { p: "Dá para fugir com 6 estrelas no GTA 6?", r: "Não. Com seis estrelas a pressão e o nível de procurado não baixam mais, e a polícia não para de caçar você. Na prática, a saída é morrer." }
   - { p: "Com quantas estrelas vem um tanque no GTA 6?", r: "Com cinco. Como nos GTA anteriores, chegar a 5 estrelas faz um tanque ser mandado atrás de você." }
   - { p: "Roubar o caça da base militar dá quantas estrelas no GTA 6?", r: "Cinco na hora, segundo o MrDalekJD, e dá para chegar a seis. O jato sai sem arma: segure L1 (LB no Xbox) para escolher mísseis ou metralhadora." }
+cortes: [{ url: "https://www.youtube.com/watch?v=qTSr4o4zuto", titulo: "O GTA 6 TEM 6 ESTRELAS DE PROCURADO" }]
 ---
 
 Para conseguir **6 estrelas de procurado** no GTA 6, o PC Gamer diz que você precisa causar destruição em massa, com muitas mortes. O único jeito que ele encontrou foi **roubar um tanque na base militar e explodir outros tanques e veículos** com ele. O MrDalekJD também chegou às seis estrelas com um tanque da base e diz que o caça da base pode chegar ao mesmo nível.

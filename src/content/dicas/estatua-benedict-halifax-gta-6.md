@@ -26,6 +26,7 @@ perguntas:
   - { p: "Confiar ou não no Halifax no motel?", r: "Tanto faz. Confiar pausa a missão até você voltar à loja de antiguidades. Não confiar leva você à loja com ele na hora. Os dois caminhos terminam na mesma perseguição." }
   - { p: "Matar ou poupar o Halifax no GTA 6?", r: "Você escolhe. Segundo a GTABase, isso só muda o seu Perfil Criminal, e a estátua volta para você nos dois casos." }
   - { p: "Dar a estátua muda o final do GTA 6?", r: "Não. A PowerPyx diz que a escolha não muda o resultado da história, porque a estátua sempre acaba voltando para você." }
+cortes: [{ url: "https://www.youtube.com/watch?v=0Rkm0RLcqPE", titulo: "Dar ou não a estátua pro Halifax no GTA 6? Essa escolha tem pegadinha" }]
 ---
 
 **Sim, dê a estátua para o Benedict Halifax.** No fim ela volta para você em qualquer escolha, mas dar na primeira vez é o único jeito de ganhar o **relógio Crowex** dele. Se recusar e nunca ligar de volta, **as partes 2 e 3 da missão somem no fim do capítulo 3**. Isso vem do passo a passo da GTABase, e a PowerPyx e o PC Gamer confirmam que o resultado é o mesmo.
