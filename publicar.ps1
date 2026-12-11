@@ -38,10 +38,13 @@ if ($LASTEXITCODE -ge 8) { Write-Host "PAREI: erro ao copiar o site."; exit 1 }
 Set-Content -Path (Join-Path $pages ".nojekyll") -Value "" -Encoding ascii
 $cname = Join-Path $PSScriptRoot "CNAME"
 if (Test-Path $cname) { Copy-Item $cname (Join-Path $pages "CNAME") -Force }
-git -C $pages add -A
+# o "git add" às vezes falha num arquivo qualquer (permissão negada em .git/objects, 11/12): tenta de novo
+for ($i = 0; $i -lt 30; $i++) { git -C $pages add -A 2>$null; if ($LASTEXITCODE -eq 0) { break }; Start-Sleep -Seconds 1 }
+if ($LASTEXITCODE -ne 0) { Write-Host "PAREI: nao consegui preparar o envio (git add falhou 30 vezes)."; exit 1 }
 $mudou = git -C $pages status --porcelain
 if ($mudou) {
   git -C $pages commit -q -m $Mensagem
+  if ($LASTEXITCODE -ne 0) { Write-Host "PAREI: o commit do site falhou."; exit 1 }
   git -C $pages push -q origin gh-pages
   if ($LASTEXITCODE -ne 0) { Start-Sleep -Seconds 8; git -C $pages push -q origin gh-pages }
   if ($LASTEXITCODE -ne 0) { Write-Host "PAREI: nao consegui enviar o site (tentei duas vezes)."; exit 1 }
