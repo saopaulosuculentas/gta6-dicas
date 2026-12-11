@@ -1,0 +1,170 @@
+---
+// Progresso 100%: rastreador das coleções do jogo (o que está no mapa completo, agrupado pela dica de onde veio).
+// A pessoa marca o que já pegou; fica salvo só no navegador dela (localStorage). Sem JavaScript a lista aparece inteira.
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { MAPA, visualCategoria, svgCategoria, linkDicaPonto, type PontoMapa } from '../lib/mapaPontos';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_PROGRESSO } from '../lib/rotas-conta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+// grupos: uma coleção por dica com 3 ou mais pontos; o resto vai para "outros" da categoria
+const pontos = MAPA.pontos.filter((p) => p.status === 'confirmado');
+const porDica = new Map<string, PontoMapa[]>();
+pontos.forEach((p) => { if (p.dica.pt) porDica.set(p.dica.pt, [...(porDica.get(p.dica.pt) ?? []), p]); });
+type Grupo = { id: string; titulo: string; categoria: string; itens: PontoMapa[]; link: string | null };
+const nomeCat = (id: string) => MAPA.categorias.find((c) => c.id === id)?.nome[lang] ?? id;
+const tituloDica = (p: PontoMapa) => {
+  const dt = (p as PontoMapa & { dica_titulo?: { pt?: string | null; en?: string | null; es?: string | null } }).dica_titulo;
+  return (dt?.[lang] ?? (lang === 'es' ? dt?.en : null) ?? dt?.pt ?? p.titulo[lang]) as string;
+};
+const grupos: Grupo[] = [];
+const soltos = new Map<string, PontoMapa[]>();
+for (const [slug, itens] of porDica) {
+  if (itens.length >= 3) grupos.push({ id: slug, titulo: tituloDica(itens[0]), categoria: itens[0].categoria, itens, link: linkDicaPonto(itens[0], lang) });
+  else itens.forEach((p) => soltos.set(p.categoria, [...(soltos.get(p.categoria) ?? []), p]));
+}
+pontos.filter((p) => !p.dica.pt).forEach((p) => soltos.set(p.categoria, [...(soltos.get(p.categoria) ?? []), p]));
+grupos.sort((a, b) => b.itens.length - a.itens.length);
+MAPA.categorias.forEach((c) => {
+  const itens = soltos.get(c.id);
+  if (itens?.length) grupos.push({ id: `outros-${c.id}`, titulo: L({ pt: `Mais ${c.nome.pt.toLowerCase()}`, en: `More: ${c.nome.en.toLowerCase()}`, es: `Más: ${c.nome.es.toLowerCase()}` }), categoria: c.id, itens, link: null });
+});
+grupos.forEach((g) => g.itens.sort((a, b) => a.titulo[lang].localeCompare(b.titulo[lang])));
+const total = grupos.reduce((n, g) => n + g.itens.length, 0);
+const mapa = linkAba('mapa', lang);
+
+const titulo = L({ pt: 'Progresso 100% do GTA 6', en: 'GTA 6 100% Tracker', es: 'Progreso 100% de GTA 6' });
+const tituloSeo = L({ pt: 'Progresso 100% do GTA 6: marque o que já pegou', en: 'GTA 6 100% Tracker: Check Off Every Collectible', es: 'Progreso 100% de GTA 6: marca lo que ya tienes' });
+const descricao = L({
+  pt: `Rastreador gratuito do GTA 6: ${total} itens confirmados em ${grupos.length} listas (esculturas, laboratórios, saltos, armas únicas, meditações...). Marque o que já pegou e veja cada um no mapa.`,
+  en: `Free GTA 6 tracker: ${total} confirmed items in ${grupos.length} lists (sculptures, labs, stunt jumps, unique weapons, meditation spots...). Check off what you have and see each one on the map.`,
+  es: `Rastreador gratis de GTA 6: ${total} elementos confirmados en ${grupos.length} listas (esculturas, laboratorios, saltos, armas únicas, meditación...). Marca lo que ya tienes y mira cada uno en el mapa.`,
+});
+const alt = { pt: u(ROTAS_PROGRESSO.pt), en: u(ROTAS_PROGRESSO.en), es: u(ROTAS_PROGRESSO.es) };
+const perguntas = [
+  { p: L({ pt: 'Onde fica salvo o meu progresso?', en: 'Where is my progress saved?', es: '¿Dónde se guarda mi progreso?' }), r: L({ pt: 'Só no seu navegador, neste aparelho. Não precisa de conta e nada é enviado para a gente. Se limpar os dados do navegador ou trocar de aparelho, o progresso começa do zero.', en: 'Only in your browser, on this device. No account needed and nothing is sent to us. If you clear your browser data or switch devices, the progress starts over.', es: 'Solo en tu navegador, en este dispositivo. No necesitas cuenta y no se nos envía nada. Si borras los datos del navegador o cambias de dispositivo, el progreso empieza de cero.' }) },
+  { p: L({ pt: 'Por que algumas listas parecem incompletas?', en: 'Why do some lists look incomplete?', es: '¿Por qué algunas listas parecen incompletas?' }), r: L({ pt: 'Só entra aqui o que já foi confirmado por duas fontes independentes ou pela Rockstar. O resto entra conforme a gente confere. Por isso uma lista pode ter menos itens do que o total do troféu: o número certo do troféu está na dica de cada lista.', en: 'Only items confirmed by two independent sources or by Rockstar go in. The rest are added as we check them. That is why a list can have fewer items than the trophy total: the trophy number is in each list’s guide.', es: 'Solo entra lo confirmado por dos fuentes independientes o por Rockstar. El resto entra a medida que lo revisamos. Por eso una lista puede tener menos elementos que el total del trofeo: el número del trofeo está en la guía de cada lista.' }) },
+  { p: L({ pt: 'A posição no mapa é exata?', en: 'Is the map position exact?', es: '¿La posición en el mapa es exacta?' }), r: L({ pt: 'Por enquanto a maioria dos pinos fica no bairro certo, não no ponto exato. A dica de cada lista explica como chegar.', en: 'For now most pins sit in the right area, not on the exact spot. Each list’s guide explains how to get there.', es: 'Por ahora la mayoría de los pines está en el barrio correcto, no en el punto exacto. La guía de cada lista explica cómo llegar.' }) },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <p>{L({
+      pt: `Marque cada coleção do jogo conforme for pegando. São ${total} itens confirmados em ${grupos.length} listas, cada um com o link para o mapa e para a dica que explica como chegar.`,
+      en: `Check off each of the game’s collections as you go. ${total} confirmed items in ${grupos.length} lists, each linked to the map and to the guide that explains how to get there.`,
+      es: `Marca cada colección del juego a medida que avanzas. Son ${total} elementos confirmados en ${grupos.length} listas, cada uno con enlace al mapa y a la guía que explica cómo llegar.`,
+    })}</p>
+  </header>
+
+  <main class="miolo progresso" data-progresso>
+    <section class="progresso__geral" aria-live="polite">
+      <div class="progresso__barra"><span data-barra-total style="width:0%"></span></div>
+      <p><strong data-feitos-total>0</strong> / {total} {L({ pt: 'itens', en: 'items', es: 'elementos' })} · <span data-pct-total>0%</span></p>
+      <p class="progresso__acoes" data-acoes hidden>
+        <label class="progresso__filtro"><input type="checkbox" data-esconder /> {L({ pt: 'Esconder o que já peguei', en: 'Hide what I already have', es: 'Ocultar lo que ya tengo' })}</label>
+        <button type="button" class="conta-link" data-limpar data-pergunta={L({ pt: 'Zerar todo o progresso marcado?', en: 'Reset all your progress?', es: '¿Reiniciar todo tu progreso?' })}>{L({ pt: 'Zerar progresso', en: 'Reset progress', es: 'Reiniciar progreso' })}</button>
+      </p>
+    </section>
+
+    <nav class="progresso__indice" aria-label={L({ pt: 'Listas', en: 'Lists', es: 'Listas' })}>
+      {grupos.map((g) => (
+        <a href={`#${g.id}`} style={`--cor:${visualCategoria(g.categoria).cor}`}><Fragment set:html={svgCategoria(g.categoria)} />{g.titulo.split(':')[0]} <b data-conta-grupo={g.id}>0/{g.itens.length}</b></a>
+      ))}
+    </nav>
+
+    {grupos.map((g, i) => (
+      <>
+        <section class="progresso__grupo" id={g.id} style={`--cor:${visualCategoria(g.categoria).cor}`} data-grupo={g.id}>
+          <header>
+            <span class="progresso__icone"><Fragment set:html={svgCategoria(g.categoria)} /></span>
+            <div>
+              <p class="progresso__cat">{nomeCat(g.categoria)} · {g.itens.length} {L({ pt: 'no mapa', en: 'on the map', es: 'en el mapa' })}</p>
+              <h2>{g.titulo}</h2>
+            </div>
+            <span class="progresso__mini" data-conta-grupo={g.id}>0/{g.itens.length}</span>
+          </header>
+          <div class="progresso__barra progresso__barra--fina"><span data-barra-grupo={g.id} style="width:0%"></span></div>
+          <ul>
+            {g.itens.map((p) => (
+              <li data-item={p.id}>
+                <label>
+                  <input type="checkbox" data-marca={p.id} />
+                  <span>
+                    <strong>{p.titulo[lang]}</strong>
+                    <small>{p.bairro}{p.resumo[lang] && <> · {p.resumo[lang]}</>}</small>
+                  </span>
+                </label>
+                <a class="progresso__no-mapa" href={`${mapa}#p-${p.id}`}>{L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' })}</a>
+              </li>
+            ))}
+          </ul>
+          {g.link && <p class="progresso__guia"><a href={g.link}>{L({ pt: 'Como chegar em cada um: abrir a dica', en: 'How to reach each one: open the guide', es: 'Cómo llegar a cada uno: abrir la guía' })} →</a></p>}
+        </section>
+        {i === 2 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>{L({ pt: 'Quer ver tudo de uma vez? Abra o', en: 'Want to see everything at once? Open the', es: '¿Quieres ver todo de una vez? Abre el' })} <a href={mapa}>{L({ pt: 'mapa completo do GTA 6', en: 'full GTA 6 map', es: 'mapa completo de GTA 6' })}</a>.</p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-progresso]');
+  if (raiz) {
+    const CHAVE = 'macetes-progresso';
+    let feitos = new Set<string>();
+    try { feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const marcas = [...raiz.querySelectorAll<HTMLInputElement>('[data-marca]')];
+    const esconder = raiz.querySelector<HTMLInputElement>('[data-esconder]')!;
+    const salva = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...feitos])); } catch {} };
+    const pinta = () => {
+      let n = 0;
+      raiz.querySelectorAll<HTMLElement>('[data-grupo]').forEach((g) => {
+        const cx = [...g.querySelectorAll<HTMLInputElement>('[data-marca]')];
+        const f = cx.filter((c) => c.checked).length;
+        n += f;
+        raiz.querySelectorAll(`[data-conta-grupo="${g.dataset.grupo}"]`).forEach((el) => (el.textContent = `${f}/${cx.length}`));
+        g.querySelector<HTMLElement>('[data-barra-grupo]')!.style.width = `${(100 * f) / cx.length}%`;
+        g.classList.toggle('progresso__grupo--ok', f === cx.length);
+      });
+      const pct = Math.round((100 * n) / marcas.length);
+      raiz.querySelector('[data-feitos-total]')!.textContent = String(n);
+      raiz.querySelector('[data-pct-total]')!.textContent = `${pct}%`;
+      raiz.querySelector<HTMLElement>('[data-barra-total]')!.style.width = `${pct}%`;
+      marcas.forEach((c) => (c.closest('li')!.hidden = esconder.checked && c.checked));
+    };
+    marcas.forEach((c) => {
+      c.checked = feitos.has(c.dataset.marca!);
+      c.addEventListener('change', () => { c.checked ? feitos.add(c.dataset.marca!) : feitos.delete(c.dataset.marca!); salva(); pinta(); });
+    });
+    esconder.addEventListener('change', pinta);
+    raiz.querySelector('[data-limpar]')!.addEventListener('click', () => {
+      const b = raiz.querySelector<HTMLElement>('[data-limpar]')!;
+      if (!feitos.size || !confirm(b.dataset.pergunta || '')) return;
+      feitos.clear(); salva(); marcas.forEach((c) => (c.checked = false)); pinta();
+    });
+    raiz.querySelector<HTMLElement>('[data-acoes]')!.hidden = false;
+    pinta();
+  }
+</script>

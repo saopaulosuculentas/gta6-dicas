@@ -7,3 +7,6 @@ export const ROTAS_CONTA = {
   muralJson: { pt: '/mural.json', en: '/en/feed.json', es: '/es/muro.json' },
 } as const;
 export type RotaConta = keyof typeof ROTAS_CONTA;
+
+/** Rastreador Progresso 100% (não é de conta: fica salvo no navegador). */
+export const ROTAS_PROGRESSO = { pt: '/progresso-100/', en: '/en/100-percent-tracker/', es: '/es/progreso-100/' } as const;

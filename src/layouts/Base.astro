@@ -5,7 +5,7 @@ import Analytics from '../components/Analytics.astro';
 import { SITE, INDEXAR, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '../lib/util';
 import { linkAba } from '../lib/estilo';
-import { ROTAS_CONTA } from '../lib/rotas-conta';
+import { ROTAS_CONTA, ROTAS_PROGRESSO } from '../lib/rotas-conta';
 import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
 interface Props {
@@ -126,6 +126,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
           <a href={linkAba('mapa', lang)} aria-current={caminho === linkAba('mapa', lang) ? 'page' : undefined}>{tr(lang, { pt: 'Mapa', en: 'Map', es: 'Mapa' })}</a>
+          <a href={u(ROTAS_PROGRESSO[lang])} aria-current={caminho === u(ROTAS_PROGRESSO[lang]) ? 'page' : undefined}>{tr(lang, { pt: '100%', en: '100%', es: '100%' })}</a>
           <a href={linkAba('itens', lang)} aria-current={[linkAba('itens', lang), linkAba('lojas', lang)].includes(caminho) ? 'page' : undefined}>{tr(lang, { pt: 'Roupas', en: 'Clothes', es: 'Ropa' })}</a>
           {SITE.contas?.ligado && <a href={u(ROTAS_CONTA.mural[lang])} aria-current={caminho === u(ROTAS_CONTA.mural[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Mural', en: 'Feed', es: 'Muro' })}</a>}
           <a href={pag('novidades')} aria-current={ativo(PAGINAS.novidades[lang])}>{t.novidades}</a>
@@ -173,6 +174,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
             <li><a href={linkAba('itens', lang)}>{tr(lang, { pt: 'Roupas do GTA 6', en: 'GTA 6 clothes', es: 'Ropa de GTA 6' })}</a></li>
             <li><a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores', es: 'Tiendas' })}</a></li>
             <li><a href={linkAba('mapa', lang)}>{tr(lang, { pt: 'Mapa do GTA 6', en: 'GTA 6 map', es: 'Mapa de GTA 6' })}</a></li>
+            <li><a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a></li>
             {temEnc && <li><a href={linkEnc}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>}
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
             {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{tr(lang, { pt: 'Siga no X', en: 'Follow us on X', es: 'Síguenos en X' })}</a></li>}

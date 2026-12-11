@@ -940,3 +940,36 @@ html:has(.janela-busca[open]) { overflow: hidden; }
   .mural .troca button { padding-inline: 10px; font-size: 1rem; }
   .barra > button span:not(.so-leitor) { display: none; }
 }
+
+/* Progresso 100% */
+.progresso { padding-bottom: 32px; }
+.progresso__geral { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px; margin-bottom: 14px; position: sticky; top: 8px; z-index: 5; }
+.progresso__geral p { margin: 8px 0 0; }
+.progresso__barra { height: 12px; border-radius: 99px; background: var(--placa-2); overflow: hidden; }
+.progresso__barra span { display: block; height: 100%; background: linear-gradient(90deg, var(--menta), var(--cor, var(--menta))); transition: width 0.3s; }
+.progresso__barra--fina { height: 6px; margin: 4px 0 10px; }
+.progresso__acoes { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 0.9rem; }
+.progresso__filtro { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.progresso__indice { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.progresso__indice a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--linha); border-radius: 99px; color: var(--papel); text-decoration: none; font-size: 0.85rem; background: var(--placa); }
+.progresso__indice a:hover { border-color: var(--cor); }
+.progresso__indice svg { width: 15px; height: 15px; color: var(--cor); }
+.progresso__indice b { color: var(--nevoa); font-weight: 600; }
+.progresso__grupo { background: var(--placa); border: 1px solid var(--linha); border-left: 4px solid var(--cor); border-radius: var(--raio); padding: 14px 16px; margin-bottom: 14px; scroll-margin-top: 130px; }
+.progresso__grupo > header { display: flex; gap: 12px; align-items: center; }
+.progresso__grupo > header > div { flex: 1; min-width: 0; }
+.progresso__grupo h2 { font-size: 1.25rem; margin: 0; line-height: 1.15; }
+.progresso__icone svg { width: 28px; height: 28px; color: var(--cor); }
+.progresso__cat { margin: 0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--nevoa); }
+.progresso__mini { font-weight: 700; color: var(--cor); font-size: 1.05rem; }
+.progresso__grupo--ok .progresso__mini::after { content: ' ✓'; }
+.progresso__grupo ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 14px; }
+.progresso__grupo li { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; padding: 7px 4px; border-bottom: 1px dashed var(--linha); }
+.progresso__grupo label { display: flex; gap: 10px; cursor: pointer; flex: 1; min-width: 0; }
+.progresso__grupo input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--cor); flex: none; margin-top: 2px; }
+.progresso__grupo label strong { display: block; font-size: 0.95rem; }
+.progresso__grupo label small { display: block; color: var(--nevoa); font-size: 0.8rem; line-height: 1.35; }
+.progresso__grupo input:checked + span strong { text-decoration: line-through; opacity: 0.6; }
+.progresso__no-mapa { font-size: 0.78rem; white-space: nowrap; color: var(--cor) !important; text-decoration: none; font-weight: 600; }
+.progresso__guia { margin: 10px 0 0; font-size: 0.9rem; }
+.progresso__guia a { color: var(--ambar); font-weight: 600; }
