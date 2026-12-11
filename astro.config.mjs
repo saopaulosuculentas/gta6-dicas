@@ -38,7 +38,7 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/') && !/\/(entrar|sign-in|conta|account|cuenta|perfil|profile)\/$/.test(url) && (SITE.contas?.ligado || !/\/(mural|feed|muro)\/$/.test(url)),
+      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/') && !/\/(entrar|sign-in|conta|account|cuenta|perfil|profile)\/$/.test(url) && !/\/(mural|feed|muro)\/$/.test(url),
       serialize(item) {
         const caminho = new URL(item.url).pathname.replace(SITE.provisorio.base, '');
         const ingles = caminho.startsWith('/en/');

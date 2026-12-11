@@ -20,7 +20,7 @@ const titulo = L({ pt: 'Mural', en: 'Feed', es: 'Muro' });
 const alt = { pt: u(ROTAS_CONTA.mural.pt), en: u(ROTAS_CONTA.mural.en), es: u(ROTAS_CONTA.mural.es) };
 ---
 
-<Base titulo={titulo} tituloSeo={L({ pt: 'Mural do GTA 6: dicas em alta e da comunidade', en: 'GTA 6 Feed: Trending Tips and Community Picks', es: 'Muro de GTA 6: trucos en tendencia y de la comunidad' })} descricao={L({ pt: 'As dicas de GTA 6 mais novas, as que estão em alta e as que a comunidade repostou.', en: 'The newest GTA 6 tips, the trending ones and the ones the community reposted.', es: 'Los trucos de GTA 6 más nuevos, los que están en tendencia y los que la comunidad reposteó.' })} alternativa={alt} noindex={!ligado}>
+<Base titulo={titulo} tituloSeo={L({ pt: 'Mural do GTA 6: dicas em alta e da comunidade', en: 'GTA 6 Feed: Trending Tips and Community Picks', es: 'Muro de GTA 6: trucos en tendencia y de la comunidad' })} descricao={L({ pt: 'As dicas de GTA 6 mais novas, as que estão em alta e as que a comunidade repostou.', en: 'The newest GTA 6 tips, the trending ones and the ones the community reposted.', es: 'Los trucos de GTA 6 más nuevos, los que están en tendencia y los que la comunidad reposteó.' })} alternativa={alt} noindex>
   <header class="cabeca-pagina cabeca-pagina--curta miolo">
     <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
     <h1>{titulo}</h1>
