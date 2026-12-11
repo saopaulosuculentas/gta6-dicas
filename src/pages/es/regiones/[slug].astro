@@ -1,0 +1,11 @@
+---
+import Regiao from '../../../views/Regiao.astro';
+import { REGIOES } from '../../../lib/regioes';
+
+export function getStaticPaths() {
+  return REGIOES.map((regiao) => ({ params: { slug: regiao.slug.es }, props: { regiao } }));
+}
+const { regiao } = Astro.props;
+---
+
+<Regiao lang="es" regiao={regiao} />

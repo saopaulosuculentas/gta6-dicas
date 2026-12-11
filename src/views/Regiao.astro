@@ -1,0 +1,144 @@
+---
+// Guia de uma região de Leonida: cruza pontos do mapa, lojas, dicas e o verbete da enciclopédia.
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { u } from '../lib/util';
+import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
+import { NOME_TIPO_LOJA, ancoraLoja, linkAba } from '../lib/estilo';
+import { ROTAS_PROGRESSO } from '../lib/rotas-conta';
+import { REGIOES, type Regiao, bairrosDaRegiao, pontosDaRegiao, lojasDaRegiao, dicasDaRegiao, linkRegiao, linkHubRegioes, alternativasRegiao, linkVerbeteRegiao } from '../lib/regioes';
+
+interface Props { lang: Lang; regiao: Regiao }
+const { lang, regiao: r } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pontos = pontosDaRegiao(r.id);
+const bairros = bairrosDaRegiao(r.id);
+const lojas = lojasDaRegiao(r.id);
+const dicas = await dicasDaRegiao(r, lang);
+const verbete = linkVerbeteRegiao(r, lang);
+const mapa = linkAba('mapa', lang);
+const nomeCat = (id: string) => MAPA.categorias.find((c) => c.id === id)?.nome[lang] ?? id;
+const porCat = MAPA.categorias.map((c) => ({ id: c.id, n: pontos.filter((p) => p.categoria === c.id).length })).filter((c) => c.n > 0).sort((a, b) => b.n - a.n);
+const outras = REGIOES.filter((x) => x.id !== r.id);
+const titulo = L({ pt: `Guia de ${r.nome}`, en: `${r.nome} guide`, es: `Guía de ${r.nome}` });
+const condado = r.condado ? L({ pt: `condado de ${r.condado}`, en: `${r.condado} County`, es: `condado de ${r.condado}` }) : L({ pt: 'entre as Keys e Vice City', en: 'between the Keys and Vice City', es: 'entre las Keys y Vice City' });
+const alt = alternativasRegiao(r);
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: L({ pt: 'Regiões', en: 'Regions', es: 'Regiones' }), item: new URL(linkHubRegioes(lang), Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: r.nome, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: r.perguntas.map((q) => ({ '@type': 'Question', name: q.p[lang], acceptedAnswer: { '@type': 'Answer', text: q.r[lang] } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={r.tituloSeo[lang]} descricao={r.descricao[lang]} tipo="article" jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}>
+      <a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <a href={linkHubRegioes(lang)}>{L({ pt: 'Regiões', en: 'Regions', es: 'Regiones' })}</a> <span>/</span> <span>{r.nome}</span>
+    </nav>
+    <p class="regiao__selo">{condado}</p>
+    <h1>{r.tituloSeo[lang]}</h1>
+  </header>
+
+  <main class="miolo regiao">
+    <div class="regiao__numeros">
+      <div><b>{pontos.length}</b><span>{L({ pt: 'pontos confirmados', en: 'confirmed spots', es: 'puntos confirmados' })}</span></div>
+      <div><b>{bairros.length}</b><span>{L({ pt: 'lugares com algo para fazer', en: 'places with something to do', es: 'lugares con algo que hacer' })}</span></div>
+      <div><b>{lojas.length}</b><span>{L({ pt: 'lojas de roupa e serviços', en: 'clothing and service stores', es: 'tiendas de ropa y servicios' })}</span></div>
+      <div><b>{dicas.length}</b><span>{L({ pt: 'dicas desta região', en: 'guides for this region', es: 'guías de esta región' })}</span></div>
+    </div>
+
+    <section class="texto">
+      {r.intro.map((p) => <p>{p[lang]}</p>)}
+      {porCat.length > 0 && (
+        <p class="regiao__cats">
+          {porCat.map((c) => (
+            <span style={`--cor:${visualCategoria(c.id).cor}`}><Fragment set:html={svgCategoria(c.id)} />{c.n} {nomeCat(c.id).toLowerCase()}</span>
+          ))}
+        </p>
+      )}
+    </section>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Roteiro sugerido', en: 'Suggested route', es: 'Ruta sugerida' })}</h2>
+      <ol class="regiao__roteiro">{r.roteiro[lang].map((passo) => <li>{passo}</li>)}</ol>
+      {verbete && <p>{L({ pt: 'História, bairros e curiosidades da região estão no verbete', en: 'History, neighborhoods and trivia are in the wiki entry for', es: 'La historia, los barrios y las curiosidades están en la entrada de' })} <a href={verbete}>{r.nome}</a>.</p>}
+    </section>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao">
+      <h2>{L({ pt: 'O que tem em cada lugar', en: 'What is in each place', es: 'Qué hay en cada lugar' })}</h2>
+      <p class="regiao__nota">{L({
+        pt: 'Tudo o que já confirmamos nesta região, agrupado pelo lugar onde fica. Clique no item para ver no mapa ou na dica para saber como chegar.',
+        en: 'Everything we have confirmed in this region, grouped by where it is. Click an item to see it on the map, or the guide to learn how to get there.',
+        es: 'Todo lo que hemos confirmado en esta región, agrupado por el lugar donde está. Haz clic en el elemento para verlo en el mapa o en la guía para saber cómo llegar.',
+      })}</p>
+      <div class="regiao__bairros">
+        {bairros.map(([bairro, itens]) => (
+          <article class="regiao__bairro">
+            <h3>{bairro} <small>{itens.length}</small></h3>
+            <ul>
+              {itens.map((p) => {
+                const dica = linkDicaPonto(p, lang);
+                return (
+                  <li style={`--cor:${visualCategoria(p.categoria).cor}`}>
+                    <span class="regiao__icone" title={nomeCat(p.categoria)}><Fragment set:html={svgCategoria(p.categoria)} /></span>
+                    <span>
+                      <a href={`${mapa}#p-${p.id}`}>{p.titulo[lang]}</a>
+                      {dica && <> · <a class="regiao__dica" href={dica}>{L({ pt: 'dica', en: 'guide', es: 'guía' })}</a></>}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    {lojas.length > 0 && (
+      <section class="secao">
+        <h2>{L({ pt: `Lojas em ${r.nome}`, en: `Stores in ${r.nome}`, es: `Tiendas en ${r.nome}` })}</h2>
+        <ul class="regiao__lojas">
+          {lojas.map(({ loja, bairros: bs }) => (
+            <li>
+              <a href={ancoraLoja(loja.id, lang)}><strong>{loja.nome}</strong></a>
+              <small>{NOME_TIPO_LOJA[loja.tipo]?.[lang]} · {bs.join(', ')}</small>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {dicas.length > 0 && (
+      <section class="secao">
+        <h2>{L({ pt: `Dicas de ${r.nome}`, en: `${r.nome} guides`, es: `Guías de ${r.nome}` })}</h2>
+        <ul class="regiao__dicas">
+          {dicas.map((d) => <li><a href={d.href}>{d.titulo}</a><small>{d.resumo}</small></li>)}
+        </ul>
+      </section>
+    )}
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {r.perguntas.map((q) => (<><h3>{q.p[lang]}</h3><p>{q.r[lang]}</p></>))}
+      <p>
+        {L({ pt: 'Para marcar o que já pegou em todas as regiões, use o', en: 'To check off what you have across every region, use the', es: 'Para marcar lo que ya tienes en todas las regiones, usa el' })}
+        {' '}<a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.
+      </p>
+    </section>
+
+    <nav class="secao regiao__outras" aria-label={L({ pt: 'Outras regiões', en: 'Other regions', es: 'Otras regiones' })}>
+      <h2>{L({ pt: 'Outras regiões de Leonida', en: 'Other Leonida regions', es: 'Otras regiones de Leonida' })}</h2>
+      <ul>{outras.map((x) => <li><a href={linkRegiao(x, lang)}>{x.nome} <small>{pontosDaRegiao(x.id).length}</small></a></li>)}</ul>
+    </nav>
+  </main>
+</Base>

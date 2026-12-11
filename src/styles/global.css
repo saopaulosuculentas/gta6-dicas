@@ -973,3 +973,41 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .progresso__no-mapa { font-size: 0.78rem; white-space: nowrap; color: var(--cor) !important; text-decoration: none; font-weight: 600; }
 .progresso__guia { margin: 10px 0 0; font-size: 0.9rem; }
 .progresso__guia a { color: var(--ambar); font-weight: 600; }
+
+/* Guias por região */
+.regiao { padding-bottom: 32px; }
+.regiao__selo { margin: 0 0 4px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--menta); }
+.regiao__numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.regiao__numeros div { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 12px 14px; }
+.regiao__numeros b { display: block; font-size: 1.9rem; line-height: 1; color: var(--ambar); }
+.regiao__numeros span { font-size: 0.82rem; color: var(--nevoa); }
+.regiao__cats { display: flex; flex-wrap: wrap; gap: 6px; }
+.regiao__cats span { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--linha); background: var(--placa); font-size: 0.85rem; }
+.regiao__cats svg, .regiao__icone svg { width: 16px; height: 16px; color: var(--cor); }
+.regiao__roteiro li { margin-bottom: 8px; }
+.regiao__nota { color: var(--nevoa); font-size: 0.92rem; }
+.regiao__bairros { columns: 300px; column-gap: 14px; }
+.regiao__bairro { break-inside: avoid; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 12px 14px; margin-bottom: 14px; }
+.regiao__bairro h3 { margin: 0 0 8px; font-size: 1.05rem; display: flex; justify-content: space-between; }
+.regiao__bairro h3 small { color: var(--nevoa); font-weight: 600; }
+.regiao__bairro ul { list-style: none; margin: 0; padding: 0; }
+.regiao__bairro li { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; border-top: 1px dashed var(--linha); font-size: 0.92rem; }
+.regiao__bairro li:first-child { border-top: 0; }
+.regiao__icone { flex: none; margin-top: 2px; }
+.regiao__dica { color: var(--ambar); font-size: 0.82rem; font-weight: 600; }
+.regiao__lojas, .regiao__dicas { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.regiao__lojas li, .regiao__dicas li { background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; padding: 10px 12px; }
+.regiao__lojas small, .regiao__dicas small { display: block; color: var(--nevoa); font-size: 0.8rem; line-height: 1.35; margin-top: 3px; }
+.regiao__dicas a { font-weight: 600; }
+.regiao__outras ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.regiao__outras a { display: inline-flex; gap: 6px; padding: 6px 12px; border: 1px solid var(--linha); border-radius: 99px; background: var(--placa); text-decoration: none; }
+.regiao__outras small { color: var(--nevoa); }
+.regioes__grade { list-style: none; padding: 0; margin: 0 0 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.regioes__grade a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 16px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); text-decoration: none; color: var(--papel); transition: border-color 0.2s, transform 0.2s; }
+.regioes__grade a:hover { border-color: var(--menta); transform: translateY(-2px); }
+.regioes__grade small { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; color: var(--menta); }
+.regioes__grade strong { font-size: 1.4rem; }
+.regioes__grade span { font-size: 0.88rem; color: var(--nevoa); line-height: 1.45; }
+.regioes__grade em { font-style: normal; font-weight: 700; color: var(--ambar); margin-top: auto; }
+.regiao__chamada { margin: 14px 0; }
+.regiao__chamada a { display: block; padding: 12px 16px; border: 1px solid var(--menta); border-radius: var(--raio); background: var(--placa); font-weight: 700; text-decoration: none; }

@@ -1,0 +1,63 @@
+---
+// Índice dos guias por região.
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { u } from '../lib/util';
+import { REGIOES, pontosDaRegiao, lojasDaRegiao, linkRegiao, ROTAS_REGIAO } from '../lib/regioes';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_PROGRESSO } from '../lib/rotas-conta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const regioes = REGIOES.map((r) => ({ r, n: pontosDaRegiao(r.id).length, lojas: lojasDaRegiao(r.id).length }));
+const total = regioes.reduce((s, x) => s + x.n, 0);
+const titulo = L({ pt: 'Regiões de Leonida', en: 'Leonida regions', es: 'Regiones de Leonida' });
+const tituloSeo = L({ pt: 'Regiões do GTA 6: guia de cada parte de Leonida', en: 'GTA 6 Regions: A Guide to Every Part of Leonida', es: 'Regiones de GTA 6: guía de cada parte de Leonida' });
+const descricao = L({
+  pt: `As 6 regiões do GTA 6 com o que fazer em cada uma: roteiro, ${total} pontos confirmados por bairro, lojas e dicas de Vice City, Keys, Grassrivers, Port Gellhorn, Ambrosia e Mount Kalaga.`,
+  en: `All 6 GTA 6 regions and what to do in each: a route, ${total} confirmed spots by neighborhood, stores and guides for Vice City, the Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga.`,
+  es: `Las 6 regiones de GTA 6 y qué hacer en cada una: ruta, ${total} puntos confirmados por barrio, tiendas y guías de Vice City, las Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga.`,
+});
+const alt = { pt: u(ROTAS_REGIAO.pt), en: u(ROTAS_REGIAO.en), es: u(ROTAS_REGIAO.es) };
+const jsonld = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: REGIOES.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.nome, url: new URL(linkRegiao(r, lang), Astro.site).href })) };
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{tituloSeo}</h1>
+    <p>{L({
+      pt: 'Leonida tem 5 condados e 6 regiões oficiais. Cada guia junta, num lugar só, tudo o que já confirmamos naquela parte do mapa: um roteiro para seguir, o que tem em cada bairro, as lojas e as dicas.',
+      en: 'Leonida has 5 counties and 6 official regions. Each guide brings together everything we have confirmed in that part of the map: a route to follow, what is in each neighborhood, the stores and the guides.',
+      es: 'Leonida tiene 5 condados y 6 regiones oficiales. Cada guía reúne en un solo lugar todo lo que hemos confirmado en esa parte del mapa: una ruta a seguir, qué hay en cada barrio, las tiendas y las guías.',
+    })}</p>
+  </header>
+
+  <main class="miolo regiao">
+    <ul class="regioes__grade">
+      {regioes.map(({ r, n, lojas }) => (
+        <li>
+          <a href={linkRegiao(r, lang)}>
+            <small>{r.condado ? L({ pt: `Condado de ${r.condado}`, en: `${r.condado} County`, es: `Condado de ${r.condado}` }) : L({ pt: 'Pântanos', en: 'Swamps', es: 'Pantanos' })}</small>
+            <strong>{r.nome}</strong>
+            <span>{r.intro[0][lang]}</span>
+            <em>{n} {L({ pt: 'pontos', en: 'spots', es: 'puntos' })}{lojas > 0 && ` · ${lojas} ${L({ pt: 'lojas', en: 'stores', es: 'tiendas' })}`}</em>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <Anuncio formato="artigo" />
+    <section class="secao texto">
+      <h2>{L({ pt: 'Como usar os guias', en: 'How to use the guides', es: 'Cómo usar las guías' })}</h2>
+      <p>{L({
+        pt: 'Escolha a região onde você está no jogo e siga o roteiro. Cada item leva ao ponto no mapa e à dica com o passo a passo. Os pontos são os mesmos do mapa completo, então o que você marcar no Progresso 100% vale para todas as regiões.',
+        en: 'Pick the region you are in and follow the route. Each item links to its spot on the map and to the step-by-step guide. The spots are the same as the full map, so what you check off in the 100% tracker counts for every region.',
+        es: 'Elige la región donde estás en el juego y sigue la ruta. Cada elemento lleva al punto en el mapa y a la guía paso a paso. Los puntos son los mismos del mapa completo, así que lo que marques en el Progreso 100% vale para todas las regiones.',
+      })}</p>
+      <p><a href={linkAba('mapa', lang)}>{L({ pt: 'Abrir o mapa completo', en: 'Open the full map', es: 'Abrir el mapa completo' })}</a> · <a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a></p>
+    </section>
+  </main>
+</Base>

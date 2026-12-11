@@ -9,6 +9,7 @@ import { u } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
 import { ROTAS_PROGRESSO } from '../lib/rotas-conta';
+import { ROTAS_REGIAO } from '../lib/regioes';
 import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
 
 interface Props { lang: Lang }
@@ -122,7 +123,7 @@ const jsonld = {
       en: 'Drag to move, use the mouse wheel or pinch to zoom and tap a pin to see what it is and open the guide. The buttons on top show one category at a time. Only confirmed info goes on the map (two independent sources or Rockstar itself). For now most pins sit in the right area, per our sources; exact spots come in as we check them on video. Stores with no known area only show in the list.',
       es: 'Arrastra para moverte, usa la rueda del ratón o los dedos para acercar y toca un pin para ver qué es y abrir el truco. Los botones de arriba muestran una categoría a la vez. Solo entra en el mapa lo confirmado (dos fuentes independientes o la propia Rockstar). Por ahora la mayoría de los pines está en el barrio, según las fuentes; el punto exacto entra a medida que lo revisamos en video. Las tiendas sin barrio conocido solo aparecen en la lista.',
     })}</p>
-    <p>{tr(lang, { pt: 'Quer marcar o que já pegou? Use o', en: 'Want to check off what you already have? Use the', es: '¿Quieres marcar lo que ya tienes? Usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.</p>
+    <p>{tr(lang, { pt: 'Quer marcar o que já pegou? Use o', en: 'Want to check off what you already have? Use the', es: '¿Quieres marcar lo que ya tienes? Usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a> {tr(lang, { pt: 'Ou veja o', en: 'Or open the', es: 'O mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>.</p>
     <p>{tr(lang, { pt: 'Quer a lista completa com fontes? Veja a aba', en: 'Want the full list with sources? See the', es: '¿Quieres la lista completa con fuentes? Mira la pestaña' })} <a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores tab', es: 'Tiendas' })}</a>.</p>
   </section>
 </Base>

@@ -8,6 +8,7 @@ import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { MAPA, visualCategoria, svgCategoria, linkDicaPonto, type PontoMapa } from '../lib/mapaPontos';
 import { linkAba } from '../lib/estilo';
 import { ROTAS_PROGRESSO } from '../lib/rotas-conta';
+import { ROTAS_REGIAO } from '../lib/regioes';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -124,7 +125,7 @@ const jsonld = [
     <section class="secao texto">
       <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
       {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
-      <p>{L({ pt: 'Quer ver tudo de uma vez? Abra o', en: 'Want to see everything at once? Open the', es: '¿Quieres ver todo de una vez? Abre el' })} <a href={mapa}>{L({ pt: 'mapa completo do GTA 6', en: 'full GTA 6 map', es: 'mapa completo de GTA 6' })}</a>.</p>
+      <p>{L({ pt: 'Quer ver tudo de uma vez? Abra o', en: 'Want to see everything at once? Open the', es: '¿Quieres ver todo de una vez? Abre el' })} <a href={mapa}>{L({ pt: 'mapa completo do GTA 6', en: 'full GTA 6 map', es: 'mapa completo de GTA 6' })}</a> {L({ pt: 'Prefere por lugar? Veja o', en: 'Prefer it by place? See the', es: '¿Prefieres por lugar? Mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{L({ pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>.</p>
     </section>
   </main>
 </Base>

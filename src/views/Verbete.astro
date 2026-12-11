@@ -10,6 +10,7 @@ import Compartilhar from '../components/Compartilhar.astro';
 import Votacao from '../components/Votacao.astro';
 import MaisLidas from '../components/MaisLidas.astro';
 import { u, dataHora, dataLonga, linkNoMinuto } from '../lib/util';
+import { REGIOES, linkRegiao, pontosDaRegiao } from '../lib/regioes';
 import { T, PAGINAS } from '../lib/i18n';
 import {
   todosVerbetes, langVerbete, linkVerbete, linkVerbeteSlug, linkEnc, nomeTipo, TIPOS, temVotacao, chaveVoto, dicasDoVerbete, type Verbete,
@@ -21,6 +22,7 @@ const lang = langVerbete(verbete);
 const en = lang === 'en';
 const t = T[lang];
 const d = verbete.data;
+const regiaoGuia = REGIOES.find((r) => (en ? r.verbete.en : r.verbete.pt) === verbete.id);
 const { Content } = await render(verbete);
 const endereco = new URL(linkVerbete(verbete), Astro.site).href;
 const [capa, ...demais] = d.imagens;
@@ -106,6 +108,10 @@ const jsonld = [
       )}
 
       <article class="texto"><Content /></article>
+
+      {regiaoGuia && (
+        <p class="regiao__chamada"><a href={linkRegiao(regiaoGuia, lang)}>{en ? `${regiaoGuia.nome} guide: a route and all ${pontosDaRegiao(regiaoGuia.id).length} confirmed spots, place by place →` : `Guia de ${regiaoGuia.nome}: roteiro e os ${pontosDaRegiao(regiaoGuia.id).length} pontos confirmados, lugar por lugar →`}</a></p>
+      )}
 
       {demais.map((im) => <Figura imagem={im} lang={lang} />)}
 
