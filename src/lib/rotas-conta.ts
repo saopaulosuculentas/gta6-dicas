@@ -25,3 +25,9 @@ export const ROTAS_FERRAMENTAS = { pt: '/ferramentas/', en: '/en/tools/', es: '/
 
 /** "Escolhas e finais": decisões da história e o que cada opção muda (cruza as dicas confirmadas). */
 export const ROTAS_ESCOLHAS = { pt: '/escolhas-e-finais/', en: '/en/choices-and-endings/', es: '/es/decisiones-y-finales/' } as const;
+
+/** "Garagem dos únicos": veículos especiais e onde achar cada um (cruza as dicas confirmadas). */
+export const ROTAS_VEICULOS = { pt: '/veiculos-unicos/', en: '/en/unique-vehicles/', es: '/es/vehiculos-unicos/' } as const;
+
+/** Arsenal: armas únicas e onde pegar (cruza as dicas confirmadas com os pontos do mapa). */
+export const ROTAS_ARSENAL = { pt: '/arsenal/', en: '/en/arsenal/', es: '/es/arsenal/' } as const;

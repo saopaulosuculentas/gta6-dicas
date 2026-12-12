@@ -9,6 +9,8 @@ import { ROTAS_CONTA, ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA } from '../
 import { ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
 import { ROTAS_ESCOLHAS } from '../lib/rotas-conta';
 import { ROTAS_FERRAMENTAS } from '../lib/rotas-conta';
+import { ROTAS_ARSENAL } from '../lib/rotas-conta';
+import { ROTAS_VEICULOS } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
@@ -187,6 +189,8 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
             <li><a href={u(ROTAS_ONDE_FICA[lang])}>{tr(lang, { pt: 'Onde fica? Lugares de A a Z', en: 'Where is it? Places A to Z', es: '¿Dónde está? Lugares de la A a la Z' })}</a></li>
             <li><a href={u(ROTAS_DESBLOQUEIOS[lang])}>{tr(lang, { pt: 'O que desbloqueia por capítulo', en: 'Unlocks by chapter', es: 'Desbloqueos por capítulo' })}</a></li>
             <li><a href={u(ROTAS_ESCOLHAS[lang])}>{tr(lang, { pt: 'Escolhas e finais', en: 'Choices and endings', es: 'Decisiones y finales' })}</a></li>
+            <li><a href={u(ROTAS_VEICULOS[lang])}>{tr(lang, { pt: 'Veículos únicos', en: 'Unique vehicles', es: 'Vehículos únicos' })}</a></li>
+            <li><a href={u(ROTAS_ARSENAL[lang])}>{tr(lang, { pt: 'Arsenal: armas únicas', en: 'Arsenal: unique weapons', es: 'Arsenal: armas únicas' })}</a></li>
             {temEnc && <li><a href={linkEnc}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>}
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
             {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{tr(lang, { pt: 'Siga no X', en: 'Follow us on X', es: 'Síguenos en X' })}</a></li>}

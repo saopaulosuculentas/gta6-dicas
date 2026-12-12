@@ -1,0 +1,215 @@
+---
+// Garagem dos únicos: veículos especiais e raros que cruzam as dicas confirmadas (src/data/veiculos.ts).
+// Filtro por tipo no navegador; sem JavaScript a lista aparece inteira.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { linkAba } from '../lib/estilo';
+import { MAPA } from '../lib/mapaPontos';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ROTAS_VEICULOS, ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
+import { VEICULOS, type TipoVeiculo } from '../data/veiculos';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Só usa a tradução se ela também estiver confirmada; senão o item aponta para a dica em português.
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string) => {
+  const base = pt.find((d) => d.id === slug);
+  if (!base || base.data.status !== 'confirmado') return null;
+  const e = lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), titulo: d.data.titulo, status: d.data.status, lingua: l };
+};
+
+const mapa = linkAba('mapa', lang);
+const pontoOk = (id?: string) => (id ? MAPA.pontos.find((p) => p.id === id && p.status === 'confirmado') : undefined);
+
+const itens = VEICULOS.map((v) => {
+  const dica = alvoDica(v.dica);
+  if (!dica) return null;
+  const ponto = pontoOk(v.mapa);
+  return { ...v, dica, noMapa: ponto ? `${mapa}#p-${ponto.id}` : undefined, bairro: ponto?.bairro };
+}).filter((x): x is NonNullable<typeof x> => x !== null);
+
+const ORDEM: TipoVeiculo[] = ['carro', 'moto', 'barco', 'aviao', 'helicoptero', 'militar'];
+const NOME_TIPO: Record<TipoVeiculo, { pt: string; en: string; es: string }> = {
+  carro: { pt: 'Carros', en: 'Cars', es: 'Coches' },
+  moto: { pt: 'Motos', en: 'Motorcycles', es: 'Motos' },
+  barco: { pt: 'Barcos', en: 'Boats', es: 'Barcos' },
+  aviao: { pt: 'Aviões', en: 'Planes', es: 'Aviones' },
+  helicoptero: { pt: 'Helicópteros', en: 'Helicopters', es: 'Helicópteros' },
+  militar: { pt: 'Militares', en: 'Military', es: 'Militares' },
+};
+const NOME_GRUPO = {
+  randy: { pt: 'Lista do Randy', en: 'Randy’s list', es: 'Lista de Randy' },
+  ultimate: { pt: 'Ultimate', en: 'Ultimate', es: 'Ultimate' },
+  prevenda: { pt: 'Pré-venda', en: 'Pre-order', es: 'Reserva' },
+  filme: { pt: 'Homenagem a filme', en: 'Movie tribute', es: 'Homenaje a película' },
+} as const;
+const blocos = ORDEM.map((tipo) => ({ tipo, lista: itens.filter((i) => i.tipo === tipo) })).filter((b) => b.lista.length > 0);
+const nCarros = itens.filter((i) => i.tipo === 'carro').length;
+const nMapa = itens.filter((i) => i.noMapa).length;
+const nPerde = itens.filter((i) => i.perdivel).length;
+const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+const linkDe = (slug: string) => alvoDica(slug)?.href;
+
+const titulo = L({ pt: 'Veículos únicos do GTA 6: onde achar cada um', en: 'GTA 6 unique vehicles: where to find each one', es: 'Vehículos únicos de GTA 6: dónde encontrar cada uno' });
+const tituloSeo = L({ pt: 'Veículos únicos do GTA 6: onde achar cada um', en: 'GTA 6 Unique Vehicles: Where to Find Each One', es: 'Vehículos únicos de GTA 6: dónde encontrar cada uno' });
+const descricao = L({
+  pt: `Onde achar ${itens.length} veículos únicos do GTA 6: ${nCarros} carros raros (lista do Randy, Thrax, Emerus roxo, Growler rosa), barcos, moto, aviões e tanques, com link para o mapa.`,
+  en: `Where to find ${itens.length} unique GTA 6 vehicles: ${nCarros} rare cars (Randy’s list, Thrax, purple Emerus, pink Growler), boats, a bike, planes and tanks, with map links.`,
+  es: `Dónde encontrar ${itens.length} vehículos únicos de GTA 6: ${nCarros} coches raros (lista de Randy, Thrax, Emerus morado, Growler rosa), barcos, moto, aviones y tanques, con enlace al mapa.`,
+});
+const alt = { pt: u(ROTAS_VEICULOS.pt), en: u(ROTAS_VEICULOS.en), es: u(ROTAS_VEICULOS.es) };
+
+const perguntas = [
+  {
+    p: L({ pt: 'Onde ficam os carros raros do GTA 6?', en: 'Where are the rare cars in GTA 6?', es: '¿Dónde están los coches raros de GTA 6?' }),
+    r: L({
+      pt: 'Os mais procurados são os da lista do Randy, que abre no capítulo 3: Banshee no Sweet Bay Inn (3h às 4h), Infernus no 7º andar da delegacia de Crosstown, Paragon no bar Banana Hole (18h), Toros no Pegassi Residence (18h30 às 19h30), Growler na Fig Street (17h), além de Vitello, Gauntlet Hellfire, Mamba GT e Furia em mansões e no ferro-velho M7.',
+      en: 'The most wanted ones are on Randy’s list, which opens in chapter 3: Banshee at the Sweet Bay Inn (3-4 AM), Infernus on the 7th floor of the Crosstown police garage, Paragon at the Banana Hole bar (6 PM), Toros at the Pegassi Residence (6:30-7:30 PM), Growler on Fig Street (5 PM), plus Vitello, Gauntlet Hellfire, Mamba GT and Furia in mansions and the M7 junkyard.',
+      es: 'Los más buscados son los de la lista de Randy, que se abre en el capítulo 3: Banshee en el Sweet Bay Inn (3 a 4 h), Infernus en el 7.º piso de la comisaría de Crosstown, Paragon en el bar Banana Hole (18 h), Toros en el Pegassi Residence (18:30 a 19:30), Growler en Fig Street (17 h), además de Vitello, Gauntlet Hellfire, Mamba GT y Furia en mansiones y en el desguace M7.',
+    }),
+  },
+  {
+    p: L({ pt: 'Como salvar e guardar carros no GTA 6?', en: 'How do you save and keep cars in GTA 6?', es: '¿Cómo guardar coches en GTA 6?' }),
+    r: L({
+      pt: 'Registrando com o Moses, em Port Gellhorn, que libera no capítulo 2. Carro não registrado pode sumir quando você carrega o jogo. Alguns, como o Itali RSX, só abrem com o clonador de chave. O tanque do bunker não pode ser registrado.',
+      en: 'By registering it with Moses, in Port Gellhorn, who unlocks in chapter 2. An unregistered car can disappear when you load the game. Some, like the Itali RSX, only open with the key cloner. The bunker tank cannot be registered.',
+      es: 'Registrándolo con Moses, en Port Gellhorn, que se desbloquea en el capítulo 2. Un coche sin registrar puede desaparecer al cargar la partida. Algunos, como el Itali RSX, solo se abren con el clonador de llave. El tanque del búnker no se puede registrar.',
+    }),
+  },
+  {
+    p: L({ pt: 'Quais supercarros vêm sem rastreador?', en: 'Which supercars have no tracker?', es: '¿Qué superdeportivos vienen sin rastreador?' }),
+    r: L({
+      pt: 'Na nossa lista: o Emerus roxo da Chatfield Storage, o Truffade Thrax do Andrew Node em Starfish Island (registro de US$ 70 mil) e o Progen Black Widow do contêiner amarelo do porto, que pede a ferramenta de corte do capítulo 3.',
+      en: 'On our list: the purple Emerus at Chatfield Storage, Andrew Node’s Truffade Thrax on Starfish Island ($70K to register) and the Progen Black Widow in the yellow container at the port, which needs the chapter 3 cutting tool.',
+      es: 'En nuestra lista: el Emerus morado de Chatfield Storage, el Truffade Thrax de Andrew Node en Starfish Island (registro de 70.000 $) y el Progen Black Widow del contenedor amarillo del puerto, que pide la herramienta de corte del capítulo 3.',
+    }),
+  },
+  {
+    p: L({ pt: 'Onde fica o carro do Brian O’Conner (Paul Walker) no GTA 6?', en: 'Where is Brian O’Conner’s (Paul Walker’s) car in GTA 6?', es: '¿Dónde está el coche de Brian O’Conner (Paul Walker) en GTA 6?' }),
+    r: L({
+      pt: 'É a homenagem ao Eclipse verde de Velozes e Furiosos, que no jogo se chama Penumbra FF. Fica numa garagem dupla em Vespucci Island, com a placa HAD YOU. Pegue depois de liberar o Moses, no capítulo 2, para poder registrar.',
+      en: 'It is the tribute to the green Fast & Furious Eclipse, called Penumbra FF in the game. It sits in a double garage on Vespucci Island, with the plate HAD YOU. Take it after unlocking Moses, in chapter 2, so you can register it.',
+      es: 'Es el homenaje al Eclipse verde de Rápidos y Furiosos, que en el juego se llama Penumbra FF. Está en un garaje doble de Vespucci Island, con la matrícula HAD YOU. Cógelo después de desbloquear a Moses, en el capítulo 2, para poder registrarlo.',
+    }),
+  },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+  </header>
+
+  <main class="miolo veic" data-veic>
+    <section class="texto">
+      <p>{L({
+        pt: `Esta garagem junta os veículos especiais do GTA 6 que já confirmamos: ${itens.length} no total, ${nCarros} deles carros. Tem a lista do Randy, os Thrax, o Emerus roxo, o Growler rosa da Vanessa, os carros de filme (Paul Walker, Bonnie e Clyde, Tony Montana), os bônus da Ultimate e os aviões e tanques que dá para pegar. Cada um diz onde fica, como pegar, o capítulo quando a dica informa e se dá para perder.`,
+        en: `This garage gathers the special GTA 6 vehicles we have already confirmed: ${itens.length} in total, ${nCarros} of them cars. It covers Randy’s list, the Thraxes, the purple Emerus, Vanessa’s pink Growler, the movie cars (Paul Walker, Bonnie and Clyde, Tony Montana), the Ultimate bonuses and the planes and tanks you can take. Each entry says where it is, how to get it, the chapter when the guide gives it and whether it is missable.`,
+        es: `Este garaje reúne los vehículos especiales de GTA 6 que ya hemos confirmado: ${itens.length} en total, ${nCarros} de ellos coches. Incluye la lista de Randy, los Thrax, el Emerus morado, el Growler rosa de Vanessa, los coches de película (Paul Walker, Bonnie y Clyde, Tony Montana), las bonificaciones de la Ultimate y los aviones y tanques que se pueden coger. Cada uno dice dónde está, cómo cogerlo, el capítulo cuando la guía lo indica y si se puede perder.`,
+      })}</p>
+      <p>{L({
+        pt: `Não copiamos ficha técnica de outros sites: aqui só entra o que está escrito numa dica nossa confirmada, com o selo e o link para o passo a passo. ${nMapa} veículos têm ponto no mapa interativo. Use o filtro para ver só carros, barcos ou aviões, e lembre: para ficar com um carro de vez, ele precisa ser registrado.`,
+        en: `We do not copy spec sheets from other sites: an entry only goes in if it is written in one of our confirmed guides, with its badge and a link to the walkthrough. ${nMapa} vehicles have a pin on the interactive map. Use the filter to show only cars, boats or planes, and remember: to keep a car for good, it has to be registered.`,
+        es: `No copiamos fichas técnicas de otras webs: aquí solo entra lo que está escrito en una guía nuestra confirmada, con su sello y el enlace al paso a paso. ${nMapa} vehículos tienen punto en el mapa interactivo. Usa el filtro para ver solo coches, barcos o aviones, y recuerda: para quedarte un coche para siempre, hay que registrarlo.`,
+      })}</p>
+    </section>
+
+    <div class="veic__filtro" data-filtro hidden>
+      <span>{L({ pt: 'Mostrar:', en: 'Show:', es: 'Mostrar:' })}</span>
+      <div role="group" aria-label={L({ pt: 'Filtrar por tipo', en: 'Filter by type', es: 'Filtrar por tipo' })}>
+        <button type="button" data-tipo="todos" aria-pressed="true">{L({ pt: 'Todos', en: 'All', es: 'Todos' })} ({itens.length})</button>
+        {blocos.map((b) => <button type="button" data-tipo={b.tipo} aria-pressed="false">{L(NOME_TIPO[b.tipo])} ({b.lista.length})</button>)}
+      </div>
+    </div>
+
+    {blocos.map((b, n) => (
+      <>
+        <section class="veic__bloco" data-bloco={b.tipo} id={b.tipo}>
+          <h2>{L(NOME_TIPO[b.tipo])}</h2>
+          <ul class="veic__lista">
+            {b.lista.map((i) => (
+              <li id={i.id} class={i.perdivel ? 'veic__item veic__item--perde' : 'veic__item'}>
+                <div class="veic__topo">
+                  <strong>{i.nome[lang]}</strong>
+                  {i.grupo && <span class="veic__tag">{L(NOME_GRUPO[i.grupo])}</span>}
+                  {i.cap && <span class="veic__tag">{L({ pt: `Cap. ${i.cap}`, en: `Ch. ${i.cap}`, es: `Cap. ${i.cap}` })}</span>}
+                  {i.perdivel && <span class="veic__perdivel">{L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' })}</span>}
+                </div>
+                <p>{i.onde[lang]}{i.perdivel && <> <em>{i.perdivel[lang]}.</em></>}</p>
+                <span class="veic__fonte">
+                  <Selo status={i.dica.status} />
+                  <a href={i.dica.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>
+                  {i.dica.lingua !== lang && <small>({SIGLA_LINGUA[i.dica.lingua]})</small>}
+                  {i.noMapa && <a href={i.noMapa}>{L({ pt: 'Ver no mapa', en: 'See on map', es: 'Ver en el mapa' })}{i.bairro ? ` (${i.bairro})` : ''}</a>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+        {n === 0 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>
+        {L({ pt: 'Para vender ou guardar, veja', en: 'To sell or keep a car, see', es: 'Para vender o guardar, mira' })}{' '}
+        <a href={linkDe('como-roubar-carro-gta-6')}>{L({ pt: 'como roubar e registrar carro', en: 'how to steal and register a car', es: 'cómo robar y registrar un coche' })}</a>{' '}
+        {L({ pt: 'e', en: 'and', es: 'y' })}{' '}
+        <a href={u(ROTAS_DESBLOQUEIOS[lang])}>{L({ pt: 'o que desbloqueia em cada capítulo', en: 'what unlocks in each chapter', es: 'qué se desbloquea en cada capítulo' })}</a>{nPerde > 0 ? L({ pt: ` (${nPerde} veículos aqui são perdíveis).`, en: ` (${nPerde} vehicles here are missable).`, es: ` (${nPerde} vehículos aquí son perdibles).` }) : '.'}
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .veic__filtro { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
+  .veic__filtro div { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .veic__filtro button { padding: .35rem .7rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+  .veic__filtro button[aria-pressed='true'] { background: var(--destaque, #e0457b); border-color: transparent; color: #fff; }
+  .veic__bloco { margin: 1.5rem 0; }
+  .veic__lista { list-style: none; padding: 0; margin: .5rem 0 1rem; display: grid; gap: .5rem; }
+  .veic__item { padding: .6rem .8rem; border-left: 3px solid var(--destaque, #e0457b); background: rgba(127, 127, 127, .08); border-radius: 4px; }
+  .veic__item p { margin: .3rem 0; }
+  .veic__item--perde { border-left-color: #d9822b; }
+  .veic__topo { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+  .veic__tag { padding: 0 .4rem; border-radius: 4px; border: 1px solid currentColor; font-size: .8em; opacity: .85; }
+  .veic__perdivel { padding: 0 .4rem; border-radius: 4px; background: #d9822b; color: #fff; font-size: .8em; font-weight: 700; text-transform: uppercase; }
+  .veic__fonte { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font-size: .9em; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-veic]');
+  if (raiz) {
+    const filtro = raiz.querySelector<HTMLElement>('[data-filtro]')!;
+    const blocos = [...raiz.querySelectorAll<HTMLElement>('[data-bloco]')];
+    const aplica = (tipo: string) => {
+      blocos.forEach((b) => { b.hidden = tipo !== 'todos' && b.dataset.bloco !== tipo; });
+      filtro.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tipo === tipo)));
+    };
+    filtro.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.addEventListener('click', () => aplica(b.dataset.tipo!)));
+    filtro.hidden = false;
+  }
+</script>

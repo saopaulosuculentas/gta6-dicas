@@ -1,0 +1,200 @@
+---
+// Arsenal do GTA 6: armas únicas e onde pegar. Cruza as dicas confirmadas (src/data/arsenal.ts) com os pontos do mapa.
+// Filtro por tipo no navegador; sem JavaScript a lista aparece inteira.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_ARSENAL, ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
+import { ARSENAL, TIPOS_ARMA } from '../data/arsenal';
+import MAPA from '../data/mapa-pontos.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Só usa a tradução se ela também estiver confirmada; senão o item aponta para a dica em português.
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string) => {
+  const base = pt.find((d) => d.id === slug);
+  if (!base || base.data.status !== 'confirmado') return null;
+  const e = lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), status: d.data.status, lingua: l };
+};
+
+const mapa = linkAba('mapa', lang);
+const pontosOk = new Set((MAPA.pontos as { id: string; status?: string }[]).filter((p) => (p.status ?? 'confirmado') === 'confirmado').map((p) => p.id));
+
+const armas = ARSENAL.map((a) => {
+  const dica = alvoDica(a.dica);
+  if (!dica) return null;
+  const noMapa = a.ponto && pontosOk.has(a.ponto) ? `${mapa}#p-${a.ponto}` : undefined;
+  return { ...a, dica, noMapa };
+}).filter((x): x is NonNullable<typeof x> => x !== null);
+
+const tipos = TIPOS_ARMA.map((tp) => ({ ...tp, lista: armas.filter((a) => a.tipo === tp.id) })).filter((tp) => tp.lista.length > 0);
+const nSil = armas.filter((a) => a.silenciador).length;
+const nMapa = armas.filter((a) => a.noMapa).length;
+const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+const linkDe = (slug: string) => alvoDica(slug)?.href;
+const nomeDe = (id: string) => armas.find((a) => a.id === id)?.nome[lang];
+const comSil = armas.filter((a) => a.silenciador).map((a) => a.nome[lang]).join(', ');
+
+const titulo = L({ pt: 'Arsenal do GTA 6: armas únicas e onde pegar', en: 'GTA 6 arsenal: unique weapons and where to get them', es: 'Arsenal de GTA 6: armas únicas y dónde conseguirlas' });
+const tituloSeo = L({ pt: 'Arsenal do GTA 6: armas únicas e onde pegar', en: 'GTA 6 Unique Weapons: Where to Find Every One', es: 'Arsenal de GTA 6: armas únicas y dónde están' });
+const descricao = L({
+  pt: `As ${armas.length} armas únicas confirmadas do GTA 6 por tipo: onde pegar cada uma, ${nSil} com silenciador, a que dá para perder e o ponto no mapa.`,
+  en: `All ${armas.length} confirmed GTA 6 unique weapons by type: where to get each one, ${nSil} with a suppressor, the missable one and its map spot.`,
+  es: `Las ${armas.length} armas únicas confirmadas de GTA 6 por tipo: dónde conseguir cada una, ${nSil} con silenciador, la que se puede perder y su punto en el mapa.`,
+});
+const alt = { pt: u(ROTAS_ARSENAL.pt), en: u(ROTAS_ARSENAL.en), es: u(ROTAS_ARSENAL.es) };
+
+const perguntas = [
+  {
+    p: L({ pt: 'Como salvar armas no GTA 6? Dá para recuperar uma arma única?', en: 'How do you keep weapons in GTA 6? Can you get a unique weapon back?', es: '¿Cómo guardar armas en GTA 6? ¿Se recupera un arma única?' }),
+    r: L({
+      pt: 'Dá. Ao pegar uma arma única, o jogo avisa que, se você perder, ela pode ser recuperada no armário de armas da Ammu-Nation. Armas comuns achadas pelo mapa, como lança-foguetes, lança-granadas, o sniper SM-69 da torre de Key Lento e o fuzil Duke 5.56, se perdem quando você morre: guarde no porta-malas do carro.',
+      en: 'Yes. When you pick up a unique weapon, the game says that if you lose it you can recover it at the Ammu-Nation weapon locker. Common weapons found around the map, like rocket and grenade launchers, the SM-69 sniper on the Key Lento tower and the Duke 5.56 rifle, are lost when you die: keep them in your car trunk.',
+      es: 'Sí. Al coger un arma única, el juego avisa que si la pierdes se recupera en el armario de armas de Ammu-Nation. Las armas comunes del mapa, como lanzacohetes, lanzagranadas, el francotirador SM-69 de la torre de Key Lento y el fusil Duke 5.56, se pierden al morir: guárdalas en el maletero del coche.',
+    }),
+  },
+  {
+    p: L({ pt: 'Qual arma vem com silenciador no GTA 6?', en: 'Which GTA 6 weapons come with a suppressor?', es: '¿Qué armas de GTA 6 vienen con silenciador?' }),
+    r: L({
+      pt: `Entre as armas únicas confirmadas, ${nSil} já vêm com silenciador: ${comSil}. Arma única não aceita modificação, então o que vem nela é o que fica.`,
+      en: `Among the confirmed unique weapons, ${nSil} already come suppressed: ${comSil}. Unique weapons cannot be modified, so what comes on them is what you get.`,
+      es: `Entre las armas únicas confirmadas, ${nSil} ya vienen con silenciador: ${comSil}. Las armas únicas no se pueden modificar, así que lo que traen es lo que hay.`,
+    }),
+  },
+  {
+    p: L({ pt: 'Dá para perder alguma arma única no GTA 6?', en: 'Can you miss a unique weapon in GTA 6?', es: '¿Se puede perder alguna arma única en GTA 6?' }),
+    r: L({
+      pt: `Sim, o ${nomeDe('hl38-donnie') ?? 'H&L 38 do Donnie'}. No fim do capítulo 1, depois da missão Swamp, você leva o carro do Donnie para destruir. Abra o porta-malas antes: se o carro for destruído, a arma vai junto.`,
+      en: `Yes, ${nomeDe('hl38-donnie') ?? 'Donnie’s H&L 38'}. At the end of chapter 1, after the Swamp mission, you take Donnie’s car away to destroy it. Open the trunk first: if the car is destroyed, the gun goes with it.`,
+      es: `Sí, el ${nomeDe('hl38-donnie') ?? 'H&L 38 de Donnie'}. Al final del capítulo 1, después de la misión Swamp, llevas el coche de Donnie a destruir. Abre el maletero antes: si destruyes el coche, el arma se pierde.`,
+    }),
+  },
+  {
+    p: L({ pt: 'Como saber se uma arma é única no GTA 6?', en: 'How do you tell a weapon is unique in GTA 6?', es: '¿Cómo saber si un arma es única en GTA 6?' }),
+    r: L({
+      pt: 'Perto de uma arma única aparece um pequeno ícone de arma amarelo (dourado) no mapa, e ao pegar o jogo mostra o aviso de variante única. Ela não aceita personalização.',
+      en: 'Near a unique weapon a small yellow (gold) gun icon shows on the map, and when you pick it up the game shows the unique variant notice. It cannot be customized.',
+      es: 'Cerca de un arma única aparece un pequeño icono de arma amarillo (dorado) en el mapa, y al cogerla el juego muestra el aviso de variante única. No se puede personalizar.',
+    }),
+  },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+  </header>
+
+  <main class="miolo arsenal" data-arsenal>
+    <section class="texto">
+      <p>{L({
+        pt: `Este arsenal junta as ${armas.length} armas únicas do GTA 6 que já confirmamos, separadas por tipo: pistolas, revólveres, submetralhadoras, escopetas, fuzis, rifles de precisão e facas. Para cada uma dizemos onde está e como pegar, o capítulo quando a dica fala dele e se dá para perder. ${nMapa} têm ponto no nosso mapa, e ${nSil} já vêm com silenciador.`,
+        en: `This arsenal gathers the ${armas.length} GTA 6 unique weapons we have confirmed, split by type: pistols, revolvers, SMGs, shotguns, assault rifles, sniper rifles and knives. For each one we say where it is and how to get it, the chapter when the guide mentions it, and whether you can miss it. ${nMapa} have a spot on our map, and ${nSil} come with a suppressor.`,
+        es: `Este arsenal reúne las ${armas.length} armas únicas de GTA 6 que ya confirmamos, separadas por tipo: pistolas, revólveres, subfusiles, escopetas, fusiles, rifles de precisión y cuchillos. De cada una decimos dónde está y cómo conseguirla, el capítulo cuando la guía lo dice y si se puede perder. ${nMapa} tienen punto en nuestro mapa y ${nSil} vienen con silenciador.`,
+      })}</p>
+      <p>{L({
+        pt: 'Arma única não some quando você morre: volta pelo armário de armas da Ammu-Nation. Mas também não aceita modificação, então as que já vêm com mira e silenciador valem mais no começo do jogo. Não colocamos números de dano: cada linha leva à dica de origem, com o selo e o passo a passo. Quando o nome oficial ainda não apareceu na tela, a arma leva um nome descritivo, marcado como não oficial.',
+        en: 'A unique weapon is not lost when you die: it comes back through the Ammu-Nation weapon locker. It also cannot be modified, so the ones that already have a scope and suppressor are worth more early on. We do not list damage numbers: each row links to the source guide, with its badge and walkthrough. When the official name has not shown up on screen yet, the weapon gets a descriptive name, marked as not official.',
+        es: 'Un arma única no se pierde al morir: vuelve por el armario de armas de Ammu-Nation. Tampoco se puede modificar, así que las que ya traen mira y silenciador valen más al principio. No ponemos cifras de daño: cada fila lleva a la guía de origen, con su sello y el paso a paso. Cuando el nombre oficial aún no salió en pantalla, el arma lleva un nombre descriptivo, marcado como no oficial.',
+      })}</p>
+    </section>
+
+    <div class="arsenal__filtro" data-filtro hidden>
+      <span>{L({ pt: 'Tipo:', en: 'Type:', es: 'Tipo:' })}</span>
+      <div role="group" aria-label={L({ pt: 'Filtrar por tipo de arma', en: 'Filter by weapon type', es: 'Filtrar por tipo de arma' })}>
+        <button type="button" data-tipo="todos" aria-pressed="true">{L({ pt: 'Todas', en: 'All', es: 'Todas' })} ({armas.length})</button>
+        {tipos.map((tp) => <button type="button" data-tipo={tp.id} aria-pressed="false">{tp.nome[lang]} ({tp.lista.length})</button>)}
+      </div>
+    </div>
+
+    {tipos.map((tp, n) => (
+      <>
+        <section class="arsenal__tipo" data-bloco={tp.id} id={tp.id}>
+          <h2>{tp.nome[lang]}</h2>
+          <ul class="arsenal__lista">
+            {tp.lista.map((a) => (
+              <li id={a.id} class={a.perdivel ? 'arsenal__item arsenal__item--perde' : 'arsenal__item'}>
+                <strong>{a.nome[lang]}</strong>
+                {a.descritivo && <small> {L({ pt: '(nome descritivo, não oficial)', en: '(descriptive name, not official)', es: '(nombre descriptivo, no oficial)' })}</small>}
+                {a.silenciador && <span class="arsenal__selo">{L({ pt: 'Silenciador', en: 'Suppressor', es: 'Silenciador' })}</span>}
+                {a.perdivel && <span class="arsenal__selo arsenal__selo--perde">{L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' })}</span>}
+                <p>{a.onde[lang]}</p>
+                {a.capitulo && <p><small>{L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' })}: {a.capitulo[lang]}</small></p>}
+                {a.perdivel && <p><small>{a.perdivel[lang]}</small></p>}
+                <span class="arsenal__fonte">
+                  <Selo status={a.dica.status} />
+                  <a href={a.dica.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>
+                  {a.dica.lingua !== lang && <small>({SIGLA_LINGUA[a.dica.lingua]})</small>}
+                  {a.noMapa && <a href={a.noMapa}>{L({ pt: 'Ver no mapa', en: 'Show on map', es: 'Ver en el mapa' })}</a>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+        {n === 0 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>
+        {L({ pt: 'Para guardar as armas comuns, veja', en: 'To store common weapons, see', es: 'Para guardar las armas comunes, mira' })}{' '}
+        <a href={linkDe('como-guardar-armas-no-carro-gta-6')}>{L({ pt: 'como guardar armas no carro', en: 'how to store weapons in your car', es: 'cómo guardar armas en el coche' })}</a>.{' '}
+        {L({ pt: 'O que abre e o que some em cada capítulo está em', en: 'What opens and what you can miss each chapter is in', es: 'Lo que se abre y lo que se pierde en cada capítulo está en' })}{' '}
+        <a href={u(ROTAS_DESBLOQUEIOS[lang])}>{L({ pt: 'desbloqueios por capítulo', en: 'unlocks by chapter', es: 'desbloqueos por capítulo' })}</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .arsenal__filtro { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
+  .arsenal__filtro div { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .arsenal__filtro button { padding: .35rem .7rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+  .arsenal__filtro button[aria-pressed='true'] { background: var(--destaque, #e0457b); border-color: transparent; color: #fff; }
+  .arsenal__tipo { margin: 1.5rem 0; }
+  .arsenal__lista { list-style: none; padding: 0; margin: .5rem 0 1rem; display: grid; gap: .5rem; }
+  .arsenal__item { padding: .6rem .8rem; border-left: 3px solid var(--destaque, #e0457b); background: rgba(127, 127, 127, .08); border-radius: 4px; }
+  .arsenal__item p { margin: .3rem 0 0; }
+  .arsenal__item--perde { border-left-color: #d9822b; }
+  .arsenal__selo { display: inline-block; margin-left: .4rem; padding: 0 .4rem; border-radius: 4px; background: #3b7a57; color: #fff; font-size: .8em; font-weight: 700; text-transform: uppercase; }
+  .arsenal__selo--perde { background: #d9822b; }
+  .arsenal__fonte { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .3rem; font-size: .9em; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-arsenal]');
+  if (raiz) {
+    const filtro = raiz.querySelector<HTMLElement>('[data-filtro]')!;
+    const blocos = [...raiz.querySelectorAll<HTMLElement>('[data-bloco]')];
+    const aplica = (tipo: string) => {
+      blocos.forEach((b) => { b.hidden = tipo !== 'todos' && b.dataset.bloco !== tipo; });
+      filtro.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tipo === tipo)));
+    };
+    filtro.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.addEventListener('click', () => aplica(b.dataset.tipo!)));
+    filtro.hidden = false;
+  }
+</script>

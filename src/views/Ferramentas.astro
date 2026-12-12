@@ -7,6 +7,8 @@ import { u } from '../lib/util';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { linkAba } from '../lib/estilo';
 import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_FERRAMENTAS, ROTAS_ESCOLHAS } from '../lib/rotas-conta';
+import { ROTAS_ARSENAL } from '../lib/rotas-conta';
+import { ROTAS_VEICULOS } from '../lib/rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 interface Props { lang: Lang }
@@ -59,6 +61,24 @@ const ferramentas = [
       pt: 'As decisões da história, o que cada uma muda e quantos finais existem. Com aviso de spoiler.',
       en: 'The story decisions, what each one changes and how many endings there are. Spoiler warning included.',
       es: 'Las decisiones de la historia, qué cambia cada una y cuántos finales hay. Con aviso de spoiler.',
+    }),
+  },
+  {
+    href: u(ROTAS_ARSENAL[lang]),
+    nome: L({ pt: 'Arsenal: armas únicas', en: 'Arsenal: unique weapons', es: 'Arsenal: armas únicas' }),
+    texto: L({
+      pt: 'As armas únicas confirmadas por tipo, com onde pegar, silenciador, a que dá para perder e o ponto no mapa.',
+      en: 'Confirmed unique weapons by type, with where to get them, suppressors, the missable one and the map spot.',
+      es: 'Las armas únicas confirmadas por tipo, con dónde conseguirlas, silenciador, la que se puede perder y el punto en el mapa.',
+    }),
+  },
+  {
+    href: u(ROTAS_VEICULOS[lang]),
+    nome: L({ pt: 'Veículos únicos', en: 'Unique vehicles', es: 'Vehículos únicos' }),
+    texto: L({
+      pt: 'Carros raros, barcos, moto, aviões e tanques confirmados, com onde achar, capítulo, o que é perdível e o ponto no mapa.',
+      en: 'Confirmed rare cars, boats, a bike, planes and tanks, with where to find them, chapter, what is missable and the map spot.',
+      es: 'Coches raros, barcos, moto, aviones y tanques confirmados, con dónde encontrarlos, capítulo, lo que se puede perder y el punto en el mapa.',
     }),
   },
   {
