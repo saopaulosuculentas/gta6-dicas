@@ -1,0 +1,136 @@
+---
+// Índice das ferramentas próprias do site (páginas que cruzam as dicas confirmadas).
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { u } from '../lib/util';
+import { ROTAS_REGIAO } from '../lib/regioes';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_FERRAMENTAS, ROTAS_ESCOLHAS } from '../lib/rotas-conta';
+import MAPA from '../data/mapa-pontos.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const nPontos = (MAPA as { pontos: { status: string }[] }).pontos.filter((p) => p.status === 'confirmado').length;
+
+const ferramentas = [
+  {
+    href: linkAba('mapa', lang),
+    nome: L({ pt: 'Mapa interativo', en: 'Interactive map', es: 'Mapa interactivo' }),
+    texto: L({
+      pt: `${nPontos} pontos confirmados em Leonida, com filtro por tipo e link direto para cada um.`,
+      en: `${nPontos} confirmed spots across Leonida, with type filters and a direct link to each one.`,
+      es: `${nPontos} puntos confirmados en Leonida, con filtro por tipo y enlace directo a cada uno.`,
+    }),
+  },
+  {
+    href: u(ROTAS_ONDE_FICA[lang]),
+    nome: L({ pt: 'Onde fica? De A a Z', en: 'Where is it? A to Z', es: '¿Dónde está? De la A a la Z' }),
+    texto: L({
+      pt: 'Procure um lugar pelo nome e abra o mapa já no ponto certo.',
+      en: 'Look up a place by name and open the map right on the spot.',
+      es: 'Busca un lugar por su nombre y abre el mapa justo en el punto.',
+    }),
+  },
+  {
+    href: u(ROTAS_SENHAS[lang]),
+    nome: L({ pt: 'Central de senhas e códigos', en: 'Codes and passwords', es: 'Claves y códigos' }),
+    texto: L({
+      pt: 'As senhas de cofre, porta e notebook e os códigos de trapaça confirmados numa tabela, com filtro de PS5 e Xbox.',
+      en: 'Confirmed safe, door and laptop passwords and cheat codes in one table, with a PS5 and Xbox filter.',
+      es: 'Las claves de cajas fuertes, puertas y portátiles y los trucos confirmados en una tabla, con filtro de PS5 y Xbox.',
+    }),
+  },
+  {
+    href: u(ROTAS_DESBLOQUEIOS[lang]),
+    nome: L({ pt: 'O que desbloqueia em cada capítulo', en: 'Unlocks by chapter', es: 'Desbloqueos por capítulo' }),
+    texto: L({
+      pt: 'O que abre e o que você pode perder em cada capítulo, com filtro para não ver spoiler.',
+      en: 'What opens up and what you can miss in each chapter, with a filter to avoid spoilers.',
+      es: 'Lo que se abre y lo que puedes perder en cada capítulo, con filtro para evitar spoilers.',
+    }),
+  },
+  {
+    href: u(ROTAS_ESCOLHAS[lang]),
+    nome: L({ pt: 'Escolhas e finais', en: 'Choices and endings', es: 'Decisiones y finales' }),
+    texto: L({
+      pt: 'As decisões da história, o que cada uma muda e quantos finais existem. Com aviso de spoiler.',
+      en: 'The story decisions, what each one changes and how many endings there are. Spoiler warning included.',
+      es: 'Las decisiones de la historia, qué cambia cada una y cuántos finales hay. Con aviso de spoiler.',
+    }),
+  },
+  {
+    href: u(ROTAS_PROGRESSO[lang]),
+    nome: L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' }),
+    texto: L({
+      pt: 'Checklist dos itens confirmados. O que você marca fica salvo no seu navegador.',
+      en: 'A checklist of confirmed items. What you tick stays saved in your browser.',
+      es: 'Lista de los elementos confirmados. Lo que marcas queda guardado en tu navegador.',
+    }),
+  },
+  {
+    href: u(ROTAS_REGIAO[lang]),
+    nome: L({ pt: 'Guias por região', en: 'Region guides', es: 'Guías por región' }),
+    texto: L({
+      pt: 'Um roteiro para cada uma das 6 regiões de Leonida, bairro por bairro.',
+      en: 'A route for each of the 6 regions of Leonida, neighborhood by neighborhood.',
+      es: 'Una ruta para cada una de las 6 regiones de Leonida, barrio por barrio.',
+    }),
+  },
+  {
+    href: linkAba('itens', lang),
+    nome: L({ pt: 'Roupas e lojas', en: 'Clothes and stores', es: 'Ropa y tiendas' }),
+    texto: L({
+      pt: 'Peças, lojas e looks prontos, com a loja de cada peça.',
+      en: 'Clothing items, stores and ready-made outfits, with the store for each piece.',
+      es: 'Prendas, tiendas y conjuntos listos, con la tienda de cada prenda.',
+    }),
+  },
+];
+
+const titulo = L({ pt: 'Ferramentas', en: 'Tools', es: 'Herramientas' });
+const tituloSeo = L({ pt: 'Ferramentas do GTA 6: mapa, senhas e checklist', en: 'GTA 6 Tools: Map, Codes and 100% Checklist', es: 'Herramientas de GTA 6: mapa, claves y checklist' });
+const descricao = L({
+  pt: 'Ferramentas grátis para GTA 6: mapa com pontos confirmados, busca de lugares, tabela de senhas e códigos, desbloqueios por capítulo e checklist 100%.',
+  en: 'Free GTA 6 tools: a map of confirmed spots, a place finder, a table of codes and passwords, unlocks by chapter and a 100% checklist.',
+  es: 'Herramientas gratis para GTA 6: mapa con puntos confirmados, buscador de lugares, tabla de claves y códigos, desbloqueos por capítulo y checklist 100%.',
+});
+const alt = { pt: u(ROTAS_FERRAMENTAS.pt), en: u(ROTAS_FERRAMENTAS.en), es: u(ROTAS_FERRAMENTAS.es) };
+const jsonld = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ferramentas.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nome, url: new URL(f.href, Astro.site).href })) };
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{tituloSeo}</h1>
+    <p>{L({
+      pt: 'Além das dicas, o site tem páginas feitas para usar com o jogo aberto. Todas juntam o que já foi confirmado em duas fontes ou pela Rockstar, e cada linha leva à dica completa, com as fontes.',
+      en: 'Besides the guides, the site has pages built to use with the game running. They all pull together what has been confirmed by two sources or by Rockstar, and each line links to the full guide and its sources.',
+      es: 'Además de las guías, el sitio tiene páginas hechas para usar con el juego abierto. Todas reúnen lo que ya se confirmó en dos fuentes o por Rockstar, y cada línea lleva a la guía completa, con sus fuentes.',
+    })}</p>
+  </header>
+
+  <main class="miolo regiao">
+    <ul class="regioes__grade">
+      {ferramentas.map((f) => (
+        <li>
+          <a href={f.href}>
+            <strong>{f.nome}</strong>
+            <span>{f.texto}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <Anuncio formato="artigo" />
+    <section class="secao texto">
+      <h2>{L({ pt: 'Como as ferramentas se atualizam', en: 'How the tools stay up to date', es: 'Cómo se actualizan las herramientas' })}</h2>
+      <p>{L({
+        pt: 'Cada linha das ferramentas sai de uma dica confirmada, e o selo e o link são lidos dessa dica a cada atualização do site. Quando sai uma dica nova, a gente confere o que ela traz e acrescenta onde couber. Se uma dica deixa de ser confirmada, o que veio dela sai das ferramentas na atualização seguinte.',
+        en: 'Every line in these tools comes from a confirmed guide, and the label and link are read from that guide each time the site updates. When a new guide comes out, we check what it adds and put it where it fits. If a guide stops being confirmed, whatever came from it leaves the tools on the next update.',
+        es: 'Cada línea de las herramientas sale de una guía confirmada, y la etiqueta y el enlace se leen de esa guía cada vez que el sitio se actualiza. Cuando sale una guía nueva, revisamos lo que trae y lo añadimos donde encaje. Si una guía deja de estar confirmada, lo que salió de ella deja las herramientas en la siguiente actualización.',
+      })}</p>
+    </section>
+  </main>
+</Base>

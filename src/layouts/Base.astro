@@ -7,6 +7,8 @@ import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '.
 import { linkAba } from '../lib/estilo';
 import { ROTAS_CONTA, ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA } from '../lib/rotas-conta';
 import { ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
+import { ROTAS_ESCOLHAS } from '../lib/rotas-conta';
+import { ROTAS_FERRAMENTAS } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
@@ -129,6 +131,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
           <a href={linkAba('mapa', lang)} aria-current={caminho === linkAba('mapa', lang) ? 'page' : undefined}>{tr(lang, { pt: 'Mapa', en: 'Map', es: 'Mapa' })}</a>
           <a href={u(ROTAS_REGIAO[lang])} aria-current={caminho.startsWith(u(ROTAS_REGIAO[lang])) ? 'page' : undefined}>{tr(lang, { pt: 'Regiões', en: 'Regions', es: 'Regiones' })}</a>
+          <a href={u(ROTAS_FERRAMENTAS[lang])} aria-current={caminho === u(ROTAS_FERRAMENTAS[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Ferramentas', en: 'Tools', es: 'Herramientas' })}</a>
           <a href={u(ROTAS_PROGRESSO[lang])} aria-current={caminho === u(ROTAS_PROGRESSO[lang]) ? 'page' : undefined}>{tr(lang, { pt: '100%', en: '100%', es: '100%' })}</a>
           <a href={linkAba('itens', lang)} aria-current={[linkAba('itens', lang), linkAba('lojas', lang)].includes(caminho) ? 'page' : undefined}>{tr(lang, { pt: 'Roupas', en: 'Clothes', es: 'Ropa' })}</a>
           {SITE.contas?.ligado && <a href={u(ROTAS_CONTA.mural[lang])} aria-current={caminho === u(ROTAS_CONTA.mural[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Mural', en: 'Feed', es: 'Muro' })}</a>}
@@ -177,11 +180,13 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
             <li><a href={linkAba('itens', lang)}>{tr(lang, { pt: 'Roupas do GTA 6', en: 'GTA 6 clothes', es: 'Ropa de GTA 6' })}</a></li>
             <li><a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores', es: 'Tiendas' })}</a></li>
             <li><a href={linkAba('mapa', lang)}>{tr(lang, { pt: 'Mapa do GTA 6', en: 'GTA 6 map', es: 'Mapa de GTA 6' })}</a></li>
+            <li><a href={u(ROTAS_FERRAMENTAS[lang])}>{tr(lang, { pt: 'Todas as ferramentas', en: 'All tools', es: 'Todas las herramientas' })}</a></li>
             <li><a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'Regiões de Leonida', en: 'Leonida regions', es: 'Regiones de Leonida' })}</a></li>
             <li><a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a></li>
             <li><a href={u(ROTAS_SENHAS[lang])}>{tr(lang, { pt: 'Senhas e códigos', en: 'Codes and passwords', es: 'Claves y códigos' })}</a></li>
             <li><a href={u(ROTAS_ONDE_FICA[lang])}>{tr(lang, { pt: 'Onde fica? Lugares de A a Z', en: 'Where is it? Places A to Z', es: '¿Dónde está? Lugares de la A a la Z' })}</a></li>
             <li><a href={u(ROTAS_DESBLOQUEIOS[lang])}>{tr(lang, { pt: 'O que desbloqueia por capítulo', en: 'Unlocks by chapter', es: 'Desbloqueos por capítulo' })}</a></li>
+            <li><a href={u(ROTAS_ESCOLHAS[lang])}>{tr(lang, { pt: 'Escolhas e finais', en: 'Choices and endings', es: 'Decisiones y finales' })}</a></li>
             {temEnc && <li><a href={linkEnc}>{lang === 'en' ? 'GTA 6 Encyclopedia' : 'Enciclopédia do GTA 6'}</a></li>}
             {SITE.canalCortes && lang === 'pt' && <li><a href={SITE.canalCortes} target="_blank" rel="noopener">{t.canalCortes}</a></li>}
             {SITE.redes?.x && <li><a href={SITE.redes.x} target="_blank" rel="noopener me">{tr(lang, { pt: 'Siga no X', en: 'Follow us on X', es: 'Síguenos en X' })}</a></li>}

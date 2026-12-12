@@ -9,6 +9,7 @@ import SemCodigos from '../components/SemCodigos.astro';
 import Cortes from '../components/Cortes.astro';
 import Carrossel from '../components/Carrossel.astro';
 import Pesquisa from '../components/Pesquisa.astro';
+import { ROTAS_FERRAMENTAS, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_PROGRESSO, ROTAS_ESCOLHAS } from '../lib/rotas-conta';
 import { todosVerbetes, linkEnc } from '../lib/enciclopedia';
 import { SITE, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, hora, diaCurto, linkDica, slugDe } from '../lib/util';
@@ -164,6 +165,20 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en), es: u(
           </section>
         )
       }
+
+      <section class="secao" aria-labelledby="s-ferramentas">
+        <div class="secao__cabeca">
+          <h2 id="s-ferramentas">{en ? 'Tools' : es ? 'Herramientas' : 'Ferramentas'}</h2>
+          <a href={u(ROTAS_FERRAMENTAS[lang])}>{en ? 'All tools →' : es ? 'Todas las herramientas →' : 'Todas as ferramentas →'}</a>
+        </div>
+        <ul class="capa__ferramentas">
+          <li><a href={u(ROTAS_SENHAS[lang])}>{en ? 'Codes and passwords table' : es ? 'Tabla de claves y códigos' : 'Tabela de senhas e códigos'}</a></li>
+          <li><a href={u(ROTAS_ONDE_FICA[lang])}>{en ? 'Where is it? Places A to Z' : es ? '¿Dónde está? Lugares de la A a la Z' : 'Onde fica? Lugares de A a Z'}</a></li>
+          <li><a href={u(ROTAS_DESBLOQUEIOS[lang])}>{en ? 'Unlocks by chapter' : es ? 'Desbloqueos por capítulo' : 'O que desbloqueia por capítulo'}</a></li>
+          <li><a href={u(ROTAS_ESCOLHAS[lang])}>{en ? 'Choices and endings' : es ? 'Decisiones y finales' : 'Escolhas e finais'}</a></li>
+          <li><a href={u(ROTAS_PROGRESSO[lang])}>{en ? '100% checklist' : es ? 'Checklist 100%' : 'Checklist 100%'}</a></li>
+        </ul>
+      </section>
 
       <section class="secao" aria-labelledby="s-codigos">
         <div class="secao__cabeca">

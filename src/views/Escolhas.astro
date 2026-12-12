@@ -1,0 +1,208 @@
+---
+// Escolhas e finais: decisões da história e o que cada opção muda, cruzando as dicas confirmadas (src/data/escolhas.ts).
+// As consequências ficam em <details> fechados: o texto está no HTML (bom para quem busca), só recolhido para não dar spoiler.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ROTAS_ESCOLHAS, ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
+import { ESCOLHAS, FINAIS } from '../data/escolhas';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Só usa a tradução se ela também estiver confirmada; senão aponta para a dica em português.
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string) => {
+  const base = pt.find((d) => d.id === slug);
+  if (!base || base.data.status !== 'confirmado') return null;
+  const e = lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), titulo: d.data.titulo, status: d.data.status, lingua: l };
+};
+const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+
+const itens = ESCOLHAS.map((i) => {
+  const dica = alvoDica(i.dica);
+  return dica ? { ...i, dica } : null;
+}).filter((x): x is NonNullable<typeof x> => x !== null);
+const finais = alvoDica(FINAIS.dica);
+const linkDe = (slug: string) => alvoDica(slug)?.href;
+
+const CAPS = [1, 2, 3, 4, 5] as const;
+const blocos = CAPS.map((c) => ({ cap: c, lista: itens.filter((i) => i.cap === c) })).filter((b) => b.lista.length > 0);
+const tem = (id: string) => itens.some((i) => i.id === id);
+
+const titulo = L({ pt: 'Escolhas e finais do GTA 6: o que muda', en: 'GTA 6 choices and endings: what changes', es: 'Decisiones y finales de GTA 6: qué cambia' });
+const tituloSeo = L({ pt: 'Escolhas e finais do GTA 6: o que muda', en: 'GTA 6 Choices and Endings: What Changes', es: 'Decisiones y finales de GTA 6: qué cambia' });
+const descricao = L({
+  pt: `As ${itens.length} escolhas da história do GTA 6 por capítulo, o que cada opção muda (Arnold, Halifax, Mattia, Abe) e o que define o melhor final.`,
+  en: `All ${itens.length} GTA 6 story choices by chapter, what each option changes (Arnold, Halifax, Mattia, Abe) and what decides the best ending.`,
+  es: `Las ${itens.length} decisiones de la historia de GTA 6 por capítulo, qué cambia cada opción (Arnold, Halifax, Mattia, Abe) y qué define el mejor final.`,
+});
+const alt = { pt: u(ROTAS_ESCOLHAS.pt), en: u(ROTAS_ESCOLHAS.en), es: u(ROTAS_ESCOLHAS.es) };
+
+// FAQ: só o que os dados respondem.
+const perguntas = [
+  finais && {
+    p: L({ pt: 'Quantos finais tem o GTA 6?', en: 'How many endings does GTA 6 have?', es: '¿Cuántos finales tiene GTA 6?' }),
+    r: L(FINAIS.quantos),
+  },
+  finais && {
+    p: L({ pt: 'Como ter o final bom no GTA 6?', en: 'How do you get the good ending in GTA 6?', es: '¿Cómo conseguir el final bueno en GTA 6?' }),
+    r: L({
+      pt: 'O melhor final pede o relacionamento de Jason e Lucia no máximo (4 de 4) e US$ 2 milhões na poupança, segundo o GameSpot. O Survitt, o GTA6Digest e o Doguinho_GTA somam os dois no perfil Professional. Na penúltima missão, não aceite a segunda opção que aparece depois de alguns segundos.',
+      en: 'The best ending needs Jason and Lucia’s relationship maxed (4 of 4) and $2 million in savings, according to GameSpot. Survitt, GTA6Digest and Doguinho_GTA add both on the Professional profile. In the second-to-last mission, do not take the second option that shows up after a few seconds.',
+      es: 'El mejor final pide la relación de Jason y Lucia al máximo (4 de 4) y 2 millones de $ en el ahorro, según GameSpot. Survitt, GTA6Digest y Doguinho_GTA añaden los dos en el perfil Professional. En la penúltima misión, no aceptes la segunda opción que aparece tras unos segundos.',
+    }),
+  },
+  tem('abe') && {
+    p: L({ pt: 'Dá para ver outro final do GTA 6?', en: 'Can you see another GTA 6 ending?', es: '¿Se puede ver otro final de GTA 6?' }),
+    r: L({
+      pt: 'Dá. Depois dos créditos o jogo volta para antes do final, com Meet with Abe de novo no mapa. Complete o que faltou e jogue o final outra vez. Não comece um jogo novo.',
+      en: 'Yes. After the credits the game takes you back to before the finale, with Meet with Abe on the map again. Finish what was missing and play the ending again. Do not start a new game.',
+      es: 'Sí. Tras los créditos el juego vuelve a antes del final, con Meet with Abe otra vez en el mapa. Completa lo que faltó y juega el final de nuevo. No empieces una partida nueva.',
+    }),
+  },
+  tem('mattia') && {
+    p: L({ pt: 'Vale ajudar o Mattia no GTA 6?', en: 'Should you help Mattia in GTA 6?', es: '¿Conviene ayudar a Mattia en GTA 6?' }),
+    r: L({
+      pt: 'Vale. Ajudar na VC Baby é o único jeito de jogar o resto da missão e pegar o bônus, e leva ao desfecho mais feliz para o Mattia, a Kat e o bebê. Nenhuma das escolhas dá dinheiro.',
+      en: 'Yes. Helping in VC Baby is the only way to play the rest of the mission and get the bonus, and it leads to the happiest outcome for Mattia, Kat and the baby. Neither choice pays money.',
+      es: 'Sí. Ayudar en VC Baby es la única forma de jugar el resto de la misión y conseguir el bonus, y lleva al desenlace más feliz para Mattia, Kat y el bebé. Ninguna de las opciones da dinero.',
+    }),
+  },
+  alvoDica('trair-lucia-namorar-mandy-gta-6') && {
+    p: L({ pt: 'Dá para pegar a Mandy no GTA 6?', en: 'Can you romance Mandy in GTA 6?', es: '¿Se puede ligar con Mandy en GTA 6?' }),
+    r: L({
+      pt: 'Não. A Mandy flerta com o Jason na missão Pipework, mas ele recusa todas as vezes e nenhuma escolha leva o papo para o lado romântico. A Rockstar disse que isso não combina com a história do casal.',
+      en: 'No. Mandy flirts with Jason in Pipework, but he turns her down every time and no dialogue choice goes romantic. Rockstar said that does not fit the couple’s story.',
+      es: 'No. Mandy coquetea con Jason en Pipework, pero él la rechaza siempre y ninguna opción lleva la charla a lo romántico. Rockstar dijo que eso no encaja con la historia de la pareja.',
+    }),
+  },
+].filter((x): x is { p: string; r: string } => Boolean(x));
+
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  ...(perguntas.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) }] : []),
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+  </header>
+
+  <main class="miolo escolhas">
+    <p class="escolhas__spoiler" role="note"><strong>{L({ pt: 'Aviso de spoiler:', en: 'Spoiler warning:', es: 'Aviso de spoiler:' })}</strong> {L({
+      pt: 'esta página cita missões e personagens até o capítulo 5. As perguntas aparecem abertas; o que cada opção muda fica recolhido. Só abra o que você quer ver.',
+      en: 'this page names missions and characters up to chapter 5. The questions are visible; what each option changes stays collapsed. Only open what you want to see.',
+      es: 'esta página nombra misiones y personajes hasta el capítulo 5. Las preguntas están a la vista; lo que cambia cada opción queda plegado. Abre solo lo que quieras ver.',
+    })}</p>
+
+    <section class="texto">
+      <p>{L({
+        pt: `O GTA 6 não tem replay de missão, então uma escolha errada só se desfaz carregando um save antigo. Aqui estão as ${itens.length} decisões que as nossas dicas confirmadas já explicam, em ordem de capítulo: a missão, as opções e o que cada uma dá ou tira, seja recompensa, perfil criminal, quem fica bem e o que pesa no final.`,
+        en: `GTA 6 has no mission replay, so a wrong choice can only be undone by loading an old save. Here are the ${itens.length} decisions our confirmed guides already cover, in chapter order: the mission, the options and what each one gives or takes away, from rewards and criminal profile to who ends up fine and what counts toward the ending.`,
+        es: `GTA 6 no permite repetir misiones, así que una mala elección solo se deshace cargando una partida antigua. Aquí están las ${itens.length} decisiones que nuestras guías confirmadas ya explican, por orden de capítulo: la misión, las opciones y lo que cada una da o quita, desde recompensas y perfil criminal hasta quién acaba bien y qué cuenta para el final.`,
+      })}</p>
+      <p>{L({
+        pt: 'A maior parte das escolhas não mexe no final: o que decide qual final você vê é o relacionamento do casal, a poupança e a escolha da penúltima missão. Alguns canais somam o perfil criminal, mas isso ainda está em teste. Quando a dica de origem não diz o efeito de uma opção, a página diz isso em vez de chutar. Salve num espaço novo antes de cada decisão.',
+        en: 'Most choices do not touch the ending: what decides which ending you see is the couple’s relationship, the savings and the choice in the second-to-last mission. Some channels add the criminal profile, but that is still being tested. When the source guide does not say what an option does, the page says so instead of guessing. Save to a new slot before each decision.',
+        es: 'La mayoría de las decisiones no tocan el final: lo que decide qué final ves es la relación de la pareja, el ahorro y la decisión de la penúltima misión. Algunos canales suman el perfil criminal, pero eso aún está en prueba. Cuando la guía de origen no dice el efecto de una opción, la página lo dice en vez de adivinar. Guarda en un espacio nuevo antes de cada decisión.',
+      })}</p>
+    </section>
+
+    {finais && (
+      <section class="secao escolhas__finais" id="finais">
+        <h2>{L({ pt: 'Quantos finais e o que define cada um', en: 'How many endings and what decides each one', es: 'Cuántos finales y qué define cada uno' })}</h2>
+        <p>{L(FINAIS.quantos)}</p>
+        <details>
+          <summary>{L({ pt: 'Ver o que cada final pede', en: 'See what each ending needs', es: 'Ver qué pide cada final' })}</summary>
+          <table>
+            <thead><tr><th>{L({ pt: 'Final', en: 'Ending', es: 'Final' })}</th><th>{L({ pt: 'O que você precisa', en: 'What you need', es: 'Qué necesitas' })}</th></tr></thead>
+            <tbody>{FINAIS.linhas.map((l) => <tr><td>{L(l.final)}</td><td>{L(l.pede)}</td></tr>)}</tbody>
+          </table>
+          <p><small>{L({
+            pt: 'Relacionamento e poupança vêm do GameSpot; o perfil Professional é a terceira condição citada pelo Survitt Studios, GTA6Digest e Doguinho_GTA.',
+            en: 'Relationship and savings come from GameSpot; the Professional profile is the third condition cited by Survitt Studios, GTA6Digest and Doguinho_GTA.',
+            es: 'Relación y ahorro vienen de GameSpot; el perfil Professional es la tercera condición citada por Survitt Studios, GTA6Digest y Doguinho_GTA.',
+          })}</small></p>
+        </details>
+        <p class="escolhas__fonte"><Selo status={finais.status} /> <a href={finais.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>{finais.lingua !== lang && <small> ({SIGLA_LINGUA[finais.lingua]})</small>}</p>
+      </section>
+    )}
+
+    {blocos.map((b, n) => (
+      <>
+        <section class="secao" id={`cap-${b.cap}`}>
+          <h2>{L({ pt: `Capítulo ${b.cap}`, en: `Chapter ${b.cap}`, es: `Capítulo ${b.cap}` })}</h2>
+          {b.lista.map((d) => (
+            <article class="escolha" id={d.id}>
+              <h3>{d.pergunta[lang]}</h3>
+              <p class="escolha__missao">{d.missao[lang]}</p>
+              <details>
+                <summary>{L({ pt: `Ver o que muda (${d.opcoes.length} opções)`, en: `See what changes (${d.opcoes.length} options)`, es: `Ver qué cambia (${d.opcoes.length} opciones)` })}</summary>
+                <ul class="escolha__opcoes">
+                  {d.opcoes.map((o) => (
+                    <li class={o.sugerida ? 'escolha__opcao escolha__opcao--sugerida' : 'escolha__opcao'}>
+                      <strong>{o.nome[lang]}</strong>
+                      {o.sugerida && <span class="escolha__selo">{L({ pt: 'Recomendada', en: 'Recommended', es: 'Recomendada' })}</span>}
+                      <p>{o.efeito[lang]}</p>
+                    </li>
+                  ))}
+                </ul>
+                <p class="escolha__final"><strong>{L({ pt: 'No final:', en: 'On the ending:', es: 'En el final:' })}</strong> {d.final[lang]}</p>
+              </details>
+              <p class="escolhas__fonte"><Selo status={d.dica.status} /> <a href={d.dica.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>{d.dica.lingua !== lang && <small> ({SIGLA_LINGUA[d.dica.lingua]})</small>}</p>
+            </article>
+          ))}
+        </section>
+        {n === 0 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+
+    {perguntas.length > 0 && (
+      <section class="secao texto">
+        <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+        {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+        <p>
+          {L({ pt: 'Para não perder nada antes do fim, veja', en: 'So you miss nothing before the end, see', es: 'Para no perder nada antes del final, mira' })}{' '}
+          <a href={linkDe('antes-de-terminar-capitulo-5-gta-6')}>{L({ pt: 'o que fazer antes do fim do capítulo 5', en: 'what to do before chapter 5 ends', es: 'qué hacer antes del final del capítulo 5' })}</a>{' '}
+          {L({ pt: 'e', en: 'and', es: 'y' })}{' '}
+          <a href={u(ROTAS_DESBLOQUEIOS[lang])}>{L({ pt: 'o que desbloqueia em cada capítulo', en: 'what unlocks in each chapter', es: 'qué se desbloquea en cada capítulo' })}</a>.
+        </p>
+      </section>
+    )}
+  </main>
+</Base>
+
+<style>
+  .escolhas__spoiler { margin: 1rem 0; padding: .7rem .9rem; border-left: 4px solid #d9822b; background: rgba(217, 130, 43, .12); border-radius: 4px; }
+  .escolha { margin: .8rem 0; padding: .7rem .9rem; border-left: 3px solid var(--destaque, #e0457b); background: rgba(127, 127, 127, .08); border-radius: 4px; }
+  .escolha h3 { margin: 0 0 .2rem; }
+  .escolha__missao { margin: 0 0 .4rem; font-size: .9em; opacity: .85; }
+  .escolha details, .escolhas__finais details { margin: .3rem 0; }
+  .escolha summary, .escolhas__finais summary { cursor: pointer; font-weight: 600; }
+  .escolha__opcoes { list-style: none; padding: 0; margin: .5rem 0; display: grid; gap: .4rem; }
+  .escolha__opcao { padding: .4rem .6rem; border-radius: 4px; background: rgba(127, 127, 127, .08); }
+  .escolha__opcao p { margin: .2rem 0 0; }
+  .escolha__opcao--sugerida { outline: 1px solid var(--destaque, #e0457b); }
+  .escolha__selo { display: inline-block; margin-left: .4rem; padding: 0 .4rem; border-radius: 4px; background: var(--destaque, #e0457b); color: #fff; font-size: .8em; font-weight: 700; text-transform: uppercase; }
+  .escolha__final { margin: .4rem 0 0; }
+  .escolhas__fonte { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .3rem 0 0; font-size: .9em; }
+  .escolhas__finais table { width: 100%; border-collapse: collapse; margin: .5rem 0; }
+  .escolhas__finais th, .escolhas__finais td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid rgba(127, 127, 127, .3); vertical-align: top; }
+</style>

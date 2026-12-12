@@ -19,3 +19,9 @@ export const ROTAS_ONDE_FICA = { pt: '/onde-fica/', en: '/en/where-is/', es: '/e
 
 /** Linha do tempo "O que desbloqueia em cada capítulo" (cruza as dicas confirmadas). */
 export const ROTAS_DESBLOQUEIOS = { pt: '/desbloqueios-por-capitulo/', en: '/en/unlocks-by-chapter/', es: '/es/desbloqueos-por-capitulo/' } as const;
+
+/** Índice das ferramentas próprias do site. */
+export const ROTAS_FERRAMENTAS = { pt: '/ferramentas/', en: '/en/tools/', es: '/es/herramientas/' } as const;
+
+/** "Escolhas e finais": decisões da história e o que cada opção muda (cruza as dicas confirmadas). */
+export const ROTAS_ESCOLHAS = { pt: '/escolhas-e-finais/', en: '/en/choices-and-endings/', es: '/es/decisiones-y-finales/' } as const;
