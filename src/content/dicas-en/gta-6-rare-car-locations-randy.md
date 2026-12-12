@@ -13,9 +13,12 @@ fontes:
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS — GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", titulo: "GTA 6 - How To Get PAUL WALKER'S FAST & FURIOUS ECLIPSE! (Car Location Guide)", minuto: "1:02", data: "2026-11-19T13:43:54-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
+  - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8&t=308s", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "5:08", data: "2026-12-06T21:40:20-03:00" }
+  - { tipo: youtube, canal: "Boozineh", url: "https://www.youtube.com/watch?v=ng1Qoi4M6Cs&t=423s", titulo: "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)", minuto: "7:03", data: "2026-12-11T13:30:15-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-23T20:20:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "Added Randy's final reward: Raul's Tempesta in a Balsero garage plus the Domestic Timbers garage, shown by Caspahz and Boozineh. Both also show the Mojito Tempesta parked outside the Tequesta Retreat hotel." }
   - { data: "2026-11-23T20:20:00-03:00", nota: "Street names fixed from Nerpah's narration: Flamingo Parkway, Tequesta Retreat and Galerina St. Added where to track the list and that the Growler sits on the top level." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Now verified: Nerpah shows the same cars, spots and times as How to Everything. Police station name fixed to Crosstown (NW 9th Street). Added the Toros (6:30 to 7:30 p.m.) and Banshee (3 to 4 a.m.) time windows, the Dale Mamba mission, the note that the key cloner does not work on the Mamba GT, and that damage lowers Randy's payout." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Published as unverified: wish list locations from How to Everything; registering rare cars from DPJ." }
@@ -72,6 +75,19 @@ The Leaf Links mansion has **full security**. Take the path on the right and use
 
 ### Furia: over the hedge
 Skip the gate. Go left and hop the **hedge**. You'll end up between the water and a garage. The Furia is inside: clone the key, open the shutters and drive out.
+
+## Final reward: Raul's Tempesta and a free garage
+
+Finishing Randy's jobs pays off with a gift. Caspahz and Boozineh show the same route:
+
+1. In **Chapter 4**, finish Randy's list and his last requests. The final one is stealing a **Thrax**.
+2. After that delivery comes a mission to take the shipment to the **port**. Boozineh calls it **Delivery Day** and says it pays **$25,000** plus the **Supply and Demand** trophy.
+3. About **one in-game day** later, Randy texts you about a reward.
+4. Head to the marked **garage in Balsero** and open it. Inside is **Raul's Pegassi Tempesta**, the same car Lucia steals for him early in the story, now customized.
+
+You also get the **Domestic Timbers** garage, an extra place to store cars. Caspahz shows the Tempesta comes **already registered to you**.
+
+**Want a Tempesta sooner?** Caspahz and Boozineh both show the green, pre-upgraded **Mojito Tempesta** parked **out front of the Tequesta Retreat hotel**. It has an advanced tracker, so you can only register it once that type of registration is unlocked. If it isn't there, Boozineh suggests coming back around **7 PM** or reloading your save.
 
 ## Delivering to Randy
 

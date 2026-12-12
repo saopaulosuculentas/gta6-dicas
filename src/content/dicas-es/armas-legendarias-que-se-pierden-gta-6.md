@@ -13,8 +13,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-07T20:10:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "La DW9 de peluche tiene ahora su propia página confirmada (No Paws Clause); en el video de LunarGaming el nombre en pantalla es Furry DW-9." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Publicado en verificación con el video de MrDalekJD. Nombres de las armas comprobados en los cuadros donde aparece el botón para recogerlas; el nombre de la DW9 de peluche solo se dice en voz, porque él eligió el dinero." }
 perguntas:
   - { p: "¿Se pueden recuperar las armas legendarias perdidas en GTA 6?", r: "Sí, si ya la recogiste una vez. Según MrDalekJD, toda legendaria que hayas tomado se puede sacar del casillero de Ammu-Nation o del maletero del auto. Si nunca la recogiste, no hay nada en el casillero." }
@@ -47,7 +48,7 @@ Este secreto tiene dos pistolas 1922. La que encuentras en el laboratorio a mita
 4. Llévalo con sus amigos a su escondite en **Starfish Island**.
 5. En la camioneta, Chase te ofrece **12 500 dólares en efectivo o su subfusil DW9**, decorado con arte de peluches. MrDalekJD lo llama "furry DW9".
 
-Quédate con el arma. La oferta solo aparece una vez, y después el escondite tiene muchas armas en la pared, pero no esa. En el video, MrDalekJD eligió el dinero, así que el nombre exacto del arma no aparece en pantalla.
+Quédate con el arma. La oferta solo aparece una vez, y después el escondite tiene muchas armas en la pared, pero no esa. En el video de LunarGaming el nombre en pantalla es **Furry DW-9**. Paso a paso completo y confirmado: [misión secreta del furry](../mision-secreta-furry-no-paws-clause-gta-6/).
 
 ## 5. La caja fuerte de Safe Word (capítulo 3)
 

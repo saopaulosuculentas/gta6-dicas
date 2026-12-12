@@ -14,12 +14,14 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/", titulo: "All GTA 6 Kitty Litter lab locations", data: "2026-11-24T13:29:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
 descoberto_em: "2026-12-03T15:04:00-03:00"
-atualizado_em: "2026-12-03T15:04:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "TheGamingRevolution showed all 20 labs on video, matching the GTABase map, and Tyrone handing over the W-10 on his apartment counter after the final mission." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Published as confirmed: lab locations from PC Gamer, checked against PowerPyx; the 1999 door code is in both; Spin On This details from GTABase and PC Gamer." }
 perguntas:
-  - { p: "How many Kitty Litter labs are in GTA 6?", r: "Guides don't agree yet. PC Gamer found 19, PowerPyx mapped 14 and the GTABase map lists 20. Tyrone calls with the final mission after about 15, according to PC Gamer." }
+  - { p: "How many Kitty Litter labs are in GTA 6?", r: "Twenty: the GTABase map lists 20 and TheGamingRevolution showed all 20 on video. PC Gamer found 19 and PowerPyx mapped 14. Tyrone calls with the final mission after about 15, according to PC Gamer." }
   - { p: "What is the Kitty Litter lab door code in GTA 6?", r: "1999. It's the garage lab in Balsero, south across the river from Ron's Car Wash and Gas. The number is on a billboard nearby." }
   - { p: "How do you destroy a Kitty Litter lab in GTA 6?", r: "Shoot the gas or propane canisters or the pink flasks inside, or throw a Molotov or explosive into the room, then get out fast." }
   - { p: "What do you get for destroying the Kitty Litter labs?", r: "Tyrone pays $2,000 to $2,500 per lab through BuckMe, and the final mission Spin On This pays $10,000. PC Gamer adds that Tyrone then gives you his gold W-10 SMG and buys narcotics from you at the best price." }
@@ -28,7 +30,7 @@ perguntas:
 
 In Chapter 3, Tyrone asks you to wipe out **Kitty Litter**, a synthetic drug cooked in small labs hidden around Vice City. Every lab you blow up pays **$2,000 to $2,500**, and once you've done enough of them Tyrone calls you for the last job, **Spin On This**. The locations below come from PC Gamer and were checked against PowerPyx.
 
-**How many labs there are:** the guides don't agree yet. PC Gamer counts **19**, PowerPyx mapped **14** and the GTABase map lists **20**. PC Gamer says Tyrone calls with the final mission after about **15**, so you don't have to find every single one.
+**How many labs there are:** the guides don't agree yet. PC Gamer counts **19**, PowerPyx mapped **14** and the GTABase map lists **20**. TheGamingRevolution went through all **20** on video, which matches GTABase. PC Gamer says Tyrone calls with the final mission after about **15**, so you don't have to find every single one.
 
 ## How it starts
 
@@ -96,6 +98,6 @@ It pays **$10,000** and unlocks the **Spin On This!** trophy/achievement (bronze
 
 - **$2,000 to $2,500 per lab**, sent by Tyrone through BuckMe.
 - **$10,000** for Spin On This.
-- According to PC Gamer, Tyrone then calls you to his apartment to give you his **gold W-10 SMG**, starts buying **narcotics** from you at the best price and points you to drug spots to hit in Vice City.
+- According to PC Gamer, Tyrone then calls you to his apartment to give you his **gold W-10 SMG** (in TheGamingRevolution's video it sits on the apartment **counter**), starts buying **narcotics** from you at the best price and points you to drug spots to hit in Vice City.
 
 For other ways to earn, see [how to make money in GTA 6](../gta-6-how-to-make-money/).

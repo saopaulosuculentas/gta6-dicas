@@ -13,12 +13,14 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/", titulo: "All GTA 6 Kitty Litter lab locations", data: "2026-11-24T13:29:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
 descoberto_em: "2026-12-03T15:04:00-03:00"
-atualizado_em: "2026-12-03T15:04:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "A TheGamingRevolution mostrou os 20 laboratórios em vídeo, batendo com o mapa da GTABase, e como o Tyrone entrega a W-10 no balcão do apartamento depois da missão final." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Publicada como confirmada: locais da PC Gamer conferidos com a PowerPyx; a senha 1999 aparece nas duas; detalhes da Spin On This da GTABase e da PC Gamer." }
 perguntas:
-  - { p: "Quantos laboratórios de Kitty Litter tem o GTA 6?", r: "Os guias ainda não batem. A PC Gamer achou 19, a PowerPyx mapeou 14 e o mapa da GTABase lista 20. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns 15." }
+  - { p: "Quantos laboratórios de Kitty Litter tem o GTA 6?", r: "São 20: o mapa da GTABase lista 20 e a TheGamingRevolution mostrou os 20 em vídeo. A PC Gamer achou 19 e a PowerPyx mapeou 14. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns 15." }
   - { p: "Qual é a senha do laboratório de Kitty Litter no GTA 6?", r: "1999. É o laboratório numa garagem em Balsero, do outro lado do rio, ao sul do Ron's Car Wash and Gas. O número está num outdoor ali perto." }
   - { p: "Como destruir um laboratório de Kitty Litter?", r: "Atire nos botijões de gás ou de propano ou nos frascos rosa, ou jogue um coquetel molotov ou um explosivo na sala, e saia correndo." }
   - { p: "Quanto ganha destruindo os laboratórios de Kitty Litter?", r: "O Tyrone paga de 2.000 a 2.500 dólares por laboratório pelo BuckMe, e a missão final Spin On This paga 10.000. A PC Gamer conta que depois o Tyrone dá a submetralhadora W-10 dourada dele e passa a comprar narcóticos de você pelo melhor preço." }
@@ -27,7 +29,7 @@ perguntas:
 
 No capítulo 3, o Tyrone pede para você acabar com a **Kitty Litter**, uma droga sintética feita em pequenos laboratórios escondidos por Vice City. Cada laboratório explodido paga **de 2.000 a 2.500 dólares**, e depois de uma boa quantidade o Tyrone chama você para o último serviço, a **Spin On This**. Os locais abaixo vêm da PC Gamer e foram conferidos com a PowerPyx.
 
-**Quantos são:** os guias ainda não batem. A PC Gamer conta **19**, a PowerPyx mapeou **14** e o mapa da GTABase lista **20**. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns **15**, então não precisa achar todos.
+**Quantos são:** os guias ainda não batem. A PC Gamer conta **19**, a PowerPyx mapeou **14** e o mapa da GTABase lista **20**. A TheGamingRevolution passou pelos **20** em vídeo, o que bate com a GTABase. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns **15**, então não precisa achar todos.
 
 ## Como começa
 
@@ -95,6 +97,6 @@ A missão paga **10.000 dólares** e libera o troféu/conquista **Spin On This!*
 
 - **De 2.000 a 2.500 dólares por laboratório**, que o Tyrone manda pelo BuckMe.
 - **10.000 dólares** pela Spin On This.
-- Segundo a PC Gamer, depois o Tyrone chama você no apartamento dele para dar a **submetralhadora W-10 dourada**, passa a comprar **narcóticos** de você pelo melhor preço e indica pontos de droga para roubar em Vice City.
+- Segundo a PC Gamer, depois o Tyrone chama você no apartamento dele para dar a **submetralhadora W-10 dourada** (no vídeo da TheGamingRevolution, ela fica no **balcão** do apartamento), passa a comprar **narcóticos** de você pelo melhor preço e indica pontos de droga para roubar em Vice City.
 
 Para outros jeitos de ganhar dinheiro, veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/).

@@ -13,8 +13,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-07T20:10:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "The furry DW9 now has its own confirmed page (No Paws Clause); LunarGaming's video shows the on-screen name Furry DW-9." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Published as unverified with MrDalekJD's video. Weapon names checked on the frames where the pickup prompt shows; the furry DW9 name is only spoken, because he took the cash. Some entries already have their own confirmed pages, linked below." }
 perguntas:
   - { p: "Can you get legendary weapons back in GTA 6 if you lose them?", r: "Yes, once you've picked one up. MrDalekJD says any legendary you've grabbed can be taken back out of the Ammu-Nation locker or your car trunk. If you never picked it up, there's nothing in the locker." }
@@ -47,7 +48,7 @@ There are two 1922 pistols in this secret. The one you find in the lab partway t
 4. Drive him and his friends to their hideout on **Starfish Island**.
 5. In the van, Chase offers you a choice: **$12,500 in cash or his DW9 SMG** covered in fursuit-style art. MrDalekJD calls it the furry DW9.
 
-Take the gun. You only get this offer once, and the hideout walls are full of guns later, but not this one. MrDalekJD took the cash in his video, so the gun's name never shows on screen.
+Take the gun. You only get this offer once, and the hideout walls are full of guns later, but not this one. In LunarGaming's video the on-screen name is **Furry DW-9**. Full confirmed walkthrough: [GTA 6 furry mission](../gta-6-no-paws-clause-furry-rescue-mission/).
 
 ## 5. The safe in Safe Word (chapter 3)
 

@@ -15,9 +15,12 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-localizacao-carros-randy-edjogos.ghtml", titulo: "GTA 6 | Localização dos carros do Randy: saiba onde encontrar e dicas", data: "2026-11-23T00:02:00-03:00" }
   - { tipo: youtube, canal: "LOOKY", url: "https://www.youtube.com/watch?v=lQ0nkBfu4Go", titulo: "12 véhicules Ultras Rares et SECRETS GTA 6 (Localisations)", minuto: "5:38", data: "2026-11-23T15:17:25-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
+  - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8&t=308s", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "5:08", data: "2026-12-06T21:40:20-03:00" }
+  - { tipo: youtube, canal: "Boozineh", url: "https://www.youtube.com/watch?v=ng1Qoi4M6Cs&t=423s", titulo: "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)", minuto: "7:03", data: "2026-12-11T13:30:15-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-02T04:34:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "Entrou a recompensa final do Randy: o Tempesta do Raul numa garagem de Balsero e a garagem Domestic Timbers, mostrados pelo Caspahz e pelo Boozineh. Os dois também mostram o Mojito Tempesta parado na frente do hotel de Tequesta Retreat." }
   - { data: "2026-12-02T04:34:00-03:00", nota: "O Typical Gamer mostrou que o Dubsta da lista é o do Freddie, entregue por US$ 14.500 mais US$ 5.000 de bônus." }
   - { data: "2026-11-23T20:10:00-03:00", nota: "Entraram, pelo TechTudo e em verificação: o Invetero Coquette D10 em Waxman Island, segundos locais do Paragon, do Tempesta e do Banshee, Toros, Furia e Vitello à noite na NINE1NINE, o caminho no menu, o pagamento a partir de US$ 30 mil e os 8 carros ainda sem local. O carro da mansão da Flamingo Parkway aparece como Vitello no TechTudo e como Vacca nos vídeos. Nomes de rua corrigidos: Flamingo Parkway, Tequesta Retreat e Galerina St. Pista do LOOKY para o Grotti ItaliRSX." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o Nerpah mostra os mesmos carros, locais e horários do How to Everything. Nome da delegacia corrigido para Crosstown (NW 9th Street). Entraram as faixas de horário do Toros (18h30 a 19h30) e do Banshee (3h a 4h), a missão Dale Mamba, o aviso de que o clonador não abre o Mamba GT e o de que dano diminui o pagamento do Randy." }
@@ -99,6 +102,19 @@ Segundo o TechTudo, estes também estão na lista, mas ainda não têm ponto fix
 **O Dubsta tem jeito garantido:** é o Dubsta dourado do Freddie, que você leva depois da festa no [bunker do furacão](../bunker-freddie-furacao-gta-6/). O Typical Gamer entregou ao Randy por **US$ 14.500**, mais **US$ 5.000** de bônus por estar inteiro.
 
 Uma pista para o **Grotti ItaliRSX**: o canal francês LOOKY achou um, personalizado, na garagem de uma mansão em **Vespucci Island** (5:38 do vídeo). A porta da garagem não abre, então ele teve que forçar a entrada. O vídeo não dá o endereço, e não dá para saber se é o mesmo carro que o Randy aceita.
+
+## Recompensa final: o Tempesta do Raul e uma garagem grátis
+
+Terminar os serviços do Randy dá um presente. O Caspahz e o Boozineh mostram o mesmo caminho:
+
+1. No **capítulo 4**, termine a lista do Randy e os últimos pedidos dele. O último é roubar um **Thrax**.
+2. Depois da entrega vem uma missão de levar a carga até o **porto**. O Boozineh chama de **Delivery Day** e diz que ela paga **US$ 25.000** e dá o troféu **Supply and Demand**.
+3. Mais ou menos **um dia no jogo** depois, o Randy manda mensagem dizendo que deixou uma recompensa.
+4. Vá até o ponto marcado, uma **garagem em Balsero**, e abra. Dentro está o **Pegassi Tempesta do Raul**, o mesmo que a Lucia rouba para ele no começo da história, já personalizado.
+
+Junto com o carro você ganha a garagem **Domestic Timbers**, mais uma vaga para guardar carros. O Caspahz mostra que o Tempesta já vem **registrado no seu nome**. Veja [garagens: locais e preços](../garagens-gta-6-locais-e-precos/).
+
+**Quer um Tempesta antes disso?** O Caspahz e o Boozineh mostram o **Mojito Tempesta**, verde e já com melhorias, parado **na frente do hotel de Tequesta Retreat**. Ele tem rastreador avançado, então só dá para registrar depois de liberar o registro desse tipo de carro. Se não estiver lá, o Boozineh sugere voltar perto das **19h** ou recarregar o save.
 
 ## Entregar ao Randy
 

@@ -12,6 +12,7 @@ ficha:
   - { k: "O que fazer", v: "Caçar, pescar e andar fora de estrada" }
   - { k: "Segredos", v: "Meteorito e torre de vigia (senha 69185)" }
   - { k: "No pico", v: "Paraquedas grátis" }
+  - { k: "Easter egg", v: "Bandeira dos EUA no penhasco (fogos)" }
 relacionados: ["leonida", "meteoritos", "waink"]
 dicas: ["meteorito-onde-achar-vender-gta-6", "paraquedas-gta-6-onde-pegar", "easter-eggs-gta-6-lista"]
 termos: []
@@ -22,9 +23,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-gta-6-base-jump-locations/", titulo: "All GTA 6 Base Jump Locations", data: "2026-11-19T17:08:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-sculptures-in-gta-6/", titulo: "All WAiNK Sculptures In GTA 6", data: "2026-11-20T05:59:00-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=2128s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "35:28", data: "2026-12-11T18:35:49-03:00" }
+  - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw&t=15s", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "0:15", data: "2026-12-03T15:05:35-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "Entrou o easter egg da bandeira no penhasco, com fogos (MrDalekJD e PlayStationGrenade)." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Onde fica o Mount Kalaga no GTA 6?", r: "No norte de Leonida, no condado de Lummox. É um parque nacional, a grande atração do norte do mapa." }
@@ -40,3 +44,4 @@ perguntas:
 - **Torre de vigia:** no alto dela há um bilhete com o número **69185**. O depósito embaixo da escada abre com essa senha e guarda coisas de caçador de OVNI. Veja [lista de easter eggs](../../dica/easter-eggs-gta-6-lista/).
 - **Paraquedas grátis:** há um no pico. Veja [onde pegar paraquedas](../../dica/paraquedas-gta-6-onde-pegar/).
 - **Escultura do WAiNK:** o **Junkyard T-Rex**, um dinossauro de calotas, fica numa estrada lateral perto da cabana de caça do Brett. Veja [esculturas do WAiNK](../../dica/esculturas-waink-gta-6/).
+- **Bandeira e fogos:** leve a bandeira dos EUA de um corredor das trilhas até a beira do penhasco, no alto, e finque: começa um show de fogos. Veja [o easter egg da bandeira](../../dica/bandeira-monte-kalaga-fogos-gta-6/).

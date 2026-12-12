@@ -12,8 +12,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-07T20:10:00-03:00"
+atualizado_em: "2026-12-12T11:51:00-03:00"
 historico:
+  - { data: "2026-12-12T11:51:00-03:00", nota: "A DW9 de pelúcia ganhou página própria confirmada (No Paws Clause); o nome Furry DW-9 aparece na tela no vídeo do LunarGaming." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Publicada em verificação com o vídeo do MrDalekJD. Nomes das armas conferidos nos quadros em que aparece o botão de pegar; o nome da DW9 de pelúcia é só falado, porque ele escolheu o dinheiro. Algumas armas já têm página própria confirmada, com link abaixo." }
 perguntas:
   - { p: "Dá para recuperar arma lendária perdida no GTA 6?", r: "Dá, se você já pegou uma vez. Segundo o MrDalekJD, toda lendária que você já pegou volta pelo armário da Ammu-Nation ou pelo porta-malas do carro. Se nunca pegou, não tem nada no armário." }
@@ -46,7 +47,7 @@ Esse segredo tem duas pistolas 1922. A que você acha no laboratório no meio do
 4. Leve ele e os amigos até o esconderijo, em **Starfish Island**.
 5. Na van, o Chase oferece: **US$ 12.500 em dinheiro ou a submetralhadora DW9 dele**, toda decorada com arte de bichos de pelúcia. O MrDalekJD chama de "furry DW9".
 
-Fique com a arma. A oferta só aparece uma vez, e depois o esconderijo tem várias armas na parede, mas não essa. No vídeo, o MrDalekJD escolheu o dinheiro, então o nome exato da arma não aparece na tela.
+Fique com a arma. A oferta só aparece uma vez, e depois o esconderijo tem várias armas na parede, mas não essa. O nome que aparece na tela, no vídeo do LunarGaming, é **Furry DW-9**. Passo a passo completo, já confirmado: [missão secreta do furry](../resgate-furry-no-paws-clause-gta-6/).
 
 ## 5. O cofre do Safe Word (capítulo 3)
 

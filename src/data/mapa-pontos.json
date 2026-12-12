@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-12",
  "categorias": [
   {
    "id": "colecionavel",
@@ -308,8 +308,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1278,
-   "y": 788,
+   "x": 1300,
+   "y": 733,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -728,8 +728,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1300,
-   "y": 733,
+   "x": 1324,
+   "y": 806,
    "aprox": true,
    "dica": {
     "pt": "meteorito-onde-achar-vender-gta-6",
@@ -1614,6 +1614,36 @@
    "status": "confirmado"
   },
   {
+   "id": "bandeira-no-topo-do-mount-kalaga",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Bandeira no topo do Mount Kalaga",
+    "en": "Flag on top of Mount Kalaga",
+    "es": "Bandera en la cima del Mount Kalaga"
+   },
+   "resumo": {
+    "pt": "Leve a bandeira dos EUA até a beira do penhasco, depois do círculo de pedras, e veja os fogos.",
+    "en": "Carry the US flag to the cliff edge past the stone circle and watch the fireworks.",
+    "es": "Lleva la bandera de EE. UU. al borde del acantilado, pasado el círculo de piedras, y mira los fuegos."
+   },
+   "bairro": "Mount Kalaga",
+   "condado": "Lummox County",
+   "x": 1297,
+   "y": 770,
+   "aprox": true,
+   "dica": {
+    "pt": "bandeira-monte-kalaga-fogos-gta-6",
+    "en": "gta-6-american-flag-mount-kalaga-fireworks-easter-egg",
+    "es": "easter-egg-bandera-monte-kalaga-fuegos-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Easter egg da bandeira no GTA 6: finque a bandeira dos EUA no Mount Kalaga e veja os fogos",
+    "en": "GTA 6 American Flag Easter Egg: Plant the Flag on Mount Kalaga for Fireworks",
+    "es": "Easter egg de la bandera en GTA 6: lleva la bandera de EE. UU. a la cima del Mount Kalaga"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "barco-do-michael",
    "categoria": "easter-egg",
    "titulo": {
@@ -1670,6 +1700,36 @@
     "pt": "Easter egg do Mario no GTA 6: onde fica o bloco que dá os bonés do Jason e da Lucia",
     "en": "GTA 6 Mario Easter Egg: Where to Find the Block With Jason and Lucia's Hats",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "bonnie-e-clyde-cabana-de-martha-e-lyle",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Bonnie e Clyde: cabana de Martha e Lyle",
+    "en": "Bonnie and Clyde: Martha and Lyle’s cabin",
+    "es": "Bonnie y Clyde: cabaña de Martha y Lyle"
+   },
+   "resumo": {
+    "pt": "A cabana do casal, com a Martha's 1922 Pistol na lareira.",
+    "en": "The couple’s cabin, with the Martha's 1922 Pistol in the fireplace.",
+    "es": "La cabaña de la pareja, con la Martha's 1922 Pistol en la chimenea."
+   },
+   "bairro": "Moreau",
+   "condado": "Lummox County",
+   "x": 1329,
+   "y": 556,
+   "aprox": true,
+   "dica": {
+    "pt": "martha-lyle-bonnie-clyde-gta-6",
+    "en": "gta-6-bonnie-and-clyde-martha-lyle-easter-egg",
+    "es": "easter-egg-bonnie-y-clyde-martha-lyle-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Bonnie e Clyde no GTA 6: onde achar o carro e as armas de Martha e Lyle",
+    "en": "GTA 6 Bonnie and Clyde Easter Egg: Martha and Lyle's Car and Weapons Location",
+    "es": "Bonnie y Clyde en GTA 6: dónde están el auto y las armas de Martha y Lyle"
    },
    "status": "confirmado"
   },
@@ -1850,6 +1910,36 @@
     "pt": "A criatura de madeira de Grassrivers, o \"pé grande\" do GTA 6",
     "en": null,
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "esqueleto-de-leviata-no-mar",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Esqueleto de leviatã (no mar)",
+    "en": "Leviathan skeleton (underwater)",
+    "es": "Esqueleto de leviatán (bajo el mar)"
+   },
+   "resumo": {
+    "pt": "No fundo do mar aberto a oeste de Watson Bay e Tola Bay. O ponto exato está na imagem da dica.",
+    "en": "On the open seabed west of Watson Bay and Tola Bay. The exact spot is in the guide’s image.",
+    "es": "En el fondo del mar abierto al oeste de Watson Bay y Tola Bay. El punto exacto está en la imagen de la guía."
+   },
+   "bairro": "Watson Bay",
+   "condado": "Vice-Dale County",
+   "x": 1062,
+   "y": 2594,
+   "aprox": true,
+   "dica": {
+    "pt": "esqueleto-leviata-fundo-do-mar-gta-6",
+    "en": "gta-6-leviathan-skeleton-underwater-location",
+    "es": "esqueleto-leviatan-fondo-del-mar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Esqueleto de leviatã no GTA 6: onde fica o monstro gigante no fundo do mar",
+    "en": "GTA 6 Leviathan Skeleton Location: Where to Find the Giant Sea Monster Underwater",
+    "es": "Esqueleto de leviatán en GTA 6: dónde está el monstruo gigante en el fondo del mar"
    },
    "status": "confirmado"
   },
@@ -2558,8 +2648,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1297,
-   "y": 770,
+   "x": 1278,
+   "y": 788,
    "aprox": true,
    "dica": {
     "pt": "easter-eggs-gta-6-lista",
@@ -2750,6 +2840,36 @@
     "pt": "Base militar do GTA 6: onde fica e como entrar na Mile Zero Air Station",
     "en": "GTA 6 Military Base Location: How to Get Into Mile Zero Air Station",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "bonnie-e-clyde-o-carro-no-celeiro",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Bonnie e Clyde: o carro no celeiro",
+    "en": "Bonnie and Clyde: the car in the barn",
+    "es": "Bonnie y Clyde: el coche del granero"
+   },
+   "resumo": {
+    "pt": "Celeiro perto de Bonanza com o Martha's Vamos e o revólver Lyle's H&L .38 no porta-malas.",
+    "en": "Barn near Bonanza with Martha's Vamos and the Lyle's H&L .38 revolver in the trunk.",
+    "es": "Granero cerca de Bonanza con el Martha's Vamos y el revólver Lyle's H&L .38 en el maletero."
+   },
+   "bairro": "Bonanza",
+   "condado": "Lummox County",
+   "x": 1233,
+   "y": 465,
+   "aprox": true,
+   "dica": {
+    "pt": "martha-lyle-bonnie-clyde-gta-6",
+    "en": "gta-6-bonnie-and-clyde-martha-lyle-easter-egg",
+    "es": "easter-egg-bonnie-y-clyde-martha-lyle-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Bonnie e Clyde no GTA 6: onde achar o carro e as armas de Martha e Lyle",
+    "en": "GTA 6 Bonnie and Clyde Easter Egg: Martha and Lyle's Car and Weapons Location",
+    "es": "Bonnie y Clyde en GTA 6: dónde están el auto y las armas de Martha y Lyle"
    },
    "status": "confirmado"
   },
@@ -4777,8 +4897,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1280,
-   "y": 832,
+   "x": 1265,
+   "y": 709,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -4837,8 +4957,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1346,
-   "y": 739,
+   "x": 1280,
+   "y": 832,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -4987,8 +5107,8 @@
    },
    "bairro": "Moreau",
    "condado": "Lummox County",
-   "x": 1329,
-   "y": 556,
+   "x": 1351,
+   "y": 501,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -5077,8 +5197,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1324,
-   "y": 806,
+   "x": 1246,
+   "y": 761,
    "aprox": true,
    "dica": {
     "pt": "paraquedas-gta-6-onde-pegar",
@@ -5137,8 +5257,8 @@
    },
    "bairro": "Bonanza",
    "condado": "Lummox County",
-   "x": 1233,
-   "y": 465,
+   "x": 1255,
+   "y": 410,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5437,8 +5557,8 @@
    },
    "bairro": "Moreau",
    "condado": "Lummox County",
-   "x": 1351,
-   "y": 501,
+   "x": 1375,
+   "y": 574,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5467,8 +5587,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1265,
-   "y": 709,
+   "x": 1366,
+   "y": 795,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5765,8 +5885,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1246,
-   "y": 761,
+   "x": 1346,
+   "y": 739,
    "aprox": true,
    "dica": {
     "pt": "pesca-e-caca-gta-6",
@@ -7362,6 +7482,36 @@
     "pt": "Laboratórios de Kitty Litter do GTA 6: onde ficam todos, a senha 1999 e a Spin On This",
     "en": "All GTA 6 Kitty Litter Lab Locations for Tyrone, the 1999 Door Code and Spin On This",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "missao-do-furry-no-paws-clause",
+   "categoria": "missao",
+   "titulo": {
+    "pt": "Missão do furry (No Paws Clause)",
+    "en": "Furry rescue (No Paws Clause)",
+    "es": "Misión del furry (No Paws Clause)"
+   },
+   "resumo": {
+    "pt": "De noite, a partir do capítulo 3, na Miramar Drive: salve o homem de raposa e escolha a Furry DW-9.",
+    "en": "At night from chapter 3, on Miramar Drive: save the man in the fox suit and pick the Furry DW-9.",
+    "es": "De noche, desde el capítulo 3, en Miramar Drive: salva al hombre disfrazado de zorro y elige la Furry DW-9."
+   },
+   "bairro": "Crosstown",
+   "condado": "Vice-Dale County",
+   "x": 1895,
+   "y": 1736,
+   "aprox": true,
+   "dica": {
+    "pt": "resgate-furry-no-paws-clause-gta-6",
+    "en": "gta-6-no-paws-clause-furry-rescue-mission",
+    "es": "mision-secreta-furry-no-paws-clause-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Missão secreta do furry no GTA 6: como achar o homem de raposa e pegar a Furry DW-9",
+    "en": "GTA 6 Furry Mission (No Paws Clause): Fox Costume Location and Furry DW-9",
+    "es": "Misión secreta del furry en GTA 6: dónde está el hombre zorro y la Furry DW-9"
    },
    "status": "confirmado"
   },
