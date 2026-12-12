@@ -1,0 +1,206 @@
+---
+// O que desbloqueia em cada capítulo: linha do tempo que cruza as dicas confirmadas (src/data/desbloqueios.ts).
+// Filtro "estou no capítulo X" no navegador (esconde o que vem depois, sem spoiler); sem JavaScript aparece tudo.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ROTAS_DESBLOQUEIOS, ROTAS_SENHAS } from '../lib/rotas-conta';
+import { DESBLOQUEIOS } from '../data/desbloqueios';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Só usa a tradução se ela também estiver confirmada; senão o item aponta para a dica em português.
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string) => {
+  const base = pt.find((d) => d.id === slug);
+  if (!base || base.data.status !== 'confirmado') return null;
+  const e = lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), titulo: d.data.titulo, status: d.data.status, lingua: l };
+};
+
+const itens = DESBLOQUEIOS.map((i) => {
+  const dica = alvoDica(i.dica);
+  return dica ? { ...i, dica } : null;
+}).filter((x): x is NonNullable<typeof x> => x !== null);
+
+const CAPS = [1, 2, 3, 4, 5, 6] as const;
+const nomeCap = (c: number) => c === 6
+  ? L({ pt: 'Depois da história', en: 'After the story', es: 'Después de la historia' })
+  : L({ pt: `Capítulo ${c}`, en: `Chapter ${c}`, es: `Capítulo ${c}` });
+const blocos = CAPS.map((c) => ({ cap: c, abre: itens.filter((i) => i.cap === c && i.tipo === 'abre'), perde: itens.filter((i) => i.cap === c && i.tipo === 'perde') }))
+  .filter((b) => b.abre.length + b.perde.length > 0);
+const nPerde = itens.filter((i) => i.tipo === 'perde').length;
+const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+const linkDe = (slug: string) => alvoDica(slug)?.href;
+
+const titulo = L({ pt: 'O que desbloqueia em cada capítulo do GTA 6', en: 'What unlocks in each GTA 6 chapter', es: 'Qué se desbloquea en cada capítulo de GTA 6' });
+const tituloSeo = L({ pt: 'GTA 6: o que desbloqueia em cada capítulo', en: 'GTA 6 Unlocks by Chapter (and What You Can Miss)', es: 'GTA 6: qué se desbloquea en cada capítulo' });
+const descricao = L({
+  pt: `Linha do tempo do GTA 6 por capítulo: ${itens.length} desbloqueios e coisas perdíveis (${nPerde}), como garagem, Randy, registro de carro e ferramentas, com filtro sem spoiler.`,
+  en: `GTA 6 timeline by chapter: ${itens.length} unlocks and missables (${nPerde}), like garages, Randy, car registration and tools, with a spoiler-free filter.`,
+  es: `Línea de tiempo de GTA 6 por capítulo: ${itens.length} desbloqueos y cosas perdibles (${nPerde}), como garaje, Randy, registro de coches y herramientas, con filtro sin spoilers.`,
+});
+const alt = { pt: u(ROTAS_DESBLOQUEIOS.pt), en: u(ROTAS_DESBLOQUEIOS.en), es: u(ROTAS_DESBLOQUEIOS.es) };
+
+const perguntas = [
+  {
+    p: L({ pt: 'Como desbloquear o registro de carro no GTA 6?', en: 'How do you unlock car registration in GTA 6?', es: '¿Cómo se desbloquea el registro de coches en GTA 6?' }),
+    r: L({
+      pt: 'No capítulo 1 não dá para registrar. O registro libera no capítulo 2, depois da missão principal Moses, em Port Gellhorn. Na mesma missão você ganha o slim jim. Carros esportivos com rastreador avançado pedem o clonador de chave, do capítulo 3.',
+      en: 'You cannot register cars in chapter 1. Registration unlocks in chapter 2, after the main mission Moses, in Port Gellhorn. The same mission gives you the slim jim. Sports cars with an advanced tracker need the key cloner, from chapter 3.',
+      es: 'En el capítulo 1 no se puede registrar. El registro se desbloquea en el capítulo 2, después de la misión principal Moses, en Port Gellhorn. En esa misión también recibes el slim jim. Los deportivos con rastreador avanzado necesitan el clonador de llaves, del capítulo 3.',
+    }),
+  },
+  {
+    p: L({ pt: 'Como desbloquear o Randy no GTA 6?', en: 'How do you unlock Randy in GTA 6?', es: '¿Cómo se desbloquea a Randy en GTA 6?' }),
+    r: L({
+      pt: 'O Randy, comprador de carros de luxo da Leonida Auto World, em Balsero, libera no capítulo 3, na missão Steal The Zorrusso for Randy. Ele compra só carros caros e chamativos e tem uma lista de carros raros.',
+      en: 'Randy, the luxury car buyer at Leonida Auto World in Balsero, unlocks in chapter 3, in the mission Steal The Zorrusso for Randy. He only buys expensive, flashy cars and has a rare car list.',
+      es: 'Randy, el comprador de coches de lujo de Leonida Auto World, en Balsero, se desbloquea en el capítulo 3, en la misión Steal The Zorrusso for Randy. Solo compra coches caros y llamativos y tiene una lista de coches raros.',
+    }),
+  },
+  {
+    p: L({ pt: 'Como desbloquear uma garagem no GTA 6?', en: 'How do you unlock a garage in GTA 6?', es: '¿Cómo se desbloquea un garaje en GTA 6?' }),
+    r: L({
+      pt: 'A garagem grátis confirmada fica em La Perle, no capítulo 3: o notebook do apartamento abre com Muffins, Queen, 15 e mostra o código 92665. Dentro está o Growler rosa, e a garagem fica sua. Faça antes do fim do capítulo 3.',
+      en: 'The confirmed free garage is in La Perle, in chapter 3: the apartment laptop opens with Muffins, Queen, 15 and shows code 92665. The pink Growler is inside and the garage becomes yours. Do it before chapter 3 ends.',
+      es: 'El garaje gratis confirmado está en La Perle, en el capítulo 3: el portátil del apartamento se abre con Muffins, Queen, 15 y muestra el código 92665. Dentro está el Growler rosa y el garaje pasa a ser tuyo. Hazlo antes del final del capítulo 3.',
+    }),
+  },
+  {
+    p: L({ pt: 'Quando chega a ferramenta de corte e a snap gun?', en: 'When do you get the cutting tool and the snap gun?', es: '¿Cuándo llegan la herramienta de corte y la snap gun?' }),
+    r: L({
+      pt: 'As duas são do capítulo 3: a ferramenta de corte vem na missão Meet the Heders e abre cadeados, contêineres e caixas eletrônicos; a snap gun vem em Yasmani’s Jewelry Jobs e abre portas trancadas sem alarme.',
+      en: 'Both come in chapter 3: the cutting tool arrives in Meet the Heders and opens padlocks, containers and ATMs; the snap gun arrives in Yasmani’s Jewelry Jobs and opens locked doors without an alarm.',
+      es: 'Las dos son del capítulo 3: la herramienta de corte llega en Meet the Heders y abre candados, contenedores y cajeros; la snap gun llega en Yasmani’s Jewelry Jobs y abre puertas cerradas sin alarma.',
+    }),
+  },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+  </header>
+
+  <main class="miolo desbl" data-desbl>
+    <section class="texto">
+      <p>{L({
+        pt: `Esta linha do tempo junta, capítulo por capítulo, o que o GTA 6 abre para você e o que some quando a história avança. São ${itens.length} itens: ferramentas, receptadores, compradores de carro, apps, garagem e metas da poupança, e ${nPerde} coisas perdíveis. Cada item vem de uma dica nossa confirmada, com o selo e o link para o passo a passo.`,
+        en: `This timeline lists, chapter by chapter, what GTA 6 opens up for you and what disappears as the story moves on. There are ${itens.length} entries: tools, fences, car buyers, apps, a garage and savings goals, plus ${nPerde} missable things. Each entry comes from one of our confirmed guides, with its badge and a link to the walkthrough.`,
+        es: `Esta línea de tiempo reúne, capítulo a capítulo, lo que GTA 6 te abre y lo que desaparece cuando la historia avanza. Son ${itens.length} entradas: herramientas, peristas, compradores de coches, apps, un garaje y metas de ahorro, y ${nPerde} cosas perdibles. Cada una sale de una guía nuestra confirmada, con su sello y el enlace al paso a paso.`,
+      })}</p>
+      <p>{L({
+        pt: 'Escolha em que capítulo você está e a página esconde o que vem depois, para não estragar a história. Os itens marcados como perdível são os que mais importam: o GTA 6 não deixa repetir missão, então faça antes de fechar o capítulo e salve num espaço separado. Se um item não diz a missão, é porque a dica de origem também não diz.',
+        en: 'Pick the chapter you are in and the page hides what comes later, so the story stays unspoiled. Entries marked missable matter most: GTA 6 does not let you replay missions, so do them before closing the chapter and save to a separate slot. When an entry has no mission name, the source guide does not give one either.',
+        es: 'Elige en qué capítulo estás y la página oculta lo que viene después, para no estropear la historia. Lo marcado como perdible es lo más importante: GTA 6 no deja repetir misiones, así que hazlo antes de cerrar el capítulo y guarda en un espacio aparte. Si una entrada no dice la misión, es porque la guía de origen tampoco la dice.',
+      })}</p>
+    </section>
+
+    <div class="desbl__filtro" data-filtro hidden>
+      <span>{L({ pt: 'Estou no:', en: 'I am in:', es: 'Estoy en:' })}</span>
+      <div role="group" aria-label={L({ pt: 'Mostrar só até o capítulo', en: 'Show only up to chapter', es: 'Mostrar solo hasta el capítulo' })}>
+        {blocos.map((b) => <button type="button" data-ate={b.cap} aria-pressed="false">{b.cap === 6 ? L({ pt: 'Zerei', en: 'Beat it', es: 'Terminado' }) : L({ pt: `Cap. ${b.cap}`, en: `Ch. ${b.cap}`, es: `Cap. ${b.cap}` })}</button>)}
+        <button type="button" data-ate="todos" aria-pressed="true">{L({ pt: 'Mostrar tudo', en: 'Show all', es: 'Mostrar todo' })}</button>
+      </div>
+    </div>
+
+    {blocos.map((b, n) => (
+      <>
+        <section class="desbl__cap" data-cap={b.cap} id={`cap-${b.cap}`}>
+          <h2>{nomeCap(b.cap)}</h2>
+          {[{ lista: b.abre, nome: L({ pt: 'O que abre', en: 'What unlocks', es: 'Qué se abre' }) }, { lista: b.perde, nome: L({ pt: 'O que dá para perder', en: 'What you can miss', es: 'Qué se puede perder' }) }]
+            .filter((g) => g.lista.length > 0)
+            .map((g) => (
+              <>
+                <h3>{g.nome}</h3>
+                <ul class="desbl__lista">
+                  {g.lista.map((i) => (
+                    <li id={i.id} class={i.tipo === 'perde' ? 'desbl__item desbl__item--perde' : 'desbl__item'}>
+                      {i.tipo === 'perde' && <span class="desbl__perdivel">{L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' })}</span>}
+                      <strong>{i.oQue[lang]}</strong>
+                      {i.quando && <small> · {i.quando[lang]}</small>}
+                      <span class="desbl__fonte">
+                        <Selo status={i.dica.status} />
+                        <a href={i.dica.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>
+                        {i.dica.lingua !== lang && <small>({SIGLA_LINGUA[i.dica.lingua]})</small>}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ))}
+        </section>
+        {n === 0 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+    <p class="seq__sem" data-oculto hidden>{L({ pt: 'Os capítulos seguintes estão escondidos para não dar spoiler.', en: 'Later chapters are hidden to avoid spoilers.', es: 'Los capítulos siguientes están ocultos para no hacer spoiler.' })}</p>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>
+        {L({ pt: 'Para o detalhe de cada capítulo, veja', en: 'For each chapter in detail, see', es: 'Para el detalle de cada capítulo, mira' })}{' '}
+        <a href={linkDe('antes-de-terminar-capitulo-1-gta-6')}>{L({ pt: 'o que fazer antes de terminar o capítulo 1', en: 'what to do before finishing chapter 1', es: 'qué hacer antes de terminar el capítulo 1' })}</a>{' '}
+        {L({ pt: 'e o', en: 'and the', es: 'y la' })}{' '}
+        <a href={linkDe('detonado-capitulo-1-gta-6')}>{L({ pt: 'detonado do capítulo 1', en: 'chapter 1 walkthrough', es: 'guía del capítulo 1' })}</a>.{' '}
+        {L({ pt: 'As senhas estão na', en: 'Codes are in the', es: 'Las claves están en la' })}{' '}
+        <a href={u(ROTAS_SENHAS[lang])}>{L({ pt: 'central de senhas e códigos', en: 'codes and passwords hub', es: 'central de claves y códigos' })}</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .desbl__filtro { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
+  .desbl__filtro div { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .desbl__filtro button { padding: .35rem .7rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+  .desbl__filtro button[aria-pressed='true'] { background: var(--destaque, #e0457b); border-color: transparent; color: #fff; }
+  .desbl__cap { margin: 1.5rem 0; }
+  .desbl__lista { list-style: none; padding: 0; margin: .5rem 0 1rem; display: grid; gap: .5rem; }
+  .desbl__item { padding: .6rem .8rem; border-left: 3px solid var(--destaque, #e0457b); background: rgba(127, 127, 127, .08); border-radius: 4px; }
+  .desbl__item--perde { border-left-color: #d9822b; }
+  .desbl__perdivel { display: inline-block; margin-right: .4rem; padding: 0 .4rem; border-radius: 4px; background: #d9822b; color: #fff; font-size: .8em; font-weight: 700; text-transform: uppercase; }
+  .desbl__fonte { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .3rem; font-size: .9em; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-desbl]');
+  if (raiz) {
+    const filtro = raiz.querySelector<HTMLElement>('[data-filtro]')!;
+    const caps = [...raiz.querySelectorAll<HTMLElement>('[data-cap]')];
+    const aviso = raiz.querySelector<HTMLElement>('[data-oculto]')!;
+    const aplica = (ate: string) => {
+      const n = ate === 'todos' ? 99 : Number(ate);
+      caps.forEach((c) => { c.hidden = Number(c.dataset.cap) > n; });
+      aviso.hidden = !caps.some((c) => c.hidden);
+      filtro.querySelectorAll<HTMLButtonElement>('[data-ate]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ate === ate)));
+      try { localStorage.setItem('capitulo', ate); } catch {}
+    };
+    filtro.querySelectorAll<HTMLButtonElement>('[data-ate]').forEach((b) => b.addEventListener('click', () => aplica(b.dataset.ate!)));
+    filtro.hidden = false;
+    let ini = 'todos';
+    try { ini = localStorage.getItem('capitulo') ?? 'todos'; } catch {}
+    if (!filtro.querySelector(`[data-ate="${ini}"]`)) ini = 'todos';
+    aplica(ini);
+  }
+</script>

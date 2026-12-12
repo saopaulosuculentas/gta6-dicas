@@ -10,3 +10,12 @@ export type RotaConta = keyof typeof ROTAS_CONTA;
 
 /** Rastreador Progresso 100% (não é de conta: fica salvo no navegador). */
 export const ROTAS_PROGRESSO = { pt: '/progresso-100/', en: '/en/100-percent-tracker/', es: '/es/progreso-100/' } as const;
+
+/** Central de senhas e códigos (tabela que cruza as dicas confirmadas). */
+export const ROTAS_SENHAS = { pt: '/senhas-e-codigos/', en: '/en/codes-and-passwords/', es: '/es/claves-y-codigos/' } as const;
+
+/** Índice "Onde fica?": lugares de Leonida de A a Z (pontos do mapa, lojas e verbetes de lugar). */
+export const ROTAS_ONDE_FICA = { pt: '/onde-fica/', en: '/en/where-is/', es: '/es/donde-esta/' } as const;
+
+/** Linha do tempo "O que desbloqueia em cada capítulo" (cruza as dicas confirmadas). */
+export const ROTAS_DESBLOQUEIOS = { pt: '/desbloqueios-por-capitulo/', en: '/en/unlocks-by-chapter/', es: '/es/desbloqueos-por-capitulo/' } as const;

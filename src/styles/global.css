@@ -1011,3 +1011,63 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .regioes__grade em { font-style: normal; font-weight: 700; color: var(--ambar); margin-top: auto; }
 .regiao__chamada { margin: 14px 0; }
 .regiao__chamada a { display: block; padding: 12px 16px; border: 1px solid var(--menta); border-radius: var(--raio); background: var(--placa); font-weight: 700; text-decoration: none; }
+
+/* Central de senhas e códigos */
+.senhas { padding-bottom: 32px; }
+.senhas__filtros { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: center; margin: 18px 0 14px; position: sticky; top: 8px; z-index: 5; background: var(--tinta); padding: 8px 0; }
+.senhas__filtros[hidden] { display: none; }
+.senhas__tipos { display: flex; flex-wrap: wrap; gap: 6px; }
+.senhas__tipos button { font: inherit; font-size: 0.86rem; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--linha); background: var(--placa); color: var(--papel); cursor: pointer; }
+.senhas__tipos button b { color: var(--nevoa); font-weight: 600; margin-left: 2px; }
+.senhas__tipos button[aria-pressed='true'] { border-color: var(--menta); background: var(--placa-2); }
+.senhas__tipos button[aria-pressed='true'] b { color: var(--menta); }
+.senhas__filtros .busca { flex: 1 1 220px; }
+.senhas__tabela { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--placa); }
+.senhas__tabela table { width: 100%; border-collapse: collapse; font-size: 0.93rem; min-width: 900px; }
+.senhas__tabela th { text-align: left; font-family: var(--f-titulo); font-size: 1.05rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ambar); padding: 10px 12px; border-bottom: 2px solid var(--linha); white-space: nowrap; }
+.senhas__tabela td { padding: 10px 12px; border-bottom: 1px dashed var(--linha); vertical-align: top; line-height: 1.4; }
+.senhas__tabela tr:last-child td { border-bottom: 0; }
+.senhas__tabela tr:target td { background: var(--placa-2); }
+.senhas__tabela td small { display: block; color: var(--nevoa); font-size: 0.8rem; margin-top: 4px; }
+.senhas__tabela td strong { display: block; }
+.senhas__tipo { display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; margin-bottom: 4px; border: 1px solid currentColor; }
+.senhas__tipo--cofre { color: var(--ambar); }
+.senhas__tipo--porta { color: var(--menta); }
+.senhas__tipo--notebook { color: #9db4ff; }
+.senhas__tipo--codigo { color: var(--rosa); }
+.senhas__valor code { font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-size: 1.05rem; font-weight: 700; color: var(--papel); background: var(--tinta); border: 1px solid var(--linha); border-radius: 6px; padding: 2px 8px; white-space: nowrap; }
+.senhas__valor .botoes { margin: 0; }
+.senhas__onde a { color: var(--ambar); font-weight: 600; }
+.senhas__tabela[data-plat-ativa='ps5'] .so-xbox,
+.senhas__tabela[data-plat-ativa='ps5'] .so-ambas,
+.senhas__tabela[data-plat-ativa='xbox'] .so-ps5,
+.senhas__tabela[data-plat-ativa='xbox'] .so-ambas { display: none; }
+.senhas__tabela td:first-child { width: 24%; }
+.senhas__tabela td:nth-child(2) { min-width: 250px; }
+.senhas__tabela td:nth-child(3) { width: 24%; }
+.senhas__tabela td:last-child, .senhas__tabela td:nth-child(4), .senhas__onde a { white-space: nowrap; }
+
+/* Onde fica? (índice A-Z de lugares) */
+.onde-fica { padding-bottom: 32px; }
+.onde-fica__filtros { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px 16px; }
+.onde-fica__letras { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 18px; position: sticky; top: 0; z-index: 4; padding: 8px 0; background: var(--tinta); }
+.onde-fica__letras a, .onde-fica__letras span { min-width: 30px; text-align: center; padding: 4px 6px; border-radius: 6px; font-weight: 700; font-size: 0.9rem; }
+.onde-fica__letras a { border: 1px solid var(--linha); background: var(--placa); color: var(--papel); text-decoration: none; }
+.onde-fica__letras a:hover { border-color: var(--menta); }
+.onde-fica__letras span, .onde-fica__letras a.onde-fica__apagada { color: var(--nevoa); opacity: 0.4; }
+.onde-fica__bloco { scroll-margin-top: 60px; margin-bottom: 18px; }
+.onde-fica__bloco[hidden] { display: none; }
+.onde-fica__letra { font-size: 2rem; margin: 0 0 8px; color: var(--ambar); border-bottom: 1px solid var(--linha); }
+.onde-fica__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.onde-fica__item { display: flex; gap: 12px; align-items: flex-start; background: var(--placa); border: 1px solid var(--linha); border-left: 4px solid var(--cor); border-radius: 10px; padding: 10px 12px; scroll-margin-top: 60px; }
+.onde-fica__item[hidden] { display: none; }
+.onde-fica__icone svg { width: 22px; height: 22px; color: var(--cor); margin-top: 2px; }
+.onde-fica__texto { flex: 1; min-width: 0; }
+.onde-fica__texto h3 { margin: 0; font-size: 1.02rem; }
+.onde-fica__onde { margin: 2px 0 0; font-size: 0.85rem; color: var(--nevoa); }
+.onde-fica__tipo { color: var(--cor); font-weight: 600; }
+.onde-fica__resumo { margin: 4px 0 0; font-size: 0.85rem; line-height: 1.4; }
+.onde-fica__acoes { display: flex; flex-direction: column; gap: 4px; align-items: flex-end; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
+.onde-fica__mapa { color: var(--cor) !important; }
+.onde-fica__vazio { color: var(--nevoa); }
+@media (max-width: 600px) { .onde-fica__item { flex-wrap: wrap; } .onde-fica__acoes { flex-direction: row; width: 100%; justify-content: flex-start; gap: 14px; } }

@@ -121,3 +121,5 @@ O Combo Infinito saiu do banco com pressa e depois viu no mapa que ainda tinham 
 ## Dica: entre pelos fundos
 
 No capítulo 3 você ganha uma ferramenta para abrir fechaduras, e aí vale entrar pela porta dos fundos: dá para render os funcionários, desligar o alarme e destruir a gravação das câmeras antes de abrir o cofre. O MrDalekJD lembra que o foco também mostra as portas: porta branca dá para abrir, porta vermelha tem alarme, então procure outra entrada. Mais em [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/).
+
+[Veja todas as senhas e códigos numa tabela →](../../senhas-e-codigos/)

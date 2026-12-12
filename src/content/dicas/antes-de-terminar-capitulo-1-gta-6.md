@@ -70,3 +70,5 @@ Quando a Lucia chamar, **medite com ela**. O CJ RINDO fala do píer; o Killão, 
 O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa para **salvar antes do trabalho em Key Lento**, porque dali são três missões seguidas. O Killão cita a missão **Tourist Trap** como o ponto sem retorno. Faça um **save manual separado** antes: assim, se esqueceu algo, dá para voltar.
 
 Veja também a [lista de missões do GTA 6](../lista-de-missoes-gta-6/) e as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).
+
+Quer ver o que abre e o que some em todos os capítulos, sem spoiler do que vem depois? Use a [linha do tempo de desbloqueios por capítulo](../../desbloqueios-por-capitulo/).

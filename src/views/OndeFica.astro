@@ -1,0 +1,338 @@
+---
+// "Onde fica?": índice A–Z dos lugares de Leonida que o site já confirmou.
+// Cruza no build: pontos do mapa (mapa-pontos.json), lojas confirmadas (estilo.json) e verbetes de lugar da enciclopédia.
+// Sem JavaScript a lista aparece inteira; com JavaScript ganha busca e filtros por tipo e região (src/lib/filtro.ts).
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
+import { ESTILO, NOME_TIPO_LOJA, linkAba, linkLojaNoMapa, ancoraLoja } from '../lib/estilo';
+import { REGIOES, ROTAS_REGIAO, regiaoDoPonto, lojasDaRegiao, linkRegiao } from '../lib/regioes';
+import { ROTAS_ONDE_FICA, ROTAS_PROGRESSO } from '../lib/rotas-conta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const mapa = linkAba('mapa', lang);
+const locale = lang === 'pt' ? 'pt-BR' : lang;
+
+type Linha = {
+  id: string;
+  nome: string;
+  tipo: string; // filtro: categoria do mapa, "loja" ou "lugar"
+  tipoNome: string;
+  cor: string;
+  icone: string; // categoria usada no desenho do ícone
+  bairros: string[];
+  regioes: string[];
+  resumo: string;
+  noMapa: string | null;
+  link: { href: string; texto: string } | null;
+  extra?: string;
+};
+const linhas: Linha[] = [];
+const nomeCat = (id: string) => MAPA.categorias.find((c) => c.id === id)?.nome[lang] ?? id;
+const COR_LOJA = '#ff8fb1';
+const COR_LUGAR = '#5fe0ff';
+
+// 1) pontos do mapa (só os confirmados)
+const pontos = MAPA.pontos.filter((p) => p.status === 'confirmado');
+// nomes repetidos (ex.: os laboratórios do Kitty Litter) ganham o bairro no nome
+const vezesNome = new Map<string, number>();
+pontos.forEach((p) => vezesNome.set(p.titulo[lang], (vezesNome.get(p.titulo[lang]) ?? 0) + 1));
+const vezesNomeBairro = new Map<string, number>();
+pontos.forEach((p) => { const k = `${p.titulo[lang]}|${p.bairro}`; vezesNomeBairro.set(k, (vezesNomeBairro.get(k) ?? 0) + 1); });
+const contaNomeBairro = new Map<string, number>();
+const nomePonto = (p: (typeof pontos)[number]) => {
+  const n = p.titulo[lang];
+  if ((vezesNome.get(n) ?? 0) < 2 || !p.bairro) return n;
+  const k = `${n}|${p.bairro}`;
+  if ((vezesNomeBairro.get(k) ?? 0) < 2) return `${n} (${p.bairro})`;
+  const i = (contaNomeBairro.get(k) ?? 0) + 1;
+  contaNomeBairro.set(k, i);
+  return `${n} (${p.bairro} ${i})`;
+};
+for (const p of pontos) {
+  const dica = linkDicaPonto(p, lang);
+  const r = regiaoDoPonto(p);
+  linhas.push({
+    id: `p-${p.id}`,
+    nome: nomePonto(p),
+    tipo: p.categoria,
+    tipoNome: nomeCat(p.categoria),
+    cor: visualCategoria(p.categoria).cor,
+    icone: p.categoria,
+    bairros: [p.bairro],
+    regioes: r ? [r] : [],
+    resumo: p.resumo[lang],
+    noMapa: `${mapa}#p-${p.id}`,
+    link: dica ? { href: dica, texto: p.dica.pt ? L({ pt: 'Ver a dica', en: 'Read the guide', es: 'Ver la guía' }) : L({ pt: 'Ver o verbete', en: 'Wiki entry', es: 'Ver la entrada' }) } : null,
+  });
+}
+
+// 2) lojas confirmadas, com as regiões dos bairros onde ficam
+const regioesDaLoja = new Map<string, string[]>();
+REGIOES.forEach((r) => lojasDaRegiao(r.id).forEach(({ loja }) => regioesDaLoja.set(loja.id, [...(regioesDaLoja.get(loja.id) ?? []), r.id])));
+const lojas = ESTILO.lojas.filter((l) => l.status === 'confirmado');
+for (const l of lojas) {
+  linhas.push({
+    id: `loja-${l.id}`,
+    nome: l.nome,
+    tipo: 'loja',
+    tipoNome: `${L({ pt: 'Loja', en: 'Store', es: 'Tienda' })} · ${NOME_TIPO_LOJA[l.tipo][lang]}`,
+    cor: COR_LOJA,
+    icone: 'loja',
+    bairros: l.bairros,
+    regioes: regioesDaLoja.get(l.id) ?? [],
+    resumo: l.vende[lang],
+    noMapa: l.pos.length ? linkLojaNoMapa(l.id, lang) : null,
+    link: { href: ancoraLoja(l.id, lang), texto: L({ pt: 'Ver a loja', en: 'Store details', es: 'Ver la tienda' }) },
+  });
+}
+
+// 3) verbetes de lugar da enciclopédia (bairros, cidades, ilhas). A região vem do guia da região
+// ou de um ponto do mapa no bairro de mesmo nome; sem isso a região fica em branco (não chutamos).
+const verbetesPt = (await getCollection('verbetes')).filter((v) => v.data.tipo === 'lugar' && v.data.status === 'confirmado');
+const verbetesEn = (await getCollection('verbetesEn')).filter((v) => v.data.tipo === 'lugar' && v.data.status === 'confirmado');
+const semAcento = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+for (const v of verbetesPt) {
+  const en = verbetesEn.find((x) => x.data.pt === v.id);
+  const nomes = [v.data.nome, ...v.data.apelidos].map(semAcento);
+  const doBairro = pontos.filter((p) => nomes.includes(semAcento(p.bairro)));
+  const daRegiao = REGIOES.find((r) => r.verbete.pt === v.id);
+  const regiao = daRegiao?.id ?? doBairro.map(regiaoDoPonto).find(Boolean) ?? null;
+  const ehRegiao = Boolean(daRegiao);
+  const pontosAqui = ehRegiao ? pontos.filter((p) => regiaoDoPonto(p) === daRegiao!.id).length : doBairro.length;
+  const href = lang === 'en' && en ? u(`/en/wiki/${en.id}/`) : u(`/enciclopedia/${v.id}/`);
+  linhas.push({
+    id: `lugar-${v.id}`,
+    nome: lang === 'pt' ? v.data.nome : en?.data.nome ?? v.data.nome,
+    tipo: 'lugar',
+    tipoNome: ehRegiao ? L({ pt: 'Região', en: 'Region', es: 'Región' }) : L({ pt: 'Bairro, cidade ou ilha', en: 'Area, town or island', es: 'Barrio, ciudad o isla' }),
+    cor: COR_LUGAR,
+    icone: 'ponto-turistico',
+    bairros: doBairro.length && !ehRegiao ? [doBairro[0].bairro] : [],
+    regioes: regiao ? [regiao] : [],
+    resumo: lang === 'pt' ? v.data.resumo : lang === 'en' && en ? en.data.resumo : '',
+    noMapa: null,
+    link: { href, texto: L({ pt: 'Ver o verbete', en: 'Wiki entry', es: 'Ver la entrada' }) },
+    extra: pontosAqui ? L({ pt: `${pontosAqui} ${pontosAqui === 1 ? 'ponto confirmado' : 'pontos confirmados'} no mapa`, en: `${pontosAqui} confirmed ${pontosAqui === 1 ? 'pin' : 'pins'} on the map`, es: `${pontosAqui} ${pontosAqui === 1 ? 'punto confirmado' : 'puntos confirmados'} en el mapa` }) : undefined,
+  });
+}
+
+// ordem alfabética e letras-âncora
+linhas.sort((a, b) => a.nome.localeCompare(b.nome, locale, { sensitivity: 'base' }) || (a.bairros[0] ?? '').localeCompare(b.bairros[0] ?? ''));
+const letraDe = (nome: string) => {
+  const c = semAcento(nome).replace(/[^a-z0-9]/g, '').charAt(0).toUpperCase();
+  return /[A-Z]/.test(c) ? c : '#';
+};
+const porLetra = new Map<string, Linha[]>();
+linhas.forEach((l) => porLetra.set(letraDe(l.nome), [...(porLetra.get(letraDe(l.nome)) ?? []), l]));
+const letras = [...porLetra.keys()].sort((a, b) => (a === '#' ? -1 : b === '#' ? 1 : a.localeCompare(b)));
+const ALFABETO = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+const idLetra = (c: string) => (c === '#' ? 'letra-0-9' : `letra-${c.toLowerCase()}`);
+
+// filtros
+const regiaoPorId = new Map(REGIOES.map((r) => [r.id, r]));
+const contaTipo = new Map<string, number>();
+linhas.forEach((l) => contaTipo.set(l.tipo, (contaTipo.get(l.tipo) ?? 0) + 1));
+const tiposFiltro = [
+  ...MAPA.categorias.filter((c) => contaTipo.get(c.id)).map((c) => ({ id: c.id, nome: c.nome[lang], cor: visualCategoria(c.id).cor, icone: c.id })),
+  { id: 'loja', nome: L({ pt: 'Lojas', en: 'Stores', es: 'Tiendas' }), cor: COR_LOJA, icone: 'loja' },
+  { id: 'lugar', nome: L({ pt: 'Bairros e cidades', en: 'Areas and towns', es: 'Barrios y ciudades' }), cor: COR_LUGAR, icone: 'ponto-turistico' },
+].filter((x) => contaTipo.get(x.id));
+const contaRegiao = new Map<string, number>();
+linhas.forEach((l) => l.regioes.forEach((r) => contaRegiao.set(r, (contaRegiao.get(r) ?? 0) + 1)));
+const svgLoja = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
+const icone = (id: string) => (id === 'loja' ? svgLoja : svgCategoria(id));
+
+const total = linhas.length;
+const nPontos = pontos.length;
+const nLojas = lojas.length;
+const nLugares = verbetesPt.length;
+
+// FAQ: só perguntas reais (dados/buscas.md, marcadas ✘) que os nossos dados respondem.
+const ponto = (id: string) => pontos.find((p) => p.id === id);
+const verbete = (id: string) => verbetesPt.find((v) => v.id === id);
+const lojasSapato = lojas.filter((l) => l.tipo === 'calcados');
+const perguntas: { p: string; r: string }[] = [];
+if (verbete('hamlet')) perguntas.push({
+  p: L({ pt: 'Onde fica Hamlet no GTA 6?', en: 'Where is Hamlet in GTA 6?', es: '¿Dónde está Hamlet en GTA 6?' }),
+  r: L({
+    pt: 'No sul do condado de Vice-Dale, ao norte de Key Lento. Lá ficam a loja de penhores Hamlet Pawn, a loja de armas Big Shots e o salão Sara’s; no South Point Airfield, ao lado, fica o laboratório alienígena.',
+    en: 'In the south of Vice-Dale County, north of Key Lento. It has the Hamlet Pawn shop, the Big Shots gun store and Sara’s salon; the alien lab is at the nearby South Point Airfield.',
+    es: 'En el sur del condado de Vice-Dale, al norte de Key Lento. Allí están la casa de empeños Hamlet Pawn, la armería Big Shots y la peluquería Sara’s; en el South Point Airfield, al lado, está el laboratorio alienígena.',
+  }),
+});
+if (ponto('casa-do-jason')) perguntas.push({
+  p: L({ pt: 'Onde fica a academia no GTA 6?', en: 'Where is the gym in GTA 6?', es: '¿Dónde está el gimnasio en GTA 6?' }),
+  r: L({
+    pt: 'A academia paga fica no Grand Majestic Aparthotel, com afiliação de US$ 250 na recepção. De graça, desde o começo, tem os aparelhos no deck da casa do Jason, em Key Lento: supino, remada alta e kettlebell. Por enquanto só a da casa do Jason está no nosso mapa.',
+    en: 'The paid gym is at the Grand Majestic Aparthotel, with a US$ 250 membership at the front desk. For free, from the start, there is the equipment on the deck of Jason’s house in Key Lento: bench press, upright rows and kettlebell. For now only Jason’s house is on our map.',
+    es: 'El gimnasio de pago está en el Grand Majestic Aparthotel, con una membresía de US$ 250 en la recepción. Gratis, desde el principio, están los aparatos de la terraza de la casa de Jason, en Key Lento: press de banca, remo al cuello y kettlebell. Por ahora solo la casa de Jason está en nuestro mapa.',
+  }),
+});
+if (ponto('casa-da-mandy-pipework')) perguntas.push({
+  p: L({ pt: 'Onde fica a casa da Mandy no GTA 6?', en: 'Where is Mandy’s house in GTA 6?', es: '¿Dónde está la casa de Mandy en GTA 6?' }),
+  r: L({
+    pt: 'Perto da casa do Jason, a uma viagem curta de carro; no nosso mapa o pino fica na área de Key Lento. É a casa da missão Pipework, com um carro verde na entrada e uma bandeira dos EUA.',
+    en: 'Close to Jason’s house, a short drive away; on our map the pin is in the Key Lento area. It is the house from the Pipework mission, with a green car in the driveway and a US flag.',
+    es: 'Cerca de la casa de Jason, a un viaje corto en coche; en nuestro mapa el pin está en la zona de Key Lento. Es la casa de la misión Pipework, con un coche verde en la entrada y una bandera de EE. UU.',
+  }),
+});
+if (ponto('antiquario-do-halifax')) perguntas.push({
+  p: L({ pt: 'Como achar o Halifax no GTA 6?', en: 'Where do you find Halifax in GTA 6?', es: '¿Cómo encontrar a Halifax en GTA 6?' }),
+  r: L({
+    pt: 'Ele aparece em Capri, no condado de Kelly, na missão Dubious Provenance, do capítulo 3. Depois que a dona da loja de antiguidades recusa a estátua, o Benedict Halifax aborda o casal do lado de fora e se oferece para avaliar a peça.',
+    en: 'He shows up in Capri, Kelly County, in the chapter 3 mission Dubious Provenance. After the antique shop owner turns the statue down, Benedict Halifax approaches the couple outside and offers to appraise it.',
+    es: 'Aparece en Capri, en el condado de Kelly, en la misión Dubious Provenance, del capítulo 3. Después de que la dueña de la tienda de antigüedades rechaza la estatua, Benedict Halifax aborda a la pareja afuera y se ofrece a tasarla.',
+  }),
+});
+if (lojasSapato.length) {
+  const lista = lojasSapato.map((l) => `${l.nome} (${l.bairros.join(', ')})`).join('; ');
+  perguntas.push({
+    p: L({ pt: 'Onde tem loja de sapato no GTA 6?', en: 'Where are the shoe stores in GTA 6?', es: '¿Dónde hay tiendas de zapatos en GTA 6?' }),
+    r: L({
+      pt: `As lojas de calçados confirmadas são ${lojasSapato.length}: ${lista}.`,
+      en: `There are ${lojasSapato.length} confirmed footwear stores: ${lista}.`,
+      es: `Las tiendas de calzado confirmadas son ${lojasSapato.length}: ${lista}.`,
+    }),
+  });
+}
+if (ponto('laboratorio-alienigena')) perguntas.push({
+  p: L({ pt: 'Onde fica o alien no GTA 6?', en: 'Where is the alien in GTA 6?', es: '¿Dónde está el alien en GTA 6?' }),
+  r: L({
+    pt: 'O laboratório alienígena fica embaixo de um prédio abandonado do South Point Airfield, ao lado de Hamlet. A senha da porta aparece no sonho depois da abdução.',
+    en: 'The alien lab is under an abandoned building at South Point Airfield, next to Hamlet. The door code shows up in the dream after the abduction.',
+    es: 'El laboratorio alienígena está debajo de un edificio abandonado del South Point Airfield, al lado de Hamlet. La clave de la puerta aparece en el sueño después de la abducción.',
+  }),
+});
+
+const titulo = L({ pt: 'Onde fica? Lugares de Leonida de A a Z', en: 'Where is it? Leonida places from A to Z', es: '¿Dónde está? Lugares de Leonida de la A a la Z' });
+const tituloSeo = L({ pt: 'Onde fica no GTA 6? Lugares de A a Z com mapa', en: 'Where Is It in GTA 6? Places A to Z With Map', es: '¿Dónde está en GTA 6? Lugares de la A a la Z' });
+const descricao = L({
+  pt: `Índice de A a Z dos lugares do GTA 6: ${total} pontos, lojas e bairros confirmados, com região, bairro, link para o mapa e para a dica de cada um.`,
+  en: `A to Z index of GTA 6 places: ${total} confirmed spots, stores and areas, each with its region, neighborhood, map link and guide.`,
+  es: `Índice de la A a la Z de los lugares de GTA 6: ${total} puntos, tiendas y barrios confirmados, con región, barrio, mapa y guía de cada uno.`,
+});
+const alt = { pt: u(ROTAS_ONDE_FICA.pt), en: u(ROTAS_ONDE_FICA.en), es: u(ROTAS_ONDE_FICA.es) };
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  ...(perguntas.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) }] : []),
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    <p>{L({
+      pt: `Procurando um lugar no GTA 6 e não sabe nem por onde começar? Aqui estão, em ordem alfabética, os ${total} lugares que já conferimos: ${nPontos} pontos do nosso mapa (colecionáveis, segredos, missões, veículos, armas, esconderijos), ${nLojas} lojas (roupa, calçados, salão, tatuagem, armas e outras) e ${nLugares} bairros, cidades e ilhas da enciclopédia. Cada linha diz o tipo, o bairro e a região, com botão para abrir o ponto no mapa e link para a dica que explica como chegar.`,
+      en: `Looking for a place in GTA 6 and not sure where to start? Here, in alphabetical order, are the ${total} places we have checked: ${nPontos} pins from our map (collectibles, secrets, missions, vehicles, weapons, safehouses), ${nLojas} stores (clothing, footwear, salons, tattoo, guns and more) and ${nLugares} areas, towns and islands from the wiki. Each row shows the type, neighborhood and region, with a button that opens the pin on the map and a link to the guide that explains how to get there.`,
+      es: `¿Buscas un lugar en GTA 6 y no sabes por dónde empezar? Aquí están, en orden alfabético, los ${total} lugares que ya revisamos: ${nPontos} puntos de nuestro mapa (coleccionables, secretos, misiones, vehículos, armas, escondites), ${nLojas} tiendas (ropa, calzado, peluquería, tatuajes, armas y otras) y ${nLugares} barrios, ciudades e islas de la enciclopedia. Cada fila indica el tipo, el barrio y la región, con un botón que abre el punto en el mapa y un enlace a la guía que explica cómo llegar.`,
+    })}</p>
+    <p>{L({
+      pt: 'Só entra o que tem fonte: duas fontes independentes ou a própria Rockstar. Lugar que ainda está em verificação fica de fora até a gente confirmar, e por isso nomes famosos que aparecem nas buscas podem não estar aqui ainda. A maioria dos pinos marca o bairro, não o ponto exato; quando a posição for exata, a dica avisa. Use a busca para achar pelo nome ou filtre por tipo e por região.',
+      en: 'Only sourced places go in: two independent sources or Rockstar itself. Anything still being checked stays out until we confirm it, so some famous names people search for may not be here yet. Most pins mark the neighborhood, not the exact spot; when the position is exact, the guide says so. Use the search box to find a place by name, or filter by type and region.',
+      es: 'Solo entra lo que tiene fuente: dos fuentes independientes o la propia Rockstar. Lo que sigue en verificación queda fuera hasta que lo confirmemos, así que algunos nombres famosos que la gente busca pueden no estar todavía. La mayoría de los pines marca el barrio, no el punto exacto; cuando la posición es exacta, la guía lo indica. Usa el buscador para encontrar un lugar por nombre o filtra por tipo y región.',
+    })}</p>
+  </header>
+
+  <main class="miolo onde-fica">
+    <div class="filtros filtros--coluna onde-fica__filtros" data-filtro="lista-onde-fica" hidden>
+      <label class="filtros__busca">
+        <span class="so-leitor">{L({ pt: 'Buscar lugar', en: 'Search places', es: 'Buscar lugar' })}</span>
+        <input type="search" data-f-busca placeholder={L({ pt: 'Buscar: academia, Hamlet, Thrax, garagem...', en: 'Search: gym, Hamlet, Thrax, garage...', es: 'Buscar: gimnasio, Hamlet, Thrax, garaje...' })} autocomplete="off" />
+      </label>
+      <div class="filtros__chips" role="group" aria-label={L({ pt: 'Tipo', en: 'Type', es: 'Tipo' })}>
+        <button type="button" data-f="tipo" data-v="" aria-pressed="true">{L({ pt: 'Todos os tipos', en: 'All types', es: 'Todos los tipos' })} <b>{total}</b></button>
+        {tiposFiltro.map((x) => (
+          <button type="button" data-f="tipo" data-v={x.id} aria-pressed="false" style={`--cor:${x.cor}`}><Fragment set:html={icone(x.icone)} />{x.nome} <b>{contaTipo.get(x.id)}</b></button>
+        ))}
+      </div>
+      <div class="filtros__chips" role="group" aria-label={L({ pt: 'Região', en: 'Region', es: 'Región' })}>
+        <button type="button" data-f="regiao" data-v="" aria-pressed="true">{L({ pt: 'Todas as regiões', en: 'All regions', es: 'Todas las regiones' })}</button>
+        {REGIOES.filter((r) => contaRegiao.get(r.id)).map((r) => (
+          <button type="button" data-f="regiao" data-v={r.id} aria-pressed="false">{r.nome} <b>{contaRegiao.get(r.id)}</b></button>
+        ))}
+      </div>
+      <p class="filtros__conta"><span data-f-conta="lista-onde-fica">{total}</span> {L({ pt: 'lugares na lista', en: 'places listed', es: 'lugares en la lista' })}</p>
+    </div>
+
+    <nav class="onde-fica__letras" aria-label={L({ pt: 'Letras', en: 'Letters', es: 'Letras' })}>
+      {ALFABETO.map((c) => (porLetra.has(c) ? <a href={`#${idLetra(c)}`} data-letra-link={c}>{c}</a> : <span aria-hidden="true">{c}</span>))}
+    </nav>
+
+    <div id="lista-onde-fica">
+      {letras.map((c, i) => (
+        <>
+          <section class="onde-fica__bloco" id={idLetra(c)} data-bloco={c}>
+            <h2 class="onde-fica__letra">{c}</h2>
+            <ul class="onde-fica__lista">
+              {porLetra.get(c)!.map((l) => (
+                <li
+                  class="onde-fica__item"
+                  id={l.id}
+                  data-item
+                  data-tipo={l.tipo}
+                  data-regiao={l.regioes.join(' ')}
+                  data-busca={[l.nome, l.tipoNome, ...l.bairros, ...l.regioes.map((r) => regiaoPorId.get(r)?.nome ?? ''), l.resumo].join(' ').toLowerCase()}
+                  style={`--cor:${l.cor}`}
+                >
+                  <span class="onde-fica__icone" title={l.tipoNome}><Fragment set:html={icone(l.icone)} /></span>
+                  <div class="onde-fica__texto">
+                    <h3>{l.nome}</h3>
+                    <p class="onde-fica__onde">
+                      <span class="onde-fica__tipo">{l.tipoNome}</span>
+                      {l.bairros.length > 0 && <> · {l.bairros.join(', ')}</>}
+                      {l.regioes.length > 0 && <> · {l.regioes.map((id, k) => { const r = regiaoPorId.get(id)!; return <>{k > 0 && ', '}<a href={linkRegiao(r, lang)}>{r.nome}</a></>; })}</>}
+                    </p>
+                    {l.resumo && <p class="onde-fica__resumo">{l.resumo}</p>}
+                    {l.extra && <p class="onde-fica__resumo">{l.extra}</p>}
+                  </div>
+                  <div class="onde-fica__acoes">
+                    {l.noMapa && <a class="onde-fica__mapa" href={l.noMapa}>{L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' })}</a>}
+                    {l.link && <a href={l.link.href}>{l.link.texto} →</a>}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+          {i === 0 && <Anuncio formato="artigo" />}
+        </>
+      ))}
+    </div>
+    <p class="onde-fica__vazio" data-f-vazio="lista-onde-fica" hidden>{L({ pt: 'Nada com esse nome ainda. Tente outra palavra ou limpe os filtros.', en: 'Nothing with that name yet. Try another word or clear the filters.', es: 'Nada con ese nombre todavía. Prueba otra palabra o quita los filtros.' })}</p>
+
+    {perguntas.length > 0 && (
+      <section class="secao texto">
+        <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+        {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      </section>
+    )}
+    <section class="secao texto">
+      <p>{L({ pt: 'Quer ver tudo no mapa? Abra o', en: 'Want to see it all on the map? Open the', es: '¿Quieres verlo todo en el mapa? Abre el' })} <a href={mapa}>{L({ pt: 'mapa completo do GTA 6', en: 'full GTA 6 map', es: 'mapa completo de GTA 6' })}</a>. {L({ pt: 'Prefere por lugar? Veja o', en: 'Prefer it by place? See the', es: '¿Prefieres por lugar? Mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{L({ pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>. {L({ pt: 'Para marcar o que já pegou, use o', en: 'To check off what you have, use the', es: 'Para marcar lo que ya tienes, usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.</p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  import { ligaFiltros } from '../lib/filtro';
+  ligaFiltros();
+  // esconde a letra que ficou sem nenhum lugar depois da busca ou do filtro (registrado depois do ligaFiltros, roda em seguida)
+  const painel = document.querySelector<HTMLElement>('[data-filtro="lista-onde-fica"]');
+  const blocos = [...document.querySelectorAll<HTMLElement>('[data-bloco]')];
+  const arruma = () => blocos.forEach((b) => {
+    const vazio = !b.querySelector('[data-item]:not([hidden])');
+    b.hidden = vazio;
+    document.querySelectorAll<HTMLElement>(`[data-letra-link="${CSS.escape(b.dataset.bloco!)}"]`).forEach((a) => a.classList.toggle('onde-fica__apagada', vazio));
+  });
+  painel?.addEventListener('input', arruma);
+  painel?.addEventListener('click', arruma);
+</script>

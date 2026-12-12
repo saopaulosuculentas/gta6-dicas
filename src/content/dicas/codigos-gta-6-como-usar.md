@@ -77,3 +77,5 @@ Muitas sequências ainda não foram publicadas, porque os sites estão liberando
 ## Cuidado com lista falsa
 
 Circulou nas redes uma "lista de códigos do GTA 6" com botões como quadrado, círculo, L2 e R2. Ela é feita de códigos do GTA 5 e do San Andreas; veja [a lista de supostos códigos das redes](../lista-supostos-codigos-gta-6-redes-sociais/). Os códigos de verdade do GTA 6 usam só o direcional e o celular do jogo.
+
+[Veja todas as senhas e códigos numa tabela →](../../senhas-e-codigos/)

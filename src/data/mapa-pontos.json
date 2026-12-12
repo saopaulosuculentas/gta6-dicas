@@ -6706,36 +6706,6 @@
    "status": "confirmado"
   },
   {
-   "id": "antiquario-do-halifax",
-   "categoria": "missao",
-   "titulo": {
-    "pt": "Antiquário do Halifax",
-    "en": "Halifax's antique shop",
-    "es": "Anticuario de Halifax"
-   },
-   "resumo": {
-    "pt": "Missão Dubious Provenance, do capítulo 3: a estátua e o relógio do Halifax.",
-    "en": "Dubious Provenance, chapter 3: Halifax's statue and watch.",
-    "es": "Misión Dubious Provenance, capítulo 3: la estatua y el reloj de Halifax."
-   },
-   "bairro": "Capri",
-   "condado": "Kelly County",
-   "x": 631,
-   "y": 1952,
-   "aprox": true,
-   "dica": {
-    "pt": "estatua-benedict-halifax-gta-6",
-    "en": "gta-6-benedict-halifax-statue",
-    "es": "estatua-benedict-halifax-gta-6"
-   },
-   "dica_titulo": {
-    "pt": "Dar ou não a estátua para o Benedict Halifax no GTA 6?",
-    "en": "Should You Give the Statue to Benedict Halifax in GTA 6?",
-    "es": "¿Debes darle la estatua a Benedict Halifax en GTA 6?"
-   },
-   "status": "confirmado"
-  },
-  {
    "id": "bad-driver-andrea",
    "categoria": "missao",
    "titulo": {
@@ -7482,6 +7452,36 @@
     "pt": "Laboratórios de Kitty Litter do GTA 6: onde ficam todos, a senha 1999 e a Spin On This",
     "en": "All GTA 6 Kitty Litter Lab Locations for Tyrone, the 1999 Door Code and Spin On This",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "loja-de-antiguidades-da-evelyn-halifax",
+   "categoria": "missao",
+   "titulo": {
+    "pt": "Loja de antiguidades da Evelyn (Halifax)",
+    "en": "Evelyn's antique shop (Halifax)",
+    "es": "Tienda de antigüedades de Evelyn (Halifax)"
+   },
+   "resumo": {
+    "pt": "Missão Dubious Provenance, do capítulo 3: a estátua e o relógio do Halifax.",
+    "en": "Dubious Provenance, chapter 3: Halifax's statue and watch.",
+    "es": "Misión Dubious Provenance, capítulo 3: la estatua y el reloj de Halifax."
+   },
+   "bairro": "Capri",
+   "condado": "Kelly County",
+   "x": 631,
+   "y": 1952,
+   "aprox": true,
+   "dica": {
+    "pt": "estatua-benedict-halifax-gta-6",
+    "en": "gta-6-benedict-halifax-statue",
+    "es": "estatua-benedict-halifax-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Dar ou não a estátua para o Benedict Halifax no GTA 6?",
+    "en": "Should You Give the Statue to Benedict Halifax in GTA 6?",
+    "es": "¿Debes darle la estatua a Benedict Halifax en GTA 6?"
    },
    "status": "confirmado"
   },

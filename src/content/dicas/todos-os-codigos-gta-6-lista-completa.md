@@ -141,3 +141,5 @@ Filtros só mudam o visual; não alteram a jogabilidade.
 ## Cuidado com lista falsa
 
 Antes do lançamento circulou nas redes uma "lista de códigos do GTA 6" com jetpack, tanque e botões como círculo e triângulo. Ela é feita de códigos do GTA 5 e do San Andreas; explicamos em [a lista de supostos códigos das redes](../lista-supostos-codigos-gta-6-redes-sociais/). Os códigos do GTA 6 usam **só o direcional**.
+
+[Veja todas as senhas e códigos numa tabela →](../../senhas-e-codigos/)
