@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-14",
  "categorias": [
   {
    "id": "colecionavel",
@@ -2874,6 +2874,36 @@
    "status": "confirmado"
   },
   {
+   "id": "bourbon-windsor-a-prova-de-bala-sound4sound",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Bourbon Windsor à prova de bala (Sound4Sound)",
+    "en": "Bulletproof Bourbon Windsor (Sound4Sound)",
+    "es": "Bourbon Windsor blindado (Sound4Sound)"
+   },
+   "resumo": {
+    "pt": "No estúdio de fotos do Sound4Sound, perto da Electric Fang Tattoo. Vidros à prova de bala; registro de US$ 9.500.",
+    "en": "In the Sound4Sound photo studio, near Electric Fang Tattoo. Bulletproof windows; $9,500 to register.",
+    "es": "En el estudio de fotos de Sound4Sound, cerca de Electric Fang Tattoo. Ventanas blindadas; registro de 9.500 $."
+   },
+   "bairro": "Stockyard",
+   "condado": "Vice-Dale County",
+   "x": 1981,
+   "y": 1599,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carros à prova de bala no GTA 6: onde achar o Bourbon Windsor, o Tsunami Zorrusso e o Gauntlet",
+    "en": "GTA 6 Bulletproof Cars: Where to Find the Bourbon Windsor, Tsunami Zorrusso and Gauntlet",
+    "es": "Autos blindados en GTA 6: dónde encontrar el Bourbon Windsor, el Tsunami Zorrusso y el Gauntlet"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "bravado-banshee-sweet-bay-inn",
    "categoria": "veiculo",
    "titulo": {
@@ -3098,8 +3128,8 @@
    },
    "bairro": "Peacock Estates",
    "condado": "Vice-Dale County",
-   "x": 1753,
-   "y": 2437,
+   "x": 1734,
+   "y": 2455,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -3559,6 +3589,36 @@
     "pt": "Onde achar o Truffade Thrax no GTA 6, o carro mais rápido: os locais e quanto custa registrar",
     "en": "Where to Find the Truffade Thrax in GTA 6, the Fastest Car: Locations and Registration Cost",
     "es": "Dónde encontrar el Truffade Thrax en GTA 6, el auto más rápido: ubicaciones y costo de registro"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "tsunami-zorrusso-paladia-lane",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Tsunami Zorrusso (Paladia Lane)",
+    "en": "Tsunami Zorrusso (Paladia Lane)",
+    "es": "Tsunami Zorrusso (Paladia Lane)"
+   },
+   "resumo": {
+    "pt": "Garagem da esquerda da mansão amarela. Pneus que aguentam tiro; clonador e rastreador avançado.",
+    "en": "Left garage of the yellow mansion. Tires that take gunfire; key cloner and advanced tracker.",
+    "es": "Garaje izquierdo de la mansión amarilla. Llantas que aguantan disparos; clonador y rastreador avanzado."
+   },
+   "bairro": "Peacock Estates",
+   "condado": "Vice-Dale County",
+   "x": 1753,
+   "y": 2437,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carros à prova de bala no GTA 6: onde achar o Bourbon Windsor, o Tsunami Zorrusso e o Gauntlet",
+    "en": "GTA 6 Bulletproof Cars: Where to Find the Bourbon Windsor, Tsunami Zorrusso and Gauntlet",
+    "es": "Autos blindados en GTA 6: dónde encontrar el Bourbon Windsor, el Tsunami Zorrusso y el Gauntlet"
    },
    "status": "confirmado"
   },

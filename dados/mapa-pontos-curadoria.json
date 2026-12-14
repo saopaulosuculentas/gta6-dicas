@@ -3803,5 +3803,35 @@
         "es": "Granero cerca de Bonanza con el Martha's Vamos y el revólver Lyle's H&L .38 en el maletero."
       }
     }
+  ],
+  "carros-a-prova-de-bala-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Stockyard",
+      "titulo": {
+        "pt": "Bourbon Windsor à prova de bala (Sound4Sound)",
+        "en": "Bulletproof Bourbon Windsor (Sound4Sound)",
+        "es": "Bourbon Windsor blindado (Sound4Sound)"
+      },
+      "resumo": {
+        "pt": "No estúdio de fotos do Sound4Sound, perto da Electric Fang Tattoo. Vidros à prova de bala; registro de US$ 9.500.",
+        "en": "In the Sound4Sound photo studio, near Electric Fang Tattoo. Bulletproof windows; $9,500 to register.",
+        "es": "En el estudio de fotos de Sound4Sound, cerca de Electric Fang Tattoo. Ventanas blindadas; registro de 9.500 $."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Peacock Estates",
+      "titulo": {
+        "pt": "Tsunami Zorrusso (Paladia Lane)",
+        "en": "Tsunami Zorrusso (Paladia Lane)",
+        "es": "Tsunami Zorrusso (Paladia Lane)"
+      },
+      "resumo": {
+        "pt": "Garagem da esquerda da mansão amarela. Pneus que aguentam tiro; clonador e rastreador avançado.",
+        "en": "Left garage of the yellow mansion. Tires that take gunfire; key cloner and advanced tracker.",
+        "es": "Garaje izquierdo de la mansión amarilla. Llantas que aguantan disparos; clonador y rastreador avanzado."
+      }
+    }
   ]
 }

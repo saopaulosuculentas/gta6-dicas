@@ -1,0 +1,79 @@
+---
+titulo: "GTA 6 Bulletproof Cars: Where to Find the Bourbon Windsor, Tsunami Zorrusso and Gauntlet"
+titulo_seo: "GTA 6 Bulletproof Cars: All Locations and Costs"
+descricao_seo: "GTA 6 bulletproof cars: the Bourbon Windsor in Stockyard, the Tsunami Zorrusso in Peacock Estates and the Gauntlet in Ambrosia."
+resumo: "GTA 6 has a few cars that shrug off gunfire: the Bourbon Windsor in a Stockyard studio, the Tsunami Zorrusso with bullet-resistant tires in Peacock Estates and the Devil's Rope Gauntlet in Ambrosia."
+categoria: segredos-e-locais
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "carros-a-prova-de-bala-gta-6"
+imagens:
+  - { arquivo: "carros-a-prova-de-bala-gta-6/bourbon-windsor-estudio.webp", legenda: "The yellow Buckingham Bourbon Windsor inside the photo studio at Sound4Sound, in Stockyard.", canal: "CONE 11", url: "https://www.youtube.com/watch?v=EiMWFQg8UV4&t=207s", minuto: "3:27" }
+  - { arquivo: "carros-a-prova-de-bala-gta-6/tsunami-zorrusso-garagem.webp", legenda: "The Granforma Tsunami Zorrusso in the left garage of the yellow mansion on Paladia Lane, Peacock Estates.", canal: "CONE 11", url: "https://www.youtube.com/watch?v=EiMWFQg8UV4&t=322s", minuto: "5:22" }
+fontes:
+  - { tipo: youtube, canal: "CONE 11", url: "https://www.youtube.com/watch?v=EiMWFQg8UV4", titulo: "GTA 6 - The Most INDESTRUCTIBLE Car? (Bulletproof Car Location)", minuto: "0:46", data: "2026-12-13T14:15:17-03:00" }
+  - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
+descoberto_em: "2026-12-14T13:05:00-03:00"
+atualizado_em: "2026-12-14T13:05:00-03:00"
+historico:
+  - { data: "2026-12-14T13:05:00-03:00", nota: "Published as confirmed: CONE 11 and Caspahz both show the Bourbon Windsor in the Stockyard studio and the Tsunami Zorrusso in the Peacock Estates garage. The Devil's Rope Gauntlet has only been shown by CONE 11 so far." }
+perguntas:
+  - { p: "Are there bulletproof cars in GTA 6?", r: "Yes, but none is fully indestructible. The Bourbon Windsor and the Devil's Rope Gauntlet have bulletproof windows, and the Tsunami Zorrusso has tires that take gunfire. Explosions still destroy them." }
+  - { p: "Where is the bulletproof Rolls-Royce in GTA 6?", r: "It's the Buckingham Bourbon Windsor, in the photo studio of the Sound4Sound recording studio in Stockyard, Vice City. It has no tracker and costs $9,500 to register." }
+  - { p: "What is the best bulletproof car for robberies in GTA 6?", r: "CONE 11 picks the Devil's Rope Gauntlet: fast, cheap to register ($8,500), comes with nitrous and has a fixed roof. Its tires can still be shot out." }
+cortes: []
+---
+
+**GTA 6 has a handful of cars that hold up much better against gunfire than normal.** Two of them are confirmed by two channels: the **Buckingham Bourbon Windsor**, a Rolls-Royce style convertible in a **Stockyard** recording studio, and the **Granforma Tsunami Zorrusso**, a supercar with **bullet-resistant tires** in a **Peacock Estates** garage. A third one, the **Bravado Devil's Rope Gauntlet** in **Ambrosia**, has been shown by one channel so far.
+
+None of them makes you invincible. Glass and tires hold up, but the cars can still be wrecked, and an explosion still finishes them.
+
+## Quick list
+
+| Car | Where | What resists bullets | Registration |
+|---|---|---|---|
+| Buckingham Bourbon Windsor | Sound4Sound studio, Stockyard (Vice City) | Windows (close the roof) | $9,500, no tracker |
+| Granforma Tsunami Zorrusso | Yellow mansion on Paladia Lane, Peacock Estates | Tires | $87,400, advanced tracker |
+| Bravado Devil's Rope Gauntlet | Biker garage behind Big Joe's Car Wash, Ambrosia | Windows | $8,500, no tracker |
+
+## Buckingham Bourbon Windsor (Stockyard)
+
+1. Go to **Stockyard**, in Vice City, to the **Sound4Sound** recording studio, near **Electric Fang Tattoo**.
+2. A gang holds the building. Both CONE 11 and Caspahz go around to the **back**, take out the guard at the door and walk in.
+3. The car sits in the **photo studio** room. It's a yellow convertible on huge gold wheels.
+4. Scan it: no tracker. Registering costs **$9,500**.
+
+**Close the roof and roll up the windows** before a shootout. The roof is fabric, so it's still a weak spot. Caspahz parked in front of two officers for a couple of minutes and the glass never broke.
+
+**Tires:** Caspahz says they are bulletproof too, but CONE 11 mentions seeing mixed reports. Don't count on them.
+
+## Granforma Tsunami Zorrusso (Peacock Estates)
+
+1. Go to **Peacock Estates**, in southern Vice City, on **Paladia Lane**.
+2. Find the **yellow mansion with two garage doors**. The car is in the **left garage**.
+3. You need the **key cloner** (from Randy's mission in **chapter 3**). The car is alarmed and has an **advanced tracker**, so you can only register it from **chapter 4**.
+4. Registration costs **$87,400**; the scanner shows a sell value of **$11,000**. It counts for the **Street Racer** collection.
+
+Its special feature is the **tires**: Caspahz drove over police spike strips and kept driving normally for about 10 minutes. The glass, on the other hand, is not as tough as the Gauntlet's. Caspahz also says this one comes with **all-wheel drive** and higher strength than other supercars.
+
+## Bravado Devil's Rope Gauntlet (Ambrosia)
+
+This one has been shown by CONE 11 so far:
+
+1. Go to **Ambrosia** and look for the biker garage right **behind Big Joe's Car Wash**, on **Acacia Street**. It belongs to the **Final Chapter** gang.
+2. Use the **back entrance**. There are guards outside and more inside.
+3. The car is a customized Gauntlet Hellfire with a barbed wire livery and **nitrous**. No tracker, no key cloner needed.
+4. There's a Pay 'n' Spray just south of it. Registering costs **$8,500**.
+
+The **windows** are the strong point. The **tires can still be shot out**.
+
+**Randy warning:** Randy accepts this Gauntlet in place of the regular Hellfire on his [wish list](../gta-6-rare-car-locations-randy/). If you deliver it, it's gone for good. Bring him a normal Hellfire instead.
+
+## Which one to pick
+
+For robberies and police chases, CONE 11 prefers the **Gauntlet**: fast, cheap to register, nitrous and a solid roof. The **Windsor** is more of a collector's car, and the **Zorrusso** is a fast supercar whose real perk is the tires.
+
+## See also
+
+- [Rare car locations for Randy's list](../gta-6-rare-car-locations-randy/)
+- [Where to find the Truffade Thrax](../gta-6-truffade-thrax-location/)

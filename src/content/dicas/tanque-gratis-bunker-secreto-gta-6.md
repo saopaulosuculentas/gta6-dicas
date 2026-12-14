@@ -11,9 +11,11 @@ fontes:
   - { tipo: youtube, canal: "KackisHD", url: "https://www.youtube.com/watch?v=axNqHEzer0k", titulo: "GTA 6: HOW TO GET A *FREE TANK* (Easter Egg & Secret Mission Guide)", minuto: "0:27", data: "2026-11-23T17:15:05-03:00" }
   - { tipo: site, canal: "MrDalekJD (TikTok)", url: "https://www.tiktok.com/@dalekjd/video/7711020467255233814", titulo: "GTA 6's BIGGEST MYSTERY SOLVED... GET A FREE TANK FOREVER!", data: "2026-11-22T12:37:47-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-bunker-president-russo/", titulo: "Where To Find President Russo's Bunkers In GTA 6", data: "2026-11-25T16:10:00-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=djdUW6cRWfE&t=75s", titulo: "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide", minuto: "1:15", data: "2026-12-13T13:39:32-03:00" }
 descoberto_em: "2026-11-24T07:30:00-03:00"
-atualizado_em: "2026-11-26T04:07:00-03:00"
+atualizado_em: "2026-12-14T13:06:00-03:00"
 historico:
+  - { data: "2026-12-14T13:06:00-03:00", nota: "Entrou o Dan Allen Gaming: mesmo caminho, senhas 010317, 2975 (cofre) e 085355, e o tanque que volta no hangar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "O GameSpot descreve o 2º bunker a oeste de Big Pine, em Grassrivers." }
   - { data: "2026-11-26T03:59:00-03:00", nota: "Entrou o GameSpot: a senha do cofre é 2975 (os números da gravação na ordem do Protocolo 2), o tanque é um Hauners Ridgway e não dá para guardar como veículo seu. Link para o Project Rumba, a continuação." }
   - { data: "2026-11-24T07:30:00-03:00", nota: "Publicada confirmada: KackisHD (YouTube) e MrDalekJD (TikTok) fazem o mesmo caminho. As senhas 010317 e 085355 aparecem no visor do jogo no vídeo do KackisHD; a do cofre do primeiro bunker só foi dita, por isso não publicamos o número." }

@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", titulo: "GTA 6: The MK-Ultra Mystery SOLVED! (Full Walkthrough)", minuto: "0:00", data: "2026-11-21T19:19:05-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=358s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "5:58", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=Xcv4Hi5NWao&t=4568s", titulo: "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)", minuto: "1:16:08", data: "2026-12-03T10:53:45-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=djdUW6cRWfE&t=327s", titulo: "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide", minuto: "5:27", data: "2026-12-13T13:39:32-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-12-07T20:08:00-03:00"
+atualizado_em: "2026-12-14T13:06:00-03:00"
 historico:
+  - { data: "2026-12-14T13:06:00-03:00", nota: "Entrou o Dan Allen Gaming: mesmo caminho dentro do Project Rumba, com as senhas 09-06-07 e President, Russo, 0612." }
   - { data: "2026-12-07T20:08:00-03:00", nota: "Acrescentada a pistola lendária Brainwasher 1922, que aparece ao lado da TV depois do fim (nome conferido no quadro do MrDalekJD; o Typical Gamer pegou a mesma). A Duke 1922 do loop 4 é uma pistola comum." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Publicada como confirmada: o GameSpot e o WhizL mostram o mesmo caminho dentro da instalação, as senhas e o prêmio." }
 perguntas:
