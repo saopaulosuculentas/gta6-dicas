@@ -45,7 +45,7 @@ GTA 6's map fills up with icons fast, and the easiest way to find what you want 
 | Robberies | cash sack | Discovered banks, vehicle drop-offs, stick-ups, gang hideouts and more |
 | Activities | weights | Races, shooting ranges, golf, hunting, fishing, gyms and clubs |
 | Exploration | magnifying glass | Points of interest, optional quests, neighbor favors, stunt jumps, base jumps and pawn shop collectors |
-| Vehicles | car | Mod shops, Pay 'n' Spray, gas stations, transport hubs, ferries and your unlocked [garages](../gta-6-garage-locations-prices/) |
+| Vehicles | car | Customization shops, Pay 'n' Spray, gas stations, transport hubs, ferries and your unlocked [garages](../gta-6-garage-locations-prices/) |
 | Weapons | gun | Ammu-Nation stores, split into Everyday, Premium, Hunting and Pawn |
 | Style | shirt | Clothing stores, tattoo parlors, hair and makeup for Jason and Lucia |
 | Food | knife and fork | Bars, cafes, convenience stores, fast food and liquor stores |

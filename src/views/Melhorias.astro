@@ -1,0 +1,285 @@
+---
+// Melhorias do personagem: o que aumenta vida, fôlego e foco para sempre, com caixinha separada para Jason e Lucia
+// (o bônus vale só para quem fez), mais os 10 pontos de meditação (18 meditações).
+// Dados: src/data/melhorias.ts (tirados das dicas do site). Salvo só no navegador (localStorage "macetes-melhorias").
+// Sem JavaScript a lista e a tabela aparecem inteiras.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_MELHORIAS, ROTAS_SEGREDOS, ROTAS_PROGRESSO } from '../lib/rotas-conta';
+import { ATRIBUTOS, MELHORIAS, MEDITACOES, MEDITACAO_DICA } from '../data/melhorias';
+import MAPA from '../data/mapa-pontos.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Link para a tradução só se ela também estiver confirmada; senão vai para a dica em português (com o selo dela).
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string) => {
+  const base = pt.find((d) => d.id === slug);
+  if (!base) return null;
+  const e = base.data.status !== 'confirmado' ? undefined : lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), status: d.data.status as 'confirmado' | 'em-verificacao', lingua: l };
+};
+const SIGLA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+
+const mapa = linkAba('mapa', lang);
+const pontosOk = new Set((MAPA.pontos as { id: string; status?: string }[]).filter((p) => (p.status ?? 'confirmado') === 'confirmado').map((p) => p.id));
+const noMapa = (id?: string) => (id && pontosOk.has(id) ? `${mapa}#p-${id}` : undefined);
+
+const itens = MELHORIAS.map((m) => ({ ...m, fonte: alvoDica(m.dica), mapaLink: noMapa(m.ponto) })).filter((m) => m.fonte);
+const porAtributo = ATRIBUTOS.map((a) => ({ ...a, n: itens.filter((m) => m.atributos.includes(a.id)).length }));
+const medDica = alvoDica(MEDITACAO_DICA);
+const meds = MEDITACOES.map((m) => ({ ...m, mapaLink: noMapa(m.ponto) }));
+const totalMed = meds.reduce((n, m) => n + m.conta, 0);
+const PERSONAGENS = [
+  { id: 'jason', nome: 'Jason' },
+  { id: 'lucia', nome: 'Lucia' },
+];
+const nomeAtr = (id: string) => ATRIBUTOS.find((a) => a.id === id)!.nome[lang];
+
+const titulo = L({ pt: 'Melhorias do personagem no GTA 6', en: 'GTA 6 character upgrades', es: 'Mejoras del personaje en GTA 6' });
+const tituloSeo = L({ pt: 'GTA 6: vida, fôlego e foco máximos (checklist)', en: 'GTA 6 Max Health, Stamina and Focus Checklist', es: 'GTA 6: vida, aliento y foco al máximo (checklist)' });
+const descricao = L({
+  pt: `Checklist das ${itens.length} melhorias permanentes de vida, fôlego e foco do GTA 6 e das ${totalMed} meditações, com caixinha separada para Jason e Lucia.`,
+  en: `Checklist of the ${itens.length} permanent GTA 6 health, stamina and focus upgrades and the ${totalMed} meditations, with separate boxes for Jason and Lucia.`,
+  es: `Checklist de las ${itens.length} mejoras permanentes de vida, aliento y foco de GTA 6 y las ${totalMed} meditaciones, con casilla aparte para Jason y Lucia.`,
+});
+const alt = { pt: u(ROTAS_MELHORIAS.pt), en: u(ROTAS_MELHORIAS.en), es: u(ROTAS_MELHORIAS.es) };
+
+const perguntas = [
+  {
+    p: L({ pt: 'O bônus vale para o Jason e a Lucia ao mesmo tempo?', en: 'Does the boost apply to Jason and Lucia at the same time?', es: '¿El bonus vale para Jason y Lucia a la vez?' }),
+    r: L({
+      pt: 'Não. Segundo o Hayashii, o bônus fica só com o personagem que fez o segredo. Por isso esta página tem uma caixinha para cada um. No segredo dos aliens, indo com o parceiro, os dois ganham.',
+      en: 'No. According to Hayashii, the boost only goes to the character who did the secret. That is why this page has one box for each. In the alien secret, if you go with your partner, both get it.',
+      es: 'No. Según Hayashii, el bonus solo queda en el personaje que hizo el secreto. Por eso esta página tiene una casilla para cada uno. En el secreto de los alienígenas, si vas con tu pareja, ganan los dos.',
+    }),
+  },
+  {
+    p: L({ pt: 'Quantas meditações precisa para os 100%?', en: 'How many meditations do you need for 100%?', es: '¿Cuántas meditaciones hacen falta para el 100%?' }),
+    r: L({
+      pt: `São ${meds.length} pontos que valem ${totalMed} meditações, porque quase todos contam uma vez para cada personagem. Para os 100% bastam 15. O ponto da casa do Jason só existe no capítulo 1, e o Ascent só aparece depois dos outros.`,
+      en: `There are ${meds.length} spots worth ${totalMed} meditations, because almost all of them count once per character. 100% needs only 15. The Jason’s House spot only exists in chapter 1, and Ascent only shows up after the others.`,
+      es: `Son ${meds.length} puntos que valen ${totalMed} meditaciones, porque casi todos cuentan una vez por personaje. Para el 100% bastan 15. El punto de la casa de Jason solo existe en el capítulo 1, y Ascent solo aparece después de los demás.`,
+    }),
+  },
+  {
+    p: L({ pt: 'E a academia? Ela não está na lista?', en: 'What about the gym? Is it not on the list?', es: '¿Y el gimnasio? ¿No está en la lista?' }),
+    r: L({
+      pt: 'A academia sobe força e cárdio aos poucos, com limite por dia, e o app de fitness mostra cada barra de nível 1 a 4. Como não é uma tarefa que se faz uma vez, ela fica fora do checklist: a rotina está na dica de como ficar musculoso.',
+      en: 'The gym raises strength and cardio little by little, with a daily cap, and the fitness app shows each bar from level 1 to 4. Since it is not a one-time task, it stays off the checklist: the routine is in the guide on getting muscular.',
+      es: 'El gimnasio sube fuerza y cardio poco a poco, con límite diario, y la app de fitness muestra cada barra del nivel 1 al 4. Como no es una tarea de una sola vez, queda fuera del checklist: la rutina está en la guía de cómo ponerse musculoso.',
+    }),
+  },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+const academia = alvoDica('como-ficar-musculoso-gta-6');
+const focoDica = alvoDica('como-aumentar-o-foco-gta-6');
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+  </header>
+
+  <main class="miolo progresso melhorias" data-melhorias>
+    <section class="texto">
+      <p>{L({
+        pt: `No GTA 6, vida, fôlego e foco sobem para sempre com ${itens.length} tarefas que já confirmamos: segredos como os aliens e o inferno, missões estranhas, ouro nos estandes de tiro e um favor para a vizinha. Por atributo: ${porAtributo.map((a) => `${a.nome.pt.toLowerCase()} em ${a.n}`).join(', ')}. Somam-se a isso os ${meds.length} pontos de meditação, que dão foco a quem medita.`,
+        en: `In GTA 6, health, stamina and focus go up for good through ${itens.length} tasks we have confirmed: secrets like the aliens and hell, strange missions, gold at the shooting ranges and a favor for the neighbor. By stat: ${porAtributo.map((a) => `${a.nome.en.toLowerCase()} in ${a.n}`).join(', ')}. On top of that come the ${meds.length} meditation spots, which give focus to whoever meditates.`,
+        es: `En GTA 6, la vida, el aliento y el foco suben para siempre con ${itens.length} tareas que ya confirmamos: secretos como los alienígenas y el infierno, misiones extrañas, oro en los campos de tiro y un favor a la vecina. Por atributo: ${porAtributo.map((a) => `${a.nome.es.toLowerCase()} en ${a.n}`).join(', ')}. A eso se suman los ${meds.length} puntos de meditación, que dan foco a quien medita.`,
+      })}</p>
+      <p>{L({
+        pt: 'Como usar: o bônus fica só com o personagem que fez, então cada linha tem uma caixinha para o Jason e outra para a Lucia. Marque conforme for fazendo e veja no quadro o que falta para cada um. Fica salvo no seu navegador, sem conta. Cada linha leva à dica com o passo a passo e, quando tem, ao ponto no mapa.',
+        en: 'How to use it: the boost stays with the character who did it, so each row has one box for Jason and one for Lucia. Tick them as you go and check the summary to see what each one still needs. It is saved in your browser, no account needed. Each row links to the guide with the walkthrough and, when there is one, to the map spot.',
+        es: 'Cómo usarlo: el bonus queda solo en el personaje que lo hizo, así que cada fila tiene una casilla para Jason y otra para Lucia. Márcalas a medida que avanzas y mira en el cuadro lo que le falta a cada uno. Se guarda en tu navegador, sin cuenta. Cada fila lleva a la guía con el paso a paso y, cuando lo hay, al punto en el mapa.',
+      })}</p>
+    </section>
+
+    <section class="progresso__geral melhorias__resumo" aria-live="polite">
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            {porAtributo.map((a) => <th>{a.nome[lang]}</th>)}
+            <th>{L({ pt: 'Meditações', en: 'Meditations', es: 'Meditaciones' })}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {PERSONAGENS.map((p) => (
+            <tr>
+              <th>{p.nome}</th>
+              {porAtributo.map((a) => <td><span data-conta={`${p.id}:${a.id}`}>0</span>/{a.n}</td>)}
+              <td><span data-conta-med={p.id}>0</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p><strong data-med-total>0</strong> / {totalMed} {L({ pt: 'meditações (os 100% pedem 15)', en: 'meditations (100% needs 15)', es: 'meditaciones (el 100% pide 15)' })}</p>
+      <p class="progresso__acoes" data-acoes hidden>
+        <label class="progresso__filtro"><input type="checkbox" data-esconder /> {L({ pt: 'Esconder o que os dois já fizeram', en: 'Hide what both have done', es: 'Ocultar lo que ya hicieron los dos' })}</label>
+        <button type="button" class="conta-link" data-limpar data-pergunta={L({ pt: 'Zerar as melhorias marcadas?', en: 'Reset all ticked upgrades?', es: '¿Reiniciar las mejoras marcadas?' })}>{L({ pt: 'Zerar', en: 'Reset', es: 'Reiniciar' })}</button>
+      </p>
+    </section>
+
+    <section class="progresso__grupo" style="--cor:#3ce9c1" id="melhorias">
+      <header><div><p class="progresso__cat">{L({ pt: 'Para sempre', en: 'Permanent', es: 'Para siempre' })}</p><h2>{L({ pt: 'Vida, fôlego e foco', en: 'Health, stamina and focus', es: 'Vida, aliento y foco' })}</h2></div></header>
+      <ul class="melhorias__lista">
+        {itens.map((m) => (
+          <li data-linha={m.id}>
+            <div>
+              <strong>{m.nome[lang]}</strong>
+              <span class="melhorias__atr">{m.atributos.map((a) => <span class={`melhorias__chip melhorias__chip--${a}`}>{nomeAtr(a)}</span>)}</span>
+              <small>{m.como[lang]}</small>
+              {m.quando && <small><b>{L({ pt: 'Quando', en: 'When', es: 'Cuándo' })}:</b> {m.quando[lang]}</small>}
+              {m.relato && <small class="melhorias__relato">{L({ pt: 'Só um canal mostrou até agora.', en: 'Only one channel has shown it so far.', es: 'Solo un canal lo ha mostrado hasta ahora.' })}</small>}
+              <span class="melhorias__fonte">
+                <Selo status={m.fonte!.status} />
+                <a href={m.fonte!.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>
+                {m.fonte!.lingua !== lang && <small>({SIGLA[m.fonte!.lingua]})</small>}
+                {m.mapaLink && <a href={m.mapaLink}>{L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' })}</a>}
+              </span>
+            </div>
+            <div class="melhorias__caixas">
+              {PERSONAGENS.map((p) => (
+                <label><input type="checkbox" data-marca={`${m.id}:${p.id}`} data-atr={m.atributos.join(' ')} data-quem={p.id} /> {p.nome}</label>
+              ))}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <Anuncio formato="artigo" />
+
+    <section class="progresso__grupo" style="--cor:#b388ff" id="meditacao">
+      <header><div><p class="progresso__cat">{L({ pt: 'Foco', en: 'Focus', es: 'Foco' })} · {totalMed} {L({ pt: 'meditações', en: 'meditations', es: 'meditaciones' })}</p><h2>{L({ pt: 'Pontos de meditação', en: 'Meditation spots', es: 'Puntos de meditación' })}</h2></div></header>
+      <p class="melhorias__nota">{L({
+        pt: 'A meditação libera no capítulo 1, depois da missão Down to Earth (fale com a Lucia na cozinha de manhã), ou no capítulo 2, pelo convite dela depois de Coffee Break. Os pontos que valem 2 contam uma vez para cada personagem.',
+        en: 'Meditation unlocks in chapter 1, after Down to Earth (talk to Lucia in the kitchen in the morning), or in chapter 2, through her invite after Coffee Break. Spots worth 2 count once for each character.',
+        es: 'La meditación se desbloquea en el capítulo 1, tras la misión Down to Earth (habla con Lucia en la cocina por la mañana), o en el capítulo 2, con su invitación después de Coffee Break. Los puntos que valen 2 cuentan una vez para cada personaje.',
+      })}</p>
+      <ul class="melhorias__lista">
+        {meds.map((m) => (
+          <li data-linha={`med-${m.id}`}>
+            <div>
+              <strong>{m.nome}</strong>
+              <span class="melhorias__atr">
+                <span class="melhorias__chip">{L({ pt: 'Vale', en: 'Worth', es: 'Vale' })} {m.conta}</span>
+                {m.perdivel && <span class="melhorias__chip melhorias__chip--perde">{L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' })}</span>}
+              </span>
+              <small>{m.onde[lang]}</small>
+              {m.mapaLink && <span class="melhorias__fonte"><a href={m.mapaLink}>{L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' })}</a></span>}
+            </div>
+            <div class="melhorias__caixas">
+              {m.conta === 2
+                ? PERSONAGENS.map((p) => <label><input type="checkbox" data-marca={`med-${m.id}:${p.id}`} data-med="1" data-quem={p.id} /> {p.nome}</label>)
+                : <label><input type="checkbox" data-marca={`med-${m.id}`} data-med="1" /> {L({ pt: 'Feito', en: 'Done', es: 'Hecho' })}</label>}
+            </div>
+          </li>
+        ))}
+      </ul>
+      {medDica && (
+        <p class="progresso__guia melhorias__fonte">
+          <Selo status={medDica.status} />
+          <a href={medDica.href}>{L({ pt: 'Como meditar e onde fica cada ponto: abrir a dica', en: 'How to meditate and where each spot is: open the guide', es: 'Cómo meditar y dónde está cada punto: abrir la guía' })} →</a>
+          {medDica.lingua !== lang && <small>({SIGLA[medDica.lingua]})</small>}
+        </p>
+      )}
+    </section>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>
+        {focoDica && <>{L({ pt: 'O foco também sobe aos poucos no dia a dia: veja', en: 'Focus also goes up little by little in daily life: see', es: 'El foco también sube poco a poco en el día a día: mira' })} <a href={focoDica.href}>{L({ pt: 'como aumentar o foco', en: 'how to raise focus', es: 'cómo aumentar el foco' })}</a>. </>}
+        {academia && <>{L({ pt: 'Para força e cárdio, veja', en: 'For strength and cardio, see', es: 'Para fuerza y cardio, mira' })} <a href={academia.href}>{L({ pt: 'como ficar musculoso', en: 'how to get muscular', es: 'cómo ponerse musculoso' })}</a>. </>}
+        {L({ pt: 'Os outros segredos estão no', en: 'The other secrets are in the', es: 'Los demás secretos están en el' })} <a href={u(ROTAS_SEGREDOS[lang])}>{L({ pt: 'checklist de segredos e easter eggs', en: 'secrets and easter eggs checklist', es: 'checklist de secretos y easter eggs' })}</a>{L({ pt: ', e as coleções no', en: ', and the collections in the', es: ', y las colecciones en el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .melhorias__resumo table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  .melhorias__resumo th, .melhorias__resumo td { padding: 4px 6px; text-align: center; border-bottom: 1px dashed var(--linha); }
+  .melhorias__resumo tbody th { text-align: left; }
+  .melhorias__lista { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; grid-template-columns: 1fr !important; }
+  .melhorias__lista li { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; padding: 9px 4px; border-bottom: 1px dashed var(--linha); }
+  .melhorias__lista li > div:first-child { flex: 1; min-width: 0; }
+  .melhorias__lista strong { display: block; }
+  .melhorias__lista small { display: block; color: var(--nevoa); font-size: 0.85rem; line-height: 1.4; margin-top: 3px; }
+  .melhorias__caixas { display: flex; flex-direction: column; gap: 6px; flex: none; font-size: 0.9rem; }
+  .melhorias__caixas label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .melhorias__caixas input { width: 20px; height: 20px; accent-color: var(--cor); }
+  .melhorias__atr { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+  .melhorias__chip { padding: 0 7px; border-radius: 4px; background: var(--placa-2); border: 1px solid var(--linha); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+  .melhorias__chip--vida { border-color: #ff5b5b; color: #ff8a8a; }
+  .melhorias__chip--folego { border-color: #3fb8ff; color: #7fd0ff; }
+  .melhorias__chip--foco { border-color: #b388ff; color: #cbb0ff; }
+  .melhorias__chip--perde { border-color: #d9822b; color: #f0a860; }
+  .melhorias__relato { font-style: italic; }
+  .melhorias__fonte { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 5px; font-size: 0.82rem; }
+  .melhorias__nota { font-size: 0.9rem; color: var(--nevoa); margin: 8px 0 0; }
+  .melhorias__lista li.feito strong { text-decoration: line-through; opacity: 0.6; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-melhorias]');
+  if (raiz) {
+    const CHAVE = 'macetes-melhorias';
+    let feitos = new Set<string>();
+    try { feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const marcas = [...raiz.querySelectorAll<HTMLInputElement>('[data-marca]')];
+    const esconder = raiz.querySelector<HTMLInputElement>('[data-esconder]')!;
+    const salva = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...feitos])); } catch {} };
+    const pinta = () => {
+      raiz.querySelectorAll<HTMLElement>('[data-conta]').forEach((el) => {
+        const [quem, atr] = el.dataset.conta!.split(':');
+        el.textContent = String(marcas.filter((c) => c.checked && c.dataset.quem === quem && (c.dataset.atr || '').split(' ').includes(atr)).length);
+      });
+      // meditação de ponto que vale 1: conta para quem estiver jogando, então entra no total e não na linha de cada um
+      raiz.querySelectorAll<HTMLElement>('[data-conta-med]').forEach((el) => {
+        el.textContent = String(marcas.filter((c) => c.checked && c.dataset.med && c.dataset.quem === el.dataset.contaMed).length);
+      });
+      raiz.querySelector('[data-med-total]')!.textContent = String(marcas.filter((c) => c.checked && c.dataset.med).length);
+      raiz.querySelectorAll<HTMLElement>('[data-linha]').forEach((li) => {
+        const cx = [...li.querySelectorAll<HTMLInputElement>('[data-marca]')];
+        const tudo = cx.every((c) => c.checked);
+        li.classList.toggle('feito', tudo);
+        li.hidden = esconder.checked && tudo;
+      });
+    };
+    marcas.forEach((c) => {
+      c.checked = feitos.has(c.dataset.marca!);
+      c.addEventListener('change', () => { c.checked ? feitos.add(c.dataset.marca!) : feitos.delete(c.dataset.marca!); salva(); pinta(); });
+    });
+    esconder.addEventListener('change', pinta);
+    raiz.querySelector('[data-limpar]')!.addEventListener('click', () => {
+      const b = raiz.querySelector<HTMLElement>('[data-limpar]')!;
+      if (!feitos.size || !confirm(b.dataset.pergunta || '')) return;
+      feitos.clear(); salva(); marcas.forEach((c) => (c.checked = false)); pinta();
+    });
+    raiz.querySelector<HTMLElement>('[data-acoes]')!.hidden = false;
+    pinta();
+  }
+</script>

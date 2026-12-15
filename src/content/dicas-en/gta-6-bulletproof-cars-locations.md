@@ -13,9 +13,12 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "CONE 11", url: "https://www.youtube.com/watch?v=EiMWFQg8UV4", titulo: "GTA 6 - The Most INDESTRUCTIBLE Car? (Bulletproof Car Location)", minuto: "0:46", data: "2026-12-13T14:15:17-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-14T13:05:00-03:00"
+atualizado_em: "2026-12-15T05:22:00-03:00"
 historico:
+  - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmed: PC Gamer and PowerPyx both place it in the Final Chapter hideout in Ambrosia, like CONE 11. Added the skylight entry, the north gate escape and the extra loot in the hideout." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Published as confirmed: CONE 11 and Caspahz both show the Bourbon Windsor in the Stockyard studio and the Tsunami Zorrusso in the Peacock Estates garage. The Devil's Rope Gauntlet has only been shown by CONE 11 so far." }
 perguntas:
   - { p: "Are there bulletproof cars in GTA 6?", r: "Yes, but none is fully indestructible. The Bourbon Windsor and the Devil's Rope Gauntlet have bulletproof windows, and the Tsunami Zorrusso has tires that take gunfire. Explosions still destroy them." }
@@ -24,7 +27,7 @@ perguntas:
 cortes: []
 ---
 
-**GTA 6 has a handful of cars that hold up much better against gunfire than normal.** Two of them are confirmed by two channels: the **Buckingham Bourbon Windsor**, a Rolls-Royce style convertible in a **Stockyard** recording studio, and the **Granforma Tsunami Zorrusso**, a supercar with **bullet-resistant tires** in a **Peacock Estates** garage. A third one, the **Bravado Devil's Rope Gauntlet** in **Ambrosia**, has been shown by one channel so far.
+**GTA 6 has a handful of cars that hold up much better against gunfire than normal.** Two of them are confirmed by two channels: the **Buckingham Bourbon Windsor**, a Rolls-Royce style convertible in a **Stockyard** recording studio, and the **Granforma Tsunami Zorrusso**, a supercar with **bullet-resistant tires** in a **Peacock Estates** garage. The third, the **Bravado Devil's Rope Gauntlet**, sits in a gang hideout in **Ambrosia**; CONE 11 shows it, and PC Gamer and PowerPyx cover it too.
 
 None of them makes you invincible. Glass and tires hold up, but the cars can still be wrecked, and an explosion still finishes them.
 
@@ -34,7 +37,7 @@ None of them makes you invincible. Glass and tires hold up, but the cars can sti
 |---|---|---|---|
 | Buckingham Bourbon Windsor | Sound4Sound studio, Stockyard (Vice City) | Windows (close the roof) | $9,500, no tracker |
 | Granforma Tsunami Zorrusso | Yellow mansion on Paladia Lane, Peacock Estates | Tires | $87,400, advanced tracker |
-| Bravado Devil's Rope Gauntlet | Biker garage behind Big Joe's Car Wash, Ambrosia | Windows | $8,500, no tracker |
+| Bravado Devil's Rope Gauntlet | Hog Stars Garage, behind Big Joe's Car Wash, Ambrosia | Body and windows (not the tires) | $8,500, no tracker |
 
 ## Buckingham Bourbon Windsor (Stockyard)
 
@@ -58,16 +61,18 @@ Its special feature is the **tires**: Caspahz drove over police spike strips and
 
 ## Bravado Devil's Rope Gauntlet (Ambrosia)
 
-This one has been shown by CONE 11 so far:
-
-1. Go to **Ambrosia** and look for the biker garage right **behind Big Joe's Car Wash**, on **Acacia Street**. It belongs to the **Final Chapter** gang.
-2. Use the **back entrance**. There are guards outside and more inside.
+1. Go to **Ambrosia** and find the **Hog Stars Garage**, right **behind Big Joe's Car Wash** on **Acacia Street**. It's a hideout of the **Final Chapter** biker gang, and the robbery pops up on your map once you walk past the guard at the door.
+2. Go in from the **back**, on the **west** side. PC Gamer hides behind the wooden pallets to sneak up on the guard, climbs the **ladder** and drops in through the **open skylight**. The hideout is small, just one floor.
 3. The car is a customized Gauntlet Hellfire with a barbed wire livery and **nitrous**. No tracker, no key cloner needed.
 4. There's a Pay 'n' Spray just south of it. Registering costs **$8,500**.
 
-The **windows** are the strong point. The **tires can still be shot out**.
+The car is parked deeper inside the garage. For a quick getaway, leave through the hideout's **north gate**.
 
-**Randy warning:** Randy accepts this Gauntlet in place of the regular Hellfire on his [wish list](../gta-6-rare-car-locations-randy/). If you deliver it, it's gone for good. Bring him a normal Hellfire instead.
+Its strength is taking bullets on the **body and windows**. The **tires can still be shot out**, as both CONE 11 and PC Gamer point out.
+
+**Loot the hideout too:** PC Gamer found the **Final Chapter Shortstraw** shotgun, bags of product on the coffee table and a **safe** with a few thousand dollars in a side office by the poker table.
+
+**Randy warning:** Randy accepts this Gauntlet in place of the regular Hellfire on his [wish list](../gta-6-rare-car-locations-randy/). If you deliver it, it's gone for good: PC Gamer confirms it doesn't respawn. Bring him a normal Hellfire instead.
 
 ## Which one to pick
 

@@ -3,7 +3,7 @@ titulo: "GTA 6 Secret Capri Police Mission: Get Arrested on Purpose for the CPD 
 titulo_seo: "GTA 6 Capri Police Secret Mission: CPD Moreland 850"
 resumo: "Surrender to the Capri police and instead of the Busted screen you get a secret mission in a hidden jail. Break out and grab the CPD Moreland 850 shotgun from the cruiser's trunk, or lose it for good."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "missao-secreta-capri-prisao-escopeta-cpd-gta-6"
 imagens:
@@ -11,9 +11,11 @@ imagens:
   - { arquivo: "missao-secreta-capri-prisao-escopeta-cpd-gta-6/jaula-secreta.webp", legenda: "The hidden cage cell where the Capri police lock you up at night.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=292s", minuto: "4:52" }
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=236s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "3:56", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: youtube, canal: "Techzamazing", url: "https://www.youtube.com/watch?v=w0_IyhXIYNU&t=27s", titulo: "GTA 6 - Jason Gets Arrested by Capri Cops! Secret Easter Egg & Hidden Mission", minuto: "0:27", data: "2026-12-15T00:12:11-03:00" }
 descoberto_em: "2026-12-07T20:00:00-03:00"
-atualizado_em: "2026-12-07T20:00:00-03:00"
+atualizado_em: "2026-12-15T05:40:00-03:00"
 historico:
+  - { data: "2026-12-15T05:40:00-03:00", nota: "Now confirmed: Techzamazing, an English-language channel, shows the same mission in game (arrest by the Capri police, the cage at night and the breakout)." }
   - { data: "2026-12-07T20:00:00-03:00", nota: "Published as unverified with MrDalekJD's video. The shotgun name was checked on the frame. A second channel without English narration showed the same mission, which confirms it on the Portuguese page; this page is waiting for a second English source." }
 perguntas:
   - { p: "How do you start the secret Capri police mission in GTA 6?", r: "Get a one or two star wanted level from the Capri police inside Capri and surrender when they come to arrest you. Don't run or fight. A cutscene takes you to a hidden jail instead of the Busted screen." }

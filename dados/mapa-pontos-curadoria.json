@@ -98,7 +98,8 @@
     "todos-os-codigos-gta-6-lista-completa": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "trair-lucia-namorar-mandy-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "trofeus-conquistas-gta-6": "Lista de troféus; os que têm lugar já têm ponto pelas dicas próprias.",
-    "viagem-rapida-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa."
+    "viagem-rapida-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "roupas-secretas-gta-6": "Lista de roupas com itens ainda em verificação; a máscara de luchador entra no mapa quando a lista toda estiver confirmada."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -506,22 +507,6 @@
         "en": "The boat in Jason's yard is the GTA 5 one, with the Los Santos map still on its GPS.",
         "es": "El barco del patio de Jason es el de GTA 5, con el mapa de Los Santos en el GPS."
       }
-    },
-    {
-      "categoria": "easter-egg",
-      "bairro": "Gloriana Key",
-      "titulo": {
-        "pt": "Estátua do Kraken",
-        "en": "Kraken statue",
-        "es": "Estatua del Kraken"
-      },
-      "resumo": {
-        "pt": "No fundo do mar logo abaixo de Gloriana Key, um polvo gigante agarra um barco.",
-        "en": "On the seabed just south of Gloriana Key, a giant octopus grabs a boat.",
-        "es": "En el fondo del mar, justo al sur de Gloriana Key, un pulpo gigante atrapa un barco."
-      },
-      "x": 2137,
-      "y": 2395
     },
     {
       "categoria": "segredo",
@@ -3831,6 +3816,226 @@
         "pt": "Garagem da esquerda da mansão amarela. Pneus que aguentam tiro; clonador e rastreador avançado.",
         "en": "Left garage of the yellow mansion. Tires that take gunfire; key cloner and advanced tracker.",
         "es": "Garaje izquierdo de la mansión amarilla. Llantas que aguantan disparos; clonador y rastreador avanzado."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Devil's Rope Gauntlet (Hog Stars Garage)",
+        "en": "Devil's Rope Gauntlet (Hog Stars Garage)",
+        "es": "Devil's Rope Gauntlet (Hog Stars Garage)"
+      },
+      "resumo": {
+        "pt": "Esconderijo da Final Chapter atrás do Big Joe's Car Wash. Entre pela claraboia; lataria e vidros aguentam tiro, os pneus não.",
+        "en": "Final Chapter hideout behind Big Joe's Car Wash. Drop in through the skylight; body and glass take bullets, the tires don't.",
+        "es": "Escondite de Final Chapter detrás de Big Joe's Car Wash. Entra por el tragaluz; carrocería y vidrios aguantan balas, las llantas no."
+      }
+    }
+  ],
+  "viaturas-secretas-law-and-order-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Capri",
+      "titulo": {
+        "pt": "Enforcer Coquette (delegacia de Capri)",
+        "en": "Enforcer Coquette (Capri police station)",
+        "es": "Enforcer Coquette (comisaría de Capri)"
+      },
+      "resumo": {
+        "pt": "No pedestal em frente à delegacia. Clonador de chave; não pode ser registrado.",
+        "en": "On the pedestal outside the station. Key cloner; can't be registered.",
+        "es": "En el pedestal frente a la comisaría. Clonador de llave; no se puede registrar."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Grassrivers",
+      "titulo": {
+        "pt": "Barco de polícia Cold Case L35P",
+        "en": "Cold Case L35P police boat",
+        "es": "Lancha de policía Cold Case L35P"
+      },
+      "resumo": {
+        "pt": "Nos pântanos ao sul de Watson Bay. Colete e pistola na proa; sem rastreador.",
+        "en": "In the swamps south of Watson Bay. Body armor and a pistol in the front hatch; no tracker.",
+        "es": "En los pantanos al sur de Watson Bay. Chaleco y pistola en la proa; sin rastreador."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Moreau",
+      "titulo": {
+        "pt": "Alpha Bison da polícia",
+        "en": "Police Alpha Bison",
+        "es": "Alpha Bison de la policía"
+      },
+      "resumo": {
+        "pt": "Picape preta dentro da garagem trancada da polícia, no extremo norte.",
+        "en": "Black pickup inside the locked police garage, far north.",
+        "es": "Pickup negra dentro del garaje cerrado de la policía, en el extremo norte."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Washington Beach",
+      "titulo": {
+        "pt": "Valiant Tempesta (evento da polícia)",
+        "en": "Valiant Tempesta (police event)",
+        "es": "Valiant Tempesta (evento de la policía)"
+      },
+      "resumo": {
+        "pt": "Lamborghini da polícia entre as viaturas do evento. Clonador de chave; não pode ser registrada.",
+        "en": "Police Lamborghini among the cruisers on display. Key cloner; can't be registered.",
+        "es": "Lamborghini de policía entre las patrullas del evento. Clonador de llave; no se puede registrar."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Crosstown",
+      "titulo": {
+        "pt": "Lacewing Maverick (telhado da delegacia)",
+        "en": "Lacewing Maverick (police station roof)",
+        "es": "Lacewing Maverick (azotea de la comisaría)"
+      },
+      "resumo": {
+        "pt": "Helicóptero no telhado da delegacia de Crosstown. Só dá para chegar voando.",
+        "en": "Helicopter on the Crosstown police station roof. Reachable by air only.",
+        "es": "Helicóptero en la azotea de la comisaría de Crosstown. Solo se llega volando."
+      }
+    }
+  ],
+  "tempesta-lamborghini-gta-6-onde-achar": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Gold Rush Tempesta (Cirque de Cuisine)",
+        "en": "Gold Rush Tempesta (Cirque de Cuisine)",
+        "es": "Gold Rush Tempesta (Cirque de Cuisine)"
+      },
+      "resumo": {
+        "pt": "Lamborghini dourada na rua em frente ao restaurante, na Shore Drive. Registro de US$ 38.750.",
+        "en": "Gold Lamborghini on the street outside the restaurant on Shore Drive. $38,750 to register.",
+        "es": "Lamborghini dorado en la calle frente al restaurante, en Shore Drive. Registro de 38.750 $."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Tequesta Retreat",
+      "titulo": {
+        "pt": "Mojito Tempesta (hotel)",
+        "en": "Mojito Tempesta (hotel)",
+        "es": "Mojito Tempesta (hotel)"
+      },
+      "resumo": {
+        "pt": "Tempesta verde já com melhorias na entrada do hotel. Se faltar, volte perto das 19h.",
+        "en": "Green pre-upgraded Tempesta at the hotel entrance. If it's missing, come back around 7 PM.",
+        "es": "Tempesta verde con mejoras en la entrada del hotel. Si no está, vuelve hacia las 19 h."
+      }
+    }
+  ],
+  "kraken-fundo-do-mar-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Dalton Island",
+      "titulo": {
+        "pt": "Kraken do bonde",
+        "en": "Tram kraken",
+        "es": "Kraken del tranvía"
+      },
+      "resumo": {
+        "pt": "Uns 400 m a leste da ponta sul da ilha, no fundo. O único kraken marcado no mapa.",
+        "en": "About 400 m east of the island's south tip, on the seabed. The only kraken marked on the map.",
+        "es": "Unos 400 m al este de la punta sur de la isla, en el fondo. El único kraken marcado en el mapa."
+      }
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Dalton Island",
+      "titulo": {
+        "pt": "Kraken do avião",
+        "en": "Plane kraken",
+        "es": "Kraken del avión"
+      },
+      "resumo": {
+        "pt": "Uns 700 m a sudoeste da ponta sul da ilha. Tentáculos em volta de um avião inteiro.",
+        "en": "About 700 m southwest of the island's south tip. Tentacles wrapped around a whole plane.",
+        "es": "Unos 700 m al suroeste de la punta sur de la isla. Tentáculos alrededor de un avión entero."
+      }
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Gloriana Key",
+      "titulo": {
+        "pt": "Kraken do barco",
+        "en": "Boat kraken",
+        "es": "Kraken del barco"
+      },
+      "resumo": {
+        "pt": "Pouco mais de 1 km ao sul da ponta leste. O melhor dos três para o MrDalekJD; dá para nadar dentro do barco.",
+        "en": "Just over 1 km south of the east tip. The best of the three for MrDalekJD; you can swim inside the boat.",
+        "es": "A poco más de 1 km al sur de la punta este. El mejor de los tres para MrDalekJD; se puede nadar dentro del barco."
+      },
+      "x": 2137,
+      "y": 2395
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Helicóptero afundado e esqueleto na maca",
+        "en": "Sunken helicopter and stretcher skeleton",
+        "es": "Helicóptero hundido y esqueleto en la camilla"
+      },
+      "resumo": {
+        "pt": "Uns 600 m a sudeste da loja do Kenton. Esqueleto boiando na maca e o helicóptero no fundo.",
+        "en": "About 600 m southeast of Kenton's shop. A skeleton floating on a stretcher, the helicopter below.",
+        "es": "Unos 600 m al sureste de la tienda de Kenton. Esqueleto flotando en la camilla y el helicóptero abajo."
+      }
+    }
+  ],
+  "revistas-de-estilo-cabelo-barba-tatuagem-gta-6": [
+    {
+      "categoria": "colecionavel",
+      "bairro": "Vice Beach",
+      "titulo": {
+        "pt": "Revista: tatuagem da escultura do monstro",
+        "en": "Magazine: monster sculpture tattoo",
+        "es": "Revista: tatuaje de la escultura del monstruo"
+      },
+      "resumo": {
+        "pt": "Embaixo da ponte no norte de Vice Beach, no chão ao lado da escultura.",
+        "en": "Under the bridge in north Vice Beach, on the ground by the sculpture.",
+        "es": "Debajo del puente al norte de Vice Beach, en el suelo junto a la escultura."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Revista: tatuagem do Dino Golf",
+        "en": "Magazine: Dino Golf tattoo",
+        "es": "Revista: tatuaje de Dino Golf"
+      },
+      "resumo": {
+        "pt": "Nas mesas dos fundos do minigolfe abandonado.",
+        "en": "On the tables at the back of the abandoned mini golf.",
+        "es": "En las mesas del fondo del minigolf abandonado."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Revista: tatuagem do sapo",
+        "en": "Magazine: toad tattoo",
+        "es": "Revista: tatuaje del sapo"
+      },
+      "resumo": {
+        "pt": "No acampamento de trailers, em frente à porta de um trailer.",
+        "en": "At the trailer camp, in front of a trailer door.",
+        "es": "En el campamento de tráileres, frente a la puerta de un tráiler."
       }
     }
   ]

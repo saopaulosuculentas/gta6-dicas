@@ -1,0 +1,68 @@
+---
+titulo: "GTA 6 Secret Outfits: the Luchador Mask and Other Hidden Clothing You Can't Buy"
+titulo_seo: "GTA 6 Secret Outfits: Hidden Clothing Locations"
+descricao_seo: "GTA 6 secret outfits and hidden clothing: how to win the Luchador Mask from the Gentrifier in Hamlet, plus the hats, shirts and caps you can only unlock."
+resumo: "GTA 6's secret outfits never show up in stores: the Luchador Mask comes from beating the Gentrifier in Hamlet, and shirts, caps and hats come from easter eggs and side activities. Here's where to get each one."
+categoria: segredos-e-locais
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "roupas-secretas-gta-6"
+imagens:
+  - { arquivo: "roupas-secretas-gta-6/mascara-luchador.webp", legenda: "The Luchador Mask (navy, red and silver) in the wardrobe, under masks.", canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=340s", minuto: "5:40" }
+fontes:
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=1586s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "26:26", data: "2026-12-11T18:35:49-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=7yL8eVLfTBw&t=306s", titulo: "10 Hidden Clothing Items in GTA 6!", minuto: "5:06", data: "2026-11-26T16:25:32-03:00" }
+  - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=164s", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
+descoberto_em: "2026-12-15T05:35:00-03:00"
+atualizado_em: "2026-12-15T05:35:00-03:00"
+historico:
+  - { data: "2026-12-15T05:35:00-03:00", nota: "Published as confirmed for the Luchador Mask, shown by MrDalekJD, TJRH and Hakiii. The other items either come from pages that are already confirmed or are marked as unverified, with a single channel." }
+perguntas:
+  - { p: "How do you get the Luchador Mask in GTA 6?", r: "Go to Grissett Avenue in West Hamlet and knock on the trailer behind the green and white house. Throw cans and bottles at the door, knock again and beat the wrestler called the Gentrifier in the ring. The mask is on the kitchen table in his trailer." }
+  - { p: "What clothes can't you buy in GTA 6?", r: "Confirmed ones include the Luchador Mask, Arthur Morgan's cowboy hat, Tommy Vercetti's shirt, Tony Montana's shirt, the Circles of Hell tee and the Mario caps." }
+  - { p: "Where is the Luchador Mask in the wardrobe?", r: "Under Accessories, in the masks section. It's listed as Luchador Mask in navy, red and silver." }
+cortes: []
+---
+
+**GTA 6 has clothing that no store sells.** It comes from easter eggs, fights, side activities and even a trip to hell. The newest one on the list is the **Luchador Mask**, which you win by taking down a backyard wrestler in Hamlet. Below: how to get the mask, and where the other secret items with their own guides are.
+
+## Luchador Mask (beat the Gentrifier)
+
+MrDalekJD, TJRH and Hakiii all show the same steps:
+
+1. Go to **Grissett Avenue** in **West Hamlet**, a few streets east of the racetrack (Boone Speedway).
+2. Walk around the back of a **green and white house**. There's a **homemade wrestling ring** in the yard and a **trailer** behind it.
+3. Knock on the trailer door. The owner tells you to get lost.
+4. Grab the **cans and bottles** lying around the yard and throw them at the door. Each one annoys him more.
+5. Knock again. Out comes the **Gentrifier**, a huge wrestler who drags you into the ring.
+6. The fight is **button prompts**: mash **B** (Xbox) or **circle** (PS5) and hit the other button when it pops up. Watch out when he **dives off the top rope**: nail that prompt and he goes down.
+7. With him on the floor, walk into the trailer. The **Luchador Mask** is on the **kitchen table**. Grab the cash and valuables too.
+
+The mask is yours for good and shows up under **Accessories > Masks**. MrDalekJD says it's one of 12 rare masks in the game.
+
+**Tips so you don't lose the fight:** Hakiii warns you only get one shot. Before you knock, top up your stamina (a protein bar helps), and in **Gameplay > Accessibility** raise the tap assist from 1 to 3 or 4. That makes the button mashing much easier.
+
+## Other confirmed secret clothing
+
+These already have their own step-by-step guides:
+
+| Item | How to get it |
+|---|---|
+| Arthur Morgan's cowboy hat | Yard sale in Port Gellhorn. See [Arthur Morgan's hat](../gta-6-arthur-morgan-hat/) |
+| Mario caps (J and L) | Hidden block in the Moreau ruins. See [the Mario hats](../gta-6-mario-easter-egg-hats/) |
+| Circles of Hell tee | Beat Satan. See [the Satan boss fight](../gta-6-satan-boss-fight-easter-egg/) |
+| Tony Montana's Hawaiian shirt | Car trunk on Waxman Island. See [the Scarface easter egg](../gta-6-scarface-tony-montana-easter-egg/) |
+| Tommy Vercetti's shirt | Reward from the portal to old Vice City. See [the Vice City portal](../gta-6-vice-city-portal-easter-egg/) |
+
+## Unverified (one channel so far)
+
+These were shown by a single channel. We haven't confirmed them yet:
+
+- **Red and white coveralls:** at a storage facility in the middle of Vice City, take the elevator up and find the door with a red and white sticker. Inside there's a cup with a pink drink. Drink it: the screen warps, you're suddenly falling from the sky with a parachute, and the coveralls land in both characters' wardrobes. Unverified: Hakiii.
+- **Lucia's yacht sunglasses:** in the mission Day Release, before leaving the yacht party, talk to the couple on the middle deck by the stairs. Unverified: TJRH.
+- **Donnie's aviators:** in the mission Don Gone, check the shelf by the bathroom doorway in Donnie's trailer. Unverified: TJRH.
+- **Rusty Anchor shirt and cap:** after Day Release, accept Cal's invite for drinks at the Rusty Anchor and get him home. The items go on sale at the bar. Skip the invite and they never show up. Unverified: TJRH.
+- **American flag aviators:** in a hut over the water on the Keys sandbars, to the right of the military base on the map. Unverified: TJRH.
+- **Lucia-only mask:** on a table at the back of a house in Capri. Unverified: Hakiii.
+
+Regular clothing, mask and tattoo shops are in [where to buy masks, clothes and tattoos](../gta-6-mask-clothes-tattoo-barber-shops/).

@@ -1,0 +1,250 @@
+---
+// Segredos e easter eggs: checklist dos pontos "easter-egg" e "segredo" do mapa, agrupados por região.
+// Usa a mesma chave do Progresso 100% (localStorage "macetes-progresso"): marcar aqui marca lá também.
+// Sem JavaScript a lista aparece inteira; o filtro, o contador e o "esconder os vistos" só ligam com JavaScript.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Selo from '../components/Selo.astro';
+import { u, linkSlug } from '../lib/util';
+import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { MAPA, visualCategoria, svgCategoria, type PontoMapa } from '../lib/mapaPontos';
+import { REGIOES, regiaoDoPonto, linkRegiao } from '../lib/regioes';
+import { ROTAS_SEGREDOS, ROTAS_PROGRESSO, ROTAS_MELHORIAS } from '../lib/rotas-conta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+
+const pt = await getCollection('dicas');
+const en = lang === 'pt' ? [] : await getCollection('dicasEn');
+const es = lang === 'es' ? await getCollection('dicasEs') : [];
+// Link para a tradução só se ela também estiver confirmada; senão vai para a dica em português (com o selo dela).
+const traducao = (lista: typeof en | typeof es, slug: string) => lista.find((x) => (x.data as { pt?: string }).pt === slug && x.data.status === 'confirmado');
+const alvoDica = (slug: string | null) => {
+  if (!slug) return null;
+  const base = pt.find((d) => d.id === slug);
+  if (!base) return null;
+  const e = base.data.status !== 'confirmado' ? undefined : lang === 'es' ? traducao(es, slug) ?? traducao(en, slug) : lang === 'en' ? traducao(en, slug) : undefined;
+  const d = e ?? base;
+  const l: Lang = e ? (e.collection === 'dicasEs' ? 'es' : 'en') : 'pt';
+  return { href: linkSlug(d.id, l), status: d.data.status as 'confirmado' | 'em-verificacao', lingua: l };
+};
+
+const CATS = ['easter-egg', 'segredo'];
+const mapa = linkAba('mapa', lang);
+const pontos = MAPA.pontos
+  .filter((p) => p.status === 'confirmado' && CATS.includes(p.categoria))
+  .map((p) => ({ p, dica: alvoDica(p.dica.pt) }));
+const nomeCat = (id: string) => MAPA.categorias.find((c) => c.id === id)?.nome[lang] ?? id;
+const nEaster = pontos.filter((x) => x.p.categoria === 'easter-egg').length;
+const nSegredo = pontos.length - nEaster;
+
+type Item = (typeof pontos)[number];
+const grupos: { id: string; nome: string; link: string | null; itens: Item[] }[] = REGIOES.map((r) => ({
+  id: r.id,
+  nome: r.nome,
+  link: linkRegiao(r, lang),
+  itens: pontos.filter((x) => regiaoDoPonto(x.p as PontoMapa) === r.id),
+}));
+const semRegiao = pontos.filter((x) => !regiaoDoPonto(x.p as PontoMapa));
+if (semRegiao.length) grupos.push({ id: 'outros', nome: L({ pt: 'Outros lugares', en: 'Other places', es: 'Otros lugares' }), link: null, itens: semRegiao });
+const visiveis = grupos.filter((g) => g.itens.length > 0);
+visiveis.forEach((g) => g.itens.sort((a, b) => a.p.titulo[lang].localeCompare(b.p.titulo[lang])));
+const SIGLA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
+
+const titulo = L({ pt: 'Segredos e easter eggs do GTA 6', en: 'GTA 6 secrets and easter eggs', es: 'Secretos y easter eggs de GTA 6' });
+const tituloSeo = L({ pt: 'Segredos e easter eggs do GTA 6: checklist com mapa', en: 'GTA 6 Secrets and Easter Eggs Checklist with Map', es: 'Secretos y easter eggs de GTA 6: checklist con mapa' });
+const descricao = L({
+  pt: `Checklist dos ${pontos.length} segredos e easter eggs confirmados do GTA 6 por região: marque o que já viu, esconda os vistos e abra cada um no mapa.`,
+  en: `Checklist of the ${pontos.length} confirmed GTA 6 secrets and easter eggs by region: tick what you have seen, hide them and open each one on the map.`,
+  es: `Checklist de los ${pontos.length} secretos y easter eggs confirmados de GTA 6 por región: marca lo que ya viste, ocúltalo y abre cada uno en el mapa.`,
+});
+const alt = { pt: u(ROTAS_SEGREDOS.pt), en: u(ROTAS_SEGREDOS.en), es: u(ROTAS_SEGREDOS.es) };
+
+const perguntas = [
+  {
+    p: L({ pt: 'O que eu marco aqui aparece no Progresso 100%?', en: 'Does what I tick here show up in the 100% tracker?', es: '¿Lo que marco aquí aparece en el Progreso 100%?' }),
+    r: L({
+      pt: 'Sim. As duas páginas usam a mesma lista salva no seu navegador, então um easter egg marcado aqui já aparece marcado no Progresso 100%, e o contrário também. Nada vai para a gente e não precisa de conta.',
+      en: 'Yes. Both pages use the same list saved in your browser, so an easter egg ticked here already shows as ticked in the 100% tracker, and the other way around. Nothing is sent to us and no account is needed.',
+      es: 'Sí. Las dos páginas usan la misma lista guardada en tu navegador, así que un easter egg marcado aquí ya aparece marcado en el Progreso 100%, y al revés. No se nos envía nada y no hace falta cuenta.',
+    }),
+  },
+  {
+    p: L({ pt: 'Qual a diferença entre easter egg e segredo?', en: 'What is the difference between an easter egg and a secret?', es: '¿Qué diferencia hay entre easter egg y secreto?' }),
+    r: L({
+      pt: 'Easter egg é uma referência ou piada escondida: filmes, outros jogos da Rockstar, lendas e mistérios como os aliens. Segredo, aqui, é um lugar escondido que dá algo útil, como um cofre com senha, um bunker ou um laboratório.',
+      en: 'An easter egg is a hidden reference or joke: movies, other Rockstar games, legends and mysteries like the aliens. A secret, here, is a hidden place that gives you something useful, like a safe with a code, a bunker or a lab.',
+      es: 'Un easter egg es una referencia o broma escondida: películas, otros juegos de Rockstar, leyendas y misterios como los alienígenas. Un secreto, aquí, es un lugar escondido que da algo útil, como una caja fuerte con clave, un búnker o un laboratorio.',
+    }),
+  },
+  {
+    p: L({ pt: 'Por que não tem o easter egg que eu vi num vídeo?', en: 'Why is the easter egg I saw in a video missing?', es: '¿Por qué no está el easter egg que vi en un video?' }),
+    r: L({
+      pt: 'Só entra o que já confirmamos em duas fontes independentes ou pela Rockstar, e que tem lugar no mapa. O resto entra quando a gente confere. Quando a dica de origem ainda está em verificação, o item mostra esse selo.',
+      en: 'Only what we have confirmed with two independent sources or Rockstar, and that has a spot on the map, goes in. The rest is added once we check it. When the source guide is still being checked, the item shows that badge.',
+      es: 'Solo entra lo que confirmamos con dos fuentes independientes o con Rockstar, y que tiene lugar en el mapa. El resto entra cuando lo revisamos. Cuando la guía de origen aún está en verificación, el elemento muestra esa etiqueta.',
+    }),
+  },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(alt[lang], Astro.site).href },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonld} alternativa={alt}>
+  <header class="cabeca-pagina cabeca-pagina--curta miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{tituloSeo}</h1>
+  </header>
+
+  <main class="miolo progresso segredos" data-segredos>
+    <section class="texto">
+      <p>{L({
+        pt: `Aqui estão os ${pontos.length} segredos e easter eggs do GTA 6 que já confirmamos e que têm lugar no mapa: ${nEaster} easter eggs (referências a filmes, aliens, fantasmas, outros jogos da Rockstar) e ${nSegredo} segredos (cofres, bunkers e laboratórios escondidos). Estão separados por região, para você limpar uma parte do mapa de cada vez.`,
+        en: `Here are the ${pontos.length} GTA 6 secrets and easter eggs we have confirmed that have a spot on the map: ${nEaster} easter eggs (movie references, aliens, ghosts, other Rockstar games) and ${nSegredo} secrets (hidden safes, bunkers and labs). They are split by region, so you can clear one part of the map at a time.`,
+        es: `Aquí están los ${pontos.length} secretos y easter eggs de GTA 6 que ya confirmamos y que tienen lugar en el mapa: ${nEaster} easter eggs (referencias a películas, alienígenas, fantasmas, otros juegos de Rockstar) y ${nSegredo} secretos (cajas fuertes, búnkeres y laboratorios escondidos). Están separados por región, para que limpies una parte del mapa cada vez.`,
+      })}</p>
+      <p>{L({
+        pt: 'Como usar: marque a caixinha quando vir cada um. A contagem sobe, e com "Esconder os que já vi" a lista fica só com o que falta. Use os botões para ver só easter eggs ou só segredos. O que você marca fica salvo no seu navegador e aparece também no Progresso 100%. Cada item leva à dica com o passo a passo e ao ponto no mapa.',
+        en: 'How to use it: tick the box when you see each one. The count goes up, and with "Hide what I have seen" the list keeps only what is left. Use the buttons to see only easter eggs or only secrets. What you tick stays saved in your browser and also shows in the 100% tracker. Each item links to the guide with the walkthrough and to its map spot.',
+        es: 'Cómo usarlo: marca la casilla cuando veas cada uno. El contador sube, y con "Ocultar lo que ya vi" la lista se queda solo con lo que falta. Usa los botones para ver solo easter eggs o solo secretos. Lo que marcas queda guardado en tu navegador y también aparece en el Progreso 100%. Cada elemento lleva a la guía con el paso a paso y a su punto en el mapa.',
+      })}</p>
+    </section>
+
+    <section class="progresso__geral" aria-live="polite">
+      <div class="progresso__barra"><span data-barra-total style="width:0%"></span></div>
+      <p><strong data-feitos-total>0</strong> / <span data-total>{pontos.length}</span> {L({ pt: 'vistos', en: 'seen', es: 'vistos' })} · <span data-pct-total>0%</span></p>
+      <div class="progresso__acoes" data-acoes hidden>
+        <div class="segredos__tipos" role="group" aria-label={L({ pt: 'Filtrar por tipo', en: 'Filter by type', es: 'Filtrar por tipo' })}>
+          <button type="button" data-tipo="todos" aria-pressed="true">{L({ pt: 'Todos', en: 'All', es: 'Todos' })} ({pontos.length})</button>
+          <button type="button" data-tipo="easter-egg" aria-pressed="false">{nomeCat('easter-egg')} ({nEaster})</button>
+          <button type="button" data-tipo="segredo" aria-pressed="false">{nomeCat('segredo')} ({nSegredo})</button>
+        </div>
+        <label class="progresso__filtro"><input type="checkbox" data-esconder /> {L({ pt: 'Esconder os que já vi', en: 'Hide what I have seen', es: 'Ocultar lo que ya vi' })}</label>
+      </div>
+    </section>
+
+    <nav class="progresso__indice" aria-label={L({ pt: 'Regiões', en: 'Regions', es: 'Regiones' })}>
+      {visiveis.map((g) => <a href={`#${g.id}`} style="--cor:#7dff6a">{g.nome} <b data-conta-grupo={g.id}>0/{g.itens.length}</b></a>)}
+    </nav>
+
+    {visiveis.map((g, i) => (
+      <>
+        <section class="progresso__grupo" id={g.id} style="--cor:#7dff6a" data-grupo={g.id}>
+          <header>
+            <div>
+              <p class="progresso__cat">{L({ pt: 'Região', en: 'Region', es: 'Región' })} · {g.itens.length}</p>
+              <h2>{g.nome}</h2>
+            </div>
+            <span class="progresso__mini" data-conta-grupo={g.id}>0/{g.itens.length}</span>
+          </header>
+          <div class="progresso__barra progresso__barra--fina"><span data-barra-grupo={g.id} style="width:0%"></span></div>
+          <ul>
+            {g.itens.map(({ p, dica }) => (
+              <li data-item={p.id} data-cat={p.categoria} id={`s-${p.id}`} style={`--cor:${visualCategoria(p.categoria).cor}`}>
+                <label>
+                  <input type="checkbox" data-marca={p.id} />
+                  <span>
+                    <strong><span class="segredos__icone"><Fragment set:html={svgCategoria(p.categoria)} /></span> {p.titulo[lang]}</strong>
+                    <small>{nomeCat(p.categoria)} · {p.bairro}</small>
+                    {p.resumo[lang] && <small>{p.resumo[lang]}</small>}
+                    {dica && (
+                      <span class="segredos__fonte">
+                        <Selo status={dica.status} />
+                        <a href={dica.href}>{L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' })} →</a>
+                        {dica.lingua !== lang && <small>({SIGLA[dica.lingua]})</small>}
+                      </span>
+                    )}
+                  </span>
+                </label>
+                <a class="progresso__no-mapa" href={`${mapa}#p-${p.id}`}>{L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' })}</a>
+              </li>
+            ))}
+          </ul>
+          {g.link && <p class="progresso__guia"><a href={g.link}>{L({ pt: `Tudo o que fazer em ${g.nome}`, en: `Everything to do in ${g.nome}`, es: `Todo lo que hacer en ${g.nome}` })} →</a></p>}
+        </section>
+        {i === 1 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <p>
+        {L({ pt: 'Alguns segredos dão vida, fôlego ou foco para sempre: veja as', en: 'Some secrets give you health, stamina or focus for good: see the', es: 'Algunos secretos dan vida, aliento o foco para siempre: mira las' })}{' '}
+        <a href={u(ROTAS_MELHORIAS[lang])}>{L({ pt: 'melhorias do personagem', en: 'character upgrades', es: 'mejoras del personaje' })}</a>.{' '}
+        {L({ pt: 'Para o resto das coleções, use o', en: 'For the rest of the collections, use the', es: 'Para el resto de colecciones, usa el' })}{' '}
+        <a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .segredos__tipos { display: flex; flex-wrap: wrap; gap: 6px; }
+  .segredos__tipos button { padding: 5px 11px; border-radius: 99px; border: 1px solid var(--linha); background: var(--placa-2); color: inherit; cursor: pointer; font: inherit; font-size: 0.85rem; }
+  .segredos__tipos button[aria-pressed='true'] { border-color: #7dff6a; color: #7dff6a; }
+  .segredos__icone :global(svg) { width: 15px; height: 15px; vertical-align: -2px; color: var(--cor); }
+  .segredos__fonte { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 4px; font-size: 0.8rem; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-segredos]');
+  if (raiz) {
+    // mesma chave do Progresso 100%: as marcas valem nas duas páginas
+    const CHAVE = 'macetes-progresso';
+    let feitos = new Set<string>();
+    try { feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const marcas = [...raiz.querySelectorAll<HTMLInputElement>('[data-marca]')];
+    const esconder = raiz.querySelector<HTMLInputElement>('[data-esconder]')!;
+    let tipo = 'todos';
+    const salva = () => {
+      // relê antes de gravar para não apagar o que foi marcado em outra aba
+      let atual = new Set<string>();
+      try { atual = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+      marcas.forEach((c) => (c.checked ? atual.add(c.dataset.marca!) : atual.delete(c.dataset.marca!)));
+      try { localStorage.setItem(CHAVE, JSON.stringify([...atual])); } catch {}
+    };
+    const pinta = () => {
+      let n = 0, total = 0;
+      raiz.querySelectorAll<HTMLElement>('[data-grupo]').forEach((g) => {
+        const itens = [...g.querySelectorAll<HTMLElement>('[data-item]')].filter((li) => tipo === 'todos' || li.dataset.cat === tipo);
+        const f = itens.filter((li) => li.querySelector<HTMLInputElement>('[data-marca]')!.checked).length;
+        n += f; total += itens.length;
+        raiz.querySelectorAll(`[data-conta-grupo="${g.dataset.grupo}"]`).forEach((el) => (el.textContent = `${f}/${itens.length}`));
+        g.querySelector<HTMLElement>('[data-barra-grupo]')!.style.width = itens.length ? `${(100 * f) / itens.length}%` : '0%';
+        g.classList.toggle('progresso__grupo--ok', itens.length > 0 && f === itens.length);
+        g.hidden = itens.length === 0;
+      });
+      const pct = total ? Math.round((100 * n) / total) : 0;
+      raiz.querySelector('[data-feitos-total]')!.textContent = String(n);
+      raiz.querySelector('[data-total]')!.textContent = String(total);
+      raiz.querySelector('[data-pct-total]')!.textContent = `${pct}%`;
+      raiz.querySelector<HTMLElement>('[data-barra-total]')!.style.width = `${pct}%`;
+      marcas.forEach((c) => {
+        const li = c.closest<HTMLElement>('li')!;
+        li.hidden = (tipo !== 'todos' && li.dataset.cat !== tipo) || (esconder.checked && c.checked);
+      });
+    };
+    marcas.forEach((c) => {
+      c.checked = feitos.has(c.dataset.marca!);
+      c.addEventListener('change', () => { salva(); pinta(); });
+    });
+    esconder.addEventListener('change', pinta);
+    raiz.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.addEventListener('click', () => {
+      tipo = b.dataset.tipo!;
+      raiz.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      pinta();
+    }));
+    raiz.querySelector<HTMLElement>('[data-acoes]')!.hidden = false;
+    pinta();
+  }
+</script>

@@ -8,7 +8,7 @@ plataformas: [ps5, xbox]
 pt: "como-fugir-da-policia-gta-6"
 imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "Vice City at night, in an official GTA 6 image.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
-  - { arquivo: "como-personalizar-carro-gta-6/oficina-area-de-busca.webp", legenda: "Wanted and in a car the police know, you can't pull into a mod shop.", canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", minuto: "2:41:42" }
+  - { arquivo: "como-personalizar-carro-gta-6/oficina-area-de-busca.webp", legenda: "Wanted and in a car the police know, you can't pull into a customization shop.", canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", minuto: "2:41:42" }
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-lose-the-police-in-gta-6/", titulo: "How To Lose The Police In GTA 6", data: "2026-11-19T08:55:00-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=wBVbxswlJ4A", titulo: "GTA 6 - 10 Tips & Tricks I Wish I Knew SOONER! (Beginner Guide)", minuto: "6:27", data: "2026-11-18T16:04:42-03:00" }
@@ -31,7 +31,7 @@ atualizado_em: "2026-12-03T11:11:00-03:00"
 historico:
   - { data: "2026-12-03T11:11:00-03:00", nota: "Added a section on stacking three outfit changes in one chase: the white and black arrow, and body armor removing your jacket (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept players from losing their wanted level (Kotaku). Linked to the patch notes page." }
-  - { data: "2026-11-20T11:08:00-03:00", nota: "Running a red light in front of a cop did nothing (Milo). Mod shops turn away a known car inside a heat area, with the on-screen message (Elanip). A five-star escape by boat along the coast with Accessible Combat on (JuiceHead)." }
+  - { data: "2026-11-20T11:08:00-03:00", nota: "Running a red light in front of a cop did nothing (Milo). Customization shops turn away a known car inside a heat area, with the on-screen message (Elanip). A five-star escape by boat along the coast with Accessible Combat on (JuiceHead)." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Added the 5 wanted star states and search zone colors (MrBossFTW), slapping the phone out of a witness's hand (MrBossFTW), the $200 respray price (Mr Lawrence) and the fact that you can't start a mission while wanted (Bombastic)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Added: cops off the minimap, witnesses and cameras (MrDalekJD); heat icons for CCTV, a visible weapon and both characters (GamingBolt, MrDalekJD); hollow stars (KhrazeGaming); long guns scaring people into calling the cops (KhrazeGaming, GamingBolt); spare outfits in the trunk (BennyCentral, KultZ)." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: GameSpot and DPJ both explain that the police track your look and car, and how to change them." }
@@ -132,9 +132,9 @@ It may have been a bug. GTA 6's first patch, released on November 23, fixes an i
 
 In Bombastic's video, the game told him he couldn't start a mission with the cops on his tail. If a mission marker is nearby, lose them first and then head over.
 
-## Mod shops won't take you either
+## Customization shops won't take you either
 
-Tuning shops are off the table too. During Elanip's stream, with the police after him, he pulled up to a mod shop and the game turned him away: no entry inside a **heat area** while you're in a **known vehicle**. He headed to a Pay 'n' Spray instead. More on tuning in [how to customize your car](../gta-6-car-customization/).
+Tuning shops are off the table too. During Elanip's stream, with the police after him, he pulled up to a customization shop and the game turned him away: no entry inside a **heat area** while you're in a **known vehicle**. He headed to a Pay 'n' Spray instead. More on tuning in [how to customize your car](../gta-6-car-customization/).
 
 ## Escape by boat
 

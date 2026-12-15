@@ -1,7 +1,7 @@
 ---
 titulo: "Can You Keep Playing GTA 6 After the Ending? How the Post-Game Works"
-titulo_seo: "Can You Keep Playing GTA 6 After the Ending?"
-resumo: "Yes. Once the final mission and credits are done, GTA 6 rewinds to just before the finale and lets you roam free. You can replay the ending, chase 100% and unlock cheats."
+titulo_seo: "GTA 6 After the Ending: Free Roam and Replay the Finale"
+resumo: "Yes, you can keep playing. After the credits, GTA 6 rewinds to just before the last mission: roam free, chase 100%, unlock cheats and replay the finale for another ending."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]

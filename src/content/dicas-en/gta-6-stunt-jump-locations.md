@@ -46,7 +46,7 @@ Stunt jumps are one of **four stunt types**, and they all add up together:
 
 - Hit the ramp or the gap fast enough and land. That's it: **landing the jump counts it**.
 - Every jump also has a **challenge**, like landing a backflip, jumping with a certain vehicle or over a certain speed. Hover over the jump's icon on the map to see it. The challenge is optional and isn't needed for 100%.
-- A **fast motorcycle** makes most of them easier, and GTABase recommends tuning it at a mod shop first.
+- A **fast motorcycle** makes most of them easier, and GTABase recommends tuning it at a customization shop first.
 - Many **parking garages** have a jump on the roof.
 
 ## How to track them

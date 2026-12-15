@@ -11,9 +11,12 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "CONE 11", url: "https://www.youtube.com/watch?v=EiMWFQg8UV4", titulo: "GTA 6 - The Most INDESTRUCTIBLE Car? (Bulletproof Car Location)", minuto: "0:46", data: "2026-12-13T14:15:17-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-14T13:05:00-03:00"
+atualizado_em: "2026-12-15T05:22:00-03:00"
 historico:
+  - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: o PC Gamer e o PowerPyx põem o carro no esconderijo da Final Chapter em Ambrosia, como o CONE 11. Entrou a entrada pela claraboia, a fuga pelo portão norte e o que mais tem para pegar no esconderijo." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Publicada como confirmada: o CONE 11 e o Caspahz mostram o Bourbon Windsor no estúdio de Stockyard e o Tsunami Zorrusso na garagem de Peacock Estates. O Devil's Rope Gauntlet, por enquanto, só o CONE 11 mostrou." }
 perguntas:
   - { p: "Tem carro blindado no GTA 6?", r: "Tem, mas nenhum é indestrutível. O Bourbon Windsor e o Devil's Rope Gauntlet têm vidros à prova de bala, e o Tsunami Zorrusso tem pneus que aguentam tiro. Explosão destrói todos." }
@@ -22,7 +25,7 @@ perguntas:
 cortes: []
 ---
 
-**O GTA 6 tem alguns carros que aguentam tiro muito melhor que o normal.** Dois deles foram mostrados por dois canais: o **Buckingham Bourbon Windsor**, um conversível no estilo Rolls-Royce dentro de um estúdio de gravação em **Stockyard**, e o **Granforma Tsunami Zorrusso**, um superesportivo com **pneus resistentes a tiro** numa garagem de **Peacock Estates**. Um terceiro, o **Bravado Devil's Rope Gauntlet**, em **Ambrosia**, por enquanto só um canal mostrou.
+**O GTA 6 tem alguns carros que aguentam tiro muito melhor que o normal.** Dois deles foram mostrados por dois canais: o **Buckingham Bourbon Windsor**, um conversível no estilo Rolls-Royce dentro de um estúdio de gravação em **Stockyard**, e o **Granforma Tsunami Zorrusso**, um superesportivo com **pneus resistentes a tiro** numa garagem de **Peacock Estates**. O terceiro, o **Bravado Devil's Rope Gauntlet**, fica num esconderijo de gangue em **Ambrosia** e foi mostrado pelo CONE 11 e descrito pelo PC Gamer e pelo PowerPyx.
 
 Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amassa, e explosão acaba com qualquer um.
 
@@ -32,7 +35,7 @@ Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amass
 |---|---|---|---|
 | Buckingham Bourbon Windsor | Estúdio Sound4Sound, Stockyard (Vice City) | Vidros (feche a capota) | US$ 9.500, sem rastreador |
 | Granforma Tsunami Zorrusso | Mansão amarela da Paladia Lane, Peacock Estates | Pneus | US$ 87.400, rastreador avançado |
-| Bravado Devil's Rope Gauntlet | Garagem dos motoqueiros atrás do Big Joe's Car Wash, Ambrosia | Vidros | US$ 8.500, sem rastreador |
+| Bravado Devil's Rope Gauntlet | Hog Stars Garage, atrás do Big Joe's Car Wash, Ambrosia | Lataria e vidros (os pneus não) | US$ 8.500, sem rastreador |
 
 ## Buckingham Bourbon Windsor (Stockyard)
 
@@ -56,16 +59,18 @@ O trunfo dele são os **pneus**: o Caspahz passou por cima do tapete de pregos d
 
 ## Bravado Devil's Rope Gauntlet (Ambrosia)
 
-Este, por enquanto, só o CONE 11 mostrou:
-
-1. Vá a **Ambrosia** e procure a garagem dos motoqueiros logo **atrás do Big Joe's Car Wash**, na **Acacia Street**. Ela é da gangue **Final Chapter**.
-2. Entre pelos **fundos**. Tem guarda do lado de fora e mais gente lá dentro.
+1. Vá a **Ambrosia** e procure a **Hog Stars Garage**, logo **atrás do Big Joe's Car Wash**, na **Acacia Street**. É um esconderijo da gangue de motoqueiros **Final Chapter**, e o roubo aparece no mapa quando você passa perto do guarda da porta.
+2. Entre pelos **fundos**, no lado **oeste**. O PC Gamer se esconde atrás dos paletes de madeira para pegar o guarda de surpresa, sobe a **escada** e entra pela **claraboia aberta** do telhado. O lugar é pequeno, de um andar só.
 3. O carro é um Gauntlet Hellfire personalizado, com pintura de arame farpado e **nitro**. Sem rastreador e sem precisar do clonador.
 4. Tem um Pay 'n' Spray logo ao sul. O registro custa **US$ 8.500**.
 
-O forte dele são os **vidros**. Os **pneus ainda furam** com tiro.
+O carro fica no fundo da garagem. Para fugir rápido, saia pelo **portão norte** do esconderijo.
 
-**Cuidado com o Randy:** ele aceita este Gauntlet no lugar do Hellfire comum da [lista de carros raros](../carros-raros-lista-do-randy-gta-6/). Se você entregar, perde o carro para sempre. Leve um Hellfire comum.
+O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda furam**, como avisam o CONE 11 e o PC Gamer.
+
+**Aproveite o esconderijo:** o PC Gamer achou lá dentro a escopeta **Final Chapter Shortstraw**, sacos de mercadoria na mesa de centro e um **cofre** com alguns milhares de dólares num escritório ao lado da mesa de pôquer.
+
+**Cuidado com o Randy:** ele aceita este Gauntlet no lugar do Hellfire comum da [lista de carros raros](../carros-raros-lista-do-randy-gta-6/). Se você entregar, perde o carro para sempre: o PC Gamer confirma que ele não aparece de novo. Leve um Hellfire comum.
 
 ## Qual escolher
 

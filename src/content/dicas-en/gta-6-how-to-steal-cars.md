@@ -76,7 +76,7 @@ To clone a key: stand by the door, press interact, pick **Clone Key** and use th
 
 ## Trackers
 
-- **Standard tracker:** doesn't call the cops. PC Gamer says it just stops you modifying the car at a mod shop until you register it. GameSpot says otherwise: a car with a standard tracker **can't be registered at all** until you meet, in the story, someone willing to remove it.
+- **Standard tracker:** doesn't call the cops. PC Gamer says it just stops you modifying the car at a customization shop until you register it. GameSpot says otherwise: a car with a standard tracker **can't be registered at all** until you meet, in the story, someone willing to remove it.
 - **Advanced tracker:** alerts the police and pinpoints you. According to GameSpot, it pings the cops every so often once you get too far from where you took the car. Keep your speed up so it can't send a signal. Slow down and a meter in the corner starts filling, and you have a few seconds to speed up again.
 
 ### Getting a tracker removed

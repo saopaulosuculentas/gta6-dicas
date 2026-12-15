@@ -1,0 +1,67 @@
+---
+titulo: "Roupas secretas do GTA 6: máscara de luchador e outras peças que não estão à venda"
+titulo_seo: "Roupas secretas do GTA 6: onde achar cada uma"
+resumo: "As roupas secretas do GTA 6 não aparecem nas lojas: a máscara de luchador sai de uma luta contra o Gentrifier em Hamlet, e camisas, bonés e chapéus saem de easter eggs e missões. Veja onde pegar cada uma."
+categoria: segredos-e-locais
+status: confirmado
+plataformas: [ps5, xbox]
+imagens:
+  - { arquivo: "roupas-secretas-gta-6/mascara-luchador.webp", legenda: "A Luchador Mask (azul-marinho, vermelha e prata) no guarda-roupa, na seção de máscaras.", canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=340s", minuto: "5:40" }
+fontes:
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=1586s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "26:26", data: "2026-12-11T18:35:49-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=7yL8eVLfTBw&t=306s", titulo: "10 Hidden Clothing Items in GTA 6!", minuto: "5:06", data: "2026-11-26T16:25:32-03:00" }
+  - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=164s", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
+descoberto_em: "2026-12-15T05:35:00-03:00"
+atualizado_em: "2026-12-15T05:35:00-03:00"
+historico:
+  - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada pela máscara de luchador, mostrada pelo MrDalekJD, pelo TJRH e pelo Hakiii. As outras peças vêm de páginas já confirmadas ou estão marcadas como em verificação, com um canal só." }
+perguntas:
+  - { p: "Como pegar a máscara de luchador no GTA 6?", r: "Vá à Grissett Avenue, em West Hamlet, e bata no trailer atrás da casa verde e branca. Jogue latas e garrafas na porta, bata de novo e vença o lutador Gentrifier no ringue. A máscara fica na mesa da cozinha do trailer." }
+  - { p: "Quais roupas não dá para comprar no GTA 6?", r: "Entre as confirmadas: a máscara de luchador, o chapéu do Arthur Morgan, a camisa do Tommy Vercetti, a camisa do Tony Montana, a camiseta Circles of Hell, os bonés do Mario e o boné e a camiseta do Peewees." }
+  - { p: "Onde fica a máscara de luchador no guarda-roupa?", r: "Em Acessórios, na seção de máscaras. No jogo ela aparece como Luchador Mask, nas cores azul-marinho, vermelha e prata." }
+cortes: []
+---
+
+**O GTA 6 tem roupas que nenhuma loja vende.** Elas saem de easter eggs, lutas, missões secundárias e até de uma viagem ao inferno. A mais nova da lista é a **máscara de luchador**, que você ganha derrubando um lutador de quintal em Hamlet. Abaixo, como pegar a máscara e onde estão as outras peças secretas que já têm passo a passo no site.
+
+## Máscara de luchador (luta contra o Gentrifier)
+
+O MrDalekJD, o TJRH e o Hakiii mostram o mesmo caminho:
+
+1. Vá à **Grissett Avenue**, em **West Hamlet**, algumas ruas a leste do autódromo (Boone Speedway).
+2. Dê a volta numa **casa verde e branca**. No quintal há um **ringue de luta caseiro** e um **trailer** atrás.
+3. Bata na porta do trailer. O dono manda você embora.
+4. Pegue as **latas e garrafas** espalhadas pelo quintal e jogue na porta. Cada uma irrita mais o homem.
+5. Bata de novo. Sai o **Gentrifier**, um lutador enorme, que arrasta você para o ringue.
+6. A luta é de **botões na tela**: aperte **B** (Xbox) ou **círculo** (PS5) sem parar e o outro botão que aparecer quando pedir. Fique atento quando ele **pular das cordas**: acerte esse comando e ele cai.
+7. Com ele no chão, entre no trailer. A **máscara de luchador** está na **mesa da cozinha**. Pegue também o dinheiro e os itens de valor.
+
+A máscara fica sua para sempre e aparece em **Acessórios > Máscaras**. O MrDalekJD diz que ela é uma das 12 máscaras raras do jogo.
+
+**Dicas para não perder a luta:** o Hakiii avisa que só tem uma chance. Antes, encha o fôlego (uma barra de proteína ajuda) e, no menu, em **Gameplay > Acessibilidade**, suba a ajuda de toque repetido de 1 para 3 ou 4. Isso deixa o aperta-aperta mais fácil.
+
+## Outras roupas secretas confirmadas
+
+Essas já têm página própria, com o passo a passo:
+
+| Peça | Como ganhar |
+|---|---|
+| Chapéu do Arthur Morgan | Bazar de garagem em Port Gellhorn. Veja [o chapéu do Arthur](../chapeu-arthur-morgan-gta-6/) |
+| Bonés do Mario (J e L) | Bloco escondido nas ruínas de Moreau. Veja [os bonés do Mario](../easter-egg-mario-chapeus-gta-6/) |
+| Boné e camiseta do Peewees | Escanear os 4 outdoors do Peewees. Veja [os outdoors do Peewees](../outdoors-peewees-enigma-gta-6/) |
+| Camiseta Circles of Hell | Vencer o Satanás. Veja [o easter egg do inferno](../easter-egg-satanas-inferno-gta-6/) |
+| Camisa havaiana do Tony Montana | Porta-malas do carro em Waxman Island. Veja [o easter egg do Scarface](../scarface-tony-montana-gta-6/) |
+| Camisa do Tommy Vercetti | Prêmio do portal para a Vice City antiga. Veja [o portal de Vice City](../portal-vice-city-ps2-easter-egg-gta-6/) |
+
+## Em verificação (um canal só)
+
+Estas peças foram mostradas por um canal só. Ainda não confirmamos:
+
+- **Macacão vermelho e branco:** num depósito de guarda-volumes no meio de Vice City, suba de elevador e procure a porta com um adesivo vermelho e branco. Dentro há um copo com bebida rosa. Beba: a tela distorce, você aparece caindo do céu com paraquedas e o macacão fica no guarda-roupa dos dois personagens. Em verificação: Hakiii.
+- **Óculos da Lucia no iate:** na missão Day Release, antes de sair da festa no iate, fale com o casal no deck do meio, perto da escada. Em verificação: TJRH.
+- **Óculos de aviador do Donnie:** na missão Don Gone, no trailer do Donnie, olhe a prateleira perto da porta do banheiro. Em verificação: TJRH.
+- **Camiseta e boné do Rusty Anchor:** depois de Day Release, aceite o convite do Cal para beber no Rusty Anchor e leve ele para casa. As peças passam a ser vendidas no bar. Se recusar, elas não aparecem depois. Em verificação: TJRH.
+- **Óculos de aviador com a bandeira dos EUA:** numa cabana sobre a água, nos bancos de areia dos Keys, à direita da base militar no mapa. Em verificação: TJRH.
+- **Máscara exclusiva da Lucia:** numa casa de Capri, em cima de uma mesa nos fundos. Em verificação: Hakiii.
+
+Lojas comuns de roupa, máscara e tatuagem estão em [onde comprar máscara, roupa e tatuagem](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).

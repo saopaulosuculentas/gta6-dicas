@@ -31,3 +31,9 @@ export const ROTAS_VEICULOS = { pt: '/veiculos-unicos/', en: '/en/unique-vehicle
 
 /** Arsenal: armas únicas e onde pegar (cruza as dicas confirmadas com os pontos do mapa). */
 export const ROTAS_ARSENAL = { pt: '/arsenal/', en: '/en/arsenal/', es: '/es/arsenal/' } as const;
+
+/** Segredos e easter eggs: checklist dos pontos do mapa (marca junto com o Progresso 100%). */
+export const ROTAS_SEGREDOS = { pt: '/segredos-e-easter-eggs/', en: '/en/secrets-and-easter-eggs/', es: '/es/secretos-y-easter-eggs/' } as const;
+
+/** Melhorias do personagem: vida, fôlego e foco para sempre, com checklist do Jason e da Lucia. */
+export const ROTAS_MELHORIAS = { pt: '/melhorias-do-personagem/', en: '/en/character-upgrades/', es: '/es/mejoras-del-personaje/' } as const;

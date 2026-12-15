@@ -13,15 +13,19 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/", titulo: "How to collect the Vintage Vice City Pack pre-order bonus in GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/", titulo: "How to unlock GTA 6 Ultimate Edition and pre-order bonuses", data: "2026-11-18T12:38:24-03:00" }
   - { tipo: youtube, canal: "jayvee", url: "https://www.youtube.com/watch?v=12pZdkPGRFg", titulo: "GTA 6: How To Unlock Ultimate Edition Content", minuto: "3:22", data: "2026-11-19T17:46:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/", titulo: "Where to find One-Eyed Willie's in GTA 6", data: "2026-12-03T14:32:23-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=sEoxN367Fao&t=101s", titulo: "GTA 6: Secret Mystery Van Livery Easter Egg! (One Eyed Willie)", minuto: "1:41", data: "2026-12-13T16:46:23-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-20T11:07:00-03:00"
+atualizado_em: "2026-12-15T05:20:00-03:00"
 historico:
+  - { data: "2026-12-15T05:20:00-03:00", nota: "Added the One-Eyed Willie's mystery paint job (Willie's Creations menu, $995, revealed only after you buy it), shown by Robbin Rams and covered by GamesRadar+." }
   - { data: "2026-11-20T11:07:00-03:00", nota: "Added jayvee's video: the PTT Youngin$ Compound can be raided in Chapter 1 (high security, a unique pistol behind the counter, drugs to sell to Brian or Donnie), Jason's pistol unlocks after the gun store mission with Andrew, and the bike, kayak and Retro Build only work in Chapter 1." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as confirmed: PC Gamer and GamesRadar+ list the same bonuses and the same chapters. The Ultimate Edition store page shows up in a frame from DPJ's video." }
 perguntas:
   - { p: "Where are the Ultimate Edition bonuses in GTA 6?", r: "Each bonus unlocks in a set chapter at a set spot on the map. The main menu store, which opens after the mission Coming Home, tells you when and where to grab each one." }
   - { p: "How do you claim the GTA 6 pre-order bonus?", r: "In Chapter 3, a task appears in the Exploration section of the map index. Pick up the '55 Vapid Stanier at the Ocean View Hotel and the outfits, hairstyles and weapon pattern unlock with it." }
   - { p: "When do you get the '95 Grotti Cheetah in GTA 6?", r: "In Chapter 5. It's parked in the garage under the Pegassi Residences building, and an Exploration task in the map index points you there." }
+  - { p: "What is the One-Eyed Willie's mystery paint job in GTA 6?", r: "A hand-painted livery made for each vehicle, under Cosmetics > Willie's Creations > Mystery Paint Job. It costs $995 and you only see the design after you pay." }
   - { p: "Which Ultimate Edition bonuses are Chapter 1 only?", r: "The Ganado Retro Build, the Dinka Enduro motorcycle and the Crest Kayak. Both sources flag all three as Chapter 1 only." }
 ---
 
@@ -81,6 +85,17 @@ He says you can come back and hit it again. To sell the drugs, see [GTA 6 fence 
 - **Stock 305:** according to jayvee, you can't even walk in without the Ultimate Edition.
 - **Sara's Unisex Salon:** you can go in during Chapter 1, but the extra haircuts only arrive in Chapters 2 and 4.
 - **One-Eyed Willie's:** the shop opens in Chapter 1, but you need an off-road vehicle to use it. jayvee didn't have one yet.
+
+### One-Eyed Willie's mystery paint job
+
+The Ultimate Edition shop sells a livery you only get to see after paying for it. GamesRadar+ and Robbin Rams show the same steps:
+
+1. Drive to **One-Eyed Willie's**, down a dirt road just north of **Lake Leonida** in North Leonard County. Can't spot it? Open the map, go to **Vehicles** and pick the list of customization shops.
+2. In the shop menu, open **Cosmetics**, then **Willie's Creations**.
+3. Pick **Mystery Paint Job**. It costs **$995**.
+4. The livery goes on right away and only then do you see the design. Every vehicle gets its own hand-painted one.
+
+One catch: the shop **doesn't register vehicles**. Robbin Rams points out that if the car isn't yours yet, you may want to register it somewhere else before heading there.
 
 ## Chapter 2
 

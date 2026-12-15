@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=236s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "3:56", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: youtube, canal: "님블", url: "https://www.youtube.com/watch?v=kBfIDAidFs8", titulo: "GTA 6. 비밀 유니크 샷건 위치(8발 연속 사격 가능). 부패 경찰한테 체포 당해야 됨", minuto: "0:05", data: "2026-12-06T23:37:17-03:00" }
+  - { tipo: youtube, canal: "Techzamazing", url: "https://www.youtube.com/watch?v=w0_IyhXIYNU&t=27s", titulo: "GTA 6 - Jason Gets Arrested by Capri Cops! Secret Easter Egg & Hidden Mission", minuto: "0:27", data: "2026-12-15T00:12:11-03:00" }
 descoberto_em: "2026-12-07T20:00:00-03:00"
-atualizado_em: "2026-12-07T20:00:00-03:00"
+atualizado_em: "2026-12-15T05:40:00-03:00"
 historico:
+  - { data: "2026-12-15T05:40:00-03:00", nota: "Entrou o Techzamazing, que mostra a mesma missão no jogo (prisão pela polícia de Capri, jaula à noite e fuga). Com ele, as versões em inglês e espanhol também viraram confirmadas." }
   - { data: "2026-12-07T20:00:00-03:00", nota: "Publicada como confirmada: o MrDalekJD (com o Jason) e o canal coreano 님블 (com a Lucia) mostram a mesma prisão em Capri, a mesma jaula escondida e a fuga com a escopeta. Nome da arma conferido no quadro do MrDalekJD." }
 perguntas:
   - { p: "Como começar a missão secreta da polícia de Capri no GTA 6?", r: "Arrume uma ou duas estrelas de procurado com a polícia de Capri, dentro de Capri, e se renda quando vierem prender você. Não fuja nem revide. Em vez da tela de preso, começa uma cena que leva você a uma cadeia escondida." }

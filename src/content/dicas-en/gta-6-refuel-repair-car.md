@@ -19,7 +19,7 @@ descoberto_em: "2026-11-19T16:08:00-03:00"
 atualizado_em: "2026-11-20T11:02:00-03:00"
 historico:
   - { data: "2026-11-20T11:02:00-03:00", nota: "Added the free repair from saving and reloading: you wake up at home with the car fixed outside, stolen guns gone and drugs left in the trunk (JorRaptor). Per Hazard, before the BuckMe account, gas stations and Pay 'n' Spray won't take cash for repairs; other channels paid at the pump without trouble." }
-  - { data: "2026-11-19T17:01:00-03:00", nota: "Confirmed: MrBossFTW, Camodo Gaming and StevieWunderKid show gas stations, charging and paid repairs in their videos. Added the condition and fuel meters on D-pad down, plus Pay 'n' Spray and mod shops as other repair spots (MrBossFTW)." }
+  - { data: "2026-11-19T17:01:00-03:00", nota: "Confirmed: MrBossFTW, Camodo Gaming and StevieWunderKid show gas stations, charging and paid repairs in their videos. Added the condition and fuel meters on D-pad down, plus Pay 'n' Spray and customization shops as other repair spots (MrBossFTW)." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as unverified: step by step from PC Gamer. The refuel and repair prompt shows up in a frame from Mr Lawrence's video." }
 perguntas:
   - { p: "How do you get gas in GTA 6?", r: "Pull up next to a pump at any gas station, pick Refuel from the Services prompt and hold the on-screen button until the tank is full." }
@@ -78,7 +78,7 @@ The price **scales with the damage**. It's worth paying to protect a car you've 
 
 ## Other places to repair
 
-According to MrBossFTW, the gas pump isn't your only option: **Pay 'n' Spray** and **mod shops** fix cars too. All of them charge, so in your first few hours, when cash is tight, he suggests driving carefully to keep the car in one piece. Camodo Gaming limped a wrecked car over to Coastal Auto Care, Joey's shop, to get it fixed.
+According to MrBossFTW, the gas pump isn't your only option: **Pay 'n' Spray** and **customization shops** fix cars too. All of them charge, so in your first few hours, when cash is tight, he suggests driving carefully to keep the car in one piece. Camodo Gaming limped a wrecked car over to Coastal Auto Care, Joey's shop, to get it fixed.
 
 ## Free repairs: save and reload
 

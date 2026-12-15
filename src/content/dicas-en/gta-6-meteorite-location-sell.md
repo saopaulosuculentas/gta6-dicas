@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Meteorite Location: Where to Find and Sell It"
-titulo_seo: "GTA 6 Meteorite Location: Where to Find and Sell It"
-resumo: "The GTA 6 meteorite crashed into a campsite on the east side of Mount Kalaga, in Lummox County. Grab it with Triangle and sell it on the Lifeinvader marketplace or at a pawn shop."
+titulo_seo: "GTA 6 Meteorites: 5 Locations and Where to Sell Them"
+resumo: "Five meteorite spots, starting with the crashed campsite on Mount Kalaga (Lummox County). Grab one with Triangle and sell it on the Lifeinvader marketplace or at a pawn shop."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]

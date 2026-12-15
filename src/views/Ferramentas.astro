@@ -9,6 +9,7 @@ import { linkAba } from '../lib/estilo';
 import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_FERRAMENTAS, ROTAS_ESCOLHAS } from '../lib/rotas-conta';
 import { ROTAS_ARSENAL } from '../lib/rotas-conta';
 import { ROTAS_VEICULOS } from '../lib/rotas-conta';
+import { ROTAS_SEGREDOS, ROTAS_MELHORIAS } from '../lib/rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 interface Props { lang: Lang }
@@ -79,6 +80,24 @@ const ferramentas = [
       pt: 'Carros raros, barcos, moto, aviões e tanques confirmados, com onde achar, capítulo, o que é perdível e o ponto no mapa.',
       en: 'Confirmed rare cars, boats, a bike, planes and tanks, with where to find them, chapter, what is missable and the map spot.',
       es: 'Coches raros, barcos, moto, aviones y tanques confirmados, con dónde encontrarlos, capítulo, lo que se puede perder y el punto en el mapa.',
+    }),
+  },
+  {
+    href: u(ROTAS_SEGREDOS[lang]),
+    nome: L({ pt: 'Segredos e easter eggs', en: 'Secrets and easter eggs', es: 'Secretos y easter eggs' }),
+    texto: L({
+      pt: 'Checklist dos segredos e easter eggs do mapa por região, com "esconder os vistos". Marca junto com o Progresso 100%.',
+      en: 'A checklist of the map secrets and easter eggs by region, with "hide what I have seen". Syncs with the 100% tracker.',
+      es: 'Checklist de los secretos y easter eggs del mapa por región, con "ocultar lo que ya vi". Marca junto con el Progreso 100%.',
+    }),
+  },
+  {
+    href: u(ROTAS_MELHORIAS[lang]),
+    nome: L({ pt: 'Melhorias do personagem', en: 'Character upgrades', es: 'Mejoras del personaje' }),
+    texto: L({
+      pt: 'Tudo o que aumenta vida, fôlego e foco para sempre e as meditações, com caixinha separada para Jason e Lucia.',
+      en: 'Everything that raises health, stamina and focus for good, plus the meditations, with separate boxes for Jason and Lucia.',
+      es: 'Todo lo que sube la vida, el aliento y el foco para siempre y las meditaciones, con casilla aparte para Jason y Lucia.',
     }),
   },
   {

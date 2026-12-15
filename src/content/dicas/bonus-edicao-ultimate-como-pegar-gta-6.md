@@ -12,15 +12,19 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/", titulo: "How to collect the Vintage Vice City Pack pre-order bonus in GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/", titulo: "How to unlock GTA 6 Ultimate Edition and pre-order bonuses", data: "2026-11-18T12:38:24-03:00" }
   - { tipo: youtube, canal: "jayvee", url: "https://www.youtube.com/watch?v=12pZdkPGRFg", titulo: "GTA 6: How To Unlock Ultimate Edition Content", minuto: "3:22", data: "2026-11-19T17:46:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/", titulo: "Where to find One-Eyed Willie's in GTA 6", data: "2026-12-03T14:32:23-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=sEoxN367Fao&t=101s", titulo: "GTA 6: Secret Mystery Van Livery Easter Egg! (One Eyed Willie)", minuto: "1:41", data: "2026-12-13T16:46:23-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-20T11:07:00-03:00"
+atualizado_em: "2026-12-15T05:20:00-03:00"
 historico:
+  - { data: "2026-12-15T05:20:00-03:00", nota: "Entrou a pintura misteriosa da One-Eyed Willie's (menu Willie's Creations, US$ 995, só se revela depois de comprar), mostrada pelo Robbin Rams e descrita pelo GamesRadar+." }
   - { data: "2026-11-20T11:07:00-03:00", nota: "Entrou o vídeo do jayvee: o PTT Youngin$ Compound já dá para invadir no capítulo 1 (segurança alta, pistola única atrás do balcão, droga para vender ao Brian ou ao Donnie), a pistola do Jason libera depois da missão com o Andrew na loja de armas, e a moto, o caiaque e o Retro Build só servem no capítulo 1." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada como confirmada: o PC Gamer e o GamesRadar+ trazem a mesma lista de bônus e os mesmos capítulos. A loja da Ultimate aparece no quadro do vídeo do DPJ." }
 perguntas:
   - { p: "Onde ficam os bônus da edição Ultimate no GTA 6?", r: "Cada bônus libera num capítulo e fica num lugar do mapa. A loja do menu principal, liberada depois da missão Coming Home, mostra quando e onde pegar cada um." }
   - { p: "Como pegar o bônus de pré-venda do GTA 6?", r: "No capítulo 3 aparece uma tarefa na seção Exploration do índice do mapa. Pegue o '55 Vapid Stanier no Ocean View Hotel e as roupas, os penteados e o padrão de arma liberam junto." }
   - { p: "Quando libera o Grotti Cheetah de 1995 no GTA 6?", r: "No capítulo 5. Ele fica na garagem embaixo do prédio Pegassi Residences, e uma tarefa na seção Exploration do índice ajuda a achar." }
+  - { p: "O que é a pintura misteriosa da One-Eyed Willie's no GTA 6?", r: "Uma pintura feita à mão, diferente para cada veículo, no menu Cosmetics > Willie's Creations > Mystery Paint Job. Custa US$ 995 e você só vê o desenho depois de pagar." }
   - { p: "Quais bônus da Ultimate só dá para pegar no capítulo 1?", r: "O Ganado Retro Build, a moto Dinka Enduro e o caiaque Crest Kayak. As duas fontes marcam os três como só do capítulo 1." }
 ---
 
@@ -82,6 +86,17 @@ Ele diz que dá para voltar e roubar o lugar de novo. Para vender a droga, veja 
 - **Stock 305:** segundo o jayvee, sem a Ultimate você nem entra na loja.
 - **Sara's Unisex Salon:** dá para entrar já no capítulo 1, mas os cortes extras só chegam nos capítulos 2 e 4.
 - **One-Eyed Willie's:** a oficina abre no capítulo 1, mas você precisa ter um veículo de fora de estrada para usar. O jayvee ainda não tinha um.
+
+### One-Eyed Willie's: a pintura misteriosa
+
+A oficina da Ultimate tem uma pintura que você só conhece depois de pagar. O GamesRadar+ e o Robbin Rams mostram o mesmo caminho:
+
+1. Vá à **One-Eyed Willie's**, numa estrada de terra ao norte do **Lake Leonida**, em North Leonard County. Se não achar, abra o mapa, entre em **Vehicles** e escolha a lista de oficinas.
+2. No menu da oficina, entre em **Cosmetics** e depois em **Willie's Creations**.
+3. Escolha **Mystery Paint Job**. Custa **US$ 995**.
+4. A pintura é aplicada na hora e só então aparece o desenho. Cada veículo tem a sua, feita à mão.
+
+Um cuidado: a oficina **não registra carro**. O Robbin Rams lembra que, se o veículo ainda não é seu, vale registrar em outro lugar antes de ir até lá.
 
 ## Capítulo 2
 

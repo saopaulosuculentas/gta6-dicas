@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "categorias": [
   {
    "id": "colecionavel",
@@ -248,8 +248,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1471,
-   "y": 3063,
+   "x": 1466,
+   "y": 3067,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -338,8 +338,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2289,
-   "y": 1898,
+   "x": 2288,
+   "y": 1893,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -488,8 +488,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2309,
-   "y": 1614,
+   "x": 2308,
+   "y": 1610,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -548,8 +548,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2331,
-   "y": 1621,
+   "x": 2330,
+   "y": 1615,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -608,8 +608,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1475,
-   "y": 3086,
+   "x": 1471,
+   "y": 3090,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -668,8 +668,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1494,
-   "y": 3068,
+   "x": 1489,
+   "y": 3073,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -698,8 +698,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2314,
-   "y": 1636,
+   "x": 2312,
+   "y": 1629,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -998,8 +998,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1565,
-   "y": 2971,
+   "x": 1579,
+   "y": 2984,
    "aprox": true,
    "dica": {
     "pt": "revistas-livros-quadrinhos-gta-6",
@@ -1009,6 +1009,96 @@
    "dica_titulo": {
     "pt": "Onde achar revistas, livros e quadrinhos no GTA 6",
     "en": "Where to Find All Magazines, Books and Comics in GTA 6",
+    "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "revista-tatuagem-da-escultura-do-monstro",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Revista: tatuagem da escultura do monstro",
+    "en": "Magazine: monster sculpture tattoo",
+    "es": "Revista: tatuaje de la escultura del monstruo"
+   },
+   "resumo": {
+    "pt": "Embaixo da ponte no norte de Vice Beach, no chão ao lado da escultura.",
+    "en": "Under the bridge in north Vice Beach, on the ground by the sculpture.",
+    "es": "Debajo del puente al norte de Vice Beach, en el suelo junto a la escultura."
+   },
+   "bairro": "Vice Beach",
+   "condado": "Vice-Dale County",
+   "x": 2259,
+   "y": 1762,
+   "aprox": true,
+   "dica": {
+    "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
+    "en": null,
+    "es": null
+   },
+   "dica_titulo": {
+    "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
+    "en": null,
+    "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "revista-tatuagem-do-dino-golf",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Revista: tatuagem do Dino Golf",
+    "en": "Magazine: Dino Golf tattoo",
+    "es": "Revista: tatuaje de Dino Golf"
+   },
+   "resumo": {
+    "pt": "Nas mesas dos fundos do minigolfe abandonado.",
+    "en": "On the tables at the back of the abandoned mini golf.",
+    "es": "En las mesas del fondo del minigolf abandonado."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Leonard County",
+   "x": 1407,
+   "y": 1264,
+   "aprox": true,
+   "dica": {
+    "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
+    "en": null,
+    "es": null
+   },
+   "dica_titulo": {
+    "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
+    "en": null,
+    "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "revista-tatuagem-do-sapo",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Revista: tatuagem do sapo",
+    "en": "Magazine: toad tattoo",
+    "es": "Revista: tatuaje del sapo"
+   },
+   "resumo": {
+    "pt": "No acampamento de trailers, em frente à porta de um trailer.",
+    "en": "At the trailer camp, in front of a trailer door.",
+    "es": "En el campamento de tráileres, frente a la puerta de un tráiler."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 786,
+   "y": 1350,
+   "aprox": true,
+   "dica": {
+    "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
+    "en": null,
+    "es": null
+   },
+   "dica_titulo": {
+    "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
+    "en": null,
     "es": null
    },
    "status": "confirmado"
@@ -1088,8 +1178,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1433,
-   "y": 3100,
+   "x": 1430,
+   "y": 3103,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1178,8 +1268,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1414,
-   "y": 3118,
+   "x": 1412,
+   "y": 3120,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1448,8 +1538,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1437,
-   "y": 3123,
+   "x": 1435,
+   "y": 3126,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1598,8 +1688,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2319,
-   "y": 1657,
+   "x": 2317,
+   "y": 1648,
    "aprox": true,
    "dica": {
     "pt": "rifles-lendarios-atirador-ovni-gta-6",
@@ -1658,8 +1748,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1452,
-   "y": 3081,
+   "x": 1448,
+   "y": 3085,
    "aprox": true,
    "dica": {
     "pt": "easter-eggs-gta-6-lista",
@@ -1838,8 +1928,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2281,
-   "y": 1962,
+   "x": 2279,
+   "y": 1950,
    "aprox": true,
    "dica": {
     "pt": "scarface-tony-montana-gta-6",
@@ -1944,36 +2034,6 @@
    "status": "confirmado"
   },
   {
-   "id": "estatua-do-kraken",
-   "categoria": "easter-egg",
-   "titulo": {
-    "pt": "Estátua do Kraken",
-    "en": "Kraken statue",
-    "es": "Estatua del Kraken"
-   },
-   "resumo": {
-    "pt": "No fundo do mar logo abaixo de Gloriana Key, um polvo gigante agarra um barco.",
-    "en": "On the seabed just south of Gloriana Key, a giant octopus grabs a boat.",
-    "es": "En el fondo del mar, justo al sur de Gloriana Key, un pulpo gigante atrapa un barco."
-   },
-   "bairro": "Gloriana Key",
-   "condado": "Vice-Dale County",
-   "x": 2137,
-   "y": 2395,
-   "aprox": true,
-   "dica": {
-    "pt": "easter-eggs-gta-6-lista",
-    "en": "gta-6-easter-eggs-list",
-    "es": "easter-eggs-gta-6-lista"
-   },
-   "dica_titulo": {
-    "pt": "Easter eggs do GTA 6: lista com todos os segredos já encontrados",
-    "en": "GTA 6 Easter Eggs: Every Secret Found So Far",
-    "es": "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
-   },
-   "status": "confirmado"
-  },
-  {
    "id": "farol-assombrado",
    "categoria": "easter-egg",
    "titulo": {
@@ -2004,6 +2064,36 @@
    "status": "confirmado"
   },
   {
+   "id": "helicoptero-afundado-e-esqueleto-na-maca",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Helicóptero afundado e esqueleto na maca",
+    "en": "Sunken helicopter and stretcher skeleton",
+    "es": "Helicóptero hundido y esqueleto en la camilla"
+   },
+   "resumo": {
+    "pt": "Uns 600 m a sudeste da loja do Kenton. Esqueleto boiando na maca e o helicóptero no fundo.",
+    "en": "About 600 m southeast of Kenton's shop. A skeleton floating on a stretcher, the helicopter below.",
+    "es": "Unos 600 m al sureste de la tienda de Kenton. Esqueleto flotando en la camilla y el helicóptero abajo."
+   },
+   "bairro": "Key Lento",
+   "condado": "Mariana County",
+   "x": 1502,
+   "y": 3032,
+   "aprox": true,
+   "dica": {
+    "pt": "kraken-fundo-do-mar-gta-6",
+    "en": "gta-6-kraken-locations-underwater",
+    "es": "kraken-fondo-del-mar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Kraken no GTA 6: onde ficam as 3 esculturas no fundo do mar (e o helicóptero afundado)",
+    "en": "GTA 6 Kraken Locations: Where to Find All 3 Underwater Krakens (and the Sunken Helicopter)",
+    "es": "Kraken en GTA 6: dónde están las 3 esculturas del fondo del mar (y el helicóptero hundido)"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "karen-de-lake-bonner",
    "categoria": "easter-egg",
    "titulo": {
@@ -2030,6 +2120,96 @@
     "pt": "Karen, a assassina do condomínio no GTA 6: as 4 vítimas de Lake Bonner e onde ela mora",
     "en": "GTA 6 Killer Karen: All 4 Lake Bonner Victims and How to Find the HOA Serial Killer",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "kraken-do-aviao",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Kraken do avião",
+    "en": "Plane kraken",
+    "es": "Kraken del avión"
+   },
+   "resumo": {
+    "pt": "Uns 700 m a sudoeste da ponta sul da ilha. Tentáculos em volta de um avião inteiro.",
+    "en": "About 700 m southwest of the island's south tip. Tentacles wrapped around a whole plane.",
+    "es": "Unos 700 m al suroeste de la punta sur de la isla. Tentáculos alrededor de un avión entero."
+   },
+   "bairro": "Dalton Island",
+   "condado": "Vice-Dale County",
+   "x": 2311,
+   "y": 2205,
+   "aprox": true,
+   "dica": {
+    "pt": "kraken-fundo-do-mar-gta-6",
+    "en": "gta-6-kraken-locations-underwater",
+    "es": "kraken-fondo-del-mar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Kraken no GTA 6: onde ficam as 3 esculturas no fundo do mar (e o helicóptero afundado)",
+    "en": "GTA 6 Kraken Locations: Where to Find All 3 Underwater Krakens (and the Sunken Helicopter)",
+    "es": "Kraken en GTA 6: dónde están las 3 esculturas del fondo del mar (y el helicóptero hundido)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "kraken-do-barco",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Kraken do barco",
+    "en": "Boat kraken",
+    "es": "Kraken del barco"
+   },
+   "resumo": {
+    "pt": "Pouco mais de 1 km ao sul da ponta leste. O melhor dos três para o MrDalekJD; dá para nadar dentro do barco.",
+    "en": "Just over 1 km south of the east tip. The best of the three for MrDalekJD; you can swim inside the boat.",
+    "es": "A poco más de 1 km al sur de la punta este. El mejor de los tres para MrDalekJD; se puede nadar dentro del barco."
+   },
+   "bairro": "Gloriana Key",
+   "condado": "Vice-Dale County",
+   "x": 2137,
+   "y": 2395,
+   "aprox": true,
+   "dica": {
+    "pt": "kraken-fundo-do-mar-gta-6",
+    "en": "gta-6-kraken-locations-underwater",
+    "es": "kraken-fondo-del-mar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Kraken no GTA 6: onde ficam as 3 esculturas no fundo do mar (e o helicóptero afundado)",
+    "en": "GTA 6 Kraken Locations: Where to Find All 3 Underwater Krakens (and the Sunken Helicopter)",
+    "es": "Kraken en GTA 6: dónde están las 3 esculturas del fondo del mar (y el helicóptero hundido)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "kraken-do-bonde",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Kraken do bonde",
+    "en": "Tram kraken",
+    "es": "Kraken del tranvía"
+   },
+   "resumo": {
+    "pt": "Uns 400 m a leste da ponta sul da ilha, no fundo. O único kraken marcado no mapa.",
+    "en": "About 400 m east of the island's south tip, on the seabed. The only kraken marked on the map.",
+    "es": "Unos 400 m al este de la punta sur de la isla, en el fondo. El único kraken marcado en el mapa."
+   },
+   "bairro": "Dalton Island",
+   "condado": "Vice-Dale County",
+   "x": 2330,
+   "y": 2187,
+   "aprox": true,
+   "dica": {
+    "pt": "kraken-fundo-do-mar-gta-6",
+    "en": "gta-6-kraken-locations-underwater",
+    "es": "kraken-fondo-del-mar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Kraken no GTA 6: onde ficam as 3 esculturas no fundo do mar (e o helicóptero afundado)",
+    "en": "GTA 6 Kraken Locations: Where to Find All 3 Underwater Krakens (and the Sunken Helicopter)",
+    "es": "Kraken en GTA 6: dónde están las 3 esculturas del fondo del mar (y el helicóptero hundido)"
    },
    "status": "confirmado"
   },
@@ -2198,8 +2378,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1489,
-   "y": 3044,
+   "x": 1484,
+   "y": 3050,
    "aprox": true,
    "dica": {
     "pt": "homem-da-torre-key-lento-gta-6",
@@ -2258,8 +2438,8 @@
    },
    "bairro": "Vice Beach",
    "condado": "Vice-Dale County",
-   "x": 2270,
-   "y": 1738,
+   "x": 2268,
+   "y": 1735,
    "aprox": true,
    "dica": {
     "pt": "palhaco-elevador-it-pennywise-gta-6",
@@ -2408,8 +2588,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1569,
-   "y": 2994,
+   "x": 1556,
+   "y": 2979,
    "aprox": true,
    "dica": {
     "pt": "portal-vice-city-ps2-easter-egg-gta-6",
@@ -2558,8 +2738,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 682,
-   "y": 1223,
+   "x": 852,
+   "y": 1248,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-brooks-boatworks-gta-6",
@@ -2588,8 +2768,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 786,
-   "y": 1350,
+   "x": 682,
+   "y": 1223,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-boliche-gta-6",
@@ -2618,8 +2798,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 852,
-   "y": 1248,
+   "x": 704,
+   "y": 1348,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-motel-la-cascara-gta-6",
@@ -2678,8 +2858,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2304,
-   "y": 1978,
+   "x": 2285,
+   "y": 1985,
    "aprox": true,
    "dica": {
     "pt": "truffade-thrax-onde-achar-gta-6",
@@ -2738,8 +2918,8 @@
    },
    "bairro": "Dalton Island",
    "condado": "Vice-Dale County",
-   "x": 2330,
-   "y": 2187,
+   "x": 2333,
+   "y": 2150,
    "aprox": true,
    "dica": {
     "pt": "misterio-quatro-cavaleiros-faca-gta-6",
@@ -2784,6 +2964,36 @@
    "status": "confirmado"
   },
   {
+   "id": "alpha-bison-da-policia",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Alpha Bison da polícia",
+    "en": "Police Alpha Bison",
+    "es": "Alpha Bison de la policía"
+   },
+   "resumo": {
+    "pt": "Picape preta dentro da garagem trancada da polícia, no extremo norte.",
+    "en": "Black pickup inside the locked police garage, far north.",
+    "es": "Pickup negra dentro del garaje cerrado de la policía, en el extremo norte."
+   },
+   "bairro": "Moreau",
+   "condado": "Lummox County",
+   "x": 1297,
+   "y": 529,
+   "aprox": true,
+   "dica": {
+    "pt": "viaturas-secretas-law-and-order-gta-6",
+    "en": "gta-6-law-and-order-police-vehicles-locations",
+    "es": "vehiculos-policia-law-and-order-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Viaturas secretas da polícia no GTA 6: onde achar os 5 veículos da coleção Law & Order",
+    "en": "GTA 6 Secret Police Vehicles: All 5 Law & Order Standout Locations",
+    "es": "Vehículos secretos de la policía en GTA 6: dónde están los 5 de la colección Law & Order"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "ascot-paragon-banana-hole",
    "categoria": "veiculo",
    "titulo": {
@@ -2798,8 +3008,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2282,
-   "y": 1858,
+   "x": 2281,
+   "y": 1857,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -2810,6 +3020,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "barco-de-policia-cold-case-l35p",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Barco de polícia Cold Case L35P",
+    "en": "Cold Case L35P police boat",
+    "es": "Lancha de policía Cold Case L35P"
+   },
+   "resumo": {
+    "pt": "Nos pântanos ao sul de Watson Bay. Colete e pistola na proa; sem rastreador.",
+    "en": "In the swamps south of Watson Bay. Body armor and a pistol in the front hatch; no tracker.",
+    "es": "En los pantanos al sur de Watson Bay. Chaleco y pistola en la proa; sin rastreador."
+   },
+   "bairro": "Grassrivers",
+   "condado": null,
+   "x": 1114,
+   "y": 2439,
+   "aprox": true,
+   "dica": {
+    "pt": "viaturas-secretas-law-and-order-gta-6",
+    "en": "gta-6-law-and-order-police-vehicles-locations",
+    "es": "vehiculos-policia-law-and-order-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Viaturas secretas da polícia no GTA 6: onde achar os 5 veículos da coleção Law & Order",
+    "en": "GTA 6 Secret Police Vehicles: All 5 Law & Order Standout Locations",
+    "es": "Vehículos secretos de la policía en GTA 6: dónde están los 5 de la colección Law & Order"
    },
    "status": "confirmado"
   },
@@ -3084,6 +3324,36 @@
    "status": "confirmado"
   },
   {
+   "id": "devil-s-rope-gauntlet-hog-stars-garage",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Devil's Rope Gauntlet (Hog Stars Garage)",
+    "en": "Devil's Rope Gauntlet (Hog Stars Garage)",
+    "es": "Devil's Rope Gauntlet (Hog Stars Garage)"
+   },
+   "resumo": {
+    "pt": "Esconderijo da Final Chapter atrás do Big Joe's Car Wash. Entre pela claraboia; lataria e vidros aguentam tiro, os pneus não.",
+    "en": "Final Chapter hideout behind Big Joe's Car Wash. Drop in through the skylight; body and glass take bullets, the tires don't.",
+    "es": "Escondite de Final Chapter detrás de Big Joe's Car Wash. Entra por el tragaluz; carrocería y vidrios aguantan balas, las llantas no."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Leonard County",
+   "x": 1485,
+   "y": 1309,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carros à prova de bala no GTA 6: onde achar o Bourbon Windsor, o Tsunami Zorrusso e o Gauntlet",
+    "en": "GTA 6 Bulletproof Cars: Where to Find the Bourbon Windsor, Tsunami Zorrusso and Gauntlet",
+    "es": "Autos blindados en GTA 6: dónde encontrar el Bourbon Windsor, el Tsunami Zorrusso y el Gauntlet"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "emerus-roxo-chatfield-storage",
    "categoria": "veiculo",
    "titulo": {
@@ -3114,6 +3384,36 @@
    "status": "confirmado"
   },
   {
+   "id": "enforcer-coquette-delegacia-de-capri",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Enforcer Coquette (delegacia de Capri)",
+    "en": "Enforcer Coquette (Capri police station)",
+    "es": "Enforcer Coquette (comisaría de Capri)"
+   },
+   "resumo": {
+    "pt": "No pedestal em frente à delegacia. Clonador de chave; não pode ser registrado.",
+    "en": "On the pedestal outside the station. Key cloner; can't be registered.",
+    "es": "En el pedestal frente a la comisaría. Clonador de llave; no se puede registrar."
+   },
+   "bairro": "Capri",
+   "condado": "Kelly County",
+   "x": 795,
+   "y": 1902,
+   "aprox": true,
+   "dica": {
+    "pt": "viaturas-secretas-law-and-order-gta-6",
+    "en": "gta-6-law-and-order-police-vehicles-locations",
+    "es": "vehiculos-policia-law-and-order-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Viaturas secretas da polícia no GTA 6: onde achar os 5 veículos da coleção Law & Order",
+    "en": "GTA 6 Secret Police Vehicles: All 5 Law & Order Standout Locations",
+    "es": "Vehículos secretos de la policía en GTA 6: dónde están los 5 de la colección Law & Order"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "furia-palomino-lane",
    "categoria": "veiculo",
    "titulo": {
@@ -3140,6 +3440,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "gold-rush-tempesta-cirque-de-cuisine",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Gold Rush Tempesta (Cirque de Cuisine)",
+    "en": "Gold Rush Tempesta (Cirque de Cuisine)",
+    "es": "Gold Rush Tempesta (Cirque de Cuisine)"
+   },
+   "resumo": {
+    "pt": "Lamborghini dourada na rua em frente ao restaurante, na Shore Drive. Registro de US$ 38.750.",
+    "en": "Gold Lamborghini on the street outside the restaurant on Shore Drive. $38,750 to register.",
+    "es": "Lamborghini dorado en la calle frente al restaurante, en Shore Drive. Registro de 38.750 $."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2301,
+   "y": 1964,
+   "aprox": true,
+   "dica": {
+    "pt": "tempesta-lamborghini-gta-6-onde-achar",
+    "en": "gta-6-tempesta-locations-gold-rush-valiant",
+    "es": "tempesta-lamborghini-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
+    "en": "GTA 6 Tempesta Locations: Where to Find the Gold Lamborghini, the Police One and the Other Rare Tempestas",
+    "es": "Tempesta en GTA 6: dónde encontrar el Lamborghini dorado, el de policía y los otros Tempesta raros"
    },
    "status": "confirmado"
   },
@@ -3218,8 +3548,8 @@
    },
    "bairro": "Vice Beach",
    "condado": "Vice-Dale County",
-   "x": 2293,
-   "y": 1788,
+   "x": 2277,
+   "y": 1800,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -3263,6 +3593,36 @@
    "status": "confirmado"
   },
   {
+   "id": "lacewing-maverick-telhado-da-delegacia",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Lacewing Maverick (telhado da delegacia)",
+    "en": "Lacewing Maverick (police station roof)",
+    "es": "Lacewing Maverick (azotea de la comisaría)"
+   },
+   "resumo": {
+    "pt": "Helicóptero no telhado da delegacia de Crosstown. Só dá para chegar voando.",
+    "en": "Helicopter on the Crosstown police station roof. Reachable by air only.",
+    "es": "Helicóptero en la azotea de la comisaría de Crosstown. Solo se llega volando."
+   },
+   "bairro": "Crosstown",
+   "condado": "Vice-Dale County",
+   "x": 1886,
+   "y": 1892,
+   "aprox": true,
+   "dica": {
+    "pt": "viaturas-secretas-law-and-order-gta-6",
+    "en": "gta-6-law-and-order-police-vehicles-locations",
+    "es": "vehiculos-policia-law-and-order-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Viaturas secretas da polícia no GTA 6: onde achar os 5 veículos da coleção Law & Order",
+    "en": "GTA 6 Secret Police Vehicles: All 5 Law & Order Standout Locations",
+    "es": "Vehículos secretos de la policía en GTA 6: dónde están los 5 de la colección Law & Order"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "lancha-shitzu-squalo-ultimate",
    "categoria": "veiculo",
    "titulo": {
@@ -3277,8 +3637,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2326,
-   "y": 1599,
+   "x": 2325,
+   "y": 1596,
    "aprox": true,
    "dica": {
     "pt": "bonus-edicao-ultimate-como-pegar-gta-6",
@@ -3319,6 +3679,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "mojito-tempesta-hotel",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Mojito Tempesta (hotel)",
+    "en": "Mojito Tempesta (hotel)",
+    "es": "Mojito Tempesta (hotel)"
+   },
+   "resumo": {
+    "pt": "Tempesta verde já com melhorias na entrada do hotel. Se faltar, volte perto das 19h.",
+    "en": "Green pre-upgraded Tempesta at the hotel entrance. If it's missing, come back around 7 PM.",
+    "es": "Tempesta verde con mejoras en la entrada del hotel. Si no está, vuelve hacia las 19 h."
+   },
+   "bairro": "Tequesta Retreat",
+   "condado": "Vice-Dale County",
+   "x": 1927,
+   "y": 2195,
+   "aprox": true,
+   "dica": {
+    "pt": "tempesta-lamborghini-gta-6-onde-achar",
+    "en": "gta-6-tempesta-locations-gold-rush-valiant",
+    "es": "tempesta-lamborghini-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
+    "en": "GTA 6 Tempesta Locations: Where to Find the Gold Lamborghini, the Police One and the Other Rare Tempestas",
+    "es": "Tempesta en GTA 6: dónde encontrar el Lamborghini dorado, el de policía y los otros Tempesta raros"
    },
    "status": "confirmado"
   },
@@ -3427,8 +3817,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2266,
-   "y": 1882,
+   "x": 2265,
+   "y": 1879,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -3517,8 +3907,8 @@
    },
    "bairro": "Dalton Island",
    "condado": "Vice-Dale County",
-   "x": 2333,
-   "y": 2150,
+   "x": 2279,
+   "y": 2178,
    "aprox": true,
    "dica": {
     "pt": "truffade-thrax-onde-achar-gta-6",
@@ -3619,6 +4009,36 @@
     "pt": "Carros à prova de bala no GTA 6: onde achar o Bourbon Windsor, o Tsunami Zorrusso e o Gauntlet",
     "en": "GTA 6 Bulletproof Cars: Where to Find the Bourbon Windsor, Tsunami Zorrusso and Gauntlet",
     "es": "Autos blindados en GTA 6: dónde encontrar el Bourbon Windsor, el Tsunami Zorrusso y el Gauntlet"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "valiant-tempesta-evento-da-policia",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Valiant Tempesta (evento da polícia)",
+    "en": "Valiant Tempesta (police event)",
+    "es": "Valiant Tempesta (evento de la policía)"
+   },
+   "resumo": {
+    "pt": "Lamborghini da polícia entre as viaturas do evento. Clonador de chave; não pode ser registrada.",
+    "en": "Police Lamborghini among the cruisers on display. Key cloner; can't be registered.",
+    "es": "Lamborghini de policía entre las patrullas del evento. Clonador de llave; no se puede registrar."
+   },
+   "bairro": "Washington Beach",
+   "condado": "Vice-Dale County",
+   "x": 2339,
+   "y": 1653,
+   "aprox": true,
+   "dica": {
+    "pt": "viaturas-secretas-law-and-order-gta-6",
+    "en": "gta-6-law-and-order-police-vehicles-locations",
+    "es": "vehiculos-policia-law-and-order-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Viaturas secretas da polícia no GTA 6: onde achar os 5 veículos da coleção Law & Order",
+    "en": "GTA 6 Secret Police Vehicles: All 5 Law & Order Standout Locations",
+    "es": "Vehículos secretos de la policía en GTA 6: dónde están los 5 de la colección Law & Order"
    },
    "status": "confirmado"
   },
@@ -3787,8 +4207,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1400,
-   "y": 3160,
+   "x": 1399,
+   "y": 3161,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",
@@ -3817,8 +4237,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1377,
-   "y": 3155,
+   "x": 1376,
+   "y": 3156,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",
@@ -4208,7 +4628,7 @@
    "bairro": "Key Lento",
    "condado": "Mariana County",
    "x": 1381,
-   "y": 3178,
+   "y": 3179,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",
@@ -4267,8 +4687,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1513,
-   "y": 3050,
+   "x": 1507,
+   "y": 3055,
    "aprox": true,
    "dica": {
     "pt": "itens-secretos-inicio-gta-6",
@@ -4417,8 +4837,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1456,
-   "y": 3105,
+   "x": 1453,
+   "y": 3108,
    "aprox": true,
    "dica": {
     "pt": "dinheiro-do-papagaio-loja-de-bebidas-gta-6",
@@ -4717,8 +5137,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2273,
-   "y": 1922,
+   "x": 2272,
+   "y": 1914,
    "aprox": true,
    "dica": {
     "pt": "guia-platina-gta-6",
@@ -4747,8 +5167,8 @@
    },
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
-   "x": 2336,
-   "y": 1642,
+   "x": 2334,
+   "y": 1634,
    "aprox": true,
    "dica": {
     "pt": "locais-de-base-jump-gta-6",
@@ -4927,8 +5347,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1583,
-   "y": 2952,
+   "x": 1597,
+   "y": 2967,
    "aprox": true,
    "dica": {
     "pt": "tesouro-fundo-do-mar-gta-6",
@@ -4987,8 +5407,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1546,
-   "y": 2989,
+   "x": 1561,
+   "y": 3002,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -5347,8 +5767,8 @@
    },
    "bairro": "Dalton Island",
    "condado": "Vice-Dale County",
-   "x": 2311,
-   "y": 2205,
+   "x": 2357,
+   "y": 2223,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5467,8 +5887,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1588,
-   "y": 2976,
+   "x": 1574,
+   "y": 2961,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5707,8 +6127,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2297,
-   "y": 1938,
+   "x": 2295,
+   "y": 1928,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -5886,8 +6306,8 @@
    },
    "bairro": "Vice Beach",
    "condado": "Vice-Dale County",
-   "x": 2263,
-   "y": 1772,
+   "x": 2286,
+   "y": 1773,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -5975,8 +6395,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1419,
-   "y": 3142,
+   "x": 1417,
+   "y": 3143,
    "aprox": true,
    "dica": {
     "pt": "como-personalizar-carro-gta-6",
@@ -6005,8 +6425,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1527,
-   "y": 3008,
+   "x": 1543,
+   "y": 3020,
    "aprox": true,
    "dica": {
     "pt": "onde-vender-itens-roubados-gta-6",
@@ -6275,8 +6695,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1550,
-   "y": 3013,
+   "x": 1538,
+   "y": 2997,
    "aprox": true,
    "dica": {
     "pt": "onde-vender-itens-roubados-gta-6",
@@ -6425,8 +6845,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2288,
-   "y": 2002,
+   "x": 2308,
+   "y": 1999,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -6455,7 +6875,7 @@
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
    "x": 2304,
-   "y": 1593,
+   "y": 1591,
    "aprox": true,
    "dica": {
     "pt": "bonus-edicao-ultimate-como-pegar-gta-6",
@@ -6484,8 +6904,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1395,
-   "y": 3136,
+   "x": 1394,
+   "y": 3138,
    "aprox": true,
    "dica": {
     "pt": "casa-do-jason-o-que-fazer-gta-6",
@@ -6514,8 +6934,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1485,
-   "y": 1309,
+   "x": 1507,
+   "y": 1242,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -6543,8 +6963,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1407,
-   "y": 1264,
+   "x": 1441,
+   "y": 1335,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -6751,7 +7171,7 @@
    "bairro": "Washington Beach",
    "condado": "Vice-Dale County",
    "x": 2321,
-   "y": 1578,
+   "y": 1577,
    "aprox": true,
    "dica": {
     "pt": "antes-de-terminar-capitulo-4-gta-6",
@@ -6840,8 +7260,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1531,
-   "y": 3031,
+   "x": 1520,
+   "y": 3014,
    "aprox": true,
    "dica": {
     "pt": "missao-skunk-ape-rifle-sniper-gta-6",
@@ -6870,8 +7290,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1508,
-   "y": 3026,
+   "x": 1525,
+   "y": 3037,
    "aprox": true,
    "dica": {
     "pt": "mandy-gta-6-casa-aluguel",
@@ -7650,8 +8070,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 704,
-   "y": 1348,
+   "x": 747,
+   "y": 1168,
    "aprox": true,
    "dica": {
     "pt": "turistas-desaparecidos-assassino-gta-6",

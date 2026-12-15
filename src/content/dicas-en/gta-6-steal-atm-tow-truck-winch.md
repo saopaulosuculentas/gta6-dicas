@@ -18,7 +18,7 @@ historico:
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as confirmed: GameSpot and Unknown Player show the same method (winch pickup, pull the ATM out, open it with explosives) and the Dye Pack Jammer from Credit Check." }
 perguntas:
   - { p: "How do you steal an ATM in GTA 6?", r: "Fit a winch to a pickup, reverse up to an ATM, hook it and pull until it rips out of the wall. Then blow it open with a sticky bomb and grab the cash from the cassettes." }
-  - { p: "Where do you get a winch in GTA 6?", r: "At a mod shop that handles pickups, such as Wasteland Off-road in Kelly County. It's under Bodyworks > Towing and costs around $1,600." }
+  - { p: "Where do you get a winch in GTA 6?", r: "At a customization shop that handles pickups, such as Wasteland Off-road in Kelly County. It's under Bodyworks > Towing and costs around $1,600." }
   - { p: "How much do ATMs pay in GTA 6?", r: "According to Unknown Player, $7,000 to $8,000 for a regular ATM and up to $13,000 for the ones Yasmani marks. He made $104,000 in under an hour." }
   - { p: "Do you need the Dye Pack Jammer to steal ATMs?", r: "Yes, if you want to keep the cash. Without it, dye packs can explode and ruin the bills. It unlocks in Chapter 3 with the Credit Check mission." }
 ---
@@ -35,7 +35,7 @@ Unknown Player says you can do this from early in the game, but it gets much bet
 
 ## How to install the winch
 
-1. Take the pickup to a **mod shop** that works on that vehicle type. For pickups, GameSpot points to **Wasteland Off-road** in **Kelly County**. Ultimate Edition owners can also use **One-Eyed Willie's** in Leonard County.
+1. Take the pickup to a **customization shop** that works on that vehicle type. For pickups, GameSpot points to **Wasteland Off-road** in **Kelly County**. Ultimate Edition owners can also use **One-Eyed Willie's** in Leonard County.
 2. Go to **Bodyworks > Towing** and buy the **winch**. GameSpot lists it at $1,595; Unknown Player paid about $1,700.
 3. If the pickup was stolen with a tracker, take it through **Pay 'n' Spray** and register it first. Unknown Player often finds a pickup that **already has a winch** and no tracker in the lot **behind Yasmani's shop**.
 

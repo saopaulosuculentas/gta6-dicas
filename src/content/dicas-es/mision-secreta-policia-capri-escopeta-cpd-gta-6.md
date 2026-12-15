@@ -3,7 +3,7 @@ titulo: "Misión secreta de la policía de Capri en GTA 6: déjate arrestar y co
 titulo_seo: "Misión secreta de Capri en GTA 6: escopeta CPD"
 resumo: "Si te rindes ante la policía de Capri empieza una misión secreta en una cárcel escondida. Escapa de la jaula y toma la escopeta CPD Moreland 850 del maletero de la patrulla, o la pierdes para siempre."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "missao-secreta-capri-prisao-escopeta-cpd-gta-6"
 imagens:
@@ -11,9 +11,11 @@ imagens:
   - { arquivo: "missao-secreta-capri-prisao-escopeta-cpd-gta-6/jaula-secreta.webp", legenda: "La jaula escondida donde la policía de Capri te encierra de noche.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=292s", minuto: "4:52" }
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=236s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "3:56", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: youtube, canal: "Techzamazing", url: "https://www.youtube.com/watch?v=w0_IyhXIYNU&t=27s", titulo: "GTA 6 - Jason Gets Arrested by Capri Cops! Secret Easter Egg & Hidden Mission", minuto: "0:27", data: "2026-12-15T00:12:11-03:00" }
 descoberto_em: "2026-12-07T20:00:00-03:00"
-atualizado_em: "2026-12-07T20:00:00-03:00"
+atualizado_em: "2026-12-15T05:40:00-03:00"
 historico:
+  - { data: "2026-12-15T05:40:00-03:00", nota: "Ahora confirmada: Techzamazing, canal en inglés, muestra la misma misión en el juego (el arresto de la policía de Capri, la jaula de noche y la fuga)." }
   - { data: "2026-12-07T20:00:00-03:00", nota: "Publicado en verificación con el video de MrDalekJD. El nombre de la escopeta se comprobó en el cuadro del video." }
 perguntas:
   - { p: "¿Cómo empieza la misión secreta de la policía de Capri en GTA 6?", r: "Consigue una o dos estrellas de búsqueda con la policía de Capri dentro de Capri y ríndete cuando vengan a arrestarte. No huyas ni pelees. En lugar de la pantalla de arresto, una escena te lleva a una cárcel escondida." }

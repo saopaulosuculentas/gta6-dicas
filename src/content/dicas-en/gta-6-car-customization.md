@@ -9,7 +9,7 @@ pt: "como-personalizar-carro-gta-6"
 imagens:
   - { arquivo: "como-personalizar-carro-gta-6/menu-motor-coastal.webp", legenda: "The Coastal Auto Care engine menu: Full Engine is available and the other parts are still locked.", canal: "Bombastic", url: "https://www.youtube.com/watch?v=Tgfo_s87AUA", minuto: "38:38" }
   - { arquivo: "como-personalizar-carro-gta-6/carro-na-oficina.webp", legenda: "A car parked inside Coastal Auto Care, the tuning shop near Jason's house.", canal: "StevieWunderKid", url: "https://www.youtube.com/watch?v=EnxecSVZSLk", minuto: "0:58" }
-  - { arquivo: "como-personalizar-carro-gta-6/oficina-area-de-busca.webp", legenda: "With the police searching, a mod shop turns away a known car inside a heat area.", canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", minuto: "2:41:42" }
+  - { arquivo: "como-personalizar-carro-gta-6/oficina-area-de-busca.webp", legenda: "With the police searching, a customization shop turns away a known car inside a heat area.", canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", minuto: "2:41:42" }
 fontes:
   - { tipo: youtube, canal: "StevieWunderKid", url: "https://www.youtube.com/watch?v=EnxecSVZSLk", titulo: "GTA 6's INSANE Car Details (#1)", minuto: "0:47", data: "2026-11-18T22:00:14-03:00" }
   - { tipo: youtube, canal: "Bombastic", url: "https://www.youtube.com/watch?v=Tgfo_s87AUA", titulo: "GTA 6 - RANDOM Details I Found in the OPEN WORLD", minuto: "38:40", data: "2026-11-18T15:17:20-03:00" }
@@ -36,7 +36,7 @@ StevieWunderKid says you get access to a shop near Jason's house pretty early in
 
 ### Lose the cops before you pull in
 
-A tuning shop won't let you in while you're wanted. During Elanip's stream, with the police after him, he pulled up to a shop and the game refused. The on-screen message explains that mod shops are off-limits inside a **heat area** when you're driving a **known vehicle**. He gave up on that one and drove to a Pay 'n' Spray instead. Shake the police first, then come back. Tips for that are in [how to lose the police](../gta-6-how-to-lose-the-police/).
+A tuning shop won't let you in while you're wanted. During Elanip's stream, with the police after him, he pulled up to a shop and the game refused. The on-screen message explains that customization shops are off-limits inside a **heat area** when you're driving a **known vehicle**. He gave up on that one and drove to a Pay 'n' Spray instead. Shake the police first, then come back. Tips for that are in [how to lose the police](../gta-6-how-to-lose-the-police/).
 
 ## What you can change
 
