@@ -12,10 +12,8 @@ Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele
 
 Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalekJD `zqeATur5aBE`, Typical Gamer `Xcv4Hi5NWao`, Treyten `jCjMX7fHPLA`, MaxMRM `A0ApbJBdbRY`.
 
-- Cofre da base submarina, código 80085 (MrDalekJD 6:18): só falado, conferir na tela.
 - Fuzil Cold War 5.56 no hangar do tanque (MrDalekJD zqeATur5aBE 11:13): conferir no quadro antes de pôr na página do tanque. (A Brainwasher 1922 já entrou no Project Rumba em 07/12.)
 - Dexter: óculos escuros na caixa amarela do telhado (Arekkz 27:23), faca e baú com dinheiro, Surfside Drive (MrDalekJD 21:48).
-- Meteoritos novos: dentro do "S" da ilha do SOS e na base submarina embaixo de uma boia grande (MrDalekJD 37:20, Treyten 0:24).
 - Palhaço de It, parte 2 (MrDalekJD 31:23): depósito com cartaz "Smile, you're on camera", bebida no altar e salto de paraquedas.
 
 ## Pista de 03/12 (conferir na imprensa antes de usar)
@@ -35,30 +33,34 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 
 - Referências de Red Dead no GTA 6 (MrBossFTW `f7pnQl1baIk`): placas de New Austin, livro do Flaco Hernandez na marina do Brian, placa da Appleseed Timber no Crossroads Inn, carroça de Saint Denis no Red Apple Orchard, casinha de cachorro igual à mansão Braithwaite em Capri, Adler Creek em Lummox. Página-lista PT/EN se aparecer 2ª fonte.
 - Ficaram sem transcrição: MrRoflWaffles `S8yKQ5ZooHU` (17 veículos secretos), Nobreza Games `Y_QFjBnustw` (Liberty City, longo), Nerpah `IymEFW4NtRM` (como liberar todos os códigos).
-- Página EN/ES do túnel da prisão está em verificação: falta 2ª fonte em inglês (a missão secreta de Capri virou confirmada em 15/12 com o Techzamazing).
 
 ## Sobrou da rodada de 12/12 (1 canal só, sem compromisso)
 
 Transcrições em `agente/trechos/feitos/`: MrDalekJD `L8QgWR4oxIM` (#2), Handsome Tez Gaming `wR7oO7ndRnY`, Boozineh `ng1Qoi4M6Cs`.
 
 - MrDalekJD #2: Nancy da torre de celular em Manifest Canyon, garagem 6156 com o Canis Crawler de Jurassic Park (12:03); bunker 3612 em Frampton Island depois do Final Flush (10:12); represa Dawson Dam esvaziada e Patriarch DRX no carro do fundo (36:14); Jason's Ganado e Brian 1922 na McLain Garage, só depois da história (24:07); cemitério de bichos com o gato que volta (2:57); fazenda dos gatos em Kelly County (3:43); casal de recém-casados de Port Gellhorn em 4 noites, Busted Cheater Rebel (29:48); sapo para lamber em Bucken Swamp (25:09); estrada musical da I-297 (28:04).
-- Selkie Hole (cavernas submersas de Emerald Springs, Kelly County) com meteoritos e a Explorer's Knife: GameSpot e GTABase descrevem, mas o GameSpot bloqueou a leitura (403) e só deu para ler a página da arma no GTABase. Página nova PT/EN se der para ler a matéria ou aparecer um vídeo. **Inglês primeiro.**
 - Ficaram sem transcrição nesta rodada: IGN `All 45 Magazine Locations` (ia completar `revistas-livros-quadrinhos-gta-6`), LunarGaming `13 Hidden Weapon Locations` (áudio escutado, mas o arquivo não saiu) e AhmadreXa (persa, códigos, descartado).
 - YouTube pediu login no `quadros.py` para o vídeo do PlayStationGrenade (`dq2lolT7Lcw`); os quadros da bandeira vieram do MrDalekJD.
-- 14/12: o Selkie Hole continua sem 2ª fonte (kraken, helicóptero do Kenton e Tempestas saíram em 15/12). Na busca de 14/12 o Selkie Hole só apareceu em sites fora da lista (Dexerto, Gfinity, xboxplay) e o GTABase da faca; GameSpot e VGC seguem bloqueando a leitura (403). Os vídeos da IGN (45 revistas) e da LunarGaming (13 armas) não voltaram na coleta de 14/12.
 
 ## Sobrou da rodada de 14/12 (1 canal só, sem compromisso)
 
 Transcrições em `agente/trechos/feitos/`.
 
-- Pneus do Bourbon Windsor seguem em dúvida (Caspahz diz que aguentam; o CONE 11 cita relatos diferentes; a nota antiga do GamesRadar+ diz que furam).
-- Van Bravado Sojourn em Ambrosia com pintura cheia de easter eggs (Robbin Rams `sEoxN367Fao`): 1 canal só.
-- Epílogo do presidente Russo (Dan Allen `djdUW6cRWfE` 11:21): depois do Project Rumba, vídeo da piscina no Snapmatic num hotel de Washington Beach, tiro, 3 estrelas, e o Russo aparece num bar pedindo cerveja ("A fresh start"). Spawn difícil. Procurar 2ª fonte antes de pôr no `project-rumba-gta-6`. Em 15/12 o vídeo do final da Perfect Score (`ZpJGPRfKeh8`) não mostra o epílogo do bar.
 - Caverna do deserto (DeluxPlays `zgAww5HjiKw` 0:25): perto do trilho do trem em North Kelly County, com BMX torta e 48 riscos na parede (referência a 127 Horas) e cartas colecionáveis. O mesmo vídeo ensina multiplicar dinheiro largando a bolsa: é falha, não entra nunca.
 
-## Sobrou da rodada de 15/12 (1 canal só, sem compromisso)
+## Sobrou da rodada de 16/12 (1 canal só, sem compromisso)
 
-- Roupas secretas: a página `roupas-secretas-gta-6` (PT/EN/ES) saiu confirmada pela máscara de luchador, mas a lista "em verificação" tem 1 canal por item: macacão vermelho do copo roxo no Big House Storage e máscara da Lucia de Capri (Hakiii `euy_yfLSWDc`); óculos do iate em Day Release, aviador do Donnie, roupa do Rusty Anchor e óculos de bandeira (TJRH `7yL8eVLfTBw`). A jaqueta "Don't Trip" do Andy segue só no compilado. Com 2º canal, o item sai da lista de verificação e a página ganha ponto no mapa (hoje está em `_sem_ponto`).
-- Gold Rush Tempesta em Crimson Palms (Washington Beach): só o Boozineh. A página `tempesta-lamborghini-gta-6-onde-achar` usa só o Cirque de Cuisine.
-- Revistas de estilo: a página `revistas-de-estilo-cabelo-barba-tatuagem-gta-6` saiu só em PT (SNIR + Ikoma). Para EN falta fonte narrada em inglês: os vídeos da Perfect Score (`gITXPO1JQu4`) e da IGN (`9MSP8l0S0wQ`) não têm fala. O GameSpot das tatuagens de revista deu 403. As outras tatuagens (Mount Kalaga etc.) só o Ikoma mostrou.
-- Final Chapter Shortstraw, a escopeta do esconderijo do Gauntlet: só o PC Gamer. Não entrou em `arsenal.ts`.
+Transcrições em `agente/trechos/feitos/`.
+
+- Pneus do Bourbon Windsor seguem em dúvida (Caspahz diz que aguentam; o CONE 11 cita relatos diferentes; a nota antiga do GamesRadar+ diz que furam). O JFM `oD9Bz4qCjwc` é outro Windsor (dourado, em Vice-Dale, com pistola dourada) e não testa os pneus.
+- Gold Rush Tempesta em Crimson Palms (Washington Beach): só o Boozineh. O KingAlexHD `vCR10hpF1fc` mostra uma Tempesta dourada, mas não diz o lugar.
+- Van Bravado Sojourn com pintura de easter eggs (Robbin Rams `sEoxN367Fao`): o Dan The Delight `6cbhAUeQBs8` mostra uma Sojourn comum em Key Lento, não a pintada.
+- Roupas secretas: só falta a máscara da Lucia em Capri (Hakiii). A jaqueta "Don't Trip" do Andy (missão Home Sweet Home) só o Grand Theft Guides cita, como relato de jogadores. Com a máscara em verificação, a página continua sem ponto no mapa.
+- Bases BURG: só a Facility 1 tem cofre conferido (80085). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
+- Selkie Hole: o número de meteoritos diverge (ShaunStatic 5, The Meg and Mo Show 8). Postmode `dYEn8IYW320` não gerou texto.
+- Gato preto de Grayson e cemitério de bichos (MrDalekJD `L8QgWR4oxIM`, BLA 1420, Jaac): já são 3 canais, candidato a página nova; conferir no quadro antes.
+- Represa esvaziada com painel de controle (BLA 1420 + MrDalekJD #2): 2 canais, conferir o caminho antes de publicar.
+- MrDalekJD `hzoLNz2vBis` (1 canal): jato do Fatal Incursion e memorial dos palhaços em Key Lento, cidade submersa "Atlantis" em Leonida Bay, faca na gaiola do tubarão.
+- Pfister Comet "Gentrifier" depois do ovo da torre de rádio e laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios); "gliding man" das torres de vigia de Lummox com código num bilhete (Jaac, sem número).
+- Meteorito da senhora que envelhece no Sands of Time, em Vinewood Beach (GamesRadar+ e EKW the gamer `wqtGyVHmWN4`): 2 fontes, pode virar seção na página do meteorito.
+- HarryNinetyFour `pvjbP5wPoDs` (sem legenda) não terminou de transcrever.

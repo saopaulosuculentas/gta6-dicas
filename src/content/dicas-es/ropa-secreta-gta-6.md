@@ -13,9 +13,13 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=1586s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "26:26", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=7yL8eVLfTBw&t=306s", titulo: "10 Hidden Clothing Items in GTA 6!", minuto: "5:06", data: "2026-11-26T16:25:32-03:00" }
   - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=164s", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU&t=12s", titulo: "GTA 6 – Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:12", data: "2026-11-30T18:30:37-03:00" }
+  - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-15T05:35:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco prendas salieron de la verificación con un segundo canal: el overol rojo (Maxemilio Gaming y Grand Theft Guides), los lentes de Donnie, los lentes del yate y la camiseta y gorra del Rusty Anchor (Grand Theft Guides) y los lentes con la bandera de EE. UU. (BiiG gta6). Solo la máscara de Lucia sigue en verificación." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada por la máscara de luchador, mostrada por MrDalekJD, TJRH y Hakiii. Las demás prendas vienen de páginas ya confirmadas o están marcadas como en verificación, con un solo canal." }
 perguntas:
   - { p: "¿Cómo conseguir la máscara de luchador en GTA 6?", r: "Ve a Grissett Avenue, en West Hamlet, y toca el tráiler detrás de la casa verde y blanca. Tira latas y botellas a la puerta, vuelve a tocar y vence al luchador Gentrifier en el ring. La máscara está en la mesa de la cocina del tráiler." }
@@ -46,12 +50,40 @@ La máscara es tuya para siempre y aparece en **Accesorios > Máscaras**. MrDale
 - **Camiseta Circles of Hell:** se gana al vencer a Satanás. Mira [el easter egg del infierno](../easter-egg-satanas-infierno-gta-6/).
 - **Gorras de Mario, sombrero de Arthur Morgan, camisa de Tony Montana y camisa de Tommy Vercetti:** cada una sale de un easter egg que ya tiene guía en portugués y en inglés.
 
+## Más ropa secreta confirmada
+
+Cada una de estas prendas la mostraron dos canales. Ojo con las que se pueden **perder**: si la misión pasa, no vuelven.
+
+### Overol rojo (Big House Storage)
+
+1. Desde el **capítulo 3**, ve **solo** a **Big House Storage**, en **Crosstown**, Vice City, un poco al oeste de Panos Plaza. Con tu compañero al lado, el trastero no se abre.
+2. Sube al piso de los trasteros (elevador, escaleras o escalera de mano). El personal se queja, pero no llama a la policía.
+3. Busca el **único trastero que se puede abrir**: persiana azul con una **calcomanía roja** junto al teclado.
+4. Adentro hay un **vaso con bebida morada** y un aviso de que te están grabando. Bébelo.
+5. Te desmayas, oyes a un grupo de bromistas burlándose de ti y despiertas **cayendo del cielo de noche** con un **overol rojo**. Abre el paracaídas cuando aparezca el botón.
+
+El overol queda en el armario. Lo mostraron: Hakiii, Maxemilio Gaming y Grand Theft Guides. Maxemilio da un extra: antes de beber, sube a la **azotea** y abre la caja del **teléfono de emergencia**. Puede tener dinero, una tarjeta coleccionable o medicinas.
+
+### Lentes del yate (Lucia, misión Day Release)
+
+En la misión **Day Release** del capítulo 1, en el yate, ve a la **cubierta del medio** y habla con la **pareja junto a la escalera**. Te dan los lentes. Si dejas el yate sin hablarles, los pierdes. Lo mostraron: TJRH y Grand Theft Guides.
+
+### Lentes de aviador de Donnie (misión Don Gone)
+
+En la misión **Don Gone** del capítulo 1, revisa el **tráiler de Donnie** en Key Lento. Los lentes están **junto a la puerta del baño**. Tómalos durante la misión. Lo mostraron: TJRH y Grand Theft Guides.
+
+### Camiseta y gorra del Rusty Anchor
+
+1. Después de Day Release, **Cal** te escribe. Encuéntralo en el bar **Rusty Anchor**, en Key Lento.
+2. Haz lo que te pide y **llévalo a casa** sano y salvo.
+3. Un mensaje después te llama de nuevo al bar: la **camiseta blanca y la gorra del Rusty Anchor** están en el estante de productos, al fondo.
+
+Si rechazas la invitación, las prendas no aparecen. Grand Theft Guides avisa que si la misión **Swamped** llega antes, la camiseta desaparece. Lo mostraron: TJRH y Grand Theft Guides.
+
+### Lentes de aviador con la bandera de EE. UU.
+
+En una **cabaña sobre pilotes** en el mar de **Mariana County**, en los bancos de arena a la derecha de la base militar en el mapa, rodeada de botes. Sube a la terraza de madera: los lentes están en la **mesa redonda del medio**. Lo mostraron: TJRH y BiiG gta6.
+
 ## En verificación (un solo canal)
 
-Estas prendas las mostró un solo canal. Todavía no las confirmamos:
-
-- **Overol rojo y blanco:** en un depósito de trasteros en el centro de Vice City, sube en el elevador y busca la puerta con una calcomanía roja y blanca. Adentro hay un vaso con bebida rosa. Bébela: la pantalla se distorsiona, apareces cayendo del cielo con paracaídas y el overol queda en el armario de los dos personajes. En verificación: Hakiii.
-- **Lentes de Lucia en el yate:** en la misión Day Release, antes de dejar la fiesta del yate, habla con la pareja de la cubierta del medio, junto a la escalera. En verificación: TJRH.
-- **Lentes de aviador de Donnie:** en la misión Don Gone, revisa el estante junto a la puerta del baño del tráiler de Donnie. En verificación: TJRH.
-- **Camiseta y gorra del Rusty Anchor:** después de Day Release, acepta la invitación de Cal al Rusty Anchor y llévalo a casa. Las prendas quedan a la venta en el bar. Si la rechazas, no aparecen después. En verificación: TJRH.
 - **Máscara exclusiva de Lucia:** sobre una mesa en el fondo de una casa de Capri. En verificación: Hakiii.

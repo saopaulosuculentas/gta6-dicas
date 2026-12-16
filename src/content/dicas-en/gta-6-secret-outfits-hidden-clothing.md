@@ -13,13 +13,18 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=1586s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "26:26", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=7yL8eVLfTBw&t=306s", titulo: "10 Hidden Clothing Items in GTA 6!", minuto: "5:06", data: "2026-11-26T16:25:32-03:00" }
   - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=164s", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU&t=12s", titulo: "GTA 6 – Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:12", data: "2026-11-30T18:30:37-03:00" }
+  - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-15T05:35:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Five items left the unverified list with a second channel: the red coveralls (Maxemilio Gaming and Grand Theft Guides), Donnie's aviators, the yacht sunglasses and the Rusty Anchor shirt and cap (Grand Theft Guides), and the US flag aviators (BiiG gta6). Only Lucia's mask is still unverified." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Published as confirmed for the Luchador Mask, shown by MrDalekJD, TJRH and Hakiii. The other items either come from pages that are already confirmed or are marked as unverified, with a single channel." }
 perguntas:
   - { p: "How do you get the Luchador Mask in GTA 6?", r: "Go to Grissett Avenue in West Hamlet and knock on the trailer behind the green and white house. Throw cans and bottles at the door, knock again and beat the wrestler called the Gentrifier in the ring. The mask is on the kitchen table in his trailer." }
   - { p: "What clothes can't you buy in GTA 6?", r: "Confirmed ones include the Luchador Mask, Arthur Morgan's cowboy hat, Tommy Vercetti's shirt, Tony Montana's shirt, the Circles of Hell tee and the Mario caps." }
+  - { p: "How do you get the red jumpsuit in GTA 6?", r: "From chapter 3, go alone to Big House Storage in Crosstown (Vice City), head up to the units and open the one with a red sticker. Drink the purple cup: you wake up skydiving in the red coveralls, which stay in your wardrobe." }
   - { p: "Where is the Luchador Mask in the wardrobe?", r: "Under Accessories, in the masks section. It's listed as Luchador Mask in navy, red and silver." }
 cortes: []
 ---
@@ -54,15 +59,42 @@ These already have their own step-by-step guides:
 | Tony Montana's Hawaiian shirt | Car trunk on Waxman Island. See [the Scarface easter egg](../gta-6-scarface-tony-montana-easter-egg/) |
 | Tommy Vercetti's shirt | Reward from the portal to old Vice City. See [the Vice City portal](../gta-6-vice-city-portal-easter-egg/) |
 
+## More confirmed secret clothing
+
+Two channels have shown each of these. Watch out for the **missable** ones: once the mission is over, they're gone.
+
+### Red coveralls (Big House Storage)
+
+1. From **chapter 3** on, go **alone** to **Big House Storage** in **Crosstown**, Vice City, just west of Panos Plaza. With your partner along, the unit won't open.
+2. Head up to the storage floor (elevator, stairs or ladder). The staff grumble, but they don't call the cops.
+3. Find the **only unit you can open**: a blue shutter with a **red sticker** by the keypad.
+4. Inside there's a **cup of purple drink** and a sign saying you're on camera. Drink it.
+5. You black out, hear a prank crew laughing at you and wake up **falling from the sky at night** in **red coveralls**. Open the parachute when the prompt shows.
+
+The coveralls stay in your wardrobe. Shown by: Hakiii, Maxemilio Gaming and Grand Theft Guides. Maxemilio adds a bonus: before you drink, go up to the **roof** and open the **emergency phone box**. It can hold cash, a collectible card or some meds.
+
+### Yacht sunglasses (Lucia, Day Release)
+
+During the chapter 1 mission **Day Release**, on the yacht, go to the **middle deck** and talk to the **couple by the stairs**. They hand you the sunglasses. Leave the yacht without talking to them and they're gone. Shown by: TJRH and Grand Theft Guides.
+
+### Donnie's aviators (Don Gone)
+
+During the chapter 1 mission **Don Gone**, search **Donnie's trailer** in Key Lento. The aviators are **by the bathroom door**. Grab them while the mission is running. Shown by: TJRH and Grand Theft Guides.
+
+### Rusty Anchor shirt and cap
+
+1. After Day Release, **Cal** texts you. Meet him at the **Rusty Anchor** bar in Key Lento.
+2. Do what he asks and **drive him home** in one piece.
+3. A later text sends you back to the bar: the **white Rusty Anchor shirt and the cap** are on the merch rack at the back.
+
+Turn the invite down and the items never appear. Grand Theft Guides warns that if the mission **Swamped** comes first, the shirt is gone. Shown by: TJRH and Grand Theft Guides.
+
+### US flag aviators
+
+In a **hut on stilts** out in the water in **Mariana County**, on the sandbars to the right of the military base on the map, with boats all around. Climb onto the wooden deck: the sunglasses are on the **round table in the middle**. Shown by: TJRH and BiiG gta6.
+
 ## Unverified (one channel so far)
 
-These were shown by a single channel. We haven't confirmed them yet:
-
-- **Red and white coveralls:** at a storage facility in the middle of Vice City, take the elevator up and find the door with a red and white sticker. Inside there's a cup with a pink drink. Drink it: the screen warps, you're suddenly falling from the sky with a parachute, and the coveralls land in both characters' wardrobes. Unverified: Hakiii.
-- **Lucia's yacht sunglasses:** in the mission Day Release, before leaving the yacht party, talk to the couple on the middle deck by the stairs. Unverified: TJRH.
-- **Donnie's aviators:** in the mission Don Gone, check the shelf by the bathroom doorway in Donnie's trailer. Unverified: TJRH.
-- **Rusty Anchor shirt and cap:** after Day Release, accept Cal's invite for drinks at the Rusty Anchor and get him home. The items go on sale at the bar. Skip the invite and they never show up. Unverified: TJRH.
-- **American flag aviators:** in a hut over the water on the Keys sandbars, to the right of the military base on the map. Unverified: TJRH.
 - **Lucia-only mask:** on a table at the back of a house in Capri. Unverified: Hakiii.
 
 Regular clothing, mask and tattoo shops are in [where to buy masks, clothes and tattoos](../gta-6-mask-clothes-tattoo-barber-shops/).

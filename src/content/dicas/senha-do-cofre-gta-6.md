@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-03T15:04:00-03:00"
+atualizado_em: "2026-12-16T08:41:00-03:00"
 historico:
+  - { data: "2026-12-16T08:41:00-03:00", nota: "Entrou a senha 80085 do cofre da base submarina BURG Facility 1, confirmada pelo Robbin Rams e pelo MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Entrou a senha 1999 da porta do laboratório de Kitty Litter em Balsero, com link para o novo guia dos laboratórios." }
   - { data: "2026-12-03T14:00:00-03:00", nota: "Virou a lista completa: tabela no começo com todas as senhas de cofre e de teclado confirmadas nas nossas outras páginas (17 lugares), cada uma com o link do guia." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entraram as senhas fixas das joalherias do Yasmani (1680, 6815 e 0104, do PowerPyx), com link para a página delas." }
@@ -54,6 +55,7 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Chatfield Storage, Waxman Island | **5800** | Cofre ao lado do Emerus roxo | [Emerus roxo](../emerus-roxo-gratis-chatfield-gta-6/) |
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
 | Laboratório do caranguejo, Mariana County | **CLEAVES**, **00072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
+| Base submarina BURG Facility 1, oeste da Mile Zero Air Station | **80085** | Cofre com um meteorito | [Bases submarinas BURG](../bases-submarinas-burg-cofre-80085-gta-6/) |
 | Cabana do lago Talaloco | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
 | Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |
 | Depósito do Brian, South Key Lento | **7700** | Teclado do depósito | [Onde vender itens roubados](../onde-vender-itens-roubados-gta-6/) |

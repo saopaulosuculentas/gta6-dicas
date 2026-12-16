@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=iHnfpMZiC5k&t=72s", titulo: "GTA 6 – HOW TO GET THE DEVIL'S ROPE GAUNTLET & FINAL CHAPTER SHORTSTRAW!", minuto: "1:12", data: "2026-11-30T17:00:24-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-15T05:22:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "La escopeta Final Chapter Shortstraw sumó la segunda fuente: Mic Fury la muestra detrás del Gauntlet, en el garaje del escondite, y PC Gamer también la incluye en el escondite." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: PC Gamer y PowerPyx lo ubican en el escondite de Final Chapter en Ambrosia, igual que CONE 11. Se agregó la entrada por el tragaluz, la salida por el portón norte y el botín extra del escondite." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Publicada como confirmada: CONE 11 y Caspahz muestran el Bourbon Windsor en el estudio de Stockyard y el Tsunami Zorrusso en el garaje de Peacock Estates. El Devil's Rope Gauntlet solo lo mostró CONE 11 por ahora." }
 perguntas:
@@ -69,7 +71,7 @@ El auto está al fondo del garaje. Para huir rápido, sal por el **portón norte
 
 Lo fuerte es que la **carrocería y las ventanas** aguantan las balas. Las **llantas se pueden reventar** a tiros, como avisan CONE 11 y PC Gamer.
 
-**Aprovecha el escondite:** PC Gamer encontró la escopeta **Final Chapter Shortstraw**, bolsas de mercancía en la mesa de centro y una **caja fuerte** con algunos miles de dólares en una oficina junto a la mesa de póquer.
+**Aprovecha el escondite:** ahí está la escopeta única **Final Chapter Shortstraw**. En el video de Mic Fury está apoyada **detrás del auto**, en el garaje. PC Gamer también la incluye en el escondite, con bolsas de mercancía en la mesa de centro cerca de ella, y una **caja fuerte** con algunos miles de dólares en una oficina junto a la mesa de póquer.
 
 **Cuidado con Randy:** él acepta este Gauntlet en lugar del Hellfire normal de su [lista](../autos-raros-lista-de-randy-gta-6/). Si se lo entregas, lo pierdes para siempre: PC Gamer confirma que no vuelve a aparecer. Llévale uno normal.
 

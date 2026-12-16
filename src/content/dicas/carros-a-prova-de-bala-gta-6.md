@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=iHnfpMZiC5k&t=72s", titulo: "GTA 6 – HOW TO GET THE DEVIL'S ROPE GAUNTLET & FINAL CHAPTER SHORTSTRAW!", minuto: "1:12", data: "2026-11-30T17:00:24-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-15T05:22:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "A escopeta Final Chapter Shortstraw ganhou a segunda fonte: o Mic Fury mostra a arma atrás do Gauntlet, na garagem do esconderijo, e o PC Gamer também lista a escopeta no esconderijo." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: o PC Gamer e o PowerPyx põem o carro no esconderijo da Final Chapter em Ambrosia, como o CONE 11. Entrou a entrada pela claraboia, a fuga pelo portão norte e o que mais tem para pegar no esconderijo." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Publicada como confirmada: o CONE 11 e o Caspahz mostram o Bourbon Windsor no estúdio de Stockyard e o Tsunami Zorrusso na garagem de Peacock Estates. O Devil's Rope Gauntlet, por enquanto, só o CONE 11 mostrou." }
 perguntas:
@@ -68,7 +70,7 @@ O carro fica no fundo da garagem. Para fugir rápido, saia pelo **portão norte*
 
 O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda furam**, como avisam o CONE 11 e o PC Gamer.
 
-**Aproveite o esconderijo:** o PC Gamer achou lá dentro a escopeta **Final Chapter Shortstraw**, sacos de mercadoria na mesa de centro e um **cofre** com alguns milhares de dólares num escritório ao lado da mesa de pôquer.
+**Aproveite o esconderijo:** lá dentro fica a escopeta única **Final Chapter Shortstraw**. No vídeo do Mic Fury ela está encostada **atrás do carro**, na garagem. O PC Gamer também lista a escopeta no esconderijo, com sacos de mercadoria na mesa de centro perto dela, e um **cofre** com alguns milhares de dólares num escritório ao lado da mesa de pôquer.
 
 **Cuidado com o Randy:** ele aceita este Gauntlet no lugar do Hellfire comum da [lista de carros raros](../carros-raros-lista-do-randy-gta-6/). Se você entregar, perde o carro para sempre: o PC Gamer confirma que ele não aparece de novo. Leve um Hellfire comum.
 

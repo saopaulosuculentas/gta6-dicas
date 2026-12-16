@@ -80,6 +80,11 @@ export const SENHAS: LinhaSenha[] = [
     oQue: { pt: 'Cofre da Moonstone Boutique (missão Lab Fees, capítulo 1)', en: 'Moonstone Boutique safe (Lab Fees mission, chapter 1)', es: 'Caja fuerte de Moonstone Boutique (misión Lab Fees, capítulo 1)' },
     onde: { pt: 'Key Lento, na sala dos fundos da loja', en: 'Key Lento, in the shop’s back room', es: 'Key Lento, en la sala del fondo de la tienda' },
   },
+  {
+    id: 'burg-facility-1', tipo: 'cofre', dica: 'bases-submarinas-burg-cofre-80085-gta-6', valor: '80085', ponto: 'burg-facility-1-cofre-80085',
+    oQue: { pt: 'Cofre da base submarina BURG Facility 1 (tem um meteorito)', en: 'BURG Facility 1 underwater lab safe (holds a meteorite)', es: 'Caja fuerte de la base submarina BURG Facility 1 (tiene un meteorito)' },
+    onde: { pt: 'No fundo do mar a oeste da Mile Zero Air Station, embaixo de uma boia amarela, ao lado do notebook', en: 'On the seabed west of Mile Zero Air Station, under a yellow buoy, next to the laptop', es: 'En el fondo del mar al oeste de Mile Zero Air Station, bajo una boya amarilla, junto a la laptop' },
+  },
 
   // ---------- portas, garagens e teclados ----------
   {

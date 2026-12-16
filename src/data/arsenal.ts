@@ -96,6 +96,9 @@ export const ARSENAL: Arma[] = [
   { id: 'gutterland-moreland-850', tipo: 'escopeta', dica: U, ponto: 'cofre-do-kingpin-bowling-0300',
     nome: { pt: 'Gutterland Moreland 850', en: 'Gutterland Moreland 850', es: 'Gutterland Moreland 850' },
     onde: { pt: 'Mesa de sinuca do salão principal do Kingpin Bowling, em Port Gellhorn.', en: 'Pool table in the main hall of Kingpin Bowling, in Port Gellhorn.', es: 'Mesa de billar del salón principal del Kingpin Bowling, en Port Gellhorn.' } },
+  { id: 'final-chapter-shortstraw', tipo: 'escopeta', dica: 'carros-a-prova-de-bala-gta-6', ponto: 'devil-s-rope-gauntlet-hog-stars-garage',
+    nome: { pt: 'Final Chapter Shortstraw', en: 'Final Chapter Shortstraw', es: 'Final Chapter Shortstraw' },
+    onde: { pt: 'Atrás do Devil\'s Rope Gauntlet, na garagem do esconderijo da Final Chapter, em Ambrosia.', en: 'Behind the Devil\'s Rope Gauntlet, in the garage of the Final Chapter hideout, in Ambrosia.', es: 'Detrás del Devil\'s Rope Gauntlet, en el garaje del escondite de Final Chapter, en Ambrosia.' } },
 
   // ---------- fuzis ----------
   { id: 'cockroach-extreme', tipo: 'fuzil', dica: U, ponto: 'deposito-acima-de-tequesta',
@@ -160,4 +163,7 @@ export const ARSENAL: Arma[] = [
   { id: 'faca-talaloco', tipo: 'corpo-a-corpo', dica: 'misterio-quatro-cavaleiros-faca-gta-6', ponto: 'cabana-do-lago-talaloco-7304',
     nome: { pt: 'Faca Talaloco', en: 'Talaloco knife', es: 'Cuchillo Talaloco' },
     onde: { pt: 'Quarto secreto da cabana do lago Talaloco, no fim do mistério dos Quatro Cavaleiros (teclado 7304).', en: 'Secret room in the Lake Talaloco cabin, at the end of the Four Horsemen mystery (keypad 7304).', es: 'Cuarto secreto de la cabaña del lago Talaloco, al final del misterio de los Cuatro Jinetes (teclado 7304).' } },
+  { id: 'explorers-knife', tipo: 'corpo-a-corpo', dica: 'selkie-hole-caverna-submersa-faca-gta-6', ponto: 'selkie-hole-explorer-s-knife',
+    nome: { pt: "Explorer's Knife", en: "Explorer's Knife", es: "Explorer's Knife" },
+    onde: { pt: 'No chão da caverna submersa Selkie Hole, em Emerald Springs, ao lado da corda-guia amarela. Dá para arremessar.', en: 'On the floor of the flooded Selkie Hole cave in Emerald Springs, next to the yellow guide rope. It can be thrown.', es: 'En el suelo de la cueva inundada Selkie Hole, en Emerald Springs, junto a la cuerda guía amarilla. Se puede lanzar.' } },
 ];

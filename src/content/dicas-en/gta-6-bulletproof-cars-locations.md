@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "0:15", data: "2026-12-06T21:40:20-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=iHnfpMZiC5k&t=72s", titulo: "GTA 6 – HOW TO GET THE DEVIL'S ROPE GAUNTLET & FINAL CHAPTER SHORTSTRAW!", minuto: "1:12", data: "2026-11-30T17:00:24-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-15T05:22:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "The Final Chapter Shortstraw shotgun got its second source: Mic Fury shows it behind the Gauntlet in the hideout garage, and PC Gamer also lists it in the hideout." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmed: PC Gamer and PowerPyx both place it in the Final Chapter hideout in Ambrosia, like CONE 11. Added the skylight entry, the north gate escape and the extra loot in the hideout." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Published as confirmed: CONE 11 and Caspahz both show the Bourbon Windsor in the Stockyard studio and the Tsunami Zorrusso in the Peacock Estates garage. The Devil's Rope Gauntlet has only been shown by CONE 11 so far." }
 perguntas:
@@ -70,7 +72,7 @@ The car is parked deeper inside the garage. For a quick getaway, leave through t
 
 Its strength is taking bullets on the **body and windows**. The **tires can still be shot out**, as both CONE 11 and PC Gamer point out.
 
-**Loot the hideout too:** PC Gamer found the **Final Chapter Shortstraw** shotgun, bags of product on the coffee table and a **safe** with a few thousand dollars in a side office by the poker table.
+**Loot the hideout too:** the unique **Final Chapter Shortstraw** shotgun is in there. In Mic Fury's video it's leaning **behind the car** in the garage. PC Gamer also lists the shotgun in the hideout, with bags of product on the coffee table near it, and a **safe** with a few thousand dollars in a side office by the poker table.
 
 **Randy warning:** Randy accepts this Gauntlet in place of the regular Hellfire on his [wish list](../gta-6-rare-car-locations-randy/). If you deliver it, it's gone for good: PC Gamer confirms it doesn't respawn. Bring him a normal Hellfire instead.
 

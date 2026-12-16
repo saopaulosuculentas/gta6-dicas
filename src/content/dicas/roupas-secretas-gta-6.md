@@ -11,13 +11,18 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=1586s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "26:26", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=7yL8eVLfTBw&t=306s", titulo: "10 Hidden Clothing Items in GTA 6!", minuto: "5:06", data: "2026-11-26T16:25:32-03:00" }
   - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc&t=164s", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU&t=12s", titulo: "GTA 6 – Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:12", data: "2026-11-30T18:30:37-03:00" }
+  - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-15T05:35:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco peças saíram da verificação com um segundo canal: o macacão vermelho (Maxemilio Gaming e Grand Theft Guides), os óculos do Donnie, os óculos do iate e o kit do Rusty Anchor (Grand Theft Guides) e os óculos com a bandeira dos EUA (BiiG gta6). Só a máscara da Lucia segue em verificação." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada pela máscara de luchador, mostrada pelo MrDalekJD, pelo TJRH e pelo Hakiii. As outras peças vêm de páginas já confirmadas ou estão marcadas como em verificação, com um canal só." }
 perguntas:
   - { p: "Como pegar a máscara de luchador no GTA 6?", r: "Vá à Grissett Avenue, em West Hamlet, e bata no trailer atrás da casa verde e branca. Jogue latas e garrafas na porta, bata de novo e vença o lutador Gentrifier no ringue. A máscara fica na mesa da cozinha do trailer." }
   - { p: "Quais roupas não dá para comprar no GTA 6?", r: "Entre as confirmadas: a máscara de luchador, o chapéu do Arthur Morgan, a camisa do Tommy Vercetti, a camisa do Tony Montana, a camiseta Circles of Hell, os bonés do Mario e o boné e a camiseta do Peewees." }
+  - { p: "Como pegar o macacão vermelho no GTA 6?", r: "A partir do capítulo 3, vá sozinho ao Big House Storage, em Crosstown (Vice City), suba aos boxes e entre no que tem um adesivo vermelho. Beba o copo roxo: você acorda caindo de paraquedas com o macacão, que fica no guarda-roupa." }
   - { p: "Onde fica a máscara de luchador no guarda-roupa?", r: "Em Acessórios, na seção de máscaras. No jogo ela aparece como Luchador Mask, nas cores azul-marinho, vermelha e prata." }
 cortes: []
 ---
@@ -53,15 +58,42 @@ Essas já têm página própria, com o passo a passo:
 | Camisa havaiana do Tony Montana | Porta-malas do carro em Waxman Island. Veja [o easter egg do Scarface](../scarface-tony-montana-gta-6/) |
 | Camisa do Tommy Vercetti | Prêmio do portal para a Vice City antiga. Veja [o portal de Vice City](../portal-vice-city-ps2-easter-egg-gta-6/) |
 
+## Mais roupas secretas confirmadas
+
+Estas peças foram mostradas por dois canais. Atenção às que dá para **perder**: se a missão passar, elas não voltam.
+
+### Macacão vermelho (Big House Storage)
+
+1. A partir do **capítulo 3**, vá **sozinho** ao **Big House Storage**, em **Crosstown**, Vice City, um pouco a oeste da Panos Plaza. Com o parceiro junto, o box não abre.
+2. Suba aos boxes (elevador, escada ou escada de mão). Os funcionários reclamam, mas não chamam a polícia.
+3. Procure o **único box que dá para abrir**: porta azul com um **adesivo vermelho** perto do teclado.
+4. Dentro há um **copo com bebida roxa** e um aviso de que você está sendo filmado. Beba.
+5. Você apaga, ouve uma turma de pegadinhas rindo de você e acorda **caindo do céu à noite**, de **macacão vermelho**. Abra o paraquedas quando aparecer o botão.
+
+O macacão fica no guarda-roupa. Mostraram: Hakiii, Maxemilio Gaming e Grand Theft Guides. O Maxemilio dá uma dica extra: antes de beber, suba ao **telhado** e abra a caixa do **telefone de emergência**. Pode ter dinheiro, uma carta colecionável ou remédios.
+
+### Óculos do iate (Lucia, missão Day Release)
+
+Na missão **Day Release**, do capítulo 1, no iate, vá ao **deck do meio** e fale com o **casal perto da escada**. Eles dão os óculos. Se sair do iate sem falar com eles, perdeu. Mostraram: TJRH e Grand Theft Guides.
+
+### Óculos de aviador do Donnie (missão Don Gone)
+
+Na missão **Don Gone**, do capítulo 1, revire o **trailer do Donnie**, em Key Lento. Os óculos ficam **perto da porta do banheiro**. Pegue durante a missão, porque depois não dá. Mostraram: TJRH e Grand Theft Guides.
+
+### Camiseta e boné do Rusty Anchor
+
+1. Depois de Day Release, o **Cal** manda mensagem. Encontre ele no bar **Rusty Anchor**, em Key Lento.
+2. Faça o que ele pede e **leve ele para casa** inteiro.
+3. Uma mensagem depois chama você de volta ao bar: a **camiseta branca e o boné do Rusty Anchor** ficam no balcão de produtos, no fundo do bar.
+
+Se recusar o convite, as peças não aparecem. O Grand Theft Guides avisa que, se a missão **Swamped** acontecer antes, a camiseta some. Mostraram: TJRH e Grand Theft Guides.
+
+### Óculos de aviador com a bandeira dos EUA
+
+Numa **cabana sobre palafitas** no mar de **Mariana County**, nos bancos de areia à direita da base militar no mapa, cercada de barcos. Suba no deck de madeira: os óculos ficam na **mesa redonda do meio**. Mostraram: TJRH e BiiG gta6.
+
 ## Em verificação (um canal só)
 
-Estas peças foram mostradas por um canal só. Ainda não confirmamos:
-
-- **Macacão vermelho e branco:** num depósito de guarda-volumes no meio de Vice City, suba de elevador e procure a porta com um adesivo vermelho e branco. Dentro há um copo com bebida rosa. Beba: a tela distorce, você aparece caindo do céu com paraquedas e o macacão fica no guarda-roupa dos dois personagens. Em verificação: Hakiii.
-- **Óculos da Lucia no iate:** na missão Day Release, antes de sair da festa no iate, fale com o casal no deck do meio, perto da escada. Em verificação: TJRH.
-- **Óculos de aviador do Donnie:** na missão Don Gone, no trailer do Donnie, olhe a prateleira perto da porta do banheiro. Em verificação: TJRH.
-- **Camiseta e boné do Rusty Anchor:** depois de Day Release, aceite o convite do Cal para beber no Rusty Anchor e leve ele para casa. As peças passam a ser vendidas no bar. Se recusar, elas não aparecem depois. Em verificação: TJRH.
-- **Óculos de aviador com a bandeira dos EUA:** numa cabana sobre a água, nos bancos de areia dos Keys, à direita da base militar no mapa. Em verificação: TJRH.
 - **Máscara exclusiva da Lucia:** numa casa de Capri, em cima de uma mesa nos fundos. Em verificação: Hakiii.
 
 Lojas comuns de roupa, máscara e tatuagem estão em [onde comprar máscara, roupa e tatuagem](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).

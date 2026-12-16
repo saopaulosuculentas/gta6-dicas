@@ -4038,5 +4038,65 @@
         "es": "En el campamento de tráileres, frente a la puerta de un tráiler."
       }
     }
+  ],
+  "selkie-hole-caverna-submersa-faca-gta-6": [
+    {
+      "categoria": "arma",
+      "bairro": "Emerald Springs",
+      "titulo": {
+        "pt": "Selkie Hole (Explorer's Knife)",
+        "en": "Selkie Hole (Explorer's Knife)",
+        "es": "Selkie Hole (Explorer's Knife)"
+      },
+      "resumo": {
+        "pt": "Caverna inundada com equipamento de mergulho grátis na entrada; siga a corda amarela até a faca e os meteoritos.",
+        "en": "Flooded cave with free scuba gear at the entrance; follow the yellow rope to the knife and the meteorites.",
+        "es": "Cueva inundada con equipo de buceo gratis en la entrada; sigue la cuerda amarilla hasta el cuchillo y los meteoritos."
+      }
+    }
+  ],
+  "bases-submarinas-burg-cofre-80085-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Mile Zero Air Station",
+      "titulo": {
+        "pt": "BURG Facility 1 (cofre 80085)",
+        "en": "BURG Facility 1 (safe 80085)",
+        "es": "BURG Facility 1 (caja fuerte 80085)"
+      },
+      "resumo": {
+        "pt": "Base submarina a oeste da base militar, embaixo de uma boia amarela. O cofre ao lado do notebook guarda um meteorito.",
+        "en": "Underwater lab west of the military base, under a yellow buoy. The safe by the laptop holds a meteorite.",
+        "es": "Base submarina al oeste de la base militar, bajo una boya amarilla. La caja junto a la laptop guarda un meteorito."
+      }
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Little Hardin Island",
+      "titulo": {
+        "pt": "BURG Facility 2 (base submarina)",
+        "en": "BURG Facility 2 (underwater lab)",
+        "es": "BURG Facility 2 (base submarina)"
+      },
+      "resumo": {
+        "pt": "Ao sul do farol, embaixo de uma boia amarela. A única base do lado leste; tem um meteorito.",
+        "en": "South of the lighthouse, under a yellow buoy. The only lab on the east side; it has a meteorite.",
+        "es": "Al sur del faro, bajo una boya amarilla. La única base del lado este; tiene un meteorito."
+      }
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Gellhorn Raceway",
+      "titulo": {
+        "pt": "BURG Facility 3 (base submarina)",
+        "en": "BURG Facility 3 (underwater lab)",
+        "es": "BURG Facility 3 (base submarina)"
+      },
+      "resumo": {
+        "pt": "No mar a noroeste do autódromo, embaixo de uma boia amarela. Meteorito no balcão.",
+        "en": "In the water northwest of the raceway, under a yellow buoy. Meteorite on the counter.",
+        "es": "En el mar al noroeste del autódromo, bajo una boya amarilla. Meteorito en el mostrador."
+      }
+    }
   ]
 }

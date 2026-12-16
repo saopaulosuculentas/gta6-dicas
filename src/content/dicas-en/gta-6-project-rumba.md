@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=h2QBxoBuocU", titulo: "GTA 6: The MK-Ultra Mystery SOLVED! (Full Walkthrough)", minuto: "0:00", data: "2026-11-21T19:19:05-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=358s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "5:58", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=Xcv4Hi5NWao&t=4568s", titulo: "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)", minuto: "1:16:08", data: "2026-12-03T10:53:45-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=djdUW6cRWfE&t=654s", titulo: "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide", minuto: "10:54", data: "2026-12-13T13:39:32-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=BvsLbcr1Dhg&t=10s", titulo: "GTA 6 Secret President Russo Ending, Jose Bermudez Reveals the Truth at The Steel Drop (Lucia)", minuto: "0:10", data: "2026-12-04T15:56:22-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-12-07T20:08:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Added the bar epilogue: Dan Allen Gaming and Postmode both show José Bermudez in a bar outside the city after he gets the Project Rumba file. It is not Russo, as was first said." }
   - { data: "2026-12-07T20:08:00-03:00", nota: "Added the legendary Brainwasher 1922 pistol, which shows up next to the TV after the ending (name checked on MrDalekJD's frame; Typical Gamer got the same one). The Duke 1922 from loop 4 is a regular pistol." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Published as confirmed: GameSpot and WhizL show the same route through the facility, the codes and the reward." }
 perguntas:
@@ -81,6 +84,19 @@ Once you leave the program and you're back in the **brainwashing room**, the leg
 - **Grab it before you climb out of the bunker.** MrDalekJD warns it can despawn, and then it's gone for good.
 - It's not the same as the Duke 1922 from loop 4, which is a regular pistol.
 - More guns you can miss for good are in [unique weapons](../gta-6-unique-weapons-locations/).
+
+## The bar epilogue (José Bermudez)
+
+There's one more scene after Project Rumba. Dan Allen Gaming and Postmode both reached it:
+
+1. Go back to **José Bermudez's** place. He's passed out with a bottle of wine. You can't talk to him: leave the **photos** you took in Project Rumba.
+2. Sleep. Then head to one of the **Washington Beach hotels**, next to a couple of bars, and stare at the pool area until the image goes strange.
+3. Open **Snapmatic** on your phone, scroll down a bit and play the **pool video**. You drop into the scene in first person with a pistol in your hand. Shoot: that gets you **3 stars**.
+4. Lose the cops.
+5. Now the annoying part: Dan Allen warns that José is a **tricky spawn**. He slept for about a week in game, saved, quit the game, came back and slept again until José showed up at the bar. Time of day doesn't matter.
+6. At the bar (Postmode calls it **The Steel Drop**), José asks for a drink. Talk to him and pick "Russo?" and then "a fresh start".
+
+In the chat, José admits he's the one who left the file at your place, that the bunker and the facility are real, and that he was a **Cuban spy**. He was at the hotel when the president was killed. Now he just wants some quiet away from the city. There's no reward: it's the end of the story.
 
 ## See also
 

@@ -3,7 +3,7 @@ titulo: "Túnel secreto de la prisión en GTA 6: pistola Convict Kalinga .50 y c
 titulo_seo: "Túnel secreto de la prisión en GTA 6: código 120113"
 resumo: "Un garaje abandonado junto a la prisión esconde un túnel de fuga con la pistola Convict Kalinga .50 y una tarjeta con el código 120113, que abre un cobertizo cerca de Ambrosia con el Emancipator Stallion."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "tunel-secreto-prisao-codigo-garagem-gta-6"
 imagens:
@@ -12,14 +12,17 @@ imagens:
   - { arquivo: "tunel-secreto-prisao-codigo-garagem-gta-6/teclado-garagem.webp", legenda: "Escribiendo el código de la tarjeta en el teclado del cobertizo: los tres primeros números, 120, ya en pantalla.", canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48&t=232s", minuto: "3:52" }
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
+  - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards", titulo: "GTA 6: How to Find the Secret Prison Tunnel (Safe Code & Rewards)", data: "2026-12-02T05:46:30-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
-atualizado_em: "2026-12-07T19:58:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Ahora confirmado: Gfinity Esports probó el mismo camino (cobertizo al norte de la prisión, túnel, pistola y tarjeta) y abrió el garaje al oeste de Ambrosia con 120113, con el Emancipator Stallion adentro. Gfinity también dice que la puerta lateral solo se abre con un personaje: si Jason y Lucia están juntos, sepáralos antes." }
   - { data: "2026-12-07T19:58:00-03:00", nota: "Publicado en verificación con el video de SubscribeForTacos. Nombre de la pistola, nombre del auto, precios y el inicio y el final del código comprobados en los cuadros del video." }
 perguntas:
   - { p: "¿Cuál es el código del garaje del túnel de la prisión en GTA 6?", r: "120113. Está escrito al reverso de una tarjeta que encuentras al final del túnel y abre un cobertizo con teclado cerca de Ambrosia." }
   - { p: "¿Qué auto hay en el garaje secreto cerca de Ambrosia?", r: "El Emancipator Stallion, de la categoría Classique. En el video de SubscribeForTacos estaba abierto, sin alarma y sin rastreador, con valor de venta de 3190 dólares y registro de 10 650." }
   - { p: "¿Dónde está la pistola Convict Kalinga .50 en GTA 6?", r: "Al final del túnel de fuga debajo de un garaje abandonado junto a la prisión. Es una pistola única calibre .50." }
+  - { p: "¿Por qué no se abre la puerta del cobertizo del túnel?", r: "Gfinity Esports comprobó que solo se abre con un personaje. Si Jason y Lucia están juntos, diles que se separen y luego fuerza la puerta pequeña junto al portón grande." }
 cortes: []
 ---
 

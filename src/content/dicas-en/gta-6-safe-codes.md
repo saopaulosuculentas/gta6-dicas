@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-03T15:04:00-03:00"
+atualizado_em: "2026-12-16T08:41:00-03:00"
 historico:
+  - { data: "2026-12-16T08:41:00-03:00", nota: "Added 80085, the safe code in the BURG Facility 1 underwater lab, confirmed by Robbin Rams and MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Added the 1999 door code of the Kitty Litter lab in Balsero, with a link to the new labs guide." }
   - { data: "2026-12-03T14:00:00-03:00", nota: "Turned into the full list: a table at the top with every safe and keypad code confirmed on our other pages (18 places), each with a link to its guide." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the fixed codes for Yasmani's jewelry stores (1680, 6815 and 0104, from PowerPyx), with a link to their page." }
@@ -53,6 +54,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Chatfield Storage, Waxman Island | **5800** | Safe next to the purple Emerus | [Purple Drank Emerus](../gta-6-purple-drank-emerus-chatfield-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
 | Giant crab lab, Mariana County | **CLEAVES**, **00072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
+| BURG Facility 1 underwater lab, west of Mile Zero Air Station | **80085** | Safe with a meteorite inside | [BURG underwater facilities](../gta-6-burg-underwater-facilities-safe-code/) |
 | Cabin at Lake Talaloco | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
 | 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
 | Brian's lockup, South Key Lento | **7700** | Lockup keypad | [Fence locations](../gta-6-fence-locations/) |

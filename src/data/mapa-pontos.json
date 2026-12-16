@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "categorias": [
   {
    "id": "colecionavel",
@@ -737,9 +737,9 @@
     "es": "meteorito-ubicacion-vender-gta-6"
    },
    "dica_titulo": {
-    "pt": "Meteorito no GTA 6: onde achar e onde vender",
-    "en": "GTA 6 Meteorite Location: Where to Find and Sell It",
-    "es": "Meteorito en GTA 6: dónde encontrarlo y dónde venderlo"
+    "pt": "Meteorito no GTA 6: onde achar, onde vender e quanto vale",
+    "en": "GTA 6 Meteorites: Price, Locations and Where to Sell Them",
+    "es": "Meteoritos en GTA 6: precio, ubicaciones y dónde venderlos"
    },
    "status": "confirmado"
   },
@@ -1033,13 +1033,13 @@
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
-    "en": null,
-    "es": null
+    "en": "gta-6-style-magazines-tattoos-hairstyles",
+    "es": "revistas-de-estilo-tatuajes-peinados-gta-6"
    },
    "dica_titulo": {
     "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
-    "en": null,
-    "es": null
+    "en": "GTA 6 Style Magazines: How to Unlock Secret Tattoos, Hairstyles, Beards and Makeup",
+    "es": "Revistas de estilo en GTA 6: cómo desbloquear tatuajes, peinados, barbas y maquillaje secretos"
    },
    "status": "confirmado"
   },
@@ -1063,13 +1063,13 @@
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
-    "en": null,
-    "es": null
+    "en": "gta-6-style-magazines-tattoos-hairstyles",
+    "es": "revistas-de-estilo-tatuajes-peinados-gta-6"
    },
    "dica_titulo": {
     "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
-    "en": null,
-    "es": null
+    "en": "GTA 6 Style Magazines: How to Unlock Secret Tattoos, Hairstyles, Beards and Makeup",
+    "es": "Revistas de estilo en GTA 6: cómo desbloquear tatuajes, peinados, barbas y maquillaje secretos"
    },
    "status": "confirmado"
   },
@@ -1093,13 +1093,13 @@
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
-    "en": null,
-    "es": null
+    "en": "gta-6-style-magazines-tattoos-hairstyles",
+    "es": "revistas-de-estilo-tatuajes-peinados-gta-6"
    },
    "dica_titulo": {
     "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
-    "en": null,
-    "es": null
+    "en": "GTA 6 Style Magazines: How to Unlock Secret Tattoos, Hairstyles, Beards and Makeup",
+    "es": "Revistas de estilo en GTA 6: cómo desbloquear tatuajes, peinados, barbas y maquillaje secretos"
    },
    "status": "confirmado"
   },
@@ -2048,8 +2048,8 @@
    },
    "bairro": "Little Hardin Island",
    "condado": "Leonard County",
-   "x": 2050,
-   "y": 900,
+   "x": 2031,
+   "y": 918,
    "aprox": true,
    "dica": {
     "pt": "farol-assombrado-navio-fantasma-gta-6",
@@ -2630,6 +2630,96 @@
     "pt": "Tanque grátis para sempre no GTA 6: a missão secreta dos bunkers e as senhas",
     "en": "GTA 6 Free Tank Forever: The Secret Bunker Mission and Door Codes",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "burg-facility-1-cofre-80085",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "BURG Facility 1 (cofre 80085)",
+    "en": "BURG Facility 1 (safe 80085)",
+    "es": "BURG Facility 1 (caja fuerte 80085)"
+   },
+   "resumo": {
+    "pt": "Base submarina a oeste da base militar, embaixo de uma boia amarela. O cofre ao lado do notebook guarda um meteorito.",
+    "en": "Underwater lab west of the military base, under a yellow buoy. The safe by the laptop holds a meteorite.",
+    "es": "Base submarina al oeste de la base militar, bajo una boya amarilla. La caja junto a la laptop guarda un meteorito."
+   },
+   "bairro": "Mile Zero Air Station",
+   "condado": "Mariana County",
+   "x": 658,
+   "y": 3261,
+   "aprox": true,
+   "dica": {
+    "pt": "bases-submarinas-burg-cofre-80085-gta-6",
+    "en": "gta-6-burg-underwater-facilities-safe-code",
+    "es": "bases-submarinas-burg-codigo-caja-fuerte-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Bases submarinas BURG no GTA 6: senha do cofre (80085) e onde ficam",
+    "en": "GTA 6 BURG Underwater Facilities: Safe Code (80085) and All 5 Locations",
+    "es": "Bases submarinas BURG en GTA 6: código de la caja fuerte (80085) y las 5 ubicaciones"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "burg-facility-2-base-submarina",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "BURG Facility 2 (base submarina)",
+    "en": "BURG Facility 2 (underwater lab)",
+    "es": "BURG Facility 2 (base submarina)"
+   },
+   "resumo": {
+    "pt": "Ao sul do farol, embaixo de uma boia amarela. A única base do lado leste; tem um meteorito.",
+    "en": "South of the lighthouse, under a yellow buoy. The only lab on the east side; it has a meteorite.",
+    "es": "Al sur del faro, bajo una boya amarilla. La única base del lado este; tiene un meteorito."
+   },
+   "bairro": "Little Hardin Island",
+   "condado": "Leonard County",
+   "x": 2050,
+   "y": 900,
+   "aprox": true,
+   "dica": {
+    "pt": "bases-submarinas-burg-cofre-80085-gta-6",
+    "en": "gta-6-burg-underwater-facilities-safe-code",
+    "es": "bases-submarinas-burg-codigo-caja-fuerte-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Bases submarinas BURG no GTA 6: senha do cofre (80085) e onde ficam",
+    "en": "GTA 6 BURG Underwater Facilities: Safe Code (80085) and All 5 Locations",
+    "es": "Bases submarinas BURG en GTA 6: código de la caja fuerte (80085) y las 5 ubicaciones"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "burg-facility-3-base-submarina",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "BURG Facility 3 (base submarina)",
+    "en": "BURG Facility 3 (underwater lab)",
+    "es": "BURG Facility 3 (base submarina)"
+   },
+   "resumo": {
+    "pt": "No mar a noroeste do autódromo, embaixo de uma boia amarela. Meteorito no balcão.",
+    "en": "In the water northwest of the raceway, under a yellow buoy. Meteorite on the counter.",
+    "es": "En el mar al noroeste del autódromo, bajo una boya amarilla. Meteorito en el mostrador."
+   },
+   "bairro": "Gellhorn Raceway",
+   "condado": "Kelly County",
+   "x": 743,
+   "y": 1573,
+   "aprox": true,
+   "dica": {
+    "pt": "bases-submarinas-burg-cofre-80085-gta-6",
+    "en": "gta-6-burg-underwater-facilities-safe-code",
+    "es": "bases-submarinas-burg-codigo-caja-fuerte-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Bases submarinas BURG no GTA 6: senha do cofre (80085) e onde ficam",
+    "en": "GTA 6 BURG Underwater Facilities: Safe Code (80085) and All 5 Locations",
+    "es": "Bases submarinas BURG en GTA 6: código de la caja fuerte (80085) y las 5 ubicaciones"
    },
    "status": "confirmado"
   },
@@ -3468,8 +3558,8 @@
    },
    "dica_titulo": {
     "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
-    "en": "GTA 6 Tempesta Locations: Where to Find the Gold Lamborghini, the Police One and the Other Rare Tempestas",
-    "es": "Tempesta en GTA 6: dónde encontrar el Lamborghini dorado, el de policía y los otros Tempesta raros"
+    "en": "GTA 6 Tempesta Locations: the Gold Lamborghini, the Police One and Other Rare Tempestas",
+    "es": "Tempesta en GTA 6: dónde está el Lamborghini dorado, el de policía y los otros raros"
    },
    "status": "confirmado"
   },
@@ -3707,8 +3797,8 @@
    },
    "dica_titulo": {
     "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
-    "en": "GTA 6 Tempesta Locations: Where to Find the Gold Lamborghini, the Police One and the Other Rare Tempestas",
-    "es": "Tempesta en GTA 6: dónde encontrar el Lamborghini dorado, el de policía y los otros Tempesta raros"
+    "en": "GTA 6 Tempesta Locations: the Gold Lamborghini, the Police One and Other Rare Tempestas",
+    "es": "Tempesta en GTA 6: dónde está el Lamborghini dorado, el de policía y los otros raros"
    },
    "status": "confirmado"
   },
@@ -3877,8 +3967,8 @@
    },
    "bairro": "Mile Zero Air Station",
    "condado": "Mariana County",
-   "x": 658,
-   "y": 3261,
+   "x": 680,
+   "y": 3206,
    "aprox": true,
    "dica": {
     "pt": "como-pegar-tanque-gta-6",
@@ -4613,6 +4703,36 @@
    "status": "confirmado"
   },
   {
+   "id": "selkie-hole-explorer-s-knife",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Selkie Hole (Explorer's Knife)",
+    "en": "Selkie Hole (Explorer's Knife)",
+    "es": "Selkie Hole (Explorer's Knife)"
+   },
+   "resumo": {
+    "pt": "Caverna inundada com equipamento de mergulho grátis na entrada; siga a corda amarela até a faca e os meteoritos.",
+    "en": "Flooded cave with free scuba gear at the entrance; follow the yellow rope to the knife and the meteorites.",
+    "es": "Cueva inundada con equipo de buceo gratis en la entrada; sigue la cuerda amarilla hasta el cuchillo y los meteoritos."
+   },
+   "bairro": "Emerald Springs",
+   "condado": "Kelly County",
+   "x": 1171,
+   "y": 1535,
+   "aprox": true,
+   "dica": {
+    "pt": "selkie-hole-caverna-submersa-faca-gta-6",
+    "en": "gta-6-selkie-hole-explorers-knife",
+    "es": "selkie-hole-cueva-submarina-cuchillo-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Selkie Hole no GTA 6: onde fica a caverna submersa e como pegar a Explorer's Knife",
+    "en": "GTA 6 Selkie Hole: Underwater Cave Location and How to Get the Explorer's Knife",
+    "es": "Selkie Hole en GTA 6: ubicación de la cueva submarina y cómo conseguir el Explorer's Knife"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "sniper-do-colecionador",
    "categoria": "arma",
    "titulo": {
@@ -5257,8 +5377,8 @@
    },
    "bairro": "Gellhorn Raceway",
    "condado": "Kelly County",
-   "x": 743,
-   "y": 1573,
+   "x": 724,
+   "y": 1591,
    "aprox": true,
    "dica": {
     "pt": "como-ganhar-dinheiro-gta-6",
@@ -5827,8 +5947,8 @@
    },
    "bairro": "Gellhorn Raceway",
    "condado": "Kelly County",
-   "x": 724,
-   "y": 1591,
+   "x": 746,
+   "y": 1536,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",

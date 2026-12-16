@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=358s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "5:58", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=Xcv4Hi5NWao&t=4568s", titulo: "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)", minuto: "1:16:08", data: "2026-12-03T10:53:45-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=djdUW6cRWfE&t=327s", titulo: "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide", minuto: "5:27", data: "2026-12-13T13:39:32-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=BvsLbcr1Dhg&t=10s", titulo: "GTA 6 Secret President Russo Ending, Jose Bermudez Reveals the Truth at The Steel Drop (Lucia)", minuto: "0:10", data: "2026-12-04T15:56:22-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-12-14T13:06:00-03:00"
+atualizado_em: "2026-12-16T08:47:00-03:00"
 historico:
+  - { data: "2026-12-16T08:47:00-03:00", nota: "Entrou o epílogo do bar: o Dan Allen Gaming e o Postmode mostram o José Bermudez num bar fora da cidade, depois de receber o arquivo do Project Rumba. Não é o Russo, como se dizia antes." }
   - { data: "2026-12-14T13:06:00-03:00", nota: "Entrou o Dan Allen Gaming: mesmo caminho dentro do Project Rumba, com as senhas 09-06-07 e President, Russo, 0612." }
   - { data: "2026-12-07T20:08:00-03:00", nota: "Acrescentada a pistola lendária Brainwasher 1922, que aparece ao lado da TV depois do fim (nome conferido no quadro do MrDalekJD; o Typical Gamer pegou a mesma). A Duke 1922 do loop 4 é uma pistola comum." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Publicada como confirmada: o GameSpot e o WhizL mostram o mesmo caminho dentro da instalação, as senhas e o prêmio." }
@@ -24,6 +26,7 @@ perguntas:
   - { p: "Como começar o Project Rumba no GTA 6?", r: "Termine os dois bunkers do presidente Russo. Depois volte ao segundo bunker, aperte o botão do console e volte ao corredor perto da escotilha: a sala de condicionamento estará aberta. Sente na cadeira." }
   - { p: "Qual a senha do teclado do Project Rumba?", r: "09-06-07, no teclado à direita da recepção. Os números vêm das camas que sobraram no dormitório." }
   - { p: "Qual a senha do computador do Project Rumba?", r: "President, Russo e 0612. Depois escolha Open Your Eyes, Find the Source e só no fim Break the Cycle." }
+  - { p: "Quem é o homem do bar no final do Project Rumba?", r: "É o José Bermudez, não o presidente Russo. Depois que você deixa as fotos na casa dele, ele aparece num bar fora da cidade, conta que era espião cubano e estava no hotel quando mataram o presidente, e diz que quer um novo começo." }
   - { p: "O que ganha no Project Rumba?", r: "Um aumento permanente de foco e a tatuagem Brainwash para o Jason e a Lucia. E a pistola lendária Brainwasher 1922, que aparece ao lado da TV quando você sai do programa." }
 ---
 
@@ -82,6 +85,19 @@ Quando você sai do programa e volta à **sala de lavagem cerebral**, a pistola 
 - **Pegue antes de subir a escada do bunker.** O MrDalekJD avisa que ela pode sumir, e aí não volta mais.
 - É diferente da Duke 1922 do loop 4, que é uma pistola comum.
 - Outras armas que somem se você não pegar na hora estão em [armas únicas](../armas-unicas-onde-achar-gta-6/).
+
+## O epílogo do bar (José Bermudez)
+
+Depois do Project Rumba ainda há uma cena final. O Dan Allen Gaming e o Postmode chegaram nela:
+
+1. Volte à casa do **José Bermudez**. Ele está desmaiado, com uma garrafa de vinho. Não dá para conversar: deixe as **fotos** que você tirou no Project Rumba.
+2. Durma. Depois vá a um dos **hotéis de Washington Beach**, ao lado de uns bares, e fique olhando para a área da piscina até a imagem ficar estranha.
+3. Abra o **Snapmatic** no celular, desça um pouco e assista ao **vídeo da piscina**. Você entra na cena em primeira pessoa, com uma pistola na mão. Atire: você ganha **3 estrelas**.
+4. Fuja da polícia.
+5. Agora vem a parte chata: o Dan Allen avisa que o José **demora a aparecer**. Ele dormiu cerca de uma semana no jogo, salvou, saiu do jogo, voltou e dormiu de novo até o José surgir no bar. A hora do dia não importa.
+6. No bar (o Postmode chama de **The Steel Drop**), o José pede bebida. Converse e escolha "Russo?" e depois "um novo começo".
+
+Na conversa, o José confirma que foi ele quem deixou o arquivo na sua casa, que tudo do bunker e da instalação é real e que ele era um **espião de Cuba**. Ele estava no hotel quando mataram o presidente. Agora só quer sossego longe da cidade. Não tem prêmio: é o fecho da história.
 
 ## Veja também
 
