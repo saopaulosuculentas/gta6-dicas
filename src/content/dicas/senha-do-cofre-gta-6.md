@@ -23,8 +23,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T09:02:00-03:00"
 historico:
+  - { data: "2026-12-17T08:55:00-03:00", nota: "Entraram as senhas do armazém da Black Eagle (porta 789987, cofre 031462) da garagem do Red Apple Orchard (360782) e do iate de Belpoint (731997). Palmer Fishing, Sunrise RV Park e Biker Hideout ganharam a segunda fonte." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Entraram 13 senhas fixas de operações ilegais (Nova Auto Junkyard 7777, Janjak 4444, Illegal Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber Shipping 1122 e 8046, Farm Fix 2121, Watson Bay 1819, Sunrise RV 6769, Palmer Fishing 1886, Biker Hideout 1982 e o trailer do Cottonmouth Lake 44017), tiradas da lista do GamesRadar+ e do teclado nos vídeos do LunarGaming e do Ruba, com página própria." }
   - { data: "2026-12-16T08:41:00-03:00", nota: "Entrou a senha 80085 do cofre da base submarina BURG Facility 1, confirmada pelo Robbin Rams e pelo MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Entrou a senha 1999 da porta do laboratório de Kitty Litter em Balsero, com link para o novo guia dos laboratórios." }
@@ -69,6 +70,10 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Richardson Jewelry (Yasmani) | **6815** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
 | Donovan Banks & Co. (Yasmani) | **0104** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
 | Chatfield Storage, Waxman Island | **5800** | Cofre ao lado do Emerus roxo | [Emerus roxo](../emerus-roxo-gratis-chatfield-gta-6/) |
+| Armazém da Black Eagle, Balsero | **789987** | Porta do escritório | [Black Eagle M306](../rifle-black-eagle-m306-onde-achar-gta-6/) |
+| Armazém da Black Eagle, Balsero | **031462** | Cofre do escritório, com a pistola Kalinga .50 | [Black Eagle M306](../rifle-black-eagle-m306-onde-achar-gta-6/) |
+| Garagem do Red Apple Orchard, Kelly County | **360782** | Garagem com a picape Applesauce Bobcat | [Red Apple Orchard](../senha-garagem-red-apple-orchard-gta-6/) |
+| Iate virado em Belpoint, Capri Sound | **731997** | Cofre com o relógio B&G Ark Royal Ashore | [Iate de Belpoint](../senha-cofre-iate-belpoint-gta-6/) |
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
 | Laboratório do caranguejo, Mariana County | **CLEAVES**, **00072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
 | Base submarina BURG Facility 1, oeste da Mile Zero Air Station | **80085** | Cofre com um meteorito | [Bases submarinas BURG](../bases-submarinas-burg-cofre-80085-gta-6/) |

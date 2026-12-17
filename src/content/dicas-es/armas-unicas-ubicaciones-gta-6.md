@@ -31,9 +31,18 @@ fontes:
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=7XPFqmXu6mk", titulo: "GTA 6 La Cascara Motel Key Valuables & Safe Code", minuto: "6:18", data: "2026-11-22T12:57:35-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=MkQCwZT5vC8", titulo: "How to get the Safe Code for Bowling Alley, Brooks Boatworks & La Cascara Motel ► GTA 6", minuto: "2:15", data: "2026-11-21T09:15:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:30", data: "2026-12-03T12:22:26-03:00" }
+  - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=2bnlCZlkQWk", titulo: "GTA 6 - Biker Hideout 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:00", data: "2026-12-03T21:35:06-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "0:51", data: "2026-11-22T12:23:44-03:00" }
+  - { tipo: youtube, canal: "Bawsarnold", url: "https://www.youtube.com/watch?v=-CVYoIIx9TE", titulo: "GTA 6 Sunrise RV Park Robbery - Safe Code, All Key Valuables & Unique Revolver", minuto: "0:00", data: "2026-12-05T11:00:34-03:00" }
+  - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=aWZXwbPFTmk", titulo: "GTA 6 - Big Day Motel Room 115 | Safe Code, Stoner K17 MCD & Quinton Allen Card", minuto: "1:54", data: "2026-12-10T08:59:42-03:00" }
+  - { tipo: youtube, canal: "KizzleGTA", url: "https://www.youtube.com/watch?v=RPXCpnODFcU", titulo: "GTA 6 - Ambrosia Motel Room 115 Safe Code & Map Location", minuto: "1:07", data: "2026-12-15T16:36:10-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-11-24T06:55:00-03:00"
+atualizado_em: "2026-12-17T09:03:00-03:00"
 historico:
+  - { data: "2026-12-17T09:03:00-03:00", nota: "La caja de la habitación 115 del Big Day Motel, junto a la Stoner K17, abre con 4242 (Games & More y KizzleGTA)." }
+  - { data: "2026-12-17T08:45:00-03:00", nota: "Entraron dos revólveres únicos de operaciones ilegales, vistos en los videos de HarryNinetyFour y nombrados por otro canal cada uno: Ride Free H&L .38 en el Biker Hideout (Perfect Score) y Kingfishers Akulus en el Sunrise RV Park (Bawsarnold). El código de la caja del Palmer Fishing Warehouse ya está revisado: 1886." }
   - { data: "2026-11-24T06:55:00-03:00", nota: "El Clunker 556 ahora tiene dos canales (ConCon): está en la oficina de Brooks Boatworks. Agregamos la Scrapper VF5C en el La Cascara Motel (GosuNoob y ConCon)." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Dos lugares nuevos sin verificar de TikTok: el rifle de asalto Guardian Brothers al norte de Little Cuba y el rifle legendario en la mansión de Vespucci Island. Detalles en la guía de botín de armas legendarias." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Video de Vexies: tabla por región, escopeta de la casa del león marino, Drug Mule KZ-59, cuchillo de combate, Watson Bay, Stoner K17 y Dirty Drifter, además de una segunda fuente para los barcos naufragados y la ubicación del Cockroach Extreme. También la Gutterland Moreland 850 (PC Gamer) y las armas doradas de Kolt (RaidAway)." }
@@ -69,6 +78,8 @@ No todas las armas únicas están escondidas: algunas se **venden en armerías**
 | Mariana County | Cuchillo de combate | Misma isla que el planeador |
 | Mariana County | Crabshack VF5 | Cobertizo del cangrejo gigante |
 | Bobcat Key | KZ59 dorada | Palmer Fishing Warehouse |
+| Cerca de Ambrosia | Ride Free H&L .38 | Biker Hideout, sala de la caja fuerte |
+| Cottonmouth Lake | Kingfishers Akulus | Sunrise RV Park, tráiler naranja y blanco |
 | Watson Bay | Rifle con silenciador | Casa de seguridad de Watson Bay |
 | Grassrivers | Hunter's Laird 350 | Evento aleatorio al oeste de la autopista a Hamlet |
 | Grassrivers | Kingfishers W-22 | Chozas de pesca, Wetman Bay |
@@ -261,7 +272,7 @@ BennyCentral y Arekkz Gaming mostraron este rifle. Es otra KZ59 dorada con graba
 
 1. Ve al **Palmer Fishing Warehouse** en **Bobcat Key**.
 2. Ábrete paso entre la pandilla y sube a la **oficina**: el rifle está en un estuche.
-3. La computadora de abajo te da el código de la caja fuerte de la oficina. BennyCentral leyó un número distinto al de Arekkz y Vexies, y no revisamos en pantalla cuál es el correcto: **léelo en la computadora de tu propia partida**. La caja fuerte le dio a Arekkz de $3,000 a $5,000, y él cree que se vuelve a llenar después de unos días.
+3. La computadora de abajo te da el código de la caja fuerte de la oficina: **1886**. Revisamos el número tecleado en los videos de LunarGaming y Vice Signal (mira [los códigos de las operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/)). La caja fuerte le dio a Arekkz de $3,000 a $5,000, y él cree que se vuelve a llenar después de unos días.
 4. La ruta de Arekkz es por el agua, junto al puente: sube por el pequeño muelle de atrás, que sirve como puerta trasera al edificio principal. Debajo de las escaleras hay un **lanzagranadas** (no es único: guárdalo en el maletero) y arriba un **reloj de lujo** sobre la mesa que se vende bien en la casa de empeño.
 
 Vexies hizo el mismo robo **rodeando el portón por la izquierda**, tomó el lanzagranadas abajo y encontró el rifle dorado arriba, cerca de un reloj de oro. El almacén de la izquierda tiene más cosas para robar, y un bote atrás facilita la huida.
@@ -347,6 +358,27 @@ También de Vexies. Sal del sur de Key Lento en bote o nadando y ve **a la derec
 
 En la **misma isla de la Turnt Nipper .38**, Vexies sigue hasta el otro extremo y, a la izquierda de una pequeña división en la tierra, gira y abre una tapa. Adentro hay un **cuchillo de combate único** que también se puede lanzar. En la narración el nombre suena como *Soldier's Combat Knife*.
 
+## Revólver Ride Free H&L .38 (Biker Hideout, cerca de Ambrosia)
+
+El Biker Hideout es el bar de la pandilla de motociclistas Final Chapter, al este de Ambrosia. Es una operación ilegal, así que aparece en el mapa con el botín estimado.
+
+1. Entra al bar y ve a la sala del fondo, la que tiene el cartel de área restringida.
+2. El código de la caja fuerte es **1982**, el año de fundación que está en el estandarte de la pandilla en la pared.
+3. El revólver **Ride Free H&L .38** está en la misma sala de la caja. Al tomarlo, su nombre aparece en la esquina de la pantalla.
+4. En el patio de atrás está la moto **LCC Monarch Avarus**, que cuenta como objeto del robo. Sal en ella.
+
+HarryNinetyFour muestra cómo se toma el arma y Perfect Score describe el mismo lugar, sobre una caja de explosivos debajo del estandarte.
+
+## Revólver Kingfishers Akulus (Sunrise RV Park)
+
+El Sunrise RV Park es el campamento de la pandilla Kingfishers en la orilla norte del Cottonmouth Lake, en Mariana County.
+
+1. Camina hasta los tráileres del centro del campamento.
+2. En el **tráiler naranja y blanco**, el revólver está en un maletín abierto sobre la cama.
+3. La caja fuerte grande está en el galpón del muelle, junto al cartel Live Bait & Tackle, y abre con **6769**.
+
+HarryNinetyFour y Bawsarnold señalan el mismo tráiler.
+
 ## Pistola Stoner K17 (motel de Ambrosia)
 
 Una **pistola totalmente automática**, según Vexies.
@@ -354,7 +386,7 @@ Una **pistola totalmente automática**, según Vexies.
 1. Ve al motel con el letrero grande marcado **justo arriba de Ambrosia**.
 2. Entra a la habitación donde todos están **desmayados**.
 3. La pistola está en la **mesita de noche de la derecha**.
-4. La habitación también tiene una caja fuerte con una carta coleccionable.
+4. Es la **habitación 115 del Big Day Motel**. La caja está en el armario junto al baño y abre con **4242**. La pista es el huésped drogado, que repite cuatros y doses sin parar. Adentro hay dinero y la carta coleccionable **Quinton Allen** (plata). En el video de Games & More la pantalla muestra 4242 completo y la caja abre (antes, 4422 no funcionó); KizzleGTA la abre con el mismo 4242.
 
 ## Escopeta Dirty Drifter (Bonanza, extremo norte)
 

@@ -13,9 +13,13 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
   - { tipo: youtube, canal: "Ruba", url: "https://www.youtube.com/watch?v=MOBJvLBUlDY", titulo: "GTA 6 - Trailer Safe Code Near Cottonmouth Lake", minuto: "0:02", data: "2026-11-18T18:25:00-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:18", data: "2026-12-03T12:22:26-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "1:41", data: "2026-11-22T12:23:44-03:00" }
+  - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T08:45:00-03:00"
 historico:
+  - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fonte para as três senhas que faltavam: Biker Hideout 1982 e Sunrise RV Park 6769 digitadas no teclado do vídeo do HarryNinetyFour (conferimos 1, 9, 8 e 6, 7, 6, 9 no quadro e o cofre abre), Palmer Fishing 1886 nas Notas do jogo e no teclado do vídeo do Vice Signal. Agora as 13 têm duas fontes." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada com 13 senhas. Dez estão na lista do GamesRadar+ e no vídeo do LunarGaming, onde conferimos os números digitados no quadro; o trailer do Cottonmouth Lake está no GamesRadar+ e no vídeo do Ruba. Palmer Fishing (1886) e Sunrise RV (6769) vêm só do teclado no vídeo do LunarGaming, e Biker Hideout (1982) só do GamesRadar+." }
 perguntas:
   - { p: "Qual é a senha do cofre do Janjak's Garage no GTA 6?", r: "É 4444. O cofre fica no escritório da garagem, que a San4San usa para esconder uma plantação de maconha em Vice City." }
@@ -42,11 +46,11 @@ cortes: []
 | Watson Bay Safehouse | **1819** | Esconderijo perto de Watson Bay e Grassrivers. Ao achar a senha, ela aparece no canto da tela, em Notas |
 | Farm Fix Meth Lab | **2121** | Laboratório numa fazenda em Leonard County, aparece no mapa como oportunidade de roubo |
 | Palmer Fishing Warehouse | **1886** | Galpão da La Polilla Negra, que importa cocaína, no litoral perto de Grassrivers |
-| Sunrise RV Park | **6769** | Acampamento dos Kingfishers, que usam o lugar para cocaína e bichos exóticos. Cofre na loja de iscas |
-| Biker Hideout | **1982** | Esconderijo dos motoqueiros da Final Chapter |
+| Sunrise RV Park | **6769** | Acampamento dos Kingfishers, que usam o lugar para cocaína e bichos exóticos. Cofre no galpão do píer, ao lado da placa Live Bait & Tackle. Num dos trailers fica o revólver único Kingfishers Akulus |
+| Biker Hideout | **1982** | Bar dos motoqueiros da Final Chapter, perto de Ambrosia. Além do cofre, tem o revólver único Ride Free H&L .38 e a moto LCC Monarch Avarus |
 | Trailer perto do Cottonmouth Lake | **44017** | Trailer comum ao sul de Grassrivers, com o cofre embaixo do micro-ondas. Tem 5 números |
 
-Três senhas ainda têm uma fonte só e estão sendo reconferidas: Palmer Fishing (1886) e Sunrise RV Park (6769) aparecem digitadas no vídeo do LunarGaming, e a do Biker Hideout (1982) vem do GamesRadar+. Se alguma não abrir, avise pelo contato.
+Palmer Fishing, Sunrise RV Park e Biker Hideout também já têm duas fontes: Palmer Fishing (1886) aparece digitada nos vídeos do LunarGaming e do Vice Signal, Sunrise RV Park (6769) nos do LunarGaming e do HarryNinetyFour, e Biker Hideout (1982) está no GamesRadar+ e no teclado do vídeo do HarryNinetyFour. Se alguma não abrir, avise pelo contato.
 
 As senhas que já tinham página própria continuam valendo: [Kingpin Bowling 0300](../senha-cofre-boliche-gta-6/), [Motel La Cascara 6969](../senha-cofre-motel-la-cascara-gta-6/), [Brooks Boatworks 6823](../senha-cofre-brooks-boatworks-gta-6/) e [Chatfield Storage 5800](../emerus-roxo-gratis-chatfield-gta-6/). A lista com todas as senhas do jogo está em [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
 

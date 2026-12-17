@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T09:02:00-03:00"
 historico:
+  - { data: "2026-12-17T08:55:00-03:00", nota: "Added the Black Eagle warehouse codes (door 789987, safe 031462) the Red Apple Orchard garage (360782) and the Belpoint yacht (731997). Palmer Fishing, Sunrise RV Park and Biker Hideout got their second source." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Added 13 fixed illegal operation codes (Nova Auto Junkyard 7777, Janjak 4444, Illegal Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber Shipping 1122 and 8046, Farm Fix 2121, Watson Bay 1819, Sunrise RV 6769, Palmer Fishing 1886, Biker Hideout 1982 and the Cottonmouth Lake trailer 44017), taken from the GamesRadar+ list and the keypad in the LunarGaming and Ruba videos, with their own guide." }
   - { data: "2026-12-16T08:41:00-03:00", nota: "Added 80085, the safe code in the BURG Facility 1 underwater lab, confirmed by Robbin Rams and MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Added the 1999 door code of the Kitty Litter lab in Balsero, with a link to the new labs guide." }
@@ -68,6 +69,10 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Richardson Jewelry (Yasmani) | **6815** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Donovan Banks & Co. (Yasmani) | **0104** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Chatfield Storage, Waxman Island | **5800** | Safe next to the purple Emerus | [Purple Drank Emerus](../gta-6-purple-drank-emerus-chatfield-safe-code/) |
+| Black Eagle warehouse, Balsero | **789987** | Office door | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
+| Black Eagle warehouse, Balsero | **031462** | Office safe, with the Kalinga .50 pistol | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
+| Red Apple Orchard garage, Kelly County | **360782** | Garage with the Applesauce Bobcat pickup | [Red Apple Orchard](../gta-6-red-apple-orchard-garage-code/) |
+| Capsized yacht at Belpoint, Capri Sound | **731997** | Safe with the B&G Ark Royal Ashore watch | [Belpoint yacht](../gta-6-belpoint-yacht-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
 | Giant crab lab, Mariana County | **CLEAVES**, **00072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
 | BURG Facility 1 underwater lab, west of Mile Zero Air Station | **80085** | Safe with a meteorite inside | [BURG underwater facilities](../gta-6-burg-underwater-facilities-safe-code/) |

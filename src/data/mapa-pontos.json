@@ -1058,8 +1058,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1407,
-   "y": 1264,
+   "x": 1507,
+   "y": 1242,
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
@@ -2844,6 +2844,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cofre-do-biker-hideout-1982",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre do Biker Hideout (1982)",
+    "en": "Biker Hideout safe (1982)",
+    "es": "Caja del Biker Hideout (1982)"
+   },
+   "resumo": {
+    "pt": "Bar da Final Chapter a leste de Ambrosia. A senha 1982 é o ano no estandarte da gangue.",
+    "en": "Final Chapter bar east of Ambrosia. The 1982 code is the year on the gang banner.",
+    "es": "Bar de la Final Chapter al este de Ambrosia. El código 1982 es el año del estandarte de la pandilla."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Leonard County",
+   "x": 1441,
+   "y": 1335,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-operacoes-ilegais-gta-6",
+    "en": "gta-6-illegal-operations-safe-codes",
+    "es": "codigos-caja-fuerte-operaciones-ilegales-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Senhas dos cofres das operações ilegais do GTA 6: Janjak 4444, Nova Auto 7777 e mais",
+    "en": "GTA 6 Illegal Operations Safe Codes: Janjak's Garage 4444, Nova Auto 7777 and More",
+    "es": "Códigos de caja fuerte de las operaciones ilegales de GTA 6: Janjak 4444, Nova Auto 7777 y más"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-do-brooks-boatworks-6823",
    "categoria": "segredo",
    "titulo": {
@@ -2964,6 +2994,66 @@
    "status": "confirmado"
   },
   {
+   "id": "cofre-do-palmer-fishing-warehouse-1886",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre do Palmer Fishing Warehouse (1886)",
+    "en": "Palmer Fishing Warehouse safe (1886)",
+    "es": "Caja del Palmer Fishing Warehouse (1886)"
+   },
+   "resumo": {
+    "pt": "Armazém de pesca da La Polilla Negra. A senha 1886 está no computador do térreo; o cofre fica no andar de cima.",
+    "en": "La Polilla Negra fishing warehouse. Code 1886 is on the ground-floor computer; the safe is upstairs.",
+    "es": "Almacén de pesca de La Polilla Negra. El código 1886 está en la computadora de abajo; la caja está arriba."
+   },
+   "bairro": "Bobcat Key",
+   "condado": "Mariana County",
+   "x": 803,
+   "y": 2385,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-operacoes-ilegais-gta-6",
+    "en": "gta-6-illegal-operations-safe-codes",
+    "es": "codigos-caja-fuerte-operaciones-ilegales-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Senhas dos cofres das operações ilegais do GTA 6: Janjak 4444, Nova Auto 7777 e mais",
+    "en": "GTA 6 Illegal Operations Safe Codes: Janjak's Garage 4444, Nova Auto 7777 and More",
+    "es": "Códigos de caja fuerte de las operaciones ilegales de GTA 6: Janjak 4444, Nova Auto 7777 y más"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "cofre-do-sunrise-rv-park-6769",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre do Sunrise RV Park (6769)",
+    "en": "Sunrise RV Park safe (6769)",
+    "es": "Caja del Sunrise RV Park (6769)"
+   },
+   "resumo": {
+    "pt": "Acampamento dos Kingfishers. Cofre no galpão do píer, ao lado da placa de iscas.",
+    "en": "Kingfishers camp. The safe is in the dock shed by the bait sign.",
+    "es": "Campamento de los Kingfishers. La caja está en el galpón del muelle, junto al cartel de carnada."
+   },
+   "bairro": "Cottonmouth Lake",
+   "condado": "Mariana County",
+   "x": 1281,
+   "y": 2838,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-operacoes-ilegais-gta-6",
+    "en": "gta-6-illegal-operations-safe-codes",
+    "es": "codigos-caja-fuerte-operaciones-ilegales-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Senhas dos cofres das operações ilegais do GTA 6: Janjak 4444, Nova Auto 7777 e mais",
+    "en": "GTA 6 Illegal Operations Safe Codes: Janjak's Garage 4444, Nova Auto 7777 and More",
+    "es": "Códigos de caja fuerte de las operaciones ilegales de GTA 6: Janjak 4444, Nova Auto 7777 y más"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-do-watson-bay-safehouse-1819",
    "categoria": "segredo",
    "titulo": {
@@ -2994,6 +3084,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cofre-do-iate-de-belpoint-731997",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre do iate de Belpoint (731997)",
+    "en": "Belpoint yacht safe (731997)",
+    "es": "Caja del yate de Belpoint (731997)"
+   },
+   "resumo": {
+    "pt": "Iate virado em Capri Sound; cofre com dinheiro e o relógio B&G Ark Royal Ashore.",
+    "en": "Capsized yacht in Capri Sound; the safe has cash and the B&G Ark Royal Ashore watch.",
+    "es": "Yate volcado en Capri Sound; la caja tiene dinero y el reloj B&G Ark Royal Ashore."
+   },
+   "bairro": "Belpoint",
+   "condado": "Mariana County",
+   "x": 374,
+   "y": 2028,
+   "aprox": true,
+   "dica": {
+    "pt": "senha-cofre-iate-belpoint-gta-6",
+    "en": "gta-6-belpoint-yacht-safe-code",
+    "es": "codigo-caja-fuerte-yate-belpoint-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Senha do cofre do iate de Belpoint no GTA 6: 731997 (relógio B&G Ark Royal Ashore)",
+    "en": "GTA 6 Belpoint Yacht Safe Code: 731997 (B&G Ark Royal Ashore Watch)",
+    "es": "Código de la caja fuerte del yate de Belpoint en GTA 6: 731997 (reloj B&G Ark Royal Ashore)"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-do-trailer-do-cottonmouth-lake-44017",
    "categoria": "segredo",
    "titulo": {
@@ -3008,8 +3128,8 @@
    },
    "bairro": "Cottonmouth Lake",
    "condado": "Mariana County",
-   "x": 1335,
-   "y": 2810,
+   "x": 1359,
+   "y": 2883,
    "aprox": true,
    "dica": {
     "pt": "senhas-cofres-operacoes-ilegais-gta-6",
@@ -3080,6 +3200,36 @@
     "pt": "Onde achar o Truffade Thrax no GTA 6, o carro mais rápido: os locais e quanto custa registrar",
     "en": "Where to Find the Truffade Thrax in GTA 6, the Fastest Car: Locations and Registration Cost",
     "es": "Dónde encontrar el Truffade Thrax en GTA 6, el auto más rápido: ubicaciones y costo de registro"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garagem-do-red-apple-orchard-360782",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Garagem do Red Apple Orchard (360782)",
+    "en": "Red Apple Orchard garage (360782)",
+    "es": "Garaje del Red Apple Orchard (360782)"
+   },
+   "resumo": {
+    "pt": "Garagem vermelha do pomar com teclado; dentro está a picape Declasse Applesauce Bobcat.",
+    "en": "Red orchard garage with a keypad; the Declasse Applesauce Bobcat pickup is inside.",
+    "es": "Garaje rojo del huerto con teclado; adentro está la camioneta Declasse Applesauce Bobcat."
+   },
+   "bairro": "Manifest Canyon",
+   "condado": "Kelly County",
+   "x": 1021,
+   "y": 1069,
+   "aprox": true,
+   "dica": {
+    "pt": "senha-garagem-red-apple-orchard-gta-6",
+    "en": "gta-6-red-apple-orchard-garage-code",
+    "es": "codigo-garaje-red-apple-orchard-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Senha da garagem do Red Apple Orchard no GTA 6: 360782 (Applesauce Bobcat)",
+    "en": "GTA 6 Red Apple Orchard Garage Code: 360782 (Applesauce Bobcat)",
+    "es": "Código del garaje del Red Apple Orchard en GTA 6: 360782 (Applesauce Bobcat)"
    },
    "status": "confirmado"
   },
@@ -3578,8 +3728,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1485,
-   "y": 1309,
+   "x": 1407,
+   "y": 1264,
    "aprox": true,
    "dica": {
     "pt": "carros-a-prova-de-bala-gta-6",
@@ -4839,6 +4989,66 @@
    "condado": "Mariana County",
    "x": 690,
    "y": 2190,
+   "aprox": true,
+   "dica": {
+    "pt": "armas-unicas-onde-achar-gta-6",
+    "en": "gta-6-unique-weapons-locations",
+    "es": "armas-unicas-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
+    "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
+    "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "revolver-kingfishers-akulus-sunrise-rv-park",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Revólver Kingfishers Akulus (Sunrise RV Park)",
+    "en": "Kingfishers Akulus revolver (Sunrise RV Park)",
+    "es": "Revólver Kingfishers Akulus (Sunrise RV Park)"
+   },
+   "resumo": {
+    "pt": "Maleta em cima da cama do trailer laranja e branco do acampamento dos Kingfishers.",
+    "en": "Case on the bed of the orange and white trailer in the Kingfishers camp.",
+    "es": "Maletín sobre la cama del tráiler naranja y blanco del campamento de los Kingfishers."
+   },
+   "bairro": "Cottonmouth Lake",
+   "condado": "Mariana County",
+   "x": 1313,
+   "y": 2865,
+   "aprox": true,
+   "dica": {
+    "pt": "armas-unicas-onde-achar-gta-6",
+    "en": "gta-6-unique-weapons-locations",
+    "es": "armas-unicas-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
+    "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
+    "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "revolver-ride-free-h-l-38-biker-hideout",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Revólver Ride Free H&L .38 (Biker Hideout)",
+    "en": "Ride Free H&L .38 revolver (Biker Hideout)",
+    "es": "Revólver Ride Free H&L .38 (Biker Hideout)"
+   },
+   "resumo": {
+    "pt": "Revólver único na sala do cofre do bar da Final Chapter; a moto LCC Monarch Avarus fica no pátio.",
+    "en": "Unique revolver in the safe room of the Final Chapter bar; the LCC Monarch Avarus bike is in the yard.",
+    "es": "Revólver único en la sala de la caja del bar de la Final Chapter; la moto LCC Monarch Avarus está en el patio."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Leonard County",
+   "x": 1485,
+   "y": 1309,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",
@@ -7204,8 +7414,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1507,
-   "y": 1242,
+   "x": 1426,
+   "y": 1212,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -7233,8 +7443,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Leonard County",
-   "x": 1441,
-   "y": 1335,
+   "x": 1527,
+   "y": 1298,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -7590,8 +7800,8 @@
    },
    "bairro": "Cottonmouth Lake",
    "condado": "Mariana County",
-   "x": 1313,
-   "y": 2865,
+   "x": 1335,
+   "y": 2810,
    "aprox": true,
    "dica": {
     "pt": "missao-skunk-ape-rifle-sniper-gta-6",

@@ -31,9 +31,18 @@ fontes:
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=7XPFqmXu6mk", titulo: "GTA 6 La Cascara Motel Key Valuables & Safe Code", minuto: "6:18", data: "2026-11-22T12:57:35-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=MkQCwZT5vC8", titulo: "How to get the Safe Code for Bowling Alley, Brooks Boatworks & La Cascara Motel ► GTA 6", minuto: "2:15", data: "2026-11-21T09:15:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:30", data: "2026-12-03T12:22:26-03:00" }
+  - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=2bnlCZlkQWk", titulo: "GTA 6 - Biker Hideout 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:00", data: "2026-12-03T21:35:06-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "0:51", data: "2026-11-22T12:23:44-03:00" }
+  - { tipo: youtube, canal: "Bawsarnold", url: "https://www.youtube.com/watch?v=-CVYoIIx9TE", titulo: "GTA 6 Sunrise RV Park Robbery - Safe Code, All Key Valuables & Unique Revolver", minuto: "0:00", data: "2026-12-05T11:00:34-03:00" }
+  - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=aWZXwbPFTmk", titulo: "GTA 6 - Big Day Motel Room 115 | Safe Code, Stoner K17 MCD & Quinton Allen Card", minuto: "1:54", data: "2026-12-10T08:59:42-03:00" }
+  - { tipo: youtube, canal: "KizzleGTA", url: "https://www.youtube.com/watch?v=RPXCpnODFcU", titulo: "GTA 6 - Ambrosia Motel Room 115 Safe Code & Map Location", minuto: "1:07", data: "2026-12-15T16:36:10-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-11-24T06:55:00-03:00"
+atualizado_em: "2026-12-17T09:03:00-03:00"
 historico:
+  - { data: "2026-12-17T09:03:00-03:00", nota: "The Room 115 safe at the Big Day Motel, next to the Stoner K17, opens with 4242 (Games & More and KizzleGTA)." }
+  - { data: "2026-12-17T08:45:00-03:00", nota: "Added two unique revolvers from illegal operations, shown in the HarryNinetyFour videos and named by one more channel each: Ride Free H&L .38 at the Biker Hideout (Perfect Score) and Kingfishers Akulus at Sunrise RV Park (Bawsarnold). The Palmer Fishing Warehouse safe code is now checked: 1886." }
   - { data: "2026-11-24T06:55:00-03:00", nota: "Clunker 556 now has two channels (ConCon): it's in the Brooks Boatworks office. Added the Scrapper VF5C at the La Cascara Motel (GosuNoob and ConCon)." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Two new unverified spots from TikTok: the Guardian Brothers AR north of Little Cuba and the legendary rifle in the Vespucci Island mansion. Details in legendary weapon loot locations." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Vexies' video: table by region, sea lion house shotgun, Drug Mule KZ-59, combat knife, Watson Bay, Stoner K17 and Dirty Drifter, plus a second source for the boat wrecks and the Cockroach Extreme location. Also the Gutterland Moreland 850 (PC Gamer) and the Kolt gold guns (RaidAway)." }
@@ -69,6 +78,8 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Mariana County | Combat knife | Same island as the glider |
 | Mariana County | Crabshack VF5 | Giant crab boathouse |
 | Bobcat Key | Gold KZ59 | Palmer Fishing Warehouse |
+| Near Ambrosia | Ride Free H&L .38 | Biker Hideout, safe room |
+| Cottonmouth Lake | Kingfishers Akulus | Sunrise RV Park, orange and white trailer |
 | Watson Bay | Suppressed rifle | Watson Bay safe house |
 | Grassrivers | Hunter's Laird 350 | Random event west of the highway into Hamlet |
 | Grassrivers | Kingfishers W-22 | Fishing shacks, Wetman Bay |
@@ -261,7 +272,7 @@ BennyCentral and Arekkz Gaming have both shown this rifle. It's another gold KZ5
 
 1. Go to the **Palmer Fishing Warehouse** in **Bobcat Key**.
 2. Fight your way through the gang and head up to the **office**: the rifle is in a case.
-3. The computer downstairs gives you the code for the office safe. BennyCentral read out a different number from Arekkz and Vexies, and we haven't checked on screen which is right: **read it off the computer in your own game**. The safe gave Arekkz $3,000 to $5,000, and he thinks it refills after a few days.
+3. The computer downstairs gives you the code for the office safe: **1886**. We checked the number typed on the keypad in the LunarGaming and Vice Signal videos (see [the illegal operations safe codes](../gta-6-illegal-operations-safe-codes/)). The safe gave Arekkz $3,000 to $5,000, and he thinks it refills after a few days.
 4. Arekkz's route is through the water, by the bridge: climb up the small back dock, which works as a back door into the main building. Under the stairs there's a **grenade launcher** (not unique: stash it in your trunk) and upstairs a **luxury watch** on the table that sells well at the pawn shop.
 
 Vexies ran the same robbery by **circling left around the gate**, taking the grenade launcher downstairs and finding the gold rifle upstairs near a gold watch. The warehouse on the left has more to steal, and a boat out back makes the getaway easy.
@@ -347,6 +358,27 @@ Also from Vexies. Leave the south of Key Lento by boat or swimming and head **ri
 
 On the **same island as the Turnt Nipper .38**, Vexies keeps going to the far end and, left of a small split in the land, twists open a cover. Inside is a **unique combat knife** that can also be thrown. The name sounds like *Soldier's Combat Knife* in the voiceover.
 
+## Ride Free H&L .38 revolver (Biker Hideout, near Ambrosia)
+
+The Biker Hideout is the Final Chapter biker gang's bar, east of Ambrosia. It's an illegal operation, so the map shows it with the estimated take.
+
+1. Get into the bar and head for the back room with the restricted area sign.
+2. The safe code is **1982**, the founding year printed on the gang banner on the wall.
+3. The **Ride Free H&L .38** revolver is in the same room as the safe. When you grab it, its name pops up in the corner of the screen.
+4. The **LCC Monarch Avarus** bike sits in the back yard and counts as one of the job's valuables. Ride out on it.
+
+HarryNinetyFour shows the pickup, and Perfect Score describes the same spot, on top of an explosives crate under the banner.
+
+## Kingfishers Akulus revolver (Sunrise RV Park)
+
+Sunrise RV Park is the Kingfishers gang camp on the north shore of Cottonmouth Lake, in Mariana County.
+
+1. Walk to the trailers in the middle of the camp.
+2. In the **orange and white trailer**, the revolver is in an open case on the bed.
+3. The big safe is in the dock shed next to the Live Bait & Tackle sign and opens with **6769**.
+
+HarryNinetyFour and Bawsarnold point to the same trailer.
+
 ## Stoner K17 pistol (Ambrosia motel)
 
 A **fully automatic pistol**, according to Vexies.
@@ -354,7 +386,7 @@ A **fully automatic pistol**, according to Vexies.
 1. Go to the motel with the big sign marked **just above Ambrosia**.
 2. Enter the room where everyone is **passed out**.
 3. The pistol is on the **right-hand nightstand**.
-4. The room also has a safe with a collectible card.
+4. It's **Room 115 at the Big Day Motel**. The safe is in the closet next to the bathroom and opens with **4242**. The clue is the stoned guest, who keeps rambling about fours and twos. Inside are some cash and the **Quinton Allen** (silver) collectible card. In the Games & More video the display shows the full 4242 and the safe opens (4422 didn't work first); KizzleGTA opens it with the same 4242.
 
 ## Dirty Drifter shotgun (Bonanza, far north)
 

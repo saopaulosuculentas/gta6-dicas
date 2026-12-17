@@ -955,6 +955,34 @@
         "en": "A black-and-gold suppressed rifle at the swamp-side mansion south of Grassrivers.",
         "es": "Fusil negro y dorado con silenciador en la mansión junto al pantano, al sur de Grassrivers."
       }
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Revólver Ride Free H&L .38 (Biker Hideout)",
+        "en": "Ride Free H&L .38 revolver (Biker Hideout)",
+        "es": "Revólver Ride Free H&L .38 (Biker Hideout)"
+      },
+      "resumo": {
+        "pt": "Revólver único na sala do cofre do bar da Final Chapter; a moto LCC Monarch Avarus fica no pátio.",
+        "en": "Unique revolver in the safe room of the Final Chapter bar; the LCC Monarch Avarus bike is in the yard.",
+        "es": "Revólver único en la sala de la caja del bar de la Final Chapter; la moto LCC Monarch Avarus está en el patio."
+      }
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Cottonmouth Lake",
+      "titulo": {
+        "pt": "Revólver Kingfishers Akulus (Sunrise RV Park)",
+        "en": "Kingfishers Akulus revolver (Sunrise RV Park)",
+        "es": "Revólver Kingfishers Akulus (Sunrise RV Park)"
+      },
+      "resumo": {
+        "pt": "Maleta em cima da cama do trailer laranja e branco do acampamento dos Kingfishers.",
+        "en": "Case on the bed of the orange and white trailer in the Kingfishers camp.",
+        "es": "Maletín sobre la cama del tráiler naranja y blanco del campamento de los Kingfishers."
+      }
     }
   ],
   "smuggler-gorse-assassin-nipper-onde-achar-gta-6": [
@@ -4172,6 +4200,80 @@
         "pt": "Trailer ao sul de Grassrivers com cofre embaixo do micro-ondas. Senha fixa de 5 números: 44017.",
         "en": "Trailer south of Grassrivers with a safe under the microwave. Fixed 5-digit code: 44017.",
         "es": "Tráiler al sur de Grassrivers con la caja debajo del microondas. Código fijo de 5 números: 44017."
+      }
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Cofre do Biker Hideout (1982)",
+        "en": "Biker Hideout safe (1982)",
+        "es": "Caja del Biker Hideout (1982)"
+      },
+      "resumo": {
+        "pt": "Bar da Final Chapter a leste de Ambrosia. A senha 1982 é o ano no estandarte da gangue.",
+        "en": "Final Chapter bar east of Ambrosia. The 1982 code is the year on the gang banner.",
+        "es": "Bar de la Final Chapter al este de Ambrosia. El código 1982 es el año del estandarte de la pandilla."
+      }
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Cottonmouth Lake",
+      "titulo": {
+        "pt": "Cofre do Sunrise RV Park (6769)",
+        "en": "Sunrise RV Park safe (6769)",
+        "es": "Caja del Sunrise RV Park (6769)"
+      },
+      "resumo": {
+        "pt": "Acampamento dos Kingfishers. Cofre no galpão do píer, ao lado da placa de iscas.",
+        "en": "Kingfishers camp. The safe is in the dock shed by the bait sign.",
+        "es": "Campamento de los Kingfishers. La caja está en el galpón del muelle, junto al cartel de carnada."
+      }
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Bobcat Key",
+      "titulo": {
+        "pt": "Cofre do Palmer Fishing Warehouse (1886)",
+        "en": "Palmer Fishing Warehouse safe (1886)",
+        "es": "Caja del Palmer Fishing Warehouse (1886)"
+      },
+      "resumo": {
+        "pt": "Armazém de pesca da La Polilla Negra. A senha 1886 está no computador do térreo; o cofre fica no andar de cima.",
+        "en": "La Polilla Negra fishing warehouse. Code 1886 is on the ground-floor computer; the safe is upstairs.",
+        "es": "Almacén de pesca de La Polilla Negra. El código 1886 está en la computadora de abajo; la caja está arriba."
+      }
+    }
+  ],
+  "senha-garagem-red-apple-orchard-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Manifest Canyon",
+      "titulo": {
+        "pt": "Garagem do Red Apple Orchard (360782)",
+        "en": "Red Apple Orchard garage (360782)",
+        "es": "Garaje del Red Apple Orchard (360782)"
+      },
+      "resumo": {
+        "pt": "Garagem vermelha do pomar com teclado; dentro está a picape Declasse Applesauce Bobcat.",
+        "en": "Red orchard garage with a keypad; the Declasse Applesauce Bobcat pickup is inside.",
+        "es": "Garaje rojo del huerto con teclado; adentro está la camioneta Declasse Applesauce Bobcat."
+      }
+    }
+  ],
+  "senha-cofre-iate-belpoint-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Belpoint",
+      "titulo": {
+        "pt": "Cofre do iate de Belpoint (731997)",
+        "en": "Belpoint yacht safe (731997)",
+        "es": "Caja del yate de Belpoint (731997)"
+      },
+      "resumo": {
+        "pt": "Iate virado em Capri Sound; cofre com dinheiro e o relógio B&G Ark Royal Ashore.",
+        "en": "Capsized yacht in Capri Sound; the safe has cash and the B&G Ark Royal Ashore watch.",
+        "es": "Yate volcado en Capri Sound; la caja tiene dinero y el reloj B&G Ark Royal Ashore."
       }
     }
   ]

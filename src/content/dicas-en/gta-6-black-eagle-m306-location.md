@@ -12,9 +12,12 @@ fontes:
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=NsJ4RIdL0x8", titulo: "GTA 6 - 9 Secret & GOLD Weapons You NEED To Get! (All Unique  Locations)", minuto: "10:21", data: "2026-11-20T15:00:07-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=WH8IfSdpB0w", titulo: "15 Secret Weapons NOBODY Told Me About (GTA 6)", minuto: "21:36", data: "2026-11-21T14:55:42-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=cVBUlscWYR0", titulo: "GTA 6 - Black Eagle Warehouse Walkthrough (All Codes)", minuto: "1:08", data: "2026-11-28T23:29:05-03:00" }
+  - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=Z0iVAxOqaJk", titulo: "How to Open Black Eagle Door and Safe with Codes | Black Eagle Import Kalinga .50 Pistol", minuto: "2:31", data: "2026-11-22T17:09:03-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-17T08:55:00-03:00"
 historico:
+  - { data: "2026-12-17T08:55:00-03:00", nota: "Added the office door code (789987) and the safe code (031462) with the Black Eagle Import Kalinga .50 pistol, read on the keypad in the HarryNinetyFour video; ConCon shows the target clue and the same safe opening." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Published as confirmed: WiLLiSGaming, Arekkz Gaming and Vexies all picked up this rifle." }
 perguntas:
   - { p: "Where is the Black Eagle M306 in GTA 6?", r: "In the warehouse next to the Black Eagle gun store west of Vice City, down the road from Griffin Shooting Range." }
@@ -52,7 +55,10 @@ WiLLiSGaming squeezed through a **narrow gap** on the left as you enter the ware
 ## What else is in the warehouse
 
 - A regular **rocket launcher**. It isn't a unique weapon, so you lose it when you die. See [rocket launcher locations](../gta-6-rocket-launcher-location/).
-- An **office safe** with a pistol. Vexies got it open, and in the video the door and the safe use different codes. We've only heard those numbers in the voiceover and haven't checked them on screen, so they aren't printed here.
+- A **locked office**, with a keypad door next to the flag doormat. The door code is **789987**. The clue is a shooting target in the Black Eagle store: read the numbers on its rings from left to right.
+- Inside the office there's a **safe** that opens with **031462** (start with the zero). It holds cash and the unique **Black Eagle Import Kalinga .50** pistol.
+
+We read both full codes on the keypad in the HarryNinetyFour video. ConCon shows the target clue and the safe opening with the same number.
 
 ## While you're there
 

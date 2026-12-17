@@ -32,9 +32,18 @@ fontes:
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=7XPFqmXu6mk", titulo: "GTA 6 La Cascara Motel Key Valuables & Safe Code", minuto: "6:18", data: "2026-11-22T12:57:35-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=MkQCwZT5vC8", titulo: "How to get the Safe Code for Bowling Alley, Brooks Boatworks & La Cascara Motel ► GTA 6", minuto: "2:15", data: "2026-11-21T09:15:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:30", data: "2026-12-03T12:22:26-03:00" }
+  - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=2bnlCZlkQWk", titulo: "GTA 6 - Biker Hideout 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:00", data: "2026-12-03T21:35:06-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "0:51", data: "2026-11-22T12:23:44-03:00" }
+  - { tipo: youtube, canal: "Bawsarnold", url: "https://www.youtube.com/watch?v=-CVYoIIx9TE", titulo: "GTA 6 Sunrise RV Park Robbery - Safe Code, All Key Valuables & Unique Revolver", minuto: "0:00", data: "2026-12-05T11:00:34-03:00" }
+  - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=aWZXwbPFTmk", titulo: "GTA 6 - Big Day Motel Room 115 | Safe Code, Stoner K17 MCD & Quinton Allen Card", minuto: "1:54", data: "2026-12-10T08:59:42-03:00" }
+  - { tipo: youtube, canal: "KizzleGTA", url: "https://www.youtube.com/watch?v=RPXCpnODFcU", titulo: "GTA 6 - Ambrosia Motel Room 115 Safe Code & Map Location", minuto: "1:07", data: "2026-12-15T16:36:10-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-11-24T06:55:00-03:00"
+atualizado_em: "2026-12-17T09:03:00-03:00"
 historico:
+  - { data: "2026-12-17T09:03:00-03:00", nota: "O cofre do quarto 115 do Big Day Motel, junto da Stoner K17, abre com 4242 (Games & More e KizzleGTA)." }
+  - { data: "2026-12-17T08:45:00-03:00", nota: "Entraram dois revólveres únicos de operações ilegais, vistos no vídeo do HarryNinetyFour e citados por outro canal cada: Ride Free H&L .38 no Biker Hideout (Perfect Score) e Kingfishers Akulus no Sunrise RV Park (Bawsarnold). A senha do cofre do Palmer Fishing Warehouse agora está conferida: 1886." }
   - { data: "2026-11-24T06:55:00-03:00", nota: "Clunker 556 virou dois canais (ConCon): fica no escritório do Brooks Boatworks. Entrou a Scrapper VF5C do La Cascara Motel (GosuNoob e ConCon)." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Quatro locais novos vistos no TikTok, em verificação: Chatfield Storage, Balsero, norte de Little Cuba e Vespucci Island (detalhes em locais de roubo com arma lendária). O Garcia Gamer (TikTok) e o T5G mostraram de novo o Palmer Fishing Warehouse, com o fuzil dourado." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Vídeo do Vexies: tabela por região, escopeta do leão-marinho, Drug Mule KZ-59, faca de combate, Watson Bay, Stoner K17 e Dirty Drifter; segunda fonte dos barcos naufragados e local da Cockroach Extreme. Também a Gutterland Moreland 850 (PC Gamer) e as armas douradas da Kolt (RaidAway)." }
@@ -70,6 +79,8 @@ Nem toda arma única fica escondida: algumas são **vendidas nas lojas de armas*
 | Mariana County | Faca de combate | Mesma ilha do planador |
 | Mariana County | Crabshack VF5 | Casa de barcos do caranguejo gigante |
 | Bobcat Key | KZ59 dourado | Palmer Fishing Warehouse |
+| Perto de Ambrosia | Ride Free H&L .38 | Biker Hideout, sala do cofre |
+| Cottonmouth Lake | Kingfishers Akulus | Sunrise RV Park, trailer laranja e branco |
 | Watson Bay | Fuzil com silenciador | Esconderijo Watson Bay |
 | Grassrivers | Hunter's Laird 350 | Evento aleatório a oeste da rodovia para Hamlet |
 | Grassrivers | Kingfishers W-22 | Barracos de pesca em Wetman Bay |
@@ -264,7 +275,7 @@ O BennyCentral e o Arekkz Gaming mostraram este fuzil. É outro KZ59 dourado, co
 
 1. Vá ao armazém de peixe **Palmer Fishing Warehouse**, em **Bobcat Key**.
 2. Abra caminho pela gangue e suba ao **escritório**: o fuzil está num estojo.
-3. O computador do térreo mostra a senha do cofre do escritório. O BennyCentral leu um número diferente do que o Arekkz e o Vexies leram, e ainda não conferimos na tela qual é o certo: **leia no computador do seu jogo**. O cofre deu entre US$ 3.000 e US$ 5.000 ao Arekkz, e ele acha que se renova depois de alguns dias.
+3. O computador do térreo mostra a senha do cofre do escritório: **1886**. Conferimos o número digitado no teclado nos vídeos do LunarGaming e do Vice Signal (veja [as senhas das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/)). O cofre deu entre US$ 3.000 e US$ 5.000 ao Arekkz, e ele acha que se renova depois de alguns dias.
 4. O caminho do Arekkz é pela água, do lado da ponte: suba pelo pequeno cais dos fundos, que funciona como porta dos fundos do prédio principal. Embaixo da escada há um **lança-granadas** (comum: guarde no porta-malas) e, no andar de cima, um **relógio de luxo** na mesa, que vale bem na loja de penhores.
 
 Em 21 e 22/11, o Garcia Gamer (TikTok) e o T5G mostraram o mesmo armazém, entrando agachado por um **buraco na cerca** e chamando o fuzil de "AK dourada".
@@ -352,6 +363,27 @@ Também do Vexies. Saia do sul de Key Lento, de barco ou nadando, e vá para a *
 
 Na **mesma ilha da Turnt Nipper .38**, o Vexies segue em frente até a outra ponta e, à esquerda de uma pequena divisão de terra, gira uma tampa. Dentro está uma **faca de combate única**, que também dá para arremessar. Na narração, o nome soa como *Soldier's Combat Knife*.
 
+## Revólver Ride Free H&L .38 (Biker Hideout, perto de Ambrosia)
+
+O Biker Hideout é o bar da gangue de motoqueiros Final Chapter, a leste de Ambrosia. É uma operação ilegal, então aparece no mapa com o valor do roubo.
+
+1. Entre no bar e vá até a sala dos fundos, a que tem a placa de área restrita.
+2. A senha do cofre é **1982**, o ano de fundação que está no estandarte da gangue na parede.
+3. O revólver **Ride Free H&L .38** fica na mesma sala do cofre. Ao pegar, o nome aparece no canto da tela.
+4. No pátio dos fundos está a moto **LCC Monarch Avarus**, que conta como item do roubo. Saia com ela.
+
+O HarryNinetyFour mostra a arma sendo pega e o Perfect Score descreve o mesmo lugar, em cima de uma caixa de explosivos embaixo do estandarte.
+
+## Revólver Kingfishers Akulus (Sunrise RV Park)
+
+O Sunrise RV Park é o acampamento da gangue Kingfishers na margem norte do Cottonmouth Lake, em Mariana County.
+
+1. Ande até os trailers do meio do acampamento.
+2. No **trailer laranja e branco**, o revólver está numa maleta aberta em cima da cama.
+3. O cofre grande do lugar fica no galpão do píer, ao lado da placa Live Bait & Tackle, e abre com **6769**.
+
+O HarryNinetyFour e o Bawsarnold apontam o mesmo trailer.
+
 ## Pistola Stoner K17 (motel de Ambrosia)
 
 Uma **pistola automática**, segundo o Vexies.
@@ -359,7 +391,7 @@ Uma **pistola automática**, segundo o Vexies.
 1. Vá ao motel de placa grande que o vídeo marca **logo acima de Ambrosia**.
 2. Entre no quarto em que o pessoal está **apagado**.
 3. A pistola fica no **criado-mudo da direita**.
-4. No quarto há também um cofre com carta colecionável.
+4. O quarto é o **115 do Big Day Motel**. O cofre fica no armário ao lado do banheiro e abre com **4242**. A pista é a fala do hóspede chapado, que não para de repetir quatros e dois. Dentro há dinheiro e a carta colecionável **Quinton Allen** (prata). No vídeo do Games & More o visor mostra 4242 inteiro e o cofre abre (antes, 4422 não funcionou); o KizzleGTA abre com o mesmo 4242.
 
 ## Escopeta Dirty Drifter (Bonanza, extremo norte)
 

@@ -14,9 +14,13 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
   - { tipo: youtube, canal: "Ruba", url: "https://www.youtube.com/watch?v=MOBJvLBUlDY", titulo: "GTA 6 - Trailer Safe Code Near Cottonmouth Lake", minuto: "0:02", data: "2026-11-18T18:25:00-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:18", data: "2026-12-03T12:22:26-03:00" }
+  - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "1:41", data: "2026-11-22T12:23:44-03:00" }
+  - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T08:45:00-03:00"
 historico:
+  - { data: "2026-12-17T08:45:00-03:00", nota: "Second source for the last three codes: Biker Hideout 1982 and Sunrise RV Park 6769 typed on the keypad in the HarryNinetyFour videos (we checked 1, 9, 8 and 6, 7, 6, 9 on the frames and the safe opens), Palmer Fishing 1886 in the in-game Notes and on the keypad in the Vice Signal video. All 13 codes now have two sources." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Published as confirmed with 13 codes. Ten are in both the GamesRadar+ list and the LunarGaming video, where we checked the typed numbers on the frames; the Cottonmouth Lake trailer is in GamesRadar+ and the Ruba video. Palmer Fishing (1886) and Sunrise RV (6769) come only from the keypad in the LunarGaming video, and Biker Hideout (1982) only from GamesRadar+." }
 perguntas:
   - { p: "What is the Janjak's Garage safe code in GTA 6?", r: "4444. The safe is in the garage office, which San4San uses as a front for a weed grow in Vice City." }
@@ -43,11 +47,11 @@ cortes: []
 | Watson Bay Safehouse | **1819** | Hideout near Watson Bay and Grassrivers. Once you find the code, it shows in the corner of the screen under Notes |
 | Farm Fix Meth Lab | **2121** | Farm lab in Leonard County, shown on the map as a robbery opportunity |
 | Palmer Fishing Warehouse | **1886** | La Polilla Negra warehouse importing cocaine, on the coast near Grassrivers |
-| Sunrise RV Park | **6769** | Kingfishers camp used for cocaine and exotic animals. The safe is in the bait shop |
-| Biker Hideout | **1982** | Final Chapter biker gang hideout |
+| Sunrise RV Park | **6769** | Kingfishers camp used for cocaine and exotic animals. The safe is in the dock shed next to the Live Bait & Tackle sign. One of the trailers holds the unique Kingfishers Akulus revolver |
+| Biker Hideout | **1982** | Final Chapter biker bar near Ambrosia. Besides the safe, it has the unique Ride Free H&L .38 revolver and the LCC Monarch Avarus bike |
 | Trailer near Cottonmouth Lake | **44017** | Ordinary trailer south of Grassrivers, safe under the microwave. It takes 5 digits |
 
-Three codes still rest on a single source and are being rechecked: Palmer Fishing (1886) and Sunrise RV Park (6769) are typed on screen in the LunarGaming video, and Biker Hideout (1982) comes from GamesRadar+. If one does not open, let us know through the contact page.
+Palmer Fishing, Sunrise RV Park and Biker Hideout now have two sources as well: Palmer Fishing (1886) is typed in both the LunarGaming and Vice Signal videos, Sunrise RV Park (6769) in the LunarGaming and HarryNinetyFour videos, and Biker Hideout (1982) is in GamesRadar+ and on the keypad in the HarryNinetyFour video. If one does not open, let us know through the contact page.
 
 Codes that already have their own guide still apply: [Kingpin Bowling 0300](../gta-6-bowling-alley-safe-code/), [La Cascara Motel 6969](../gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks 6823](../gta-6-brooks-boatworks-safe-code/) and [Chatfield Storage 5800](../gta-6-purple-drank-emerus-chatfield-safe-code/). For every code in the game, see [all GTA 6 safe codes](../gta-6-safe-codes/).
 

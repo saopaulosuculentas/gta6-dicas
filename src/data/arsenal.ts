@@ -60,6 +60,10 @@ export const ARSENAL: Arma[] = [
     nome: { pt: 'Patriarch DRX', en: 'Patriarch DRX', es: 'Patriarch DRX' },
     onde: { pt: 'Fundo do lago da represa Dawson Dam, no Mount Kalaga, ao lado de um carro afundado perto da ponte. Seque o lago pelo painel da represa ou mergulhe.', en: 'Bottom of the Dawson Dam lake on Mount Kalaga, next to a sunken car near the bridge. Drain the lake from the dam panel to reach it.', es: 'Fondo del lago de la presa Dawson Dam, en el Mount Kalaga, junto a un auto hundido cerca del puente. Vacía el lago desde el panel de la presa para llegar.' } },
 
+  { id: 'black-eagle-kalinga-50', tipo: 'pistola', dica: 'rifle-black-eagle-m306-onde-achar-gta-6', ponto: 'black-eagle-import-m306',
+    nome: { pt: 'Black Eagle Import Kalinga .50', en: 'Black Eagle Import Kalinga .50', es: 'Black Eagle Import Kalinga .50' },
+    onde: { pt: 'Cofre do escritório do armazém da Black Eagle, em Balsero (porta 789987, cofre 031462).', en: 'Office safe in the Black Eagle warehouse, Balsero (door 789987, safe 031462).', es: 'Caja fuerte de la oficina del almacén de Black Eagle, en Balsero (puerta 789987, caja 031462).' } },
+
   // ---------- revólveres ----------
   { id: 'hl38-donnie', tipo: 'revolver', dica: U,
     nome: { pt: 'H&L 38 do Donnie', en: 'Donnie’s H&L 38', es: 'H&L 38 de Donnie' },
@@ -69,6 +73,13 @@ export const ARSENAL: Arma[] = [
   { id: 'swamp-bait', tipo: 'revolver', dica: U, ponto: 'cabana-do-pantano-swamp-bait-e-cruel-huntsman',
     nome: { pt: 'Swamp Bait', en: 'Swamp Bait', es: 'Swamp Bait' },
     onde: { pt: 'Cabana abandonada no pântano de Pelican Valley, logo ao sul de Hamlet. Não fica à vista: ache com o zoom do foco. Evite ir à noite (jacarés).', en: 'Abandoned swamp cabin in Pelican Valley, just south of Hamlet. Not in plain sight: find it with focus zoom. Avoid going at night (gators).', es: 'Cabaña abandonada en el pantano de Pelican Valley, al sur de Hamlet. No está a la vista: búscalo con el zoom del foco. Evita ir de noche (caimanes).' } },
+
+  { id: 'ride-free-hl38', tipo: 'revolver', dica: U, ponto: 'revolver-ride-free-h-l-38-biker-hideout',
+    nome: { pt: 'Ride Free H&L .38', en: 'Ride Free H&L .38', es: 'Ride Free H&L .38' },
+    onde: { pt: 'Sala do cofre do Biker Hideout, o bar da Final Chapter a leste de Ambrosia (cofre 1982).', en: 'Safe room of the Biker Hideout, the Final Chapter bar east of Ambrosia (safe 1982).', es: 'Sala de la caja del Biker Hideout, el bar de la Final Chapter al este de Ambrosia (caja 1982).' } },
+  { id: 'kingfishers-akulus', tipo: 'revolver', dica: U, ponto: 'revolver-kingfishers-akulus-sunrise-rv-park',
+    nome: { pt: 'Kingfishers Akulus', en: 'Kingfishers Akulus', es: 'Kingfishers Akulus' },
+    onde: { pt: 'Maleta em cima da cama do trailer laranja e branco do Sunrise RV Park, no Cottonmouth Lake.', en: 'Case on the bed of the orange and white trailer at Sunrise RV Park, Cottonmouth Lake.', es: 'Maletín sobre la cama del tráiler naranja y blanco del Sunrise RV Park, en el Cottonmouth Lake.' } },
 
   // ---------- submetralhadoras ----------
   { id: 'conspiracist-type-9', tipo: 'submetralhadora', dica: U, ponto: 'lanca-foguetes-do-trailer',

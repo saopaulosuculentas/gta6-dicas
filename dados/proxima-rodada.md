@@ -5,7 +5,6 @@ Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele
 ## Sobrou da rodada de 02/12 (sem compromisso)
 
 - 2 vídeos transcritos e ainda não lidos, já em `feitos/`: Leonida Daily `I1pNWf9_tJY`, DPJ `m8touRIwKkQ` (carros de Velozes e Furiosos). Lidos em 03/12: Swrve (o carro de Jurassic Park entrou na lista) e Dynasty `M1TPTuxcmuQ` (bola gigante indestrutível no Mount Kalaga, 1 canal só).
-- Senha 36782 da garagem do Red Apple Orchard (Zancudo `y1ddBdreVA4` 5:17): só narrada, a imagem é de outro canal (EverythingGaming). Só publicar se achar o número na tela.
 - Tony Montana: só falta uma 2ª fonte em inglês para a página EN virar confirmada. Palhaço de It: idem.
 
 ## Sobrou da rodada de 03/12 (1 canal só, sem compromisso)
@@ -65,10 +64,8 @@ Transcrições em `agente/trechos/feitos/`.
 ## Sobrou da rodada de 17/12
 
 - Conferência de 17/12: Palmer Fishing Warehouse estava com 1887 (número da lista do GTABase). O teclado no vídeo do LunarGaming `_bM4rxLlmp8` (0:36 e 0:37) mostra 1886 digitado duas vezes e o cofre abre; o pino do próprio GTABase também diz 1886. Corrigido para 1886 nas 5 páginas e no senhas.ts. Falta uma 2ª fonte fora do GTABase (o GamesRadar+ não lista o Palmer).
-- Com uma fonte só fora do GTABase: Palmer Fishing 1886 e Sunrise RV 6769 (só o teclado do LunarGaming) e Biker Hideout 1982 (só a lista do GamesRadar+, sem vídeo). Procurar vídeo do Biker Hideout com o número na tela e 2ª fonte para os outros dois.
 - Rifle Gaming `aw6Z-pp16sA` (represa) não estava em vistos.json nem em trechos: a rodada usou o vídeo sem registrar. Legenda e quadros (7:25) conferidos em 17/12; registrar em vistos.json na próxima coleta.
 - Coleta e quadros voltaram a funcionar (17/12 05:21). O download de quadros falha às vezes (ffmpeg 3436169992): repetir com outro minuto resolve.
-- Red Apple Orchard: o mapa de cofres do GTABase dá 360782 para a garagem (6 números); o Zancudo narrou 36782. Os números não batem: precisa de quadro com a senha antes de publicar.
 - Stormy's safe 7869, Room 115 4242, Slum house 9790 e Black Eagle (porta 789987, cofre 031462): só GTABase. Procurar 2ª fonte para entrar na página `senhas-cofres-operacoes-ilegais-gta-6`.
 - Biker Hideout: o Perfect Score `2bnlCZlkQWk` cita o revólver único Ride Free H&L .38 e a moto LCC Monarch Avarus. Só 1 fonte; os quadros do vídeo não baixaram.
 - Gold Rush Tempesta: o 2º ponto (Crimson Palms / garagem de Vice Beach) só aparece em sites fora da lista (Insider Gaming, Timesaver). Continua fora.
@@ -76,4 +73,15 @@ Transcrições em `agente/trechos/feitos/`.
 - Seguem sem 2ª fonte: pneus do Windsor, van Sojourn pintada (nenhuma matéria fala dela), máscara da Lucia, jaqueta do Andy, cofres das BURG 4 e 5 (os guias dizem que só a Facility 1 tem cofre).
 - Iate encalhado em Capri Sound, perto de Belpoint (LunarGaming `h6VYGI7CobM`, vídeo sem fala de 17/12): cofre Titanvault com o relógio B&G Ark Royal Ashore e dinheiro. A senha não ficou legível nos quadros (2:05 a 2:35) e o GTABase e o GamesRadar+ não citam o iate. Procurar 2ª fonte.
 - Garagens do app Vice City Real Estate: a tabela de `garagens-gta-6-locais-e-precos` mistura preço cheio (Persistence Road 9.500, Vela Rota 30.000) com preço já com 20% de desconto do BuckMe Gold (Mitchel 4.000, Atlantic Court 40.000). O AlibiGator `qlZqZp2pGqE` dá os dois preços de cada uma (total 200 mil sem desconto, 160 mil com). 1 fonte: conferir e separar as colunas.
-- Guia de caça do Bret (GCROCK XTRA `IvEmmTnUH0I`, 42 min) não foi lido.
+
+## Sobrou da rodada de 17/12 (2ª, 08:34 a 09:15)
+
+Feito nesta rodada: 2ª fonte de Palmer 1886, Sunrise 6769 e Biker Hideout 1982; Black Eagle (porta 789987, cofre 031462, pistola Kalinga .50); garagem do Red Apple Orchard 360782 (página nova); iate de Belpoint 731997 (página nova; era o "iate encalhado em Capri Sound"); revólveres Ride Free H&L .38 e Kingfishers Akulus; quarto 115 do Big Day Motel 4242 na seção da Stoner K17.
+
+- Stormy's safe 7869: nenhum vídeo achado na busca do YouTube. Continua fora.
+- Slum house 9790: o WoW Quests (`SvDLvjPTLOk`) diz que a senha do Crosstown Slum House é sorteada e vem de um bilhete. Contradiz o número fixo do GTABase: não publicar número fixo; se entrar, explicar que é sorteada.
+- Revólver "Scorpio Akulus" no Palmer Fishing (LunarGaming 0:33): parece outra arma única, diferente do Kingfishers Akulus do Sunrise. Falta 2ª fonte.
+- Canais "de slides" (Saul Guides, Malq, Recoil Mojo, KizzleGTA): reaproveitam gameplay de outros canais (o Saul usa as cenas do HarryNinetyFour). Não contar como fonte independente.
+- Carroça de Saint Denis no Red Apple Orchard entrou na página do pomar (Mon Facts e Postmode); falta pôr na lista de referências de Red Dead quando ela existir.
+- Guia de caça do Bret (GCROCK XTRA `IvEmmTnUH0I`), lido em 17/12, 1 canal: a missão abre no capítulo 2 quando os dois estão no Starlet Motel; depois do tutorial (só com o Jason) o Bret dá um rifle de caça; as encomendas chegam por mensagem e contam para os 100%; o javali é encomenda de foto (tire e saia da área); ao terminar a última encomenda ele dá roupas que deixam você mais furtivo com os animais; há 2 animais secretos que ele não pede mas compra. Procurar 2ª fonte para pôr em `pesca-e-caca-gta-6`.
+- Fuzil dourado do Palmer Fishing: o Vice Signal chama de "gold La Polilla Negra KZ-59" e o Bawsarnold de "Golden KZ-59". Com quadro do nome na tela, dá para pôr o nome na página das armas únicas.

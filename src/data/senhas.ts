@@ -71,6 +71,16 @@ export const SENHAS: LinhaSenha[] = [
     nota: { pt: 'Se o seu caderno mostrar outro número, use o do caderno.', en: 'If your notebook shows a different number, use that one.', es: 'Si tu cuaderno muestra otro número, usa el del cuaderno.' },
   },
   {
+    id: 'black-eagle-cofre', tipo: 'cofre', dica: 'rifle-black-eagle-m306-onde-achar-gta-6', valor: '031462', ponto: 'black-eagle-import-m306',
+    oQue: { pt: 'Cofre do escritório da Black Eagle', en: 'Black Eagle office safe', es: 'Caja fuerte de la oficina de Black Eagle' },
+    onde: { pt: 'Armazém ao lado da loja Black Eagle, dentro do escritório. Guarda a pistola Kalinga .50', en: 'Warehouse next to the Black Eagle store, inside the office. Holds the Kalinga .50 pistol', es: 'Almacén junto a la tienda Black Eagle, dentro de la oficina. Guarda la pistola Kalinga .50' },
+  },
+  {
+    id: 'iate-belpoint', tipo: 'cofre', dica: 'senha-cofre-iate-belpoint-gta-6', valor: '731997', ponto: 'cofre-do-iate-de-belpoint-731997',
+    oQue: { pt: 'Cofre do iate virado de Belpoint', en: 'Belpoint capsized yacht safe', es: 'Caja fuerte del yate volcado de Belpoint' },
+    onde: { pt: 'Iate encalhado em Capri Sound; a senha está escrita na parede, ao lado de um quadro', en: 'Yacht stranded in Capri Sound; the code is written on the wall next to a painting', es: 'Yate encallado en Capri Sound; el código está escrito en la pared, junto a un cuadro' },
+  },
+  {
     id: 'caranguejo-cofre', tipo: 'cofre', dica: 'caranguejo-gigante-senhas-gta-6', valor: '00072', ponto: 'laboratorio-do-caranguejo-gigante',
     oQue: { pt: 'Cofre do laboratório do caranguejo gigante', en: 'Giant crab lab safe', es: 'Caja fuerte del laboratorio del cangrejo gigante' },
     onde: { pt: 'No laboratório do caranguejo. O bilhete diz “sucesso em dobro”: 36 × 2', en: 'In the crab lab. The note says “double the success”: 36 × 2', es: 'En el laboratorio del cangrejo. La nota dice “el doble del éxito”: 36 × 2' },
@@ -87,6 +97,16 @@ export const SENHAS: LinhaSenha[] = [
   },
 
   // ---------- portas, garagens e teclados ----------
+  {
+    id: 'black-eagle-porta', tipo: 'porta', dica: 'rifle-black-eagle-m306-onde-achar-gta-6', valor: '789987', ponto: 'black-eagle-import-m306',
+    oQue: { pt: 'Porta do escritório da Black Eagle', en: 'Black Eagle office door', es: 'Puerta de la oficina de Black Eagle' },
+    onde: { pt: 'Armazém ao lado da loja Black Eagle; a pista é um alvo de tiro da loja', en: 'Warehouse next to the Black Eagle store; the clue is a shooting target in the store', es: 'Almacén junto a la tienda Black Eagle; la pista es un blanco de tiro de la tienda' },
+  },
+  {
+    id: 'red-apple-orchard', tipo: 'porta', dica: 'senha-garagem-red-apple-orchard-gta-6', valor: '360782', ponto: 'garagem-do-red-apple-orchard-360782',
+    oQue: { pt: 'Garagem do Red Apple Orchard', en: 'Red Apple Orchard garage', es: 'Garaje del Red Apple Orchard' },
+    onde: { pt: 'Garagem vermelha do pomar, a oeste de Manifest Canyon. Dentro está a picape Applesauce Bobcat', en: 'Red orchard garage west of Manifest Canyon. The Applesauce Bobcat pickup is inside', es: 'Garaje rojo del huerto, al oeste de Manifest Canyon. Adentro está la camioneta Applesauce Bobcat' },
+  },
   {
     id: 'caranguejo-casa-de-barcos', tipo: 'porta', dica: 'caranguejo-gigante-senhas-gta-6', valor: '0212', ponto: 'laboratorio-do-caranguejo-gigante',
     oQue: { pt: 'Porta da casa de barcos do caranguejo (Crabshack VF5)', en: 'Crab lab boathouse door (Crabshack VF5)', es: 'Puerta de la casa de botes del cangrejo (Crabshack VF5)' },
@@ -133,19 +153,24 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'Perto de Watson Bay e Grassrivers, na cozinha', en: 'Near Watson Bay and Grassrivers, in the kitchen', es: 'Cerca de Watson Bay y Grassrivers, en la cocina' },
   },
   {
-    id: 'palmer-fishing', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1886',
+    id: 'palmer-fishing', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1886', ponto: 'cofre-do-palmer-fishing-warehouse-1886',
     oQue: { pt: 'Cofre do Palmer Fishing Warehouse (La Polilla Negra)', en: 'Palmer Fishing Warehouse safe (La Polilla Negra)', es: 'Caja fuerte del Palmer Fishing Warehouse (La Polilla Negra)' },
     onde: { pt: 'Litoral perto de Grassrivers', en: 'On the coast near Grassrivers', es: 'En la costa cerca de Grassrivers' },
   },
   {
-    id: 'sunrise-rv-park', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '6769',
+    id: 'sunrise-rv-park', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '6769', ponto: 'cofre-do-sunrise-rv-park-6769',
     oQue: { pt: 'Cofre do Sunrise RV Park (Kingfishers)', en: 'Sunrise RV Park safe (Kingfishers)', es: 'Caja fuerte del Sunrise RV Park (Kingfishers)' },
-    onde: { pt: 'Na loja de iscas do acampamento', en: 'In the camp bait shop', es: 'En la tienda de carnada del campamento' },
+    onde: { pt: 'No galpão do píer, ao lado da placa Live Bait & Tackle', en: 'In the dock shed, next to the Live Bait & Tackle sign', es: 'En el galpón del muelle, junto al cartel Live Bait & Tackle' },
   },
   {
-    id: 'biker-hideout', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1982',
+    id: 'biker-hideout', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1982', ponto: 'cofre-do-biker-hideout-1982',
     oQue: { pt: 'Cofre do Biker Hideout (Final Chapter)', en: 'Biker Hideout safe (Final Chapter)', es: 'Caja fuerte del Biker Hideout (Final Chapter)' },
-    onde: { pt: 'Esconderijo dos motoqueiros da Final Chapter', en: 'Final Chapter biker hideout', es: 'Escondite de los motociclistas de la Final Chapter' },
+    onde: { pt: 'Bar dos motoqueiros da Final Chapter, perto de Ambrosia', en: 'Final Chapter biker bar near Ambrosia', es: 'Bar de los motociclistas de la Final Chapter, cerca de Ambrosia' },
+  },
+  {
+    id: 'big-day-motel-115', tipo: 'cofre', dica: 'armas-unicas-onde-achar-gta-6', valor: '4242',
+    oQue: { pt: 'Cofre do quarto 115 do Big Day Motel', en: 'Big Day Motel Room 115 safe', es: 'Caja fuerte de la habitación 115 del Big Day Motel' },
+    onde: { pt: 'Armário ao lado do banheiro, junto da Stoner K17', en: 'Closet next to the bathroom, by the Stoner K17', es: 'Armario junto al baño, al lado de la Stoner K17' },
   },
   {
     id: 'trailer-cottonmouth', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '44017', ponto: 'cofre-do-trailer-do-cottonmouth-lake-44017',
