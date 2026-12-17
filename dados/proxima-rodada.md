@@ -72,7 +72,6 @@ Transcrições em `agente/trechos/feitos/`.
 - Pista de 1 canal: máscara do senador (Ray Snakeyes `Z_2QOARknCA` 6:53, ladrões da joalheria de Vice Beach às 17h, van no beco); arcade do Electric Fang Tattoo libera tatuagem de costas (bySankah `r-d-yi3aZec`); Randy paga US$ 10 mil a mais por carro consertado no posto (Griff Griffin `MoC1a_2p9lY` 8:20).
 - Seguem sem 2ª fonte: pneus do Windsor, van Sojourn pintada (nenhuma matéria fala dela), máscara da Lucia, jaqueta do Andy, cofres das BURG 4 e 5 (os guias dizem que só a Facility 1 tem cofre).
 - Iate encalhado em Capri Sound, perto de Belpoint (LunarGaming `h6VYGI7CobM`, vídeo sem fala de 17/12): cofre Titanvault com o relógio B&G Ark Royal Ashore e dinheiro. A senha não ficou legível nos quadros (2:05 a 2:35) e o GTABase e o GamesRadar+ não citam o iate. Procurar 2ª fonte.
-- Garagens do app Vice City Real Estate: a tabela de `garagens-gta-6-locais-e-precos` mistura preço cheio (Persistence Road 9.500, Vela Rota 30.000) com preço já com 20% de desconto do BuckMe Gold (Mitchel 4.000, Atlantic Court 40.000). O AlibiGator `qlZqZp2pGqE` dá os dois preços de cada uma (total 200 mil sem desconto, 160 mil com). 1 fonte: conferir e separar as colunas.
 
 ## Sobrou da rodada de 17/12 (2ª, 08:34 a 09:15)
 
@@ -83,5 +82,17 @@ Feito nesta rodada: 2ª fonte de Palmer 1886, Sunrise 6769 e Biker Hideout 1982;
 - Revólver "Scorpio Akulus" no Palmer Fishing (LunarGaming 0:33): parece outra arma única, diferente do Kingfishers Akulus do Sunrise. Falta 2ª fonte.
 - Canais "de slides" (Saul Guides, Malq, Recoil Mojo, KizzleGTA): reaproveitam gameplay de outros canais (o Saul usa as cenas do HarryNinetyFour). Não contar como fonte independente.
 - Carroça de Saint Denis no Red Apple Orchard entrou na página do pomar (Mon Facts e Postmode); falta pôr na lista de referências de Red Dead quando ela existir.
-- Guia de caça do Bret (GCROCK XTRA `IvEmmTnUH0I`), lido em 17/12, 1 canal: a missão abre no capítulo 2 quando os dois estão no Starlet Motel; depois do tutorial (só com o Jason) o Bret dá um rifle de caça; as encomendas chegam por mensagem e contam para os 100%; o javali é encomenda de foto (tire e saia da área); ao terminar a última encomenda ele dá roupas que deixam você mais furtivo com os animais; há 2 animais secretos que ele não pede mas compra. Procurar 2ª fonte para pôr em `pesca-e-caca-gta-6`.
 - Fuzil dourado do Palmer Fishing: o Vice Signal chama de "gold La Polilla Negra KZ-59" e o Bawsarnold de "Golden KZ-59". Com quadro do nome na tela, dá para pôr o nome na página das armas únicas.
+
+## Sobrou da rodada de 17/12 (3ª, 12:26 a 12:56)
+
+Feito nesta rodada: garagens com preço cheio e com BuckMe Gold (AlibiGator + PowerPyx + GameSpot), caçadas do Bret (PowerPyx + GCROCK XTRA), snap gun confirmada (GamesRadar+), Skunk Ape EN confirmada (PowerPyx), carros do Wyman confirmados (PowerPyx), página nova da arte de rua do Ahol (PowerPyx + WoW Quests, com o Ahol Blista no menu do jogo).
+
+- Scorpio Akulus do Palmer Fishing: vários guias (fora da lista) tratam o "Scorpio Akulus" como o revólver comum, vendido na Ammu-Nation por US$ 3.000. Provavelmente não é arma única. Só entra se alguém mostrar uma variante com nome próprio no Palmer.
+- Cofre 7869 (o "Stormy's safe" do GTABase) é o da loja de bebidas Uncle Jack's Liquor, em Bayside, Vice City; a senha vem de um e-mail do Tyson Kowalski no notebook dos fundos (não é a senha sorteada do assalto). WoW Quests `z2ehjREkgZg` (1:18 a 1:30: texto "CODE 7869, obtained from the laptop" e o cofre aberto, com carta colecionável dentro) e Key Gaming When Bored `IH_qATWa1iw` (5:06: e-mail do Tyson Kowalski no notebook; no teclado Titanvault aparecem o 7 primeiro e o 9 por último e o cofre abre; a fala diz "78 69"). Conferido em 17/12 12:56 nos quadros do Key Gaming (5:06 e 5:09): 7, 8 e 9 destacados no teclado e o visor mostrando 786 antes do último dígito; o cofre abre. PRONTO PARA ENTRAR com 2 fontes: como é cofre de loja (não operação ilegal), o lugar certo é `senha-do-cofre-gta-6` (PT/EN/ES), mais senhas.ts e ponto no mapa (falta a posição exata da loja em Bayside).
+- TechTudo "senhas de todos os cofres" (05/12, atualizado 07/12): a tabela diz "Fonte: Tracker.gg", então repete outra lista e NÃO conta como fonte independente. Ela põe o 7869 na loja de bebidas Uncle Jack's, em Bayside, e não no "Stormy's safe" do GTABase. Conferir em vídeo antes de usar.
+- Retail Therapy: o guia de troféus em texto do PowerPyx é a mesma fonte do vídeo do PowerPyx (não é independente). Ele acrescenta: só depois de Coffee Break (capítulo 2), o troféu demora uns 30 s depois da 3ª loja, e as 3 joalherias do norte de Vice City só abrem depois de Yasmani's Jewelry Jobs (capítulo 3). Falta 2ª fonte de fora.
+- GCROCK XTRA (Bret): 2 animais secretos que o Bret compra sem pedir: caranguejo gigante (depois de um cofre 00072 e de um teclado 0212 num prédio com tanque vazio) e a "pantera da gangue" de coleira, numa ilha do nordeste (precisa de snorkel no carro). 1 canal, senhas não conferidas no quadro.
+- Arte de rua do Ahol: 2 canais "de slides" (State of Leonida, GTA 6 Central) falam em US$ 25 mil junto com o carro. Não entrou. A garagem Diablo Roofing ficou sem ponto no mapa (falta o local exato em Salton).
+- VGC tem guia do bunker do presidente Russo, mas bloqueia leitura automática (curl e WebFetch).
+

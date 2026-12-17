@@ -1,9 +1,9 @@
 ---
 titulo: "GTA 6 Bigfoot (Skunk Ape) Mission: How to Start It and Get the Camo Sniper Rifle"
 titulo_seo: "GTA 6 Bigfoot Skunk Ape Mission and Sniper Rifle"
-resumo: "GTA 6's Bigfoot is the start of a hidden side quest. After you black out at the effigy in Grassrivers, find a note, call the number and hunt the Skunk Ape at night. The reward is a unique camo sniper rifle."
+resumo: "GTA 6's Bigfoot is the start of a hidden side quest. After you black out at the effigy in Grassrivers, call Kirk and hunt the Skunk Ape at night. The reward is the unique Mister Mangrove Laird 350 tranquilizer rifle."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "missao-skunk-ape-rifle-sniper-gta-6"
 imagens:
@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Punish", url: "https://www.youtube.com/watch?v=SUwd1rWSgcs", titulo: "GTA 6 - BIGFOOT Easter Egg Secret Scene (LOCATION)", minuto: "1:20", data: "2026-11-18T13:57:55-03:00" }
   - { tipo: youtube, canal: "The Easter Egg Hunter", url: "https://www.youtube.com/watch?v=WjQ86LH2hMY", titulo: "GTA VI Skunk Ape Easter Egg (Bigfoot) Part 2/3", minuto: "0:00", data: "2026-11-19T12:01:40-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/", titulo: "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6", data: "2026-11-19T17:12:34-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-17T12:40:00-03:00"
 historico:
+  - { data: "2026-12-17T12:40:00-03:00", nota: "Verified: PowerPyx walks through the final mission the same way JFM showed it (helicopter, shack, frog and fly, the choice at the end). Added the rifle's name, the Mister Mangrove Laird 350 tranquilizer rifle, and what each ending gives: $10,000 only if you shoot Mr. Mangrove. Kirk hands you the rifle before the final choice." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Step 3 fixed: the old text said you run from a giant ball, which was likely a caption error. Now it just says something huge chases you back to the truck." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Added PC Gamer's sighting route (Jason's boat across Gambit Bay to a dead-end road, then Focus mode), the green stink cloud that knocks you out, and the Skunk Ape flyers that point to the quest. The full quest up to the rifle is still JFM only, so the page stays unverified." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Added The Easter Egg Hunter, who shows the start of the quest: Kirk's voicemail (Pelican Valley, most evenings), meeting him, hitting the truck with a stick, following the drone light and the warning not to shoot. The full quest up to the rifle is still JFM only, so the page stays unverified." }
@@ -26,11 +28,11 @@ historico:
 perguntas:
   - { p: "Is there Bigfoot in GTA 6?", r: "Yes. It's called the Skunk Ape, Florida's version of Bigfoot, and it lives in the Grassrivers swamps. Players have seen it eating a deer on the road." }
   - { p: "How do you start the Bigfoot mission in GTA 6?", r: "Find the Skunk Ape on the road in Grassrivers, follow it into the trees and examine the effigy. After Jason blacks out, find the note with a phone number and call it." }
-  - { p: "What do you get from the Skunk Ape mission in GTA 6?", r: "A unique, fully camouflaged and very powerful sniper rifle that you keep at the end." }
+  - { p: "What do you get from the Skunk Ape mission in GTA 6?", r: "The unique Mister Mangrove Laird 350, a camo tranquilizer rifle Kirk hands you before the final choice. Shooting Mr. Mangrove at the end also pays $10,000." }
   - { p: "Who is Mr. Mangrove in GTA 6?", r: "It's the name the quest characters give the Skunk Ape, the hairy creature of the Grassrivers swamps." }
 ---
 
-GTA 6's "Bigfoot" isn't just a jump scare: it's the start of a **hidden side quest**. The creature is called the **Skunk Ape** (the characters call it **Mr. Mangrove**), it lives in the Grassrivers swamps, and hunting it down gets you a **unique, fully camouflaged sniper rifle**. JFM showed the quest from start to finish. T5G, ZacCoxTV and Punish also ran into the Skunk Ape or its effigy, The Easter Egg Hunter showed the start of the hunt with Kirk, and PC Gamer wrote up an easy route to the first sighting.
+GTA 6's "Bigfoot" isn't just a jump scare: it's the start of a **hidden side quest**. The creature is called the **Skunk Ape** (the characters call it **Mr. Mangrove**), it lives in the Grassrivers swamps, and hunting it down gets you a **unique camo rifle, the Mister Mangrove Laird 350**, which fires tranquilizer darts. JFM showed the quest from start to finish, and PowerPyx walks through the final mission the same way. T5G, ZacCoxTV and Punish also ran into the Skunk Ape or its effigy, The Easter Egg Hunter showed the start of the hunt with Kirk, and PC Gamer wrote up an easy route to the first sighting.
 
 The catch: the game **doesn't tell you** what to do after the first encounter. Lots of players stop at the scare and never find the quest.
 
@@ -81,16 +83,27 @@ JFM's tip: grab a **boat** and cruise the area with **Focus mode** on. The effig
 
 ## Step 5: the helicopter and the ending
 
-1. You hunt the Skunk Ape from a **helicopter**, already holding your new sniper rifle.
-2. After you hit it, find it knocked out in one of the back rooms of the area.
-3. Then things get weird: you turn into a **frog** and then a **fly**, and overhear Kirk planning to cut you out of the money.
-4. In the end, you choose whether to help Kirk or let the Skunk Ape get him. JFM let the creature take Kirk.
+PowerPyx calls this last mission **Help Kirk Find Mr. Mangrove**. Kirk texts you a few days after the effigies, and it only shows up **at night** and for the **same character** you did his earlier quests with. The meeting point is near **Cottonmouth Lake**.
 
-The quest ends with the **camo sniper rifle** in your arsenal.
+1. Get in **Kirk's helicopter**. He hands you the **Mister Mangrove Laird 350**, the tranquilizer rifle, right there.
+2. Watch where the spotlight points and shoot when the creature shows up. You can't take it down early: it always runs to an abandoned shack.
+3. The helicopter lands. Go into the **shack on the right**. Mr. Mangrove collapses there.
+4. Pick him up. You breathe in the spores and pass out.
+5. Things get weird: you play as a **frog** and eat flies (over the dead boar, under a lantern and near another boar carcass by the docks), then as a **fly** that lands on Kirk's helicopter. There you overhear Kirk planning behind your back.
+6. You wake up and make the final choice.
+
+## The three endings
+
+| Choice | What happens | Money |
+|---|---|---|
+| Shoot Mr. Mangrove | You carry him to the helicopter and Kirk pays you through BuckMe. The creature wakes up and brings the helicopter down | $10,000 |
+| Shoot Kirk | Mr. Mangrove carries Kirk off into the swamp | None |
+| Don't shoot | Mr. Mangrove kills Kirk and drags him into the swamp | None |
+
+Kirk hands you the **rifle before the final choice**, and any choice completes the questline for the **Strangers & Freaks** trophy, according to PowerPyx. JFM chose to let the creature take Kirk and kept the rifle.
 
 ## Still unknown
 
-- Whether the final choice changes the reward.
 - The exact spot of the note on the map. JFM shows it in his video from 1:38.
 
-The start of the quest (Kirk's voicemail and the night hunt) also shows up in The Easter Egg Hunter's video. The whole quest, all the way to the rifle, has only been shown by JFM so far, so the badge still says "Unverified". More secrets in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).
+More secrets in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).

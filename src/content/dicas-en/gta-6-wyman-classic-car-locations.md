@@ -1,9 +1,9 @@
 ---
 titulo: "GTA 6 Wyman's Classic Car Collection: All 15 Part Locations, Cost and the Free Jacket"
 titulo_seo: "GTA 6 Wyman Classic Car Part Locations"
-resumo: "With the Special or Ultimate Edition, Wyman builds 5 classic cars from 15 parts you scan around the map. Here's how to unlock it, where the parts are, what it costs and what you get at the end."
+resumo: "With the Ultimate Edition, Wyman builds 5 classic cars from 15 wrecks you scan around the map. Here is every location, what it costs and why you should finish before Chapter 4."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
 pt: "carros-classicos-wyman-gta-6"
@@ -13,57 +13,65 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 – How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
   - { tipo: site, canal: "Clips Leonida (TikTok)", url: "https://www.tiktok.com/@clipsleonida/video/7711039647089954061", titulo: "You asked where all 15 of Wyman's classic car parts are in GTA 6", data: "2026-11-22T13:52:32-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/", titulo: "GTA 6 Find Cars for Wyman Walkthrough - All Wyman Car Locations", data: "2026-11-30T12:00:00-03:00" }
 descoberto_em: "2026-11-24T07:45:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-17T12:42:00-03:00"
 historico:
+  - { data: "2026-12-17T12:42:00-03:00", nota: "Verified by PowerPyx: the same 15 parts (3, 3, 4 and 5), $1,500 per car, the fifth car (Deviant) for $1,000 and the cutting tool container. The table now uses PowerPyx's landmarks and the finished car names. Added the warning that the mission can break from Chapter 4 on." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Published as unverified: the guide is LunarGaming's, and Clips Leonida's part locations video uses his footage. We still need a second independent channel." }
 perguntas:
-  - { p: "How do you unlock Wyman's classic cars in GTA 6?", r: "In Chapter 2, talk to Wyman at the Starlet Motel and finish the first Thrillbilly Mud Club race. He then texts you about the classic cars. It's part of the Special or Ultimate Edition." }
+  - { p: "How do you unlock Wyman's classic cars in GTA 6?", r: "In Chapter 2, talk to Wyman at the Starlet Motel and finish the first Thrillbilly Mud Club race. He then texts you about the classic cars. It's an Ultimate Edition exclusive." }
   - { p: "How much does Wyman charge for the classic cars?", r: "$1,500 per car, according to LunarGaming. After the first four, another $1,000 gets you the fifth car plus a free jacket." }
+  - { p: "Wyman's mission is stuck, what do I do?", r: "According to PowerPyx, the mission can break if you leave it until Chapter 4 or later: Wyman won't take the payment for the first car. Find the parts in Chapter 2 or 3." }
   - { p: "Do you need a tool for Wyman's car parts?", r: "Yes. One part sits inside a shipping container that only opens with the cutting tool, which unlocks midway through Chapter 3." }
 ---
 
-**Wyman**, the mechanic from the Thrillbilly Mud Club, builds **5 classic cars** for you. You just have to find and **scan 15 parts** scattered around the map. The collection comes with the **Special or Ultimate Edition** of GTA 6.
+**Wyman**, the mechanic from the Thrillbilly Mud Club, builds **5 classic cars** for you. You just have to find and **scan 15 wrecks with the WAiNK app** around the map. The mission is called **Find Cars for Wyman** and it's an **Ultimate Edition exclusive**: without it, Wyman never texts you about the cars.
 
-The guide is **LunarGaming's**. The part locations come from **Clips Leonida**, which uses footage from the same channel. We still need a second independent channel, so this is unverified.
+The full guide is **LunarGaming's**, and **PowerPyx** walks through the same chain, with the same 15 parts and the same prices.
+
+## Do it before Chapter 4
+
+PowerPyx warns that the mission **can break if you leave it too late**, possibly from Chapter 4 on: Wyman won't take the money to build the first car, and there's no known fix. It still works in Chapter 3. Find the parts as soon as the mission shows up near the end of Chapter 2.
 
 ## How to unlock it
 
-1. In **Chapter 2**, talk to Wyman at the **Starlet Motel**.
-2. Finish the **first Thrillbilly Mud Club race**.
-3. Wait for **Wyman's text** about the classic cars. From then on you can hunt the parts.
+1. In **Chapter 2**, talk to Wyman at the **Starlet Motel** and play **Thrillbillies**, the first Thrillbilly Mud Club race.
+2. Play the follow-up, **Collect the Dominator Buggy**.
+3. Wait for **Wyman's text** about the cars. From then on you can hunt the parts.
 
 ## How it works
 
-- You don't have to finish one car before finding parts for the next: grab all 15 in one go and he builds them one after another.
-- He charges **$1,500 per car**.
-- After the **first four**, pay another **$1,000** for the **fifth car** plus a free **jacket**. Clips Leonida says the fifth car is a **Deviant** and the jacket is the **Patriot Jacket**.
-- **Expect waiting:** Wyman takes at least an in-game day to build each car, plus a day between you collecting one and him starting the next. Much of it is waiting for his texts.
-- **One part needs the cutting tool** to open a shipping container. It only unlocks midway through **Chapter 3**.
+- Scan each wreck with **WAiNK**. Wyman sends you a bit of cash through BuckMe for every one.
+- Found every part for a car? He calls in about **one in-game day**. Send him **$1,500** through BuckMe and pick it up at **his scrapyard east of Capri**.
+- He asks for the next car about a day later. Much of this is waiting for his texts.
+- After the **first four**, he offers a **fifth car**, the **'72 Deviant**, for **$1,000**. No parts needed. Clips Leonida says it comes with the **Patriot Jacket**.
+- The cars stay at the scrapyard until you register them (for a small fee), sell them or drive them away.
+- **One part needs the cutting tool** to open a shipping container. You get it in the Chapter 3 mission **Meet the Heders**.
 
 ## All 15 part locations
 
-These come from Clips Leonida, with the map shown in the video. The auto captions mangle a few names, so use the video for the exact spot.
+Landmarks are from PowerPyx. The finished car names show up when you collect them at the scrapyard.
 
 | Car | Part | Where |
 |---|---|---|
-| Transgressor | 1 | Kelly County, on Gellhorn Avenue |
-| Transgressor | 2 | Kelly County, north of Barracuda Sound |
-| Transgressor | 3 | South Port Gellhorn |
-| Riata | 1 | On the road between Hamlet and Key Lento |
-| Riata | 2 | Key Lento, on Sunset Drive |
-| Riata | 3 | The airstrip island west of Key Lento, on Cangrejo Street |
-| Mamba GT | 1 | South Kelly County, east of Port Gellhorn |
-| Mamba GT | 2 | South Leonard County, near Lake Leonida |
-| Mamba GT | 3 | North Kelly County, north of Port Gellhorn |
-| Mamba GT | 4 | Lummox County, on a wooden dock, **at night** |
-| Fourth car | 1 | Barracuda Sound, west of Port Gellhorn |
-| Fourth car | 2 | The west coast, facing the Gulf of Leonida |
-| Fourth car | 3 | Mariana County |
-| Fourth car | 4 | Vice-Dale County |
-| Fourth car | 5 | Vice-Dale County, on Southwest 7th Avenue |
+| '67 Transgressor | 1 | Port Gellhorn, south of the Dirt Merchants shop |
+| '67 Transgressor | 2 | Port Gellhorn, in the middle of the trailer park, northwest of Dunk's trailer |
+| '67 Transgressor | 3 | Port Gellhorn, in a garage behind the house across from the Kolt & Associates stash house |
+| '70 Riata | 1 | Mariana County, under a house east of the Southwind Xero Food Mart |
+| '70 Riata | 2 | Key Lento, under a house north of the Leonida Key Lento Mini Mart |
+| '70 Riata | 3 | Next to an abandoned gas station north of the Grassrivers Cafe & Deli |
+| '64 Mamba GT | 1 | West of Emerald Springs, in a farmhouse garage just west of the highway |
+| '64 Mamba GT | 2 | Ambrosia, in a garage at the back of the building south of Xero Gas |
+| '64 Mamba GT | 3 | In the pond north of the Thrillbilly Mud Club track |
+| '64 Mamba GT | 4 | Lummox County, in the water at the broken bridge east of Bonanza |
+| Reynolds Kit Car | 1 | Watson Bay, east of the Pay 'n' Spray |
+| Reynolds Kit Car | 2 | Vice City, in a locked garage northwest of Vice City Firearms |
+| Reynolds Kit Car | 3 | Capri, in a house's locked garage on the northwest road |
+| Reynolds Kit Car | 4 | Wild Hog Point, on the beach west of Port Gellhorn, inside a container (cutting tool) |
+| Reynolds Kit Car | 5 | Casanova Island, in the driveway of a house next to the empty lot on the north side |
 
-The fourth car's name wasn't clear in the video's audio, so we're leaving it out.
+LunarGaming and Clips Leonida show the same cars in video, with the map for each spot.
 
 You can register and store the cars like any other. See [how to sell and register cars in GTA 6](../gta-6-how-to-sell-cars/).

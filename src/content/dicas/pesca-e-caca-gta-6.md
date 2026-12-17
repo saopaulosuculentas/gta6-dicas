@@ -18,15 +18,19 @@ fontes:
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "10:58", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "10:59", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=h3mdnYnFEjY", titulo: "GTA 6 - How to FISH! (Complete Fishing Guide & Tips)", minuto: "1:16", data: "2026-11-19T00:21:48-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
+  - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-11-19T18:16:00-03:00"
+atualizado_em: "2026-12-17T12:36:00-03:00"
 historico:
+  - { data: "2026-12-17T12:36:00-03:00", nota: "Entrou o guia das 15 encomendas de caça do Bret: como começam, as armas, a foto dos bichos grandes, as roupas de camuflagem da 4ª encomenda e a picape Bret's Rebel no fim. Fontes: PowerPyx e GCROCK XTRA." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Entraram, pelo DPJ, os 3 modos de recolher a linha (Configurações > Jogabilidade > Pesca), o motivo de os canais ensinarem botões diferentes para atrair o peixe, a vibração na fisgada, como ler as bolhas na briga e a escolha de guardar ou devolver o peixe." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Publicada confirmada: técnica de pesca pelo KhrazeGaming, Arekkz e Thalera; foco pelo BennyCentral; caça e venda para o Bret pelo PC Gamer; pontos no índice, troféus e código Fisheye pelo GamesRadar+ e pelo PC Gamer." }
 perguntas:
   - { p: "Como pescar no GTA 6?", r: "Pegue a vara no píer atrás da casa do Jason, use o foco (L3 + R3) para ver os peixes, segure R2 para lançar, atraia o peixe e aperte R2 para fisgar. Deixe ele cansar antes de recolher." }
   - { p: "Dá para caçar no GTA 6?", r: "Dá. Você pode caçar qualquer animal que achar ou fazer as encomendas do Bret, um amigo do Jason do exército, a partir do capítulo 2." }
   - { p: "Onde vender animais caçados no GTA 6?", r: "Para o Bret, em Lummox County. Estacione na frente do prédio dele e entre: ele compra os animais direto do porta-malas. Os grandes ele busca pessoalmente." }
+  - { p: "Quantas caçadas do Bret tem no GTA 6?", r: "São 15 encomendas, que ele manda por mensagem depois da missão Veteran Hunted. Todas contam para os 100% e a última dá a picape Bret's Rebel." }
   - { p: "Dá para vender peixe no GTA 6?", r: "Nenhuma fonte mostrou venda de peixe até agora. O que a pesca dá, por enquanto, é foco e peixes para a sua coleção." }
 ---
 
@@ -93,6 +97,32 @@ Você pode caçar **qualquer animal** que encontrar, ou fazer as encomendas do *
 - Um animal rende **de centenas a milhares de dólares**, conforme a presa.
 
 Para a arma, o índice tem lojas Ammu-Nation com a especialidade **Hunting** (caça), segundo o GamesRadar+. Caçar um animal único para o Bret dá o troféu **Fair Game**.
+
+## As 15 encomendas de caça do Bret
+
+Depois da missão **Veteran Hunted**, no capítulo 2, o Bret passa a mandar **encomendas por mensagem**. Cada uma pede 2 ou 3 animais. São **15 no total** e todas contam para os **100% do jogo**. O PowerPyx e o GCROCK XTRA fazem o mesmo caminho.
+
+**Como começa:** o Bret manda mensagem quando o Jason está no Starlet Motel, no capítulo 2. Vá até ele **com o Jason**: a primeira missão é um tutorial de caça, e no fim ele te dá um **rifle de caça**, o Killtelligence SM-69. Se a mensagem da próxima encomenda não chegar, o PowerPyx sugere salvar com o Jason sozinho e carregar o save.
+
+**O que você precisa saber:**
+
+- **Estado da carcaça:** o animal precisa chegar em estado bom ou perfeito. O perfeito sai com a arma que o jogo indica ao inspecionar o bicho e com o tiro nos pontos vermelhos que o foco (L3 + R3) mostra, em geral cabeça e coração. Estado pior paga menos.
+- **Bicho grande vai por foto:** javali, jacaré e urso não cabem no carro. Tire a foto quando aparecer o aviso e o Bret vai buscar. O GCROCK XTRA recomenda sair da área depois da foto para a entrega contar.
+- **Porta-malas:** entregue um animal na loja do Bret e todos os outros do porta-malas vão junto. Uma picape ajuda; o carro do começo do capítulo 2 leva 2.
+- **Rastros:** use o foco para ver o rastro dos animais e segui-lo. Alguns só aparecem à noite (o guaxinim albino e o gambá), e chuva forte faz os bichos sumirem.
+- **Variações contam separado:** um peru comum não serve quando o Bret pede o "White Tom". Confira o nome ao inspecionar.
+
+**Recompensas que valem saber**, segundo o PowerPyx:
+
+| Encomenda | O que o Bret dá além do dinheiro |
+|---|---|
+| 1ª (cervos) | Rifle Wartham W-22 |
+| 4ª (cascavel, tatu e raposa dourada) | Conjunto de roupas de caça da Killtelligence, que camufla e faz os animais demorarem mais para te ver |
+| 9ª (tartaruga, iguana azul e lince preto) | Rifle Shrewsberry SMS-01 e uma camisa |
+| 13ª, 14ª e 15ª | Animais únicos: pantera de Belpoint Island, coiote ao norte de Bellville e raposa branca perto do parque Emerald Springs |
+| 15ª | A picape **Bret's Rebel**, que fica sempre na loja dele se você não registrar |
+
+As três últimas são as que mais pagam (cerca de US$ 15 mil a 18 mil cada, pelo PowerPyx). As armas usadas são três: o SM-69 para bicho grande, o W-22 para bicho pequeno e o fuzil Hawk & Little Mediator para coiote, raposa e lince.
 
 ## Onde vender os animais
 

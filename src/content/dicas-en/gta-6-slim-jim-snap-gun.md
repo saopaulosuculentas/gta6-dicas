@@ -3,7 +3,7 @@ titulo: "GTA 6 Slim Jim and Snap Gun: What They Do and Which Mission Unlocks The
 titulo_seo: "GTA 6 Slim Jim and Snap Gun: How to Get Them"
 resumo: "The slim jim opens locked cars without smashing glass and comes from Moses in the Chapter 2 mission Moses. The snap gun opens locked doors quietly and comes from Yasmani in Chapter 3."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "slim-jim-snap-gun-gta-6"
 imagens:
@@ -12,9 +12,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-slim-jim/", titulo: "How to get the slim jim in GTA 6", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/", titulo: "How to get the snap gun in GTA 6", data: "2026-11-18T15:29:10-03:00" }
   - { tipo: youtube, canal: "GameSpot", url: "https://www.youtube.com/watch?v=dOm2fmIqBYk", titulo: "GTA 6 - How To Become A Carjacking Pro (Everything You Need To Know)", minuto: "1:14", data: "2026-11-19T14:00:35-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/", titulo: "GTA 6 Snap Gun: How to get the locking device", data: "2026-11-21T13:20:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-19T18:04:00-03:00"
+atualizado_em: "2026-12-17T12:40:00-03:00"
 historico:
+  - { data: "2026-12-17T12:40:00-03:00", nota: "Verified: GamesRadar+ also says Yasmani gives you the snap gun in Chapter 3 for the jewelry store jobs, and describes the same controls (left stick, then the right trigger). Both tools now have two sources." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Added GameSpot's video: Moses hands over the slim jim in Chapter 2, and it's the only way into an older parked car without the alarm. The snap gun is still backed by PC Gamer alone, so the page stays unverified." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as unverified: two PC Gamer guides (count as one source). The slim jim prompt shows up in a frame from The Useful Stranger's video." }
 perguntas:
@@ -61,7 +63,9 @@ According to GameSpot, in **Chapter 1** the only way into a locked car is to **s
 
 ### How to get it
 
-**Yasmani** gives you the snap gun in **Chapter 3**, once you've finished the jewelry store job in the mission **Dubious Provenance**.
+**Yasmani** gives you the snap gun in **Chapter 3**, once you've finished the jewelry store job in the mission **Dubious Provenance** (GamesRadar+ calls this stretch "Yasmani's Jewelry Jobs"). GamesRadar+ tells it the same way: Yasmani, the fence who pays well for stolen jewelry, shows up in Chapter 3 and hands Jason and Lucia the tool so they can help with jewelry store jobs around Vice City. According to the site, that comes after the mission **Boobie Time**.
+
+GamesRadar+ also warns that some doors at high-value places won't open with the snap gun: if the prompt asks for explosives, you need a sticky bomb or a grenade, and the alarm will go off.
 
 ### How to use it
 

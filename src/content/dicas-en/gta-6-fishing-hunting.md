@@ -19,15 +19,19 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "10:59", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "4:46", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=h3mdnYnFEjY", titulo: "GTA 6 - How to FISH! (Complete Fishing Guide & Tips)", minuto: "1:16", data: "2026-11-19T00:21:48-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
+  - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-11-19T18:16:00-03:00"
+atualizado_em: "2026-12-17T12:36:00-03:00"
 historico:
+  - { data: "2026-12-17T12:36:00-03:00", nota: "Added Bret's 15 hunting Target Decks: how they start, which rifles to use, photos for big animals, the camo outfit from deck 4 and the Bret's Rebel truck at the end. Sources: PowerPyx and GCROCK XTRA." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Added from DPJ: the 3 reel modes (Settings > Gameplay > Fishing), why channels use different buttons to lure fish, the rumble when a fish bites, reading the bubbles during the fight, and the keep or release choice." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Published as confirmed: fishing technique from KhrazeGaming and Arekkz; focus gains from BennyCentral and GamingBolt; hunting and selling to Bret from PC Gamer; index tabs, trophies and the Fisheye cheat from GamesRadar+ and PC Gamer." }
 perguntas:
   - { p: "How do you fish in GTA 6?", r: "Grab a rod from the dock behind Jason's house, use focus (L3 + R3) to spot fish, cast, slowly reel to lure one in and press R2 to hook it. Let it tire out before you reel it in." }
   - { p: "Can you hunt in GTA 6?", r: "Yes. You can hunt any animal you come across, or take hunting jobs from Bret, Jason's old military buddy, starting in Chapter 2." }
   - { p: "Where do you sell animals in GTA 6?", r: "To Bret in Lummox County. Park outside his building and walk in, and he buys whatever is in your trunk. He picks up big kills himself." }
+  - { p: "How many Bret hunts are there in GTA 6?", r: "There are 15 Target Decks, which he texts you after Veteran Hunted. They all count toward 100%, and the last one gives you the Bret's Rebel truck." }
   - { p: "Can you sell fish in GTA 6?", r: "No source has shown fish being sold so far. For now, fishing pays off in focus and in your fish collection." }
 ---
 
@@ -90,6 +94,32 @@ You can hunt **any animal** you find, or take requests from **Bret**, Jason's ol
 - A single kill pays **anywhere from hundreds to thousands of dollars**.
 
 For gear, the index sorts Ammu-Nation stores by speciality, and one of them is **Hunting**, per GamesRadar+. Hunting a unique animal for Bret unlocks the **Fair Game** trophy.
+
+## Bret's 15 Target Decks
+
+After **Veteran Hunted** in Chapter 2, Bret starts **texting you hunting orders**. Each one asks for 2 or 3 animals. There are **15 in total**, and every one counts toward **100% completion**. PowerPyx and GCROCK XTRA walk through the same chain.
+
+**How it starts:** Bret texts you while Jason is staying at the Starlet Motel in Chapter 2. Go see him **as Jason**: the first mission is a hunting tutorial, and at the end he hands you a **hunting rifle**, the Killtelligence SM-69. If the next order never arrives, PowerPyx suggests saving while playing solo as Jason and reloading.
+
+**Things to know:**
+
+- **Carcass condition:** animals need to be in Good or Pristine condition. Pristine comes from using the weapon the game suggests when you inspect the animal and hitting the red spots that Focus (L3 + R3) shows, usually head and heart. Worse condition pays less.
+- **Big animals go by photo:** boar, crocodile and bear won't fit in a car. Take the photo when the prompt shows up and Bret collects it. GCROCK XTRA recommends leaving the area after the photo so it registers.
+- **Trunk space:** hand one animal in at Bret's shop and everything else in your trunk goes with it. A pickup helps; the car you get early in Chapter 2 holds 2.
+- **Scent trails:** use Focus to spot and follow trails. Some animals only come out at night (the albino raccoon and the opossum), and heavy rain makes animals disappear.
+- **Variants count separately:** a regular turkey won't do when Bret asks for the "White Tom". Check the name when you inspect it.
+
+**Rewards worth knowing**, according to PowerPyx:
+
+| Deck | What Bret gives you besides cash |
+|---|---|
+| 1st (deer) | Wartham W-22 rifle |
+| 4th (rattlesnake, armadillo, golden fox) | Killtelligence hunting outfit, which camouflages you so animals take longer to spot you |
+| 9th (box turtle, blue iguana and black bobcat) | Shrewsberry SMS-01 rifle and a shirt |
+| 13th, 14th and 15th | Unique animals: a panther on Belpoint Island, a coyote north of Bellville and a white fox near Emerald Springs park |
+| 15th | The **Bret's Rebel** truck, which always waits at his shop if you don't register it |
+
+The last three pay the most (roughly $15,000 to $18,000 each, per PowerPyx). You only need three guns: the SM-69 for big game, the W-22 for small animals and the Hawk & Little Mediator rifle for coyotes, foxes and bobcats.
 
 ## Where to sell animals
 
