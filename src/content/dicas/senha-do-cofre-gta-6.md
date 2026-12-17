@@ -18,11 +18,14 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/", titulo: "How to get into the GTA 6 Bowling Alley safe", data: "2026-11-20T13:55:00-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=MkQCwZT5vC8", titulo: "How to get the Safe Code for Bowling Alley, Brooks Boatworks & La Cascara Motel ► GTA 6", minuto: "2:27", data: "2026-11-21T09:15:30-03:00" }
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=7XPFqmXu6mk", titulo: "GTA 6 La Cascara Motel Key Valuables & Safe Code", minuto: "5:51", data: "2026-11-22T12:57:35-03:00" }
-  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide: Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-16T08:41:00-03:00"
+atualizado_em: "2026-12-17T05:33:00-03:00"
 historico:
+  - { data: "2026-12-17T05:33:00-03:00", nota: "Entraram 13 senhas fixas de operações ilegais (Nova Auto Junkyard 7777, Janjak 4444, Illegal Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber Shipping 1122 e 8046, Farm Fix 2121, Watson Bay 1819, Sunrise RV 6769, Palmer Fishing 1886, Biker Hideout 1982 e o trailer do Cottonmouth Lake 44017), tiradas da lista do GamesRadar+ e do teclado nos vídeos do LunarGaming e do Ruba, com página própria." }
   - { data: "2026-12-16T08:41:00-03:00", nota: "Entrou a senha 80085 do cofre da base submarina BURG Facility 1, confirmada pelo Robbin Rams e pelo MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Entrou a senha 1999 da porta do laboratório de Kitty Litter em Balsero, com link para o novo guia dos laboratórios." }
   - { data: "2026-12-03T14:00:00-03:00", nota: "Virou a lista completa: tabela no começo com todas as senhas de cofre e de teclado confirmadas nas nossas outras páginas (17 lugares), cada uma com o link do guia." }
@@ -49,6 +52,19 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Boliche Kingpin Bowling | **0300** | Cofre do roubo | [Cofre do boliche](../senha-cofre-boliche-gta-6/) |
 | Motel La Cascara, Port Gellhorn | **6969** | Cofre do roubo | [Motel La Cascara](../senha-cofre-motel-la-cascara-gta-6/) |
 | Brooks Boatworks, Port Gellhorn | **6823** | Cofre do roubo | [Brooks Boatworks](../senha-cofre-brooks-boatworks-gta-6/) |
+| Nova Auto Junkyard, Hamlet | **7777** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Janjak's Garage, Vice City | **4444** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Illegal Sneaker Trade (quarto 12) | **4124** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Leonida Carrier Warehouse | **9256** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Casa Guardia | **1965** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Saber Shipping Facility | **1122** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Saber Shipping Yard | **8046** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Farm Fix Meth Lab, Leonard County | **2121** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Watson Bay Safehouse | **1819** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Palmer Fishing Warehouse | **1886** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Sunrise RV Park | **6769** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Biker Hideout | **1982** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| Trailer perto do Cottonmouth Lake | **44017** | Cofre do trailer | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Casa de Empeño (Yasmani) | **1680** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
 | Richardson Jewelry (Yasmani) | **6815** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
 | Donovan Banks & Co. (Yasmani) | **0104** | Cofre da joalheria | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |

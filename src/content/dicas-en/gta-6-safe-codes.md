@@ -17,11 +17,14 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/", titulo: "How to get into the GTA 6 Bowling Alley safe", data: "2026-11-20T13:55:00-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=MkQCwZT5vC8", titulo: "How to get the Safe Code for Bowling Alley, Brooks Boatworks & La Cascara Motel ► GTA 6", minuto: "2:27", data: "2026-11-21T09:15:30-03:00" }
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=7XPFqmXu6mk", titulo: "GTA 6 La Cascara Motel Key Valuables & Safe Code", minuto: "5:51", data: "2026-11-22T12:57:35-03:00" }
-  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide: Hidden Cash & Loot Locations", minuto: "12:04", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-16T08:41:00-03:00"
+atualizado_em: "2026-12-17T05:33:00-03:00"
 historico:
+  - { data: "2026-12-17T05:33:00-03:00", nota: "Added 13 fixed illegal operation codes (Nova Auto Junkyard 7777, Janjak 4444, Illegal Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber Shipping 1122 and 8046, Farm Fix 2121, Watson Bay 1819, Sunrise RV 6769, Palmer Fishing 1886, Biker Hideout 1982 and the Cottonmouth Lake trailer 44017), taken from the GamesRadar+ list and the keypad in the LunarGaming and Ruba videos, with their own guide." }
   - { data: "2026-12-16T08:41:00-03:00", nota: "Added 80085, the safe code in the BURG Facility 1 underwater lab, confirmed by Robbin Rams and MrDalekJD." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Added the 1999 door code of the Kitty Litter lab in Balsero, with a link to the new labs guide." }
   - { data: "2026-12-03T14:00:00-03:00", nota: "Turned into the full list: a table at the top with every safe and keypad code confirmed on our other pages (18 places), each with a link to its guide." }
@@ -48,6 +51,19 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Kingpin Bowling | **0300** | Robbery safe | [Bowling alley safe](../gta-6-bowling-alley-safe-code/) |
 | La Cascara Motel, Port Gellhorn | **6969** | Robbery safe | [La Cascara Motel](../gta-6-la-cascara-motel-safe-code/) |
 | Brooks Boatworks, Port Gellhorn | **6823** | Robbery safe | [Brooks Boatworks](../gta-6-brooks-boatworks-safe-code/) |
+| Nova Auto Junkyard, Hamlet | **7777** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Janjak's Garage, Vice City | **4444** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Illegal Sneaker Trade (room 12) | **4124** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Leonida Carrier Warehouse | **9256** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Casa Guardia | **1965** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Saber Shipping Facility | **1122** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Saber Shipping Yard | **8046** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Farm Fix Meth Lab, Leonard County | **2121** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Watson Bay Safehouse | **1819** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Palmer Fishing Warehouse | **1886** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Sunrise RV Park | **6769** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Biker Hideout | **1982** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| Trailer near Cottonmouth Lake | **44017** | Trailer safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Casa de Empeño (Yasmani) | **1680** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Richardson Jewelry (Yasmani) | **6815** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Donovan Banks & Co. (Yasmani) | **0104** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |

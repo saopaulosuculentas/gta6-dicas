@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=PNEG4i6sxh0", titulo: "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)", minuto: "5:01", data: "2026-12-01T11:00:30-03:00" }
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
+  - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-03T11:17:00-03:00"
+atualizado_em: "2026-12-17T05:37:00-03:00"
 historico:
+  - { data: "2026-12-17T05:37:00-03:00", nota: "Karpo Gaming shows the same high container just outside Millport, golf clubs included, and also calls the rifle the Copperhead W14. Added the truck step." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Added cargo ships and freight trains with containers, plus three more rare cars (Black Widow, Burning Cipher and Penumbra), per Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Published as confirmed: SubscribeForTacos and Zancudo both show yellow containers opening with the cutting tool and holding weapons, cash and cars. Weapon and watch names checked on the in-game screen." }
 perguntas:
@@ -40,10 +42,10 @@ perguntas:
 | **Island full of containers**, next to the ships | Pills in one, and the **Goodwin LMG 6** machine gun in another, with sticky bombs |
 | **Port of Vice City**, yellow container on top of a stack | The legendary **Mercenary LMG 6**, frag grenades and body armor. Guards call the police |
 | **Coastal yard** between Lummox County and Millport | About **$10,000** in $2,000 stacks plus the **Novak Laurent Haute Grandeur** luxury watch |
-| **Another yard on the same coast** | Golf clubs and a gold legendary rifle reading **"We Make History"**, which he calls the Copperhead W14 |
+| **Another yard on the same coast**, just outside Millport | Golf clubs and the legendary **Copperhead W14** rifle, reading **"We Make History"**, with a suppressor and no scope. SubscribeForTacos and Karpo Gaming both give it that name |
 | **Yard packed with guards** | A **matte black car with a gold stripe** and underglow. Sold for **$18,000** |
 
-The exact spots appear on the map in the video, without street names. At one yard you have to climb onto a truck to reach the container.
+The exact spots appear on the map in the video, without street names. At one yard you have to climb onto a truck to reach the container. For the Copperhead W14, the container sits up high: Karpo Gaming lines up one of the yard trucks under it, climbs on top and cuts it open from there. His tip is to drive up the truck already parked behind instead of maneuvering the loose trailer.
 
 The Port of Vice City Mercenary LMG 6 is the same one in our guide to [what to do before finishing Chapter 3](../gta-6-before-finishing-chapter-3/).
 

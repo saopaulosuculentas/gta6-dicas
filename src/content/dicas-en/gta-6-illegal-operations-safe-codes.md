@@ -1,0 +1,66 @@
+---
+titulo: "GTA 6 Illegal Operations Safe Codes: Janjak's Garage 4444, Nova Auto 7777 and More"
+titulo_seo: "GTA 6 Illegal Operations Safe Codes (All Fixed Codes)"
+descricao_seo: "Every fixed safe code for GTA 6 illegal operations: Janjak's Garage 4444, Nova Auto Junkyard 7777, Saber Shipping 1122 and 8046, Casa Guardia 1965 and more."
+resumo: "Fixed codes for 13 GTA 6 illegal operation safes: Nova Auto 7777, Janjak 4444, Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber 1122 and 8046, Biker Hideout 1982 and more."
+categoria: segredos-e-locais
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "senhas-cofres-operacoes-ilegais-gta-6"
+imagens:
+  - { arquivo: "senhas-cofres-operacoes-ilegais-gta-6/teclado-9256-leonida-carrier.webp", legenda: "The Leonida Carrier Warehouse safe keypad with 9256 entered.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8&t=182s", minuto: "3:16" }
+  - { arquivo: "senhas-cofres-operacoes-ilegais-gta-6/mapa-nova-auto-junkyard.webp", legenda: "Nova Auto Junkyard on the map: an M7 meth operation, with the estimated take.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", minuto: "0:03" }
+fontes:
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
+  - { tipo: youtube, canal: "Ruba", url: "https://www.youtube.com/watch?v=MOBJvLBUlDY", titulo: "GTA 6 - Trailer Safe Code Near Cottonmouth Lake", minuto: "0:02", data: "2026-11-18T18:25:00-03:00" }
+descoberto_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T05:33:00-03:00"
+historico:
+  - { data: "2026-12-17T05:33:00-03:00", nota: "Published as confirmed with 13 codes. Ten are in both the GamesRadar+ list and the LunarGaming video, where we checked the typed numbers on the frames; the Cottonmouth Lake trailer is in GamesRadar+ and the Ruba video. Palmer Fishing (1886) and Sunrise RV (6769) come only from the keypad in the LunarGaming video, and Biker Hideout (1982) only from GamesRadar+." }
+perguntas:
+  - { p: "What is the Janjak's Garage safe code in GTA 6?", r: "4444. The safe is in the garage office, which San4San uses as a front for a weed grow in Vice City." }
+  - { p: "What is the Nova Auto Junkyard safe code in GTA 6?", r: "7777. The junkyard is in Hamlet and works as the M7 gang's meth base." }
+  - { p: "Do illegal operation safe codes change between saves?", r: "No. These codes are fixed and the same for everyone, unlike most shop and bank safes, which usually roll a random code." }
+  - { p: "What is the Saber Shipping safe code in GTA 6?", r: "There are two safes: 1122 at Saber Shipping Facility and 8046 at Saber Shipping Yard." }
+  - { p: "What is the Cottonmouth Lake trailer safe code in GTA 6?", r: "It's 44017, five digits. The trailer sits south of Grassrivers and the safe is under the microwave." }
+cortes: []
+---
+
+**Illegal operation safes in GTA 6 use fixed codes**, so the number works in every save. Illegal operations are the gang hideouts marked on the map with the gang's logo, a security rating and an estimated take. The table has 13 codes. We checked each one against the GamesRadar+ list or the safe keypad in the LunarGaming and Ruba videos, and most show up in both.
+
+## Confirmed codes
+
+| Operation | Code | Notes |
+| --- | --- | --- |
+| Nova Auto Junkyard | **7777** | Junkyard in Hamlet, the M7 meth base. The map puts the take at $10,500 to $13,700 |
+| Janjak's Garage | **4444** | Vice City garage San4San uses as a cover for a weed operation |
+| Illegal Sneaker Trade | **4124** | San4San store moving stolen sneakers. The game itself mentions the safe in room 12 and says the code |
+| Leonida Carrier Warehouse | **9256** | Vice-Dale County warehouse, safe in a small room covered in gun posters |
+| Casa Guardia | **1965** | Vice-Dale County. The safe sits in a messy room next to a window |
+| Saber Shipping Facility | **1122** | Office with a potted plant next to the safe |
+| Saber Shipping Yard | **8046** | Wooden office in the yard, with a rifle and cash in the safe |
+| Watson Bay Safehouse | **1819** | Hideout near Watson Bay and Grassrivers. Once you find the code, it shows in the corner of the screen under Notes |
+| Farm Fix Meth Lab | **2121** | Farm lab in Leonard County, shown on the map as a robbery opportunity |
+| Palmer Fishing Warehouse | **1886** | La Polilla Negra warehouse importing cocaine, on the coast near Grassrivers |
+| Sunrise RV Park | **6769** | Kingfishers camp used for cocaine and exotic animals. The safe is in the bait shop |
+| Biker Hideout | **1982** | Final Chapter biker gang hideout |
+| Trailer near Cottonmouth Lake | **44017** | Ordinary trailer south of Grassrivers, safe under the microwave. It takes 5 digits |
+
+Three codes still rest on a single source and are being rechecked: Palmer Fishing (1886) and Sunrise RV Park (6769) are typed on screen in the LunarGaming video, and Biker Hideout (1982) comes from GamesRadar+. If one does not open, let us know through the contact page.
+
+Codes that already have their own guide still apply: [Kingpin Bowling 0300](../gta-6-bowling-alley-safe-code/), [La Cascara Motel 6969](../gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks 6823](../gta-6-brooks-boatworks-safe-code/) and [Chatfield Storage 5800](../gta-6-purple-drank-emerus-chatfield-safe-code/). For every code in the game, see [all GTA 6 safe codes](../gta-6-safe-codes/).
+
+## How to use them
+
+1. Open the map and select the operation. The card shows the gang, security level and how much the job pays.
+2. Get inside, deal with the guards and head for the safe.
+3. Pick **Enter code** (the other option is **Plant explosive**) and punch in the code.
+4. Grab the cash and items. If you can't carry more, the game reminds you it's safer in your BuckMe account via an ATM.
+
+## Good to know
+
+- **Shops and banks are different.** Shop, bank and pawn shop safes usually roll a random code. For those, see how to find a code on site in [all GTA 6 safe codes](../gta-6-safe-codes/).
+- **No code? Blow it.** Every safe also offers the explosive option, but it's loud.
+- **You can still find codes on site.** At the Illegal Sneaker Trade, a character says the number out loud. Focus mode (L3 and R3) highlights notes too.
+- GamesRadar+ says **Carter Mining Boathouse** is the one operation with a random code: it changes every visit and sits on a note on the desk nearby.

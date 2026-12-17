@@ -64,6 +64,16 @@ Transcrições em `agente/trechos/feitos/`.
 
 ## Sobrou da rodada de 17/12
 
-- Represa Dawson Dam: PT saiu confirmada (MrDalekJD + BLA 1420); EN e ES ficaram em verificação porque só há 1 fonte em inglês (MrDalekJD). Falta 2º canal em inglês. A pistola do carro afundado (Patriarch DRX) não entrou no `src/data/arsenal.ts` porque o nome só vem do MrDalekJD (o BLA 1420 diz só "pistola"); entra quando um 2º canal mostrar o nome.
-- As páginas novas da represa e do gato preto usam a imagem oficial do Mount Kalaga: o `quadros.py` falhou com erro de certificado SSL no yt-dlp. Trocar por quadro do jogo (MrDalekJD `L8QgWR4oxIM` 3:08 e 36:40) quando o download voltar.
-- Coleta de vídeos novos de 17/12 não terminou dentro do tempo da rodada.
+- Conferência de 17/12: Palmer Fishing Warehouse estava com 1887 (número da lista do GTABase). O teclado no vídeo do LunarGaming `_bM4rxLlmp8` (0:36 e 0:37) mostra 1886 digitado duas vezes e o cofre abre; o pino do próprio GTABase também diz 1886. Corrigido para 1886 nas 5 páginas e no senhas.ts. Falta uma 2ª fonte fora do GTABase (o GamesRadar+ não lista o Palmer).
+- Com uma fonte só fora do GTABase: Palmer Fishing 1886 e Sunrise RV 6769 (só o teclado do LunarGaming) e Biker Hideout 1982 (só a lista do GamesRadar+, sem vídeo). Procurar vídeo do Biker Hideout com o número na tela e 2ª fonte para os outros dois.
+- Rifle Gaming `aw6Z-pp16sA` (represa) não estava em vistos.json nem em trechos: a rodada usou o vídeo sem registrar. Legenda e quadros (7:25) conferidos em 17/12; registrar em vistos.json na próxima coleta.
+- Coleta e quadros voltaram a funcionar (17/12 05:21). O download de quadros falha às vezes (ffmpeg 3436169992): repetir com outro minuto resolve.
+- Red Apple Orchard: o mapa de cofres do GTABase dá 360782 para a garagem (6 números); o Zancudo narrou 36782. Os números não batem: precisa de quadro com a senha antes de publicar.
+- Stormy's safe 7869, Room 115 4242, Slum house 9790 e Black Eagle (porta 789987, cofre 031462): só GTABase. Procurar 2ª fonte para entrar na página `senhas-cofres-operacoes-ilegais-gta-6`.
+- Biker Hideout: o Perfect Score `2bnlCZlkQWk` cita o revólver único Ride Free H&L .38 e a moto LCC Monarch Avarus. Só 1 fonte; os quadros do vídeo não baixaram.
+- Gold Rush Tempesta: o 2º ponto (Crimson Palms / garagem de Vice Beach) só aparece em sites fora da lista (Insider Gaming, Timesaver). Continua fora.
+- Pista de 1 canal: máscara do senador (Ray Snakeyes `Z_2QOARknCA` 6:53, ladrões da joalheria de Vice Beach às 17h, van no beco); arcade do Electric Fang Tattoo libera tatuagem de costas (bySankah `r-d-yi3aZec`); Randy paga US$ 10 mil a mais por carro consertado no posto (Griff Griffin `MoC1a_2p9lY` 8:20).
+- Seguem sem 2ª fonte: pneus do Windsor, van Sojourn pintada (nenhuma matéria fala dela), máscara da Lucia, jaqueta do Andy, cofres das BURG 4 e 5 (os guias dizem que só a Facility 1 tem cofre).
+- Iate encalhado em Capri Sound, perto de Belpoint (LunarGaming `h6VYGI7CobM`, vídeo sem fala de 17/12): cofre Titanvault com o relógio B&G Ark Royal Ashore e dinheiro. A senha não ficou legível nos quadros (2:05 a 2:35) e o GTABase e o GamesRadar+ não citam o iate. Procurar 2ª fonte.
+- Garagens do app Vice City Real Estate: a tabela de `garagens-gta-6-locais-e-precos` mistura preço cheio (Persistence Road 9.500, Vela Rota 30.000) com preço já com 20% de desconto do BuckMe Gold (Mitchel 4.000, Atlantic Court 40.000). O AlibiGator `qlZqZp2pGqE` dá os dois preços de cada uma (total 200 mil sem desconto, 160 mil com). 1 fonte: conferir e separar as colunas.
+- Guia de caça do Bret (GCROCK XTRA `IvEmmTnUH0I`, 42 min) não foi lido.

@@ -12,9 +12,11 @@ fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=PNEG4i6sxh0", titulo: "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)", minuto: "5:01", data: "2026-12-01T11:00:30-03:00" }
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
+  - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-03T11:17:00-03:00"
+atualizado_em: "2026-12-17T05:37:00-03:00"
 historico:
+  - { data: "2026-12-17T05:37:00-03:00", nota: "O Karpo Gaming mostra o mesmo contêiner alto perto de Millport, com os tacos de golfe, e também chama o rifle de Copperhead W14: entrou o passo do caminhão." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Acrescentados os navios de carga e os trens de carga com contêineres e mais três carros raros (Black Widow, Burning Cipher e Penumbra), segundo o Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Publicada como confirmada: SubscribeForTacos e Zancudo mostram que os contêineres amarelos abrem com a ferramenta de corte e guardam armas, dinheiro e carros. Nomes das armas e do relógio conferidos na tela do jogo." }
 perguntas:
@@ -39,10 +41,10 @@ perguntas:
 | **Ilha com vários contêineres**, ao lado dos navios | Remédios num, e a metralhadora **Goodwin LMG 6** noutro, com bombas adesivas |
 | **Porto de Vice City**, contêiner amarelo no alto de uma pilha | A metralhadora lendária **Mercenary LMG 6**, granadas e colete. Os seguranças chamam a polícia |
 | **Pátio no litoral**, entre Lummox County e Millport | Cerca de **US$ 10 mil** em maços de US$ 2.000 e o relógio de luxo **Novak Laurent Haute Grandeur** |
-| **Outro pátio do mesmo litoral** | Tacos de golfe e um rifle lendário dourado com a frase **"We Make History"**, que o canal chama de Copperhead W14 |
+| **Outro pátio do mesmo litoral**, logo fora de Millport | Tacos de golfe e o rifle lendário **Copperhead W14**, com a frase **"We Make History"**, silenciador e sem mira. O SubscribeForTacos e o Karpo Gaming dão o mesmo nome |
 | **Pátio cheio de seguranças** | Um **carro preto fosco com faixa dourada** e neon. Vendido por **US$ 18 mil** |
 
-Os pontos exatos aparecem no mapa do vídeo, sem nome de rua. Num dos pátios é preciso subir num caminhão para alcançar o contêiner.
+Os pontos exatos aparecem no mapa do vídeo, sem nome de rua. Num dos pátios é preciso subir num caminhão para alcançar o contêiner. No do Copperhead W14, o contêiner fica no alto: o Karpo Gaming encosta um dos caminhões do pátio, sobe na carroceria e abre dali. A dica dele é usar o caminhão que já está atrás, em vez de manobrar a carreta solta.
 
 A Mercenary LMG 6 do porto é a mesma que aparece no nosso guia do [que fazer antes de terminar o capítulo 3](../antes-de-terminar-capitulo-3-gta-6/).
 

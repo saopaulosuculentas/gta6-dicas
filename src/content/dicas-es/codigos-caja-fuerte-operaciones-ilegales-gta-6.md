@@ -1,0 +1,64 @@
+---
+titulo: "Códigos de caja fuerte de las operaciones ilegales de GTA 6: Janjak 4444, Nova Auto 7777 y más"
+titulo_seo: "Códigos de caja fuerte de operaciones ilegales en GTA 6"
+descricao_seo: "Códigos fijos de las cajas fuertes de operaciones ilegales en GTA 6: Janjak 4444, Nova Auto 7777, Saber Shipping 1122 y 8046, Casa Guardia 1965."
+resumo: "Códigos fijos de 13 cajas fuertes de operaciones ilegales en GTA 6: Nova Auto 7777, Janjak 4444, Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber 1122 y 8046, Biker Hideout 1982."
+categoria: segredos-e-locais
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "senhas-cofres-operacoes-ilegais-gta-6"
+imagens:
+  - { arquivo: "senhas-cofres-operacoes-ilegais-gta-6/teclado-9256-leonida-carrier.webp", legenda: "El teclado de la caja fuerte del Leonida Carrier Warehouse con el código 9256.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8&t=182s", minuto: "3:16" }
+  - { arquivo: "senhas-cofres-operacoes-ilegais-gta-6/mapa-nova-auto-junkyard.webp", legenda: "El Nova Auto Junkyard en el mapa: operación de metanfetamina de la M7, con el botín estimado.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", minuto: "0:03" }
+fontes:
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
+  - { tipo: youtube, canal: "Ruba", url: "https://www.youtube.com/watch?v=MOBJvLBUlDY", titulo: "GTA 6 - Trailer Safe Code Near Cottonmouth Lake", minuto: "0:02", data: "2026-11-18T18:25:00-03:00" }
+descoberto_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-17T05:33:00-03:00"
+historico:
+  - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada con 13 códigos. Diez están en la lista de GamesRadar+ y en el video de LunarGaming, donde revisamos los números en los cuadros; el tráiler del Cottonmouth Lake está en GamesRadar+ y en el video de Ruba. Palmer Fishing (1886) y Sunrise RV (6769) vienen solo del teclado en el video de LunarGaming, y Biker Hideout (1982) solo de GamesRadar+." }
+perguntas:
+  - { p: "¿Cuál es el código de la caja fuerte del Janjak's Garage en GTA 6?", r: "Es 4444. La caja está en la oficina del taller, que la San4San usa para tapar una plantación de marihuana en Vice City." }
+  - { p: "¿Cuál es el código de la caja fuerte del Nova Auto Junkyard en GTA 6?", r: "Es 7777. El deshuesadero está en Hamlet y es la base de metanfetamina de la pandilla M7." }
+  - { p: "¿Los códigos de las operaciones ilegales cambian en cada partida?", r: "No. Son fijos y sirven para todos, a diferencia de las cajas de tiendas y bancos, que suelen tener un código al azar." }
+  - { p: "¿Cuál es el código del Saber Shipping en GTA 6?", r: "Hay dos cajas: 1122 en Saber Shipping Facility y 8046 en Saber Shipping Yard." }
+  - { p: "¿Cuál es el código de la caja del tráiler del Cottonmouth Lake en GTA 6?", r: "Es 44017, de 5 números. El tráiler está al sur de Grassrivers y la caja está debajo del microondas." }
+cortes: []
+---
+
+**Las cajas fuertes de las operaciones ilegales de GTA 6 tienen código fijo**, el mismo en cualquier partida. Las operaciones ilegales son los escondites de pandilla que aparecen en el mapa con el símbolo de la banda, el nivel de seguridad y el botín estimado. La tabla trae 13 códigos. Revisamos cada uno en la lista de GamesRadar+ o en el teclado de la caja en los videos de LunarGaming y Ruba, y la mayoría aparece en los dos.
+
+## Códigos confirmados
+
+| Operación | Código | Qué saber |
+| --- | --- | --- |
+| Nova Auto Junkyard | **7777** | Deshuesadero en Hamlet, base de metanfetamina de la M7. El mapa estima el botín entre 10.500 y 13.700 dólares |
+| Janjak's Garage | **4444** | Taller en Vice City que la San4San usa como tapadera de una plantación de marihuana |
+| Illegal Sneaker Trade | **4124** | Tienda de la San4San que vende tenis robados. El propio juego menciona la caja de la habitación 12 y dice el código |
+| Leonida Carrier Warehouse | **9256** | Almacén en Vice-Dale County, con la caja en un cuarto lleno de carteles de armas |
+| Casa Guardia | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
+| Saber Shipping Facility | **1122** | Oficina con una planta junto a la caja |
+| Saber Shipping Yard | **8046** | Oficina de madera en el patio, con un fusil y dinero en la caja |
+| Watson Bay Safehouse | **1819** | Escondite cerca de Watson Bay y Grassrivers. Al encontrar el código, aparece en la esquina de la pantalla, en Notas |
+| Farm Fix Meth Lab | **2121** | Laboratorio en una granja de Leonard County, aparece en el mapa como oportunidad de robo |
+| Palmer Fishing Warehouse | **1886** | Almacén de La Polilla Negra, que importa cocaína, en la costa cerca de Grassrivers |
+| Sunrise RV Park | **6769** | Campamento de los Kingfishers, que lo usan para cocaína y animales exóticos. La caja está en la tienda de carnada |
+| Biker Hideout | **1982** | Escondite de los motociclistas de la Final Chapter |
+| Tráiler cerca del Cottonmouth Lake | **44017** | Tráiler común al sur de Grassrivers, con la caja debajo del microondas. Tiene 5 números |
+
+Tres códigos todavía tienen una sola fuente y los estamos revisando: Palmer Fishing (1886) y Sunrise RV Park (6769) se ven tecleados en el video de LunarGaming, y el del Biker Hideout (1982) viene de GamesRadar+. Si alguno no abre, avísanos por la página de contacto.
+
+## Cómo usarlos
+
+1. Abre el mapa y elige la operación. La ficha muestra la pandilla, la seguridad y cuánto deja el robo.
+2. Entra, encárgate de los guardias y ve a la caja fuerte.
+3. Elige **Introducir código** (la otra opción es **Colocar explosivo**) y escribe el código.
+4. Toma el dinero y los objetos. Si ya no cabe más, el juego avisa que está más seguro en tu cuenta BuckMe, depositado en un cajero.
+
+## Para saber
+
+- **Tiendas y bancos son otra cosa.** Las cajas de tiendas, bancos y casas de empeño suelen tener un código al azar que hay que buscar en el lugar.
+- **¿Sin código? Vuélala.** Todas las cajas tienen la opción de explosivo, pero hace ruido.
+- **También puedes encontrar el código en el lugar.** En la Illegal Sneaker Trade, un personaje dice el número en voz alta. El modo enfoque (L3 y R3) resalta las notas.
+- GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio.

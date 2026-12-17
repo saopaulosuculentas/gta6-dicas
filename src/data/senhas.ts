@@ -93,6 +93,71 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'Ao lado do laboratório. O número está no bilhete do cofre', en: 'Next to the lab. The number is on the note in the safe', es: 'Junto al laboratorio. El número está en la nota de la caja fuerte' },
   },
   {
+    id: 'nova-auto-junkyard', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '7777', ponto: 'cofre-do-nova-auto-junkyard-7777',
+    oQue: { pt: 'Cofre do Nova Auto Junkyard (operação ilegal da M7)', en: 'Nova Auto Junkyard safe (M7 illegal operation)', es: 'Caja fuerte del Nova Auto Junkyard (operación ilegal de la M7)' },
+    onde: { pt: 'Hamlet, no ferro-velho', en: 'Hamlet, at the junkyard', es: 'Hamlet, en el deshuesadero' },
+  },
+  {
+    id: 'janjaks-garage', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '4444',
+    oQue: { pt: 'Cofre do Janjak\'s Garage (operação ilegal da San4San)', en: 'Janjak\'s Garage safe (San4San illegal operation)', es: 'Caja fuerte del Janjak\'s Garage (operación ilegal de la San4San)' },
+    onde: { pt: 'Vice City, no escritório da garagem', en: 'Vice City, in the garage office', es: 'Vice City, en la oficina del taller' },
+  },
+  {
+    id: 'illegal-sneaker-trade', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '4124',
+    oQue: { pt: 'Cofre da Illegal Sneaker Trade (San4San)', en: 'Illegal Sneaker Trade safe (San4San)', es: 'Caja fuerte de la Illegal Sneaker Trade (San4San)' },
+    onde: { pt: 'Quarto 12; o próprio jogo diz a senha', en: 'Room 12; the game itself says the code', es: 'Habitación 12; el propio juego dice el código' },
+  },
+  {
+    id: 'leonida-carrier', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '9256',
+    oQue: { pt: 'Cofre do Leonida Carrier Warehouse', en: 'Leonida Carrier Warehouse safe', es: 'Caja fuerte del Leonida Carrier Warehouse' },
+    onde: { pt: 'Vice-Dale County, na salinha dos cartazes de armas', en: 'Vice-Dale County, in the small room with gun posters', es: 'Vice-Dale County, en el cuarto de los carteles de armas' },
+  },
+  {
+    id: 'casa-guardia', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1965',
+    oQue: { pt: 'Cofre da Casa Guardia', en: 'Casa Guardia safe', es: 'Caja fuerte de Casa Guardia' },
+    onde: { pt: 'Vice-Dale County, ao lado da janela', en: 'Vice-Dale County, next to the window', es: 'Vice-Dale County, junto a la ventana' },
+  },
+  {
+    id: 'saber-shipping-facility', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1122',
+    oQue: { pt: 'Cofre do Saber Shipping Facility', en: 'Saber Shipping Facility safe', es: 'Caja fuerte del Saber Shipping Facility' },
+    onde: { pt: 'No escritório, ao lado do vaso de planta', en: 'In the office, next to the potted plant', es: 'En la oficina, junto a la planta' },
+  },
+  {
+    id: 'saber-shipping-yard', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '8046',
+    oQue: { pt: 'Cofre do Saber Shipping Yard', en: 'Saber Shipping Yard safe', es: 'Caja fuerte del Saber Shipping Yard' },
+    onde: { pt: 'No escritório de madeira do pátio', en: 'In the wooden office in the yard', es: 'En la oficina de madera del patio' },
+  },
+  {
+    id: 'watson-bay-safehouse', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1819', ponto: 'cofre-do-watson-bay-safehouse-1819',
+    oQue: { pt: 'Cofre do Watson Bay Safehouse', en: 'Watson Bay Safehouse safe', es: 'Caja fuerte del Watson Bay Safehouse' },
+    onde: { pt: 'Perto de Watson Bay e Grassrivers, na cozinha', en: 'Near Watson Bay and Grassrivers, in the kitchen', es: 'Cerca de Watson Bay y Grassrivers, en la cocina' },
+  },
+  {
+    id: 'palmer-fishing', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1886',
+    oQue: { pt: 'Cofre do Palmer Fishing Warehouse (La Polilla Negra)', en: 'Palmer Fishing Warehouse safe (La Polilla Negra)', es: 'Caja fuerte del Palmer Fishing Warehouse (La Polilla Negra)' },
+    onde: { pt: 'Litoral perto de Grassrivers', en: 'On the coast near Grassrivers', es: 'En la costa cerca de Grassrivers' },
+  },
+  {
+    id: 'sunrise-rv-park', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '6769',
+    oQue: { pt: 'Cofre do Sunrise RV Park (Kingfishers)', en: 'Sunrise RV Park safe (Kingfishers)', es: 'Caja fuerte del Sunrise RV Park (Kingfishers)' },
+    onde: { pt: 'Na loja de iscas do acampamento', en: 'In the camp bait shop', es: 'En la tienda de carnada del campamento' },
+  },
+  {
+    id: 'biker-hideout', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1982',
+    oQue: { pt: 'Cofre do Biker Hideout (Final Chapter)', en: 'Biker Hideout safe (Final Chapter)', es: 'Caja fuerte del Biker Hideout (Final Chapter)' },
+    onde: { pt: 'Esconderijo dos motoqueiros da Final Chapter', en: 'Final Chapter biker hideout', es: 'Escondite de los motociclistas de la Final Chapter' },
+  },
+  {
+    id: 'trailer-cottonmouth', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '44017', ponto: 'cofre-do-trailer-do-cottonmouth-lake-44017',
+    oQue: { pt: 'Cofre do trailer perto do Cottonmouth Lake', en: 'Trailer safe near Cottonmouth Lake', es: 'Caja fuerte del tráiler cerca del Cottonmouth Lake' },
+    onde: { pt: 'Ao sul de Grassrivers, embaixo do micro-ondas', en: 'South of Grassrivers, under the microwave', es: 'Al sur de Grassrivers, debajo del microondas' },
+  },
+  {
+    id: 'farm-fix', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '2121',
+    oQue: { pt: 'Cofre do laboratório Farm Fix', en: 'Farm Fix Meth Lab safe', es: 'Caja fuerte del laboratorio Farm Fix' },
+    onde: { pt: 'Fazenda em Leonard County', en: 'Farm in Leonard County', es: 'Granja en Leonard County' },
+  },
+  {
     id: 'cabana-talaloco', tipo: 'porta', dica: 'misterio-quatro-cavaleiros-faca-gta-6', valor: '7304', ponto: 'cabana-do-lago-talaloco-7304',
     oQue: { pt: 'Quarto secreto da cabana do lago Talaloco (Quatro Cavaleiros)', en: 'Secret room in the Lake Talaloco cabin (Four Horsemen)', es: 'Cuarto secreto de la cabaña del lago Talaloco (Cuatro Jinetes)' },
     onde: { pt: 'Andar de cima da cabana, no lado oeste do lago', en: 'Upstairs in the cabin, on the west side of the lake', es: 'Piso de arriba de la cabaña, en el lado oeste del lago' },

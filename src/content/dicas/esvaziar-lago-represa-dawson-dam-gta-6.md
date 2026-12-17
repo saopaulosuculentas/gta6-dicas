@@ -10,18 +10,21 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=2174s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "36:14", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "BLA 1420", url: "https://www.youtube.com/watch?v=HwrMr8ieaPM&t=155s", titulo: "GTA 6 - Vous Êtes Passé à Côté de Ces SECRETS & EASTER EGGS Sans Même le Savoir !", minuto: "2:35", data: "2026-12-15T07:15:03-03:00" }
+  - { tipo: youtube, canal: "Rifle Gaming", url: "https://www.youtube.com/watch?v=aw6Z-pp16sA&t=117s", titulo: "Here's Why You NEED TO DRAIN THE WATER in GTA 6", minuto: "1:57", data: "2026-12-05T03:37:31-03:00" }
 descoberto_em: "2026-12-17T04:20:00-03:00"
-atualizado_em: "2026-12-17T04:20:00-03:00"
+atualizado_em: "2026-12-17T05:33:00-03:00"
 historico:
+  - { data: "2026-12-17T05:33:00-03:00", nota: "O Rifle Gaming também pega a pistola e mostra o nome na tela: Patriarch DRX. Agora com dois canais, o nome entrou no texto e no arsenal." }
   - { data: "2026-12-17T04:20:00-03:00", nota: "Publicada como confirmada: o MrDalekJD e o BLA 1420 mostram o painel da sala de controle, o lago vazio depois de uns 7 dias e a pistola ao lado do carro afundado." }
 perguntas:
+  - { p: "Onde fica a Patriarch DRX no GTA 6?", r: "No fundo do lago da represa Dawson Dam, ao lado de um carro afundado perto da ponte, no lado sudoeste. Seque o lago antes ou mergulhe até lá." }
   - { p: "Como esvaziar o lago no GTA 6?", r: "Na sala de controle da represa Dawson Dam, no Mount Kalaga, coloque o painel em baixo (low), puxe a alavanca e espere uns 7 dias no jogo. O lago fica quase seco." }
   - { p: "Como entrar na sala de controle da Dawson Dam?", r: "A porta da frente fica trancada. Suba no telhado pela lateral e desça pela escotilha (ou escada) até a sala do painel." }
   - { p: "Precisa esvaziar o lago para pegar a pistola?", r: "Não. O BLA 1420 mostra que dá para mergulhar e pegar a pistola e a mala vermelha com o lago cheio. Esvaziar só deixa tudo à vista." }
 cortes: []
 ---
 
-Dá para **secar quase todo o lago da represa Dawson Dam**, no Mount Kalaga. Você mexe no painel da sala de controle, espera uns 7 dias no jogo e o fundo do lago aparece, com um **carro afundado e uma pistola rara** do lado. O MrDalekJD e o BLA 1420 mostram tudo em vídeo.
+Dá para **secar quase todo o lago da represa Dawson Dam**, no Mount Kalaga. Você mexe no painel da sala de controle, espera uns 7 dias no jogo e o fundo do lago aparece, com um **carro afundado e uma pistola rara** do lado. O MrDalekJD, o BLA 1420 e o Rifle Gaming mostram tudo em vídeo.
 
 ## Passo a passo
 
@@ -36,7 +39,7 @@ Dá para **secar quase todo o lago da represa Dawson Dam**, no Mount Kalaga. Voc
 ## O que tem no fundo
 
 - No lado **sudoeste, perto da ponte**, fica um **carro destruído** que estava no fundo o tempo todo.
-- Ao lado dele está uma **pistola rara**. O MrDalekJD chama de **Patriarch DRX** e diz que é lendária.
+- Ao lado dele está a **Patriarch DRX**, uma pistola única. O MrDalekJD e o Rifle Gaming pegam a arma e o nome aparece na tela.
 - Confira as malas em volta. O MrDalekJD acha um **chapéu de pescador (bucket)** e o BLA 1420 mostra uma **mala vermelha** com um chapéu.
 
 ## O que mais saber

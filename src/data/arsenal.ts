@@ -56,6 +56,9 @@ export const ARSENAL: Arma[] = [
   { id: 'convict-kalinga-50', tipo: 'pistola', dica: 'tunel-secreto-prisao-codigo-garagem-gta-6', ponto: 'tunel-da-prisao-convict-kalinga-50',
     nome: { pt: 'Convict Kalinga .50', en: 'Convict Kalinga .50', es: 'Convict Kalinga .50' },
     onde: { pt: 'Fim do túnel de fuga embaixo de uma garagem abandonada ao lado da prisão, junto com o cartão do código 120113.', en: 'End of the escape tunnel under an abandoned garage next to the prison, with the 120113 code card.', es: 'Final del túnel de fuga bajo un garaje abandonado junto a la prisión, con la tarjeta del código 120113.' } },
+  { id: 'patriarch-drx', tipo: 'pistola', dica: 'esvaziar-lago-represa-dawson-dam-gta-6', ponto: 'painel-para-esvaziar-o-lago-da-dawson-dam',
+    nome: { pt: 'Patriarch DRX', en: 'Patriarch DRX', es: 'Patriarch DRX' },
+    onde: { pt: 'Fundo do lago da represa Dawson Dam, no Mount Kalaga, ao lado de um carro afundado perto da ponte. Seque o lago pelo painel da represa ou mergulhe.', en: 'Bottom of the Dawson Dam lake on Mount Kalaga, next to a sunken car near the bridge. Drain the lake from the dam panel to reach it.', es: 'Fondo del lago de la presa Dawson Dam, en el Mount Kalaga, junto a un auto hundido cerca del puente. Vacía el lago desde el panel de la presa para llegar.' } },
 
   // ---------- revólveres ----------
   { id: 'hl38-donnie', tipo: 'revolver', dica: U,
