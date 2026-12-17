@@ -5,6 +5,8 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Selo from '../components/Selo.astro';
+import Comparador, { type ItemComparar } from '../components/Comparador.astro';
+import CompararCaixa from '../components/CompararCaixa.astro';
 import { u, linkSlug } from '../lib/util';
 import { linkAba } from '../lib/estilo';
 import { MAPA } from '../lib/mapaPontos';
@@ -62,6 +64,42 @@ const nMapa = itens.filter((i) => i.noMapa).length;
 const nPerde = itens.filter((i) => i.perdivel).length;
 const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
 const linkDe = (slug: string) => alvoDica(slug)?.href;
+
+// comparador: só os campos que já existem em src/data/veiculos.ts (sem velocidade nem ficha técnica)
+const TIPO_UM: Record<TipoVeiculo, { pt: string; en: string; es: string }> = {
+  carro: { pt: 'Carro', en: 'Car', es: 'Coche' },
+  moto: { pt: 'Moto', en: 'Motorcycle', es: 'Moto' },
+  barco: { pt: 'Barco', en: 'Boat', es: 'Barco' },
+  aviao: { pt: 'Avião', en: 'Plane', es: 'Avión' },
+  helicoptero: { pt: 'Helicóptero', en: 'Helicopter', es: 'Helicóptero' },
+  militar: { pt: 'Militar', en: 'Military', es: 'Militar' },
+};
+const camposComparar = [
+  { id: 'tipo', rotulo: L({ pt: 'Tipo', en: 'Type', es: 'Tipo' }) },
+  { id: 'grupo', rotulo: L({ pt: 'Origem', en: 'Source', es: 'Origen' }) },
+  { id: 'onde', rotulo: L({ pt: 'Onde achar e como pegar', en: 'Where and how to get it', es: 'Dónde está y cómo cogerlo' }) },
+  { id: 'cap', rotulo: L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' }) },
+  { id: 'perdivel', rotulo: L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' }) },
+  { id: 'bairro', rotulo: L({ pt: 'Bairro', en: 'Area', es: 'Barrio' }) },
+  { id: 'selo', rotulo: L({ pt: 'Selo', en: 'Badge', es: 'Sello' }) },
+  { id: 'mapa', rotulo: L({ pt: 'No mapa', en: 'On the map', es: 'En el mapa' }) },
+  { id: 'dica', rotulo: L({ pt: 'Dica', en: 'Guide', es: 'Guía' }) },
+];
+const itensComparar: ItemComparar[] = itens.map((i) => ({
+  id: i.id,
+  nome: i.nome[lang],
+  valores: {
+    tipo: { texto: L(TIPO_UM[i.tipo]) },
+    grupo: i.grupo ? { texto: L(NOME_GRUPO[i.grupo]) } : null,
+    onde: { texto: i.onde[lang] },
+    cap: i.cap ? { texto: L({ pt: `Capítulo ${i.cap}`, en: `Chapter ${i.cap}`, es: `Capítulo ${i.cap}` }) } : null,
+    perdivel: i.perdivel ? { texto: i.perdivel[lang] } : null,
+    bairro: i.bairro ? { texto: i.bairro } : null,
+    selo: { texto: i.dica.status === 'confirmado' ? t.confirmado : t.emVerificacao },
+    mapa: i.noMapa ? { texto: L({ pt: 'Ver no mapa', en: 'See on map', es: 'Ver en el mapa' }), href: i.noMapa } : null,
+    dica: { texto: L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' }), href: i.dica.href },
+  },
+}));
 
 const titulo = L({ pt: 'Veículos únicos do GTA 6: onde achar cada um', en: 'GTA 6 unique vehicles: where to find each one', es: 'Vehículos únicos de GTA 6: dónde encontrar cada uno' });
 const tituloSeo = L({ pt: 'Veículos únicos do GTA 6: onde achar cada um', en: 'GTA 6 Unique Vehicles: Where to Find Each One', es: 'Vehículos únicos de GTA 6: dónde encontrar cada uno' });
@@ -155,6 +193,7 @@ const jsonld = [
                   {i.grupo && <span class="veic__tag">{L(NOME_GRUPO[i.grupo])}</span>}
                   {i.cap && <span class="veic__tag">{L({ pt: `Cap. ${i.cap}`, en: `Ch. ${i.cap}`, es: `Cap. ${i.cap}` })}</span>}
                   {i.perdivel && <span class="veic__perdivel">{L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' })}</span>}
+                  <CompararCaixa lang={lang} id={i.id} nome={i.nome[lang]} />
                 </div>
                 <p>{i.onde[lang]}{i.perdivel && <> <em>{i.perdivel[lang]}.</em></>}</p>
                 <span class="veic__fonte">
@@ -182,6 +221,7 @@ const jsonld = [
       </p>
     </section>
   </main>
+  <Comparador lang={lang} campos={camposComparar} itens={itensComparar} />
 </Base>
 
 <style>

@@ -125,6 +125,7 @@ export const PAGINAS = {
   privacidade: { pt: '/politica-de-privacidade/', en: '/en/privacy-policy/', es: '/es/politica-de-privacidad/' },
   termos: { pt: '/termos/', en: '/en/terms/', es: '/es/terminos/' },
   verificamos: { pt: '/como-verificamos/', en: '/en/how-we-verify/', es: '/es/como-verificamos/' },
+  emVerificacao: { pt: '/em-verificacao/', en: '/en/under-review/', es: '/es/en-verificacion/' },
 } as const;
 
 export const T = {

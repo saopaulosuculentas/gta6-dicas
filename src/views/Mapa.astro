@@ -5,6 +5,7 @@
 import Base from '../layouts/Base.astro';
 import AbasEstilo from '../components/AbasEstilo.astro';
 import Anuncio from '../components/Anuncio.astro';
+import MapaAchados from '../components/MapaAchados.astro';
 import { u } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
@@ -26,6 +27,8 @@ const categorias = MAPA.categorias.filter((c) => outros.some((p) => p.categoria 
 const nPorCat = Object.fromEntries(categorias.map((c) => [c.id, outros.filter((p) => p.categoria === c.id).length]));
 const pinosOutros = outros.map((p) => ({ id: p.id, loja: `p-${p.id}`, nome: p.titulo[lang], tipo: `c-${p.categoria}`, bairro: p.bairro, x: p.x, y: p.y, aprox: p.aprox, vende: p.resumo[lang], link: linkDicaPonto(p, lang) ?? '', status: p.status }));
 const pontos = [...pinosLojas, ...pinosOutros];
+// checklist "Já peguei": só os pontos do mapa completo (lojas de roupa não entram)
+const catAchados = categorias.map((c) => ({ id: c.id, nome: c.nome[lang], total: nPorCat[c.id] }));
 const icones = { ...ICONE_TIPO, ...Object.fromEntries(categorias.map((c) => [`c-${c.id}`, visualCategoria(c.id).icone])) };
 const cores = { ...COR_TIPO, ...Object.fromEntries(categorias.map((c) => [`c-${c.id}`, visualCategoria(c.id).cor])) };
 const titulo = tr(lang, { pt: 'Mapa completo do GTA 6', en: 'GTA 6 Interactive Map', es: 'Mapa completo de GTA 6' });
@@ -40,6 +43,7 @@ const textos = {
   verDica: tr(lang, { pt: 'Ver a dica', en: 'Open the guide', es: 'Ver el truco' }),
   emVerif: tr(lang, { pt: 'em verificação', en: 'being checked', es: 'en verificación' }),
   aprox: tr(lang, { pt: 'Posição aproximada: centro do bairro', en: 'Approximate spot: center of the area', es: 'Ubicación aproximada: centro del barrio' }),
+  pego: tr(lang, { pt: 'Já peguei', en: 'Found it', es: 'Ya lo tengo' }),
   tipos: { ...Object.fromEntries(tipos.map((x) => [x, NOME_TIPO_LOJA[x][lang]])), ...Object.fromEntries(categorias.map((c) => [`c-${c.id}`, c.nome[lang]])) },
 };
 const jsonld = {
@@ -58,6 +62,8 @@ const jsonld = {
     <h1>{titulo}</h1>
     <AbasEstilo lang={lang} ativa="mapa" />
   </header>
+
+  <MapaAchados lang={lang} total={outros.length} categorias={catAchados} />
 
   <main class="mapa-lojas miolo">
     <aside class="mapa-lojas__lado">
@@ -101,6 +107,7 @@ const jsonld = {
                 <small>{categorias.find((c) => c.id === p.categoria)?.nome[lang]}{p.bairro && <> · {p.bairro}</>}</small>
               </span>
             </button>
+            <button type="button" class="pego" data-pego={p.id} data-cat={p.categoria} aria-pressed="false" aria-label={`${textos.pego}: ${p.titulo[lang]}`} hidden><span class="pego__marca" aria-hidden="true">✓</span>{textos.pego}</button>
           </li>
         ))}
       </ul>
@@ -156,20 +163,27 @@ const jsonld = {
     tamanho();
 
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    // checklist "Já peguei": ids dos pontos do mapa completo, salvos só neste navegador
+    const CHAVE = 'macetes-mapa-achados';
+    let pegos = new Set<string>();
+    try { pegos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const salva = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...pegos])); } catch {} };
+    const ehPonto = (p: Ponto) => p.loja.startsWith('p-');
+    const fazIcone = (p: Ponto, pego: boolean) => L.divIcon({
+      className: 'pino',
+      html: `<span${pego ? ' class="pino--pego"' : ''} style="--cor:${cores[p.tipo]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icones[p.tipo]}</svg></span>`,
+      iconSize: [30, 30],
+      iconAnchor: [15, 15],
+      popupAnchor: [0, -14],
+    });
+    const botaoBalao = (p: Ponto) => `<button type="button" class="pego" data-pego-balao="${esc(p.id)}" aria-pressed="${pegos.has(p.id)}" aria-label="${esc(`${tx.pego}: ${p.nome}`)}"><span class="pego__marca" aria-hidden="true">✓</span>${esc(tx.pego)}</button>`;
     const porLoja = new Map<string, L.Marker[]>();
     const camada = L.layerGroup().addTo(mapa);
     const todos: { p: Ponto; m: L.Marker }[] = [];
     pontos.forEach((p) => {
-      const icone = L.divIcon({
-        className: 'pino',
-        html: `<span style="--cor:${cores[p.tipo]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icones[p.tipo]}</svg></span>`,
-        iconSize: [30, 30],
-        iconAnchor: [15, 15],
-        popupAnchor: [0, -14],
-      });
-      const m = L.marker(p2l(p.x, p.y), { icon: icone, title: p.nome, keyboard: true });
+      const m = L.marker(p2l(p.x, p.y), { icon: fazIcone(p, ehPonto(p) && pegos.has(p.id)), title: p.nome, keyboard: true });
       m.bindPopup(
-        `<p class="pino__tipo">${esc(tx.tipos[p.tipo] ?? '')}${p.bairro ? ' · ' + esc(p.bairro) : ''}</p><h3>${esc(p.nome)}</h3><p>${esc(p.vende)}</p>${p.status !== 'confirmado' ? `<p class="pino__verif">${esc(tx.emVerif)}</p>` : ''}${p.aprox ? `<p class="pino__aprox">${esc(tx.aprox)}</p>` : ''}${p.link ? `<a href="${p.link}">${esc(p.loja.startsWith('p-') ? tx.verDica : tx.verLoja)} →</a>` : ''}`,
+        () => `<p class="pino__tipo">${esc(tx.tipos[p.tipo] ?? '')}${p.bairro ? ' · ' + esc(p.bairro) : ''}</p><h3>${esc(p.nome)}</h3><p>${esc(p.vende)}</p>${p.status !== 'confirmado' ? `<p class="pino__verif">${esc(tx.emVerif)}</p>` : ''}${p.aprox ? `<p class="pino__aprox">${esc(tx.aprox)}</p>` : ''}${p.link ? `<a href="${p.link}">${esc(ehPonto(p) ? tx.verDica : tx.verLoja)} →</a>` : ''}${ehPonto(p) ? `<p>${botaoBalao(p)}</p>` : ''}`,
         { className: 'balao-loja', maxWidth: 260 },
       );
       m.addTo(camada);
@@ -180,10 +194,73 @@ const jsonld = {
     // a lista manda no mapa: o que some da lista some do mapa
     const lista = document.getElementById('lista-mapa')!;
     const sincroniza = () => {
-      const visiveis = new Set([...lista.querySelectorAll<HTMLElement>('[data-item]:not([hidden]) [data-ir]')].map((b) => b.dataset.ir));
+      const visiveis = new Set([...lista.querySelectorAll<HTMLElement>('[data-item]:not([hidden]):not([data-oculto]) [data-ir]')].map((b) => b.dataset.ir));
       todos.forEach(({ p, m }) => (visiveis.has(p.loja) ? camada.addLayer(m) : camada.removeLayer(m)));
     };
-    new MutationObserver(sincroniza).observe(lista, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
+    new MutationObserver(sincroniza).observe(lista, { subtree: true, attributes: true, attributeFilter: ['hidden', 'data-oculto'] });
+
+    // painel "Já peguei": total, contador por categoria, esconder e zerar (confirmação na página, sem confirm())
+    const painel = document.querySelector<HTMLElement>('[data-achados]');
+    const botoesPego = [...lista.querySelectorAll<HTMLButtonElement>('[data-pego]')];
+    if (painel && botoesPego.length) {
+      const validos = new Set(botoesPego.map((b) => b.dataset.pego!));
+      pegos = new Set([...pegos].filter((id) => validos.has(id)));
+      const marcadorDe = new Map(todos.filter(({ p }) => ehPonto(p)).map(({ p, m }) => [p.id, { p, m }]));
+      const esconder = painel.querySelector<HTMLButtonElement>('[data-ach-esconder]')!;
+      const zerar = painel.querySelector<HTMLButtonElement>('[data-ach-zerar]')!;
+      const confirma = painel.querySelector<HTMLElement>('[data-ach-confirma]')!;
+      const pinta = () => {
+        const ocultar = esconder.getAttribute('aria-pressed') === 'true';
+        const porCat = new Map<string, [number, number]>();
+        botoesPego.forEach((b) => {
+          const id = b.dataset.pego!;
+          const pego = pegos.has(id);
+          const li = b.closest('li')!;
+          b.setAttribute('aria-pressed', String(pego));
+          li.classList.toggle('e-pego', pego);
+          li.toggleAttribute('data-oculto', ocultar && pego);
+          const c = porCat.get(b.dataset.cat!) ?? [0, 0];
+          porCat.set(b.dataset.cat!, [c[0] + (pego ? 1 : 0), c[1] + 1]);
+        });
+        porCat.forEach(([f, n], cat) => {
+          const alvo = painel.querySelector(`[data-ach-cat="${cat}"]`);
+          if (alvo) alvo.textContent = `${f} / ${n}`;
+          painel.querySelector(`[data-ach-cat-item="${cat}"]`)?.classList.toggle('achados__cat--ok', f === n);
+        });
+        painel.querySelector('[data-ach-total]')!.textContent = String(pegos.size);
+        painel.querySelector<HTMLElement>('[data-ach-barra]')!.style.width = `${(100 * pegos.size) / botoesPego.length}%`;
+        zerar.disabled = pegos.size === 0;
+        document.querySelectorAll<HTMLButtonElement>('[data-pego-balao]').forEach((b) => b.setAttribute('aria-pressed', String(pegos.has(b.dataset.pegoBalao!))));
+      };
+      const alterna = (id: string) => {
+        pegos.has(id) ? pegos.delete(id) : pegos.add(id);
+        salva();
+        const alvo = marcadorDe.get(id);
+        if (alvo) alvo.m.setIcon(fazIcone(alvo.p, pegos.has(id)));
+        pinta();
+      };
+      botoesPego.forEach((b) => { b.hidden = false; b.closest('li')!.classList.add('com-pego'); b.addEventListener('click', () => alterna(b.dataset.pego!)); });
+      el.addEventListener('click', (e) => {
+        const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-pego-balao]');
+        if (b) alterna(b.dataset.pegoBalao!);
+      });
+      esconder.addEventListener('click', () => { esconder.setAttribute('aria-pressed', String(esconder.getAttribute('aria-pressed') !== 'true')); pinta(); });
+      const fechaConfirma = (foco: boolean) => { confirma.hidden = true; zerar.hidden = false; if (foco) zerar.focus(); };
+      zerar.addEventListener('click', () => { zerar.hidden = true; confirma.hidden = false; painel.querySelector<HTMLButtonElement>('[data-ach-nao]')!.focus(); });
+      painel.querySelector('[data-ach-nao]')!.addEventListener('click', () => fechaConfirma(true));
+      confirma.addEventListener('keydown', (e) => { if ((e as KeyboardEvent).key === 'Escape') fechaConfirma(true); });
+      painel.querySelector('[data-ach-sim]')!.addEventListener('click', () => {
+        const antes = [...pegos];
+        pegos.clear();
+        salva();
+        antes.forEach((id) => { const alvo = marcadorDe.get(id); if (alvo) alvo.m.setIcon(fazIcone(alvo.p, false)); });
+        fechaConfirma(false);
+        pinta();
+        esconder.focus();
+      });
+      painel.hidden = false;
+      pinta();
+    }
 
     const vai = (loja: string) => {
       const ms = porLoja.get(loja);

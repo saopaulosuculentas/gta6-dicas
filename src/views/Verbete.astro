@@ -9,11 +9,12 @@ import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import Votacao from '../components/Votacao.astro';
 import MaisLidas from '../components/MaisLidas.astro';
+import { dicasQueCitam } from '../lib/termos';
 import { u, dataHora, dataLonga, linkNoMinuto } from '../lib/util';
 import { REGIOES, linkRegiao, pontosDaRegiao } from '../lib/regioes';
 import { T, PAGINAS } from '../lib/i18n';
 import {
-  todosVerbetes, langVerbete, linkVerbete, linkVerbeteSlug, linkEnc, nomeTipo, TIPOS, temVotacao, chaveVoto, dicasDoVerbete, type Verbete,
+  todosVerbetes, langVerbete, linkVerbete, linkVerbeteSlug, linkEnc, nomeTipo, TIPOS, temVotacao, chaveVoto, type Verbete,
 } from '../lib/enciclopedia';
 
 interface Props { verbete: Verbete }
@@ -32,7 +33,8 @@ const todos = await todosVerbetes(lang);
 const porSlug = new Map(todos.map((v) => [v.id, v]));
 const relacionados = d.relacionados.map((s) => porSlug.get(s)).filter((v): v is Verbete => Boolean(v));
 const mesmoTipo = todos.filter((v) => v.id !== verbete.id && v.data.tipo === d.tipo && !d.relacionados.includes(v.id)).slice(0, 8);
-const dicas = await dicasDoVerbete(verbete, 9);
+// dicas que citam o verbete (índice montado uma vez só no build, em src/lib/termos.ts)
+const dicas = (await dicasQueCitam(verbete, lang, 8)).map((c) => c.item);
 const tipoNome = nomeTipo(d.tipo, lang);
 const titulo = en ? `${d.nome} in GTA 6: ${tipoNome}` : `${d.nome} no GTA 6: ${tipoNome.toLowerCase()}`;
 const tituloSeo = d.titulo_seo ?? (en ? `${d.nome} (GTA 6): who, where and what to know` : `${d.nome} no GTA 6: quem é, onde fica e o que saber`).slice(0, 62);
@@ -119,7 +121,7 @@ const jsonld = [
 
       {dicas.length > 0 && (
         <section class="secao" aria-labelledby="s-dicas">
-          <div class="secao__cabeca"><h2 id="s-dicas">{en ? `Tips about ${d.nome}` : `Dicas sobre ${d.nome}`}</h2></div>
+          <div class="secao__cabeca"><h2 id="s-dicas">{en ? `Tips that mention ${d.nome}` : `Dicas que citam ${d.nome}`}</h2></div>
           <div class="grade">{dicas.map((o) => <Cartao dica={o} />)}</div>
         </section>
       )}

@@ -203,6 +203,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
           <h2>{t.oSite}</h2>
           <ul>
             <li><a href={pag('verificamos')}>{t.comoVerificamos}</a></li>
+            <li><a href={pag('emVerificacao')}>{tr(lang, { pt: 'Em verificação', en: 'Under review', es: 'En verificación' })}</a></li>
             <li><a href={pag('sobre')}>{t.sobre}</a></li>
             <li><a href={pag('contato')}>{t.contato}</a></li>
             <li><a href={pag('privacidade')}>{t.privacidade}</a></li>

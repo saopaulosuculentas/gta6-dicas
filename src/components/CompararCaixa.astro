@@ -1,0 +1,13 @@
+---
+// Caixinha "Comparar" de um item (armas, veículos). Sai escondida: só o script do Comparador.astro mostra.
+import { tr, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang; id: string; nome: string }
+const { lang, id, nome } = Astro.props;
+const rotulo = tr(lang, { pt: 'Comparar', en: 'Compare', es: 'Comparar' });
+---
+
+<label class="comparar-caixa" data-comp-caixa hidden>
+  <input type="checkbox" data-comparar={id} aria-label={`${rotulo}: ${nome}`} />
+  <span>{rotulo}</span>
+</label>

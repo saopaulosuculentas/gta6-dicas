@@ -1,0 +1,157 @@
+---
+// Página "Em verificação", nas três línguas: o que ainda tem 1 fonte só e o que foi confirmado há pouco.
+// Lista feita no build a partir do campo "status" e do "historico" de cada dica.
+import Base from '../layouts/Base.astro';
+import Selo from '../components/Selo.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Lateral from '../components/Lateral.astro';
+import { u, todasDicas, canais, dataHora, linkDica, type Dica } from '../lib/util';
+import { T, PAGINAS, nomeCategoria, tr, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(v: Record<Lang, V>) => tr(lang, v);
+const t = T[lang];
+const dicas = await todasDicas(lang);
+
+type Nota = { data: Date; nota: string };
+const historico = (d: Dica): Nota[] => [...d.data.historico].sort((a, b) => b.data.getTime() - a.data.getTime());
+
+// 1) em verificação agora: as mais recentes primeiro; o motivo é a última nota do histórico
+const emVerificacao = dicas
+  .filter((d) => d.data.status === 'em-verificacao')
+  .map((d) => ({ d, motivo: historico(d)[0]?.nota }));
+
+// 2) confirmados recentemente: estavam em verificação (nota de publicação ou de virada no histórico) e hoje estão confirmados
+const PUBLICADA_EM_VERIFICACAO = /^(dica )?publicad[ao],?[^.:]{0,25}(em verifica|en verificaci|sin verificar)|^published as unverified/i;
+const VIROU_CONFIRMADA = /^(virou confirmad|agora confirmad|now confirmed|ahora (confirmad|verificad)|confirmad[ao][\s:.,]|confirmed[\s:.,])/i;
+const confirmadas = dicas.filter((d) => d.data.status === 'confirmado');
+const viradas = confirmadas
+  .map((d) => {
+    const notas = historico(d);
+    const virada = notas.find((n) => VIROU_CONFIRMADA.test(n.nota));
+    const publicada = notas.find((n) => PUBLICADA_EM_VERIFICACAO.test(n.nota));
+    if (!virada && !publicada) return null;
+    // a virada é a nota que diz "confirmada"; sem ela, a primeira nota depois da publicação em verificação
+    const depois = publicada ? notas.filter((n) => n.data > publicada.data).at(-1) : undefined;
+    const marco = virada ?? depois;
+    return { d, quando: marco?.data ?? d.data.atualizado_em, nota: marco?.nota };
+  })
+  .filter((x): x is { d: Dica; quando: Date; nota: string | undefined } => Boolean(x))
+  .sort((a, b) => b.quando.getTime() - a.quando.getTime());
+// sem histórico de virada suficiente, completa com as últimas confirmadas
+const recentes = (viradas.length ? viradas : confirmadas.map((d) => ({ d, quando: d.data.atualizado_em, nota: undefined as string | undefined }))).slice(0, 10);
+
+const contato = u(PAGINAS.contato[lang]);
+const verificamos = u(PAGINAS.verificamos[lang]);
+const alternativa = { pt: u(PAGINAS.emVerificacao.pt), en: u(PAGINAS.emVerificacao.en), es: u(PAGINAS.emVerificacao.es) };
+const titulo = L({ pt: 'Em verificação', en: 'Under review', es: 'En verificación' });
+const tituloSeo = L({
+  pt: 'GTA 6 em verificação: dicas com 1 fonte só',
+  en: 'GTA 6 tips under review: only 1 source yet',
+  es: 'GTA 6 en verificación: guías con 1 sola fuente',
+});
+const descricao = L({
+  pt: 'Dicas de GTA 6 que só uma fonte mostrou até agora e as que acabaram de ser confirmadas. Tem vídeo ou print? Mande para a gente conferir.',
+  en: 'GTA 6 tips only one source has shown so far, plus the ones that just got confirmed. Got a video or screenshot? Send it so we can check.',
+  es: 'Guías de GTA 6 que solo una fuente mostró hasta ahora y las que acaban de confirmarse. ¿Tienes video o captura? Envíalo para revisarlo.',
+});
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.inicio, item: new URL(u(PAGINAS.inicio[lang]), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: titulo, item: new URL(u(PAGINAS.emVerificacao[lang]), Astro.site).href },
+  ],
+};
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} alternativa={alternativa} jsonld={jsonld}>
+  <header class="cabeca-pagina miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{titulo}</span></nav>
+    <h1>{titulo}</h1>
+    {lang === 'pt' && (
+      <p>
+        O site só marca uma dica como confirmada quando 2 fontes diferentes mostram a mesma coisa (ou quando a informação vem da própria Rockstar).
+        Os itens abaixo têm 1 fonte só por enquanto. Tem vídeo ou print que mostra algum deles? <a href={contato}>Mande pela página de contato</a> e a gente confere.
+      </p>
+    )}
+    {lang === 'en' && (
+      <p>
+        We only mark a tip as confirmed when 2 different sources show the same thing (or when it comes from Rockstar itself).
+        The items below have just 1 source so far. Got a video or screenshot of one of them? <a href={contato}>Send it through the contact page</a> and we will check it.
+      </p>
+    )}
+    {lang === 'es' && (
+      <p>
+        El sitio solo marca una guía como confirmada cuando 2 fuentes distintas muestran lo mismo (o cuando la información viene de la propia Rockstar).
+        Los elementos de abajo tienen 1 sola fuente por ahora. ¿Tienes un video o una captura de alguno? <a href={contato}>Envíalo desde la página de contacto</a> y lo revisamos.
+      </p>
+    )}
+  </header>
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+  <div class="miolo duas">
+    <main>
+      <section class="secao" aria-labelledby="s-agora">
+        <div class="secao__cabeca">
+          <h2 id="s-agora">{L({ pt: 'Checando agora', en: 'Being checked now', es: 'En revisión ahora' })} ({emVerificacao.length})</h2>
+          <a href={verificamos}>{t.comoVerificamos} →</a>
+        </div>
+        {emVerificacao.length === 0 ? (
+          <p class="verif__vazio">{L({ pt: 'Nada em verificação agora: tudo que está no ar já tem 2 fontes.', en: 'Nothing under review right now: everything live already has 2 sources.', es: 'Nada en verificación ahora: todo lo publicado ya tiene 2 fuentes.' })}</p>
+        ) : (
+          <ol class="verif">
+            {emVerificacao.map(({ d, motivo }) => (
+              <li>
+                <div class="verif__topo">
+                  <Selo status={d.data.status} canais={canais(d).length} />
+                  <span class="etiqueta">{nomeCategoria(d.data.categoria, lang)}</span>
+                </div>
+                <h3><a href={linkDica(d)}>{d.data.titulo}</a></h3>
+                <p class="verif__data">{t.atualizadoEm} <time datetime={d.data.atualizado_em.toISOString()}>{dataHora(d.data.atualizado_em, lang)}</time></p>
+                {motivo && <p class="verif__motivo"><strong>{L({ pt: 'Motivo:', en: 'Why:', es: 'Motivo:' })}</strong> {motivo}</p>}
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+
+      <Anuncio formato="artigo" />
+
+      {recentes.length > 0 && (
+        <section class="secao" aria-labelledby="s-confirmados">
+          <div class="secao__cabeca">
+            <h2 id="s-confirmados">{L({ pt: 'Confirmados recentemente', en: 'Recently confirmed', es: 'Confirmados recientemente' })}</h2>
+          </div>
+          <ol class="verif verif--ok">
+            {recentes.map(({ d, quando, nota }) => (
+              <li>
+                <div class="verif__topo">
+                  <Selo status={d.data.status} canais={canais(d).length} />
+                  <span class="etiqueta">{nomeCategoria(d.data.categoria, lang)}</span>
+                </div>
+                <h3><a href={linkDica(d)}>{d.data.titulo}</a></h3>
+                <p class="verif__data">{L({ pt: 'Confirmada em', en: 'Confirmed on', es: 'Confirmada el' })} <time datetime={quando.toISOString()}>{dataHora(quando, lang)}</time></p>
+                {nota && <p class="verif__motivo">{nota}</p>}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+    </main>
+    <Lateral />
+  </div>
+</Base>
+
+<style>
+  .verif { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .verif > li { background: var(--placa); border: 1px solid var(--linha); border-left: 4px solid var(--ambar); border-radius: var(--raio); padding: 14px 18px; }
+  .verif--ok > li { border-left-color: var(--menta); }
+  .verif__topo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .verif h3 { font-size: 1.45rem; font-weight: 700; margin: 8px 0 4px; }
+  .verif h3 a { text-decoration: none; }
+  .verif h3 a:hover { color: var(--ambar); }
+  .verif__data { margin: 0 0 6px; font-size: 0.88rem; color: #b9b0c7; }
+  .verif__motivo { margin: 0; font-size: 0.95rem; color: #cfc8da; }
+  .verif__vazio { color: #cfc8da; }
+</style>

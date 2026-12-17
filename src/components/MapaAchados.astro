@@ -1,0 +1,95 @@
+---
+// Painel "Já peguei" do mapa completo (estilo checklist): total achado, contador por categoria,
+// esconder o que já pegou e zerar com confirmação na própria página.
+// Só a marcação: quem liga é o script de src/views/Mapa.astro (chave macetes-mapa-achados no localStorage).
+// Sai com hidden: sem JavaScript a página fica igual.
+import { tr, type Lang } from '../lib/i18n';
+import { visualCategoria, svgCategoria } from '../lib/mapaPontos';
+
+interface Props { lang: Lang; total: number; categorias: { id: string; nome: string; total: number }[] }
+const { lang, total, categorias } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+---
+
+<section class="achados miolo" data-achados hidden aria-label={L({ pt: 'O que já peguei', en: 'What I found', es: 'Lo que ya tengo' })}>
+  <div class="achados__topo">
+    <p class="achados__total" aria-live="polite">
+      <strong data-ach-total>0</strong> {L({ pt: 'de', en: 'of', es: 'de' })} {total} {L({ pt: 'achados', en: 'found', es: 'encontrados' })}
+    </p>
+    <div class="achados__acoes">
+      <button type="button" class="achados__botao" data-ach-esconder aria-pressed="false">{L({ pt: 'Esconder o que já peguei', en: 'Hide what I found', es: 'Ocultar lo que ya tengo' })}</button>
+      <button type="button" class="achados__botao achados__botao--zerar" data-ach-zerar aria-label={L({ pt: 'Zerar tudo o que marquei', en: 'Reset everything I checked', es: 'Reiniciar todo lo marcado' })}>{L({ pt: 'Zerar', en: 'Reset', es: 'Reiniciar' })}</button>
+      <span class="achados__confirma" data-ach-confirma hidden role="group" aria-label={L({ pt: 'Confirmar', en: 'Confirm', es: 'Confirmar' })}>
+        <span>{L({ pt: 'Apagar todas as marcações?', en: 'Clear all your checks?', es: '¿Borrar todas las marcas?' })}</span>
+        <button type="button" class="achados__botao achados__botao--sim" data-ach-sim>{L({ pt: 'Sim, zerar', en: 'Yes, reset', es: 'Sí, reiniciar' })}</button>
+        <button type="button" class="achados__botao" data-ach-nao>{L({ pt: 'Cancelar', en: 'Cancel', es: 'Cancelar' })}</button>
+      </span>
+    </div>
+  </div>
+  <div class="progresso__barra"><span data-ach-barra style="width:0%"></span></div>
+  <ul class="achados__cats">
+    {categorias.map((c) => (
+      <li style={`--cor:${visualCategoria(c.id).cor}`} data-ach-cat-item={c.id}>
+        <Fragment set:html={svgCategoria(c.id)} />{c.nome} <b data-ach-cat={c.id}>0 / {c.total}</b>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style is:global>
+  .achados { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 12px 16px; margin-bottom: 14px; box-sizing: border-box; }
+  .achados[hidden] { display: none; }
+  .achados__topo { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .achados__total { margin: 0; font-size: 1rem; }
+  .achados__total strong { font-size: 1.3rem; color: var(--menta); }
+  .achados__acoes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.9rem; }
+  .achados__botao {
+    padding: 5px 11px 4px; border-radius: 99px; border: 1px solid var(--linha); background: var(--tinta); color: var(--papel);
+    font: 600 0.88rem var(--f-corpo); cursor: pointer;
+  }
+  .achados__botao:hover:not(:disabled) { border-color: var(--rosa); }
+  .achados__botao:disabled { opacity: 0.5; cursor: default; }
+  .achados__botao[aria-pressed='true'] { background: var(--papel); color: var(--tinta); border-color: var(--papel); }
+  .achados__botao--zerar { color: var(--nevoa); }
+  .achados__botao--sim { border-color: var(--coral); color: var(--coral); }
+  .achados__botao--sim:hover { background: var(--coral); color: var(--tinta); }
+  .achados__confirma { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .achados__confirma[hidden] { display: none; }
+  .achados__confirma > span { color: var(--ambar); font-weight: 600; }
+  .achados .progresso__barra span { background: linear-gradient(90deg, var(--menta), var(--azul)); }
+  .achados__cats { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .achados__cats li { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--linha); border-radius: 99px; font-size: 0.82rem; background: var(--tinta); }
+  .achados__cats svg { width: 15px; height: 15px; color: var(--cor); }
+  .achados__cats b { color: var(--nevoa); font-weight: 600; white-space: nowrap; }
+  .achados__cats li.achados__cat--ok { border-color: var(--cor); }
+  .achados__cats li.achados__cat--ok b { color: var(--menta); }
+  @media (max-width: 700px) {
+    .achados__cats { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
+    .achados__cats li { flex: none; }
+  }
+
+  /* botão "Já peguei" de cada ponto da lista */
+  .mapa-lojas__lista li.com-pego { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--linha); }
+  .mapa-lojas__lista li.com-pego[hidden], .mapa-lojas__lista li[data-oculto] { display: none; }
+  .mapa-lojas__lista li.com-pego > button[data-ir] { border-bottom: 0; flex: 1; min-width: 0; }
+  .mapa-lojas__lista .pego, .balao-loja .pego {
+    flex: none; width: auto; display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px 3px; margin-right: 2px;
+    border: 1px solid var(--linha); border-radius: 99px; background: var(--tinta); color: var(--nevoa);
+    font: 600 0.75rem var(--f-corpo); white-space: nowrap; cursor: pointer;
+  }
+  .mapa-lojas__lista button.pego:hover:not(:disabled), .balao-loja .pego:hover { border-color: var(--menta); color: var(--papel); background: var(--tinta); }
+  .pego__marca { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid currentColor; font-size: 0.7rem; line-height: 1; color: transparent; }
+  .mapa-lojas__lista button.pego[aria-pressed='true'], .mapa-lojas__lista button.pego[aria-pressed='true']:hover:not(:disabled),
+  .balao-loja .pego[aria-pressed='true'], .balao-loja .pego[aria-pressed='true']:hover { background: var(--menta); border-color: var(--menta); color: var(--tinta); }
+  .pego[aria-pressed='true'] .pego__marca { color: var(--tinta); border-color: var(--tinta); }
+  .mapa-lojas__lista li.e-pego > button[data-ir] { opacity: 0.45; }
+  .mapa-lojas__lista li.e-pego > button[data-ir] strong::after { content: ' ✓'; color: var(--menta); }
+  .balao-loja .pego { margin: 4px 0 0; }
+
+  /* pino achado: apagado e com ✓ */
+  .pino span.pino--pego { position: relative; opacity: 0.45; filter: grayscale(0.7); }
+  .pino span.pino--pego::after {
+    content: '✓'; position: absolute; right: -6px; top: -6px; width: 15px; height: 15px; border-radius: 50%;
+    background: var(--menta); color: var(--tinta); font: 700 11px/15px var(--f-corpo); text-align: center;
+  }
+</style>

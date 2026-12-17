@@ -5,6 +5,8 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Selo from '../components/Selo.astro';
+import Comparador, { type ItemComparar } from '../components/Comparador.astro';
+import CompararCaixa from '../components/CompararCaixa.astro';
 import { u, linkSlug } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { linkAba } from '../lib/estilo';
@@ -48,6 +50,34 @@ const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
 const linkDe = (slug: string) => alvoDica(slug)?.href;
 const nomeDe = (id: string) => armas.find((a) => a.id === id)?.nome[lang];
 const comSil = armas.filter((a) => a.silenciador).map((a) => a.nome[lang]).join(', ');
+
+// comparador: só os campos que já existem em src/data/arsenal.ts (sem dano, alcance ou cadência)
+const camposComparar = [
+  { id: 'tipo', rotulo: L({ pt: 'Tipo', en: 'Type', es: 'Tipo' }) },
+  { id: 'onde', rotulo: L({ pt: 'Onde achar', en: 'Where to find', es: 'Dónde está' }) },
+  { id: 'capitulo', rotulo: L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' }) },
+  { id: 'silenciador', rotulo: L({ pt: 'Silenciador', en: 'Suppressor', es: 'Silenciador' }) },
+  { id: 'perdivel', rotulo: L({ pt: 'Perdível', en: 'Missable', es: 'Perdible' }) },
+  { id: 'nome', rotulo: L({ pt: 'Nome', en: 'Name', es: 'Nombre' }) },
+  { id: 'selo', rotulo: L({ pt: 'Selo', en: 'Badge', es: 'Sello' }) },
+  { id: 'mapa', rotulo: L({ pt: 'No mapa', en: 'On the map', es: 'En el mapa' }) },
+  { id: 'dica', rotulo: L({ pt: 'Dica', en: 'Guide', es: 'Guía' }) },
+];
+const itensComparar: ItemComparar[] = armas.map((a) => ({
+  id: a.id,
+  nome: a.nome[lang],
+  valores: {
+    tipo: { texto: TIPOS_ARMA.find((tp) => tp.id === a.tipo)?.nome[lang] ?? a.tipo },
+    onde: { texto: a.onde[lang] },
+    capitulo: a.capitulo ? { texto: a.capitulo[lang] } : null,
+    silenciador: a.silenciador ? { texto: L({ pt: 'Já vem com silenciador', en: 'Comes suppressed', es: 'Ya viene con silenciador' }) } : null,
+    perdivel: a.perdivel ? { texto: a.perdivel[lang] } : null,
+    nome: { texto: a.descritivo ? L({ pt: 'Descritivo, não oficial', en: 'Descriptive, not official', es: 'Descriptivo, no oficial' }) : L({ pt: 'Oficial', en: 'Official', es: 'Oficial' }) },
+    selo: { texto: a.dica.status === 'confirmado' ? t.confirmado : t.emVerificacao },
+    mapa: a.noMapa ? { texto: L({ pt: 'Ver no mapa', en: 'Show on map', es: 'Ver en el mapa' }), href: a.noMapa } : null,
+    dica: { texto: L({ pt: 'Ver a dica', en: 'Open guide', es: 'Ver la guía' }), href: a.dica.href },
+  },
+}));
 
 const titulo = L({ pt: 'Arsenal do GTA 6: armas únicas e onde pegar', en: 'GTA 6 arsenal: unique weapons and where to get them', es: 'Arsenal de GTA 6: armas únicas y dónde conseguirlas' });
 const tituloSeo = L({ pt: 'Arsenal do GTA 6: armas únicas e onde pegar', en: 'GTA 6 Unique Weapons: Where to Find Every One', es: 'Arsenal de GTA 6: armas únicas y dónde están' });
@@ -136,6 +166,7 @@ const jsonld = [
           <ul class="arsenal__lista">
             {tp.lista.map((a) => (
               <li id={a.id} class={a.perdivel ? 'arsenal__item arsenal__item--perde' : 'arsenal__item'}>
+                <CompararCaixa lang={lang} id={a.id} nome={a.nome[lang]} />
                 <strong>{a.nome[lang]}</strong>
                 {a.descritivo && <small> {L({ pt: '(nome descritivo, não oficial)', en: '(descriptive name, not official)', es: '(nombre descriptivo, no oficial)' })}</small>}
                 {a.silenciador && <span class="arsenal__selo">{L({ pt: 'Silenciador', en: 'Suppressor', es: 'Silenciador' })}</span>}
@@ -168,6 +199,7 @@ const jsonld = [
       </p>
     </section>
   </main>
+  <Comparador lang={lang} campos={camposComparar} itens={itensComparar} />
 </Base>
 
 <style>
@@ -182,6 +214,7 @@ const jsonld = [
   .arsenal__item--perde { border-left-color: #d9822b; }
   .arsenal__selo { display: inline-block; margin-left: .4rem; padding: 0 .4rem; border-radius: 4px; background: #3b7a57; color: #fff; font-size: .8em; font-weight: 700; text-transform: uppercase; }
   .arsenal__selo--perde { background: #d9822b; }
+  .arsenal__item :global(.comparar-caixa) { float: right; margin: 0 0 4px 10px; }
   .arsenal__fonte { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .3rem; font-size: .9em; }
 </style>
 

@@ -12,7 +12,8 @@ import Compartilhar from '../components/Compartilhar.astro';
 import BarraSocial from '../components/BarraSocial.astro';
 import MaisLidas from '../components/MaisLidas.astro';
 import CalculadoraDinheiro from '../components/CalculadoraDinheiro.astro';
-import { verbetesDaDica, linkVerbete, linkEnc, TIPOS } from '../lib/enciclopedia';
+import TermosDaDica from '../components/TermosDaDica.astro';
+import { termosDaDica } from '../lib/termos';
 import { SITE } from '../../site.config.mjs';
 import { u, todasDicas, canais, dataHora, dataLonga, linkNoMinuto, slugDe, slugPt, linkDica, linkSlug, langDe, type Dica } from '../lib/util';
 import { T, PAGINAS, LANGS, HREFLANG, infoCategoria, prefixo, tr, type Lang } from '../lib/i18n';
@@ -61,7 +62,8 @@ const linkadasPeloHub = new Set([...(hub?.body ?? '').matchAll(/\]\(\.\.\/([a-z0
 const mostraHub = hub && slugPagina !== HUB[lang] && linkadasPeloHub.has(slugPagina);
 const CALC = { pt: 'calculadora-de-dinheiro-gta-6', en: 'gta-6-money-calculator', es: '' } as const;
 const mostraCalc = slugPagina === CALC[lang];
-const naEnc = await verbetesDaDica(dica, lang, 6);
+// verbetes da enciclopédia citados no texto (em espanhol não há verbetes, então a caixa não aparece)
+const termos = await termosDaDica(dica, lang, 8);
 
 // versão na outra língua
 // versões da mesma dica nas outras línguas, ligadas pelo slug em português
@@ -164,6 +166,8 @@ const jsonld = [
         </a>
       )}
 
+      <TermosDaDica termos={termos} lang={lang} />
+
       <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={textoPartilha} chamada={L({ pt: 'Ajudou? Manda pra quem tá jogando:', en: 'Helped? Send it to a friend who is playing:', es: '¿Te sirvió? Pásaselo a quien esté jugando:' })} />
       <BarraSocial post={raiz ? `d:${raiz}` : `d:${lang}:${slugPagina}`} lang={lang} />
 
@@ -240,13 +244,6 @@ const jsonld = [
           )
         }
       </div>
-      {naEnc.length > 0 && (
-        <div class="caixa na-enciclopedia">
-          <h2>{en ? 'In the encyclopedia' : 'Na enciclopédia'}</h2>
-          <ul>{naEnc.map((v) => <li><a href={linkVerbete(v)}><span aria-hidden="true">{TIPOS[v.data.tipo].icone}</span> {v.data.nome}</a></li>)}</ul>
-          <p><a href={linkEnc(lang)}>{en ? 'Full encyclopedia →' : 'Enciclopédia completa →'}</a></p>
-        </div>
-      )}
       <MaisLidas lang={lang} atual={slugPagina} />
       <Anuncio formato="arranha" />
     </aside>

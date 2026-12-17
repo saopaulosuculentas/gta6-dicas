@@ -1,0 +1,189 @@
+---
+// Comparador lado a lado (armas, veículos), no estilo do GTABase, mas só com os campos que JÁ estão nos dados.
+// Nada de estatística inventada: campo vazio aparece como "não informado".
+// Marque 2 ou 3 caixinhas (CompararCaixa.astro): aparece a barra fixa embaixo; o botão abre a tabela num <dialog>
+// (fecha no X, no Esc e clicando fora). Sem JavaScript nada disso aparece e a página fica igual.
+import { tr, type Lang } from '../lib/i18n';
+
+export type ValorComparar = { texto: string; href?: string } | null;
+export type ItemComparar = { id: string; nome: string; valores: Record<string, ValorComparar> };
+
+interface Props { lang: Lang; campos: { id: string; rotulo: string }[]; itens: ItemComparar[] }
+const { lang, campos, itens } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const textos = {
+  vazio: L({ pt: 'não informado', en: 'not given', es: 'no indicado' }),
+  comparar: L({ pt: 'Comparar', en: 'Compare', es: 'Comparar' }),
+  escolhidos: L({ pt: 'escolhidos', en: 'picked', es: 'elegidos' }),
+  maximo: L({ pt: 'máximo de 3', en: '3 at most', es: 'máximo 3' }),
+};
+// JSON dentro de <script>: troca "<" para não fechar a tag por acidente
+const dados = JSON.stringify({ campos, itens, textos }).replace(/</g, '\\u003c');
+---
+
+<div class="comparar-barra" data-comp-barra hidden role="region" aria-label={L({ pt: 'Itens para comparar', en: 'Items to compare', es: 'Elementos para comparar' })}>
+  <p class="comparar-barra__txt" aria-live="polite"><strong data-comp-n>0</strong> {textos.escolhidos} <span>({textos.maximo})</span><span class="comparar-barra__nomes" data-comp-nomes></span></p>
+  <div class="comparar-barra__acoes">
+    <button type="button" class="comparar-botao comparar-botao--leve" data-comp-limpar>{L({ pt: 'Limpar', en: 'Clear', es: 'Limpiar' })}</button>
+    <button type="button" class="comparar-botao" data-comp-abrir aria-haspopup="dialog">{textos.comparar} (<span data-comp-n2>0</span>)</button>
+  </div>
+</div>
+
+<dialog class="comparar-dialogo" data-comp-dialogo aria-labelledby="comparar-titulo">
+  <div class="comparar-dialogo__caixa">
+  <div class="comparar-dialogo__topo">
+    <h2 id="comparar-titulo">{L({ pt: 'Comparação lado a lado', en: 'Side by side', es: 'Comparación lado a lado' })}</h2>
+    <button type="button" class="comparar-fechar" data-comp-fechar aria-label={L({ pt: 'Fechar comparação', en: 'Close comparison', es: 'Cerrar comparación' })}>×</button>
+  </div>
+  <p class="comparar-dialogo__nota">{L({ pt: 'Só o que está escrito nas nossas dicas confirmadas. Sem números de dano ou velocidade.', en: 'Only what our confirmed guides say. No damage or speed numbers.', es: 'Solo lo que dicen nuestras guías confirmadas. Sin cifras de daño ni velocidad.' })}</p>
+  <div class="comparar-dialogo__rolagem" data-comp-tabela></div>
+  </div>
+</dialog>
+
+<script type="application/json" data-comp-dados set:html={dados} />
+
+<style is:global>
+  .comparar-caixa { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-size: 0.85rem; color: var(--nevoa); cursor: pointer; user-select: none; }
+  .comparar-caixa[hidden] { display: none; }
+  .comparar-caixa input { width: 18px; height: 18px; accent-color: var(--rosa); margin: 0; cursor: pointer; }
+  .comparar-caixa input:disabled { cursor: not-allowed; }
+  .comparar-caixa input:disabled + span { opacity: 0.5; }
+  .comparar-caixa input:checked + span { color: var(--papel); font-weight: 600; }
+
+  .comparar-barra {
+    position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 60; width: min(100% - 24px, 760px); box-sizing: border-box;
+    display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between;
+    padding: 10px 14px; background: var(--placa); border: 1px solid var(--rosa); border-radius: var(--raio);
+    box-shadow: 0 0 0 1px rgba(255, 79, 163, 0.25), 0 10px 30px rgba(0, 0, 0, 0.6);
+  }
+  .comparar-barra[hidden] { display: none; }
+  .comparar-barra__txt { margin: 0; font-size: 0.9rem; min-width: 0; }
+  .comparar-barra__txt > span:first-of-type { color: var(--nevoa); font-size: 0.8rem; }
+  .comparar-barra__nomes { display: block; color: var(--nevoa); font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 52ch; }
+  .comparar-barra__acoes { display: flex; gap: 8px; }
+  .comparar-botao {
+    padding: 8px 16px 7px; border-radius: 99px; border: 1px solid var(--rosa); background: var(--rosa); color: var(--tinta);
+    font: 700 0.95rem var(--f-corpo); cursor: pointer;
+  }
+  .comparar-botao:hover { filter: brightness(1.1); }
+  .comparar-botao--leve { background: transparent; color: var(--papel); border-color: var(--linha); font-weight: 600; }
+
+  .comparar-dialogo {
+    width: min(100% - 20px, 980px); max-height: min(88vh, 900px); box-sizing: border-box; padding: 0;
+    background: var(--asfalto); color: var(--papel); border: 1px solid var(--linha); border-radius: var(--raio);
+  }
+  .comparar-dialogo__caixa { padding: 16px 18px; }
+  .comparar-dialogo::backdrop { background: rgba(8, 5, 14, 0.78); }
+  .comparar-dialogo__topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .comparar-dialogo h2 { margin: 0; font-size: 1.5rem; }
+  .comparar-dialogo__nota { margin: 4px 0 12px; font-size: 0.82rem; color: var(--nevoa); }
+  .comparar-fechar {
+    flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--linha); background: var(--placa);
+    color: var(--papel); font-size: 1.6rem; line-height: 1; cursor: pointer;
+  }
+  .comparar-fechar:hover { border-color: var(--rosa); }
+  .comparar-dialogo__rolagem { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .comparar-tabela { width: 100%; border-collapse: collapse; font-size: 0.9rem; table-layout: fixed; min-width: 520px; }
+  .comparar-tabela th, .comparar-tabela td { padding: 9px 10px; border-bottom: 1px solid var(--linha); text-align: left; vertical-align: top; line-height: 1.4; }
+  .comparar-tabela thead th { font-family: var(--f-titulo); font-size: 1.2rem; text-transform: uppercase; color: var(--ambar); border-bottom: 2px solid var(--rosa); }
+  .comparar-tabela tbody th { width: 130px; color: var(--nevoa); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .comparar-tabela thead th:first-child { width: 130px; }
+  .comparar-tabela tbody th, .comparar-tabela thead th:first-child { position: sticky; left: 0; background: var(--asfalto); z-index: 1; }
+  .comparar-tabela td a { color: var(--ambar); font-weight: 600; }
+  .comparar-tabela .comparar-vazio { color: var(--nevoa); font-style: italic; opacity: 0.8; }
+  @media (max-width: 600px) {
+    .comparar-dialogo { max-height: 92vh; }
+    .comparar-dialogo__caixa { padding: 12px; }
+    .comparar-tabela { min-width: 0; font-size: 0.85rem; }
+    .comparar-tabela tbody th, .comparar-tabela thead th:first-child { width: 88px; font-size: 0.72rem; }
+    .comparar-barra__nomes { display: none; }
+  }
+</style>
+
+<script>
+  type Valor = { texto: string; href?: string } | null;
+  type Dados = { campos: { id: string; rotulo: string }[]; itens: { id: string; nome: string; valores: Record<string, Valor> }[]; textos: Record<string, string> };
+  const fonte = document.querySelector<HTMLScriptElement>('[data-comp-dados]');
+  const barra = document.querySelector<HTMLElement>('[data-comp-barra]');
+  const dialogo = document.querySelector<HTMLDialogElement>('[data-comp-dialogo]');
+  if (fonte && barra && dialogo && typeof dialogo.showModal === 'function') {
+    const d: Dados = JSON.parse(fonte.textContent || '{}');
+    const porId = new Map(d.itens.map((i) => [i.id, i]));
+    const caixas = [...document.querySelectorAll<HTMLInputElement>('[data-comparar]')].filter((c) => porId.has(c.dataset.comparar!));
+    const MAX = 3;
+    let escolhidos: string[] = [];
+    const abrir = barra.querySelector<HTMLButtonElement>('[data-comp-abrir]')!;
+
+    const atualiza = () => {
+      caixas.forEach((c) => {
+        c.checked = escolhidos.includes(c.dataset.comparar!);
+        c.disabled = !c.checked && escolhidos.length >= MAX;
+      });
+      const n = escolhidos.length;
+      barra.hidden = n < 2;
+      barra.querySelector('[data-comp-n]')!.textContent = String(n);
+      barra.querySelector('[data-comp-n2]')!.textContent = String(n);
+      barra.querySelector('[data-comp-nomes]')!.textContent = escolhidos.map((id) => porId.get(id)!.nome).join(' · ');
+      // espaço no fim da página para a barra não cobrir o último item
+      document.body.style.paddingBottom = n >= 2 ? `${barra.offsetHeight + 24}px` : '';
+    };
+
+    const celula = (v: Valor) => {
+      const td = document.createElement('td');
+      if (!v || !v.texto) {
+        td.className = 'comparar-vazio';
+        td.textContent = d.textos.vazio;
+      } else if (v.href) {
+        const a = document.createElement('a');
+        a.href = v.href;
+        a.textContent = v.texto;
+        td.append(a);
+      } else td.textContent = v.texto;
+      return td;
+    };
+
+    const montaTabela = () => {
+      const itens = escolhidos.map((id) => porId.get(id)!);
+      const t = document.createElement('table');
+      t.className = 'comparar-tabela';
+      const cab = t.createTHead().insertRow();
+      const canto = document.createElement('th');
+      canto.scope = 'col';
+      canto.innerHTML = '<span class="so-leitor"></span>';
+      canto.firstElementChild!.textContent = d.textos.comparar;
+      cab.append(canto);
+      itens.forEach((i) => { const th = document.createElement('th'); th.scope = 'col'; th.textContent = i.nome; cab.append(th); });
+      const corpo = t.createTBody();
+      d.campos.forEach((c) => {
+        const tr = corpo.insertRow();
+        const th = document.createElement('th');
+        th.scope = 'row';
+        th.textContent = c.rotulo;
+        tr.append(th, ...itens.map((i) => celula(i.valores[c.id] ?? null)));
+      });
+      const alvo = dialogo.querySelector('[data-comp-tabela]')!;
+      alvo.replaceChildren(t);
+    };
+
+    caixas.forEach((c) => {
+      c.closest<HTMLElement>('[data-comp-caixa]')!.hidden = false;
+      c.addEventListener('change', () => {
+        const id = c.dataset.comparar!;
+        escolhidos = c.checked ? [...escolhidos.filter((x) => x !== id), id].slice(0, MAX) : escolhidos.filter((x) => x !== id);
+        atualiza();
+      });
+    });
+    abrir.addEventListener('click', () => {
+      if (escolhidos.length < 2) return;
+      montaTabela();
+      dialogo.showModal();
+      dialogo.querySelector<HTMLButtonElement>('[data-comp-fechar]')!.focus();
+    });
+    barra.querySelector('[data-comp-limpar]')!.addEventListener('click', () => { escolhidos = []; atualiza(); });
+    dialogo.querySelector('[data-comp-fechar]')!.addEventListener('click', () => dialogo.close());
+    // clique fora da caixa (no fundo escuro) também fecha; o Esc o próprio <dialog> já trata
+    dialogo.addEventListener('click', (e) => { if (e.target === dialogo) dialogo.close(); });
+    dialogo.addEventListener('close', () => abrir.focus());
+    atualiza();
+  }
+</script>

@@ -1,0 +1,44 @@
+---
+// Caixa "Termos desta dica": verbetes da enciclopédia citados no texto, os mais citados primeiro.
+import { linkVerbete, linkEnc, nomeTipo, TIPOS, type Verbete } from '../lib/enciclopedia';
+import type { Citacao } from '../lib/termos';
+import type { Lang } from '../lib/i18n';
+
+interface Props { termos: Citacao<Verbete>[]; lang: Lang }
+const { termos, lang } = Astro.props;
+const en = lang === 'en';
+---
+
+{termos.length > 0 && (
+  <section class="termos" aria-labelledby="s-termos">
+    <header class="termos__cabeca">
+      <h2 id="s-termos">{en ? 'Terms in this tip' : 'Termos desta dica'}</h2>
+      <a href={linkEnc(lang)}>{en ? 'Encyclopedia' : 'Enciclopédia'}</a>
+    </header>
+    <ul class="termos__lista">
+      {termos.map(({ item: v, vezes }) => (
+        <li>
+          <a href={linkVerbete(v)} title={en ? `${v.data.nome}: cited ${vezes} ${vezes === 1 ? 'time' : 'times'} in this tip` : `${v.data.nome}: citado ${vezes} ${vezes === 1 ? 'vez' : 'vezes'} nesta dica`}>
+            <span class="termos__icone" aria-hidden="true">{TIPOS[v.data.tipo].icone}</span>
+            <span class="termos__nome">{v.data.nome}</span>
+            <small>{nomeTipo(v.data.tipo, lang)}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .termos { margin-block: 28px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--placa); overflow: hidden; }
+  .termos__cabeca { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--linha); background: rgba(255, 255, 255, 0.03); }
+  .termos__cabeca h2 { margin: 0; font-size: 1.35rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .termos__cabeca a { color: var(--ambar); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+  .termos__cabeca a:hover { text-decoration: underline; }
+  .termos__lista { list-style: none; margin: 0; padding: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+  .termos__lista a { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; padding: 8px 10px; border: 1px solid var(--linha); border-radius: 10px; text-decoration: none; color: var(--papel); }
+  .termos__lista a:hover { border-color: var(--azul); }
+  .termos__icone { grid-row: span 2; font-size: 1.2rem; }
+  .termos__nome { font-weight: 600; line-height: 1.2; }
+  .termos__lista small { color: #b9b0c7; font-size: 0.78rem; }
+</style>
