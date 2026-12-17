@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meteorites/", titulo: "What are meteorites in GTA 6 and where did they come from?", data: "2026-12-15T12:39:14-03:00" }
   - { tipo: youtube, canal: "Koes", url: "https://www.youtube.com/watch?v=svqOeluRX9E&t=11s", titulo: "GTA 6: 17 Meteorite Locations & Where to Sell Them", minuto: "0:11", data: "2026-11-21T05:21:36-03:00" }
+  - { tipo: youtube, canal: "EKW the gamer", url: "https://www.youtube.com/watch?v=wqtGyVHmWN4&t=384s", titulo: "GTA 6 Where to Sell Meteorites: Kenton vs Pawn Shops, What They Pay + Sell or Keep?", minuto: "6:24", data: "2026-12-10T19:22:38-03:00" }
+  - { tipo: youtube, canal: "Leonida Daily", url: "https://www.youtube.com/watch?v=7CKmCAGZ5Ko&t=280s", titulo: "11 NEW Secrets & Easter Eggs In GTA 6! (Second Serial Killer Found) - Leonida Daily", minuto: "4:40", data: "2026-11-28T08:13:39-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-16T08:40:00-03:00"
+atualizado_em: "2026-12-17T04:23:00-03:00"
 historico:
+  - { data: "2026-12-17T04:23:00-03:00", nota: "Se agregó el meteorito de la señora del Sands of Time, en Vinewood Beach, con EKW the gamer y Leonida Daily." }
   - { data: "2026-12-16T08:40:00-03:00", nota: "Se agregó el precio: 50 $ por meteorito con Kenton y en las casas de empeño, según GamesRadar+, igual que los 950 $ que Koes cobró por los 19 de su ruta. También se agregaron Selkie Hole y las cinco bases submarinas BURG." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Tres meteoritos más, uno junto a cada cadáver de criatura extraña en Mariana County (Abismo Key, Goose Key y Wetman Bay), según GameSpot." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Publicado como confirmado: Robbin Rams y Milo muestran el campamento del meteorito; la venta en el marketplace de Lifeinvader y en una casa de empeño viene de ZacCoxTV." }
@@ -77,6 +80,14 @@ La cifra de "coleccionables para vender" en la tarjeta de la tienda suma todo lo
 - **Cráter en la cima de Mount Kalaga:** ZacCoxTV mostró un cráter con un meteorito recién caído, todavía humeando, en la cumbre, junto a un círculo de piedras que nadie ha descifrado todavía. No menciona el campamento, así que puede ser el mismo lugar que encontraron Robbin Rams y Milo, o un segundo cerca.
 
 Robbin Rams y ZacCoxTV dicen que les recuerda a los meteoritos de Red Dead Redemption 2.
+
+## El meteorito de la señora del Sands of Time
+
+En **Sands of Time**, la villa de jubilados de **Vinewood Beach**, hay una mujer en una tumbona en la entrada que parece demasiado joven para vivir ahí. **Habla con ella y te da un meteorito.** EKW the gamer y Leonida Daily lo muestran.
+
+- Justo después **envejece en segundos** y se queda dormida. EKW the gamer dice que pasa aceptes o no, así que conviene aceptarlo.
+- Leonida Daily muestra que recibes un **aumento de resistencia (stamina)** en el momento.
+- En el edificio hay más: en el **techo**, en el **escritorio de la oficina** y en la **piscina de atrás**, según EKW the gamer. Leonida Daily muestra que el del techo cayó sobre un generador y que una laptop adentro tiene cartas sobre los meteoritos.
 
 ## Más lugares con varios meteoritos
 

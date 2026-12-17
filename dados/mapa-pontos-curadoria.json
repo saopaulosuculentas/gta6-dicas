@@ -3743,6 +3743,38 @@
       }
     }
   ],
+  "esvaziar-lago-represa-dawson-dam-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Painel para esvaziar o lago da Dawson Dam",
+        "en": "Dawson Dam lake drain panel",
+        "es": "Panel para vaciar el lago de la Dawson Dam"
+      },
+      "resumo": {
+        "pt": "Entre pela escotilha do telhado, deixe o painel em baixo, puxe a alavanca e espere uns 7 dias: o lago seca e mostra um carro com uma pistola rara.",
+        "en": "Drop in through the roof hatch, set the panel to low, pull the lever and wait about a week: the lake dries up and shows a car with a rare pistol.",
+        "es": "Entra por la escotilla del techo, pon el panel en bajo, tira de la palanca y espera una semana: el lago se seca y deja ver un auto con una pistola rara."
+      }
+    }
+  ],
+  "gato-preto-cemiterio-de-bichos-grayson-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Grayson",
+      "titulo": {
+        "pt": "Gato preto e cemitério de bichos",
+        "en": "Black cat and pet cemetery",
+        "es": "Gato negro y cementerio de mascotas"
+      },
+      "resumo": {
+        "pt": "Siga o gato preto até a imobiliária e pela mata até o cemitério. À noite, acenda a única vela apagada.",
+        "en": "Follow the black cat to the estate agents and through the woods to the cemetery. At night, light the one unlit candle.",
+        "es": "Sigue al gato negro hasta la inmobiliaria y por el bosque hasta el cementerio. De noche, enciende la única vela apagada."
+      }
+    }
+  ],
   "esqueleto-leviata-fundo-do-mar-gta-6": [
     {
       "categoria": "easter-egg",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "categorias": [
   {
    "id": "colecionavel",
@@ -728,8 +728,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1324,
-   "y": 806,
+   "x": 1246,
+   "y": 761,
    "aprox": true,
    "dica": {
     "pt": "meteorito-onde-achar-vender-gta-6",
@@ -878,8 +878,8 @@
    },
    "bairro": "Grayson",
    "condado": "Lummox County",
-   "x": 971,
-   "y": 700,
+   "x": 995,
+   "y": 773,
    "aprox": true,
    "dica": {
     "pt": "outdoors-peewees-enigma-gta-6",
@@ -2064,6 +2064,36 @@
    "status": "confirmado"
   },
   {
+   "id": "gato-preto-e-cemiterio-de-bichos",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Gato preto e cemitério de bichos",
+    "en": "Black cat and pet cemetery",
+    "es": "Gato negro y cementerio de mascotas"
+   },
+   "resumo": {
+    "pt": "Siga o gato preto até a imobiliária e pela mata até o cemitério. À noite, acenda a única vela apagada.",
+    "en": "Follow the black cat to the estate agents and through the woods to the cemetery. At night, light the one unlit candle.",
+    "es": "Sigue al gato negro hasta la inmobiliaria y por el bosque hasta el cementerio. De noche, enciende la única vela apagada."
+   },
+   "bairro": "Grayson",
+   "condado": "Lummox County",
+   "x": 949,
+   "y": 755,
+   "aprox": true,
+   "dica": {
+    "pt": "gato-preto-cemiterio-de-bichos-grayson-gta-6",
+    "en": "gta-6-black-cat-pet-cemetery-easter-egg",
+    "es": "easter-egg-gato-negro-cementerio-mascotas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gato preto e cemitério de bichos no GTA 6: como fazer o segredo de Grayson",
+    "en": "GTA 6 Black Cat Easter Egg: How to Do the Grayson Pet Cemetery Secret",
+    "es": "Easter egg del gato negro en GTA 6: el secreto del cementerio de mascotas de Grayson"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "helicoptero-afundado-e-esqueleto-na-maca",
    "categoria": "easter-egg",
    "titulo": {
@@ -2990,6 +3020,36 @@
     "pt": "Como aumentar vida, fôlego e foco para sempre no GTA 6: os 5 easter eggs que dão bônus",
     "en": "GTA 6 Permanent Health, Stamina and Focus Boosts: The 5 Easter Eggs That Give Them",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "painel-para-esvaziar-o-lago-da-dawson-dam",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Painel para esvaziar o lago da Dawson Dam",
+    "en": "Dawson Dam lake drain panel",
+    "es": "Panel para vaciar el lago de la Dawson Dam"
+   },
+   "resumo": {
+    "pt": "Entre pela escotilha do telhado, deixe o painel em baixo, puxe a alavanca e espere uns 7 dias: o lago seca e mostra um carro com uma pistola rara.",
+    "en": "Drop in through the roof hatch, set the panel to low, pull the lever and wait about a week: the lake dries up and shows a car with a rare pistol.",
+    "es": "Entra por la escotilla del techo, pon el panel en bajo, tira de la palanca y espera una semana: el lago se seca y deja ver un auto con una pistola rara."
+   },
+   "bairro": "Mount Kalaga",
+   "condado": "Lummox County",
+   "x": 1324,
+   "y": 806,
+   "aprox": true,
+   "dica": {
+    "pt": "esvaziar-lago-represa-dawson-dam-gta-6",
+    "en": "gta-6-drain-dawson-dam-lake",
+    "es": "vaciar-lago-presa-dawson-dam-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como esvaziar o lago da represa Dawson Dam no GTA 6 (e achar a pistola no fundo)",
+    "en": "How to Drain the Lake at Dawson Dam in GTA 6 (and Find the Pistol on the Bottom)",
+    "es": "Cómo vaciar el lago de la presa Dawson Dam en GTA 6 (y encontrar la pistola del fondo)"
    },
    "status": "confirmado"
   },
@@ -5497,8 +5557,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1265,
-   "y": 709,
+   "x": 1366,
+   "y": 795,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -5557,8 +5617,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1280,
-   "y": 832,
+   "x": 1265,
+   "y": 709,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -5797,8 +5857,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1246,
-   "y": 761,
+   "x": 1346,
+   "y": 739,
    "aprox": true,
    "dica": {
     "pt": "paraquedas-gta-6-onde-pegar",
@@ -6187,8 +6247,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1366,
-   "y": 795,
+   "x": 1225,
+   "y": 800,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -6485,8 +6545,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1346,
-   "y": 739,
+   "x": 1280,
+   "y": 832,
    "aprox": true,
    "dica": {
     "pt": "pesca-e-caca-gta-6",
@@ -8160,8 +8220,8 @@
    },
    "bairro": "Grayson",
    "condado": "Lummox County",
-   "x": 949,
-   "y": 755,
+   "x": 971,
+   "y": 700,
    "aprox": true,
    "dica": {
     "pt": "laboratorios-kitty-litter-gta-6",

@@ -56,11 +56,14 @@ Transcrições em `agente/trechos/feitos/`.
 - Gold Rush Tempesta em Crimson Palms (Washington Beach): só o Boozineh. O KingAlexHD `vCR10hpF1fc` mostra uma Tempesta dourada, mas não diz o lugar.
 - Van Bravado Sojourn com pintura de easter eggs (Robbin Rams `sEoxN367Fao`): o Dan The Delight `6cbhAUeQBs8` mostra uma Sojourn comum em Key Lento, não a pintada.
 - Roupas secretas: só falta a máscara da Lucia em Capri (Hakiii). A jaqueta "Don't Trip" do Andy (missão Home Sweet Home) só o Grand Theft Guides cita, como relato de jogadores. Com a máscara em verificação, a página continua sem ponto no mapa.
-- Bases BURG: só a Facility 1 tem cofre conferido (80085). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
+- Bases BURG: só a Facility 1 tem cofre conferido (80085). Em 17/12 a busca na web não achou código para a 4ª e a 5ª em site da lista de imprensa (os guias que aparecem só dão a 1ª, e um deles diz que só a 1ª tem cofre). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
 - Selkie Hole: o número de meteoritos diverge (ShaunStatic 5, The Meg and Mo Show 8). Postmode `dYEn8IYW320` não gerou texto.
-- Gato preto de Grayson e cemitério de bichos (MrDalekJD `L8QgWR4oxIM`, BLA 1420, Jaac): já são 3 canais, candidato a página nova; conferir no quadro antes.
-- Represa esvaziada com painel de controle (BLA 1420 + MrDalekJD #2): 2 canais, conferir o caminho antes de publicar.
 - MrDalekJD `hzoLNz2vBis` (1 canal): jato do Fatal Incursion e memorial dos palhaços em Key Lento, cidade submersa "Atlantis" em Leonida Bay, faca na gaiola do tubarão.
 - Pfister Comet "Gentrifier" depois do ovo da torre de rádio e laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios); "gliding man" das torres de vigia de Lummox com código num bilhete (Jaac, sem número).
-- Meteorito da senhora que envelhece no Sands of Time, em Vinewood Beach (GamesRadar+ e EKW the gamer `wqtGyVHmWN4`): 2 fontes, pode virar seção na página do meteorito.
 - HarryNinetyFour `pvjbP5wPoDs` (sem legenda) não terminou de transcrever.
+
+## Sobrou da rodada de 17/12
+
+- Represa Dawson Dam: PT saiu confirmada (MrDalekJD + BLA 1420); EN e ES ficaram em verificação porque só há 1 fonte em inglês (MrDalekJD). Falta 2º canal em inglês. A pistola do carro afundado (Patriarch DRX) não entrou no `src/data/arsenal.ts` porque o nome só vem do MrDalekJD (o BLA 1420 diz só "pistola"); entra quando um 2º canal mostrar o nome.
+- As páginas novas da represa e do gato preto usam a imagem oficial do Mount Kalaga: o `quadros.py` falhou com erro de certificado SSL no yt-dlp. Trocar por quadro do jogo (MrDalekJD `L8QgWR4oxIM` 3:08 e 36:40) quando o download voltar.
+- Coleta de vídeos novos de 17/12 não terminou dentro do tempo da rodada.
