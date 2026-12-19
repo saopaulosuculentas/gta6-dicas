@@ -3,7 +3,7 @@ titulo: "GTA 6 Map: All 5 Counties and What's in Each One"
 titulo_seo: "GTA 6 Map: All 5 Counties and Key Locations"
 resumo: "The GTA 6 map is split into 5 counties: Vice-Dale, Leonard, Kelly, Lummox and Mariana. Here are the main spots in each, from Vice City and the airport to the military base and Key Lento."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "mapa-gta-6-regioes-condados"
 imagens:
@@ -13,14 +13,18 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/", titulo: "Rockstar has finally posted GTA 6's full map online—thank goodness, because clearing the entire thing in game takes ages", data: "2026-11-19T13:19:58-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/_next/static/media/Leonida_Map_Poster.08ir77j-.26ny.jpg?akim=1&imdensity=1&imwidth=3840", titulo: "Leonida map poster (official, high resolution)", data: "2026-11-19T13:19:58-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-long-to-fly-across-map/", titulo: "Despite GTA 6's huge map, it only takes about 4 minutes to fly across it in a plane", data: "2026-11-20T19:34:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: Ambrosia is in Kelly County, both on the in-game map and in PowerPyx. PC Gamer says Leonard." }
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx lists the same 5 counties. Correction: Capri is in Mariana County, not Kelly County as this page said." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: 4 minutes and 18 seconds to fly across the map." }
   - { data: "2026-11-20T10:22:00-03:00", nota: "Added Rockstar's official full map (direct link) and why it helps, per PC Gamer: fog of war on the in-game map, a zoom that never shows everything, and small roads only visible up close. New questions on the full, official and interactive map." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: PC Gamer's GTA 6 map guide." }
 perguntas:
-  - { p: "How many counties are on the GTA 6 map?", r: "Five: Vice-Dale, Leonard, Kelly, Lummox and Mariana, according to PC Gamer." }
+  - { p: "How many counties are on the GTA 6 map?", r: "Five: Vice-Dale, Leonard, Kelly, Lummox and Mariana. PC Gamer and PowerPyx list the same ones." }
   - { p: "Where can I see the full official GTA 6 map?", r: "On Rockstar's website. On November 19 it posted the full map of Leonida in high resolution, with the small roads, highways and neighborhoods. The link is in the Full official map section of this page." }
   - { p: "Is there an interactive GTA 6 map?", r: "The official map Rockstar posted is one big image, not an interactive map. In the game, the pause menu map lets you zoom, set waypoints and look up shops and missions through the Index, but it starts out covered in fog until you explore." }
   - { p: "Is the GTA 6 map bigger than GTA 5's?", r: "Yes. Rockstar says it's twice the size, and per PC Gamer it's bigger than the GTA 5 and Red Dead Redemption 2 maps put together. It takes ages to cross even by plane." }
@@ -47,10 +51,10 @@ From what PC Gamer shows, Rockstar's release is an image rather than an interact
 | County | Main locations |
 |---|---|
 | Vice-Dale County | Vice City, Vice Beach, VCIA Airport |
-| Leonard County | Ambrosia, Lake Leonida |
-| Kelly County | Port Gellhorn, Gellhorn Raceway, Capri |
+| Leonard County | Lake Leonida |
+| Kelly County | Port Gellhorn, Ambrosia, Gellhorn Raceway, Draper Island |
 | Lummox County | Mount Kalaga National Park |
-| Mariana County | Mile Zero Air Station, Key Lento |
+| Mariana County | Mile Zero Air Station, Key Lento, Capri |
 
 ## Vice-Dale County
 
@@ -60,14 +64,14 @@ From what PC Gamer shows, Rockstar's release is an image rather than an interact
 
 ## Leonard County
 
-- **Ambrosia:** the name sounds pleasant, the place less so. It's home to a biker gang and a sugar refinery.
 - **Lake Leonida:** the largest inland lake on the map, right next to Ambrosia.
 
 ## Kelly County
 
 - **Port Gellhorn:** a former tourist spot gone to seed, with dead malls and grimy hotels. These days the local money comes from drugs and drinks. The town also shows up in our [fence locations](../gta-6-fence-locations/) guide.
+- **Ambrosia:** the name sounds pleasant, the place less so. It's home to a biker gang and a sugar refinery. PC Gamer puts the town in Leonard County, but the county line on the in-game map keeps it inside Kelly, as PowerPyx says.
 - **Gellhorn Raceway:** the place for track racing and drag racing.
-- **Capri:** high-end shopping, expensive homes and police with zero patience for street performers.
+- **Draper Island:** the docks, right next to Port Gellhorn.
 
 ## Lummox County
 
@@ -77,6 +81,7 @@ From what PC Gamer shows, Rockstar's release is an image rather than an interact
 
 - **Mile Zero Air Station:** the military base in the southern keys and the easiest place to grab a tank. Walking in uninvited earns you a steep Wanted level. See [how to get into the base](../gta-6-military-base-location/).
 - **Key Lento:** a strip of outlying islands. This is where you start the game as Jason.
+- **Capri:** high-end shopping, expensive homes and police with zero patience for street performers.
 
 ## How long it takes to fly across the map
 

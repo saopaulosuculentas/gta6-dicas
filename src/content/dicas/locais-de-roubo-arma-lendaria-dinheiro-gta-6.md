@@ -3,7 +3,7 @@ titulo: "4 locais de roubo do GTA 6 com arma lendária, dinheiro e carro sem ras
 titulo_seo: "GTA 6: 4 locais com arma lendária e dinheiro"
 resumo: "Quatro operações ilegais do mapa do GTA 6 com arma lendária, cofre, relógio de luxo e até carro destrancado sem rastreador: Chatfield Storage, Balsero, Little Cuba e Vespucci Island."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
 imagens:
@@ -15,29 +15,31 @@ fontes:
   - { tipo: site, canal: "mrgunsenburner (TikTok)", url: "https://www.tiktok.com/@mrgunsenburner/video/7710735542647868686", titulo: "This SECRET MANSION Has a FREE SUPERCAR + LEGENDARY BURST AR In GTA 6", data: "2026-11-21T18:12:00-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 – Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:00:00-03:00"
-atualizado_em: "2026-11-25T09:02:00-03:00"
+atualizado_em: "2026-12-19T06:28:00-03:00"
 historico:
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada em três dos quatro locais: o PowerPyx põe a mesma arma na Chatfield Storage, na Casa Guardia (Guardia Brothers FRA) e na Vespucci Mansion (Kingpin Heathen). Nome da arma corrigido. O prédio de Balsero segue com uma fonte, e a página avisa." }
   - { data: "2026-11-25T09:02:00-03:00", nota: "A Chatfield Storage ficou confirmada: o Maxemilio Gaming e o Bosco Play acham a mesma senha 5800, a pistola lendária e o Emerus roxo. Link para a página nova do Emerus." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Publicada em verificação: cada local foi mostrado por um perfil do TikTok. A senha 5800 da Chatfield Storage aparece na tela do vídeo." }
 perguntas:
-  - { p: "Onde achar arma lendária no GTA 6?", r: "Muitas ficam dentro das operações ilegais marcadas no mapa: a Chatfield Storage & Logistics tem uma pistola lendária com silenciador e a casa ao norte de Little Cuba tem um fuzil lendário Guardian Brothers. Veja também a lista completa de armas únicas." }
+  - { p: "Onde achar arma lendária no GTA 6?", r: "Muitas ficam dentro das operações ilegais marcadas no mapa: a Chatfield Storage & Logistics tem uma pistola lendária com silenciador e a Casa Guardia, ao norte de Little Cuba, tem o fuzil lendário Guardia Brothers FRA. Veja também a lista completa de armas únicas." }
   - { p: "Qual a senha do cofre da Chatfield Storage no GTA 6?", r: "5800. O número está no notebook de dentro do contêiner vermelho, e o vídeo mostra os quatro dígitos no cofre do prédio central." }
   - { p: "Tem carro sem rastreador de graça no GTA 6?", r: "Tem. Na Chatfield Storage há um Emerus roxo com nitro e, na mansão de Vespucci Island, um Emerus vermelho, os dois destrancados e sem rastreador. Na casa de Little Cuba há um Mercedes com nitro, também sem rastreador." }
 ---
 
 O mapa do GTA 6 marca **operações ilegais** de gangues que você pode invadir. Algumas guardam bem mais do que dinheiro: arma **lendária**, cofre, relógio de luxo e até carro destrancado **sem rastreador**. Juntamos aqui quatro que perfis do TikTok mostraram entre 21 e 22/11, com o caminho de cada um.
 
-Cada local foi mostrado por um perfil só, por isso a página está **em verificação**. Valores em dinheiro são os que apareceram no vídeo; no seu jogo podem mudar.
+A lista de armas do PowerPyx confirma três deles, com o nome oficial de cada lugar e de cada arma. O prédio de Balsero ainda depende de um perfil só: ele bate com a Saber Shipping Facility do PowerPyx, mas o vídeo não mostra o nome. O PowerPyx confirma só o lugar e a arma: dinheiro, carros e outros itens vêm do vídeo de cada perfil. Valores em dinheiro são os que apareceram no vídeo; no seu jogo podem mudar.
 
 ## Resumo rápido
 
 | Local | Onde | O que tem |
 |---|---|---|
 | Chatfield Storage & Logistics | Docas a leste de Vice City | Pistola lendária com silenciador, cofre (senha 5800), Emerus roxo com nitro |
-| Prédio com contêineres | Sudeste de Balsero, Vice City | Submetralhadora lendária com silenciador e mira, relógio, mapa de 2 cofres |
-| Casa com portão | Logo ao norte de Little Cuba | Fuzil lendário Guardian Brothers, colete, bolsas de espólio, Mercedes com nitro |
-| Mansão | Vespucci Island | Fuzil lendário, colete, 2 cofres, Emerus vermelho |
+| Prédio com contêineres (provável Saber Shipping Facility) | Sudeste de Balsero, Vice City | Submetralhadora lendária com silenciador e mira (provável Guardia Brothers VF5), relógio, mapa de 2 cofres |
+| Casa Guardia | Logo ao norte de Little Cuba | Fuzil lendário Guardia Brothers FRA, colete, bolsas de espólio, Mercedes com nitro |
+| Vespucci Mansion | Vespucci Island | Fuzil lendário Kingpin Heathen, colete, 2 cofres, Emerus vermelho |
 
 ## Chatfield Storage & Logistics (pistola lendária e cofre 5800)
 
@@ -68,9 +70,9 @@ Também do **Garcia Gamer**.
 6. Saindo da sala, abra a **maleta de armas**: dentro está uma **submetralhadora lendária** no estilo MP5, já com **silenciador e mira**.
 7. Desça até a cozinha: há mais dinheiro em pacotes nas mesas e na traseira de um caminhão. O perfil fala em uns **US$ 10.000** no total.
 
-## Casa logo ao norte de Little Cuba (fuzil lendário Guardian Brothers)
+## Casa Guardia, ao norte de Little Cuba (fuzil Guardia Brothers FRA)
 
-Mostrado pelo **1deflay**, em vídeo em inglês.
+Mostrado pelo **1deflay**, em vídeo em inglês. O PowerPyx põe a arma no mesmo lugar: a sala de armas do térreo, no canto sudoeste da **Casa Guardia**. O cofre de lá abre com **1965**, como está em [senhas das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/).
 
 1. Vá ao ponto **logo acima de Little Cuba**, em Vice City. Uma van marrom entra numa área com portão.
 2. Siga até os fundos e pule o **muro sem espetos**. Desse lado não há inimigos.
@@ -78,12 +80,12 @@ Mostrado pelo **1deflay**, em vídeo em inglês.
 4. Use os aparelhos de ar-condicionado do lado de fora para subir ao **telhado** e desça pelo buraco: tem um relógio e outras coisas na mesa.
 5. Um andar abaixo, a sala da esquerda tem dinheiro. Depois vá ao cofre: há uma pessoa nele. Chegue por trás em silêncio para ganhar o bônus.
 6. No mesmo andar, desça por uma sala até onde estão **três inimigos**. Com arma silenciada, ninguém dá alarme.
-7. Nos fundos ficam um **colete** e o **fuzil lendário Guardian Brothers**. Na mesa do meio, as **bolsas de espólio**: duas deram **US$ 12.600 cada** no vídeo.
+7. Nos fundos ficam um **colete** e o fuzil lendário **Guardia Brothers FRA**. Na mesa do meio, as **bolsas de espólio**: duas deram **US$ 12.600 cada** no vídeo.
 8. Saia pela porta vermelha com a placa de saída. O Mercedes fica à esquerda.
 
-## Mansão de Vespucci Island (fuzil lendário e Emerus)
+## Mansão de Vespucci Island (fuzil Kingpin Heathen e Emerus)
 
-Mostrado pelo **mrgunsenburner**, em vídeo em inglês. Segundo ele, dá para fazer em qualquer ponto da história.
+Mostrado pelo **mrgunsenburner**, em vídeo em inglês. No PowerPyx o lugar se chama **Vespucci Mansion**, e a arma é a **Kingpin Heathen**, na sala do segundo andar onde fica o cofre. Segundo ele, dá para fazer em qualquer ponto da história.
 
 1. Marque **Vespucci Island**, logo à direita de Vice City.
 2. Pule o muro da **esquerda** e suba as escadas. Leve pistola com silenciador.

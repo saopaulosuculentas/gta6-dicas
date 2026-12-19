@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "4:24", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-has-an-impressive-number-of-accessibility-options-to-make-the-game-less-frustrating-2000758984", titulo: "GTA 6 Has An Impressive Number Of Accessibility Options", data: "2026-11-20T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:33:00-03:00"
-atualizado_em: "2026-11-24T07:50:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Still unverified: JuiceHead shows the options and Kotaku backs up the accessibility menu, but we need a second channel showing Accessible Combat turned on and a trophy unlocking with it." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Added Kotaku: menu path, the Unrestricted Auto Drive option, and that none of this blocks trophies or saving." }
   - { data: "2026-11-20T10:33:00-03:00", nota: "Published as unverified: gameplay options shown by JuiceHead, with the menu text checked in the video frames. Needs a second channel." }
 perguntas:

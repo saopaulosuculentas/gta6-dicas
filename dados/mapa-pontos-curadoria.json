@@ -91,7 +91,6 @@
     "repetir-missao-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "roubar-caixa-eletronico-guincho-gta-6": "Vale para qualquer caixa eletrônico; a picape com guincho é relato de um canal só.",
     "seis-estrelas-procurado-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
-    "senha-do-cofre-gta-6": "Lista; cada cofre com lugar já tem ponto pela dica própria.",
     "senhas-joalherias-yasmani-gta-6": "A dica não diz onde ficam as três joalherias.",
     "snapmatic-gta-6-como-usar": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "sonho-do-alien-gta-6": "O lugar é o laboratório alienígena, que já tem ponto.",
@@ -99,7 +98,23 @@
     "trair-lucia-namorar-mandy-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "trofeus-conquistas-gta-6": "Lista de troféus; os que têm lugar já têm ponto pelas dicas próprias.",
     "viagem-rapida-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
-    "roupas-secretas-gta-6": "Lista de roupas com itens ainda em verificação; a máscara de luchador entra no mapa quando a lista toda estiver confirmada."
+    "roupas-secretas-gta-6": "Lista de roupas com itens ainda em verificação; a máscara de luchador entra no mapa quando a lista toda estiver confirmada.",
+    "como-trocar-de-personagem-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "lista-de-missoes-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "mapa-gta-6-regioes-condados": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "armas-gta-6-lista": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "armas-lendarias-que-somem-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "atualizacao-1-003-001-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "jogar-gta-6-tv-samsung-sem-console": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "armas-unicas-lojas-de-armas-gta-6": "Lista com vários lugares; os principais já têm ponto pelas dicas próprias.",
+    "locais-de-roubo-arma-lendaria-dinheiro-gta-6": "Lista com vários lugares; os principais já têm ponto pelas dicas próprias.",
+    "helicoptero-aviao-onde-pegar-gta-6": "Lista com vários lugares; os principais já têm ponto pelas dicas próprias.",
+    "entregas-do-moses-gta-6": "Lista com vários lugares; os principais já têm ponto pelas dicas próprias.",
+    "missao-delights-ajudar-frankie-gta-6": "Escolha numa missão da história, sem lugar no mapa livre.",
+    "arte-de-rua-ahol-gta-6": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
+    "carros-classicos-wyman-gta-6": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
+    "garagens-gta-6-locais-e-precos": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
+    "slim-jim-snap-gun-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -4274,6 +4289,70 @@
         "pt": "Iate virado em Capri Sound; cofre com dinheiro e o relógio B&G Ark Royal Ashore.",
         "en": "Capsized yacht in Capri Sound; the safe has cash and the B&G Ark Royal Ashore watch.",
         "es": "Yate volcado en Capri Sound; la caja tiene dinero y el reloj B&G Ark Royal Ashore."
+      }
+    }
+  ],
+  "senha-do-cofre-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Bayside",
+      "titulo": {
+        "pt": "Cofre da Uncle Jack's Liquor (7869)",
+        "en": "Uncle Jack's Liquor safe (7869)",
+        "es": "Caja de Uncle Jack's Liquor (7869)"
+      },
+      "resumo": {
+        "pt": "Loja de bebidas; a senha 7869 está num e-mail no notebook da sala dos fundos.",
+        "en": "Liquor store; code 7869 is in an email on the back office laptop.",
+        "es": "Licorería; la clave 7869 está en un correo en el portátil de la oficina."
+      }
+    }
+  ],
+  "gunrunner-kamacho-onde-achar-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Balsero",
+      "titulo": {
+        "pt": "Gunrunner Kamacho (armazém Leonida Carrier)",
+        "en": "Gunrunner Kamacho (Leonida Carrier Warehouse)",
+        "es": "Gunrunner Kamacho (almacén Leonida Carrier)"
+      },
+      "resumo": {
+        "pt": "Picape camuflada com guincho, na última sala do armazém. Cofre do local: 9256.",
+        "en": "Camouflaged truck with a winch, in the last room. The warehouse safe is 9256.",
+        "es": "Camioneta camuflada con cabrestante, en la última sala. Caja fuerte: 9256."
+      }
+    }
+  ],
+  "misterio-ilha-belpoint-max-manhours-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Belpoint",
+      "titulo": {
+        "pt": "Mistério de Belpoint (Max Manhours Bro)",
+        "en": "Belpoint mystery (Max Manhours Bro)",
+        "es": "Misterio de Belpoint (Max Manhours Bro)"
+      },
+      "resumo": {
+        "pt": "Massacre na praia e um sobrevivente trancado na cabana do extremo norte.",
+        "en": "A beach massacre and one survivor locked in the cabin at the northern tip.",
+        "es": "Una masacre en la playa y un sobreviviente encerrado en la cabaña del norte."
+      }
+    }
+  ],
+  "trofeu-retail-therapy-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "3 lojas vizinhas para o Retail Therapy",
+        "en": "3 stores in a row for Retail Therapy",
+        "es": "3 tiendas seguidas para Retail Therapy"
+      },
+      "resumo": {
+        "pt": "Dale's Shopwell, Asian Fusion e Pearl House Hair Salon, lado a lado.",
+        "en": "Dale's Shopwell, Asian Fusion and Pearl House Hair Salon, side by side.",
+        "es": "Dale's Shopwell, Asian Fusion y Pearl House Hair Salon, una al lado de la otra."
       }
     }
   ]

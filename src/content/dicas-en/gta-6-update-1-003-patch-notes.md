@@ -12,16 +12,20 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/", titulo: "GTA 6's New Patch May Have Killed An Xbox 60fps Trick", data: "2026-11-30T11:16:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=F6s8a2t7it8", titulo: "GTA 6 - Rockstar Releases the Biggest Patch Yet | Update 1.003", minuto: "0:12", data: "2026-11-30T15:58:29-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=TYL__krGVvc", titulo: "GTA 6 NEW UPDATE Is Finally Here! Here's Everything That Changed...", minuto: "2:47", data: "2026-11-30T09:33:18-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Added the December 8 patch (1.003.001), which fixes the Fully Catered crash." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed: GameSpot carries Rockstar's notes, and IGN and MrDalekJD show the same fixes. No source has given the download size yet." }
 perguntas:
-  - { p: "What is the latest GTA 6 update?", r: "Version 01.003.000, according to GameSpot. It's the game's second patch, a week after the first, on PS5 and Xbox Series X|S." }
+  - { p: "Is 1.003 the latest GTA 6 update?", r: "No. A smaller patch, 1.003.001, came out on December 8 and unblocks three more missions. Update 1.003 was the second patch, from November 30." }
   - { p: "Did update 1.003 kill 60fps on Xbox?", r: "It looks that way. Rockstar fixed the 'incorrect framerate' on Xbox Series X and S after resuming the game, which was the trick players used to go past 30fps." }
   - { p: "Can you still play GTA 6 in first person?", r: "Not through the phone. The patch closed the way to lock the camera in first person with the in-game phone. GTA 6 has no official first-person mode." }
   - { p: "Does update 1.003 fix stuck missions?", r: "Yes. The first line of the notes covers a large number of issues that blocked progress across all chapters, including character swapping after Missing Tourists in Chapter 3." }
 ---
+
+**Update, December 8:** a newer patch, 1.003.001, fixes Fully Catered and works on autosave. See [what update 1.003.001 changes](../gta-6-update-1-003-001-patch-notes/).
 
 **GTA 6 got its second patch**, version **01.003.000**, a week after the first. It's a lot bigger: IGN calls it the biggest patch yet. Rockstar's notes, which GameSpot reprints in full, fix **progression blockers across every chapter**, the **weather**, crashes, audio and dozens of animation, police and store bugs.
 
@@ -58,7 +62,7 @@ The full list is in the GameSpot article and on Rockstar Support.
 
 ## What's still broken
 
-MrDalekJD points to bugs that survive the patch, like the crash in the delivery cutscene in Fully Catered and the phone call that never comes after Photo Shoot and Heavy Lifting. If your story is stuck, save to a new slot, fully close the game (not rest mode) and start it again.
+MrDalekJD points to bugs that survive the patch, like the phone call that never comes after Photo Shoot and Heavy Lifting. The Fully Catered delivery crash he also listed was fixed on December 8. If your story is stuck, save to a new slot, fully close the game (not rest mode) and start it again.
 
 ## See also
 

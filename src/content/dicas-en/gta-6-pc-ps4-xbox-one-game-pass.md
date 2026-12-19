@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-hacker-releases-full-xbox-build-and-pc-modders-are-already-trying-to-get-it-running/", titulo: "GTA 6 Hacker Releases Full Xbox Build, And PC Modders Are Already Trying To Get It Running", data: "2026-11-24T08:23:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
+  - { tipo: oficial, canal: "Xbox Wire", url: "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/", titulo: "Play Grand Theft Auto VI on Your Samsung Smart TV", data: "2026-12-08T15:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-04T10:05:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Correction: since December 8, GTA 6 also streams to select Samsung smart TVs. The page used to list cloud play on Xbox consoles only." }
   - { data: "2026-12-04T10:05:00-03:00", nota: "Update: Take-Two's December 1 takedown notices mention its own commercial PC release (PC Gamer). No date." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Added the Cyberleek leaked build news (not playable) and Microsoft confirming Xbox Remote Play." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: platforms from PlayStation, Xbox and Rockstar Support; Game Pass answer from the official Xbox FAQ." }
@@ -32,7 +34,7 @@ perguntas:
   - { p: "Can you play GTA 6 on Xbox One?", r: "Only through Xbox Cloud Gaming, with the game purchased and cloud playtime available. It doesn't install or run natively on Xbox One." }
 ---
 
-You can't play GTA 6 on PC or PS4, and it isn't on Game Pass. The game runs on **PS5 and Xbox Series X|S** only. Xbox One owners are the one exception: they can **stream** it through Xbox Cloud Gaming, but they still have to buy it.
+You can't play GTA 6 on PC or PS4, and it isn't on Game Pass. The game installs on **PS5 and Xbox Series X|S** only. On Xbox One and on some Samsung TVs you can **stream** it through Xbox Cloud Gaming, but you still have to buy it.
 
 ## Where GTA 6 runs
 
@@ -44,6 +46,7 @@ You can't play GTA 6 on PC or PS4, and it isn't on Game Pass. The game runs on *
 | Xbox Series S | Yes |
 | PS4 | No |
 | Xbox One | Cloud streaming only |
+| Samsung smart TV (2021 and up) | Cloud streaming only, in the Xbox app |
 | PC | Coming, no date (Take-Two mentioned it on Dec 1) |
 | Game Pass | Not included |
 
@@ -58,7 +61,7 @@ The game **doesn't install or run natively on Xbox One**. According to Xbox, old
 - **Your own copy of the game.** Cloud access doesn't include the game itself.
 - **Cloud playtime.** Game Pass members can use their plan's monthly cloud hours. Without Game Pass, you can buy cloud playtime in the Xbox Store or play with ads, in select regions.
 
-Rockstar says the streamed version uses **Xbox Series S graphics settings**, and that your connection speed can affect how it plays. Its support page lists cloud play only on Xbox Series X|S and Xbox One consoles.
+Rockstar says the streamed version uses **Xbox Series S graphics settings**, and that your connection speed can affect how it plays. On December 8, Xbox extended cloud play to select **Samsung smart TVs** from 2021 onward, no console needed. Here is [how to play GTA 6 on a Samsung TV](../gta-6-samsung-tv-xbox-cloud-gaming/).
 
 ## Game Pass: not included
 

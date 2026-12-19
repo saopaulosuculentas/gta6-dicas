@@ -60,6 +60,11 @@ export const SENHAS: LinhaSenha[] = [
     nota: { pt: 'Digite o zero da frente.', en: 'Type the leading zero.', es: 'Escribe el cero inicial.' },
   },
   {
+    id: 'uncle-jacks-liquor', tipo: 'cofre', dica: 'senha-do-cofre-gta-6', valor: '7869', ponto: 'cofre-da-uncle-jack-s-liquor-7869',
+    oQue: { pt: 'Cofre da loja de bebidas Uncle Jack’s Liquor', en: 'Uncle Jack’s Liquor store safe', es: 'Caja fuerte de la licorería Uncle Jack’s Liquor' },
+    onde: { pt: 'Bayside, Vice City, na sala dos fundos. A senha está num e-mail no notebook', en: 'Bayside, Vice City, in the back office. The code is in an email on the laptop', es: 'Bayside, Vice City, en la oficina del fondo. La clave está en un correo en el portátil' },
+  },
+  {
     id: 'chatfield-storage', tipo: 'cofre', dica: 'emerus-roxo-gratis-chatfield-gta-6', valor: '5800', ponto: 'emerus-roxo-chatfield-storage',
     oQue: { pt: 'Cofre da Chatfield Storage (a do Emerus roxo)', en: 'Chatfield Storage safe (where the purple Emerus is)', es: 'Caja fuerte de Chatfield Storage (la del Emerus morado)' },
     onde: { pt: 'Waxman Island, no escritório principal. A senha está num notebook dentro de um contêiner', en: 'Waxman Island, in the main office. The code is on a laptop inside a container', es: 'Waxman Island, en la oficina principal. La clave está en un portátil dentro de un contenedor' },

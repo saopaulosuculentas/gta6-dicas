@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-hacker-releases-full-xbox-build-and-pc-modders-are-already-trying-to-get-it-running/", titulo: "GTA 6 Hacker Releases Full Xbox Build, And PC Modders Are Already Trying To Get It Running", data: "2026-11-24T08:23:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
+  - { tipo: oficial, canal: "Xbox Wire em Português", url: "https://news.xbox.com/pt-br/2026/12/08/grand-theft-auto-vi-smart-tv-samsung/", titulo: "Jogue Grand Theft Auto VI na sua Smart TV Samsung sem a necessidade de console", data: "2026-12-08T15:00:42-03:00" }
 descoberto_em: "2026-11-18T16:11:00-03:00"
-atualizado_em: "2026-12-04T10:05:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Correção: desde 08/12 dá para jogar pela nuvem em smart TVs Samsung selecionadas. Antes a página dizia que isso não tinha sido anunciado." }
   - { data: "2026-12-04T10:05:00-03:00", nota: "Atualização: os pedidos de remoção da Take-Two de 1º/12 citam o próprio lançamento comercial no PC (PC Gamer). Sem data." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Entrou a notícia da build vazada pelo Cyberleek (não dá para jogar) e o Remote Play como jeito oficial de jogar no PC." }
 perguntas:
@@ -38,11 +40,12 @@ O GTA 6 não roda no PS4. O jogo sai apenas para PS5 e Xbox Series X|S. A págin
 | Xbox Series S | Sim |
 | PS4 | Não |
 | Xbox One | Só pela nuvem |
+| Smart TV Samsung (2021 em diante) | Só pela nuvem, pelo app do Xbox |
 | PC | Vai sair, sem data (a Take-Two citou em 1º/12) |
 
 ## Xbox One: só pela nuvem
 
-O console antigo da Microsoft não roda o jogo instalado. Segundo o TechTudo, ele vai poder acessar o GTA 6 pelo Xbox Cloud Gaming, o serviço de jogo por transmissão. Para isso é preciso comprar a versão digital na Microsoft Store. A mesma matéria diz que esse acesso pela nuvem não foi anunciado para PC, celular nem Smart TV.
+O console antigo da Microsoft não roda o jogo instalado. Segundo o TechTudo, ele vai poder acessar o GTA 6 pelo Xbox Cloud Gaming, o serviço de jogo por transmissão. Para isso é preciso comprar a versão digital na Microsoft Store. Em 8 de dezembro o Xbox liberou o mesmo acesso em **smart TVs Samsung** de 2021 em diante, sem console: veja [como jogar GTA 6 na TV Samsung](../jogar-gta-6-tv-samsung-sem-console/). Para PC e celular, a nuvem ainda não foi anunciada.
 
 ## PC: vai sair, mas sem data
 

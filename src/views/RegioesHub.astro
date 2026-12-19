@@ -41,7 +41,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'ItemList', itemList
       {regioes.map(({ r, n, lojas }) => (
         <li>
           <a href={linkRegiao(r, lang)}>
-            <small>{r.condado ? L({ pt: `Condado de ${r.condado}`, en: `${r.condado} County`, es: `Condado de ${r.condado}` }) : L({ pt: 'Pântanos', en: 'Swamps', es: 'Pantanos' })}</small>
+            <small>{r.condadoTexto ? L(r.condadoTexto).replace(/^c/, 'C') : r.condado ? L({ pt: `Condado de ${r.condado}`, en: `${r.condado} County`, es: `Condado de ${r.condado}` }) : L({ pt: 'Pântanos', en: 'Swamps', es: 'Pantanos' })}</small>
             <strong>{r.nome}</strong>
             <span>{r.intro[0][lang]}</span>
             <em>{n} {L({ pt: 'pontos', en: 'spots', es: 'puntos' })}{lojas > 0 && ` · ${lojas} ${L({ pt: 'lojas', en: 'stores', es: 'tiendas' })}`}</em>

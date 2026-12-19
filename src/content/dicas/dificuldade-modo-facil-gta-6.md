@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "4:24", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-has-an-impressive-number-of-accessibility-options-to-make-the-game-less-frustrating-2000758984", titulo: "GTA 6 Has An Impressive Number Of Accessibility Options", data: "2026-11-20T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:33:00-03:00"
-atualizado_em: "2026-11-24T07:50:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação: o JuiceHead mostra as opções e o Kotaku confirma o menu de acessibilidade, mas falta um segundo canal mostrar o Combate Acessível ligado e um troféu saindo com ele." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Entrou o Kotaku: caminho do menu, opção Unrestricted do piloto automático e que nada disso desliga troféus ou salvamento." }
   - { data: "2026-11-20T10:33:00-03:00", nota: "Publicada em verificação: opções de jogabilidade mostradas pelo JuiceHead, com os textos do menu conferidos nos quadros do vídeo. Falta um segundo canal." }
 perguntas:

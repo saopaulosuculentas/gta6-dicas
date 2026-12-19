@@ -10,9 +10,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/be-careful-with-auto-saving-in-gta-6-it-doesnt-happen-as-often-as-you-think-2000758487", titulo: "Be Careful With Auto-Saving In GTA 6, It Doesn't Happen As Often As You Think", data: "2026-11-19T14:45:22-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/12/gta-6-recebe-nova-atualizacao-veja-patch-notes-e-tamanho-do-update-edjogos.ghtml", titulo: "GTA 6 recebe nova atualização; veja patch notes e tamanho do update", data: "2026-12-08T11:20:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Entrou o patch de 08/12, que melhora o salvamento automático. Segue em verificação: falta uma segunda fonte testar em que momentos o jogo salva sozinho depois dos patches. Hoje só o Kotaku testou, antes deles." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige um erro em que o jogo não salvava sozinho direito. Segundo o Kotaku, isso explica pelo menos parte das queixas. Link para a página da atualização." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada em verificação: quando o jogo salva sozinho e quando não dá para salvar, segundo os testes do Kotaku." }
 perguntas:
@@ -25,6 +27,8 @@ perguntas:
 O GTA 6 tem salvamento automático, mas ele só acontece **depois de missões da história e de missões paralelas maiores**, segundo os testes do Kotaku. O que você faz entre uma missão e outra, como assaltar uma loja ou fazer tarefas pequenas, não fica salvo sozinho. Por isso, antes de desligar o console, **salve à mão**.
 
 **Atualização de 23/11:** a primeira atualização do GTA 6 corrige um erro que fazia o jogo **não salvar sozinho do jeito certo**. Segundo o Kotaku, pelo menos parte das queixas de que o jogo salvava pouco vinha desse erro. Os testes desta página foram feitos antes da correção. Ainda não se sabe se, depois dela, o jogo passou a salvar sozinho em mais momentos. Veja [o que mudou na atualização](../atualizacao-gta-6-patch-notas/).
+
+**Atualização de 08/12:** o [patch 1.003.001](../atualizacao-1-003-001-gta-6/) melhora de novo os casos em que o salvamento automático falhava, segundo as notas da Rockstar.
 
 Muita gente descobriu isso do pior jeito. O Kotaku conta que jogadores que fizeram atividades opcionais e depois desligaram o console acordaram no dia seguinte sem nada dos últimos 10, 15 ou 60 minutos de jogo.
 

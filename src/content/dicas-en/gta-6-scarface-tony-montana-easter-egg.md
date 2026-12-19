@@ -3,7 +3,7 @@ titulo: "GTA 6 Scarface Easter Egg: How to Get the Little Friend SMG, Tony Monta
 titulo_seo: "GTA 6 Scarface Easter Egg: Little Friend SMG Guide"
 resumo: "Between noon and 1 PM at Bobby Hurricane in Vice Beach, a Scarface scene unlocks the Little Friend W-10 SMG. Tony Montana's car waits on Waxman Island with his shirt in the trunk."
 categoria: easter-eggs
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "scarface-tony-montana-gta-6"
 imagens:
@@ -11,9 +11,11 @@ imagens:
   - { arquivo: "scarface-tony-montana-gta-6/carro-cereza-manana.webp", legenda: "The Albany Cereza Manana convertible parked next to a boat on Waxman Island.", canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=kBrSJR6e1As", minuto: "3:20" }
 fontes:
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=kBrSJR6e1As", titulo: "GTA 6 - How To Get TONY MONTANA'S Car, Shirt & LEGENDARY Weapon! Scarface Easter Egg Guide", minuto: "0:24", data: "2026-12-01T16:57:45-03:00" }
+  - { tipo: youtube, canal: "Magical Gamer", url: "https://www.youtube.com/watch?v=BGWj6NtVzUk", titulo: "GTA 6 - How To Unlock ALL SECRET SCARFACE REWARDS! (Tony Montana's Car, Gun & Shirt)", minuto: "0:02", data: "2026-12-03T13:00:07-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
-atualizado_em: "2026-12-02T04:30:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Confirmed: Magical Gamer's video shows the same route on screen, with the Little Friend W-10 on the floor, the Cereza Manana on Waxman Island and the Hawaiian shirt in the trunk." }
   - { data: "2026-12-02T04:30:00-03:00", nota: "Published as unverified: Karpo Gaming shows the full route. The weapon name (Little Friend W-10) and the car (Albany Cereza Manana) were checked on the in-game screen." }
 perguntas:
   - { p: "Where is the Scarface easter egg in GTA 6?", r: "At the Bobby Hurricane building in Ocean Beach, on the Vice Beach side of Vice-Dale County. Go between noon and 1 PM in-game and shoulder the first door on the second floor." }
@@ -21,7 +23,7 @@ perguntas:
   - { p: "Where is Tony Montana's car in GTA 6?", r: "It's the Albany Cereza Manana convertible on Waxman Island, next to a boat ramp. Tony's Hawaiian shirt is in the trunk." }
 ---
 
-**GTA 6 has a Scarface easter egg.** A scene straight out of the movie plays out at a building in Vice Beach, and afterward you can take the **Little Friend W-10** SMG, the crew's car and Tony Montana's **Hawaiian shirt**. Karpo Gaming shows the whole route. It's the only English-language video so far, so the page is marked as unverified.
+**GTA 6 has a Scarface easter egg.** A scene straight out of the movie plays out at a building in Vice Beach, and afterward you can take the **Little Friend W-10** SMG, the crew's car and Tony Montana's **Hawaiian shirt**. Karpo Gaming and Magical Gamer both show the whole route, from the hallway door to the shirt in the trunk.
 
 ## Where and when
 

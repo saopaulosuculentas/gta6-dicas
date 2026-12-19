@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6  | Dicas, truques e mais", minuto: "9:20", data: "2026-11-18T18:18:15-03:00" }
   - { tipo: youtube, canal: "PowerPyx", url: "https://www.youtube.com/watch?v=InRbr6N0W3k", titulo: "GTA 6 - All Peewees Billboards Locations (Waink Scans)", minuto: "0:00", data: "2026-11-22T19:53:39-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=aVX0cW71qnw", titulo: "GTA 6's NEW BIGGEST MYSTERY Is SOLVED! ($67,000 Reward + Legendary Knife)", minuto: "0:12", data: "2026-11-27T18:34:18-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: Capri fica em Mariana County e Ambrosia em Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Onde se passa o GTA 6?", r: "No estado de Leonida. A página oficial da Rockstar lista seis regiões: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia e Mount Kalaga." }
@@ -47,15 +49,15 @@ A página oficial da Rockstar lista **seis regiões** do estado. Cada uma tem ve
 - [Ambrosia](../ambrosia/);
 - [Mount Kalaga](../monte-kalaga/).
 
-No mapa do jogo, Leonida se divide em **5 condados**, segundo o PC Gamer:
+No mapa do jogo, Leonida se divide em **5 condados**, segundo o PC Gamer e o PowerPyx:
 
 | Condado | Lugares principais |
 |---|---|
 | Vice-Dale | Vice City, Vice Beach, aeroporto |
-| Leonard | Ambrosia, Lake Leonida |
-| Kelly | Port Gellhorn, Gellhorn Raceway, Capri |
+| Leonard | Lake Leonida |
+| Kelly | Port Gellhorn, Ambrosia, Gellhorn Raceway |
 | Lummox | Mount Kalaga National Park |
-| Mariana | Mile Zero Air Station, Key Lento |
+| Mariana | Mile Zero Air Station, Key Lento, Capri |
 
 O jogo começa em [Key Lento](../key-lento/), um trecho de ilhas no condado de Mariana. Veja tudo em [mapa do GTA 6: regiões e condados](../../dica/mapa-gta-6-regioes-condados/).
 

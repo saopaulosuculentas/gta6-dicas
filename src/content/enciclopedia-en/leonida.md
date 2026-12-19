@@ -21,9 +21,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map/", titulo: "The GTA 6 map: Vice City, Ambrosia, and everything in between", data: "2025-05-13T12:27:25-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/_next/static/media/Leonida_Map_Poster.08ir77j-.26ny.jpg?akim=1&imdensity=1&imwidth=3840", titulo: "Leonida map poster (official, high resolution)", data: "2026-11-19T13:19:58-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=aVX0cW71qnw", titulo: "GTA 6's NEW BIGGEST MYSTERY Is SOLVED! ($67,000 Reward + Legendary Knife)", minuto: "0:12", data: "2026-11-27T18:34:18-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: Capri is in Mariana County and Ambrosia is in Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Where does GTA 6 take place?", r: "In the state of Leonida. Rockstar's official page lists six regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga." }
@@ -44,15 +46,15 @@ Rockstar's official page lists **six regions** in the state. Each has its own en
 - [Ambrosia](../ambrosia/);
 - [Mount Kalaga](../mount-kalaga/).
 
-On the in-game map, Leonida is split into **5 counties**, according to PC Gamer:
+On the in-game map, Leonida is split into **5 counties**, according to PC Gamer and PowerPyx:
 
 | County | Main locations |
 |---|---|
 | Vice-Dale | Vice City, Vice Beach, the airport |
-| Leonard | Ambrosia, Lake Leonida |
-| Kelly | Port Gellhorn, Gellhorn Raceway, Capri |
+| Leonard | Lake Leonida |
+| Kelly | Port Gellhorn, Ambrosia, Gellhorn Raceway |
 | Lummox | Mount Kalaga National Park |
-| Mariana | Mile Zero Air Station, Key Lento |
+| Mariana | Mile Zero Air Station, Key Lento, Capri |
 
 The game opens in [Key Lento](../key-lento/), a strip of islands in Mariana County. The full breakdown is in [GTA 6 map regions and counties](../../tip/gta-6-map-regions-counties/).
 

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-19",
  "categorias": [
   {
    "id": "colecionavel",
@@ -577,7 +577,7 @@
     "es": "Pavo gigante en el parque junto al agua."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 772,
    "y": 1947,
    "aprox": true,
@@ -938,8 +938,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1580,
-   "y": 1748,
+   "x": 1571,
+   "y": 1904,
    "aprox": true,
    "dica": {
     "pt": "outdoors-peewees-enigma-gta-6",
@@ -1057,7 +1057,7 @@
     "es": "En las mesas del fondo del minigolf abandonado."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1507,
    "y": 1242,
    "aprox": true,
@@ -1477,7 +1477,7 @@
     "es": "Casa de Halloween en el centro de Capri."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 671,
    "y": 1861,
    "aprox": true,
@@ -2364,6 +2364,36 @@
    "status": "confirmado"
   },
   {
+   "id": "misterio-de-belpoint-max-manhours-bro",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Mistério de Belpoint (Max Manhours Bro)",
+    "en": "Belpoint mystery (Max Manhours Bro)",
+    "es": "Misterio de Belpoint (Max Manhours Bro)"
+   },
+   "resumo": {
+    "pt": "Massacre na praia e um sobrevivente trancado na cabana do extremo norte.",
+    "en": "A beach massacre and one survivor locked in the cabin at the northern tip.",
+    "es": "Una masacre en la playa y un sobreviviente encerrado en la cabaña del norte."
+   },
+   "bairro": "Belpoint",
+   "condado": "Mariana County",
+   "x": 374,
+   "y": 2028,
+   "aprox": true,
+   "dica": {
+    "pt": "misterio-ilha-belpoint-max-manhours-gta-6",
+    "en": "gta-6-belpoint-island-mystery-max-manhours",
+    "es": "misterio-isla-belpoint-max-manhours-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mistério da ilha Belpoint no GTA 6: o massacre e o Max Manhours Bro",
+    "en": "GTA 6 Belpoint Island Mystery: The Massacre and Max Manhours Bro",
+    "es": "Misterio de la isla Belpoint en GTA 6: la masacre y Max Manhours Bro"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "monumento-dos-quatro-cavalos",
    "categoria": "easter-egg",
    "titulo": {
@@ -2844,6 +2874,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cofre-da-uncle-jack-s-liquor-7869",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre da Uncle Jack's Liquor (7869)",
+    "en": "Uncle Jack's Liquor safe (7869)",
+    "es": "Caja de Uncle Jack's Liquor (7869)"
+   },
+   "resumo": {
+    "pt": "Loja de bebidas; a senha 7869 está num e-mail no notebook da sala dos fundos.",
+    "en": "Liquor store; code 7869 is in an email on the back office laptop.",
+    "es": "Licorería; la clave 7869 está en un correo en el portátil de la oficina."
+   },
+   "bairro": "Bayside",
+   "condado": "Vice-Dale County",
+   "x": 1921,
+   "y": 1678,
+   "aprox": true,
+   "dica": {
+    "pt": "senha-do-cofre-gta-6",
+    "en": "gta-6-safe-codes",
+    "es": null
+   },
+   "dica_titulo": {
+    "pt": "Todas as senhas de cofre do GTA 6: lista completa e como descobrir as outras",
+    "en": "All GTA 6 Safe Codes and Keypad Codes: Full List and How to Find the Rest",
+    "es": null
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-do-biker-hideout-1982",
    "categoria": "segredo",
    "titulo": {
@@ -2857,7 +2917,7 @@
     "es": "Bar de la Final Chapter al este de Ambrosia. El código 1982 es el año del estandarte de la pandilla."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1441,
    "y": 1335,
    "aprox": true,
@@ -3098,8 +3158,8 @@
    },
    "bairro": "Belpoint",
    "condado": "Mariana County",
-   "x": 374,
-   "y": 2028,
+   "x": 396,
+   "y": 1973,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-iate-belpoint-gta-6",
@@ -3547,7 +3607,7 @@
     "es": "Frente al Sweet Bay Inn, entre las 3 y las 4 h."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 686,
    "y": 1984,
    "aprox": true,
@@ -3727,7 +3787,7 @@
     "es": "Escondite de Final Chapter detrás de Big Joe's Car Wash. Entra por el tragaluz; carrocería y vidrios aguantan balas, las llantas no."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1407,
    "y": 1264,
    "aprox": true,
@@ -3787,7 +3847,7 @@
     "es": "En el pedestal frente a la comisaría. Clonador de llave; no se puede registrar."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 795,
    "y": 1902,
    "aprox": true,
@@ -3920,6 +3980,36 @@
     "pt": "Senha do notebook do capítulo 3 no GTA 6: Muffins, Queen, 15 (garagem e carro rosa)",
     "en": "GTA 6 Chapter 3 Laptop Password: Muffins, Queen, 15 (Free Garage and Pink Growler)",
     "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "gunrunner-kamacho-armazem-leonida-carrier",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Gunrunner Kamacho (armazém Leonida Carrier)",
+    "en": "Gunrunner Kamacho (Leonida Carrier Warehouse)",
+    "es": "Gunrunner Kamacho (almacén Leonida Carrier)"
+   },
+   "resumo": {
+    "pt": "Picape camuflada com guincho, na última sala do armazém. Cofre do local: 9256.",
+    "en": "Camouflaged truck with a winch, in the last room. The warehouse safe is 9256.",
+    "es": "Camioneta camuflada con cabrestante, en la última sala. Caja fuerte: 9256."
+   },
+   "bairro": "Balsero",
+   "condado": "Vice-Dale County",
+   "x": 1528,
+   "y": 1884,
+   "aprox": true,
+   "dica": {
+    "pt": "gunrunner-kamacho-onde-achar-gta-6",
+    "en": "gta-6-gunrunner-kamacho-location",
+    "es": "gunrunner-kamacho-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gunrunner Kamacho no GTA 6: onde pegar a picape camuflada com guincho",
+    "en": "GTA 6 Gunrunner Kamacho Location: Free Truck With a Winch",
+    "es": "Gunrunner Kamacho en GTA 6: dónde conseguir la camioneta con cabrestante"
    },
    "status": "confirmado"
   },
@@ -4477,8 +4567,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1571,
-   "y": 1904,
+   "x": 1467,
+   "y": 1777,
    "aprox": true,
    "dica": {
     "pt": "rifle-black-eagle-m306-onde-achar-gta-6",
@@ -4837,8 +4927,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1473,
-   "y": 1852,
+   "x": 1580,
+   "y": 1748,
    "aprox": true,
    "dica": {
     "pt": "lanca-foguetes-onde-achar-gta-6",
@@ -5046,7 +5136,7 @@
     "es": "Revólver único en la sala de la caja del bar de la Final Chapter; la moto LCC Monarch Avarus está en el patio."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1485,
    "y": 1309,
    "aprox": true,
@@ -5136,7 +5226,7 @@
     "es": "Pistola única en la mesita de un motel de cartel grande al norte de Ambrosia."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1461,
    "y": 1236,
    "aprox": true,
@@ -5328,6 +5418,36 @@
    "dica_titulo": {
     "pt": "Dinheiro do papagaio no GTA 6: o roubo \"Strange Noises\" da loja de bebidas",
     "en": "GTA 6 Parrot Money: How to Rob the \"Strange Noises\" Liquor Store",
+    "es": null
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "3-lojas-vizinhas-para-o-retail-therapy",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "3 lojas vizinhas para o Retail Therapy",
+    "en": "3 stores in a row for Retail Therapy",
+    "es": "3 tiendas seguidas para Retail Therapy"
+   },
+   "resumo": {
+    "pt": "Dale's Shopwell, Asian Fusion e Pearl House Hair Salon, lado a lado.",
+    "en": "Dale's Shopwell, Asian Fusion and Pearl House Hair Salon, side by side.",
+    "es": "Dale's Shopwell, Asian Fusion y Pearl House Hair Salon, una al lado de la otra."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 747,
+   "y": 1168,
+   "aprox": true,
+   "dica": {
+    "pt": "trofeu-retail-therapy-gta-6",
+    "en": "gta-6-retail-therapy-trophy",
+    "es": null
+   },
+   "dica_titulo": {
+    "pt": "Troféu Retail Therapy no GTA 6: como pegar",
+    "en": "GTA 6 Retail Therapy Trophy: How to Unlock It",
     "es": null
    },
    "status": "confirmado"
@@ -6006,7 +6126,7 @@
     "es": "Islote de arena en la costa oeste de Capri."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 729,
    "y": 2004,
    "aprox": true,
@@ -7295,8 +7415,8 @@
    },
    "bairro": "Bayside",
    "condado": "Vice-Dale County",
-   "x": 1921,
-   "y": 1678,
+   "x": 1945,
+   "y": 1751,
    "aprox": true,
    "dica": {
     "pt": "senha-notebook-capitulo-3-gta-6",
@@ -7413,7 +7533,7 @@
     "es": "Garaje en venta en Ambrosia."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1426,
    "y": 1212,
    "aprox": true,
@@ -7442,7 +7562,7 @@
     "es": "Garaje en venta en Ambrosia."
    },
    "bairro": "Ambrosia",
-   "condado": "Leonard County",
+   "condado": "Kelly County",
    "x": 1527,
    "y": 1298,
    "aprox": true,
@@ -7620,7 +7740,7 @@
     "es": "Garaje de Capri por US$ 30.000."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 625,
    "y": 1877,
    "aprox": true,
@@ -8340,8 +8460,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1528,
-   "y": 1884,
+   "x": 1513,
+   "y": 1761,
    "aprox": true,
    "dica": {
     "pt": "laboratorios-kitty-litter-gta-6",
@@ -8370,8 +8490,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1513,
-   "y": 1761,
+   "x": 1614,
+   "y": 1847,
    "aprox": true,
    "dica": {
     "pt": "laboratorios-kitty-litter-gta-6",
@@ -8400,8 +8520,8 @@
    },
    "bairro": "Balsero",
    "condado": "Vice-Dale County",
-   "x": 1614,
-   "y": 1847,
+   "x": 1473,
+   "y": 1852,
    "aprox": true,
    "dica": {
     "pt": "laboratorios-kitty-litter-gta-6",
@@ -8429,7 +8549,7 @@
     "es": "Misión Dubious Provenance, capítulo 3: la estatua y el reloj de Halifax."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 631,
    "y": 1952,
    "aprox": true,
@@ -8489,7 +8609,7 @@
     "es": "Ríndete a la policía de Capri para llegar a la cárcel oculta y llevarte la escopeta CPD Moreland 850."
    },
    "bairro": "Capri",
-   "condado": "Kelly County",
+   "condado": "Mariana County",
    "x": 738,
    "y": 1848,
    "aprox": true,
@@ -8550,8 +8670,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 747,
-   "y": 1168,
+   "x": 840,
+   "y": 1335,
    "aprox": true,
    "dica": {
     "pt": "turistas-desaparecidos-assassino-gta-6",

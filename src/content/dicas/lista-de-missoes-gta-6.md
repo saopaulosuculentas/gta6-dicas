@@ -4,7 +4,7 @@ titulo_seo: "Lista de missões do GTA 6: capítulos e quantas são"
 descricao_seo: "As 91 missões do GTA 6 na ordem, capítulo por capítulo, com resumo curto sem spoiler, as missões com escolha e como achar a próxima."
 resumo: "O modo história do GTA 6 tem 91 missões divididas em 5 capítulos, segundo o PC Gamer. Veja o nome de cada uma, na ordem, com um resumo curto e sem spoiler."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
 imagens:
@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/", titulo: "Should you give the statue to Benedict Halifax in GTA 6?", data: "2026-11-19T18:56:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/", titulo: "Should you spare Arnold in GTA 6?", data: "2026-11-19T13:39:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-19T06:28:00-03:00"
 historico:
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: o detonado do PowerPyx tem os mesmos capítulos e missões do PC Gamer. Diferenças de nome e de ordem explicadas na página; o total de 91 é a conta do PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Nova nota com aviso de spoiler: o Niko Bellic aparece na Taking Liberties, 2ª missão do capítulo 5, segundo o PC Gamer. Link para a página do Niko." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Nova seção com as missões que têm escolha: Hey Arnold! (GamesRadar+), o roubo ao Delights, que deve ser a Afternoon Delight (PC Gamer), e Dubious Provenance com o Benedict Halifax (PC Gamer), com links para as páginas de cada uma. Continua em verificação: a lista completa ainda vem só do PC Gamer." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: lista de capítulos e missões do PC Gamer, com 3 nomes escondidos pelo site para evitar spoiler." }
@@ -44,6 +46,8 @@ Os nomes estão em inglês, como saíram no site. No jogo em português eles pod
 | 4 | Vice City, Baby | 25 |
 | 5 | Top of the World, Ma | 7 |
 | **Total** | | **91** |
+
+**As mesmas missões em outro guia:** o detonado do PowerPyx traz os mesmos capítulos e nomes, com poucas diferenças. Ele chama a Car Services de Car Service e a do carro do Randy de Clonin' Keys, Makin' GS. A ordem também muda um pouco, porque várias missões do meio do capítulo abrem juntas e você escolhe qual faz primeiro. Ele não separa a missão Tyrone e inclui os Yasmani's Jewelry Jobs. Conta ainda tarefas curtas, como depositar no BuckMe, que o PC Gamer deixa de fora. Por isso o total de 91 é a conta do PC Gamer.
 
 A lista conta só as missões da história. Missões de personagens secundários, atividades e eventos do mapa ficam de fora.
 
@@ -177,7 +181,7 @@ Algumas missões param no meio e pedem uma decisão sua. Até agora, os sites co
 | 2 | Roubo ao Delights | O Frankie pergunta se o Jason sabe dançar, e você tem uns dois segundos para responder. Segundo o PC Gamer, o roubo acontece com qualquer resposta. Veja [missão do Delights](../missao-delights-ajudar-frankie-gta-6/). |
 | 3 | Dubious Provenance (nº 4) | Dar ou não a estátua ao Benedict Halifax. Segundo o PC Gamer, recusar só atrasa, porque depois você volta a Capri e entrega do mesmo jeito. Veja [estátua do Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
 
-Sobre o Delights: a matéria do PC Gamer põe o roubo no capítulo 2, em Port Gellhorn, mas não diz o nome da missão. Pela lista, deve ser a nº 10, **Afternoon Delight**, a única do capítulo 2 em que Jason e Lucia vão a uma casa noturna.
+Sobre o Delights: a missão é a nº 10, **Afternoon Delight**, como confirma o passo a passo do PowerPyx.
 
 ## Como achar a próxima missão
 

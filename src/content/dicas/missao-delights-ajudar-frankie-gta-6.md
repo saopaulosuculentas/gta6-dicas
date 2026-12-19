@@ -3,16 +3,19 @@ titulo: "Missão do Delights no GTA 6: ajudar ou não o Frankie?"
 titulo_seo: "Delights no GTA 6: ajudar ou não o Frankie na missão"
 resumo: "Na missão do roubo ao Delights, no capítulo 2 do GTA 6, o Frankie pergunta se o Jason sabe dançar. Ajudando ou não, o roubo acontece igual; só muda a cena."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, a cidade da missão do Delights, em imagem oficial do GTA 6.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/", titulo: "In the GTA 6 Delights robbery mission, help or don't help Frankie and Mario?", data: "2026-11-19T18:46:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/", titulo: "GTA 6 Afternoon Delight (Rob Vicki's Boss) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-11-20T10:27:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: segundo o PowerPyx, recusar alerta a segurança na hora e deixa a perseguição mais agressiva." }
+  - { data: "2026-12-19T06:22:00-03:00", nota: "Confirmada: o guia do PowerPyx descreve o mesmo resultado do PC Gamer. Ajudar acrescenta a cena do palco, recusar é mais rápido, e o roubo acontece dos dois jeitos." }
   - { data: "2026-11-20T10:27:00-03:00", nota: "Publicada em verificação: as duas respostas e o que muda em cada uma, pelo PC Gamer." }
 perguntas:
   - { p: "Devo ajudar o Frankie na missão do Delights?", r: "Tanto faz para o roubo, que acontece nos dois casos. O PC Gamer achou a cena de quem ajuda mais divertida." }
@@ -20,7 +23,7 @@ perguntas:
   - { p: "Em que capítulo fica a missão do Delights?", r: "No capítulo 2, em Port Gellhorn, quando Jason e Lucia ajudam a Vicky a roubar o chefe dela, o Frankie." }
 ---
 
-Tanto faz para o roubo: **ajudando ou não o Frankie, você rouba o Delights do mesmo jeito**. A escolha só muda a cena que vem antes do assalto. É o que conta o PC Gamer, que mostrou os dois caminhos da missão do capítulo 2.
+Tanto faz para o roubo: **ajudando ou não o Frankie, você rouba o Delights do mesmo jeito**. A escolha só muda a cena que vem antes do assalto. É o que contam o PC Gamer, que mostrou os dois caminhos da missão do capítulo 2, e o guia do PowerPyx.
 
 **Aviso:** esta página fala de uma escolha de missão do capítulo 2, sem contar o resto da história. Os nomes estão em inglês, como saíram no PC Gamer. No jogo em português eles podem aparecer traduzidos.
 
@@ -45,7 +48,7 @@ Você tem **só uns dois segundos** para responder. Vale decidir antes de chegar
 
 ## Qual escolher
 
-O PC Gamer não cita nenhuma consequência além da cena: nos dois casos, o roubo segue. Para o site, as duas versões valem a pena, mas a de ajudar é **mais divertida**, principalmente pela reação da Lucia ao ver o Jason no palco.
+Nos dois casos o roubo segue e o pagamento é o mesmo. O que muda, segundo o PowerPyx, é a reação: se você recusa, a segurança é avisada na hora e os motoqueiros perseguem com mais agressividade. Ajudar deixa a missão mais comprida, porque o Jason precisa trocar de roupa e passar pela cena do palco. Quem quer ir direto ao assalto recusa. Para o site, as duas versões valem a pena, mas a de ajudar é **mais divertida**, principalmente pela reação da Lucia ao ver o Jason no palco.
 
 Quer ver as duas? O GTA 6 não deixa jogar de novo uma missão concluída. Faça um save manual antes de entrar na boate, como explicado em [repetir missão no GTA 6](../repetir-missao-gta-6/).
 

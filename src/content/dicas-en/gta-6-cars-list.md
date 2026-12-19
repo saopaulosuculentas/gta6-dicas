@@ -10,9 +10,11 @@ imagens:
   - { arquivo: "carros-gta-6-lista/vapid-ganado.webp", legenda: "Jason's Vapid Ganado at the Coastal Auto Care shop in Key Lento.", canal: "DPJ", url: "https://www.youtube.com/watch?v=XkcuU4m4GdY", minuto: "1:59" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-19T16:08:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Added PowerPyx's total of 558 vehicles. Still unverified: PC Gamer identified many of these names from trailers. Each model still has to be checked against the in-game vehicle menu." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as unverified: PC Gamer's list (updated November 9, 2026), built largely from trailers and official images. The Vapid Ganado shows up in a frame from DPJ's video." }
 perguntas:
   - { p: "What is Jason's car in GTA 6?", r: "The Vapid Ganado, a two-door coupe based on the 1970 Ford Ranchero. The Ultimate Edition adds a retro body kit for it." }
@@ -21,6 +23,8 @@ perguntas:
 ---
 
 GTA 6 has sedans, coupes, pickups, sports cars, motorbikes, dirt bikes and ATVs, and this page lists every model identified so far by make and name. It's based on PC Gamer's running list, which was put together largely by pausing Rockstar's trailers and official screenshots before launch. That means **a lot of these names are educated guesses**, and PC Gamer says outright that many makes and models are still unconfirmed.
+
+The full game is much bigger than this list. PowerPyx counts **558 vehicles**: 277 base models that drive around the map and 281 standout vehicles found in fixed spots or earned as rewards.
 
 ## Cars tied to the game and its editions
 

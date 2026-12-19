@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/be-careful-with-auto-saving-in-gta-6-it-doesnt-happen-as-often-as-you-think-2000758487", titulo: "Be Careful With Auto-Saving In GTA 6, It Doesn't Happen As Often As You Think", data: "2026-11-19T14:45:22-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Added the December 8 patch, which improves autosave. Still unverified: we need a second source testing when the game autosaves after the patches. Only Kotaku has tested it, before they came out." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept the game from autosaving correctly. Kotaku says it explains at least some of the complaints. Linked to the patch notes page." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: Kotaku's autosave testing." }
 perguntas:
@@ -26,6 +28,8 @@ perguntas:
 GTA 6 does autosave, but only **after story missions and larger side missions**, based on Kotaku's testing. Whatever you get up to between missions, like holding up a store or running small errands, isn't saved for you. So before you turn the console off, **save manually**.
 
 **November 23 update:** GTA 6's first patch fixes a bug that kept the game from **autosaving correctly**. Kotaku says at least some of the complaints about the game saving too rarely trace back to that bug. The testing on this page was done before the fix, and it isn't clear yet whether the game now autosaves at more points. See [what changed in the patch](../gta-6-patch-notes-update/).
+
+**December 8 update:** [patch 1.003.001](../gta-6-update-1-003-001-patch-notes/) improves more cases where autosave was not working as expected, according to Rockstar's notes.
 
 Plenty of players learned this the hard way. Kotaku reports that people who spent their last 10, 15 or even 60 minutes on optional activities, then shut down for the night, woke up to find none of it had stuck.
 

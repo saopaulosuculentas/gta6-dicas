@@ -10,8 +10,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=JJPxm1aKBIc", titulo: "This Gym Bro Will Give You FREE Money At The Beginning Of GTA 6 If You Do This One Simple Thing!", minuto: "0:24", data: "2026-11-18T20:00:12-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-19T16:20:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Segue em verificação: só o MrBossFTW mostrou o desafio. Em 19/12 procuramos e não achamos um segundo canal. Falta outro vídeo mostrando o encontro e os US$ 1.000." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Publicada em verificação: encontro mostrado pelo MrBossFTW." }
 perguntas:
   - { p: "Onde fica o marombeiro que dá US$ 1.000 no GTA 6?", r: "Na Shore Drive, praticamente em frente ao Hotel Dixon, no gramado entre a praia e a rua. Procure um cara dando soco no ar." }

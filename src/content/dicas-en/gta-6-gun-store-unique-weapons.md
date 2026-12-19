@@ -3,7 +3,7 @@ titulo: "GTA 6 Gun Store Unique Weapons: Prices, Locations and Bundles"
 titulo_seo: "GTA 6 Gun Store Unique Weapons: Prices and Bundles"
 resumo: "Every GTA 6 gun store sells one or two unique weapons you can't buy anywhere else, like Big Shots' The Silver 1922, plus up to three bundles with mods. Prices and store locations inside."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "armas-unicas-lojas-de-armas-gta-6"
 imagens:
@@ -11,9 +11,11 @@ imagens:
   - { arquivo: "armas-unicas-lojas-de-armas-gta-6/phils-ammu-nation.webp", legenda: "The front of Phil's Ammu-Nation near Peacock Estates, home of the Star Spangled 556 and the Honky Tonk Mustang .357.", canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", minuto: "18:32" }
 fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", titulo: "GTA 6 - 7 Secret Items, Weapons & Hidden Money You Won't Want to Miss!", minuto: "16:17", data: "2026-11-19T18:00:22-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:39:00-03:00"
-atualizado_em: "2026-11-20T10:39:00-03:00"
+atualizado_em: "2026-12-19T06:22:00-03:00"
 historico:
+  - { data: "2026-12-19T06:22:00-03:00", nota: "Confirmed: PowerPyx (December 15) matches Arekkz on all five weapons, stores and prices. The bundles still come from Arekkz alone, and the page says so." }
   - { data: "2026-11-20T10:39:00-03:00", nota: "Published as unverified: store names, weapons and prices were read off the screen in Arekkz Gaming's video, the only channel to show them so far." }
 perguntas:
   - { p: "Can you buy unique weapons in GTA 6?", r: "Yes. Each gun store stocks one or two exclusive variants marked with a gold gun icon. Big Shots in Hamlet sells The Silver 1922 pistol for $2,210." }
@@ -22,7 +24,7 @@ perguntas:
   - { p: "Why does the gun store say I don't have enough money?", r: "Prices come out of your BuckMe account, not your wallet. In Arekkz's video the store turned him down for low BuckMe funds while he had almost $7,000 in cash." }
 ---
 
-Gun stores in GTA 6 carry **one or two unique weapon variants** that only that store sells, along with up to **three bundles** of guns that come with mods already fitted. Arekkz Gaming went through three stores and the names and prices are right there on screen. He's the only channel to show them so far, so treat this as unverified for now.
+Gun stores in GTA 6 carry **one or two unique weapon variants** that only that store sells, along with up to **three bundles** of guns that come with mods already fitted. Arekkz Gaming went through three stores and the names and prices are right there on screen. PowerPyx's weapon list has the same five guns at the same stores and prices.
 
 ## How to spot a store's unique weapon
 
@@ -59,6 +61,8 @@ Talk to the clerk (**L2** when you're close) and open **Weapons and Mods**. The 
 | Big Shots | ADB FRA (battle rifle) | $6,165 | Locked: buy 1 more gun |
 | Phil's Ammu-Nation | Girardi Super400 (shotgun) | $7,445 | Sold out |
 | Phil's Ammu-Nation | ADB M350 (machine gun) | $13,455 | Sold out |
+
+The bundles in this table come from Arekkz's video alone, so those prices still rest on one source.
 
 Watch the small print: some bundles only unlock after you **buy more guns** at that store, and others read **"Currently sold out"**. The video doesn't show when stock comes back. The Duke 556 bundle at Chuck's is mods only, and you can grab the rifle itself for free at the [early money warehouse](../gta-6-early-money-warehouse/).
 

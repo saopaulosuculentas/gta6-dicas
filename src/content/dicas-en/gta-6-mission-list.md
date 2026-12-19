@@ -3,7 +3,7 @@ titulo: "GTA 6 Mission List: Every Chapter and How Many Missions There Are"
 titulo_seo: "GTA 6 Mission List: All Chapters and Missions"
 resumo: "GTA 6's story has 91 missions across 5 chapters, according to PC Gamer. Here is every mission in order, with a short spoiler-free note on each one."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
 pt: "lista-de-missoes-gta-6"
@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/", titulo: "Should you give the statue to Benedict Halifax in GTA 6?", data: "2026-11-19T18:56:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/", titulo: "Should you spare Arnold in GTA 6?", data: "2026-11-19T13:39:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-19T06:28:00-03:00"
 historico:
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's walkthrough has the same chapters and missions as PC Gamer. The page explains the differences in names and order; the total of 91 is PC Gamer's count." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Added a spoiler-flagged note: Niko Bellic appears in Taking Liberties, the second Chapter 5 mission, per PC Gamer. Linked to the Niko page." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "New section on missions with a choice: Hey Arnold! (GamesRadar+), the Delights robbery, most likely Afternoon Delight (PC Gamer), and Dubious Provenance with Benedict Halifax (PC Gamer), each linked to its guide. Still unverified: the full list only comes from PC Gamer." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: chapter and mission list from PC Gamer, with 3 names held back by the site to avoid spoilers." }
@@ -42,6 +44,8 @@ PC Gamer kept **3 mission names** off the list to avoid spoilers: one in Chapter
 | 4 | Vice City, Baby | 25 |
 | 5 | Top of the World, Ma | 7 |
 | **Total** | | **91** |
+
+**The same missions in another guide:** PowerPyx's walkthrough has the same chapters and names, with small differences. It uses Car Service instead of Car Services, and Clonin' Keys, Makin' GS for Randy's car job. The order shifts a little too, because several mid-chapter missions open together and you pick which to do first. It doesn't list Tyrone separately, and it includes Yasmani's Jewelry Jobs. It also counts short tasks, like depositing cash in BuckMe, that PC Gamer leaves out. That's why the total of 91 is PC Gamer's count.
 
 Only story missions count here. Stranger missions, side activities and random events on the map aren't part of this list.
 
@@ -175,7 +179,7 @@ A few missions stop partway through and ask you to decide something. So far the 
 | 2 | The Delights robbery | Frankie asks whether Jason can dance, and you get about two seconds to answer. PC Gamer says the robbery happens either way. See [the Delights mission](../gta-6-delights-help-frankie/). |
 | 3 | Dubious Provenance (No. 4) | Hand the statue to Benedict Halifax or keep it. PC Gamer says refusing only delays things, since you end up driving back to Capri to give it to him anyway. See [the Benedict Halifax statue](../gta-6-benedict-halifax-statue/). |
 
-On the Delights job: PC Gamer places it in Chapter 2, in Port Gellhorn, but doesn't name the mission. Going by the list, it's most likely No. 10, **Afternoon Delight**, the only Chapter 2 mission where Jason and Lucia visit a nightclub.
+The Delights job is No. 10, **Afternoon Delight**, as PowerPyx's walkthrough confirms.
 
 ## Finding the next mission
 

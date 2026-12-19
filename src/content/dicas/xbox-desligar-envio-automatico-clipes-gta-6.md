@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-xbox-auto-uploads/", titulo: "How to turn off GTA 6 auto uploads on Xbox", data: "2026-11-21T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/xbox-says-rampant-baldurs-gate-3-suspensions-are-not-automatic-advises-turning-off-auto-upload-for-clips-of-the-famously-horny-rpg/", titulo: "Xbox says rampant Baldur's Gate 3 suspensions are not automatic, advises turning off auto-upload", data: "2024-01-08T12:00:00-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
-atualizado_em: "2026-11-25T09:05:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação: o caso no GTA 6 é o relato de um só jogador, citado pelo GamesRadar+. Falta a Xbox ou outro jogador confirmar a punição por clipe do GTA 6. O caminho do menu é do suporte da Xbox." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Publicada em verificação: o caso do GTA 6 é o relato de um jogador, citado pelo GamesRadar+. O caminho do menu e a orientação de desligar o envio automático vêm do suporte da Xbox, num caso parecido com Baldur's Gate 3." }
 perguntas:
   - { p: "Dá para ser suspenso no Xbox por clipe do GTA 6?", r: "Um jogador diz que levou dois dias de suspensão por um clipe de 28 segundos do GTA 6, enviado sozinho para a rede Xbox. É um relato só, mas a Xbox já suspendeu contas por clipes de conteúdo adulto de outros jogos." }

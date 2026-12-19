@@ -3,16 +3,18 @@ titulo: "Armas únicas nas lojas de armas do GTA 6: preços, onde comprar e paco
 titulo_seo: "Armas únicas à venda nas lojas do GTA 6 (preços e pacotes)"
 resumo: "Cada loja de armas do GTA 6 vende 1 ou 2 armas únicas que só existem nela, como a The Silver 1922 da Big Shots, e até 3 pacotes com acessórios. Veja preços e onde fica cada loja."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "armas-unicas-lojas-de-armas-gta-6/big-shots.webp", legenda: "Dentro da Big Shots, em Hamlet: o aviso View com o ícone de arma dourada marca uma arma única à venda.", canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", minuto: "17:42" }
   - { arquivo: "armas-unicas-lojas-de-armas-gta-6/phils-ammu-nation.webp", legenda: "A entrada da Phil's Ammu-Nation, perto de Peacock Estates, que vende a Star Spangled 556 e a Honky Tonk Mustang .357.", canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", minuto: "18:32" }
 fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", titulo: "GTA 6 - 7 Secret Items, Weapons & Hidden Money You Won't Want to Miss!", minuto: "16:17", data: "2026-11-19T18:00:22-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:39:00-03:00"
-atualizado_em: "2026-11-20T10:39:00-03:00"
+atualizado_em: "2026-12-19T06:22:00-03:00"
 historico:
+  - { data: "2026-12-19T06:22:00-03:00", nota: "Confirmada: a lista do PowerPyx (15/12) bate com o Arekkz nas cinco armas, nas lojas e nos preços. Os pacotes com acessórios seguem só com o vídeo do Arekkz, e a página avisa." }
   - { data: "2026-11-20T10:39:00-03:00", nota: "Publicada em verificação: as três lojas, os nomes e os preços foram conferidos na tela do vídeo do Arekkz Gaming, o único canal que mostrou até agora." }
 perguntas:
   - { p: "Dá para comprar arma única no GTA 6?", r: "Dá. Cada loja de armas tem 1 ou 2 variantes exclusivas, marcadas por um ícone de arma dourada. A Big Shots, em Hamlet, vende a pistola The Silver 1922 por US$ 2.210." }
@@ -21,7 +23,7 @@ perguntas:
   - { p: "Por que a loja de armas diz que não tenho dinheiro?", r: "Porque o preço sai da conta do BuckMe, não da carteira. No vídeo do Arekkz, com quase US$ 7.000 em dinheiro vivo, a loja avisou que faltava saldo no BuckMe." }
 ---
 
-Sim, dá para comprar arma única no GTA 6: cada loja de armas tem **1 ou 2 variantes exclusivas**, que só existem naquela loja, além de até **3 pacotes** de arma com acessórios. O Arekkz Gaming visitou três lojas e mostrou os nomes e os preços na tela. Até agora ele é o único canal que mostrou, por isso a página está em verificação.
+Sim, dá para comprar arma única no GTA 6: cada loja de armas tem **1 ou 2 variantes exclusivas**, que só existem naquela loja, além de até **3 pacotes** de arma com acessórios. O Arekkz Gaming visitou três lojas e mostrou os nomes e os preços na tela, e a lista de armas do PowerPyx traz as mesmas cinco armas, nas mesmas lojas e pelos mesmos preços.
 
 Os nomes estão em inglês, como aparecem na tela. No jogo em português podem aparecer traduzidos.
 
@@ -60,6 +62,8 @@ Fale com o atendente (**L2** perto dele) e abra **Weapons and Mods**. A primeira
 | Big Shots | ADB FRA (fuzil de batalha) | US$ 6.165 | Bloqueado: compre mais 1 arma |
 | Phil's Ammu-Nation | Girardi Super400 (escopeta) | US$ 7.445 | Esgotado |
 | Phil's Ammu-Nation | ADB M350 (metralhadora) | US$ 13.455 | Esgotado |
+
+Os pacotes desta tabela aparecem só no vídeo do Arekkz, então os preços deles ainda dependem de uma fonte.
 
 Repare nos avisos: alguns pacotes só liberam depois que você **compra mais armas** na loja, e outros aparecem como **"Currently sold out"**. O vídeo não mostra quando o estoque volta. O Duke 556 da Chuck's é um pacote de acessórios: só serve se você já tiver o fuzil, e dá para pegar um de graça no [galpão do começo](../galpao-dinheiro-fuzil-inicio-gta-6/).
 

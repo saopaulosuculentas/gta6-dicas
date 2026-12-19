@@ -1,13 +1,13 @@
 ---
 nome: "Ambrosia"
 titulo_seo: "Ambrosia no GTA 6: motoqueiros, refinaria e derby"
-resumo: "Ambrosia é uma cidade do condado de Leonard, no GTA 6, ao lado do Lake Leonida. Tem gangue de motoqueiros, refinaria de açúcar, derby de demolição no Ambrosia Raceway e duas garagens à venda."
+resumo: "Ambrosia é uma cidade do condado de Kelly, no GTA 6, ao lado do Lake Leonida. Tem gangue de motoqueiros, refinaria de açúcar, derby de demolição no Ambrosia Raceway e duas garagens à venda."
 tipo: lugar
 status: confirmado
 apelidos: ["Ambrosia Raceway"]
 ficha:
   - { k: "Estado", v: "Leonida" }
-  - { k: "Condado", v: "Leonard County" }
+  - { k: "Condado", v: "Kelly County" }
   - { k: "Vizinho", v: "Lake Leonida, o maior lago do interior" }
   - { k: "O que tem", v: "Gangue de motoqueiros e refinaria de açúcar" }
   - { k: "Corrida", v: "Derby de demolição no Ambrosia Raceway" }
@@ -23,21 +23,23 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", titulo: "How To Get Legendary WEAPONS & Make Money Early in GTA 6!", minuto: "0:23", data: "2026-11-18T17:35:43-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "Mislead (TikTok)", url: "https://www.tiktok.com/@mislead/video/7711169493476609293", titulo: "Moses has a SECRET Sultan reward in GTA 6", data: "2026-11-22T22:16:21-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: Ambrosia fica em Kelly County, no mapa do jogo e no PowerPyx, e não em Leonard County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde fica Ambrosia no GTA 6?", r: "No condado de Leonard, em Leonida, bem do lado do Lake Leonida, o maior lago do interior do mapa." }
+  - { p: "Onde fica Ambrosia no GTA 6?", r: "No condado de Kelly, em Leonida, bem do lado do Lake Leonida, o maior lago do interior do mapa." }
   - { p: "Quanto paga o derby de Ambrosia no GTA 6?", r: "Segundo o PC Gamer, o derby de demolição do Ambrosia Raceway paga de US$ 3.800 a US$ 6.300 por vitória." }
   - { p: "Tem garagem em Ambrosia?", r: "Tem duas, segundo os guias: a Store 'N' Bolt, por US$ 16.800, no norte da cidade, e a Wyatt Motors, por US$ 21.600, no centro, ao lado da Pay 'n' Spray." }
 ---
 
-**Ambrosia** é uma cidade do condado de **Leonard**, em [Leonida](../leonida/), e uma das seis regiões da página oficial da Rockstar. Segundo o PC Gamer, o nome é bonito, mas o lugar nem tanto: lá ficam uma **gangue de motoqueiros** e uma **refinaria de açúcar**.
+**Ambrosia** é uma cidade do condado de **Kelly**, em [Leonida](../leonida/), e uma das seis regiões da página oficial da Rockstar. Segundo o PC Gamer, o nome é bonito, mas o lugar nem tanto: lá ficam uma **gangue de motoqueiros** e uma **refinaria de açúcar**.
 
 ## Onde fica
 
-- No condado de Leonard, bem do lado do **Lake Leonida**, o maior lago do interior do mapa. Veja [mapa do GTA 6](../../dica/mapa-gta-6-regioes-condados/).
+- No condado de Kelly, bem do lado do **Lake Leonida**, o maior lago do interior do mapa. Veja [mapa do GTA 6](../../dica/mapa-gta-6-regioes-condados/).
 
 ## No jogo
 

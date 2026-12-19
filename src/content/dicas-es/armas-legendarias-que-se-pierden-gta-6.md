@@ -3,7 +3,7 @@ titulo: "Armas legendarias que pierdes para siempre en GTA 6: las 7 que tienes q
 titulo_seo: "Armas que se pierden en GTA 6: legendarias perdibles"
 resumo: "Algunas armas legendarias de GTA 6 solo aparecen una vez, dentro de una misión o un evento secreto. Si no las tomas en el momento, las pierdes para siempre. Aquí está cada una y dónde está."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "armas-lendarias-que-somem-gta-6"
 imagens:
@@ -12,9 +12,12 @@ imagens:
   - { arquivo: "missao-secreta-capri-prisao-escopeta-cpd-gta-6/porta-malas-escopeta.webp", legenda: "La CPD Moreland 850 con su propio botón, junto a tu equipo en el maletero de la patrulla.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=313s", minuto: "5:13" }
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Monty's 1922: según PowerPyx, se puede encontrar después junto a la piscina si mataste a Monty." }
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmado: la lista de PowerPyx marca como perdibles cinco de las siete armas. Agregamos el nombre del arma de Safe Word (Gil's Kalinga .50) y otras cinco que solo cita PowerPyx, en su propia sección." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "La DW9 de peluche tiene ahora su propia página confirmada (No Paws Clause); en el video de LunarGaming el nombre en pantalla es Furry DW-9." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Publicado en verificación con el video de MrDalekJD. Nombres de las armas comprobados en los cuadros donde aparece el botón para recogerlas; el nombre de la DW9 de peluche solo se dice en voz, porque él eligió el dinero." }
 perguntas:
@@ -24,7 +27,7 @@ perguntas:
 cortes: []
 ---
 
-La mayoría de las armas legendarias de GTA 6 se pueden recoger cuando quieras. Algunas no: solo aparecen **una vez**, dentro de una misión o un evento secreto, y si te vas sin ellas, **las pierdes para siempre**. MrDalekJD reunió las que más sorprenden a la gente. Aquí están en el orden en que las encuentras.
+La mayoría de las armas legendarias de GTA 6 se pueden recoger cuando quieras. Algunas no: solo aparecen **una vez**, dentro de una misión o un evento secreto, y si te vas sin ellas, **las pierdes para siempre**. MrDalekJD reunió las que más sorprenden a la gente. Aquí están en el orden en que las encuentras. La lista de variantes de PowerPyx también marca como perdibles la CPD Moreland 850, la Furry DW-9, la de Safe Word, la Francisco's LMG 6 y la Dwnply's K17. La Hellspawn y la Brainwasher no llevan ese aviso ahí, así que en esas dos la alerta viene solo de MrDalekJD.
 
 **La regla que te salva:** una vez que recoges un arma legendaria, es tuya para siempre. Si la pierdes, la recuperas en el **casillero de cualquier Ammu-Nation** o en el **maletero del auto**. Pero si nunca la tomaste, no hay nada que recuperar. Como no se pueden repetir misiones, el único remedio es una **partida guardada a mano** de antes. Haz una antes de cada misión de esta lista y consérvala hasta tener el arma.
 
@@ -52,7 +55,7 @@ Quédate con el arma. La oferta solo aparece una vez, y después el escondite ti
 
 ## 5. La caja fuerte de Safe Word (capítulo 3)
 
-En Safe Word, una de las misiones de preparación del golpe al banco del cártel, practicas con una caja fuerte robada en un minijuego. Hay un arma adentro. Fallar el minijuego no importa, puedes reintentar. Solo la pierdes si **abandonas la caja fuerte para siempre**. Mira [antes de terminar el capítulo 3](../antes-de-terminar-capitulo-3-gta-6/).
+En Safe Word, una de las misiones de preparación del golpe al banco del cártel, practicas con una caja fuerte robada en un minijuego. Adentro está la pistola **Gil's Kalinga .50**. Según PowerPyx, puedes volver a la sala de planeación y terminarla hasta el final del capítulo 3. Fallar el minijuego no importa, puedes reintentar. Solo la pierdes si **abandonas la caja fuerte para siempre**. Mira [antes de terminar el capítulo 3](../antes-de-terminar-capitulo-3-gta-6/).
 
 ## 6. Francisco's LMG 6 (VCIA Takedown)
 
@@ -63,3 +66,15 @@ Cerca del final de la parte de Jason en esta misión de la historia, persigues u
 Esta misión de la historia te lleva al **Club VyB**. Entra al **depósito a la izquierda de la escalera de la cabina del DJ**, cruza la siguiente puerta y mira el suelo: ahí está la pistola blanca y dorada **Dwnply's K17 Pistol**. Si sales del club, la pierdes. Quien vuelve después de la misión ya no la encuentra. El auto de esa misión no se pierde, solo el arma.
 
 Las armas que puedes recoger cuando quieras están en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
+
+## Cinco más que PowerPyx marca como perdibles
+
+Estas vienen solo de la lista de PowerPyx, sin segunda fuente por ahora:
+
+| Arma | Dónde conseguirla |
+|---|---|
+| Donnie's H&L .38 | Capítulo 1, misión Don Gone: en el maletero del auto de Donnie |
+| Monty's 1922 | Capítulo 3, misión The Missing Link: en la sala donde dejas inconsciente a Monty. Si no la tomaste y mataste a Monty al final, aparece junto a la piscina, cerca de un caimán |
+| Pete's KZ-59 | Primera misión de Pilot Pete: al fondo del hangar de su avión |
+| Marabunta Grande Hobo | Hamlet: almacén donde dos miembros de M7 retienen a un comerciante, en un evento aleatorio |
+| Island Poacher FF-50 | Easter egg de Hyde Island: la lleva el cazador que te persigue |

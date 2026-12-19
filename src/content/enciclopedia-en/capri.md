@@ -1,13 +1,13 @@
 ---
 nome: "Capri"
 titulo_seo: "Capri in GTA 6: Luxury Shopping, Halifax and the Banshee"
-resumo: "Capri is a ritzy town in Kelly County in GTA 6, with high-end shopping and expensive homes. It has the antique shop from the Halifax statue mission, the Banshee from Randy's list and a hidden ritual."
+resumo: "Capri is a ritzy town in Mariana County in GTA 6, with high-end shopping and expensive homes. It has the antique shop from the Halifax statue mission, the Banshee from Randy's list and a hidden ritual."
 tipo: lugar
 status: confirmado
 pt: "capri"
 apelidos: []
 ficha:
-  - { k: "County", v: "Kelly County" }
+  - { k: "County", v: "Mariana County" }
   - { k: "Type", v: "High-end shopping and expensive homes" }
   - { k: "Mission", v: "Dubious Provenance, Halifax's statue (Chapter 3)" }
   - { k: "Rare car", v: "Bravado Banshee, outside the Sweet Bay Inn" }
@@ -23,16 +23,18 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "0:33", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "0:00", data: "2026-11-18T22:01:31-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: Capri is in Mariana County, according to PowerPyx, not Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where is Capri in GTA 6?", r: "In Kelly County, the same county as Port Gellhorn, according to PC Gamer. It's the upscale part: high-end shopping and expensive homes." }
+  - { p: "Where is Capri in GTA 6?", r: "In Mariana County, the same county as Key Lento, according to PowerPyx. It's the upscale part: high-end shopping and expensive homes." }
   - { p: "Where is the Banshee in GTA 6?", r: "Parked outside the Sweet Bay Inn on East Buckley Drive in Capri, between 3 and 4 a.m." }
 ---
 
-**Capri** is a town in **Kelly County**, [Leonida](../leonida/), the same county as [Port Gellhorn](../port-gellhorn/). According to PC Gamer, it's all **high-end shopping**, expensive homes and police with zero patience for street performers.
+**Capri** is a town in **Mariana County**, [Leonida](../leonida/), the same county as [Key Lento](../key-lento/). According to PC Gamer, it's all **high-end shopping**, expensive homes and police with zero patience for street performers.
 
 ## In the game
 

@@ -1,12 +1,12 @@
 ---
 nome: "Capri"
 titulo_seo: "Capri no GTA 6: compras de luxo, Halifax e Banshee"
-resumo: "Capri é uma cidade chique do condado de Kelly, no GTA 6, com compras de luxo e casas caras. É onde fica o antiquário da missão da estátua do Halifax, o Banshee da lista do Randy e um ritual escondido."
+resumo: "Capri é uma cidade chique do condado de Mariana, no GTA 6, com compras de luxo e casas caras. É onde fica o antiquário da missão da estátua do Halifax, o Banshee da lista do Randy e um ritual escondido."
 tipo: lugar
 status: confirmado
 apelidos: []
 ficha:
-  - { k: "Condado", v: "Kelly County" }
+  - { k: "Condado", v: "Mariana County" }
   - { k: "Tipo", v: "Compras de luxo e casas chiques" }
   - { k: "Missão", v: "Dubious Provenance, a estátua do Halifax (capítulo 3)" }
   - { k: "Carro raro", v: "Bravado Banshee, na frente do Sweet Bay Inn" }
@@ -22,16 +22,18 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "0:33", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "0:00", data: "2026-11-18T22:01:31-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: Capri fica em Mariana County, segundo o PowerPyx, e não em Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde fica Capri no GTA 6?", r: "No condado de Kelly, o mesmo de Port Gellhorn, segundo o PC Gamer. É a parte chique: compras de luxo e casas caras." }
+  - { p: "Onde fica Capri no GTA 6?", r: "No condado de Mariana, o mesmo de Key Lento, segundo o PowerPyx. É a parte chique: compras de luxo e casas caras." }
   - { p: "Onde achar o Banshee no GTA 6?", r: "Parado na frente do Sweet Bay Inn, na East Buckley Drive, em Capri, entre 3h e 4h da manhã." }
 ---
 
-**Capri** é uma cidade do condado de **Kelly**, em [Leonida](../leonida/), o mesmo condado de [Port Gellhorn](../port-gellhorn/). Segundo o PC Gamer, é lugar de **compras de luxo**, casas chiques e uma polícia que não tolera artista de rua.
+**Capri** é uma cidade do condado de **Mariana**, em [Leonida](../leonida/), o mesmo condado de [Key Lento](../key-lento/). Segundo o PC Gamer, é lugar de **compras de luxo**, casas chiques e uma polícia que não tolera artista de rua.
 
 ## No jogo
 

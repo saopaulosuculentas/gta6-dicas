@@ -10,8 +10,9 @@ imagens:
 fontes:
   - { tipo: site, canal: "Fascinamos (Instagram)", url: "https://www.instagram.com/p/Df4y892Eeg7/", titulo: "Esses são os códigos de trapaça do GTA 6", data: "2026-11-18T13:00:00-03:00" }
 descoberto_em: "2026-11-19T01:01:00-03:00"
-atualizado_em: "2026-11-19T08:14:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação porque a lista das redes não tem fonte conhecida. Os códigos que funcionam são os publicados pelo GamesRadar+ e pelo PC Gamer, e nenhum bate com ela." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Os códigos de verdade do GTA 6 foram publicados pelo GamesRadar+ e pelo PC Gamer, e nenhum bate com a lista das redes." }
   - { data: "2026-11-19T01:01:00-03:00", nota: "Página criada com a lista que circula nas redes. Nenhum código foi visto funcionando ainda." }
 perguntas:

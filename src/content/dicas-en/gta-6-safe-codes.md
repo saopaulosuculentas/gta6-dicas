@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to get them", data: "2026-11-21T11:26:23-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
+  - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=-viAI_yA7fU", titulo: "Uncle Jack's Liquor Bayside Safe Code - GTA 6", minuto: "0:44", data: "2026-11-24T07:03:14-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=z2ehjREkgZg", titulo: "Vice City Bayside Uncle Jack's Liquor Safe Code GTA 6", minuto: "1:18", data: "2026-12-03T11:47:36-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-17T09:02:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Added code 7869 for the safe at Uncle Jack's Liquor in Bayside: typed on the keypad in Game Guides Channel's video and also shown by WoW Quests." }
   - { data: "2026-12-17T08:55:00-03:00", nota: "Added the Black Eagle warehouse codes (door 789987, safe 031462) the Red Apple Orchard garage (360782) and the Belpoint yacht (731997). Palmer Fishing, Sunrise RV Park and Biker Hideout got their second source." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Added 13 fixed illegal operation codes (Nova Auto Junkyard 7777, Janjak 4444, Illegal Sneaker Trade 4124, Leonida Carrier 9256, Casa Guardia 1965, Saber Shipping 1122 and 8046, Farm Fix 2121, Watson Bay 1819, Sunrise RV 6769, Palmer Fishing 1886, Biker Hideout 1982 and the Cottonmouth Lake trailer 44017), taken from the GamesRadar+ list and the keypad in the LunarGaming and Ruba videos, with their own guide." }
   - { data: "2026-12-16T08:41:00-03:00", nota: "Added 80085, the safe code in the BURG Facility 1 underwater lab, confirmed by Robbin Rams and MrDalekJD." }
@@ -72,6 +75,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Black Eagle warehouse, Balsero | **789987** | Office door | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
 | Black Eagle warehouse, Balsero | **031462** | Office safe, with the Kalinga .50 pistol | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
 | Red Apple Orchard garage, Kelly County | **360782** | Garage with the Applesauce Bobcat pickup | [Red Apple Orchard](../gta-6-red-apple-orchard-garage-code/) |
+| Uncle Jack's Liquor, Bayside, Vice City | **7869** | Back office safe (code in an email on the laptop) | This page |
 | Capsized yacht at Belpoint, Capri Sound | **731997** | Safe with the B&G Ark Royal Ashore watch | [Belpoint yacht](../gta-6-belpoint-yacht-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
 | Giant crab lab, Mariana County | **CLEAVES**, **00072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |

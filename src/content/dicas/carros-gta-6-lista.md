@@ -9,9 +9,11 @@ imagens:
   - { arquivo: "carros-gta-6-lista/vapid-ganado.webp", legenda: "O Vapid Ganado, carro do Jason, na oficina Coastal Auto Care, em Key Lento.", canal: "DPJ", url: "https://www.youtube.com/watch?v=XkcuU4m4GdY", minuto: "1:59" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-19T16:08:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Entrou o total do PowerPyx: 558 veículos. Segue em verificação: muitos nomes da lista foram reconhecidos pelo PC Gamer em trailers. Falta conferir cada modelo no menu de veículos do jogo." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada em verificação: lista do PC Gamer (atualizada em 9/11/2026), montada em boa parte com trailers e imagens oficiais. O Vapid Ganado aparece no quadro do vídeo do DPJ." }
 perguntas:
   - { p: "Qual é o carro do Jason no GTA 6?", r: "É o Vapid Ganado, um cupê de duas portas inspirado no Ford Ranchero de 1970. Na edição Ultimate ele ganha um kit retrô." }

@@ -3,7 +3,7 @@ titulo: "Troféu Retail Therapy no GTA 6: como pegar"
 titulo_seo: "Troféu Retail Therapy no GTA 6: como pegar"
 resumo: "Para pegar o Retail Therapy, roube 3 lojas seguidas com o Jason e a Lucia juntos, sem perder o procurado no meio. Só dá a partir do capítulo 2."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "trofeu-retail-therapy-gta-6/mapa-covgari.webp", legenda: "A Covgari no mapa, primeira joalheria da rota do PowerPyx: segurança média e de US$ 14.000 a 25.000 em joias.", canal: "PowerPyx", url: "https://www.youtube.com/watch?v=hW5O_aLj-lY", minuto: "0:03" }
@@ -13,15 +13,17 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=FGT8wNrw6Pw", titulo: "How To Rob ANY Store in GTA 6! (Easy Money Guide)", minuto: "1:58", data: "2026-11-18T15:36:34-03:00" }
   - { tipo: youtube, canal: "Musty Sky", url: "https://www.youtube.com/watch?v=UzFtMo_ZDAo", titulo: "How to Make $20,000+ in 3 Minutes Early in GTA 6! *Easy* (2 Insane Methods/Guides)", minuto: "5:09", data: "2026-11-19T04:20:15-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "Complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ur-9SNXKno8", titulo: "GTA 6 - Retail Therapy Achievement/Trophy - Rob 3 Shops Back-to-Back with Your Partner", minuto: "0:02", data: "2026-11-21T13:21:39-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-11-19T18:13:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Confirmada: o Maka91Productions faz o troféu com outra rota, três lojas vizinhas de Port Gellhorn com a Lucia junto, e a regra bate com a do PowerPyx. Entrou a rota nova." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: a rota vem só do vídeo do PowerPyx, que não tem fala e foi lido pelo texto na tela. As regras de loja vêm do Mr Lawrence, e as lojas dos Keys, do Musty Sky." }
 perguntas:
   - { p: "O que pede o troféu Retail Therapy no GTA 6?", r: "Roubar 3 lojas seguidas com o parceiro sem perder o nível de procurado. É um troféu de bronze e vale 20 G no Xbox." }
   - { p: "A partir de quando dá para fazer o Retail Therapy?", r: "Do capítulo 2. O texto na tela do vídeo do PowerPyx avisa que é nesse capítulo que o jogo libera jogar com Jason e Lucia juntos." }
   - { p: "Dá para roubar a mesma loja duas vezes seguidas no GTA 6?", r: "Não. Segundo o Mr Lawrence, a loja roubada fica fechada por um tempo, então você vai precisar de 3 lojas diferentes." }
-  - { p: "Quais lojas o PowerPyx usou para o troféu?", r: "Três joalherias vizinhas: Covgari, Blanc & Giroux e Roval Jewelry. No caminho entre elas, o jogo mostra o nome do bairro Decor District." }
+  - { p: "Quais lojas roubar para o Retail Therapy?", r: "O jeito mais simples é o trio vizinho de Port Gellhorn: Dale's Shopwell, Asian Fusion e Pearl House Hair Salon. O PowerPyx usou três joalherias: Covgari, Blanc & Giroux e Roval Jewelry." }
 ---
 
 Para pegar o troféu **Retail Therapy** no GTA 6, roube **3 lojas seguidas** com o **Jason e a Lucia juntos**, sem perder o nível de procurado entre um roubo e outro. É um troféu de bronze que vale 20 G no Xbox, segundo a [lista de troféus](../trofeus-conquistas-gta-6/) da GamesRadar+.
@@ -60,6 +62,16 @@ O que aparece na tela durante a rota:
 
 Como não há fala, o vídeo não explica por que ele preferiu joalherias em vez de lojas de conveniência.
 
+## A rota mais fácil: 3 lojas coladas em Port Gellhorn
+
+O Maka91Productions fez o troféu com um trio de lojas vizinhas em **Port Gellhorn**, no Kelly County. São lojas simples, com menos segurança que as joalherias:
+
+1. **Dale's Shopwell**, uma loja de conveniência;
+2. o restaurante **Asian Fusion**;
+3. o salão **Pearl House Hair Salon**.
+
+A Lucia fica junto o tempo todo, e o aviso da conquista aparece na tela por volta de 2:37 do vídeo. Como as portas são vizinhas, você vai a pé de uma para a outra e só pega o carro para fugir no fim.
+
 ## Outra opção: as lojas dos Keys
 
 O Musty Sky mostra um grupo de lojas perto da casa do Jason, nos Keys. O vídeo dele é sobre dinheiro, não sobre o troféu:
@@ -67,7 +79,7 @@ O Musty Sky mostra um grupo de lojas perto da casa do Jason, nos Keys. O vídeo 
 - um **posto de gasolina com 2 lojas**;
 - descendo a rua, à esquerda, **mais 2 lojas**. Numa delas a atendente costuma ter uma escopeta.
 
-Ele pede para não atirar em ninguém, porque com menos estrelas fica mais fácil continuar roubando. Só que, no vídeo dele, a estrela some quando ele desce a rua. Para o troféu, isso não pode acontecer antes da terceira loja. Ninguém testou essa rota para o Retail Therapy nos vídeos que vimos.
+Ele pede para não atirar em ninguém, porque com menos estrelas fica mais fácil continuar roubando. Só que, no vídeo dele, a estrela some quando ele desce a rua. Para o troféu, isso não pode acontecer antes da terceira loja. Nenhum vídeo que vimos testou essa rota para o Retail Therapy.
 
 ## O resto do roubo
 

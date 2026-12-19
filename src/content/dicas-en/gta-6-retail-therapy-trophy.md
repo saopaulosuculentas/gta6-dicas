@@ -3,7 +3,7 @@ titulo: "GTA 6 Retail Therapy Trophy: How to Unlock It"
 titulo_seo: "GTA 6 Retail Therapy Trophy: How to Unlock It"
 resumo: "To unlock Retail Therapy, rob 3 shops back to back with Jason and Lucia together while you're still wanted. It can't be done before Chapter 2."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "trofeu-retail-therapy-gta-6"
 imagens:
@@ -14,15 +14,17 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=FGT8wNrw6Pw", titulo: "How To Rob ANY Store in GTA 6! (Easy Money Guide)", minuto: "1:58", data: "2026-11-18T15:36:34-03:00" }
   - { tipo: youtube, canal: "Musty Sky", url: "https://www.youtube.com/watch?v=UzFtMo_ZDAo", titulo: "How to Make $20,000+ in 3 Minutes Early in GTA 6! *Easy* (2 Insane Methods/Guides)", minuto: "5:09", data: "2026-11-19T04:20:15-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "Complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ur-9SNXKno8", titulo: "GTA 6 - Retail Therapy Achievement/Trophy - Rob 3 Shops Back-to-Back with Your Partner", minuto: "0:02", data: "2026-11-21T13:21:39-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-11-19T18:13:00-03:00"
+atualizado_em: "2026-12-19T06:34:00-03:00"
 historico:
+  - { data: "2026-12-19T06:34:00-03:00", nota: "Confirmed: Maka91Productions does the trophy on a different route, three neighboring stores in Port Gellhorn with Lucia along, and the rule matches PowerPyx. New route added." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: the route comes only from PowerPyx's video, which has no voiceover and was read from the on-screen text. Store rules from Mr Lawrence, Keys stores from Musty Sky." }
 perguntas:
   - { p: "What do you need to do for Retail Therapy in GTA 6?", r: "Rob 3 shops back to back with your partner without losing your Wanted Level. It's a bronze trophy worth 20G on Xbox." }
   - { p: "When can you get Retail Therapy?", r: "From Chapter 2 on. PowerPyx's video points out on screen that this is when you can play Jason and Lucia together." }
   - { p: "Can you rob the same store twice in a row in GTA 6?", r: "No. Mr Lawrence says a store you just hit shows as closed for a while, so you need 3 different ones." }
-  - { p: "Which stores did PowerPyx rob for the trophy?", r: "Three jewelry stores close together: Covgari, Blanc & Giroux and Roval Jewelry. On the way between them, the game names the area as the Decor District." }
+  - { p: "Which stores should you rob for Retail Therapy?", r: "The simplest set is the trio in Port Gellhorn: Dale's Shopwell, Asian Fusion and Pearl House Hair Salon. PowerPyx used three jewelry stores: Covgari, Blanc & Giroux and Roval Jewelry." }
 ---
 
 To unlock the **Retail Therapy** trophy in GTA 6, rob **3 shops back to back** with **Jason and Lucia together**, and don't let the Wanted Level drop between robberies. It's a bronze trophy worth 20G on Xbox, according to the GamesRadar+ [trophy list](../gta-6-trophies-achievements-list/).
@@ -58,6 +60,16 @@ What shows up on screen during the run:
 5. The stars keep climbing from store to store. By the third one, the video shows 4 stars and police at the door.
 
 With no commentary, the video never says why he went for jewelry stores over convenience stores.
+
+## The easier route: 3 stores side by side in Port Gellhorn
+
+Maka91Productions does the trophy with three neighboring businesses in **Port Gellhorn**, Kelly County. They're ordinary shops with lighter security than the jewelry stores:
+
+1. **Dale's Shopwell**, a convenience store;
+2. the **Asian Fusion** restaurant;
+3. **Pearl House Hair Salon**.
+
+Lucia stays with him the whole time, and the achievement pops on screen at about 2:37 in the video. Since the doors are next to each other, you walk from one to the next and only need the car for the getaway.
 
 ## Another option: the stores in the Keys
 

@@ -24,7 +24,7 @@ const nomeCat = (id: string) => MAPA.categorias.find((c) => c.id === id)?.nome[l
 const porCat = MAPA.categorias.map((c) => ({ id: c.id, n: pontos.filter((p) => p.categoria === c.id).length })).filter((c) => c.n > 0).sort((a, b) => b.n - a.n);
 const outras = REGIOES.filter((x) => x.id !== r.id);
 const titulo = L({ pt: `Guia de ${r.nome}`, en: `${r.nome} guide`, es: `Guía de ${r.nome}` });
-const condado = r.condado ? L({ pt: `condado de ${r.condado}`, en: `${r.condado} County`, es: `condado de ${r.condado}` }) : L({ pt: 'entre as Keys e Vice City', en: 'between the Keys and Vice City', es: 'entre las Keys y Vice City' });
+const condado = r.condadoTexto ? L(r.condadoTexto) : r.condado ? L({ pt: `condado de ${r.condado}`, en: `${r.condado} County`, es: `condado de ${r.condado}` }) : L({ pt: 'entre as Keys e Vice City', en: 'between the Keys and Vice City', es: 'entre las Keys y Vice City' });
 const alt = alternativasRegiao(r);
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [

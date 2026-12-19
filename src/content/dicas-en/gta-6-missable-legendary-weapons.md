@@ -3,7 +3,7 @@ titulo: "GTA 6 Missable Weapons: 7 Legendary Guns You Lose Forever If You Don't 
 titulo_seo: "GTA 6 Missable Weapons: Legendary Guns You Can Lose"
 resumo: "Some legendary guns in GTA 6 only show up once, inside a mission or secret event. Miss the pickup and they're gone for good. Here's each one, where it is and the moment you have to grab it."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "armas-lendarias-que-somem-gta-6"
 imagens:
@@ -12,9 +12,12 @@ imagens:
   - { arquivo: "missao-secreta-capri-prisao-escopeta-cpd-gta-6/porta-malas-escopeta.webp", legenda: "The CPD Moreland 850 on its own prompt next to your gear in the police car's trunk.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=313s", minuto: "5:13" }
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Monty's 1922: PowerPyx says it can be found later beside the pool if you killed Monty." }
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's list flags five of the seven as missable. Added the name of the Safe Word gun (Gil's Kalinga .50) and five more that only PowerPyx lists, kept in their own section." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "The furry DW9 now has its own confirmed page (No Paws Clause); LunarGaming's video shows the on-screen name Furry DW-9." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Published as unverified with MrDalekJD's video. Weapon names checked on the frames where the pickup prompt shows; the furry DW9 name is only spoken, because he took the cash. Some entries already have their own confirmed pages, linked below." }
 perguntas:
@@ -24,7 +27,7 @@ perguntas:
 cortes: []
 ---
 
-Most legendary guns in GTA 6 can be picked up whenever you like. A few can't: they only show up **once**, inside a mission or a secret event, and if you leave without them they're **gone for good**. MrDalekJD went through the ones that catch people out. Here they are in the order you'll meet them.
+Most legendary guns in GTA 6 can be picked up whenever you like. A few can't: they only show up **once**, inside a mission or a secret event, and if you leave without them they're **gone for good**. MrDalekJD went through the ones that catch people out. Here they are in the order you'll meet them. PowerPyx's variant list also flags the CPD Moreland 850, the Furry DW-9, the Safe Word pistol, Francisco's LMG 6 and Dwnply's K17 as missable. It doesn't flag the Hellspawn or the Brainwasher, so that warning comes from MrDalekJD alone.
 
 **The one rule that saves you:** once you've picked up a legendary weapon, it's yours forever. Lose it and you can take it back out of the **locker at any Ammu-Nation** or your **car trunk**. But if you never grabbed it, there's nothing in that locker to take. Since there's no mission replay, the only fix is a **manual save** from before the mission. Make one before each mission below and keep it until the gun is in your hands.
 
@@ -52,7 +55,7 @@ Take the gun. You only get this offer once, and the hideout walls are full of gu
 
 ## 5. The safe in Safe Word (chapter 3)
 
-In Safe Word, one of the setup missions for the Cartel bank heist, you practice on a stolen safe with a minigame. There's a gun inside. Failing the minigame is fine because you can retry, but if you **give up on the safe for good**, you lose it. See [before finishing chapter 3](../gta-6-before-finishing-chapter-3/).
+In Safe Word, one of the setup missions for the Cartel bank heist, you practice on a stolen safe with a minigame. Inside is the **Gil's Kalinga .50** pistol. PowerPyx says you can go back to the planning room and finish the safe until the end of Chapter 3. Failing the minigame is fine because you can retry, but if you **give up on the safe for good**, you lose it. See [before finishing chapter 3](../gta-6-before-finishing-chapter-3/).
 
 ## 6. Francisco's LMG 6 (VCIA Takedown)
 
@@ -61,5 +64,17 @@ Near the end of Jason's part of this story mission, you chase a truck through th
 ## 7. Dwnply's K17 Pistol (Headliners)
 
 This story mission takes you to **Club VyB**. Go into the **storage room to the left of the DJ booth staircase**, through the next door, and look at the floor: the white and gold **Dwnply's K17 Pistol** is there. Once you leave the club, it's gone. Players who come back after the mission won't find it. The car from this mission isn't missable, only the gun.
+
+## Five more PowerPyx flags as missable
+
+These come from PowerPyx's list alone, with no second source yet:
+
+| Weapon | Where to get it |
+|---|---|
+| Donnie's H&L .38 | Chapter 1, Don Gone: the trunk of Donnie's car |
+| Monty's 1922 | Chapter 3, The Missing Link: the room where you knock out Monty. If you missed it and killed Monty at the end, it turns up beside the pool, next to an alligator |
+| Pete's KZ-59 | Pilot Pete's first mission: the back of the hangar with his plane |
+| Marabunta Grande Hobo | Hamlet: a warehouse where two M7 members hold a store owner, in a random event |
+| Island Poacher FF-50 | Hyde Island easter egg: on the hunter who comes after you |
 
 More guns you can pick up any time are in [unique weapon locations](../gta-6-unique-weapons-locations/).

@@ -7,6 +7,8 @@ export type Regiao = {
   slug: Txt;
   nome: string;
   condado: string; // como aparece em mapa-pontos.json (sem " County")
+  /** condado(s) mostrado(s) na página, quando a região passa de um condado */
+  condadoTexto?: Txt;
   /** bairros que entram nesta região mesmo vindo sem condado ou de outro condado */
   bairrosExtra?: string[];
   verbete: { pt: string; en: string | null };
@@ -170,6 +172,7 @@ export const REGIOES: Regiao[] = [
     slug: { pt: 'port-gellhorn', en: 'port-gellhorn', es: 'port-gellhorn' },
     nome: 'Port Gellhorn',
     condado: 'Kelly',
+    bairrosExtra: ['Capri'], // é de Mariana County, mas fica logo ao sul de Port Gellhorn
     verbete: { pt: 'port-gellhorn', en: 'port-gellhorn' },
     tituloSeo: { pt: 'Port Gellhorn no GTA 6: cofres, Moses e segredos', en: 'Port Gellhorn in GTA 6: Safes, Moses and Secrets', es: 'Port Gellhorn en GTA 6: cajas fuertes, Moses y secretos' },
     descricao: {
@@ -184,9 +187,9 @@ export const REGIOES: Regiao[] = [
         es: 'Port Gellhorn es una ciudad decadente del condado de Kelly: antes fue destino turístico y hoy tiene centros comerciales abandonados y hoteles sucios. Es la base del capítulo 2, con el Starlet Motel, que se cierra cuando termina el capítulo (la ciudad sigue abierta).',
       },
       {
-        pt: 'No mesmo condado ficam Capri, o pântano de Buckskin, o Manifest Canyon e a Penitenciária de Leonida. É a região com mais dinheiro fácil do começo: três cofres com senha conhecida e um receptador.',
-        en: 'The same county holds Capri, Buckskin Swamp, Manifest Canyon and Leonida State Prison. It is the region with the most easy early money: three safes with known codes and a fence.',
-        es: 'En el mismo condado están Capri, el pantano Buckskin, el Manifest Canyon y la prisión de Leonida. Es la región con más dinero fácil del inicio: tres cajas fuertes con clave conocida y un perista.',
+        pt: 'No mesmo condado ficam o pântano de Buckskin, o Manifest Canyon e a Penitenciária de Leonida. Logo ao sul, já no condado de Mariana, fica Capri. É a região com mais dinheiro fácil do começo: três cofres com senha conhecida e um receptador.',
+        en: 'The same county holds Buckskin Swamp, Manifest Canyon and Leonida State Prison. Just to the south, across the Mariana County line, is Capri. It is the region with the most easy early money: three safes with known codes and a fence.',
+        es: 'En el mismo condado están el pantano Buckskin, el Manifest Canyon y la prisión de Leonida. Justo al sur, ya en el condado de Mariana, está Capri. Es la región con más dinero fácil del inicio: tres cajas fuertes con clave conocida y un perista.',
       },
     ],
     roteiro: {
@@ -219,6 +222,8 @@ export const REGIOES: Regiao[] = [
     slug: { pt: 'ambrosia', en: 'ambrosia', es: 'ambrosia' },
     nome: 'Ambrosia',
     condado: 'Leonard',
+    condadoTexto: { pt: 'condados de Kelly e Leonard', en: 'Kelly and Leonard Counties', es: 'condados de Kelly y Leonard' },
+    bairrosExtra: ['Ambrosia', 'Ambrosia Raceway'], // a cidade é de Kelly County
     verbete: { pt: 'ambrosia', en: 'ambrosia' },
     tituloSeo: { pt: 'Ambrosia no GTA 6: derby, garagens e o que fazer', en: 'Ambrosia in GTA 6: Derby, Garages and What to Do', es: 'Ambrosia en GTA 6: derbi, garajes y qué hacer' },
     descricao: {
@@ -228,9 +233,9 @@ export const REGIOES: Regiao[] = [
     },
     intro: [
       {
-        pt: 'Ambrosia é a cidade do condado de Leonard, ao lado do Lake Leonida, o maior lago do interior do mapa. O nome é bonito, o lugar nem tanto: tem gangue de motoqueiros e uma refinaria de açúcar.',
-        en: 'Ambrosia is the Leonard County town next to Lake Leonida, the biggest inland lake on the map. The name is pretty, the place less so: it has a biker gang and a sugar refinery.',
-        es: 'Ambrosia es la ciudad del condado de Leonard, junto al Lake Leonida, el mayor lago del interior del mapa. El nombre es bonito, el lugar no tanto: tiene una banda de moteros y una refinería de azúcar.',
+        pt: 'Ambrosia é a cidade do condado de Kelly, ao lado do Lake Leonida, o maior lago do interior do mapa. O nome é bonito, o lugar nem tanto: tem gangue de motoqueiros e uma refinaria de açúcar.',
+        en: 'Ambrosia is the Kelly County town next to Lake Leonida, the biggest inland lake on the map. The name is pretty, the place less so: it has a biker gang and a sugar refinery.',
+        es: 'Ambrosia es la ciudad del condado de Kelly, junto al Lake Leonida, el mayor lago del interior del mapa. El nombre es bonito, el lugar no tanto: tiene una banda de moteros y una refinería de azúcar.',
       },
       {
         pt: 'É uma boa parada para fazer dinheiro com o derby de demolição e para comprar garagem fora de Vice City.',

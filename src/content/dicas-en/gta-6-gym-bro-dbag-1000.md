@@ -11,8 +11,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=JJPxm1aKBIc", titulo: "This Gym Bro Will Give You FREE Money At The Beginning Of GTA 6 If You Do This One Simple Thing!", minuto: "0:24", data: "2026-11-18T20:00:12-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-19T16:20:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Still unverified: only MrBossFTW has shown this challenge. We looked again on December 19 and found no second channel. We need another video showing the encounter and the $1,000." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Published as unverified: encounter shown by MrBossFTW." }
 perguntas:
   - { p: "Where is the gym bro who gives $1,000 in GTA 6?", r: "On Shore Drive, basically across the street from the Hotel Dixon, on the grassy strip between the beach and the road. Look for a guy shadowboxing." }

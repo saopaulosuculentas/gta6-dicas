@@ -10,8 +10,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "Adams Kong", url: "https://www.youtube.com/watch?v=TvaIoe9CtA4", titulo: "COMO FUNCIONAM AS PRAIAS DO GTA 6? O REALISMO É ABSURDO!", minuto: "0:42", data: "2026-11-18T16:00:32-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-19T08:51:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação: só o Adams Kong filmou a Ocean Beach de um dia para o outro. Falta um segundo canal mostrar a praia cheia e vazia nos mesmos horários." }
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada em verificação: o Adams Kong acompanhou a Ocean Beach do fim da tarde até a manhã seguinte." }
 perguntas:
   - { p: "Por que a praia do GTA 6 está vazia?", r: "Por causa do horário. Perto da meia-noite a Ocean Beach fica vazia. Ela começa a encher de manhã e fica cheia por volta das 9h." }

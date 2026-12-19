@@ -11,8 +11,9 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "GQ Games", url: "https://www.youtube.com/watch?v=3n3uDqDU3bo", titulo: "TUNANDO o SKYLINE SECRETO no GTA 6", minuto: "0:20", data: "2026-11-19T18:10:30-03:00" }
 descoberto_em: "2026-11-20T10:43:00-03:00"
-atualizado_em: "2026-11-20T10:43:00-03:00"
+atualizado_em: "2026-12-19T06:36:00-03:00"
 historico:
+  - { data: "2026-12-19T06:36:00-03:00", nota: "Segue em verificação: só o GQ Games mostrou esse carro. O PowerPyx lista outro Elegy, o Chameleon, em Ocean Beach, mas não este. Falta um segundo canal mostrar o Elegy do quintal de Key Lento." }
   - { data: "2026-11-20T10:43:00-03:00", nota: "Publicada em verificação: carro, local e preços da oficina lidos nos quadros do vídeo do GQ Games, o único que mostrou esse carro até agora." }
 perguntas:
   - { p: "Tem Skyline no GTA 6?", r: "Tem um carro com a cara do Skyline antigo. No jogo ele se chama Annis Elegy (1990), e o GQ Games achou um parado num quintal de Key Lento." }

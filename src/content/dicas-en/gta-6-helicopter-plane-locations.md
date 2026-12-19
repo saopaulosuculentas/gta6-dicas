@@ -4,7 +4,7 @@ titulo_seo: "GTA 6 Helicopter and Plane Locations (No Wanted Level)"
 descricao_seo: "Free helicopters and planes in GTA 6 with no wanted level: airfields, Vice City helipads, the crop duster and the spots to avoid."
 resumo: "Airfields and helipads marked on the GTA 6 map almost always have a free plane or helicopter, and nobody calls the cops. Here are the spots you can read on the map in the video."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "helicoptero-aviao-onde-pegar-gta-6"
 imagens:
@@ -13,9 +13,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", titulo: "GTA 6 - 15 Helicopter & Plane Spawn Locations (All Airstrips & Helipads)", minuto: "0:00", data: "2026-11-19T08:22:16-03:00" }
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-11-19T18:13:00-03:00"
+atualizado_em: "2026-12-19T06:25:00-03:00"
 historico:
+  - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmed: PowerPyx also says the helipads on the map almost always have a helicopter and that stealing at the airport brings fighter jets. Added 5 of its spots and the elevator route. The page says which spots have one source." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: locations read off the in-game map shown in LunarGaming's video, which only has commentary in the intro. ZoneX backs up the crop duster tip." }
 perguntas:
   - { p: "Where can you get a helicopter without the cops in GTA 6?", r: "At any helipad marked on the map, like the pier in Southwind or the north tip of Vice Beach. LunarGaming says they almost always have a helicopter and nobody calls the police." }
@@ -24,7 +26,7 @@ perguntas:
   - { p: "Is it worth flying early in GTA 6?", r: "For exploring, yes. ZoneX says flying clears the fog off the map much faster than driving." }
 ---
 
-The easiest way to grab a helicopter or plane in GTA 6 without the cops is to go to an **airfield or helipad marked on the map**. LunarGaming says these spots have a free aircraft waiting **99% of the time**, and taking it doesn't alert the police or any gang.
+The easiest way to grab a helicopter or plane in GTA 6 without the cops is to go to an **airfield or helipad marked on the map**. LunarGaming says these spots have a free aircraft waiting **99% of the time**, and taking it doesn't alert the police or any gang. PowerPyx agrees: there's almost always a helicopter wherever the map shows an "H".
 
 His video covers about 16 spots, starting in Mariana County. He only talks during the intro, then shows each one on the in-game map. Not every location has a readable name on that map, so the list below sticks to the ones we could read for sure.
 
@@ -58,9 +60,21 @@ A few more spots show up without a readable name on the map:
 
 If you really want a jet, check [how to steal a plane at the airport](../gta-6-airport-steal-plane/) and [how to get into the military base](../gta-6-military-base-location/).
 
+## What PowerPyx backs up and adds
+
+PowerPyx's guide also points to the Port Gellhorn area, northern Lummox County and the airstrip near Jason's house. The other rows in the table, with the exact aircraft, still rest on LunarGaming's video alone.
+
+It adds these spots:
+
+- **Hamlet:** a helipad east of town.
+- **Ocean Beach:** a helipad on a hotel roof.
+- **Flamingo Island**, in north Vice City: a helicopter and a plane.
+- **Ambrosia:** a helicopter in the north of town.
+- **The airstrip south of Port Gellhorn:** a plane and a helicopter side by side.
+
 ## Helipads in Vice City
 
-LunarGaming leaves the city out of his list. According to him, most tall buildings and big hotels in Vice City have a helipad on the roof, and they're already marked on the map. He also mentions seaplanes and helicopters scattered along the coast, around Lake Leonida and in Grassrivers.
+LunarGaming leaves the city out of his list. According to him, most tall buildings and big hotels in Vice City have a helipad on the roof, and they're already marked on the map. PowerPyx explains how to get up there: walk into the lobby and take the elevator to the roof. He also mentions seaplanes and helicopters scattered along the coast, around Lake Leonida and in Grassrivers.
 
 ## The crop duster
 

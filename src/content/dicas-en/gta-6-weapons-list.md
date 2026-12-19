@@ -3,7 +3,7 @@ titulo: "GTA 6 Weapons List: Confirmed Guns, Trailer Guns and Where to Get Them"
 titulo_seo: "GTA 6 Weapons List and Where to Get Them"
 resumo: "PC Gamer's list of GTA 6 weapons with confirmed names, like the Klose K17 pistol and the Duke 556 rifle, plus the guns only seen in trailers. Here's where to grab your first ones."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "armas-gta-6-lista"
 imagens:
@@ -11,21 +11,38 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-weapons-list/", data: "2026-06-26T10:33:19-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", data: "2026-11-19T07:11:46-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapons/", titulo: "GTA 6 All Weapons", data: "2026-11-26T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-19T16:11:00-03:00"
+atualizado_em: "2026-12-19T06:28:00-03:00"
 historico:
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's list, made with the finished game, includes every weapon PC Gamer had confirmed. Added the final total (196) and what counts toward 100%." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: PC Gamer's weapons list (put together before launch) and its cop car guns guide, both from the same outlet." }
 perguntas:
   - { p: "Which weapons are confirmed in GTA 6?", r: "According to PC Gamer, the handguns Klose K17, Morgan revolver, Girardi ES9, Mustang .357 and Nipper .38, the Moreland 850 shotgun and the Duke 556 rifle. Add a hammer, baseball bat, Molotov and grenade launcher." }
-  - { p: "Where do you buy guns in GTA 6?", r: "At Ammu-Nation, the series' gun store, which shows up in the second trailer. You can also take rifles and shotguns for free from police car trunks." }
+  - { p: "Where do you buy guns in GTA 6?", r: "At Ammu-Nation. Stores with Expanded inventory on the map carry the most. You can also take rifles and shotguns for free from police car trunks." }
   - { p: "Is there a double-barreled shotgun in GTA 6?", r: "It looks that way, though it has no official name yet. A hunter is seen aiming one at an alligator." }
 ---
 
-PC Gamer's list of confirmed GTA 6 weapons has **five handguns, one shotgun and one rifle**, plus a hammer, a baseball bat, the Molotov cocktail and a grenade launcher. These are the guns whose names showed up in official videos, in Rockstar's own messaging or in the Ultimate Edition details.
+**The finished game has 196 weapons** by PowerPyx's count: **53 guns, 9 melee weapons, 4 explosives and 130 unique variants**. Every weapon PC Gamer had confirmed before launch is in there.
 
-Keep in mind the list was built **before launch**, from the trailers and the gameplay reveal, so the full game almost certainly has a lot more. One change from GTA 5 stands out: instead of generic names, nearly every gun now carries a parody manufacturer brand.
+PC Gamer's list of weapons confirmed before launch has **five handguns, one shotgun and one rifle**, plus a hammer, a baseball bat, the Molotov cocktail and a grenade launcher. These are the guns whose names showed up in official videos, in Rockstar's own messaging or in the Ultimate Edition details.
 
-## Confirmed weapons
+Keep in mind the list was built **before launch**, from the trailers and the gameplay reveal, and the full game has a lot more, as the next section shows. One change from GTA 5 stands out: instead of generic names, nearly every gun now carries a parody manufacturer brand.
+
+## What's in the finished game
+
+- **Pistols and revolvers:** on top of the five below, names like the Duke 1922, Girardi ES18 and Fairview Kalinga .50.
+- **SMGs:** VOM Feuer VF5, Schlamm DW-9 and Wortham W-10, among others.
+- **Shotguns:** the Shrewsbury Hobo, Girardi Super400 and Goodwin Comshot 12, among others.
+- **Rifles:** Kozlov KZ-59, ADB FRA, Hillinger Heathen and the Duke 556.
+- **Machine guns:** Goodwin LMG 6 and ADB M350.
+- **Heavy:** Deever Tech GLR40 and Haunser H-AT.
+- **Melee:** baseball bat, brass knuckles, hammer, golf club, knife, heavy-duty blade, wrench, pool cue and switchblade.
+- **Explosives:** flash grenade, frag grenade, Molotov and sticky bomb.
+
+For 100%, PowerPyx says you only need to unlock **50 of the 66 standard weapons**, and picking up what enemies drop counts. Variants don't; see [unique weapon locations](../gta-6-unique-weapons-locations/) and [which ones gun stores sell](../gta-6-gun-store-unique-weapons/).
+
+## Weapons confirmed before launch
 
 | Weapon | Group | Based on |
 |---|---|---|

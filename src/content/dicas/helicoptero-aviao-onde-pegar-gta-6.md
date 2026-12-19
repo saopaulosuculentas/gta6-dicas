@@ -3,7 +3,7 @@ titulo: "Onde pegar helicóptero e avião no GTA 6: locais sem polícia"
 titulo_seo: "Onde pegar helicóptero e avião no GTA 6 sem polícia"
 resumo: "Pistas e helipontos marcados no mapa do GTA 6 quase sempre têm avião ou helicóptero livre, sem polícia. Veja os pontos que aparecem no mapa do vídeo, de Southwind a Vice Beach."
 categoria: segredos-e-locais
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "helicoptero-aviao-onde-pegar-gta-6/aviao-pulverizador.webp", legenda: "O avião pulverizador com o logo da McKittrick Farm, no ponto a leste de Port Gellhorn.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", minuto: "4:01" }
@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", titulo: "GTA 6 - 15 Helicopter & Plane Spawn Locations (All Airstrips & Helipads)", minuto: "0:00", data: "2026-11-19T08:22:16-03:00" }
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-11-19T18:13:00-03:00"
+atualizado_em: "2026-12-19T06:25:00-03:00"
 historico:
+  - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmada: o PowerPyx também diz que quase sempre há helicóptero nos helipontos do mapa e que roubar no aeroporto traz caças. Entraram 5 lugares dele e o caminho pelo elevador. A página avisa quais pontos só têm uma fonte." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: os locais foram lidos no mapa que aparece no vídeo do LunarGaming, que só fala na introdução. O ZoneX entra como apoio sobre o avião pulverizador." }
 perguntas:
   - { p: "Onde pegar helicóptero sem polícia no GTA 6?", r: "Num heliponto marcado no mapa, como o do píer de Southwind ou o da ponta norte de Vice Beach. Segundo o LunarGaming, eles quase sempre têm helicóptero e ninguém chama a polícia." }
@@ -22,7 +24,7 @@ perguntas:
   - { p: "Vale a pena voar no começo do GTA 6?", r: "Vale para explorar. Segundo o ZoneX, voar tira a névoa do mapa bem mais rápido que dirigir." }
 ---
 
-Para pegar helicóptero ou avião no GTA 6 sem chamar a polícia, vá a uma **pista ou heliponto marcado no mapa** (os ícones de aeródromo e de heliponto). Segundo o LunarGaming, esses lugares têm uma aeronave livre em **99% das vezes**, e pegar não chama nem polícia nem gangue.
+Para pegar helicóptero ou avião no GTA 6 sem chamar a polícia, vá a uma **pista ou heliponto marcado no mapa** (os ícones de aeródromo e de heliponto). Segundo o LunarGaming, esses lugares têm uma aeronave livre em **99% das vezes**, e pegar não chama nem polícia nem gangue. O PowerPyx diz o mesmo: quase sempre há um helicóptero onde o mapa marca o "H".
 
 O vídeo dele passa por cerca de 16 pontos, começando por Mariana County. Ele só fala na introdução e depois mostra cada lugar no mapa do jogo. Nem todos aparecem com nome legível, então a lista abaixo traz só os que deu para ler com certeza na tela.
 
@@ -58,9 +60,21 @@ Outros pontos aparecem sem nome legível no mapa:
 
 Se a ideia é mesmo um jato, veja [como roubar avião no aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/) e [como entrar na base militar](../base-militar-gta-6-como-entrar/).
 
+## O que o PowerPyx confirma e acrescenta
+
+O guia do PowerPyx também aponta a região de Port Gellhorn, o norte de Lummox County e a pista perto da casa do Jason. Os outros pontos da tabela acima, com a aeronave exata, seguem só com o vídeo do LunarGaming.
+
+Ele acrescenta estes lugares:
+
+- **Hamlet:** heliponto a leste da cidade.
+- **Ocean Beach:** heliponto no topo de um hotel.
+- **Flamingo Island**, no norte de Vice City: helicóptero e avião.
+- **Ambrosia:** helicóptero no norte da cidade.
+- **Pista ao sul de Port Gellhorn:** avião e helicóptero no mesmo lugar.
+
 ## Helipontos em Vice City
 
-O LunarGaming deixa a cidade fora da lista. Segundo ele, quase todo prédio alto e hotel grande de Vice City tem heliponto, e esses pontos já aparecem marcados no mapa. Ele também cita hidroaviões e helicópteros espalhados pela costa, pelo Lake Leonida e por Grassrivers.
+O LunarGaming deixa a cidade fora da lista. Segundo ele, quase todo prédio alto e hotel grande de Vice City tem heliponto, e esses pontos já aparecem marcados no mapa. O PowerPyx explica como subir: entre pela recepção do prédio e pegue o elevador até o topo. Ele também cita hidroaviões e helicópteros espalhados pela costa, pelo Lake Leonida e por Grassrivers.
 
 ## O avião pulverizador
 

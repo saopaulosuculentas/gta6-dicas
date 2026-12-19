@@ -3,7 +3,7 @@ titulo: "Armas lendárias que somem para sempre no GTA 6: as 7 que você precisa
 titulo_seo: "Armas que somem no GTA 6: as lendárias que dá para perder"
 resumo: "Algumas armas lendárias do GTA 6 só aparecem uma vez, dentro de uma missão ou de um evento secreto. Se você não pegar na hora, perde para sempre. Veja cada uma, onde fica e o momento certo."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "armas-lendarias-que-somem-gta-6/lmg-6-francisco.webp", legenda: "A Francisco's LMG 6 caída na traseira do caminhão batido, na missão VCIA Takedown.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=783s", minuto: "13:03" }
@@ -11,9 +11,12 @@ imagens:
   - { arquivo: "missao-secreta-capri-prisao-escopeta-cpd-gta-6/porta-malas-escopeta.webp", legenda: "A CPD Moreland 850 com botão próprio, ao lado do equipamento, no porta-malas da viatura.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=313s", minuto: "5:13" }
 fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-19T06:52:00-03:00"
 historico:
+  - { data: "2026-12-19T06:52:00-03:00", nota: "Monty's 1922: o PowerPyx diz que dá para achar depois, ao lado da piscina, se você matou o Monty." }
+  - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: a lista do PowerPyx marca como perdíveis cinco das sete armas. Entraram o nome da arma do Safe Word (Gil's Kalinga .50) e mais cinco perdíveis que só o PowerPyx cita, separadas na página." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "A DW9 de pelúcia ganhou página própria confirmada (No Paws Clause); o nome Furry DW-9 aparece na tela no vídeo do LunarGaming." }
   - { data: "2026-12-07T20:10:00-03:00", nota: "Publicada em verificação com o vídeo do MrDalekJD. Nomes das armas conferidos nos quadros em que aparece o botão de pegar; o nome da DW9 de pelúcia é só falado, porque ele escolheu o dinheiro. Algumas armas já têm página própria confirmada, com link abaixo." }
 perguntas:
@@ -23,7 +26,7 @@ perguntas:
 cortes: []
 ---
 
-A maioria das armas lendárias do GTA 6 dá para pegar quando quiser. Algumas não: elas aparecem **uma vez só**, dentro de uma missão ou de um evento secreto, e se você sair sem elas, **perdeu para sempre**. O MrDalekJD juntou as que mais pegam as pessoas de surpresa. Estão aqui na ordem em que você encontra.
+A maioria das armas lendárias do GTA 6 dá para pegar quando quiser. Algumas não: elas aparecem **uma vez só**, dentro de uma missão ou de um evento secreto, e se você sair sem elas, **perdeu para sempre**. O MrDalekJD juntou as que mais pegam as pessoas de surpresa. Estão aqui na ordem em que você encontra. A lista de variantes do PowerPyx também marca como perdíveis a CPD Moreland 850, a Furry DW-9, a do Safe Word, a Francisco's LMG 6 e a Dwnply's K17. A Hellspawn e a Brainwasher não têm esse aviso lá, então nessas duas o alerta vem só do MrDalekJD.
 
 **A regra que salva:** depois que você pega uma arma lendária, ela é sua para sempre. Se perder, recupera no **armário de qualquer Ammu-Nation** ou no **porta-malas do carro** (veja [como guardar armas no carro](../como-guardar-armas-no-carro-gta-6/)). Mas se nunca pegou, não tem nada para recuperar. Como não dá para repetir missão, o único remédio é um **save manual** de antes. Faça um antes de cada missão abaixo e guarde até a arma estar na sua mão. Veja [como salvar o jogo](../como-salvar-o-jogo-gta-6/).
 
@@ -51,7 +54,7 @@ Fique com a arma. A oferta só aparece uma vez, e depois o esconderijo tem vári
 
 ## 5. O cofre do Safe Word (capítulo 3)
 
-No Safe Word, uma das missões de preparação do golpe no banco do cartel, você treina num cofre roubado com um minigame. Tem uma arma dentro. Errar o minigame não tem problema, dá para tentar de novo. Só perde se **desistir do cofre de vez**. Veja [antes de terminar o capítulo 3](../antes-de-terminar-capitulo-3-gta-6/).
+No Safe Word, uma das missões de preparação do golpe no banco do cartel, você treina num cofre roubado com um minigame. Dentro está a pistola **Gil's Kalinga .50**. Segundo o PowerPyx, dá para voltar à sala de planejamento e terminar o cofre até o fim do capítulo 3. Errar o minigame não tem problema, dá para tentar de novo. Só perde se **desistir do cofre de vez**. Veja [antes de terminar o capítulo 3](../antes-de-terminar-capitulo-3-gta-6/).
 
 ## 6. Francisco's LMG 6 (VCIA Takedown)
 
@@ -60,5 +63,17 @@ Perto do fim da parte do Jason nessa missão da história, você persegue um cam
 ## 7. Dwnply's K17 Pistol (Headliners)
 
 Essa missão da história leva você ao **Club VyB**. Entre no **depósito à esquerda da escada da cabine do DJ**, passe pela porta seguinte e olhe para o chão: a pistola branca e dourada **Dwnply's K17 Pistol** está lá. Saiu do clube, perdeu. Quem volta depois da missão não acha mais. O carro dessa missão não se perde, só a arma.
+
+## Mais cinco que o PowerPyx marca como perdíveis
+
+Estas vêm só da lista do PowerPyx, sem segunda fonte por enquanto:
+
+| Arma | Onde pegar |
+|---|---|
+| Donnie's H&L .38 | Capítulo 1, missão Don Gone: no porta-malas do carro do Donnie |
+| Monty's 1922 | Capítulo 3, missão The Missing Link: na sala em que você apaga o Monty. Se não pegou e matou o Monty no fim da missão, ela fica ao lado da piscina, perto de um jacaré |
+| Pete's KZ-59 | Primeira missão do Pilot Pete: nos fundos do hangar do avião |
+| Marabunta Grande Hobo | Hamlet: armazém onde dois membros da M7 prendem um lojista, num evento aleatório |
+| Island Poacher FF-50 | Easter egg da Hyde Island: com o caçador que persegue você |
 
 As armas que dá para pegar a qualquer hora estão em [armas únicas](../armas-unicas-onde-achar-gta-6/).

@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "0:37", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-03T11:16:00-03:00"
+atualizado_em: "2026-12-19T06:38:00-03:00"
 historico:
+  - { data: "2026-12-19T06:38:00-03:00", nota: "Still unverified as a whole: the mushroom, Project Rumba and Mill Station boosts have two sources, but the strawberry, sewer and iguana bet boosts each come from a single channel." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Added the Mill Station Radar Base lab, which gives max health plus the Boomer grenade launcher and a Super 400 shotgun (Arekkz Gaming and MrDalekJD), and the iguana bet for max focus (MrDalekJD report)." }
   - { data: "2026-12-02T04:36:00-03:00", nota: "IGN named the mushroom parkour location (Rushwood Logging) and the tattoo reward. RageGamingVideos showed the shooting range rewards: max focus and three exclusive weapons." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Project Rumba, which permanently boosts focus (route shown by GameSpot and WhizL; the boost per GameSpot)." }
