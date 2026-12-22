@@ -11,11 +11,11 @@ ficha:
   - { k: "Area", v: "What channels call Pelican Valley" }
   - { k: "Origin", v: "Crabs grown bigger to eat and sell" }
   - { k: "Specimen", v: "00036, the only success" }
-  - { k: "Codes", v: "CLEAVES, 00072 and 0212" }
+  - { k: "Codes", v: "CLEAVES, 0072 and 0212" }
   - { k: "Reward", v: "Crabshack VF5 and a stash bag" }
 relacionados: ["crabshack-vf5", "mariana-county", "pelican-valley", "skunk-ape"]
 dicas: ["gta-6-giant-crab-mystery-codes", "gta-6-easter-eggs-list"]
-termos: ["giant crab", "monster crab", "CLEAVES", "00072", "0212"]
+termos: ["giant crab", "monster crab", "CLEAVES", "0072", "00072", "0212"]
 fontes:
   - { tipo: youtube, canal: "Gator Keys", url: "https://www.youtube.com/watch?v=ZNm1TzCimAM", titulo: "The MONSTER CRAB Mystery SOLVED? in GTA VI...", minuto: "0:25", data: "2026-11-18T20:22:22-03:00" }
   - { tipo: youtube, canal: "YOUNG DIRK", url: "https://www.youtube.com/watch?v=HYgYjWxjkws", titulo: "How To Make $10,000 in 3 Minutes in GTA 6! + Legendary Weapon Location!", minuto: "2:02", data: "2026-11-18T23:13:38-03:00" }
@@ -30,7 +30,7 @@ historico:
 perguntas:
   - { p: "Is there a giant crab in GTA 6?", r: "Yes. It lives in a hidden lab in Mariana County, where someone was growing crabs bigger to eat and sell. It attacks you once, then runs off." }
   - { p: "Can you kill the giant crab in GTA 6?", r: "No video has shown it. Jason kicks it off when it attacks, and it runs away; you can't chase it." }
-  - { p: "What are the codes for the giant crab mystery?", r: "The computer password is CLEAVES, the safe code is 00072 and the boathouse code is 0212." }
+  - { p: "What are the codes for the giant crab mystery?", r: "The computer password is CLEAVES, the safe code is 0072 and the boathouse code is 0212." }
 ---
 
 **The giant crab** is the creature behind one of GTA 6's mysteries. It comes from a hidden lab in **Mariana County**, where someone was experimenting on crabs to make them bigger. Gator Keys solved the mystery first, and YOUNG DIRK, Arekkz Gaming, Millzaa, RageGamingVideos and BennyCentral used the same codes.
@@ -44,7 +44,7 @@ perguntas:
 ## In the game
 
 - When you back out of the computer, the **giant crab attacks**. Jason kicks it off and it runs. **You can't chase it**.
-- Solving the mystery takes three codes: **CLEAVES** for the computer, **00072** for the safe and **0212** for the boathouse. The steps are in [the giant crab mystery](../../tip/gta-6-giant-crab-mystery-codes/).
+- Solving the mystery takes three codes: **CLEAVES** for the computer, **0072** for the safe and **0212** for the boathouse. The steps are in [the giant crab mystery](../../tip/gta-6-giant-crab-mystery-codes/).
 - The reward is the [Crabshack VF5](../crabshack-vf5/) SMG, a stash bag worth $8,000 to $10,000 depending on the video, and some cash from the safe.
 - Watch out on the way: the water around the lab is full of **alligators**. There's a jet ski in the boathouse for the trip out.
 

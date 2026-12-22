@@ -118,7 +118,7 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'Iate encalhado em Capri Sound; a senha está escrita na parede, ao lado de um quadro', en: 'Yacht stranded in Capri Sound; the code is written on the wall next to a painting', es: 'Yate encallado en Capri Sound; el código está escrito en la pared, junto a un cuadro' },
   },
   {
-    id: 'caranguejo-cofre', tipo: 'cofre', dica: 'caranguejo-gigante-senhas-gta-6', valor: '00072', ponto: 'laboratorio-do-caranguejo-gigante',
+    id: 'caranguejo-cofre', tipo: 'cofre', dica: 'caranguejo-gigante-senhas-gta-6', valor: '0072', ponto: 'laboratorio-do-caranguejo-gigante',
     oQue: { pt: 'Cofre do laboratório do caranguejo gigante', en: 'Giant crab lab safe', es: 'Caja fuerte del laboratorio del cangrejo gigante' },
     onde: { pt: 'No laboratório do caranguejo. O bilhete diz “sucesso em dobro”: 36 × 2', en: 'In the crab lab. The note says “double the success”: 36 × 2', es: 'En el laboratorio del cangrejo. La nota dice “el doble del éxito”: 36 × 2' },
   },

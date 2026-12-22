@@ -1,7 +1,7 @@
 ---
 titulo: "Caranguejo gigante do GTA 6: senha do computador, código do cofre e a recompensa"
-titulo_seo: "Senha do cofre do caranguejo GTA 6: 00072 e CLEAVES"
-resumo: "O mistério do caranguejo gigante fica num laboratório em Mariana County. A senha do computador é CLEAVES, o cofre abre com 00072 e a casa de barcos, com 0212. O prêmio é a bolsa do Brian e a Crabshack VF5."
+titulo_seo: "Senha do cofre do caranguejo GTA 6: 0072 e CLEAVES"
+resumo: "O mistério do caranguejo gigante fica num laboratório em Mariana County. A senha do computador é CLEAVES, o cofre abre com 0072 e a casa de barcos, com 0212. O prêmio é a bolsa do Brian e a Crabshack VF5."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -15,20 +15,23 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "24:40", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "6:16", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:53", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=APhhOVif-3o", titulo: "GTA 6 - The Abandoned Research Safe Code & Door Code (Unique Jetski)", minuto: "0:14", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: youtube, canal: "VICECITYWIRE", url: "https://www.youtube.com/watch?v=kXlDlpgqMrU", titulo: "GTA 6 Crab Lab Guide All 3 Codes and the Crabshack VF5", minuto: "0:57", data: "2026-12-14T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-20T11:02:00-03:00"
+atualizado_em: "2026-12-22T20:25:00-03:00"
 historico:
+  - { data: "2026-12-22T20:25:00-03:00", nota: "Corrigido: a senha do cofre é 0072 (quatro números), lida no visor do jogo em dois vídeos. Antes a página trazia um zero a mais." }
   - { data: "2026-11-20T11:02:00-03:00", nota: "Mais quatro canais com as mesmas senhas (Arekkz Gaming, Millzaa, RageGamingVideos e BennyCentral). Entraram o jet ski da casa de barcos para ir embora, o caminho de barco desde a casa do Jason, os acessórios da Crabshack VF5 e os valores novos: US$ 1.093 no cofre e bolsa de US$ 10.000 em dinheiro marcado." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Entrou a senha 0212 da casa de barcos: o bilhete aparece na tela no vídeo do YOUNG DIRK e o Nobreza Games leu o mesmo número. Também entraram a ordem do YOUNG DIRK e os valores dele (US$ 8.000 na bolsa, US$ 1.000 no cofre)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Publicada como confirmada: Gator Keys resolveu o mistério inteiro e o Nobreza Games mostrou a mesma senha e o mesmo cofre." }
 perguntas:
   - { p: "Qual a senha do computador do caranguejo no GTA 6?", r: "CLEAVES. As opções de senha aparecem depois que você olha as palavras entalhadas na madeira do quarto; a certa é Cleaves." }
-  - { p: "Qual o código do cofre do laboratório do caranguejo?", r: "00072. O bilhete diz que o código é o \"sucesso em dobro\": o caranguejo que deu certo é o 36, e 36 vezes 2 dá 72." }
+  - { p: "Qual o código do cofre do laboratório do caranguejo?", r: "0072. O bilhete diz que o código é o \"sucesso em dobro\": o caranguejo que deu certo é o 36, e 36 vezes 2 dá 72. Atenção: há guias que escrevem 00072, com um zero a mais. O teclado tem quatro casas e o certo é 0072." }
   - { p: "Qual a senha da porta da casa de barcos do caranguejo?", r: "0212. O número está no bilhete do protocolo de emergência que fica com o cofre. O YOUNG DIRK mostrou o bilhete na tela e o Nobreza Games leu o mesmo número." }
   - { p: "O que ganha no mistério do caranguejo gigante?", r: "A submetralhadora Crabshack VF5, uma bolsa de dinheiro marcado (de US$ 8.000 a US$ 10.000, conforme o vídeo) e uns US$ 1.000 a 1.100 no cofre. Na casa de barcos ainda há um jet ski para ir embora." }
 ---
 
-O mistério do caranguejo gigante do GTA 6 tem solução. Fica num laboratório escondido em **Mariana County**, onde alguém fazia experiências para engordar caranguejos. A senha do computador é **CLEAVES**, o cofre abre com **00072**, a porta da casa de barcos abre com **0212** e, no fim, você leva uma bolsa de espólios e a submetralhadora **Crabshack VF5**. Quem resolveu foi o Gator Keys; o Nobreza Games, o YOUNG DIRK, o Arekkz Gaming, o Millzaa, o RageGamingVideos e o BennyCentral mostraram as mesmas senhas.
+O mistério do caranguejo gigante do GTA 6 tem solução. Fica num laboratório escondido em **Mariana County**, onde alguém fazia experiências para engordar caranguejos. A senha do computador é **CLEAVES**, o cofre abre com **0072**, a porta da casa de barcos abre com **0212** e, no fim, você leva uma bolsa de espólios e a submetralhadora **Crabshack VF5**. Quem resolveu foi o Gator Keys; o Nobreza Games, o YOUNG DIRK, o Arekkz Gaming, o Millzaa, o RageGamingVideos e o BennyCentral mostraram as mesmas senhas.
 
 ## Onde fica
 
@@ -48,7 +51,7 @@ O Nobreza Games encontrou outro pé grande no caminho. O Skunk Ape também vive 
 4. **Leia o diário.** São anotações de experiências com caranguejos. A maioria morreu. Um deu certo: o **espécime 00036**.
 5. **Susto.** Quando você sai da tela do computador, o **caranguejo gigante ataca**. O Jason se solta com um chute e o bicho foge. Não dá para persegui-lo.
 6. **Veja de onde ele saiu.** O tanque onde ele estava tem mais anotações: os caranguejos eram criados para **comer e vender**.
-7. **Volte ao computador.** Um bilhete diz: **código do cofre = sucesso em dobro**. O sucesso foi o 36, então o código é **36 × 2 = 00072**.
+7. **Volte ao computador.** Um bilhete diz: **código do cofre = sucesso em dobro**. O sucesso foi o 36, então o código é **36 × 2 = 0072**. São quatro números no visor: 0, 0, 7, 2. Há guias com um zero a mais (00072), que não cabe no teclado.
 8. **Abra o cofre.** Dentro há dinheiro (US$ 1.000 no vídeo do YOUNG DIRK) e o bilhete do **protocolo de emergência**. Dê zoom no bilhete (no vídeo do YOUNG DIRK, a tela mostra RT no Xbox, que é R2 no PS5) ou aperte **triângulo (Y no Xbox)** para mostrar o texto: o número é **0212**.
 9. **Entre na casa de barcos.** Siga o rastro de sangue e digite **0212** no teclado da porta. A **Crabshack VF5** está no chão, logo na entrada. Mais para dentro está o responsável pelas experiências, morto depois de se arrastar até ali. Com ele ficam uns trocados e uma **bolsa de espólios para o Brian**.
 

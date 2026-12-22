@@ -35,7 +35,7 @@ perguntas:
 
 - No laboratório do caranguejo, na região que os canais chamam de **Pelican Valley**.
 - Ela está **no chão, logo na entrada da casa de barcos**, ao fim do rastro de sangue.
-- A porta da casa de barcos tem teclado: a senha é **0212**, lida no bilhete do protocolo de emergência guardado no cofre (senha **00072**).
+- A porta da casa de barcos tem teclado: a senha é **0212**, lida no bilhete do protocolo de emergência guardado no cofre (senha **0072**).
 
 As três senhas e o passo a passo estão em [caranguejo gigante: senhas e recompensa](../../dica/caranguejo-gigante-senhas-gta-6/).
 

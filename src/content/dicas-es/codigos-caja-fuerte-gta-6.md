@@ -74,7 +74,7 @@ Si un código fijo no funciona en tu partida, busca la nota en el lugar.
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Caja fuerte de la oficina trasera (el código está en un correo de la laptop) | Esta página |
 | Yate volcado en Belpoint, Capri Sound | **731997** | Caja fuerte con el reloj B&G Ark Royal Ashore | [Yate de Belpoint](../codigo-caja-fuerte-yate-belpoint-gta-6/) |
 | Marbelle Hotel, Vice City | **955214** | Caja fuerte de abajo (el código está en el cuaderno de la azotea) | - |
-| Laboratorio del cangrejo gigante, Mariana County | **CLEAVES**, **00072**, **0212** | Computadora, caja fuerte y cobertizo de botes | [Cangrejo gigante](../cangrejo-gigante-codigos-gta-6/) |
+| Laboratorio del cangrejo gigante, Mariana County | **CLEAVES**, **0072**, **0212** | Computadora, caja fuerte y cobertizo de botes | [Cangrejo gigante](../cangrejo-gigante-codigos-gta-6/) |
 | Base submarina BURG Facility 1, al oeste de Mile Zero Air Station | **80085** | Caja fuerte con un meteorito dentro | [Bases submarinas BURG](../bases-submarinas-burg-codigo-caja-fuerte-gta-6/) |
 | Cabaña en Lake Talaloco | **7304** | Teclado (misterio de los Four Horsemen) | - |
 | Garaje 1010 | **1010** | Teclado, después de los 5 murales | - |

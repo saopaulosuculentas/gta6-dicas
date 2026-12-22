@@ -87,7 +87,7 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Hangar do Pete, Sundown Private Airfield (missão Recover Pete's Plane) | **3718** | Cofre com a mercadoria | [Avião do Pete](../missao-aviao-do-pete-cofre-3718-gta-6/) |
 | Iate virado em Belpoint, Capri Sound | **731997** | Cofre com o relógio B&G Ark Royal Ashore | [Iate de Belpoint](../senha-cofre-iate-belpoint-gta-6/) |
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
-| Laboratório do caranguejo, Mariana County | **CLEAVES**, **00072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
+| Laboratório do caranguejo, Mariana County | **CLEAVES**, **0072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
 | Base submarina BURG Facility 1, oeste da Mile Zero Air Station | **80085** | Cofre com um meteorito | [Bases submarinas BURG](../bases-submarinas-burg-cofre-80085-gta-6/) |
 | Cabana do lago Talaloco | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
 | Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |

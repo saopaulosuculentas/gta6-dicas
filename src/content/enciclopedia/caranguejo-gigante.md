@@ -10,11 +10,11 @@ ficha:
   - { k: "Região", v: "A área que os canais chamam de Pelican Valley" }
   - { k: "Origem", v: "Caranguejos criados maiores para comer e vender" }
   - { k: "Espécime", v: "00036, o único que deu certo" }
-  - { k: "Senhas", v: "CLEAVES, 00072 e 0212" }
+  - { k: "Senhas", v: "CLEAVES, 0072 e 0212" }
   - { k: "Recompensa", v: "Crabshack VF5 e uma bolsa de dinheiro" }
 relacionados: ["crabshack-vf5", "mariana-county", "pelican-valley", "skunk-ape"]
 dicas: ["caranguejo-gigante-senhas-gta-6", "easter-eggs-gta-6-lista"]
-termos: ["caranguejo gigante", "caranguejo monstro", "CLEAVES", "00072", "0212"]
+termos: ["caranguejo gigante", "caranguejo monstro", "CLEAVES", "0072", "00072", "0212"]
 fontes:
   - { tipo: youtube, canal: "Gator Keys", url: "https://www.youtube.com/watch?v=ZNm1TzCimAM", titulo: "The MONSTER CRAB Mystery SOLVED? in GTA VI...", minuto: "0:25", data: "2026-11-18T20:22:22-03:00" }
   - { tipo: youtube, canal: "Nobreza Games", url: "https://www.youtube.com/watch?v=tzH_eA9vqPA", titulo: "7 SEGREDOS E EASTER EGGS no GTA 6", minuto: "4:18", data: "2026-11-19T12:03:32-03:00" }
@@ -30,7 +30,7 @@ historico:
 perguntas:
   - { p: "Tem caranguejo gigante no GTA 6?", r: "Tem. Ele vive num laboratório escondido em Mariana County, onde alguém criava caranguejos maiores para comer e vender. Ele ataca uma vez e foge." }
   - { p: "Dá para matar o caranguejo gigante no GTA 6?", r: "Nenhum vídeo mostrou. Quando ele ataca, o Jason chuta o bicho, que sai correndo, e não dá para ir atrás." }
-  - { p: "Quais são as senhas do mistério do caranguejo?", r: "A senha do computador é CLEAVES, a do cofre é 00072 e a da casa de barcos é 0212." }
+  - { p: "Quais são as senhas do mistério do caranguejo?", r: "A senha do computador é CLEAVES, a do cofre é 0072 e a da casa de barcos é 0212." }
 ---
 
 **O caranguejo gigante** é a criatura de um dos mistérios do GTA 6. Ele saiu de um laboratório escondido em **Mariana County**, onde alguém fazia experiências para deixar caranguejos maiores. O Gator Keys resolveu o mistério primeiro, e outros canais usaram as mesmas senhas.
@@ -44,7 +44,7 @@ perguntas:
 ## No jogo
 
 - Quando você sai do computador, o **caranguejo gigante ataca**. O Jason chuta o bicho, que foge, e **não dá para ir atrás**.
-- O mistério pede três senhas: **CLEAVES** no computador, **00072** no cofre e **0212** na casa de barcos. O passo a passo está em [caranguejo gigante: senhas e recompensa](../../dica/caranguejo-gigante-senhas-gta-6/).
+- O mistério pede três senhas: **CLEAVES** no computador, **0072** no cofre e **0212** na casa de barcos. O passo a passo está em [caranguejo gigante: senhas e recompensa](../../dica/caranguejo-gigante-senhas-gta-6/).
 - A recompensa é a submetralhadora [Crabshack VF5](../crabshack-vf5/), uma bolsa de dinheiro que vale de US$ 8.000 a US$ 10.000, conforme o vídeo, e o dinheiro do cofre.
 - Cuidado no caminho: a água em volta do laboratório tem **jacarés**. Na casa de barcos há um jet ski para ir embora.
 

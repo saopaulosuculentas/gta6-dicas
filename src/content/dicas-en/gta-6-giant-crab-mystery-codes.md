@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Giant Crab Mystery: Computer Password, Safe Code and Reward"
-titulo_seo: "GTA 6 Giant Crab Safe Code 00072 and CLEAVES Password"
-resumo: "The giant crab mystery is in a lab in Mariana County. The computer password is CLEAVES, the safe code is 00072 and the boathouse code is 0212. The reward is a stash bag for Brian and the Crabshack VF5 SMG."
+titulo_seo: "GTA 6 Giant Crab Safe Code 0072 and CLEAVES Password"
+resumo: "The giant crab mystery is in a lab in Mariana County. The computer password is CLEAVES, the safe code is 0072 and the boathouse code is 0212. The reward is a stash bag for Brian and the Crabshack VF5 SMG."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -15,20 +15,23 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "24:40", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "6:16", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:53", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=APhhOVif-3o", titulo: "GTA 6 - The Abandoned Research Safe Code & Door Code (Unique Jetski)", minuto: "0:14", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: youtube, canal: "VICECITYWIRE", url: "https://www.youtube.com/watch?v=kXlDlpgqMrU", titulo: "GTA 6 Crab Lab Guide All 3 Codes and the Crabshack VF5", minuto: "0:57", data: "2026-12-14T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-20T11:02:00-03:00"
+atualizado_em: "2026-12-22T20:25:00-03:00"
 historico:
+  - { data: "2026-12-22T20:25:00-03:00", nota: "Corrected: the safe code is 0072 (four digits), read on the in-game keypad in two videos. The page used to have an extra zero." }
   - { data: "2026-11-20T11:02:00-03:00", nota: "Four more channels used the same codes (Arekkz Gaming, Millzaa, RageGamingVideos and BennyCentral). Added the boathouse jet ski getaway, the boat route from Jason's house, the Crabshack VF5's attachments and the newer payouts: $1,093 in the safe and a $10,000 bag of marked bills." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Now confirmed: YOUNG DIRK used the same password and safe code. Added the boathouse code 0212, which is on screen in his video, plus his payout ($8,000 for the bag, $1,000 from the safe)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Published as unverified: full solution from Gator Keys." }
 perguntas:
   - { p: "What is the crab computer password in GTA 6?", r: "CLEAVES. The password options appear after you look at the words carved into the wood in the bedroom; Cleaves is the right one." }
-  - { p: "What is the crab lab safe code in GTA 6?", r: "00072. The note says the code is \"double success\": the crab that worked was number 36, and 36 times 2 is 72." }
+  - { p: "What is the crab lab safe code in GTA 6?", r: "0072. The note says the code is \"double success\": the crab that worked was number 36, and 36 times 2 is 72. Some guides write 00072, with an extra zero. The keypad takes four digits and the right code is 0072." }
   - { p: "What is the boathouse door code in the GTA 6 crab mystery?", r: "0212. It's written on the emergency protocol note you find with the safe. YOUNG DIRK shows the note on screen and punches the same number into the keypad." }
   - { p: "What do you get for the giant crab mystery?", r: "The Crabshack VF5 SMG, a bag of marked bills worth $8,000 to $10,000 depending on the video, and about $1,000 to $1,100 from the safe. There's also a jet ski in the boathouse to ride out on." }
 ---
 
-GTA 6's giant crab mystery can be solved. It's in a hidden lab in **Mariana County** where someone was experimenting on crabs to make them bigger. The computer password is **CLEAVES**, the safe code is **00072**, the boathouse door code is **0212**, and at the end you walk away with a stash bag and the **Crabshack VF5** SMG. Gator Keys solved it on stream, and YOUNG DIRK, Arekkz Gaming, Millzaa, RageGamingVideos and BennyCentral all ran through the same codes in their own videos.
+GTA 6's giant crab mystery can be solved. It's in a hidden lab in **Mariana County** where someone was experimenting on crabs to make them bigger. The computer password is **CLEAVES**, the safe code is **0072**, the boathouse door code is **0212**, and at the end you walk away with a stash bag and the **Crabshack VF5** SMG. Gator Keys solved it on stream, and YOUNG DIRK, Arekkz Gaming, Millzaa, RageGamingVideos and BennyCentral all ran through the same codes in their own videos.
 
 ## Where it is
 
@@ -48,7 +51,7 @@ The Skunk Ape lives in the same county; see the [Skunk Ape mission](../gta-6-sku
 4. **Read the journal.** It logs crab experiments. Most crabs died. One was a breakthrough: **specimen 00036**.
 5. **Jump scare.** When you back out of the computer, the **giant crab attacks**. Jason kicks it off and it runs. You can't chase it.
 6. **Find where it came from.** The tank it broke out of has more notes: the crabs were being raised **to eat and sell**.
-7. **Go back to the computer.** A note says **safe code = double success**. The success was number 36, so the code is **36 × 2 = 00072**.
+7. **Go back to the computer.** A note says **safe code = double success**. The success was number 36, so the code is **36 × 2 = 0072**. The keypad shows four digits: 0, 0, 7, 2. Some guides add an extra zero (00072), which does not fit.
 8. **Open the safe.** It holds some cash ($1,000 in YOUNG DIRK's video) and the **emergency protocol** note. Zoom in on it (the prompt in YOUNG DIRK's video is RT on Xbox, R2 on PS5) or press **Triangle (Y on Xbox)** to show the text: the number is **0212**.
 9. **Enter the boathouse.** Follow the blood trail and punch **0212** into the keypad. The **Crabshack VF5** is lying on the floor right by the entrance. Further in, the person behind the experiments made it there and died. On them are a few dollars and a **stash bag for Brian**.
 

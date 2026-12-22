@@ -36,7 +36,7 @@ perguntas:
 
 - At the crab lab, in the area channels call **Pelican Valley**.
 - It's **on the floor right inside the boathouse**, at the end of the blood trail.
-- The boathouse door has a keypad: the code is **0212**, from the emergency protocol note in the lab safe (code **00072**).
+- The boathouse door has a keypad: the code is **0212**, from the emergency protocol note in the lab safe (code **0072**).
 
 All three codes and the walkthrough are in [the giant crab mystery](../../tip/gta-6-giant-crab-mystery-codes/).
 

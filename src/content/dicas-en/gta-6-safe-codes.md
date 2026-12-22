@@ -86,7 +86,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Back office safe (code in an email on the laptop) | This page |
 | Capsized yacht at Belpoint, Capri Sound | **731997** | Safe with the B&G Ark Royal Ashore watch | [Belpoint yacht](../gta-6-belpoint-yacht-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
-| Giant crab lab, Mariana County | **CLEAVES**, **00072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
+| Giant crab lab, Mariana County | **CLEAVES**, **0072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
 | BURG Facility 1 underwater lab, west of Mile Zero Air Station | **80085** | Safe with a meteorite inside | [BURG underwater facilities](../gta-6-burg-underwater-facilities-safe-code/) |
 | Cabin at Lake Talaloco | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
 | 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
