@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GTA 6 Car Cheats: Every Car, Bike and Boat Code</title><meta name="description" content="Every car, bike and boat cheat in GTA 6: Banshee, Thrax, Emerus, Sanchez, BMX, taxi, ambulance and more, with the sequence and the challenge that unlocks it."><link rel="canonical" href="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" href="/icone-192.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="GTA 6 Car, Bike and Boat Cheats"><meta property="og:description" content="Every car, bike and boat cheat in GTA 6: Banshee, Thrax, Emerus, Sanchez, BMX, taxi, ambulance and more, with the sequence and the challenge that unlocks it."><meta property="og:url" content="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://macetesgta6.com.br/img/carros-raros-gta-6/garagem-eclipse.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GTA 6 Car, Bike and Boat Cheats"><meta name="twitter:description" content="Every car, bike and boat cheat in GTA 6: Banshee, Thrax, Emerus, Sanchez, BMX, taxi, ambulance and more, with the sequence and the challenge that unlocks it."><meta name="twitter:image" content="https://macetesgta6.com.br/img/carros-raros-gta-6/garagem-eclipse.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/codigos-de-carros-gta-6/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/guia/trucos-de-autos-gta-6/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (English)" href="/en/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the cheat for the fastest car in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"The Truffade Thrax: Left, Up, Right, Down, Left, Right, Up, Up. GameSpot calls the Thrax the fastest stock car in the game."}},{"@type":"Question","name":"Are there motorcycle cheats in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Three: Nagasaki Carbon RS, Maibatsu Sanchez and Western Zombie Bobber. The Sanchez is Left, Up, Right, Down, Left, Left, Right, Up."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GTA 6 Car, Bike and Boat Cheats","description":"Every car, bike and boat cheat in GTA 6: Banshee, Thrax, Emerus, Sanchez, BMX, taxi, ambulance and more, with the sequence and the challenge that unlocks it.","datePublished":"2026-12-22T23:08:00.000Z","dateModified":"2026-12-22T23:08:00.000Z","inLanguage":"en","mainEntityOfPage":"https://macetesgta6.com.br/en/tip/gta-6-car-cheats/","image":"https://macetesgta6.com.br/img/carros-raros-gta-6/garagem-eclipse.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/en/about/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/en/about/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://macetesgta6.com.br/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://macetesgta6.com.br/en/guides/"},{"@type":"ListItem","position":3,"name":"GTA 6 Car, Bike and Boat Cheats","item":"https://macetesgta6.com.br/en/tip/gta-6-car-cheats/"}]}</script><link rel="stylesheet" href="/_astro/Base.Cl18pKj7.css"><link rel="stylesheet" href="/_astro/Dica.Bry1H2T5.css"></head><body data-contas="{&quot;url&quot;:&quot;https://yzuxiarewygymabfhupl.supabase.co&quot;,&quot;chave&quot;:&quot;sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp&quot;,&quot;google&quot;:false,&quot;email&quot;:true,&quot;smtp&quot;:false}" data-base><header class="topo"><div class="miolo"><a class="marca" href="/en/" aria-label="Macetes GTA 6, home page"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Sections"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Search</button><a href="/en/cheats/">Cheats</a><a href="/en/easter-eggs/">Easter eggs</a><a href="/en/secrets-and-locations/">Secrets &amp; locations</a><a href="/en/money/">Money</a><a href="/en/tips/">Tips</a><a href="/en/guides/">Guides</a><a href="/en/store-map/">Map</a><a href="/en/regions/">Regions</a><a href="/en/tools/">Tools</a><a href="/en/my-game/">My game</a><a href="/en/100-percent-tracker/">100%</a><a href="/en/clothes/">Clothes</a><a href="/en/feed/">Feed</a><a href="/en/news/">Latest</a><a href="/en/wiki/">Wiki</a><a class="menu__salvas" href="/en/saved/" data-menu-salvas hidden aria-label="Saved tips">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/dica/codigos-de-carros-gta-6/" hreflang="pt-BR" lang="pt-BR" aria-label="Language: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/es/guia/trucos-de-autos-gta-6/" hreflang="es" lang="es" aria-label="Language: Español" title="Español"><b>ES</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Last check: <strong>Dec 22, 8:11 PM BRT</strong></span><span><strong>218</strong> tips live</span><span><strong>211</strong> confirmed</span><span><strong>484</strong> videos and streams read</span></div></div></header><div class="miolo"></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="You are here"><a href="/en/">Home</a> <span>/</span> <a href="/en/guides/">Guides</a></nav><h1>GTA 6 Car, Bike and Boat Cheats</h1><p class="dica__resumo">Every car, bike and boat cheat in GTA 6: Banshee, Thrax, Emerus, Sanchez, BMX, taxi, ambulance and more, with the sequence and the challenge that unlocks it.</p><div class="dica__meta"><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed · 4 sources</span><span>Updated <time datetime="2026-12-22T23:08:00.000Z">Dec 22, 8:08 PM BRT</time></span><span>PS5 and Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/" data-titulo="GTA 6 Car, Bike and Boat Cheats" data-texto="GTA 6 Car, Bike and Boat Cheats" data-lang="en"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F&amp;text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><a class="partilha__btn partilha__btn--reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F&amp;title=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats" target="_blank" rel="noopener nofollow" data-rede="reddit">Reddit</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Share</button><button type="button" class="partilha__btn" data-copiar-link>Copy link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Save tip</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`),p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/carros-raros-gta-6/garagem-eclipse.webp" alt="A rare car parked in a mansion garage." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>A rare car parked in a mansion garage.<span>Image: DPJ · <a href="https://www.youtube.com/watch?v=5DseNL71Wro&amp;t=150s" target="_blank" rel="noopener nofollow">watch the video (2:30)</a></span></figcaption></figure><article class="texto"><p>GTA 6 has <strong>21 vehicle cheats</strong>. These are the 16 for cars, bikes and boats. They all start with <strong>Left, Up, Right, Down, Left</strong>; only the last three presses change.</p>
+<h2 id="cars-and-trucks">Cars and trucks</h2>
+<table>
+<thead>
+<tr>
+<th>Cheat</th>
+<th>Sequence</th>
+<th>How to unlock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bravado Banshee</td>
+<td>Left, Up, Right, Down, Left, Right, Up, Left</td>
+<td>All combat challenges</td>
+</tr>
+<tr>
+<td>Truffade Thrax</td>
+<td>Left, Up, Right, Down, Left, Right, Up, Up</td>
+<td>All shopping challenges</td>
+</tr>
+<tr>
+<td>Progen Emerus</td>
+<td>Left, Up, Right, Down, Left, Right, Up, Right</td>
+<td>All vehicle challenges</td>
+</tr>
+<tr>
+<td>’65 Vapid Dominator</td>
+<td>Left, Up, Right, Down, Left, Right, Left, Right</td>
+<td>All fitness challenges</td>
+</tr>
+<tr>
+<td>Maibatsu Boomazoom</td>
+<td>Left, Up, Right, Down, Left, Left, Up, Left</td>
+<td>5 shopping challenges</td>
+</tr>
+<tr>
+<td>Vapid Stanier G2 Taxi</td>
+<td>Left, Up, Right, Down, Left, Right, Right, Left</td>
+<td>5 sports challenges</td>
+</tr>
+<tr>
+<td>Interstate Ambulance</td>
+<td>Left, Up, Right, Down, Left, Right, Right, Right</td>
+<td>Find it so it is logged in the Progress menu</td>
+</tr>
+<tr>
+<td>MTL Pumper</td>
+<td>Left, Up, Right, Down, Left, Right, Right, Up</td>
+<td>Find it so it is logged in the Progress menu</td>
+</tr>
+<tr>
+<td>Brimstone Golfer</td>
+<td>Left, Up, Right, Down, Left, Right, Up, Down</td>
+<td>All sports challenges</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>Thrax</strong> is the fastest stock car, according to GameSpot, and you can <a href="../gta-6-truffade-thrax-location/">get one without cheats</a>.</p>
+<h2 id="motorcycles-and-bicycle">Motorcycles and bicycle</h2>
+<table>
+<thead>
+<tr>
+<th>Cheat</th>
+<th>Sequence</th>
+<th>How to unlock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nagasaki Carbon RS</td>
+<td>Left, Up, Right, Down, Left, Left, Up, Up</td>
+<td>All exploration challenges</td>
+</tr>
+<tr>
+<td>Maibatsu Sanchez</td>
+<td>Left, Up, Right, Down, Left, Left, Right, Up</td>
+<td>5 criminal challenges</td>
+</tr>
+<tr>
+<td>Western Zombie Bobber</td>
+<td>Left, Up, Right, Down, Left, Left, Up, Down</td>
+<td>All criminal challenges</td>
+</tr>
+<tr>
+<td>Tuff BMX</td>
+<td>Left, Up, Right, Down, Left, Left, Up, Right</td>
+<td>5 fitness challenges</td>
+</tr>
+</tbody>
+</table>
+<h2 id="boats">Boats</h2>
+<table>
+<thead>
+<tr>
+<th>Cheat</th>
+<th>Sequence</th>
+<th>How to unlock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Speeder 700 GT</td>
+<td>Left, Up, Right, Down, Left, Down, Up, Up</td>
+<td>5 combat challenges</td>
+</tr>
+<tr>
+<td>Airboat 09</td>
+<td>Left, Up, Right, Down, Left, Down, Up, Right</td>
+<td>5 survival challenges</td>
+</tr>
+<tr>
+<td>Inflatable Flamingo</td>
+<td>Left, Up, Right, Down, Left, Down, Up, Down</td>
+<td>Destroy 50 cocaine flamingos</td>
+</tr>
+</tbody>
+</table>
+<p>The airboat, flamingo and speedboat appear <strong>on the nearest body of water</strong>, not next to you, so get close to water first. For the flamingo, here are the <a href="../gta-6-cocaine-flamingo-locations/">cocaine flamingo locations</a>.</p>
+<h2 id="how-to-enter-it">How to enter it</h2>
+<ol>
+<li>Press Up on the D-pad to open your phone.</li>
+<li>Hold <strong>L1 and R1</strong> (<strong>LB and RB</strong> on Xbox).</li>
+<li>Without letting go, enter the sequence from the table on the D-pad.</li>
+</ol>
+<p>It works the same on PS5 and Xbox. On the <a href="/en/cheats/">cheats page</a>, the <strong>Full screen</strong> button shows one arrow at a time, so you can prop your phone next to the TV.</p>
+<h2 id="the-other-five">The other five</h2>
+<ul>
+<li><a href="../gta-6-tank-cheat/">Rhino tank</a></li>
+<li><a href="../gta-6-plane-jet-helicopter-cheats/">Lazer jet, Sea Sparrow helicopter and Mallard plane</a></li>
+<li><a href="../gta-6-bulldozer-cheat/">HVY Bulldozer</a></li>
+</ul>
+<p>The sequences on this page match across several sources: the in-game cheats menu in Incredilags’ video, in-game use in Sernando’s video, and the lists from GamesRadar+ and PowerPyx.</p>
+<h2 id="before-you-use-it">Before you use it</h2>
+<ul>
+<li>No cheat works before you <strong>beat the main story</strong>. After that, it shows up in <strong>Progress &gt; Cheats</strong> once you finish its challenge.</li>
+<li>Using any cheat <strong>turns off trophies, achievements and saving</strong> until you quit the game. Save first.</li>
+<li>Looking for another one? See the <a href="../all-gta-6-cheats-list/">full list of all 61 cheats</a> and <a href="../how-to-use-cheats-gta-6/">how to use cheats</a>.</li>
+</ul>
+</article><section class="termos" aria-labelledby="s-termos" data-astro-cid-x345ni3q><header class="termos__cabeca" data-astro-cid-x345ni3q><h2 id="s-termos" data-astro-cid-x345ni3q>Terms in this tip</h2><a href="/en/wiki/" data-astro-cid-x345ni3q>Encyclopedia</a></header><ul class="termos__lista" data-astro-cid-x345ni3q><li data-astro-cid-x345ni3q><a href="/en/wiki/cheat-codes/" title="Cheat Codes: cited 8 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>⚙️</span><span class="termos__nome" data-astro-cid-x345ni3q>Cheat Codes</span><small data-astro-cid-x345ni3q>Game system</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/cocaine-flamingos/" title="Cocaine flamingos: cited 3 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🃏</span><span class="termos__nome" data-astro-cid-x345ni3q>Cocaine flamingos</span><small data-astro-cid-x345ni3q>Collectible</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/truffade-thrax/" title="Truffade Thrax: cited 3 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🚗</span><span class="termos__nome" data-astro-cid-x345ni3q>Truffade Thrax</span><small data-astro-cid-x345ni3q>Vehicle</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/fast-travel/" title="Fast Travel: cited 2 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>⚙️</span><span class="termos__nome" data-astro-cid-x345ni3q>Fast Travel</span><small data-astro-cid-x345ni3q>Game system</small></a></li></ul></section><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/en/tip/gta-6-car-cheats/" data-titulo="GTA 6 Car, Bike and Boat Cheats" data-texto="GTA 6 Car, Bike and Boat Cheats" data-lang="en"><p class="partilha__chamada">Helped? Send it to a friend who is playing:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F&amp;text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><a class="partilha__btn partilha__btn--reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-car-cheats%2F&amp;title=GTA%206%20Car%2C%20Bike%20and%20Boat%20Cheats" target="_blank" rel="noopener nofollow" data-rede="reddit">Reddit</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Share</button><button type="button" class="partilha__btn" data-copiar-link>Copy link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Save tip</span></button></div></div><div class="barra" data-barra="d:codigos-de-carros-gta-6" data-lang="en" hidden><button type="button" data-acao="curtir" aria-pressed="false" title="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 14h5v6h6v-6h5L12 4Z"></path></svg><span class="so-leitor">Like</span><b data-n="curtidas">0</b></button><button type="button" data-acao="descurtir" aria-pressed="false" title="Dislike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 10h5V4h6v6h5l-8 10Z"></path></svg><span class="so-leitor">Dislike</span><b data-n="descurtidas">0</b></button><button type="button" data-acao="subir" aria-pressed="false" title="Boost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M6 19l6-6 6 6"></path></svg><span>Boost</span><b data-n="subidas">0</b></button><button type="button" data-acao="repostar" aria-pressed="false" title="Repost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5"></path></svg><span>Repost</span><b data-n="reposts">0</b></button><form class="barra__repost" data-form hidden><label><span class="so-leitor">Comment (optional, up to 280 characters)</span><textarea name="c" maxlength="280" rows="2" placeholder="Comment (optional, up to 280 characters)"></textarea></label><div><button type="submit" class="botao-conta">Repost to my profile</button><button type="button" class="botao-conta botao-conta--fantasma" data-desfazer hidden>Remove from profile</button></div></form><p class="barra__aviso" data-aviso hidden></p></div><script type="module" src="/_astro/BarraSocial.astro_astro_type_script_index_0_lang.Pt46uaxn.js"></script><figure class="figura"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="The in-game phone, where you enter cheats." width="1200" height="675" loading="lazy" decoding="async"><figcaption>The in-game phone, where you enter cheats.<span>Image: GuideZone · <a href="https://www.youtube.com/watch?v=jTQeLJf6uBA&amp;t=25s" target="_blank" rel="noopener nofollow">watch the video (0:25)</a></span></figcaption></figure><figure class="video"><div class="video__moldura"><button class="video__botao" type="button" data-video="ZKRZRDgY6-4" data-inicio="796" aria-label="Play the video by Incredilags from 13:16"><span class="video__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"></path></svg></span><b>Watch at 13:16</b><small>Channel Incredilags</small></button></div><figcaption>&quot;GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)&quot; by Incredilags. The video belongs to its creator and plays straight from YouTube.</figcaption></figure><script>
+  document.querySelectorAll('.video__botao').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&start=' + (b.dataset.inicio || 0);
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = b.getAttribute('aria-label');
+      b.replaceWith(f);
+    });
+  });
+</script><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Quick answers</h2><details><summary>What is the cheat for the fastest car in GTA 6?</summary><p>The Truffade Thrax: Left, Up, Right, Down, Left, Right, Up, Up. GameSpot calls the Thrax the fastest stock car in the game.</p></details><details><summary>Are there motorcycle cheats in GTA 6?</summary><p>Three: Nagasaki Carbon RS, Maibatsu Sanchez and Western Zombie Bobber. The Sanchez is Left, Up, Right, Down, Left, Left, Right, Up.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Read next</h2></div><div class="grade"><a class="cartao" href="/en/tip/all-gta-6-cheats-list/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>All GTA 6 Cheats: Full List of 61 Codes and How to Unlock Each One</h3><p>GTA 6 has 61 cheats for PS5 and Xbox: money, ammo, armor, wanted level, weather, vehicles and screen filters. Here is every sequence and the challenge that unlocks it.</p><div class="cartao__pe"><time datetime="2026-12-22T22:55:00.000Z" data-relativo>Dec 22, 7:55 PM BRT</time><span>6 sources</span></div></a><a class="cartao" href="/en/tip/how-to-use-cheats-gta-6/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>How to Use Cheats in GTA 6 on PS5 and Xbox (and Why They Don&#39;t Work)</h3><p>GTA 6 cheats only work after you beat the story. Each one unlocks with a challenge, and you enter it on the in-game phone while holding L1 and R1 (LB and RB on Xbox).</p><div class="cartao__pe"><time datetime="2026-11-25T12:39:00.000Z" data-relativo>Nov 25, 9:39 AM BRT</time><span>3 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-rare-car-locations-randy/"><div class="cartao__img"><img src="/img/carros-raros-gta-6/garagem-eclipse.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Secrets &amp; locations</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Rare Car Locations: Every Car on Randy&#39;s Wish List</h3><p>Where to find the 10 rare cars on Randy&#39;s wish list in GTA 6: Banshee, Tempesta, Infernus, Vacca, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros and Growler, with times and how to steal each.</p><div class="cartao__pe"><time datetime="2026-12-12T14:51:00.000Z" data-relativo>Dec 12, 11:51 AM BRT</time><span>5 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-gta-plus-rewards/"><div class="cartao__img"><img src="/img/oficial/vice-city-1.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA+ in GTA 6: Every Story Mode Reward and What It Costs</h3><p>GTA+ in GTA 6 gets you an exclusive Annis Elegy, a Crosstown garage, free transit and rentals, 10% more on car sales and 10% off at many stores, for $7.99 a month.</p><div class="cartao__pe"><time datetime="2026-11-20T13:27:00.000Z" data-relativo>Nov 20, 10:27 AM BRT</time><span>2 sources</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">More in Guides</h2></div><div class="grade"><a class="cartao" href="/en/tip/gta-6-explosive-weapons-cheats/"><div class="cartao__img"><img src="/img/lanca-foguetes-onde-achar-gta-6/bunker.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Explosive Weapons and Rocket Launcher Cheats</h3><p>The 5 explosive and fire cheats in GTA 6. All explosive weapons is Right, Up, Left, Up, Right, Up, Left, Up, Left. The rocket launcher only changes the ending.</p><div class="cartao__pe"><time datetime="2026-12-22T23:08:00.000Z" data-relativo>Dec 22, 8:08 PM BRT</time><span>5 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-plane-jet-helicopter-cheats/"><div class="cartao__img"><img src="/img/helicoptero-aviao-onde-pegar-gta-6/heliponto.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Jet, Plane and Helicopter Cheats</h3><p>The GTA 6 jet cheat is Left, Up, Right, Down, Left, Up, Up, Down. Here are the Sea Sparrow helicopter and Mallard plane cheats too, and what unlocks each one.</p><div class="cartao__pe"><time datetime="2026-12-22T23:08:00.000Z" data-relativo>Dec 22, 8:08 PM BRT</time><span>4 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-screen-filter-cheats/"><div class="cartao__img"><img src="/img/oficial/vice-city-2.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>All 16 GTA 6 Screen Filters: Cheat and Effect for Each One</h3><p>All 16 GTA 6 screen filters with the cheat, the effect and the challenge that unlocks it: old TV, VHS, pixel art, neon, black and white, upside-down world and more.</p><div class="cartao__pe"><time datetime="2026-12-22T23:08:00.000Z" data-relativo>Dec 22, 8:08 PM BRT</time><span>5 sources</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>Sources</h2><ul class="fontes"><li><b>GamesRadar+</b><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener nofollow">All GTA 6 cheats and how to unlock them for PS5 and Xbox</a><small>December 22, 2026</small></li><li><b>PowerPyx</b><a href="https://www.powerpyx.com/gta-6-all-cheats/" target="_blank" rel="noopener nofollow">GTA 6 All Cheats</a><small>December 1, 2026</small></li><li><b>Incredilags</b><a href="https://www.youtube.com/watch?v=ZKRZRDgY6-4&amp;t=796s" target="_blank" rel="noopener nofollow">GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code) (at 13:16)</a><small>December 14, 2026</small></li><li><b>Sernando</b><a href="https://www.youtube.com/watch?v=_kBKOUa7pYE&amp;t=622s" target="_blank" rel="noopener nofollow">GTA 6 - All 61 Cheat Codes (Infinite Money, Max Ammo, Spawn Rare Cars &amp; More) (at 10:22)</a><small>December 9, 2026</small></li></ul></div><div class="caixa"><h2>Status</h2><p><strong style="color: var(--menta)">Confirmed.</strong> This shows up in 4 different sources.</p><ul class="historico"><li><time datetime="2026-12-22T23:08:00.000Z">Dec 22, 8:08 PM BRT</time>Published as confirmed, with sequences checked against the in-game menu and more than one site.</li></ul></div><div class="caixa mais-lidas"><h2>Most read this week</h2><ol><li><a href="/en/tip/gta-6-meteorite-location-sell/">GTA 6 Meteorite Price and Locations: $50 Each, Where They Are and Who Buys</a></li><li><a href="/en/tip/gta-6-ufo-house-easter-egg/">GTA 6 UFO House Easter Egg: Where the San Andreas House Is and How to Get In</a></li><li><a href="/en/tip/gta-6-helicopter-plane-locations/">Where to Find Helicopters and Planes in GTA 6 Without the Cops</a></li><li><a href="/en/tip/gta-6-benedict-halifax-statue/">Should You Give the Statue to Benedict Halifax in GTA 6?</a></li><li><a href="/en/tip/gta-6-unique-weapons-locations/">GTA 6 Legendary and Unique Weapons: All the Locations Found So Far</a></li><li><a href="/en/tip/gta-6-rare-car-locations-randy/">GTA 6 Rare Car Locations: Every Car on Randy&#39;s Wish List</a></li></ol></div></aside></div><dialog class="janela-busca" aria-label="Search"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Close search">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;en&quot;,&quot;indice&quot;:&quot;/en/search.json&quot;,&quot;termos&quot;:[&quot;Mandy's house&quot;,&quot;chapter 3 missions&quot;,&quot;best car to sell to Moses&quot;,&quot;Paul Walker car&quot;,&quot;Randy's cars&quot;,&quot;mission list&quot;,&quot;sell cars&quot;,&quot;how many chapters&quot;,&quot;bowling alley safe code&quot;,&quot;weapon locations&quot;,&quot;make money&quot;,&quot;good ending&quot;,&quot;key cloner&quot;,&quot;impound&quot;,&quot;how to save&quot;,&quot;cheat codes&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;Looking for something specific? Or feeling lost?&quot;,&quot;chamada&quot;:&quot;Search here&quot;,&quot;exemplo&quot;:&quot;Weapon, car, safe, mission...&quot;,&quot;buscar&quot;:&quot;Search&quot;,&quot;limpar&quot;:&quot;Clear&quot;,&quot;mais&quot;:&quot;Most searched&quot;,&quot;maisNota&quot;:&quot;on Google&quot;,&quot;tambem&quot;:&quot;People also look for&quot;,&quot;recentes&quot;:&quot;Your recent searches&quot;,&quot;esquecer&quot;:&quot;Clear&quot;,&quot;perdido&quot;:&quot;Feeling lost? Start with a section&quot;,&quot;sugestoes&quot;:&quot;Suggestions&quot;,&quot;tudo&quot;:&quot;All&quot;,&quot;confirmadas&quot;:&quot;Confirmed only&quot;,&quot;carregando&quot;:&quot;Searching...&quot;,&quot;um&quot;:&quot;1 result&quot;,&quot;varios&quot;:&quot;{n} results&quot;,&quot;parcial&quot;:&quot;Nothing had every word. These are the closest:&quot;,&quot;correcao&quot;:&quot;Showing results for \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;Nothing found for that. Try another word or pick one of the options below.&quot;,&quot;erro&quot;:&quot;Search did not load. Check your connection and try again.&quot;,&quot;melhor&quot;:&quot;Best match&quot;,&quot;confirmado&quot;:&quot;Confirmed&quot;,&quot;verificacao&quot;:&quot;Unverified&quot;,&quot;verMais&quot;:&quot;Show more results&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">Looking for something specific? Or feeling lost? <span class="sol">Search here</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Weapon, car, safe, mission..." aria-label="Looking for something specific? Or feeling lost? Search here" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Clear" hidden>×</button><button class="pesquisa__botao" type="submit">Search</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Your recent searches <button type="button" data-esquecer>Clear</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Most searched <small>on Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="Mandy's house" data-nav><i aria-hidden="true">1</i>Mandy&#39;s house</button></li><li><button type="button" data-termo="chapter 3 missions" data-nav><i aria-hidden="true">2</i>chapter 3 missions</button></li><li><button type="button" data-termo="best car to sell to Moses" data-nav><i aria-hidden="true">3</i>best car to sell to Moses</button></li><li><button type="button" data-termo="Paul Walker car" data-nav><i aria-hidden="true">4</i>Paul Walker car</button></li><li><button type="button" data-termo="Randy's cars" data-nav><i aria-hidden="true">5</i>Randy&#39;s cars</button></li><li><button type="button" data-termo="mission list" data-nav><i aria-hidden="true">6</i>mission list</button></li><li><button type="button" data-termo="sell cars" data-nav><i aria-hidden="true">7</i>sell cars</button></li><li><button type="button" data-termo="how many chapters" data-nav><i aria-hidden="true">8</i>how many chapters</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">People also look for</p><div class="pesquisa__chips"><button type="button" data-termo="bowling alley safe code" data-nav>bowling alley safe code</button><button type="button" data-termo="weapon locations" data-nav>weapon locations</button><button type="button" data-termo="make money" data-nav>make money</button><button type="button" data-termo="good ending" data-nav>good ending</button><button type="button" data-termo="key cloner" data-nav>key cloner</button><button type="button" data-termo="impound" data-nav>impound</button><button type="button" data-termo="how to save" data-nav>how to save</button><button type="button" data-termo="cheat codes" data-nav>cheat codes</button></div></div><nav class="pesquisa__bloco" aria-label="Feeling lost? Start with a section"><p class="pesquisa__rotulo">Feeling lost? Start with a section</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/en/cheats/" data-nav>Cheats</a><a href="/en/easter-eggs/" data-nav>Easter eggs</a><a href="/en/secrets-and-locations/" data-nav>Secrets &amp; locations</a><a href="/en/money/" data-nav>Money</a><a href="/en/tips/" data-nav>Tips</a><a href="/en/guides/" data-nav>Guides</a><a href="/en/news/" data-nav>Latest</a></div></nav></div><div data-achados hidden><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Suggestions"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Show more results</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.CWvNG-sb.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Independent fan site. Every tip shows where it came from and whether more than one source has confirmed it.</p><p>Not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of their owners.</p></div><div><h2>Sections</h2><ul><li><a href="/en/cheats/">Cheats</a></li><li><a href="/en/easter-eggs/">Easter eggs</a></li><li><a href="/en/secrets-and-locations/">Secrets &amp; locations</a></li><li><a href="/en/money/">Money</a></li><li><a href="/en/tips/">Tips</a></li><li><a href="/en/guides/">Guides</a></li><li><a href="/en/news/">Latest</a></li><li><a href="/en/clothes/">GTA 6 clothes</a></li><li><a href="/en/stores/">Stores</a></li><li><a href="/en/store-map/">GTA 6 map</a></li><li><a href="/en/tools/">All tools</a></li><li><a href="/en/my-game/">My game</a></li><li><a href="/en/map-challenge/">Map challenge</a></li><li><a href="/en/trophy-tracker/">Trophy tracker</a></li><li><a href="/en/mission-tracker/">Mission tracker</a></li><li><a href="/en/meteorite-tracker/">Meteorite tracker</a></li><li><a href="/en/money-planner/">Money planner</a></li><li><a href="/en/which-edition/">Which edition to buy</a></li><li><a href="/en/regions/">Leonida regions</a></li><li><a href="/en/100-percent-tracker/">100% tracker</a></li><li><a href="/en/codes-and-passwords/">Codes and passwords</a></li><li><a href="/en/where-is/">Where is it? Places A to Z</a></li><li><a href="/en/unlocks-by-chapter/">Unlocks by chapter</a></li><li><a href="/en/choices-and-endings/">Choices and endings</a></li><li><a href="/en/unique-vehicles/">Unique vehicles</a></li><li><a href="/en/arsenal/">Arsenal: unique weapons</a></li><li><a href="/en/secrets-and-easter-eggs/">Secrets and easter eggs</a></li><li><a href="/en/character-upgrades/">Character upgrades</a></li><li><a href="/en/wiki/">GTA 6 Encyclopedia</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Follow us on X</a></li></ul></div><div><h2>The site</h2><ul><li><a href="/en/how-we-verify/">How we verify</a></li><li><a href="/en/under-review/">Under review</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy-policy/">Privacy policy</a></li><li><a href="/en/terms/">Terms of use</a></li><li><a href="/dica/codigos-de-carros-gta-6/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/es/guia/trucos-de-autos-gta-6/" hreflang="es" lang="es">Español</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Original text; embedded videos belong to their creators.</div></div></footer><script>(function(){const lingua = "en";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table tbody tr`)],o=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),s=document.createElement(`div`);s.className=`checklist`,s.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let c=s.querySelector(`.checklist__txt`),l=s.querySelector(`i`),u=()=>{let e=a.filter(e=>e.classList.contains(`feito`)).length;c.textContent=n?`Your progress: ${e} of ${a.length} (saved on this device)`:r?`Tu progreso: ${e} de ${a.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${a.length} (fica salvo neste aparelho)`,l.style.width=`${a.length?e/a.length*100:0}%`},d=()=>{i=a.filter(e=>e.classList.contains(`feito`)).map(o);try{localStorage.setItem(t,JSON.stringify(i))}catch{}u()};a.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(o(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),d()}),t.prepend(a)}),a.length&&(e.prepend(s),s.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),a.forEach(e=>e.classList.remove(`feito`)),d()}),u())}</script>

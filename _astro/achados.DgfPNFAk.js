@@ -1,0 +1,1 @@
+var e=`macetes-progresso`,t=`macetes-mapa-achados`;function n(){try{let n=JSON.parse(localStorage.getItem(t)||`null`);if(!Array.isArray(n))return;let r=JSON.parse(localStorage.getItem(`macetes-progresso`)||`[]`);localStorage.setItem(e,JSON.stringify([...new Set([...Array.isArray(r)?r:[],...n])])),localStorage.removeItem(t)}catch{}}export{n,e as t};
