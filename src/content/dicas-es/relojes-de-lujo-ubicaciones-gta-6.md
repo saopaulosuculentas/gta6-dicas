@@ -54,7 +54,7 @@ Muchos relojes están dentro de casas cerradas. Lleva la snap gun o rompe la pue
 | Novak Laurent Haute Grandeur (platino y verde) | Azotea al sur de Ocean Beach | En el sofá junto a la piscina pequeña de la azotea |
 | Crowex Octane "Kaleidoscope" | Casa grande en Casanova Island, entre Vice City y Vice Beach | Piso de arriba, en la mesa junto a la ventana |
 | Crowex Octane "Midas" | Guarida de pandilla en el oeste de Vice City | Mesa de una de las salas; Wizzite entra por la escotilla del techo |
-| Novak Laurent Alcazar (acero y salmón) | Casa en el noreste de Key Lento | Dormitorio del frente, piso de arriba |
+| Novak Laurent Alcazar (acero y salmón) | [Casa de fiestas](../codigo-garaje-spiderweb-coquette-092319-gta-6/) en el noreste de Key Lento | Dormitorio del frente, piso de arriba |
 | Novak Laurent Haute Grandeur (platino y azul) | Pila de contenedores en el norte del mapa | Contenedor amarillo arriba de todo; necesitas la herramienta de corte |
 
 ## El reloj que falta en la lista de PowerPyx

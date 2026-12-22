@@ -54,7 +54,7 @@ Many watches are inside locked houses. Bring the [snap gun](../gta-6-slim-jim-sn
 | Novak Laurent Haute Grandeur (Platinum & Lacquered Green) | Rooftop south of Ocean Beach | On the couch by the small rooftop pool |
 | Crowex Octane "Kaleidoscope" | Big house on Casanova Island, between Vice City and Vice Beach | Upstairs, on the table by the window |
 | Crowex Octane "Midas" | Gang hideout in west Vice City | Table in one of the rooms; Wizzite drops in through the roof hatch |
-| Novak Laurent Alcazar (Steel & Opaline Salmon) | House in northeast Key Lento | Upstairs front bedroom |
+| Novak Laurent Alcazar (Steel & Opaline Salmon) | [Party house](../gta-6-spiderweb-coquette-garage-code-092319/) in northeast Key Lento | Upstairs front bedroom |
 | Novak Laurent Haute Grandeur (Platinum & Lacquered Blue) | Container stack up north | Yellow container at the top; needs the [cutting tool](../gta-6-yellow-shipping-containers-cutting-tool/) |
 
 ## The watch missing from PowerPyx's list

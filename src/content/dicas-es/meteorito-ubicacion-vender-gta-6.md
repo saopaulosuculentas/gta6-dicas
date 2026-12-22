@@ -1,13 +1,14 @@
 ---
-titulo: "Meteoritos en GTA 6: precio, ubicaciones y dónde venderlos"
-titulo_seo: "Meteorito en GTA 6: precio (50 $), ubicaciones y venta"
-resumo: "Cada meteorito de GTA 6 se vende por 50 $, ya sea a Kenton en Key Lento o en una casa de empeño que compre coleccionables. El más fácil está en un campamento destruido en Mount Kalaga."
+titulo: "Meteoritos en GTA 6: precio (50 $), ubicaciones y dónde venderlos"
+titulo_seo: "Meteorito en GTA 6: precio (50 $) y más de 50 ubicaciones"
+resumo: "Cada meteorito de GTA 6 se vende por 50 $, a Kenton o en una casa de empeño. Mira más de 50 ubicaciones: 16 con dos fuentes y el resto como pista."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "meteorito-onde-achar-vender-gta-6"
 imagens:
   - { arquivo: "meteorito-onde-achar-vender-gta-6/acampamento-destruido.webp", legenda: "El campamento destruido por el meteorito, con el cráter todavía soltando humo morado.", canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=9gXQ4KS5A8I", minuto: "0:01" }
+  - { arquivo: "meteorito-onde-achar-vender-gta-6/meteorito-brilhando-barco.webp", legenda: "Un meteorito brilla en rosa, de noche, debajo de un bote volcado en Permit Keys.", canal: "KR GameTube", url: "https://www.youtube.com/watch?v=xxqGwrM7k4w&t=80s", minuto: "1:22" }
 fontes:
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=9gXQ4KS5A8I", titulo: "GTA 6: I Found the Meteor Crash Site! (Easter Egg)", minuto: "0:00", data: "2026-11-18T15:21:53-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=k8aMwoTczx8", titulo: "12 Secrets YOU MISSED in GTA 6!", minuto: "2:10", data: "2026-11-19T01:53:46-03:00" }
@@ -18,9 +19,17 @@ fontes:
   - { tipo: youtube, canal: "Koes", url: "https://www.youtube.com/watch?v=svqOeluRX9E&t=11s", titulo: "GTA 6: 17 Meteorite Locations & Where to Sell Them", minuto: "0:11", data: "2026-11-21T05:21:36-03:00" }
   - { tipo: youtube, canal: "EKW the gamer", url: "https://www.youtube.com/watch?v=wqtGyVHmWN4&t=384s", titulo: "GTA 6 Where to Sell Meteorites: Kenton vs Pawn Shops, What They Pay + Sell or Keep?", minuto: "6:24", data: "2026-12-10T19:22:38-03:00" }
   - { tipo: youtube, canal: "Leonida Daily", url: "https://www.youtube.com/watch?v=7CKmCAGZ5Ko&t=280s", titulo: "11 NEW Secrets & Easter Eggs In GTA 6! (Second Serial Killer Found) - Leonida Daily", minuto: "4:40", data: "2026-11-28T08:13:39-03:00" }
+  - { tipo: youtube, canal: "Koes", url: "https://www.youtube.com/watch?v=-aJwqwNCt78", titulo: "GTA 6: 40 Meteorite Locations | Full Walkthrough (Part 2)", minuto: "0:46", data: "2026-11-26T16:56:20-03:00" }
+  - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=LNjLVDXH-Mo", titulo: "GTA 6 - All Key Lento Meteorite Locations (Exact Spots)", minuto: "1:21", data: "2026-12-10T21:20:24-03:00" }
+  - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=Ybe8DFQ3ij4&t=107s", titulo: "GTA 6 - All Abismo Key Meteorite Locations (Exact Spots)", minuto: "1:47", data: "2026-12-11T19:40:42-03:00" }
+  - { tipo: youtube, canal: "KR GameTube", url: "https://www.youtube.com/watch?v=xxqGwrM7k4w&t=80s", titulo: "GTA 6 - All 4 Meteorite Locations in Permit Keys (100% Collectible Guide)", minuto: "1:20", data: "2026-11-26T13:00:28-03:00" }
+  - { tipo: youtube, canal: "Freaky's Game Room", url: "https://www.youtube.com/watch?v=HbpFYZ2d2Es", titulo: "GTA 6 Meteorite Location : South Kelly County Near Capri (Meteorite Fragment by the Old Boat)", minuto: "0:08", data: "2026-12-01T15:31:08-03:00" }
+  - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=93EzPz7itQw&t=31s", titulo: "GTA 6 Deserted Home Safe Code - Abandoned House in Emerald River", minuto: "0:31", data: "2026-11-25T07:54:30-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-17T04:23:00-03:00"
+atualizado_em: "2026-12-22T11:05:00-03:00"
 historico:
+  - { data: "2026-12-22T11:05:00-03:00", nota: "Revisión con los videos: dos puntos al este de Key Lento, el bote viejo cerca de Capri y el estanque del Sands of Time pasaron a la tabla de dos fuentes. Salió un punto repetido y entraron tres más de la costa de South Kelly County." }
+  - { data: "2026-12-22T10:30:00-03:00", nota: "Se agregaron dos tablas con más de 50 ubicaciones, de los videos de Koes, Mature Minded Gamers, KR GameTube, Freaky's Game Room y GosuNoob, separando los puntos con dos fuentes de los que mostró un solo canal." }
   - { data: "2026-12-17T04:23:00-03:00", nota: "Se agregó el meteorito de la señora del Sands of Time, en Vinewood Beach, con EKW the gamer y Leonida Daily." }
   - { data: "2026-12-16T08:40:00-03:00", nota: "Se agregó el precio: 50 $ por meteorito con Kenton y en las casas de empeño, según GamesRadar+, igual que los 950 $ que Koes cobró por los 19 de su ruta. También se agregaron Selkie Hole y las cinco bases submarinas BURG." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Tres meteoritos más, uno junto a cada cadáver de criatura extraña en Mariana County (Abismo Key, Goose Key y Wetman Bay), según GameSpot." }
@@ -30,12 +39,67 @@ perguntas:
   - { p: "¿Cuánto vale un meteorito en GTA 6?", r: "50 $ cada uno. GamesRadar+ dice que Kenton y todas las casas de empeño pagan lo mismo, y Koes vendió a Kenton los 19 meteoritos de su ruta por 950 $." }
   - { p: "¿Dónde se venden los meteoritos en GTA 6?", r: "A Kenton, en su tienda de buceo de Key Lento (después de la misión Island Dreams), o en una casa de empeño que compre coleccionables, en la pestaña de objetos coleccionables." }
   - { p: "¿Mount Chiliad está en GTA 6?", r: "No. Robbin Rams usa el nombre de GTA 5 en su video, pero la montaña donde está es Mount Kalaga, en Lummox County." }
-  - { p: "¿Dónde están los otros meteoritos en GTA 6?", r: "GameSpot encontró uno junto a cada cadáver de criatura extraña en Mariana County: en Abismo Key, en Goose Key dentro de la base militar y en una isla de Wetman Bay. También hay uno debajo de la cama de la casa ovni en Bellville." }
+  - { p: "¿Dónde están los otros meteoritos en GTA 6?", r: "Por todo el mapa: tres en la isla al sur de Key Lento, uno debajo de un bote en Permit Keys, uno junto a cada cadáver extraño de Mariana County, uno en la casa ovni de Bellville y decenas más. Las tablas de esta página listan más de 50." }
+  - { p: "¿Cuál es la mejor hora para buscar meteoritos en GTA 6?", r: "De noche. Las rocas brillan en rosa y rojo en la oscuridad, así que se ven desde lejos, incluso bajo el agua." }
 ---
 
-**Cada meteorito de GTA 6 se vende por 50 $.** Los compradores son **Kenton**, en Key Lento, y cualquier **casa de empeño** que acepte coleccionables, y todos pagan lo mismo. El más fácil de encontrar está en un **campamento destruido del lado este de Mount Kalaga**, la gran montaña de **Lummox County** en la parte de arriba del mapa. Puedes recoger un pedazo de la roca y venderlo después. Robbin Rams y Milo encontraron el mismo lugar en video. Y no es el único: hay al menos cuatro más, listados al final de esta página.
+**Cada meteorito de GTA 6 se vende por 50 $.** Los compradores son **Kenton**, en Key Lento, y cualquier **casa de empeño** que acepte coleccionables, y todos pagan lo mismo. El más fácil de encontrar está en un **campamento destruido del lado este de Mount Kalaga**, la gran montaña de **Lummox County** en la parte de arriba del mapa. Puedes recoger un pedazo de la roca y venderlo después. Robbin Rams y Milo encontraron el mismo lugar en video. Y no es el único: las tablas de abajo listan **más de 50 puntos**, 16 de ellos vistos en al menos dos fuentes, y una [cueva en Emerald Springs](../selkie-hole-cueva-submarina-cuchillo-gta-6/) tiene otros.
 
-## Dónde está el meteorito
+Cuando recoges el primero, el propio juego te avisa: hay doblones y meteoritos por toda Leonida, y se los puedes vender a Kenton o a una casa de empeño.
+
+## Todas las ubicaciones de meteoritos
+
+Las dos tablas juntan las rutas de varios videos. **De noche las rocas brillan en rosa y rojo**, así que es la mejor hora para buscarlas: Koes, Mature Minded Gamers y GamesRadar+ dicen lo mismo. Para la mayoría de los puntos de los Keys necesitas un **bote**.
+
+### Mostrados por dos fuentes o más
+
+| Zona | Punto exacto | Quién lo muestra |
+|---|---|---|
+| Este de Key Lento, islote alargado | Debajo de un árbol, justo arriba de la playa | Koes 1:30, Mature Minded Gamers 0:18 |
+| Este de Key Lento, islote angosto al suroeste del anterior | En la punta de un tronco caído, en la playa | Koes 3:15, Mature Minded Gamers 0:43 |
+| Key Lento, isla más al sur | Junto al tronco caído, en la orilla | Koes 4:10, Mature Minded Gamers 1:21 |
+| Key Lento, isla más al sur | Al pie de un árbol | Koes 5:10, Mature Minded Gamers 2:03 |
+| Key Lento, isla más al sur | Cerca de las rocas de la punta sur | Koes 6:00, Mature Minded Gamers 2:46 |
+| Abismo Key | Playa del sur, al lado del cadáver extraño | Koes 7:40, Mature Minded Gamers 7:07, GameSpot |
+| Permit Keys, islote frente a Southwind | Debajo de un bote de madera volcado | Koes 12:15, KR GameTube 1:20 |
+| Permit Keys, isla angosta del norte | En la costa rocosa | Koes 10:43, KR GameTube 4:16 |
+| Sandbars, isla más al sur | Punta sureste | Koes 9:24, KR GameTube 5:24 |
+| Goose Key, Mile Zero Air Station | Costa noreste (zona restringida) | Koes 13:30, GameSpot |
+| Mount Kalaga, Lummox County | Cráter del campamento destruido | Robbin Rams, Milo, Koes 29:55 |
+| Bellville, Leonard County | Casa ovni, entrando por el garaje cerrado | ZacCoxTV, Koes parte 2 40:02 |
+| Vinewood Beach | Estanque del Sands of Time, en la roca que echa humo | GamesRadar+, Koes parte 2 38:05 |
+| Vinewood Beach | Escritorio de la oficina del Sands of Time | GamesRadar+, Koes parte 2 39:13 |
+| South Kelly County, al noreste de Capri | Al lado de un bote viejo volcado, entre la maleza cerca del agua | Freaky's Game Room 0:08, Koes parte 2 43:25 |
+| Emerald Springs, Kelly County | Dentro de la [casa abandonada](../codigo-caja-fuerte-casa-abandonada-23554-gta-6/) (entra por el techo) | GosuNoob 0:31, Koes parte 2 42:00 |
+
+### Mostrados por un solo canal, por ahora
+
+Tómalos como pista: el punto se ve en video, pero todavía falta una segunda fuente.
+
+| Zona | Punto exacto | Quién lo muestra |
+|---|---|---|
+| Mar de Key Lento | En el inodoro de un barco hundido, debajo de los flamencos que flotan | Mature Minded Gamers 3:17 |
+| Mar de Abismo Key | Avión caído; coral debajo de la boya verde; coral cerca de esa misma boya | Mature Minded Gamers 1:47, 3:21 y 5:51 |
+| Permit Keys | Islote de manglar en el medio del grupo | KR GameTube 2:48 |
+| Riquezas Keys | Manglar de la punta norte, al oeste de Mile Zero | Koes 18:30 |
+| Leonida Bay | Islote con una torre de hierro | Koes 14:39 |
+| Wetman Bay | Isla del sur | Koes 16:00 |
+| Costa de South Kelly County | Dos en la misma playa (entre el pasto y en el agua poco profunda); debajo de los árboles al borde de la arena; cerca de la ballena varada; rocas de la punta de Borrachero Sound | Koes parte 2 44:04 (los dos), 45:36, 46:05 y 46:22 |
+| Grayson | Dos en la laguna pequeña al este del pueblo | Koes 31:59 y 32:24 |
+| Alrededor de Grayson | Muro del puente de piedra; debajo del puente al sur; sendero en el bosque al este | Koes parte 2 0:46, 1:23 y 2:28 |
+| Mount Kalaga | Roca plana con flores rojas; pilas de piedras; mirador del salto base | Koes parte 2 3:51, 4:46 y 5:45 |
+| Dawson Dam y Kalaga Reservoir | Orilla rocosa cerca de la presa; árbol caído; orilla del embalse | Koes parte 2 10:50, 11:56 y 12:58 |
+| MacAlister Gold Mine | Cueva cerca de la mina | Koes parte 2 17:17 |
+| Bonanza | Rocas de la costa; orilla | Koes 22:30, parte 2 20:46 |
+| Saint Attaway Islands | Islote al norte; isla de la fogata; isla arbolada al sureste | Koes 25:45, parte 2 22:34 y 24:25 |
+| Hyde Island | Debajo del puente rojo, en la ensenada suroeste; playa norte | Koes 27:04, parte 2 27:16 |
+| Frampton Islands | Costa noreste; punta sureste | Koes parte 2 28:27 y 30:18 |
+| Millport | Tubo de drenaje en la costa rocosa | Koes parte 2 32:43 |
+| Little Hardin Island | Dos entre las rocas | Koes parte 2 36:03 y 37:05 |
+
+Koes dividió su ruta en dos videos: los minutos sin "parte 2" son del primero, y cada minuto marca dónde empieza ese tramo. No todos los marcadores de su mapa tenían una roca cuando llegó, así que si un punto está vacío, sigue con el próximo. El juego no da un total oficial, y nosotros no lo inventamos.
+
+## El más fácil: el campamento de Mount Kalaga
 
 - **Condado:** Lummox County, en el extremo norte del mapa.
 - **Montaña:** Mount Kalaga. Robbin Rams encontró el meteorito en el **lado derecho (este)** de la montaña.
@@ -83,11 +147,11 @@ Robbin Rams y ZacCoxTV dicen que les recuerda a los meteoritos de Red Dead Redem
 
 ## El meteorito de la señora del Sands of Time
 
-En **Sands of Time**, la villa de jubilados de **Vinewood Beach**, hay una mujer en una tumbona en la entrada que parece demasiado joven para vivir ahí. **Habla con ella y te da un meteorito.** EKW the gamer y Leonida Daily lo muestran.
+En **Sands of Time**, la villa de jubilados de **Vinewood Beach**, hay una mujer en una tumbona en la entrada que parece demasiado joven para vivir ahí. **Habla con ella y te da un meteorito.** GamesRadar+ y Leonida Daily lo muestran.
 
-- Justo después **envejece en segundos** y se queda dormida. EKW the gamer dice que pasa aceptes o no, así que conviene aceptarlo.
+- Justo después **envejece en segundos** y se desploma. GamesRadar+ entiende que muere. EKW the gamer dice que pasa aceptes o no, así que conviene aceptarlo.
 - Leonida Daily muestra que recibes un **aumento de resistencia (stamina)** en el momento.
-- En el edificio hay más: en el **techo**, en el **escritorio de la oficina** y en la **piscina de atrás**, según EKW the gamer. Leonida Daily muestra que el del techo cayó sobre un generador y que una laptop adentro tiene cartas sobre los meteoritos.
+- En el edificio hay más: en el **techo**, en el **escritorio de la oficina** y en el **estanque de peces**, según GamesRadar+. El del techo abrió un cráter en el aire acondicionado, y en la oficina una laptop tiene notas y correos sobre las rocas.
 
 ## Más lugares con varios meteoritos
 

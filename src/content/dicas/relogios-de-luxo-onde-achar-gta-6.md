@@ -53,7 +53,7 @@ Muitos relógios estão dentro de casas trancadas. Leve a ferramenta de arrombar
 | Novak Laurent Haute Grandeur (platina e verde) | Terraço ao sul de Ocean Beach | No sofá ao lado da piscininha do terraço |
 | Crowex Octane "Kaleidoscope" | Casa grande em Casanova Island, entre Vice City e Vice Beach | Andar de cima, na mesa perto da janela |
 | Crowex Octane "Midas" | Esconderijo de gangue no oeste de Vice City | Mesa de uma das salas; o Wizzite entra pelo alçapão do telhado |
-| Novak Laurent Alcazar (aço e salmão) | Casa no nordeste de Key Lento | Quarto da frente, no andar de cima |
+| Novak Laurent Alcazar (aço e salmão) | [Casa de festas](../spiderweb-coquette-senha-garagem-092319-gta-6/) no nordeste de Key Lento | Quarto da frente, no andar de cima |
 | Novak Laurent Haute Grandeur (platina e azul) | Pilha de contêineres no norte do mapa | Contêiner amarelo no topo; precisa da [ferramenta de corte](../conteineres-amarelos-ferramenta-de-corte-gta-6/) |
 
 ## O relógio que falta na lista do PowerPyx

@@ -47,7 +47,7 @@ PowerPyx and Jojo Gaming Guides landed on the same list:
 | Kyle | McKittrick Farm and the chemicals | Chapter 2 |
 | Alvan | [Missing Tourists](../missing-tourists/) in Gellhorn | Chapter 2 |
 | Yago | Street races and mentoring him | Chapter 3 |
-| Pilot Pete | Recovering his plane and the deliveries | After Chapter 4 |
+| Pilot Pete | Recovering his plane and the deliveries | Early in Chapter 4 (PowerPyx) |
 | Dr. Merle | The Final Flush, with the [No Flushers](../noflusher-tags/) | Any chapter |
 | Freddie | Retesting his bunker defenses | Any chapter |
 | Papa Audacity | The Unknown Stuntman stunts | Chapter 3 |

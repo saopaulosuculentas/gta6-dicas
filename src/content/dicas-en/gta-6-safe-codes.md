@@ -24,8 +24,9 @@ fontes:
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=-viAI_yA7fU", titulo: "Uncle Jack's Liquor Bayside Safe Code - GTA 6", minuto: "0:44", data: "2026-11-24T07:03:14-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=z2ehjREkgZg", titulo: "Vice City Bayside Uncle Jack's Liquor Safe Code GTA 6", minuto: "1:18", data: "2026-12-03T11:47:36-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-22T10:35:00-03:00"
 historico:
+  - { data: "2026-12-22T10:35:00-03:00", nota: "Added four codes read on the keypad in two videos each, or in a video plus a guide: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (Deserted Home) and 3718 (Pete's plane)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Added the Delights safe code 2008 (Horizon Gaming and PowerPyx) and the Declasse Vamos shed code 2727 in Grayson (ConCon, Chappie and PowerPyx)." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Added code 7869 for the safe at Uncle Jack's Liquor in Bayside: typed on the keypad in Game Guides Channel's video and also shown by WoW Quests." }
   - { data: "2026-12-17T08:55:00-03:00", nota: "Added the Black Eagle warehouse codes (door 789987, safe 031462) the Red Apple Orchard garage (360782) and the Belpoint yacht (731997). Palmer Fishing, Sunrise RV Park and Biker Hideout got their second source." }
@@ -78,6 +79,10 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Red Apple Orchard garage, Kelly County | **360782** | Garage with the Applesauce Bobcat pickup | [Red Apple Orchard](../gta-6-red-apple-orchard-garage-code/) |
 | Delights, Port Gellhorn (Afternoon Delight mission) | **2008** | Back office safe | [Delights mission](../gta-6-delights-help-frankie/) |
 | Declasse Vamos shed, Grayson | **2727** | Side door of the shed with Moses' car | [Vamos garage code](../gta-6-declasse-vamos-garage-code-2727/) |
+| Party house on Dolphin Drive, Key Lento | **092319** | Garage with the Spiderweb Coquette | [Spiderweb Coquette](../gta-6-spiderweb-coquette-garage-code-092319/) |
+| Mount Hailes Club, North Leonard County | **1818** | Golf Pro Shop safe | [Mount Hailes Club](../gta-6-mount-hailes-club-safe-code-1818/) |
+| Deserted Home, Emerald Springs | **23554** | Safe with the gold Quinton Allen card | [Deserted Home](../gta-6-deserted-home-safe-code-23554/) |
+| Pete's hangar, Sundown Private Airfield (Recover Pete's Plane mission) | **3718** | Safe with the goods | [Pete's plane](../gta-6-recover-petes-plane-safe-code-3718/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Back office safe (code in an email on the laptop) | This page |
 | Capsized yacht at Belpoint, Capri Sound | **731997** | Safe with the B&G Ark Royal Ashore watch | [Belpoint yacht](../gta-6-belpoint-yacht-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |

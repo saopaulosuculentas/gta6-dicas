@@ -70,9 +70,29 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'Port Gellhorn, no escritório dos fundos, atrás do palco. A senha aparece anotada na tela', en: 'Port Gellhorn, in the back office behind the stage. The code shows up as an on-screen note', es: 'Port Gellhorn, en la oficina del fondo, detrás del escenario. La clave aparece anotada en la pantalla' },
   },
   {
+    id: 'mount-hailes-cofre', tipo: 'cofre', dica: 'senha-cofre-mount-hailes-club-1818-gta-6', valor: '1818', regiao: 'ambrosia',
+    oQue: { pt: 'Cofre da loja de golfe do Mount Hailes Club', en: 'Mount Hailes Club Pro Shop safe', es: 'Caja fuerte de la tienda de golf del Mount Hailes Club' },
+    onde: { pt: 'North Leonard County, no escritório da Pro Shop. A pista são os quadros com o 18', en: 'North Leonard County, in the Pro Shop office. The clue is the frames with the number 18', es: 'North Leonard County, en la oficina de la Pro Shop. La pista son los cuadros con el 18' },
+  },
+  {
+    id: 'casa-abandonada-cofre', tipo: 'cofre', dica: 'senha-cofre-casa-abandonada-23554-gta-6', valor: '23554', regiao: 'port-gellhorn',
+    oQue: { pt: 'Cofre da casa abandonada (Deserted Home)', en: 'Deserted Home safe', es: 'Caja fuerte de la casa abandonada (Deserted Home)' },
+    onde: { pt: 'Emerald Springs, Kelly County. A senha está pintada no telhado do banheiro externo', en: 'Emerald Springs, Kelly County. The code is painted on the outhouse roof', es: 'Emerald Springs, Kelly County. La clave está pintada en el techo de la letrina' },
+  },
+  {
+    id: 'aviao-do-pete-cofre', tipo: 'cofre', dica: 'missao-aviao-do-pete-cofre-3718-gta-6', valor: '3718', regiao: 'ambrosia',
+    oQue: { pt: 'Cofre do hangar do Pete (missão Recover Pete’s Plane)', en: 'Pete’s hangar safe (Recover Pete’s Plane mission)', es: 'Caja fuerte del hangar de Pete (misión Recover Pete’s Plane)' },
+    onde: { pt: 'Sundown Private Airfield, Leonard County. O Pete diz a senha na ligação', en: 'Sundown Private Airfield, Leonard County. Pete says the code on the phone', es: 'Sundown Private Airfield, Leonard County. Pete dice la clave por teléfono' },
+  },
+  {
     id: 'galpao-vamos', tipo: 'porta', dica: 'senha-garagem-declasse-vamos-2727-gta-6', valor: '2727',
     oQue: { pt: 'Porta do galpão do Declasse Vamos (carro do Moses)', en: 'Declasse Vamos shed door (Moses car)', es: 'Puerta del cobertizo del Declasse Vamos (auto de Moses)' },
     onde: { pt: 'Grayson, Lummox County. A senha está nas placas da parede do trailer ao lado', en: 'Grayson, Lummox County. The code is on the plaques inside the trailer next door', es: 'Grayson, Lummox County. La clave está en las placas de la pared del tráiler de al lado' },
+  },
+  {
+    id: 'spiderweb-coquette-garagem', tipo: 'porta', dica: 'spiderweb-coquette-senha-garagem-092319-gta-6', valor: '092319', regiao: 'leonida-keys',
+    oQue: { pt: 'Garagem da Spiderweb Coquette', en: 'Spiderweb Coquette garage', es: 'Garaje del Spiderweb Coquette' },
+    onde: { pt: 'Dolphin Drive, nordeste de Key Lento, embaixo da casa de festas. A senha é a data da foto do carro', en: 'Dolphin Drive, northeast Key Lento, under the party house. The code is the date on the car photo', es: 'Dolphin Drive, noreste de Key Lento, debajo de la casa de fiestas. La clave es la fecha de la foto del auto' },
   },
   {
     id: 'chatfield-storage', tipo: 'cofre', dica: 'emerus-roxo-gratis-chatfield-gta-6', valor: '5800', ponto: 'emerus-roxo-chatfield-storage',

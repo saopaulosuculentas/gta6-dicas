@@ -46,7 +46,7 @@ O PowerPyx e o Jojo Gaming Guides chegaram à mesma lista:
 | Kyle | Fazenda McKittrick e os químicos | Capítulo 2 |
 | Alvan | [Turistas desaparecidos](../missing-tourists/) de Gellhorn | Capítulo 2 |
 | Yago | Corridas de rua e ser mentor dele | Capítulo 3 |
-| Pilot Pete | Recuperar o avião e as entregas | Depois do capítulo 4 |
+| Pilot Pete | Recuperar o avião e as entregas | Começo do capítulo 4 (PowerPyx) |
 | Dr. Merle | The Final Flush, com os [No Flusher](../marcas-no-flusher/) | Qualquer capítulo |
 | Freddie | Testar de novo as defesas do bunker | Qualquer capítulo |
 | Papa Audacity | As manobras do Unknown Stuntman | Capítulo 3 |

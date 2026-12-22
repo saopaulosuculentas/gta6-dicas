@@ -98,13 +98,26 @@ Feito nesta rodada: garagens com preço cheio e com BuckMe Gold (AlibiGator + Po
 
 ## Sobrou da rodada de 22/12 (08:53 a 09:25)
 
-Feitos nesta rodada: senha 2727 (Vamos), senha 2008 (Delights), relógios de luxo, flamingos de cocaína, Tenebrae Lux, robô Domestobot e árvore Old Goliath, todos em PT, EN e ES (o 2008 entrou na página do Delights, que só tem PT e EN).
+Feitos nesta rodada: senha 2727 (Vamos), senha 2008 (Delights), relógios de luxo, flamingos de cocaína, Tenebrae Lux, robô Domestobot e árvore Old Goliath, todos em PT, EN e ES.
 
-- Página do Delights em ES ainda não existe (missão + senha 2008). Dá para criar a partir da EN.
 - Relógios: o PowerPyx lista 33. O Wizzite (5:12) mostra um fora da lista, o B&G Ark Royal Quantum "Titanium & Grey", em Key Lento: falta 2ª fonte. A matéria do GameSpot sobre relógios e romance deu 403 (só trecho de busca).
 - Old Goliath: a rua diverge entre vídeos (Sycamore Ave x Magnolia Road) e o capítulo em que libera ainda é palpite do Karpo Gaming (cap. 2). Não entrou.
 - "Vault Club" (acróstico nas escadas): só Robbin Rams `cDC34hkwEOU`, com cara de teoria. Não entrou.
 - MrDalekJD `_P1CtHYOsVY` (40 easter eggs de terror): tem pistas novas (milharal ao norte de Belleville, píton no Pelican River, linha de denúncia da Kelly County com 3 corpos e o assassino na mina de Dawson Dam, mulher do meteorito no asilo Sands of Time). Muita morte e corpo: ver se dá página leve, e falta 2ª fonte para cada uma.
 - Verbetes novos possíveis na enciclopédia: Tenebrae Lux e Domestobot (ainda não existem).
-- Fila do coletar.py: sobraram Boozineh (RSX), Techzamazing (tanque), TheGamingRevolution (troféu do ritual), NIXNE (controles escondidos) e outros sem ler.
 - Nenhum patch novo apareceu nas fontes lidas hoje (o último anotado é o 1.003.001, de 08/12).
+
+## Sobrou da rodada de 22/12 (2ª, 09:58 a 10:28)
+
+Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spiderweb Coquette 092319, Mount Hailes Club 1818, casa abandonada 23554, avião do Pete 3718 (PT, EN e ES) e a versão ES do Delights.
+
+- Meteoritos: 37 pontos da tabela têm 1 canal só (quase todos do Koes, partes 1 e 2). Quando outro canal mostrar um deles, subir para a tabela de duas fontes. O Mature Minded Gamers está fazendo a série ilha por ilha (faltavam Maroon Key e o fundo do mar): bom candidato. Total oficial não existe, e os sites divergem muito.
+- Missão "Locate Underwater Meteorite" (Robbin Rams `zyWszhA3Upw`): ninguém mostrou o fim.
+- Senhas já vistas em vídeo, faltando conferir dígito por dígito em 2 canais: lavanderia abandonada de Belville 62412 (Bobsta `w-RHnq8_J_8`, tomlamparde75 `G6S_hKH3VyQ`); Icegem 4228 (Fullgrain `Q1e1iy3XH1g`, SimDEX `YQFrvLqsqPY`); porta 1426 da Palmis Liquor / Cigar Import (ZHUBA `UWNX1pOiHYE`, GuidingLight `MDRcTa8bp7E`); Gloriana Key 4567; Savannah Storage 2404#; garagem da Moreau House (Gacha Chief `kU9FPudOnUU`); Payline Loans (`i5Juz7_9Fkw`); Sinfrontera National Bank (Incredilags `EVEvAjeHtGI`). O Gibson Brothers Bank (Bawsarnold `uGiwMONad1c`) parece ser sorteado: não publicar número fixo.
+- Bunker do presidente: 5297 na conversa do Russo (Techzamazing `N3TX09FFhJM` 7:43, só legenda automática). Conferir no quadro antes de pôr na página do tanque.
+- Balão Thicc Herbie some depois do furacão e vira notícia no celular (GosuNoob `TEuPK6t4el8`). Ritual do armazém de Capri dá +5% de cardio e o troféu Truth is Out There (TheGamingRevolution `YWxcSDKsgko`). 1 canal cada.
+- Grotti Dolce Vita RSX em Vespucci Island e Stinger RSX no caminhão do Gelhorn Raceway (Boozineh `BRrGYFouNTo`): 1 canal.
+- Controles escondidos (NIXNE `xy9_bIGlG8Q`): dá página de dicas se aparecer 2ª fonte.
+- Assuntos muito buscados sem página própria: Key Cloner (como conseguir) e jato grátis (MrDalekJD `_xdet198xgg`).
+- Capítulo do avião do Pete: resolvido na conferência de 22/12. É o capítulo 4 (PowerPyx e PC Gamer). O AltChar não está no sites.json: não usar como fonte.
+- Não existem em ES: central de senhas de cofre, cartas colecionáveis, missões de estranhos, snap gun, base militar e curiosidades do WAiNK. A de senhas de cofre é a que mais faz falta.

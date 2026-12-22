@@ -73,7 +73,7 @@ These come from PowerPyx's list alone, with no second source yet:
 |---|---|
 | Donnie's H&L .38 | Chapter 1, Don Gone: the trunk of Donnie's car |
 | Monty's 1922 | Chapter 3, The Missing Link: the room where you knock out Monty. If you missed it and killed Monty at the end, it turns up beside the pool, next to an alligator |
-| Pete's KZ-59 | Pilot Pete's first mission: the back of the hangar with his plane |
+| Pete's KZ-59 | [Pilot Pete's first mission](../gta-6-recover-petes-plane-safe-code-3718/): the back of the hangar with his plane |
 | Marabunta Grande Hobo | Hamlet: a warehouse where two M7 members hold a store owner, in a random event |
 | Island Poacher FF-50 | Hyde Island easter egg: on the hunter who comes after you |
 

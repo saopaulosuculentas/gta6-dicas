@@ -28,8 +28,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "0:53", data: "2026-11-24T16:41:10-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-22T11:05:00-03:00"
 historico:
+  - { data: "2026-12-22T11:05:00-03:00", nota: "Correção: a linha do Pilot Pete abre no começo do capítulo 4, e não depois dele, segundo o PowerPyx e o PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou a lista das 8 sequências que contam para o troféu (PowerPyx e Jojo Gaming Guides batem 8 de 8). Shirley, Kenton e os personagens com troféu próprio não contam." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "Novo encontro na rua: Jimmy, o bêbado de quepe de capitão que tenta assaltar você com o arpão Bullhead; dá para pegar o arpão e o quepe (BennyCentral)." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Publicada confirmada: troféu das 8 linhas pelo GamesRadar+ e pelo PC Gamer; missões já achadas reunidas a partir de Arekkz, OutlawGarry, RageGamingVideos, MrDalekJD, JFM, WiLLiSGaming, MrBossFTW, KhrazeGaming, Thalera e Kotaku. Lista incompleta." }
@@ -61,7 +62,7 @@ O PowerPyx e o Jojo Gaming Guides chegaram à **mesma lista de 8**. Nem todo ped
 | **Kyle** | Fazenda McKittrick, buscar químicos e ver como ele está | Capítulo 2 |
 | **Alvan** | Turistas desaparecidos de Gellhorn e a sala de troféus | Capítulo 2 |
 | **Yago** | Corrida de rua, ser mentor dele, correr contra ele e dar cobertura | Capítulo 3 |
-| **Pilot Pete** | Recuperar o avião do Pete e as entregas | Você ajuda no capítulo 1, mas a linha só abre depois do capítulo 4 |
+| **Pilot Pete** | [Recuperar o avião do Pete](../missao-aviao-do-pete-cofre-3718-gta-6/) e as entregas | Começo do capítulo 4, segundo o PowerPyx e o PC Gamer |
 | **Dr. Merle** (No Flushers) | The Final Flush, no Frank's Waffles | Qualquer capítulo |
 | **Freddie** | Testar de novo as defesas do bunker | Qualquer capítulo |
 | **Papa Audacity** | As manobras do Unknown Stuntman até a festa de lançamento | Capítulo 3 |

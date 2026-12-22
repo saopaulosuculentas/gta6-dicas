@@ -25,8 +25,9 @@ fontes:
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=-viAI_yA7fU", titulo: "Uncle Jack's Liquor Bayside Safe Code - GTA 6", minuto: "0:44", data: "2026-11-24T07:03:14-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=z2ehjREkgZg", titulo: "Vice City Bayside Uncle Jack's Liquor Safe Code GTA 6", minuto: "1:18", data: "2026-12-03T11:47:36-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-22T10:35:00-03:00"
 historico:
+  - { data: "2026-12-22T10:35:00-03:00", nota: "Entraram quatro senhas lidas no teclado em dois vídeos cada ou em vídeo e guia: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (casa abandonada) e 3718 (avião do Pete)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Entraram a senha 2008 do cofre do Delights (Horizon Gaming e PowerPyx) e a 2727 do galpão do Declasse Vamos, em Grayson (ConCon, Chappie e PowerPyx)." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Entrou a senha 7869 do cofre da loja de bebidas Uncle Jack's Liquor, em Bayside: digitada no teclado no vídeo do Game Guides Channel e mostrada também pelo WoW Quests." }
   - { data: "2026-12-17T08:55:00-03:00", nota: "Entraram as senhas do armazém da Black Eagle (porta 789987, cofre 031462) da garagem do Red Apple Orchard (360782) e do iate de Belpoint (731997). Palmer Fishing, Sunrise RV Park e Biker Hideout ganharam a segunda fonte." }
@@ -80,6 +81,10 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Cofre da sala dos fundos (senha no e-mail do notebook) | Nesta página |
 | Delights, Port Gellhorn (missão Afternoon Delight) | **2008** | Cofre do escritório dos fundos | [Missão do Delights](../missao-delights-ajudar-frankie-gta-6/) |
 | Galpão do Declasse Vamos, Grayson | **2727** | Porta lateral do galpão com o carro do Moses | [Garagem do Vamos](../senha-garagem-declasse-vamos-2727-gta-6/) |
+| Casa de festas na Dolphin Drive, Key Lento | **092319** | Garagem com a Spiderweb Coquette | [Spiderweb Coquette](../spiderweb-coquette-senha-garagem-092319-gta-6/) |
+| Mount Hailes Club, North Leonard County | **1818** | Cofre da loja de golfe | [Mount Hailes Club](../senha-cofre-mount-hailes-club-1818-gta-6/) |
+| Casa abandonada (Deserted Home), Emerald Springs | **23554** | Cofre com a carta dourada do Quinton Allen | [Casa abandonada](../senha-cofre-casa-abandonada-23554-gta-6/) |
+| Hangar do Pete, Sundown Private Airfield (missão Recover Pete's Plane) | **3718** | Cofre com a mercadoria | [Avião do Pete](../missao-aviao-do-pete-cofre-3718-gta-6/) |
 | Iate virado em Belpoint, Capri Sound | **731997** | Cofre com o relógio B&G Ark Royal Ashore | [Iate de Belpoint](../senha-cofre-iate-belpoint-gta-6/) |
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
 | Laboratório do caranguejo, Mariana County | **CLEAVES**, **00072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |

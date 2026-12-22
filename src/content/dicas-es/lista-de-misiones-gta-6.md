@@ -177,7 +177,7 @@ Algunas misiones se detienen a la mitad y te piden decidir algo. Hasta ahora las
 | 2 | El robo de Delights | Frankie pregunta si Jason sabe bailar, y tienes unos dos segundos para responder. PC Gamer dice que el robo pasa de todas formas. |
 | 3 | Dubious Provenance (N.º 4) | Darle la estatua a Benedict Halifax o quedártela. PC Gamer dice que negarte solo retrasa las cosas, porque igual terminas manejando de vuelta a Capri para dársela. Mira [la estatua de Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
 
-El robo de Delights es la n.º 10, **Afternoon Delight**, como confirma la guía de PowerPyx.
+El robo de Delights es la n.º 10, [**Afternoon Delight**](../mision-delights-codigo-caja-fuerte-2008-gta-6/), como confirma la guía de PowerPyx.
 
 ## Cómo encontrar la siguiente misión
 

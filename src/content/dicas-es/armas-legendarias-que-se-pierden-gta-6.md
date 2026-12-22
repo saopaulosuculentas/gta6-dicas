@@ -75,6 +75,6 @@ Estas vienen solo de la lista de PowerPyx, sin segunda fuente por ahora:
 |---|---|
 | Donnie's H&L .38 | Capítulo 1, misión Don Gone: en el maletero del auto de Donnie |
 | Monty's 1922 | Capítulo 3, misión The Missing Link: en la sala donde dejas inconsciente a Monty. Si no la tomaste y mataste a Monty al final, aparece junto a la piscina, cerca de un caimán |
-| Pete's KZ-59 | Primera misión de Pilot Pete: al fondo del hangar de su avión |
+| Pete's KZ-59 | [Primera misión de Pilot Pete](../mision-avion-de-pete-codigo-3718-gta-6/): al fondo del hangar de su avión |
 | Marabunta Grande Hobo | Hamlet: almacén donde dos miembros de M7 retienen a un comerciante, en un evento aleatorio |
 | Island Poacher FF-50 | Easter egg de Hyde Island: la lleva el cazador que te persigue |

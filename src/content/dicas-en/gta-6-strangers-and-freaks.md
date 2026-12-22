@@ -27,8 +27,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "0:53", data: "2026-11-24T16:41:10-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-22T11:05:00-03:00"
 historico:
+  - { data: "2026-12-22T11:05:00-03:00", nota: "Correction: Pilot Pete's strand opens early in Chapter 4, not after it, per PowerPyx and PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the 8 strands that count for the trophy (PowerPyx and Jojo Gaming Guides match 8 for 8). Shirley, Kenton and characters with their own trophy do not count." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "New street encounter: Jimmy, the drunk in a captain's hat who tries to rob you with a Bullhead spear gun; you can take both the spear gun and the hat (BennyCentral)." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Published as confirmed: the 8-strand trophy from GamesRadar+ and PC Gamer; side missions found so far gathered from Arekkz, OutlawGarry, RageGamingVideos, MrDalekJD, JFM, KultZ, WiLLiSGaming, MrBossFTW, KhrazeGaming and Kotaku. List is incomplete." }
@@ -58,7 +59,7 @@ PowerPyx and Jojo Gaming Guides landed on the **same list of 8**. Not every favo
 | **Kyle** | McKittrick Farm, collecting chemicals and checking on him | Chapter 2 |
 | **Alvan** | Gellhorn's missing tourists and the trophy room | Chapter 2 |
 | **Yago** | A street race, mentoring him, racing him and backing him up | Chapter 3 |
-| **Pilot Pete** | Recovering Pete's plane and the deliveries | You help him in Chapter 1, but the strand only opens after Chapter 4 |
+| **Pilot Pete** | [Recovering Pete's plane](../gta-6-recover-petes-plane-safe-code-3718/) and the deliveries | Early in Chapter 4, per PowerPyx and PC Gamer |
 | **Dr. Merle** (No Flushers) | The Final Flush, at Frank's Waffles | Any chapter |
 | **Freddie** | Retesting his bunker defenses | Any chapter |
 | **Papa Audacity** | The Unknown Stuntman stunts through to the launch party | Chapter 3 |
