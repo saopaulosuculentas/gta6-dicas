@@ -16,8 +16,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "Complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ur-9SNXKno8", titulo: "GTA 6 - Retail Therapy Achievement/Trophy - Rob 3 Shops Back-to-Back with Your Partner", minuto: "0:02", data: "2026-11-21T13:21:39-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-22T09:15:00-03:00"
 historico:
+  - { data: "2026-12-22T09:15:00-03:00", nota: 'Added a note that the trophy does not pop the moment the third store is done: Maka91Productions says it unlocks once the game registers all three robberies and you are escaping.' }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Confirmed: Maka91Productions does the trophy on a different route, three neighboring stores in Port Gellhorn with Lucia along, and the rule matches PowerPyx. New route added." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: the route comes only from PowerPyx's video, which has no voiceover and was read from the on-screen text. Store rules from Mr Lawrence, Keys stores from Musty Sky." }
 perguntas:
@@ -70,6 +71,10 @@ Maka91Productions does the trophy with three neighboring businesses in **Port Ge
 3. **Pearl House Hair Salon**.
 
 Lucia stays with him the whole time, and the achievement pops on screen at about 2:37 in the video. Since the doors are next to each other, you walk from one to the next and only need the car for the getaway.
+
+## The trophy didn't pop right away?
+
+That's normal. The achievement usually doesn't appear the second you finish the third store. Maka91Productions explains that it only unlocks once the game registers all three robberies in a row and you're leaving the area. PowerPyx also says it's delayed: it pops shortly after you leave the third store and drive away. If it doesn't, PowerPyx says to hit a fourth store. So walk out, get in the car and start the getaway while you're still wanted.
 
 ## Another option: the stores in the Keys
 

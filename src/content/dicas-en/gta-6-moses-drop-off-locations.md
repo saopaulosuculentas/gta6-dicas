@@ -16,8 +16,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/", titulo: "GTA 6 Steal Vehicles for Moses Walkthrough", data: "2026-11-17T12:00:00-03:00" }
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=Ua4hS3CXhnY", titulo: "ALL Moses Vehicle Locations in GTA 6 (Car Collectible)", minuto: "0:52", data: "2026-11-23T08:54:36-03:00" }
 descoberto_em: "2026-11-24T07:40:00-03:00"
-atualizado_em: "2026-12-19T06:25:00-03:00"
+atualizado_em: "2026-12-22T09:15:00-03:00"
 historico:
+  - { data: "2026-12-22T09:15:00-03:00", nota: "Added the Vamos shed code 2727, read on the wall plaques inside the trailer in the ConCon and Chappie videos, with a link to its own page." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmed: PowerPyx and Mr Lawrence's video show the same 7 cars in the same places and the same Sultan at the end. Added the payout for each car. The Vamos shed code stays out until we can read it on screen in a video." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-24T07:40:00-03:00", nota: "Published as unverified: the 7 car locations come from Mislead (TikTok) and the selling tips from Vice Clips. The Vamos garage code hasn't been shown on screen in any video we checked, so it's left out." }
@@ -39,7 +40,7 @@ We checked the locations against **PowerPyx's** walkthrough and **Mr Lawrence's*
 | Annis **Hellion 95** | Orchard Avenue, far south of Port Gellhorn, in the driveway of an **L-shaped house**. The dog in the yard only barks. Pays $1,400. |
 | Canis **Crawler 82** | The roundabout in **north Port Gellhorn**. It's the first one the game sends you after, and it counts. |
 | Karin **Futo 85** | **Draper Island**, next to Port Gellhorn, in the docks on the south edge, at the western end of the long building. A button next to the garage door opens it. The area is guarded. Pays $1,500. |
-| Declasse **Vamos** | **Grayson**, Lummox County, among the small houses on the far right: a shed at a spot covered in **stop signs**, northeast of town. The side door has a **keypad**, and the code is on the signs inside the trailer next to it. The locals are armed. Pays $4,200. |
+| Declasse **Vamos** | **Grayson**, Lummox County, among the small houses on the far right: a shed at a spot covered in **stop signs**, northeast of town. The side door has a **keypad**, and the code is **2727**, written on the plaques inside the trailer next to it (see [the Vamos garage code](../gta-6-declasse-vamos-garage-code-2727/)). The locals are armed. Pays $4,200. |
 | Western **Nightblade** | **Ambrosia**, on the lower floor of the Final Chapter **bikers' warehouse**. It's the orange one, with plenty of armed guys around. Pays $6,310. |
 | BF **Bandito** | **Buckskin Swamp**. A group is driving it around the swamp. Get close and talk to the driver, and he'll step out. His friends may come after you. Pays $3,350. |
 

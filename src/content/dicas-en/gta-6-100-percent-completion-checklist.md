@@ -107,3 +107,5 @@ Only five things require full completion: **robberies** (gang operations, banks,
 - [Collectible cards](../gta-6-collectible-cards/) and [magazines, books and comics](../gta-6-magazines-books-comics/)
 - [WAiNK sculptures](../gta-6-waink-sculptures/) and [WAiNK curiosities and landmarks](../gta-6-waink-curiosities-landmarks/)
 - [Sunken treasure and shipwrecks](../gta-6-sunken-treasure-shipwrecks/) and [fishing and hunting](../gta-6-fishing-hunting/)
+
+Collectible guides for the checklist: [cocaine flamingos](../gta-6-cocaine-flamingo-locations/) and [luxury watches](../gta-6-luxury-watch-locations/).

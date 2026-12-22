@@ -65,6 +65,16 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'Bayside, Vice City, na sala dos fundos. A senha está num e-mail no notebook', en: 'Bayside, Vice City, in the back office. The code is in an email on the laptop', es: 'Bayside, Vice City, en la oficina del fondo. La clave está en un correo en el portátil' },
   },
   {
+    id: 'delights-cofre', tipo: 'cofre', dica: 'missao-delights-ajudar-frankie-gta-6', valor: '2008', regiao: 'port-gellhorn',
+    oQue: { pt: 'Cofre do Delights (missão Afternoon Delight, capítulo 2)', en: 'Delights safe (Afternoon Delight, chapter 2)', es: 'Caja fuerte del Delights (misión Afternoon Delight, capítulo 2)' },
+    onde: { pt: 'Port Gellhorn, no escritório dos fundos, atrás do palco. A senha aparece anotada na tela', en: 'Port Gellhorn, in the back office behind the stage. The code shows up as an on-screen note', es: 'Port Gellhorn, en la oficina del fondo, detrás del escenario. La clave aparece anotada en la pantalla' },
+  },
+  {
+    id: 'galpao-vamos', tipo: 'porta', dica: 'senha-garagem-declasse-vamos-2727-gta-6', valor: '2727',
+    oQue: { pt: 'Porta do galpão do Declasse Vamos (carro do Moses)', en: 'Declasse Vamos shed door (Moses car)', es: 'Puerta del cobertizo del Declasse Vamos (auto de Moses)' },
+    onde: { pt: 'Grayson, Lummox County. A senha está nas placas da parede do trailer ao lado', en: 'Grayson, Lummox County. The code is on the plaques inside the trailer next door', es: 'Grayson, Lummox County. La clave está en las placas de la pared del tráiler de al lado' },
+  },
+  {
     id: 'chatfield-storage', tipo: 'cofre', dica: 'emerus-roxo-gratis-chatfield-gta-6', valor: '5800', ponto: 'emerus-roxo-chatfield-storage',
     oQue: { pt: 'Cofre da Chatfield Storage (a do Emerus roxo)', en: 'Chatfield Storage safe (where the purple Emerus is)', es: 'Caja fuerte de Chatfield Storage (la del Emerus morado)' },
     onde: { pt: 'Waxman Island, no escritório principal. A senha está num notebook dentro de um contêiner', en: 'Waxman Island, in the main office. The code is on a laptop inside a container', es: 'Waxman Island, en la oficina principal. La clave está en un portátil dentro de un contenedor' },

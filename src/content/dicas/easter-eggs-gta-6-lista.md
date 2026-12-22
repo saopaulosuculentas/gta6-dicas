@@ -183,3 +183,5 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **A vila dos gnomos.** Num trecho de estrada de terra isolado, no sudoeste de Lummox, um arco de galhos leva a uma vila de casinhas de gnomo nos troncos, com pedras pintadas e cogumelos. De noite as portinhas ficam acesas e apagam quando você chega perto. Dá para escanear no WAiNK. O Arekkz Gaming dá a dica da noite e de uma casa pegando fogo na estrada perto (14:52); o MrDalekJD diz que fica a sudeste de Grayson, numa curva fechada, e que o endereço escaneado é Fairy Lane (31:28). Confirmado: Arekkz Gaming e MrDalekJD.
 
 Os códigos de trapaça estão em outra lista: [todos os códigos do GTA 6](../todos-os-codigos-gta-6-lista-completa/).
+
+Mais dois segredos com página própria: o [robô Domestobot](../robo-domestobot-relogio-gta-6/), que só abre com o dedo do meio, e o jogo [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), com final secreto no console de casa.

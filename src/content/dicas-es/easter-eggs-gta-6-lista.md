@@ -171,3 +171,5 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **La aldea de los gnomos.** En un camino de tierra aislado, en el suroeste de Lummox, un arco de ramas lleva a una aldea de casitas de gnomo en los troncos, con piedras pintadas y hongos. De noche las puertitas se encienden y se apagan cuando te acercas. Se puede escanear con WAiNK. Arekkz Gaming recomienda ir de noche y buscar una casa en llamas en el camino (14:52); MrDalekJD la ubica al sureste de Grayson, en una curva cerrada, y dice que la dirección escaneada es Fairy Lane (31:28). Confirmado: Arekkz Gaming y MrDalekJD.
 
 Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).
+
+Dos secretos más con página propia: el [robot Domestobot](../robot-domestobot-ubicacion-gta-6/), que solo se abre con el dedo medio, y [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), el juego de la consola de la casa con final secreto.

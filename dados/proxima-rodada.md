@@ -92,11 +92,19 @@ Feito nesta rodada: garagens com preço cheio e com BuckMe Gold (AlibiGator + Po
 
 ## Sobrou da rodada de 19/12
 
-- Senha 2727 (galpão do Vamos, missão do Moses): só PowerPyx. Os quadros do Mr Lawrence `Ua4hS3CXhnY` não mostram o teclado.
-- Senha 2008 (cofre do Delights): só PowerPyx. Falta ver o teclado num vídeo.
-- Relógios de luxo (34): página própria ainda não existe. Candidatos: Perfect Score `Dy1Br0RFk30`, Incredilags `lhcCelwf1p4`, 100% Guides `Yrw_7SsT2y8`.
-- Tenebrae Lux (jogo secreto no console da TV): GTA Series Videos `Nm_UBzpGg2g` (10/12) e Kotaku de 03/12 falam do final secreto. Dá página nova; conferir o código de 6 dígitos (muda a cada partida) e não copiar tabela.
-- Flamingos com droga: o PowerPyx tem os locais, e Belpoint tem 10. Falta 2ª fonte para uma página própria.
-- Troféu Retail Therapy: o PowerPyx diz que o aviso demora uns 30 s depois da 3ª loja. Só 1 fonte.
+- Troféu Retail Therapy: o "uns 30 s" do PowerPyx continua com 1 fonte só. Em 22/12 entrou só o que o Maka91Productions mostra (o troféu sai quando os 3 assaltos contam e você foge).
 - Fila do coletar.py ainda sem assistir: 6 vídeos (Putther, FURIA GAMES, GTA Unlocked, MKP Studios, BRO YOU WACK, SKY OP).
 - Sem patch novo depois de 08/12 (1.003.001). O suporte da Rockstar não abriu na leitura automática: conferir as notas oficiais à mão.
+
+## Sobrou da rodada de 22/12 (08:53 a 09:25)
+
+Feitos nesta rodada: senha 2727 (Vamos), senha 2008 (Delights), relógios de luxo, flamingos de cocaína, Tenebrae Lux, robô Domestobot e árvore Old Goliath, todos em PT, EN e ES (o 2008 entrou na página do Delights, que só tem PT e EN).
+
+- Página do Delights em ES ainda não existe (missão + senha 2008). Dá para criar a partir da EN.
+- Relógios: o PowerPyx lista 33. O Wizzite (5:12) mostra um fora da lista, o B&G Ark Royal Quantum "Titanium & Grey", em Key Lento: falta 2ª fonte. A matéria do GameSpot sobre relógios e romance deu 403 (só trecho de busca).
+- Old Goliath: a rua diverge entre vídeos (Sycamore Ave x Magnolia Road) e o capítulo em que libera ainda é palpite do Karpo Gaming (cap. 2). Não entrou.
+- "Vault Club" (acróstico nas escadas): só Robbin Rams `cDC34hkwEOU`, com cara de teoria. Não entrou.
+- MrDalekJD `_P1CtHYOsVY` (40 easter eggs de terror): tem pistas novas (milharal ao norte de Belleville, píton no Pelican River, linha de denúncia da Kelly County com 3 corpos e o assassino na mina de Dawson Dam, mulher do meteorito no asilo Sands of Time). Muita morte e corpo: ver se dá página leve, e falta 2ª fonte para cada uma.
+- Verbetes novos possíveis na enciclopédia: Tenebrae Lux e Domestobot (ainda não existem).
+- Fila do coletar.py: sobraram Boozineh (RSX), Techzamazing (tanque), TheGamingRevolution (troféu do ritual), NIXNE (controles escondidos) e outros sem ler.
+- Nenhum patch novo apareceu nas fontes lidas hoje (o último anotado é o 1.003.001, de 08/12).

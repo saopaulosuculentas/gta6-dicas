@@ -47,3 +47,5 @@ cortes: []
 - **B&G Ark Royal Ashore watch:** it joins the luxury watch collection, which has 34 pieces in total (the counter pops up when you grab it).
 
 More fixed codes are in [all GTA 6 safe codes](../gta-6-safe-codes/).
+
+The watch in the safe is one of 34 to collect. Find more in [GTA 6 luxury watch locations](../gta-6-luxury-watch-locations/).

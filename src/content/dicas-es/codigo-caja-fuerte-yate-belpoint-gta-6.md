@@ -45,3 +45,5 @@ cortes: []
 
 - **Dinero:** poco, entre $130 y $150 en los videos.
 - **Reloj B&G Ark Royal Ashore:** entra en la colección de relojes de lujo, que tiene 34 piezas (el contador aparece en pantalla al tomarlo).
+
+El reloj de la caja fuerte es uno de los 34 de la colección. Mira dónde están otros en [relojes de lujo de GTA 6](../relojes-de-lujo-ubicaciones-gta-6/).

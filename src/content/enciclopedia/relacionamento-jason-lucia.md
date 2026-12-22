@@ -13,9 +13,11 @@ ficha:
   - { k: "Pesa no final", v: "Sim, junto com a poupança" }
   - { k: "Outro romance", v: "Não existe" }
 relacionados: ["jason-duval", "lucia-caminos", "poupanca-da-familia", "perfil-criminal", "buckme", "mandy"]
-dicas: ["relacionamento-jason-lucia-gta-6", "quantos-finais-gta-6", "trair-lucia-namorar-mandy-gta-6"]
+dicas: ["arvore-old-goliath-relacionamento-gta-6", "relacionamento-jason-lucia-gta-6", "quantos-finais-gta-6", "trair-lucia-namorar-mandy-gta-6"]
 termos: ["Hot Together", "Crazy in Love", "Partners in Crime", "Running on empty"]
 fontes:
+  - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=dTxIZ2uEkyQ&t=139s", titulo: "GTA 6 - SECRET Tree \"Name Carving\" Guide! How To Get The HIDDEN Relationship BOOST", minuto: "2:19", data: "2026-12-21T11:38:38-03:00" }
+  - { tipo: youtube, canal: "WITS Gaming", url: "https://www.youtube.com/watch?v=58UPDnCVo54&t=50s", titulo: "GTA 6 - Old Goliath Tree Location | Carve Jason & Lucia's Initials | Relationship Boost", minuto: "0:50", data: "2026-12-04T18:34:13-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/", titulo: "GTA 6 romance guide: How Jason and Lucia's relationship actually works", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=8fWEQcOpHys", titulo: "5 DICAS PRA COMEÇAR BEM NO GTA 6!", minuto: "0:52", data: "2026-11-18T23:01:21-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "17:56", data: "2026-11-18T22:26:16-03:00" }
@@ -25,8 +27,9 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-tem-quantos-finais-entenda-se-jason-e-lucia-morrem-no-jogo-edjogos.ghtml", titulo: "GTA 6 tem quantos finais? Entenda se Jason e Lucia morrem no jogo", data: "2026-11-24T00:00:00-03:00" }
   - { tipo: youtube, canal: "Survitt Studios", url: "https://www.youtube.com/watch?v=c7c2C3Z17JY", titulo: "GTA 6: 8 Things You MUST Do In Chapter 5 (Best Ending)", minuto: "2:50", data: "2026-11-26T23:00:17-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-22T09:15:00-03:00"
 historico:
+  - { data: "2026-12-22T09:15:00-03:00", nota: "Entrou a árvore Old Goliath, em Ambrosia, que dá um ponto de relacionamento (WITS Gaming e Karpo Gaming)." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quantos níveis tem o relacionamento de Jason e Lucia?", r: "Quatro: Running on empty, Partners in Crime, Crazy in Love e Hot Together. O nível 4 é o máximo." }
@@ -68,3 +71,7 @@ A Rockstar pede que você cuide dos dois lados: tratar bem a Lucia jogando com o
 
 - Não dá para namorar outra pessoa. A Rockstar disse que o jogo foi feito para a história do casal. Veja [dá para trair a Lucia?](../../dica/trair-lucia-namorar-mandy-gta-6/).
 - O canal Thalera recomenda consertar a casa do Jason e comprar flores e chocolate antes de buscar a Lucia na cadeia. Segundo ele, a relação começa mais alta.
+
+## Árvore Old Goliath
+
+Em Ambrosia, Jason e Lucia podem entalhar J+L na árvore Old Goliath com uma faca, e o jogo dá um ponto de relacionamento. Veja [a árvore Old Goliath](../../dica/arvore-old-goliath-relacionamento-gta-6/).

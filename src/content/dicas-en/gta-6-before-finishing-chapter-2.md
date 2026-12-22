@@ -20,7 +20,7 @@ perguntas:
   - { p: "When does Chapter 2 end in GTA 6?", r: "When you go into the room at the Starlet Motel and pick up the case. That mission shows up once you've finished all the chapter's main missions and have $15,000." }
   - { p: "What do you lose when you finish Chapter 2 in GTA 6?", r: "The Starlet Motel gets boarded up. The two collectible cards there are gone for good and, if you didn't pay Linda, so is Lucia's necklace." }
   - { p: "Does your money carry over from Chapter 2 to Chapter 3 in GTA 6?", r: "Yes. Unlike Chapter 1, your money comes with you to Vice City. ABTW left with about $22,000 and arrived with all of it." }
-  - { p: "Where are the Starlet Motel cards in GTA 6?", r: "Vicky's card is on the floor of the reception bathroom, next to the toilet. Victor Maravillas's card is inside the fridge in the motel kitchen." }
+  - { p: "Where are the Starlet Motel cards in GTA 6?", r: "Vicki's card is on the floor of the reception bathroom, next to the toilet. Victor Maravillas's card is inside the fridge in the motel kitchen." }
 ---
 
 **Chapter 2 in GTA 6 ends when you pick up the case in room 6 at the Starlet Motel, and there's no going back: the motel gets boarded up.** Before that, pay Linda, grab the two motel cards, hit the savings goal and **save in a separate slot**.
@@ -30,7 +30,7 @@ For now, this list comes from ABTW's video only.
 ## When Chapter 2 ends
 
 - The task to move to **Vice City** shows up once you finish **all the main missions** in the chapter and have **$15,000**.
-- For ABTW, it appeared when **Vicky's $10,000** from the **Afternoon Delight** mission came in. That mission pays out the next day.
+- For ABTW, it appeared when **Vicki's $10,000** from the **Afternoon Delight** mission came in. That mission pays out the next day.
 - Going into the room and **picking up the case** starts the last mission. From then on, the **Starlet Motel is boarded up**. Port Gellhorn stays open. GameSpot confirms the Chapter 2 safehouse becomes inaccessible, just like Chapter 1's.
 
 ## 1. Save in a separate slot
@@ -45,7 +45,7 @@ If you bought **Lucia's necklace** in Chapter 1 and fell behind on rent, **Linda
 
 Both are **missable**:
 
-- **Vicky:** on the floor of the **reception bathroom**, next to the toilet.
+- **Vicki:** on the floor of the **reception bathroom**, next to the toilet.
 - **Victor Maravillas**, the baseball player: inside the **fridge in the motel kitchen**.
 
 See the rest in [collectible cards](../gta-6-collectible-cards/).

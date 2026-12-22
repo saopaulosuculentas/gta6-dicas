@@ -106,3 +106,5 @@ Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, ba
 - [Cartas colecionáveis](../cartas-colecionaveis-gta-6/) e [revistas, livros e quadrinhos](../revistas-livros-quadrinhos-gta-6/)
 - [Esculturas do WAiNK](../esculturas-waink-gta-6/) e [curiosidades e pontos turísticos do WAiNK](../curiosidades-pontos-turisticos-waink-gta-6/)
 - [Tesouros no fundo do mar](../tesouro-fundo-do-mar-gta-6/) e [pesca e caça](../pesca-e-caca-gta-6/)
+
+Guias de colecionáveis do checklist: [flamingos de cocaína](../flamingos-de-cocaina-onde-achar-gta-6/) e [relógios de luxo](../relogios-de-luxo-onde-achar-gta-6/).

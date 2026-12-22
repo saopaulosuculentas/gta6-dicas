@@ -46,3 +46,5 @@ O 100% Guides e o SimDEX mostram a mesma escrita na parede, cada um com um perso
 - **Relógio B&G Ark Royal Ashore:** entra na coleção de relógios de luxo, que tem 34 peças no total (o contador aparece na tela ao pegar).
 
 Outras senhas fixas estão em [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
+
+O relógio do cofre é um dos 34 da coleção. Veja onde ficam outros em [relógios de luxo do GTA 6](../relogios-de-luxo-onde-achar-gta-6/).

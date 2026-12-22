@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "Complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ur-9SNXKno8", titulo: "GTA 6 - Retail Therapy Achievement/Trophy - Rob 3 Shops Back-to-Back with Your Partner", minuto: "0:02", data: "2026-11-21T13:21:39-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-22T09:15:00-03:00"
 historico:
+  - { data: "2026-12-22T09:15:00-03:00", nota: "Entrou o aviso de que o troféu não aparece na hora da terceira loja: o Maka91Productions diz que ele só sai quando o jogo registra os três roubos e você já está fugindo, como no tempo de espera do PowerPyx." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Confirmada: o Maka91Productions faz o troféu com outra rota, três lojas vizinhas de Port Gellhorn com a Lucia junto, e a regra bate com a do PowerPyx. Entrou a rota nova." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: a rota vem só do vídeo do PowerPyx, que não tem fala e foi lido pelo texto na tela. As regras de loja vêm do Mr Lawrence, e as lojas dos Keys, do Musty Sky." }
 perguntas:
@@ -80,6 +81,10 @@ O Musty Sky mostra um grupo de lojas perto da casa do Jason, nos Keys. O vídeo 
 - descendo a rua, à esquerda, **mais 2 lojas**. Numa delas a atendente costuma ter uma escopeta.
 
 Ele pede para não atirar em ninguém, porque com menos estrelas fica mais fácil continuar roubando. Só que, no vídeo dele, a estrela some quando ele desce a rua. Para o troféu, isso não pode acontecer antes da terceira loja. Nenhum vídeo que vimos testou essa rota para o Retail Therapy.
+
+## O troféu não apareceu na hora?
+
+Calma. O aviso não costuma sair no instante em que você termina a terceira loja. O Maka91Productions explica que a conquista só aparece quando o jogo registra os três roubos seguidos e você já está saindo da área, e o PowerPyx também diz que ele demora: sai pouco depois de você deixar a terceira loja e ir embora de carro. Se não sair, o PowerPyx manda roubar uma quarta loja. Então saia da loja, pegue o carro e comece a fuga com o procurado ainda ativo.
 
 ## O resto do roubo
 

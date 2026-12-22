@@ -16,8 +16,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/", titulo: "GTA 6 Steal Vehicles for Moses Walkthrough", data: "2026-11-17T12:00:00-03:00" }
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=Ua4hS3CXhnY", titulo: "ALL Moses Vehicle Locations in GTA 6 (Car Collectible)", minuto: "0:52", data: "2026-11-23T08:54:36-03:00" }
 descoberto_em: "2026-11-24T07:40:00-03:00"
-atualizado_em: "2026-12-19T06:25:00-03:00"
+atualizado_em: "2026-12-22T09:15:00-03:00"
 historico:
+  - { data: "2026-12-22T09:15:00-03:00", nota: "Agregamos el código 2727 del cobertizo del Vamos, leído en las placas de la pared del tráiler en los videos de ConCon y Chappie, con enlace a su propia página." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmado: PowerPyx y el video de Mr Lawrence muestran los mismos 7 autos en los mismos lugares y el mismo Sultan al final. Agregamos el pago de cada auto. El código del cobertizo del Vamos queda fuera hasta que se lea en la pantalla de un video." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Agregamos una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-24T07:40:00-03:00", nota: "Publicado sin verificar: las ubicaciones de los 7 autos vienen de Mislead (TikTok) y los consejos de venta de Vice Clips. El código del garaje del Vamos no aparece en pantalla en ningún video que revisamos, así que lo dejamos fuera." }
@@ -39,7 +40,7 @@ Comprobamos las ubicaciones con la guía de **PowerPyx** y el video de **Mr Lawr
 | Annis **Hellion 95** | Orchard Avenue, en el extremo sur de Port Gellhorn, en la entrada de una **casa en forma de L**. El perro del patio solo ladra. Paga $1,400. |
 | Canis **Crawler 82** | La rotonda del **norte de Port Gellhorn**. Es el primero que el juego te manda a buscar, y cuenta. |
 | Karin **Futo 85** | **Draper Island**, al lado de Port Gellhorn, en los muelles del lado sur, en la punta oeste del edificio largo. El portón se abre con un botón al lado. La zona está vigilada. Paga $1,500. |
-| Declasse **Vamos** | **Grayson**, Lummox County, entre las casitas del extremo derecho: un cobertizo en un lugar lleno de **señales de alto**, al noreste del pueblo. La puerta lateral tiene **teclado**, y el código está en las señales dentro del tráiler de al lado. Los vecinos están armados. Paga $4,200. |
+| Declasse **Vamos** | **Grayson**, Lummox County, entre las casitas del extremo derecho: un cobertizo en un lugar lleno de **señales de alto**, al noreste del pueblo. La puerta lateral tiene **teclado**, y el código es **2727**, escrito en las placas dentro del tráiler de al lado (mira [el código del garaje del Vamos](../codigo-garaje-declasse-vamos-2727-gta-6/)). Los vecinos están armados. Paga $4,200. |
 | Western **Nightblade** | **Ambrosia**, en la planta baja del **almacén de los motociclistas** de Final Chapter. Es la naranja, y hay muchos tipos armados. Paga $6,310. |
 | BF **Bandito** | **Buckskin Swamp**. Un grupo lo maneja por el pantano. Acércate y habla con el conductor, y se baja. Sus amigos pueden ir tras de ti. Paga $3,350. |
 

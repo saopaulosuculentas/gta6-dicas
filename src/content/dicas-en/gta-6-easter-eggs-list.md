@@ -171,3 +171,5 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **The gnome village.** On a lonely dirt road in southwest Lummox, a twig archway leads to a village of tiny gnome houses built into tree trunks, with painted rocks and mushrooms. At night the little doors light up and switch off as you walk close. You can scan it with WAiNK. Arekkz Gaming suggests going at night and looking for a burning house down the road (14:52); MrDalekJD places it southeast of Grayson at a hairpin bend and says the scanned address is Fairy Lane (31:28). Confirmed: Arekkz Gaming and MrDalekJD.
 
 Cheats have their own list: [all GTA 6 cheats](../all-gta-6-cheats-list/).
+
+Two more secrets with their own page: the [Domestobot robot](../gta-6-domestobot-robot-location/), which only opens when you flip it off, and [Tenebrae Lux](../gta-6-tenebrae-lux-secret-ending/), the home console game with a secret ending.

@@ -21,7 +21,7 @@ perguntas:
   - { p: "Quando acaba o capítulo 2 do GTA 6?", r: "Quando você entra no quarto do Starlet Motel e pega a mala. A missão aparece depois de todas as principais do capítulo e de juntar US$ 15 mil." }
   - { p: "O que se perde ao terminar o capítulo 2 do GTA 6?", r: "O Starlet Motel é lacrado com tábuas. Ficam para trás as duas cartas colecionáveis de lá e, se você não pagou a Linda, o colar da Lucia." }
   - { p: "O dinheiro passa do capítulo 2 para o 3 no GTA 6?", r: "Passa. Ao contrário do capítulo 1, o dinheiro vai junto para Vice City. O ABTW saiu com uns US$ 22 mil e chegou com tudo." }
-  - { p: "Onde ficam as cartas do Starlet Motel no GTA 6?", r: "A da Vicky fica no chão do banheiro da recepção, ao lado do vaso. A do Victor Maravillas fica dentro da geladeira da cozinha do motel." }
+  - { p: "Onde ficam as cartas do Starlet Motel no GTA 6?", r: "A da Vicki fica no chão do banheiro da recepção, ao lado do vaso. A do Victor Maravillas fica dentro da geladeira da cozinha do motel." }
 ---
 
 **O capítulo 2 do GTA 6 acaba quando você pega a mala no quarto do Starlet Motel, e não tem volta: o motel é lacrado com tábuas.** Antes disso, pague a Linda, pegue as duas cartas do motel, bata a meta da poupança e **salve num espaço separado**.
@@ -31,7 +31,7 @@ O ABTW e o Modo Secreto mostram a mesma lista.
 ## Quando o capítulo 2 acaba
 
 - A tarefa de mudar para **Vice City** aparece quando você termina **todas as missões principais** do capítulo e junta **US$ 15 mil**.
-- No caso do ABTW, ela apareceu quando caíram os **US$ 10 mil da Vicky**, da missão **Afternoon Delight**. O dinheiro dessa missão cai no dia seguinte.
+- No caso do ABTW, ela apareceu quando caíram os **US$ 10 mil da Vicki**, da missão **Afternoon Delight**. O dinheiro dessa missão cai no dia seguinte.
 - Entrar no quarto e **pegar a mala** começa a última missão. A partir daí, o **Starlet Motel fica lacrado**. Port Gellhorn continua aberta. O GameSpot confirma: o esconderijo do capítulo 2 fica inacessível, como o do capítulo 1.
 
 ## 1. Salve num espaço separado
@@ -46,7 +46,7 @@ Se você comprou o **colar da Lucia** no capítulo 1 e deixou o aluguel atrasado
 
 As duas são **perdíveis**:
 
-- **Vicky:** no chão do **banheiro da recepção**, ao lado do vaso.
+- **Vicki:** no chão do **banheiro da recepção**, ao lado do vaso.
 - **Victor Maravillas**, jogador de beisebol: dentro da **geladeira da cozinha** do motel.
 
 Veja as outras em [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
