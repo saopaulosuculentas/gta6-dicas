@@ -1,0 +1,160 @@
+---
+// "Qual GTA 6 comprar?": três perguntas e uma resposta, mais as tabelas de edição e de console.
+// Dados: src/data/edicoes.json (lojas oficiais e dicas confirmadas). Sem link de afiliado.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_EDICOES } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import ED from '../data/edicoes.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+type Moeda = 'BRL' | 'USD' | 'EUR' | 'MXN';
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+const formato = L({ pt: 'pt-BR', en: 'en-US', es: 'es-MX' });
+const moedas = L<Moeda[]>({ pt: ['BRL', 'EUR', 'USD'], en: ['USD', 'EUR'], es: ['MXN', 'USD', 'EUR'] });
+const preco = (n: number, m: Moeda) => new Intl.NumberFormat(formato, { style: 'currency', currency: m, currencyDisplay: m === 'MXN' || (m === 'USD' && lang === 'es') ? 'code' : 'symbol' }).format(n);
+const edicoes = ED.edicoes as { id: string; nome: string; preco: Record<Moeda, number>; inclui: Tri[]; upgrade: Tri | null }[];
+const consoles = ED.consoles as { id: string; nome: string; fps: Tri; resolucao: Tri; download_gb: number | null; disco: Tri; nota: Tri | null; dica: Tri<string | null> | null }[];
+const naoRoda = ED.nao_roda as { nome: string; texto: Tri; dica: Tri<string | null> | null }[];
+const link = (d: Tri<string | null> | null) => (d?.[lang] ? linkSlug(d[lang]!, lang) : undefined);
+const [std, ult] = ['standard', 'ultimate'].map((id) => edicoes.find((e) => e.id === id)!);
+const principal = moedas[0];
+const diferenca = preco(Math.round((ult.preco[principal] - std.preco[principal]) * 100) / 100, principal);
+const dia = new Intl.DateTimeFormat(formato, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${ED.atualizado_em}T12:00:00Z`));
+
+const perguntas = (ED.perguntas as { p: Tri; r: Tri }[]).map((q) => ({ p: q.p[lang], r: q.r[lang] }));
+const lerGuia = L({ pt: 'Ler a dica completa', en: 'Read the full guide', es: 'Leer la guía completa' });
+const respostas = {
+  std: L({
+    pt: `Vá de Standard, por ${preco(std.preco[principal], principal)}. Você joga a história e o mapa inteiros e economiza ${diferenca}.`,
+    en: `Get the Standard, at ${preco(std.preco[principal], principal)}. You play the whole story and map and save ${diferenca}.`,
+    es: `Elige la Standard, por ${preco(std.preco[principal], principal)}. Juegas toda la historia y el mapa y ahorras ${diferenca}.`,
+  }),
+  ult: L({
+    pt: `Vá de Ultimate, por ${preco(ult.preco[principal], principal)}. São ${diferenca} a mais pelos carros, armas e lojas extras.`,
+    en: `Get the Ultimate, at ${preco(ult.preco[principal], principal)}. It is ${diferenca} more for the extra cars, guns and shops.`,
+    es: `Elige la Ultimate, por ${preco(ult.preco[principal], principal)}. Son ${diferenca} más por los autos, armas y tiendas extra.`,
+  }),
+  nao: L({ pt: 'Não compre ainda.', en: 'Don’t buy it yet.', es: 'No lo compres todavía.' }),
+};
+const opcoes = [
+  ...consoles.map((c) => ({ id: c.id, nome: c.nome, roda: true, texto: `${c.nome}: ${c.resolucao[lang]}. ${c.fps[lang]}. ${c.nota?.[lang] ?? ''}`, href: link(c.dica) })),
+  ...naoRoda.map((c) => ({ id: c.nome.toLowerCase().replace(/\s+/g, '-'), nome: c.nome, roda: false, texto: `${c.nome}: ${c.texto[lang]}`, href: link(c.dica) })),
+];
+
+const curto = L({ pt: 'Qual GTA 6 comprar', en: 'Which edition to buy', es: 'Qué edición comprar' });
+const titulo = L({ pt: 'Qual GTA 6 comprar?', en: 'Which GTA 6 edition should you buy?', es: '¿Qué edición de GTA 6 comprar?' });
+const tituloSeo = L({ pt: 'Qual GTA 6 comprar? Preço, Standard x Ultimate e consoles', en: 'GTA 6 Standard vs Ultimate: Price and Which to Buy', es: 'GTA 6 Standard o Ultimate: precio y cuál comprar' });
+const descricao = L({
+  pt: `GTA 6 Standard por ${preco(std.preco.BRL, 'BRL')} ou Ultimate por ${preco(ult.preco.BRL, 'BRL')}? Responda duas perguntas e veja a edição certa, o que vem em cada uma e como roda no seu console.`,
+  en: `GTA 6 Standard at ${preco(std.preco.USD, 'USD')} or Ultimate at ${preco(ult.preco.USD, 'USD')}? Answer two questions to see the right edition, what each includes and how it runs on your console.`,
+  es: `¿GTA 6 Standard por ${preco(std.preco.USD, 'USD')} o Ultimate por ${preco(ult.preco.USD, 'USD')}? Responde dos preguntas y mira qué edición te conviene, qué trae y cómo funciona en tu consola.`,
+});
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_EDICOES, titulo, perguntas)} alternativa={alternativas(ROTAS_EDICOES)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({ pt: 'Para quase todo mundo, a Standard basta: a história e o mapa são os mesmos.', en: 'For most people the Standard is enough: the story and the map are the same.', es: 'Para casi todos basta con la Standard: la historia y el mapa son los mismos.' })}
+  </CabecaFerramenta>
+
+  <main class="miolo edicoes">
+    <form class="edicoes__quiz" data-edicoes data-std={respostas.std} data-ult={respostas.ult} data-nao={respostas.nao} data-ler={lerGuia}>
+      <fieldset>
+        <legend>{L({ pt: 'Onde você vai jogar?', en: 'What will you play on?', es: '¿Dónde vas a jugar?' })}</legend>
+        {opcoes.map((o) => <label><input type="radio" name="onde" value={o.id} data-roda={o.roda ? '1' : '0'} data-texto={o.texto} data-href={o.href} /> {o.nome}</label>)}
+      </fieldset>
+      <fieldset>
+        <legend>{L({ pt: 'Quer carros, armas e lojas extras?', en: 'Do you want extra cars, guns and shops?', es: '¿Quieres autos, armas y tiendas extra?' })}</legend>
+        <label><input type="radio" name="extras" value="nao" checked /> {L({ pt: 'Não, só quero jogar', en: 'No, I just want to play', es: 'No, solo quiero jugar' })}</label>
+        <label><input type="radio" name="extras" value="sim" /> {L({ pt: 'Sim, quero tudo', en: 'Yes, give me everything', es: 'Sí, lo quiero todo' })}</label>
+      </fieldset>
+      <div class="edicoes__resposta" role="status" data-resposta hidden><strong data-r></strong><p data-c></p><a data-a hidden>{lerGuia}</a></div>
+    </form>
+
+    <h2>{L({ pt: 'Standard ou Ultimate', en: 'Standard vs Ultimate', es: 'Standard o Ultimate' })}</h2>
+    <div class="edicoes__par">
+      {[std, ult].map((e) => (
+        <section>
+          <h3>{e.nome}</h3>
+          <p class="edicoes__preco">{preco(e.preco[principal], principal)}</p>
+          <p class="edicoes__outras">{moedas.slice(1).map((m) => preco(e.preco[m], m)).join(' · ')}</p>
+          <ul>{e.inclui.map((i) => <li>{i[lang]}</li>)}</ul>
+          {e.upgrade && <p>{e.upgrade[lang]}</p>}
+        </section>
+      ))}
+    </div>
+    <p class="edicoes__nota">{L({ pt: `Preços das lojas do PlayStation e do Xbox em ${dia}. Podem mudar com promoção.`, en: `PlayStation and Xbox store prices on ${dia}. Sales can change them.`, es: `Precios de las tiendas de PlayStation y Xbox al ${dia}. Pueden cambiar con ofertas.` })}</p>
+
+    <Anuncio formato="artigo" />
+
+    <h2>{L({ pt: 'Como roda em cada console', en: 'How it runs on each console', es: 'Cómo funciona en cada consola' })}</h2>
+    <div class="edicoes__rolagem">
+      <table>
+        <thead><tr><th>Console</th><th>{L({ pt: 'Quadros por segundo', en: 'Frame rate', es: 'Cuadros por segundo' })}</th><th>{L({ pt: 'Resolução', en: 'Resolution', es: 'Resolución' })}</th><th>{L({ pt: 'Espaço', en: 'Storage', es: 'Espacio' })}</th></tr></thead>
+        <tbody>
+          {consoles.map((c) => <tr><th scope="row">{c.nome}</th><td>{c.fps[lang]}</td><td>{c.resolucao[lang]}</td><td>{c.download_gb ? `${c.download_gb} GB` : L({ pt: 'até 212 GB', en: 'up to 212 GB', es: 'hasta 212 GB' })}</td></tr>)}
+          {naoRoda.map((c) => <tr class="edicoes__nao"><th scope="row">{c.nome}</th><td colspan="3">{c.texto[lang]}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+    <p>{consoles[0].disco[lang]}</p>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <h2>{L({ pt: 'Fontes', en: 'Sources', es: 'Fuentes' })}</h2>
+      <ul>{(ED.fontes as { canal: string; url: string }[]).map((f) => <li><a href={f.url} rel="noopener nofollow" target="_blank">{f.canal}</a></li>)}</ul>
+      <p>{L({ pt: 'Não ganhamos comissão se você comprar o jogo.', en: 'We earn no commission if you buy the game.', es: 'No ganamos comisión si compras el juego.' })}</p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .edicoes__quiz { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px; margin-bottom: 26px; }
+  .edicoes fieldset { border: 0; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .edicoes legend { font-weight: 700; margin-bottom: 8px; padding: 0; }
+  .edicoes label { display: inline-flex; gap: 8px; align-items: center; padding: 10px 14px; border: 1px solid var(--linha); border-radius: 99px; cursor: pointer; background: var(--placa-2); }
+  .edicoes label:has(:checked) { border-color: var(--menta); }
+  .edicoes label:has(:focus-visible) { outline: 2px solid var(--menta); outline-offset: 2px; }
+  .edicoes input { accent-color: var(--menta); }
+  .edicoes__resposta { border-left: 5px solid var(--menta); padding: 6px 0 6px 16px; }
+  .edicoes__resposta strong { font-family: var(--f-titulo); font-size: 1.7rem; line-height: 1.15; display: block; }
+  .edicoes__resposta p { margin: 6px 0; }
+  .edicoes__par { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .edicoes__par section { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px; }
+  .edicoes__par h3 { margin: 0; }
+  .edicoes__preco { font-family: var(--f-titulo); font-weight: 800; font-size: 2.6rem; line-height: 1.1; margin: 4px 0 0; color: var(--ambar); }
+  .edicoes__outras, .edicoes__nota { color: var(--nevoa); font-size: 0.92rem; }
+  .edicoes__outras { margin: 0 0 10px; }
+  .edicoes__rolagem { overflow-x: auto; }
+  .edicoes table { width: 100%; min-width: 560px; border-collapse: collapse; }
+  .edicoes th, .edicoes td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--linha); }
+  .edicoes__nao { color: var(--nevoa); }
+</style>
+
+<script>
+  const f = document.querySelector<HTMLFormElement>('[data-edicoes]');
+  if (f) {
+    const q = <E extends HTMLElement>(s: string) => f.querySelector<E>(s)!;
+    const pinta = () => {
+      const onde = f.querySelector<HTMLInputElement>('[name=onde]:checked');
+      if (!onde) return;
+      const roda = onde.dataset.roda === '1';
+      const extras = q<HTMLInputElement>('[name=extras]:checked').value === 'sim';
+      q('[data-r]').textContent = (roda ? (extras ? f.dataset.ult : f.dataset.std) : f.dataset.nao)!;
+      q('[data-c]').textContent = onde.dataset.texto!;
+      const a = q<HTMLAnchorElement>('[data-a]');
+      a.hidden = !onde.dataset.href;
+      if (onde.dataset.href) a.href = onde.dataset.href;
+      q('[data-resposta]').hidden = false;
+    };
+    f.addEventListener('change', pinta);
+    f.addEventListener('submit', (e) => e.preventDefault());
+    pinta();
+  }
+</script>

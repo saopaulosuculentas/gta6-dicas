@@ -16,9 +16,9 @@ relacionados: ["truffade-thrax", "randy", "wyman", "snap-gun", "furia"]
 dicas: ["gta-6-rare-car-locations-randy", "gta-6-wyman-classic-car-locations", "gta-6-truffade-thrax-location"]
 termos: ["Mamba GT", "Dale Mamba"]
 fontes:
-  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS — GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS - GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 – How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 - How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
   - { tipo: site, canal: "Clips Leonida (TikTok)", url: "https://www.tiktok.com/@clipsleonida/video/7711039647089954061", titulo: "You asked where all 15 of Wyman's classic car parts are in GTA 6", data: "2026-11-22T13:52:32-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"

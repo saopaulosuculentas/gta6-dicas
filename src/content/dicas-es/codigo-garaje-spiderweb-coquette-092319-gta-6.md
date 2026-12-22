@@ -63,3 +63,5 @@ En los tres videos, el Coquette sale andando del garaje. En el de Postmode, cuen
 ## Otros garajes con código
 
 Si buscas más autos especiales detrás de un teclado, mira el del [Declasse Vamos (2727)](../codigo-garaje-declasse-vamos-2727-gta-6/) y el de [Red Apple Orchard (360782)](../codigo-garaje-red-apple-orchard-gta-6/). También hay autos escondidos en la [lista de Randy](../autos-raros-lista-de-randy-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "0:48", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "Ya se conocen las 61 secuencias; se actualizó el texto." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Se agregó una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Guía publicada: GamesRadar+, PC Gamer y Bubs coinciden en cómo escribir y desbloquear los trucos." }
 perguntas:
@@ -70,7 +71,7 @@ Guarda tu partida antes de probar cualquier cosa.
 - 21 vehículos (autos, motos, botes, aviones y un tanque)
 - 16 filtros de pantalla (solo visuales)
 
-Muchas secuencias aún no se han publicado, porque los medios van desbloqueando trucos sobre la marcha. La [lista completa](../trucos-gta-6-lista-completa/) se actualiza en cada ronda.
+Las 61 secuencias ya se conocen y están en la [lista completa](../trucos-gta-6-lista-completa/).
 
 ## Cuidado con las listas falsas
 

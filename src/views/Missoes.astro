@@ -1,0 +1,78 @@
+---
+// Rastreador das missões da história. Dados: src/data/missoes.json (tirados da dica "lista de missões").
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Rastreador, { type GrupoRastreador } from '../components/Rastreador.astro';
+import { u, linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_ESCOLHAS, ROTAS_DESBLOQUEIOS, ROTAS_MEU_JOGO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import DADOS from '../data/missoes.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+type Missao = { id: string; nome: string | null; resumo: Tri; escolha: boolean; dica: Tri<string | null> | null; trofeu: string | null };
+const capitulos = DADOS.capitulos as { n: number; nome: string; itens: Missao[] }[];
+const CORES = ['var(--coral)', 'var(--rosa)', 'var(--roxo)', 'var(--azul)', 'var(--menta)'];
+const escondida = L({ pt: 'Missão escondida', en: 'Hidden mission', es: 'Misión oculta' });
+const total = capitulos.reduce((n, c) => n + c.itens.length, 0);
+
+const grupos: GrupoRastreador[] = capitulos.map((c, i) => ({
+  id: `capitulo-${c.n}`,
+  titulo: `${L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' })} ${c.n}`,
+  sobre: c.nome,
+  cor: CORES[i % CORES.length],
+  itens: c.itens.map((m, j) => ({
+    id: m.id,
+    titulo: `${j + 1}. ${m.nome ?? escondida}`,
+    texto: m.resumo[lang],
+    etiquetas: [
+      ...(m.escolha ? [{ txt: L({ pt: 'Tem escolha', en: 'Has a choice', es: 'Tiene decisión' }), tom: 'alerta', href: u(ROTAS_ESCOLHAS[lang]) }] : []),
+      ...(m.trofeu ? [{ txt: L({ pt: 'Dá troféu', en: 'Trophy', es: 'Da trofeo' }), tom: 'ouro', href: `${u(ROTAS_TROFEUS[lang])}#${m.trofeu}` }] : []),
+    ],
+    filtros: [...(m.escolha ? ['escolha'] : []), ...(m.trofeu ? ['trofeu'] : [])],
+    links: m.dica?.[lang] ? [{ href: linkSlug(m.dica[lang]!, lang), txt: L({ pt: 'Abrir a dica', en: 'Open the guide', es: 'Abrir la guía' }) }] : [],
+  })),
+}));
+const lista = { pt: 'lista-de-missoes-gta-6', en: 'gta-6-mission-list', es: 'lista-de-misiones-gta-6' };
+const curto = L({ pt: 'Missões', en: 'Missions', es: 'Misiones' });
+const titulo = L({ pt: 'Quanto falta para zerar o GTA 6?', en: 'How far are you in GTA 6?', es: '¿Cuánto te falta para terminar GTA 6?' });
+const tituloSeo = L({ pt: 'Quanto falta para zerar o GTA 6? Marque as missões', en: 'GTA 6 Mission Tracker: How Many Missions Are Left?', es: '¿Cuánto falta para terminar GTA 6? Marca tus misiones' });
+const descricao = L({
+  pt: `Diga em que missão você está e veja quantas faltam das ${total} da história do GTA 6, capítulo por capítulo. Sem spoiler, com aviso das que têm escolha e das que dão troféu.`,
+  en: `Pick the mission you are on and see how many of the ${total} GTA 6 story missions are left, chapter by chapter. Spoiler-free, with flags for choices and trophies.`,
+  es: `Elige en qué misión vas y mira cuántas faltan de las ${total} de la historia de GTA 6, capítulo por capítulo. Sin spoilers, con aviso de decisiones y trofeos.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Quantas missões tem a história do GTA 6?', en: 'How many story missions does GTA 6 have?', es: '¿Cuántas misiones tiene la historia de GTA 6?' }), r: L({ pt: `São ${total} missões em 5 capítulos, pela contagem do PC Gamer. O capítulo 3 é o maior, com 26, e o 5 é o menor, com 7.`, en: `There are ${total} missions across 5 chapters, by PC Gamer’s count. Chapter 3 is the longest with 26, and chapter 5 the shortest with 7.`, es: `Son ${total} misiones en 5 capítulos, según el conteo de PC Gamer. El capítulo 3 es el más largo, con 26, y el 5 el más corto, con 7.` }) },
+  { p: L({ pt: 'Fiz uma missão fora de ordem. E agora?', en: 'I played a mission out of order. What now?', es: 'Hice una misión fuera de orden. ¿Y ahora?' }), r: L({ pt: 'É normal: no meio do capítulo várias missões abrem juntas e você escolhe a ordem. Marque só as que fez, uma por uma.', en: 'That is normal: mid-chapter, several missions open at once and you pick the order. Just tick the ones you have done.', es: 'Es normal: a mitad de capítulo se abren varias misiones a la vez y tú eliges el orden. Marca solo las que hiciste, una por una.' }) },
+  { p: L({ pt: 'Por que três missões não têm nome?', en: 'Why do three missions have no name?', es: '¿Por qué tres misiones no tienen nombre?' }), r: L({ pt: 'Porque o nome já conta parte da história. Elas entram na conta, mas o título fica escondido.', en: 'Because the name alone gives part of the story away. They count toward the total, but the title stays hidden.', es: 'Porque el nombre ya cuenta parte de la historia. Suman en el total, pero el título queda oculto.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_MISSOES, titulo, perguntas)} alternativa={alternativas(ROTAS_MISSOES)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({
+      pt: 'Ache a missão em que você está e aperte "Cheguei até aqui". O site marca as anteriores, sem mexer no que você já marcou, e mostra quantas faltam. Fica salvo no seu navegador.',
+      en: 'Find the mission you are on and press "I am up to here". The site ticks everything before it and shows how many are left. It stays saved in your browser.',
+      es: 'Busca la misión en la que vas y toca "Voy por aquí". El sitio marca las anteriores y te dice cuántas faltan. Queda guardado en tu navegador.',
+    })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <Rastreador lang={lang} chave="macetes-missoes" grupos={grupos} sequencia nome={L({ pt: 'missões', en: 'missions', es: 'misiones' })}
+      filtros={[{ id: 'escolha', nome: L({ pt: 'Com escolha', en: 'With a choice', es: 'Con decisión' }) }, { id: 'trofeu', nome: L({ pt: 'Dão troféu', en: 'Give a trophy', es: 'Dan trofeo' }) }]}
+      busca={L({ pt: 'Procurar missão', en: 'Search missions', es: 'Buscar misión' })} />
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <h2>{L({ pt: 'Continue daqui', en: 'Where to go next', es: 'Sigue por aquí' })}</h2>
+      <ul>
+        <li><a href={u(ROTAS_DESBLOQUEIOS[lang])}>{L({ pt: 'O que abre e o que dá para perder em cada capítulo', en: 'What opens up and what you can miss in each chapter', es: 'Qué se abre y qué puedes perder en cada capítulo' })}</a></li>
+        <li><a href={linkSlug(lista[lang], lang)}>{L({ pt: 'Lista de missões explicada, com as fontes', en: 'The mission list explained, with sources', es: 'La lista de misiones explicada, con sus fuentes' })}</a></li>
+        <li><a href={u(ROTAS_MEU_JOGO[lang])}>{L({ pt: 'Ver tudo junto em Meu jogo', en: 'See it all together in My game', es: 'Ver todo junto en Mi partida' })}</a></li>
+      </ul>
+    </section>
+  </main>
+</Base>

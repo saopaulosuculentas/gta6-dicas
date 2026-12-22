@@ -12,7 +12,7 @@ fontes:
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=hU4FIO2cL9g", titulo: "GTA 6 How To Rob The Secret Liquor Store Stash Room Early In The Game $2500+", minuto: "2:00", data: "2026-11-19T05:49:08-03:00" }
   - { tipo: youtube, canal: "vassillios16", url: "https://www.youtube.com/watch?v=_u_G6W0Z1Fk", titulo: "Secret Talking Parrot Cash Location in GTA 6! ($2,300+ Easy Early Money)", minuto: "0:00", data: "2026-11-19T09:40:18-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=8xUEwCgqFMs", titulo: "GTA 6 - The First 10 Things You Should Do! (Free Weapons, Money & Upgrades)", minuto: "6:36", data: "2026-11-19T13:00:22-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "3:46", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "3:46", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:34", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"

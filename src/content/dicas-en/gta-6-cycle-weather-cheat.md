@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "2:30", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Added the two time of day cheats." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: the same sequence shows up in Bubs, GamesRadar+ and PC Gamer." }
 perguntas:
@@ -46,6 +47,7 @@ According to GamesRadar+, you need to **reveal the entire map**. Progress you ma
 - No cheat works before you beat the main story (91 missions, according to PC Gamer). After that, a Cheats option appears in the Progress tab of the pause menu.
 - Using any cheat turns off trophies, achievements and saving until you quit the game. Save first.
 - Bubs says finishing the story is enough. If it does not show as unlocked after the ending, reveal the whole map.
+- There are two time cheats as well. **Move time forward:** Down, Right, Up, Down, Right, Up, Up (find 10 [collectible watches](../gta-6-luxury-watch-locations/)). **Pause time of day:** Down, Right, Up, Down, Right, Up, Left (find 20). All three start the same; only the last press changes.
 - The sequence matches in Bubs, GamesRadar+ and PC Gamer, so the badge is "Confirmed".
 
 See also [how to use and unlock cheats in GTA 6](../how-to-use-cheats-gta-6/) and the [full list of all 61 cheats](../all-gta-6-cheats-list/).

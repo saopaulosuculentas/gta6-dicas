@@ -1,0 +1,46 @@
+{
+ "name": "Macetes GTA 6",
+ "short_name": "Macetes GTA 6",
+ "description": "Códigos, mapa, troféus e guias de GTA 6.",
+ "start_url": "/?de=app",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0d0916",
+ "theme_color": "#0d0916",
+ "icons": [
+  {
+   "src": "/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/logo-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icone-recorte-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Desafio do mapa",
+   "url": "/desafio-do-mapa/"
+  },
+  {
+   "name": "Meu jogo",
+   "url": "/meu-jogo/"
+  },
+  {
+   "name": "Códigos",
+   "url": "/codigos/"
+  },
+  {
+   "name": "Mapa",
+   "url": "/mapa-das-lojas/"
+  }
+ ]
+}

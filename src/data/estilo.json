@@ -9118,7 +9118,7 @@
   },
   {
    "id": "canvas-chore-jacket-tan-so-no-guarda-roupa-jason",
-   "nome": "Canvas Chore Jacket (tan) – só no guarda-roupa",
+   "nome": "Canvas Chore Jacket (tan): só no guarda-roupa",
    "tipo": "top",
    "personagem": "jason",
    "lojas": [],
@@ -13670,7 +13670,7 @@
    "tema": "geral",
    "texto": {
     "pt": "No salão o menu separa cortes Signature e Standard. O corte comum do Jason fica entre US$ 34 e 66 e o da Lucia entre US$ 52 e 95; tintura de US$ 35 a 45. No Sara's vai de US$ 38 (Crew Cut) a US$ 71 (Beachy Waves).",
-    "en": "At the salon, the menu splits Signature and Standard cuts. Jason’s standard cuts cost $34–66 and Lucia’s $52–95; dye costs $35–45. At Sara's prices go from $38 (Crew Cut) to $71 (Beachy Waves).",
+    "en": "At the salon, the menu splits Signature and Standard cuts. Jason’s standard cuts cost $34 to $66 and Lucia’s $52 to $95; dye costs $35 to $45. At Sara's prices go from $38 (Crew Cut) to $71 (Beachy Waves).",
     "es": "En la peluquería el menú separa cortes Signature y Standard. El corte común de Jason cuesta entre US$ 34 y 66 y el de Lucia entre US$ 52 y 95; el tinte, de US$ 35 a 45. En Sara's va de US$ 38 (Crew Cut) a US$ 71 (Beachy Waves)."
    },
    "status": "confirmado",

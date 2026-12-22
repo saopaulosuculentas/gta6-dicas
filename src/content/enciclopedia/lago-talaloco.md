@@ -41,4 +41,4 @@ perguntas:
 ## Curiosidades
 
 - A escultura do WAiNK **Mother Rushwood**, uma estátua de madeira, fica na Tallaloko Lake Rd. Veja [esculturas do WAiNK](../../dica/esculturas-waink-gta-6/).
-- O T5G mostrou uma mansão vigiada em Tallaloko, com supercarros e um heliponto no lago. Ainda em verificação: [lista de easter eggs](../../dica/easter-eggs-gta-6-lista/).
+- O T5G mostrou uma mansão vigiada em Tallaloko, com supercarros e um heliponto no lago. Veja a [lista de easter eggs](../../dica/easter-eggs-gta-6-lista/).

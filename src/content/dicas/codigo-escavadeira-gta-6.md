@@ -18,18 +18,20 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "3:22", data: "2026-11-18T16:35:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "13:54", data: "2026-12-14T13:00:17-03:00" }
 descoberto_em: "2026-11-19T08:14:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T20:08:00-03:00"
 historico:
+  - { data: "2026-12-22T20:08:00-03:00", nota: "Sequência conferida na tela de códigos do próprio jogo." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "O PowerPyx publica a mesma sequência, terminada em baixo. Só o Kotaku diverge." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Aviso: o Kotaku termina a sequência com cima, não com baixo. Ainda não conferimos na tela." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Publicado como confirmado: a sequência aparece igual no GamesRadar+ e no PC Gamer." }
 perguntas:
-  - { p: "Tem código de veículo no GTA 6?", r: "Sim, são 21. Cada um libera com um desafio, e a maioria das sequências ainda não foi publicada. A da escavadeira é esquerda, cima, direita, baixo, esquerda, direita, direita, baixo." }
+  - { p: "Tem código de veículo no GTA 6?", r: "Sim, são 21. Cada um libera com um desafio,, e todas as sequências já são conhecidas. A da escavadeira é esquerda, cima, direita, baixo, esquerda, direita, direita, baixo." }
 ---
 
-O código da escavadeira do GTA 6 faz aparecer uma HVY Bulldozer do seu lado. É um dos 21 códigos de veículo do jogo e um dos poucos com sequência já publicada.
+O código da escavadeira do GTA 6 faz aparecer uma HVY Bulldozer do seu lado. É um dos 21 códigos de veículo do jogo.
 
 ## Como digitar
 
@@ -47,7 +49,7 @@ Segundo o GamesRadar+, o requisito é **encontrar a HVY Bulldozer no jogo**, par
 
 - Nenhum código funciona antes de zerar a história principal (91 missões, segundo o PC Gamer). Depois disso aparece a opção Códigos na aba Progresso do menu, com o que já foi liberado.
 - Ativar qualquer código desliga os troféus e também o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer. Salve antes.
-- Os outros códigos de veículo com sequência conhecida são o do carro Maibatsu Boomazoom (esquerda, cima, direita, baixo, esquerda, esquerda, cima, esquerda) e o do caminhão MTL Pumper. Todos estão na [lista completa dos 61 códigos](../todos-os-codigos-gta-6-lista-completa/).
+- Os outros 20 códigos de veículo, do Bravado Banshee ao jato Lazer, estão em [códigos de carros, motos e barcos](../codigos-de-carros-gta-6/) e em [códigos de avião, jato e helicóptero](../codigo-aviao-jato-helicoptero-gta-6/).
 - Cuidado com o fim: a sequência do MTL Pumper é igual a esta até o penúltimo toque e termina em cima.
 - A sequência aparece igual no GamesRadar+ e no PC Gamer, que jogaram até liberar os códigos. Por isso o selo é "Confirmado".
 
@@ -55,6 +57,4 @@ Veja também [como usar e desbloquear os códigos do GTA 6](../codigos-gta-6-com
 
 ## Atenção: uma fonte diverge
 
-**Atualização:** o PowerPyx também publica a sequência terminando em **baixo**, igual à desta página. Só o Kotaku diverge.
-
-O Kotaku publica esta sequência terminando com **cima**, e não com **baixo**. As outras fontes desta página terminam com baixo. Até conferirmos num vídeo com a tela do celular do jogo, mantemos a versão acima. Se não funcionar, troque o último botão por cima.
+**Conferido no jogo:** o menu de códigos do próprio GTA 6, no vídeo do Incredilags, mostra a sequência terminando em **baixo**, igual à desta página. O Kotaku publica com **cima** no fim, por engano.

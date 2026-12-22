@@ -16,7 +16,7 @@ relacionados: ["rocket-launcher", "black-eagle-m306", "balsero", "ammu-nation"]
 dicas: ["gta-6-unique-weapons-locations", "gta-6-rocket-launcher-location"]
 termos: ["Conspiracist Type 9", "Conspiracist"]
 fontes:
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "15:15", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "5:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "20:20", data: "2026-11-19T20:45:16-03:00" }

@@ -23,7 +23,7 @@ perguntas:
   - { p: "How many legendary animals are in GTA 6?", r: "9 unique Snapmatic animals, according to PowerPyx: a panther, a black bear, three alligators, a coyote, a white fox, a wild boar and a buck." }
   - { p: "How do you unlock legendary animals in GTA 6?", r: "Do Bret Vogel's hunting jobs (the Target Decks). After that he texts you a clue for each animal, and the animal only spawns once you have that clue." }
   - { p: "Which legendary animal pays the most in GTA 6?", r: "The alligator between Wetman Bay and Cottonmouth Lake, at $16,250 to $28,250, according to PowerPyx. The golf course alligator at Leaf Links comes next." }
-  - { p: "Do you need the legendary animals for 100% or a trophy?", r: "No. PowerPyx says they don't count for any trophy or for 100% completion. They're just good money." }
+  - { p: "Do you need the legendary animals for 100% or a trophy?", r: "No. PowerPyx says they don't count for any trophy or for 100% completion. They're just good money. The Fair Game trophy needs a different animal: the buck Bret marks on your map after a few hunts." }
   - { p: "Why can't I find a legendary animal?", r: "Either Bret hasn't sent you its clue yet, or it's raining. PowerPyx says every unique animal disappears in rainy weather." }
 ---
 
@@ -36,21 +36,21 @@ perguntas:
 3. They **disappear when it rains**. Wait for dry weather.
 4. Use **focus** to see scent trails and the red outline of the animal from far away.
 
-When it's down, you either **send Bret a Snapmatic photo** of the body (he comes to pick it up) or load it in your vehicle and take it to his shop. They don't count for any trophy or for 100%.
+When it's down, you either **send Bret a Snapmatic photo** of the body (he comes to pick it up) or load it in your vehicle and take it to his shop. They don't count for any trophy or for 100%. The Fair Game trophy is for a different animal, the buck Bret marks on your map: see the [platinum guide](../gta-6-platinum-trophy-guide-roadmap/).
 
 ## All 9 legendary animals
 
 | Animal | Clue from Bret | Reward |
 | --- | --- | --- |
-| Panther | Belpoint Island (Mariana County) | $8,600 – $15,000 |
-| Black bear | South of Hamlet (Mariana County) | $6,800 – $12,000 |
-| Alligator | Between Wetman Bay and Cottonmouth Lake (Mariana County) | $16,250 – $28,250 |
-| Golf course alligator | Near the 4th hole at Leaf Links (Vice-Dale County) | $14,250 – $25,000 |
-| Coyote | Farms north of Belville (Leonard County) | $9,500 – $16,750 |
-| White fox | Near Howe Dairy, north Emerald Springs (Kelly County) | $10,500 – $18,250 |
-| Wild boar | Near the old radar station on Wild Hog Point (Kelly County) | $10,500 – $18,250 |
-| Swamp alligator | Deep inside Buckskin Swamp (Kelly County) | $7,900 – $13,750 |
-| Buck | Near the coast northeast of Grayson (Lummox County) | $6,400 – $11,250 |
+| Panther | Belpoint Island (Mariana County) | $8,600 to $15,000 |
+| Black bear | South of Hamlet (Mariana County) | $6,800 to $12,000 |
+| Alligator | Between Wetman Bay and Cottonmouth Lake (Mariana County) | $16,250 to $28,250 |
+| Golf course alligator | Near the 4th hole at Leaf Links (Vice-Dale County) | $14,250 to $25,000 |
+| Coyote | Farms north of Belville (Leonard County) | $9,500 to $16,750 |
+| White fox | Near Howe Dairy, north Emerald Springs (Kelly County) | $10,500 to $18,250 |
+| Wild boar | Near the old radar station on Wild Hog Point (Kelly County) | $10,500 to $18,250 |
+| Swamp alligator | Deep inside Buckskin Swamp (Kelly County) | $7,900 to $13,750 |
+| Buck | Near the coast northeast of Grayson (Lummox County) | $6,400 to $11,250 |
 
 ## Where exactly, and what to bring
 

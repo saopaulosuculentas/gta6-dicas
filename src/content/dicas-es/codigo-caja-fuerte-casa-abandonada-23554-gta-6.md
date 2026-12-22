@@ -54,3 +54,5 @@ Vender la carta o guardarla para la colección es decisión tuya: el propio jueg
 ## Cerca de ahí
 
 Emerald Springs también tiene [Selkie Hole](../selkie-hole-cueva-submarina-cuchillo-gta-6/), una cueva inundada con más meteoritos y un cuchillo único. Otra clave que está a la vista es la del [Mount Hailes Club (1818)](../codigo-caja-fuerte-mount-hailes-club-1818-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

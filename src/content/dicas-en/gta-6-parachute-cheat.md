@@ -1,0 +1,63 @@
+---
+titulo: "GTA 6 Parachute Cheat and the No Fall Damage Code"
+titulo_seo: "GTA 6 Parachute Cheat Code (PS5 and Xbox)"
+resumo: "The GTA 6 parachute cheat is Right, Up, Left, Up, Right, Up, Left, Up, Right. It unlocks after 50 jumps. Here is the no fall damage cheat too."
+categoria: codigos
+status: confirmado
+plataformas: [ps5, xbox]
+pt: "codigo-paraquedas-gta-6"
+codigo:
+  ps5: [direita, cima, esquerda, cima, direita, cima, esquerda, cima, direita]
+  xbox: [direita, cima, esquerda, cima, direita, cima, esquerda, cima, direita]
+  texto: "Open the in-game phone (Up on the D-pad), hold L1 + R1 (LB + RB on Xbox) and enter the sequence on the D-pad."
+efeito: "Gives you a parachute instantly."
+imagens:
+  - { arquivo: "locais-de-base-jump-gta-6/cones-torre.webp", legenda: "A base jump spot at the top of a tower, with the free parachute between the cones.", canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", minuto: "15:17" }
+  - { arquivo: "codigos-gta-6-como-usar/celular-do-jogo.webp", legenda: "The in-game phone, where you enter cheats.", canal: "GuideZone", url: "https://www.youtube.com/watch?v=jTQeLJf6uBA", minuto: "0:25" }
+fontes:
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-12-22T12:03:08-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-12-01T16:50:52-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "2:54", data: "2026-12-14T13:00:17-03:00" }
+  - { tipo: youtube, canal: "Sernando", url: "https://www.youtube.com/watch?v=_kBKOUa7pYE", titulo: "GTA 6 - All 61 Cheat Codes (Infinite Money, Max Ammo, Spawn Rare Cars & More)", minuto: "2:10", data: "2026-12-09T17:34:53-03:00" }
+descoberto_em: "2026-12-22T20:08:00-03:00"
+atualizado_em: "2026-12-22T20:08:00-03:00"
+historico:
+  - { data: "2026-12-22T20:08:00-03:00", nota: "Published as confirmed, with sequences checked against the in-game menu and more than one site." }
+perguntas:
+  - { p: "What is the parachute cheat in GTA 6?", r: "Right, Up, Left, Up, Right, Up, Left, Up, Right, while holding L1 and R1 (LB and RB on Xbox)." }
+  - { p: "Is there a no fall damage cheat in GTA 6?", r: "Yes: Down, Up, Up, Up, Up, Up, Up, Up, Down. It unlocks after you survive a 40 ft freefall 20 times." }
+---
+
+The parachute cheat in GTA 6 is **Right, Up, Left, Up, Right, Up, Left, Up, Right**. It saves you a trip back to the store to restock before jumping off a plane or a rooftop.
+
+## How to enter it
+
+1. Press Up on the D-pad to open your phone.
+2. Hold **L1 and R1** (**LB and RB** on Xbox).
+3. Without letting go, enter Right, Up, Left, Up, Right, Up, Left, Up, Right on the D-pad.
+
+It works the same on PS5 and Xbox. On the [cheats page](/en/cheats/), the **Full screen** button shows one arrow at a time, so you can prop your phone next to the TV.
+
+## How to unlock it
+
+Complete **50 skydives or base jumps** from 300 feet or higher. The [base jump spots](../gta-6-base-jump-locations/) come with a free parachute, so they are the quickest way to rack them up.
+
+## The other falling cheat
+
+| Cheat | Sequence | How to unlock |
+|---|---|---|
+| No fall damage | Down, Up, Up, Up, Up, Up, Up, Up, Down | Survive a 40 ft freefall 20 times |
+
+With it on, you can drop from any height without losing health. To get your 20 falls, stay close to the minimum height and heal in between.
+
+## Without cheats
+
+You only buy the regular parachute **once**, at an Ammu-Nation that sells clothes. See [where to get a parachute](../gta-6-parachute-location/), including free ones.
+
+The sequences on this page match across several sources: the in-game cheats menu in Incredilags' video, in-game use in Sernando's video, and the lists from GamesRadar+ and PowerPyx.
+
+## Before you use it
+
+- No cheat works before you **beat the main story**. After that, it shows up in **Progress > Cheats** once you finish its challenge.
+- Using any cheat **turns off trophies, achievements and saving** until you quit the game. Save first.
+- Looking for another one? See the [full list of all 61 cheats](../all-gta-6-cheats-list/) and [how to use cheats](../how-to-use-cheats-gta-6/).

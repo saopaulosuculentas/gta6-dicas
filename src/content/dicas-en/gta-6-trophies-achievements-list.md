@@ -125,7 +125,7 @@ These come with short or cryptic descriptions. We're listing them the way the ga
 | In The Beginning… | Have a cocktail with a view on Ocean Beach | Bronze | 5 |
 | Capital Offense | Smash out of a vehicle showroom, classic style | Bronze | 5 |
 | Let's Go Bowling | Something at the Kolt & Associates bowling alley | Bronze | 5 |
-| Ten Pin | Knock someone over with a melee hit from a moving vehicle | Bronze | 5 |
+| Ten Pin | On a motorcycle, knock down 10 pedestrians with kicks within 60 seconds | Bronze | 5 |
 | Personal Best | A partnership with mass appeal | Bronze | 5 |
 | Actions Speak Louder | Choices made, good or bad (GamesRadar+ notes 500 in total) | Bronze | 5 |
 | Bad Luck, I Guess | Second time's the charm | Bronze | 5 |

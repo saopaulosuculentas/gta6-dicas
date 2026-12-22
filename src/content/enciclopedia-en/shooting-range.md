@@ -70,6 +70,6 @@ Each challenge also unlocks a weapon wrap. More in [permanent health, stamina an
 
 Medals unlock three ammo cheats, which only work after you beat the story:
 
-- [Max ammo](../../tip/gta-6-max-ammo-cheat/): 25 bronze medals or better (PC Gamer says 20).
+- [Max ammo](../../tip/gta-6-max-ammo-cheat/): 25 bronze medals or better.
 - [Infinite ammo](../../tip/gta-6-infinite-ammo-cheat/): 25 silver medals or better.
 - [No reload](../../tip/gta-6-no-reload-cheat/): 25 gold medals.

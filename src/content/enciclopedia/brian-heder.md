@@ -23,7 +23,7 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-fix-all-projects-at-jasons-house-in-gta-6/", titulo: "How To Fix All Projects At Jason’s House In GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/", titulo: "GTA 6 fence locations: Where to sell stolen goods", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", titulo: "How To Get Legendary WEAPONS & Make Money Early in GTA 6!", minuto: "4:30", data: "2026-11-18T17:35:43-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/7/", titulo: "GTA 6 Chapter 1 Walkthrough: Pipework mission", data: "2026-11-19T09:23:30-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/", titulo: "Should you spare Arnold in GTA 6?", data: "2026-11-19T13:39:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", titulo: "GTA 6 mission list: All chapters and missions", data: "2026-11-18T08:00:00-03:00" }

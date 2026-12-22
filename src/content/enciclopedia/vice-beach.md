@@ -42,7 +42,7 @@ perguntas:
 - **Mural do 1010:** o Maka91Productions achou o 5º mural em Vice Beach, perto da entrada das Rialto Islands. Veja [murais do 1010](../../dica/murais-1010-grotti-cheetah-gta-6/).
 - **Quatro Cavaleiros:** um obelisco branco com estátuas de bronze em Vice Beach dá o número 7 da senha. Veja [mistério dos Quatro Cavaleiros](../../dica/misterio-quatro-cavaleiros-faca-gta-6/).
 - **No Flusher:** as marcas de vaso sanitário nas calçadas de Vice Beach levam ao Truffade Thrax. Veja [onde achar o Thrax](../../dica/truffade-thrax-onde-achar-gta-6/).
-- **Helicóptero:** há um heliponto na ponta norte de Vice Beach. Dica em verificação: [onde pegar helicóptero](../../dica/helicoptero-aviao-onde-pegar-gta-6/).
+- **Helicóptero:** há um heliponto na ponta norte de Vice Beach. Veja [onde pegar helicóptero](../../dica/helicoptero-aviao-onde-pegar-gta-6/).
 
 ## Curiosidades
 

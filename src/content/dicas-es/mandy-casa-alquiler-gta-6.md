@@ -12,7 +12,7 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/7/", titulo: "GTA 6 Chapter 1 Walkthrough: Pipework mission", data: "2026-11-19T09:23:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", titulo: "GTA 6 mission list: All chapters and missions", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=gyGEkYIcpYY", titulo: "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "1:30", data: "2026-11-18T22:00:00-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "1:54", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:54", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=8xUEwCgqFMs", titulo: "GTA 6 - The First 10 Things You Should Do! (Free Weapons, Money & Upgrades)", minuto: "7:48", data: "2026-11-19T13:00:22-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/can-you-romance-mandy-in-gta-6/", titulo: "Can You Romance Mandy In GTA 6?", data: "2026-11-18T19:09:00-03:00" }
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }

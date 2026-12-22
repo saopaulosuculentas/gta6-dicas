@@ -69,3 +69,5 @@ Los correos son de **Zanda Burg**, un multimillonario que nunca aparece. Trata a
 Cada meteorito se vende por **50 $** a Kenton o en una casa de empeño. Precios y más lugares en [meteoritos de GTA 6: precio y dónde venderlos](../meteorito-ubicacion-vender-gta-6/). Otro lugar lleno de ellos es [Selkie Hole](../selkie-hole-cueva-submarina-cuchillo-gta-6/).
 
 Más cosas en el fondo del mar: el [esqueleto de leviatán](../esqueleto-leviatan-fondo-del-mar-gta-6/) y los [krakens](../kraken-fondo-del-mar-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

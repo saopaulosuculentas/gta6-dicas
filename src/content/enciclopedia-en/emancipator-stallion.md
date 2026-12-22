@@ -17,7 +17,7 @@ relacionados: ["convict-kalinga-50", "ambrosia"]
 dicas: ["gta-6-secret-prison-tunnel-garage-code", "gta-6-how-to-sell-cars"]
 termos: ["Emancipator Stallion"]
 fontes:
-  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
 descoberto_em: "2026-12-07T20:08:00-03:00"
 atualizado_em: "2026-12-07T20:08:00-03:00"
 historico:

@@ -106,7 +106,7 @@ const dicasLigadas = lang === 'es'
             <label class="filtros__ordem">
               {tr(lang, { pt: 'Ordem', en: 'Sort', es: 'Orden' })}
               <select data-f-ordem>
-                <option value="nome">A–Z</option>
+                <option value="nome">{lang === 'en' ? 'A to Z' : 'A a Z'}</option>
                 <option value="loja">{tr(lang, { pt: 'Por loja', en: 'By store', es: 'Por tienda' })}</option>
               </select>
             </label>

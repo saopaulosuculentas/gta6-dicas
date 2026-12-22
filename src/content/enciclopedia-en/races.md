@@ -22,7 +22,7 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", titulo: "DON'T Finish Chapter 2 in GTA 6 Until You Do THIS!", minuto: "0:22", data: "2026-11-22T13:00:31-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=90ZyeSdyPPk", titulo: "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)", minuto: "4:24", data: "2026-11-24T11:42:32-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "8:41", data: "2026-11-23T15:53:45-03:00" }
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 – How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 - How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-achievements-list/", data: "2026-11-18T08:30:04-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }

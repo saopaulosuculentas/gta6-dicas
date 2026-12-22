@@ -43,7 +43,7 @@ Segundo o GamesRadar+, o requisito é **passar 8 horas com o seu parceiro**, jog
 
 - Nenhum código funciona antes de zerar a história principal (91 missões, segundo o PC Gamer). Depois disso aparece a opção Códigos na aba Progresso do menu, com o que já foi liberado.
 - Ativar qualquer código desliga os troféus e também o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer. Salve antes.
-- Os filtros Cataclysm (fumaça escura) e Faded Glory (TV antiga colorida) têm sequências parecidas, publicadas só pelo GamesRadar+. Estão na [lista completa dos 61 códigos](../todos-os-codigos-gta-6-lista-completa/).
+- Os filtros Cataclysm (fumaça escura) e Faded Glory (TV antiga colorida) têm sequências parecidas. Veja os [16 filtros de tela](../codigos-filtros-de-tela-gta-6/).
 - A sequência aparece igual no GamesRadar+ e no PC Gamer, que jogaram até liberar os códigos. Por isso o selo é "Confirmado".
 
 Veja também [como usar e desbloquear os códigos do GTA 6](../codigos-gta-6-como-usar/) e a [lista completa dos 61 códigos](../todos-os-codigos-gta-6-lista-completa/).

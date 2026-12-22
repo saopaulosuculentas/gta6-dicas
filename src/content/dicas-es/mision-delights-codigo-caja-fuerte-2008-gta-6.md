@@ -72,3 +72,5 @@ Si solo quieres el golpe, di que no. PC Gamer cree que las dos versiones valen l
 ## Más códigos de caja fuerte
 
 También tenemos los 14 códigos de las [operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/), el del [garaje del Declasse Vamos (2727)](../codigo-garaje-declasse-vamos-2727-gta-6/) y el de la [caja de Pete (3718)](../mision-avion-de-pete-codigo-3718-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

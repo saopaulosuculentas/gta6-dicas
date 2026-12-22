@@ -12,7 +12,7 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=aVX0cW71qnw", titulo: "GTA 6's NEW BIGGEST MYSTERY Is SOLVED! ($67,000 Reward + Legendary Knife)", minuto: "0:12", data: "2026-11-27T18:34:18-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=PEfuLO8xbRc", titulo: "GTA 6 - Tallaloka Knife and $67,200 Cash Reward Easter Egg Guide (Four Horsemen Mystery)", minuto: "0:23", data: "2026-11-27T15:00:11-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
-  - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery – MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
+  - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
 atualizado_em: "2026-11-30T19:22:00-03:00"
 historico:

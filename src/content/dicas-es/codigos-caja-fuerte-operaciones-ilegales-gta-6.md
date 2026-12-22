@@ -66,3 +66,5 @@ Palmer Fishing, Sunrise RV Park y Biker Hideout ya tienen dos fuentes: Palmer Fi
 - **¿Sin código? Vuélala.** Todas las cajas tienen la opción de explosivo, pero hace ruido.
 - **También puedes encontrar el código en el lugar.** En la Illegal Sneaker Trade, un personaje dice el número en voz alta. El modo enfoque (L3 y R3) resalta las notas.
 - GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio.
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

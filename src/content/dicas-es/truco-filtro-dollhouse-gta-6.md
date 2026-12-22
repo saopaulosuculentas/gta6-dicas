@@ -44,7 +44,7 @@ Según GamesRadar+, necesitas **pasar 8 horas con tu pareja**. El progreso que h
 
 - Ningún truco funciona antes de terminar la historia principal (91 misiones, según PC Gamer). Después aparece una opción Cheats en la pestaña Progress del menú de pausa.
 - Usar cualquier truco desactiva los trofeos, los logros y el guardado hasta que salgas del juego. Guarda antes.
-- Los filtros Cataclysm y Faded Glory tienen secuencias parecidas, publicadas solo por GamesRadar+. Están en la [lista completa de trucos](../trucos-gta-6-lista-completa/).
+- Los filtros Cataclysm y Faded Glory tienen secuencias parecidas. Mira los [16 filtros de pantalla](../trucos-filtros-de-pantalla-gta-6/).
 - La secuencia coincide en GamesRadar+ y PC Gamer, así que la etiqueta es "Confirmado".
 
 Mira también [cómo usar y desbloquear trucos en GTA 6](../como-usar-trucos-gta-6/) y la [lista completa de los 61 trucos](../trucos-gta-6-lista-completa/).

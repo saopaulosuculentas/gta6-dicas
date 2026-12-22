@@ -17,7 +17,7 @@ dicas: ["carros-classicos-wyman-gta-6", "bonus-edicao-ultimate-como-pegar-gta-6"
 termos: ["Thrillbilly Mud Club", "Find Cars for Wyman"]
 fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/credits", titulo: "Grand Theft Auto VI: créditos", data: "2026-11-19T09:00:00-03:00" }
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 – How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 - How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
   - { tipo: site, canal: "Clips Leonida (TikTok)", url: "https://www.tiktok.com/@clipsleonida/video/7711039647089954061", titulo: "You asked where all 15 of Wyman's classic car parts are in GTA 6", data: "2026-11-22T13:52:32-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses/", titulo: "How to collect your GTA 6 Ultimate Edition bonuses", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/", titulo: "How to unlock GTA 6 Ultimate Edition and pre-order bonuses", data: "2026-11-18T12:38:24-03:00" }

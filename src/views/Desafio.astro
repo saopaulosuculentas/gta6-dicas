@@ -1,0 +1,155 @@
+---
+// Desafio do mapa: jogo diário. Cinco pistas (pontos confirmados do nosso mapa) e um palpite no mapa de Leonida para cada.
+// As pistas mudam à meia-noite no fuso de quem joga e são as mesmas para todo mundo (src/lib/desafio.ts).
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_DESAFIO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import { MAPA, linkDicaPonto } from '../lib/mapaPontos';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+
+// entram só pistas boas: nada de missão (spoiler), nome repetido (haveria mais de um lugar certo)
+// nem texto que já diz o bairro. O filtro olha as 3 línguas, para o desafio do dia ser igual em todas.
+const nomes = MAPA.pontos.map((p) => p.titulo.en);
+const conta = (n: string) => nomes.filter((x) => x === n).length;
+// compara sem acento, sem letra dobrada e com k = c: o mapa escreve "Belville" e a dica "Bellville", "Talaloco" e "Tallaloko"
+const chao = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/k/g, 'c').replace(/(.)\1+/g, '$1');
+const lugares = [...new Set(MAPA.pontos.flatMap((p) => [p.bairro, p.condado?.replace(/ County$/, '')]).filter((x): x is string => Boolean(x)).map(chao))];
+const entrega = (p: (typeof MAPA.pontos)[number]) => { const texto = chao((['pt', 'en', 'es'] as const).map((l) => `${p.titulo[l]} ${p.resumo[l]}`).join(' ')); return lugares.some((x) => texto.includes(x)); };
+// o nome lembra o lugar de outro jeito, ou a pista conta parte da história
+const FORA = new Set(['base-militar-mile-zero', 'salto-acrobatico-southpoint-airfield', 'salto-acrobatico-richard-barebone-overpass', 'salto-acrobatico-mud-club-pond', 'escultura-thrillbilly-mascot', 'paraquedas-do-pico-do-kalaga', 'meditacao-swamp', 'apartamento-da-bandeira-de-cuba', 'starlet-motel-capitulo-2', 'apartamento-201-capitulo-3', 'y-hotel-capitulo-4']);
+const pistas = MAPA.pontos
+  .filter((p) => p.status === 'confirmado' && !['missao', 'servico', 'arma', 'dinheiro'].includes(p.categoria) && p.bairro && conta(p.titulo.en) === 1 && !FORA.has(p.id) && !entrega(p))
+  .map((p) => ({ i: p.id, t: p.titulo[lang], r: p.resumo[lang], b: p.bairro, c: p.condado, x: p.x, y: p.y, h: linkDicaPonto(p, lang) }));
+
+const curto = L({ pt: 'Desafio do mapa', en: 'Map challenge', es: 'Desafío del mapa' });
+const txt = {
+  nome: L({ pt: 'Desafio do mapa GTA 6', en: 'GTA 6 map challenge', es: 'Desafío del mapa GTA 6' }),
+  desafio: L({ pt: 'Desafio', en: 'Challenge', es: 'Desafío' }),
+  treino: L({ pt: 'Treino', en: 'Practice', es: 'Práctica' }),
+  pista: L({ pt: 'Pista', en: 'Clue', es: 'Pista' }),
+  toque: L({ pt: 'Toque no mapa onde você acha que fica.', en: 'Tap the map where you think it is.', es: 'Toca el mapa donde crees que está.' }),
+  pronto: L({ pt: 'Toque em outro lugar para mudar, ou confirme.', en: 'Tap somewhere else to change it, or confirm.', es: 'Toca otro lugar para cambiarlo, o confirma.' }),
+  confirma: L({ pt: 'Confirmar palpite', en: 'Confirm guess', es: 'Confirmar' }),
+  proxima: L({ pt: 'Próxima pista', en: 'Next clue', es: 'Siguiente pista' }),
+  resultado: L({ pt: 'Ver resultado', en: 'See result', es: 'Ver resultado' }),
+  dica: L({ pt: 'Ver o condado (vale 60%)', en: 'Show the county (60% points)', es: 'Ver el condado (vale 60%)' }),
+  pontos: L({ pt: 'pontos', en: 'points', es: 'puntos' }),
+  fica: L({ pt: 'Fica em', en: 'It is in', es: 'Está en' }),
+  de: L({ pt: 'de', en: 'out of', es: 'de' }),
+  seguidos: L({ pt: 'Dias seguidos', en: 'Day streak', es: 'Días seguidos' }),
+  melhor: L({ pt: 'Seu recorde', en: 'Your best', es: 'Tu récord' }),
+  eraTreino: L({ pt: 'Treino não conta para o recorde.', en: 'Practice does not count toward your best.', es: 'La práctica no cuenta para el récord.' }),
+  mais: L({ pt: 'Aproximar', en: 'Zoom in', es: 'Acercar' }),
+  menos: L({ pt: 'Afastar', en: 'Zoom out', es: 'Alejar' }),
+  copiado: L({ pt: 'Copiado. Cole no grupo dos amigos.', en: 'Copied. Paste it in your group chat.', es: 'Copiado. Pégalo en el grupo de amigos.' }),
+};
+const titulo = L({ pt: 'Desafio do mapa do GTA 6', en: 'GTA 6 map challenge', es: 'Desafío del mapa de GTA 6' });
+const tituloSeo = L({ pt: 'Desafio do mapa do GTA 6: você conhece Leonida?', en: 'GTA 6 Map Challenge: How Well Do You Know Leonida?', es: 'Desafío del mapa de GTA 6: ¿conoces Leonida?' });
+const descricao = L({
+  pt: 'Jogo diário grátis: leia a pista e marque no mapa do GTA 6 onde fica, com 5 lugares por dia, iguais para todo mundo, e placar para mandar aos amigos.',
+  en: 'A free daily game: read the clue and mark the spot on the GTA 6 map. Five places a day, the same for everyone, with a score to compare with friends.',
+  es: 'Juego diario gratis: lee la pista y marca en el mapa de GTA 6 dónde está, con 5 lugares por día, iguales para todos, y puntaje para comparar con tus amigos.',
+});
+const perguntas = [
+  { p: L({ pt: 'Como funciona a pontuação?', en: 'How does scoring work?', es: '¿Cómo funciona el puntaje?' }), r: L({ pt: 'Cada pista vale até 1.000 pontos. Quanto mais perto do lugar certo, mais pontos. Ver o condado ajuda, mas a pista passa a valer 60%.', en: 'Each clue is worth up to 1,000 points. The closer you are, the more you get. Showing the county helps, but the clue is then worth 60%.', es: 'Cada pista vale hasta 1.000 puntos. Cuanto más cerca, más puntos. Ver el condado ayuda, pero la pista pasa a valer el 60%.' }) },
+  { p: L({ pt: 'Quando sai o próximo desafio?', en: 'When is the next challenge?', es: '¿Cuándo sale el próximo desafío?' }), r: L({ pt: 'Todo dia, à meia-noite no horário do seu aparelho. Enquanto isso, dá para treinar com pistas sorteadas.', en: 'Every day at midnight on your device. Until then you can practice with random clues.', es: 'Cada día, a medianoche en tu dispositivo. Mientras tanto puedes practicar con pistas al azar.' }) },
+  { p: L({ pt: 'Tem spoiler da história?', en: 'Are there story spoilers?', es: '¿Hay spoilers de la historia?' }), r: L({ pt: 'As pistas são de lugares, colecionáveis, veículos e easter eggs. Missões da história ficam de fora.', en: 'Clues are about places, collectibles, vehicles and easter eggs. Story missions are left out.', es: 'Las pistas son de lugares, coleccionables, vehículos y easter eggs. Las misiones de la historia quedan fuera.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_DESAFIO, titulo, perguntas)} alternativa={alternativas(ROTAS_DESAFIO)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({ pt: 'Leia a pista e marque no mapa onde fica. Cinco lugares por dia, iguais para todo mundo.', en: 'Read the clue and mark the spot on the map. Five places a day, the same for everyone.', es: 'Lee la pista y marca en el mapa dónde está. Cinco lugares por día, iguales para todos.' })}
+  </CabecaFerramenta>
+
+  <main class="miolo">
+    <div class="desafio" data-desafio data-txt={JSON.stringify(txt)}>
+      <div class="desafio__lado">
+        <p class="desafio__topo"><span data-numero>{txt.desafio}</span> <span data-rodada></span> <b data-placar></b></p>
+        <div data-jogo>
+          <h2 data-titulo>{L({ pt: 'Carregando a pista', en: 'Loading the clue', es: 'Cargando la pista' })}</h2>
+          <p data-texto><noscript>{L({ pt: 'Ligue o JavaScript para jogar.', en: 'Turn on JavaScript to play.', es: 'Activa JavaScript para jugar.' })}</noscript></p>
+        </div>
+        <div data-fim hidden>
+          <h2 data-total></h2>
+          <p class="desafio__emojis" data-emojis></p>
+          <p data-serie></p>
+          <div class="desafio__botoes">
+            <button type="button" data-partilha>{L({ pt: 'Mandar para os amigos', en: 'Send to friends', es: 'Enviar a tus amigos' })}</button>
+            <button type="button" class="leve" data-treinar>{L({ pt: 'Treinar mais 5', en: 'Practice 5 more', es: 'Practicar 5 más' })}</button>
+            <button type="button" class="leve" data-volta-dia hidden>{L({ pt: 'Ver o resultado do dia', en: 'See today’s result', es: 'Ver el resultado del día' })}</button>
+          </div>
+          <p class="desafio__copiado" role="status" data-copiado></p>
+          <ul data-onde></ul>
+          <p>{L({ pt: 'Volte amanhã: tem desafio novo todo dia.', en: 'Come back tomorrow: there is a new challenge every day.', es: 'Vuelve mañana: hay un desafío nuevo cada día.' })}</p>
+        </div>
+      </div>
+      <div class="desafio__quadro">
+        <div class="desafio__mapa" data-mapa tabindex="0" role="application" aria-label={L({ pt: 'Mapa de Leonida. Use as setas para mover e Enter para marcar o centro.', en: 'Map of Leonida. Use the arrow keys to move and Enter to mark the center.', es: 'Mapa de Leonida. Usa las flechas para mover y Enter para marcar el centro.' })} data-base={u('/mapa/leonida')} data-dx="743" data-dy="225" data-w="2609" data-h="3645"></div>
+        <p class="desafio__credito">{L({ pt: 'Mapa: Rockstar Games (pôster oficial de Leonida).', en: 'Map: Rockstar Games (official Leonida poster).', es: 'Mapa: Rockstar Games (póster oficial de Leonida).' })} <a href={linkAba('mapa', lang)}>{L({ pt: 'Abrir o mapa completo', en: 'Open the full map', es: 'Abrir el mapa completo' })}</a></p>
+      </div>
+      <div class="desafio__acoes" data-jogo>
+        <p class="desafio__retorno" role="status" data-retorno></p>
+        <div class="desafio__botoes">
+          <button type="button" data-confirma disabled>{txt.confirma}</button>
+          <button type="button" class="leve" data-dica>{txt.dica}</button>
+          <a data-link hidden target="_blank" rel="noopener">{L({ pt: 'Ver a dica deste lugar', en: 'See the guide for this place', es: 'Ver la guía de este lugar' })}</a>
+        </div>
+      </div>
+    </div>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Como jogar', en: 'How to play', es: 'Cómo jugar' })}</h2>
+      <p>{L({
+        pt: `As pistas saem dos ${pistas.length} lugares confirmados do nosso mapa que servem para o jogo. Cada acerto mostra onde fica de verdade e leva à dica, então você treina para achar tudo no GTA 6 enquanto joga.`,
+        en: `Clues come from the ${pistas.length} confirmed places on our map that suit the game. Every answer shows the real spot and links to the guide, so you learn where things are in GTA 6 as you play.`,
+        es: `Las pistas salen de los ${pistas.length} lugares confirmados de nuestro mapa que sirven para el juego. Cada respuesta muestra dónde está de verdad y lleva a la guía, así aprendes a encontrar todo en GTA 6 mientras juegas.`,
+      })}</p>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+    </section>
+    <script type="application/json" id="desafio-dados" set:html={JSON.stringify(pistas).replace(/</g, '\\u003c')}></script>
+  </main>
+</Base>
+
+<style>
+  .desafio { display: grid; grid-template-columns: minmax(260px, 1fr) 1.5fr; grid-template-rows: auto 1fr; gap: 14px 18px; align-items: start; margin-bottom: 26px; }
+  .desafio [hidden] { display: none; }
+  .desafio__lado { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px; }
+  .desafio__quadro { grid-column: 2; grid-row: 1 / span 2; }
+  .desafio__acoes { grid-column: 1; }
+  .desafio__topo { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 8px; color: var(--nevoa); font-size: 0.92rem; }
+  .desafio__topo b { margin-left: auto; color: var(--ambar); }
+  .desafio h2 { margin: 0 0 6px; line-height: 1.1; }
+  .desafio p { margin: 0 0 10px; }
+  .desafio__retorno { min-height: 1.5em; color: var(--menta); font-weight: 600; }
+  .desafio__botoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+  .desafio button { font: 700 0.98rem var(--f-corpo); padding: 11px 18px; border-radius: 99px; border: 1px solid var(--menta); background: var(--menta); color: var(--tinta); cursor: pointer; }
+  .desafio button.leve { background: var(--placa-2); color: var(--papel); border-color: var(--linha); font-weight: 600; }
+  .desafio button:disabled { opacity: 0.55; cursor: default; }
+  .desafio__emojis { font-size: 2rem; letter-spacing: 4px; }
+  .desafio ul { margin: 0 0 12px; padding: 0; list-style: none; }
+  .desafio li { padding: 4px 0; }
+  .desafio__copiado { white-space: pre-line; color: var(--menta); }
+  .desafio__mapa { height: min(72vh, 640px); border: 1px solid var(--linha); border-radius: var(--raio); background: #0b1a26; cursor: crosshair; }
+  .desafio__credito { font-size: 0.85rem; color: var(--nevoa); margin-top: 6px !important; }
+  .desafio :global(.desafio-pino) { border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 3px #000, 0 2px 10px rgba(0, 0, 0, 0.7); }
+  .desafio :global(.desafio-pino.palpite) { background: #ff4fa3; }
+  .desafio :global(.desafio-pino.certo) { background: #3ce9c1; }
+  @media (max-width: 760px) { .desafio { display: flex; flex-direction: column; align-items: stretch; gap: 10px; } .desafio__mapa { height: 52vh; } .desafio__acoes { position: sticky; bottom: 0; z-index: 1001; background: var(--tinta); padding: 8px 0; } }
+</style>
+
+<script>
+  import 'leaflet/dist/leaflet.css';
+  import { iniciaDesafio } from '../lib/desafio';
+  iniciaDesafio();
+</script>

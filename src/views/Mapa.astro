@@ -9,7 +9,7 @@ import MapaAchados from '../components/MapaAchados.astro';
 import { u } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
-import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA } from '../lib/rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA, ROTAS_INCORPORAR } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
 
@@ -131,6 +131,7 @@ const jsonld = {
       es: 'Arrastra para moverte, usa la rueda del ratón o los dedos para acercar y toca un pin para ver qué es y abrir el truco. Los botones de arriba muestran una categoría a la vez. Solo entra en el mapa lo confirmado (dos fuentes independientes o la propia Rockstar). Por ahora la mayoría de los pines está en el barrio, según las fuentes; el punto exacto entra a medida que lo revisamos en video. Las tiendas sin barrio conocido solo aparecen en la lista.',
     })}</p>
     <p>{tr(lang, { pt: 'Quer marcar o que já pegou? Use o', en: 'Want to check off what you already have? Use the', es: '¿Quieres marcar lo que ya tienes? Usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a> {tr(lang, { pt: 'Ou veja o', en: 'Or open the', es: 'O mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>.</p>
+    <p>{tr(lang, { pt: 'Tem blog ou fórum?', en: 'Running a blog or forum?', es: '¿Tienes un blog o foro?' })} <a href={u(ROTAS_INCORPORAR[lang])}>{tr(lang, { pt: 'Coloque este mapa no seu site', en: 'Add this map to your site', es: 'Pon este mapa en tu sitio' })}</a>.</p>
     <p>{tr(lang, { pt: 'Procurando um lugar pelo nome? Veja o', en: 'Looking for a place by name? See the', es: '¿Buscas un lugar por su nombre? Mira el' })} <a href={u(ROTAS_ONDE_FICA[lang])}>{tr(lang, { pt: 'índice Onde fica?, de A a Z', en: 'Where is it? index, A to Z', es: 'índice ¿Dónde está?, de la A a la Z' })}</a>.</p>
     <p>{tr(lang, { pt: 'Quer a lista completa com fontes? Veja a aba', en: 'Want the full list with sources? See the', es: '¿Quieres la lista completa con fuentes? Mira la pestaña' })} <a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores tab', es: 'Tiendas' })}</a>.</p>
   </section>
@@ -140,6 +141,8 @@ const jsonld = {
   import 'leaflet/dist/leaflet.css';
   import L from 'leaflet';
   import { ligaFiltros } from '../lib/filtro';
+  import { CHAVE_ACHADOS, juntaMarcasDoMapa } from '../lib/achados';
+  import { leMarcas, mudaMarcas, aoMudarFora } from '../lib/marcas';
 
   type Ponto = { id: string; loja: string; nome: string; tipo: string; bairro: string; x: number; y: number; aprox: boolean; vende: string; link: string; status: string };
   const el = document.getElementById('mapa-leonida');
@@ -164,10 +167,9 @@ const jsonld = {
 
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
     // checklist "Já peguei": ids dos pontos do mapa completo, salvos só neste navegador
-    const CHAVE = 'macetes-mapa-achados';
-    let pegos = new Set<string>();
-    try { pegos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
-    const salva = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...pegos])); } catch {} };
+    // (mesma chave do Progresso 100%: marcar em um aparece no outro)
+    juntaMarcasDoMapa();
+    let pegos = leMarcas(CHAVE_ACHADOS);
     const ehPonto = (p: Ponto) => p.loja.startsWith('p-');
     const fazIcone = (p: Ponto, pego: boolean) => L.divIcon({
       className: 'pino',
@@ -204,7 +206,9 @@ const jsonld = {
     const botoesPego = [...lista.querySelectorAll<HTMLButtonElement>('[data-pego]')];
     if (painel && botoesPego.length) {
       const validos = new Set(botoesPego.map((b) => b.dataset.pego!));
-      pegos = new Set([...pegos].filter((id) => validos.has(id)));
+      // na chave há marcas sem pino nesta página: aqui só contam as que têm, e gravar nunca apaga as outras
+      const daqui = (s: Set<string>) => new Set([...s].filter((id) => validos.has(id)));
+      pegos = daqui(pegos);
       const marcadorDe = new Map(todos.filter(({ p }) => ehPonto(p)).map(({ p, m }) => [p.id, { p, m }]));
       const esconder = painel.querySelector<HTMLButtonElement>('[data-ach-esconder]')!;
       const zerar = painel.querySelector<HTMLButtonElement>('[data-ach-zerar]')!;
@@ -233,12 +237,21 @@ const jsonld = {
         document.querySelectorAll<HTMLButtonElement>('[data-pego-balao]').forEach((b) => b.setAttribute('aria-pressed', String(pegos.has(b.dataset.pegoBalao!))));
       };
       const alterna = (id: string) => {
-        pegos.has(id) ? pegos.delete(id) : pegos.add(id);
-        salva();
-        const alvo = marcadorDe.get(id);
-        if (alvo) alvo.m.setIcon(fazIcone(alvo.p, pegos.has(id)));
+        const sim = !pegos.has(id);
+        atualiza(mudaMarcas(CHAVE_ACHADOS, (s) => { sim ? s.add(id) : s.delete(id); }));
+      };
+      /** Troca a lista e redesenha só os pinos que mudaram. */
+      const atualiza = (s: Set<string>) => {
+        const antes = pegos;
+        pegos = daqui(s);
+        new Set([...antes, ...pegos]).forEach((id) => {
+          if (antes.has(id) === pegos.has(id)) return;
+          const alvo = marcadorDe.get(id);
+          if (alvo) alvo.m.setIcon(fazIcone(alvo.p, pegos.has(id)));
+        });
         pinta();
       };
+      aoMudarFora([CHAVE_ACHADOS], () => atualiza(leMarcas(CHAVE_ACHADOS)));
       botoesPego.forEach((b) => { b.hidden = false; b.closest('li')!.classList.add('com-pego'); b.addEventListener('click', () => alterna(b.dataset.pego!)); });
       el.addEventListener('click', (e) => {
         const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-pego-balao]');
@@ -250,12 +263,8 @@ const jsonld = {
       painel.querySelector('[data-ach-nao]')!.addEventListener('click', () => fechaConfirma(true));
       confirma.addEventListener('keydown', (e) => { if ((e as KeyboardEvent).key === 'Escape') fechaConfirma(true); });
       painel.querySelector('[data-ach-sim]')!.addEventListener('click', () => {
-        const antes = [...pegos];
-        pegos.clear();
-        salva();
-        antes.forEach((id) => { const alvo = marcadorDe.get(id); if (alvo) alvo.m.setIcon(fazIcone(alvo.p, false)); });
+        atualiza(mudaMarcas(CHAVE_ACHADOS, (s) => validos.forEach((id) => s.delete(id))));
         fechaConfirma(false);
-        pinta();
         esconder.focus();
       });
       painel.hidden = false;

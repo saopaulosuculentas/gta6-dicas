@@ -11,7 +11,7 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=k8qxMFRDzZ4", titulo: "GTA 6: Don't Make These 10 Mistakes in Chapter 4", minuto: "0:11", data: "2026-11-22T13:03:41-03:00" }
   - { tipo: youtube, canal: "Pixden", url: "https://www.youtube.com/watch?v=v6vQFyUfHl8", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 4 (No Spoilers)", minuto: "0:13", data: "2026-11-21T12:24:23-03:00" }
-  - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=KipVew3av6Q", titulo: "GTA 6: Eddie Acosta's Rooftop Party – Pay or Refuse? (Chapter 4 Guide)", minuto: "0:14", data: "2026-11-24T17:30:04-03:00" }
+  - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=KipVew3av6Q", titulo: "GTA 6: Eddie Acosta's Rooftop Party - Pay or Refuse? (Chapter 4 Guide)", minuto: "0:14", data: "2026-11-24T17:30:04-03:00" }
   - { tipo: youtube, canal: "Daylight Heist", url: "https://www.youtube.com/watch?v=endIEH-Io64", titulo: "GTA 6 Free Supercar (Chapter 4): Don't Pick the Wrong One", minuto: "0:11", data: "2026-11-23T09:12:23-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/", titulo: "All Missable Missions In GTA 6 And How To Start Them", data: "2026-11-25T16:40:00-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"

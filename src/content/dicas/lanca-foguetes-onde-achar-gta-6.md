@@ -10,14 +10,15 @@ imagens:
   - { arquivo: "lanca-foguetes-onde-achar-gta-6/mapa-ferro-velho.webp", legenda: "O mapa que o WiLLiSGaming mostra para o ferro-velho, entre Kelly County e Vice-Dale County.", canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", minuto: "2:06" }
   - { arquivo: "lanca-foguetes-onde-achar-gta-6/bunker.webp", legenda: "Dentro do bunker: a caixa com a Conspiracist Type 9 e as granadas na prateleira.", canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", minuto: "2:02" }
 fontes:
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "2:18", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "15:15", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "5:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "FuriousFade", url: "https://www.youtube.com/watch?v=rPA0QpIjEHA", titulo: "FINDING HIDDEN STASHES WITH CRAZY LOOT IN GTA 6!", minuto: "6:24", data: "2026-11-19T18:46:12-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-11-20T10:48:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Entrou o link para o código do lança-foguetes." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Confirmada: Milo, Millzaa, Rodwenn e FuriousFade foram ao mesmo lugar. Entram o Griffin Shooting Range em Balsero como referência, o alçapão no piso do trailer (o WiLLiSGaming fala em porta de bunker no fundo) e o nome H-AT Launcher que aparece na tela." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: um canal só (WiLLiSGaming). O lugar foi tirado do mapa que aparece no vídeo, porque a fala cita outra região." }
 perguntas:
@@ -67,3 +68,7 @@ No armazém da Black Eagle, onde fica o rifle **Black Eagle Import M306 TMR**, h
 ## A arma que vem junto
 
 A **Conspiracist Type 9** aparece com o nome em amarelo, o sinal de arma única. Segundo o WiLLiSGaming, esse tipo de arma fica com você mesmo se morrer. Para levar armas no porta-malas, veja [como guardar armas no carro](../como-guardar-armas-no-carro-gta-6/), e para o resto do arsenal, a [lista de armas do GTA 6](../armas-gta-6-lista/). Outros esconderijos que dá para saquear logo no começo estão em [itens secretos do início](../itens-secretos-inicio-gta-6/).
+
+## Código do lança-foguetes
+
+Depois de zerar a história e explodir 100 veículos, um código entrega o H-AT na hora. Veja os [códigos de armas explosivas](../codigos-armas-explosivas-gta-6/).

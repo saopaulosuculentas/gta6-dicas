@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "2:18", data: "2026-11-18T16:35:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "5:43", data: "2026-12-14T13:00:17-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T20:08:00-03:00"
 historico:
+  - { data: "2026-12-22T20:08:00-03:00", nota: "Nombre y secuencia comprobados en el menú de trucos del propio juego." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Se agregó una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "PowerPyx también llama a esta secuencia No Reload, igual que esta página. Solo Kotaku usa otro nombre." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Aviso: Kotaku llama a esta misma secuencia Infinite Ammo. Aún no se comprobó en pantalla." }
@@ -53,6 +55,4 @@ Mira también [cómo usar y desbloquear trucos en GTA 6](../como-usar-trucos-gta
 
 ## Aviso: el nombre cambia entre fuentes
 
-**Actualización:** PowerPyx también llama a esta secuencia **No Reload**, y su Infinite Ammo termina con tres Abajo, igual que en este sitio. Solo Kotaku cambia los nombres.
-
-Kotaku publica **esta misma secuencia** con el nombre **Infinite Ammo**. Nuestras otras fuentes la llaman sin recarga y dan otra secuencia, que termina con tres Abajo, para la munición infinita. Hasta comprobarlo en pantalla, mantenemos los nombres como están.
+**Comprobado en el juego:** el menú de trucos del propio GTA 6, en el video de Incredilags, llama a esta secuencia **No Reload** y dice que la munición no se acaba ni hay que recargar. La [munición infinita](../truco-municion-infinita-gta-6/) es otra y termina con tres Abajo. Kotaku cambia los nombres de las dos.

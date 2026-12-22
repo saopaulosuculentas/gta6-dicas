@@ -20,7 +20,7 @@ fontes:
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=8ioFGPmXTAw", titulo: "HOW TO GET ALL SECRET RARE CARS IN GTA 6! (RARE VEHICLE LOCATIONS)", minuto: "3:15", data: "2026-11-20T04:08:03-03:00" }
   - { tipo: youtube, canal: "KingAlexHD", url: "https://www.youtube.com/watch?v=pPQWH2ELkgc", titulo: "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)", minuto: "7:11", data: "2026-11-19T18:33:48-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "7:55", data: "2026-11-19T20:00:17-03:00" }
-  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 – Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 - Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
 atualizado_em: "2026-12-01T05:20:00-03:00"
@@ -38,4 +38,4 @@ perguntas:
 - **Carro do Paul Walker:** o **Eclipse verde** de Velozes e Furiosos fica numa garagem dupla, com a placa **HAD YOU**. Espere ter o Moses para registrar e ficar com ele. Veja [carro do Paul Walker](../../dica/carro-paul-walker-eclipse-gta-6/).
 - **Grotti Itali RSX:** fica numa garagem na **ponta norte** da ilha. Tem alarme e rastreador avançado e só sai com o clonador de chave. Veja [onde achar o Grotti Itali RSX](../../dica/grotti-itali-rsx-onde-achar-gta-6/) e o verbete [Grotti Itali RSX](../grotti-itali-rsx/).
 - **Cartas colecionáveis:** o Imack Studios achou cartas na mesa da garagem de uma mansão da ilha. Veja [cartas colecionáveis](../../dica/cartas-colecionaveis-gta-6/).
-- **Mansão com fuzil:** uma mansão da ilha teria um fuzil lendário e um Emerus vermelho sem rastreador. Dica em verificação: [locais de roubo com arma lendária](../../dica/locais-de-roubo-arma-lendaria-dinheiro-gta-6/).
+- **Mansão com fuzil:** uma mansão da ilha teria um fuzil lendário e um Emerus vermelho sem rastreador. Veja os [locais de roubo com arma lendária](../../dica/locais-de-roubo-arma-lendaria-dinheiro-gta-6/).

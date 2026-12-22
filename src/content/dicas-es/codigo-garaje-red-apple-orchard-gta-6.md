@@ -53,3 +53,5 @@ Junto a la casa vieja del huerto hay una **carreta de verduras** con las palabra
 ## Cuidado con el número equivocado
 
 Algunos videos dicen **36782** en la narración. Ese número tiene solo cinco cifras y no abre la puerta: falta el cero. En el teclado del juego, el código correcto es **360782**.
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

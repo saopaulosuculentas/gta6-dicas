@@ -2,8 +2,9 @@
 import { render } from 'astro:content';
 import { u, todasDicas, linkDica, slugDe, type Dica } from './util';
 import populares from '../../dados/mais-buscados.json';
-import { nomeCategoria, type Categoria, type Lang } from './i18n';
+import { nomeCategoria, tr, type Categoria, type Lang } from './i18n';
 import type { Item } from './busca';
+import { ferramentas } from './ferramentas';
 import { todosVerbetes, linkVerbete, nomeTipo } from './enciclopedia';
 
 const semMarcacao = (s: string) =>
@@ -61,6 +62,9 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
       };
     }),
   );
+  // as ferramentas (rastreadores, tabelas, mapa) também
+  const secao = tr(lang, { pt: 'Ferramenta', en: 'Tool', es: 'Herramienta' });
+  for (const f of ferramentas(lang)) itens.push({ t: f.nome, r: f.texto, c: secao, u: f.href, ok: true, b: f.busca, p: [{ l: [f.texto] }] });
   // verbetes da enciclopédia também entram na busca
   for (const v of await todosVerbetes(lang)) {
     const d = v.data;

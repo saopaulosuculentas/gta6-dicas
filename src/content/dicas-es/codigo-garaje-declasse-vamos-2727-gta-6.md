@@ -59,3 +59,5 @@ La entrega paga **$4,200**, más un bono que depende del estado del auto, así q
 ## Códigos parecidos
 
 Muchas puertas y cajas fuertes de GTA 6 tienen el código escrito cerca, como esta. Otro garaje con teclado y un auto adentro es el del [Red Apple Orchard (360782)](../codigo-garaje-red-apple-orchard-gta-6/). También mira los [códigos de caja fuerte de las operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

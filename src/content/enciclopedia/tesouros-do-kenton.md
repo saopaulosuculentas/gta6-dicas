@@ -19,7 +19,7 @@ fontes:
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:47", data: "2026-11-18T21:36:13-03:00" }
   - { tipo: youtube, canal: "JoblessGarrett", url: "https://www.youtube.com/watch?v=pRLPb15hIyA", titulo: "EASY GTA 6 MONEY LOCATION! $3200 in 30 minutes (Early Game treasure hunt)", minuto: "3:50", data: "2026-11-18T18:49:35-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-underwater-discoveries-kentons-treasures-guide/", titulo: "All Underwater Discoveries In GTA 6 - Kenton's Treasures Guide", data: "2026-11-19T06:42:51-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "1:06", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:06", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=PyTGgOUpOK8", titulo: "ALL 7 TREASURE LOCATIONS In Nuestra Senora De La Noche! GTA 6 Guide", minuto: "0:48", data: "2026-11-18T21:39:04-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", titulo: "How To Get Legendary WEAPONS & Make Money Early in GTA 6!", minuto: "6:41", data: "2026-11-18T17:35:43-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "6:05", data: "2026-11-19T00:06:06-03:00" }

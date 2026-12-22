@@ -1,0 +1,99 @@
+---
+// Rastreador dos 55 troféus/conquistas. Dados: src/data/trofeus.json (tirados das dicas de troféus e platina).
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Rastreador, { type GrupoRastreador } from '../components/Rastreador.astro';
+import { u, linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_PROGRESSO, ROTAS_MEU_JOGO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import DADOS from '../data/trofeus.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+type Trofeu = { id: string; nome_en: string; nome_pt: string | null; nome_es: string | null; tipo: 'platina' | 'ouro' | 'prata' | 'bronze'; g: number | null; grupo: string; fazer: Tri; ajuda: Tri | null; alvo: number | null; perdivel: boolean | null; nota_perdivel: Tri | null; dica: Tri<string | null> };
+const trofeus = DADOS.itens as Trofeu[];
+
+const TIPO = {
+  platina: L({ pt: 'Platina', en: 'Platinum', es: 'Platino' }),
+  ouro: L({ pt: 'Ouro', en: 'Gold', es: 'Oro' }),
+  prata: L({ pt: 'Prata', en: 'Silver', es: 'Plata' }),
+  bronze: L({ pt: 'Bronze', en: 'Bronze', es: 'Bronce' }),
+};
+const GRUPOS: { id: string; cor: string; titulo: string; sobre: string }[] = [
+  { id: 'historia', cor: 'var(--coral)', titulo: L({ pt: 'História', en: 'Story', es: 'Historia' }), sobre: L({ pt: 'Saem jogando as missões principais.', en: 'You get these by playing the main missions.', es: 'Salen al jugar las misiones principales.' }) },
+  { id: 'personagens', cor: 'var(--rosa)', titulo: L({ pt: 'Personagens', en: 'Characters', es: 'Personajes' }), sobre: L({ pt: 'Vêm das missões de quem você conhece pelo mapa.', en: 'They come from the people you meet around the map.', es: 'Vienen de las misiones de la gente que conoces en el mapa.' }) },
+  { id: 'atividades', cor: 'var(--menta)', titulo: L({ pt: 'Atividades e exploração', en: 'Activities and exploration', es: 'Actividades y exploración' }), sobre: L({ pt: 'Os que mais tomam tempo. Use o contador para não se perder.', en: 'The most time-consuming ones. Use the counter to keep track.', es: 'Los que más tiempo llevan. Usa el contador para no perderte.' }) },
+  { id: 'crimes', cor: 'var(--azul)', titulo: L({ pt: 'Crimes e polícia', en: 'Crime and police', es: 'Delitos y policía' }), sobre: L({ pt: 'Assaltos, fugas e encrenca pelo mapa.', en: 'Robberies, getaways and trouble around the map.', es: 'Robos, escapes y líos por el mapa.' }) },
+  { id: 'dinheiro', cor: 'var(--ambar)', titulo: L({ pt: 'Dinheiro, carros e garagens', en: 'Money, cars and garages', es: 'Dinero, coches y garajes' }), sobre: L({ pt: 'Andam juntos com o que você já gasta e rouba.', en: 'They add up with what you already spend and steal.', es: 'Suman con lo que ya gastas y robas.' }) },
+  { id: 'curiosos', cor: 'var(--roxo)', titulo: L({ pt: 'Curiosos', en: 'Oddballs', es: 'Curiosos' }), sobre: L({ pt: 'A descrição do jogo é só uma pista.', en: 'The in-game description is only a hint.', es: 'La descripción del juego es solo una pista.' }) },
+  { id: 'platina', cor: '#9fd8ff', titulo: L({ pt: 'Platina', en: 'Platinum', es: 'Platino' }), sobre: L({ pt: 'Sai sozinha quando você tem todos os outros (só no PlayStation).', en: 'Pops on its own once you have all the others (PlayStation only).', es: 'Sale solo cuando tienes todos los demás (solo en PlayStation).' }) },
+];
+const nomeLocal = (x: Trofeu) => (lang === 'pt' ? x.nome_pt : lang === 'es' ? x.nome_es : null);
+const grupos: GrupoRastreador[] = GRUPOS.map((g) => ({
+  ...g,
+  itens: trofeus.filter((x) => x.grupo === g.id).map((x) => ({
+    id: x.id,
+    titulo: nomeLocal(x) ?? x.nome_en,
+    apelido: nomeLocal(x) && nomeLocal(x) !== x.nome_en ? x.nome_en : null,
+    texto: x.fazer[lang],
+    detalhe: [x.ajuda?.[lang], x.nota_perdivel?.[lang]].filter(Boolean).join(' ') || null,
+    alvo: x.alvo,
+    etiquetas: [
+      { txt: TIPO[x.tipo], tom: x.tipo },
+      ...(x.g ? [{ txt: `${x.g} G` }] : []),
+      ...(x.perdivel ? [{ txt: L({ pt: 'Dá para perder', en: 'Missable', es: 'Se puede perder' }), tom: 'alerta' }] : []),
+    ],
+    filtros: [x.tipo, ...(x.perdivel ? ['perdivel'] : []), ...(x.alvo ? ['contagem'] : [])],
+    links: x.dica[lang] ? [{ href: linkSlug(x.dica[lang]!, lang), txt: L({ pt: 'Como fazer', en: 'How to', es: 'Cómo hacerlo' }) }] : [],
+  })),
+})).filter((g) => g.itens.length);
+
+const n = trofeus.length;
+const perdiveis = trofeus.filter((x) => x.perdivel).length;
+const filtros = [
+  { id: 'ouro', nome: TIPO.ouro }, { id: 'prata', nome: TIPO.prata }, { id: 'bronze', nome: TIPO.bronze },
+  { id: 'contagem', nome: L({ pt: 'De contagem', en: 'Counters', es: 'De conteo' }) },
+  ...(perdiveis ? [{ id: 'perdivel', nome: L({ pt: 'Dá para perder', en: 'Missable', es: 'Se pueden perder' }) }] : []),
+];
+const guia = { pt: 'guia-platina-gta-6', en: 'gta-6-platinum-trophy-guide-roadmap', es: null };
+const curto = L({ pt: 'Troféus', en: 'Trophies', es: 'Trofeos' });
+const titulo = L({ pt: 'Rastreador de troféus do GTA 6', en: 'GTA 6 Trophy Tracker', es: 'Trofeos de GTA 6: lista y rastreador' });
+const tituloSeo = L({ pt: `Troféus do GTA 6: marque os ${n} até a platina`, en: `GTA 6 Trophy Tracker: All ${n} Trophies to Check Off`, es: `Trofeos de GTA 6: los ${n} hasta el platino` });
+const descricao = L({
+  pt: `Marque os ${n} troféus do GTA 6 conforme for ganhando e veja quanto falta para a platina. Com contador para os de quantidade e Gamerscore do Xbox. Sem conta e sem spoiler.`,
+  en: `Check off all ${n} GTA 6 trophies as you earn them and see how far you are from the platinum. Counters for the grindy ones, Xbox Gamerscore, no account and no spoilers.`,
+  es: `Los ${n} trofeos de GTA 6 en español: márcalos y mira cuánto falta para el platino. Con contador para los de cantidad y Gamerscore de Xbox. Sin cuenta ni spoilers.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Quantos troféus tem o GTA 6?', en: 'How many trophies are in GTA 6?', es: '¿Cuántos trofeos tiene GTA 6?' }), r: L({ pt: 'São 55 no PS5: 1 platina, 2 de ouro, 6 de prata e 46 de bronze. No Xbox são as mesmas conquistas, sem a platina, somando 1.000 de Gamerscore.', en: 'There are 55 on PS5: 1 platinum, 2 gold, 6 silver and 46 bronze. Xbox has the same achievements minus the platinum, for 1,000 Gamerscore.', es: 'Son 55 en PS5: 1 platino, 2 de oro, 6 de plata y 46 de bronce. En Xbox son los mismos logros, sin el platino, y suman 1.000 de Gamerscore.' }) },
+  { p: L({ pt: 'Como funciona o contador?', en: 'How does the counter work?', es: '¿Cómo funciona el contador?' }), r: L({ pt: 'Nos troféus de quantidade, como 250 manobras ou 18 meditações, aperte + a cada uma ou digite o número. Quando chega no total, o troféu é marcado sozinho.', en: 'On trophies that need a number, like 250 stunts or 18 meditation spots, press + each time or type the number. The trophy ticks itself when you hit the total.', es: 'En los trofeos de cantidad, como 250 maniobras o 18 meditaciones, toca + cada vez o escribe el número. Al llegar al total, el trofeo se marca solo.' }) },
+  { p: L({ pt: 'O site lê os troféus da minha conta?', en: 'Does the site read trophies from my account?', es: '¿El sitio lee los trofeos de mi cuenta?' }), r: L({ pt: 'Não. Você marca à mão e fica salvo só neste navegador. A gente não pede login da PlayStation nem do Xbox, e nenhum site deveria pedir a sua senha para isso.', en: 'No. You tick them yourself and it stays in this browser only. We never ask for your PlayStation or Xbox login, and no site should ask for your password to do this.', es: 'No. Los marcas tú y queda solo en este navegador. No pedimos tu cuenta de PlayStation ni de Xbox, y ningún sitio debería pedirte la contraseña para eso.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_TROFEUS, titulo, perguntas)} alternativa={alternativas(ROTAS_TROFEUS)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({
+      pt: 'Marque o que já ganhou e veja quanto falta. Fica salvo no seu navegador, sem criar conta. Nada aqui conta o final do jogo.',
+      en: 'Tick what you have earned and see what is left. It stays saved in your browser, no account needed. Nothing here gives away the ending.',
+      es: 'Marca lo que ya ganaste y mira cuánto falta. Queda guardado en tu navegador, sin crear cuenta. Nada de esto cuenta el final del juego.',
+    })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <Rastreador lang={lang} chave="macetes-trofeus" grupos={grupos} filtros={filtros} nome={L({ pt: 'troféus', en: 'trophies', es: 'trofeos' })} busca={L({ pt: 'Procurar troféu', en: 'Search trophies', es: 'Buscar trofeo' })} />
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <h2>{L({ pt: 'Continue daqui', en: 'Where to go next', es: 'Sigue por aquí' })}</h2>
+      <ul>
+        {guia[lang] && <li><a href={linkSlug(guia[lang]!, lang)}>{L({ pt: 'Guia da platina: a melhor ordem e o tempo', en: 'Platinum guide: best order and time needed', es: '' })}</a></li>}
+        <li><a href={u(ROTAS_MISSOES[lang])}>{L({ pt: 'Marcar as missões da história', en: 'Track the story missions', es: 'Marcar las misiones de la historia' })}</a></li>
+        <li><a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Marcar os colecionáveis no Progresso 100%', en: 'Track collectibles on the 100% tracker', es: 'Marcar los coleccionables en el Progreso 100%' })}</a></li>
+        <li><a href={u(ROTAS_MEU_JOGO[lang])}>{L({ pt: 'Ver tudo junto em Meu jogo', en: 'See it all together in My game', es: 'Ver todo junto en Mi partida' })}</a></li>
+      </ul>
+    </section>
+  </main>
+</Base>

@@ -13,19 +13,20 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-break-into-bank-vaults-in-gta-6/", titulo: "How To Open Bank Vaults In GTA 6", data: "2026-11-25T17:27:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-garage-locations-and-prices-in-gta-6/", titulo: "All Garage Locations And Prices In GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "3:48", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:00", data: "2026-11-18T21:36:13-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
 descoberto_em: "2026-12-03T15:12:00-03:00"
-atualizado_em: "2026-12-03T15:12:00-03:00"
+atualizado_em: "2026-12-22T19:45:00-03:00"
 historico:
+  - { data: "2026-12-22T19:45:00-03:00", nota: "Garagens com o preço cheio: antes a lista misturava preço cheio e preço com o desconto do BuckMe Gold." }
   - { data: "2026-12-03T15:12:00-03:00", nota: "Publicada: calculadora com os valores já confirmados nas nossas páginas de dinheiro, roubos, cofre de banco, carros e Kitty Litter, e os preços das garagens da GameSpot." }
 perguntas:
   - { p: "O que dá mais dinheiro no GTA 6?", r: "O cofre de banco, a partir do capítulo 4. Segundo a GameSpot, só o cofre rende de 80.000 a 100.000 dólares em notas marcadas, e as gavetas e o cofre pequeno dão mais 25.000 a 50.000. A dica do Yasmani para o roubo custa 10.000." }
   - { p: "Quanto paga o derby de demolição no GTA 6?", r: "De 3.800 a 6.300 dólares por vitória no Ambrosia Raceway, segundo o PC Gamer. A pista oval paga menos e o oito paga mais, e dá para repetir." }
   - { p: "Quanto ganha vendendo carro roubado no GTA 6?", r: "Um carro comum vendido ao Moses no capítulo 2 costuma render de mil a poucos milhares de dólares. Carro raro vale muito mais: um Progen Emerus foi avaliado em 30.000." }
-  - { p: "Quanto custa uma garagem no GTA 6?", r: "De 4.000 dólares (Mitchel Auto Center) a 40.000 (Atlantic Court Garage, em Ocean Beach), segundo a GameSpot. A calculadora mostra quantas atividades faltam para chegar lá." }
+  - { p: "Quanto custa uma garagem no GTA 6?", r: "De 5.000 dólares (Mitchell Auto Center) a 50.000 (Atlantic Court Garage, em Ocean Beach). Com o BuckMe Gold, todas ficam 20% mais baratas. A calculadora mostra quantas atividades faltam para chegar lá." }
   - { p: "A calculadora sabe exatamente quanto vou ganhar?", r: "Não. No GTA 6 o pagamento muda com o serviço, o carro e o capítulo, então a calculadora mostra o menor e o maior valor que as nossas fontes viram, e calcula o que falta pelo menor." }
 ---
 
@@ -55,17 +56,17 @@ Mais jeitos de ganhar, com passo a passo, estão em [como ganhar dinheiro no GTA
 
 | Objetivo | Preço |
 | --- | --- |
-| Mitchel Auto Center | US$ 4.000 |
+| Mitchell Auto Center | US$ 5.000 |
 | Persistence Road Garage | US$ 9.500 |
-| 7th Avenue Garage | US$ 12.000 |
 | Scooter Bros Premium (app do pátio) | US$ 12.500 |
-| Store 'N' Bolt | US$ 16.800 |
-| Wyatt Motors | US$ 21.600 |
+| 7th Avenue Garage | US$ 15.000 |
+| Store 'N' Bolt | US$ 21.000 |
+| Wyatt Motors | US$ 27.000 |
 | Vela Rota Drive Garage | US$ 30.000 |
-| Bonita Court Garage | US$ 34.000 |
-| Atlantic Court Garage | US$ 40.000 |
+| Bonita Court Garage | US$ 42.500 |
+| Atlantic Court Garage | US$ 50.000 |
 
-Os preços das garagens são da GameSpot, e onde fica cada uma está em [garagens do GTA 6: locais e preços](../garagens-gta-6-locais-e-precos/). Se o seu objetivo não está na lista, escolha **Outro valor** e digite.
+Os preços das garagens são os cheios, sem os 20% de desconto do BuckMe Gold. Onde fica cada uma está em [garagens do GTA 6: locais e preços](../garagens-gta-6-locais-e-precos/). Se o seu objetivo não está na lista, escolha **Outro valor** e digite. Para somar várias compras de uma vez, use o [planejador de dinheiro](../../planejador-de-dinheiro/).
 
 ## Antes de contar com o dinheiro
 

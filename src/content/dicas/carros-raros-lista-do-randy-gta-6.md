@@ -9,7 +9,7 @@ checklist: true
 imagens:
   - { arquivo: "carros-raros-gta-6/garagem-eclipse.webp", legenda: "Carro raro guardado numa garagem dupla: o alarme toca, mas a polícia não veio.", canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", minuto: "2:30" }
 fontes:
-  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS — GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS - GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", titulo: "GTA 6 - How To Get PAUL WALKER'S FAST & FURIOUS ECLIPSE! (Car Location Guide)", minuto: "1:02", data: "2026-11-19T13:43:54-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-localizacao-carros-randy-edjogos.ghtml", titulo: "GTA 6 | Localização dos carros do Randy: saiba onde encontrar e dicas", data: "2026-11-23T00:02:00-03:00" }

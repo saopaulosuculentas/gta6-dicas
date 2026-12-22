@@ -1,0 +1,1495 @@
+{
+  "preco": 50,
+  "pontos": [
+    {
+      "id": "key-lento-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Leste de Key Lento, ilhota comprida",
+        "en": "East of Key Lento, long islet",
+        "es": "Este de Key Lento, islote alargado"
+      },
+      "ponto": {
+        "pt": "Embaixo de uma árvore, logo acima da praia",
+        "en": "Under a tree, just above the beach",
+        "es": "Debajo de un árbol, justo arriba de la playa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "1:30",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "0:18",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "key-lento-2",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Leste de Key Lento, ilhota estreita a sudoeste da anterior",
+        "en": "East of Key Lento, narrow islet to its southwest",
+        "es": "Este de Key Lento, islote angosto al suroeste del anterior"
+      },
+      "ponto": {
+        "pt": "Na ponta de um tronco caído, na praia",
+        "en": "At the end of a fallen log, on the beach",
+        "es": "En la punta de un tronco caído, en la playa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "3:15",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "0:43",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "key-lento-3",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Key Lento, ilha mais ao sul",
+        "en": "Key Lento, southernmost island",
+        "es": "Key Lento, isla más al sur"
+      },
+      "ponto": {
+        "pt": "Junto do tronco caído, na beira da água",
+        "en": "Next to the fallen log, right at the water's edge",
+        "es": "Junto al tronco caído, en la orilla"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "4:10",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "1:21",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "key-lento-4",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Key Lento, ilha mais ao sul",
+        "en": "Key Lento, southernmost island",
+        "es": "Key Lento, isla más al sur"
+      },
+      "ponto": {
+        "pt": "No pé de uma árvore",
+        "en": "At the base of a tree",
+        "es": "Al pie de un árbol"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "5:10",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "2:03",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "key-lento-5",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Key Lento, ilha mais ao sul",
+        "en": "Key Lento, southernmost island",
+        "es": "Key Lento, isla más al sur"
+      },
+      "ponto": {
+        "pt": "Perto das pedras da ponta sul",
+        "en": "By the rocks on the southern tip",
+        "es": "Cerca de las rocas de la punta sur"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "6:00",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "2:46",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "abismo-key-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Abismo Key",
+        "en": "Abismo Key",
+        "es": "Abismo Key"
+      },
+      "ponto": {
+        "pt": "Praia do sul, ao lado da carcaça estranha",
+        "en": "South beach, next to the strange carcass",
+        "es": "Playa del sur, al lado del cadáver extraño"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "7:40",
+          "parte": null
+        },
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "7:07",
+          "parte": null
+        },
+        {
+          "canal": "GameSpot",
+          "minuto": null,
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "permit-keys-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Permit Keys, ilhota em frente a Southwind",
+        "en": "Permit Keys, islet facing Southwind",
+        "es": "Permit Keys, islote frente a Southwind"
+      },
+      "ponto": {
+        "pt": "Embaixo de um barco de madeira virado",
+        "en": "Under an overturned wooden boat",
+        "es": "Debajo de un bote de madera volcado"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "12:15",
+          "parte": null
+        },
+        {
+          "canal": "KR GameTube",
+          "minuto": "1:20",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "permit-keys-2",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Permit Keys, ilha estreita do norte",
+        "en": "Permit Keys, narrow northern island",
+        "es": "Permit Keys, isla angosta del norte"
+      },
+      "ponto": {
+        "pt": "Na costa de pedra",
+        "en": "On the rocky shore",
+        "es": "En la costa rocosa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "10:43",
+          "parte": null
+        },
+        {
+          "canal": "KR GameTube",
+          "minuto": "4:16",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "sandbars-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Sandbars, ilha mais ao sul",
+        "en": "Sandbars, southernmost island",
+        "es": "Sandbars, isla más al sur"
+      },
+      "ponto": {
+        "pt": "Ponta sudeste",
+        "en": "Southeast tip",
+        "es": "Punta sureste"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "9:24",
+          "parte": null
+        },
+        {
+          "canal": "KR GameTube",
+          "minuto": "5:24",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "goose-key-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Goose Key, Mile Zero Air Station",
+        "en": "Goose Key, Mile Zero Air Station",
+        "es": "Goose Key, Mile Zero Air Station"
+      },
+      "ponto": {
+        "pt": "Costa nordeste (área restrita)",
+        "en": "Northeast coast (restricted area)",
+        "es": "Costa noreste (zona restringida)"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "13:30",
+          "parte": null
+        },
+        {
+          "canal": "GameSpot",
+          "minuto": null,
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": {
+        "pt": "base-militar-gta-6-como-entrar",
+        "en": "gta-6-military-base-location",
+        "es": null
+      },
+      "aviso": {
+        "pt": "Área militar restrita: tente não ser visto pelos soldados.",
+        "en": "Restricted military area: stay out of the soldiers' sight.",
+        "es": "Zona militar restringida: que no te vean los soldados."
+      }
+    },
+    {
+      "id": "mount-kalaga-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Mount Kalaga, Lummox County",
+        "en": "Mount Kalaga, Lummox County",
+        "es": "Mount Kalaga, Lummox County"
+      },
+      "ponto": {
+        "pt": "Cratera do acampamento destruído",
+        "en": "Crater in the wrecked campsite",
+        "es": "Cráter del campamento destruido"
+      },
+      "fontes": [
+        {
+          "canal": "Robbin Rams",
+          "minuto": null,
+          "parte": null
+        },
+        {
+          "canal": "Milo",
+          "minuto": null,
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "29:55",
+          "parte": null
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "bellville-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Bellville, Leonard County",
+        "en": "Bellville, Leonard County",
+        "es": "Bellville, Leonard County"
+      },
+      "ponto": {
+        "pt": "Casa do OVNI, entrando pela garagem trancada",
+        "en": "UFO house, reached through the locked garage",
+        "es": "Casa ovni, entrando por el garaje cerrado"
+      },
+      "fontes": [
+        {
+          "canal": "ZacCoxTV",
+          "minuto": null,
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "40:02",
+          "parte": 2
+        }
+      ],
+      "status": "confirmado",
+      "dica": {
+        "pt": "casa-do-ovni-san-andreas-gta-6",
+        "en": "gta-6-ufo-house-easter-egg",
+        "es": "casa-ovni-gta-6"
+      },
+      "aviso": {
+        "pt": "A garagem está trancada: veja na dica como entrar.",
+        "en": "The garage is locked: see the guide for how to get in.",
+        "es": "El garaje está cerrado: mira en la guía cómo entrar."
+      }
+    },
+    {
+      "id": "vinewood-beach-1",
+      "zona": "vice",
+      "regiao": {
+        "pt": "Vinewood Beach",
+        "en": "Vinewood Beach",
+        "es": "Vinewood Beach"
+      },
+      "ponto": {
+        "pt": "Laguinho do Sands of Time, na pedra que solta fumaça",
+        "en": "Pond at Sands of Time, by the steaming rock",
+        "es": "Estanque del Sands of Time, en la roca que echa humo"
+      },
+      "fontes": [
+        {
+          "canal": "GamesRadar+",
+          "minuto": null,
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "38:05",
+          "parte": 2
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "vinewood-beach-2",
+      "zona": "vice",
+      "regiao": {
+        "pt": "Vinewood Beach",
+        "en": "Vinewood Beach",
+        "es": "Vinewood Beach"
+      },
+      "ponto": {
+        "pt": "Mesa do escritório do Sands of Time",
+        "en": "Office desk at Sands of Time",
+        "es": "Escritorio de la oficina del Sands of Time"
+      },
+      "fontes": [
+        {
+          "canal": "GamesRadar+",
+          "minuto": null,
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "39:13",
+          "parte": 2
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "south-kelly-1",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "South Kelly County, a nordeste de Capri",
+        "en": "South Kelly County, northeast of Capri",
+        "es": "South Kelly County, al noreste de Capri"
+      },
+      "ponto": {
+        "pt": "Do lado de um barco velho virado, no mato perto da água",
+        "en": "Next to an old upturned boat, in the brush by the water",
+        "es": "Al lado de un bote viejo volcado, entre la maleza cerca del agua"
+      },
+      "fontes": [
+        {
+          "canal": "Freaky's Game Room",
+          "minuto": "0:08",
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "43:25",
+          "parte": 2
+        }
+      ],
+      "status": "confirmado",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "emerald-springs-1",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Emerald Springs, Kelly County",
+        "en": "Emerald Springs, Kelly County",
+        "es": "Emerald Springs, Kelly County"
+      },
+      "ponto": {
+        "pt": "Dentro da casa abandonada (entre pelo telhado)",
+        "en": "Inside the Deserted Home (enter through the roof)",
+        "es": "Dentro de la casa abandonada (entra por el techo)"
+      },
+      "fontes": [
+        {
+          "canal": "GosuNoob",
+          "minuto": "0:31",
+          "parte": null
+        },
+        {
+          "canal": "Koes",
+          "minuto": "42:00",
+          "parte": 2
+        }
+      ],
+      "status": "confirmado",
+      "dica": {
+        "pt": "senha-cofre-casa-abandonada-23554-gta-6",
+        "en": "gta-6-deserted-home-safe-code-23554",
+        "es": "codigo-caja-fuerte-casa-abandonada-23554-gta-6"
+      },
+      "aviso": {
+        "pt": "A casa está fechada: entre pelo telhado.",
+        "en": "The house is closed up: get in through the roof.",
+        "es": "La casa está cerrada: entra por el techo."
+      }
+    },
+    {
+      "id": "key-lento-mar-1",
+      "zona": "mar",
+      "regiao": {
+        "pt": "Mar de Key Lento",
+        "en": "Sea by Key Lento",
+        "es": "Mar de Key Lento"
+      },
+      "ponto": {
+        "pt": "No vaso sanitário de um navio afundado, embaixo dos flamingos que boiam",
+        "en": "In the toilet of a sunken ship, below the floating flamingos",
+        "es": "En el inodoro de un barco hundido, debajo de los flamencos que flotan"
+      },
+      "fontes": [
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "3:17",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica no fundo do mar: leve equipamento de mergulho.",
+        "en": "It's on the seabed, so bring diving gear.",
+        "es": "Está en el fondo del mar: lleva equipo de buceo."
+      }
+    },
+    {
+      "id": "abismo-mar-1",
+      "zona": "mar",
+      "regiao": {
+        "pt": "Mar de Abismo Key",
+        "en": "Sea by Abismo Key",
+        "es": "Mar de Abismo Key"
+      },
+      "ponto": {
+        "pt": "Avião caído",
+        "en": "Crashed plane",
+        "es": "Avión caído"
+      },
+      "fontes": [
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "1:47",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica no fundo do mar: leve equipamento de mergulho.",
+        "en": "It's on the seabed, so bring diving gear.",
+        "es": "Está en el fondo del mar: lleva equipo de buceo."
+      }
+    },
+    {
+      "id": "abismo-mar-2",
+      "zona": "mar",
+      "regiao": {
+        "pt": "Mar de Abismo Key",
+        "en": "Sea by Abismo Key",
+        "es": "Mar de Abismo Key"
+      },
+      "ponto": {
+        "pt": "Coral embaixo da boia verde",
+        "en": "Coral under the green buoy",
+        "es": "Coral debajo de la boya verde"
+      },
+      "fontes": [
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "3:21",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica no fundo do mar: leve equipamento de mergulho.",
+        "en": "It's on the seabed, so bring diving gear.",
+        "es": "Está en el fondo del mar: lleva equipo de buceo."
+      }
+    },
+    {
+      "id": "abismo-mar-3",
+      "zona": "mar",
+      "regiao": {
+        "pt": "Mar de Abismo Key",
+        "en": "Sea by Abismo Key",
+        "es": "Mar de Abismo Key"
+      },
+      "ponto": {
+        "pt": "Coral perto da mesma boia",
+        "en": "Coral close to that same buoy",
+        "es": "Coral cerca de esa misma boya"
+      },
+      "fontes": [
+        {
+          "canal": "Mature Minded Gamers",
+          "minuto": "5:51",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica no fundo do mar: leve equipamento de mergulho.",
+        "en": "It's on the seabed, so bring diving gear.",
+        "es": "Está en el fondo del mar: lleva equipo de buceo."
+      }
+    },
+    {
+      "id": "permit-keys-3",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Permit Keys",
+        "en": "Permit Keys",
+        "es": "Permit Keys"
+      },
+      "ponto": {
+        "pt": "Ilhota de mangue no meio do grupo",
+        "en": "Tiny mangrove islet in the middle of the group",
+        "es": "Islote de manglar en el medio del grupo"
+      },
+      "fontes": [
+        {
+          "canal": "KR GameTube",
+          "minuto": "2:48",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "riquezas-keys-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Riquezas Keys",
+        "en": "Riquezas Keys",
+        "es": "Riquezas Keys"
+      },
+      "ponto": {
+        "pt": "Mangue da ponta norte, a oeste da Mile Zero",
+        "en": "Mangrove on the north tip, west of Mile Zero",
+        "es": "Manglar de la punta norte, al oeste de Mile Zero"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "18:30",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "leonida-bay-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Leonida Bay",
+        "en": "Leonida Bay",
+        "es": "Leonida Bay"
+      },
+      "ponto": {
+        "pt": "Ilhota com uma torre de ferro",
+        "en": "Islet with an iron tower",
+        "es": "Islote con una torre de hierro"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "14:39",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "wetman-bay-1",
+      "zona": "keys",
+      "regiao": {
+        "pt": "Wetman Bay",
+        "en": "Wetman Bay",
+        "es": "Wetman Bay"
+      },
+      "ponto": {
+        "pt": "Ilha do sul",
+        "en": "Southern island",
+        "es": "Isla del sur"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "16:00",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "south-kelly-2",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Costa de South Kelly County",
+        "en": "South Kelly County coast",
+        "es": "Costa de South Kelly County"
+      },
+      "ponto": {
+        "pt": "Praia, no capim",
+        "en": "On the beach, in the grass",
+        "es": "En la playa, entre el pasto"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "44:04",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "south-kelly-3",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Costa de South Kelly County",
+        "en": "South Kelly County coast",
+        "es": "Costa de South Kelly County"
+      },
+      "ponto": {
+        "pt": "Mesma praia, na água rasa",
+        "en": "Same beach, in the shallow water",
+        "es": "La misma playa, en el agua poco profunda"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "44:04",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "south-kelly-4",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Costa de South Kelly County",
+        "en": "South Kelly County coast",
+        "es": "Costa de South Kelly County"
+      },
+      "ponto": {
+        "pt": "Embaixo das árvores na beira da areia",
+        "en": "Under the trees at the edge of the sand",
+        "es": "Debajo de los árboles al borde de la arena"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "45:36",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "south-kelly-5",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Costa de South Kelly County",
+        "en": "South Kelly County coast",
+        "es": "Costa de South Kelly County"
+      },
+      "ponto": {
+        "pt": "Perto da baleia encalhada",
+        "en": "By the beached whale",
+        "es": "Cerca de la ballena varada"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "46:05",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "south-kelly-6",
+      "zona": "costa-kelly",
+      "regiao": {
+        "pt": "Costa de South Kelly County",
+        "en": "South Kelly County coast",
+        "es": "Costa de South Kelly County"
+      },
+      "ponto": {
+        "pt": "Pedras da ponta de Borrachero Sound",
+        "en": "Rocks at the tip of Borrachero Sound",
+        "es": "Rocas de la punta de Borrachero Sound"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "46:22",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "grayson-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Grayson",
+        "en": "Grayson",
+        "es": "Grayson"
+      },
+      "ponto": {
+        "pt": "Laguinho a leste da cidade, primeira pedra",
+        "en": "Small pond east of town, first rock",
+        "es": "Laguna pequeña al este del pueblo, primera piedra"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "31:59",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "grayson-2",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Grayson",
+        "en": "Grayson",
+        "es": "Grayson"
+      },
+      "ponto": {
+        "pt": "Laguinho a leste da cidade, segunda pedra",
+        "en": "Small pond east of town, second rock",
+        "es": "Laguna pequeña al este del pueblo, segunda piedra"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "32:24",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "grayson-3",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Em volta de Grayson",
+        "en": "Around Grayson",
+        "es": "Alrededor de Grayson"
+      },
+      "ponto": {
+        "pt": "Muro da ponte de pedra",
+        "en": "Stone bridge wall",
+        "es": "Muro del puente de piedra"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "0:46",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "grayson-4",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Em volta de Grayson",
+        "en": "Around Grayson",
+        "es": "Alrededor de Grayson"
+      },
+      "ponto": {
+        "pt": "Embaixo da ponte ao sul",
+        "en": "Under the bridge to the south",
+        "es": "Debajo del puente al sur"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "1:23",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "grayson-5",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Em volta de Grayson",
+        "en": "Around Grayson",
+        "es": "Alrededor de Grayson"
+      },
+      "ponto": {
+        "pt": "Trilha na mata a leste",
+        "en": "Trail in the woods to the east",
+        "es": "Sendero en el bosque al este"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "2:28",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "mount-kalaga-2",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Mount Kalaga",
+        "en": "Mount Kalaga",
+        "es": "Mount Kalaga"
+      },
+      "ponto": {
+        "pt": "Laje de pedra com flores vermelhas",
+        "en": "Flat rock with red flowers",
+        "es": "Roca plana con flores rojas"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "3:51",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "mount-kalaga-3",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Mount Kalaga",
+        "en": "Mount Kalaga",
+        "es": "Mount Kalaga"
+      },
+      "ponto": {
+        "pt": "Pilhas de pedra",
+        "en": "Stone piles",
+        "es": "Pilas de piedras"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "4:46",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "mount-kalaga-4",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Mount Kalaga",
+        "en": "Mount Kalaga",
+        "es": "Mount Kalaga"
+      },
+      "ponto": {
+        "pt": "Mirante do salto de paraquedas",
+        "en": "Base jump lookout",
+        "es": "Mirador del salto base"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "5:45",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "kalaga-reservoir-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Dawson Dam e Kalaga Reservoir",
+        "en": "Dawson Dam and Kalaga Reservoir",
+        "es": "Dawson Dam y Kalaga Reservoir"
+      },
+      "ponto": {
+        "pt": "Beira de pedra perto da represa",
+        "en": "Rocky edge near the dam",
+        "es": "Orilla rocosa cerca de la presa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "10:50",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "kalaga-reservoir-2",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Dawson Dam e Kalaga Reservoir",
+        "en": "Dawson Dam and Kalaga Reservoir",
+        "es": "Dawson Dam y Kalaga Reservoir"
+      },
+      "ponto": {
+        "pt": "Árvore caída",
+        "en": "Fallen tree",
+        "es": "Árbol caído"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "11:56",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "kalaga-reservoir-3",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Dawson Dam e Kalaga Reservoir",
+        "en": "Dawson Dam and Kalaga Reservoir",
+        "es": "Dawson Dam y Kalaga Reservoir"
+      },
+      "ponto": {
+        "pt": "Margem",
+        "en": "Shoreline",
+        "es": "Orilla del embalse"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "12:58",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "macalister-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "MacAlister Gold Mine",
+        "en": "MacAlister Gold Mine",
+        "es": "MacAlister Gold Mine"
+      },
+      "ponto": {
+        "pt": "Caverna perto da mina",
+        "en": "Cave near the mine",
+        "es": "Cueva cerca de la mina"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "17:17",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "bonanza-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Bonanza",
+        "en": "Bonanza",
+        "es": "Bonanza"
+      },
+      "ponto": {
+        "pt": "Pedras da costa",
+        "en": "Rocks on the coast",
+        "es": "Rocas de la costa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "22:30",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "bonanza-2",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Bonanza",
+        "en": "Bonanza",
+        "es": "Bonanza"
+      },
+      "ponto": {
+        "pt": "Margem",
+        "en": "Shoreline",
+        "es": "Orilla"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "20:46",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "saint-attaway-1",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Saint Attaway Islands",
+        "en": "Saint Attaway Islands",
+        "es": "Saint Attaway Islands"
+      },
+      "ponto": {
+        "pt": "Ilhota ao norte",
+        "en": "Islet to the north",
+        "es": "Islote al norte"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "25:45",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "saint-attaway-2",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Saint Attaway Islands",
+        "en": "Saint Attaway Islands",
+        "es": "Saint Attaway Islands"
+      },
+      "ponto": {
+        "pt": "Ilha da fogueira",
+        "en": "Campfire island",
+        "es": "Isla de la fogata"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "22:34",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "saint-attaway-3",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Saint Attaway Islands",
+        "en": "Saint Attaway Islands",
+        "es": "Saint Attaway Islands"
+      },
+      "ponto": {
+        "pt": "Ilha arborizada a sudeste",
+        "en": "Wooded island to the southeast",
+        "es": "Isla arbolada al sureste"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "24:25",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "hyde-island-1",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Hyde Island",
+        "en": "Hyde Island",
+        "es": "Hyde Island"
+      },
+      "ponto": {
+        "pt": "Embaixo da ponte vermelha, na enseada sudoeste",
+        "en": "Under the red bridge in the southwest cove",
+        "es": "Debajo del puente rojo, en la ensenada suroeste"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "27:04",
+          "parte": null
+        }
+      ],
+      "status": "verificacao",
+      "dica": {
+        "pt": "easter-egg-jogos-mortais-hyde-island-gta-6",
+        "en": "gta-6-hyde-island-kidnapping-easter-egg",
+        "es": "easter-egg-secuestro-isla-hyde-gta-6"
+      },
+      "aviso": {
+        "pt": "Vá de barco e com cuidado: um caçador captura quem anda pela ilha.",
+        "en": "Take a boat and be careful: a hunter captures anyone who wanders the island.",
+        "es": "Ve en bote y con cuidado: un cazador captura a quien camina por la isla."
+      }
+    },
+    {
+      "id": "hyde-island-2",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Hyde Island",
+        "en": "Hyde Island",
+        "es": "Hyde Island"
+      },
+      "ponto": {
+        "pt": "Praia do norte",
+        "en": "North beach",
+        "es": "Playa norte"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "27:16",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": {
+        "pt": "easter-egg-jogos-mortais-hyde-island-gta-6",
+        "en": "gta-6-hyde-island-kidnapping-easter-egg",
+        "es": "easter-egg-secuestro-isla-hyde-gta-6"
+      },
+      "aviso": {
+        "pt": "Vá de barco e com cuidado: um caçador captura quem anda pela ilha.",
+        "en": "Take a boat and be careful: a hunter captures anyone who wanders the island.",
+        "es": "Ve en bote y con cuidado: un cazador captura a quien camina por la isla."
+      }
+    },
+    {
+      "id": "frampton-1",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Frampton Islands",
+        "en": "Frampton Islands",
+        "es": "Frampton Islands"
+      },
+      "ponto": {
+        "pt": "Costa nordeste",
+        "en": "Northeast coast",
+        "es": "Costa noreste"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "28:27",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "frampton-2",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Frampton Islands",
+        "en": "Frampton Islands",
+        "es": "Frampton Islands"
+      },
+      "ponto": {
+        "pt": "Ponta sudeste",
+        "en": "Southeast tip",
+        "es": "Punta sureste"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "30:18",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "millport-1",
+      "zona": "norte",
+      "regiao": {
+        "pt": "Millport",
+        "en": "Millport",
+        "es": "Millport"
+      },
+      "ponto": {
+        "pt": "Cano de drenagem na costa de pedras",
+        "en": "Drainage pipe on the rocky coast",
+        "es": "Tubo de drenaje en la costa rocosa"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "32:43",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": null
+    },
+    {
+      "id": "little-hardin-1",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Little Hardin Island",
+        "en": "Little Hardin Island",
+        "es": "Little Hardin Island"
+      },
+      "ponto": {
+        "pt": "No meio das pedras, primeiro ponto",
+        "en": "Among the rocks, first spot",
+        "es": "Entre las rocas, primer punto"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "36:03",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    },
+    {
+      "id": "little-hardin-2",
+      "zona": "ilhas",
+      "regiao": {
+        "pt": "Little Hardin Island",
+        "en": "Little Hardin Island",
+        "es": "Little Hardin Island"
+      },
+      "ponto": {
+        "pt": "No meio das pedras, segundo ponto",
+        "en": "Among the rocks, second spot",
+        "es": "Entre las rocas, segundo punto"
+      },
+      "fontes": [
+        {
+          "canal": "Koes",
+          "minuto": "37:05",
+          "parte": 2
+        }
+      ],
+      "status": "verificacao",
+      "dica": null,
+      "aviso": {
+        "pt": "Fica numa ilha: vá de barco.",
+        "en": "It's on an island, so take a boat.",
+        "es": "Está en una isla: ve en bote."
+      }
+    }
+  ]
+}

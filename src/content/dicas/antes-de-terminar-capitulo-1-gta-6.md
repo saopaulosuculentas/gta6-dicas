@@ -53,7 +53,7 @@ A Shirley pede **duas tarefas opcionais**: buscar uma bebida (o rum) no mercado 
 
 ## 4. Meditar com a Lucia
 
-Quando a Lucia chamar, **medite com ela**. O CJ RINDO fala do píer; o Killão, da casa do Jason. Esse ponto de meditação é **só do capítulo 1** e conta para um troféu. Veja a lista de [troféus e conquistas](../trofeus-conquistas-gta-6/).
+Quando a Lucia chamar, **medite com ela**. O CJ RINDO fala do píer; o Killão, da casa do Jason. Esse ponto de meditação é **só do capítulo 1**, mas, segundo o PowerPyx, não faz falta para o troféu nem para os 100%. Os outros estão em [pontos de meditação](../pontos-de-meditacao-gta-6/).
 
 ## 5. Consertos da casa e o resto da casa
 

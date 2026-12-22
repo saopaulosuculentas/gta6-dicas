@@ -1,0 +1,184 @@
+---
+// Planejador de dinheiro: a pessoa marca o que quer comprar, diz quanto tem e vê quanto falta e como juntar.
+// Preços e ganhos: src/data/compras.json (só valores das dicas confirmadas). Tudo fica no navegador.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_PLANEJADOR } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import COMPRAS from '../data/compras.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+type Item = { id: string; grupo: string; nome: Tri; preco: number; preco_nota: Tri | null; capitulo: number | null; para_que: Tri; trofeu: boolean; dica: Tri<string | null> | null };
+type Metodo = { id: string; nome: Tri; valor: number; capitulo: number | null; repete: boolean; valor_nota: Tri | null; dica: Tri<string | null> | null };
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+const formato = L({ pt: 'pt-BR', en: 'en-US', es: 'es-MX' });
+const simbolo = L({ pt: 'US$ ', en: '$', es: '$' });
+const usd = (n: number) => simbolo + new Intl.NumberFormat(formato).format(n);
+const link = (d: Tri<string | null> | null) => (d?.[lang] ? linkSlug(d[lang]!, lang) : undefined);
+
+// a poupança cheia (US$ 2 milhões) fica de fora: é meta de fim de jogo, não compra
+const itens = (COMPRAS.itens as Item[]).filter((i) => i.id !== 'poupanca-2-milhoes');
+const metodos = (COMPRAS.metodos as Metodo[]).slice().sort((a, b) => b.valor - a.valor);
+const cap = (n: number | null) => (n ? L({ pt: `Capítulo ${n}`, en: `Chapter ${n}`, es: `Capítulo ${n}` }) : null);
+const garagens = itens.filter((i) => i.grupo === 'garagens');
+const somaGaragens = garagens.reduce((n, i) => n + i.preco, 0);
+
+const grupos = [
+  { id: 'garagens', nome: L({ pt: 'Garagens', en: 'Garages', es: 'Garajes' }) },
+  { id: 'carros', nome: L({ pt: 'Carros', en: 'Cars', es: 'Autos' }) },
+  { id: 'armas', nome: L({ pt: 'Armas', en: 'Guns', es: 'Armas' }) },
+  { id: 'servicos', nome: L({ pt: 'Serviços e melhorias', en: 'Services and upgrades', es: 'Servicios y mejoras' }) },
+  { id: 'roupas', nome: L({ pt: 'Roupas', en: 'Clothes', es: 'Ropa' }) },
+  { id: 'outros', nome: L({ pt: 'Outros', en: 'Other', es: 'Otros' }) },
+].map((g) => ({ ...g, itens: itens.filter((i) => i.grupo === g.id).sort((a, b) => a.preco - b.preco) })).filter((g) => g.itens.length);
+
+const txt = {
+  jaDa: L({ pt: 'já dá para comprar', en: 'you can buy it now', es: 'ya te alcanza' }),
+  junte: L({ pt: 'junte mais um pouco', en: 'save up a bit more', es: 'junta un poco más' }),
+  vez: L({ pt: '1 vez', en: 'once', es: '1 vez' }),
+  vezes: L({ pt: '{n} vezes', en: '{n} times', es: '{n} veces' }),
+  umaSo: L({ pt: 'resolve de uma vez', en: 'covers it in one go', es: 'lo cubre de una vez' }),
+  cobre: L({ pt: 'só uma vez, cobre {n}%', en: 'one time only, covers {n}%', es: 'solo una vez, cubre {n}%' }),
+};
+const dadosMetodos = metodos.map((m) => ({ id: m.id, n: m.nome[lang], v: m.valor, r: m.repete, o: [cap(m.capitulo), m.valor_nota?.[lang]].filter(Boolean).join('. ') || undefined, h: link(m.dica) }));
+
+const curto = L({ pt: 'Planejador de dinheiro', en: 'Money planner', es: 'Planificador de dinero' });
+const titulo = L({ pt: 'Planejador de dinheiro do GTA 6', en: 'GTA 6 money planner', es: 'Planificador de dinero de GTA 6' });
+const tituloSeo = L({ pt: 'O que comprar primeiro no GTA 6? Preços e quanto falta', en: 'What to Buy First in GTA 6: Prices and Money Planner', es: '¿Qué comprar primero en GTA 6? Precios y cuánto falta' });
+const descricao = L({
+  pt: `Marque o que quer comprar no GTA 6, diga quanto você tem e veja quanto falta e quantos trabalhos faltam para juntar. ${itens.length} preços do modo história, entre garagens, carros e armas.`,
+  en: `Tick what you want to buy in GTA 6, enter your cash and see how much is missing and how many jobs it takes. ${itens.length} story mode prices for garages, cars and guns.`,
+  es: `Marca lo que quieres comprar en GTA 6, escribe cuánto tienes y mira cuánto falta y cuántos trabajos necesitas. ${itens.length} precios del modo historia: garajes, autos y armas.`,
+});
+const perguntas = [
+  { p: L({ pt: 'O que comprar primeiro no GTA 6?', en: 'What should I buy first in GTA 6?', es: '¿Qué comprar primero en GTA 6?' }), r: L({
+    pt: `Nossa sugestão: uma garagem barata assim que o capítulo 2 liberar. A Mitchell Auto Center custa ${usd(5000)} e já serve para guardar o carro que você não quer perder.`,
+    en: `Our pick: a cheap garage as soon as chapter 2 opens up. Mitchell Auto Center costs ${usd(5000)} and gives you a place to keep the car you don't want to lose.`,
+    es: `Nuestra sugerencia: un garaje barato en cuanto se abra el capítulo 2. Mitchell Auto Center cuesta ${usd(5000)} y ya sirve para guardar el auto que no quieres perder.` }) },
+  { p: L({ pt: 'Quanto custam todas as garagens do GTA 6?', en: 'How much do all the GTA 6 garages cost?', es: '¿Cuánto cuestan todos los garajes de GTA 6?' }), r: L({
+    pt: `As ${garagens.length} garagens à venda somam ${usd(somaGaragens)}. Com o BuckMe Gold, que dá 20% de desconto, a conta cai para ${usd(somaGaragens * 0.8)}.`,
+    en: `The ${garagens.length} garages for sale add up to ${usd(somaGaragens)}. With BuckMe Gold, which takes 20% off, that drops to ${usd(somaGaragens * 0.8)}.`,
+    es: `Los ${garagens.length} garajes en venta suman ${usd(somaGaragens)}. Con BuckMe Gold, que da 20% de descuento, baja a ${usd(somaGaragens * 0.8)}.` }) },
+  { p: L({ pt: 'De onde vêm esses valores?', en: 'Where do these numbers come from?', es: '¿De dónde salen estos valores?' }), r: L({
+    pt: 'Das dicas confirmadas do site, cada uma com as fontes no fim da página. Quando o ganho varia, usamos um valor médio, então trate o número de vezes como estimativa.',
+    en: 'From the confirmed guides on this site, each with its sources at the bottom. When a payout varies we use an average, so treat the number of times as an estimate.',
+    es: 'De las guías confirmadas del sitio, cada una con sus fuentes al final. Cuando la ganancia varía usamos un valor promedio, así que toma el número de veces como una estimación.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_PLANEJADOR, titulo, perguntas)} alternativa={alternativas(ROTAS_PLANEJADOR)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({ pt: 'Marque o que você quer e veja quanto falta. É dinheiro do jogo, do modo história.', en: 'Tick what you want and see how much is missing. This is in-game, story mode cash.', es: 'Marca lo que quieres y mira cuánto falta. Es dinero del juego, del modo historia.' })}
+  </CabecaFerramenta>
+
+  <main class="miolo plano" data-planejador data-txt={JSON.stringify(txt)} data-formato={formato} data-simbolo={simbolo}>
+    <div class="plano__conta">
+      <div class="plano__campos">
+        <label>{L({ pt: 'Quanto você tem', en: 'Cash you have', es: 'Cuánto tienes' })}
+          <input type="number" inputmode="numeric" min="0" step="100" placeholder="0" data-saldo />
+        </label>
+        <label class="plano__gold"><input type="checkbox" data-gold /> {L({ pt: 'Tenho o BuckMe Gold (garagens com 20% de desconto)', en: 'I have BuckMe Gold (garages 20% off)', es: 'Tengo BuckMe Gold (garajes con 20% de descuento)' })}</label>
+      </div>
+      <dl aria-live="polite">
+        <div><dt>{L({ pt: 'Sua lista', en: 'Your list', es: 'Tu lista' })}</dt><dd data-total>{usd(0)}</dd></div>
+        <div class="plano__falta"><dt>{L({ pt: 'Falta', en: 'Still need', es: 'Falta' })}</dt><dd data-falta>{usd(0)}</dd></div>
+      </dl>
+      <span class="progresso__barra"><span data-barra style="width:0%"></span></span>
+    </div>
+
+    <div class="plano__colunas">
+      <div>
+        <h2>{L({ pt: 'O que você quer comprar?', en: 'What do you want to buy?', es: '¿Qué quieres comprar?' })}</h2>
+        {grupos.map((g, n) => (
+          <details open={n === 0}>
+            <summary>{g.nome} <small>{g.itens.length}</small></summary>
+            {g.id === 'garagens' && <button type="button" class="conta-link" data-grupo-todo={g.id}>{L({ pt: 'Marcar ou desmarcar todas', en: 'Tick or untick all', es: 'Marcar o desmarcar todos' })}</button>}
+            <ul>
+              {g.itens.map((i) => (
+                <li>
+                  <label>
+                    <input type="checkbox" data-item={i.id} data-preco={i.preco} data-grupo={i.grupo} data-nome={i.nome[lang]} />
+                    <span><strong>{i.nome[lang]}</strong> <b data-valor>{usd(i.preco)}</b></span>
+                  </label>
+                  <p>{i.para_que[lang]}{i.preco_nota && i.grupo !== 'garagens' ? ` ${i.preco_nota[lang]}.` : ''}</p>
+                  <small>{[cap(i.capitulo), i.trofeu ? L({ pt: 'conta para troféu', en: 'counts toward a trophy', es: 'cuenta para un trofeo' }) : null].filter(Boolean).join(' · ')} {link(i.dica) && <a href={link(i.dica)} aria-label={`${L({ pt: 'Ver a dica', en: 'Read the guide', es: 'Ver la guía' })}: ${i.nome[lang]}`}>{L({ pt: 'Ver a dica', en: 'Read the guide', es: 'Ver la guía' })}</a>}</small>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+      <div>
+        <h2>{L({ pt: 'Seu plano', en: 'Your plan', es: 'Tu plan' })}</h2>
+        <p data-vazio>{L({ pt: 'Marque alguma coisa na lista e o plano aparece aqui, do mais barato ao mais caro.', en: 'Tick something on the list and your plan shows up here, cheapest first.', es: 'Marca algo de la lista y tu plan aparece aquí, de lo más barato a lo más caro.' })}</p>
+        <ol class="plano__lista" data-lista></ol>
+        <p class="plano__pronto" data-pronto hidden>{L({ pt: 'Você já tem dinheiro para tudo o que marcou.', en: 'You already have enough for everything you ticked.', es: 'Ya tienes dinero para todo lo que marcaste.' })}</p>
+        <div data-como hidden>
+          <h3>{L({ pt: 'Como juntar o que falta', en: 'How to earn the rest', es: 'Cómo juntar lo que falta' })}</h3>
+          <div class="plano__rolagem">
+            <table>
+              <thead><tr><th>{L({ pt: 'Trabalho', en: 'Job', es: 'Trabajo' })}</th><th>{L({ pt: 'Rende', en: 'Pays', es: 'Paga' })}</th><th>{L({ pt: 'Quantas vezes', en: 'How many times', es: 'Cuántas veces' })}</th></tr></thead>
+              <tbody data-metodos></tbody>
+            </table>
+          </div>
+        </div>
+        <button type="button" class="conta-link" data-limpar>{L({ pt: 'Limpar a lista', en: 'Clear the list', es: 'Borrar la lista' })}</button>
+      </div>
+    </div>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Quanto rende cada trabalho', en: 'What each job pays', es: 'Cuánto paga cada trabajo' })}</h2>
+      <ul>{metodos.map((m) => <li>{link(m.dica) ? <a href={link(m.dica)}>{m.nome[lang]}</a> : m.nome[lang]}: {usd(m.valor)}{m.capitulo ? `, ${L({ pt: 'a partir do capítulo', en: 'from chapter', es: 'desde el capítulo' })} ${m.capitulo}` : ''}{m.repete ? '' : `, ${L({ pt: 'uma vez só', en: 'one time only', es: 'una sola vez' })}`}</li>)}</ul>
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+    </section>
+    <script type="application/json" id="planejador-metodos" set:html={JSON.stringify(dadosMetodos)}></script>
+  </main>
+</Base>
+
+<style>
+  .plano__conta { position: sticky; top: 0; z-index: 5; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px 18px; margin-bottom: 20px; }
+  .plano__conta, .plano__campos { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; }
+  .plano__campos label { font-size: 0.9rem; }
+  .plano__campos input[type='number'] { display: block; width: 170px; font: 700 1.2rem var(--f-corpo); padding: 8px 10px; border-radius: 8px; border: 1px solid var(--linha); background: var(--tinta); color: var(--papel); }
+  .plano__gold { max-width: 230px; line-height: 1.35; }
+  .plano dl { display: flex; gap: 24px; margin: 0; }
+  .plano dt { font-size: 0.85rem; color: var(--nevoa); }
+  .plano dd { margin: 0; font-family: var(--f-titulo); font-weight: 800; font-size: 2rem; line-height: 1.05; }
+  .plano__falta dd { color: var(--ambar); }
+  .plano__conta .progresso__barra { flex: 1 1 100%; display: block; }
+  .plano__colunas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; align-items: start; }
+  .plano details { border-bottom: 1px solid var(--linha); padding: 6px 0; }
+  .plano summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+  .plano summary small { color: var(--nevoa); }
+  .plano details ul { list-style: none; margin: 0; padding: 0; }
+  .plano details li { padding: 10px 0; border-top: 1px solid var(--linha); }
+  .plano details label { display: flex; gap: 10px; cursor: pointer; }
+  .plano details label span { flex: 1; display: flex; justify-content: space-between; gap: 12px; }
+  .plano details li b { white-space: nowrap; color: var(--ambar); }
+  .plano input[type='checkbox'] { width: 20px; height: 20px; accent-color: var(--menta); flex: none; vertical-align: middle; }
+  .plano details li p { margin: 4px 0 2px 30px; font-size: 0.92rem; }
+  .plano details li > small { margin-left: 30px; color: var(--nevoa); }
+  .plano__lista { margin: 0; padding: 0; list-style: none; }
+  .plano__lista :global(li) { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; padding: 8px 12px; border-left: 4px solid var(--linha); margin-bottom: 6px; background: var(--placa); }
+  .plano__lista :global(li.cabe) { border-left-color: var(--menta); }
+  .plano__lista :global(small) { color: var(--nevoa); }
+  .plano__pronto { color: var(--menta); font-weight: 700; }
+  .plano__rolagem { overflow-x: auto; }
+  .plano table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .plano th, .plano :global(td) { text-align: left; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  .plano :global(td small) { display: block; color: var(--nevoa); }
+  @media (max-width: 640px) { .plano__conta { position: static; } }
+</style>
+
+<script>
+  import { iniciaPlanejador } from '../lib/planejador';
+  iniciaPlanejador();
+</script>

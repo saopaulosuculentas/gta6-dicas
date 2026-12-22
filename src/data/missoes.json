@@ -1,0 +1,1258 @@
+{
+  "capitulos": [
+    {
+      "n": 1,
+      "nome": "Just Like Paradise",
+      "itens": [
+        {
+          "id": "c1-01",
+          "nome": "Prologue",
+          "resumo": {
+            "pt": "A Lucia tem uma sessão de aconselhamento na prisão.",
+            "en": "Lucia sits down with her prison counselor.",
+            "es": "Lucia tiene una sesión de consejería en la prisión."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "pistola-da-lucia-prologo-gta-6",
+            "en": "gta-6-lucia-prologue-gun-low-point-nipper",
+            "es": "pistola-de-lucia-prologo-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-02",
+          "nome": "Gone Fishing",
+          "resumo": {
+            "pt": "Jason e Donnie fazem um contrabando.",
+            "en": "Jason and Donnie run a smuggling job.",
+            "es": "Jason y Donnie hacen un trabajo de contrabando."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "detonado-capitulo-1-gta-6",
+            "en": "gta-6-chapter-1-walkthrough",
+            "es": null
+          },
+          "trofeu": "just-like-paradise"
+        },
+        {
+          "id": "c1-03",
+          "nome": "Gear Up",
+          "resumo": {
+            "pt": "Jason compra uma arma longa.",
+            "en": "Jason picks up a longarm.",
+            "es": "Jason consigue un arma larga."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "detonado-capitulo-1-gta-6",
+            "en": "gta-6-chapter-1-walkthrough",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-04",
+          "nome": "Just A Scratch",
+          "resumo": {
+            "pt": "Jason leva o Ganado para o conserto.",
+            "en": "Jason gets his Ganado fixed.",
+            "es": "Jason manda a arreglar su Ganado."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "detonado-capitulo-1-gta-6",
+            "en": "gta-6-chapter-1-walkthrough",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-05",
+          "nome": "Lab Fees",
+          "resumo": {
+            "pt": "Jason vai cobrar um aluguel.",
+            "en": "Jason goes to collect rent.",
+            "es": "Jason va a cobrar la renta."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "detonado-capitulo-1-gta-6",
+            "en": "gta-6-chapter-1-walkthrough",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-06",
+          "nome": "Unwanted Attention",
+          "resumo": {
+            "pt": "Cal e Jason vão até Hamlet.",
+            "en": "Cal and Jason drive out to Hamlet.",
+            "es": "Cal y Jason manejan hasta Hamlet."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "detonado-capitulo-1-gta-6",
+            "en": "gta-6-chapter-1-walkthrough",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-07",
+          "nome": "Pipework",
+          "resumo": {
+            "pt": "Jason faz um serviço de reparo.",
+            "en": "Jason handles a repair job.",
+            "es": "Jason se encarga de una reparación."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "mandy-gta-6-casa-aluguel",
+            "en": "gta-6-mandy-house-rent-mission",
+            "es": "mandy-casa-alquiler-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-08",
+          "nome": "Hey Arnold!",
+          "resumo": {
+            "pt": "Brian, Jason e Cal vão atrás de um intermediário.",
+            "en": "Brian, Jason and Cal hunt down a broker.",
+            "es": "Brian, Jason y Cal persiguen a un intermediario."
+          },
+          "escolha": true,
+          "dica": {
+            "pt": "matar-ou-poupar-arnold-gta-6",
+            "en": "gta-6-kill-or-spare-arnold",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-09",
+          "nome": "Island Dreams",
+          "resumo": {
+            "pt": "Jason vai mergulhar.",
+            "en": "Jason goes for a dive.",
+            "es": "Jason sale a bucear."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "tesouro-fundo-do-mar-gta-6",
+            "en": "gta-6-sunken-treasure-shipwrecks",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-10",
+          "nome": "Feng Shui",
+          "resumo": {
+            "pt": "Jason e Cal carregam móveis.",
+            "en": "Jason and Cal shift some furniture.",
+            "es": "Jason y Cal mueven unos muebles."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "tenebrae-lux-final-secreto-gta-6",
+            "en": "gta-6-tenebrae-lux-secret-ending",
+            "es": "tenebrae-lux-final-secreto-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-11",
+          "nome": "Coming Home",
+          "resumo": {
+            "pt": "A Lucia chega.",
+            "en": "Lucia arrives.",
+            "es": "Lucia llega."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-12",
+          "nome": "Buck Me",
+          "resumo": {
+            "pt": "Jason e Lucia vão a um banco.",
+            "en": "Jason and Lucia pay a bank a visit.",
+            "es": "Jason y Lucia visitan un banco."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "banco-caixa-eletronico-gta-6",
+            "en": "gta-6-bank-atm-deposit",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-13",
+          "nome": "Clean Up After Donnie",
+          "resumo": {
+            "pt": "Jason busca um pacote.",
+            "en": "Jason fetches a package.",
+            "es": "Jason va por un paquete."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-14",
+          "nome": "Down to Earth",
+          "resumo": {
+            "pt": "Jason e Lucia fazem um contrabando.",
+            "en": "Jason and Lucia smuggle some cargo.",
+            "es": "Jason y Lucia pasan una carga de contrabando."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-15",
+          "nome": "Clear Skies",
+          "resumo": {
+            "pt": "Jason e Donnie visitam uns motoqueiros.",
+            "en": "Jason and Donnie drop in on some bikers.",
+            "es": "Jason y Donnie les caen a unos motociclistas."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-16",
+          "nome": "Day Release",
+          "resumo": {
+            "pt": "Mattia, Jason e Lucia saem à noite.",
+            "en": "Mattia, Jason and Lucia go out for the night.",
+            "es": "Mattia, Jason y Lucia salen de noche."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "roupas-secretas-gta-6",
+            "en": "gta-6-secret-outfits-hidden-clothing",
+            "es": "ropa-secreta-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c1-17",
+          "nome": "Swamped",
+          "resumo": {
+            "pt": "Jason, Brian e Lorrie encontram os Kingfishers.",
+            "en": "Jason, Brian and Lorrie meet the Kingfishers.",
+            "es": "Jason, Brian y Lorrie conocen a los Kingfishers."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-18",
+          "nome": null,
+          "resumo": {
+            "pt": "Nome escondido para não dar spoiler.",
+            "en": "Name hidden to avoid spoilers.",
+            "es": "Nombre oculto para no dar spoilers."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-19",
+          "nome": "Recalibration",
+          "resumo": {
+            "pt": "Jason e Lucia passam um tempo com o Cal.",
+            "en": "Jason and Lucia spend time with Cal.",
+            "es": "Jason y Lucia pasan tiempo con Cal."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-20",
+          "nome": "Tourist Trap",
+          "resumo": {
+            "pt": "Jason e Lucia fazem uma coleta.",
+            "en": "Jason and Lucia handle a pickup.",
+            "es": "Jason y Lucia se encargan de una recogida."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-21",
+          "nome": "Home Sweet Home",
+          "resumo": {
+            "pt": "A Lucia volta.",
+            "en": "Lucia comes back.",
+            "es": "Lucia regresa."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c1-22",
+          "nome": "Discharge Time",
+          "resumo": {
+            "pt": "A Lucia vai ver como o Jason está.",
+            "en": "Lucia checks in on Jason.",
+            "es": "Lucia va a ver cómo está Jason."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": "paradise-lost"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "nome": "Paradise Lost",
+      "itens": [
+        {
+          "id": "c2-01",
+          "nome": "What's in the Bag?",
+          "resumo": {
+            "pt": "Chegada a Port Gellhorn.",
+            "en": "Arrival in Port Gellhorn.",
+            "es": "Llegada a Port Gellhorn."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-02",
+          "nome": "Ambulance Chaser",
+          "resumo": {
+            "pt": "A Lucia some com uma ambulância.",
+            "en": "Lucia gets rid of an ambulance.",
+            "es": "Lucia se deshace de una ambulancia."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-03",
+          "nome": "Just Moved In",
+          "resumo": {
+            "pt": "A Lucia vai às compras.",
+            "en": "Lucia goes shopping.",
+            "es": "Lucia va de compras."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-04",
+          "nome": "Girls' Trip",
+          "resumo": {
+            "pt": "A Lucia faz uma amiga.",
+            "en": "Lucia makes a new friend.",
+            "es": "Lucia hace una nueva amiga."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-05",
+          "nome": "Moses",
+          "resumo": {
+            "pt": "A Lucia ganha um slim jim.",
+            "en": "Lucia gets her hands on a slim jim.",
+            "es": "Lucia consigue una ganzúa para autos (slim jim)."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "slim-jim-snap-gun-gta-6",
+            "en": "gta-6-slim-jim-snap-gun",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c2-06",
+          "nome": "Daily Driver",
+          "resumo": {
+            "pt": "A Lucia rouba um carro.",
+            "en": "Lucia steals a car.",
+            "es": "Lucia roba un auto."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "garagens-gta-6-locais-e-precos",
+            "en": "gta-6-garage-locations-prices",
+            "es": "garajes-ubicaciones-precios-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c2-07",
+          "nome": "Slam Dunk",
+          "resumo": {
+            "pt": "Dunk e Lucia trabalham juntos.",
+            "en": "Dunk and Lucia work together.",
+            "es": "Dunk y Lucia trabajan juntos."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-08",
+          "nome": "Breakfast Run",
+          "resumo": {
+            "pt": "Jason e Lucia saem para comer waffles.",
+            "en": "Jason and Lucia head out for waffles.",
+            "es": "Jason y Lucia salen por waffles."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": "trust"
+        },
+        {
+          "id": "c2-09",
+          "nome": "Coffee Break",
+          "resumo": {
+            "pt": "Jason e Lucia fazem planos.",
+            "en": "Jason and Lucia make plans.",
+            "es": "Jason y Lucia hacen planes."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c2-10",
+          "nome": "Afternoon Delight",
+          "resumo": {
+            "pt": "Jason e Lucia vão a uma casa noturna.",
+            "en": "Jason and Lucia visit a nightclub.",
+            "es": "Jason y Lucia visitan un club nocturno."
+          },
+          "escolha": true,
+          "dica": {
+            "pt": "missao-delights-ajudar-frankie-gta-6",
+            "en": "gta-6-delights-help-frankie",
+            "es": "mision-delights-codigo-caja-fuerte-2008-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c2-11",
+          "nome": "Checking Out",
+          "resumo": {
+            "pt": "Jason e Lucia se preparam para o que vem.",
+            "en": "Jason and Lucia get ready for what's next.",
+            "es": "Jason y Lucia se preparan para lo que sigue."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-2-gta-6",
+            "en": "gta-6-before-finishing-chapter-2",
+            "es": null
+          },
+          "trofeu": "t-s-ass-drug-money"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "nome": "T**s Ass Drug Money",
+      "itens": [
+        {
+          "id": "c3-01",
+          "nome": "Welcome to Vice City",
+          "resumo": {
+            "pt": "Jason e Lucia conhecem o Dre'Quan.",
+            "en": "Jason and Lucia meet Dre'Quan.",
+            "es": "Jason y Lucia conocen a Dre'Quan."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-02",
+          "nome": "Dealer's Choice",
+          "resumo": {
+            "pt": "Jason fecha uma venda de droga.",
+            "en": "Jason closes a drug deal.",
+            "es": "Jason cierra un trato de droga."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-03",
+          "nome": "Meet the Heders",
+          "resumo": {
+            "pt": "Jason e Lucia saem com outro casal.",
+            "en": "Jason and Lucia go on a double date.",
+            "es": "Jason y Lucia tienen una cita doble."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "conteineres-amarelos-ferramenta-de-corte-gta-6",
+            "en": "gta-6-yellow-shipping-containers-cutting-tool",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-04",
+          "nome": "Dubious Provenance",
+          "resumo": {
+            "pt": "Visita a uma loja de antiguidades.",
+            "en": "A trip to an antique store.",
+            "es": "Una visita a una tienda de antigüedades."
+          },
+          "escolha": true,
+          "dica": {
+            "pt": "estatua-benedict-halifax-gta-6",
+            "en": "gta-6-benedict-halifax-statue",
+            "es": "estatua-benedict-halifax-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-05",
+          "nome": "Mami Knows Best",
+          "resumo": {
+            "pt": "A Lucia encontra alguém da família.",
+            "en": "Lucia meets a relative.",
+            "es": "Lucia conoce a un pariente."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-06",
+          "nome": "South Leonida Real Estate",
+          "resumo": {
+            "pt": "A Lucia se estranha com a M7.",
+            "en": "Lucia clashes with M7.",
+            "es": "Lucia choca con M7."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-07",
+          "nome": "Tyrone",
+          "resumo": {
+            "pt": "Jason pede trabalho ao Tyrone.",
+            "en": "Jason asks Tyrone for work.",
+            "es": "Jason le pide trabajo a Tyrone."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-08",
+          "nome": "Here, Kitty Kitty",
+          "resumo": {
+            "pt": "Jason procura o Charles.",
+            "en": "Jason searches for Charles.",
+            "es": "Jason busca a Charles."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "laboratorios-kitty-litter-gta-6",
+            "en": "gta-6-kitty-litter-lab-locations",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-09",
+          "nome": "Car Services",
+          "resumo": {
+            "pt": "A Lucia rouba mais um carro.",
+            "en": "Lucia steals another car.",
+            "es": "Lucia roba otro auto."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-10",
+          "nome": "Top Billing",
+          "resumo": {
+            "pt": "Jason, Lucia e Dre'Quan vão a um show.",
+            "en": "Jason, Lucia and Dre'Quan catch a concert.",
+            "es": "Jason, Lucia y Dre'Quan van a un concierto."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-11",
+          "nome": "Boobie Time",
+          "resumo": {
+            "pt": "Jason serve de motorista para o Boobie.",
+            "en": "Jason works as Boobie's driver.",
+            "es": "Jason trabaja como chofer de Boobie."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-12",
+          "nome": "First Impressions",
+          "resumo": {
+            "pt": "Jason e Lucia conhecem o Raul.",
+            "en": "Jason and Lucia meet Raul.",
+            "es": "Jason y Lucia conocen a Raul."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-13",
+          "nome": "Caught Slipping",
+          "resumo": {
+            "pt": "Jason e Lucia impedem um arrombamento.",
+            "en": "Jason and Lucia stop a break-in.",
+            "es": "Jason y Lucia detienen un robo."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-14",
+          "nome": "Crosstown Traffic",
+          "resumo": {
+            "pt": "A Lucia segue um membro de gangue.",
+            "en": "Lucia follows a gang member.",
+            "es": "Lucia sigue a un pandillero."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-15",
+          "nome": "Credit Check",
+          "resumo": {
+            "pt": "O Raul leva Jason e Lucia para a base dele.",
+            "en": "Raul brings Jason and Lucia to his base.",
+            "es": "Raul lleva a Jason y Lucia a su base."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "equipamentos-gta-6",
+            "en": "gta-6-all-equipment-unlocks",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-16",
+          "nome": "Steal the Zorruso for Randy",
+          "resumo": {
+            "pt": "Jason e Lucia roubam um carro de luxo.",
+            "en": "Jason and Lucia take a high-end car.",
+            "es": "Jason y Lucia se llevan un auto de lujo."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "carros-raros-lista-do-randy-gta-6",
+            "en": "gta-6-rare-car-locations-randy",
+            "es": "autos-raros-lista-de-randy-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-17",
+          "nome": "Sinfrontera National Bank",
+          "resumo": {
+            "pt": "Jason e Lucia preparam um assalto.",
+            "en": "Jason and Lucia set up a heist.",
+            "es": "Jason y Lucia preparan un golpe."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-18",
+          "nome": "Security Expert",
+          "resumo": {
+            "pt": "Jason e Lucia conhecem a Nicole.",
+            "en": "Jason and Lucia meet Nicole.",
+            "es": "Jason y Lucia conocen a Nicole."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-19",
+          "nome": "Ride or Die",
+          "resumo": {
+            "pt": "Jason dá uma força ao Dre'Quan.",
+            "en": "Jason backs up Dre'Quan.",
+            "es": "Jason respalda a Dre'Quan."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-20",
+          "nome": "Company Property",
+          "resumo": {
+            "pt": "Jason e Lucia ajudam com uma carga de armas.",
+            "en": "Jason and Lucia help move a weapons shipment.",
+            "es": "Jason y Lucia ayudan a mover un cargamento de armas."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-21",
+          "nome": "The Missing Link",
+          "resumo": {
+            "pt": "A Lucia vai a uma briga de galos.",
+            "en": "Lucia goes to a cockfight.",
+            "es": "Lucia va a una pelea de gallos."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "armas-lendarias-que-somem-gta-6",
+            "en": "gta-6-missable-legendary-weapons",
+            "es": "armas-legendarias-que-se-pierden-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-22",
+          "nome": "Safe Word",
+          "resumo": {
+            "pt": "A Lucia aprende uma habilidade nova.",
+            "en": "Lucia picks up a new skill.",
+            "es": "Lucia aprende una habilidad nueva."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "armas-lendarias-que-somem-gta-6",
+            "en": "gta-6-missable-legendary-weapons",
+            "es": "armas-legendarias-que-se-pierden-gta-6"
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c3-23",
+          "nome": "Cooties",
+          "resumo": {
+            "pt": "A Lucia grava um clipe.",
+            "en": "Lucia shoots a music video.",
+            "es": "Lucia graba un video musical."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-24",
+          "nome": "Bricked Up",
+          "resumo": {
+            "pt": "Jason e Lucia fazem um serviço para o Boobie.",
+            "en": "Jason and Lucia do a job for Boobie.",
+            "es": "Jason y Lucia hacen un trabajo para Boobie."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-25",
+          "nome": "Hidden Charges",
+          "resumo": {
+            "pt": "Jason e Lucia cuidam dos preparativos.",
+            "en": "Jason and Lucia handle the prep.",
+            "es": "Jason y Lucia se encargan de la preparación."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c3-26",
+          "nome": "The Cartel Heist",
+          "resumo": {
+            "pt": "Jason e Lucia assaltam um banco.",
+            "en": "Jason and Lucia hit a bank.",
+            "es": "Jason y Lucia asaltan un banco."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-3-gta-6",
+            "en": "gta-6-before-finishing-chapter-3",
+            "es": "antes-de-terminar-capitulo-3-gta-6"
+          },
+          "trofeu": "vice-city-baby"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "nome": "Vice City, Baby",
+      "itens": [
+        {
+          "id": "c4-01",
+          "nome": "Ocean Beach",
+          "resumo": {
+            "pt": "Jason e Lucia montam o próprio negócio.",
+            "en": "Jason and Lucia start their own operation.",
+            "es": "Jason y Lucia arrancan su propia operación."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-02",
+          "nome": "Another Life",
+          "resumo": {
+            "pt": "A Lucia lembra do passado.",
+            "en": "Lucia looks back on her past.",
+            "es": "Lucia recuerda su pasado."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-03",
+          "nome": "Company Cars",
+          "resumo": {
+            "pt": "Jason e Lucia pegam carros novos.",
+            "en": "Jason and Lucia get new cars.",
+            "es": "Jason y Lucia consiguen autos nuevos."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-04",
+          "nome": "Lawyer Up",
+          "resumo": {
+            "pt": "Jason e Lucia conhecem um advogado.",
+            "en": "Jason and Lucia meet a lawyer.",
+            "es": "Jason y Lucia conocen a un abogado."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-05",
+          "nome": "Party Hard",
+          "resumo": {
+            "pt": "Jason e Lucia fazem a segurança de uma celebridade.",
+            "en": "Jason and Lucia guard a celebrity.",
+            "es": "Jason y Lucia cuidan a una celebridad."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-06",
+          "nome": "Heavy Lifting",
+          "resumo": {
+            "pt": "Jason e Lucia fazem uma entrega.",
+            "en": "Jason and Lucia make a delivery.",
+            "es": "Jason y Lucia hacen una entrega."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-07",
+          "nome": "Photo/Shoot",
+          "resumo": {
+            "pt": "Sessão de fotos com Jason, Lucia e Dre'Quan.",
+            "en": "Jason, Lucia and Dre'Quan do a photo shoot.",
+            "es": "Jason, Lucia y Dre'Quan hacen una sesión de fotos."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-08",
+          "nome": "Making Gainz",
+          "resumo": {
+            "pt": "A Lucia conhece melhor uma pessoa.",
+            "en": "Lucia gets to know someone better.",
+            "es": "Lucia conoce mejor a alguien."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-09",
+          "nome": "Watch It",
+          "resumo": {
+            "pt": "Jason e Dre'Quan conhecem o dono de uma boate.",
+            "en": "Jason and Dre'Quan meet a club owner.",
+            "es": "Jason y Dre'Quan conocen al dueño de un club."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-10",
+          "nome": "Cash Injections",
+          "resumo": {
+            "pt": "A Lucia ajuda um parceiro.",
+            "en": "Lucia helps out an associate.",
+            "es": "Lucia ayuda a un socio."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-11",
+          "nome": "Amateur Hour",
+          "resumo": {
+            "pt": "A Lucia ajuda o Cisco a tirar satisfação com um diretor.",
+            "en": "Lucia backs up Cisco in a confrontation with a director.",
+            "es": "Lucia respalda a Cisco en un enfrentamiento con un director."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-12",
+          "nome": "Dirty Work",
+          "resumo": {
+            "pt": "Lucia e Jason abrem novos caminhos.",
+            "en": "Lucia and Jason open new doors.",
+            "es": "Lucia y Jason abren nuevas puertas."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-13",
+          "nome": "Too Much Baggage",
+          "resumo": {
+            "pt": "Jason trabalha com bagagens no aeroporto.",
+            "en": "Jason works as an airport baggage handler.",
+            "es": "Jason trabaja como maletero en el aeropuerto."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-14",
+          "nome": "Adventures in Babysitting",
+          "resumo": {
+            "pt": "Jason faz a segurança de uma boate.",
+            "en": "Jason works security at a nightclub.",
+            "es": "Jason hace de seguridad en un club nocturno."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-15",
+          "nome": "Fresh Evidence",
+          "resumo": {
+            "pt": "Jason e Dre'Quan roubam material de chantagem.",
+            "en": "Jason and Dre'Quan steal blackmail material.",
+            "es": "Jason y Dre'Quan roban material para chantaje."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-16",
+          "nome": "Power Play",
+          "resumo": {
+            "pt": "Jason junta informações.",
+            "en": "Jason collects intel.",
+            "es": "Jason junta información."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-4-gta-6",
+            "en": "gta-6-chapter-4-mistakes-missables",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c4-17",
+          "nome": "Child's Play",
+          "resumo": {
+            "pt": "Jason e Lucia ajudam um conhecido.",
+            "en": "Jason and Lucia help an acquaintance.",
+            "es": "Jason y Lucia ayudan a un conocido."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": "family-matters"
+        },
+        {
+          "id": "c4-18",
+          "nome": "Headliners",
+          "resumo": {
+            "pt": "Os Dimez fazem show no VYB.",
+            "en": "The Dimez play a show at VYB.",
+            "es": "The Dimez dan un show en VYB."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "armas-lendarias-que-somem-gta-6",
+            "en": "gta-6-missable-legendary-weapons",
+            "es": "armas-legendarias-que-se-pierden-gta-6"
+          },
+          "trofeu": "dwnfall"
+        },
+        {
+          "id": "c4-19",
+          "nome": "Close Surveillance",
+          "resumo": {
+            "pt": "Jason usa um drone espião.",
+            "en": "Jason flies a spy drone.",
+            "es": "Jason vuela un dron espía."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-20",
+          "nome": "Delivery Method",
+          "resumo": {
+            "pt": "Jason age disfarçado.",
+            "en": "Jason goes undercover.",
+            "es": "Jason se infiltra."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-21",
+          "nome": "Team Building",
+          "resumo": {
+            "pt": "A Lucia mostra do que é capaz.",
+            "en": "Lucia proves what she can do.",
+            "es": "Lucia demuestra lo que puede hacer."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-22",
+          "nome": "Fully Catered",
+          "resumo": {
+            "pt": "Jason e Lucia roubam um veículo.",
+            "en": "Jason and Lucia steal a vehicle.",
+            "es": "Jason y Lucia roban un vehículo."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c4-23",
+          "nome": "VCIA Takedown",
+          "resumo": {
+            "pt": "O grande golpe começa.",
+            "en": "The big job kicks off.",
+            "es": "Arranca el gran golpe."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "armas-lendarias-que-somem-gta-6",
+            "en": "gta-6-missable-legendary-weapons",
+            "es": "armas-legendarias-que-se-pierden-gta-6"
+          },
+          "trofeu": "hi-jacked"
+        },
+        {
+          "id": "c4-24",
+          "nome": "Sunset",
+          "resumo": {
+            "pt": "Jason e Lucia buscam respostas.",
+            "en": "Jason and Lucia look for answers.",
+            "es": "Jason y Lucia buscan respuestas."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "ligar-para-valentina-ou-esperar-gta-6",
+            "en": "gta-6-call-valentina-or-wait",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c4-25",
+          "nome": null,
+          "resumo": {
+            "pt": "Nome escondido para não dar spoiler.",
+            "en": "Name hidden to avoid spoilers.",
+            "es": "Nombre oculto para no dar spoilers."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": "top-of-the-world-ma"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "nome": "Top of the World, Ma",
+      "itens": [
+        {
+          "id": "c5-01",
+          "nome": "Bird in the Hand",
+          "resumo": {
+            "pt": "Jason e Lucia saem para dar uma volta.",
+            "en": "Jason and Lucia take a ride.",
+            "es": "Jason y Lucia dan una vuelta."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c5-02",
+          "nome": "Taking Liberties",
+          "resumo": {
+            "pt": "Surge um plano novo.",
+            "en": "A new plan comes together.",
+            "es": "Se arma un nuevo plan."
+          },
+          "escolha": false,
+          "dica": null,
+          "trofeu": null
+        },
+        {
+          "id": "c5-03",
+          "nome": "VC Baby",
+          "resumo": {
+            "pt": "Alguém pede ajuda.",
+            "en": "Someone asks for help.",
+            "es": "Alguien pide ayuda."
+          },
+          "escolha": true,
+          "dica": {
+            "pt": "ajudar-mattia-vc-baby-gta-6",
+            "en": "gta-6-help-mattia-vc-baby",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c5-04",
+          "nome": "Doggie Bag",
+          "resumo": {
+            "pt": "A caça a uma carga ilegal.",
+            "en": "A search for contraband.",
+            "es": "Una búsqueda de contrabando."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-5-gta-6",
+            "en": "gta-6-chapter-5-before-the-ending",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c5-05",
+          "nome": "Operation Savage Glory",
+          "resumo": {
+            "pt": "Uma carga é recuperada.",
+            "en": "A shipment gets recovered.",
+            "es": "Se recupera un cargamento."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-5-gta-6",
+            "en": "gta-6-chapter-5-before-the-ending",
+            "es": null
+          },
+          "trofeu": "snow-storm"
+        },
+        {
+          "id": "c5-06",
+          "nome": "Protective Custody",
+          "resumo": {
+            "pt": "O casal trabalha junto.",
+            "en": "The couple team up.",
+            "es": "La pareja se une."
+          },
+          "escolha": true,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-5-gta-6",
+            "en": "gta-6-chapter-5-before-the-ending",
+            "es": null
+          },
+          "trofeu": null
+        },
+        {
+          "id": "c5-07",
+          "nome": null,
+          "resumo": {
+            "pt": "A missão final da história. Nome escondido para não dar spoiler.",
+            "en": "The final story mission. Name hidden to avoid spoilers.",
+            "es": "La misión final de la historia. Nombre oculto para no dar spoilers."
+          },
+          "escolha": false,
+          "dica": {
+            "pt": "antes-de-terminar-capitulo-5-gta-6",
+            "en": "gta-6-chapter-5-before-the-ending",
+            "es": null
+          },
+          "trofeu": "you-gotta-know-when-to-get-off"
+        }
+      ]
+    }
+  ]
+}

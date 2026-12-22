@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "2:35", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "1:32", data: "2026-11-18T19:01:21-03:00" }
 descoberto_em: "2026-11-20T10:54:00-03:00"
-atualizado_em: "2026-11-20T10:54:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Added the tank cheat." }
   - { data: "2026-11-20T10:54:00-03:00", nota: "Published as confirmed: Maka91Productions, Arekkz Gaming and MrDalekJD show where the Rhinos are, how to get in and the Challenging Tank trophy. GameSpot's article on the topic couldn't be read." }
 perguntas:
   - { p: "Where is the tank in GTA 6?", r: "At the Mile Zero Air Station military base in Mariana County, in the southwest corner of the map. The Rhinos are parked in one corner of the base alongside smaller armored vehicles." }
@@ -59,6 +60,6 @@ The moment MrDalekJD climbed into a tank inside the base he had **5 stars**. Onc
 
 The tank also has a **tracker**, so the police know where it is even once you're off the base. Arekkz Gaming's suggestion is to sneak in without firing a shot and drive straight out, to leave with fewer stars. For the top wanted level, see [six-star wanted level](../gta-6-six-star-wanted-level/).
 
-## Tank cheat
+## The tank cheat
 
-There is a cheat that spawns a Rhino, but it only unlocks after you complete **every survival challenge**, and the button sequence hasn't been published yet. Keep an eye on the [cheats list](../all-gta-6-cheats-list/).
+After the story, a cheat can spawn a Rhino next to you: Left, Up, Right, Down, Left, Right, Left, Up. It unlocks with all survival challenges and turns trophies off. Details in [GTA 6 tank cheat](../gta-6-tank-cheat/).

@@ -131,14 +131,15 @@ const jsonld = [
 </Base>
 
 <script>
+  import { CHAVE_ACHADOS, juntaMarcasDoMapa } from '../lib/achados';
+  import { leMarcas, mudaMarcas, poeMarca, aoMudarFora } from '../lib/marcas';
   const raiz = document.querySelector<HTMLElement>('[data-progresso]');
   if (raiz) {
-    const CHAVE = 'macetes-progresso';
-    let feitos = new Set<string>();
-    try { feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const CHAVE = CHAVE_ACHADOS;
+    juntaMarcasDoMapa();
+    let feitos = leMarcas(CHAVE);
     const marcas = [...raiz.querySelectorAll<HTMLInputElement>('[data-marca]')];
     const esconder = raiz.querySelector<HTMLInputElement>('[data-esconder]')!;
-    const salva = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...feitos])); } catch {} };
     const pinta = () => {
       let n = 0;
       raiz.querySelectorAll<HTMLElement>('[data-grupo]').forEach((g) => {
@@ -156,16 +157,17 @@ const jsonld = [
       marcas.forEach((c) => (c.closest('li')!.hidden = esconder.checked && c.checked));
     };
     marcas.forEach((c) => {
-      c.checked = feitos.has(c.dataset.marca!);
-      c.addEventListener('change', () => { c.checked ? feitos.add(c.dataset.marca!) : feitos.delete(c.dataset.marca!); salva(); pinta(); });
+      c.addEventListener('change', () => { feitos = poeMarca(CHAVE, c.dataset.marca!, c.checked); sincroniza(); });
     });
+    const sincroniza = () => { marcas.forEach((c) => (c.checked = feitos.has(c.dataset.marca!))); pinta(); };
+    aoMudarFora([CHAVE], () => { feitos = leMarcas(CHAVE); sincroniza(); });
     esconder.addEventListener('change', pinta);
     raiz.querySelector('[data-limpar]')!.addEventListener('click', () => {
       const b = raiz.querySelector<HTMLElement>('[data-limpar]')!;
       if (!feitos.size || !confirm(b.dataset.pergunta || '')) return;
-      feitos.clear(); salva(); marcas.forEach((c) => (c.checked = false)); pinta();
+      feitos = mudaMarcas(CHAVE, (s) => s.clear()); sincroniza();
     });
     raiz.querySelector<HTMLElement>('[data-acoes]')!.hidden = false;
-    pinta();
+    sincroniza();
   }
 </script>

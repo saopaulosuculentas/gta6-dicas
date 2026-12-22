@@ -11,7 +11,7 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=kBrSJR6e1As", titulo: "GTA 6 - How To Get TONY MONTANA'S Car, Shirt & LEGENDARY Weapon! Scarface Easter Egg Guide", minuto: "0:24", data: "2026-12-01T16:57:45-03:00" }
   - { tipo: youtube, canal: "GAMERLLIL Games", url: "https://www.youtube.com/watch?v=RYZZM5zN5uU", titulo: "Os 31 NOVOS e MAIS CABULOSOS Mistérios, Easter Eggs e Curiosidades de GTA 6!!! Esses Você JÁ VIU???", minuto: "8:52", data: "2026-12-01T10:09:40-03:00" }
-  - { tipo: youtube, canal: "BLA 1420", url: "https://www.youtube.com/watch?v=Q0Rxa4Rm_rA", titulo: "GTA 6 – Ces SECRETS & ITEMS CACHÉS sont INCROYABLES ! Pyjama de Lucia, SNIPER UNIQUE & PLUS !", minuto: "8:04", data: "2026-12-01T08:15:36-03:00" }
+  - { tipo: youtube, canal: "BLA 1420", url: "https://www.youtube.com/watch?v=Q0Rxa4Rm_rA", titulo: "GTA 6 - Ces SECRETS & ITEMS CACHÉS sont INCROYABLES ! Pyjama de Lucia, SNIPER UNIQUE & PLUS !", minuto: "8:04", data: "2026-12-01T08:15:36-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
 atualizado_em: "2026-12-02T04:30:00-03:00"
 historico:

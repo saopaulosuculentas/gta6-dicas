@@ -21,7 +21,7 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/", titulo: "GTA 6 fence locations: Where to sell stolen goods", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/", titulo: "How to sell illegal goods and stolen items in GTA 6", data: "2026-11-19T13:33:26-03:00" }
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", titulo: "DON'T Finish Chapter 2 in GTA 6 Until You Do THIS!", minuto: "0:22", data: "2026-11-22T13:00:31-03:00" }
-  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "9:32", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "9:32", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
 atualizado_em: "2026-12-01T05:20:00-03:00"

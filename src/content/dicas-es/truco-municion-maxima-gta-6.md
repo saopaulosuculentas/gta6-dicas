@@ -23,7 +23,7 @@ historico:
   - { data: "2026-11-25T09:39:00-03:00", nota: "Se agregó una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Publicado como confirmado: la misma secuencia aparece en Bubs y GamesRadar+." }
 perguntas:
-  - { p: "¿Cómo se desbloquea la munición máxima en GTA 6?", r: "Gana 25 medallas de bronce o mejores en los campos de tiro (PC Gamer dice 20), después de terminar la historia." }
+  - { p: "¿Cómo se desbloquea la munición máxima en GTA 6?", r: "Gana 25 medallas de bronce o mejores en los campos de tiro, después de terminar la historia." }
 ---
 
 El truco de munición máxima en GTA 6 es **Abajo, Arriba, Derecha, Abajo, Izquierda, Izquierda, Arriba, Arriba, Abajo, Izquierda**. Qué hace: llena toda tu munición al máximo. La llena una vez, no la vuelve infinita. Para eso está el [truco de munición infinita](../truco-municion-infinita-gta-6/).

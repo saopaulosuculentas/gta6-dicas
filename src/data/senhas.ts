@@ -3,6 +3,8 @@
 // O selo e o link de cada linha são lidos da dica no build (src/views/Senhas.astro);
 // se a dica deixar de ser confirmada, a linha some sozinha.
 // `ponto` é o id em mapa-pontos.json: dele saem o bairro e a região. Sem ponto, `regiao` diz a região (se o texto da dica disser).
+import EXTRAS from './codigos.json';
+
 type Txt = { pt: string; en: string; es: string };
 
 export type TipoSenha = 'cofre' | 'porta' | 'notebook' | 'codigo';
@@ -301,7 +303,7 @@ export const SENHAS: LinhaSenha[] = [
   { id: 'cheat-procurado', tipo: 'codigo', dica: 'codigo-nivel-de-procurado-gta-6', seq: ['esquerda', 'baixo', 'direita', 'baixo', 'cima', 'direita', 'cima'], oQue: { pt: 'Aumentar o nível de procurado', en: 'Raise wanted level', es: 'Subir el nivel de búsqueda' }, onde: cel({ pt: 'perder 3 estrelas de procurado 50 vezes', en: 'lose a 3-star wanted level 50 times', es: 'escapa de 3 estrellas de búsqueda 50 veces' }) },
   { id: 'cheat-foco', tipo: 'codigo', dica: 'codigo-foco-ilimitado-gta-6', seq: ['baixo', 'cima', 'cima', 'baixo', 'cima', 'baixo', 'cima', 'baixo', 'cima', 'direita'], oQue: { pt: 'Foco ilimitado', en: 'Unlimited focus', es: 'Foco ilimitado' }, onde: cel(ZERAR) },
   { id: 'cheat-colete', tipo: 'codigo', dica: 'codigo-colete-gta-6', seq: ['baixo', 'cima', 'esquerda', 'cima', 'cima', 'cima', 'cima', 'cima', 'baixo', 'baixo'], oQue: { pt: 'Colete à prova de balas', en: 'Body armor', es: 'Chaleco antibalas' }, onde: cel({ pt: 'completar 100 treinos', en: 'complete 100 workouts', es: 'completa 100 entrenamientos' }) },
-  { id: 'cheat-municao-maxima', tipo: 'codigo', dica: 'codigo-municao-maxima-gta-6', seq: ['baixo', 'cima', 'direita', 'baixo', 'esquerda', 'esquerda', 'cima', 'cima', 'baixo', 'esquerda'], oQue: { pt: 'Munição máxima', en: 'Max ammo', es: 'Munición máxima' }, onde: cel({ pt: '25 medalhas de bronze nos campos de tiro (o PC Gamer fala em 20)', en: '25 bronze medals at shooting ranges (PC Gamer says 20)', es: '25 medallas de bronce en campos de tiro (PC Gamer dice 20)' }) },
+  { id: 'cheat-municao-maxima', tipo: 'codigo', dica: 'codigo-municao-maxima-gta-6', seq: ['baixo', 'cima', 'direita', 'baixo', 'esquerda', 'esquerda', 'cima', 'cima', 'baixo', 'esquerda'], oQue: { pt: 'Munição máxima', en: 'Max ammo', es: 'Munición máxima' }, onde: cel({ pt: '25 medalhas de bronze nos campos de tiro', en: '25 bronze medals at shooting ranges', es: '25 medallas de bronce en campos de tiro' }) },
   { id: 'cheat-municao-infinita', tipo: 'codigo', dica: 'codigo-municao-infinita-gta-6', seq: ['baixo', 'cima', 'direita', 'baixo', 'esquerda', 'esquerda', 'cima', 'baixo', 'baixo', 'baixo'], oQue: { pt: 'Munição infinita', en: 'Infinite ammo', es: 'Munición infinita' }, onde: cel({ pt: '25 medalhas de prata nos campos de tiro', en: '25 silver medals at shooting ranges', es: '25 medallas de plata en campos de tiro' }) },
   { id: 'cheat-sem-recarga', tipo: 'codigo', dica: 'codigo-sem-recarga-gta-6', seq: ['baixo', 'cima', 'direita', 'baixo', 'esquerda', 'esquerda', 'cima', 'baixo', 'baixo', 'cima'], oQue: { pt: 'Tiro sem recarga', en: 'No reload', es: 'Sin recarga' }, onde: cel({ pt: '25 medalhas de ouro nos campos de tiro', en: '25 gold medals at shooting ranges', es: '25 medallas de oro en campos de tiro' }) },
   { id: 'cheat-forca-ataque', tipo: 'codigo', dica: 'codigo-forca-de-ataque-gta-6', seq: ['baixo', 'cima', 'esquerda', 'esquerda', 'direita', 'baixo', 'baixo', 'cima', 'baixo'], oQue: { pt: 'Força de ataque (tiros e socos arremessam)', en: 'Attack force (shots and punches send people flying)', es: 'Fuerza de ataque (disparos y golpes lanzan lejos)' }, onde: cel(ZERAR) },
@@ -314,4 +316,15 @@ export const SENHAS: LinhaSenha[] = [
   { id: 'cheat-cataclysm', tipo: 'codigo', dica: 'todos-os-codigos-gta-6-lista-completa', seq: ['baixo', 'baixo', 'cima', 'direita', 'direita', 'cima', 'esquerda', 'esquerda', 'direita', 'direita'], oQue: { pt: 'Filtro Cataclysm (fumaça escura)', en: 'Cataclysm filter (murky smoke)', es: 'Filtro Cataclysm (humo turbio)' }, onde: cel({ pt: 'encontrar o Vamos da Martha', en: 'discover Martha’s Vamos', es: 'descubre el Vamos de Martha' }) },
   { id: 'cheat-dollhouse', tipo: 'codigo', dica: 'codigo-filtro-dollhouse-gta-6', seq: ['baixo', 'baixo', 'cima', 'direita', 'direita', 'cima', 'esquerda', 'esquerda', 'baixo', 'direita'], oQue: { pt: 'Filtro Dollhouse (cores vivas)', en: 'Dollhouse filter (vivid colors)', es: 'Filtro Dollhouse (colores vivos)' }, onde: cel({ pt: 'passar 8 horas com o parceiro', en: 'spend 8 hours with your partner', es: 'pasa 8 horas con tu pareja' }) },
   { id: 'cheat-faded-glory', tipo: 'codigo', dica: 'todos-os-codigos-gta-6-lista-completa', seq: ['baixo', 'baixo', 'cima', 'direita', 'direita', 'cima', 'esquerda', 'esquerda', 'esquerda', 'direita'], oQue: { pt: 'Filtro Faded Glory (TV antiga colorida)', en: 'Faded Glory filter (color CRT TV)', es: 'Filtro Faded Glory (TV antigua a color)' }, onde: cel({ pt: 'roubar 50 lojas com o parceiro', en: 'rob 50 stores with your partner', es: 'roba 50 tiendas con tu pareja' }) },
+  // os códigos sem página própria (src/data/codigos.json); os que já estão acima ficam de fora
 ];
+const JA = new Set(SENHAS.filter((s) => s.seq).map((s) => s.seq!.join()));
+const pequeno = (s: string) => (/^[A-ZÁÉÍÓÚ1-9][a-záéíóúãç]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+EXTRAS.filter((c) => !JA.has(c.seq.join())).forEach((c) => {
+  const filtro = c.grupo === 'filtros';
+  SENHAS.push({
+    id: `cheat-${c.seq.map((s) => s[0]).join('')}`, tipo: 'codigo', dica: c.pagina ?? 'todos-os-codigos-gta-6-lista-completa', seq: c.seq,
+    oQue: filtro ? { pt: `Filtro ${c.nome.pt} (${pequeno(c.efeito.pt)})`, en: `${c.nome.en} filter (${pequeno(c.efeito.en)})`, es: `Filtro ${c.nome.es} (${pequeno(c.efeito.es)})` } : c.nome,
+    onde: cel({ pt: pequeno(c.liberar.pt), en: pequeno(c.liberar.en), es: pequeno(c.liberar.es) }),
+  });
+});

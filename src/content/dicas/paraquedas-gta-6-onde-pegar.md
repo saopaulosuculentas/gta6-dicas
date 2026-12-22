@@ -16,15 +16,16 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "4:04", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", titulo: "GTA 6 - 7 Secret Items, Weapons & Hidden Money You Won't Want to Miss!", minuto: "15:52", data: "2026-11-19T18:00:22-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-20T11:06:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "Entrou a sequência do código de paraquedas." }
   - { data: "2026-11-20T11:06:00-03:00", nota: "Entraram o paraquedas grátis dos 25 pontos de base jump e os comandos do salto (GameSpot, Typical Gamer) e o paraquedas de uso único no alto da torre de rádio de Key Lento (Millzaa e Arekkz Gaming). Link para os locais de base jump." }
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada como confirmada: onde comprar pelo PC Gamer; uso do paraquedas mostrado pelo Polex GTA 6 ao pular do jato." }
 perguntas:
   - { p: "Onde comprar paraquedas no GTA 6?", r: "Nas lojas Ammu-Nation que vendem roupa, marcadas com um ícone de camisa no mapa. Ele fica num cabide da loja." }
   - { p: "Tem paraquedas de graça no GTA 6?", r: "Tem. Cada um dos 25 pontos de base jump tem um paraquedas grátis entre dois cones verdes. Há outro no alto da torre de rádio de Key Lento, perto da casa do Jason, alguns em telhados de arranha-céus e um no pico do Mount Kalaga." }
   - { p: "Dá para abrir o paraquedas duas vezes no GTA 6?", r: "Não. No vídeo do Polex, depois de fechar, ele não conseguiu abrir de novo no mesmo salto." }
-  - { p: "Tem código de paraquedas no GTA 6?", r: "Tem. Ele libera depois de 50 saltos de paraquedas ou base jump de 90 metros ou mais. A sequência ainda não foi publicada." }
+  - { p: "Tem código de paraquedas no GTA 6?", r: "Tem. Ele libera depois de 50 saltos de paraquedas ou base jump de 90 metros ou mais. A sequência é direita, cima, esquerda, cima, direita, cima, esquerda, cima, direita." }
 ---
 
 No GTA 6 você **compra o paraquedas uma vez só**, na loja de armas Ammu-Nation que vende roupa. Também dá para achar de graça em todos os pontos de base jump e no alto de alguns prédios. O PC Gamer explicou onde comprar, o Polex GTA 6 usou um ao pular de um jato roubado, o GameSpot listou os pontos de base jump e os botões, e o Millzaa e o Arekkz Gaming pegaram o paraquedas grátis da torre de rádio de Key Lento.
@@ -62,4 +63,4 @@ No vídeo do Polex, o jogo mostrava os comandos para puxar cada lado do paraqued
 - **Depois de usar, é preciso repor.** Volte a uma loja de armas e pegue de novo no cabide (não paga outra vez). Ou pegue um no topo de um prédio.
 - **O da torre serve uma vez só.** O Millzaa avisa que o paraquedas da torre de Key Lento é de uso único: ele pulou, abriu e, ao pousar, o Jason jogou o paraquedas fora. Se quiser guardar, desça pela escada. O Arekkz lembra que a torre não é tão alta para um salto, então abra logo depois de pular.
 - **Use na fuga.** Se a polícia derrubar o seu avião, pule e abra o paraquedas. Veja [como roubar avião no aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/).
-- Depois de zerar a história, existe um [código de paraquedas](../todos-os-codigos-gta-6-lista-completa/), liberado com 50 saltos de paraquedas ou base jump.
+- Depois de zerar a história, existe um [código de paraquedas](../codigo-paraquedas-gta-6/), liberado com 50 saltos de paraquedas ou base jump.

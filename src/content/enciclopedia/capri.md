@@ -39,7 +39,7 @@ perguntas:
 
 - **Estátua do Halifax:** na missão **Dubious Provenance**, do capítulo 3, o Benedict Halifax quer a estátua num antiquário de Capri. Recusar só atrasa: você volta a Capri depois para entregar. Veja [dar ou não a estátua ao Halifax](../../dica/estatua-benedict-halifax-gta-6/).
 - **Banshee:** o Bravado Banshee da lista do Randy fica na frente do **Sweet Bay Inn**, na East Buckley Drive, entre 3h e 4h da manhã. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
-- **Garagem:** a Vela Rota Drive Garage, por US$ 30.000, fica no meio de Capri. Lista em verificação: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
+- **Garagem:** a Vela Rota Drive Garage, por US$ 30.000, fica no meio de Capri. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
 
 ## Curiosidades
 

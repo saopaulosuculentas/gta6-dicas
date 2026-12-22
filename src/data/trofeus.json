@@ -1,0 +1,1465 @@
+{
+  "itens": [
+    {
+      "id": "vice-got-a-price",
+      "nome_en": "Vice Got a Price!",
+      "nome_pt": "Vice City cobra caro!",
+      "nome_es": "¡El vicio tiene un precio!",
+      "tipo": "platina",
+      "g": null,
+      "grupo": "platina",
+      "fazer": {
+        "pt": "Ganhar todos os outros 54 troféus.",
+        "en": "Earn all 54 other trophies.",
+        "es": "Consigue los otros 54 trofeos."
+      },
+      "ajuda": {
+        "pt": "O PowerPyx calcula umas 200 horas e dificuldade 4 de 10. Os códigos desligam os troféus e o salvamento na sessão.",
+        "en": "PowerPyx puts it at about 200 hours and 4/10 difficulty. Cheats turn off trophies and saving for that session.",
+        "es": "PowerPyx calcula unas 200 horas y dificultad 4 de 10. Los trucos desactivan los trofeos y el guardado en esa sesión."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "just-like-paradise",
+      "nome_en": "Just Like Paradise",
+      "nome_pt": "Vivendo no paraíso",
+      "nome_es": "Just Like Paradise",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão Gone Fishing.",
+        "en": "Finish the mission Gone Fishing.",
+        "es": "Termina la misión Gone Fishing."
+      },
+      "ajuda": {
+        "pt": "É a segunda missão do jogo, logo depois do prólogo.",
+        "en": "It is the second mission in the game, right after the prologue.",
+        "es": "Es la segunda misión del juego, justo después del prólogo."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "detonado-capitulo-1-gta-6",
+        "en": "gta-6-chapter-1-walkthrough",
+        "es": null
+      }
+    },
+    {
+      "id": "paradise-lost",
+      "nome_en": "Paradise Lost",
+      "nome_pt": "Paraíso perdido",
+      "nome_es": "El paraíso perdido",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar o capítulo 1.",
+        "en": "Finish Chapter 1.",
+        "es": "Termina el capítulo 1."
+      },
+      "ajuda": {
+        "pt": "A última missão do capítulo é Discharge Time.",
+        "en": "The last mission of the chapter is Discharge Time.",
+        "es": "La última misión del capítulo es Discharge Time."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-1-gta-6",
+        "en": null,
+        "es": null
+      }
+    },
+    {
+      "id": "t-s-ass-drug-money",
+      "nome_en": "T**s Ass Drug Money",
+      "nome_pt": "T***, rabeta, droga e grana",
+      "nome_es": "T***s, culos y dinero de las drogas",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar o capítulo 2.",
+        "en": "Finish Chapter 2.",
+        "es": "Termina el capítulo 2."
+      },
+      "ajuda": {
+        "pt": "A última missão do capítulo é Checking Out.",
+        "en": "The last mission of the chapter is Checking Out.",
+        "es": "La última misión del capítulo es Checking Out."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-2-gta-6",
+        "en": "gta-6-before-finishing-chapter-2",
+        "es": null
+      }
+    },
+    {
+      "id": "vice-city-baby",
+      "nome_en": "Vice City, Baby!",
+      "nome_pt": "Vice City, baby!",
+      "nome_es": "¡Vice City, baby!",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar o capítulo 3.",
+        "en": "Finish Chapter 3.",
+        "es": "Termina el capítulo 3."
+      },
+      "ajuda": {
+        "pt": "A última missão é The Cartel Heist, que também dá o troféu Break the Bank.",
+        "en": "The last mission is The Cartel Heist, which also gives you Break the Bank.",
+        "es": "La última misión es The Cartel Heist, que también te da Break the Bank."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-3-gta-6",
+        "en": "gta-6-before-finishing-chapter-3",
+        "es": "antes-de-terminar-capitulo-3-gta-6"
+      }
+    },
+    {
+      "id": "top-of-the-world-ma",
+      "nome_en": "Top of the World, Ma",
+      "nome_pt": "No topo do mundo",
+      "nome_es": "En la cima del mundo, mamá",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar o capítulo 4.",
+        "en": "Finish Chapter 4.",
+        "es": "Termina el capítulo 4."
+      },
+      "ajuda": {
+        "pt": "O capítulo tem 25 missões.",
+        "en": "The chapter has 25 missions.",
+        "es": "El capítulo tiene 25 misiones."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-4-gta-6",
+        "en": "gta-6-chapter-4-mistakes-missables",
+        "es": null
+      }
+    },
+    {
+      "id": "you-gotta-know-when-to-get-off",
+      "nome_en": "You Gotta Know When to Get Off",
+      "nome_pt": "Tem que saber a hora de sair",
+      "nome_es": "Hay que saber cuándo dejarlo",
+      "tipo": "ouro",
+      "g": 50,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão final da história.",
+        "en": "Finish the final story mission.",
+        "es": "Termina la misión final de la historia."
+      },
+      "ajuda": {
+        "pt": "Salve à mão antes: as duas últimas missões vêm seguidas, sem tempo livre no meio.",
+        "en": "Make a manual save first: the last two missions run back to back with no free roam in between.",
+        "es": "Guarda a mano antes: las dos últimas misiones van seguidas, sin tiempo libre en medio."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-5-gta-6",
+        "en": "gta-6-chapter-5-before-the-ending",
+        "es": null
+      }
+    },
+    {
+      "id": "trust",
+      "nome_en": "Trust",
+      "nome_pt": "Confia",
+      "nome_es": "¿Confías en mí?",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão Breakfast Run.",
+        "en": "Finish the mission Breakfast Run.",
+        "es": "Termina la misión Breakfast Run."
+      },
+      "ajuda": {
+        "pt": "É a missão 8 do capítulo 2.",
+        "en": "It is mission 8 of Chapter 2.",
+        "es": "Es la misión 8 del capítulo 2."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "lista-de-missoes-gta-6",
+        "en": "gta-6-mission-list",
+        "es": "lista-de-misiones-gta-6"
+      }
+    },
+    {
+      "id": "break-the-bank",
+      "nome_en": "Break the Bank",
+      "nome_pt": "Fechando a conta",
+      "nome_es": "La banca no siempre gana",
+      "tipo": "bronze",
+      "g": 25,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão The Cartel Heist.",
+        "en": "Finish the mission The Cartel Heist.",
+        "es": "Termina la misión The Cartel Heist."
+      },
+      "ajuda": {
+        "pt": "É a última missão do capítulo 3, então sai junto com Vice City, Baby!",
+        "en": "It is the last mission of Chapter 3, so it comes with Vice City, Baby!",
+        "es": "Es la última misión del capítulo 3, así que sale junto con Vice City, Baby!"
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-3-gta-6",
+        "en": "gta-6-before-finishing-chapter-3",
+        "es": "antes-de-terminar-capitulo-3-gta-6"
+      }
+    },
+    {
+      "id": "family-matters",
+      "nome_en": "Family Matters",
+      "nome_pt": "Questões de família",
+      "nome_es": "Cosas de casa",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão Child's Play.",
+        "en": "Finish the mission Child's Play.",
+        "es": "Termina la misión Child's Play."
+      },
+      "ajuda": {
+        "pt": "É a missão 17 do capítulo 4.",
+        "en": "It is mission 17 of Chapter 4.",
+        "es": "Es la misión 17 del capítulo 4."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "lista-de-missoes-gta-6",
+        "en": "gta-6-mission-list",
+        "es": "lista-de-misiones-gta-6"
+      }
+    },
+    {
+      "id": "dwnfall",
+      "nome_en": "DWNFALL",
+      "nome_pt": "DWNGRADE",
+      "nome_es": "DWN NADIE",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão Headliners.",
+        "en": "Finish the mission Headliners.",
+        "es": "Termina la misión Headliners."
+      },
+      "ajuda": {
+        "pt": "É a missão 18 do capítulo 4.",
+        "en": "It is mission 18 of Chapter 4.",
+        "es": "Es la misión 18 del capítulo 4."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "lista-de-missoes-gta-6",
+        "en": "gta-6-mission-list",
+        "es": "lista-de-misiones-gta-6"
+      }
+    },
+    {
+      "id": "hi-jacked",
+      "nome_en": "Hi-Jacked",
+      "nome_pt": "Extraviado",
+      "nome_es": "Un golpe de altos vuelos",
+      "tipo": "bronze",
+      "g": 25,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão VCIA Takedown.",
+        "en": "Finish the mission VCIA Takedown.",
+        "es": "Termina la misión VCIA Takedown."
+      },
+      "ajuda": {
+        "pt": "É a missão 23 do capítulo 4.",
+        "en": "It is mission 23 of Chapter 4.",
+        "es": "Es la misión 23 del capítulo 4."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "lista-de-missoes-gta-6",
+        "en": "gta-6-mission-list",
+        "es": "lista-de-misiones-gta-6"
+      }
+    },
+    {
+      "id": "snow-storm",
+      "nome_en": "Snow Storm",
+      "nome_pt": "Empoderado",
+      "nome_es": "Tormenta de nieve",
+      "tipo": "bronze",
+      "g": 25,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Terminar a missão Operation Savage Glory.",
+        "en": "Finish the mission Operation Savage Glory.",
+        "es": "Termina la misión Operation Savage Glory."
+      },
+      "ajuda": {
+        "pt": "Não gaste com munição antes: a missão te dá armas com munição infinita.",
+        "en": "Don't spend money on ammo first: the mission hands you weapons with infinite ammo.",
+        "es": "No gastes en munición antes: la misión te da armas con munición infinita."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "antes-de-terminar-capitulo-5-gta-6",
+        "en": "gta-6-chapter-5-before-the-ending",
+        "es": null
+      }
+    },
+    {
+      "id": "a-long-road",
+      "nome_en": "A Long Road",
+      "nome_pt": "Longa estrada",
+      "nome_es": "A Long Road",
+      "tipo": "ouro",
+      "g": 100,
+      "grupo": "historia",
+      "fazer": {
+        "pt": "Chegar a 100% do jogo.",
+        "en": "Reach 100% completion.",
+        "es": "Llega al 100% del juego."
+      },
+      "ajuda": {
+        "pt": "A lista do 100% só aparece depois do fim da história, no menu Progresso, em Estatísticas.",
+        "en": "The 100% list only shows up after the story ends, under Progress, in Stats.",
+        "es": "La lista del 100% solo aparece al terminar la historia, en el menú Progreso, dentro de Estadísticas."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "checklist-100-por-cento-gta-6",
+        "en": "gta-6-100-percent-completion-checklist",
+        "es": null
+      }
+    },
+    {
+      "id": "road-to-rehabilitation",
+      "nome_en": "Road to Rehabilitation",
+      "nome_pt": "Rumo à reabilitação",
+      "nome_es": "Camino a la rehabilitación",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar a última missão do Andy.",
+        "en": "Finish Andy's last mission.",
+        "es": "Termina la última misión de Andy."
+      },
+      "ajuda": null,
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "missoes-de-estranhos-gta-6",
+        "en": "gta-6-strangers-and-freaks",
+        "es": null
+      }
+    },
+    {
+      "id": "this-was-no-boat-accident",
+      "nome_en": "This Was No Boat Accident",
+      "nome_pt": "Não foi acidente de barco",
+      "nome_es": "No fue un accidente de navegación",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar a última missão do Kenton.",
+        "en": "Finish Kenton's last mission.",
+        "es": "Termina la última misión de Kenton."
+      },
+      "ajuda": {
+        "pt": "Começa com Island Dreams, na loja de mergulho de Key Lento. Depois o Kenton liga com mais naufrágios.",
+        "en": "It starts with Island Dreams at the Key Lento dive shop. After that, Kenton calls you with more wrecks.",
+        "es": "Empieza con Island Dreams, en la tienda de buceo de Key Lento. Después Kenton te llama con más naufragios."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "tesouro-fundo-do-mar-gta-6",
+        "en": "gta-6-sunken-treasure-shipwrecks",
+        "es": null
+      }
+    },
+    {
+      "id": "the-lone-rider",
+      "nome_en": "The Lone Rider",
+      "nome_pt": "Estrada solitária",
+      "nome_es": "A solas por el asfalto",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar a última missão do Billy.",
+        "en": "Finish Billy's last mission.",
+        "es": "Termina la última misión de Billy."
+      },
+      "ajuda": null,
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "missoes-de-estranhos-gta-6",
+        "en": "gta-6-strangers-and-freaks",
+        "es": null
+      }
+    },
+    {
+      "id": "supply-demand",
+      "nome_en": "Supply & Demand",
+      "nome_pt": "Oferta e procura",
+      "nome_es": "Oferta y demanda",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar a última missão do Randy.",
+        "en": "Finish Randy's last mission.",
+        "es": "Termina la última misión de Randy."
+      },
+      "ajuda": {
+        "pt": "Entregue todos os carros da lista dele. No fim vem a missão de levar a carga até o porto, e é ela que dá o troféu.",
+        "en": "Deliver every car on his list. It ends with a run to the port, and that mission gives you the trophy.",
+        "es": "Entrega todos los autos de su lista. Al final viene la misión de llevar la carga al puerto, y esa es la que da el trofeo."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "carros-raros-lista-do-randy-gta-6",
+        "en": "gta-6-rare-car-locations-randy",
+        "es": "autos-raros-lista-de-randy-gta-6"
+      }
+    },
+    {
+      "id": "spin-on-this",
+      "nome_en": "Spin On This!",
+      "nome_pt": "Spin On This!",
+      "nome_es": "Spin On This!",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar a última missão do Tyrone.",
+        "en": "Finish Tyrone's last mission.",
+        "es": "Termina la última misión de Tyrone."
+      },
+      "ajuda": {
+        "pt": "Depois de Here, Kitty Kitty, no capítulo 3, exploda os laboratórios Kitty Litter até o Tyrone ligar.",
+        "en": "After Here, Kitty Kitty in Chapter 3, blow up Kitty Litter labs until Tyrone calls.",
+        "es": "Después de Here, Kitty Kitty, en el capítulo 3, vuela los laboratorios Kitty Litter hasta que llame Tyrone."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "laboratorios-kitty-litter-gta-6",
+        "en": "gta-6-kitty-litter-lab-locations",
+        "es": null
+      }
+    },
+    {
+      "id": "fair-game",
+      "nome_en": "Fair Game",
+      "nome_pt": "Presa fácil",
+      "nome_es": "Caza mayor",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Caçar um animal único para o Bret.",
+        "en": "Hunt a unique animal for Bret.",
+        "es": "Caza un animal único para Bret."
+      },
+      "ajuda": {
+        "pt": "Faça umas 3 rodadas de caça para o Bret até ele marcar o cervo lendário no mapa. Depois de abater, tire a foto do bicho.",
+        "en": "Do about three rounds of hunts for Bret until he marks the legendary buck on your map. Once it is down, take a photo of it.",
+        "es": "Haz unas 3 rondas de caza para Bret hasta que marque el ciervo legendario en el mapa. Cuando lo abatas, tómale una foto."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "strangers-freaks",
+      "nome_en": "Strangers & Freaks",
+      "nome_pt": "Estranhos e doidos",
+      "nome_es": "Extraños y locos",
+      "tipo": "prata",
+      "g": 30,
+      "grupo": "personagens",
+      "fazer": {
+        "pt": "Terminar 8 sequências de missões de desconhecidos em Leonida.",
+        "en": "Finish 8 stranger mission strands around Leonida.",
+        "es": "Termina 8 series de misiones de desconocidos en Leonida."
+      },
+      "ajuda": {
+        "pt": "As 8 são as de Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie e Papa Audacity.",
+        "en": "The 8 belong to Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity.",
+        "es": "Las 8 son las de Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie y Papa Audacity."
+      },
+      "alvo": 8,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "missoes-de-estranhos-gta-6",
+        "en": "gta-6-strangers-and-freaks",
+        "es": null
+      }
+    },
+    {
+      "id": "master-of-none",
+      "nome_en": "Master of None",
+      "nome_pt": "Pau pra toda obra",
+      "nome_es": "Quien mucho abarca...",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Experimentar cada tipo de atividade uma vez (são 9).",
+        "en": "Try every activity type once (9 in all).",
+        "es": "Prueba cada tipo de actividad una vez (son 9)."
+      },
+      "ajuda": {
+        "pt": "Pesca, caça, golfe, estande de tiro, sinuca, basquete, videogame, corrida e manobra. A sinuca da história não conta.",
+        "en": "Fishing, hunting, golf, shooting range, pool, basketball, a video game, a race and a stunt. The story pool match doesn't count.",
+        "es": "Pesca, caza, golf, campo de tiro, billar, básquetbol, un videojuego, una carrera y una acrobacia. La partida de billar de la historia no cuenta."
+      },
+      "alvo": 9,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "the-shootist",
+      "nome_en": "The Shootist",
+      "nome_pt": "O atirador",
+      "nome_es": "Puntería fina",
+      "tipo": "prata",
+      "g": 40,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Ganhar ouro em todos os desafios de estande de tiro (são 42 medalhas).",
+        "en": "Get gold in every shooting range challenge (42 medals in all).",
+        "es": "Gana oro en todos los desafíos de tiro (son 42 medallas)."
+      },
+      "ajuda": {
+        "pt": "São dois estandes: Griffin Shooting Range, em Vice City, e Rogers Ranch, em Port Gellhorn.",
+        "en": "There are two ranges: Griffin Shooting Range in Vice City and Rogers Ranch in Port Gellhorn.",
+        "es": "Hay dos campos de tiro: Griffin Shooting Range, en Vice City, y Rogers Ranch, en Port Gellhorn."
+      },
+      "alvo": 42,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "top-fun",
+      "nome_en": "Top Fun",
+      "nome_pt": "Top Fun",
+      "nome_es": "Top Fun",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Vencer uma corrida de drone Top Fun em cada local (são 14).",
+        "en": "Win a Top Fun drone race at every location (14 in all).",
+        "es": "Gana una carrera de drones Top Fun en cada lugar (son 14)."
+      },
+      "ajuda": null,
+      "alvo": 14,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "trofeus-conquistas-gta-6",
+        "en": "gta-6-trophies-achievements-list",
+        "es": null
+      }
+    },
+    {
+      "id": "earn-cash-not-kudos",
+      "nome_en": "Earn Cash, Not Kudos",
+      "nome_pt": "Sempre no corre",
+      "nome_es": "Gana pasta, no kudos",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Vencer 20 corridas diferentes.",
+        "en": "Win 20 different races.",
+        "es": "Gana 20 carreras diferentes."
+      },
+      "ajuda": {
+        "pt": "Existem 40 corridas no mapa, então dá para pular as mais difíceis.",
+        "en": "There are 40 races on the map, so you can skip the hardest ones.",
+        "es": "Hay 40 carreras en el mapa, así que puedes saltarte las más difíciles."
+      },
+      "alvo": 20,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "checklist-100-por-cento-gta-6",
+        "en": "gta-6-100-percent-completion-checklist",
+        "es": null
+      }
+    },
+    {
+      "id": "cunning-stunts",
+      "nome_en": "Cunning Stunts",
+      "nome_pt": "Manobras e crânios rachados",
+      "nome_es": "Cunning Stunts",
+      "tipo": "prata",
+      "g": 40,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Fazer 250 manobras.",
+        "en": "Pull off 250 stunts.",
+        "es": "Haz 250 acrobacias."
+      },
+      "ajuda": {
+        "pt": "Existem 397: 130 saltos, 202 voos por baixo de pontes, 40 voos de faca e 25 base jumps.",
+        "en": "There are 397: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights and 25 BASE jumps.",
+        "es": "Hay 397: 130 saltos, 202 vuelos bajo puentes, 40 vuelos de cuchillo y 25 saltos BASE."
+      },
+      "alvo": 250,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "saltos-acrobaticos-gta-6",
+        "en": "gta-6-stunt-jump-locations",
+        "es": null
+      }
+    },
+    {
+      "id": "baited-my-tackle",
+      "nome_en": "Baited My Tackle",
+      "nome_pt": "Pega na minha vara",
+      "nome_es": "Muérdeme el anzuelo",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Ganhar do Cal num desafio de pesca.",
+        "en": "Beat Cal in a fishing challenge.",
+        "es": "Gánale a Cal en un desafío de pesca."
+      },
+      "ajuda": null,
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "pesca-e-caca-gta-6",
+        "en": "gta-6-fishing-hunting",
+        "es": null
+      }
+    },
+    {
+      "id": "stick-fiddler",
+      "nome_en": "Stick Fiddler",
+      "nome_pt": "Meia-lua e soco",
+      "nome_es": "Toquetea la palanca",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Terminar um jogo de fliperama.",
+        "en": "Finish an arcade game.",
+        "es": "Termina un juego de arcade."
+      },
+      "ajuda": {
+        "pt": "Basta passar todas as fases de um dos jogos. Dá para jogar no console da TV de casa.",
+        "en": "Clearing every level of just one game is enough. You can play on the TV console at home.",
+        "es": "Basta con pasar todos los niveles de uno de los juegos. Puedes jugar en la consola de la TV de tu casa."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "tenebrae-lux-final-secreto-gta-6",
+        "en": "gta-6-tenebrae-lux-secret-ending",
+        "es": "tenebrae-lux-final-secreto-gta-6"
+      }
+    },
+    {
+      "id": "positive-mental-attitude",
+      "nome_en": "Positive Mental Attitude",
+      "nome_pt": "Pensamentos positivos",
+      "nome_es": "Actitud mental positiva",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Meditar em todos os pontos de Leonida (são 18 sessões).",
+        "en": "Meditate at every spot in Leonida (18 sessions in all).",
+        "es": "Medita en todos los puntos de Leonida (son 18 sesiones)."
+      },
+      "ajuda": {
+        "pt": "São 10 lugares e 18 sessões, porque em alguns você medita com o Jason e com a Lucia.",
+        "en": "There are 10 places and 18 sessions, because some need both Jason and Lucia.",
+        "es": "Son 10 lugares y 18 sesiones, porque en algunos meditas con Jason y con Lucia."
+      },
+      "alvo": 18,
+      "perdivel": false,
+      "nota_perdivel": {
+        "pt": "A meditação na casa do Jason só existe no capítulo 1, mas, segundo o PowerPyx, ela não conta para o troféu. Se você pulou, aparece outra para fazer a dois no capítulo 2.",
+        "en": "The meditation at Jason's house only exists in Chapter 1, but PowerPyx says it doesn't count toward the trophy. If you skipped it, another one to do as a couple shows up in Chapter 2.",
+        "es": "La meditación en la casa de Jason solo existe en el capítulo 1, pero PowerPyx dice que no cuenta para el trofeo. Si te la saltaste, aparece otra para hacer en pareja en el capítulo 2."
+      },
+      "dica": {
+        "pt": "pontos-de-meditacao-gta-6",
+        "en": "gta-6-meditation-spots",
+        "es": null
+      }
+    },
+    {
+      "id": "dont-touch-my-deck",
+      "nome_en": "Don't Touch My Deck",
+      "nome_pt": "Não toca no meu baralho",
+      "nome_es": "No me toques la baraja",
+      "tipo": "prata",
+      "g": 30,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Completar 3 coleções de cartas colecionáveis.",
+        "en": "Complete 3 collectible card sets.",
+        "es": "Completa 3 colecciones de cartas."
+      },
+      "ajuda": {
+        "pt": "Existem 18 coleções, então escolha as 3 que estiverem mais adiantadas.",
+        "en": "There are 18 sets, so go for the 3 you are closest to finishing.",
+        "es": "Hay 18 colecciones, así que ve por las 3 que tengas más avanzadas."
+      },
+      "alvo": 3,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "cartas-colecionaveis-gta-6",
+        "en": "gta-6-collectible-cards",
+        "es": null
+      }
+    },
+    {
+      "id": "you-wainker",
+      "nome_en": "You WAiNKer!",
+      "nome_pt": "Só no WAiNK",
+      "nome_es": "¡WAiNKea!",
+      "tipo": "prata",
+      "g": 30,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Usar o WAiNK It em 100 lugares.",
+        "en": "Use WAiNK It at 100 locations.",
+        "es": "Usa WAiNK It en 100 lugares."
+      },
+      "ajuda": {
+        "pt": "Existem 108 pontos que o app reconhece, então dá para deixar 8 de fora.",
+        "en": "The app recognizes 108 spots, so you can leave 8 out.",
+        "es": "La app reconoce 108 puntos, así que puedes dejar 8 fuera."
+      },
+      "alvo": 100,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "esculturas-waink-gta-6",
+        "en": "gta-6-waink-sculptures",
+        "es": null
+      }
+    },
+    {
+      "id": "one-last-thing",
+      "nome_en": "One Last Thing",
+      "nome_pt": "Só mais uma coisa",
+      "nome_es": "Una cosa más",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Completar 50 desafios.",
+        "en": "Complete 50 challenges.",
+        "es": "Completa 50 desafíos."
+      },
+      "ajuda": {
+        "pt": "Existem 80 desafios: você escolhe quais fazer.",
+        "en": "There are 80 challenges, so you choose which ones to do.",
+        "es": "Hay 80 desafíos: tú eliges cuáles hacer."
+      },
+      "alvo": 50,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "checklist-100-por-cento-gta-6",
+        "en": "gta-6-100-percent-completion-checklist",
+        "es": null
+      }
+    },
+    {
+      "id": "the-goodtime-state",
+      "nome_en": "The Goodtime State",
+      "nome_pt": "O Estado da Curtição",
+      "nome_es": "El estado de la diversión",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "atividades",
+      "fazer": {
+        "pt": "Explorar Leonida inteira.",
+        "en": "Explore all of Leonida.",
+        "es": "Explora toda Leonida."
+      },
+      "ajuda": {
+        "pt": "É tirar a névoa do mapa inteiro. De avião é mais rápido.",
+        "en": "You need to clear the fog from the whole map. A plane is the fastest way.",
+        "es": "Hay que quitar la niebla de todo el mapa. En avión es más rápido."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "mapa-gta-6-regioes-condados",
+        "en": "gta-6-map-regions-counties",
+        "es": null
+      }
+    },
+    {
+      "id": "hot-together",
+      "nome_en": "Hot Together",
+      "nome_pt": "Pressão a dois",
+      "nome_es": "Hot Together",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Despistar 4 estrelas de procurado junto com o parceiro.",
+        "en": "Shake a 4-star wanted level together with your partner.",
+        "es": "Escapa de 4 estrellas de búsqueda junto a tu pareja."
+      },
+      "ajuda": {
+        "pt": "O PowerPyx indica se esconder no túnel de trem ao norte de Ambrosia.",
+        "en": "PowerPyx suggests hiding in the train tunnel north of Ambrosia.",
+        "es": "PowerPyx recomienda esconderse en el túnel del tren al norte de Ambrosia."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-fugir-da-policia-gta-6",
+        "en": "gta-6-how-to-lose-the-police",
+        "es": null
+      }
+    },
+    {
+      "id": "retail-therapy",
+      "nome_en": "Retail Therapy",
+      "nome_pt": "Banho de loja",
+      "nome_es": "Terapia de cheque",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Roubar 3 lojas seguidas com o parceiro sem perder o nível de procurado.",
+        "en": "Rob 3 stores in a row with your partner without losing your wanted level.",
+        "es": "Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda."
+      },
+      "ajuda": {
+        "pt": "Port Gellhorn tem 3 lojas vizinhas que servem. O aviso pode demorar um pouco depois que você sai da terceira.",
+        "en": "Port Gellhorn has 3 stores side by side that work. The trophy can take a moment to pop after you leave the third.",
+        "es": "Port Gellhorn tiene 3 tiendas vecinas que sirven. El aviso puede tardar un poco después de salir de la tercera."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "trofeu-retail-therapy-gta-6",
+        "en": "gta-6-retail-therapy-trophy",
+        "es": null
+      }
+    },
+    {
+      "id": "gunslinger",
+      "nome_en": "Gunslinger",
+      "nome_pt": "Pontaria focada",
+      "nome_es": "En el blanco",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Derrubar 5 inimigos num único uso do foco de combate.",
+        "en": "Take down 5 enemies in a single use of combat Focus.",
+        "es": "Derriba a 5 enemigos en un solo uso de la concentración de combate."
+      },
+      "ajuda": {
+        "pt": "Coma ou tome banho antes para encher o foco e procure grupos grandes nas operações de gangue.",
+        "en": "Eat or shower first to fill your Focus, then look for big groups at gang operations.",
+        "es": "Come o dúchate antes para llenar la concentración y busca grupos grandes en operaciones de pandillas."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-aumentar-o-foco-gta-6",
+        "en": "gta-6-how-to-increase-focus",
+        "es": null
+      }
+    },
+    {
+      "id": "sneakthief",
+      "nome_en": "Sneakthief",
+      "nome_pt": "Mão leve",
+      "nome_es": "De guante blanco",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Roubar uma joalheria sem ser visto.",
+        "en": "Rob a jewelry store without being seen.",
+        "es": "Roba una joyería sin que te vean."
+      },
+      "ajuda": {
+        "pt": "Depois das joalherias do Yasmani, entre pelos fundos com a Snap Gun.",
+        "en": "After Yasmani's jewelry jobs, get in through the back door with the Snap Gun.",
+        "es": "Después de los trabajos de joyerías de Yasmani, entra por atrás con la Snap Gun."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "senhas-joalherias-yasmani-gta-6",
+        "en": "gta-6-yasmani-jewelry-safe-codes",
+        "es": null
+      }
+    },
+    {
+      "id": "maximum-withdrawal",
+      "nome_en": "Maximum Withdrawal",
+      "nome_pt": "Sacou, vazou",
+      "nome_es": "Pánico bancario",
+      "tipo": "prata",
+      "g": 40,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Roubar 5 cofres de banco e fugir.",
+        "en": "Rob 5 bank vaults and get away.",
+        "es": "Roba 5 bóvedas de banco y escapa."
+      },
+      "ajuda": {
+        "pt": "Libera no capítulo 4. O cofre abre quando o carro-forte chega para a entrega.",
+        "en": "It unlocks in Chapter 4. The vault opens when the armored truck arrives with a delivery.",
+        "es": "Se desbloquea en el capítulo 4. La bóveda se abre cuando llega el camión blindado con la entrega."
+      },
+      "alvo": 5,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-roubar-cofre-de-banco-gta-6",
+        "en": "gta-6-how-to-rob-bank-vaults",
+        "es": null
+      }
+    },
+    {
+      "id": "a-classic-blitz-play",
+      "nome_en": "A Classic Blitz Play",
+      "nome_pt": "Jogada ensaiada clássica",
+      "nome_es": "El típico golpe por sorpresa",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Roubar um carro-forte e fugir.",
+        "en": "Rob an armored truck and get away.",
+        "es": "Roba un camión blindado y escapa."
+      },
+      "ajuda": {
+        "pt": "Costuma sair junto com o seu primeiro cofre de banco.",
+        "en": "It usually pops along with your first bank vault.",
+        "es": "Suele salir junto con tu primera bóveda de banco."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-roubar-cofre-de-banco-gta-6",
+        "en": "gta-6-how-to-rob-bank-vaults",
+        "es": null
+      }
+    },
+    {
+      "id": "pest-control",
+      "nome_en": "Pest Control",
+      "nome_pt": "Fazendo a limpa",
+      "nome_es": "Control de plagas",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Roubar uma operação ilegal de cada gangue (são 9).",
+        "en": "Rob one illegal operation from each gang (9 in all).",
+        "es": "Roba una operación ilegal de cada pandilla (son 9)."
+      },
+      "ajuda": {
+        "pt": "O cartão da operação no mapa mostra de qual gangue ela é.",
+        "en": "The operation's card on the map tells you which gang runs it.",
+        "es": "La tarjeta de la operación en el mapa muestra de qué pandilla es."
+      },
+      "alvo": 9,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "senhas-cofres-operacoes-ilegais-gta-6",
+        "en": "gta-6-illegal-operations-safe-codes",
+        "es": "codigos-caja-fuerte-operaciones-ilegales-gta-6"
+      }
+    },
+    {
+      "id": "catch-me-if-you-can",
+      "nome_en": "Catch Me If You Can",
+      "nome_pt": "Prenda-me se for capaz",
+      "nome_es": "Atrápame si puedes",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Fazer uma \"partida fora do horário\" no aeroporto VCIA.",
+        "en": "Make an \"unscheduled departure\" from VCIA airport.",
+        "es": "Haz una \"salida no programada\" en el aeropuerto VCIA."
+      },
+      "ajuda": {
+        "pt": "Pegue o avião grande do terminal E3/E4, dê ré até a pista, decole e voe cerca de 1 km.",
+        "en": "Take the big plane at terminal E3/E4, reverse onto the runway, take off and fly about 1 km.",
+        "es": "Toma el avión grande de la terminal E3/E4, retrocede hasta la pista, despega y vuela cerca de 1 km."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-invadir-aeroporto-roubar-aviao-gta-6",
+        "en": "gta-6-airport-steal-plane",
+        "es": null
+      }
+    },
+    {
+      "id": "challenging-tank",
+      "nome_en": "Challenging Tank",
+      "nome_pt": "Tanquinho invejável",
+      "nome_es": "Al atanque",
+      "tipo": "bronze",
+      "g": 10,
+      "grupo": "crimes",
+      "fazer": {
+        "pt": "Entrar num tanque Rhino.",
+        "en": "Get inside a Rhino tank.",
+        "es": "Súbete a un tanque Rhino."
+      },
+      "ajuda": {
+        "pt": "Os tanques ficam no sul da base militar Mile Zero Air Station.",
+        "en": "The tanks are in the south of the Mile Zero Air Station military base.",
+        "es": "Los tanques están al sur de la base militar Mile Zero Air Station."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "como-pegar-tanque-gta-6",
+        "en": "gta-6-how-to-get-a-tank",
+        "es": null
+      }
+    },
+    {
+      "id": "dime-on-the-dollar",
+      "nome_en": "Dime on the Dollar",
+      "nome_pt": "Lavou, tá novo",
+      "nome_es": "Dinero nuevecito",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "dinheiro",
+      "fazer": {
+        "pt": "Lavar US$ 250 mil em notas marcadas com seus contatos.",
+        "en": "Launder $250,000 in marked bills through your contacts.",
+        "es": "Lava US$ 250.000 en billetes marcados con tus contactos."
+      },
+      "ajuda": null,
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "onde-vender-itens-roubados-gta-6",
+        "en": "gta-6-fence-locations",
+        "es": null
+      }
+    },
+    {
+      "id": "treat-yo-self",
+      "nome_en": "Treat Yo Self",
+      "nome_pt": "Eu mereço",
+      "nome_es": "Date un capricho",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "dinheiro",
+      "fazer": {
+        "pt": "Gastar US$ 100 mil somando todas as lojas.",
+        "en": "Spend $100,000 across all stores.",
+        "es": "Gasta US$ 100.000 sumando todas las tiendas."
+      },
+      "ajuda": null,
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+        "en": "gta-6-mask-clothes-tattoo-barber-shops",
+        "es": null
+      }
+    },
+    {
+      "id": "little-boxes",
+      "nome_en": "Little Boxes",
+      "nome_pt": "Tudo reservado",
+      "nome_es": "Colección a resguardo",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "dinheiro",
+      "fazer": {
+        "pt": "Comprar todas as garagens (são 8).",
+        "en": "Buy every garage (8 in all).",
+        "es": "Compra todos los garajes (son 8)."
+      },
+      "ajuda": {
+        "pt": "As 8 custam US$ 200 mil, ou US$ 160 mil com o desconto do BuckMe Gold.",
+        "en": "All 8 cost $200,000, or $160,000 with the BuckMe Gold discount.",
+        "es": "Los 8 cuestan US$ 200.000, o US$ 160.000 con el descuento de BuckMe Gold."
+      },
+      "alvo": 8,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "garagens-gta-6-locais-e-precos",
+        "en": "gta-6-garage-locations-prices",
+        "es": "garajes-ubicaciones-precios-gta-6"
+      }
+    },
+    {
+      "id": "on-the-spot",
+      "nome_en": "On the Spot",
+      "nome_pt": "Tá na mão",
+      "nome_es": "Siempre a tu disposición",
+      "tipo": "bronze",
+      "g": 15,
+      "grupo": "dinheiro",
+      "fazer": {
+        "pt": "Registrar 10 veículos no app Scooter Bros.",
+        "en": "Register 10 vehicles in the Scooter Bros app.",
+        "es": "Registra 10 vehículos en la app Scooter Bros."
+      },
+      "ajuda": {
+        "pt": "Para registrar, leve o carro a uma Pay 'n' Spray e pague a taxa, que muda conforme o modelo.",
+        "en": "To register a car, take it to a Pay 'n' Spray and pay the fee, which depends on the model.",
+        "es": "Para registrar un auto, llévalo a un Pay 'n' Spray y paga la tarifa, que cambia según el modelo."
+      },
+      "alvo": 10,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "recuperar-carro-patio-gta-6",
+        "en": "gta-6-impound-get-car-back",
+        "es": null
+      }
+    },
+    {
+      "id": "whip-it-good",
+      "nome_en": "Whip It Good",
+      "nome_pt": "Autos achados",
+      "nome_es": "Whip It Good",
+      "tipo": "bronze",
+      "g": 20,
+      "grupo": "dinheiro",
+      "fazer": {
+        "pt": "Descobrir 100 veículos.",
+        "en": "Discover 100 vehicles.",
+        "es": "Descubre 100 vehículos."
+      },
+      "ajuda": {
+        "pt": "Aponte a câmera do app WAiNK para os carros que ainda não conhece.",
+        "en": "Point the WAiNK app's camera at cars you haven't discovered yet.",
+        "es": "Apunta la cámara de la app WAiNK a los autos que aún no conoces."
+      },
+      "alvo": 100,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "carros-gta-6-lista",
+        "en": "gta-6-cars-list",
+        "es": null
+      }
+    },
+    {
+      "id": "in-the-beginning",
+      "nome_en": "In The Beginning...",
+      "nome_pt": "No início...",
+      "nome_es": "Al principio...",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Tomar um drinque com vista em Ocean Beach.",
+        "en": "Have a cocktail with a view in Ocean Beach.",
+        "es": "Tómate un trago con vista en Ocean Beach."
+      },
+      "ajuda": {
+        "pt": "No bar do terraço do Ocean View, peça um Apple Martini e beba perto do parapeito.",
+        "en": "At the Ocean View rooftop bar, order an Apple Martini and drink it by the railing.",
+        "es": "En el bar de la azotea del Ocean View, pide un Apple Martini y bébelo junto a la baranda."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "capital-offense",
+      "nome_en": "Capital Offense",
+      "nome_pt": "Infração capital",
+      "nome_es": "Pecado Capital",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Sair de uma concessionária quebrando tudo, em estilo clássico.",
+        "en": "Smash your way out of a car dealership, classic style.",
+        "es": "Sal de un concesionario rompiendo todo, al estilo clásico."
+      },
+      "ajuda": {
+        "pt": "Com o clonador de chave, do capítulo 3, pegue a Banshee azul no sul de Vice City e saia pela vitrine.",
+        "en": "With the Key Cloner from Chapter 3, take the blue Banshee in south Vice City and drive out through the showroom window.",
+        "es": "Con el clonador de llaves, del capítulo 3, llévate el Banshee azul del sur de Vice City y sal por la vitrina."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "lets-go-bowling",
+      "nome_en": "Let's Go Bowling",
+      "nome_pt": "Bora pro boliche",
+      "nome_es": "¿Unos bolos?",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Pegar os 3 objetos de valor do boliche Kingpin Bowling.",
+        "en": "Grab the 3 valuables at Kingpin Bowling.",
+        "es": "Llévate los 3 objetos de valor del Kingpin Bowling."
+      },
+      "ajuda": {
+        "pt": "São o relógio, a escopeta única e o que está no cofre, que abre com 0300.",
+        "en": "They are the watch, the unique shotgun and whatever is in the safe, which opens with 0300.",
+        "es": "Son el reloj, la escopeta única y lo que hay en la caja fuerte, que se abre con 0300."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "senha-cofre-boliche-gta-6",
+        "en": "gta-6-bowling-alley-safe-code",
+        "es": null
+      }
+    },
+    {
+      "id": "ten-pin",
+      "nome_en": "Ten Pin",
+      "nome_pt": "Strike",
+      "nome_es": "Pleno",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "De moto, derrubar 10 pedestres com chutes em até 60 segundos.",
+        "en": "On a motorcycle, kick down 10 pedestrians within 60 seconds.",
+        "es": "En moto, derriba a 10 peatones a patadas en menos de 60 segundos."
+      },
+      "ajuda": {
+        "pt": "Faça num lugar cheio, como Ocean Beach.",
+        "en": "Do it somewhere busy, like Ocean Beach.",
+        "es": "Hazlo en un lugar lleno de gente, como Ocean Beach."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "personal-best",
+      "nome_en": "Personal Best",
+      "nome_pt": "Recorde pessoal",
+      "nome_es": "Plusmarca personal",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Chegar ao nível 4 de força com o Jason e com a Lucia.",
+        "en": "Reach strength level 4 with both Jason and Lucia.",
+        "es": "Llega al nivel 4 de fuerza con Jason y con Lucia."
+      },
+      "ajuda": {
+        "pt": "Treinando juntos, os dois ganham força ao mesmo tempo.",
+        "en": "If they work out together, both gain strength at the same time.",
+        "es": "Si entrenan juntos, los dos ganan fuerza al mismo tiempo."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "actions-speak-louder",
+      "nome_en": "Actions Speak Louder",
+      "nome_pt": "Melhor fazer do que falar",
+      "nome_es": "Los actos pesan más que las palabras",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Somar 500 ações que contam para o perfil criminal, boas ou ruins.",
+        "en": "Rack up 500 actions that count toward your criminal profile, good or bad.",
+        "es": "Suma 500 acciones que cuentan para el perfil criminal, buenas o malas."
+      },
+      "ajuda": null,
+      "alvo": 500,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "perfil-criminal-honra-gta-6",
+        "en": "gta-6-criminal-profile-explained",
+        "es": null
+      }
+    },
+    {
+      "id": "bad-luck-i-guess",
+      "nome_en": "Bad Luck, I Guess",
+      "nome_pt": "Azar, eu acho",
+      "nome_es": "Mala suerte, supongo",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Roubar de novo a loja do começo do jogo.",
+        "en": "Rob the store from the start of the game a second time.",
+        "es": "Roba otra vez la tienda del comienzo del juego."
+      },
+      "ajuda": {
+        "pt": "Depois de Credit Check, no capítulo 3, vá só com a Lucia à Payday Loans de Little Cuba, roube e fuja a pé.",
+        "en": "After Credit Check in Chapter 3, go to the Payday Loans in Little Cuba with Lucia alone, rob it and escape on foot.",
+        "es": "Después de Credit Check, en el capítulo 3, ve solo con Lucia a la Payday Loans de Little Cuba, róbala y escapa a pie."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "guia-platina-gta-6",
+        "en": "gta-6-platinum-trophy-guide-roadmap",
+        "es": null
+      }
+    },
+    {
+      "id": "the-truth-is-out-there",
+      "nome_en": "The Truth Is Out There",
+      "nome_pt": "A verdade está lá fora",
+      "nome_es": "La verdad está ahí fuera",
+      "tipo": "bronze",
+      "g": 5,
+      "grupo": "curiosos",
+      "fazer": {
+        "pt": "Viver um encontro muito estranho em Leonida, como ser abduzido por um disco voador.",
+        "en": "Have a very strange encounter in Leonida, like being abducted by a UFO.",
+        "es": "Vive un encuentro muy extraño en Leonida, como que te abduzca un ovni."
+      },
+      "ajuda": {
+        "pt": "De madrugada, depois do capítulo 1, procure o carro com luzes piscando e siga até o disco.",
+        "en": "Late at night, after Chapter 1, look for the car with flashing lights and follow the trail to the UFO.",
+        "es": "De madrugada, después del capítulo 1, busca el auto con luces que parpadean y sigue hasta el ovni."
+      },
+      "alvo": null,
+      "perdivel": false,
+      "nota_perdivel": null,
+      "dica": {
+        "pt": "disco-voador-abducao-gta-6",
+        "en": "gta-6-ufo-abduction-truth-is-out-there",
+        "es": "ovni-abduccion-gta-6"
+      }
+    }
+  ]
+}

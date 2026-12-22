@@ -197,22 +197,17 @@ const jsonld = [
 </style>
 
 <script>
+  import { CHAVE_ACHADOS, juntaMarcasDoMapa } from '../lib/achados';
+  import { leMarcas, poeMarca, aoMudarFora } from '../lib/marcas';
   const raiz = document.querySelector<HTMLElement>('[data-segredos]');
   if (raiz) {
     // mesma chave do Progresso 100%: as marcas valem nas duas páginas
-    const CHAVE = 'macetes-progresso';
-    let feitos = new Set<string>();
-    try { feitos = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
+    const CHAVE = CHAVE_ACHADOS;
+    juntaMarcasDoMapa();
+    let feitos = leMarcas(CHAVE);
     const marcas = [...raiz.querySelectorAll<HTMLInputElement>('[data-marca]')];
     const esconder = raiz.querySelector<HTMLInputElement>('[data-esconder]')!;
     let tipo = 'todos';
-    const salva = () => {
-      // relê antes de gravar para não apagar o que foi marcado em outra aba
-      let atual = new Set<string>();
-      try { atual = new Set(JSON.parse(localStorage.getItem(CHAVE) || '[]')); } catch {}
-      marcas.forEach((c) => (c.checked ? atual.add(c.dataset.marca!) : atual.delete(c.dataset.marca!)));
-      try { localStorage.setItem(CHAVE, JSON.stringify([...atual])); } catch {}
-    };
     const pinta = () => {
       let n = 0, total = 0;
       raiz.querySelectorAll<HTMLElement>('[data-grupo]').forEach((g) => {
@@ -235,9 +230,10 @@ const jsonld = [
       });
     };
     marcas.forEach((c) => {
-      c.checked = feitos.has(c.dataset.marca!);
-      c.addEventListener('change', () => { salva(); pinta(); });
+      c.addEventListener('change', () => { feitos = poeMarca(CHAVE, c.dataset.marca!, c.checked); sincroniza(); });
     });
+    const sincroniza = () => { marcas.forEach((c) => (c.checked = feitos.has(c.dataset.marca!))); pinta(); };
+    aoMudarFora([CHAVE], () => { feitos = leMarcas(CHAVE); sincroniza(); });
     esconder.addEventListener('change', pinta);
     raiz.querySelectorAll<HTMLButtonElement>('[data-tipo]').forEach((b) => b.addEventListener('click', () => {
       tipo = b.dataset.tipo!;
@@ -245,6 +241,6 @@ const jsonld = [
       pinta();
     }));
     raiz.querySelector<HTMLElement>('[data-acoes]')!.hidden = false;
-    pinta();
+    sincroniza();
   }
 </script>

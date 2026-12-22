@@ -53,3 +53,5 @@ En el mismo edificio, GosuNoob entra al **vestuario de hombres** y abre los casi
 ## Más códigos
 
 Otra clave escondida a la vista es la de la [caja fuerte de la casa abandonada (23554)](../codigo-caja-fuerte-casa-abandonada-23554-gta-6/). También tenemos las 14 de las [operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) y la del [yate de Belpoint](../codigo-caja-fuerte-yate-belpoint-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

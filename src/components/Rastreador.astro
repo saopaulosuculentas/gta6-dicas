@@ -1,0 +1,126 @@
+---
+// Lista com caixinhas de marcar, usada por Troféus, Missões e Meteoritos.
+// Tudo fica salvo só no navegador (localStorage). Sem JavaScript a lista aparece inteira.
+import { tr, type Lang } from '../lib/i18n';
+import Anuncio from './Anuncio.astro';
+
+export interface ItemRastreador {
+  id: string;
+  titulo: string;
+  /** nome em outra língua ou complemento curto ao lado do título */
+  apelido?: string | null;
+  texto?: string | null;
+  detalhe?: string | null;
+  /** etiquetas curtas (tipo do troféu, "tem escolha"...) */
+  etiquetas?: { txt: string; tom?: string; href?: string }[];
+  /** filtros em que o item entra */
+  filtros?: string[];
+  /** quando o item é contagem (ex.: 18 meditações) */
+  alvo?: number | null;
+  links?: { href: string; txt: string }[];
+}
+export interface GrupoRastreador { id: string; titulo: string; sobre?: string; cor: string; itens: ItemRastreador[] }
+
+interface Props {
+  lang: Lang;
+  /** chave do localStorage; as contagens ficam em `${chave}-n` */
+  chave: string;
+  grupos: GrupoRastreador[];
+  /** nome do item no plural ("troféus") */
+  nome: string;
+  filtros?: { id: string; nome: string }[];
+  /** mostra o botão "cheguei até aqui", que marca tudo até o item */
+  sequencia?: boolean;
+  /** valor em US$ de cada item marcado (meteoritos) */
+  valor?: number;
+  busca?: string;
+  anuncioDepois?: number;
+}
+const { lang, chave, grupos, nome, filtros = [], sequencia = false, valor, busca, anuncioDepois = 1 } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const total = grupos.reduce((n, g) => n + g.itens.length, 0);
+const conta = (f: string) => grupos.reduce((n, g) => n + g.itens.filter((i) => i.filtros?.includes(f)).length, 0);
+---
+
+<div class="rastreador progresso" data-rastreador={chave} data-valor={valor} data-lang={lang}>
+  <section class="progresso__geral">
+    <div class="progresso__barra"><span data-barra-total style="width:0%"></span></div>
+    <p aria-live="polite">
+      <strong data-feitos-total>0</strong> / {total} {nome} · <span data-pct-total>0%</span>
+      {valor && <> · <span class="rastreador__valor" data-valor-total>{lang === 'pt' ? 'US$ 0' : '$0'}</span></>}
+    </p>
+    <p class="rastreador__proximo" data-proximo hidden data-rotulo={L({ pt: 'Próximo', en: 'Next up', es: 'Siguiente' })} data-fim={L({ pt: 'Tudo marcado. Parabéns!', en: 'All done. Congrats!', es: '¡Todo marcado! Felicidades.' })}></p>
+    <p class="progresso__acoes" data-acoes hidden>
+      <label class="progresso__filtro"><input type="checkbox" data-esconder /> {L({ pt: 'Esconder o que já fiz', en: 'Hide what I have done', es: 'Ocultar lo que ya hice' })}</label>
+      <button type="button" class="conta-link" data-limpar data-pergunta={L({ pt: 'Desmarcar tudo nesta lista?', en: 'Untick everything on this list?', es: '¿Desmarcar todo en esta lista?' })}>{L({ pt: 'Desmarcar tudo', en: 'Untick all', es: 'Desmarcar todo' })}</button>
+    </p>
+  </section>
+
+  <div class="rastreador__filtros" data-filtros hidden>
+    {filtros.length > 0 && (
+      <div class="senhas__tipos" role="group" aria-label={L({ pt: 'Filtrar', en: 'Filter', es: 'Filtrar' })}>
+        <button type="button" data-filtro="" aria-pressed="true">{L({ pt: 'Todos', en: 'All', es: 'Todos' })} <b>{total}</b></button>
+        {filtros.map((f) => <button type="button" data-filtro={f.id} aria-pressed="false">{f.nome} <b>{conta(f.id)}</b></button>)}
+      </div>
+    )}
+    {busca && <input class="rastreador__busca" type="search" data-busca placeholder={busca} aria-label={busca} />}
+  </div>
+
+  <nav class="progresso__indice" aria-label={L({ pt: 'Partes da lista', en: 'List sections', es: 'Partes de la lista' })}>
+    {grupos.map((g) => <a href={`#${g.id}`} style={`--cor:${g.cor}`}>{g.titulo} <b data-conta-grupo={g.id}>0/{g.itens.length}</b></a>)}
+  </nav>
+
+  {grupos.map((g, i) => (
+    <>
+      <section class="progresso__grupo" id={g.id} style={`--cor:${g.cor}`} data-grupo={g.id}>
+        <header>
+          <div>
+            <h2>{g.titulo}</h2>
+            {g.sobre && <p class="rastreador__sobre">{g.sobre}</p>}
+          </div>
+          <span class="progresso__mini" data-conta-grupo={g.id}>0/{g.itens.length}</span>
+        </header>
+        <div class="progresso__barra progresso__barra--fina"><span data-barra-grupo={g.id} style="width:0%"></span></div>
+        <ul>
+          {g.itens.map((p) => (
+            <li id={p.id} data-item={p.id} data-filtros-item={(p.filtros ?? []).join(' ')}>
+              <div class="rastreador__item">
+                <label>
+                  <input type="checkbox" data-marca={p.id} />
+                  <span>
+                    <strong>{p.titulo}</strong>
+                    {p.apelido && <em>{p.apelido}</em>}
+                    {p.texto && <small>{p.texto}</small>}
+                    {p.detalhe && <small class="rastreador__detalhe">{p.detalhe}</small>}
+                  </span>
+                </label>
+                <p class="rastreador__pe">
+                  {(p.etiquetas ?? []).map((e) => e.href
+                    ? <a class={`rastreador__tag ${e.tom ? `rastreador__tag--${e.tom}` : ''}`} href={e.href}>{e.txt}</a>
+                    : <span class={`rastreador__tag ${e.tom ? `rastreador__tag--${e.tom}` : ''}`}>{e.txt}</span>)}
+                  {p.alvo && (
+                    <span class="rastreador__contador" data-contador={p.id} data-alvo={p.alvo} hidden>
+                      <button type="button" data-menos aria-label={`${L({ pt: 'Tirar um', en: 'Remove one', es: 'Quitar uno' })}: ${p.titulo}`}>−</button>
+                      <input type="number" inputmode="numeric" min="0" max={p.alvo} value="0" aria-label={`${L({ pt: 'Quantos você já fez', en: 'How many you have done', es: 'Cuántos llevas' })}: ${p.titulo}`} />
+                      <span>/ {p.alvo}</span>
+                      <button type="button" data-mais aria-label={`${L({ pt: 'Somar um', en: 'Add one', es: 'Sumar uno' })}: ${p.titulo}`}>+</button>
+                    </span>
+                  )}
+                  {(p.links ?? []).map((k) => <a class="progresso__no-mapa" href={k.href}>{k.txt}</a>)}
+                  {sequencia && <button type="button" class="conta-link rastreador__ate" data-ate={p.id} hidden>{L({ pt: 'Cheguei até aqui', en: 'I am up to here', es: 'Voy por aquí' })}</button>}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {i + 1 === anuncioDepois && <Anuncio formato="artigo" />}
+    </>
+  ))}
+  <p class="rastreador__vazio" data-vazio hidden>{L({ pt: 'Nada com esse filtro.', en: 'Nothing matches that filter.', es: 'Nada con ese filtro.' })}</p>
+</div>
+
+<script>
+  import { iniciaRastreadores } from '../lib/rastreador';
+  iniciaRastreadores();
+</script>

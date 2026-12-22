@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-19T06:25:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Added a link to the aircraft cheats." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmed: PowerPyx also says the helipads on the map almost always have a helicopter and that stealing at the airport brings fighter jets. Added 5 of its spots and the elevator route. The page says which spots have one source." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: locations read off the in-game map shown in LunarGaming's video, which only has commentary in the intro. ZoneX backs up the crop duster tip." }
 perguntas:
@@ -86,3 +87,7 @@ LunarGaming leaves the city out of his list. According to him, most tall buildin
 ## Your first flight
 
 Southwind, the first stop on the list, is close to Jason's house. The route there, plus what's in the hangar and on the dock, is in [first plane and helicopter](../gta-6-first-plane-and-helicopter/). To get your bearings on the counties mentioned here, see the [GTA 6 map guide](../gta-6-map-regions-counties/).
+
+## Cheats for aircraft
+
+Once you beat the story, cheats can spawn a Sea Sparrow, a Mallard or even a Lazer jet. See [plane, jet and helicopter cheats](../gta-6-plane-jet-helicopter-cheats/).

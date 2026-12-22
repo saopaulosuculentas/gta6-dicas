@@ -36,7 +36,7 @@ O GTA 6 tem **55 troféus** no PS5, contando a platina **Vice Got a Price!**, e 
 
 Uns saem naturalmente jogando a história. Outros pedem muitas horas, como o de **100% do jogo**. O PC Gamer avisa que a lista é a dos consoles e que a platina pode mudar quando o jogo sair no PC.
 
-Os nomes estão em inglês, como saíram nos sites. No jogo em português eles podem aparecer traduzidos.
+Os nomes estão em inglês, como saíram nos sites. No jogo em português eles aparecem traduzidos: veja os nomes em português no [rastreador de troféus](../../trofeus/).
 
 ## Troféus da história
 
@@ -128,7 +128,7 @@ Estes têm descrição curta ou enigmática. Deixamos como o jogo dá, sem adivi
 | In The Beginning… | Tomar um drinque com vista em Ocean Beach | Bronze | 5 |
 | Capital Offense | Sair de uma concessionária de veículos quebrando tudo, em estilo clássico | Bronze | 5 |
 | Let's Go Bowling | Algo no boliche da Kolt & Associates | Bronze | 5 |
-| Ten Pin | Derrubar alguém com um golpe corpo a corpo de dentro de um veículo | Bronze | 5 |
+| Ten Pin | De moto, derrubar 10 pedestres com chutes em até 60 segundos | Bronze | 5 |
 | Personal Best | Uma parceria com apelo de massa | Bronze | 5 |
 | Actions Speak Louder | Escolhas feitas, para o bem ou para o mal (a GamesRadar+ anota 500 no total) | Bronze | 5 |
 | Bad Luck, I Guess | A segunda vez é a que vale | Bronze | 5 |

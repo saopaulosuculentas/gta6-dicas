@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-19T06:25:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Se agregó el enlace a los trucos de aeronaves." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmado: PowerPyx también dice que casi siempre hay helicóptero en los helipuertos del mapa y que robar en el aeropuerto trae cazas. Agregamos 5 lugares suyos y la ruta del elevador. La página avisa qué puntos tienen una sola fuente." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicado sin verificar: ubicaciones leídas en el mapa del juego que aparece en el video de LunarGaming, que solo tiene narración en la introducción. ZoneX respalda el consejo del avión fumigador." }
 perguntas:
@@ -86,3 +87,7 @@ LunarGaming deja la ciudad fuera de su lista. Según él, la mayoría de los edi
 ## Tu primer vuelo
 
 Southwind, la primera parada de la lista, está cerca de la casa de Jason. La ruta hasta ahí, y lo que hay en el hangar y en el muelle, está en la guía del primer avión y helicóptero. Para ubicarte en los condados mencionados aquí, mira la guía del mapa de GTA 6.
+
+## Trucos de aeronaves
+
+Después de terminar la historia, puedes llamar un Sea Sparrow, un Mallard o hasta el jet Lazer con un truco. Mira los [trucos de jet, avión y helicóptero](../truco-avion-jet-helicoptero-gta-6/).

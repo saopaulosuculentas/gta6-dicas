@@ -32,7 +32,7 @@ historico:
 perguntas:
   - { p: "Onde fica Ambrosia no GTA 6?", r: "No condado de Kelly, em Leonida, bem do lado do Lake Leonida, o maior lago do interior do mapa." }
   - { p: "Quanto paga o derby de Ambrosia no GTA 6?", r: "Segundo o PC Gamer, o derby de demolição do Ambrosia Raceway paga de US$ 3.800 a US$ 6.300 por vitória." }
-  - { p: "Tem garagem em Ambrosia?", r: "Tem duas, segundo os guias: a Store 'N' Bolt, por US$ 16.800, no norte da cidade, e a Wyatt Motors, por US$ 21.600, no centro, ao lado da Pay 'n' Spray." }
+  - { p: "Tem garagem em Ambrosia?", r: "Tem duas, segundo os guias: a Store 'N' Bolt, por US$ 21.000, no norte da cidade, e a Wyatt Motors, por US$ 27.000, no centro, ao lado da Pay 'n' Spray." }
 ---
 
 **Ambrosia** é uma cidade do condado de **Kelly**, em [Leonida](../leonida/), e uma das seis regiões da página oficial da Rockstar. Segundo o PC Gamer, o nome é bonito, mas o lugar nem tanto: lá ficam uma **gangue de motoqueiros** e uma **refinaria de açúcar**.
@@ -44,7 +44,7 @@ perguntas:
 ## No jogo
 
 - **Derby de demolição:** o Ambrosia Raceway paga de **US$ 3.800 a US$ 6.300** por vitória, segundo o PC Gamer. Veja [como ganhar dinheiro](../../dica/como-ganhar-dinheiro-gta-6/).
-- **Garagens:** a Store 'N' Bolt (US$ 16.800) fica no norte, perto do monumento grande da cidade, e a Wyatt Motors (US$ 21.600) fica no centro, ao lado da Pay 'n' Spray. A lista ainda está em verificação. Veja [garagens: locais e preços](../../dica/garagens-gta-6-locais-e-precos/).
+- **Garagens:** a Store 'N' Bolt (US$ 21.000) fica no norte, perto do monumento grande da cidade, e a Wyatt Motors (US$ 27.000) fica no centro, ao lado da Pay 'n' Spray. Com o BuckMe Gold, cada uma sai 20% mais barata. Veja [garagens: locais e preços](../../dica/garagens-gta-6-locais-e-precos/).
 - **Pistola Stoner K17:** fica no criado-mudo de um motel logo acima de Ambrosia. Veja [armas únicas](../../dica/armas-unicas-onde-achar-gta-6/).
 - **Troféu Hot Together:** o PowerPyx indica o túnel de trem ao norte de Ambrosia para despistar 4 estrelas com o parceiro. Veja [guia da platina](../../dica/guia-platina-gta-6/).
-- **Entrega do Moses:** uma das motos que o Moses pede, a Nightblade, fica no galpão dos motoqueiros de Ambrosia, com muita gente armada. Dica ainda em verificação: [entregas do Moses](../../dica/entregas-do-moses-gta-6/).
+- **Entrega do Moses:** uma das motos que o Moses pede, a Nightblade, fica no galpão dos motoqueiros de Ambrosia, com muita gente armada. Veja [entregas do Moses](../../dica/entregas-do-moses-gta-6/).

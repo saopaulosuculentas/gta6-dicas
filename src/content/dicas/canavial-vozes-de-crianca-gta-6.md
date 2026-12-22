@@ -12,7 +12,7 @@ fontes:
   - { tipo: youtube, canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", titulo: "GTA 6: LOS MAYORES SECRETOS ACOJONANTES DEL JUEGO", minuto: "7:48", data: "2026-12-01T17:00:17-03:00" }
   - { tipo: youtube, canal: "GAMERLLIL Games", url: "https://www.youtube.com/watch?v=RYZZM5zN5uU", titulo: "Os 31 NOVOS e MAIS CABULOSOS Mistérios, Easter Eggs e Curiosidades de GTA 6!!!", minuto: "33:13", data: "2026-12-01T10:09:40-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=8rCoHmcP4U4", titulo: "Don't Go Into the Cornfield at 3AM in GTA 6 (Easter Egg)", minuto: "0:12", data: "2026-11-27T23:55:33-03:00" }
-  - { tipo: youtube, canal: "Dynasty", url: "https://www.youtube.com/watch?v=W05Xwm55gsA", titulo: "GTA 6 Easter Eggs – SECRET Ghost Child Lures Jason Into a Cornfield! (Random Encounter)", minuto: "0:42", data: "2026-11-28T01:21:05-03:00" }
+  - { tipo: youtube, canal: "Dynasty", url: "https://www.youtube.com/watch?v=W05Xwm55gsA", titulo: "GTA 6 Easter Eggs - SECRET Ghost Child Lures Jason Into a Cornfield! (Random Encounter)", minuto: "0:42", data: "2026-11-28T01:21:05-03:00" }
 descoberto_em: "2026-12-03T11:05:00-03:00"
 atualizado_em: "2026-12-03T11:05:00-03:00"
 historico:

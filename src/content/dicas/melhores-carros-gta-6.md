@@ -43,10 +43,10 @@ O ranking é da GamesRadar+. As notas de velocidade são das tabelas do PC Gamer
 | # | Carro | Velocidade | Onde e o que precisa |
 | --- | --- | --- | --- |
 | 1 | Truffade Thrax do Andrew Node | 9,2 | Garagem em Starfish Island; veja [como pegar](../truffade-thrax-onde-achar-gta-6/) |
-| 2 | Progen Honeycomb Emerus | — | Estacionamento de uma concessionária e locadora em frente ao hospital de Vice City; precisa do Key Cloner, tem segurança avançada e rastreador |
+| 2 | Progen Honeycomb Emerus | - | Estacionamento de uma concessionária e locadora em frente ao hospital de Vice City; precisa do Key Cloner, tem segurança avançada e rastreador |
 | 3 | Progen Black Widow Emerus | 8,9 | Contêiner amarelo no canto nordeste do Port Vice City; precisa da [ferramenta de corte](../conteineres-amarelos-ferramenta-de-corte-gta-6/) do capítulo 3 |
-| 4 | Progen Seaspray Emerus | — | Garagem no noroeste de Capri, aberta com a Snap Gun; segurança completa |
-| 5 | Truffade Thrax (comum) | — | Em cima de um reboque na entrada do Boone Raceway, sudoeste de Hamlet; segurança completa |
+| 4 | Progen Seaspray Emerus | - | Garagem no noroeste de Capri, aberta com a Snap Gun; segurança completa |
+| 5 | Truffade Thrax (comum) | - | Em cima de um reboque na entrada do Boone Raceway, sudoeste de Hamlet; segurança completa |
 
 **Os Emerus praticamente empatam.** A GamesRadar+ diz que as três versões dividem o segundo lugar e mudam mais na aparência.
 

@@ -28,7 +28,7 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "2:23", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "14:13", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=8ioFGPmXTAw", titulo: "HOW TO GET ALL SECRET RARE CARS IN GTA 6! (RARE VEHICLE LOCATIONS)", minuto: "5:15", data: "2026-11-20T04:08:03-03:00" }
-  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
 atualizado_em: "2026-11-21T11:33:00-03:00"
 historico:
@@ -107,5 +107,5 @@ O total **não foi divulgado**. O que se sabe:
 - A coleção **Vice City Flamingos** tem **24 cartas**, pelo PC Gamer e pelo GamesRadar+. O RWGC também fala em 24 cartas especiais.
 - A coleção **Vice City Narcos**, da carta do galpão, também tem **24**: o contador "1/24" aparece na tela do Arekkz Gaming.
 - Segundo o Millzaa, a coleção das **dançarinas do Delights** tem 18 cartas e a de **luta livre de quintal**, 12.
-- O troféu pede **3 coleções completas**, então existem pelo menos 3.
+- O troféu pede **3 coleções completas**. Para os 100%, o checklist do jogo pede **15 de 18 coleções**.
 - A lista da loja tem 18 linhas no vídeo do DooDooPoo, mas ninguém confirmou se cada linha é uma coleção.

@@ -8,8 +8,8 @@ plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "emerus-roxo-gratis-chatfield-gta-6/emerus-saindo-da-chatfield.webp", legenda: "O Purple Drank Emerus saindo pelo portão da Chatfield Storage, com o nome do carro na tela.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", minuto: "0:30" }
 fontes:
-  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 – Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", titulo: "GTA 6 – How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)", minuto: "0:30", data: "2026-11-21T21:00:16-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 - Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", titulo: "GTA 6 - How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)", minuto: "0:30", data: "2026-11-21T21:00:16-03:00" }
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
 atualizado_em: "2026-11-25T09:05:00-03:00"

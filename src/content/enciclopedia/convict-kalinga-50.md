@@ -14,7 +14,7 @@ relacionados: ["penitenciaria-de-leonida", "ammu-nation", "emancipator-stallion"
 dicas: ["tunel-secreto-prisao-codigo-garagem-gta-6", "armas-unicas-onde-achar-gta-6"]
 termos: ["Convict Kalinga", "Kalinga .50"]
 fontes:
-  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: youtube, canal: "Arkay Gaming Tv", url: "https://www.youtube.com/watch?v=jJWqzvLdkvo", titulo: "GTA 6: TÚNEL SECRETO con un ARMA y un COCHE ÚNICOS (Ubicación)", minuto: "0:22", data: "2026-12-06T19:00:29-03:00" }
 descoberto_em: "2026-12-07T20:08:00-03:00"
 atualizado_em: "2026-12-07T20:08:00-03:00"

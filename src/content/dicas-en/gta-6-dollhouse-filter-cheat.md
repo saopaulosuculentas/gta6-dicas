@@ -44,7 +44,7 @@ According to GamesRadar+, you need to **spend 8 hours with your partner**. Progr
 
 - No cheat works before you beat the main story (91 missions, according to PC Gamer). After that, a Cheats option appears in the Progress tab of the pause menu.
 - Using any cheat turns off trophies, achievements and saving until you quit the game. Save first.
-- The Cataclysm and Faded Glory filters have similar sequences, published only by GamesRadar+. They are in the [full cheats list](../all-gta-6-cheats-list/).
+- The Cataclysm and Faded Glory filters have similar sequences. See [all 16 screen filters](../gta-6-screen-filter-cheats/).
 - The sequence matches in GamesRadar+ and PC Gamer, so the badge is "Confirmed".
 
 See also [how to use and unlock cheats in GTA 6](../how-to-use-cheats-gta-6/) and the [full list of all 61 cheats](../all-gta-6-cheats-list/).

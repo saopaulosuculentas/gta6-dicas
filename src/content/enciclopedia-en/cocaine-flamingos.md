@@ -28,7 +28,7 @@ historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "How many cocaine flamingos are in GTA 6?", r: "125, according to PowerPyx's 100% checklist. You need to destroy 100 of them for 100% completion." }
-  - { p: "What do you get for destroying cocaine flamingos?", r: "Destroying 50 unlocks the Inflatable Flamingo vehicle cheat. Its button sequence hasn't been published yet." }
+  - { p: "What do you get for destroying cocaine flamingos?", r: "Destroying 50 unlocks the Inflatable Flamingo vehicle cheat. The sequence is Left, Up, Right, Down, Left, Down, Up, Down." }
 ---
 
 **Cocaine flamingos** are an odd GTA 6 collectible: instead of picking them up, you **destroy** them. They're spread around Leonida, and there are **125** of them, according to PowerPyx's checklist.
@@ -36,7 +36,7 @@ perguntas:
 ## In the game
 
 - **100%:** the checklist asks you to destroy **100 of 125**. vAnother Level shows the same goal on the in-game screen. See the [100% checklist](../../tip/gta-6-100-percent-completion-checklist/).
-- **Cheat:** destroying **50** unlocks the **Inflatable Flamingo**, one of the vehicle cheats. The button sequence hasn't been published yet, and like every cheat it only works after you beat the story. See [all cheats](../../tip/all-gta-6-cheats-list/).
+- **Cheat:** destroying **50** unlocks the **Inflatable Flamingo**, one of the vehicle cheats. The sequence is Left, Up, Right, Down, Left, Down, Up, Down, and like every cheat it only works after you beat the story. See [all cheats](../../tip/all-gta-6-cheats-list/).
 - **Locations:** PowerPyx splits the 125 by county, and the biggest clusters are Belpoint and Port Gellhorn (10 each). See [GTA 6 cocaine flamingo locations](../../tip/gta-6-cocaine-flamingo-locations/).
 - **How to spot them:** only the ones with a black and white beak count; shoot the body to break them.
 

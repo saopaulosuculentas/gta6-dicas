@@ -1,0 +1,382 @@
+{
+ "atualizado_em": "2026-12-22",
+ "edicoes": [
+  {
+   "id": "standard",
+   "nome": "Standard Edition",
+   "preco": {
+    "BRL": 449.9,
+    "USD": 79.99,
+    "EUR": 79.99,
+    "MXN": 1499
+   },
+   "inclui": [
+    {
+     "pt": "O jogo completo, com toda a história e o mapa inteiro",
+     "en": "The full game, with the whole story and the entire map",
+     "es": "El juego completo, con toda la historia y el mapa entero"
+    },
+    {
+     "pt": "Menus, objetivos e legendas em português do Brasil, com vozes em inglês",
+     "en": "English voice acting, with on-screen text in 13 languages",
+     "es": "Voces en inglés y textos en 13 idiomas"
+    },
+    {
+     "pt": "História que roda offline depois do download",
+     "en": "A story that plays offline once it is downloaded",
+     "es": "Historia que se juega sin conexión después de la descarga"
+    }
+   ],
+   "upgrade": {
+    "pt": "Dá para virar Ultimate depois: a melhoria custa R$ 100 na loja do Xbox. No PlayStation, o preço não aparece na página pública.",
+    "en": "You can move up to Ultimate later: the upgrade is $20 on the Xbox store. On PlayStation the public page doesn't show a price.",
+    "es": "Puedes pasar a la Ultimate después: la mejora cuesta 380 pesos mexicanos (20 USD en Estados Unidos) en la tienda de Xbox. En PlayStation, la página pública no muestra el precio."
+   }
+  },
+  {
+   "id": "ultimate",
+   "nome": "Ultimate Edition",
+   "preco": {
+    "BRL": 549.9,
+    "USD": 99.99,
+    "EUR": 99.99,
+    "MXN": 1879
+   },
+   "inclui": [
+    {
+     "pt": "Tudo da Standard",
+     "en": "Everything in the Standard",
+     "es": "Todo lo de la Standard"
+    },
+    {
+     "pt": "Esportivo '95 Grotti Cheetah, com pintura exclusiva",
+     "en": "'95 Grotti Cheetah sports car with an exclusive livery",
+     "es": "Deportivo '95 Grotti Cheetah con pintura exclusiva"
+    },
+    {
+     "pt": "'67 Vapid Dominator Buggy, com garagem em Watson Bay",
+     "en": "'67 Vapid Dominator Buggy with a garage in Watson Bay",
+     "es": "'67 Vapid Dominator Buggy, con garaje en Watson Bay"
+    },
+    {
+     "pt": "Lancha Shitzu Squalo, com caixa de explosivos",
+     "en": "Shitzu Squalo boat with a crate of explosives",
+     "es": "Lancha Shitzu Squalo, con una caja de explosivos"
+    },
+    {
+     "pt": "Moto Dinka Enduro, caiaque Crest Kayak e kit retrô do Ganado, para usar no capítulo 1",
+     "en": "Dinka Enduro bike, Crest Kayak and the Ganado Retro Build, for use in Chapter 1",
+     "es": "Moto Dinka Enduro, kayak Crest y kit retro del Ganado, para usar en el capítulo 1"
+    },
+    {
+     "pt": "Revólveres Hawk & Little Morgan e pistolas personalizadas do Jason e da Lucia",
+     "en": "Hawk & Little Morgan revolvers and custom pistols for Jason and Lucia",
+     "es": "Revólveres Hawk & Little Morgan y pistolas personalizadas de Jason y Lucia"
+    },
+    {
+     "pt": "Duas oficinas exclusivas: Rideout Customs e One-Eyed Willie's",
+     "en": "Two exclusive mod shops: Rideout Customs and One-Eyed Willie's",
+     "es": "Dos talleres exclusivos: Rideout Customs y One-Eyed Willie's"
+    },
+    {
+     "pt": "Loja Stock 305, estúdio Electric Fang Tattoo e visuais do Sara's Unisex Salon",
+     "en": "Stock 305 store, Electric Fang Tattoo and special looks at Sara's Unisex Salon",
+     "es": "Tienda Stock 305, estudio Electric Fang Tattoo y looks de Sara's Unisex Salon"
+    },
+    {
+     "pt": "Esconderijo da gangue PTT Youngin$ para invadir e a coleção de carros clássicos do Wyman",
+     "en": "The PTT Youngin$ gang compound to raid and Wyman's classic car collection",
+     "es": "El escondite de la pandilla PTT Youngin$ para asaltar y la colección de autos clásicos de Wyman"
+    }
+   ],
+   "upgrade": null
+  }
+ ],
+ "consoles": [
+  {
+   "id": "ps5",
+   "nome": "PS5",
+   "fps": {
+    "pt": "30 FPS, com pequenas quedas em cenas pesadas",
+    "en": "30 FPS, with small dips in heavy scenes",
+    "es": "30 FPS, con pequeñas caídas en escenas pesadas"
+   },
+   "resolucao": {
+    "pt": "1440p",
+    "en": "1440p",
+    "es": "1440p"
+   },
+   "download_gb": 212,
+   "disco": {
+    "pt": "Não tem disco: a caixa da loja traz só um código para baixar o jogo.",
+    "en": "No disc: the store box only has a download code inside.",
+    "es": "No hay disco: la caja de la tienda solo trae un código de descarga."
+   },
+   "nota": {
+    "pt": "A Sony pede no mínimo 212 GB livres antes de baixar.",
+    "en": "Sony says to clear at least 212 GB before downloading.",
+    "es": "Sony pide al menos 212 GB libres antes de descargar."
+   },
+   "dica": {
+    "pt": "gta-6-fps-ps5-pro-series-s",
+    "en": "gta-6-fps-performance-ps5-pro-xbox",
+    "es": null
+   }
+  },
+  {
+   "id": "ps5-pro",
+   "nome": "PS5 Pro",
+   "fps": {
+    "pt": "30 FPS quase sem queda; não tem modo de 60",
+    "en": "30 FPS with almost no drops; there is no 60 FPS mode",
+    "es": "30 FPS casi sin caídas; no hay modo de 60"
+   },
+   "resolucao": {
+    "pt": "1440p com PSSR, que deixa a imagem perto do 4K",
+    "en": "1440p with PSSR, which gets the image close to 4K",
+    "es": "1440p con PSSR, que deja la imagen cerca del 4K"
+   },
+   "download_gb": 212,
+   "disco": {
+    "pt": "Não tem disco: a caixa da loja traz só um código para baixar o jogo.",
+    "en": "No disc: the store box only has a download code inside.",
+    "es": "No hay disco: la caja de la tienda solo trae un código de descarga."
+   },
+   "nota": {
+    "pt": "É a versão que roda melhor, com sombras em traçado de raios.",
+    "en": "The best-running version, with ray-traced shadows.",
+    "es": "Es la versión que mejor funciona, con sombras con trazado de rayos."
+   },
+   "dica": {
+    "pt": "gta-6-fps-ps5-pro-series-s",
+    "en": "gta-6-fps-performance-ps5-pro-xbox",
+    "es": null
+   }
+  },
+  {
+   "id": "series-x",
+   "nome": "Xbox Series X",
+   "fps": {
+    "pt": "30 FPS estáveis na maior parte; cai em perseguição e tiroteio",
+    "en": "30 FPS, steady most of the time; dips in chases and shootouts",
+    "es": "30 FPS estables casi siempre; baja en persecuciones y tiroteos"
+   },
+   "resolucao": {
+    "pt": "Cerca de 1440p",
+    "en": "Around 1440p",
+    "es": "Cerca de 1440p"
+   },
+   "download_gb": null,
+   "disco": {
+    "pt": "Não tem disco: a caixa da loja traz só um código para baixar o jogo.",
+    "en": "No disc: the store box only has a download code inside.",
+    "es": "No hay disco: la caja de la tienda solo trae un código de descarga."
+   },
+   "nota": {
+    "pt": "Ligar 120 Hz com VRR na TV disfarça as quedas. A Rockstar fala em até 212 GB livres, conforme o console; não há número oficial só para o Xbox.",
+    "en": "Turning on 120 Hz with VRR on your TV helps hide the dips. Rockstar says up to 212 GB of free space depending on the console; there is no official Xbox-only figure.",
+    "es": "Activar 120 Hz con VRR en la TV disimula las caídas. Rockstar habla de hasta 212 GB libres según la consola; no hay una cifra oficial solo para Xbox."
+   },
+   "dica": {
+    "pt": "gta-6-fps-ps5-pro-series-s",
+    "en": "gta-6-fps-performance-ps5-pro-xbox",
+    "es": null
+   }
+  },
+  {
+   "id": "series-s",
+   "nome": "Xbox Series S",
+   "fps": {
+    "pt": "Alvo de 30 FPS, mas fica muitas vezes entre 25 e 29",
+    "en": "Targets 30 FPS but often sits between 25 and 29",
+    "es": "Apunta a 30 FPS, pero muchas veces queda entre 25 y 29"
+   },
+   "resolucao": {
+    "pt": "720p",
+    "en": "720p",
+    "es": "720p"
+   },
+   "download_gb": null,
+   "disco": {
+    "pt": "Não tem disco: a caixa da loja traz só um código para baixar o jogo.",
+    "en": "No disc: the store box only has a download code inside.",
+    "es": "No hay disco: la caja de la tienda solo trae un código de descarga."
+   },
+   "nota": {
+    "pt": "É a versão mais fraca; se puder escolher, jogue em outro console. A Rockstar fala em até 212 GB livres, conforme o console; não há número oficial só para o Xbox.",
+    "en": "This is the weakest version; pick another console if you can. Rockstar says up to 212 GB of free space depending on the console; there is no official Xbox-only figure.",
+    "es": "Es la versión más floja; si puedes elegir, juega en otra consola. Rockstar habla de hasta 212 GB libres según la consola; no hay una cifra oficial solo para Xbox."
+   },
+   "dica": {
+    "pt": "gta-6-fps-ps5-pro-series-s",
+    "en": "gta-6-fps-performance-ps5-pro-xbox",
+    "es": null
+   }
+  }
+ ],
+ "nao_roda": [
+  {
+   "nome": "PS4",
+   "texto": {
+    "pt": "Não roda. O jogo não saiu para PS4.",
+    "en": "It doesn't run. The game isn't available on PS4.",
+    "es": "No funciona. El juego no salió para PS4."
+   },
+   "dica": {
+    "pt": "gta-6-roda-no-ps4-xbox-one-pc",
+    "en": "gta-6-pc-ps4-xbox-one-game-pass",
+    "es": null
+   }
+  },
+  {
+   "nome": "Xbox One",
+   "texto": {
+    "pt": "Não roda instalado. Só pela nuvem do Xbox, com o jogo comprado e horas de nuvem ou modo com anúncios.",
+    "en": "It can't be installed. You can only stream it through Xbox Cloud Gaming, with the game purchased plus cloud hours or the ad-supported mode.",
+    "es": "No se puede instalar. Solo se juega por la nube de Xbox, con el juego comprado y horas de nube o el modo con anuncios."
+   },
+   "dica": {
+    "pt": "gta-6-roda-no-ps4-xbox-one-pc",
+    "en": "gta-6-pc-ps4-xbox-one-game-pass",
+    "es": null
+   }
+  },
+  {
+   "nome": "PC",
+   "texto": {
+    "pt": "Ainda não tem versão de PC nem data. Dá para transmitir do seu PS5 ou Xbox Series pelo Remote Play.",
+    "en": "There is no PC version or date yet. You can stream it from your own PS5 or Xbox Series with Remote Play.",
+    "es": "Todavía no hay versión de PC ni fecha. Puedes transmitirlo desde tu PS5 o Xbox Series con Remote Play."
+   },
+   "dica": {
+    "pt": "gta-6-roda-no-ps4-xbox-one-pc",
+    "en": "gta-6-pc-ps4-xbox-one-game-pass",
+    "es": null
+   }
+  }
+ ],
+ "perguntas": [
+  {
+   "p": {
+    "pt": "Vale a pena comprar a Ultimate?",
+    "en": "Is the Ultimate Edition worth it?",
+    "es": "¿Vale la pena la Ultimate?"
+   },
+   "r": {
+    "pt": "Só se você quer os carros, armas e lojas extras. A história e o mapa são os mesmos, então a Standard basta para jogar tudo.",
+    "en": "Only if you want the extra cars, guns and shops. The story and map are the same, so the Standard is enough to play everything.",
+    "es": "Solo si quieres los autos, armas y tiendas extra. La historia y el mapa son los mismos, así que la Standard alcanza para jugar todo."
+   }
+  },
+  {
+   "p": {
+    "pt": "Dá para comprar a Standard e fazer upgrade depois?",
+    "en": "Can I buy the Standard and upgrade later?",
+    "es": "¿Puedo comprar la Standard y mejorarla después?"
+   },
+   "r": {
+    "pt": "Dá. No Xbox a melhoria custa R$ 100, a mesma diferença entre as duas edições, então você não perde nada em começar pela Standard. Alguns bônus só servem no capítulo 1.",
+    "en": "Yes. On Xbox the upgrade is $20, the same as the gap between editions, so starting with the Standard costs you nothing extra. A few bonuses only work in Chapter 1.",
+    "es": "Sí. En Xbox la mejora cuesta 380 pesos mexicanos, lo mismo que la diferencia entre ediciones, así que no pierdes nada si empiezas con la Standard. Algunos bonos solo sirven en el capítulo 1."
+   }
+  },
+  {
+   "p": {
+    "pt": "O GTA 6 tem mídia física?",
+    "en": "Is there a physical copy of GTA 6?",
+    "es": "¿GTA 6 tiene edición física?"
+   },
+   "r": {
+    "pt": "Tem caixa, mas sem disco. Ela traz um código da edição Standard, e o jogo inteiro é baixado.",
+    "en": "There is a box but no disc. It holds a code for the Standard Edition and you download the whole game.",
+    "es": "Hay caja, pero sin disco. Trae un código de la edición Standard y el juego completo se descarga."
+   }
+  },
+  {
+   "p": {
+    "pt": "Precisa de internet ou de assinatura para jogar?",
+    "en": "Do I need internet or a subscription to play?",
+    "es": "¿Necesito internet o una suscripción para jugar?"
+   },
+   "r": {
+    "pt": "Internet, só para baixar: depois a história roda offline. Não precisa de PS Plus, Game Pass nem GTA+, e o jogo não está incluído no Game Pass.",
+    "en": "You need internet to download it, and then the story works offline. PS Plus, Game Pass and GTA+ are not required, and the game isn't included in Game Pass.",
+    "es": "Internet solo para descargarlo: después la historia funciona sin conexión. No hace falta PS Plus, Game Pass ni GTA+, y el juego no está incluido en Game Pass."
+   }
+  },
+  {
+   "p": {
+    "pt": "O GTA 6 tem modo online?",
+    "en": "Does GTA 6 have an online mode?",
+    "es": "¿GTA 6 tiene modo online?"
+   },
+   "r": {
+    "pt": "Ainda não. O jogo é só para um jogador, e a Rockstar não anunciou data para um modo online.",
+    "en": "Not yet. It is single-player only, and Rockstar hasn't announced a date for an online mode.",
+    "es": "Todavía no. Es solo para un jugador y Rockstar no anunció fecha para un modo online."
+   }
+  },
+  {
+   "p": {
+    "pt": "Perdi a pré-venda. O que fica de fora?",
+    "en": "I missed the pre-order. What do I lose?",
+    "es": "Me perdí la preventa. ¿Qué me falta?"
+   },
+   "r": {
+    "pt": "O mês grátis de GTA+, que era só para quem comprou antes do lançamento. O Pacote Vintage Vice City agora é vendido à parte nas lojas do PlayStation e do Xbox.",
+    "en": "The free month of GTA+, which was only for people who bought before launch. The Vintage Vice City Pack is now sold separately on the PlayStation and Xbox stores.",
+    "es": "El mes gratis de GTA+, que era solo para quienes compraron antes del lanzamiento. El Pack Vintage Vice City ahora se vende aparte en las tiendas de PlayStation y Xbox."
+   }
+  }
+ ],
+ "fontes": [
+  {
+   "canal": "PlayStation Brasil",
+   "url": "https://www.playstation.com/pt-br/games/grand-theft-auto-vi/"
+  },
+  {
+   "canal": "PlayStation (US)",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+  },
+  {
+   "canal": "PlayStation España",
+   "url": "https://www.playstation.com/es-es/games/grand-theft-auto-vi/"
+  },
+  {
+   "canal": "PlayStation México",
+   "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/"
+  },
+  {
+   "canal": "Xbox Brasil (Ultimate)",
+   "url": "https://www.xbox.com/pt-BR/games/store/grand-theft-auto-vi-ultimate-edition/9pn8dw2wtff8"
+  },
+  {
+   "canal": "Xbox Brasil (upgrade)",
+   "url": "https://www.xbox.com/pt-BR/games/store/grand-theft-auto-vi-ultimate-edition-upgrade/9pn4llbr8rch"
+  },
+  {
+   "canal": "Xbox México",
+   "url": "https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9np019g7nzxt"
+  },
+  {
+   "canal": "Xbox (US, upgrade)",
+   "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi-ultimate-edition-upgrade/9pn4llbr8rch"
+  },
+  {
+   "canal": "Xbox (US)",
+   "url": "https://www.xbox.com/en-US/games/grand-theft-auto-vi"
+  },
+  {
+   "canal": "Rockstar Support",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+  },
+  {
+   "canal": "Digital Foundry",
+   "url": "https://www.youtube.com/watch?v=qsBU0bcpONA"
+  },
+  {
+   "canal": "Kotaku",
+   "url": "https://kotaku.com/gta-6-wont-get-a-60-fps-mode-even-on-ps5-pro-because-its-not-powerful-enough-2000755979"
+  }
+ ]
+}

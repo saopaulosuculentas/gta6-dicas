@@ -21,7 +21,7 @@ fontes:
   - { tipo: youtube, canal: "NorZZa", url: "https://www.youtube.com/watch?v=Q6Zzn6VfaLA", titulo: "Change These Setting Before You Play Grand Theft Auto 6! | GTA6 Beginner's Guide & Tips", minuto: "7:44", data: "2026-11-19T01:00:18-03:00" }
   - { tipo: youtube, canal: "GamingWithOva", url: "https://www.youtube.com/watch?v=YuVrcg2I6Cg", titulo: "GTA 6: All Hairstyles, Facial Hair, & Makeup For Jason & Lucia", minuto: "0:28", data: "2026-11-19T02:09:43-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "29:30", data: "2026-11-18T22:26:16-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
 atualizado_em: "2026-11-22T10:40:00-03:00"

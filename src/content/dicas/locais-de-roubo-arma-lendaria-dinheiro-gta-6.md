@@ -13,7 +13,7 @@ fontes:
   - { tipo: site, canal: "Garcia Gamer (TikTok)", url: "https://www.tiktok.com/@garcia.gamerj/video/7711134426893225224", titulo: "Este local secreto de saque no GTA 6 tem $10.000 em dinheiro, uma lendária MP5 com silenciador e mira", data: "2026-11-22T20:00:00-03:00" }
   - { tipo: site, canal: "1deflay (TikTok)", url: "https://www.tiktok.com/@1deflay/video/7710945980979498254", titulo: "Get $50,000 AND a LEGENDARY AR in GTA 6! (Secret Location)", data: "2026-11-22T07:51:00-03:00" }
   - { tipo: site, canal: "mrgunsenburner (TikTok)", url: "https://www.tiktok.com/@mrgunsenburner/video/7710735542647868686", titulo: "This SECRET MANSION Has a FREE SUPERCAR + LEGENDARY BURST AR In GTA 6", data: "2026-11-21T18:12:00-03:00" }
-  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 – Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 - Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:00:00-03:00"

@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-19T06:25:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Entrou o link para os códigos de aeronave." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmada: o PowerPyx também diz que quase sempre há helicóptero nos helipontos do mapa e que roubar no aeroporto traz caças. Entraram 5 lugares dele e o caminho pelo elevador. A página avisa quais pontos só têm uma fonte." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: os locais foram lidos no mapa que aparece no vídeo do LunarGaming, que só fala na introdução. O ZoneX entra como apoio sobre o avião pulverizador." }
 perguntas:
@@ -86,3 +87,7 @@ O LunarGaming deixa a cidade fora da lista. Segundo ele, quase todo prédio alto
 ## O primeiro voo
 
 Southwind, o primeiro ponto da lista, fica perto da casa do Jason. O caminho até lá, com o que tem no hangar e no cais, está em [primeiro avião e helicóptero](../primeiro-aviao-e-helicoptero-gta-6/). Para se localizar nos condados citados aqui, veja o [mapa do GTA 6](../mapa-gta-6-regioes-condados/).
+
+## Códigos de aeronave
+
+Depois de zerar a história, dá para chamar um Sea Sparrow, um Mallard ou até o jato Lazer por código. Veja os [códigos de jato, avião e helicóptero](../codigo-aviao-jato-helicoptero-gta-6/).

@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "2:30", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-19T08:14:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "Entraram as sequências dos dois códigos de horário." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Publicado como confirmado: a sequência aparece igual no GamesRadar+ e no PC Gamer." }
 perguntas:
@@ -44,7 +45,7 @@ Segundo o GamesRadar+, o requisito é **revelar o mapa inteiro**: passar por tod
 
 - Nenhum código funciona antes de zerar a história principal (91 missões, segundo o PC Gamer). Depois disso aparece a opção Códigos na aba Progresso do menu, com o que já foi liberado.
 - Ativar qualquer código desliga os troféus e também o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer. Salve antes.
-- Na lista existem também dois códigos de horário: adiantar o horário (achar 10 relógios colecionáveis) e parar o horário (achar 20). As sequências deles ainda não foram publicadas.
+- Existem também dois códigos de horário. **Adiantar o horário:** baixo, direita, cima, baixo, direita, cima, cima (libera com 10 [relógios colecionáveis](../relogios-de-luxo-onde-achar-gta-6/)). **Parar o horário:** baixo, direita, cima, baixo, direita, cima, esquerda (libera com 20). Os três começam igual: só o último toque muda.
 - Para foto e vídeo, combine o clima com um dos filtros de tela, como o [Dollhouse](../codigo-filtro-dollhouse-gta-6/).
 - A sequência aparece igual no GamesRadar+ e no PC Gamer, que jogaram até liberar os códigos. Por isso o selo é "Confirmado".
 

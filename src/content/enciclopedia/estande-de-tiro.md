@@ -65,6 +65,6 @@ Cada desafio também libera uma pintura de arma. Mais detalhes em [como aumentar
 
 As medalhas liberam três códigos de munição, depois de terminar a história:
 
-- [Munição máxima](../../dica/codigo-municao-maxima-gta-6/): 25 medalhas de bronze ou melhor (o PC Gamer fala em 20).
+- [Munição máxima](../../dica/codigo-municao-maxima-gta-6/): 25 medalhas de bronze ou melhor.
 - [Munição infinita](../../dica/codigo-municao-infinita-gta-6/): 25 medalhas de prata ou melhor.
 - [Sem recarga](../../dica/codigo-sem-recarga-gta-6/): 25 medalhas de ouro.

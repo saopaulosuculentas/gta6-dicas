@@ -11,7 +11,7 @@ imagens:
   - { arquivo: "karen-assassina-condominio-lake-bonner-gta-6/conteiner-cortado.webp", legenda: "The container near the construction site only opens with the cutting tool.", canal: "Ray Snakeyes", url: "https://www.youtube.com/watch?v=T9wfu0DsQT4", minuto: "16:55" }
 fontes:
   - { tipo: youtube, canal: "Leonida Daily", url: "https://www.youtube.com/watch?v=7CKmCAGZ5Ko", titulo: "11 NEW Secrets & Easter Eggs In GTA 6! (Second Serial Killer Found)", minuto: "0:27", data: "2026-11-28T08:13:39-03:00" }
-  - { tipo: youtube, canal: "Jackknife Finnegan", url: "https://www.youtube.com/watch?v=YSqbSoUT9Ng", titulo: "GTA 6 Killer Karen (HOA Serial Killer) – All 4 Clue Locations", minuto: "0:00", data: "2026-12-02T15:52:15-03:00" }
+  - { tipo: youtube, canal: "Jackknife Finnegan", url: "https://www.youtube.com/watch?v=YSqbSoUT9Ng", titulo: "GTA 6 Killer Karen (HOA Serial Killer) - All 4 Clue Locations", minuto: "0:00", data: "2026-12-02T15:52:15-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=nhUSG3Rs4oQ", titulo: "Never Make Eye Contact With This Woman in GTA 6…", minuto: "5:50", data: "2026-12-01T10:00:21-03:00" }
 descoberto_em: "2026-12-03T11:05:00-03:00"
 atualizado_em: "2026-12-03T11:05:00-03:00"

@@ -54,7 +54,7 @@ const jsonld = [
       {
         ehCodigos && (
           <section class="secao">
-            {dicas.length ? <TabelaCodigos dicas={dicas} /> : lang === 'pt' && <SemCodigos />}
+            {dicas.length ? <TabelaCodigos dicas={dicas} todos /> : lang === 'pt' && <SemCodigos />}
           </section>
         )
       }

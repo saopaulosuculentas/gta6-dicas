@@ -9,7 +9,7 @@ ficha:
   - { k: "Cidade", v: "Vice City" }
   - { k: "Onde", v: "A leste do nome \"Vice Beach\" no mapa" }
   - { k: "Hotéis", v: "Y Hotel e Ocean View" }
-  - { k: "Garagem", v: "Atlantic Court Garage, US$ 40.000" }
+  - { k: "Garagem", v: "Atlantic Court Garage, US$ 50.000" }
   - { k: "Segredo", v: "Galpão com o código 8554013" }
   - { k: "Troféu", v: "In The Beginning, no bar do Ocean View" }
 relacionados: ["vice-city", "vice-beach", "marcas-no-flusher", "truffade-thrax"]
@@ -39,7 +39,7 @@ perguntas:
 
 - **No Flusher:** a maioria das 15 marcas de giz azul do grupo fica nas calçadas de Ocean Beach. Veja [curiosidades do WAiNK](../../dica/curiosidades-pontos-turisticos-waink-gta-6/) e [marcas do No Flusher](../marcas-no-flusher/).
 - **Galpão 8554013:** depois das 10 tampas de bueiro, um galpão de Ocean Beach abre com esse código e guarda o endereço do [Truffade Thrax](../truffade-thrax/). Veja [onde achar o Thrax](../../dica/truffade-thrax-onde-achar-gta-6/).
-- **Garagem Atlantic Court:** US$ 40.000, ao sul do Y Hotel. Lista ainda em verificação: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
+- **Garagem Atlantic Court:** US$ 50.000, ao sul do Y Hotel. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
 - **Troféu In The Beginning:** no bar do terraço do Ocean View, peça um Apple Martini e beba. Veja [guia da platina](../../dica/guia-platina-gta-6/).
 - **Carros raros:** o Ascot Paragon aparece na frente do bar Banana Hole, na Shore Drive, por volta das 18h, e o Pfister Growler num estacionamento da Fig Street, por volta das 17h. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
 

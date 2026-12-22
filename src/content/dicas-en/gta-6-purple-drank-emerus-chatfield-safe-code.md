@@ -9,8 +9,8 @@ pt: "emerus-roxo-gratis-chatfield-gta-6"
 imagens:
   - { arquivo: "emerus-roxo-gratis-chatfield-gta-6/emerus-saindo-da-chatfield.webp", legenda: "The Purple Drank Emerus leaving through the Chatfield Storage gate, with the car's name on screen.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", minuto: "0:30" }
 fontes:
-  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 – Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", titulo: "GTA 6 – How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)", minuto: "0:30", data: "2026-11-21T21:00:16-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=JBRUQw47ZKw", titulo: "GTA 6 - Chatfield Storage & Logistics Undetected Guide | ALL Valuables & Hidden Safe Code", minuto: "4:00", data: "2026-11-22T13:43:23-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=hmWLirRHM48", titulo: "GTA 6 - How to Get the BEST FREE SUPERCAR in Chapter 1 (Purple Drank Emerus)", minuto: "0:30", data: "2026-11-21T21:00:16-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
 atualizado_em: "2026-11-25T09:05:00-03:00"
 historico:

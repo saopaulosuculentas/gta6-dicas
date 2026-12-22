@@ -12,6 +12,7 @@ import Compartilhar from '../components/Compartilhar.astro';
 import BarraSocial from '../components/BarraSocial.astro';
 import MaisLidas from '../components/MaisLidas.astro';
 import CalculadoraDinheiro from '../components/CalculadoraDinheiro.astro';
+import ChamadaFerramenta from '../components/ChamadaFerramenta.astro';
 import TermosDaDica from '../components/TermosDaDica.astro';
 import { termosDaDica } from '../lib/termos';
 import { SITE } from '../../site.config.mjs';
@@ -156,6 +157,7 @@ const jsonld = [
       {d.cortes.map((c) => <VideoNoPonto url={c.url} canal={c.canal ?? SITE.nome} titulo={c.titulo} />)}
 
       {mostraCalc && <CalculadoraDinheiro lang={lang} />}
+      <ChamadaFerramenta lang={lang} slug={slugPt(dica) ?? slugPagina} />
 
       <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
 

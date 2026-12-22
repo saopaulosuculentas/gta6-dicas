@@ -12,8 +12,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "2:35", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "1:32", data: "2026-11-18T19:01:21-03:00" }
 descoberto_em: "2026-11-20T10:54:00-03:00"
-atualizado_em: "2026-11-24T07:40:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "Entrou a sequência do código do tanque." }
   - { data: "2026-11-24T07:40:00-03:00", nota: "Link para o tanque grátis do bunker secreto." }
   - { data: "2026-11-20T10:54:00-03:00", nota: "Publicada como confirmada: Maka91Productions, Arekkz Gaming e MrDalekJD mostram onde ficam os Rhinos, como entrar e o troféu Challenging Tank. A matéria do GameSpot sobre o tema não pôde ser lida." }
 perguntas:
@@ -63,4 +64,4 @@ O tanque também tem **rastreador**: mesmo fora da base, a polícia sabe onde el
 
 ## Código do tanque
 
-Existe um código que faz aparecer um Rhino, mas ele só libera depois de completar **todos os desafios de sobrevivência**, e a sequência ainda não foi publicada. Acompanhe na [lista de códigos](../todos-os-codigos-gta-6-lista-completa/).
+Existe um código que faz aparecer um Rhino, mas ele só libera depois de completar **todos os desafios de sobrevivência**. A sequência é esquerda, cima, direita, baixo, esquerda, direita, esquerda, cima. O passo a passo está em [código do tanque](../codigo-tanque-gta-6/).

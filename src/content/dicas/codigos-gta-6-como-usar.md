@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
 descoberto_em: "2026-11-18T16:19:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "As 61 sequências já são conhecidas; o texto foi atualizado." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-18T16:19:00-03:00", nota: "Guia publicado, em verificação. Fonte: TechTudo." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Confirmado pelo GamesRadar+ e pelo PC Gamer. Acrescentado: só funciona depois de zerar a história, menu Progresso, LB e RB no Xbox e o salvamento desligado." }
@@ -72,7 +73,7 @@ São 61, segundo o GamesRadar+ e o PC Gamer:
 - 21 de veículos (fazem aparecer carros, motos, barcos, aviões e um tanque)
 - 16 filtros de tela (mudam só o visual)
 
-Muitas sequências ainda não foram publicadas, porque os sites estão liberando os códigos aos poucos. A [lista completa](../todos-os-codigos-gta-6-lista-completa/) é atualizada a cada rodada.
+As 61 sequências já são conhecidas e estão na [lista completa](../todos-os-codigos-gta-6-lista-completa/).
 
 ## Cuidado com lista falsa
 

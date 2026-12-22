@@ -47,7 +47,7 @@ export const DESBLOQUEIOS: ItemDesbloqueio[] = [
   { id: 'shirley', cap: 1, tipo: 'perde', dica: 'antes-de-terminar-capitulo-1-gta-6',
     oQue: { pt: 'Os dois favores da Shirley (rum e scooter)', en: 'Shirley’s two favors (rum and scooter)', es: 'Los dos favores de Shirley (ron y scooter)' } },
   { id: 'meditacao-cap1', cap: 1, tipo: 'perde', dica: 'antes-de-terminar-capitulo-1-gta-6',
-    oQue: { pt: 'Meditação com a Lucia: o ponto é só do capítulo 1 e conta para um troféu', en: 'Meditating with Lucia: that spot is chapter 1 only and counts toward a trophy', es: 'Meditar con Lucia: ese punto es solo del capítulo 1 y cuenta para un trofeo' } },
+    oQue: { pt: 'Meditação com a Lucia: o ponto é só do capítulo 1 (não faz falta para o troféu)', en: 'Meditating with Lucia: that spot is chapter 1 only (not needed for the trophy)', es: 'Meditar con Lucia: ese punto es solo del capítulo 1 (no hace falta para el trofeo)' } },
   { id: 'picape-jason', cap: 1, tipo: 'perde', dica: 'antes-de-terminar-capitulo-1-gta-6',
     oQue: { pt: 'A picape do Jason não vai junto para o capítulo 2 (não gaste tunando)', en: 'Jason’s pickup does not come with you to chapter 2 (don’t spend on upgrades)', es: 'La camioneta de Jason no pasa al capítulo 2 (no gastes en mejorarla)' } },
 

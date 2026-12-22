@@ -49,7 +49,7 @@ perguntas:
 - **Sem dinheiro para registrar?** Guarde numa garagem sua até juntar o valor.
 - **Lista do Randy:** o Thrax é um dos últimos carros da lista. Ele só aparece no Dalton Island Club depois que você entrega o [Mamba GT](../mamba-gt/) e o Randy liga.
 - **Por sorte:** perto do Boone Speedway fica um carro exposto que muda a cada carregamento. O Japeta conseguiu um Thrax recarregando várias vezes; esse tem rastreador avançado e, segundo ele, só registra a partir do capítulo 4.
-- **Código:** a lista de códigos tem um que faz surgir o Thrax. Ele libera com **todos os desafios de compras**, e a sequência ainda não foi publicada.
+- **Código:** a lista de códigos tem um que faz surgir o Thrax. Ele libera com **todos os desafios de compras**. A sequência é esquerda, cima, direita, baixo, esquerda, direita, cima, cima. Veja os outros em [códigos de carros](../../dica/codigos-de-carros-gta-6/).
 
 Passo a passo completo em [onde achar o Truffade Thrax](../../dica/truffade-thrax-onde-achar-gta-6/). Para o carro do Randy, veja a [lista do Randy](../../dica/carros-raros-lista-do-randy-gta-6/). Para registrar, veja [como vender e registrar carro](../../dica/como-vender-carro-gta-6/).
 

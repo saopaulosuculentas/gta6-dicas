@@ -1,12 +1,24 @@
 ---
 import Botoes from './Botoes.astro';
 import Selo from './Selo.astro';
-import { linkDica, langDaUrl, type Dica } from '../lib/util';
+import { linkDica, langDaUrl, todasDicas, type Dica } from '../lib/util';
 import { T } from '../lib/i18n';
-interface Props { dicas: Dica[]; ferramentas?: boolean }
-const { dicas, ferramentas = true } = Astro.props;
+import EXTRAS from '../data/codigos.json';
+/** todos: mostra também os códigos sem página própria (src/data/codigos.json) */
+interface Props { dicas: Dica[]; ferramentas?: boolean; todos?: boolean }
+const { dicas, ferramentas = true, todos = false } = Astro.props;
 const lang = langDaUrl(Astro.url.pathname);
 const t = T[lang];
+const comPagina = new Set(dicas.map((d) => d.data.codigo?.ps5?.join()));
+const irmas = todos ? await todasDicas(lang) : [];
+const slugNaLingua = (pt: string | null) => irmas.find((d) => (lang === 'pt' ? d.id : (d.data as { pt?: string }).pt) === (pt ?? 'todos-os-codigos-gta-6-lista-completa'));
+const extras = todos
+  ? EXTRAS.filter((c) => !comPagina.has(c.seq.join())).map((c) => {
+      const alvo = slugNaLingua(c.pagina) ?? slugNaLingua(null);
+      return { nome: c.nome[lang], efeito: c.efeito[lang], liberar: c.liberar[lang], seq: c.seq, href: alvo && linkDica(alvo), grupo: c.grupo };
+    })
+  : [];
+const libera = lang === 'en' ? 'Unlock' : lang === 'es' ? 'Se desbloquea' : 'Libera';
 ---
 
 {
@@ -38,6 +50,22 @@ const t = T[lang];
         </article>
       );
     })
+  }
+  {
+    extras.map((c) => (
+      <article class="codigo-linha" data-texto={`${c.nome} ${c.efeito} ${c.liberar} ${c.grupo === 'filtros' ? 'filtro filter' : ''}`.toLowerCase()}>
+        <div>
+          <h3>{c.href ? <a href={c.href}>{c.nome}</a> : c.nome}</h3>
+          {c.efeito && <p>{c.efeito}</p>}
+          <p>{libera}: {c.liberar}</p>
+          <p><Selo status="confirmado" /></p>
+        </div>
+        <div>
+          <div class="seq--ps5"><Botoes console="ps5" seq={c.seq} /></div>
+          <div class="seq--xbox"><Botoes console="xbox" seq={c.seq} /></div>
+        </div>
+      </article>
+    ))
   }
 </div>
 <p class="seq__sem" data-nada hidden>{t.nadaCodigo}</p>

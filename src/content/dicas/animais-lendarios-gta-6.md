@@ -22,7 +22,7 @@ perguntas:
   - { p: "Quantos animais lendários tem o GTA 6?", r: "9 animais Snapmatic únicos, segundo a PowerPyx: uma pantera, um urso-negro, três jacarés, um coiote, uma raposa branca, um javali e um cervo." }
   - { p: "Como liberar os animais lendários no GTA 6?", r: "Faça os serviços de caça do Bret Vogel (os Target Decks). Depois ele manda por mensagem uma pista de cada animal, e o animal só aparece quando você tem a pista." }
   - { p: "Qual animal lendário paga mais no GTA 6?", r: "O jacaré entre Wetman Bay e Cottonmouth Lake, de 16.250 a 28.250 dólares, segundo a PowerPyx. Depois vem o jacaré do campo de golfe Leaf Links." }
-  - { p: "Os animais lendários contam para os 100% ou para troféu?", r: "Não. A PowerPyx diz que eles não contam para nenhum troféu nem para os 100%. Servem para ganhar dinheiro." }
+  - { p: "Os animais lendários contam para os 100% ou para troféu?", r: "Não. A PowerPyx diz que eles não contam para nenhum troféu nem para os 100%. Servem para ganhar dinheiro. O troféu Fair Game pede outro animal: o cervo que o Bret marca no mapa depois de algumas caçadas." }
   - { p: "Por que não acho o animal lendário?", r: "Ou o Bret ainda não mandou a pista dele, ou está chovendo. Segundo a PowerPyx, todos os animais únicos somem com chuva." }
 ---
 
@@ -35,7 +35,7 @@ O **Bret Vogel**, o caçador de Lummox County que compra os animais que você ab
 3. Eles **somem com chuva**. Espere o tempo firmar.
 4. Use o **foco** para ver o rastro de cheiro e o contorno vermelho do animal de longe.
 
-Depois de abater, você **manda uma foto Snapmatic** do animal para o Bret (ele vem buscar) ou coloca no carro e leva até a loja dele. Eles não contam para troféu nem para os 100%.
+Depois de abater, você **manda uma foto Snapmatic** do animal para o Bret (ele vem buscar) ou coloca no carro e leva até a loja dele. Eles não contam para troféu nem para os 100%. O troféu Fair Game é de outro animal, o cervo que o Bret marca no mapa: veja o [guia da platina](../guia-platina-gta-6/).
 
 ## Os 9 animais lendários
 

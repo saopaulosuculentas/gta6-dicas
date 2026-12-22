@@ -1,0 +1,1685 @@
+{
+ "itens": [
+  {
+   "id": "garagem-mitchell",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Mitchell Auto Center",
+    "en": "Mitchell Auto Center",
+    "es": "Mitchell Auto Center"
+   },
+   "preco": 5000,
+   "preco_nota": {
+    "pt": "US$ 4.000 com o BuckMe Gold (20% de desconto)",
+    "en": "$4,000 with BuckMe Gold (20% off)",
+    "es": "$4,000 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "A vaga mais barata do jogo, no centro do condado de Kelly, a leste de Port Gellhorn.",
+    "en": "The cheapest parking spot in the game, in central Kelly County, east of Port Gellhorn.",
+    "es": "El espacio más barato del juego, en el centro del condado de Kelly, al este de Port Gellhorn."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-persistence",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Persistence Road Garage",
+    "en": "Persistence Road Garage",
+    "es": "Persistence Road Garage"
+   },
+   "preco": 9500,
+   "preco_nota": {
+    "pt": "US$ 7.600 com o BuckMe Gold (20% de desconto)",
+    "en": "$7,600 with BuckMe Gold (20% off)",
+    "es": "$7,600 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga no oeste de Bellville, ao norte de Vice City, para registrar mais um carro.",
+    "en": "One spot in west Bellville, north of Vice City, so you can register one more car.",
+    "es": "Un espacio en el oeste de Bellville, al norte de Vice City, para registrar un auto más."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-7th-avenue",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "7th Avenue Garage",
+    "en": "7th Avenue Garage",
+    "es": "7th Avenue Garage"
+   },
+   "preco": 15000,
+   "preco_nota": {
+    "pt": "US$ 12.000 com o BuckMe Gold (20% de desconto)",
+    "en": "$12,000 with BuckMe Gold (20% off)",
+    "es": "$12,000 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga perto do aeroporto, a noroeste de Tequesta, para registrar mais um carro.",
+    "en": "One spot near the airport, northwest of Tequesta, so you can register one more car.",
+    "es": "Un espacio cerca del aeropuerto, al noroeste de Tequesta, para registrar un auto más."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-store-n-bolt",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Store 'N' Bolt",
+    "en": "Store 'N' Bolt",
+    "es": "Store 'N' Bolt"
+   },
+   "preco": 21000,
+   "preco_nota": {
+    "pt": "US$ 16.800 com o BuckMe Gold (20% de desconto)",
+    "en": "$16,800 with BuckMe Gold (20% off)",
+    "es": "$16,800 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga no norte de Ambrosia, perto do monumento grande da cidade.",
+    "en": "One spot in north Ambrosia, near the big town monument.",
+    "es": "Un espacio en el norte de Ambrosia, cerca del gran monumento de la ciudad."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-wyatt",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Wyatt Motors",
+    "en": "Wyatt Motors",
+    "es": "Wyatt Motors"
+   },
+   "preco": 27000,
+   "preco_nota": {
+    "pt": "US$ 21.600 com o BuckMe Gold (20% de desconto)",
+    "en": "$21,600 with BuckMe Gold (20% off)",
+    "es": "$21,600 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga no centro de Ambrosia, do lado da Pay 'n' Spray.",
+    "en": "One spot in central Ambrosia, right next to the Pay 'n' Spray.",
+    "es": "Un espacio en el centro de Ambrosia, al lado del Pay 'n' Spray."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-vela-rota",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Vela Rota Drive Garage",
+    "en": "Vela Rota Drive Garage",
+    "es": "Vela Rota Drive Garage"
+   },
+   "preco": 30000,
+   "preco_nota": {
+    "pt": "US$ 24.000 com o BuckMe Gold (20% de desconto)",
+    "en": "$24,000 with BuckMe Gold (20% off)",
+    "es": "$24,000 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga no meio de Capri, para registrar mais um carro.",
+    "en": "One spot in the middle of Capri, so you can register one more car.",
+    "es": "Un espacio en pleno Capri, para registrar un auto más."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-bonita-court",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Bonita Court Garage",
+    "en": "Bonita Court Garage",
+    "es": "Bonita Court Garage"
+   },
+   "preco": 42500,
+   "preco_nota": {
+    "pt": "US$ 34.000 com o BuckMe Gold (20% de desconto)",
+    "en": "$34,000 with BuckMe Gold (20% off)",
+    "es": "$34,000 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga no centro de Washington Island, para registrar mais um carro.",
+    "en": "One spot in central Washington Island, so you can register one more car.",
+    "es": "Un espacio en el centro de Washington Island, para registrar un auto más."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "garagem-atlantic-court",
+   "grupo": "garagens",
+   "nome": {
+    "pt": "Atlantic Court Garage",
+    "en": "Atlantic Court Garage",
+    "es": "Atlantic Court Garage"
+   },
+   "preco": 50000,
+   "preco_nota": {
+    "pt": "US$ 40.000 com o BuckMe Gold (20% de desconto)",
+    "en": "$40,000 with BuckMe Gold (20% off)",
+    "es": "$40,000 con BuckMe Gold (20% de descuento)"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Uma vaga em Ocean Beach, ao sul do Y Hotel. É a garagem mais cara das oito.",
+    "en": "One spot in Ocean Beach, south of the Y Hotel. It is the priciest of the eight garages.",
+    "es": "Un espacio en Ocean Beach, al sur del Y Hotel. Es el garaje más caro de los ocho."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "garagens-gta-6-locais-e-precos",
+    "en": "gta-6-garage-locations-prices",
+    "es": "garajes-ubicaciones-precios-gta-6"
+   }
+  },
+  {
+   "id": "escopeta-moreland",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Escopeta Fortune & Son Moreland",
+    "en": "Fortune & Son Moreland shotgun",
+    "es": "Escopeta Fortune & Son Moreland"
+   },
+   "preco": 350,
+   "preco_nota": null,
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Resolve a missão Gear Up, que pede uma arma longa, gastando pouco.",
+    "en": "Covers the Gear Up mission, which asks for a long gun, without draining your cash.",
+    "es": "Cumple la misión Gear Up, que pide un arma larga, gastando poco."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "detonado-capitulo-1-gta-6",
+    "en": "gta-6-chapter-1-walkthrough",
+    "es": null
+   }
+  },
+  {
+   "id": "fuzil-duke-556",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Fuzil Duke 556",
+    "en": "Duke 556 assault rifle",
+    "es": "Fusil Duke 556"
+   },
+   "preco": 1450,
+   "preco_nota": {
+    "pt": "Dá para achar um de graça no galpão a leste de Hamlet",
+    "en": "You can find one for free in the warehouse east of Hamlet",
+    "es": "Puedes encontrar uno gratis en el almacén al este de Hamlet"
+   },
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Um fuzil constante e fácil de controlar para os tiroteios da história.",
+    "en": "A steady, easy to control rifle for the story shootouts.",
+    "es": "Un fusil estable y fácil de controlar para los tiroteos de la historia."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "detonado-capitulo-1-gta-6",
+    "en": "gta-6-chapter-1-walkthrough",
+    "es": null
+   }
+  },
+  {
+   "id": "mahi-nipper-38",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Mahi Nipper .38",
+    "en": "Mahi Nipper .38",
+    "es": "Mahi Nipper .38"
+   },
+   "preco": 1160,
+   "preco_nota": {
+    "pt": "Preço sai do saldo do BuckMe; a arma não aceita modificação",
+    "en": "Paid from your BuckMe balance; the gun can't be modified",
+    "es": "Se paga con el saldo de BuckMe; el arma no se puede modificar"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Pistola compacta exclusiva da Chuck's Tackle & Shot, a loja de Key Lento.",
+    "en": "Compact pistol sold only at Chuck's Tackle & Shot, the Key Lento store.",
+    "es": "Pistola compacta exclusiva de Chuck's Tackle & Shot, la tienda de Key Lento."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "armas-unicas-lojas-de-armas-gta-6",
+    "en": "gta-6-gun-store-unique-weapons",
+    "es": null
+   }
+  },
+  {
+   "id": "sand-storm-es9",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Sand Storm ES9",
+    "en": "Sand Storm ES9",
+    "es": "Sand Storm ES9"
+   },
+   "preco": 1470,
+   "preco_nota": {
+    "pt": "Preço sai do saldo do BuckMe; a arma não aceita modificação",
+    "en": "Paid from your BuckMe balance; the gun can't be modified",
+    "es": "Se paga con el saldo de BuckMe; el arma no se puede modificar"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Pistola militar exclusiva da Big Shots, em Hamlet.",
+    "en": "Military pistol sold only at Big Shots in Hamlet.",
+    "es": "Pistola militar exclusiva de Big Shots, en Hamlet."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "armas-unicas-lojas-de-armas-gta-6",
+    "en": "gta-6-gun-store-unique-weapons",
+    "es": null
+   }
+  },
+  {
+   "id": "silver-1922",
+   "grupo": "armas",
+   "nome": {
+    "pt": "The Silver 1922",
+    "en": "The Silver 1922",
+    "es": "The Silver 1922"
+   },
+   "preco": 2210,
+   "preco_nota": {
+    "pt": "Preço sai do saldo do BuckMe; a arma não aceita modificação",
+    "en": "Paid from your BuckMe balance; the gun can't be modified",
+    "es": "Se paga con el saldo de BuckMe; el arma no se puede modificar"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Pistola pesada exclusiva da Big Shots, em Hamlet, com dano alto para uma arma curta.",
+    "en": "Heavy pistol sold only at Big Shots in Hamlet, and it hits hard for a sidearm.",
+    "es": "Pistola pesada exclusiva de Big Shots, en Hamlet, con mucho daño para un arma corta."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "armas-unicas-lojas-de-armas-gta-6",
+    "en": "gta-6-gun-store-unique-weapons",
+    "es": null
+   }
+  },
+  {
+   "id": "darknite-drifter",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Escopeta Darknite Drifter",
+    "en": "Darknite Drifter shotgun",
+    "es": "Escopeta Darknite Drifter"
+   },
+   "preco": 2420,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Escopeta única, vendida só na Gellhorn Outfitters, em Port Gellhorn.",
+    "en": "Unique shotgun sold only at Gellhorn Outfitters in Port Gellhorn.",
+    "es": "Escopeta única que solo vende Gellhorn Outfitters, en Port Gellhorn."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "antes-de-terminar-capitulo-2-gta-6",
+    "en": "gta-6-before-finishing-chapter-2",
+    "es": null
+   }
+  },
+  {
+   "id": "star-spangled-556",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Star Spangled 556",
+    "en": "Star Spangled 556",
+    "es": "Star Spangled 556"
+   },
+   "preco": 3050,
+   "preco_nota": {
+    "pt": "Preço sai do saldo do BuckMe; a arma não aceita modificação",
+    "en": "Paid from your BuckMe balance; the gun can't be modified",
+    "es": "Se paga con el saldo de BuckMe; el arma no se puede modificar"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Carabina com a bandeira dos EUA, exclusiva da Phil's Ammu-Nation.",
+    "en": "Carbine with a US flag finish, sold only at Phil's Ammu-Nation.",
+    "es": "Carabina con la bandera de EE. UU., exclusiva de Phil's Ammu-Nation."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "armas-unicas-lojas-de-armas-gta-6",
+    "en": "gta-6-gun-store-unique-weapons",
+    "es": null
+   }
+  },
+  {
+   "id": "honky-tonk-mustang-357",
+   "grupo": "armas",
+   "nome": {
+    "pt": "Honky Tonk Mustang .357",
+    "en": "Honky Tonk Mustang .357",
+    "es": "Honky Tonk Mustang .357"
+   },
+   "preco": 3780,
+   "preco_nota": {
+    "pt": "Preço sai do saldo do BuckMe; a arma não aceita modificação",
+    "en": "Paid from your BuckMe balance; the gun can't be modified",
+    "es": "Se paga con el saldo de BuckMe; el arma no se puede modificar"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Revólver magnum que já vem com mira red dot, exclusivo da Phil's Ammu-Nation.",
+    "en": "Magnum revolver that comes with a red dot sight, sold only at Phil's Ammu-Nation.",
+    "es": "Revólver magnum que ya trae mira de punto rojo, exclusivo de Phil's Ammu-Nation."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "armas-unicas-lojas-de-armas-gta-6",
+    "en": "gta-6-gun-store-unique-weapons",
+    "es": null
+   }
+  },
+  {
+   "id": "registro-kamacho",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Canis Black Moth Kamacho",
+    "en": "Register: Canis Black Moth Kamacho",
+    "es": "Registrar: Canis Black Moth Kamacho"
+   },
+   "preco": 6700,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Picape para a terra que aceita guincho e atravessa quase tudo.",
+    "en": "Off-road pickup that takes a winch and gets through almost anything.",
+    "es": "Camioneta todoterreno que acepta malacate y pasa por casi todo."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "gunrunner-kamacho-onde-achar-gta-6",
+    "en": "gta-6-gunrunner-kamacho-location",
+    "es": "gunrunner-kamacho-ubicacion-gta-6"
+   }
+  },
+  {
+   "id": "registro-penumbra",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Maibatsu '97 Penumbra FF",
+    "en": "Register: Maibatsu '97 Penumbra FF",
+    "es": "Registrar: Maibatsu '97 Penumbra FF"
+   },
+   "preco": 6750,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Carro do Paul Walker: rápido, fácil de controlar e disponível cedo.",
+    "en": "The Paul Walker car: quick, easy to handle and available early.",
+    "es": "El auto de Paul Walker: rápido, fácil de manejar y disponible temprano."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carro-paul-walker-eclipse-gta-6",
+    "en": "gta-6-paul-walker-eclipse-car",
+    "es": null
+   }
+  },
+  {
+   "id": "registro-gauntlet",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Bravado Devil's Rope Gauntlet",
+    "en": "Register: Bravado Devil's Rope Gauntlet",
+    "es": "Registrar: Bravado Devil's Rope Gauntlet"
+   },
+   "preco": 8500,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Lataria e vidros aguentam tiro, e ele já vem com nitro. Os pneus ainda furam.",
+    "en": "Body and windows stop bullets and it comes with nitro. The tires can still be shot out.",
+    "es": "La carrocería y los vidrios aguantan balas y ya trae nitro. Las llantas sí se pinchan."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   }
+  },
+  {
+   "id": "registro-windsor",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Buckingham Bourbon Windsor",
+    "en": "Register: Buckingham Bourbon Windsor",
+    "es": "Registrar: Buckingham Bourbon Windsor"
+   },
+   "preco": 9500,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Carro de luxo com vidros à prova de bala quando a capota está fechada.",
+    "en": "Luxury car with bulletproof windows while the top is up.",
+    "es": "Auto de lujo con vidrios a prueba de balas cuando la capota está cerrada."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   }
+  },
+  {
+   "id": "registro-stallion",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Emancipator Stallion",
+    "en": "Register: Emancipator Stallion",
+    "es": "Registrar: Emancipator Stallion"
+   },
+   "preco": 10650,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Clássico raro de uma garagem secreta, sem alarme e sem rastreador.",
+    "en": "Rare classic from a secret garage, with no alarm and no tracker.",
+    "es": "Clásico raro de un garaje secreto, sin alarma ni rastreador."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "tunel-secreto-prisao-codigo-garagem-gta-6",
+    "en": "gta-6-secret-prison-tunnel-garage-code",
+    "es": "tunel-secreto-prision-codigo-garaje-gta-6"
+   }
+  },
+  {
+   "id": "registro-bobcat",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Declasse Applesauce Bobcat",
+    "en": "Register: Declasse Applesauce Bobcat",
+    "es": "Registrar: Declasse Applesauce Bobcat"
+   },
+   "preco": 14750,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Picape vermelha única, guardada numa garagem com senha.",
+    "en": "One-of-a-kind red pickup kept in a garage with a code.",
+    "es": "Camioneta roja única, guardada en un garaje con código."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "senha-garagem-red-apple-orchard-gta-6",
+    "en": "gta-6-red-apple-orchard-garage-code",
+    "es": "codigo-garaje-red-apple-orchard-gta-6"
+   }
+  },
+  {
+   "id": "registro-emerus",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Progen Royal Ruby Emerus",
+    "en": "Register: Progen Royal Ruby Emerus",
+    "es": "Registrar: Progen Royal Ruby Emerus"
+   },
+   "preco": 29900,
+   "preco_nota": {
+    "pt": "De graça se for o seu primeiro registro com o Moses",
+    "en": "Free if it is your first registration with Moses",
+    "es": "Gratis si es tu primer registro con Moses"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Superesportivo destrancado e sem rastreador, o melhor custo-benefício entre os rápidos.",
+    "en": "Unlocked supercar with no tracker, the best value among the fast ones.",
+    "es": "Superdeportivo sin seguro ni rastreador, el que más rinde por su precio."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "melhores-carros-gta-6",
+    "en": "gta-6-best-cars",
+    "es": null
+   }
+  },
+  {
+   "id": "registro-gold-rush-tempesta",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Pegassi Gold Rush Tempesta",
+    "en": "Register: Pegassi Gold Rush Tempesta",
+    "es": "Registrar: Pegassi Gold Rush Tempesta"
+   },
+   "preco": 38750,
+   "preco_nota": {
+    "pt": "Tem rastreador avançado: o registro só libera no capítulo 4",
+    "en": "It has an advanced tracker, so registration only opens in Chapter 4",
+    "es": "Tiene rastreador avanzado: el registro se abre recién en el capítulo 4"
+   },
+   "capitulo": 4,
+   "para_que": {
+    "pt": "Tempesta dourado que conta para a coleção Blinged Up.",
+    "en": "Gold Tempesta that counts toward the Blinged Up collection.",
+    "es": "Tempesta dorado que cuenta para la colección Blinged Up."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "tempesta-lamborghini-gta-6-onde-achar",
+    "en": "gta-6-tempesta-locations-gold-rush-valiant",
+    "es": "tempesta-lamborghini-ubicaciones-gta-6"
+   }
+  },
+  {
+   "id": "registro-thrax",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Truffade Thrax (Andrew Node)",
+    "en": "Register: Truffade Thrax (Andrew Node)",
+    "es": "Registrar: Truffade Thrax (Andrew Node)"
+   },
+   "preco": 70000,
+   "preco_nota": {
+    "pt": "Sem rastreador; guarde numa garagem sua até juntar o valor",
+    "en": "No tracker; keep it in one of your garages until you have the money",
+    "es": "Sin rastreador; guárdalo en un garaje tuyo hasta juntar el dinero"
+   },
+   "capitulo": 3,
+   "para_que": {
+    "pt": "O carro mais rápido do jogo na sua mão.",
+    "en": "Puts the fastest car in the game in your name.",
+    "es": "Te quedas con el auto más rápido del juego."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "truffade-thrax-onde-achar-gta-6",
+    "en": "gta-6-truffade-thrax-location",
+    "es": "truffade-thrax-ubicacion-gta-6"
+   }
+  },
+  {
+   "id": "registro-zorrusso",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Registrar: Granforma Tsunami Zorrusso",
+    "en": "Register: Granforma Tsunami Zorrusso",
+    "es": "Registrar: Granforma Tsunami Zorrusso"
+   },
+   "preco": 87400,
+   "preco_nota": {
+    "pt": "Tem rastreador avançado: o registro só libera no capítulo 4",
+    "en": "It has an advanced tracker, so registration only opens in Chapter 4",
+    "es": "Tiene rastreador avanzado: el registro se abre recién en el capítulo 4"
+   },
+   "capitulo": 4,
+   "para_que": {
+    "pt": "Superesportivo com pneus que aguentam tiro e que conta para a coleção Street Racer.",
+    "en": "Supercar with bulletproof tires that counts toward the Street Racer collection.",
+    "es": "Superdeportivo con llantas a prueba de balas que cuenta para la colección Street Racer."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carros-a-prova-de-bala-gta-6",
+    "en": "gta-6-bulletproof-cars-locations",
+    "es": "autos-blindados-gta-6"
+   }
+  },
+  {
+   "id": "wyman-carro",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Montagem de um clássico com o Wyman (cada)",
+    "en": "Wyman classic car rebuild (each)",
+    "es": "Restauración de un clásico con Wyman (cada uno)"
+   },
+   "preco": 1500,
+   "preco_nota": {
+    "pt": "Só na edição Ultimate; são quatro carros por este preço",
+    "en": "Ultimate Edition only; four cars at this price",
+    "es": "Solo en la Ultimate Edition; son cuatro autos a este precio"
+   },
+   "capitulo": 2,
+   "para_que": {
+    "pt": "Transforma as peças que você escaneou num carro clássico pronto. Faça antes do capítulo 4.",
+    "en": "Turns the parts you scanned into a finished classic car. Do it before Chapter 4.",
+    "es": "Convierte las piezas que escaneaste en un clásico terminado. Hazlo antes del capítulo 4."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carros-classicos-wyman-gta-6",
+    "en": "gta-6-wyman-classic-car-locations",
+    "es": null
+   }
+  },
+  {
+   "id": "wyman-deviant",
+   "grupo": "carros",
+   "nome": {
+    "pt": "'72 Deviant do Wyman",
+    "en": "Wyman's '72 Deviant",
+    "es": "'72 Deviant de Wyman"
+   },
+   "preco": 1000,
+   "preco_nota": {
+    "pt": "Só na edição Ultimate",
+    "en": "Ultimate Edition only",
+    "es": "Solo en la Ultimate Edition"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Quinto carro do Wyman, sem achar peça nenhuma, com uma jaqueta de brinde.",
+    "en": "Wyman's fifth car, no parts to hunt down, and it comes with a jacket.",
+    "es": "El quinto auto de Wyman, sin buscar piezas y con una chaqueta de regalo."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "carros-classicos-wyman-gta-6",
+    "en": "gta-6-wyman-classic-car-locations",
+    "es": null
+   }
+  },
+  {
+   "id": "guincho-picape",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Guincho para picape",
+    "en": "Pickup winch",
+    "es": "Malacate para camioneta"
+   },
+   "preco": 1595,
+   "preco_nota": {
+    "pt": "Um canal pagou cerca de US$ 1.700",
+    "en": "One channel paid around $1,700",
+    "es": "Un canal pagó cerca de $1,700"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Arranca caixas eletrônicos da rua, que rendem de US$ 7.000 a US$ 8.000 cada.",
+    "en": "Rips ATMs off the street, worth $7,000 to $8,000 each.",
+    "es": "Arranca cajeros automáticos de la calle, que dejan de $7,000 a $8,000 cada uno."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "roubar-caixa-eletronico-guincho-gta-6",
+    "en": "gta-6-steal-atm-tow-truck-winch",
+    "es": null
+   }
+  },
+  {
+   "id": "motor-ganado",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Motor de fábrica do Ganado",
+    "en": "Stock engine for the Ganado",
+    "es": "Motor de fábrica del Ganado"
+   },
+   "preco": 100,
+   "preco_nota": null,
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Conserta o carro do Jason e conclui o objetivo da missão Just a Scratch.",
+    "en": "Fixes Jason's car and completes the Just a Scratch objective.",
+    "es": "Repara el auto de Jason y cumple el objetivo de la misión Just a Scratch."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "detonado-capitulo-1-gta-6",
+    "en": "gta-6-chapter-1-walkthrough",
+    "es": null
+   }
+  },
+  {
+   "id": "repintura",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Pintura nova na Pay 'n' Spray",
+    "en": "Pay 'n' Spray respray",
+    "es": "Pintura nueva en Pay 'n' Spray"
+   },
+   "preco": 200,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Muda a cor do carro para a polícia não reconhecer você depois de um crime.",
+    "en": "Changes your car's color so police don't recognize you after a crime.",
+    "es": "Cambia el color del auto para que la policía no te reconozca después de un delito."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "como-fugir-da-policia-gta-6",
+    "en": "gta-6-how-to-lose-the-police",
+    "es": null
+   }
+  },
+  {
+   "id": "pintura-misteriosa",
+   "grupo": "carros",
+   "nome": {
+    "pt": "Pintura misteriosa da One-Eyed Willie's",
+    "en": "One-Eyed Willie's Mystery Paint Job",
+    "es": "Pintura misteriosa de One-Eyed Willie's"
+   },
+   "preco": 995,
+   "preco_nota": {
+    "pt": "Só na edição Ultimate",
+    "en": "Ultimate Edition only",
+    "es": "Solo en la Ultimate Edition"
+   },
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Pintura feita à mão, diferente em cada veículo, que só aparece depois de pagar.",
+    "en": "Hand-painted design, different for every vehicle, revealed only after you pay.",
+    "es": "Diseño pintado a mano, distinto en cada vehículo, que solo ves después de pagar."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "bonus-edicao-ultimate-como-pegar-gta-6",
+    "en": "gta-6-ultimate-edition-bonuses",
+    "es": null
+   }
+  },
+  {
+   "id": "roupa-big-shots",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Conjunto tático da loja de armas",
+    "en": "Tactical outfit from the gun store",
+    "es": "Conjunto táctico de la tienda de armas"
+   },
+   "preco": 96,
+   "preco_nota": {
+    "pt": "As roupas dos manequins vão de US$ 59 a US$ 96",
+    "en": "Mannequin outfits run from $59 to $96",
+    "es": "La ropa de los maniquíes va de $59 a $96"
+   },
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Troca rápida de roupa para a polícia deixar de reconhecer você.",
+    "en": "A quick change of clothes so the police stop recognizing you.",
+    "es": "Un cambio rápido de ropa para que la policía deje de reconocerte."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+    "en": "gta-6-mask-clothes-tattoo-barber-shops",
+    "es": null
+   }
+  },
+  {
+   "id": "chapeu-cauboi",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Chapéu de Caubói Legítimo",
+    "en": "Genuine Cowboy Hat",
+    "es": "Genuine Cowboy Hat (sombrero vaquero)"
+   },
+   "preco": 35,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "O chapéu do Arthur Morgan, num bazar de garagem em Port Gellhorn.",
+    "en": "Arthur Morgan's hat, at a yard sale in Port Gellhorn.",
+    "es": "El sombrero de Arthur Morgan, en una venta de garaje en Port Gellhorn."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "chapeu-arthur-morgan-gta-6",
+    "en": "gta-6-arthur-morgan-hat",
+    "es": null
+   }
+  },
+  {
+   "id": "mocassim-horsebit",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Mocassim Horsebit de couro",
+    "en": "Horsebit Loafers",
+    "es": "Mocasines Horsebit de cuero"
+   },
+   "preco": 879,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Sapato social do Jason, vendido na Nola, que ajuda na conta dos US$ 100 mil em lojas.",
+    "en": "Dress shoes for Jason, sold at Nola, that help toward the $100,000 store total.",
+    "es": "Zapatos de vestir para Jason, de la tienda Nola, que suman para los $100,000 en tiendas."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+    "en": "gta-6-mask-clothes-tattoo-barber-shops",
+    "es": null
+   }
+  },
+  {
+   "id": "sapato-wingtip",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Sapato Wingtip de verniz",
+    "en": "Wingtip Brogues (black patent)",
+    "es": "Zapatos Wingtip de charol"
+   },
+   "preco": 940,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Fecha um visual de terno para o Jason, na Ferruccio Tucci.",
+    "en": "Finishes a suit look for Jason, at Ferruccio Tucci.",
+    "es": "Completa un look de traje para Jason, en Ferruccio Tucci."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+    "en": "gta-6-mask-clothes-tattoo-barber-shops",
+    "es": null
+   }
+  },
+  {
+   "id": "salto-twisted",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Salto Twisted Strap de verniz",
+    "en": "Twisted Strap Stilettos",
+    "es": "Tacones Twisted Strap de charol"
+   },
+   "preco": 2149,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Salto de luxo da Lucia, vendido na Nola, que ajuda na conta dos US$ 100 mil em lojas.",
+    "en": "Luxury heels for Lucia, sold at Nola, that help toward the $100,000 store total.",
+    "es": "Tacones de lujo para Lucia, de la tienda Nola, que suman para los $100,000 en tiendas."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+    "en": "gta-6-mask-clothes-tattoo-barber-shops",
+    "es": null
+   }
+  },
+  {
+   "id": "corrente-cubana",
+   "grupo": "roupas",
+   "nome": {
+    "pt": "Corrente cubana de prata",
+    "en": "Classic Cuban Chain (silver)",
+    "es": "Cadena cubana de plata"
+   },
+   "preco": 3900,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Joia do Jason na De'luge Swimwear, uma das peças que mais rápido somam para o troféu de gastos.",
+    "en": "Jewelry for Jason at De'luge Swimwear, one of the quickest pieces to build up the spending trophy.",
+    "es": "Joya de Jason en De'luge Swimwear, una de las piezas que más rápido suman para el trofeo de gastos."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "lojas-mascara-roupa-tatuagem-cabelo-gta-6",
+    "en": "gta-6-mask-clothes-tattoo-barber-shops",
+    "es": null
+   }
+  },
+  {
+   "id": "poupanca-5-mil",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Primeira meta da poupança da família",
+    "en": "First Family Savings goal",
+    "es": "Primera meta del ahorro familiar"
+   },
+   "preco": 5000,
+   "preco_nota": {
+    "pt": "É depósito, não compra: esse dinheiro não volta para a conta",
+    "en": "It is a deposit, not a purchase: this money can't be withdrawn",
+    "es": "Es un depósito, no una compra: ese dinero no se puede retirar"
+   },
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Faz a história andar e é o único dinheiro que passa do capítulo 1 para o 2.",
+    "en": "Moves the story forward and is the only money that carries over from Chapter 1 to 2.",
+    "es": "Hace avanzar la historia y es el único dinero que pasa del capítulo 1 al 2."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "banco-caixa-eletronico-gta-6",
+    "en": "gta-6-bank-atm-deposit",
+    "es": null
+   }
+  },
+  {
+   "id": "poupanca-100-mil",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "BuckMe Gold (US$ 100 mil na poupança)",
+    "en": "BuckMe Gold ($100,000 in savings)",
+    "es": "BuckMe Gold ($100,000 en el ahorro)"
+   },
+   "preco": 100000,
+   "preco_nota": {
+    "pt": "É depósito, não compra: esse dinheiro não volta para a conta",
+    "en": "It is a deposit, not a purchase: this money can't be withdrawn",
+    "es": "Es un depósito, no una compra: ese dinero no se puede retirar"
+   },
+   "capitulo": 3,
+   "para_que": {
+    "pt": "Dá 20% de desconto nas garagens: são US$ 40 mil a menos nas oito.",
+    "en": "Takes 20% off garages, which saves you $40,000 across all eight.",
+    "es": "Da 20% de descuento en los garajes: te ahorras $40,000 en los ocho."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "antes-de-terminar-capitulo-3-gta-6",
+    "en": "gta-6-before-finishing-chapter-3",
+    "es": "antes-de-terminar-capitulo-3-gta-6"
+   }
+  },
+  {
+   "id": "advogado",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Advogado, pelo BuckMe",
+    "en": "Lawyer fee, through BuckMe",
+    "es": "Abogado, por BuckMe"
+   },
+   "preco": 150000,
+   "preco_nota": null,
+   "capitulo": 5,
+   "para_que": {
+    "pt": "Conta do capítulo 5 que vale quitar antes de ir a Meet with Abe.",
+    "en": "A bill to settle before you go to Meet with Abe.",
+    "es": "Una cuenta que conviene pagar antes de ir a Meet with Abe."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "antes-de-terminar-capitulo-5-gta-6",
+    "en": "gta-6-chapter-5-before-the-ending",
+    "es": null
+   }
+  },
+  {
+   "id": "poupanca-2-milhoes",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Poupança da família no máximo",
+    "en": "Family Savings maxed out",
+    "es": "Ahorro familiar al máximo"
+   },
+   "preco": 2000000,
+   "preco_nota": {
+    "pt": "É depósito e não volta; tem etapas de US$ 500 mil e US$ 1 milhão",
+    "en": "A deposit you can't withdraw, with steps at $500,000 and $1 million",
+    "es": "Es un depósito que no se retira, con etapas de $500,000 y $1 millón"
+   },
+   "capitulo": 5,
+   "para_que": {
+    "pt": "Completa a meta Save for the Future, que pesa no rumo da história.",
+    "en": "Completes the Save for the Future goal, which affects where the story goes.",
+    "es": "Completa la meta Save for the Future, que influye en el rumbo de la historia."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "antes-de-terminar-capitulo-5-gta-6",
+    "en": "gta-6-chapter-5-before-the-ending",
+    "es": null
+   }
+  },
+  {
+   "id": "scooter-bros-premium",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Scooter Bros Premium",
+    "en": "Scooter Bros Premium",
+    "es": "Scooter Bros Premium"
+   },
+   "preco": 12500,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Dá 3 usos grátis por dia do jogo para trazer o carro até você ou tirar do pátio.",
+    "en": "Gives you 3 free uses per in-game day to get your car delivered or out of the impound.",
+    "es": "Da 3 usos gratis por día del juego para que te traigan el auto o lo saquen del depósito."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "recuperar-carro-patio-gta-6",
+    "en": "gta-6-impound-get-car-back",
+    "es": null
+   }
+  },
+  {
+   "id": "dica-yasmani",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Dica de carro-forte do Yasmani",
+    "en": "Yasmani's armored truck tip",
+    "es": "Dato de Yasmani sobre el camión blindado"
+   },
+   "preco": 10000,
+   "preco_nota": {
+    "pt": "Paga de novo a cada roubo",
+    "en": "You pay again for every job",
+    "es": "Se paga de nuevo en cada golpe"
+   },
+   "capitulo": 4,
+   "para_que": {
+    "pt": "Marca no mapa o carro-forte que abre caminho para o cofre do banco.",
+    "en": "Marks the armored truck that gets you into the bank vault.",
+    "es": "Marca en el mapa el camión blindado que te abre paso a la bóveda del banco."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "como-roubar-cofre-de-banco-gta-6",
+    "en": "gta-6-how-to-rob-bank-vaults",
+    "es": null
+   }
+  },
+  {
+   "id": "academia",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Academia do Grand Majestic",
+    "en": "Grand Majestic gym membership",
+    "es": "Membresía del gimnasio Grand Majestic"
+   },
+   "preco": 250,
+   "preco_nota": {
+    "pt": "A casa do Jason tem aparelhos de graça",
+    "en": "Jason's house has free equipment",
+    "es": "La casa de Jason tiene aparatos gratis"
+   },
+   "capitulo": null,
+   "para_que": {
+    "pt": "Libera uma academia completa para deixar o personagem mais forte.",
+    "en": "Opens a full gym to build up your character.",
+    "es": "Abre un gimnasio completo para poner más fuerte a tu personaje."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "como-ficar-musculoso-gta-6",
+    "en": null,
+    "es": null
+   }
+  },
+  {
+   "id": "pular-corrida",
+   "grupo": "servicos",
+   "nome": {
+    "pt": "Pular o trajeto do táxi",
+    "en": "Skip a taxi ride",
+    "es": "Saltar el viaje en taxi"
+   },
+   "preco": 100,
+   "preco_nota": {
+    "pt": "Além do preço da corrida",
+    "en": "On top of the fare",
+    "es": "Además del precio del viaje"
+   },
+   "capitulo": 1,
+   "para_que": {
+    "pt": "Faz a viagem rápida até o destino em vez de assistir ao caminho.",
+    "en": "Works as fast travel instead of sitting through the drive.",
+    "es": "Funciona como viaje rápido en lugar de ver todo el camino."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "viagem-rapida-gta-6",
+    "en": "gta-6-fast-travel",
+    "es": null
+   }
+  },
+  {
+   "id": "fone-clef",
+   "grupo": "outros",
+   "nome": {
+    "pt": "Fone Clef Earbuds",
+    "en": "Clef Earbuds",
+    "es": "Audífonos Clef Earbuds"
+   },
+   "preco": 119,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Deixa ouvir rádio e podcast andando a pé.",
+    "en": "Lets you listen to radio and podcasts on foot.",
+    "es": "Te deja escuchar radio y podcasts a pie."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "recursos-escondidos-gta-6",
+    "en": "gta-6-hidden-features",
+    "es": null
+   }
+  },
+  {
+   "id": "estande-de-tiro",
+   "grupo": "outros",
+   "nome": {
+    "pt": "Entrada do estande de tiro",
+    "en": "Shooting range entry",
+    "es": "Entrada al campo de tiro"
+   },
+   "preco": 5,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Abre os desafios de tiro, que contam para o troféu The Shootist.",
+    "en": "Opens the shooting challenges that count toward The Shootist trophy.",
+    "es": "Abre los retos de tiro que cuentan para el trofeo The Shootist."
+   },
+   "trofeu": true,
+   "dica": {
+    "pt": "guia-platina-gta-6",
+    "en": "gta-6-platinum-trophy-guide-roadmap",
+    "es": null
+   }
+  },
+  {
+   "id": "balsa-dalton",
+   "grupo": "outros",
+   "nome": {
+    "pt": "Balsa para Dalton Island",
+    "en": "Ferry to Dalton Island",
+    "es": "Ferry a Dalton Island"
+   },
+   "preco": 50,
+   "preco_nota": null,
+   "capitulo": null,
+   "para_que": {
+    "pt": "Leva você à ilha de resort onde fica o Thrax da lista do Randy, sem precisar de barco.",
+    "en": "Takes you to the resort island with the Thrax on Randy's list, no boat needed.",
+    "es": "Te lleva a la isla del resort donde está el Thrax de la lista de Randy, sin necesitar bote."
+   },
+   "trofeu": false,
+   "dica": {
+    "pt": "truffade-thrax-onde-achar-gta-6",
+    "en": "gta-6-truffade-thrax-location",
+    "es": "truffade-thrax-ubicacion-gta-6"
+   }
+  }
+ ],
+ "metodos": [
+  {
+   "id": "caixa-de-loja",
+   "nome": {
+    "pt": "Assalto ao caixa de loja",
+    "en": "Store register holdup",
+    "es": "Asalto a la caja de una tienda"
+   },
+   "valor": 800,
+   "valor_nota": {
+    "pt": "De US$ 600 a US$ 1.000",
+    "en": "$600 to $1,000",
+    "es": "De $600 a $1,000"
+   },
+   "capitulo": 1,
+   "repete": true,
+   "dica": {
+    "pt": "como-roubar-loja-gta-6",
+    "en": "gta-6-how-to-rob-stores",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "corrida-de-rua",
+   "nome": {
+    "pt": "Corrida de rua (1º lugar)",
+    "en": "Street race (1st place)",
+    "es": "Carrera callejera (1.er lugar)"
+   },
+   "valor": 1700,
+   "valor_nota": {
+    "pt": "De US$ 1.500 a US$ 1.900",
+    "en": "$1,500 to $1,900",
+    "es": "De $1,500 a $1,900"
+   },
+   "capitulo": 1,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "ataque-de-gangue",
+   "nome": {
+    "pt": "Bolsa de um ataque de gangue",
+    "en": "Loot bag from a gang attack",
+    "es": "Bolsa de un ataque a una pandilla"
+   },
+   "valor": 2130,
+   "valor_nota": {
+    "pt": "Valor visto numa venda; os lugares voltam depois de um tempo, com menos carga",
+    "en": "Seen in one sale; spots come back after a while with less loot",
+    "es": "Visto en una venta; los lugares vuelven tras un tiempo con menos botín"
+   },
+   "capitulo": 1,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "mergulho-kenton",
+   "nome": {
+    "pt": "Mergulho em naufrágio para o Kenton",
+    "en": "Shipwreck dive for Kenton",
+    "es": "Buceo en naufragios para Kenton"
+   },
+   "valor": 2700,
+   "valor_nota": {
+    "pt": "De US$ 1.400 a US$ 4.000",
+    "en": "$1,400 to $4,000",
+    "es": "De $1,400 a $4,000"
+   },
+   "capitulo": 1,
+   "repete": true,
+   "dica": {
+    "pt": "tesouro-fundo-do-mar-gta-6",
+    "en": "gta-6-sunken-treasure-shipwrecks",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "galpao-hamlet",
+   "nome": {
+    "pt": "Galpão a leste de Hamlet (bolsa e droga)",
+    "en": "Warehouse east of Hamlet (bag and drugs)",
+    "es": "Almacén al este de Hamlet (bolsa y droga)"
+   },
+   "valor": 10000,
+   "valor_nota": {
+    "pt": "Uma vez só; a carta do cofre rende mais US$ 6.000",
+    "en": "One time only; the card in the safe adds $6,000",
+    "es": "Una sola vez; la carta de la caja fuerte suma $6,000"
+   },
+   "capitulo": 1,
+   "repete": false,
+   "dica": {
+    "pt": "galpao-dinheiro-fuzil-inicio-gta-6",
+    "en": "gta-6-early-money-warehouse",
+    "es": "almacen-dinero-rifle-inicio-gta-6"
+   }
+  },
+  {
+   "id": "gellhorn-raceway",
+   "nome": {
+    "pt": "Corrida no Gellhorn Raceway",
+    "en": "Gellhorn Raceway race",
+    "es": "Carrera en Gellhorn Raceway"
+   },
+   "valor": 3500,
+   "valor_nota": {
+    "pt": "Até US$ 4.000 pela vitória, menos uns US$ 500 do aluguel do carro",
+    "en": "Up to $4,000 for a win, minus about $500 to rent the car",
+    "es": "Hasta $4,000 por ganar, menos unos $500 de alquiler del auto"
+   },
+   "capitulo": null,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "carro-moses",
+   "nome": {
+    "pt": "Carro comum vendido ao Moses",
+    "en": "Everyday stolen car sold to Moses",
+    "es": "Auto común vendido a Moses"
+   },
+   "valor": 2000,
+   "valor_nota": {
+    "pt": "De US$ 1.000 a US$ 3.000",
+    "en": "$1,000 to $3,000",
+    "es": "De $1,000 a $3,000"
+   },
+   "capitulo": 2,
+   "repete": true,
+   "dica": {
+    "pt": "como-vender-carro-gta-6",
+    "en": "gta-6-how-to-sell-cars",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "derby",
+   "nome": {
+    "pt": "Vitória no derby de demolição",
+    "en": "Demolition derby win",
+    "es": "Victoria en el derby de demolición"
+   },
+   "valor": 5050,
+   "valor_nota": {
+    "pt": "De US$ 3.800 a US$ 6.300, no Ambrosia Raceway",
+    "en": "$3,800 to $6,300 at Ambrosia Raceway",
+    "es": "De $3,800 a $6,300, en Ambrosia Raceway"
+   },
+   "capitulo": 2,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "criminosos-em-fuga",
+   "nome": {
+    "pt": "Roubar criminosos em fuga",
+    "en": "Robbing criminals mid-escape",
+    "es": "Robar a criminales en fuga"
+   },
+   "valor": 8000,
+   "valor_nota": {
+    "pt": "De US$ 1.000 a US$ 15.000",
+    "en": "$1,000 to $15,000",
+    "es": "De $1,000 a $15,000"
+   },
+   "capitulo": 2,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "animal-lendario",
+   "nome": {
+    "pt": "Animal lendário para o Bret",
+    "en": "Legendary animal for Bret",
+    "es": "Animal legendario para Bret"
+   },
+   "valor": 13800,
+   "valor_nota": {
+    "pt": "De US$ 6.400 a US$ 28.250; são nove, uma vez cada",
+    "en": "$6,400 to $28,250; there are nine, once each",
+    "es": "De $6,400 a $28,250; son nueve, una vez cada uno"
+   },
+   "capitulo": 2,
+   "repete": false,
+   "dica": {
+    "pt": "animais-lendarios-gta-6",
+    "en": "gta-6-legendary-animals-locations",
+    "es": "animales-legendarios-gta-6"
+   }
+  },
+  {
+   "id": "laboratorio-kitty-litter",
+   "nome": {
+    "pt": "Laboratório de Kitty Litter",
+    "en": "Kitty Litter lab",
+    "es": "Laboratorio de Kitty Litter"
+   },
+   "valor": 2250,
+   "valor_nota": {
+    "pt": "De US$ 2.000 a US$ 2.500; são 20 no total",
+    "en": "$2,000 to $2,500; 20 in total",
+    "es": "De $2,000 a $2,500; son 20 en total"
+   },
+   "capitulo": 3,
+   "repete": true,
+   "dica": {
+    "pt": "laboratorios-kitty-litter-gta-6",
+    "en": "gta-6-kitty-litter-lab-locations",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "spin-on-this",
+   "nome": {
+    "pt": "Spin On This (última missão do Tyrone)",
+    "en": "Spin On This (Tyrone's last mission)",
+    "es": "Spin On This (última misión de Tyrone)"
+   },
+   "valor": 10000,
+   "valor_nota": null,
+   "capitulo": 3,
+   "repete": false,
+   "dica": {
+    "pt": "laboratorios-kitty-litter-gta-6",
+    "en": "gta-6-kitty-litter-lab-locations",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "loja-pelos-fundos",
+   "nome": {
+    "pt": "Roubo de loja pelos fundos",
+    "en": "Store robbery through the back",
+    "es": "Robo de tienda por la puerta trasera"
+   },
+   "valor": 10500,
+   "valor_nota": {
+    "pt": "De US$ 6.000 a US$ 15.000",
+    "en": "$6,000 to $15,000",
+    "es": "De $6,000 a $15,000"
+   },
+   "capitulo": 3,
+   "repete": true,
+   "dica": {
+    "pt": "como-ganhar-dinheiro-gta-6",
+    "en": "gta-6-how-to-make-money",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "caixa-eletronico",
+   "nome": {
+    "pt": "Caixa eletrônico arrancado com guincho",
+    "en": "ATM ripped out with a winch",
+    "es": "Cajero arrancado con malacate"
+   },
+   "valor": 7500,
+   "valor_nota": {
+    "pt": "De US$ 7.000 a US$ 8.000; precisa de guincho e do bloqueador de tinta",
+    "en": "$7,000 to $8,000; needs a winch and the Dye Pack Jammer",
+    "es": "De $7,000 a $8,000; necesitas malacate y el inhibidor de tinta"
+   },
+   "capitulo": 3,
+   "repete": true,
+   "dica": {
+    "pt": "roubar-caixa-eletronico-guincho-gta-6",
+    "en": "gta-6-steal-atm-tow-truck-winch",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "caixa-eletronico-yasmani",
+   "nome": {
+    "pt": "Caixa eletrônico marcado pelo Yasmani",
+    "en": "ATM marked by Yasmani",
+    "es": "Cajero marcado por Yasmani"
+   },
+   "valor": 11500,
+   "valor_nota": {
+    "pt": "De US$ 10.000 a US$ 13.000; são até 3 por dia",
+    "en": "$10,000 to $13,000; up to 3 per day",
+    "es": "De $10,000 a $13,000; hasta 3 por día"
+   },
+   "capitulo": 3,
+   "repete": true,
+   "dica": {
+    "pt": "roubar-caixa-eletronico-guincho-gta-6",
+    "en": "gta-6-steal-atm-tow-truck-winch",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "joalherias-yasmani",
+   "nome": {
+    "pt": "As três peças das joalherias do Yasmani",
+    "en": "Yasmani's three jewelry pieces",
+    "es": "Las tres piezas de las joyerías de Yasmani"
+   },
+   "valor": 20000,
+   "valor_nota": {
+    "pt": "Pelas três juntas, fora o que você levar das vitrines",
+    "en": "For all three, not counting what you grab from the cases",
+    "es": "Por las tres juntas, sin contar lo que saques de las vitrinas"
+   },
+   "capitulo": 3,
+   "repete": false,
+   "dica": {
+    "pt": "senhas-joalherias-yasmani-gta-6",
+    "en": "gta-6-yasmani-jewelry-safe-codes",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "moeda-dacity",
+   "nome": {
+    "pt": "Venda da moeda DaCity no pico",
+    "en": "Selling DaCity coin at its peak",
+    "es": "Vender la moneda DaCity en su pico"
+   },
+   "valor": 25250,
+   "valor_nota": {
+    "pt": "Venda antes de subir na moto, na missão The Audacity",
+    "en": "Sell before getting on the bike in The Audacity",
+    "es": "Vende antes de subirte a la moto en The Audacity"
+   },
+   "capitulo": 3,
+   "repete": false,
+   "dica": {
+    "pt": "quando-vender-moeda-dacity-gta-6",
+    "en": "gta-6-when-to-sell-dacity-coin",
+    "es": "cuando-vender-dacity-gta-6"
+   }
+  },
+  {
+   "id": "voos-do-pete",
+   "nome": {
+    "pt": "Entregas aéreas do piloto Pete",
+    "en": "Pilot Pete's drops",
+    "es": "Entregas aéreas del piloto Pete"
+   },
+   "valor": 16000,
+   "valor_nota": {
+    "pt": "US$ 12.000 na primeira, US$ 20.000 depois",
+    "en": "$12,000 the first time, $20,000 after that",
+    "es": "$12,000 la primera vez, $20,000 después"
+   },
+   "capitulo": 4,
+   "repete": true,
+   "dica": {
+    "pt": "missao-aviao-do-pete-cofre-3718-gta-6",
+    "en": "gta-6-recover-petes-plane-safe-code-3718",
+    "es": "mision-avion-de-pete-codigo-3718-gta-6"
+   }
+  },
+  {
+   "id": "cofre-de-banco",
+   "nome": {
+    "pt": "Cofre de banco, só o cofre",
+    "en": "Bank vault, vault only",
+    "es": "Bóveda de banco, solo la bóveda"
+   },
+   "valor": 90000,
+   "valor_nota": {
+    "pt": "De US$ 80.000 a US$ 100.000 em notas marcadas; desconte a dica do Yasmani (US$ 10.000)",
+    "en": "$80,000 to $100,000 in marked bills; subtract Yasmani's tip ($10,000)",
+    "es": "De $80,000 a $100,000 en billetes marcados; resta el dato de Yasmani ($10,000)"
+   },
+   "capitulo": 4,
+   "repete": true,
+   "dica": {
+    "pt": "como-roubar-cofre-de-banco-gta-6",
+    "en": "gta-6-how-to-rob-bank-vaults",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  },
+  {
+   "id": "gavetas-do-banco",
+   "nome": {
+    "pt": "Gavetas e cofre pequeno do banco",
+    "en": "Bank drawers and small safe",
+    "es": "Cajones y caja fuerte pequeña del banco"
+   },
+   "valor": 37500,
+   "valor_nota": {
+    "pt": "De US$ 25.000 a US$ 50.000, no mesmo roubo do cofre grande",
+    "en": "$25,000 to $50,000 on the same vault job",
+    "es": "De $25,000 a $50,000, en el mismo golpe de la bóveda"
+   },
+   "capitulo": 4,
+   "repete": true,
+   "dica": {
+    "pt": "como-roubar-cofre-de-banco-gta-6",
+    "en": "gta-6-how-to-rob-bank-vaults",
+    "es": "como-ganar-dinero-gta-6"
+   }
+  }
+ ]
+}

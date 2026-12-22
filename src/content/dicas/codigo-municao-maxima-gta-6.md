@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "2:04", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-18T16:16:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T19:55:00-03:00"
 historico:
+  - { data: "2026-12-22T19:55:00-03:00", nota: "O menu do jogo confirma 25 medalhas de bronze." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Confirmado: a mesma sequência aparece no TechTudo e GamesRadar+, que jogaram até liberar os códigos." }
   - { data: "2026-11-18T16:16:00-03:00", nota: "Código publicado, em verificação. Fonte: TechTudo." }
@@ -38,7 +39,7 @@ O código de munição máxima do GTA 6 recarrega toda a munição de uma vez. E
 
 De acordo com o TechTudo, o requisito é **ganhar 25 medalhas de bronze ou superiores em campos de tiro**. É o primeiro degrau da escada de munição. Os próximos são o de [munição infinita](../codigo-municao-infinita-gta-6/) (prata) e o de [sem recarga](../codigo-sem-recarga-gta-6/) (ouro).
 
-O PC Gamer fala em 20 medalhas de bronze, não 25. Se o código não liberar com 20, continue até 25.
+O menu de códigos do próprio jogo pede **25 medalhas**. O PC Gamer escreveu 20, mas é engano.
 
 ## O que você precisa saber
 

@@ -1,0 +1,85 @@
+---
+// Rastreador dos meteoritos. Dados: src/data/meteoritos.json (tirados da dica dos meteoritos).
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Rastreador, { type GrupoRastreador } from '../components/Rastreador.astro';
+import { u, linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_METEORITOS, ROTAS_PROGRESSO, ROTAS_MEU_JOGO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import DADOS from '../data/meteoritos.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+type Ponto = { id: string; zona: string; regiao: Tri; ponto: Tri; fontes: { canal: string; minuto?: string | null; parte?: number | null }[]; status: string; dica: Tri<string | null> | null; aviso: Tri | null };
+const pontos = DADOS.pontos as Ponto[];
+const ZONAS = [
+  { id: 'keys', cor: 'var(--menta)', titulo: L({ pt: 'Leonida Keys', en: 'Leonida Keys', es: 'Leonida Keys' }), sobre: L({ pt: 'Vá de barco: a maioria fica em ilhota.', en: 'Take a boat: most of these are on small islands.', es: 'Ve en barco: la mayoría está en islotes.' }) },
+  { id: 'mar', cor: 'var(--azul)', titulo: L({ pt: 'Embaixo da água', en: 'Underwater', es: 'Bajo el agua' }), sobre: L({ pt: 'Precisa mergulhar.', en: 'You need to dive.', es: 'Hay que bucear.' }) },
+  { id: 'vice', cor: 'var(--rosa)', titulo: L({ pt: 'Vice City e arredores', en: 'Vice City area', es: 'Vice City y alrededores' }), sobre: '' },
+  { id: 'costa-kelly', cor: 'var(--ambar)', titulo: 'Kelly County', sobre: '' },
+  { id: 'norte', cor: 'var(--roxo)', titulo: L({ pt: 'Norte e Mount Kalaga', en: 'The north and Mount Kalaga', es: 'El norte y Mount Kalaga' }), sobre: L({ pt: 'De noite as pedras brilham em rosa e vermelho.', en: 'At night the rocks glow pink and red.', es: 'De noche las piedras brillan en rosa y rojo.' }) },
+  { id: 'ilhas', cor: 'var(--coral)', titulo: L({ pt: 'Ilhas do norte e do oeste', en: 'Northern and western islands', es: 'Islas del norte y del oeste' }), sobre: '' },
+];
+const parte = (n?: number | null) => (n && n > 1 ? ` ${L({ pt: 'parte', en: 'part', es: 'parte' })} ${n}` : '');
+const grupos: GrupoRastreador[] = ZONAS.map((z) => ({
+  id: z.id, cor: z.cor, titulo: z.titulo, sobre: z.sobre,
+  itens: pontos.filter((p) => p.zona === z.id).map((p) => ({
+    id: p.id,
+    titulo: p.regiao[lang],
+    texto: p.ponto[lang],
+    detalhe: p.aviso?.[lang] ?? null,
+    etiquetas: [
+      p.status === 'confirmado' ? { txt: L({ pt: 'Confirmado', en: 'Confirmed', es: 'Confirmado' }), tom: 'ok' } : { txt: L({ pt: 'Um canal só', en: 'One channel only', es: 'Un solo canal' }), tom: 'pista' },
+      { txt: p.fontes.map((f) => `${f.canal}${parte(f.parte)}${f.minuto ? ` ${f.minuto}` : ''}`).join(' · ') },
+    ],
+    filtros: [p.status],
+    links: p.dica?.[lang] ? [{ href: linkSlug(p.dica[lang]!, lang), txt: L({ pt: 'Ver a dica', en: 'Read the guide', es: 'Ver la guía' }) }] : [],
+  })),
+})).filter((g) => g.itens.length);
+const n = pontos.length;
+const conf = pontos.filter((p) => p.status === 'confirmado').length;
+const cifra = lang === 'pt' ? 'US$ ' : '$';
+const reais = (v: number) => `${cifra}${new Intl.NumberFormat(lang === 'en' ? 'en-US' : lang === 'es' ? 'es-MX' : 'pt-BR').format(v)}`;
+const guia = { pt: 'meteorito-onde-achar-vender-gta-6', en: 'gta-6-meteorite-location-sell', es: 'meteorito-ubicacion-vender-gta-6' };
+const curto = L({ pt: 'Meteoritos', en: 'Meteorites', es: 'Meteoritos' });
+const titulo = L({ pt: 'Rastreador de meteoritos do GTA 6', en: 'GTA 6 Meteorite Tracker', es: 'Rastreador de meteoritos de GTA 6' });
+const tituloSeo = L({ pt: `Meteoritos do GTA 6: checklist com ${n} pontos`, en: `GTA 6 Meteorite Tracker: ${n} Spots Checklist`, es: `Meteoritos de GTA 6: checklist con ${n} puntos` });
+const descricao = L({
+  pt: `Marque cada meteorito do GTA 6 que você pegar: ${n} pontos por região, ${conf} já confirmados em duas fontes, e a conta do dinheiro a ${cifra}${DADOS.preco} cada.`,
+  en: `Check off every GTA 6 meteorite you grab: ${n} spots by region, ${conf} confirmed by two sources, plus a running total at $${DADOS.preco} each.`,
+  es: `Marca cada meteorito de GTA 6 que recojas: ${n} puntos por región, ${conf} confirmados en dos fuentes, y la cuenta del dinero a ${cifra}${DADOS.preco} cada uno.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Quanto vale cada meteorito?', en: 'How much is each meteorite worth?', es: '¿Cuánto vale cada meteorito?' }), r: L({ pt: `${cifra}${DADOS.preco}, com o Kenton ou numa loja de penhores que compre colecionáveis. Os ${n} pontos desta lista dariam ${reais(n * DADOS.preco)}.`, en: `$${DADOS.preco}, from Kenton or any pawn shop that buys collectibles. All ${n} spots on this list would add up to $${(n * DADOS.preco).toLocaleString('en-US')}.`, es: `${cifra}${DADOS.preco}, con Kenton o en una casa de empeño que compre coleccionables. Los ${n} puntos de esta lista darían ${reais(n * DADOS.preco)}.` }) },
+  { p: L({ pt: 'O que quer dizer "um canal só"?', en: 'What does "one channel only" mean?', es: '¿Qué quiere decir "un solo canal"?' }), r: L({ pt: 'Que o ponto apareceu em vídeo, mas ainda falta uma segunda fonte. Vale a visita se for caminho. Quando outro canal mostra o mesmo lugar, o selo muda para confirmado.', en: 'The spot was shown on video, but a second source is still missing. Worth a stop if it is on your way. Once another channel shows it, the label turns to confirmed.', es: 'Que el punto salió en video, pero falta una segunda fuente. Vale la visita si te queda de paso. Cuando otro canal lo muestra, la etiqueta cambia a confirmado.' }) },
+  { p: L({ pt: 'O jogo diz quantos meteoritos existem?', en: 'Does the game say how many meteorites there are?', es: '¿El juego dice cuántos meteoritos hay?' }), r: L({ pt: 'Não. Até agora não há um total oficial, então esta lista cresce conforme novos pontos são conferidos.', en: 'No. There is no official total so far, so this list grows as new spots are checked.', es: 'No. Por ahora no hay un total oficial, así que esta lista crece a medida que se revisan puntos nuevos.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_METEORITOS, titulo, perguntas)} alternativa={alternativas(ROTAS_METEORITOS)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({
+      pt: `São ${n} pontos separados por região. Marque os que já pegou: o site soma quanto você tem para vender e guarda tudo no seu navegador.`,
+      en: `${n} spots split by region. Tick the ones you have: the site adds up what you can sell them for and saves it all in your browser.`,
+      es: `Son ${n} puntos separados por región. Marca los que ya tienes: el sitio suma cuánto valen y guarda todo en tu navegador.`,
+    })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <Rastreador lang={lang} chave="macetes-meteoritos" grupos={grupos} valor={DADOS.preco} nome={L({ pt: 'meteoritos', en: 'meteorites', es: 'meteoritos' })}
+      filtros={[{ id: 'confirmado', nome: L({ pt: 'Confirmados', en: 'Confirmed', es: 'Confirmados' }) }, { id: 'verificacao', nome: L({ pt: 'Um canal só', en: 'One channel only', es: 'Un solo canal' }) }]}
+      busca={L({ pt: 'Procurar por lugar', en: 'Search by place', es: 'Buscar por lugar' })} />
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+      <h2>{L({ pt: 'Continue daqui', en: 'Where to go next', es: 'Sigue por aquí' })}</h2>
+      <ul>
+        <li><a href={linkSlug(guia[lang], lang)}>{L({ pt: 'Guia completo: como pegar, onde vender e as fontes', en: 'Full guide: how to grab them, where to sell, and sources', es: 'Guía completa: cómo recogerlos, dónde venderlos y las fuentes' })}</a></li>
+        <li><a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Outros colecionáveis no Progresso 100%', en: 'Other collectibles on the 100% tracker', es: 'Otros coleccionables en el Progreso 100%' })}</a></li>
+        <li><a href={u(ROTAS_MEU_JOGO[lang])}>{L({ pt: 'Ver tudo junto em Meu jogo', en: 'See it all together in My game', es: 'Ver todo junto en Mi partida' })}</a></li>
+      </ul>
+    </section>
+  </main>
+</Base>

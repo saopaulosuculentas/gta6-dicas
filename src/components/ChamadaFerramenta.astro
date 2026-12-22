@@ -1,0 +1,34 @@
+---
+// Chamada curta, no topo de um guia, para a ferramenta que resolve a mesma dúvida.
+import { ferramentas } from '../lib/ferramentas';
+import { tr, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+// slug da dica em português (vale para as três línguas) -> id em lib/ferramentas.ts
+const REGRAS: [RegExp, string][] = [
+  [/trofeu|platina/, 'trofeus'],
+  [/^lista-de-missoes|detonado|quanto-tempo-para-zerar|antes-de-terminar|repetir-missao/, 'missoes'],
+  [/^meteorito/, 'meteoritos'],
+  [/garagens-|como-ganhar-dinheiro|calculadora-de-dinheiro|poupanca|buckme/, 'planejador'],
+  [/preco-edicoes|gta-6-fps|roda-no-ps4|bonus-edicao/, 'edicoes'],
+  [/^checklist-100/, 'meu-jogo'],
+];
+const id = REGRAS.find(([r]) => r.test(slug))?.[1];
+const f = id ? ferramentas(lang).find((x) => x.id === id) : undefined;
+---
+
+{f && (
+  <a class="chamada-ferramenta" href={f.href}>
+    <small>{tr(lang, { pt: 'Ferramenta grátis', en: 'Free tool', es: 'Herramienta gratis' })}</small>
+    <strong>{f.nome}</strong>
+    <span>{f.texto}</span>
+  </a>
+)}
+
+<style>
+  .chamada-ferramenta { display: block; margin: 18px 0; padding: 14px 18px; background: var(--placa); border: 1px solid var(--linha); border-left: 5px solid var(--menta); border-radius: var(--raio); text-decoration: none; color: var(--papel); }
+  .chamada-ferramenta:hover { border-color: var(--menta); }
+  .chamada-ferramenta small { display: block; color: var(--menta); font-weight: 700; }
+  .chamada-ferramenta strong { display: block; font-family: var(--f-titulo); font-size: 1.45rem; line-height: 1.15; }
+  .chamada-ferramenta span { color: var(--nevoa); font-size: 0.95rem; }
+</style>

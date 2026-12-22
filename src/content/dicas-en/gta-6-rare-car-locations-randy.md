@@ -10,7 +10,7 @@ pt: "carros-raros-lista-do-randy-gta-6"
 imagens:
   - { arquivo: "carros-raros-gta-6/garagem-eclipse.webp", legenda: "A rare car stashed in a double garage: the alarm goes off, but no cops showed up.", canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", minuto: "2:30" }
 fontes:
-  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS — GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS - GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", titulo: "GTA 6 - How To Get PAUL WALKER'S FAST & FURIOUS ECLIPSE! (Car Location Guide)", minuto: "1:02", data: "2026-11-19T13:43:54-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8&t=308s", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "5:08", data: "2026-12-06T21:40:20-03:00" }

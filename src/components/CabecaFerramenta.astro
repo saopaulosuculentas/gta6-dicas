@@ -1,0 +1,16 @@
+---
+// Cabeçalho das páginas de ferramenta: trilho, título e texto de abertura.
+import { u } from '../lib/util';
+import { T, PAGINAS, type Lang } from '../lib/i18n';
+import { ROTAS_FERRAMENTAS } from '../lib/rotas-conta';
+import { nomeFerramentas } from '../lib/paginaFerramenta';
+interface Props { lang: Lang; trilho: string; titulo: string }
+const { lang, trilho, titulo } = Astro.props;
+const t = T[lang];
+---
+
+<header class="cabeca-pagina cabeca-pagina--curta miolo">
+  <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <a href={u(ROTAS_FERRAMENTAS[lang])}>{nomeFerramentas(lang)}</a> <span>/</span> <span>{trilho}</span></nav>
+  <h1>{titulo}</h1>
+  <p><slot /></p>
+</header>

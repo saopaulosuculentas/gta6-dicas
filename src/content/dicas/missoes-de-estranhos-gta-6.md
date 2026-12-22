@@ -40,7 +40,7 @@ perguntas:
   - { p: "Qual é a primeira missão de estranho do GTA 6?", r: "A mais fácil é a da vizinha Shirley, na esquina da casa do Jason: ela pede uma garrafa de rum da loja Three Sheets." }
 ---
 
-As missões de estranhos do GTA 6 são pedidos de personagens que você encontra pelo mapa, e o troféu **Strangers & Freaks** pede para terminar **8 linhas** dessas missões. **A lista completa ainda não foi publicada**: nem a Rockstar nem os grandes guias disseram quais são as 8. Abaixo está o que os jogadores já acharam no primeiro dia.
+As missões de estranhos do GTA 6 são pedidos de personagens que você encontra pelo mapa, e o troféu **Strangers & Freaks** pede para terminar **8 linhas** dessas missões. As que contam são as do **Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie e Papa Audacity**, segundo o PowerPyx e o Jojo Gaming Guides. Abaixo está onde começa cada uma e os outros encontros que os jogadores já acharam.
 
 Os nomes de missões, lugares e troféus estão em inglês, como saíram nos guias. No jogo em português podem aparecer traduzidos.
 

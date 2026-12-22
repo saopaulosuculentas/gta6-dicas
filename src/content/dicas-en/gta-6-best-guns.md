@@ -38,12 +38,12 @@ perguntas:
 | Class | GameSpot's pick | GTABase's pick |
 | --- | --- | --- |
 | Pistol | **Girardi ES9**, best stats and easiest handling | **Duke 1922**, $1,050, second-best damage in its class |
-| Revolver | **Hawk & Little** revolvers, for extra damage in the second sidearm slot | — |
+| Revolver | **Hawk & Little** revolvers, for extra damage in the second sidearm slot | - |
 | SMG | Skip the small SMGs: they take too many shots | **Deever Tech DSG**, 3-round burst, 30-round magazine |
 | Assault rifle | **Duke 556**, most consistent and easiest to control; ADB FRA as runner-up | **Kozlov KZ-59**, cheap, second-highest damage in its class |
 | Shotgun | **Girardi AZ1200** (semi-auto) or **Shrewsbury Drifter** (double barrel, most damage) | **Kozlov KVGA-12**, automatic, clears rooms fast |
 | Sniper | **Fairview FF-50**, best damage and accuracy; FF-SR for the longest range | **Fairview FF-50**, best damage in its class, about $4,000 |
-| Launcher | — | **Hillinger Boomer**, $12,000, for the wildest moments |
+| Launcher | - | **Hillinger Boomer**, $12,000, for the wildest moments |
 
 ## A loadout that covers everything
 

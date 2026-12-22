@@ -11,7 +11,7 @@ import { ROTAS_ESCOLHAS } from '../lib/rotas-conta';
 import { ROTAS_FERRAMENTAS } from '../lib/rotas-conta';
 import { ROTAS_ARSENAL } from '../lib/rotas-conta';
 import { ROTAS_VEICULOS } from '../lib/rotas-conta';
-import { ROTAS_SEGREDOS, ROTAS_MELHORIAS } from '../lib/rotas-conta';
+import { ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { T, PAGINAS, LANGS, HREFLANG, SIGLA, NOME_LINGUA, nomeCategoria, slugCategoria, prefixo, tr, type Lang, type Categoria } from '../lib/i18n';
 
@@ -89,6 +89,8 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
         : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     }
     <meta name="theme-color" content="#0d0916" />
+    <link rel="manifest" href={u('/site.webmanifest')} />
+    <link rel="apple-touch-icon" href={u('/icone-192.png')} />
     <meta property="og:type" content={tipo} />
     <meta property="og:site_name" content={SITE.nome} />
     <meta property="og:title" content={titulo ?? SITE.nome} />
@@ -145,6 +147,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
           <a href={linkAba('mapa', lang)} aria-current={caminho === linkAba('mapa', lang) ? 'page' : undefined}>{tr(lang, { pt: 'Mapa', en: 'Map', es: 'Mapa' })}</a>
           <a href={u(ROTAS_REGIAO[lang])} aria-current={caminho.startsWith(u(ROTAS_REGIAO[lang])) ? 'page' : undefined}>{tr(lang, { pt: 'Regiões', en: 'Regions', es: 'Regiones' })}</a>
           <a href={u(ROTAS_FERRAMENTAS[lang])} aria-current={caminho === u(ROTAS_FERRAMENTAS[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Ferramentas', en: 'Tools', es: 'Herramientas' })}</a>
+          <a href={u(ROTAS_MEU_JOGO[lang])} aria-current={caminho === u(ROTAS_MEU_JOGO[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Meu jogo', en: 'My game', es: 'Mi partida' })}</a>
           <a href={u(ROTAS_PROGRESSO[lang])} aria-current={caminho === u(ROTAS_PROGRESSO[lang]) ? 'page' : undefined}>{tr(lang, { pt: '100%', en: '100%', es: '100%' })}</a>
           <a href={linkAba('itens', lang)} aria-current={[linkAba('itens', lang), linkAba('lojas', lang)].includes(caminho) ? 'page' : undefined}>{tr(lang, { pt: 'Roupas', en: 'Clothes', es: 'Ropa' })}</a>
           {SITE.contas?.ligado && <a href={u(ROTAS_CONTA.mural[lang])} aria-current={caminho === u(ROTAS_CONTA.mural[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Mural', en: 'Feed', es: 'Muro' })}</a>}
@@ -194,6 +197,13 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
             <li><a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores', es: 'Tiendas' })}</a></li>
             <li><a href={linkAba('mapa', lang)}>{tr(lang, { pt: 'Mapa do GTA 6', en: 'GTA 6 map', es: 'Mapa de GTA 6' })}</a></li>
             <li><a href={u(ROTAS_FERRAMENTAS[lang])}>{tr(lang, { pt: 'Todas as ferramentas', en: 'All tools', es: 'Todas las herramientas' })}</a></li>
+            <li><a href={u(ROTAS_MEU_JOGO[lang])}>{tr(lang, { pt: 'Meu jogo', en: 'My game', es: 'Mi partida' })}</a></li>
+            <li><a href={u(ROTAS_DESAFIO[lang])}>{tr(lang, { pt: 'Desafio do mapa', en: 'Map challenge', es: 'Desafío del mapa' })}</a></li>
+            <li><a href={u(ROTAS_TROFEUS[lang])}>{tr(lang, { pt: 'Troféus', en: 'Trophy tracker', es: 'Trofeos' })}</a></li>
+            <li><a href={u(ROTAS_MISSOES[lang])}>{tr(lang, { pt: 'Missões da história', en: 'Mission tracker', es: 'Misiones de la historia' })}</a></li>
+            <li><a href={u(ROTAS_METEORITOS[lang])}>{tr(lang, { pt: 'Meteoritos', en: 'Meteorite tracker', es: 'Meteoritos' })}</a></li>
+            <li><a href={u(ROTAS_PLANEJADOR[lang])}>{tr(lang, { pt: 'Planejador de dinheiro', en: 'Money planner', es: 'Planificador de dinero' })}</a></li>
+            <li><a href={u(ROTAS_EDICOES[lang])}>{tr(lang, { pt: 'Qual GTA 6 comprar', en: 'Which edition to buy', es: 'Qué edición comprar' })}</a></li>
             <li><a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'Regiões de Leonida', en: 'Leonida regions', es: 'Regiones de Leonida' })}</a></li>
             <li><a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a></li>
             <li><a href={u(ROTAS_SENHAS[lang])}>{tr(lang, { pt: 'Senhas e códigos', en: 'Codes and passwords', es: 'Claves y códigos' })}</a></li>

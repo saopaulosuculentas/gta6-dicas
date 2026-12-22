@@ -16,7 +16,7 @@ relacionados: ["vice-city", "rocket-launcher", "conspiracist-type-9", "black-eag
 dicas: ["gta-6-rocket-launcher-location", "gta-6-rare-car-locations-randy", "gta-6-fence-locations"]
 termos: []
 fontes:
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "15:15", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=5DseNL71Wro", titulo: "GTA 6 - How To Get PAUL WALKER'S FAST & FURIOUS ECLIPSE! (Car Location Guide)", minuto: "1:02", data: "2026-11-19T13:43:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-stolen-goods-illegal/", titulo: "How to sell illegal goods and stolen items in GTA 6", data: "2026-11-19T13:33:26-03:00" }

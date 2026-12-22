@@ -19,18 +19,20 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "3:22", data: "2026-11-18T16:35:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "13:54", data: "2026-12-14T13:00:17-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T20:08:00-03:00"
 historico:
+  - { data: "2026-12-22T20:08:00-03:00", nota: "Secuencia comprobada en el menú de trucos del propio juego." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Se agregó una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "PowerPyx publica la misma secuencia, terminando en abajo. Solo Kotaku es distinto." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Aviso: Kotaku termina la secuencia con arriba en lugar de abajo. Aún no se comprobó en pantalla." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Publicado como confirmado: la misma secuencia aparece en Bubs, GamesRadar+ y PC Gamer." }
 perguntas:
-  - { p: "¿Hay trucos de vehículos en GTA 6?", r: "Sí, 21. Cada uno se desbloquea con un reto y la mayoría de las secuencias aún no se han publicado. La excavadora es Izquierda, Arriba, Derecha, Abajo, Izquierda, Derecha, Derecha, Abajo." }
+  - { p: "¿Hay trucos de vehículos en GTA 6?", r: "Sí, 21. Cada uno se desbloquea con un reto y ya se conocen todas las secuencias. La excavadora es Izquierda, Arriba, Derecha, Abajo, Izquierda, Derecha, Derecha, Abajo." }
 ---
 
-El truco de excavadora (HVY Bulldozer) en GTA 6 es **Izquierda, Arriba, Derecha, Abajo, Izquierda, Derecha, Derecha, Abajo**. Qué hace: hace aparecer un HVY Bulldozer. Es uno de los 21 trucos de vehículos y uno de los pocos con secuencia publicada.
+El truco de excavadora (HVY Bulldozer) en GTA 6 es **Izquierda, Arriba, Derecha, Abajo, Izquierda, Derecha, Derecha, Abajo**. Qué hace: hace aparecer un HVY Bulldozer. Es uno de los 21 trucos de vehículos.
 
 ## Cómo escribirlo
 
@@ -48,13 +50,11 @@ Según GamesRadar+, necesitas **encontrar el HVY Bulldozer en el mundo para que 
 
 - Ningún truco funciona antes de terminar la historia principal (91 misiones, según PC Gamer). Después aparece una opción Cheats en la pestaña Progress del menú de pausa.
 - Usar cualquier truco desactiva los trofeos, los logros y el guardado hasta que salgas del juego. Guarda antes.
-- El truco del Maibatsu Boomazoom es Izquierda, Arriba, Derecha, Abajo, Izquierda, Izquierda, Arriba, Izquierda. El del MTL Pumper termina en Arriba en lugar de Abajo. Todos están en la [lista completa de trucos](../trucos-gta-6-lista-completa/).
+- El truco del MTL Pumper es igual, pero termina en Arriba en lugar de Abajo. Los demás vehículos están en [trucos de autos, motos y lanchas](../trucos-de-autos-gta-6/) y [trucos de avión, jet y helicóptero](../truco-avion-jet-helicoptero-gta-6/).
 - La secuencia coincide en Bubs, GamesRadar+ y PC Gamer, así que la etiqueta es "Confirmado".
 
 Mira también [cómo usar y desbloquear trucos en GTA 6](../como-usar-trucos-gta-6/) y la [lista completa de los 61 trucos](../trucos-gta-6-lista-completa/).
 
 ## Aviso: una fuente es distinta
 
-**Actualización:** PowerPyx también publica la secuencia terminando en **abajo**, igual que esta página. Solo Kotaku es distinto.
-
-Kotaku publica esta secuencia terminando en **arriba** en lugar de **abajo**. Nuestras otras fuentes terminan en abajo. Hasta comprobarlo con un video que muestre el teléfono del juego, mantenemos la versión de arriba. Si no funciona, cambia el último botón por arriba.
+**Comprobado en el juego:** el menú de trucos del propio GTA 6, en el video de Incredilags, muestra la secuencia terminando en **abajo**, igual que esta página. Kotaku la publica con **arriba** al final, por error.

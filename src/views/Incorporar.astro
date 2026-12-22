@@ -1,0 +1,88 @@
+---
+// "Mapa para o seu site": monta o código do iframe (src/views/EmbedMapa.astro) para blogs, fóruns e wikis.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_INCORPORAR, ROTAS_EMBED } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import { MAPA } from '../lib/mapaPontos';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const ok = MAPA.pontos.filter((p) => p.status === 'confirmado');
+const cats = MAPA.categorias.map((c) => ({ id: c.id, nome: c.nome[lang], n: ok.filter((p) => p.categoria === c.id).length })).filter((c) => c.n);
+const endereco = new URL(u(ROTAS_EMBED[lang]), Astro.site).href;
+const titulo = L({ pt: 'Mapa do GTA 6 para o seu site', en: 'Embed the GTA 6 map on your site', es: 'Mapa de GTA 6 para tu sitio' });
+const tituloSeo = L({ pt: 'Mapa do GTA 6 para colocar no seu site (grátis)', en: 'GTA 6 Map Embed: Free Interactive Map for Your Site', es: 'Mapa de GTA 6 para insertar en tu sitio (gratis)' });
+const descricao = L({
+  pt: `Coloque o mapa interativo do GTA 6 no seu blog, fórum ou wiki: ${ok.length} lugares confirmados, grátis, sem anúncio e sem cadastro. É só copiar o código.`,
+  en: `Put the interactive GTA 6 map on your blog, forum or wiki: ${ok.length} confirmed spots, free, no ads and no sign-up. Just copy the code.`,
+  es: `Pon el mapa interactivo de GTA 6 en tu blog, foro o wiki: ${ok.length} lugares confirmados, gratis, sin anuncios y sin registro. Solo copia el código.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Preciso pagar ou pedir permissão?', en: 'Do I have to pay or ask permission?', es: '¿Tengo que pagar o pedir permiso?' }), r: L({ pt: 'Não. O mapa é grátis para qualquer site, e o crédito já vem no rodapé dele.', en: 'No. The map is free for any site, and the credit is already in its footer.', es: 'No. El mapa es gratis para cualquier sitio y el crédito ya viene en su pie.' }) },
+  { p: L({ pt: 'O mapa se atualiza sozinho?', en: 'Does the map update by itself?', es: '¿El mapa se actualiza solo?' }), r: L({ pt: 'Sim. Quando confirmamos um lugar novo, ele aparece no seu site sem você trocar o código.', en: 'Yes. When we confirm a new spot, it shows up on your site without changing the code.', es: 'Sí. Cuando confirmamos un lugar nuevo, aparece en tu sitio sin cambiar el código.' }) },
+  { p: L({ pt: 'Funciona no WordPress e no Blogger?', en: 'Does it work on WordPress and Blogger?', es: '¿Funciona en WordPress y Blogger?' }), r: L({ pt: 'Funciona onde o editor aceita HTML com iframe. No WordPress, use o bloco HTML personalizado; no Blogger, a visualização em HTML.', en: 'It works wherever the editor accepts HTML with an iframe. In WordPress, use the Custom HTML block; in Blogger, the HTML view.', es: 'Funciona donde el editor acepte HTML con iframe. En WordPress, usa el bloque HTML personalizado; en Blogger, la vista HTML.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_INCORPORAR, titulo, perguntas)} alternativa={alternativas(ROTAS_INCORPORAR)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Mapa para o seu site', en: 'Embed map', es: 'Mapa para tu sitio' })} titulo={titulo}>
+    {L({ pt: `Tem blog, fórum ou wiki? Coloque nele o mapa com ${ok.length} lugares confirmados. É grátis e se atualiza sozinho.`, en: `Have a blog, forum or wiki? Add our map with ${ok.length} confirmed spots. It is free and updates by itself.`, es: `¿Tienes blog, foro o wiki? Agrega el mapa con ${ok.length} lugares confirmados. Es gratis y se actualiza solo.` })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="incorpora" data-incorpora data-url={endereco} data-local={u(ROTAS_EMBED[lang])} data-titulo={L({ pt: 'Mapa do GTA 6', en: 'GTA 6 map', es: 'Mapa de GTA 6' })} data-copiado={L({ pt: 'Copiado. Cole no HTML da sua página.', en: 'Copied. Paste it into your page HTML.', es: 'Copiado. Pégalo en el HTML de tu página.' })} data-manual={L({ pt: 'Não deu para copiar sozinho: o código está selecionado, copie você.', en: 'Could not copy: the code is selected, copy it yourself.', es: 'No se pudo copiar: el código está seleccionado, cópialo tú.' })}>
+      <div class="incorpora__campos">
+        <label>{L({ pt: 'O que mostrar', en: 'What to show', es: 'Qué mostrar' })}
+          <select data-cat><option value="">{L({ pt: 'Tudo', en: 'Everything', es: 'Todo' })} ({ok.length})</option>{cats.map((c) => <option value={c.id}>{c.nome} ({c.n})</option>)}</select>
+        </label>
+        <label>{L({ pt: 'Altura', en: 'Height', es: 'Altura' })}
+          <select data-altura><option value="400">400 px</option><option value="520" selected>520 px</option><option value="700">700 px</option></select>
+        </label>
+      </div>
+      <label>{L({ pt: 'Código para colar', en: 'Code to paste', es: 'Código para pegar' })}<textarea data-codigo readonly rows="4" spellcheck="false"></textarea></label>
+      <button type="button" data-copia>{L({ pt: 'Copiar o código', en: 'Copy the code', es: 'Copiar el código' })}</button>
+      <p role="status" data-aviso></p>
+      <h2>{L({ pt: 'Como vai ficar', en: 'Preview', es: 'Cómo va a quedar' })}</h2>
+      <iframe data-previa title={L({ pt: 'Prévia do mapa', en: 'Map preview', es: 'Vista previa del mapa' })} src={u(ROTAS_EMBED[lang])} loading="lazy" height="520"></iframe>
+    </div>
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+    </section>
+  </main>
+</Base>
+
+<style>
+  .incorpora { display: grid; gap: 14px; }
+  .incorpora__campos { display: flex; flex-wrap: wrap; gap: 14px; }
+  .incorpora label { display: grid; gap: 6px; color: var(--nevoa); font-size: 0.9rem; min-width: 0; }
+  .incorpora select, .incorpora textarea { font: inherit; color: var(--papel); background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; padding: 11px 12px; min-height: 44px; max-width: 100%; box-sizing: border-box; }
+  .incorpora textarea { width: 100%; font-family: ui-monospace, Consolas, monospace; font-size: 0.85rem; resize: vertical; }
+  .incorpora button { justify-self: start; min-height: 46px; padding: 0 20px; border: 0; border-radius: 10px; background: var(--ambar); color: #0d0916; font: inherit; font-weight: 700; cursor: pointer; }
+  .incorpora p { margin: 0; min-height: 1.4em; color: var(--nevoa); }
+  .incorpora h2 { margin: 10px 0 0; }
+  .incorpora iframe { width: 100%; border: 1px solid var(--linha); border-radius: 12px; display: block; }
+</style>
+
+<script>
+  const c = document.querySelector<HTMLElement>('[data-incorpora]');
+  if (c) {
+    const $ = <E extends HTMLElement>(s: string) => c.querySelector<E>(s)!;
+    const cat = $<HTMLSelectElement>('[data-cat]'), alt = $<HTMLSelectElement>('[data-altura]'), cod = $<HTMLTextAreaElement>('[data-codigo]'), previa = $<HTMLIFrameElement>('[data-previa]'), aviso = $('[data-aviso]');
+    const monta = () => {
+      const s = cat.value ? `?cat=${cat.value}` : '';
+      cod.value = `<iframe src="${c.dataset.url}${s}" width="100%" height="${alt.value}" style="border:0" loading="lazy" title="${c.dataset.titulo}"></iframe>`;
+      aviso.textContent = '';
+      previa.height = alt.value;
+      const novo = c.dataset.local + s;
+      if (previa.getAttribute('src') !== novo) previa.src = novo;
+    };
+    cat.addEventListener('change', monta); alt.addEventListener('change', monta); monta();
+    $('[data-copia]').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(cod.value); aviso.textContent = c.dataset.copiado!; } catch { cod.focus(); cod.select(); aviso.textContent = c.dataset.manual!; }
+    });
+  }
+</script>

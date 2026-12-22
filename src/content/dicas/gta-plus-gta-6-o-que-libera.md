@@ -47,7 +47,7 @@ Os nomes de carros, apps e lugares estão em inglês, como saíram nas matérias
 
 ## Quanto custa
 
-O GTA+ custa **US$ 7,99**, **7,99 euros** ou **6,99 libras** por mês no PS5 e no Xbox Series. A renovação é mensal e dá para cancelar quando quiser. Você assina pela PlayStation Store, pela Microsoft Store ou pelo menu do próprio GTA 6. As matérias não citam o preço em reais.
+O GTA+ custa **US$ 7,99**, **7,99 euros** ou **6,99 libras** por mês no PS5 e no Xbox Series. A renovação é mensal e dá para cancelar quando quiser. Você assina pela PlayStation Store, pela Microsoft Store ou pelo menu do próprio GTA 6. No PlayStation Brasil ele aparece por **R$ 42,90** (visto em 22 de dezembro).
 
 Quem fez a pré-venda já tem **um mês grátis**: abra o menu, vá na aba **Loja** e resgate. Depois disso a assinatura **renova sozinha e passa a ser cobrada**, a não ser que você cancele. Os detalhes do mês grátis estão em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).
 

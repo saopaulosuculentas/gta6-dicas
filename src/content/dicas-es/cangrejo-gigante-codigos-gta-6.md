@@ -84,3 +84,5 @@ También hay una caja de almacenamiento cerrada cerca del muelle. Según Arekkz,
 Gator Keys apunta a **Island Claws**, una película de terror de los años 80 donde un biólogo marino usa hormonas de crecimiento para criar cangrejos más grandes como alimento y uno gigante se escapa en los Cayos de Florida. Es justo la región que recrea GTA 6.
 
 Más armas raras como la Crabshack en [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/). Más secretos en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

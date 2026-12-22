@@ -37,7 +37,7 @@ perguntas:
 - **Casa do OVNI:** a casa que a Rockstar escondeu numa imagem do GTA San Andreas remasterizado, em 2021, está aqui. É amarela, com garagem dupla e placa de venda. Entre pela garagem. Veja [casa do OVNI de San Andreas](../../dica/casa-do-ovni-san-andreas-gta-6/).
 - **Meteorito:** embaixo da cama do morador da casa do OVNI. Veja [meteorito](../../dica/meteorito-onde-achar-vender-gta-6/) e o verbete [meteoritos](../meteoritos/).
 - **Carta colecionável:** a The Legends of Ratface fica num esconderijo na garagem da mesma casa. Veja [cartas colecionáveis](../../dica/cartas-colecionaveis-gta-6/).
-- **Garagem:** a Persistence Road Garage, por US$ 9.500, fica no oeste de Bellville. Lista em verificação: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
+- **Garagem:** a Persistence Road Garage, por US$ 9.500, fica no oeste de Bellville. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
 - **Carros raros:** segundo o TechTudo, um Ascot Paragon fica numa mansão sem muro no norte de Bellville, e um Pegassi Vitello numa mansão a leste, em Waning Sands. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
 
 ## Curiosidades

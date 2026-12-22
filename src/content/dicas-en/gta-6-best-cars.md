@@ -44,10 +44,10 @@ This is GamesRadar+'s ranking. The speed ratings are from PC Gamer's stat tables
 | # | Car | Speed | Where and what you need |
 | --- | --- | --- | --- |
 | 1 | Andrew Node's Truffade Thrax | 9.2 | Garage on Starfish Island; see [how to get it](../gta-6-truffade-thrax-location/) |
-| 2 | Progen Honeycomb Emerus | — | Lot outside a dealership and car rental across from the hospital in Vice City; needs the Key Cloner, has advanced security and a tracker |
+| 2 | Progen Honeycomb Emerus | - | Lot outside a dealership and car rental across from the hospital in Vice City; needs the Key Cloner, has advanced security and a tracker |
 | 3 | Progen Black Widow Emerus | 8.9 | Yellow container in the northeast corner of Port Vice City; needs the [cutting tool](../gta-6-yellow-shipping-containers-cutting-tool/) from Chapter 3 |
-| 4 | Progen Seaspray Emerus | — | Garage in northwest Capri, opened with the Snap Gun; full security |
-| 5 | Truffade Thrax (regular) | — | On a trailer at the entrance of Boone Raceway, southwest Hamlet; full security |
+| 4 | Progen Seaspray Emerus | - | Garage in northwest Capri, opened with the Snap Gun; full security |
+| 5 | Truffade Thrax (regular) | - | On a trailer at the entrance of Boone Raceway, southwest Hamlet; full security |
 
 **The Emerus cars are basically tied.** GamesRadar+ says the three Emerus versions share second place and mostly differ in looks.
 

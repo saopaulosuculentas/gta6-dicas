@@ -37,3 +37,24 @@ export const ROTAS_SEGREDOS = { pt: '/segredos-e-easter-eggs/', en: '/en/secrets
 
 /** Melhorias do personagem: vida, fôlego e foco para sempre, com checklist do Jason e da Lucia. */
 export const ROTAS_MELHORIAS = { pt: '/melhorias-do-personagem/', en: '/en/character-upgrades/', es: '/es/mejoras-del-personaje/' } as const;
+
+/** Rastreadores com caixinha (src/components/Rastreador.astro), salvos no navegador. */
+export const ROTAS_TROFEUS = { pt: '/trofeus/', en: '/en/trophy-tracker/', es: '/es/trofeos/' } as const;
+export const ROTAS_MISSOES = { pt: '/missoes/', en: '/en/mission-tracker/', es: '/es/misiones/' } as const;
+export const ROTAS_METEORITOS = { pt: '/meteoritos/', en: '/en/meteorite-tracker/', es: '/es/meteoritos/' } as const;
+
+/** "Meu jogo": painel que junta tudo o que a pessoa marcou nas ferramentas. */
+export const ROTAS_MEU_JOGO = { pt: '/meu-jogo/', en: '/en/my-game/', es: '/es/mi-partida/' } as const;
+
+/** Planejador de dinheiro: o que comprar primeiro e quanto falta. */
+export const ROTAS_PLANEJADOR = { pt: '/planejador-de-dinheiro/', en: '/en/money-planner/', es: '/es/planificador-de-dinero/' } as const;
+
+/** Qual edição e qual console: comparador antes da compra. */
+export const ROTAS_EDICOES = { pt: '/qual-gta-6-comprar/', en: '/en/which-edition/', es: '/es/que-edicion-comprar/' } as const;
+
+/** Desafio do mapa: jogo diário, 5 pistas e um palpite no mapa para cada. */
+export const ROTAS_DESAFIO = { pt: '/desafio-do-mapa/', en: '/en/map-challenge/', es: '/es/desafio-del-mapa/' } as const;
+
+/** Mapa para outros sites: página com o código de incorporar e o mapa enxuto que vai dentro do iframe (noindex, sem anúncio). */
+export const ROTAS_INCORPORAR = { pt: '/mapa-para-seu-site/', en: '/en/embed-map/', es: '/es/mapa-para-tu-sitio/' } as const;
+export const ROTAS_EMBED = { pt: '/embed/mapa/', en: '/en/embed/map/', es: '/es/embed/mapa/' } as const;

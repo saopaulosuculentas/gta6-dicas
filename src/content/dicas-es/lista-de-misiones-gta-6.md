@@ -53,7 +53,7 @@ Aquí solo cuentan las misiones de historia. Las misiones de extraños, las acti
 
 | N.º | Misión | Qué pasa |
 |---|---|---|
-| 1 | Prologue | Lucia se sienta con su consejera en la prisión. |
+| 1 | Prologue | Lucia tiene una sesión de consejería en la prisión. |
 | 2 | Gone Fishing | Jason y Donnie hacen un trabajo de contrabando. |
 | 3 | Gear Up | Jason consigue un arma larga. |
 | 4 | Just A Scratch | Jason manda a arreglar su Ganado. |

@@ -10,7 +10,7 @@ imagens:
   - { arquivo: "tunel-secreto-prisao-codigo-garagem-gta-6/convict-kalinga.webp", legenda: "A Convict Kalinga .50 na roda de armas, logo depois de pegar no fim do túnel.", canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48&t=93s", minuto: "1:33" }
   - { arquivo: "tunel-secreto-prisao-codigo-garagem-gta-6/teclado-garagem.webp", legenda: "Digitando o código do cartão no teclado do galpão: os três primeiros números, 120, já no visor.", canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48&t=232s", minuto: "3:52" }
 fontes:
-  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: youtube, canal: "Arkay Gaming Tv", url: "https://www.youtube.com/watch?v=jJWqzvLdkvo", titulo: "GTA 6: TÚNEL SECRETO con un ARMA y un COCHE ÚNICOS (Ubicación)", minuto: "0:22", data: "2026-12-06T19:00:29-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
 atualizado_em: "2026-12-07T19:58:00-03:00"

@@ -1,0 +1,1404 @@
+[
+ {
+  "grupo": "jogador",
+  "nome": {
+   "pt": "Bêbado (você e o parceiro)",
+   "en": "Drunk (you and your partner)",
+   "es": "Borracho (tú y tu pareja)"
+  },
+  "liberar": {
+   "pt": "Gastar US$ 2.500 em bebida",
+   "en": "Spend $2,500 on alcohol",
+   "es": "Gasta $2,500 en alcohol"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "cima",
+   "esquerda",
+   "direita",
+   "cima",
+   "cima",
+   "esquerda",
+   "direita",
+   "cima",
+   "esquerda",
+   "direita"
+  ],
+  "pagina": null
+ },
+ {
+  "grupo": "jogador",
+  "nome": {
+   "pt": "Sem dano de queda",
+   "en": "No fall damage",
+   "es": "Sin daño por caída"
+  },
+  "liberar": {
+   "pt": "Sobreviver a 20 quedas de 12 metros (40 pés)",
+   "en": "Survive a 40 ft freefall 20 times",
+   "es": "Sobrevive a una caída libre de 40 pies 20 veces"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "cima",
+   "cima",
+   "cima",
+   "cima",
+   "cima",
+   "cima",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigo-paraquedas-gta-6"
+ },
+ {
+  "grupo": "jogador",
+  "nome": {
+   "pt": "Paraquedas",
+   "en": "Parachute",
+   "es": "Paracaídas"
+  },
+  "liberar": {
+   "pt": "50 saltos de paraquedas ou base jump de 90 metros (300 pés) ou mais",
+   "en": "50 skydives or base jumps from 300 ft or higher",
+   "es": "50 saltos en paracaídas o base desde 300 pies o más"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigo-paraquedas-gta-6"
+ },
+ {
+  "grupo": "jogador",
+  "nome": {
+   "pt": "Consertar veículo",
+   "en": "Repair vehicle",
+   "es": "Reparar vehículo"
+  },
+  "liberar": {
+   "pt": "1º lugar em 10 corridas no Gellhorn Raceway, Thrillbilly Mud Club e Boone Speedway",
+   "en": "1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway",
+   "es": "1.er lugar en 10 carreras en Gellhorn Raceway, Thrillbilly Mud Club y Boone Speedway"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "direita",
+   "baixo",
+   "baixo",
+   "direita",
+   "baixo",
+   "direita",
+   "direita",
+   "baixo"
+  ],
+  "pagina": "codigo-consertar-carro-nitro-gta-6"
+ },
+ {
+  "grupo": "jogador",
+  "nome": {
+   "pt": "Nitro ilimitado",
+   "en": "Unlimited nitrous",
+   "es": "Nitro ilimitado"
+  },
+  "liberar": {
+   "pt": "Completar 50 saltos acrobáticos",
+   "en": "Complete 50 stunt jumps",
+   "es": "Completa 50 saltos acrobáticos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "direita",
+   "baixo",
+   "baixo",
+   "direita",
+   "baixo",
+   "direita",
+   "direita",
+   "esquerda"
+  ],
+  "pagina": "codigo-consertar-carro-nitro-gta-6"
+ },
+ {
+  "grupo": "combate",
+  "nome": {
+   "pt": "Todas as armas explosivas",
+   "en": "All explosive weapons",
+   "es": "Todas las armas explosivas"
+  },
+  "liberar": {
+   "pt": "Arremessar 100 granadas",
+   "en": "Throw 100 grenades",
+   "es": "Lanza 100 granadas"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigos-armas-explosivas-gta-6"
+ },
+ {
+  "grupo": "combate",
+  "nome": {
+   "pt": "Munição incendiária",
+   "en": "Incendiary ammo",
+   "es": "Munición incendiaria"
+  },
+  "liberar": {
+   "pt": "Queimar 100 inimigos",
+   "en": "Burn 100 enemies",
+   "es": "Quema a 100 enemigos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "baixo",
+   "cima",
+   "direita",
+   "baixo",
+   "baixo"
+  ],
+  "pagina": "codigos-armas-explosivas-gta-6"
+ },
+ {
+  "grupo": "combate",
+  "nome": {
+   "pt": "Garrafas explosivas",
+   "en": "Exploding bottles",
+   "es": "Botellas explosivas"
+  },
+  "liberar": {
+   "pt": "Arremessar 100 coquetéis molotov",
+   "en": "Throw 100 molotovs",
+   "es": "Lanza 100 molotovs"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "baixo",
+   "baixo",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigos-armas-explosivas-gta-6"
+ },
+ {
+  "grupo": "combate",
+  "nome": {
+   "pt": "Escopeta explosiva (Mason & Keen Shortstraw)",
+   "en": "Explosive shotgun (Mason & Keen Shortstraw)",
+   "es": "Escopeta explosiva (Mason & Keen Shortstraw)"
+  },
+  "liberar": {
+   "pt": "Acertar 100 inimigos com explosão",
+   "en": "Hit 100 enemies with explosive damage",
+   "es": "Golpea a 100 enemigos con daño explosivo"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "baixo",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda"
+  ],
+  "pagina": "codigos-armas-explosivas-gta-6"
+ },
+ {
+  "grupo": "combate",
+  "nome": {
+   "pt": "Lança-foguetes Hauners H-AT",
+   "en": "Hauners H-AT launcher",
+   "es": "Lanzador Hauners H-AT"
+  },
+  "liberar": {
+   "pt": "Explodir 100 veículos",
+   "en": "Blow up 100 vehicles",
+   "es": "Destruye 100 vehículos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "direita",
+   "cima",
+   "esquerda",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigos-armas-explosivas-gta-6"
+ },
+ {
+  "grupo": "ambiente",
+  "nome": {
+   "pt": "Adiantar o horário",
+   "en": "Move time forward",
+   "es": "Adelantar el tiempo"
+  },
+  "liberar": {
+   "pt": "Achar 10 relógios colecionáveis",
+   "en": "Find 10 collectible watches",
+   "es": "Encuentra 10 relojes coleccionables"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "direita",
+   "cima",
+   "baixo",
+   "direita",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigo-mudar-clima-gta-6"
+ },
+ {
+  "grupo": "ambiente",
+  "nome": {
+   "pt": "Parar o horário",
+   "en": "Pause time of day",
+   "es": "Pausar la hora del día"
+  },
+  "liberar": {
+   "pt": "Achar 20 relógios colecionáveis",
+   "en": "Find 20 collectible watches",
+   "es": "Encuentra 20 relojes coleccionables"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "baixo",
+   "direita",
+   "cima",
+   "baixo",
+   "direita",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigo-mudar-clima-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Ambulância Interstate",
+   "en": "Interstate Ambulance",
+   "es": "Interstate Ambulance"
+  },
+  "liberar": {
+   "pt": "Encontrar a ambulância (ela fica registrada no Progresso)",
+   "en": "Find it so it is logged in the Progress menu",
+   "es": "Encuéntralo para que quede registrado en el menú Progress"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "direita",
+   "direita"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Airboat 09 (barco de pântano)",
+   "en": "Airboat 09",
+   "es": "Airboat 09"
+  },
+  "liberar": {
+   "pt": "5 desafios de sobrevivência",
+   "en": "5 survival challenges",
+   "es": "5 retos de supervivencia"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "baixo",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Bravado Banshee",
+   "en": "Bravado Banshee",
+   "es": "Bravado Banshee"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de combate",
+   "en": "All combat challenges",
+   "es": "Todos los retos de combate"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Bicicleta Tuff BMX",
+   "en": "Tuff BMX",
+   "es": "Tuff BMX"
+  },
+  "liberar": {
+   "pt": "5 desafios de condicionamento físico",
+   "en": "5 fitness challenges",
+   "es": "5 retos de fitness"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Maibatsu Boomazoom",
+   "en": "Maibatsu Boomazoom",
+   "es": "Maibatsu Boomazoom"
+  },
+  "liberar": {
+   "pt": "5 desafios de compras",
+   "en": "5 shopping challenges",
+   "es": "5 retos de compras"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Nagasaki Carbon RS (moto)",
+   "en": "Nagasaki Carbon RS",
+   "es": "Nagasaki Carbon RS"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de exploração",
+   "en": "All exploration challenges",
+   "es": "Todos los retos de exploración"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Vapid Dominator 1965",
+   "en": "'65 Vapid Dominator",
+   "es": "'65 Vapid Dominator"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de condicionamento físico",
+   "en": "All fitness challenges",
+   "es": "Todos los retos de fitness"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "esquerda",
+   "direita"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Progen Emerus",
+   "en": "Progen Emerus",
+   "es": "Progen Emerus"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de veículo",
+   "en": "All vehicle challenges",
+   "es": "Todos los retos de vehículos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Flamingo inflável",
+   "en": "Inflatable Flamingo",
+   "es": "Inflatable Flamingo"
+  },
+  "liberar": {
+   "pt": "Destruir 50 flamingos de cocaína",
+   "en": "Destroy 50 cocaine flamingos",
+   "es": "Destruye 50 flamencos de cocaína"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "baixo",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Caminhão MTL Pumper",
+   "en": "MTL Pumper",
+   "es": "MTL Pumper"
+  },
+  "liberar": {
+   "pt": "Encontrar o caminhão (registro no Progresso)",
+   "en": "Find it so it is logged in the Progress menu",
+   "es": "Encuéntralo para que quede registrado en el menú Progress"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "direita",
+   "cima"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Táxi Vapid Stanier G2",
+   "en": "Vapid Stanier G2 Taxi",
+   "es": "Vapid Stanier G2 Taxi"
+  },
+  "liberar": {
+   "pt": "5 desafios de esportes",
+   "en": "5 sports challenges",
+   "es": "5 retos deportivos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "direita",
+   "esquerda"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Jato Hauners P-996 Lazer",
+   "en": "Hauners P-996 Lazer",
+   "es": "Hauners P-996 Lazer"
+  },
+  "liberar": {
+   "pt": "Todos os desafios do jogo",
+   "en": "Complete all challenges",
+   "es": "Completa todos los retos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "cima",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigo-aviao-jato-helicoptero-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Avião Lapwing Mallard",
+   "en": "Lapwing Mallard",
+   "es": "Lapwing Mallard"
+  },
+  "liberar": {
+   "pt": "5 desafios de veículo",
+   "en": "5 vehicle challenges",
+   "es": "5 retos de vehículos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "cima",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigo-aviao-jato-helicoptero-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Carrinho de golfe Brimstone Golfer",
+   "en": "Brimstone Golfer",
+   "es": "Brimstone Golfer"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de esportes",
+   "en": "All sports challenges",
+   "es": "Todos los retos deportivos"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Tanque Hauners Rhino",
+   "en": "Hauners Rhino Tank",
+   "es": "Hauners Rhino Tank"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de sobrevivência",
+   "en": "All survival challenges",
+   "es": "Todos los retos de supervivencia"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "esquerda",
+   "cima"
+  ],
+  "pagina": "codigo-tanque-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Moto Maibatsu Sanchez",
+   "en": "Maibatsu Sanchez",
+   "es": "Maibatsu Sanchez"
+  },
+  "liberar": {
+   "pt": "5 desafios criminosos",
+   "en": "5 criminal challenges",
+   "es": "5 retos criminales"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "cima"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Helicóptero Nagasaki Sea Sparrow",
+   "en": "Nagasaki Sea Sparrow",
+   "es": "Nagasaki Sea Sparrow"
+  },
+  "liberar": {
+   "pt": "5 desafios de exploração",
+   "en": "5 exploration challenges",
+   "es": "5 retos de exploración"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "cima",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigo-aviao-jato-helicoptero-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Lancha Speeder 700 GT",
+   "en": "Speeder 700 GT",
+   "es": "Speeder 700 GT"
+  },
+  "liberar": {
+   "pt": "5 desafios de combate",
+   "en": "5 combat challenges",
+   "es": "5 retos de combate"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "baixo",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Truffade Thrax",
+   "en": "Truffade Thrax",
+   "es": "Truffade Thrax"
+  },
+  "liberar": {
+   "pt": "Todos os desafios de compras",
+   "en": "All shopping challenges",
+   "es": "Todos los retos de compras"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "direita",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "veiculos",
+  "nome": {
+   "pt": "Moto Western Zombie Bobber",
+   "en": "Western Zombie Bobber",
+   "es": "Western Zombie Bobber"
+  },
+  "liberar": {
+   "pt": "Todos os desafios criminosos",
+   "en": "All criminal challenges",
+   "es": "Todos los retos criminales"
+  },
+  "efeito": {
+   "pt": "",
+   "en": "",
+   "es": ""
+  },
+  "seq": [
+   "esquerda",
+   "cima",
+   "direita",
+   "baixo",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigos-de-carros-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Golden Hour",
+   "en": "Golden Hour",
+   "es": "Golden Hour"
+  },
+  "liberar": {
+   "pt": "Passar 4 horas de mãos dadas",
+   "en": "Spend 4 hours holding hands",
+   "es": "Pasa 4 horas tomados de la mano"
+  },
+  "efeito": {
+   "pt": "Tom dourado e tela de cinema",
+   "en": "Golden tint, widescreen",
+   "es": "Tono dorado, pantalla panorámica"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "cima"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Powdered Sugar",
+   "en": "Powdered Sugar",
+   "es": "Powdered Sugar"
+  },
+  "liberar": {
+   "pt": "Escanear todos os detritos espaciais com o WAiNK",
+   "en": "Scan all space debris with WAiNK",
+   "es": "Escanea toda la basura espacial con WAiNK"
+  },
+  "efeito": {
+   "pt": "Mundo branco e brilhante",
+   "en": "White, sparkly world",
+   "es": "Mundo blanco y brillante"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "direita"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Pinhole",
+   "en": "Pinhole",
+   "es": "Pinhole"
+  },
+  "liberar": {
+   "pt": "25 operações de gangue com o parceiro",
+   "en": "25 gang operations with your partner",
+   "es": "25 operaciones de pandilla con tu pareja"
+  },
+  "efeito": {
+   "pt": "Câmera pinhole",
+   "en": "Pinhole camera",
+   "es": "Cámara estenopeica"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "baixo"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Neon Jungle",
+   "en": "Neon Jungle",
+   "es": "Neon Jungle"
+  },
+  "liberar": {
+   "pt": "Achar os 16 veículos Girlypop",
+   "en": "Find all 16 Girlypop vehicles",
+   "es": "Encuentra los 16 vehículos Girlypop"
+  },
+  "efeito": {
+   "pt": "Luzes neon",
+   "en": "Neon highlights",
+   "es": "Destellos de neón"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "cima",
+   "esquerda"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Yesteryear",
+   "en": "Yesteryear",
+   "es": "Yesteryear"
+  },
+  "liberar": {
+   "pt": "Encontrar o Ridgway",
+   "en": "Discover the Ridgway",
+   "es": "Descubre el Ridgway"
+  },
+  "efeito": {
+   "pt": "TV antiga preto e branco",
+   "en": "Black and white CRT TV",
+   "es": "TV CRT en blanco y negro"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "cima"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Cataclysm",
+   "en": "Cataclysm",
+   "es": "Cataclysm"
+  },
+  "liberar": {
+   "pt": "Encontrar o Vamos da Martha (registro no Progresso)",
+   "en": "Discover Martha's Vamos",
+   "es": "Descubre el Martha's Vamos"
+  },
+  "efeito": {
+   "pt": "Fumaça escura no mundo",
+   "en": "Murky smoke",
+   "es": "Humo turbio"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "direita"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Videotape",
+   "en": "Videotape",
+   "es": "Videotape"
+  },
+  "liberar": {
+   "pt": "50 atividades com o parceiro",
+   "en": "50 activities with your partner",
+   "es": "50 actividades con tu pareja"
+  },
+  "efeito": {
+   "pt": "Fita de vídeo",
+   "en": "VHS look",
+   "es": "Aspecto VHS"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "baixo"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Dark Mirror",
+   "en": "Dark Mirror",
+   "es": "Dark Mirror"
+  },
+  "liberar": {
+   "pt": "Ganhar US$ 500 mil vendendo veículos",
+   "en": "Make $500,000 selling vehicles",
+   "es": "Gana $500,000 vendiendo vehículos"
+  },
+  "efeito": {
+   "pt": "Mundo de cabeça para baixo e escuro",
+   "en": "Upside-down, black world",
+   "es": "Mundo al revés y negro"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "direita",
+   "esquerda"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Migraine",
+   "en": "Migraine",
+   "es": "Migraine"
+  },
+  "liberar": {
+   "pt": "Sobreviver 6 minutos com 6 estrelas de procurado",
+   "en": "Survive 6 minutes with a 6-star wanted level",
+   "es": "Sobrevive 6 minutos con nivel de búsqueda de 6 estrellas"
+  },
+  "efeito": {
+   "pt": "Imagem borrada e distorcida",
+   "en": "Blurry, distorted",
+   "es": "Borroso y distorsionado"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "baixo",
+   "cima"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Bubblegum",
+   "en": "Bubblegum",
+   "es": "Bubblegum"
+  },
+  "liberar": {
+   "pt": "Achar as 24 figurinhas do Vice City Flamingos",
+   "en": "Find all 24 Vice City Flamingos cards",
+   "es": "Encuentra las 24 tarjetas Vice City Flamingos"
+  },
+  "efeito": {
+   "pt": "Roxo e amarelo com brilho",
+   "en": "Purple and yellow sparkle",
+   "es": "Brillo morado y amarillo"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "baixo",
+   "baixo"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Fast Forward",
+   "en": "Fast Forward",
+   "es": "Fast Forward"
+  },
+  "liberar": {
+   "pt": "50 meditações",
+   "en": "Complete 50 meditations",
+   "es": "Completa 50 meditaciones"
+  },
+  "efeito": {
+   "pt": "Borrão de movimento e nuvens rápidas",
+   "en": "Motion blur, fast clouds",
+   "es": "Desenfoque de movimiento, nubes rápidas"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "baixo",
+   "esquerda"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Fisheye",
+   "en": "Fisheye",
+   "es": "Fisheye"
+  },
+  "liberar": {
+   "pt": "Pescar 100 peixes",
+   "en": "Catch 100 fish",
+   "es": "Atrapa 100 peces"
+  },
+  "efeito": {
+   "pt": "Olho de peixe",
+   "en": "Fisheye lens",
+   "es": "Lente ojo de pez"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "esquerda",
+   "cima"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Faded Glory",
+   "en": "Faded Glory",
+   "es": "Faded Glory"
+  },
+  "liberar": {
+   "pt": "Roubar 50 lojas com o parceiro",
+   "en": "Rob 50 stores with your partner",
+   "es": "Roba 50 tiendas con tu pareja"
+  },
+  "efeito": {
+   "pt": "TV antiga colorida",
+   "en": "Color CRT TV",
+   "es": "TV CRT a color"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "esquerda",
+   "direita"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Pixel Art",
+   "en": "Pixel Art",
+   "es": "Pixel Art"
+  },
+  "liberar": {
+   "pt": "Ganhar US$ 250 mil vendendo colecionáveis",
+   "en": "Make $250,000 selling collectibles",
+   "es": "Gana $250,000 vendiendo coleccionables"
+  },
+  "efeito": {
+   "pt": "Imagem pixelada",
+   "en": "Pixelated",
+   "es": "Pixelado"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "esquerda",
+   "baixo"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ },
+ {
+  "grupo": "filtros",
+  "nome": {
+   "pt": "Hellscape",
+   "en": "Hellscape",
+   "es": "Hellscape"
+  },
+  "liberar": {
+   "pt": "Roubar 100 viaturas da polícia",
+   "en": "Steal 100 police vehicles",
+   "es": "Roba 100 vehículos de policía"
+  },
+  "efeito": {
+   "pt": "Mundo vermelho e laranja, com calor",
+   "en": "Red and orange heat haze",
+   "es": "Calor rojo y naranja"
+  },
+  "seq": [
+   "baixo",
+   "baixo",
+   "cima",
+   "direita",
+   "direita",
+   "cima",
+   "esquerda",
+   "esquerda",
+   "esquerda",
+   "esquerda"
+  ],
+  "pagina": "codigos-filtros-de-tela-gta-6"
+ }
+]

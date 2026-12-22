@@ -23,7 +23,7 @@ historico:
   - { data: "2026-11-25T09:39:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: the same sequence shows up in Bubs and GamesRadar+." }
 perguntas:
-  - { p: "How do you unlock max ammo in GTA 6?", r: "Win 25 bronze medals or better at shooting ranges (PC Gamer says 20), after beating the story." }
+  - { p: "How do you unlock max ammo in GTA 6?", r: "Win 25 bronze medals or better at shooting ranges, after beating the story." }
 ---
 
 The max ammo cheat in GTA 6 is **Down, Up, Right, Down, Left, Left, Up, Up, Down, Left**. What it does: refills all your ammo to the max. It refills your ammo once; it does not make it infinite. That is the [infinite ammo cheat](../gta-6-infinite-ammo-cheat/).

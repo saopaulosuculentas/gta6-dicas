@@ -57,3 +57,5 @@ PowerPyx dice que te llegan **$12,000** por BuckMe apenas te bajas del avión. D
 ## Si dejaste el rifle
 
 PowerPyx pone el Pete's KZ-59 entre las armas que se pueden perder para siempre. Si te fuiste sin él, carga una partida guardada de antes de la misión. Las demás están en [armas legendarias que se pierden](../armas-legendarias-que-se-pierden-gta-6/).
+
+Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

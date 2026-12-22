@@ -1,0 +1,188 @@
+---
+// "Meu jogo": junta o que a pessoa marcou nas ferramentas, sugere o que fazer agora, gera uma imagem para
+// compartilhar e passa o progresso para outro aparelho por código. Tudo no navegador: nada é enviado.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u, linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_PROGRESSO, ROTAS_MELHORIAS, ROTAS_MEU_JOGO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import { MAPA } from '../lib/mapaPontos';
+import { MELHORIAS, MEDITACOES } from '../data/melhorias';
+import TROFEUS from '../data/trofeus.json';
+import MISSOES from '../data/missoes.json';
+import METEORITOS from '../data/meteoritos.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+type Tri<V = string> = { pt: V; en: V; es: V };
+const L = <V,>(o: Tri<V>) => tr(lang, o);
+
+const pontos = MAPA.pontos.filter((p) => p.status === 'confirmado');
+const trofeus = TROFEUS.itens as { id: string; nome_en: string; nome_pt: string | null; nome_es: string | null; fazer: Tri; grupo: string }[];
+const capitulos = MISSOES.capitulos as { n: number; itens: { id: string; nome: string | null; resumo: Tri }[] }[];
+const meteoritos = METEORITOS.pontos as { id: string; regiao: Tri; ponto: Tri; status: string }[];
+const nMelhorias = MELHORIAS.length * 2 + MEDITACOES.reduce((n, m) => n + m.conta, 0);
+const nMissoes = capitulos.reduce((n, c) => n + c.itens.length, 0);
+const escondida = L({ pt: 'Missão escondida', en: 'Hidden mission', es: 'Misión oculta' });
+
+const cartoes = [
+  { id: 'missoes', chave: 'macetes-missoes', total: nMissoes, cor: 'var(--coral)', href: u(ROTAS_MISSOES[lang]), nome: L({ pt: 'História', en: 'Story', es: 'Historia' }), un: L({ pt: 'missões', en: 'missions', es: 'misiones' }) },
+  { id: 'trofeus', chave: 'macetes-trofeus', total: trofeus.length, cor: '#ffcf4a', href: u(ROTAS_TROFEUS[lang]), nome: L({ pt: 'Troféus', en: 'Trophies', es: 'Trofeos' }), un: L({ pt: 'troféus', en: 'trophies', es: 'trofeos' }) },
+  { id: 'mapa', chave: 'macetes-progresso', total: pontos.length, cor: 'var(--menta)', href: u(ROTAS_PROGRESSO[lang]), nome: L({ pt: 'Mapa', en: 'Map', es: 'Mapa' }), un: L({ pt: 'achados', en: 'finds', es: 'hallazgos' }) },
+  { id: 'melhorias', chave: 'macetes-melhorias', total: nMelhorias, cor: 'var(--azul)', href: u(ROTAS_MELHORIAS[lang]), nome: L({ pt: 'Melhorias', en: 'Upgrades', es: 'Mejoras' }), un: L({ pt: 'feitas', en: 'done', es: 'hechas' }) },
+  { id: 'meteoritos', chave: 'macetes-meteoritos', total: meteoritos.length, cor: 'var(--rosa)', href: u(ROTAS_METEORITOS[lang]), nome: L({ pt: 'Meteoritos', en: 'Meteorites', es: 'Meteoritos' }), un: L({ pt: 'pedras', en: 'rocks', es: 'piedras' }) },
+];
+
+const mapa = linkAba('mapa', lang);
+const condados = [...new Set(pontos.map((p) => p.condado).filter((c): c is string => Boolean(c)))].sort();
+// lista enxuta para as sugestões: i = id, t = título, s = complemento, h = link, c = condado
+const dados = {
+  ids: { missoes: capitulos.flatMap((c) => c.itens.map((m) => m.id)), trofeus: trofeus.map((x) => x.id), mapa: pontos.map((p) => p.id), meteoritos: meteoritos.map((p) => p.id) },
+  capitulos: capitulos.map((c) => ({ n: c.n, q: c.itens.length })),
+  missoes: capitulos.flatMap((c) => c.itens.map((m) => ({ i: m.id, t: m.nome ?? escondida, s: `${L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' })} ${c.n}. ${m.resumo[lang]}` }))),
+  mapa: pontos.map((p) => ({ i: p.id, t: p.titulo[lang], s: [p.bairro, p.resumo[lang]].filter(Boolean).join('. '), h: `${mapa}#p-${p.id}`, c: p.condado, k: MAPA.categorias.find((c) => c.id === p.categoria)?.nome[lang] })),
+  trofeus: trofeus.filter((x) => !['historia', 'platina'].includes(x.grupo)).map((x) => ({ i: x.id, t: (lang === 'pt' ? x.nome_pt : lang === 'es' ? x.nome_es : null) ?? x.nome_en, s: x.fazer[lang] })),
+};
+
+const txt = {
+  capitulo: L({ pt: 'Capítulo', en: 'Chapter', es: 'Capítulo' }),
+  zerou: L({ pt: 'História terminada', en: 'Story finished', es: 'Historia terminada' }),
+  vazio: L({ pt: 'Você ainda não marcou nada. Comece pela história: leva um toque.', en: 'You have not ticked anything yet. Start with the story: it takes one tap.', es: 'Todavía no marcaste nada. Empieza por la historia: es un toque.' }),
+  missao: L({ pt: 'Próxima missão', en: 'Next mission', es: 'Próxima misión' }),
+  trofeu: L({ pt: 'Troféu', en: 'Trophy', es: 'Trofeo' }),
+  verMapa: L({ pt: 'Ver no mapa', en: 'On the map', es: 'Ver en el mapa' }),
+  abrir: L({ pt: 'Abrir', en: 'Open', es: 'Abrir' }),
+  feito: L({ pt: 'Já fiz', en: 'Done it', es: 'Ya lo hice' }),
+  nada: L({ pt: 'Você já marcou tudo por aqui. Escolha outro condado.', en: 'You have ticked everything here. Pick another county.', es: 'Ya marcaste todo por aquí. Elige otro condado.' }),
+  copiado: L({ pt: 'Código copiado. Cole no outro aparelho.', en: 'Code copied. Paste it on the other device.', es: 'Código copiado. Pégalo en el otro dispositivo.' }),
+  copieMao: L({ pt: 'Não deu para copiar sozinho: selecione o código e copie.', en: 'Could not copy automatically: select the code and copy it.', es: 'No se pudo copiar solo: selecciona el código y cópialo.' }),
+  importado: L({ pt: 'Pronto, progresso somado ao deste aparelho.', en: 'Done, progress added to this device.', es: 'Listo, el progreso se sumó al de este dispositivo.' }),
+  invalido: L({ pt: 'Esse código não é daqui ou veio cortado. Copie de novo.', en: 'That code is not ours or got cut off. Copy it again.', es: 'Ese código no es de aquí o vino cortado. Cópialo de nuevo.' }),
+  meu: L({ pt: 'Meu GTA 6', en: 'My GTA 6', es: 'Mi GTA 6' }),
+  arquivo: L({ pt: 'meu-gta-6.png', en: 'my-gta-6.png', es: 'mi-gta-6.png' }),
+};
+const curto = L({ pt: 'Meu jogo', en: 'My game', es: 'Mi partida' });
+const titulo = L({ pt: 'Meu jogo: seu progresso no GTA 6', en: 'My game: your GTA 6 progress', es: 'Mi partida: tu progreso en GTA 6' });
+const tituloSeo = L({ pt: 'O que fazer no GTA 6? Seu progresso e sugestões', en: 'What to Do Next in GTA 6? Progress and Ideas', es: '¿Qué hacer en GTA 6? Tu progreso y sugerencias' });
+const descricao = L({
+  pt: 'Veja quanto falta da história, dos troféus e do mapa do GTA 6 numa página só, receba sugestões do que fazer agora perto de onde você está e gere uma imagem para mandar aos amigos.',
+  en: 'See how much of the GTA 6 story, trophies and map you have left on one page, get ideas for what to do next near you, and make an image to send to friends.',
+  es: 'Mira cuánto te falta de la historia, los trofeos y el mapa de GTA 6 en una sola página, recibe ideas de qué hacer cerca de donde estás y crea una imagen para tus amigos.',
+});
+const perguntas = [
+  { p: L({ pt: 'O que fazer no GTA 6 depois de zerar?', en: 'What is there to do in GTA 6 after the story?', es: '¿Qué hacer en GTA 6 después de terminar la historia?' }), r: L({ pt: `Tem bastante: são ${pontos.length} achados confirmados no nosso mapa, ${trofeus.length} troféus e as missões de quem você conhece na rua. Escolha o condado em que você está e o painel sugere três coisas por vez.`, en: `Plenty: there are ${pontos.length} confirmed finds on our map, ${trofeus.length} trophies and the missions from people you meet on the street. Pick the county you are in and the page suggests three things at a time.`, es: `Bastante: hay ${pontos.length} hallazgos confirmados en nuestro mapa, ${trofeus.length} trofeos y las misiones de la gente que conoces en la calle. Elige el condado donde estás y la página te sugiere tres cosas a la vez.` }) },
+  { p: L({ pt: 'Dá para passar o progresso do computador para o celular?', en: 'Can I move my progress from my computer to my phone?', es: '¿Puedo pasar mi progreso de la computadora al celular?' }), r: L({ pt: 'Dá. Aperte "Copiar meu código" num aparelho e cole no outro. O que estiver marcado nos dois se soma, nada é apagado.', en: 'Yes. Press "Copy my code" on one device and paste it on the other. Whatever is ticked on both gets merged and nothing is erased.', es: 'Sí. Toca "Copiar mi código" en un dispositivo y pégalo en el otro. Lo marcado en ambos se suma y no se borra nada.' }) },
+  { p: L({ pt: 'Vocês veem o meu progresso?', en: 'Can you see my progress?', es: '¿Ustedes ven mi progreso?' }), r: L({ pt: 'Não. Tudo fica no seu navegador, inclusive a imagem, que é desenhada no seu aparelho. Se você limpar os dados do navegador, o progresso some: guarde o código.', en: 'No. Everything stays in your browser, even the image, which is drawn on your device. If you clear your browser data the progress is gone, so keep the code.', es: 'No. Todo queda en tu navegador, incluso la imagen, que se dibuja en tu dispositivo. Si borras los datos del navegador, el progreso se pierde: guarda el código.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_MEU_JOGO, titulo, perguntas)} alternativa={alternativas(ROTAS_MEU_JOGO)}>
+  <CabecaFerramenta lang={lang} trilho={curto} titulo={titulo}>
+    {L({
+      pt: 'Tudo o que você marca nas ferramentas do site aparece aqui. Sem conta: fica no seu navegador.',
+      en: 'Everything you tick in the site’s tools shows up here. No account: it stays in your browser.',
+      es: 'Todo lo que marcas en las herramientas del sitio aparece aquí. Sin cuenta: queda en tu navegador.',
+    })}
+  </CabecaFerramenta>
+
+  <main class="miolo meujogo" data-meujogo data-txt={JSON.stringify(txt)}>
+    <p class="meujogo__fase" data-fase>{txt.vazio}</p>
+    <ul class="meujogo__cartoes">
+      {cartoes.map((c) => (
+        <li style={`--cor:${c.cor}`} data-cartao={c.id} data-chave={c.chave} data-total={c.total} data-nome={c.nome}>
+          <a href={c.href}>
+            <strong>{c.nome}</strong>
+            <span class="meujogo__pct" data-pct>0%</span>
+            <span class="progresso__barra progresso__barra--fina"><span data-barra style="width:0%"></span></span>
+            <small><b data-n>0</b> / {c.total} {c.un}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <section class="meujogo__agora" aria-labelledby="agora">
+      <div class="meujogo__topo">
+        <h2 id="agora">{L({ pt: 'O que fazer agora?', en: 'What should I do now?', es: '¿Qué hago ahora?' })}</h2>
+        <label>
+          {L({ pt: 'Estou em', en: 'I am in', es: 'Estoy en' })}
+          <select data-condado>
+            <option value="">{L({ pt: 'qualquer lugar', en: 'any place', es: 'cualquier lugar' })}</option>
+            {condados.map((c) => <option value={c}>{c}</option>)}
+          </select>
+        </label>
+        <button type="button" class="meujogo__botao" data-sortear>{L({ pt: 'Me dê outras', en: 'Give me others', es: 'Dame otras' })}</button>
+      </div>
+      <ul data-sugestoes>
+        <li class="meujogo__semjs">{L({ pt: 'Ligue o JavaScript do navegador para ver as sugestões.', en: 'Turn on JavaScript in your browser to see suggestions.', es: 'Activa JavaScript en el navegador para ver sugerencias.' })}</li>
+      </ul>
+    </section>
+
+    <Anuncio formato="artigo" />
+
+    <section class="meujogo__duas">
+      <div>
+        <h2>{L({ pt: 'Mostre aos amigos', en: 'Show your friends', es: 'Muéstralo a tus amigos' })}</h2>
+        <p>{L({ pt: 'Vira uma imagem com o seu progresso, pronta para o WhatsApp ou os stories.', en: 'Turns your progress into an image, ready for chats or stories.', es: 'Convierte tu progreso en una imagen, lista para WhatsApp o las historias.' })}</p>
+        <button type="button" class="meujogo__botao" data-imagem>{L({ pt: 'Criar imagem', en: 'Make image', es: 'Crear imagen' })}</button>
+        <img data-previa alt={L({ pt: 'Imagem com o seu progresso no GTA 6', en: 'Image with your GTA 6 progress', es: 'Imagen con tu progreso en GTA 6' })} width="1080" height="1350" hidden />
+      </div>
+      <div>
+        <h2>{L({ pt: 'Leve para outro aparelho', en: 'Move to another device', es: 'Llévalo a otro dispositivo' })}</h2>
+        <p>{L({ pt: 'Copie o código aqui e cole no outro aparelho. O progresso se soma, nada se perde.', en: 'Copy the code here and paste it on the other device. Progress is merged, nothing is lost.', es: 'Copia el código aquí y pégalo en el otro dispositivo. El progreso se suma y no se pierde nada.' })}</p>
+        <button type="button" class="meujogo__botao" data-copiar>{L({ pt: 'Copiar meu código', en: 'Copy my code', es: 'Copiar mi código' })}</button>
+        <label class="meujogo__colar">
+          <span>{L({ pt: 'Código', en: 'Code', es: 'Código' })}</span>
+          <textarea rows="3" spellcheck="false" autocomplete="off" data-codigo placeholder="M6-..."></textarea>
+        </label>
+        <button type="button" class="meujogo__botao meujogo__botao--leve" data-importar>{L({ pt: 'Usar este código', en: 'Use this code', es: 'Usar este código' })}</button>
+        <p class="meujogo__aviso" role="status" data-aviso></p>
+      </div>
+    </section>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
+    </section>
+    <script type="application/json" id="meujogo-dados" set:html={JSON.stringify(dados)}></script>
+  </main>
+</Base>
+
+<style>
+  .meujogo__fase { font-family: var(--f-titulo); font-size: 1.7rem; line-height: 1.15; margin: 0 0 14px; color: var(--ambar); }
+  .meujogo__cartoes { list-style: none; margin: 0 0 26px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+  .meujogo__cartoes a { display: block; height: 100%; padding: 14px 16px; background: var(--placa); border: 1px solid var(--linha); border-top: 4px solid var(--cor); border-radius: var(--raio); text-decoration: none; }
+  .meujogo__cartoes a:hover { border-color: var(--cor); }
+  .meujogo__cartoes strong { display: block; }
+  .meujogo__pct { display: block; font-family: var(--f-titulo); font-weight: 800; font-size: 2.6rem; line-height: 1.05; color: var(--cor); }
+  .meujogo__cartoes .progresso__barra { display: block; }
+  .meujogo__cartoes small { color: var(--nevoa); }
+  .meujogo__agora { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px; margin-bottom: 26px; }
+  .meujogo__topo { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .meujogo__topo h2 { margin: 0; flex: 1 1 220px; }
+  .meujogo__topo select { font: inherit; font-size: 0.95rem; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--linha); background: var(--tinta); color: var(--papel); }
+  .meujogo__botao { font: 700 0.95rem var(--f-corpo); padding: 10px 16px; border-radius: 99px; border: 0; background: var(--menta); color: var(--tinta); cursor: pointer; }
+  .meujogo__botao:hover { filter: brightness(1.1); }
+  .meujogo__botao--leve { background: var(--placa-2); color: var(--papel); border: 1px solid var(--linha); }
+  .meujogo ul[data-sugestoes] { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+  .meujogo ul[data-sugestoes] :global(li) { padding: 14px; background: var(--placa-2); border-radius: 10px; display: flex; flex-direction: column; gap: 4px; }
+  .meujogo ul[data-sugestoes] :global(em) { font-style: normal; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--menta); }
+  .meujogo ul[data-sugestoes] :global(small) { color: var(--nevoa); line-height: 1.4; }
+  .meujogo ul[data-sugestoes] :global(p) { margin: auto 0 0; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+  .meujogo ul[data-sugestoes] :global(a) { color: var(--ambar); font-weight: 600; }
+  .meujogo__duas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .meujogo__duas > div { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px; }
+  .meujogo__duas h2 { margin: 0; }
+  .meujogo__duas img { display: block; width: 100%; max-width: 320px; height: auto; margin-top: 14px; border-radius: 10px; }
+  .meujogo__duas img[hidden] { display: none; }
+  .meujogo__colar { display: block; margin: 14px 0 10px; font-size: 0.9rem; color: var(--nevoa); }
+  .meujogo__colar textarea { display: block; width: 100%; margin-top: 4px; font: 0.85rem ui-monospace, Consolas, monospace; padding: 10px; border-radius: 8px; border: 1px solid var(--linha); background: var(--tinta); color: var(--papel); resize: vertical; }
+  .meujogo__aviso { min-height: 1.5em; margin: 10px 0 0; color: var(--menta); font-size: 0.92rem; }
+</style>
+
+<script>
+  import { iniciaMeuJogo } from '../lib/meuJogo';
+  iniciaMeuJogo();
+</script>

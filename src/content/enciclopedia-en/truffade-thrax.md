@@ -46,7 +46,7 @@ perguntas:
 - **Getting Andrew Node's Thrax:** in Chapter 3, Cal texts you about the **No Flusher** group. Scan the **10 manhole covers** with a blue toilet painted on them using WAiNK, open a shed in Ocean Beach with the code **8554013** and read the address on the laptop inside. GameSpot and RageGamingVideos both show this route.
 - **Short on cash?** Park it in one of your garages until you have the $70,000.
 - **Randy's list:** the Thrax is one of the last cars on the list. It only shows up at the Dalton Island Club after you deliver the [Mamba GT](../mamba-gt/) and Randy calls you.
-- **Cheat:** there's a cheat that spawns the Thrax. It unlocks after **all shopping challenges**, and the button sequence hasn't been published yet.
+- **Cheat:** there's a cheat that spawns the Thrax. It unlocks after **all shopping challenges**, and the sequence is Left, Up, Right, Down, Left, Right, Up, Up. See [car cheats](../../tip/gta-6-car-cheats/).
 
 Full steps in [where to find the Truffade Thrax](../../tip/gta-6-truffade-thrax-location/). For Randy's car, see [Randy's rare car list](../../tip/gta-6-rare-car-locations-randy/). To register it, see [how to sell and register cars](../../tip/gta-6-how-to-sell-cars/).
 

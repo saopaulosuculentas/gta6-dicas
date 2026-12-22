@@ -43,6 +43,6 @@ perguntas:
 
 - **Positive Mental Attitude:** meditate at every spot in Leonida, all 18. See the [trophy list](../../tip/gta-6-trophies-achievements-list/).
 - **100%:** the checklist asks for **15 of 18** spots. See the [100% checklist](../../tip/gta-6-100-percent-completion-checklist/).
-- **Fast Forward cheat:** unlocks after **50 meditations** and gives the world motion blur and fast clouds. Its button sequence hasn't been published yet. See [all cheats](../../tip/all-gta-6-cheats-list/).
+- **Fast Forward cheat:** unlocks after **50 meditations** and gives the world motion blur and fast clouds. The sequence is in [all screen filters](../../tip/gta-6-screen-filter-cheats/).
 
 Cheats only work after you finish the story, so meditations you do during it still count toward the 50.

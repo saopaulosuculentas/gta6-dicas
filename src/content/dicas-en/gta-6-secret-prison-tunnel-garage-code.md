@@ -11,7 +11,7 @@ imagens:
   - { arquivo: "tunel-secreto-prisao-codigo-garagem-gta-6/convict-kalinga.webp", legenda: "The Convict Kalinga .50 in the weapon wheel after you pick it up at the end of the tunnel.", canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48&t=93s", minuto: "1:33" }
   - { arquivo: "tunel-secreto-prisao-codigo-garagem-gta-6/teclado-garagem.webp", legenda: "Typing the card's code on the shed keypad: the first three digits, 120, already on the display.", canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48&t=232s", minuto: "3:52" }
 fontes:
-  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards", titulo: "GTA 6: How to Find the Secret Prison Tunnel (Safe Code & Rewards)", data: "2026-12-02T05:46:30-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
 atualizado_em: "2026-12-16T08:47:00-03:00"

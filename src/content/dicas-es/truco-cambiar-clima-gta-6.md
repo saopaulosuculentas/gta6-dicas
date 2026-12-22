@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "2:30", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T20:02:00-03:00"
 historico:
+  - { data: "2026-12-22T20:02:00-03:00", nota: "Se agregaron los dos trucos de horario." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Se agregó una imagen del juego antes de la foto ilustrativa." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Publicado como confirmado: la misma secuencia aparece en Bubs, GamesRadar+ y PC Gamer." }
 perguntas:
@@ -46,6 +47,7 @@ Según GamesRadar+, necesitas **revelar todo el mapa**. El progreso que hiciste 
 - Ningún truco funciona antes de terminar la historia principal (91 misiones, según PC Gamer). Después aparece una opción Cheats en la pestaña Progress del menú de pausa.
 - Usar cualquier truco desactiva los trofeos, los logros y el guardado hasta que salgas del juego. Guarda antes.
 - Bubs dice que basta con terminar la historia. Si no aparece desbloqueado después del final, revela todo el mapa.
+- También hay dos trucos de horario. **Adelantar el tiempo:** Abajo, Derecha, Arriba, Abajo, Derecha, Arriba, Arriba (encuentra 10 [relojes coleccionables](../relojes-de-lujo-ubicaciones-gta-6/)). **Pausar la hora:** Abajo, Derecha, Arriba, Abajo, Derecha, Arriba, Izquierda (encuentra 20). Los tres empiezan igual; solo cambia el último botón.
 - La secuencia coincide en Bubs, GamesRadar+ y PC Gamer, así que la etiqueta es "Confirmado".
 
 Mira también [cómo usar y desbloquear trucos en GTA 6](../como-usar-trucos-gta-6/) y la [lista completa de los 61 trucos](../trucos-gta-6-lista-completa/).

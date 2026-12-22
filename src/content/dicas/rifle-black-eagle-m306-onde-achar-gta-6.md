@@ -8,7 +8,7 @@ plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "rifle-black-eagle-m306-onde-achar-gta-6/pegando-m306.webp", legenda: "A Lucia pega o Black Eagle Import M306 TMR: o nome aparece na tela.", canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", minuto: "2:08" }
 fontes:
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "2:08", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=NsJ4RIdL0x8", titulo: "GTA 6 - 9 Secret & GOLD Weapons You NEED To Get! (All Unique  Locations)", minuto: "10:21", data: "2026-11-20T15:00:07-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=WH8IfSdpB0w", titulo: "15 Secret Weapons NOBODY Told Me About (GTA 6)", minuto: "21:36", data: "2026-11-21T14:55:42-03:00" }
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=cVBUlscWYR0", titulo: "GTA 6 - Black Eagle Warehouse Walkthrough (All Codes)", minuto: "1:08", data: "2026-11-28T23:29:05-03:00" }

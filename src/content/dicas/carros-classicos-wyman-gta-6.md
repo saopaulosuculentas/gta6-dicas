@@ -10,7 +10,7 @@ imagens:
   - { arquivo: "carros-classicos-wyman-gta-6/carro-classico-bandeira.webp", legenda: "Um dos carros clássicos do Wyman, com pintura de bandeira.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", minuto: "1:05" }
   - { arquivo: "oficial/grassrivers.webp", legenda: "Interior de Leonida, onde ficam várias peças. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
-  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 – How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=uEb1_rhWjmI", titulo: "GTA 6 - How To Get All Of Wyman's Car Collection (All 5 Classic Cars)", minuto: "0:00", data: "2026-11-20T16:04:50-03:00" }
   - { tipo: site, canal: "Clips Leonida (TikTok)", url: "https://www.tiktok.com/@clipsleonida/video/7711039647089954061", titulo: "You asked where all 15 of Wyman's classic car parts are in GTA 6", data: "2026-11-22T13:52:32-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/", titulo: "GTA 6 Find Cars for Wyman Walkthrough - All Wyman Car Locations", data: "2026-11-30T12:00:00-03:00" }
 descoberto_em: "2026-11-24T07:45:00-03:00"

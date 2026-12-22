@@ -70,7 +70,7 @@ Save your game before trying anything.
 - 21 vehicle spawns (cars, bikes, boats, planes and a tank)
 - 16 screen filters (visual only)
 
-Many sequences haven't been published yet, because outlets are unlocking cheats as they go. The [full list](../all-gta-6-cheats-list/) is updated every round.
+All 61 sequences are now known and are in the [full list](../all-gta-6-cheats-list/).
 
 ## Watch out for fake lists
 

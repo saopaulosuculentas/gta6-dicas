@@ -1,0 +1,79 @@
+---
+// Mapa enxuto que outros sites colocam num iframe. Sem anúncio, sem medição e fora do Google (noindex).
+// ?cat=colecionavel mostra só uma categoria; ?p=<id do ponto> abre já naquele lugar.
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { linkAba } from '../lib/estilo';
+import { MAPA, visualCategoria, linkDicaPonto } from '../lib/mapaPontos';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const abs = (c: string) => new URL(c, Astro.site).href;
+const pontos = MAPA.pontos.filter((p) => p.status === 'confirmado').map((p) => ({ i: p.id, n: p.titulo[lang], c: p.categoria, b: p.bairro, x: p.x, y: p.y, r: p.resumo[lang], l: abs(linkDicaPonto(p, lang) ?? linkAba('mapa', lang)) }));
+const cats = Object.fromEntries(MAPA.categorias.map((c) => [c.id, { n: c.nome[lang], ...visualCategoria(c.id) }]));
+const dados = { pontos, cats, base: u('/mapa/leonida'), ver: L({ pt: 'Ver a dica', en: 'Open the guide', es: 'Ver la guía' }) };
+---
+
+<!doctype html>
+<html lang={L({ pt: 'pt-BR', en: 'en', es: 'es' })}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>{L({ pt: 'Mapa do GTA 6', en: 'GTA 6 map', es: 'Mapa de GTA 6' })}</title>
+    <link rel="canonical" href={abs(linkAba('mapa', lang))} />
+  </head>
+  <body>
+    <div id="mapa" role="application" aria-label={L({ pt: 'Mapa interativo do GTA 6', en: 'Interactive GTA 6 map', es: 'Mapa interactivo de GTA 6' })}></div>
+    <p class="pe">
+      <a href={abs(linkAba('mapa', lang))} target="_blank" rel="noopener"><b>Macetes GTA 6</b> {L({ pt: 'mapa completo', en: 'full map', es: 'mapa completo' })}</a>
+      <span>{L({ pt: 'Mapa: Rockstar Games', en: 'Map: Rockstar Games', es: 'Mapa: Rockstar Games' })}</span>
+    </p>
+    <script type="application/json" id="dados" set:html={JSON.stringify(dados).replace(/</g, '\\u003c')} />
+    <script>
+      import 'leaflet/dist/leaflet.css';
+      import L from 'leaflet';
+      type P = { i: string; n: string; c: string; b: string; x: number; y: number; r: string; l: string };
+      const d = JSON.parse(document.getElementById('dados')!.textContent!) as { pontos: P[]; cats: Record<string, { n: string; cor: string; icone: string }>; base: string; ver: string };
+      const q = new URLSearchParams(location.search);
+      const cat = q.get('cat');
+      const el = document.getElementById('mapa')!;
+      const mapa = L.map(el, { crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.5, attributionControl: false, scrollWheelZoom: false });
+      const p2l = (x: number, y: number) => mapa.unproject([x + 743, y + 225], 4);
+      const limites = L.latLngBounds(p2l(0, 0), p2l(2609, 3645));
+      L.tileLayer(`${d.base}/{z}/{x}/{y}.webp`, { minZoom: 0, maxZoom: 6, maxNativeZoom: 4, tileSize: 256, noWrap: true, bounds: L.latLngBounds(mapa.unproject([0, 0], 4), mapa.unproject([4096, 4096], 4)) }).addTo(mapa);
+      mapa.fitBounds(limites);
+      mapa.setMaxBounds(limites.pad(0.25));
+      // a roda do mouse só aproxima depois do primeiro clique: senão o mapa prende a rolagem do site que o usa
+      mapa.once('click focus', () => mapa.scrollWheelZoom.enable());
+      const tam = () => { el.className = el.className.replace(/ ?(longe|medio)/g, '') + (mapa.getZoom() < 2.5 ? ' longe' : mapa.getZoom() < 3.5 ? ' medio' : ''); };
+      mapa.on('zoomend', tam); tam();
+      const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+      d.pontos.filter((p) => !cat || !d.cats[cat] || p.c === cat || p.i === q.get('p')).forEach((p) => {
+        const c = d.cats[p.c];
+        const m = L.marker(p2l(p.x, p.y), { title: p.n, icon: L.divIcon({ className: 'pino', iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14], html: `<span style="--cor:${c.cor}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${c.icone}</svg></span>` }) })
+          .bindPopup(`<small>${esc(c.n)}${p.b ? ' · ' + esc(p.b) : ''}</small><strong>${esc(p.n)}</strong><p>${esc(p.r)}</p><a href="${esc(p.l)}" target="_blank" rel="noopener">${esc(d.ver)} →</a>`, { maxWidth: 240 })
+          .addTo(mapa);
+        if (p.i === q.get('p')) { mapa.setView(m.getLatLng(), 4); m.openPopup(); }
+      });
+    </script>
+    <style is:global>
+      html, body { margin: 0; height: 100%; background: #0d0916; color: #f4efe6; font: 14px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      body { display: flex; flex-direction: column; }
+      #mapa { flex: 1; min-height: 0; background: #00b3ce; }
+      .pe { margin: 0; padding: 7px 12px; display: flex; justify-content: space-between; gap: 12px; font-size: 12px; background: #171026; }
+      .pe a, .leaflet-popup-content a { color: #ffb347; text-decoration: none; }
+      .pe span { color: #b9aecb; }
+      .pino span { display: grid; place-items: center; width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; background: #171026; color: var(--cor); border: 2px solid var(--cor); }
+      .pino svg { width: 18px; height: 18px; }
+      .longe .pino span { transform: scale(0.55); border-width: 3px; }
+      .medio .pino span { transform: scale(0.75); }
+      .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #171026; color: #f4efe6; }
+      .leaflet-popup-content { margin: 12px 14px; }
+      .leaflet-popup-content small { color: #b9aecb; }
+      .leaflet-popup-content strong { display: block; font-size: 16px; line-height: 1.2; margin: 3px 0 6px; }
+      .leaflet-popup-content p { margin: 0 0 8px; }
+    </style>
+  </body>
+</html>

@@ -17,7 +17,7 @@ dicas: ["murais-1010-grotti-cheetah-gta-6", "armas-unicas-onde-achar-gta-6", "lo
 termos: []
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/", titulo: "Where To Find All 1010 Murals In GTA 6 To Get A Free Car And Garage", data: "2026-11-27T07:49:00-03:00" }
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=WH8IfSdpB0w", titulo: "15 Secret Weapons NOBODY Told Me About (GTA 6)", minuto: "1:13", data: "2026-11-21T14:55:42-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-gta-6-base-jump-locations/", titulo: "All GTA 6 Base Jump Locations", data: "2026-11-19T17:08:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-sculptures-in-gta-6/", titulo: "All WAiNK Sculptures In GTA 6", data: "2026-11-20T05:59:00-03:00" }
@@ -40,7 +40,7 @@ perguntas:
 - **Armas únicas:** o Vexies achou um depósito logo acima de Tequesta, com uma porta que parece pintada na parede mas abre. Lá dentro ficam armas únicas, colete, granadas e um cofre. Veja [armas únicas](../../dica/armas-unicas-onde-achar-gta-6/).
 - **Base jump:** um dos pontos fica no alto do **Rico Huxley Hotel**. Veja [locais de base jump](../../dica/locais-de-base-jump-gta-6/).
 - **Carro raro:** o Pegassi Toros aparece na entrada do Pegassi Residence, em Tequesta Retreat, entre 18h30 e 19h30. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
-- **Garagem à venda:** a 7th Avenue Garage, por US$ 12.000, fica a noroeste de Tequesta. Lista em verificação: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
+- **Garagem à venda:** a 7th Avenue Garage, por US$ 15.000, fica a noroeste de Tequesta. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
 
 ## Curiosidades
 

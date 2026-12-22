@@ -27,7 +27,7 @@ fontes:
   - { tipo: site, canal: "CJ RINDO (TikTok)", url: "https://www.tiktok.com/@_cjrindo/video/7711130051038809362", titulo: "VOCÊ SAIU DA CASA DO JASON SEM FAZER ISSO?!", data: "2026-11-22T19:43:20-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", titulo: "How To Get Legendary WEAPONS & Make Money Early in GTA 6!", minuto: "0:23", data: "2026-11-18T17:35:43-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=PiywNTMtbKE", titulo: "GTA 6 - How to Get DONNIE'S REVOLVER! (Secret Unique Weapon Location)", minuto: "1:04", data: "2026-11-18T22:33:28-03:00" }
-  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE – Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
+  - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=nOAb73vyEPw", titulo: "GTA 6 Weapons You Can Get for FREE - Best Unique Gun Locations!", minuto: "0:23", data: "2026-11-19T13:59:47-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=8fWEQcOpHys", titulo: "5 DICAS PRA COMEÇAR BEM NO GTA 6!", minuto: "0:52", data: "2026-11-18T23:01:21-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "17:32", data: "2026-11-18T22:26:16-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"

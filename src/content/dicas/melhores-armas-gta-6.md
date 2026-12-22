@@ -37,12 +37,12 @@ perguntas:
 | Tipo | Escolha da GameSpot | Escolha da GTABase |
 | --- | --- | --- |
 | Pistola | **Girardi ES9**, melhores atributos e mais fácil de controlar | **Duke 1922**, US$ 1.050, segundo maior dano da categoria |
-| Revólver | Revólveres **Hawk & Little**, para ter mais dano no segundo espaço curto | — |
+| Revólver | Revólveres **Hawk & Little**, para ter mais dano no segundo espaço curto | - |
 | Submetralhadora | Evite as pequenas: precisam de tiro demais | **Deever Tech DSG**, rajada de 3 tiros, pente de 30 |
 | Fuzil de assalto | **Duke 556**, o mais constante e fácil de controlar; ADB FRA logo atrás | **Kozlov KZ-59**, barato, segundo maior dano da categoria |
 | Escopeta | **Girardi AZ1200** (semiautomática) ou **Shrewsbury Drifter** (dois canos, mais dano) | **Kozlov KVGA-12**, automática, limpa sala rápido |
 | Sniper | **Fairview FF-50**, melhor dano e precisão; FF-SR para o maior alcance | **Fairview FF-50**, maior dano da categoria, uns US$ 4.000 |
-| Lançador | — | **Hillinger Boomer**, US$ 12.000, para os momentos mais caóticos |
+| Lançador | - | **Hillinger Boomer**, US$ 12.000, para os momentos mais caóticos |
 
 ## Um arsenal que resolve tudo
 

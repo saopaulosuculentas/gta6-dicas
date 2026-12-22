@@ -21,7 +21,7 @@ fontes:
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:47", data: "2026-11-18T21:36:13-03:00" }
   - { tipo: youtube, canal: "JoblessGarrett", url: "https://www.youtube.com/watch?v=pRLPb15hIyA", titulo: "EASY GTA 6 MONEY LOCATION! $3200 in 30 minutes (Early Game treasure hunt)", minuto: "3:50", data: "2026-11-18T18:49:35-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-underwater-discoveries-kentons-treasures-guide/", titulo: "All Underwater Discoveries In GTA 6 - Kenton's Treasures Guide", data: "2026-11-19T06:42:51-03:00" }
-  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks – Make Money Early", minuto: "1:06", data: "2026-11-19T02:20:57-03:00" }
+  - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:06", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "Syed Abbas Sheerazi", url: "https://www.youtube.com/watch?v=fpnPC-0YpXE", titulo: "GTA 6 \"Hey Arnold!\" Mission Guide - Kill or Spare? (All Outcomes)", minuto: "9:27", data: "2026-11-19T14:37:17-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-equipment/", titulo: "GTA 6 All Equipment", data: "2026-11-19T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }

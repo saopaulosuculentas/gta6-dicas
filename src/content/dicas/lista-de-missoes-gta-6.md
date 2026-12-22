@@ -55,7 +55,7 @@ A lista conta só as missões da história. Missões de personagens secundários
 
 | Nº | Missão | O que acontece |
 |---|---|---|
-| 1 | Prologue | A Lucia tem uma sessão com o conselheiro da prisão. |
+| 1 | Prologue | A Lucia tem uma sessão de aconselhamento na prisão. |
 | 2 | Gone Fishing | Jason e Donnie fazem um contrabando. |
 | 3 | Gear Up | Jason compra uma arma longa. |
 | 4 | Just A Scratch | Jason leva o Ganado para o conserto. |
@@ -161,7 +161,7 @@ As 7 primeiras estão explicadas passo a passo no [detonado do capítulo 1](../d
 
 | Nº | Missão | O que acontece |
 |---|---|---|
-| 1 | Bird in the Hand | Jason e Lucia levam um veículo. |
+| 1 | Bird in the Hand | Jason e Lucia saem para dar uma volta. |
 | 2 | Taking Liberties | Surge um plano novo. |
 | 3 | VC Baby | Alguém pede ajuda. |
 | 4 | Doggie Bag | A caça a uma carga ilegal. |
@@ -173,7 +173,7 @@ As 7 primeiras estão explicadas passo a passo no [detonado do capítulo 1](../d
 
 ## Missões com escolha
 
-Algumas missões param no meio e pedem uma decisão sua. Até agora, os sites contaram três. Nas três, a missão chega ao mesmo ponto com qualquer escolha.
+Algumas missões param no meio e pedem uma decisão sua. Estas são três delas. Nas três, a missão chega ao mesmo ponto com qualquer escolha. O [rastreador de missões](../../missoes/) marca todas as que têm escolha.
 
 | Capítulo | Missão | A escolha |
 |---|---|---|

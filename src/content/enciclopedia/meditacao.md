@@ -53,4 +53,4 @@ perguntas:
 
 - **Troféu Positive Mental Attitude:** meditar em todos os 18 pontos.
 - **100%:** pede **15 de 18** pontos. Veja a [lista dos 100%](../../dica/checklist-100-por-cento-gta-6/).
-- **Código Fast Forward:** libera com **50 meditações** e deixa o céu com nuvens rápidas e borrão de movimento. A sequência ainda não saiu.
+- **Código Fast Forward:** libera com **50 meditações** e deixa o céu com nuvens rápidas e borrão de movimento. A sequência está nos [filtros de tela](../../dica/codigos-filtros-de-tela-gta-6/).

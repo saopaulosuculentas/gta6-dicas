@@ -24,15 +24,15 @@ const ATIV = [
   { id: 'dica', nome: L('Yasmani\'s tip for a vault job (cost)', 'Dica do Yasmani para o roubo de banco (custo)'), min: -10000, max: -10000, link: dica('gta-6-how-to-rob-bank-vaults', 'como-roubar-cofre-de-banco-gta-6') },
 ];
 const OBJ = [
-  { v: 4000, n: 'Mitchel Auto Center' },
+  { v: 5000, n: 'Mitchell Auto Center' },
   { v: 9500, n: 'Persistence Road Garage' },
-  { v: 12000, n: '7th Avenue Garage' },
   { v: 12500, n: L('Scooter Bros Premium (impound app)', 'Scooter Bros Premium (app do pátio)') },
-  { v: 16800, n: "Store 'N' Bolt" },
-  { v: 21600, n: 'Wyatt Motors' },
+  { v: 15000, n: '7th Avenue Garage' },
+  { v: 21000, n: "Store 'N' Bolt" },
+  { v: 27000, n: 'Wyatt Motors' },
   { v: 30000, n: 'Vela Rota Drive Garage' },
-  { v: 34000, n: 'Bonita Court Garage' },
-  { v: 40000, n: 'Atlantic Court Garage' },
+  { v: 42500, n: 'Bonita Court Garage' },
+  { v: 50000, n: 'Atlantic Court Garage' },
 ];
 ---
 <section class="calc" data-calc data-lang={lang}>
@@ -69,7 +69,7 @@ const OBJ = [
   </div>
 
   <div class="calc__res" aria-live="polite">
-    <div><span>{L('You can expect', 'Você deve juntar')}</span><strong data-total>—</strong></div>
+    <div><span>{L('You can expect', 'Você deve juntar')}</span><strong data-total>...</strong></div>
     <div data-falta-box hidden><span data-falta-txt></span><strong data-falta></strong></div>
     <div class="calc__barra" data-barra hidden><i></i></div>
     <ul class="calc__precisa" data-precisa hidden></ul>
@@ -179,7 +179,7 @@ const OBJ = [
             const a = Math.ceil(falta / max), b = Math.ceil(falta / min);
             const li = document.createElement('li');
             const b1 = document.createElement('b');
-            b1.textContent = a === b ? String(a) : `${a}–${b}`;
+            b1.textContent = a === b ? String(a) : `${a} ${en ? "to" : "a"} ${b}`;
             li.append(b1, ' × ' + it.dataset.nome);
             lista.append(li);
           }
