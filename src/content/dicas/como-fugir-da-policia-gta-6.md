@@ -30,9 +30,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Entrou como se abaixar dentro do carro parado e o que a seta cinza e a branca querem dizer (All Things How)." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Pressão explicada do mesmo jeito em todo o site: é o que a polícia sabe de você, e baixa aos poucos quando você sai da região." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Acrescentada a seção das três trocas de roupa na mesma fuga, com a seta branca e preta e o colete que tira a jaqueta (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige um erro em que não dava para perder o nível de procurado (Kotaku e TechTudo). Link para a página da atualização." }
@@ -160,6 +162,17 @@ Carro roubado continua roubado até você registrar. Veja [como roubar carro no 
 5. Coloque ou tire óculos e boné.
 6. Guarde a arma e, se estiver com a Lucia, separe a dupla.
 7. Espere a pressão baixar antes de voltar à região.
+
+## Se abaixe dentro de um carro parado
+
+Depois que a polícia perder você de vista, pare ou entre num carro estacionado e **segure bolinha** (B). O personagem some abaixo da janela. O carro não precisa ser seu.
+
+Olhe a sua seta no mapa, diz o All Things How:
+
+- **Cinza:** você está escondido.
+- **Branca:** eles sabem onde você está.
+
+Isso esconde **você, não o carro**. Se estão procurando aquele carro, use outro. Com cachorro da polícia na busca, não fique parado muito tempo.
 
 ## Até três trocas de roupa na mesma fuga
 

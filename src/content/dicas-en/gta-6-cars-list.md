@@ -13,15 +13,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "The motorbike answer now says which one is fastest, with a link to the new motorcycle guide." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Fastest car answered: it's the Truffade Thrax, according to GameSpot. The page still said nobody knew." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Added PowerPyx's total of 558 vehicles. Still unverified: PC Gamer identified many of these names from trailers. Each model still has to be checked against the in-game vehicle menu." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as unverified: PC Gamer's list (updated November 9, 2026), built largely from trailers and official images. The Vapid Ganado shows up in a frame from DPJ's video." }
 perguntas:
   - { p: "What is Jason's car in GTA 6?", r: "The Vapid Ganado, a two-door coupe based on the 1970 Ford Ranchero. The Ultimate Edition adds a retro body kit for it." }
   - { p: "What is the fastest car in GTA 6?", r: "The Truffade Thrax, according to GameSpot. It's the fastest stock car. Upgraded cars can beat it." }
-  - { p: "Are there motorbikes in GTA 6?", r: "Yes. The Alvino V1, Nagasaki Carbon RS, Dinka Enduro and the Sanchez and Manchez dirt bikes have all been spotted, and there are ATVs too." }
+  - { p: "Are there motorbikes in GTA 6?", r: "Yes. The Alvino V1, Nagasaki Carbon RS, Dinka Enduro and the Sanchez and Manchez dirt bikes have all been spotted, and there are ATVs too. The fastest one as you find it is the Burnished Alvino." }
 ---
 
 GTA 6 has sedans, coupes, pickups, sports cars, motorbikes, dirt bikes and ATVs, and this page lists every model identified so far by make and name. It's based on PC Gamer's running list, which was put together largely by pausing Rockstar's trailers and official screenshots before launch. That means **a lot of these names are educated guesses**, and PC Gamer says outright that many makes and models are still unconfirmed.
@@ -68,6 +69,8 @@ PC Gamer matched these from tail lights, grilles and window shapes. They're the 
 | **Nagasaki Carbon RS** | Seen in red and white with what looks like a custom exhaust |
 | **Maibatsu Sanchez** | The series' classic dirt bike, seen in Trailer 1 |
 | **Maibatsu Manchez** | Nearly identical to the Sanchez, minus the front mudflap |
+
+For stats and where to find each one, see the [fastest motorcycles in GTA 6](../gta-6-fastest-motorcycles-locations/).
 
 ## Boats and aircraft
 

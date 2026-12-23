@@ -12,15 +12,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "A resposta sobre motos agora diz qual é a mais rápida, com link para o guia novo de motos." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Carro mais rápido respondido: é o Truffade Thrax, segundo o GameSpot. A página ainda dizia que não se sabia." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Entrou o total do PowerPyx: 558 veículos. Segue em verificação: muitos nomes da lista foram reconhecidos pelo PC Gamer em trailers. Falta conferir cada modelo no menu de veículos do jogo." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada em verificação: lista do PC Gamer (atualizada em 9/11/2026), montada em boa parte com trailers e imagens oficiais. O Vapid Ganado aparece no quadro do vídeo do DPJ." }
 perguntas:
   - { p: "Qual é o carro do Jason no GTA 6?", r: "É o Vapid Ganado, um cupê de duas portas inspirado no Ford Ranchero de 1970. Na edição Ultimate ele ganha um kit retrô." }
   - { p: "Qual é o carro mais rápido do GTA 6?", r: "O Truffade Thrax, segundo o GameSpot: é o carro de fábrica mais rápido. Carros com melhorias podem passar dele." }
-  - { p: "Tem moto no GTA 6?", r: "Tem. Já apareceram a Alvino V1, a Nagasaki Carbon RS, a Dinka Enduro e as motos de trilha Sanchez e Manchez, além de quadriciclos." }
+  - { p: "Tem moto no GTA 6?", r: "Tem. Já apareceram a Alvino V1, a Nagasaki Carbon RS, a Dinka Enduro e as motos de trilha Sanchez e Manchez, além de quadriciclos. A mais rápida do jeito que você acha é a Burnished Alvino." }
 ---
 
 O GTA 6 tem sedãs, cupês, picapes, esportivos, motos, motos de trilha e quadriciclos, e a lista abaixo junta os modelos já identificados, com marca e nome. Ela vem do PC Gamer, que montou boa parte dela pausando os trailers e as imagens oficiais da Rockstar antes do lançamento. Por isso, vários nomes são **palpites do repórter**, e o próprio site avisa que a marca e o modelo de muitos ainda não foram confirmados.
@@ -67,6 +68,8 @@ Estes foram reconhecidos pelo formato de lanterna, grade e vidro nos trailers. S
 | **Nagasaki Carbon RS** | Vista em vermelho e branco, com escapamento diferente |
 | **Maibatsu Sanchez** | Moto de trilha clássica da série. Aparece no trailer 1 |
 | **Maibatsu Manchez** | Moto de trilha quase igual à Sanchez, sem o para-lama da frente |
+
+Para ver números e onde pegar cada uma, abra as [motos mais rápidas do GTA 6](../motos-mais-rapidas-gta-6/).
 
 ## Barcos e aviões
 

@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=LCzhGaCXma0&t=23s", titulo: "GTA 6 Criminal Challenges Guide (Fast & Easy)", minuto: "0:23", data: "2026-11-30T14:30:32-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=Ovngw8_5On0&t=35s", titulo: "GTA 6 Exploration Challenges Guide (Fast & Easy)", minuto: "0:35", data: "2026-12-03T08:30:06-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guides for Train Jump, Oceanarium Jump, Waning Sands Run and the 100 basketball hoops." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: the list and numbers match on PowerPyx and All Things How. Tips come from the Gtamen, Jojo and IAMLEGEND091 videos, read through automatic captions." }
 perguntas:
   - { p: "How many challenges are in GTA 6?", r: "80, in 8 categories of 10: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle." }
@@ -101,7 +102,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 | **Balanced Workout** | Use every type of gym equipment in one day |
 | **Strength Regime** | Keep both characters at strength level 4 for 5 days |
 | **Cardio Regime** | Keep both characters at cardio level 4 for 5 days |
-| **Waning Sands Run** | Go on foot from The Tip's pier to Waning Sands in under 13 minutes, taking no damage |
+| **[Waning Sands Run](../gta-6-train-jump-oceanarium-waning-sands-challenges/)** | Go on foot from The Tip's pier to Waning Sands in under 13 minutes, taking no damage |
 | **Tequesta Swim** | Swim from Tequesta Retreat to Starfish Island in under 15 minutes |
 | **Southwind Cycle** | Cycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind in under 22 minutes without falling |
 
@@ -133,7 +134,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 | **Basketball Tour** | Score a hoop in every county |
 | **Golf Pro** | Finish 18 holes on both courses in one day, at par or better |
 | **Triple Bank** | Bounce the cue ball off 3 rails before potting a ball |
-| **Basketball Pro** | Score on all 100 hoops |
+| **[Basketball Pro](../gta-6-basketball-hoops-locations/)** | Score on all 100 hoops |
 | **8-Ball Break** | Win by sinking the 8-ball on the break |
 | **Double Hole in One** | Make two holes in one in a row in the same game |
 
@@ -167,9 +168,9 @@ Cal's fishing requests lead to Big Fish and Angler. The 8 targets for the last o
 | **Drawbridge Jump** | Jump over 100 ft (31 m) from a drawbridge 3 times in the same vehicle |
 | **Top Speed** | Reach 175 mph (282 km/h) |
 | **Train Landing** | Land a plane on a moving train |
-| **Oceanarium Jump** | Jump from at least 0.5 miles (0.8 km) up and parachute into an Oceanarium tank |
+| **[Oceanarium Jump](../gta-6-train-jump-oceanarium-waning-sands-challenges/)** | Jump from at least 0.5 miles (0.8 km) up and parachute into an Oceanarium tank |
 | **Rally Winner** | Win 3 races in a row in one day at Mud Club, Gellhorn and Boone |
-| **Train Jump** | Jump a motorcycle 75 ft (23 m) or more onto a moving train twice in 20 minutes |
+| **[Train Jump](../gta-6-train-jump-oceanarium-waning-sands-challenges/)** | Jump a motorcycle 75 ft (23 m) or more onto a moving train twice in 20 minutes |
 
 Jojo and IAMLEGEND091 both use the [Truffade Thrax](../gta-6-truffade-thrax-location/) for Top Speed. IAMLEGEND091 did it on the airport runway. For Wheelie, IAMLEGEND091 finds a bicycle easier, while PowerPyx only mentions motorbikes.
 

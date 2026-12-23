@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030", titulo: "Live Updates On GTA 6: The Biggest Launch In Gaming History", data: "2026-11-18T12:40:07-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-quando-e-o-lancamento-horario-no-brasil-e-o-que-voce-precisa-saber-edjogos.ghtml", titulo: "GTA 6: lançamento e horário no Brasil", data: "2026-11-16T12:39:00-03:00" }
 descoberto_em: "2026-11-18T16:08:00-03:00"
-atualizado_em: "2026-12-22T21:15:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Link para a página da DLC de história." }
   - { data: "2026-12-22T21:15:00-03:00", nota: "Página refeita depois do lançamento: PlayStation e Xbox descrevem o jogo como experiência para um jogador; entraram tela dividida, Remote Play e o que o Kotaku disse no dia da estreia." }
   - { data: "2026-11-18T16:08:00-03:00", nota: "Publicada antes do lançamento, pela página oficial do PlayStation." }
 perguntas:
@@ -36,7 +37,7 @@ O GTA 6 **não tem modo online nem modo para 2 jogadores**. Ele saiu em 19 de no
 
 ## E o GTA Online?
 
-No dia da estreia, o Kotaku contou que quem passou centenas de horas no GTA Online continuava esperando a Rockstar dizer o que vem depois. Enquanto a Rockstar não falar, qualquer data é chute.
+No dia da estreia, o Kotaku contou que quem passou centenas de horas no GTA Online continuava esperando a Rockstar dizer o que vem depois. Enquanto a Rockstar não falar, qualquer data é chute. Vale o mesmo para a [DLC de história](../gta-6-vai-ter-dlc-historia/).
 
 ## Remote Play não é multiplayer
 

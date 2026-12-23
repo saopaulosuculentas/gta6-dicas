@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/", titulo: "GTA 6: Where to find your first plane and helicopter right away", data: "2026-11-18T19:51:00-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "2:15", data: "2026-11-20T17:00:37-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Link para o guia novo de como pilotar." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o Nerpah mostra o mesmo hangar de hidroaviões Mammoth Dodo e o helicóptero Buckingham Maverick no cais, no estacionamento da Sherwin Boatworks e do Chicki's Tiki Bar, em Southwind." }
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada em verificação. Fonte: PC Gamer." }
 perguntas:
@@ -44,6 +45,8 @@ Olhando para a água (leste), à direita (sul) tem um **hangar pequeno** com alg
 ## O helicóptero: Buckingham Maverick
 
 Da entrada do estacionamento, olhe **direto para o leste**. Há um portão aberto que leva a um cais com um **helicóptero Buckingham Maverick**. Ignore a placa de proibido entrar, corra até o cais e entre.
+
+Nunca voou no jogo? Veja [como decolar, virar e pousar](../como-pilotar-helicoptero-aviao-gta-6/).
 
 ## Quer algo maior?
 

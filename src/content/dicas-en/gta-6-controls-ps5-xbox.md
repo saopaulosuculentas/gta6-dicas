@@ -26,8 +26,9 @@ fontes:
   - { tipo: site, canal: "games.gg", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-switch-characters-between-jason-and-lucia/", titulo: "Grand Theft Auto 6: How to Switch Characters Between Jason and Lucia", data: "2026-11-21T04:40:24-03:00" }
   - { tipo: site, canal: "GamingPromax", url: "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/", titulo: "How to Get a Helicopter in GTA 6: Early Locations and Flying Controls", data: "2026-11-24T08:16:16-03:00" }
 descoberto_em: "2026-12-22T23:25:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guide on how to fly." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Published as confirmed: the button lists from Shacknews, Beebom and Outsider Gaming were compared row by row, and the places where they disagree are explained on the page." }
 perguntas:
   - { p: "How do you sprint in GTA 6?", r: "Click the left stick: L3 on PS5, LS on Xbox. On the Classic scheme, sprint moves to X on PS5 and A on Xbox." }
@@ -125,7 +126,7 @@ Classic doesn't change anything here, according to Outsider Gaming.
 | Pick a weapon, if armed | Hold L1 | Hold LB |
 | Get out | Triangle | Y |
 
-If you played GTA 5, this is the big one: **turning a helicopter is no longer on the shoulder buttons**. Let go of everything and it hovers in place, which makes landing easier, but it still burns fuel. Need something to fly? See [where to find your first plane and helicopter](../gta-6-first-plane-and-helicopter/).
+If you played GTA 5, this is the big one: **turning a helicopter is no longer on the shoulder buttons**. Let go of everything and it hovers in place, which makes landing easier, but it still burns fuel. For take off and landing, read [how to fly a helicopter and a plane](../gta-6-how-to-fly-helicopter-plane/). Need something to fly? See [where to find your first plane and helicopter](../gta-6-first-plane-and-helicopter/).
 
 ## Swimming
 

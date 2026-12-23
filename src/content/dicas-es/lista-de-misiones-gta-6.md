@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Child's Play ahora lleva a la guía nueva de dónde está Rafa." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmado: la guía de PowerPyx tiene los mismos capítulos y misiones que PC Gamer. La página explica las diferencias de nombre y orden; el total de 91 es la cuenta de PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Se agregó una nota con aviso de spoiler: Niko Bellic aparece en Taking Liberties, la segunda misión del capítulo 5, según PC Gamer. Se enlazó la página de Niko." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Nueva sección de misiones con decisión: Hey Arnold! (GamesRadar+), el robo de Delights, muy probablemente Afternoon Delight (PC Gamer), y Dubious Provenance con Benedict Halifax (PC Gamer), cada una enlazada a su guía. Sigue sin verificar: la lista completa solo viene de PC Gamer." }
@@ -145,7 +146,7 @@ Paso a paso en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).
 | 14 | Adventures in Babysitting | Jason hace de seguridad en un club nocturno. |
 | 15 | Fresh Evidence | Jason y Dre'Quan roban material para chantaje. |
 | 16 | Power Play | Jason junta información. |
-| 17 | Child's Play | Jason y Lucia ayudan a un conocido. |
+| 17 | [Child's Play](../donde-esta-rafa-childs-play-gta-6/) | Jason y Lucia ayudan a un conocido. |
 | 18 | Headliners | The Dimez dan un show en VYB. |
 | 19 | Close Surveillance | Jason vuela un dron espía. |
 | 20 | Delivery Method | Jason se infiltra. |

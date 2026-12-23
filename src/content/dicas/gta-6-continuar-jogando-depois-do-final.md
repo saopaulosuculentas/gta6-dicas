@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "VGC", url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/", titulo: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/why-is-there-no-postgame-in-gta-6/", titulo: "Why Is There No Postgame in GTA 6? Reasons Explained", data: "2026-12-23T07:37:41-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Link para a página que diz se vai ter DLC de história. O Beebom, em 23/12, descreve a mesma volta para antes do final." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a explicação da Rockstar para o jogo voltar para antes do final (entrevista à VGC, também no IGN), com aviso de spoiler." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Virou confirmada: o vAnother Level mostra a mesma volta para antes da missão final. Entraram o que continua disponível, os 4 códigos que liberam ao zerar (PowerPyx) e como ver outro final sem save novo." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entrou o GameSpot: a Rockstar confirmou que há mais de um final, já são pelo menos 4 e o melhor pede relacionamento no máximo e US$ 2 milhões na poupança. Link para a página de finais. A volta para antes da missão final segue só no Kotaku, por isso a página continua em verificação." }
@@ -100,4 +102,4 @@ Nos outros jogos do estúdio, o pós-jogo funcionou de outros jeitos:
 
 ## O lado ruim
 
-O Kotaku aponta um porém: depois do final, o mundo parece **parado no tempo**. Nenhuma história grande nova começa, porque isso poderia atrapalhar o fechamento da trama. O que sobra é o mapa, as atividades pendentes e os códigos.
+O Kotaku aponta um porém: depois do final, o mundo parece **parado no tempo**. Nenhuma história grande nova começa, porque isso poderia atrapalhar o fechamento da trama. O que sobra é o mapa, as atividades pendentes e os códigos. Esperando mais história? Veja [se o GTA 6 vai ter DLC](../gta-6-vai-ter-dlc-historia/).

@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Child's Play agora leva ao guia novo de onde está o Rafa." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: o detonado do PowerPyx tem os mesmos capítulos e missões do PC Gamer. Diferenças de nome e de ordem explicadas na página; o total de 91 é a conta do PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Nova nota com aviso de spoiler: o Niko Bellic aparece na Taking Liberties, 2ª missão do capítulo 5, segundo o PC Gamer. Link para a página do Niko." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Nova seção com as missões que têm escolha: Hey Arnold! (GamesRadar+), o roubo ao Delights, que deve ser a Afternoon Delight (PC Gamer), e Dubious Provenance com o Benedict Halifax (PC Gamer), com links para as páginas de cada uma. Continua em verificação: a lista completa ainda vem só do PC Gamer." }
@@ -147,7 +148,7 @@ As 7 primeiras estão explicadas passo a passo no [detonado do capítulo 1](../d
 | 14 | Adventures in Babysitting | Jason faz a segurança de uma boate. |
 | 15 | Fresh Evidence | Jason e Dre'Quan roubam material de chantagem. |
 | 16 | Power Play | Jason junta informações. |
-| 17 | Child's Play | Jason e Lucia ajudam um conhecido. |
+| 17 | [Child's Play](../onde-esta-o-rafa-childs-play-gta-6/) | Jason e Lucia ajudam um conhecido. |
 | 18 | Headliners | Os Dimez fazem show no VYB. |
 | 19 | Close Surveillance | Jason usa um drone espião. |
 | 20 | Delivery Method | Jason age disfarçado. |

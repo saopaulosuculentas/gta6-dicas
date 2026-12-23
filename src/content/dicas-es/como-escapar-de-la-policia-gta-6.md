@@ -32,9 +32,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-22T21:07:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo agacharse dentro de un auto estacionado y qué significan la flecha gris y la blanca (All Things How)." }
   - { data: "2026-12-22T21:07:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se pierden las estrellas en GTA 6?", r: "Sal de la zona marcada en el mapa y después cambia de ropa, de aspecto y de auto. Mientras la policía pueda reconocerte, sigue buscando en la zona." }
@@ -156,6 +158,17 @@ PC Gamer añade que el rojo (avanzado) pita cuando frenas y te da unos segundos 
 5. Ponte o quítate los lentes y la gorra.
 6. Guarda el arma y, si estás con Lucia, separa a la pareja.
 7. Espera a que baje el heat antes de volver a la zona.
+
+## Agáchate dentro de un auto estacionado
+
+Cuando la policía te pierda de vista, detente o súbete a un auto estacionado y **mantén círculo** (B). El personaje se esconde debajo de la ventana. El auto no tiene que ser tuyo.
+
+Mira tu flecha en el mapa, dice All Things How:
+
+- **Gris:** estás escondido.
+- **Blanca:** saben dónde estás.
+
+Esto te esconde **a ti, no al auto**. Si buscan ese auto, usa otro. Con perros de la policía en la búsqueda, no te quedes quieto mucho tiempo.
 
 ## Hasta tres cambios de ropa en la misma fuga
 

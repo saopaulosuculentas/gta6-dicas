@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-20T11:00:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the page on story DLC." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added what GTA+ costs once the free month ends ($7.99 / €7.99 / £6.99 a month), where to redeem the month, and a link to what the membership unlocks in story mode (GamesRadar+ and PC Gamer)." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: PlayStation and Xbox both call GTA 6 a single-player experience; PlayStation lists 1 player and offline play." }
 perguntas:
@@ -38,7 +39,7 @@ No, GTA 6 doesn't have an online mode or a 2 player mode. It launched on Novembe
 
 ## What about GTA Online?
 
-On launch day, Kotaku's live coverage noted that players who spent hundreds of hours in GTA Online were still desperate to know what Rockstar has planned for multiplayer in GTA 6. Windows Central's review lists the player count as "single player (for now?)", with a question mark. Until Rockstar says something, any date you see for a GTA 6 online mode is guesswork.
+On launch day, Kotaku's live coverage noted that players who spent hundreds of hours in GTA Online were still desperate to know what Rockstar has planned for multiplayer in GTA 6. Windows Central's review lists the player count as "single player (for now?)", with a question mark. Until Rockstar says something, any date you see for a GTA 6 online mode is guesswork. The same goes for [story DLC](../gta-6-story-dlc-expansion/).
 
 ## Remote Play isn't multiplayer
 

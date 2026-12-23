@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=LCzhGaCXma0&t=23s", titulo: "GTA 6 Criminal Challenges Guide (Fast & Easy)", minuto: "0:23", data: "2026-11-30T14:30:32-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=Ovngw8_5On0&t=35s", titulo: "GTA 6 Exploration Challenges Guide (Fast & Easy)", minuto: "0:35", data: "2026-12-03T08:30:06-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Links para os guias novos: Train Jump, Oceanarium Jump, Waning Sands Run e as 100 cestas de basquete." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: a lista e os números estão no PowerPyx e no All Things How. As dicas vêm dos vídeos do Gtamen, do Jojo e do IAMLEGEND091, lidos por legenda automática." }
 perguntas:
   - { p: "Quantos desafios tem o GTA 6?", r: "São 80, em 8 categorias de 10: combate, crime, exploração, exercício, compras, esportes, sobrevivência e veículos." }
@@ -100,7 +101,7 @@ Um esconderijo de gangue resolve quase tudo. O IAMLEGEND091 usa o [motel La Casc
 | **Balanced Workout** | Usar todo tipo de aparelho da academia num dia |
 | **Strength Regime** | Manter os dois personagens no nível 4 de força por 5 dias |
 | **Cardio Regime** | Manter os dois no nível 4 de fôlego por 5 dias |
-| **Waning Sands Run** | Ir a pé do píer de The Tip até Waning Sands em menos de 13 minutos, sem levar dano |
+| **[Waning Sands Run](../train-jump-oceanarium-jump-waning-sands-run-gta-6/)** | Ir a pé do píer de The Tip até Waning Sands em menos de 13 minutos, sem levar dano |
 | **Tequesta Swim** | Nadar do Tequesta Retreat até Starfish Island em menos de 15 minutos |
 | **Southwind Cycle** | Pedalar da Williams Guest House (Grayson) até o Chicky's Tiki Bar (Southwind) em menos de 22 minutos, sem cair |
 
@@ -132,7 +133,7 @@ O **Balanced Workout** só sai a partir do capítulo 5, com a Lucia: antes falta
 | **Basketball Tour** | Acertar uma cesta em cada condado |
 | **Golf Pro** | Fazer 18 buracos nos dois campos num dia, no par ou melhor |
 | **Triple Bank** | Bater a bola branca em 3 tabelas antes de encaçapar |
-| **Basketball Pro** | Acertar as 100 cestas do mapa |
+| **[Basketball Pro](../cestas-de-basquete-gta-6/)** | Acertar as 100 cestas do mapa |
 | **8-Ball Break** | Ganhar encaçapando a bola 8 na tacada inicial |
 | **Double Hole in One** | Dois buracos de uma tacada só, seguidos, no mesmo jogo |
 
@@ -166,9 +167,9 @@ Os pedidos de pesca do Cal levam ao Big Fish e ao Angler. Os 8 alvos do último 
 | **Drawbridge Jump** | Saltar mais de 31 m numa ponte levadiça 3 vezes, com o mesmo veículo |
 | **Top Speed** | Chegar a 282 km/h |
 | **Train Landing** | Pousar um avião num trem em movimento |
-| **Oceanarium Jump** | Pular de 0,8 km de altura ou mais e cair de paraquedas num tanque do Oceanarium |
+| **[Oceanarium Jump](../train-jump-oceanarium-jump-waning-sands-run-gta-6/)** | Pular de 0,8 km de altura ou mais e cair de paraquedas num tanque do Oceanarium |
 | **Rally Winner** | Vencer 3 corridas seguidas num dia: Mud Club, Gellhorn e Boone |
-| **Train Jump** | Saltar de moto 23 m ou mais e cair num trem em movimento, 2 vezes em 20 minutos |
+| **[Train Jump](../train-jump-oceanarium-jump-waning-sands-run-gta-6/)** | Saltar de moto 23 m ou mais e cair num trem em movimento, 2 vezes em 20 minutos |
 
 Jojo e IAMLEGEND091 usam o [Truffade Thrax](../truffade-thrax-onde-achar-gta-6/) no Top Speed. O segundo fez na pista do aeroporto. No Wheelie, o IAMLEGEND091 acha mais fácil de bicicleta; o PowerPyx só fala em moto.
 

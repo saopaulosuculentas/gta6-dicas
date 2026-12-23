@@ -26,9 +26,11 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "4:38", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-03T11:11:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Added how to duck inside a parked car and what the grey and white arrows mean (All Things How)." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Added a section on stacking three outfit changes in one chase: the white and black arrow, and body armor removing your jacket (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept players from losing their wanted level (Kotaku). Linked to the patch notes page." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Running a red light in front of a cop did nothing (Milo). Customization shops turn away a known car inside a heat area, with the on-screen message (Elanip). A five-star escape by boat along the coast with Accessible Combat on (JuiceHead)." }
@@ -113,6 +115,17 @@ KhrazeGaming turns this into a trick before a robbery: he walks around with a lo
 MrDalekJD's habit: put on sunglasses and a cap before you do anything dodgy. That way you always have something to take off when you need to vanish.
 
 When they lose your description, you'll hear the radio say they lost sight of you.
+
+## Duck inside a parked car
+
+Once the cops lose sight of you, stop or get in a parked car and **hold Circle** (B). Your character ducks below the window. The car doesn't have to be yours.
+
+Check your arrow on the map, says All Things How:
+
+- **Grey:** you're hidden.
+- **White:** they know where you are.
+
+This hides **you, not the car**. If they're looking for that car, use a different one. It won't work for long against police dogs, so keep moving.
 
 ## Up to three outfit changes in one chase
 

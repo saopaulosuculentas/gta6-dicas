@@ -3,7 +3,7 @@ titulo: "Como deixar o GTA 6 mais fácil: dificuldade, combate acessível e meno
 titulo_seo: "Dificuldade do GTA 6: como deixar o jogo mais fácil"
 resumo: "No GTA 6, a aba Jogabilidade tem opções que facilitam o jogo: Accessible Combat reduz o dano que você leva, Reduced Vehicle Damage protege o carro e os minigames ficam mais simples."
 categoria: dicas
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "dificuldade-modo-facil-gta-6/combate-acessivel.webp", legenda: "Fim da aba Jogabilidade: Accessible Combat reduz a vida dos inimigos e o dano que o personagem leva.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "4:21" }
@@ -12,22 +12,24 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "4:24", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-has-an-impressive-number-of-accessibility-options-to-make-the-game-less-frustrating-2000758984", titulo: "GTA 6 Has An Impressive Number Of Accessibility Options", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-change-difficulty-settings", titulo: "GTA 6: How to Change Difficulty Settings", data: "2026-11-18T22:03:26-03:00" }
 descoberto_em: "2026-11-20T10:33:00-03:00"
-atualizado_em: "2026-12-19T06:38:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Virou confirmada: o Kotaku e o Gfinity descrevem o mesmo efeito do Accessible Combat, e o Gfinity diz que não há níveis de dificuldade. O Kotaku cobre o Reduced Vehicle Damage, os troféus e o salvamento." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação: o JuiceHead mostra as opções e o Kotaku confirma o menu de acessibilidade, mas falta um segundo canal mostrar o Combate Acessível ligado e um troféu saindo com ele." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Entrou o Kotaku: caminho do menu, opção Unrestricted do piloto automático e que nada disso desliga troféus ou salvamento." }
   - { data: "2026-11-20T10:33:00-03:00", nota: "Publicada em verificação: opções de jogabilidade mostradas pelo JuiceHead, com os textos do menu conferidos nos quadros do vídeo. Falta um segundo canal." }
 perguntas:
-  - { p: "Dá para mudar a dificuldade do GTA 6?", r: "Dá para deixar o jogo mais fácil pela aba Jogabilidade das configurações. A opção mais forte é Accessible Combat, que reduz a vida dos inimigos e o dano que o seu personagem leva." }
-  - { p: "O combate acessível desliga os troféus do GTA 6?", r: "Segundo o JuiceHead, não: ao contrário dos códigos, essas opções mantêm os troféus. O vídeo dele não mostra um troféu saindo com elas ligadas." }
+  - { p: "Dá para mudar a dificuldade do GTA 6?", r: "Não há níveis como Fácil e Difícil, mas dá para deixar o jogo mais fácil pela aba Jogabilidade das configurações. A opção mais forte é Accessible Combat, que reduz a vida dos inimigos e o dano que o seu personagem leva." }
+  - { p: "O combate acessível desliga os troféus do GTA 6?", r: "Não, segundo o JuiceHead e o Kotaku. Ao contrário dos códigos, essas opções não impedem troféus nem salvar o jogo." }
   - { p: "Como fazer o personagem correr sem apertar botão no GTA 6?", r: "Na aba Jogabilidade, troque Movement Speed de Walk para Run. Aí empurrar o analógico esquerdo até o fim já faz correr, e soltar um pouco faz andar mais devagar." }
   - { p: "Dá para ligar o combate acessível no meio de uma fuga?", r: "Dá, segundo o JuiceHead. Pause, vá até o fim da aba Jogabilidade, ligue a opção e salve. Depois do aperto, desligue de novo." }
 ---
 
 Para deixar o GTA 6 mais fácil, abra as configurações e vá na aba **Jogabilidade** (Gameplay). No fim da lista ficam as opções que mais pesam: **Accessible Combat** (combate acessível), **Reduced Vehicle Damage** (menos dano no carro) e **Simplified Mini Games** (minigames simplificados). Segundo o JuiceHead, dá para ligar e desligar a qualquer hora, até no meio de uma perseguição.
 
-Quem mostrou foi o JuiceHead, jogando no Xbox. Os nomes estão em inglês, como aparecem no vídeo; no jogo em português eles podem aparecer traduzidos.
+O GTA 6 **não tem níveis de dificuldade**, diz o Gfinity. Essas opções fazem esse papel. Quem mostrou cada uma foi o JuiceHead, jogando no Xbox. Os nomes estão em inglês, como aparecem no vídeo; no jogo em português eles podem aparecer traduzidos.
 
 ## As opções que facilitam
 
@@ -48,7 +50,7 @@ Com o Accessible Combat ligado, o JuiceHead encarou **5 estrelas de procurado lo
 
 O truque dele é usar só na hora do aperto: numa fuga difícil ou carregando muito dinheiro roubado, pause, desça até o fim da aba Jogabilidade, ligue a opção e volte. Depois, desligue de novo.
 
-**E os troféus?** O JuiceHead afirma que essas opções não desligam os troféus, ao contrário dos [códigos do GTA 6](../codigos-gta-6-como-usar/), que só funcionam depois de zerar a história. O vídeo não mostra um troféu saindo com o combate acessível ligado, então trate isso como informação dele.
+**E os troféus?** O JuiceHead afirma que essas opções não desligam os troféus, ao contrário dos [códigos do GTA 6](../codigos-gta-6-como-usar/), que só funcionam depois de zerar a história. O Kotaku diz o mesmo.
 
 ## Mira mais fácil
 

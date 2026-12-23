@@ -32,8 +32,9 @@ fontes:
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-controller-settings/", titulo: "GTA 6 Best Controller Settings", data: "2026-11-19T17:53:28-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Link para o guia novo de como pilotar." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Cura explicada pelo botão certo: L1 e quadrado (LB e X no Xbox) tomam um Zombix. Comer e dormir são os outros jeitos. Link para a página de cura." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corrigido: o helicóptero gira com quadrado e círculo, não pelo analógico (Shacknews e Outsider Gaming). O Clássico também muda botões no carro e na água, e o jogo não deixa remapear botão por botão (Beebom)." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "kevinsmak: os 3 esquemas (Padrão, Clássico e Canhoto) com os botões que mudam em cada um, mapa no touchpad do PS5 (fim do 'ainda não confirmado' da tabela) e velocidade de movimento em correr. Link para a página dos controles clássicos." }
@@ -137,7 +138,7 @@ No meio de um tiroteio, a cura sai pela roda de armas:
 
 ## Helicóptero
 
-No GTA 5 dava para girar o helicóptero no próprio eixo com os botões de ombro. No GTA 6 isso mudou de lugar: segure **quadrado** (X) para girar para a esquerda e **círculo** (B) para a direita. **R2** (RT) sobe, **L2** (LT) desce e o analógico esquerdo inclina. O Shacknews e o Outsider Gaming listam esses botões, tirados do menu do jogo.
+No GTA 5 dava para girar o helicóptero no próprio eixo com os botões de ombro. No GTA 6 isso mudou de lugar: segure **quadrado** (X) para girar para a esquerda e **círculo** (B) para a direita. **R2** (RT) sobe, **L2** (LT) desce e o analógico esquerdo inclina. O Shacknews e o Outsider Gaming listam esses botões, tirados do menu do jogo. Para decolar e pousar, veja [como pilotar helicóptero e avião](../como-pilotar-helicoptero-aviao-gta-6/).
 
 ## Erros comuns de quem vem do GTA 5
 

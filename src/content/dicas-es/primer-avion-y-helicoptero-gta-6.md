@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/", titulo: "GTA 6: Where to find your first plane and helicopter right away", data: "2026-11-18T19:51:00-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "2:15", data: "2026-11-20T17:00:37-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T21:13:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la guía nueva de cómo pilotar." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde hay un avión cerca de la casa de Jason en GTA 6?", r: "En Southwind, en un hangar pequeño junto al estacionamiento de Sherwin Boatworks y Chicki's Tiki Bar. Ahí hay hidroaviones Mammoth Dodo." }
@@ -44,6 +45,8 @@ Mirando al agua (este), a la derecha (sur) hay un **hangar pequeño** con varios
 ## El helicóptero: Buckingham Maverick
 
 Desde la entrada del estacionamiento, mira **directo al este**. Hay un portón abierto que lleva a un muelle con un **helicóptero Buckingham Maverick**. Ignora el cartel de prohibido el paso, corre hasta el muelle y súbete.
+
+¿Primera vez que vuelas? Mira [cómo despegar, girar y aterrizar](../como-pilotar-helicoptero-avion-gta-6/).
 
 ## ¿Quieres algo más grande?
 

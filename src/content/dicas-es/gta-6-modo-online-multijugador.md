@@ -19,8 +19,9 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/GTAVIfeatures/", titulo: "Página oficial do GTA VI no PS5", data: "2026-11-18T16:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-quando-e-o-lancamento-horario-no-brasil-e-o-que-voce-precisa-saber-edjogos.ghtml", titulo: "GTA 6: lançamento e horário no Brasil", data: "2026-11-16T12:39:00-03:00" }
 descoberto_em: "2026-11-18T16:08:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la página del DLC de historia." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿GTA 6 tiene modo online?", r: "En el lanzamiento, no. PlayStation y Xbox lo describen como una experiencia para un jugador, y Rockstar no anunció un modo online ni una fecha." }
@@ -39,7 +40,7 @@ No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre 
 
 ## Qué se sabe de la fecha
 
-Rockstar no dio ninguna. Mientras Rockstar no lo anuncie, cualquier fecha es una suposición.
+Rockstar no dio ninguna. Mientras Rockstar no lo anuncie, cualquier fecha es una suposición. Pasa lo mismo con el [DLC de historia](../gta-6-tendra-dlc-historia/).
 
 El día del lanzamiento, Kotaku contó que los fans de GTA Online seguían esperando los planes de Rockstar para el multijugador. La reseña de Windows Central pone "un jugador (¿por ahora?)", con signo de pregunta.
 

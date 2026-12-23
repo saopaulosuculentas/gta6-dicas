@@ -15,14 +15,18 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-unlock-secret-radio-stations-the-vault-the-sniper-of-la-perle", titulo: "GTA 6: How to Unlock Secret Radio Stations", data: "2026-11-26T12:00:00-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=spgE1XHEyg4", titulo: "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)", minuto: "0:00", data: "2026-11-28T13:00:21-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T21:30:14-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-turn-off-radio/", titulo: "How to Turn Off the Radio in GTA 6", data: "2026-12-21T15:56:14-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Entrou como desligar o rádio (Kotaku e All Things How)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Playlists secretas: como escanear, onde tocar cada uma e mais três fontes para os cartazes (Gfinity, Arekkz e Maka91)." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: como liberar as playlists secretas The Sniper of La Perle e The Vault Radio." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Virou confirmada: PC Gamer e Kotaku, com base nos créditos oficiais, mostram as rádios do jogo lançado. Entraram a Vice City FM do Weird Al, a Kaleidoscope FM, os locutores famosos e as 150 músicas da Flash FM e da V-Rock." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada em verificação: rádios e músicas segundo o PC Gamer. Ainda não se sabe que música toca em qual rádio." }
 perguntas:
+  - { p: "Como desligar o rádio no GTA 6?", r: "No carro, toque duas vezes para a esquerda no direcional. Também dá para segurar esquerda, ir até Radio com o analógico direito e apertar xis (A) em Turn Off." }
   - { p: "Quais são as rádios do GTA 6?", r: "Antes do lançamento a Rockstar mostrou 6: The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM e Dirty South Classics. No jogo há outras, como V-Rock, Vice City FM, Kaleidoscope FM e Emotion 98.3." }
   - { p: "Quem faz a trilha sonora do GTA 6?", r: "A trilha oficial tem músicas do Justice, como Flower in a Hurricane e Pusher, segundo o PC Gamer." }
   - { p: "Todas essas músicas tocam no rádio do GTA 6?", r: "A lista antiga do PC Gamer veio de vídeos oficiais e não garante. Mas várias já foram achadas nas rádios: Mine O' Mine e Sexy Magic tocam na Flash FM, e Love Is a Long Road, na V-Rock, segundo o Kotaku." }
@@ -187,6 +191,12 @@ Segundo o PC Gamer, duas playlists começam bloqueadas e liberam quando você **
 **Como escanear:** segure **cima no direcional** para abrir o WAiNK, aponte para o cartaz e segure **R1** (RB).
 
 **Onde tocar:** no carro, segure **esquerda no direcional**. A do Kodak Black é uma mixtape e fica em **On Demand**: passe de Radio para lá com o analógico direito. A do The Vault entra como estação de rádio, dizem o Gfinity e o Maka91. O Gfinity conta 22 músicas na do Kodak Black e 24 na do The Vault.
+
+## Como desligar o rádio
+
+Toque **duas vezes para a esquerda no direcional**. O mesmo comando liga de novo, diz o Kotaku.
+
+O outro jeito é pelo menu do rádio: segure **esquerda**, vá até **Radio** com o analógico direito e aperte **xis** (A) em **Turn Off**, diz o All Things How. A pé, você precisa do fone de ouvido para ouvir.
 
 ## Onde mais ouvir rádio
 

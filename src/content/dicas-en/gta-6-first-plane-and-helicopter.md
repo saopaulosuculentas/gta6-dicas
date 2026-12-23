@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/", titulo: "GTA 6: Where to find your first plane and helicopter right away", data: "2026-11-18T19:51:00-03:00" }
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "2:15", data: "2026-11-20T17:00:37-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guide on how to fly." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Now verified: Nerpah shows the same Mammoth Dodo seaplane hangar and the Buckingham Maverick on the dock, at the Sherwin Boatworks and Chicki's Tiki Bar lot in Southwind." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: PC Gamer." }
 perguntas:
@@ -45,6 +46,8 @@ Facing the water (east), on your right (south) there's a **small hangar** with a
 ## The helicopter: Buckingham Maverick
 
 From the parking lot entrance, look **straight east**. An open gate leads to a dock with a **Buckingham Maverick**. Ignore the no-trespassing sign, run to the dock and hop in.
+
+First time flying? Here's [how to take off, turn and land](../gta-6-how-to-fly-helicopter-plane/).
 
 ## Want something bigger?
 

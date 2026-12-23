@@ -13,13 +13,14 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-22T21:31:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "La respuesta sobre motos ahora dice cuál es la más rápida, con enlace a la guía nueva de motos." }
   - { data: "2026-12-22T21:31:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántos autos hay en GTA 6?", r: "PowerPyx cuenta 558 vehículos: 277 modelos base que circulan por el mapa y 281 especiales, que están en lugares fijos o se ganan como recompensa." }
   - { p: "¿Cuál es el auto de Jason en GTA 6?", r: "El Vapid Ganado, un cupé de dos puertas inspirado en la Ford Ranchero de 1970. La Ultimate Edition le agrega un kit retro." }
-  - { p: "¿Hay motos en GTA 6?", r: "Sí. Se han identificado la Alvino V1, la Nagasaki Carbon RS, la Dinka Enduro y las de motocross Sanchez y Manchez. También hay cuatrimotos." }
+  - { p: "¿Hay motos en GTA 6?", r: "Sí. Se han identificado la Alvino V1, la Nagasaki Carbon RS, la Dinka Enduro y las de motocross Sanchez y Manchez. También hay cuatrimotos. La más rápida tal como la encuentras es la Burnished Alvino." }
 ---
 
 GTA 6 tiene **558 vehículos**, según el conteo de PowerPyx: **277 modelos base** que circulan por el mapa y **281 especiales**, que están en lugares fijos o se ganan como recompensa. Hay sedanes, cupés, camionetas, deportivos, motos y cuatrimotos.
@@ -66,6 +67,8 @@ Son identificaciones de PC Gamer por las luces, la parrilla y las ventanas, no d
 | **Nagasaki Carbon RS** | Vista en rojo y blanco, con otro escape |
 | **Maibatsu Sanchez** | La clásica de motocross de la serie |
 | **Maibatsu Manchez** | Casi igual a la Sanchez, sin el guardabarros delantero |
+
+Para ver números y dónde conseguir cada una, abre las [motos más rápidas de GTA 6](../motos-mas-rapidas-gta-6/).
 
 ## Barcos y aeronaves
 

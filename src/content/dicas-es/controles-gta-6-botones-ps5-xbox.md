@@ -33,8 +33,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la guía nueva de cómo pilotar." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corregido: el helicóptero gira con Cuadrado y Círculo, no con el stick (Shacknews y Outsider Gaming). El esquema clásico también cambia botones en el auto." }
   - { data: "2026-12-22T21:30:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -99,7 +100,7 @@ Fuera del combate, comer y dormir en casa también recuperan vida.
 - **Bocina:** clic en el **stick izquierdo**. MrBossFTW cuenta que insistir puede hacer que el auto de adelante se quite, o que el conductor se baje a pelear.
 - **Empujar:** si te quedas atascado o [sin gasolina](../como-cargar-gasolina-reparar-auto-gta-6/), bájate, ponte detrás del auto y camina hacia él.
 
-En **helicóptero** ya no giras sobre tu eje con los botones superiores, como en GTA 5. Ahora mantén **Cuadrado** (X) para girar a la izquierda y **Círculo** (B) para girar a la derecha. **R2** (RT) sube y **L2** (LT) baja, según Shacknews y Outsider Gaming.
+En **helicóptero** ya no giras sobre tu eje con los botones superiores, como en GTA 5. Ahora mantén **Cuadrado** (X) para girar a la izquierda y **Círculo** (B) para girar a la derecha. **R2** (RT) sube y **L2** (LT) baja, según Shacknews y Outsider Gaming. Para despegar y aterrizar, mira [cómo pilotar helicóptero y avión](../como-pilotar-helicoptero-avion-gta-6/).
 
 ## Cámara: distancia, altura y primera persona
 

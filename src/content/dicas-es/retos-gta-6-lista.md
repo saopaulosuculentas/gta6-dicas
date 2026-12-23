@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=LCzhGaCXma0&t=23s", titulo: "GTA 6 Criminal Challenges Guide (Fast & Easy)", minuto: "0:23", data: "2026-11-30T14:30:32-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=Ovngw8_5On0&t=35s", titulo: "GTA 6 Exploration Challenges Guide (Fast & Easy)", minuto: "0:35", data: "2026-12-03T08:30:06-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Enlaces a las guías nuevas: Train Jump, Oceanarium Jump, Waning Sands Run y las 100 canastas de baloncesto." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: la lista y los números coinciden en PowerPyx y All Things How. Los consejos vienen de los videos de Gtamen, Jojo e IAMLEGEND091, leídos con subtítulos automáticos." }
 perguntas:
   - { p: "¿Cuántos retos tiene GTA 6?", r: "Son 80, en 8 categorías de 10: combate, crimen, exploración, ejercicio, compras, deportes, supervivencia y vehículos." }
@@ -101,7 +102,7 @@ Una guarida de pandilla resuelve casi todo. IAMLEGEND091 usa el motel La Cascara
 | **Balanced Workout** | Usa todos los tipos de aparato del gimnasio en un día |
 | **Strength Regime** | Mantén a los dos personajes en nivel 4 de fuerza por 5 días |
 | **Cardio Regime** | Mantén a los dos en nivel 4 de cardio por 5 días |
-| **Waning Sands Run** | Ve a pie del muelle de The Tip a Waning Sands en menos de 13 minutos, sin recibir daño |
+| **[Waning Sands Run](../train-jump-oceanarium-jump-waning-sands-run-retos-gta-6/)** | Ve a pie del muelle de The Tip a Waning Sands en menos de 13 minutos, sin recibir daño |
 | **Tequesta Swim** | Nada de Tequesta Retreat a Starfish Island en menos de 15 minutos |
 | **Southwind Cycle** | Pedalea de Williams Guest House (Grayson) a Chicky's Tiki Bar (Southwind) en menos de 22 minutos, sin caerte |
 
@@ -133,7 +134,7 @@ Una guarida de pandilla resuelve casi todo. IAMLEGEND091 usa el motel La Cascara
 | **Basketball Tour** | Encesta en cada condado |
 | **Golf Pro** | Haz 18 hoyos en los dos campos en un día, al par o mejor |
 | **Triple Bank** | Toca 3 bandas con la bola blanca antes de meter una bola |
-| **Basketball Pro** | Encesta en los 100 aros |
+| **[Basketball Pro](../canastas-de-baloncesto-gta-6/)** | Encesta en los 100 aros |
 | **8-Ball Break** | Gana metiendo la bola 8 en el saque |
 | **Double Hole in One** | Dos hoyos en uno seguidos en la misma partida |
 
@@ -167,9 +168,9 @@ Los pedidos de pesca de Cal llevan a Big Fish y a Angler. Los 8 objetivos del ú
 | **Drawbridge Jump** | Salta más de 31 m en un puente levadizo 3 veces, con el mismo vehículo |
 | **Top Speed** | Llega a 282 km/h |
 | **Train Landing** | Aterriza un avión sobre un tren en marcha |
-| **Oceanarium Jump** | Salta desde 0.8 km o más y cae en paracaídas en un tanque del Oceanarium |
+| **[Oceanarium Jump](../train-jump-oceanarium-jump-waning-sands-run-retos-gta-6/)** | Salta desde 0.8 km o más y cae en paracaídas en un tanque del Oceanarium |
 | **Rally Winner** | Gana 3 carreras seguidas en un día: Mud Club, Gellhorn y Boone |
-| **Train Jump** | Salta en moto 23 m o más y cae sobre un tren en marcha, 2 veces en 20 minutos |
+| **[Train Jump](../train-jump-oceanarium-jump-waning-sands-run-retos-gta-6/)** | Salta en moto 23 m o más y cae sobre un tren en marcha, 2 veces en 20 minutos |
 
 Jojo e IAMLEGEND091 usan el [Truffade Thrax](../truffade-thrax-ubicacion-gta-6/) para Top Speed. El segundo lo hizo en la pista del aeropuerto. En Wheelie, a IAMLEGEND091 le resulta más fácil con bicicleta; PowerPyx solo habla de motos.
 

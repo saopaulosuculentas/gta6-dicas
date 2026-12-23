@@ -16,9 +16,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "VGC", url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/", titulo: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/why-is-there-no-postgame-in-gta-6/", titulo: "Why Is There No Postgame in GTA 6? Reasons Explained", data: "2026-12-23T07:37:41-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la página que dice si habrá DLC de historia. Beebom, el 23 de diciembre, describe la misma vuelta a antes del final." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿GTA 6 se acaba después de la misión final?", r: "No. Después de los créditos, el juego vuelve al momento anterior al final y sigues jugando con Jason y Lucia." }
@@ -92,4 +94,4 @@ No. Fuera de la historia hay muchísimo: misiones secundarias, actividades, even
 
 ## Lo malo
 
-Kotaku señala un punto débil: después del final, el mundo parece **detenido en el tiempo**. No empieza ninguna historia grande nueva, porque podría chocar con el cierre de la trama. Lo que queda es el mapa, las actividades pendientes y los trucos.
+Kotaku señala un punto débil: después del final, el mundo parece **detenido en el tiempo**. No empieza ninguna historia grande nueva, porque podría chocar con el cierre de la trama. Lo que queda es el mapa, las actividades pendientes y los trucos. ¿Esperas más historia? Mira [si GTA 6 tendrá DLC](../gta-6-tendra-dlc-historia/).

@@ -17,12 +17,16 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-unlock-secret-radio-stations-the-vault-the-sniper-of-la-perle", titulo: "GTA 6: How to Unlock Secret Radio Stations", data: "2026-11-26T12:00:00-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=spgE1XHEyg4", titulo: "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)", minuto: "0:00", data: "2026-11-28T13:00:21-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T21:30:14-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-turn-off-radio/", titulo: "How to Turn Off the Radio in GTA 6", data: "2026-12-21T15:56:14-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo apagar la radio (Kotaku y All Things How)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Listas secretas: cómo escanear, dónde suena cada una y tres fuentes más para los carteles (Gfinity, Arekkz y Maka91)." }
   - { data: "2026-12-22T21:32:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Cómo apagar la radio en GTA 6?", r: "En el auto, toca dos veces la cruceta a la izquierda. También puedes mantener izquierda, ir a Radio con el stick derecho y presionar X (A) en Turn Off." }
   - { p: "¿Qué radios hay en GTA 6?", r: "The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM, Dirty South Classics, V-Rock, Vice City FM, Kaleidoscope FM, Emotion 98.3 y Gloriana Blues Radio, entre otras." }
   - { p: "¿Cuántas canciones tiene GTA 6?", r: "No se ha publicado el total. Solo Flash FM (80) y V-Rock (70) suman 150, según Kotaku, más que todas las radios de GTA Vice City juntas." }
   - { p: "¿En qué radio está Bad Bunny en GTA 6?", r: "En Cocoteo FM, donde conduce como El Martillo." }
@@ -135,6 +139,12 @@ Tom Petty es quien más se repite en V-Rock, con siete temas.
 - Bright Lights, Big City, Keith Richards
 
 La banda sonora oficial es de **Justice**, con temas como Flower in a Hurricane (con Tame Impala, SZA y King Gizzard and The Lizard Wizard) y Pusher (con Gesaffelstein).
+
+## Cómo apagar la radio
+
+Toca **dos veces la cruceta a la izquierda**. El mismo comando la vuelve a encender, dice Kotaku.
+
+La otra forma es desde el menú de la radio: mantén **izquierda**, ve a **Radio** con el stick derecho y presiona **X** (A) en **Turn Off**, dice All Things How. A pie necesitas audífonos para escucharla.
 
 ## Canciones de los videos oficiales
 

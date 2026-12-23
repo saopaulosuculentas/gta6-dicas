@@ -40,8 +40,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "6156, the code for Nancy's garage, moved into the table: we read it on the keypad in a second video, by Gacha Chief." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Added the 1046 code for Payline Loans 247 (read on the keypad in three videos) and 8554013 for the No Flusher garage (read on the keypad). Avery Pawn: random code." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added seven codes checked on the footage: 62412 (Belville laundromat), 1426 (Palmis Liquor door), 2532 (ICEGEM, necklace job only), 3612 (Frampton Island bunker), 4207 (Mall Rats), 0521 (Leonida Bay shipwreck) and 2404 (First Impressions). Nancy's garage code, 6156, is listed as unverified until a second English source shows up." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Added four codes read on the keypad in two videos each, or in a video plus a guide: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (Deserted Home) and 3718 (Pete's plane)." }
@@ -126,9 +127,8 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Kitty Litter lab, Balsero | **1999** | Lab garage door (Tyrone's labs) | [Kitty Litter labs](../gta-6-kitty-litter-lab-locations/) |
 | Project Rumba facility | **09-06-07**; **President, Russo, 0612** | Control room keypad; computer password | [Project Rumba](../gta-6-project-rumba/) |
 | Alien lab, South Point Airfield | Changes per game | Lab keypad (the code is in the alien dream) | [Alien lab](../gta-6-alien-lab-code-2314/) |
+| Nancy's garage, the Moreau house, Lummox County | **6156** | Garage with the Canis Crawler | [Nancy's garage](../gta-6-nancy-garage-code-6156-canis-crawler/) |
 | Abandoned warehouse near Jason's house | No code | Turn the right stick to break the lock | [Early money warehouse](../gta-6-early-money-warehouse/) |
-
-**Still being checked:** 100% Guides opens Nancy's garage in Lummox County with **6156**. See [Nancy's garage and the Canis Crawler](../gta-6-nancy-garage-code-6156-canis-crawler/).
 
 The rest of this page explains how to find a code that isn't on the list.
 

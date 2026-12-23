@@ -146,13 +146,26 @@ Entregue em `agente/trabalho/novos11` (vale depois de publicado): restaurar carr
 Entregue em `agente/trabalho/novos12` (vale depois de publicado): 80 desafios, 13 desafios de corrida, 33 descobertas subaquáticas, 7 lojas Payday Loans, 22 bancos, drift, carro capotado ou preso e minigolfe, em PT, EN e ES. Fechadas: 8554013 (lida no visor), 1046 da Payline Loans 247 (lida no visor, fixa), 62412, 1426, 2404 e 5297 (já resolvidas no site). As lacunas em ES listadas antes já estão todas no ar.
 
 - Regra que ficou clara: bancos, lojas de penhor e joalherias em roubo comum têm senha sorteada. Icegem 4228 é um desses números: não publicar como fixa.
-- Garagem da Nancy 6156: segue sem 2ª fonte. O `kU9FPudOnUU` em 0:40 e 1:20 não mostra teclado; tentar 0:05 (o quadro não baixou).
-- Drift Setup: ler o preço (US$ 5.000) num quadro do StevieWunderKid `kYKzZ3UlHqY` 2:58 a 3:06. Por enquanto é só legenda.
-- "Where is Rafa" (missão Child's Play, capítulo 4): fontes prontas (Beebom e All Things How de 18/12, ConCon `IlqynRGmIzk`, GuidingLight `KwL4uUv9Ma4`). Falta escrever com aviso de spoiler.
+- Drift Setup: preço sem quadro. O `kYKzZ3UlHqY` 3:02 já mostra "Applied", e o menu está com 10% de desconto nos outros kits. Os US$ 5.000 são só da fala do StevieWunderKid.
 - Dolores depois do capítulo 1: só o Shacknews. Falta 2ª fonte.
 - Cop Tow com defeito: só o Jojo. Falta 2ª fonte.
-- Desafios que dão guia próprio, com vários vídeos: Train Jump (`Mx5RiToMbaA`, `mn45GtbRIGc`), Oceanarium Jump (`aWeMGZLxwTY`), Waning Sands Run (`wCxh6rpwrnI`, `Y3W7eMsqrtQ`), Balanced Workout, Mugging Spree.
+- Desafios que ainda dão guia próprio: Balanced Workout e Mugging Spree.
 - Mapa: marcar bancos, lojas Payday Loans e descobertas subaquáticas a partir dos mapas mostrados nos vídeos (`G6c_6uRzW-8`, `ph1DWhmtJkw`).
-- Outras ideias com busca: 100 cestas de basquete, motos mais rápidas, ícones de procurado, Lot6 Warehouse (senha sorteada, segundo o WoW Quests).
+- Outras ideias com busca: ícones de procurado, Lot6 Warehouse (senha sorteada, segundo o WoW Quests).
 - Meta de ouro do Boone Speedway e da reta do Mud Club: nenhuma fonte dá o número exato.
 - Sem patch depois de 08/12 e sem evento de Natal no GTA 6 até 23/12, 07:43 UTC. As notas oficiais não foram abertas.
+
+## Sobrou da 3ª rodada de 23/12 (07h15 a 07h50 de Brasília)
+
+Entregue em `agente/trabalho/novos13` (vale depois de publicado): onde está o Rafa, DLC de história, motos mais rápidas, 100 cestas de basquete, como pilotar helicóptero e avião, e Train Jump com Oceanarium Jump e Waning Sands Run, em PT, EN e ES. Viraram confirmadas: salvamento automático, dificuldade e marombeiro (3 línguas) e a garagem 6156 em EN (número lido no visor, Gacha Chief `kU9FPudOnUU` 2:05 a 2:11).
+
+- Prêmios de 10 e 50 cestas (boné e tatuagens): só o TrophyDork `rZo_tGE0318`. Falta 2ª fonte.
+- SFB 1000 numa casa de Capri: o TheGigaDad achou (6:24), o Saintsfan encontrou uma Alvino no mesmo lugar. Conferir antes de publicar.
+- KD's SFB 1000: o PowerPyx libera depois de todas as missões do Dre'Quan; o All Things How, depois de Photo/Shoot. O guia segue o segundo e avisa do primeiro.
+- Motos: Crushed Velvet Double-T, Smokescreen e Memorial Sanchez sem ficha no Dexerto; conferir se alguma passa de 7,6. Sunset Sanchez (8,1 na terra) só com o TheGigaDad `5ohZsWQumKU` 12:11.
+- Cestas: a divisão por condado (18, 49, 14, 14 e 5) é só do PowerPyx, e os botões, do All Things How. Falta 2ª fonte.
+- Marombeiro: o nome D-Bag, a Shore Drive e o "não oferece de novo" seguem só com o MrBossFTW.
+- Pistas de 1 canal: foco mostra dados do inimigo (KhrazeGaming `ybLS7j-i50U` 0:15; o MrRoflWaffles `eIwEkz-vkj4` 8:20 explica diferente); Pixel Elegy num contêiner em Capri (MrRoflWaffles 16:11); máquina do táxi no capítulo 4 (MrRoflWaffles 1:44).
+- O KhrazeGaming `ybLS7j-i50U` também ensina a atravessar parede de banco: é falha, não entra.
+- Continuam em verificação: lista de carros e lista de crimes, roupas prontas, vida e fôlego, Xbox (envio automático), Skyline secreto, praia e supostos códigos.
+- Sem patch depois de 08/12 e sem evento de Natal até 23/12, 10:50 UTC. Suporte e Newswire da Rockstar não abrem na leitura automática.

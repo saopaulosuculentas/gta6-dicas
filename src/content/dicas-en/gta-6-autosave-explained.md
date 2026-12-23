@@ -1,9 +1,9 @@
 ---
 titulo: "GTA 6 Autosave Explained: When the Game Saves and How to Avoid Losing Progress"
 titulo_seo: "GTA 6 Autosave: When the Game Actually Saves"
-resumo: "GTA 6 only autosaves after story missions and bigger side missions. Small errands and free roam aren't saved on their own, so save manually from the Game menu before you switch off."
+resumo: "GTA 6 autosaves after missions and when you die or get arrested. Small errands didn't count in Kotaku's test, so save manually before you quit."
 categoria: guias
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "salvamento-automatico-gta-6"
 imagens:
@@ -12,21 +12,24 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/be-careful-with-auto-saving-in-gta-6-it-doesnt-happen-as-often-as-you-think-2000758487", titulo: "Be Careful With Auto-Saving In GTA 6, It Doesn't Happen As Often As You Think", data: "2026-11-19T14:45:22-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-save/", titulo: "How to save in GTA 6", data: "2026-11-19T09:35:22-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T07:47:00-03:00"
 historico:
+  - { data: "2026-12-23T07:47:00-03:00", nota: "Now confirmed: Dexerto and GamesRadar+ also say the game autosaves after a mission and when you die or get arrested. Added the single autosave slot." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "The autosave answer now covers both fixes: November 23 and December 8." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Added the December 8 patch, which improves autosave. Still unverified: we need a second source testing when the game autosaves after the patches. Only Kotaku has tested it, before they came out." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept the game from autosaving correctly. Kotaku says it explains at least some of the complaints. Linked to the patch notes page." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: Kotaku's autosave testing." }
 perguntas:
-  - { p: "Does GTA 6 have autosave?", r: "Yes, but it only kicks in after story missions and larger side missions. Small errands and free roam activity aren't saved automatically." }
+  - { p: "Does GTA 6 have autosave?", r: "Yes. It saves after missions, and also when you die, get arrested or finish some big open world events. In Kotaku's test, small errands and robberies weren't saved." }
   - { p: "Does GTA 6 save during a mission?", r: "No. According to Kotaku, nothing between starting and finishing a mission is kept if the console shuts off." }
   - { p: "Did the GTA 6 update fix autosave?", r: "Partly. The November 23 patch fixed an issue that kept the game from autosaving correctly, and the December 8 patch improved more cases, according to Rockstar. Still, save manually before you turn the console off." }
   - { p: "When can't you save in GTA 6?", r: "During missions, in combat, while the cops are chasing you, or while your character is moving, like mid-jump off a bridge. Stop somewhere quiet and save." }
 ---
 
-GTA 6 does autosave, but only **after story missions and larger side missions**, based on Kotaku's testing. Whatever you get up to between missions, like holding up a store or running small errands, isn't saved for you. So before you turn the console off, **save manually**.
+GTA 6 does autosave: **after story missions and larger side missions**, and also when you **die or get arrested**, according to GamesRadar+ and Dexerto. Kotaku's test found the small stuff doesn't count. Whatever you get up to between missions, like holding up a store or running small errands, isn't saved for you. So before you turn the console off, **save manually**.
 
 **November 23 update:** GTA 6's first patch fixes a bug that kept the game from **autosaving correctly**. Kotaku says at least some of the complaints about the game saving too rarely trace back to that bug. The testing on this page was done before the fix, and it isn't clear yet whether the game now autosaves at more points. See [what changed in the patch](../gta-6-patch-notes-update/).
 
@@ -38,7 +41,9 @@ Plenty of players learned this the hard way. Kotaku reports that people who spen
 
 - **After a main story mission.** In Kotaku's test, stealing a car from the impound lot for Cal and getting away from the cops, as part of the story, triggered a save.
 - **After a larger side mission.**
-- **When you get wasted, busted or hit a major open world encounter**, according to GamesRadar+. Kotaku's test doesn't cover those.
+- **When you get wasted, busted or finish a major open world encounter**, according to GamesRadar+ and Dexerto. Kotaku's test doesn't cover those.
+
+There's only **one autosave slot**, say GamesRadar+ and Dexerto, and each new autosave replaces the last. Dexerto warns that loading an **old manual save** can replace it too, so make a manual save before you go back.
 
 ## When it doesn't
 
