@@ -21,9 +21,12 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "12:13", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/grand-theft-auto-6-dolores-snake-alive-where-to-find-2001000332", titulo: "You Should Go Back To Your Old House After GTA 6's Second Chapter", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: youtube, canal: "AMHarbinger", url: "https://www.youtube.com/watch?v=3Y56jaZEhsw", titulo: "GTA 6: Finding Dolores & Jason's Pet Snake After the House Burns Down!", minuto: "0:01", data: "2026-11-22T21:12:52-03:00" }
 descoberto_em: "2026-11-18T17:09:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Dolores después del capítulo 1 queda confirmada: Kotaku y AMHarbinger muestran el mismo lugar que Shacknews." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de las 5 casas." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Dónde está Dolores después del capítulo 1 (solo Shacknews por ahora)." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
@@ -78,7 +81,7 @@ La mayoría son aumentos **temporales**. Los que duran para siempre están en [a
 
 **La serpiente no se puede alimentar en la mañana:** Thalera avisa que la opción sale hacia la mitad del día.
 
-**¿Dónde está Dolores después del capítulo 1? (spoiler)** Shacknews dice que sobrevive. Vuelve a la casa de Key Lento cuando la policía se haya ido y mira **debajo de la escalera de atrás**: está ahí con sus huevos. Por ahora es la única fuente.
+**¿Dónde está Dolores después del capítulo 1? (spoiler)** Shacknews dice que sobrevive. Vuelve a la casa de Key Lento cuando la policía se haya ido y mira **debajo de la escalera de atrás**: está ahí con sus huevos. Kotaku y AMHarbinger muestran el mismo lugar.
 
 ### Baloncesto
 

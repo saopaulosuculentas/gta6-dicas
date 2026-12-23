@@ -189,11 +189,20 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 - Vídeos sem legenda: `iZKAdAYspnk`, `7dOofdNz3dg`, `HJ07kErZcjU` (deste só os quadros).
 - Sem patch depois de 08/12 e sem novidade da Rockstar até 23/12, 13:45 UTC. Newswire e suporte não abrem na leitura automática.
 
-## Sobrou da ronda de 23/12, 12h às 13h (novos15 publicado; próxima pasta: novos16)
+## Sobrou da ronda de 23/12, 12h às 13h (novos15 publicado)
 
 - Resolvido: Palmer Fishing fica na ponta de Bobcat Key, ao lado da ponte para Watson Bay (os dois nomes aparecem nas fontes). Drug Mule KZ-59 fica no mar de Riquezas Key, a noroeste da Mile Zero Air Station. O mapa já foi corrigido.
-- Assuntos prontos para pesquisar: os três telhados dos rifles do ovni (PowerPyx 23/12), 17 revistas de tatuagem (Polygon 23/12), o que muda ao esvaziar a Dawson Dam (Game Rant 23/12), chapéu e óculos do Cal (só Game Rant 23/12), Love Fist no hangar da VCIA (só All Things How).
-- Falta 2ª fonte: prêmios das cestas, Dolores, botão de recarregar, como recarregar o taser, nove armas do PowerPyx na página de armas únicas, tirar o carro da Casa Guardia sem ser visto (só o ConCon).
 - Página de suporte da Rockstar sobre dinheiro pendente não abriu: tentar de novo e, se abrir, entra como fonte oficial.
 - Limite do BuckMe sobe com a história, não com a poupança: já acertado nas páginas de capítulo 1 e 2, dinheiro e verbete. Não voltar atrás sem quadro do jogo.
 - Agente: download de página vai para a pasta do lote, nunca para src/content (nesta ronda um html foi parar lá). E conferente não apaga a pasta tmp do lote, só o que ele criou.
+
+## Sobrou da ronda de 23/12, 13h20 às 14h20 (novos16 publicado; próximas pastas: novos17 e noticias17)
+
+- **Notícia para atualizar primeiro:** o clipe do Travis Scott com a atriz da Lucia (`travis-scott-clipe-gta-6-atriz-lucia` e os pares EN e ES) foi anunciado para 23/12 e ainda não tinha saído às 14h15. Quando sair no canal dele (@TravisScottXX), trocar o texto nas 3 línguas.
+- A promoção da Steam acaba em 4/1: depois disso, dizer na página que acabou.
+- Falta 2ª fonte: prêmios das cestas de basquete (só Dexerto), chapéu e óculos do Cal (só Game Rant), tirar o carro da Casa Guardia sem ser visto (só o ConCon), nome Wash Haus no prédio do rifle do FIB (só GAMES.GG), barco abandonado com US$ 120.000 (só o vídeo do Arkay Gaming Tv).
+- Taser: as fontes divergem sobre a recarga; falta um vídeo que mostre.
+- Burned Man: falta um vídeo que mostre a chantagem do começo ao pagamento. Nunca escrever US$ 37.500 como fato.
+- Mapa: faltam 13 das 14 vans de drone e as 35 lojas de Smash 'n' Grab.
+- Recarregar no esquema Clássico: ainda não conferido.
+- The Tab de 15/12 sobre roupa de NPC copia o gtafits: não usar.

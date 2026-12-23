@@ -5033,6 +5033,36 @@
    "status": "confirmado"
   },
   {
+   "id": "van-e-jato-da-love-fist",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Van e jato da Love Fist",
+    "en": "Love Fist van and jet",
+    "es": "Camioneta y jet de Love Fist"
+   },
+   "resumo": {
+    "pt": "Os dois ficam no mesmo hangar, na borda norte do aeroporto.",
+    "en": "Both sit in the same hangar on the north edge of the airport.",
+    "es": "Los dos están en el mismo hangar, en el borde norte del aeropuerto."
+   },
+   "bairro": "VCIA",
+   "condado": "Vice-Dale County",
+   "x": 1510,
+   "y": 1985,
+   "aprox": true,
+   "dica": {
+    "pt": "love-fist-van-e-jato-aeroporto-gta-6",
+    "en": "gta-6-love-fist-van-jet-location",
+    "es": "love-fist-camioneta-y-jet-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Love Fist no GTA 6: onde pegar a van e o jato da banda no aeroporto",
+    "en": "GTA 6 Love Fist Van and Jet: Where to Find Both at the Airport",
+    "es": "Love Fist en GTA 6: dónde conseguir la camioneta y el jet de la banda"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "assassin-nipper-e-smuggler-gorse",
    "categoria": "arma",
    "titulo": {

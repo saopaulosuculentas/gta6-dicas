@@ -31,9 +31,12 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-controller-settings/", titulo: "GTA 6 Best Controller Settings", data: "2026-11-19T17:53:28-03:00" }
+  - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
+  - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Entrou o botão de recarregar: quadrado no PS5 e X no Xbox (Ash's Tutorials e EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Link para o guia novo de como pilotar." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Cura explicada pelo botão certo: L1 e quadrado (LB e X no Xbox) tomam um Zombix. Comer e dormir são os outros jeitos. Link para a página de cura." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corrigido: o helicóptero gira com quadrado e círculo, não pelo analógico (Shacknews e Outsider Gaming). O Clássico também muda botões no carro e na água, e o jogo não deixa remapear botão por botão (Beebom)." }
@@ -65,6 +68,7 @@ Procurando um botão só? Use o [localizador de botões](../../comandos-gta-6/):
 | Abrir o inventário | LB | L1 | |
 | Se curar | Segurar LB + X | Segurar L1 + quadrado | Toma um Zombix, se você tiver um guardado. |
 | Se proteger (cobertura) | RB | R1 | |
+| Recarregar a arma | X | Quadrado | Com a arma na mão. Sem arma, o mesmo botão bate. |
 
 A coluna do Xbox é a que apareceu na tela da live do Gameplayrj. A do PS5 é a troca direta de botões (LB = L1, B = círculo, X = quadrado) e ainda não vimos todas na tela de um PS5. O SanInPlay, que joga no PS5, mostrou quadrado para guardar traje no porta-malas e R2 para arremessar, o que bate com essa troca.
 

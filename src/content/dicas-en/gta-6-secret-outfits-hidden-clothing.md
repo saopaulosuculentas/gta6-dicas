@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
   - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
+  - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=dckQ56Ro5_0", titulo: "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "0:52", data: "2026-11-23T01:31:24-03:00" }
+  - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/rods-racing-cap-grand-theft-auto-vi/", titulo: "Get Rod's Racing Cap at DISCHARGE TIME's Start in GTA 6", data: "2026-11-23T12:00:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Added Rod's Racing Cap and the Double Bridge Aviators, which Lucia gets in Discharge Time. Link to the guide on taking items from NPCs." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added the missable Don't Trip jacket (Grand Theft Guides and Beebom) and a link to outfits with exclusive pieces." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Five items left the unverified list with a second channel: the red coveralls (Maxemilio Gaming and Grand Theft Guides), Donnie's aviators, the yacht sunglasses and the Rusty Anchor shirt and cap (Grand Theft Guides), and the US flag aviators (BiiG gta6). Only Lucia's mask is still unverified." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Published as confirmed for the Luchador Mask, shown by MrDalekJD, TJRH and Hakiii. The other items either come from pages that are already confirmed or are marked as unverified, with a single channel." }
@@ -104,6 +107,12 @@ A black leather jacket with a skeleton and a palm tree on the back. You get it a
 3. **Save the outfit right away.** Stop at a clothing store and save Lucia's look **before you go back to the motel** after Girls' Trip, early in Chapter 2. Players report the jacket disappearing at that point. Saving usually helps, but it isn't guaranteed.
 
 Shown by: Grand Theft Guides and Beebom.
+
+## Rod's Racing Cap and Double Bridge Aviators (Lucia)
+
+You get both without looking for anything. In the Chapter 1 mission **Discharge Time**, Lucia walks into the hospital and the game shows **+ Rod's Racing Cap** and **+ Double Bridge Aviators**. Shown by: GTA Series Videos and NerdsChalk.
+
+Want items no store sells? You can [take the hat and glasses off an NPC](../gta-6-steal-npc-hats-glasses/) and keep them.
 
 ## Unverified (one channel so far)
 

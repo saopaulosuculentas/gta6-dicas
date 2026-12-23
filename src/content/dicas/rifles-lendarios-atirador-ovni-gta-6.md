@@ -12,9 +12,14 @@ fontes:
   - { tipo: youtube, canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", titulo: "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)", minuto: "0:37", data: "2026-11-29T22:53:58-03:00" }
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/", titulo: "GTA 6 Drug Deal Sniper Random Encounter Walkthrough", data: "2026-12-23T12:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/", titulo: "Alien Abduction: Get Three Sniper Rifles in Grand Theft Auto 6", data: "2026-12-08T16:55:11-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/locations/gta-6-silenced-sniper-rifle-location/", titulo: "GTA 6: Silenced Sniper Rifle Location", data: "2026-12-04T17:25:01-03:00" }
+  - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:25:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Os prédios ganharam nome: o rifle do IAA fica no Aichi Condominiums (PowerPyx, GAMES.GG e Patch Crazy) e o do FIB, no Wash Haus, nome que só o GAMES.GG dá. O PowerPyx diz que a cena sai em qualquer capítulo." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Entrou como reconhecer o prédio de cada rifle. Os vídeos não discordam: só visitaram os dois últimos em ordem diferente." }
   - { data: "2026-11-30T20:05:00-03:00", nota: "Publicada como confirmada: CovertMF, SubscribeForTacos e Robbin Rams mostram a mesma cena. Os nomes dos 3 rifles foram conferidos na tela do jogo." }
 perguntas:
@@ -25,7 +30,7 @@ perguntas:
 
 **À noite, num estacionamento de Washington Beach, um homem leva um tiro e um OVNI aparece no céu.** Nos terraços dos prédios em volta estão os atiradores dessa cena, e com eles **3 rifles de precisão únicos**: o **Internal Affairs FF-SR**, o **IAA SMS-01** e o **FIB SM-69**. Os nomes aparecem na tela ao pegar cada um.
 
-O CovertMF, o SubscribeForTacos e o Robbin Rams mostram a mesma cena. O CovertMF gravou no capítulo 3 e diz não saber se ela aparece antes.
+O CovertMF, o SubscribeForTacos e o Robbin Rams mostram a mesma cena. O CovertMF gravou no capítulo 3. O PowerPyx diz que ela sai em **qualquer capítulo**, com o Jason ou a Lucia sozinhos, por volta da **meia-noite**.
 
 ## Como começar a cena
 
@@ -40,8 +45,8 @@ O CovertMF, o SubscribeForTacos e o Robbin Rams mostram a mesma cena. O CovertMF
 | Rifle | Onde fica |
 |---|---|
 | **Internal Affairs FF-SR Sniper** (já com silenciador) | Terraço do **Crimson Palms Condominiums**, o prédio vermelho. Entre pelos **fundos**, pela rampa que contorna o prédio, e suba de elevador. No terraço, não vá até o heliponto: pegue a outra escada, siga a passarela e procure o **lado norte**, virado para o estacionamento |
-| **IAA SMS-01 Sniper** | Terraço de um dos prédios vizinhos, na parte mais alta: suba a escada de mão. Está ao lado de um atirador morto e de uma maleta aberta, com paraquedas perto |
-| **FIB SM-69 Sniper** | Terraço do outro prédio vizinho, virando a esquina, junto da grade, com outro atirador morto |
+| **IAA SMS-01 Sniper** | Terraço do **Aichi Condominiums**, na parte mais alta: suba de elevador e depois pela escada de mão. Está ao lado de um atirador morto e de uma maleta aberta, com paraquedas perto |
+| **FIB SM-69 Sniper** | Terraço do **Wash Haus**, na esquina da Northside Avenue com a Atlantic Avenue, segundo o GAMES.GG. Procure no lado norte, junto da grade, com outro atirador morto |
 
 - No prédio vermelho **não tem corpo**: só o **contorno no chão**, uma foto e um **celular** com o vídeo do atirador sendo **levado pelo OVNI**. Tem também um **helicóptero** no terraço.
 - Nos outros dois terraços, cada atirador tem a **foto** de quem ele vigiava. A foto do atirador do IAA mostra o do FIB, e a do FIB mostra o homem do estacionamento.

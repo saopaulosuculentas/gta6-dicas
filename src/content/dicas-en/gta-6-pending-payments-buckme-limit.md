@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-deposit-money-use-buckme-app-tips/", titulo: "GTA 6: How to Deposit Money/Use BuckMe App + Tips", data: "2026-11-22T11:08:14-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Example of a pending payment: the Burned Man." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Published as confirmed: kevinsmak and All Things How both relay the same Rockstar Support answer (the page would not load for us), and Vitorini shows a payment going pending and then clearing. LaazrGaming and Mr Lawrence give the same four limits; All Things How backs up the top three." }
 perguntas:
   - { p: "Why is my money pending in GTA 6?", r: "Your BuckMe checking account is full. The payment waits until there is room for the whole amount. You do not lose it." }
@@ -73,5 +74,7 @@ Family Savings has goals of its own, and hitting one pays interest: Vitorini got
 ## Can you keep playing with a full account?
 
 Yes, nothing is lost. The exception to plan for is the end of Chapter 1: your regular balance **resets** going into Chapter 2, and only savings carry over. If you're maxed out at that point, read [what to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/). Nobody has shown what happens to a pending payment during that switch, so don't count on it.
+
+One payment that can land as pending is the [Burned Man's](../gta-6-burned-man-bribe-or-blackmail/), the driver from the Sahara truck crash.
 
 See also [how to deposit at an ATM](../gta-6-bank-atm-deposit/) and [how to make money](../gta-6-how-to-make-money/).

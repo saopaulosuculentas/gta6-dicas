@@ -11,9 +11,13 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM&t=2174s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "36:14", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "BLA 1420", url: "https://www.youtube.com/watch?v=HwrMr8ieaPM&t=155s", titulo: "GTA 6 - Vous Êtes Passé à Côté de Ces SECRETS & EASTER EGGS Sans Même le Savoir !", minuto: "2:35", data: "2026-12-15T07:15:03-03:00" }
   - { tipo: youtube, canal: "Rifle Gaming", url: "https://www.youtube.com/watch?v=aw6Z-pp16sA&t=117s", titulo: "Here's Why You NEED TO DRAIN THE WATER in GTA 6", minuto: "1:57", data: "2026-12-05T03:37:31-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-dawson-dam-water-level-reservoir-how-change-raise-lower/", titulo: "How to Change Dawson Dam Water Level in GTA 6", data: "2026-12-23T11:22:00-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/18/you-can-empty-an-entire-reservoir-in-gta-6-by-pulling-one-lever-at-this-secret-location", titulo: "You can empty an entire reservoir in GTA 6 by pulling one lever at this secret location", data: "2026-12-18T13:08:17-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-drain-kalaga-reservoir-get-the-patriarch-drx-pistol", titulo: "GTA 6: How to Drain Kalaga Reservoir & Get the Patriarch DRX Pistol", data: "2026-12-07T10:04:24-03:00" }
 descoberto_em: "2026-12-17T04:20:00-03:00"
-atualizado_em: "2026-12-17T05:33:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Como encher o lago de novo, os três níveis do painel e o prazo segundo cada guia (Game Rant, The Tab e Gfinity)." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "O Rifle Gaming também pega a pistola e mostra o nome na tela: Patriarch DRX. Agora com dois canais, o nome entrou no texto e no arsenal." }
   - { data: "2026-12-17T04:20:00-03:00", nota: "Publicada como confirmada: o MrDalekJD e o BLA 1420 mostram o painel da sala de controle, o lago vazio depois de uns 7 dias e a pistola ao lado do carro afundado." }
 perguntas:
@@ -47,4 +51,11 @@ Dá para **secar quase todo o lago da represa Dawson Dam**, no Mount Kalaga. Voc
 - **Não é obrigatório secar o lago.** O BLA 1420 mergulha e pega a pistola e a mala com a água no lugar. Esvaziar só facilita.
 - Logo depois de puxar a alavanca, o BLA 1420 mostra **corredeiras** abaixo da represa, boas para descer de **caiaque**. Ele acha um caiaque verde ali perto e um **meteorito** na área (veja [onde achar e vender meteoritos](../meteorito-onde-achar-vender-gta-6/)).
 - Aproveite a subida: perto da represa começa o [easter egg da bandeira no Mount Kalaga](../bandeira-monte-kalaga-fogos-gta-6/).
-- O prazo de "uns 7 dias" é o que os dois canais contam. Se o lago ainda tiver água, espere mais um pouco no jogo.
+- **O prazo varia.** O Game Rant manda voltar depois de 2 a 3 dias do jogo, a Gfinity fala em 5 a 7, e os canais, em uns 7. O lago encolhe no mapa enquanto seca.
+- O lago se chama **Kalaga Reservoir**.
+
+## Como encher o lago de novo
+
+Volte ao painel, escolha **alto (high)** e puxe a alavanca. O lago enche aos poucos, segundo o The Tab. O painel tem três níveis: **alto, médio e baixo**, e começa no alto.
+
+Para subir no telhado, a Gfinity usa o **gerador amarelo** ao lado do prédio como degrau.

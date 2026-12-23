@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-deposit-money-use-buckme-app-tips/", titulo: "GTA 6: How to Deposit Money/Use BuckMe App + Tips", data: "2026-11-22T11:08:14-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Ejemplo de pago pendiente: el Burned Man." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Publicada como confirmada: kevinsmak y All Things How traen la misma respuesta del soporte de Rockstar (la página no nos abrió), y Vitorini muestra un pago pendiente y cómo se libera. LaazrGaming y Mr Lawrence dan los mismos cuatro límites; All Things How confirma los tres mayores." }
 perguntas:
   - { p: "¿Por qué mi dinero está pendiente en GTA 6?", r: "Porque tu cuenta corriente de BuckMe está llena. El pago espera hasta que haya espacio para el monto completo. No lo pierdes." }
@@ -73,5 +74,7 @@ Family Savings tiene sus propias metas, y cumplir una paga intereses: Vitorini r
 ## ¿Puedes seguir jugando con la cuenta llena?
 
 Sí, no se pierde nada. La excepción es el final del capítulo 1: el saldo normal **se reinicia** al pasar al capítulo 2 y solo quedan los ahorros. Si ahí tienes la cuenta llena, lee [qué hacer antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/). Nadie ha mostrado qué pasa con un pago pendiente en ese cambio, así que no cuentes con él.
+
+Un pago que puede quedar pendiente es el del [Burned Man](../burned-man-accidente-sahara-gta-6/), el conductor del choque de Sahara.
 
 Mira también [cómo depositar en el cajero](../banco-cajero-automatico-depositar-dinero-gta-6/) y [cómo ganar dinero](../como-ganar-dinero-gta-6/).

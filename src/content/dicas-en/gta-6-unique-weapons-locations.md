@@ -50,9 +50,16 @@ fontes:
   - { tipo: youtube, canal: "100% Guides", url: "https://www.youtube.com/watch?v=10sYwUR0ads", titulo: "GTA 6 Unique Weapon Location: Drug Mule KZ-59", minuto: "0:04", data: "2026-11-20T01:12:45-03:00" }
   - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=FsJA36k9Wd0", titulo: "GTA 6 - Palmer Fishing Warehouse 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:04", data: "2026-12-04T19:30:09-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code and Location", data: "2026-11-24T13:09:22-03:00" }
+  - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
+  - { tipo: youtube, canal: "100% Guides", url: "https://www.youtube.com/watch?v=cZTvR_bPVMI", titulo: "GTA 6 Buntosaurus Bat Unique Secret Weapon Location", minuto: "0:36", data: "2026-11-21T17:26:18-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=L4TiOrpXcss", titulo: "GTA 6 Candy Suxxx Bat Location & What's Written on It - Unique Baseball Bat (Vice City Easter Egg)", minuto: "0:36", data: "2026-12-11T09:44:57-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=opYrCBmHud0", titulo: "GTA 6 Donnie's Hat & Legendary Knife Location", minuto: "1:43", data: "2026-12-09T13:17:10-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=5hvy3chmveI", titulo: "GTA 6 - How to Get MARTHA'S 1922 PISTOL Early! (Unique Weapon Guide)", minuto: "1:59", data: "2026-11-27T20:00:29-03:00" }
+  - { tipo: youtube, canal: "Preferred by Pete", url: "https://www.youtube.com/watch?v=kfr6fic_Ot8", titulo: "GTA 6 Billy Guide | All 5 Jobs, EJ's K17, $7,200 Stash and The Lone Rider Trophy (Spoilers)", minuto: "2:26", data: "2026-12-22T01:42:39-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "The weapons from PowerPyx's list now have a second source (Patch Crazy and five channels). Two spots fixed: Donnie's Knife is in the open shed by the pig pen, and Gil's mansion is in Peacock Estates." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Fixed two locations using the maps in the videos and PowerPyx: the Drug Mule KZ-59 is off Riquezas Key, northwest of Mile Zero Air Station, and the Palmer Fishing Warehouse is on the tip of Bobcat Key, next to Watson Bay. The Casa Guardia rifle now has its name and guide, plus nine rows from the PowerPyx list." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "The black and gold rifle has a name: La Polilla Negra VF-G1, and it's the same gun as the Watson Bay one: the map marker and the on-screen name match in Arekkz's and Vexies' videos. The Palmer KZ59 is La Polilla Negra KZ-59. Fixed the names Gutterball Moreland 850 and Cockroach Xtreme 556, and the suppressor price." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added the Deadringer and Money Bag pistols, in a mobile home by the Moreau River in east Lummox County (Dexerto and Karpo Gaming)." }
@@ -69,7 +76,7 @@ historico:
 perguntas:
   - { p: "What are unique weapons in GTA 6?", r: "Special weapon variants with their own wraps and attachments, hidden around the map, handed out in missions or sold in gun stores. They can't be modified. BennyCentral counts 130 of them, while WiLLiSGaming talks about hundreds." }
   - { p: "Can you get a lost unique weapon back in GTA 6?", r: "Yes. When you pick one up, the game says that if it's lost, all owned weapons can be recovered at the Ammu-Nation locker. Regular grenade and rocket launchers you find don't count: you lose those when you die." }
-  - { p: "How do you get Donnie's revolver in GTA 6?", r: "At the end of Chapter 1, after the mission Swamp, you drive Donnie's car out to destroy it. Open the trunk first: the H&L 38 revolver is inside. Destroy the car and the gun is gone." }
+  - { p: "How do you get Donnie's revolver in GTA 6?", r: "At the end of Chapter 1, in the mission Don Gone, you drive Donnie's car out to destroy it. Open the trunk first: the H&L 38 revolver is inside. Destroy the car and the gun is gone." }
   - { p: "Where can you get a sniper early in GTA 6?", r: "The Hunter's Laird 350 comes from a random event near Grassrivers, west of the highway to Hamlet. The Kingfishers Laird 350 is at the Manatee Motel, just south of Hamlet. There's also a unique sniper in a Pelican Valley swamp cabin and a regular one at the top of the Key Lento radio tower." }
 ---
 
@@ -219,7 +226,7 @@ According to BennyCentral, it's a machine pistol and goes into your pistol slot.
 
 DPJ warns this one is easy to miss for good.
 
-1. Near the end of Chapter 1, after the mission **Swamp** (with Brian), you have to pack Donnie's things at his trailer.
+1. Near the end of Chapter 1, after the mission **Swamped** (with Brian), comes **Don Gone**: you have to pack Donnie's things at his trailer.
 2. You load them into his car and drive it somewhere remote to **destroy** it.
 3. **Before you destroy it,** open the **trunk**: the revolver is inside.
 
@@ -445,18 +452,18 @@ Every gun store sells one or two exclusive variants, marked with the golden gun 
 
 According to KhrazeGaming, **enemy hideouts refresh** every few in-game days and restock goods and weapons. For buying and customizing everything else, see the [GTA 6 weapons list](../gta-6-weapons-list/).
 
-## More free unique weapons (PowerPyx's list)
+## More free unique weapons
 
-These come from **PowerPyx's** weapon variant list. We haven't seen each one in a second source yet, so treat them as leads:
+These are on **PowerPyx's** weapon variant list and have now been checked against a second source: Patch Crazy or a video.
 
 | Weapon | Where it is |
 |---|---|
 | Couch Potato Mustang .357 | Port Gellhorn, across from Dunk's trailer: shoot the ropes holding the couch in the tree, then sit on it |
 | Unpacked Comshot 12 | Key Lento, house northwest of the Mini Mart: upstairs bathroom, behind the door |
-| Double Cross Vatra | Seabed under a yacht west of Bobcat Key |
-| Donnie's Knife | Big Pine, Grassrivers: stuck in the slaughterhouse table after the Swamped mission |
-| EJ's K17 | Manifest Canyon, near EJ's crashed bike, after Twist Wrist, Smash, Grab |
+| Double Cross Vatra | Seabed west of Bobcat Key, under a yacht. Floating bodies mark the spot |
+| Donnie's Knife | Big Pine, Grassrivers: on the table in the open shed next to the pig pen, after the Swamped mission. Expect hostile locals |
+| EJ's K17 | Southeast of Manifest Canyon, south of the bend in the railroad, near EJ's bike. Only after Twist Wrist, Smash, Grab |
 | Buntosaurus Bat | Frogswater: batting cage at the abandoned Dino Golf |
-| Martha's 1922 | Moreau: fireplace of the ruined house near Buck Creek County Store |
+| Martha's 1922 | Moreau, at Outlaw's Cabin: drop into the hole beside the house and check the fireplace |
 | Cargo H&L .38 and Mercenary LMG 6 | Port Vice City, northeast side: SCOOP containers, opened with the Cut-off Tool |
-| Candy Suxxx Bat | Gil's mansion garage in Peacock Bay, after Safe Word |
+| Candy Suxxx Bat | Gil's mansion garage in Peacock Estates: against the wall by the white bench. PowerPyx says it's after Safe Word |

@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "Streamelves", url: "https://www.youtube.com/watch?v=gU7Th1ogRaU", titulo: "Best 2 Ways to Get the Stun Gun in GTA 6!", minuto: "0:12", data: "2026-11-28T15:58:20-03:00" }
   - { tipo: youtube, canal: "BOZ HUB", url: "https://www.youtube.com/watch?v=_upxetZNpis", titulo: "How To Find A FREE Stun Gun In Police Vehicle Loot In GTA 6 - Full Guide", minuto: "0:37", data: "2026-11-20T09:15:16-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", titulo: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", data: "2026-11-19T07:11:46-03:00" }
+  - { tipo: youtube, canal: "SortnSolve", url: "https://www.youtube.com/watch?v=_MLsFkztcT8", titulo: "How to Get the Taser Gun in GTA 6 | Get Stun Gun in GTA 6", minuto: "1:47", data: "2026-11-28T15:02:32-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Recarga de la pistola eléctrica: SortnSolve dice que las tiendas no venden cartuchos. Fuente única, en verificación." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Publicada como confirmada: tres canales toman el táser en el mismo cuarto de la comisaría de Hamlet. Revisamos en los cuadros el nombre del arma (Shocker Stun Gun), el del lugar (Hamlet Police Dept.) y el punto en el mapa." }
 perguntas:
   - { p: "¿Dónde está la pistola eléctrica en GTA 6?", r: "En la comisaría de Hamlet, al norte de Key Lento. Sube por la escalera del costado: el cuarto de arriba está abierto y el táser está sobre la mesa." }
@@ -66,7 +68,7 @@ Busca una patrulla **estacionada y vacía**. BOZ HUB abre la puerta del conducto
 
 - **Derriba sin matar.** La persona cae y se retuerce unos segundos.
 - **No daña tu perfil criminal, según GAMES.GG.** Es la única fuente que lo probó: un tiro en la pierna a un civil muestra el ícono morado de acción violenta, y el táser no. Más en [perfil criminal](../perfil-criminal-gta-6-niveles/).
-- **Trae pocos tiros.** El de Streamelves venía con **tres**. Todavía no encontramos una buena fuente sobre cómo recargarlo.
+- **Trae pocos tiros.** El de Streamelves venía con **tres**. Según SortnSolve, **las tiendas de armas no venden cartuchos**. Dice que una bolsa de munición la recarga, pero su video no lo muestra. Lo seguro es volver y **recoger otra**. Sigue en verificación.
 
 ## Cómo no perderlo
 

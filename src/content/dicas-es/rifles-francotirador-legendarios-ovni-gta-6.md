@@ -13,9 +13,14 @@ fontes:
   - { tipo: youtube, canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", titulo: "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)", minuto: "0:37", data: "2026-11-29T22:53:58-03:00" }
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/", titulo: "GTA 6 Drug Deal Sniper Random Encounter Walkthrough", data: "2026-12-23T12:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/", titulo: "Alien Abduction: Get Three Sniper Rifles in Grand Theft Auto 6", data: "2026-12-08T16:55:11-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/locations/gta-6-silenced-sniper-rifle-location/", titulo: "GTA 6: Silenced Sniper Rifle Location", data: "2026-12-04T17:25:01-03:00" }
+  - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Los edificios ya tienen nombre: el rifle del IAA está en Aichi Condominiums (PowerPyx, GAMES.GG y Patch Crazy) y el del FIB en Wash Haus, nombre que solo da GAMES.GG. PowerPyx dice que la escena sale en cualquier capítulo." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el francotirador del ovni en GTA 6?", r: "En el último piso de un estacionamiento de varios niveles en Washington Beach, de noche. Le disparan a un hombre en un convertible azul y aparece un ovni sobre el edificio alto de luces rojas." }
@@ -32,15 +37,15 @@ Los tres rifles están en las **azoteas alrededor de un estacionamiento de Washi
 4. Un **ovni** aparece sobre el **edificio alto de luces rojas** y se va.
 5. Revisa el cuerpo y el **maletero**: hay unos **$1,600** entre dinero y droga.
 
-CovertMF la grabó en el **capítulo 3** y no sabe si sale antes.
+CovertMF la grabó en el **capítulo 3**. PowerPyx dice que sale en **cualquier capítulo**, con Jason o Lucia a solas, cerca de la **medianoche**.
 
 ## Dónde está cada rifle
 
 | Rifle | Azotea |
 |---|---|
 | **Internal Affairs FF-SR** | **Crimson Palms Condominiums**, el edificio rojo, lado norte |
-| **IAA SMS-01** | Un edificio vecino, en la parte más alta: sube por la escalera de mano. Junto a un francotirador muerto y un maletín abierto, con paracaídas al lado |
-| **FIB SM-69** | El otro edificio vecino, al dar la vuelta a la esquina, junto a la baranda y a otro francotirador muerto |
+| **IAA SMS-01** | **Aichi Condominiums**, en la parte más alta: toma el elevador y luego la escalera de mano. Junto a un francotirador muerto y un maletín abierto, con paracaídas al lado |
+| **FIB SM-69** | **Wash Haus**, en la esquina de Northside Avenue y Atlantic Avenue, según GAMES.GG. Lado norte, junto a la baranda y a otro francotirador muerto |
 
 **Para subir al edificio rojo:**
 

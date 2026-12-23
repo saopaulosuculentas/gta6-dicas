@@ -13,7 +13,7 @@ ficha:
   - { k: "Trophy", v: "Top Fun (win at every location)" }
   - { k: "100%", v: "42 of 42, all required" }
 relacionados: ["races", "shooting-range", "vice-beach", "100-percent-completion"]
-dicas: ["gta-6-100-percent-completion-checklist", "gta-6-trophies-achievements-list", "gta-6-dexter-morgan-apartment"]
+dicas: ["gta-6-drone-races-par-times", "gta-6-100-percent-completion-checklist", "gta-6-trophies-achievements-list", "gta-6-dexter-morgan-apartment"]
 termos: ["Top Fun Drones", "drone race", "drone races", "drone time trials"]
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
@@ -23,8 +23,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-dexter-morgans-apartment-in-gta-6/", titulo: "How To Find Dexter Morgan's Apartment In GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=mlnfgO4G0n0", titulo: "GTA 6 - How to Find the Dexter Easter Egg (Apartment, Boat, and Kill Room)", minuto: "0:13", data: "2026-11-20T22:14:51-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Link to the guide with all 42 par times." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Are there drone races in GTA 6?", r: "Yes. They're called Top Fun Drones, spread over 14 locations on the map, with 42 time trials in total." }

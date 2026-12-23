@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-deposit-money-use-buckme-app-tips/", titulo: "GTA 6: How to Deposit Money/Use BuckMe App + Tips", data: "2026-11-22T11:08:14-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Exemplo de pagamento pendente: o Burned Man." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Publicada como confirmada: o kevinsmak e o All Things How trazem a mesma resposta do suporte da Rockstar (a página dela não abriu para nós), e o Vitorini mostra o pagamento pendente e a liberação na tela. O LaazrGaming e o Mr Lawrence dão os mesmos quatro limites; o All Things How confirma os três maiores." }
 perguntas:
   - { p: "Por que meu dinheiro está pendente no GTA 6?", r: "Porque a conta corrente do BuckMe encheu. O pagamento espera até haver espaço para o valor inteiro. Ele não se perde." }
@@ -72,5 +73,7 @@ A Family Savings tem as metas dela. Bater uma meta rende juros: o Vitorini receb
 ## Vale jogar com a conta cheia?
 
 Vale, porque nada se perde. Mas há um detalhe no fim do capítulo 1: o saldo comum **zera** na passagem para o capítulo 2, e só a poupança continua. Se a sua conta encheu nessa fase, leia [o que fazer antes de terminar o capítulo 1](../antes-de-terminar-capitulo-1-gta-6/). Ninguém mostrou ainda o que acontece com um pagamento pendente nessa virada, então não conte com ele.
+
+Um pagamento que pode cair como pendente é o do [Burned Man](../burned-man-acidente-sahara-gta-6/), o motorista do acidente da Sahara.
 
 Veja também [como depositar no caixa eletrônico](../banco-caixa-eletronico-gta-6/) e [como ganhar dinheiro](../como-ganhar-dinheiro-gta-6/).

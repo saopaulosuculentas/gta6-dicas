@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Links para os guias novos: joalherias, visuais de revista e corridas de drone." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Links para os guias novos: bancos, Payday Loans, descobertas subaquáticas, desafios de corrida, minigolfe e os 80 desafios." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Virou confirmada: o vAnother Level mostra a mesma lista no jogo (assaltos, 33 descobertas subaquáticas, 100 flamingos, 90 cestas, 200 veículos, 100 animais)." }
@@ -53,7 +54,7 @@ Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, ba
 | Operações ilegais de gangue | 39 de 39 |
 | [Bancos](../bancos-para-roubar-gta-6-locais/) | 22 de 22 |
 | [Payday Loans](../lojas-payday-loans-gta-6-locais/) | 7 de 7 |
-| Joalherias e lojas de penhor (Smash 'N' Grab) | 34 de 35 |
+| [Joalherias e lojas de penhor](../joalherias-e-penhores-smash-n-grab-gta-6/) (Smash 'N' Grab) | 34 de 35 |
 | Assaltos a lojinhas (Stick Up) | 50 de 91 |
 | Drogas vendidas a receptadores | US$ 100 mil |
 | Joias vendidas a receptadores | US$ 100 mil |
@@ -73,7 +74,7 @@ Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, ba
 | Pontos de meditação | 15 de 18 |
 | Flamingos de cocaína destruídos | 100 de 125 |
 | Playlists únicas | 2 de 2 |
-| Estilos de roupa descobertos | 70 de 79 |
+| Estilos descobertos: [cabelos e maquiagens](../penteados-barbas-maquiagens-secretas-gta-6/), [tatuagens](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/) e relógios | 70 de 79 |
 | Corridas diferentes vencidas | 30 de 40 |
 | [Medalhas de ouro em desafios de corrida](../desafios-de-corrida-medalha-de-ouro-gta-6/) | 10 de 13 |
 | Medalhas de ouro no estande de tiro | 42 de 42 |
@@ -81,7 +82,7 @@ Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, ba
 | Adversários de sinuca derrotados | 5 de 7 |
 | [Minigolfes jogados](../minigolfe-gta-6-onde-jogar/) | 2 de 3 |
 | Cestas de basquete | 90 de 100 |
-| Corridas de drone contra o relógio | 42 de 42 |
+| [Corridas de drone](../corridas-de-drone-top-fun-gta-6/) contra o relógio | 42 de 42 |
 | Manobras (saltos, passar sob ponte, voo entre prédios, base jump) | 300 de 397 |
 | [Desafios](../desafios-gta-6-lista/) | 70 de 80 |
 | Caçadas do Bret (Target Decks) | 15 de 15 |

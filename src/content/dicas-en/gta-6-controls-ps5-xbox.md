@@ -25,9 +25,12 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-heal-in-gta-6/", titulo: "How to Heal in GTA 6", data: "2026-11-18T20:05:42-03:00" }
   - { tipo: site, canal: "games.gg", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-switch-characters-between-jason-and-lucia/", titulo: "Grand Theft Auto 6: How to Switch Characters Between Jason and Lucia", data: "2026-11-21T04:40:24-03:00" }
   - { tipo: site, canal: "GamingPromax", url: "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/", titulo: "How to Get a Helicopter in GTA 6: Early Locations and Flying Controls", data: "2026-11-24T08:16:16-03:00" }
+  - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
+  - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-12-22T23:25:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Added the reload button: Square on PS5 and X on Xbox (Ash's Tutorials and EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guide on how to fly." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Published as confirmed: the button lists from Shacknews, Beebom and Outsider Gaming were compared row by row, and the places where they disagree are explained on the page." }
 perguntas:
@@ -68,6 +71,7 @@ Sitting and leaning depends on where you stand: grass and sand get a sit, walls 
 |---|---|---|
 | Aim | Hold L2 (LT) | Same |
 | Shoot | R2 (RT) | Same |
+| Reload | Square (X) | Not checked yet |
 | Take or leave cover | R1 (RB) | Same |
 | Holster or draw | L1 (LB) | Same |
 | Weapon wheel | Hold L1 (LB) | Same |

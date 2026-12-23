@@ -12,7 +12,7 @@ ficha:
   - { k: "Troféu", v: "Top Fun (vencer em cada local)" }
   - { k: "No 100%", v: "42 de 42, todas obrigatórias" }
 relacionados: ["corridas", "estande-de-tiro", "vice-beach", "vice-city"]
-dicas: ["checklist-100-por-cento-gta-6", "trofeus-conquistas-gta-6", "apartamento-dexter-gta-6"]
+dicas: ["corridas-de-drone-top-fun-gta-6", "checklist-100-por-cento-gta-6", "trofeus-conquistas-gta-6", "apartamento-dexter-gta-6"]
 termos: ["Top Fun Drones", "corrida de drone", "corridas de drone"]
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-dexter-morgans-apartment-in-gta-6/", titulo: "How To Find Dexter Morgan's Apartment In GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=mlnfgO4G0n0", titulo: "GTA 6 - How to Find the Dexter Easter Egg (Apartment, Boat, and Kill Room)", minuto: "0:13", data: "2026-11-20T22:14:51-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Link para o guia com os 42 tempos." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Tem corrida de drone no GTA 6?", r: "Tem. São as corridas Top Fun Drones, em 14 locais do mapa, com 42 provas contra o relógio." }

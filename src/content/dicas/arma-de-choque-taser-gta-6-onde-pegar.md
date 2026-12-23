@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "Streamelves", url: "https://www.youtube.com/watch?v=gU7Th1ogRaU", titulo: "Best 2 Ways to Get the Stun Gun in GTA 6!", minuto: "0:12", data: "2026-11-28T15:58:20-03:00" }
   - { tipo: youtube, canal: "BOZ HUB", url: "https://www.youtube.com/watch?v=_upxetZNpis", titulo: "How To Find A FREE Stun Gun In Police Vehicle Loot In GTA 6 - Full Guide", minuto: "0:37", data: "2026-11-20T09:15:16-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", titulo: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", data: "2026-11-19T07:11:46-03:00" }
+  - { tipo: youtube, canal: "SortnSolve", url: "https://www.youtube.com/watch?v=_MLsFkztcT8", titulo: "How to Get the Taser Gun in GTA 6 | Get Stun Gun in GTA 6", minuto: "1:47", data: "2026-11-28T15:02:32-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Recarga da arma de choque: o SortnSolve diz que a loja não vende cartucho. Fonte única, em verificação." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Publicada como confirmada: três canais pegam o taser na mesma sala da delegacia de Hamlet. Conferimos no quadro o nome da arma (Shocker Stun Gun), o do lugar (Hamlet Police Dept.) e o ponto no mapa." }
 perguntas:
   - { p: "Onde pegar a arma de choque no GTA 6?", r: "Na delegacia de Hamlet, ao norte de Key Lento. Suba pela escada externa do lado do prédio: a sala do andar de cima fica aberta, e o taser está em cima da mesa." }
@@ -65,7 +67,7 @@ Procure uma viatura **parada e vazia**. O BOZ HUB abre a porta do motorista com 
 
 - **Derruba sem matar.** A pessoa cai e se contorce por alguns segundos.
 - **Não suja o perfil criminal, segundo o GAMES.GG.** Só ele testou: um tiro na perna de um civil mostra o ícone roxo de ação violenta. Com o taser, o ícone não aparece. Entenda em [perfil criminal](../perfil-criminal-honra-gta-6/).
-- **Tem poucos tiros.** O do Streamelves veio com **três**. Ainda não achamos uma fonte boa sobre como recarregar.
+- **Tem poucos tiros.** O do Streamelves veio com **três**. Segundo o SortnSolve, **loja de armas não vende cartucho**. Ele diz que uma bolsa de munição recarrega, mas o vídeo não mostra isso acontecendo. O seguro é voltar ao lugar e **pegar outro**. Ainda em verificação.
 
 ## Como não perder
 

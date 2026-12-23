@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Links to the new guides: jewelry stores, magazine styles and drone races." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Links to the new guides: banks, Payday Loans, underwater discoveries, race challenges, mini golf and the 80 Challenges." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Now confirmed: vAnother Level shows the same checklist in game (stick-ups, 33 underwater discoveries, 100 flamingos, 90 hoops, 200 vehicles, 100 animals)." }
@@ -54,7 +55,7 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Illegal gang operations | 39 of 39 |
 | [Bank jobs](../gta-6-bank-locations-list/) | 22 of 22 |
 | [Payday Loan jobs](../gta-6-payday-loans-locations/) | 7 of 7 |
-| Smash 'N' Grabs (jewelry stores and pawn shops) | 34 of 35 |
+| Smash 'N' Grabs ([jewelry stores and pawn shops](../gta-6-jewelry-stores-pawn-shops-smash-n-grabs/)) | 34 of 35 |
 | Stick Ups | 50 of 91 |
 | Narcotics fenced | $100,000 |
 | Jewelry fenced | $100,000 |
@@ -74,7 +75,7 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Meditation spots | 15 of 18 |
 | Cocaine flamingos destroyed | 100 of 125 |
 | Unique playlists | 2 of 2 |
-| Discovered styles | 70 of 79 |
+| Discovered styles: [hair and makeup](../gta-6-magazine-hairstyles-beards-makeup-locations/), [tattoos](../gta-6-style-magazines-tattoos-hairstyles/) and watches | 70 of 79 |
 | Unique races won | 30 of 40 |
 | [Race challenge gold medals](../gta-6-race-challenges-gold-medals/) | 10 of 13 |
 | Shooting range gold medals | 42 of 42 |
@@ -82,7 +83,7 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Pool opponents beaten | 5 of 7 |
 | [Mini golf courses played](../gta-6-mini-golf-locations-controls/) | 2 of 3 |
 | Basketball hoops | 90 of 100 |
-| Drone time trials | 42 of 42 |
+| [Drone time trials](../gta-6-drone-races-par-times/) | 42 of 42 |
 | Stunts (jumps, under the bridges, knife flights, base jumps) | 300 of 397 |
 | [Challenges](../gta-6-challenges-list/) | 70 of 80 |
 | Bret's Target Decks | 15 of 15 |

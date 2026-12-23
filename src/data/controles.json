@@ -1228,6 +1228,52 @@
   "status": "confirmado"
  },
  {
+  "id": "recarregar",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Recarregar a arma",
+   "en": "Reload",
+   "es": "Recargar el arma"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Com a arma na mão. Sem arma, o mesmo botão bate. No esquema Clássico ainda não conferimos.",
+   "en": "With a gun in hand. Unarmed, the same button punches. Not checked yet on the Classic layout.",
+   "es": "Con el arma en la mano. Sin arma, el mismo botón golpea. En el esquema Clásico aún no lo comprobamos."
+  },
+  "busca": {
+   "pt": [
+    "recarregar",
+    "recarga",
+    "munição"
+   ],
+   "en": [
+    "reload",
+    "ammo",
+    "magazine"
+   ],
+   "es": [
+    "recargar",
+    "recarga",
+    "munición"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.youtube.com/watch?v=7RIutNCucJg",
+   "https://www.youtube.com/watch?v=G4C6KUyd2cs"
+  ],
+  "status": "confirmado"
+ },
+ {
   "id": "roda-de-armas",
   "grupo": "combate",
   "acao": {

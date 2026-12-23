@@ -61,3 +61,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **23/12/2026 11:55** · 292 dicas no ar · 595 vídeos lidos · Nova secao Noticias e rumores em PT, EN e ES (13 noticias, etiqueta Oficial, Noticia ou Rumor); guias do GTA 6 no PC corrigidos
 - **23/12/2026 12:41** · 298 dicas no ar · 596 vídeos lidos · Ronda de 23/12, 12h: 6 guias novos em 3 línguas (BuckMe, Red Dead, taser, gastar dinheiro, tamanho do mapa, Casa Guardia) e 118 ajustes
 - **23/12/2026 13:35** · 298 dicas no ar · 599 vídeos lidos · Ronda de 23/12, 13h20: 4 noticias novas e 1 atualizada em 3 linguas
+- **23/12/2026 14:11** · 304 dicas no ar · 599 vídeos lidos · Ronda de 23/12, 14h15: 6 guias novos em 3 línguas (drones, joalherias, visuais de revista, Love Fist, Burned Man, roupas de NPC) e 110 ajustes

@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=fAxGfCzjBlI", titulo: "GTA 6 All 100 Basketball Hoop Locations | Basketball Pro Challenge 100% Guide", minuto: "3:00", data: "2026-12-16T20:14:51-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-play-basketball/", titulo: "Where to Play Basketball in GTA 6", data: "2026-12-15T04:32:51-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/narcos-challenge-merch/", titulo: "Narcos Challenge Merch", data: "2026-12-14T13:54:52-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/vc-narcos-cap/", titulo: "GTA 6 VC Narcos Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:29-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Premio de 10 canastas: una gorra de los Narcos gratis en Endzone, según Dexerto (fuente única)." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Publicada como confirmada: PowerPyx lista las 100 y Gaming With Josie hace las 100 en un solo video." }
 perguntas:
   - { p: "¿Cuántas canastas de baloncesto tiene GTA 6?", r: "Son 100. El 100% pide 90 y el reto Basketball Pro pide todas." }
@@ -79,7 +81,7 @@ Si la cancha tiene líneas en el piso, lanza desde la línea de tiro libre y apu
 
 Una zona con 4 canastas ya te da el Rookie en pocos minutos. Aprovecha y haz ahí el Streak. El Tour y el Pro llegan con la vuelta completa.
 
-**Premio:** con las 100 hechas, las tiendas **Eris** te dan gratis la camiseta y el short de los **Narcos**, según Dexerto.
+**Premio:** con las 100 hechas, las tiendas **Eris** te dan gratis la camiseta y el short de los **Narcos**, según Dexerto. Con **10 canastas**, **Endzone** ya te da una **gorra de los Narcos** (VC Narcos Cap). Los dos premios salen solo de Dexerto por ahora.
 
 ## La ruta de Josie
 

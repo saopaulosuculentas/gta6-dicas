@@ -32,9 +32,12 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151419/gta-6-xbox-controls", titulo: "GTA 6 Xbox controls", data: "2026-11-18T22:35:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
+  - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
+  - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos el botón de recargar: Cuadrado en PS5 y X en Xbox (Ash's Tutorials y EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la guía nueva de cómo pilotar." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corregido: el helicóptero gira con Cuadrado y Círculo, no con el stick (Shacknews y Outsider Gaming). El esquema clásico también cambia botones en el auto." }
   - { data: "2026-12-22T21:30:00-03:00", nota: "Publicado en español" }
@@ -61,6 +64,7 @@ En GTA 6 **corres haciendo clic en el stick izquierdo** (L3 en PS5, LS en Xbox),
 | Inventario y rueda de armas | L1 | LB | |
 | Curarte | Mantener L1 + Cuadrado | Mantener LB + X | Usa comida y objetos de curación |
 | Cubrirte | R1 | RB | |
+| Recargar el arma | Cuadrado | X | Con el arma en la mano. Sin arma, ese botón golpea |
 
 En PS5, según la pantalla de botones que mostró kevinsmak, además: L1 guarda el arma, Triángulo interactúa, Cuadrado pelea, X salta y escala, y R3 mira hacia atrás.
 

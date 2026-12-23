@@ -67,7 +67,7 @@ export const ARSENAL: Arma[] = [
   // ---------- revólveres ----------
   { id: 'hl38-donnie', tipo: 'revolver', dica: U,
     nome: { pt: 'H&L 38 do Donnie', en: 'Donnie’s H&L 38', es: 'H&L 38 de Donnie' },
-    onde: { pt: 'Porta-malas do carro do Donnie, que você leva para destruir depois da missão Swamp. Abra antes de destruir.', en: 'Trunk of Donnie’s car, which you take away to destroy after the Swamp mission. Open it first.', es: 'Maletero del coche de Donnie, que llevas a destruir después de la misión Swamp. Ábrelo antes.' },
+    onde: { pt: 'Porta-malas do carro do Donnie, que você leva para destruir na missão Don Gone. Abra antes de destruir.', en: 'Trunk of Donnie’s car, which you take away to destroy in the mission Don Gone. Open it first.', es: 'Maletero del coche de Donnie, que llevas a destruir en la misión Don Gone. Ábrelo antes.' },
     capitulo: { pt: 'Fim do capítulo 1', en: 'End of chapter 1', es: 'Final del capítulo 1' },
     perdivel: { pt: 'Se o carro for destruído antes, a arma vai junto', en: 'If the car is destroyed first, the gun goes with it', es: 'Si destruyes el coche antes, el arma se pierde con él' } },
   { id: 'swamp-bait', tipo: 'revolver', dica: U, ponto: 'cabana-do-pantano-swamp-bait-e-cruel-huntsman',

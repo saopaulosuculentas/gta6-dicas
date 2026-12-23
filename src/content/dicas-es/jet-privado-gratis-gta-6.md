@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/", titulo: "GTA 6 Puff Puff Pass (Meet at the Warehouse) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/", titulo: "GTA 6 Climbing the Cellerichain Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Enlace al jet de Love Fist." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: la ubicación, la condición (terminar las misiones de Andy) y la falta de nivel de búsqueda coinciden en GamesRadar+ y en el video de TheGamingRevolution." }
 perguntas:
   - { p: "¿Dónde está el jet gratis en GTA 6?", r: "En una pista privada al norte de Belville, condado de Leonard, detrás de la mansión de Cecilia. Es un Buckingham Shamal verde, en el extremo norte." }
@@ -59,5 +60,7 @@ Las misiones son de **Cellerica**, una empresa de vapeadores que funciona como p
 ## ¿Y el caza militar?
 
 El **P-996 Lazer** está en la base Mile Zero y puedes tomarlo desde el principio. El precio es alto: PowerPyx habla de 4 estrellas y GamesRadar+ de 5, con cazas detrás de ti. El camino está en [cómo entrar a la base militar](../base-militar-como-entrar-gta-6/).
+
+El jet de [Love Fist](../love-fist-camioneta-y-jet-gta-6/), en el aeropuerto, también es un Shamal, pero saldrás con policía.
 
 ¿Solo quieres volar temprano y sin pelea? Mira [dónde conseguir helicóptero y avión](../helicoptero-avion-donde-conseguir-gta-6/).

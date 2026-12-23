@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "Streamelves", url: "https://www.youtube.com/watch?v=gU7Th1ogRaU", titulo: "Best 2 Ways to Get the Stun Gun in GTA 6!", minuto: "0:12", data: "2026-11-28T15:58:20-03:00" }
   - { tipo: youtube, canal: "BOZ HUB", url: "https://www.youtube.com/watch?v=_upxetZNpis", titulo: "How To Find A FREE Stun Gun In Police Vehicle Loot In GTA 6 - Full Guide", minuto: "0:37", data: "2026-11-20T09:15:16-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", titulo: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", data: "2026-11-19T07:11:46-03:00" }
+  - { tipo: youtube, canal: "SortnSolve", url: "https://www.youtube.com/watch?v=_MLsFkztcT8", titulo: "How to Get the Taser Gun in GTA 6 | Get Stun Gun in GTA 6", minuto: "1:47", data: "2026-11-28T15:02:32-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Reloading the stun gun: SortnSolve says stores don't sell cartridges. Single source, unverified." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Published as confirmed: three channels grab the stun gun in the same room of the Hamlet police station. We checked the weapon name (Shocker Stun Gun), the place name (Hamlet Police Dept.) and the map position on the frames." }
 perguntas:
   - { p: "Where do you get the stun gun in GTA 6?", r: "In the Hamlet police station, north of Key Lento. Climb the ladder on the side of the building: the upstairs room is unlocked and the stun gun is on the table." }
@@ -66,7 +68,7 @@ Look for a cruiser that's **parked and empty**. BOZ HUB opens the driver's door 
 
 - **It drops people without killing them.** They fall and twitch for a few seconds.
 - **It doesn't hurt your criminal profile, says GAMES.GG.** It's the only source that tested this: shooting a civilian in the leg brings up the purple violent action icon, and the stun gun doesn't. More in [criminal profile explained](../gta-6-criminal-profile-explained/).
-- **It has few shots.** The one Streamelves picked up came with **three**. We haven't found a solid source on reloading it yet.
+- **It has few shots.** The one Streamelves picked up came with **three**. SortnSolve says **gun stores don't sell cartridges** for it. He says an ammo bag refills it, but his video doesn't show it happening. The safe bet is to go back and **pick up another one**. Still unverified.
 
 ## How to keep it
 

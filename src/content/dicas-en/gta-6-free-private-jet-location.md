@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/", titulo: "GTA 6 Puff Puff Pass (Meet at the Warehouse) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/", titulo: "GTA 6 Climbing the Cellerichain Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Link to the Love Fist jet." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the location, the requirement (Andy's questline) and the lack of a wanted level match in GamesRadar+ and TheGamingRevolution's video." }
 perguntas:
   - { p: "Where is the free jet in GTA 6?", r: "On a private runway just north of Belville, Leonard County, behind Cecilia's mansion. It's a green Buckingham Shamal at the north end." }
@@ -59,5 +60,7 @@ The missions revolve around **Cellerica**, a vape company run like a pyramid sch
 ## What about the fighter jet?
 
 The **P-996 Lazer** is at Mile Zero and you can grab it from the start of the game. It costs you: PowerPyx says four stars and GamesRadar+ says five, with fighters on your tail. The route is in [how to get into the military base](../gta-6-military-base-location/).
+
+The [Love Fist jet](../gta-6-love-fist-van-jet-location/) at the airport is a Shamal too, but you'll have police on the way out.
 
 Just want to fly early without a fight? See [helicopter and plane locations](../gta-6-helicopter-plane-locations/).

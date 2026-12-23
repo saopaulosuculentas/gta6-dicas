@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=fAxGfCzjBlI", titulo: "GTA 6 All 100 Basketball Hoop Locations | Basketball Pro Challenge 100% Guide", minuto: "3:00", data: "2026-12-16T20:14:51-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-play-basketball/", titulo: "Where to Play Basketball in GTA 6", data: "2026-12-15T04:32:51-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/narcos-challenge-merch/", titulo: "Narcos Challenge Merch", data: "2026-12-14T13:54:52-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/vc-narcos-cap/", titulo: "GTA 6 VC Narcos Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:29-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Reward for 10 hoops: a free Narcos cap at Endzone, according to Dexerto (single source)." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Published as confirmed: PowerPyx lists all 100, and Gaming With Josie scores on all 100 in a single video." }
 perguntas:
   - { p: "How many basketball hoops are in GTA 6?", r: "100. You need 90 for 100% completion and all 100 for the Basketball Pro challenge." }
@@ -79,7 +81,7 @@ Still missing? Turn on **Simplified Mini Games** in the settings. It works on ba
 
 A court with 4 hoops gives you Rookie in a couple of minutes. Do Streak there as well. Tour and Pro come with the full route.
 
-**Reward:** with 100 hoops done, **Eris** stores give you the **Narcos** jersey and shorts for free, according to Dexerto.
+**Reward:** with 100 hoops done, **Eris** stores give you the **Narcos** jersey and shorts for free, according to Dexerto. At **10 hoops**, **Endzone** already gives you a free **VC Narcos Cap**. Both rewards come from Dexerto only for now.
 
 ## The route Josie takes
 

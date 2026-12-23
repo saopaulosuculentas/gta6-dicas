@@ -13,9 +13,14 @@ fontes:
   - { tipo: youtube, canal: "CovertMF", url: "https://www.youtube.com/watch?v=tbscfE5hCMU", titulo: "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)", minuto: "0:37", data: "2026-11-29T22:53:58-03:00" }
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/", titulo: "GTA 6 Drug Deal Sniper Random Encounter Walkthrough", data: "2026-12-23T12:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/", titulo: "Alien Abduction: Get Three Sniper Rifles in Grand Theft Auto 6", data: "2026-12-08T16:55:11-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/locations/gta-6-silenced-sniper-rifle-location/", titulo: "GTA 6: Silenced Sniper Rifle Location", data: "2026-12-04T17:25:01-03:00" }
+  - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:25:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "The buildings now have names: the IAA rifle is on Aichi Condominiums (PowerPyx, GAMES.GG and Patch Crazy) and the FIB one on Wash Haus, a name only GAMES.GG gives. PowerPyx says the scene can happen in any chapter." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Added how to tell the buildings apart. The videos agree: they just visited the last two in a different order." }
   - { data: "2026-11-30T20:05:00-03:00", nota: "Published as confirmed: CovertMF, SubscribeForTacos and Robbin Rams show the same scene. All three rifle names were checked on the in-game screen." }
 perguntas:
@@ -26,7 +31,7 @@ perguntas:
 
 **At night, in a Washington Beach parking garage, a man gets shot and a UFO shows up in the sky.** The snipers behind that scene are on the rooftops around it, and with them **3 unique sniper rifles**: the **Internal Affairs FF-SR**, the **IAA SMS-01** and the **FIB SM-69**. Each name shows on screen when you pick it up.
 
-CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF recorded it in Chapter 3 and isn't sure whether it appears earlier.
+CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF recorded it in Chapter 3. PowerPyx says it can happen in **any chapter**, with Jason or Lucia alone, around **midnight**.
 
 ## How to trigger it
 
@@ -41,8 +46,8 @@ CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF re
 | Rifle | Where |
 |---|---|
 | **Internal Affairs FF-SR Sniper** (suppressed) | Roof of **Crimson Palms Condominiums**, the red building. Go in through the **back**, up the ramp that wraps around it, and take the elevator. On the roof, skip the helipad: take the other stairs, follow the catwalk and look on the **north side**, facing the garage |
-| **IAA SMS-01 Sniper** | Roof of one of the neighboring buildings, on the highest section: climb the ladder. It's by a dead sniper and an open case, with parachutes nearby |
-| **FIB SM-69 Sniper** | Roof of the other neighboring building, around the corner by the railing, with another dead sniper |
+| **IAA SMS-01 Sniper** | Roof of **Aichi Condominiums**, on the highest section: take the elevator, then climb the ladder. It's by a dead sniper and an open case, with parachutes nearby |
+| **FIB SM-69 Sniper** | Roof of **Wash Haus**, on the corner of Northside Avenue and Atlantic Avenue, according to GAMES.GG. Look on the north side by the railing, with another dead sniper |
 
 - On the red building there's **no body**: just a **chalk outline**, a photo and a **phone** with video of the sniper being **taken by the UFO**. There's also a **helicopter** on that roof.
 - On the other two roofs, each sniper has a **photo** of the person he was watching. The IAA sniper's photo shows the FIB sniper, and the FIB sniper's photo shows the man in the garage.

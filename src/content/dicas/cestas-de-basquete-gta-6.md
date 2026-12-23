@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=fAxGfCzjBlI", titulo: "GTA 6 All 100 Basketball Hoop Locations | Basketball Pro Challenge 100% Guide", minuto: "3:00", data: "2026-12-16T20:14:51-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-play-basketball/", titulo: "Where to Play Basketball in GTA 6", data: "2026-12-15T04:32:51-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/narcos-challenge-merch/", titulo: "Narcos Challenge Merch", data: "2026-12-14T13:54:52-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/vc-narcos-cap/", titulo: "GTA 6 VC Narcos Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:29-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Prêmio de 10 cestas: um boné do Narcos grátis na Endzone, segundo o Dexerto (fonte única)." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Publicada como confirmada: o PowerPyx lista as 100 e a Gaming With Josie faz as 100 num vídeo só." }
 perguntas:
   - { p: "Quantas cestas de basquete tem o GTA 6?", r: "São 100. O 100% pede 90 e o desafio Basketball Pro pede todas." }
@@ -78,7 +80,7 @@ Continua errando? Ligue **Simplified Mini Games** nas configurações, que tamb�
 
 Uma quadra com 4 cestas já dá o Rookie em poucos minutos. Aproveite e faça o Streak ali. O Tour e o Pro vêm com a volta completa.
 
-**Prêmio:** com as 100 feitas, as lojas **Eris** dão de graça a camisa e o short do **Narcos**, segundo o Dexerto.
+**Prêmio:** com as 100 feitas, as lojas **Eris** dão de graça a camisa e o short do **Narcos**, segundo o Dexerto. Com **10 cestas**, a **Endzone** já dá um **boné do Narcos** (VC Narcos Cap). Os dois prêmios vêm só do Dexerto por enquanto.
 
 ## A rota da Josie
 

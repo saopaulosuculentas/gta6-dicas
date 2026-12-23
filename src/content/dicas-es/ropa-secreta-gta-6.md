@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
   - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
+  - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=dckQ56Ro5_0", titulo: "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "0:52", data: "2026-11-23T01:31:24-03:00" }
+  - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/rods-racing-cap-grand-theft-auto-vi/", titulo: "Get Rod's Racing Cap at DISCHARGE TIME's Start in GTA 6", data: "2026-11-23T12:00:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos la Rod's Racing Cap y los Double Bridge Aviators, que Lucia recibe en Discharge Time. Enlace a la guía de prendas de NPC." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la chaqueta Don't Trip, que se puede perder al inicio del capítulo 2 (Grand Theft Guides y Beebom), y el enlace a los conjuntos con prendas exclusivas." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco prendas salieron de la verificación con un segundo canal: el overol rojo (Maxemilio Gaming y Grand Theft Guides), los lentes de Donnie, los lentes del yate y la camiseta y gorra del Rusty Anchor (Grand Theft Guides) y los lentes con la bandera de EE. UU. (BiiG gta6). Solo la máscara de Lucia sigue en verificación." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada por la máscara de luchador, mostrada por MrDalekJD, TJRH y Hakiii. Las demás prendas vienen de páginas ya confirmadas o están marcadas como en verificación, con un solo canal." }
@@ -95,6 +98,12 @@ Chaqueta de cuero negra con un esqueleto y una palmera en la espalda. Se consigu
 3. **Guarda el atuendo enseguida.** Entra a una tienda de ropa y guarda el look de Lucia **antes de volver al motel** después de Girls' Trip, al inicio del capítulo 2. Varios jugadores cuentan que ahí desaparece. Guardarlo suele servir, pero no es seguro.
 
 Lo mostraron: Grand Theft Guides y Beebom.
+
+## Gorra Rod's Racing y lentes Double Bridge (Lucia)
+
+Los recibes sin buscar nada. En la misión **Discharge Time**, del capítulo 1, Lucia entra al hospital y el juego muestra **+ Rod's Racing Cap** y **+ Double Bridge Aviators**. Lo mostraron: GTA Series Videos y NerdsChalk.
+
+¿Quieres prendas que no se venden? Puedes [quitarle el sombrero y los lentes a un NPC](../robar-sombreros-lentes-npc-gta-6/) y guardarlos.
 
 ## En verificación (un solo canal)
 

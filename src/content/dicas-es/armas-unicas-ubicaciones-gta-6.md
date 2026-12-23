@@ -50,9 +50,16 @@ fontes:
   - { tipo: youtube, canal: "100% Guides", url: "https://www.youtube.com/watch?v=10sYwUR0ads", titulo: "GTA 6 Unique Weapon Location: Drug Mule KZ-59", minuto: "0:04", data: "2026-11-20T01:12:45-03:00" }
   - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=FsJA36k9Wd0", titulo: "GTA 6 - Palmer Fishing Warehouse 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:04", data: "2026-12-04T19:30:09-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code and Location", data: "2026-11-24T13:09:22-03:00" }
+  - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
+  - { tipo: youtube, canal: "100% Guides", url: "https://www.youtube.com/watch?v=cZTvR_bPVMI", titulo: "GTA 6 Buntosaurus Bat Unique Secret Weapon Location", minuto: "0:36", data: "2026-11-21T17:26:18-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=L4TiOrpXcss", titulo: "GTA 6 Candy Suxxx Bat Location & What's Written on It - Unique Baseball Bat (Vice City Easter Egg)", minuto: "0:36", data: "2026-12-11T09:44:57-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=opYrCBmHud0", titulo: "GTA 6 Donnie's Hat & Legendary Knife Location", minuto: "1:43", data: "2026-12-09T13:17:10-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=5hvy3chmveI", titulo: "GTA 6 - How to Get MARTHA'S 1922 PISTOL Early! (Unique Weapon Guide)", minuto: "1:59", data: "2026-11-27T20:00:29-03:00" }
+  - { tipo: youtube, canal: "Preferred by Pete", url: "https://www.youtube.com/watch?v=kfr6fic_Ot8", titulo: "GTA 6 Billy Guide | All 5 Jobs, EJ's K17, $7,200 Stash and The Lone Rider Trophy (Spoilers)", minuto: "2:26", data: "2026-12-22T01:42:39-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Las armas de la lista de PowerPyx ya tienen segunda fuente (Patch Crazy y cinco canales). Corregimos dos lugares: el Donnie's Knife está en el cobertizo junto al chiquero, y la mansión de Gil, en Peacock Estates." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Ajustamos dos lugares con los mapas de los videos: la Drug Mule KZ-59 está en Riquezas Key, al noroeste de Mile Zero Air Station, y el Palmer Fishing Warehouse en la punta de Bobcat Key, junto a Watson Bay. El rifle de Casa Guardia ya tiene nombre y guía, y entraron nueve filas de la lista de PowerPyx." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "El rifle negro y dorado ya tiene nombre: La Polilla Negra VF-G1, y es el mismo de Watson Bay: el punto del mapa y el nombre en pantalla son iguales en los videos de Arekkz y Vexies. La KZ59 de Palmer es La Polilla Negra KZ-59. Corregidos los nombres Gutterball Moreland 850 y Cockroach Xtreme 556 y el precio del silenciador." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entraron las pistolas Deadringer y Money Bag, en la casa rodante del río Moreau, al este de Lummox County (Dexerto y Karpo Gaming)." }
@@ -69,7 +76,7 @@ historico:
 perguntas:
   - { p: "¿Qué son las armas únicas en GTA 6?", r: "Variantes especiales de armas con diseños y accesorios propios, escondidas por el mapa, entregadas en misiones o vendidas en armerías. No se pueden modificar. BennyCentral cuenta 130, mientras que WiLLiSGaming habla de cientos." }
   - { p: "¿Puedo recuperar un arma única perdida en GTA 6?", r: "Sí. Cuando tomas una, el juego dice que si la pierdes, todas tus armas se pueden recuperar en el armario de Ammu-Nation. Los lanzagranadas y lanzacohetes normales que encuentras no cuentan: los pierdes al morir." }
-  - { p: "¿Cómo consigo el revólver de Donnie en GTA 6?", r: "Al final del Capítulo 1, después de la misión Swamp, llevas el auto de Donnie lejos para destruirlo. Abre primero el maletero: el revólver H&L 38 está adentro. Si destruyes el auto, el arma se pierde." }
+  - { p: "¿Cómo consigo el revólver de Donnie en GTA 6?", r: "Al final del Capítulo 1, en la misión Don Gone, llevas el auto de Donnie lejos para destruirlo. Abre primero el maletero: el revólver H&L 38 está adentro. Si destruyes el auto, el arma se pierde." }
   - { p: "¿Dónde consigo un rifle de francotirador al inicio de GTA 6?", r: "El Hunter's Laird 350 sale de un evento aleatorio cerca de Grassrivers, al oeste de la autopista a Hamlet. El Kingfishers Laird 350 está en el Manatee Motel, justo al sur de Hamlet. También hay un francotirador único en una cabaña del pantano de Pelican Valley y uno normal en lo alto de la torre de radio de Key Lento." }
 ---
 
@@ -219,7 +226,7 @@ Según BennyCentral, es una pistola ametralladora y va en tu espacio de pistola.
 
 DPJ avisa que es fácil perderlo para siempre.
 
-1. Cerca del final del Capítulo 1, después de la misión **Swamp** (con Brian), tienes que empacar las cosas de Donnie en su tráiler.
+1. Cerca del final del Capítulo 1, después de la misión **Swamped** (con Brian), viene **Don Gone**: tienes que empacar las cosas de Donnie en su tráiler.
 2. Las cargas en su auto y lo llevas a un lugar apartado para **destruirlo**.
 3. **Antes de destruirlo,** abre el **maletero**: el revólver está adentro.
 
@@ -445,18 +452,18 @@ Cada armería vende una o dos variantes exclusivas, marcadas con el ícono de ar
 
 Según KhrazeGaming, **los escondites enemigos se renuevan** cada pocos días del juego y vuelven a tener mercancía y armas. Para comprar y personalizar todo lo demás, mira [las mejores armas de GTA 6](../mejores-armas-gta-6/).
 
-## Más armas únicas gratis (lista de PowerPyx)
+## Más armas únicas gratis
 
-Salen de la lista de variantes de **PowerPyx**. Todavía no vimos cada una en otra fuente, así que úsalas como pista:
+Están en la lista de variantes de **PowerPyx** y ya las revisamos con una segunda fuente: Patch Crazy o un video.
 
 | Arma | Dónde está |
 |---|---|
 | Couch Potato Mustang .357 | Port Gellhorn, frente al tráiler de Dunk: dispara a las cuerdas del sofá colgado del árbol y siéntate en él |
 | Unpacked Comshot 12 | Key Lento, casa al noroeste del Mini Mart: baño del piso de arriba, detrás de la puerta |
-| Double Cross Vatra | Fondo del mar, debajo de un yate al oeste de Bobcat Key |
-| Donnie's Knife | Big Pine, en Grassrivers: clavado en la mesa del matadero, después de la misión Swamped |
-| EJ's K17 | Manifest Canyon, cerca de la moto chocada de EJ, después de Twist Wrist, Smash, Grab |
+| Double Cross Vatra | Fondo del mar, al oeste de Bobcat Key, debajo de un yate. Los cuerpos flotando marcan el punto |
+| Donnie's Knife | Big Pine, en Grassrivers: en la mesa del cobertizo abierto, junto al chiquero, después de la misión Swamped. Hay gente hostil cerca |
+| EJ's K17 | Sureste de Manifest Canyon, al sur de la curva de las vías, cerca de la moto de EJ. Solo después de Twist Wrist, Smash, Grab |
 | Buntosaurus Bat | Frogswater: jaula de bateo del Dino Golf abandonado |
-| Martha's 1922 | Moreau: chimenea de la casa en ruinas cerca de Buck Creek County Store |
+| Martha's 1922 | Moreau, en Outlaw's Cabin: baja por el hoyo junto a la casa y revisa la chimenea |
 | Cargo H&L .38 y Mercenary LMG 6 | Port Vice City, noreste del puerto: contenedores SCOOP, con la Cut-off Tool |
-| Candy Suxxx Bat | Garaje de la mansión de Gil, en Peacock Bay, después de Safe Word |
+| Candy Suxxx Bat | Garaje de la mansión de Gil, en Peacock Estates: contra la pared, junto al banco blanco. PowerPyx dice que es después de Safe Word |

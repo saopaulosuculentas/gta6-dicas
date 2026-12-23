@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/", titulo: "GTA 6 Puff Puff Pass (Meet at the Warehouse) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/", titulo: "GTA 6 Climbing the Cellerichain Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Link para o jato da Love Fist." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: o local, a condição (terminar as missões da Andy) e a falta de nível de procurado batem no GamesRadar+ e no vídeo do TheGamingRevolution." }
 perguntas:
   - { p: "Onde fica o jato grátis no GTA 6?", r: "Numa pista particular logo ao norte de Belville, no condado de Leonard, atrás da mansão da Cecilia. É um Buckingham Shamal verde, na ponta norte." }
@@ -58,5 +59,7 @@ As missões são da **Cellerica**, uma empresa de vaporizadores que funciona com
 ## E o caça militar?
 
 O **P-996 Lazer** fica na base Mile Zero e dá para pegar desde o começo do jogo. O preço é alto: o PowerPyx fala em 4 estrelas e o GamesRadar+ em 5, com caças atrás de você. O caminho está em [como entrar na base militar](../base-militar-gta-6-como-entrar/).
+
+O jato da banda [Love Fist](../love-fist-van-e-jato-aeroporto-gta-6/), no aeroporto, também é um Shamal, mas a saída tem polícia.
 
 Só quer voar cedo e sem briga? Veja [onde pegar helicóptero e avião](../helicoptero-aviao-onde-pegar-gta-6/).

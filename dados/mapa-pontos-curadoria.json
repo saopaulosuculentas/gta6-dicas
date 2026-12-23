@@ -4696,5 +4696,23 @@
         "es": "Máquina de Bang For Your Buck afuera de la tienda. Sirve para el trofeo Toquetea la palanca."
       }
     }
+  ],
+  "love-fist-van-e-jato-aeroporto-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "VCIA",
+      "titulo": {
+        "pt": "Van e jato da Love Fist",
+        "en": "Love Fist van and jet",
+        "es": "Camioneta y jet de Love Fist"
+      },
+      "resumo": {
+        "pt": "Os dois ficam no mesmo hangar, na borda norte do aeroporto.",
+        "en": "Both sit in the same hangar on the north edge of the airport.",
+        "es": "Los dos están en el mismo hangar, en el borde norte del aeropuerto."
+      },
+      "x": 1510,
+      "y": 1985
+    }
   ]
 }
