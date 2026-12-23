@@ -1,0 +1,187 @@
+---
+// "Que final você vai pegar?": a pessoa diz como está o jogo e vê o que falta para o melhor final.
+// As condições são as do guia quantos-finais-gta-6 (GameSpot; o perfil criminal vem de canais, sem confirmação da Rockstar).
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { u, todasDicas, linkDica } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_QUAL_FINAL, ROTAS_MISSOES } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const dicas = await todasDicas(lang);
+const link = (slug: string) => { const d = dicas.find((x) => (lang === 'pt' ? x.id : (x.data as { pt?: string }).pt) === slug); return d ? linkDica(d) : null; };
+
+const NIVEIS = ['Running on empty', 'Partners in Crime', 'Crazy in Love', 'Hot Together'];
+const PERFIS = ['Professional', 'Hardened', 'Violent', 'Psycho', 'Irredeemable'];
+
+const txt = {
+  moeda: L({ pt: 'US$ ', en: '$', es: '$' }), local: L({ pt: 'pt-BR', en: 'en-US', es: 'en-US' }),
+  t: {
+    melhor: L({ pt: 'Você está no caminho do melhor final', en: 'You’re on track for the best ending', es: 'Vas camino al mejor final' }),
+    quase: L({ pt: 'Falta só o perfil criminal', en: 'Only the criminal profile is missing', es: 'Solo falta el perfil criminal' }),
+    bom: L({ pt: 'Hoje, você vai para um final bom', en: 'Right now, you’re heading for a good ending', es: 'Hoy vas hacia un final bueno' }),
+    outro: L({ pt: 'Hoje, você vai para outro final', en: 'Right now, you’re heading for a different ending', es: 'Hoy vas hacia otro final' }),
+  },
+  d: {
+    melhor: L({ pt: 'As condições conhecidas estão cumpridas. Mantenha assim até a missão final.', en: 'You meet every known condition. Keep it that way until the final mission.', es: 'Cumples todas las condiciones conocidas. Mantenlo así hasta la misión final.' }),
+    quase: L({ pt: 'As duas metas do GameSpot estão cumpridas. Alguns canais pedem também Jason e Lucia no perfil Professional, e ninguém mostrou o que acontece quando só isso falta.', en: 'You meet both of GameSpot’s conditions. Some channels also ask for Jason and Lucia on the Professional profile, and nobody has shown what happens when that’s the only thing missing.', es: 'Cumples las dos metas de GameSpot. Algunos canales piden también a Jason y Lucia en el perfil Professional, y nadie ha mostrado qué pasa cuando solo falta eso.' }),
+    bom: L({ pt: 'Relacionamento no máximo com a poupança incompleta leva a um final bom, segundo o GameSpot, mas não ao melhor.', en: 'A maxed-out relationship without full savings leads to a good ending, according to GameSpot, just not the best one.', es: 'La relación al máximo con los ahorros incompletos lleva a un final bueno, según GameSpot, pero no al mejor.' }),
+    outro: L({ pt: 'Sem o relacionamento no nível 4, o melhor final não vem. As condições exatas dos outros finais ainda não estão claras.', en: 'You can’t get the best ending without relationship level 4. The exact conditions for the other endings aren’t clear yet.', es: 'Sin la relación en el nivel 4 no llega el mejor final. Las condiciones exactas de los otros finales aún no están claras.' }),
+  },
+  rel: L({ pt: 'Suba o relacionamento: faltam {n} níveis', en: 'Raise the relationship: {n} levels to go', es: 'Sube la relación: faltan {n} niveles' }),
+  rel1: L({ pt: 'Suba o relacionamento: falta 1 nível', en: 'Raise the relationship: 1 level to go', es: 'Sube la relación: falta 1 nivel' }),
+  din: L({ pt: 'Deposite mais {v} na poupança do casal', en: 'Put {v} more into the couple’s savings', es: 'Deposita {v} más en los ahorros de la pareja' }),
+  perf: L({ pt: 'Leve {q} ao perfil Professional', en: 'Get {q} to the Professional profile', es: 'Lleva a {q} al perfil Professional' }),
+  e: L({ pt: ' e ', en: ' and ', es: ' y ' }),
+  semVolta: L({ pt: '{q} no Irredeemable: esse nível não sai mais, segundo o GameSpot. Nesse jogo salvo, a condição do perfil não dá mais para cumprir.', en: '{q} on Irredeemable: that level is permanent, according to GameSpot. On this save, the profile condition is out of reach.', es: '{q} en Irredeemable: ese nivel es permanente, según GameSpot. En esta partida ya no se puede cumplir la condición del perfil.' }),
+  ok: { rel: L({ pt: 'Relacionamento no máximo', en: 'Relationship maxed out', es: 'Relación al máximo' }), din: L({ pt: 'Poupança cheia', en: 'Savings full', es: 'Ahorros completos' }), perf: L({ pt: 'Os dois no Professional', en: 'Both on Professional', es: 'Los dos en Professional' }) },
+  como: L({ pt: 'Como fazer', en: 'How to do it', es: 'Cómo hacerlo' }),
+  links: { rel: link('relacionamento-jason-lucia-gta-6'), din: link('como-ganhar-dinheiro-gta-6'), perf: link('perfil-criminal-honra-gta-6') },
+};
+const titulo = L({ pt: 'Que final você vai pegar no GTA 6?', en: 'Which GTA 6 ending will you get?', es: '¿Qué final te va a tocar en GTA 6?' });
+const tituloSeo = L({ pt: 'Que final você vai pegar no GTA 6? Teste sem spoiler', en: 'GTA 6 Ending Checker: Which One Will You Get? (No Spoilers)', es: '¿Qué final te toca en GTA 6? Test sin spoilers' });
+const descricao = L({
+  pt: 'Diga o nível do casal, a poupança e o perfil criminal e veja o que falta para o melhor final do GTA 6. Sem contar nada da história.',
+  en: 'Enter your relationship level, savings and criminal profiles to see what you still need for the best GTA 6 ending. No story spoilers.',
+  es: 'Indica el nivel de la pareja, los ahorros y el perfil criminal y mira qué te falta para el mejor final de GTA 6. Sin contar nada de la historia.',
+});
+const perguntas = [
+  { p: L({ pt: 'Como pegar o melhor final do GTA 6?', en: 'How do you get the best ending in GTA 6?', es: '¿Cómo se consigue el mejor final de GTA 6?' }), r: L({
+    pt: 'Chegue à missão final com o relacionamento no nível 4 e US$ 2 milhões na poupança do casal, segundo o GameSpot. Três canais pedem também Jason e Lucia no perfil Professional, o que a Rockstar não confirmou.',
+    en: 'Reach the final mission with relationship level 4 and $2 million in the couple’s savings, according to GameSpot. Two channels also ask for Jason and Lucia on the Professional profile, which Rockstar hasn’t confirmed.',
+    es: 'Llega a la misión final con la relación en el nivel 4 y $2 millones en los ahorros de la pareja, según GameSpot. Tres canales piden también a Jason y Lucia en el perfil Professional, algo que Rockstar no confirmó.' }) },
+  { p: L({ pt: 'Dá para mudar o final depois de zerar?', en: 'Can you change the ending after finishing the game?', es: '¿Se puede cambiar el final después de terminar?' }), r: L({
+    pt: 'Dá. Segundo o Kotaku, depois dos créditos o jogo volta para antes da missão final e o marcador dela continua no mapa. Ajuste o que faltou e faça a missão de novo.',
+    en: 'Yes. According to Kotaku, after the credits the game takes you back to before the final mission and its marker stays on the map. Fix what was missing and play it again.',
+    es: 'Sí. Según Kotaku, después de los créditos el juego vuelve a antes de la misión final y su marcador sigue en el mapa. Ajusta lo que faltó y repítela.' }) },
+  { p: L({ pt: 'Onde vejo o relacionamento e o perfil criminal?', en: 'Where do I see my relationship and criminal profile?', es: '¿Dónde veo la relación y el perfil criminal?' }), r: L({
+    pt: 'O nível do casal aparece no menu do jogo. O perfil aparece quando você segura o direcional para a direita, segundo o JorRaptor. Cada um dos dois tem o próprio perfil.',
+    en: 'The couple’s level is in the game menu. Hold right on the D-pad to see the criminal profile, according to JorRaptor. Jason and Lucia each have their own.',
+    es: 'El nivel de la pareja aparece en el menú del juego. El perfil se ve al mantener la cruceta a la derecha, según JorRaptor. Cada uno tiene el suyo.' }) },
+];
+const lista = [
+  ['quantos-finais-gta-6', L({ pt: 'Quantos finais tem o GTA 6', en: 'How many endings GTA 6 has', es: 'Cuántos finales tiene GTA 6' })],
+  ['antes-de-terminar-capitulo-5-gta-6', L({ pt: 'O que fazer antes de terminar o capítulo 5', en: 'What to do before you finish Chapter 5', es: 'Qué hacer antes de terminar el capítulo 5' })],
+  ['gta-6-continuar-jogando-depois-do-final', L({ pt: 'Continuar jogando depois do final', en: 'Keep playing after the ending', es: 'Seguir jugando después del final' })],
+].map(([s, n]) => ({ h: link(s), n })).filter((x) => x.h);
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_QUAL_FINAL, titulo, perguntas)} alternativa={alternativas(ROTAS_QUAL_FINAL)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Que final?', en: 'Ending checker', es: '¿Qué final?' })} titulo={titulo}>
+    {L({ pt: 'Conte como está o seu jogo. A página diz o que falta para o melhor final e não conta nada da história.', en: 'Tell us where your save stands. You’ll see what’s missing for the best ending, with nothing about the story.', es: 'Cuenta cómo va tu partida. La página dice qué falta para el mejor final y no cuenta nada de la historia.' })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="final" data-final data-txt={JSON.stringify(txt)}>
+      <form class="final__form" onsubmit="return false">
+        <fieldset>
+          <legend>{L({ pt: 'Relacionamento de Jason e Lucia', en: 'Jason and Lucia’s relationship', es: 'Relación de Jason y Lucia' })}</legend>
+          <div class="final__niveis">
+            {NIVEIS.map((n, i) => <label><input type="radio" name="rel" value={i + 1} checked={i === 1} /><span><b>{i + 1}/4</b> <i lang="en">{n}</i></span></label>)}
+          </div>
+        </fieldset>
+        <div class="final__campo">
+          <label for="f-din">{L({ pt: 'Poupança do casal (até 2 milhões)', en: 'Couple’s savings (up to $2 million)', es: 'Ahorros de la pareja (hasta 2 millones)' })}</label>
+          <output data-valor for="f-din"></output>
+          <input id="f-din" type="range" min="0" max="2000000" step="50000" value="250000" />
+        </div>
+        <div class="final__dois">
+          {(['Jason', 'Lucia'] as const).map((q) => (
+            <div class="final__campo">
+              <label for={`f-${q}`}>{L({ pt: `Perfil criminal: ${q}`, en: `${q}’s criminal profile`, es: `Perfil criminal: ${q}` })}</label>
+              <select id={`f-${q}`} data-perfil={q}>{PERFIS.map((p, i) => <option value={p} selected={i === 1}>{p}</option>)}</select>
+            </div>
+          ))}
+        </div>
+      </form>
+      <section class="final__saida" data-saida hidden>
+        <div role="status"><h2 data-titulo></h2><p data-texto></p></div>
+        <ul data-lista></ul>
+      </section>
+      <noscript>{L({ pt: 'O teste precisa de JavaScript ligado. As condições estão nas perguntas abaixo.', en: 'The checker needs JavaScript. The conditions are in the questions below.', es: 'El test necesita JavaScript. Las condiciones están en las preguntas de abajo.' })}</noscript>
+    </div>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas sobre os finais', en: 'Questions about the endings', es: 'Preguntas sobre los finales' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <h2>{L({ pt: 'Para ir mais fundo', en: 'Go deeper', es: 'Para saber más' })}</h2>
+      <ul>{lista.map((x) => <li><a href={x.h!}>{x.n}</a></li>)}<li><a href={u(ROTAS_MISSOES[lang])}>{L({ pt: 'Quantas missões faltam até o fim', en: 'How many missions you have left', es: 'Cuántas misiones faltan hasta el final' })}</a></li></ul>
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  .final { display: grid; gap: 22px; max-width: 980px; margin: 0 auto 28px; }
+  @media (min-width: 860px) { .final { grid-template-columns: 1.1fr 1fr; align-items: start; } }
+  .final__form { display: grid; gap: 22px; padding: 22px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .final fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .final legend, .final__campo label { padding: 0; margin-bottom: 10px; font-weight: 700; }
+  .final__niveis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .final__niveis label { position: relative; display: block; cursor: pointer; }
+  .final__niveis input { position: absolute; opacity: 0; inset: 0; }
+  .final__niveis span { display: grid; min-height: 64px; padding: 10px 14px; background: var(--asfalto); border: 2px solid var(--linha); border-radius: 12px; }
+  .final__niveis i { font-style: normal; color: var(--nevoa); font-size: 0.95rem; }
+  .final__niveis input:checked + span { border-color: var(--ambar); background: var(--placa-2); }
+  .final__niveis input:focus-visible + span { outline: 3px solid var(--menta); outline-offset: 2px; }
+  .final__campo { display: grid; min-width: 0; }
+  .final__campo output { font-family: var(--f-titulo); font-size: 1.8rem; line-height: 1.1; }
+  .final__campo input[type='range'] { width: 100%; height: 44px; accent-color: var(--ambar); }
+  .final__campo select { width: 100%; min-height: 50px; padding: 0 12px; font: inherit; color: var(--papel); background: var(--asfalto); border: 2px solid var(--linha); border-radius: 10px; }
+  .final__dois { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 420px) { .final__dois { grid-template-columns: 1fr; } }
+  .final__saida { padding: 22px; background: var(--placa); border: 1px solid var(--linha); border-top: 5px solid var(--ambar); border-radius: var(--raio); }
+  .final__saida[data-nivel='melhor'] { border-top-color: var(--menta); }
+  .final__saida h2 { margin: 0 0 10px; font-size: 1.7rem; line-height: 1.1; }
+  .final__saida ul { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 10px; }
+  .final__saida li { padding: 12px 14px; background: var(--asfalto); border-radius: 10px; }
+  .final__saida li.ok { color: var(--menta); }
+  .final__saida li a { display: inline-block; margin-top: 4px; color: var(--ambar); font-weight: 700; }
+</style>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-final]');
+  if (raiz) {
+    const T = JSON.parse(raiz.dataset.txt!);
+    const q = <E extends HTMLElement>(s: string) => raiz.querySelector<E>(s)!;
+    const din = q<HTMLInputElement>('#f-din');
+    const saida = q('[data-saida]');
+    const dinheiro = (n: number) => T.moeda + n.toLocaleString(T.local);
+    const muda = (el: HTMLElement, t: string) => { if (el.textContent !== t) el.textContent = t; };
+    const calcula = () => {
+      const rel = Number(q<HTMLInputElement>('input[name=rel]:checked').value);
+      const v = Number(din.value);
+      const perfis = [...raiz.querySelectorAll<HTMLSelectElement>('[data-perfil]')].map((s) => ({ quem: s.dataset.perfil!, p: s.value }));
+      const fora = perfis.filter((x) => x.p !== 'Professional');
+      const presos = fora.filter((x) => x.p === 'Irredeemable').map((x) => x.quem);
+      const subir = fora.filter((x) => x.p !== 'Irredeemable').map((x) => x.quem);
+      const cheia = v >= 2000000;
+      const r = rel < 4 ? 'outro' : !cheia ? 'bom' : fora.length ? 'quase' : 'melhor';
+      muda(q('[data-valor]'), dinheiro(v));
+      din.setAttribute('aria-valuetext', dinheiro(v));
+      muda(q('[data-titulo]'), T.t[r]);
+      muda(q('[data-texto]'), T.d[r]);
+      const itens: [string, string | null, boolean][] = [];
+      itens.push(rel < 4 ? [rel === 3 ? T.rel1 : T.rel.replace('{n}', String(4 - rel)), T.links.rel, false] : [T.ok.rel, null, true]);
+      itens.push(cheia ? [T.ok.din, null, true] : [T.din.replace('{v}', dinheiro(2000000 - v)), T.links.din, false]);
+      if (!fora.length) itens.push([T.ok.perf, null, true]);
+      if (subir.length) itens.push([T.perf.replace('{q}', subir.join(T.e)), T.links.perf, false]);
+      if (presos.length) itens.push([T.semVolta.replace('{q}', presos.join(T.e)), T.links.perf, false]);
+      q('[data-lista]').replaceChildren(...itens.map(([t, h, ok]) => {
+        const li = document.createElement('li');
+        li.textContent = (ok ? '✓ ' : '') + t;
+        if (ok) li.className = 'ok';
+        if (h && !ok) { const a = document.createElement('a'); a.href = h; a.textContent = T.como; a.setAttribute('aria-label', `${T.como}: ${t}`); li.append(document.createElement('br'), a); }
+        return li;
+      }));
+      saida.dataset.nivel = r;
+      saida.hidden = false;
+    };
+    raiz.addEventListener('input', calcula);
+    calcula();
+  }
+</script>

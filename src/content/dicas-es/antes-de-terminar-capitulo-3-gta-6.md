@@ -76,4 +76,5 @@ Caspahz y ABTW muestran que llegar a **$100,000 en los ahorros de la familia** t
 
 ## Mira también
 
+- [Antes de terminar el capítulo 2](../antes-de-terminar-capitulo-2-gta-6/) y [antes de terminar el capítulo 4](../antes-de-terminar-capitulo-4-gta-6/)
 - [Ubicación del Truffade Thrax](../truffade-thrax-ubicacion-gta-6/)

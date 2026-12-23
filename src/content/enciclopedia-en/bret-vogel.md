@@ -5,7 +5,7 @@ resumo: "Bret Vogel is Jason's old army buddy in GTA 6. In Lummox County he post
 tipo: personagem
 status: confirmado
 pt: "bret-vogel"
-apelidos: ["Bret", "Brett", "Vogel"]
+apelidos: ["Bret", "Bret", "Vogel"]
 ficha:
   - { k: "Role", v: "Jason's friend and game buyer" }
   - { k: "Where", v: "Lummox County" }

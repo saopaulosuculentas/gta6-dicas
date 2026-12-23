@@ -71,7 +71,7 @@ Diferente do capítulo 1, desta vez **o dinheiro e o carro vão junto** para Vic
 
 ## Outras coisas que ficam longe depois
 
-- **Escopeta Dark Knight Drifter:** segundo o ABTW, é uma variante única vendida só na **Gelhorn Outfitters**, por **US$ 2.400**. O PowerPyx anota US$ 2.420 e escreve o nome como Darknite Drifter.
+- **Escopeta Dark Knight Drifter:** segundo o ABTW, é uma variante única vendida só na **Gellhorn Outfitters**, por **US$ 2.400**. O PowerPyx anota US$ 2.420 e escreve o nome como Darknite Drifter.
 - **Folhetos da recepção do motel:** segundo o Modo Secreto, o mapa da parede e os folhetos do balcão marcam pontos novos no mapa, como pistas de corrida. Depois que o motel fecha, não dá mais para ler.
 - **Corrida no Gelhorn Raceway:** o ABTW mostra uma volta de treino com o Beau. Bater o tempo dele te coloca no grupo de corridas.
 

@@ -11,13 +11,15 @@ imagens:
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
   - { tipo: youtube, canal: "TGG", url: "https://www.youtube.com/watch?v=-rd-8HRwuCU", titulo: "GTA 6 Just Got a New Update - Full Patch Notes", minuto: "0:02", data: "2026-12-08T11:00:04-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-19T06:29:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Revisado el 22/12 en la página oficial de notas de Rockstar: el último cambio sigue siendo el del 8 de diciembre. No encontramos un parche más nuevo." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Corrección: 930.087.001 es la página de notas del parche del 30 de noviembre, donde Rockstar agregó los arreglos del 8 de diciembre. El tamaño ahora sigue a Kotaku." }
   - { data: "2026-12-19T06:29:00-03:00", nota: "Publicada como confirmada: las notas de Rockstar aparecen en pantalla en el video de TGG, y Kotaku trae la misma lista. Al 19 de diciembre no encontramos un parche más nuevo." }
 perguntas:
-  - { p: "¿Cuál es la última actualización de GTA 6?", r: "La del 8 de diciembre de 2026, versión 1.003.001 en PS5. Rockstar puso sus notas en la misma página del parche del 30 de noviembre, la 930.087.001. Al 19 de diciembre no encontramos ninguna más nueva." }
+  - { p: "¿Cuál es la última actualización de GTA 6?", r: "La del 8 de diciembre de 2026, versión 1.003.001 en PS5. Rockstar puso sus notas en la misma página del parche del 30 de noviembre, la 930.087.001. Revisamos esa página el 22 de diciembre: su último cambio sigue siendo ese, y no encontramos un parche más nuevo." }
   - { p: "¿Se corrigió la misión Fully Catered?", r: "Sí. Ya no aparece dos veces en la lista y ya no cierra el juego al terminarla." }
   - { p: "¿La actualización arregla el guardado automático?", r: "Rockstar dice que mejoró los casos en que no funcionaba como debía. Sigue guardando a mano antes de apagar." }
 cortes: []

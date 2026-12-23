@@ -62,7 +62,7 @@ Thalera da el orden correcto para el comienzo. Cuando te llamen para avisar que 
 2. Arregla el techo con goteras y todo lo que esté roto.
 3. Compra **flores y chocolates**.
 
-Según él, Lucia llega, ve la casa arreglada y la relación sube mucho de una vez: entra ya con el estado de novios. Más para el comienzo en [consejos para principiantes](../consejos-para-principiantes-gta-6/).
+Según él, Lucia llega, ve la casa arreglada y la relación sube mucho de una vez: entra ya con el estado de novios. Más para el comienzo en [consejos para principiantes](../consejos-para-principiantes-gta-6/), y dónde está cada arreglo en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/).
 
 ## Dónde ver el nivel
 

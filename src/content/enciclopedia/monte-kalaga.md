@@ -43,5 +43,5 @@ perguntas:
 - **Meteorito:** caiu num acampamento destruído na **encosta leste** da montanha. Pegue e venda no marketplace do Lifeinvader ou numa loja de penhores. Veja [meteorito: onde achar e vender](../../dica/meteorito-onde-achar-vender-gta-6/) e o verbete [meteoritos](../meteoritos/).
 - **Torre de vigia:** no alto dela há um bilhete com o número **69185**. O depósito embaixo da escada abre com essa senha e guarda coisas de caçador de OVNI. Veja [lista de easter eggs](../../dica/easter-eggs-gta-6-lista/).
 - **Paraquedas grátis:** há um no pico. Veja [onde pegar paraquedas](../../dica/paraquedas-gta-6-onde-pegar/).
-- **Escultura do WAiNK:** o **Junkyard T-Rex**, um dinossauro de calotas, fica numa estrada lateral perto da cabana de caça do Brett. Veja [esculturas do WAiNK](../../dica/esculturas-waink-gta-6/).
+- **Escultura do WAiNK:** o **Junkyard T-Rex**, um dinossauro de calotas, fica numa estrada lateral perto da cabana de caça do Bret. Veja [esculturas do WAiNK](../../dica/esculturas-waink-gta-6/).
 - **Bandeira e fogos:** leve a bandeira dos EUA de um corredor das trilhas até a beira do penhasco, no alto, e finque: começa um show de fogos. Veja [o easter egg da bandeira](../../dica/bandeira-monte-kalaga-fogos-gta-6/).

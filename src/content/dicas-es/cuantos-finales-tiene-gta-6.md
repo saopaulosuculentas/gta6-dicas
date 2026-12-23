@@ -58,7 +58,7 @@ Para subir la relación, mira [la relación de Jason y Lucia](../relacion-jason-
 
 ## Lo que no está confirmado
 
-- **El peso exacto del perfil criminal.** Cambia según matas o perdonas a la gente, y varias fuentes lo ponen como condición del mejor final. Rockstar no lo confirmó.
+- **El peso exacto del [perfil criminal](../perfil-criminal-gta-6-niveles/).** Cambia según matas o perdonas a la gente, y varias fuentes lo ponen como condición del mejor final. Rockstar no lo confirmó.
 - **Las decisiones en las misiones.** GameSpot dice que es posible que algunas pesen al final. La de [darle o no la estatua a Benedict Halifax](../estatua-benedict-halifax-gta-6/) no: según PowerPyx, no cambia el resultado de la historia.
 
 ## Escenas que cambian en el camino
@@ -69,4 +69,4 @@ Puso un ejemplo: después de que Lucia da un golpe tenso a un camión blindado, 
 
 ## Se puede ver otro final
 
-Sí. Según Kotaku, después de los créditos el juego **vuelve al momento anterior a la misión final**, y su marcador **sigue en el mapa**. Puedes arreglar lo que te faltó y hacer el final otra vez. Cómo funciona está en [seguir jugando después del final](../seguir-jugando-despues-del-final-gta-6/).
+Sí. Según Kotaku, después de los créditos el juego **vuelve al momento anterior a la misión final**, y su marcador **sigue en el mapa**. Puedes arreglar lo que te faltó y hacer el final otra vez. Lo que conviene cerrar antes está en [antes de terminar el capítulo 5](../antes-de-terminar-capitulo-5-gta-6/). Cómo funciona está en [seguir jugando después del final](../seguir-jugando-despues-del-final-gta-6/).

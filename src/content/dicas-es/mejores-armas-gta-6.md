@@ -62,6 +62,6 @@ Los dos sitios coinciden: una buena **arma única o legendaria** encontrada en e
 - **Kozlov KZ-59:** la **Drug Mule KZ-59** tiene más daño y alcance que la normal (GTABase).
 - **Fairview FF-50:** la **Island Poacher FF-50** es la única variante (GTABase).
 
-Dónde encontrarlas: [ubicaciones de armas únicas](../armas-unicas-ubicaciones-gta-6/). Ojo con las que [se pierden si no las guardas](../armas-legendarias-que-se-pierden-gta-6/).
+Dónde encontrarlas: [ubicaciones de armas únicas](../armas-unicas-ubicaciones-gta-6/). Todos los modelos están en la [lista de armas](../lista-de-armas-gta-6/). Ojo con las que [se pierden si no las guardas](../armas-legendarias-que-se-pierden-gta-6/).
 
 **¿Sin dinero?** El maletero de las patrullas suele tener una escopeta o un rifle gratis. A veces también hay un [chaleco antibalas](../donde-conseguir-chaleco-antibalas-gta-6/).

@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=e2ZSHASkA5A", titulo: "GTA 6 - WARNING: Don't Make These Chapter 3 Mistakes - Best Missable Supercar, Bike, Clothes Unlock!", minuto: "3:56", data: "2026-11-23T21:30:09-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:50", data: "2026-11-29T21:32:11-03:00" }
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "4:43", data: "2026-11-29T19:40:32-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/", titulo: "How to get a GTA 6 Truffade Thrax", data: "2026-12-18T13:14:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/", titulo: "GTA 6 Mansion Thrax (Steal the Truffade Thrax) Walkthrough", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-25T05:12:00-03:00"
-atualizado_em: "2026-11-30T20:15:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Randy's Thrax now has two more sources (GamesRadar+ and PowerPyx): added the mission name, requirements, exact parking spot and payout. The No Flusher Tags have their own route page." }
   - { data: "2026-11-30T20:15:00-03:00", nota: "TheGamingRevolution and Its Shatter confirm the 8554013 code and show the roughly 2 + 2 minute wait for CantCloneThis89's message after the 10th mark." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Now confirmed: RageGamingVideos shows the same No Flusher route, the 8554013 code and Andrew Node's $70,000 registration." }
   - { data: "2026-11-25T05:12:00-03:00", nota: "Published as unverified: for now this comes from GameSpot only. Andrew Node's Thrax on Starfish Island has no tracker and costs $70,000 to register. Randy's, the route through the No Flusher signs and the random one near Boone Speedway also come from GameSpot. We don't teach the glitch shortcut GameSpot mentions." }
@@ -47,7 +50,7 @@ The mansion is on **Starfish Island**, in the **Vice-Dale** district. On the map
 **The normal route**, according to GameSpot:
 
 1. In **Chapter 3**, **Cal** texts you about the **No Flusher** group.
-2. From then on, use **WAiNK** to scan the **manhole covers with a blue toilet painted on them**. There are **10**.
+2. From then on, use **WAiNK** to scan the **manhole covers with a blue toilet painted on them**. You need **10**, and the route is in [No Flusher Tags locations](../gta-6-no-flusher-tags-locations/).
 3. Once you have all 10, open a **shed in Ocean Beach** with the code **8554013**.
 4. Inside the shed there's a **laptop** with **Andrew Node's address**.
 5. Go to the mansion on Starfish Island, open the garage and take the **blue Thrax**.
@@ -67,6 +70,15 @@ The Thrax is one of the last cars on **Randy's list**. According to GameSpot:
 3. On the island, grab a **golf cart** and drive to the **Dalton Island Club**, in the south.
 4. In the **valet lot on the west side**, take down the guard near the **dark green Thrax**.
 5. Take the ferry back and deliver the car to Randy's shop in Balsero.
+
+**What GamesRadar+ and PowerPyx add:**
+
+- The mission is called **Mansion Thrax** and it's in **Chapter 4**. It only shows up after you've delivered **every other car** on Randy's list.
+- The car is in the **Spa Splendido** parking lot with one guard beside it. Hide behind the car next to it and knock him out from there.
+- You need the [Key Cloner](../gta-6-key-cloner-how-to-get/).
+- Police may be waiting at the ferry dock. PowerPyx says only if you were spotted, while GamesRadar+ says to expect them. Lose them before you deliver.
+- **Payout:** $20,635 for GamesRadar+ and $31,510 for PowerPyx. Neither explains the gap.
+- After that comes a final delivery to the client for another **$20,000**, plus a car from Randy as a gift.
 
 ## The Boone Speedway Thrax (luck)
 

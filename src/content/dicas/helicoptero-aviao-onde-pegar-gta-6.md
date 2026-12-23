@@ -12,9 +12,12 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", titulo: "GTA 6 - 15 Helicopter & Plane Spawn Locations (All Airstrips & Helipads)", minuto: "0:00", data: "2026-11-19T08:22:16-03:00" }
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/", titulo: "How to get a jet in GTA 6", data: "2026-11-20T15:19:00-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T20:02:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou o jato particular sem nível de procurado, ao norte de Belville (GamesRadar+ e TheGamingRevolution), com link para o guia novo." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Entrou o link para os códigos de aeronave." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmada: o PowerPyx também diz que quase sempre há helicóptero nos helipontos do mapa e que roubar no aeroporto traz caças. Entraram 5 lugares dele e o caminho pelo elevador. A página avisa quais pontos só têm uma fonte." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: os locais foram lidos no mapa que aparece no vídeo do LunarGaming, que só fala na introdução. O ZoneX entra como apoio sobre o avião pulverizador." }
@@ -59,7 +62,9 @@ Outros pontos aparecem sem nome legível no mapa:
 - A **base militar**, os **postos de salva-vidas** e o **aeroporto internacional** também têm aeronaves, mas dão nível de procurado, segundo o LunarGaming.
 - O ZoneX completa: as áreas amarelas que surgem no mapa quando você chega perto são zonas restritas, como a base e o aeroporto, e o procurado vem quase na hora.
 
-Se a ideia é mesmo um jato, veja [como roubar avião no aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/) e [como entrar na base militar](../base-militar-gta-6-como-entrar/).
+**Um jato sem polícia:** depois das missões da Andy, no capítulo 3, há um **Shamal** livre numa pista ao norte de **Belville**, em Leonard County. O caminho está em [jato particular grátis](../jato-particular-gratis-gta-6/).
+
+Para os jatos vigiados, veja [como roubar avião no aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/) e [como entrar na base militar](../base-militar-gta-6-como-entrar/).
 
 ## O que o PowerPyx confirma e acrescenta
 
@@ -81,7 +86,7 @@ O LunarGaming deixa a cidade fora da lista. Segundo ele, quase todo prédio alto
 
 - Fica no ponto a leste de Port Gellhorn. O avião tem o logo da **McKittrick Farm** na cauda e uma barra de pulverização embaixo da asa.
 - Quando o personagem chega, um homem pergunta se ele veio para o trabalho de pulverização (o "dusting job"). O vídeo não mostra esse trabalho.
-- O ZoneX também indica pegar um avião pulverizador numa pista para voar no começo. Voar tira a névoa do mapa bem mais rápido que dirigir, e um jato tirado da base é perseguido para ser derrubado. Ele não diz o nome da pista.
+- O ZoneX também indica pegar um avião pulverizador numa pista para voar no começo. Voar [tira a névoa do mapa](../tirar-nevoa-do-mapa-gta-6/) bem mais rápido que dirigir, e um jato tirado da base é perseguido para ser derrubado. Ele não diz o nome da pista.
 - No menu de veículos que aparece no vídeo, o **Lapwing 300-H** é descrito como um avião leve feito para pulverizar plantação, que também serve para acrobacia.
 
 ## O primeiro voo

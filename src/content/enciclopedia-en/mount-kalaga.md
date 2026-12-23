@@ -43,5 +43,5 @@ perguntas:
 - **Meteorite:** it landed at a wrecked campsite on the mountain's **eastern slope**. Grab it and sell it on the Lifeinvader marketplace or at a pawn shop. See [meteorite location](../../tip/gta-6-meteorite-location-sell/).
 - **Watchtower:** at the top there's a note with the number **69185**. The shed under the stairs opens with that code and holds UFO-hunter gear. See the [easter eggs list](../../tip/gta-6-easter-eggs-list/).
 - **Free parachute:** there's one at the peak. See [where to get a parachute](../../tip/gta-6-parachute-location/).
-- **WAiNK sculpture:** the **Junkyard T-Rex**, a dinosaur made of hubcaps, is on a side road near Brett's hunting cabin. See [WAiNK sculptures](../../tip/gta-6-waink-sculptures/).
+- **WAiNK sculpture:** the **Junkyard T-Rex**, a dinosaur made of hubcaps, is on a side road near Bret's hunting cabin. See [WAiNK sculptures](../../tip/gta-6-waink-sculptures/).
 - **Flag and fireworks:** carry the US flag from a trail runner to the cliff edge at the top and plant it for a fireworks show. See [GTA 6 flag easter egg](../../tip/gta-6-american-flag-mount-kalaga-fireworks-easter-egg/).

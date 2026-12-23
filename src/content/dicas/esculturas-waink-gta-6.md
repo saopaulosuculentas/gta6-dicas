@@ -68,7 +68,7 @@ O vAnother Level mostrou as 23 em vídeo. Estas são as outras 19:
 | Monument of Leonida | Gellhorn | Pilar de pedra com bandeira na beira de um penhasco, na mata |
 | Thrillbilly Mascot | Frogswater | Boneco feito de pneus ao lado da pista de lama Thrillbilly |
 | Chariot to Valhalla | Rockledge Rd | Escultura memorial ao lado da estrada |
-| Junkyard T-Rex | Mount Kalaga National Park | Dinossauro de calotas numa estrada lateral, perto da cabana de caça do Brett |
+| Junkyard T-Rex | Mount Kalaga National Park | Dinossauro de calotas numa estrada lateral, perto da cabana de caça do Bret |
 | Monument of Leonidan Supremacy | Perto da SR 73 | Monolito branco segurando um anel dourado, com cavalos empinados |
 | Mother Rushwood | Tallaloko Lake Rd | Estátua de madeira ao lado de um pátio de contêineres |
 

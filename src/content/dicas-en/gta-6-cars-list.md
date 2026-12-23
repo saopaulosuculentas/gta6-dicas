@@ -64,8 +64,8 @@ PC Gamer matched these from tail lights, grilles and window shapes. They're the 
 | **Dinka Enduro** | Off-road bike. An Ultimate Edition bonus |
 | **Alvino V1** | New to the series, based on the Ducati Panigale V2 and Aprilia RS 660. It's on the cover art |
 | **Nagasaki Carbon RS** | Seen in red and white with what looks like a custom exhaust |
-| **Miabatsu Sanchez** | The series' classic dirt bike, seen in Trailer 1 |
-| **Miabatsu Manchez** | Nearly identical to the Sanchez, minus the front mudflap |
+| **Maibatsu Sanchez** | The series' classic dirt bike, seen in Trailer 1 |
+| **Maibatsu Manchez** | Nearly identical to the Sanchez, minus the front mudflap |
 
 ## Boats and aircraft
 
@@ -86,6 +86,6 @@ The trailers show motorboats, kayaks, jet skis, airboats, yachts and even cruise
 
 ## Brands so far
 
-Cars: Vapid, Grotti, Bravado, Declasse, Albany, Benefactor, Invetero, Pfister, Schyster and Canis. Bikes: Dinka, Nagasaki, Miabatsu and Alvino.
+Cars: Vapid, Grotti, Bravado, Declasse, Albany, Benefactor, Invetero, Pfister, Schyster and Canis. Bikes: Dinka, Nagasaki, Maibatsu and Alvino.
 
 Once you find a car you like, check the [garage locations and prices](../gta-6-garage-locations-prices/) to keep it, or read [how to steal cars](../gta-6-how-to-steal-cars/) to grab one off the street.

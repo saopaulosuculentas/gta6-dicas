@@ -48,5 +48,6 @@ Desde la entrada del estacionamiento, mira **directo al este**. Hay un portón a
 ## ¿Quieres algo más grande?
 
 - Aeródromos, helipuertos y otros lugares: [dónde conseguir helicópteros y aviones](../helicoptero-avion-donde-conseguir-gta-6/).
+- Un jet comercial: [cómo robar un avión en el aeropuerto](../robar-avion-aeropuerto-gta-6/).
 - Jet de combate y tanque: [cómo entrar a la base militar](../base-militar-como-entrar-gta-6/).
 - Antes de volar, consigue un [paracaídas](../paracaidas-donde-conseguir-gta-6/).

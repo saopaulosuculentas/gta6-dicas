@@ -296,7 +296,7 @@ export const REGIOES: Regiao[] = [
         'Suba até o pico e pegue o paraquedas grátis.',
         'Na torre de vigia, leia o bilhete com o número 69185 e abra o depósito embaixo da escada.',
         'Desça pela encosta leste até o acampamento destruído e pegue o meteorito. Venda no marketplace do Lifeinvader ou numa loja de penhores.',
-        'Na volta, passe na estrada lateral perto da cabana de caça do Brett para fotografar o Junkyard T-Rex do WAiNK.',
+        'Na volta, passe na estrada lateral perto da cabana de caça do Bret para fotografar o Junkyard T-Rex do WAiNK.',
       ],
       en: [
         'Climb to the summit and grab the free parachute.',
@@ -308,7 +308,7 @@ export const REGIOES: Regiao[] = [
         'Sube a la cima y toma el paracaídas gratis.',
         'En la torre de vigilancia, lee la nota con el número 69185 y abre el depósito bajo la escalera.',
         'Baja por la ladera este hasta el campamento destruido y toma el meteorito. Véndelo en el marketplace de Lifeinvader o en una casa de empeños.',
-        'A la vuelta, pasa por el camino lateral cerca de la cabaña de caza de Brett para fotografiar el Junkyard T-Rex de WAiNK.',
+        'A la vuelta, pasa por el camino lateral cerca de la cabaña de caza de Bret para fotografiar el Junkyard T-Rex de WAiNK.',
       ],
     },
     perguntas: [

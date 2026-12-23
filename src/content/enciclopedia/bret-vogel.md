@@ -4,7 +4,7 @@ titulo_seo: "Bret no GTA 6: quem é o caçador de Lummox County"
 resumo: "Bret Vogel é o amigo do Jason dos tempos de exército no GTA 6. Em Lummox County, ele encomenda animais de caça e compra direto do porta-malas. Veja quando aparece, quanto paga e o troféu Fair Game."
 tipo: personagem
 status: confirmado
-apelidos: ["Bret", "Brett", "Vogel"]
+apelidos: ["Bret", "Bret", "Vogel"]
 ficha:
   - { k: "Papel", v: "Amigo do Jason e comprador de caça" }
   - { k: "Onde fica", v: "Lummox County" }

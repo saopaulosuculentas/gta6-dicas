@@ -104,6 +104,7 @@ Solo cinco cosas piden el 100% de verdad: los **robos** (operaciones de pandilla
 - [Flamencos de cocaína](../flamencos-de-cocaina-ubicaciones-gta-6/) y [relojes de lujo](../relojes-de-lujo-ubicaciones-gta-6/)
 - [Los 130 saltos acrobáticos](../saltos-acrobaticos-gta-6/) y [los base jumps](../base-jump-ubicaciones-gta-6/)
 - [Revistas de estilo, tatuajes y peinados](../revistas-de-estilo-tatuajes-peinados-gta-6/)
+- [Cartas coleccionables](../cartas-coleccionables-ubicaciones-gta-6/) y [esculturas WAiNK](../esculturas-waink-ubicaciones-gta-6/)
 - [Lista de trofeos y logros](../lista-de-trofeos-gta-6/) y [guía del platino](../guia-platino-gta-6/)
 
 También puedes marcar tu avance en el [progreso 100%](/es/progreso-100/).

@@ -198,3 +198,6 @@ powershell -ExecutionPolicy Bypass -File publicar.ps1 "3 dicas novas, 1 confirma
 - No máximo 10 vídeos por rodada. O que sobrar fica para a próxima.
 - Se um comando falhar duas vezes do mesmo jeito, pule esse vídeo e anote em `fechar.py`.
 - Termine dizendo, em 3 ou 4 linhas: quantos vídeos leu, quais dicas entraram ou mudaram, e se algo travou.
+
+## Mini mapas
+Depois de rodar `agente/mapa_pontos.py`, rode `python -X utf8 agente/mini_mapas.py`: ele refaz as imagens de `public/img/mini-mapa/` e `src/data/mini-mapas.json`.

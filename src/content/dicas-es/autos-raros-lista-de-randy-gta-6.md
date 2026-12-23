@@ -95,6 +95,6 @@ Si vas a vender, devuelve el auto **limpio**: Nerpah dice que los daños bajan l
 
 ## Quedarte con el auto
 
-DPJ explica que para quedarte con un auto raro para siempre tienes que **registrarlo** con **Moses** en Port Gellhorn (Capítulo 2). Registrarlo cambia las placas y no es barato: él pagó unos **$6,750** por un auto raro. Si tomas uno antes de tener a Moses, puede desaparecer cuando vuelvas a cargar la partida. Mira también el auto de Paul Walker y la lista de autos de GTA 6.
+DPJ explica que para quedarte con un auto raro para siempre tienes que **registrarlo** con **Moses** en Port Gellhorn (Capítulo 2). Registrarlo cambia las placas y no es barato: él pagó unos **$6,750** por un auto raro. Si tomas uno antes de tener a Moses, puede desaparecer cuando vuelvas a cargar la partida. Mira también el auto de Paul Walker y la [lista de autos de GTA 6](../lista-de-autos-gta-6/).
 
 How to Everything y Nerpah mostraron los mismos lugares y horarios, así que esta página está verificada.

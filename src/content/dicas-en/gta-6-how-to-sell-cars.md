@@ -24,9 +24,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=7N4DYyKM9vI", titulo: "How to Steal, Sell or Register an untracked Car (Chapter 2) ► GTA 6", minuto: "1:25", data: "2026-11-20T12:15:08-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=k_fpkdNaH_0", titulo: "GTA 6 - How To Steal or Keep ANY CAR & Remove The Trackers (Complete Guide)", minuto: "2:56", data: "2026-11-20T10:26:01-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-11-24T07:45:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Added when each type of car can be registered (PowerPyx and GamesRadar+): no tracker in Chapter 2, standard tracker early in Chapter 3, advanced tracker only after the Mamba GT mission in Chapter 4." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Added the free first registration at Moses (ConCon), Scooter Bros delivery and advanced trackers (LunarGaming), plus a link to the Moses drop-offs." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Added the La Perle Pay 'n' Spray from Typical Gamer: its menu both registers and buys cars; a Progen Royal Ruby Emerus was worth $30,000 and cost $29,900 to register. With GTA+, owned cars sold at a Pay 'n' Spray fetch 10% more, and Ultimate Edition cars can't be sold (GamesRadar+ and PC Gamer)." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Added Ashy's repeat sales to Moses near Watkins Auto Parts: a tracker-free car on the corner, the slim jim out of sight of the gang members, $670 and about $700 paid straight into the bank account, the delivery cap, and selling as Lucia. Ashy's payouts now sit next to PC Gamer's range." }
@@ -97,7 +100,15 @@ According to GamesRadar+ and PC Gamer, **GTA+** members get **10% more** when th
 
 **Registered cars come to you.** In the **Scooter Bros** app, pick the car and pay the delivery fee: it was $110 for ConCon.
 
-**Advanced trackers:** sports and super cars carry a tracker that pings the cops. According to LunarGaming, you can only steal them with the **key cloner**, which you get in a Randy mission in Chapter 3, and you can only keep or sell them after finishing Randy's car missions.
+**Advanced trackers:** sports and super cars carry a tracker that pings the cops. You open them with the [Key Cloner](../gta-6-key-cloner-how-to-get/), which comes from a Randy mission in Chapter 3. To keep one or sell it at a Pay 'n' Spray, you also need to finish **¡Dale Mamba!** in Chapter 4.
+
+| Tracker | When you can register the car |
+|---|---|
+| None | Chapter 2, after the Moses mission, at his garage |
+| Standard | Early Chapter 3, at any Pay 'n' Spray |
+| Advanced | Chapter 4, after ¡Dale Mamba! |
+
+The three tiers come from PowerPyx, and GamesRadar+ backs up the Mamba GT mission. Full steps are in [advanced trackers](../gta-6-advanced-tracker-register-cars/).
 
 
 - **Not in Chapter 1.** MrDalekJD says you're stuck with the starter car. You can steal cars off the street, but they aren't saved for good. DPJ also thinks an unregistered car is gone once you reload your game.
@@ -113,7 +124,7 @@ Typical Gamer took the Emerus to the **Pay 'n' Spray in La Perle**, and the shop
 
 Registering the Emerus cost **$29,900**, nearly its full resale value, and the price matched what Waink It had shown out on the street. The game describes registering as swapping the plates and putting the car in your name. He couldn't cover it with $25,392 in the bank and $9,671 in cash. On screen, the registration price only shows the BuckMe bank icon, so it seems to come out of your bank balance alone. No source has tested that yet.
 
-Trackers are still a gray area. MrDalekJD says you can register cars that **don't have a tracker**. PC Gamer says a standard tracker only stops you from upgrading the car at a shop until it's registered. When in doubt, keep a car with no tracker.
+**What about standard trackers?** They still block registration in Chapter 2. From early Chapter 3, PowerPyx says any Pay 'n' Spray will register a car with a standard tracker.
 
 GamingBolt has one more tip for once you own a few cars: swapping rides at a Pay 'n' Spray helps throw off the police.
 

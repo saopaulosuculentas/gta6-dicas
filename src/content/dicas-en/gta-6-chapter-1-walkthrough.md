@@ -40,7 +40,7 @@ Controls are listed as **PS5 / Xbox**.
 - Follow the guard to area A102 and wait. You can chat with other inmates in the meantime.
 - In Counselor Gates' office, a flashback to a bank robbery kicks in. Hold **L2 / LT** to point the gun and press **Square / X** to threaten. Lean on the teller and grab the cash bundles with **Triangle / Y**.
 - A customer will grab Lucia. Tap **Square / X** quickly to break free.
-- Run across the rooftops: **Square / X** jumps and climbs, **L3** runs, and **L3** again sprints.
+- Run across the rooftops: **X / A** jumps and climbs, **L3** runs, and **L3** again sprints.
 
 **Don't stress:** with 2 stars there's no real way out. Lucia always gets caught at the end, because the story needs her to.
 

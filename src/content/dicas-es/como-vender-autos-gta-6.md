@@ -25,9 +25,12 @@ fontes:
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=7N4DYyKM9vI", titulo: "How to Steal, Sell or Register an untracked Car (Chapter 2) ► GTA 6", minuto: "1:25", data: "2026-11-20T12:15:08-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=k_fpkdNaH_0", titulo: "GTA 6 - How To Steal or Keep ANY CAR & Remove The Trackers (Complete Guide)", minuto: "2:56", data: "2026-11-20T10:26:01-03:00" }
   - { tipo: site, canal: "Max Vianna (TikTok)", url: "https://www.tiktok.com/@maxviannayt/video/7711485546580823316", titulo: "DÁ PRA PEGAR UMA LAMBORGHINI E UMA ARMA LENDÁRIA NO CAPÍTULO 2 DE GTA 6!", data: "2026-11-23T18:42:39-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-12-22T21:07:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos cuándo se puede registrar cada tipo de auto (PowerPyx y GamesRadar+): sin rastreador en el capítulo 2, común al principio del 3 y avanzado solo después de la misión del Mamba GT, en el 4." }
   - { data: "2026-12-22T21:07:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se vende un auto en GTA 6?", r: "Lleva el auto robado a un Pay 'n' Spray, que acepta hasta 3 por día, o véndelo a Moses (capítulo 2) o a Randy (capítulo 3). La app WAiNK It te dice a cuál de los dos le sirve." }
@@ -93,7 +96,15 @@ Según GamesRadar+ y PC Gamer, quien tiene **GTA+** recibe **10% más** al vende
 
 **El auto registrado va hasta ti.** En la app **Scooter Bros**, elige el auto y paga la entrega: a ConCon le costó $110.
 
-**Rastreador avanzado:** los deportivos y superdeportivos llevan un rastreador que llama a la policía. Según LunarGaming, solo puedes robarlos con el **clonador de llaves**, que consigues en una misión de Randy del capítulo 3, y solo puedes quedártelos o venderlos después de terminar las misiones de autos de Randy.
+**Rastreador avanzado:** los deportivos y superdeportivos llevan un rastreador que llama a la policía. Se abren con el [clonador de llaves](../clonador-de-llaves-gta-6/), que consigues en una misión de Randy del capítulo 3. Para quedártelos o venderlos en Pay 'n' Spray te falta la misión **¡Dale Mamba!**, del capítulo 4.
+
+| Rastreador | Cuándo puedes registrar el auto |
+|---|---|
+| Ninguno | Capítulo 2, después de la misión Moses, en su taller |
+| Común | Principio del capítulo 3, en cualquier Pay 'n' Spray |
+| Avanzado | Capítulo 4, después de ¡Dale Mamba! |
+
+Los tres niveles son de PowerPyx, y GamesRadar+ confirma la misión del Mamba GT. Los pasos están en [rastreador avanzado](../rastreador-avanzado-registrar-autos-gta-6/).
 
 - **En el capítulo 1 no se puede.** MrDalekJD avisa que te quedas con el auto inicial. Puedes robar en la calle, pero esos autos no se guardan. DPJ también cree que un auto sin registro desaparece al cargar la partida.
 - **Sin registro, sigue siendo robado.** La policía lo trata así hasta que lo registres, según MrDalekJD.
@@ -108,7 +119,7 @@ Typical Gamer llevó el Emerus al **Pay 'n' Spray de La Perle**. El mismo taller
 
 Registrar el Emerus costaba **$29,900**, casi lo mismo que su valor de venta, y el precio coincidió con el que mostró WAiNK It en la calle. El juego describe el registro como cambiar las placas y poner el auto a tu nombre. No le alcanzó: tenía $25,392 en el banco y $9,671 en efectivo. En la imagen, el precio del registro solo lleva el ícono del banco BuckMe, así que parece salir únicamente del saldo del banco. Ninguna fuente lo probó todavía.
 
-Queda una duda con los rastreadores. MrDalekJD dice que puedes registrar los autos que **no tienen rastreador**. PC Gamer dice que el rastreador común solo impide modificar el auto en el taller hasta que lo registres. Si dudas, quédate con uno sin rastreador.
+**¿Y el rastreador común?** En el capítulo 2 todavía bloquea el registro. Desde el principio del capítulo 3, según PowerPyx, cualquier Pay 'n' Spray registra autos con rastreador común.
 
 GamingBolt da un consejo para cuando ya tengas varios registrados: cambiar de auto en Pay 'n' Spray ayuda a que la policía te pierda la pista.
 

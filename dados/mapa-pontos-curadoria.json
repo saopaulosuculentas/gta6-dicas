@@ -4355,5 +4355,37 @@
         "es": "Dale's Shopwell, Asian Fusion y Pearl House Hair Salon, una al lado de la otra."
       }
     }
+  ],
+  "jato-particular-gratis-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Belville",
+      "titulo": {
+        "pt": "Jato particular grátis (Shamal)",
+        "en": "Free private jet (Shamal)",
+        "es": "Jet privado gratis (Shamal)"
+      },
+      "resumo": {
+        "pt": "Pista atrás da mansão da Cecilia, ao norte de Belville. Libera depois das missões da Andy.",
+        "en": "Airstrip behind Cecilia's mansion, north of Belville. Opens after Andy's missions.",
+        "es": "Pista detrás de la mansión de Cecilia, al norte de Belville. Se abre tras las misiones de Andy."
+      }
+    }
+  ],
+  "marcas-no-flusher-onde-ficam-gta-6": [
+    {
+      "categoria": "colecionavel",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Marcas No Flusher: rota das 10",
+        "en": "No Flusher tags: route of 10",
+        "es": "Marcas No Flusher: ruta de 10"
+      },
+      "resumo": {
+        "pt": "Tinta azul-esverdeada nas calçadas. Dez marcas liberam a pista do Truffade Thrax.",
+        "en": "Teal paint on the sidewalks. Ten tags unlock the Truffade Thrax lead.",
+        "es": "Pintura verde azulada en las aceras. Diez marcas abren la pista del Truffade Thrax."
+      }
+    }
   ]
 }

@@ -44,3 +44,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 20:25** · 236 dicas no ar · 484 vídeos lidos · Correção: a senha do cofre do laboratório do caranguejo é 0072 (quatro números), lida no visor em dois vídeos
 - **22/12/2026 21:01** · 243 dicas no ar · 484 vídeos lidos · Treino de códigos, folha para imprimir, 22 guias em espanhol, 7 guias novos, 8 senhas novas e releitura de todas as senhas
 - **22/12/2026 21:22** · 244 dicas no ar · 484 vídeos lidos · 3º lote de 22/12: quiz, que código é este, modo sem internet, mini mapas em mais de 100 guias, 25 guias em espanhol, guia de encostar no carro e títulos revistos pelas buscas do Google
+- **22/12/2026 21:53** · 252 dicas no ar · 484 vídeos lidos · 4º lote de 22/12: 8 temas novos em três línguas (Natal, clonador de chave, rastreador avançado, jato grátis, cidade submersa, passar o tempo, névoa do mapa, marcas No Flusher), 24 guias em espanhol, teste de finais e correções

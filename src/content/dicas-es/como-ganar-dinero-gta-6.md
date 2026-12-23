@@ -125,7 +125,7 @@ El encargo del ron de Shirley te lleva a una licorería con algo escondido atrá
 ## Más adelante en la historia (lista de PC Gamer)
 
 ### Espera con los bancos al principio
-BennyCentral aconseja no robar **bancos ni casas de préstamo al principio**. El efectivo puede traer **paquetes de tinta**, y el bloqueador que los neutraliza no se desbloquea hasta más adelante en la historia, así que te arriesgas a perder el botín.
+BennyCentral aconseja no robar **bancos ni casas de préstamo al principio**. El efectivo puede traer **paquetes de tinta**, y el bloqueador que los neutraliza no se desbloquea hasta más adelante en la historia, así que te arriesgas a perder el botín. Con ese bloqueador ya puedes [robar cajeros automáticos](../robar-cajeros-automaticos-gta-6/).
 
 ### Roba a los ladrones
 Pon atención a sirenas, alarmas, disparos y gritos. Cuando veas un robo a un banco, a una joyería o a un camión blindado en curso, derriba a los ladrones que huyen y **agarra sus bolsas**. Después vete rápido, porque su heat pasa a ser tuyo. Con Jason y Lucia juntos puedes cargar más bolsas.
@@ -146,4 +146,4 @@ En el capítulo 3 consigues una herramienta para forzar cerraduras. Desde ahí, 
 
 ## Protege tu dinero
 
-Si mueres o te arrestan con efectivo en el bolsillo, lo pierdes. Guárdalo en casa. Cuando el banco se desbloquea en la misión Buck Me del capítulo 1, MrDalekJD también pasa por un cajero antes de cada trabajo, porque el dinero en tu cuenta está seguro; solo puedes depositar en un cajero, no desde el teléfono.
+Si mueres o te arrestan con efectivo en el bolsillo, [lo pierdes](../pierdes-dinero-al-morir-gta-6/). Guárdalo en casa. Cuando el banco se desbloquea en la misión Buck Me del capítulo 1, MrDalekJD también pasa por un cajero antes de cada trabajo, porque el dinero en tu cuenta está seguro; solo puedes depositar en un cajero, no desde el teléfono.

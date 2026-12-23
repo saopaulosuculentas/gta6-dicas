@@ -67,7 +67,7 @@ vAnother Level showed all 23 on video. These are the other 19:
 | Monument of Leonida | Gellhorn | Weathered stone pillar with a flag on a cliff edge in the woods |
 | Thrillbilly Mascot | Frogswater | Figure made of tires next to the Thrillbilly mud track |
 | Chariot to Valhalla | Rockledge Rd | Memorial sculpture by the road |
-| Junkyard T-Rex | Mount Kalaga National Park | Dinosaur made of hubcaps on a side road near Brett's hunting cabin |
+| Junkyard T-Rex | Mount Kalaga National Park | Dinosaur made of hubcaps on a side road near Bret's hunting cabin |
 | Monument of Leonidan Supremacy | Near SR 73 | White monolith holding up a golden ring, with rearing horse statues |
 | Mother Rushwood | Tallaloko Lake Rd | Wooden statue next to a shipping yard |
 

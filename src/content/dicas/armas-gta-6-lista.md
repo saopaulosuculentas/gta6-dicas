@@ -37,7 +37,7 @@ Os nomes estão em inglês, como saíram no PC Gamer. No jogo em português eles
 - **Escopetas:** Shrewsbury Hobo, Girardi Super400 e Goodwin Comshot 12, entre outras.
 - **Fuzis:** Kozlov KZ-59, ADB FRA, Hillinger Heathen e o Duke 556.
 - **Metralhadoras:** Goodwin LMG 6 e ADB M350.
-- **Pesadas:** Deever Tech GLR40 e Haunser H-AT.
+- **Pesadas:** Deever Tech GLR40 e Hauners H-AT.
 - **Corpo a corpo:** taco de beisebol, soco-inglês, martelo, taco de golfe, faca, lâmina pesada, chave inglesa, taco de sinuca e canivete.
 - **Explosivos:** granada de luz, granada, molotov e bomba adesiva.
 

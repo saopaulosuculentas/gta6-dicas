@@ -164,12 +164,12 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **Inicios que cambian.** Pequeños detalles cambian según cómo juegas: una redactora de Kotaku y su esposo vieron escenas de inicio un poco distintas según dónde y cómo la policía atrapó a Lucia. Sin verificar: Kotaku.
 - **Libros que puedes leer.** Muchos de los libros que hay por ahí se pueden abrir de verdad, y bastantes son graciosos. Sin verificar: Kotaku.
 - **Televisión que vale la pena.** La tele funciona como una tele real, y algunos jugadores perdieron horas con ella. Sin verificar: Kotaku.
-- **Weird Al en la radio.** "Weird Al" Yankovic conduce Vice City FM, la estación de puros años 80. Mira las estaciones de radio y canciones de GTA 6.
+- **Weird Al en la radio.** "Weird Al" Yankovic conduce Vice City FM, la estación de puros años 80. Mira las [estaciones de radio y canciones de GTA 6](../radios-canciones-gta-6/).
 - **Jason con peso máximo.** Come mucha comida rápida y no vayas al gimnasio, y Jason llega a su peso máximo, mientras que Lucia cambia mucho menos. Mira el sistema de cabello y peso.
 - **La bandera en el Mount Kalaga.** Quítale la bandera de EE. UU. a un corredor en los senderos y clávala en el borde del acantilado, en la cima: empieza un show de fuegos artificiales. Confirmado: MrDalekJD y PlayStationGrenade. Mira [el easter egg de la bandera](../easter-egg-bandera-monte-kalaga-fuegos-gta-6/).
 - **El furry acorralado.** De noche, en Crosstown, la policía rodea a un hombre disfrazado de zorro. Sálvalo y gana la Furry DW-9. Confirmado: LunarGaming, MrDalekJD y GTABase. Mira [la misión secreta del furry](../mision-secreta-furry-no-paws-clause-gta-6/).
 - **La aldea de los gnomos.** En un camino de tierra aislado, en el suroeste de Lummox, un arco de ramas lleva a una aldea de casitas de gnomo en los troncos, con piedras pintadas y hongos. De noche las puertitas se encienden y se apagan cuando te acercas. Se puede escanear con WAiNK. Arekkz Gaming recomienda ir de noche y buscar una casa en llamas en el camino (14:52); MrDalekJD la ubica al sureste de Grayson, en una curva cerrada, y dice que la dirección escaneada es Fairy Lane (31:28). Confirmado: Arekkz Gaming y MrDalekJD.
 
-Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).
+Varios de estos secretos mejoran a tu personaje: mira [cómo aumentar la vida, la resistencia y el foco](../aumentar-vida-resistencia-foco-gta-6/). Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).
 
 Dos secretos más con página propia: el [robot Domestobot](../robot-domestobot-ubicacion-gta-6/), que solo se abre con el dedo medio, y [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), el juego de la consola de la casa con final secreto.

@@ -6,6 +6,7 @@ interface Props { lang: Lang; slug: string }
 const { lang, slug } = Astro.props;
 // slug da dica em português (vale para as três línguas) -> id em lib/ferramentas.ts
 const REGRAS: [RegExp, string][] = [
+  [/^quantos-finais|^relacionamento-jason|^perfil-criminal|capitulo-5|depois-do-final/, 'qual-final'],
   [/trofeu|platina/, 'trofeus'],
   [/^lista-de-missoes|detonado|quanto-tempo-para-zerar|antes-de-terminar|repetir-missao/, 'missoes'],
   [/^meteorito/, 'meteoritos'],

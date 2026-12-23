@@ -77,4 +77,4 @@ Para ver la escena de cerca con capturas, y por qué nadie confirmó todavía qu
 - **Cuánto paga:** ninguna de las fuentes dice cuánto gana Jason con este trabajo.
 - **Un accidente de avioneta:** Arekkz Gaming dice que, cuando avanzaste en la historia y conociste a Mandy, cruzar un puente que él marca en el mapa puede hacer que una avioneta se estrelle en el pantano cercano. Los restos tienen objetos de valor que puedes vender, pero aparecen enemigos si te quedas mucho tiempo.
 
-Todas las demás misiones del inicio, con los mismos avisos de botones, están en la guía del Capítulo 1.
+Todas las demás misiones del inicio, con los mismos avisos de botones, están en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).

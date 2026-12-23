@@ -71,7 +71,7 @@ Es la elección de GamesRadar+ para usarlo siempre: rápido, fácil de controlar
 
 ## Mejor en tierra: Canis Black Moth Kamacho
 
-La suspensión alta y las llantas grandes lo hacen la elección de GamesRadar+ para la tierra, y además anda bien en asfalto. Es lo bastante fuerte para atravesar casi todo y acepta un **cabrestante** para arrancar cajeros automáticos. Llevártelo es gratis y registrarlo cuesta **$6,700**.
+La suspensión alta y las llantas grandes lo hacen la elección de GamesRadar+ para la tierra, y además anda bien en asfalto. Es lo bastante fuerte para atravesar casi todo y acepta un **cabrestante** para [arrancar cajeros automáticos](../robar-cajeros-automaticos-gta-6/). Llevártelo es gratis y registrarlo cuesta **$6,700**.
 
 Está en el garaje de un **escondite de una pandilla al noreste de Watson Bay**, en Grassrivers. El portón del frente tiene guardias: entra por la cerca de atrás, junto a la lona azul, elimina a la pandilla en silencio, haz el puente y sal por el portón.
 
@@ -79,4 +79,4 @@ Está en el garaje de un **escondite de una pandilla al noreste de Watson Bay**,
 
 - Los mejores autos piden herramientas que consigues más adelante: el **clonador de llaves** (Key Cloner), la **Snap Gun** y la **herramienta de corte**. Mira [cómo robar autos](../como-robar-autos-gta-6/).
 - Un auto con **rastreador** no puede ser tuyo hasta que resuelvas eso. Por eso el Royal Ruby Emerus, que no lo tiene, es el superdeportivo más fácil al principio.
-- Si buscas otros modelos, mira [dónde está la Tempesta](../tempesta-lamborghini-ubicaciones-gta-6/) y los [autos blindados](../autos-blindados-gta-6/).
+- Si buscas otros modelos, mira [dónde está la Tempesta](../tempesta-lamborghini-ubicaciones-gta-6/) y los [autos blindados](../autos-blindados-gta-6/), o recorre la [lista de autos](../lista-de-autos-gta-6/).

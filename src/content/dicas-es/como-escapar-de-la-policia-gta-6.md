@@ -129,7 +129,7 @@ MrBossFTW explica el color de otra forma: la zona es **azul** mientras no te rel
 - **Antes del crimen:** MrDalekJD aconseja salir ya con lentes y gorra. Así siempre tienes algo que quitarte cuando necesites desaparecer.
 - **Lleva algo de dinero:** Thalera recuerda que el disfraz se paga, así que no salgas con la cartera vacía.
 
-Cuando pierden tu descripción, la radio avisa que te perdieron de vista.
+Cuando pierden tu descripción, la radio avisa que te perdieron de vista. Lo que haces con la policía y con los testigos también cuenta para tu [perfil criminal](../perfil-criminal-gta-6-niveles/).
 
 ## Ropa de repuesto en el maletero
 

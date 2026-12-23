@@ -86,7 +86,7 @@ Las 8 líneas que cuentan están en [misiones de extraños](../misiones-de-extra
 | One Last Thing | Completa 50 retos | Bronce | 5 |
 | The Goodtime State | Explora todo Leonida | Bronce | 20 |
 
-**You WAiNKer!** pide 100 escaneos, y el juego tiene más que eso. Según la guía de vAnother Level hay **108**: 23 esculturas, 31 lugares emblemáticos, 35 curiosidades, 15 marcas de NoFlusher y 4 carteles publicitarios, así que puedes saltarte algunos.
+**You WAiNKer!** pide 100 escaneos, y el juego tiene más que eso. Según la guía de vAnother Level hay **108**: [23 esculturas](../esculturas-waink-ubicaciones-gta-6/), [31 lugares emblemáticos, 35 curiosidades](../curiosidades-lugares-emblematicos-waink-gta-6/), 15 marcas de NoFlusher y 4 carteles publicitarios, así que puedes saltarte algunos.
 
 Para **Cunning Stunts**, mira [los 130 saltos acrobáticos](../saltos-acrobaticos-gta-6/) y [los base jumps](../base-jump-ubicaciones-gta-6/).
 

@@ -63,8 +63,8 @@ Estes foram reconhecidos pelo formato de lanterna, grade e vidro nos trailers. S
 | **Dinka Enduro** | Moto fora de estrada. Bônus da edição Ultimate |
 | **Alvino V1** | Nova na série, inspirada na Ducati Panigale V2 e na Aprilia RS 660. Aparece na capa do jogo |
 | **Nagasaki Carbon RS** | Vista em vermelho e branco, com escapamento diferente |
-| **Miabatsu Sanchez** | Moto de trilha clássica da série. Aparece no trailer 1 |
-| **Miabatsu Manchez** | Moto de trilha quase igual à Sanchez, sem o para-lama da frente |
+| **Maibatsu Sanchez** | Moto de trilha clássica da série. Aparece no trailer 1 |
+| **Maibatsu Manchez** | Moto de trilha quase igual à Sanchez, sem o para-lama da frente |
 
 ## Barcos e aviões
 
@@ -85,6 +85,6 @@ Nos trailers aparecem lanchas, caiaques, jet skis, barcos de pântano, iates e a
 
 ## Marcas que aparecem
 
-Vapid, Grotti, Bravado, Declasse, Albany, Benefactor, Invetero, Pfister, Schyster e Canis nos carros. Dinka, Nagasaki, Miabatsu e Alvino nas motos.
+Vapid, Grotti, Bravado, Declasse, Albany, Benefactor, Invetero, Pfister, Schyster e Canis nos carros. Dinka, Nagasaki, Maibatsu e Alvino nas motos.
 
 Para guardar o carro que você gostou, veja as [garagens e os preços](../garagens-gta-6-locais-e-precos/). Para pegar um na rua, veja [como roubar carro](../como-roubar-carro-gta-6/). E o que vem em cada edição está em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).

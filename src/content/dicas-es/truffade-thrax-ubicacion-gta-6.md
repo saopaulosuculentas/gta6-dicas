@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=e2ZSHASkA5A", titulo: "GTA 6 - WARNING: Don't Make These Chapter 3 Mistakes - Best Missable Supercar, Bike, Clothes Unlock!", minuto: "3:56", data: "2026-11-23T21:30:09-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:50", data: "2026-11-29T21:32:11-03:00" }
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "4:43", data: "2026-11-29T19:40:32-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/", titulo: "How to get a GTA 6 Truffade Thrax", data: "2026-12-18T13:14:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/", titulo: "GTA 6 Mansion Thrax (Steal the Truffade Thrax) Walkthrough", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-25T05:12:00-03:00"
-atualizado_em: "2026-11-30T20:15:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "El Thrax de Randy ahora tiene dos fuentes más (GamesRadar+ y PowerPyx): agregamos el nombre de la misión, los requisitos, el lugar exacto y el pago. Las marcas No Flusher tienen su propia página con la ruta." }
   - { data: "2026-11-30T20:15:00-03:00", nota: "TheGamingRevolution e Its Shatter confirman el código 8554013 y muestran la espera de unos 2 + 2 minutos por el mensaje de CantCloneThis89 después de la marca 10." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Ahora confirmado: RageGamingVideos muestra la misma ruta de No Flusher, el código 8554013 y el registro de $70,000 del auto de Andrew Node." }
   - { data: "2026-11-25T05:12:00-03:00", nota: "Publicado sin verificar: por ahora esto viene solo de GameSpot. El Thrax de Andrew Node en Starfish Island no tiene rastreador y cuesta $70,000 registrarlo. El de Randy, la ruta por las marcas de No Flusher y el aleatorio cerca de Boone Speedway también vienen de GameSpot. No enseñamos el atajo con glitch que menciona GameSpot." }
@@ -47,7 +50,7 @@ La mansión está en **Starfish Island**, en el distrito de **Vice-Dale**. En el
 **La ruta normal**, según GameSpot:
 
 1. En el **Capítulo 3**, **Cal** te escribe sobre el grupo **No Flusher**.
-2. Desde ahí, usa **WAiNK** para escanear las **tapas de alcantarilla con un inodoro azul pintado**. Hay **10**.
+2. Desde ahí, usa **WAiNK** para escanear las **tapas de alcantarilla con un inodoro azul pintado**. Necesitas **10**, y la ruta está en [dónde están las marcas No Flusher](../marcas-no-flusher-ubicaciones-gta-6/).
 3. Cuando tengas las 10, abre un **cobertizo en Ocean Beach** con el código **8554013**.
 4. Dentro del cobertizo hay una **laptop** con la **dirección de Andrew Node**.
 5. Ve a la mansión en Starfish Island, abre el garaje y llévate el **Thrax azul**.
@@ -67,6 +70,15 @@ El Thrax es uno de los últimos autos de la **lista de Randy**. Según GameSpot:
 3. En la isla, toma un **carrito de golf** y maneja hasta el **Dalton Island Club**, en el sur.
 4. En el **estacionamiento del valet del lado oeste**, elimina al guardia que está cerca del **Thrax verde oscuro**.
 5. Vuelve en el ferry y entrega el auto en el taller de Randy en Balsero.
+
+**Lo que agregan GamesRadar+ y PowerPyx:**
+
+- La misión se llama **Mansion Thrax** y es del **capítulo 4**. Solo aparece después de entregar **todos los demás autos** de la lista de Randy.
+- El auto está en el estacionamiento del **Spa Splendido**, con un guardia al lado. Escóndete detrás del auto vecino y noquéalo desde ahí.
+- Necesitas el [clonador de llaves](../clonador-de-llaves-gta-6/).
+- La policía puede esperarte en el muelle del ferry: según PowerPyx, solo si alguien te vio; GamesRadar+ avisa que va a estar ahí. Piérdela antes de entregar.
+- **Pago:** $20,635 según GamesRadar+ y $31,510 según PowerPyx. Ninguna explica la diferencia.
+- Después viene la entrega final al cliente, con otros **$20,000**, y un auto de regalo de Randy.
 
 ## El Thrax de Boone Speedway (suerte)
 

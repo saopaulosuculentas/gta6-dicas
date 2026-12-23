@@ -36,7 +36,7 @@ Keep in mind the list was built **before launch**, from the trailers and the gam
 - **Shotguns:** the Shrewsbury Hobo, Girardi Super400 and Goodwin Comshot 12, among others.
 - **Rifles:** Kozlov KZ-59, ADB FRA, Hillinger Heathen and the Duke 556.
 - **Machine guns:** Goodwin LMG 6 and ADB M350.
-- **Heavy:** Deever Tech GLR40 and Haunser H-AT.
+- **Heavy:** Deever Tech GLR40 and Hauners H-AT.
 - **Melee:** baseball bat, brass knuckles, hammer, golf club, knife, heavy-duty blade, wrench, pool cue and switchblade.
 - **Explosives:** flash grenade, frag grenade, Molotov and sticky bomb.
 

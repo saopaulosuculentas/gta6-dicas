@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-26T04:07:00-03:00"
+atualizado_em: "2026-12-22T21:42:00-03:00"
 historico:
+  - { data: "2026-12-22T21:42:00-03:00", nota: "The ending section now matches the endings guide: two channels ask for both characters on Professional, not confirmed by Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Trojan: how to climb to Professional fast by repeating clean robberies." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Added JorRaptor's shortcut (hold D-pad Right to see your profile), what the demon icon's colors mean after each action, and aiming at the yellow marks to wound without killing. Rockstar told Game Informer (via GamesRadar+) the profile changes story scenes; whether it changes the ending is still unknown, per GameSpot." }
   - { data: "2026-11-20T10:22:00-03:00", nota: "Now confirmed: GameSpot describes the same five tiers and the permanent Irredeemable rank. Added that both characters start at Hardened, that traffic deaths count, which acts earn focus, and the split in the Psycho icon that warns you Irredeemable is close." }
@@ -94,7 +95,7 @@ He says you can climb back from a lower level over time, but **Irredeemable** is
 **No story spoilers:** this only covers what the profile affects, not what happens.
 
 - **Story scenes: yes.** Rockstar senior design director Luke Howard told Game Informer that a number of story scenes were recorded in different versions, depending on the couple's relationship and their criminal profile. GamesRadar+ reports the differences range from small details to bigger changes.
-- **The ending: unknown so far.** GameSpot says some players suspect the profile plays into the ending, but nothing confirms it. JorRaptor, for one, says in his video that it affects the endings, without showing it. What GameSpot does confirm is that the relationship and the couple's savings decide the ending.
+- **The ending: it looks that way.** Survitt Studios and GTA6Digest list Jason and Lucia on the **Professional** profile as a condition for the best ending. Rockstar hasn't confirmed it. What GameSpot does confirm is that the relationship and the couple's savings decide the ending.
 
 See what's known in [how many endings GTA 6 has](../gta-6-how-many-endings/), and how to raise the relationship in the [romance guide](../gta-6-romance-jason-lucia/).
 

@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "FuriousFade", url: "https://www.youtube.com/watch?v=rPA0QpIjEHA", titulo: "FINDING HIDDEN STASHES WITH CRAZY LOOT IN GTA 6!", minuto: "36:20", data: "2026-11-19T18:46:12-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:01", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-11-19T11:49:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Added the payout table for drugs, jewelry and marked bills (PowerPyx), how long Brian and Donnie keep buying, and Tyrone's better rate after his gift (Dec 22 guide)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes partners not handing over bags so you could sell them to a fence (Kotaku). Linked to the patch notes page." }
   - { data: "2026-11-20T11:04:00-03:00", nota: "Added how to sell at Donnie's: bags go in the toolbox next to his trailer, the prompt shows your total up front ($11,600 in FuriousFade's video) and the cash lands in your mailbox. BennyCentral saw Donnie pay $800 more than Brian for the same bag." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Brian's lockup code 7700, shown by KhrazeGaming, DooDooPoo and JoblessGarrett." }
@@ -48,6 +51,22 @@ The game spells it out: when you pick up marked bills, a prompt tells you to tak
 | Yasmani | Little Cuba, Vice City | Chapter 3: Boobie Time |
 | Moses (cars) | Port Gellhorn, Kelly County | Chapter 2: Moses |
 | Randy (high-end cars) | Balsero, Vice City | Chapter 3: Steal The Zorrusso for Randy |
+
+## Which fence pays best
+
+The game shows each fence's payout level when you hover over the icon. PowerPyx lists them like this:
+
+| Fence | Drugs | Jewelry | Marked bills | Available until |
+|---|---|---|---|---|
+| Brian | Very low | Very low | Very low | End of Chapter 1 |
+| Donnie | Low | Very low | Very low | The Swamped mission in Chapter 1 |
+| Dunk | Low | Low | Very low | Still there after the story, with a break partway through |
+| Tyrone | **High** | Medium | Medium | Still there after the story |
+| Yasmani | Medium | **High** | **High** | Still there after the story |
+
+**In short:** take drugs to **Tyrone**, and jewelry and marked bills to **Yasmani**. If you can hold on to your haul until Chapter 3, it's worth more.
+
+**Tyrone's rate can go up.** Destroy the [Kitty Litter labs](../gta-6-kitty-litter-lab-locations/) and pick up his gift, and he pays the best drug price in the game, according to PowerPyx and PC Gamer.
 
 ## What each robbery gives you
 

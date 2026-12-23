@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
   - { tipo: youtube, canal: "zevicttt", url: "https://www.youtube.com/watch?v=rssIEcI7Aug", titulo: "COMO CONSEGUIR PERFIL CRIMINAL PROFISSIONAL NO GTA 6 ! DICAS ÚTEIS GTA 6", minuto: "2:26", data: "2026-11-23T16:03:30-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-26T04:07:00-03:00"
+atualizado_em: "2026-12-22T21:42:00-03:00"
 historico:
+  - { data: "2026-12-22T21:42:00-03:00", nota: "A parte do final agora diz o mesmo que o guia dos finais: três canais pedem os dois no Professional, sem confirmação da Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entraram o Trojan e o zevicttt: como subir rápido para Professional repetindo roubos limpos." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entraram o atalho do JorRaptor (segurar o direcional para a direita mostra o perfil), as cores do ícone de demônio depois de cada ação e a mira nas marcas amarelas para ferir sem matar. Pela Rockstar ao Game Informer (via GamesRadar+), o perfil muda cenas da história; se muda o final, o GameSpot diz que ainda não se sabe." }
   - { data: "2026-11-20T10:22:00-03:00", nota: "Entrou o GameSpot: Jason e Lucia começam no Hardened, atropelamento conta como morte, ações que dão foco (salvar civil, fazer carinho em bicho, jogar lixo no lixo) e a rachadura no ícone do Psycho que avisa que o Irredeemable está perto." }
@@ -99,7 +100,7 @@ Os dois dizem que dá para **voltar** de um nível pior com tempo, mas o **Irred
 **Sem spoiler:** aqui entra só o que o perfil muda, sem contar a história.
 
 - **Cenas da história: sim.** Luke Howard, diretor sênior de design da Rockstar, contou ao Game Informer que várias cenas foram gravadas em versões diferentes, conforme o relacionamento do casal e o perfil criminal. Segundo o GamesRadar+, as diferenças vão de detalhes pequenos a mudanças maiores.
-- **O final: ainda não se sabe.** O GameSpot diz que jogadores desconfiam que o perfil conta para o final, mas ninguém confirmou. O JorRaptor, por exemplo, fala no vídeo que o perfil pesa nos finais, sem mostrar isso. Segundo o GameSpot, o que pesa com certeza no final é o relacionamento e a poupança do casal.
+- **O final: tudo indica que sim.** Três canais (Survitt Studios, GTA6Digest e Doguinho_GTA) põem Jason e Lucia no perfil **Professional** como condição do melhor final. A Rockstar não confirmou. Segundo o GameSpot, o que pesa com certeza é o relacionamento e a poupança do casal.
 
 Veja o que se sabe em [quantos finais tem o GTA 6](../quantos-finais-gta-6/) e como subir a relação em [relacionamento entre Jason e Lucia](../relacionamento-jason-lucia-gta-6/).
 

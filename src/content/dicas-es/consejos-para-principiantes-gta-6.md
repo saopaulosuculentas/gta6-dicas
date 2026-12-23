@@ -56,6 +56,8 @@ GTA 6 cambia mucho respecto a GTA 5, y algunos de esos cambios te cuestan caro s
 
 ## Tu teléfono es tu lista de misiones
 
+Si todavía te confundes con los botones, ten a mano los [controles de GTA 6](../controles-gta-6-botones-ps5-xbox/) y [cómo cambiar de personaje](../como-cambiar-de-personaje-gta-6/).
+
 12. **Los trabajos pendientes están en el teléfono.** No hay un diario confiable. Presiona Arriba en la cruceta: los mensajes de los personajes muestran trabajos sugeridos y anteriores, y te recuerdan el dinero que te espera.
 13. **Apps que conviene conocer:** Waink It (escanea autos), Snapmatic (la red social del juego, con cámara y galería), clima, contactos y la app de fitness, que muestra tu ventana de entrenamiento y tu Focus. Para ver qué misión sigue, usa el [seguimiento de misiones](/es/misiones/) o anota tu avance en [mi partida](/es/mi-partida/).
 

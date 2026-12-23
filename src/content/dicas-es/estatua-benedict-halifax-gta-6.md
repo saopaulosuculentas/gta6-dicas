@@ -75,4 +75,4 @@ Recuperas la estatua de cualquier forma. Dársela la primera vez es la única fo
 
 No. PowerPyx dice que la elección **no tiene impacto en el resultado de la historia**, porque siempre terminas con la estatua de nuevo. Lo que se sabe de los finales está en la guía de [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
 
-Otra elección de la historia donde la escena siguiente casi no cambia es si [matar o perdonar a Arnold](../matar-o-perdonar-a-arnold-gta-6/) en el Capítulo 1. Más adelante también eliges si llamar a Valentina o esperar, y si ayudar a Mattia. El lugar de la misión en la historia está en la [lista de misiones](../lista-de-misiones-gta-6/).
+Otra elección de la historia donde la escena siguiente casi no cambia es si [matar o perdonar a Arnold](../matar-o-perdonar-a-arnold-gta-6/) en el Capítulo 1. Más adelante también eliges si [llamar a Valentina o esperar](../llamar-a-valentina-o-esperar-gta-6/), y si [ayudar a Mattia](../ayudar-a-mattia-vc-baby-gta-6/). El lugar de la misión en la historia está en la [lista de misiones](../lista-de-misiones-gta-6/).

@@ -74,7 +74,7 @@ Un auto sin llave **no arranca** así. Para esos necesitas el clonador.
 
 Thalera hizo la prueba. Primero robó un auto con alarma sin nadie cerca: sonó, pero la policía **no vino**, aunque había una patrulla al lado, ocupada arrestando a otra persona. Al rato la alarma se apagó sola. Después robó un sedán frente a un grupo de gente: reaccionaron, lo denunciaron y salieron las estrellas.
 
-También notó que cada auto trae una cantidad distinta de gasolina, así que revisa el marcador antes de una fuga larga.
+También notó que cada auto trae una cantidad distinta de gasolina, así que revisa el marcador antes de una fuga larga. Mira [cómo cargar gasolina y reparar el auto](../como-cargar-gasolina-reparar-auto-gta-6/).
 
 ## Sacar al conductor del auto
 

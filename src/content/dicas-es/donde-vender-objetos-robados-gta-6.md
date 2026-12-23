@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "FuriousFade", url: "https://www.youtube.com/watch?v=rPA0QpIjEHA", titulo: "FINDING HIDDEN STASHES WITH CRAZY LOOT IN GTA 6!", minuto: "36:20", data: "2026-11-19T18:46:12-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:01", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos la tabla de quién paga más por droga, joyas y billetes marcados (PowerPyx), hasta cuándo compran Brian y Donnie y el aumento de Tyrone después de su regalo (guía del 22/12)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se venden la droga y las joyas en GTA 6?", r: "Con un perista. El primero es Brian, en Key Lento, que se desbloquea en la misión Lab Fees del capítulo 1. Donnie, Dunk, Tyrone y Yasmani llegan después." }
@@ -44,6 +47,22 @@ El propio juego lo explica: cuando recoges billetes marcados, un aviso te dice q
 | Yasmani | Little Cuba, Vice City | Capítulo 3: Boobie Time |
 | Moses (autos) | Port Gellhorn, Kelly County | Capítulo 2: Moses |
 | Randy (autos de lujo) | Balsero, Vice City | Capítulo 3: Steal The Zorrusso for Randy |
+
+## Quién paga más por cada cosa
+
+El nivel de pago aparece cuando pasas el cursor sobre el perista. Estos son los de PowerPyx:
+
+| Perista | Droga | Joyas | Billetes marcados | Hasta cuándo compra |
+|---|---|---|---|---|
+| Brian | Muy bajo | Muy bajo | Muy bajo | Solo en el capítulo 1 |
+| Donnie | Bajo | Muy bajo | Muy bajo | Hasta la misión Swamped, en el capítulo 1 |
+| Dunk | Bajo | Bajo | Muy bajo | Sigue después de la historia, con una pausa en el medio |
+| Tyrone | **Alto** | Medio | Medio | Sigue después de la historia |
+| Yasmani | Medio | **Alto** | **Alto** | Sigue después de la historia |
+
+**En resumen:** la droga va con **Tyrone**; las joyas y los billetes marcados, con **Yasmani**. Si puedes guardar la mercancía hasta el capítulo 3, vale más.
+
+**Tyrone puede pagar todavía mejor.** Después de destruir los [laboratorios de Kitty Litter](../laboratorios-kitty-litter-gta-6/) y recoger su regalo, te da el mejor precio del juego por la droga, según PowerPyx y PC Gamer.
 
 ## Qué te da cada tipo de robo
 

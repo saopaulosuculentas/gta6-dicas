@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", titulo: "GTA 6 - 15 Helicopter & Plane Spawn Locations (All Airstrips & Helipads)", minuto: "0:00", data: "2026-11-19T08:22:16-03:00" }
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/", titulo: "How to get a jet in GTA 6", data: "2026-11-20T15:19:00-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T21:14:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Added the private jet north of Belville that doesn't give a wanted level (GamesRadar+ and TheGamingRevolution), with a link to the new guide." }
   - { data: "2026-12-22T21:14:00-03:00", nota: "Added a section on the helicopter and planes near Port Gellhorn." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Added a link to the aircraft cheats." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmed: PowerPyx also says the helipads on the map almost always have a helicopter and that stealing at the airport brings fighter jets. Added 5 of its spots and the elevator route. The page says which spots have one source." }
@@ -68,7 +71,9 @@ Two different airstrips serve the town, and people mix them up:
 - The **military base**, the **lifeguard stations** and the **international airport** all have aircraft, but LunarGaming says they'll get you a Wanted Level.
 - ZoneX adds that the yellow zones that appear on the map as you get close are restricted areas, like the base and the airport, and the stars come almost instantly.
 
-If you really want a jet, check [how to steal a plane at the airport](../gta-6-airport-steal-plane/) and [how to get into the military base](../gta-6-military-base-location/).
+**A jet with no police:** once you've finished Andy's Chapter 3 questline, there's a **Shamal** free to take on a runway north of **Belville**, Leonard County. Details in [free private jet location](../gta-6-free-private-jet-location/).
+
+For the guarded jets, check [how to steal a plane at the airport](../gta-6-airport-steal-plane/) and [how to get into the military base](../gta-6-military-base-location/).
 
 ## What PowerPyx backs up and adds
 

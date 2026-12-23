@@ -38,7 +38,7 @@ perguntas:
   - { p: "Where do you sell collectible cards in GTA 6?", r: "At a pawn shop. Hamlet Pawn, near Jason's house, paid $6,000 for the warehouse card in videos from DooDooPoo, GrandTheftIntel and Musty Sky." }
   - { p: "How many collectible cards are in GTA 6?", r: "Nobody has published the total. Vice City Flamingos and Vice City Narcos have 24 cards each. According to Millzaa, the Delights dancers set has 18 and the backyard wrestling set has 12." }
   - { p: "Should I sell collectible cards in GTA 6?", r: "Selling gets you quick cash, but there's a trophy for completing 3 sets. Nobody has tested yet whether a sold card still counts toward its set." }
-  - { p: "Where is the early game collectible card?", r: "In the office safe of an abandoned warehouse south of Vice-Dale County, a short drive from Jason's house. Spin the right stick to open it." }
+  - { p: "Where is the early game collectible card?", r: "In the office safe of an abandoned warehouse in southern Vice-Dale County, a short drive from Jason's house. Spin the right stick to open it." }
 ---
 
 GTA 6 collectible cards are tucked away in **safes and stashes** around the map, and you can sell them at a **pawn shop**. The easiest one sits in a warehouse safe near Jason's house and goes for **about $6,000** at **Hamlet Pawn**. A full card map **hasn't been published yet**.
@@ -47,7 +47,7 @@ GTA 6 collectible cards are tucked away in **safes and stashes** around the map,
 
 | Card | Where | Shown by |
 |---|---|---|
-| **Leroy Rook (Silver)**, from the **Vice City Narcos** set | Office safe in the [abandoned warehouse](../gta-6-early-money-warehouse/) south of Vice-Dale County, near Jason's house | DooDooPoo, GrandTheftIntel, Musty Sky, Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral |
+| **Leroy Rook (Silver)**, from the **Vice City Narcos** set | Office safe in the [abandoned warehouse](../gta-6-early-money-warehouse/) in southern Vice-Dale County, near Jason's house | DooDooPoo, GrandTheftIntel, Musty Sky, Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral |
 | **The Legends of Ratface** | Hidden stash in the garage of the [UFO house](../gta-6-ufo-house-easter-egg/) in Bellville, Leonard County | ZacCoxTV |
 | Two cards | The **Key Lento** radio tower, about 0.36 miles from Jason's house: one in the room near the top, one inside the phone box | Millzaa, Arekkz Gaming, Rodwenn and BennyCentral |
 | Trailer safe card | A trailer on the west side of a small trailer park in the swamp west of the Keys | RageGamingVideos |

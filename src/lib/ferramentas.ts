@@ -3,7 +3,7 @@ import { linkAba } from './estilo';
 import { u } from './util';
 import { tr, type Lang } from './i18n';
 import { ROTAS_REGIAO } from './regioes';
-import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ } from './rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ, ROTAS_QUAL_FINAL } from './rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 export type Ferramenta = { id: string; href: string; nome: string; texto: string; busca: string[] };
@@ -254,6 +254,17 @@ export function ferramentas(lang: Lang): Ferramenta[] {
       es: 'Escribe las flechas que viste en un video y descubre qué truco es y cómo se desbloquea.',
     }),
     busca: L({ pt: ['que codigo e este', 'identificar codigo', 'sequencia'], en: ['identify cheat', 'what cheat', 'sequence'], es: ['que truco es', 'identificar truco', 'secuencia'] }),
+  },
+  {
+    id: 'qual-final',
+    href: u(ROTAS_QUAL_FINAL[lang]),
+    nome: L({ pt: 'Que final você vai pegar?', en: 'Which ending will you get?', es: '¿Qué final te va a tocar?' }),
+    texto: L({
+      pt: 'Diga como está o casal, a poupança e o perfil criminal e veja o que falta para o melhor final. Sem spoiler.',
+      en: 'Enter your relationship, savings and criminal profiles to see what the best ending still needs. No spoilers.',
+      es: 'Indica la relación, los ahorros y el perfil criminal y mira qué falta para el mejor final. Sin spoilers.',
+    }),
+    busca: L({ pt: ['final', 'finais', 'melhor final', 'final bom'], en: ['ending', 'endings', 'best ending', 'good ending'], es: ['final', 'finales', 'mejor final', 'final bueno'] }),
   },
   {
     id: 'quiz',

@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos cómo recoger el regalo de Tyrone, según la guía de PowerPyx del 22/12: con Jason, cerca de un día después de la misión final." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántos laboratorios de Kitty Litter hay en GTA 6?", r: "Son 20: el mapa de GTABase lista 20 y TheGamingRevolution mostró los 20 en video. PC Gamer encontró 19 y PowerPyx ubicó 14. Tyrone llama con la misión final después de unos 15, según PC Gamer." }
@@ -98,5 +100,15 @@ Paga **$10,000** y desbloquea el trofeo o logro **Spin On This!** (bronce).
 - **De $2,000 a $2,500 por laboratorio**, que Tyrone te manda por BuckMe.
 - **$10,000** por Spin On This.
 - Según PC Gamer, después Tyrone te llama a su apartamento para darte su **subfusil W-10 dorado** (en el video de TheGamingRevolution está sobre el **mostrador** del apartamento), empieza a comprarte **droga** al mejor precio y te señala puntos de droga para asaltar en Vice City.
+
+### Cómo recoger el regalo de Tyrone
+
+1. Termina **Spin On This** y juega con **Jason**. Solo él puede recogerlo.
+2. Espera **cerca de un día** del juego. **Dook** te llama para avisarte.
+3. Ve al apartamento de Tyrone, en **La Perle**, a cualquier hora.
+4. Toma la W-10 dorada. Es la que estaba colgada en la pared del apartamento.
+5. Poco después llega un mensaje: desde ahí, Tyrone te paga más por la droga.
+
+Los pasos son de PowerPyx (22/12). Si la llamada no llega, [duerme para pasar el tiempo](../como-pasar-el-tiempo-gta-6/).
 
 Para otras formas de ganar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).

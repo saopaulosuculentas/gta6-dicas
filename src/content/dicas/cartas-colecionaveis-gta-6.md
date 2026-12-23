@@ -39,7 +39,7 @@ perguntas:
   - { p: "Onde vender cartas colecionáveis no GTA 6?", r: "Numa loja de penhores. A de Hamlet, perto da casa do Jason, comprou a carta do galpão por US$ 6.000 nos vídeos do DooDooPoo, do GrandTheftIntel e do Musty Sky." }
   - { p: "Quantas cartas colecionáveis tem o GTA 6?", r: "Ninguém publicou o total. A Vice City Flamingos e a Vice City Narcos têm 24 cartas cada. Segundo o Millzaa, as dançarinas do Delights são 18 e a luta livre de quintal, 12." }
   - { p: "Vale a pena vender as cartas colecionáveis?", r: "Dá dinheiro rápido, mas há um troféu por completar 3 coleções. Ninguém testou ainda se vender tira a carta da coleção." }
-  - { p: "Onde fica a carta do começo do jogo?", r: "No cofre do escritório de um galpão abandonado ao sul de Vice-Dale County, perto da casa do Jason. O cofre abre girando o analógico direito." }
+  - { p: "Onde fica a carta do começo do jogo?", r: "No cofre do escritório de um galpão abandonado no sul de Vice-Dale County, perto da casa do Jason. O cofre abre girando o analógico direito." }
 ---
 
 As cartas colecionáveis do GTA 6 ficam escondidas em **cofres e esconderijos** pelo mapa e podem ser vendidas numa **loja de penhores**. A mais fácil de pegar está no cofre de um galpão perto da casa do Jason e rende **cerca de US$ 6.000** na loja de **Hamlet**. O mapa completo das cartas **ainda não foi publicado**.
@@ -50,7 +50,7 @@ Os nomes das coleções, menus e troféus estão em inglês, como saíram nos gu
 
 | Carta | Onde fica | Quem mostrou |
 |---|---|---|
-| **Leroy Rook (Silver)**, da coleção **Vice City Narcos** | Cofre do escritório do [galpão abandonado](../galpao-dinheiro-fuzil-inicio-gta-6/) ao sul de Vice-Dale County, perto da casa do Jason | DooDooPoo, GrandTheftIntel, Musty Sky, RWGC, Arekkz Gaming, FuriousFade, Rodwenn e BennyCentral |
+| **Leroy Rook (Silver)**, da coleção **Vice City Narcos** | Cofre do escritório do [galpão abandonado](../galpao-dinheiro-fuzil-inicio-gta-6/) no sul de Vice-Dale County, perto da casa do Jason | DooDooPoo, GrandTheftIntel, Musty Sky, RWGC, Arekkz Gaming, FuriousFade, Rodwenn e BennyCentral |
 | **The Legends of Ratface** | Esconderijo na garagem da [casa do OVNI](../casa-do-ovni-san-andreas-gta-6/), em Bellville, Leonard County | ZacCoxTV |
 | Duas cartas | Torre de rádio de **Key Lento**, a uns 600 m da casa do Jason: uma na sala do alto, outra dentro da caixa do telefone | Millzaa, Arekkz Gaming, Rodwenn e BennyCentral |
 | Carta do cofre do trailer | Trailer do lado oeste de um pequeno parque de trailers no pântano a oeste dos Keys | RageGamingVideos |

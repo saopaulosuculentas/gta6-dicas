@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:04:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Added how to collect Tyrone's gift, from PowerPyx's Dec 22 guide: play as Jason about a day after the final mission." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "TheGamingRevolution showed all 20 labs on video, matching the GTABase map, and Tyrone handing over the W-10 on his apartment counter after the final mission." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Published as confirmed: lab locations from PC Gamer, checked against PowerPyx; the 1999 door code is in both; Spin On This details from GTABase and PC Gamer." }
 perguntas:
@@ -99,5 +101,15 @@ It pays **$10,000** and unlocks the **Spin On This!** trophy/achievement (bronze
 - **$2,000 to $2,500 per lab**, sent by Tyrone through BuckMe.
 - **$10,000** for Spin On This.
 - According to PC Gamer, Tyrone then calls you to his apartment to give you his **gold W-10 SMG** (in TheGamingRevolution's video it sits on the apartment **counter**), starts buying **narcotics** from you at the best price and points you to drug spots to hit in Vice City.
+
+### How to collect Tyrone's gift
+
+1. Finish **Spin On This** and play as **Jason**. Only he can pick it up.
+2. Wait **about an in-game day**. **Dook** calls to let you know.
+3. Go to Tyrone's apartment in **La Perle** at any hour.
+4. Take the gold W-10. It's the one that was hanging on the apartment wall.
+5. Soon after, a text arrives: from then on, Tyrone pays you more for drugs.
+
+These steps come from PowerPyx (December 22). If the call doesn't come, [sleep to pass the time](../gta-6-how-to-pass-time-day-length/).
 
 For other ways to earn, see [how to make money in GTA 6](../gta-6-how-to-make-money/).

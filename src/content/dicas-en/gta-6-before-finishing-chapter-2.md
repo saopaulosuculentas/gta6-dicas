@@ -68,7 +68,7 @@ Unlike Chapter 1, this time **your money and your car come with you** to Vice Ci
 
 ## Other things that are harder to reach later
 
-- **Dark Knight Drifter shotgun:** according to ABTW, it's a unique variant sold only at **Gelhorn Outfitters**, for **$2,400**. PowerPyx lists $2,420 and spells it Darknite Drifter.
+- **Dark Knight Drifter shotgun:** according to ABTW, it's a unique variant sold only at **Gellhorn Outfitters**, for **$2,400**. PowerPyx lists $2,420 and spells it Darknite Drifter.
 - **Gelhorn Raceway race:** ABTW shows a practice lap with Beau. Beat his time and you're in with the racing crew.
 
 ## See also

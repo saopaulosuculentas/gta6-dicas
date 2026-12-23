@@ -39,7 +39,7 @@ Os nomes de missões, carros e armas estão em inglês, como saíram no site. No
 - Siga o guarda até a área A102 e espere. Dá para treinar a conversa com outras presas enquanto isso.
 - Na sala do conselheiro Gates começa um flashback de um assalto a banco. Segure **L2 / LT** para apontar a arma e aperte **quadrado / X** para ameaçar. Ameace o caixa e pegue os maços de dinheiro com **triângulo / Y**.
 - Um cliente vai agarrar a Lucia. Aperte **quadrado / X** rápido para se soltar.
-- Fuja pelos telhados: **quadrado / X** pula e escala, **L3** corre e **L3** de novo dispara.
+- Fuja pelos telhados: **X / A** pula e escala, **L3** corre e **L3** de novo dispara.
 
 **Para não se preocupar:** com 2 estrelas não tem como escapar. A Lucia sempre é presa no fim, faz parte da história.
 

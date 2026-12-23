@@ -49,7 +49,7 @@ Na missão do trailer do **Donnie**, **abra o porta-malas do carro dele antes de
 
 ## 3. Os dois favores da Shirley
 
-A Shirley pede **duas tarefas opcionais**: buscar uma bebida (o rum) no mercado e roubar uma scooter. Faça as duas antes da reta final, porque depois somem. Em troca, segundo o CJ RINDO, **o carro dela fica para você**. (Killão e CJ RINDO.)
+A Shirley pede **duas tarefas opcionais**: buscar uma bebida (o rum) no mercado e roubar uma scooter. Faça as duas antes da reta final, porque depois somem. Em troca, você pode **usar o carro dela quando quiser**. O CJ RINDO diz que ele fica para você; o Arekkz explica que é emprestado, sem registro no seu nome. (Killão, CJ RINDO e Arekkz.)
 
 ## 4. Meditar com a Lucia
 

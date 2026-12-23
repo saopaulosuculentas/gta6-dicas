@@ -121,3 +121,11 @@ Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spid
 - Assuntos muito buscados sem página própria: Key Cloner (como conseguir) e jato grátis (MrDalekJD `_xdet198xgg`).
 - Capítulo do avião do Pete: resolvido na conferência de 22/12. É o capítulo 4 (PowerPyx e PC Gamer). O AltChar não está no sites.json: não usar como fonte.
 - Não existem em ES: central de senhas de cofre, cartas colecionáveis, missões de estranhos, snap gun, base militar e curiosidades do WAiNK. A de senhas de cofre é a que mais faz falta.
+
+## Sobras da rodada de 22/12/2026 (21h30)
+
+- YouTube pediu login para o yt-dlp: nenhum vídeo novo de 19 a 23/12 foi visto e `agente/fila.json` ficou vazia. Rodar `coletar.py` de novo quando voltar.
+- Trocar as imagens oficiais por quadros quando der: cidade submersa (hzoLNz2vBis, 26:18 a 27:55) e jato da Cellerica (vkG_s3hidVw, 1:01).
+- 8554013 (garagem No Flusher): conferido em texto (GamesRadar+ 18/12) e em duas legendas, falta ler os dígitos num quadro (VVRcTAMoLS0, 4:58; N4ANJfwxRgM, 2:13).
+- Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), dicas de roubo do Dunk (PowerPyx 7/12, 1 fonte), presente do Moses (PowerPyx, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
+- Descartado: espalhador de esterco em joalheria (o próprio GamesRadar+ chama de falha do jogo).

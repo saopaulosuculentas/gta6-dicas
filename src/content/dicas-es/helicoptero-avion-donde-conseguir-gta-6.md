@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=A1gW7NilkHg", titulo: "GTA 6 - 15 Helicopter & Plane Spawn Locations (All Airstrips & Helipads)", minuto: "0:00", data: "2026-11-19T08:22:16-03:00" }
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/", titulo: "How to get a jet in GTA 6", data: "2026-11-20T15:19:00-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T20:02:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos el jet privado al norte de Belville que no da nivel de búsqueda (GamesRadar+ y TheGamingRevolution), con enlace a la guía nueva." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Se agregó el enlace a los trucos de aeronaves." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmado: PowerPyx también dice que casi siempre hay helicóptero en los helipuertos del mapa y que robar en el aeropuerto trae cazas. Agregamos 5 lugares suyos y la ruta del elevador. La página avisa qué puntos tienen una sola fuente." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicado sin verificar: ubicaciones leídas en el mapa del juego que aparece en el video de LunarGaming, que solo tiene narración en la introducción. ZoneX respalda el consejo del avión fumigador." }
@@ -59,7 +62,9 @@ Algunos lugares más aparecen sin un nombre legible en el mapa:
 - La **base militar**, los **puestos de salvavidas** y el **aeropuerto internacional** tienen aeronaves, pero LunarGaming dice que te darán nivel de búsqueda.
 - ZoneX agrega que las zonas amarillas que aparecen en el mapa al acercarte son áreas restringidas, como la base y el aeropuerto, y las estrellas llegan casi al instante.
 
-Si de verdad quieres un jet, revisa las guías de cómo robar un avión en el aeropuerto y cómo entrar a la [base militar](../base-militar-como-entrar-gta-6/).
+**Un jet sin policía:** después de las misiones de Andy, en el capítulo 3, hay un **Shamal** libre en una pista al norte de **Belville**, en Leonard County. El camino está en [jet privado gratis](../jet-privado-gratis-gta-6/).
+
+Para los jets vigilados, revisa las guías de [cómo robar un avión en el aeropuerto](../robar-avion-aeropuerto-gta-6/) y cómo entrar a la [base militar](../base-militar-como-entrar-gta-6/).
 
 ## Lo que PowerPyx confirma y agrega
 

@@ -86,4 +86,4 @@ Solo el perfil criminal, y las fuentes le dan nombres distintos. Para GamesRadar
 - **Camiseta negra "He's my Swolemate"** para Lucia, según GamesRadar+.
 - **[Bóvedas de banco](../como-robar-bovedas-de-banco-gta-6/):** Yasmani te llama para That's Where The Money Is..., que te enseña el primer robo. Más formas de ganar en [cómo ganar dinero](../como-ganar-dinero-gta-6/).
 
-Poco después viene otra decisión, llamar a Valentina o esperar. La explicamos en [decisiones y finales](../../decisiones-y-finales/).
+Poco después viene otra decisión, [llamar a Valentina o esperar](../llamar-a-valentina-o-esperar-gta-6/). La explicamos en [decisiones y finales](../../decisiones-y-finales/).

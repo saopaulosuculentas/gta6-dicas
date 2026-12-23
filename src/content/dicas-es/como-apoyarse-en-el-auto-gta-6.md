@@ -55,4 +55,4 @@ MP1st agrega un detalle: **el reloj sigue corriendo** mientras descansas, así q
 
 Si **caminas contra** el costado del auto en vez de quedarte quieto, el personaje se apoya para **empujarlo**. Así se endereza un auto volcado: camina contra el costado hasta que aparezca la opción de empujar y presiona cuadrado (X en Xbox).
 
-Agacharte en el asiento ayuda cuando la policía te está buscando: mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/).
+Hay más comandos así en [funciones ocultas de GTA 6](../funciones-ocultas-gta-6/). Agacharte en el asiento ayuda cuando la policía te está buscando: mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/).

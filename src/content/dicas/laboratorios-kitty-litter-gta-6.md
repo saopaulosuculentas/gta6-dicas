@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
   - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:04:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou como buscar o presente do Tyrone, pelo guia do PowerPyx de 22/12: é com o Jason, cerca de um dia depois da missão final." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "A TheGamingRevolution mostrou os 20 laboratórios em vídeo, batendo com o mapa da GTABase, e como o Tyrone entrega a W-10 no balcão do apartamento depois da missão final." }
   - { data: "2026-12-03T15:04:00-03:00", nota: "Publicada como confirmada: locais da PC Gamer conferidos com a PowerPyx; a senha 1999 aparece nas duas; detalhes da Spin On This da GTABase e da PC Gamer." }
 perguntas:
@@ -98,5 +100,15 @@ A missão paga **10.000 dólares** e libera o troféu/conquista **Spin On This!*
 - **De 2.000 a 2.500 dólares por laboratório**, que o Tyrone manda pelo BuckMe.
 - **10.000 dólares** pela Spin On This.
 - Segundo a PC Gamer, depois o Tyrone chama você no apartamento dele para dar a **submetralhadora W-10 dourada** (no vídeo da TheGamingRevolution, ela fica no **balcão** do apartamento), passa a comprar **narcóticos** de você pelo melhor preço e indica pontos de droga para roubar em Vice City.
+
+### Como buscar o presente do Tyrone
+
+1. Termine a **Spin On This** e jogue com o **Jason**. O presente só pode ser pego com ele.
+2. Espere **cerca de um dia** do jogo. O **Dook** liga avisando.
+3. Vá ao apartamento do Tyrone, em **La Perle**, a qualquer hora.
+4. Pegue a W-10 dourada. Ela é a que ficava pendurada na parede do apartamento.
+5. Pouco depois chega uma mensagem: a partir dali, o Tyrone paga mais pela droga.
+
+O passo a passo é do PowerPyx (22/12). Se a ligação não vier, [durma para passar o tempo](../como-passar-o-tempo-gta-6/).
 
 Para outros jeitos de ganhar dinheiro, veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/).

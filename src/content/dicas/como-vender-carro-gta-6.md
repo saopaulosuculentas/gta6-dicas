@@ -24,9 +24,12 @@ fontes:
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=7N4DYyKM9vI", titulo: "How to Steal, Sell or Register an untracked Car (Chapter 2) ► GTA 6", minuto: "1:25", data: "2026-11-20T12:15:08-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=k_fpkdNaH_0", titulo: "GTA 6 - How To Steal or Keep ANY CAR & Remove The Trackers (Complete Guide)", minuto: "2:56", data: "2026-11-20T10:26:01-03:00" }
   - { tipo: site, canal: "Max Vianna (TikTok)", url: "https://www.tiktok.com/@maxviannayt/video/7711485546580823316", titulo: "DÁ PRA PEGAR UMA LAMBORGHINI E UMA ARMA LENDÁRIA NO CAPÍTULO 2 DE GTA 6!", data: "2026-11-23T18:42:39-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-11-24T07:45:00-03:00"
+atualizado_em: "2026-12-22T21:44:00-03:00"
 historico:
+  - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou quando cada tipo de carro pode ser registrado (PowerPyx e GamesRadar+): sem rastreador no capítulo 2, comum no começo do 3 e avançado só depois da missão do Mamba GT, no 4." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Entraram o primeiro registro grátis no Moses (ConCon e Max Vianna), a entrega pelo Scooter Bros e o rastreador avançado (LunarGaming); link para as entregas do Moses." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Pay 'n' Spray de La Perle pelo Typical Gamer: o menu tem registro e venda; um Progen Royal Ruby Emerus valia US$ 30.000 e custava US$ 29.900 para registrar. Com GTA+, carro próprio vendido na Pay 'n' Spray rende 10% a mais; carros da edição Ultimate não podem ser vendidos (GamesRadar+ e PC Gamer)." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Entrou a venda em série para o Moses perto da oficina Watkins Auto Parts, pelo Ashy: carro sem rastreador na esquina, slim jim longe dos membros de gangue, pagamento de US$ 670 e cerca de US$ 700 na conta do banco, limite de entregas e venda com a Lucia. Os valores do Ashy aparecem ao lado da faixa do PC Gamer." }
@@ -99,7 +102,15 @@ Segundo o GamesRadar+ e o PC Gamer, quem assina o **GTA+** recebe **10% a mais**
 
 **Carro registrado vem até você.** No app **Scooter Bros**, escolha o carro e pague a entrega: para o ConCon saiu US$ 110.
 
-**Rastreador avançado:** os carros esportivos e superesportivos têm um rastreador que chama a polícia. Segundo o LunarGaming, você só pode roubá-los com o **clonador de chave**, que vem numa missão do Randy no capítulo 3, e só pode ficar com eles ou vendê-los depois de terminar as missões de carros do Randy.
+**Rastreador avançado:** os carros esportivos e superesportivos têm um rastreador que chama a polícia. Você abre esses carros com o [clonador de chave](../clonador-de-chave-gta-6/), que vem numa missão do Randy no capítulo 3. Para ficar com eles ou vender na Pay 'n' Spray, falta a missão **¡Dale Mamba!**, do capítulo 4.
+
+| Rastreador do carro | Quando dá para registrar |
+|---|---|
+| Nenhum | Capítulo 2, depois da missão Moses, na oficina dele |
+| Comum | Começo do capítulo 3, em qualquer Pay 'n' Spray |
+| Avançado | Capítulo 4, depois de ¡Dale Mamba! |
+
+Os três níveis são do PowerPyx, e o GamesRadar+ confirma a missão do Mamba GT. O passo a passo está em [rastreador avançado](../rastreador-avancado-como-registrar-gta-6/).
 
 
 - **No capítulo 1 não dá.** O MrDalekJD avisa que você fica com o carro inicial. Dá para roubar carros na rua, mas eles não ficam salvos. O DPJ também acha que um carro sem registro some quando você carrega o jogo de novo.
@@ -115,7 +126,7 @@ O Typical Gamer levou o Emerus à **Pay 'n' Spray de La Perle**. A mesma oficina
 
 O registro do Emerus custava **US$ 29.900**, quase o valor de venda, e o preço bateu com o que o Waink It mostrou na rua. O jogo descreve o registro como trocar as placas e passar o carro para o seu nome. Ele não conseguiu pagar: tinha US$ 25.392 no banco e US$ 9.671 na mão. No quadro, o preço do registro aparece só com o ícone do banco BuckMe, então parece que ele sai só do saldo do banco. Nenhuma fonte testou isso ainda.
 
-Fica uma dúvida sobre rastreador. O MrDalekJD diz que dá para registrar os carros que **não têm rastreador**. Já o PC Gamer diz que o rastreador comum só impede de mexer no carro na oficina até você registrar. Na dúvida, escolha um carro sem rastreador para ficar.
+**E o rastreador comum?** No capítulo 2 ele ainda trava o registro. A partir do começo do capítulo 3, segundo o PowerPyx, qualquer Pay 'n' Spray registra carro com rastreador comum.
 
 O GamingBolt dá uma dica para quem já tem carros registrados: trocar de carro na Pay 'n' Spray ajuda a polícia a perder sua pista.
 

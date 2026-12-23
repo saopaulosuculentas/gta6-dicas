@@ -49,7 +49,7 @@ A diferencia de GTA 5, GTA 6 **no deja repetir misiones**. Según ZoneX, cuando 
 
 Otra cosa es reiniciar la misión que estás jugando ahora: eso sí se puede desde el menú.
 
-Guardar seguido también protege tu dinero, porque el efectivo de la cartera se pierde cuando mueres. Déjalo en casa y guarda.
+Guardar seguido también protege tu dinero, porque [el efectivo de la cartera se pierde cuando mueres](../pierdes-dinero-al-morir-gta-6/). Déjalo en casa y guarda.
 
 ## Cómo salir de GTA 6
 

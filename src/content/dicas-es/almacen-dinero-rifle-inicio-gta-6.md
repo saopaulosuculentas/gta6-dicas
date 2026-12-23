@@ -69,7 +69,7 @@ Tu bolsa se llena rápido. Abre la cajuela de tu auto y guarda ahí las bolsas l
 - **Contrabando:** llévalo al **depósito de Brian**, el primer perista, en Key Lento. El código de la puerta es **7700**. DooDooPoo vendió la bolsa completa de droga por unos **$10,000**.
 - **O con Donnie:** BennyCentral comparó los dos en el mapa y el tráiler de Donnie pagó **$800 más** que Brian por la misma bolsa, que dio unos $10,000. FuriousFade llevó las bolsas del almacén a Donnie y el aviso mostró **$11,600**. Notó que no puedes dividir la venta: la droga y los billetes marcados van juntos. El pago llega después a tu buzón en casa.
 - **Billetes marcados:** parte del efectivo viene marcado y también tiene que pasar por un perista.
-- **La tarjeta coleccionable:** GrandTheftIntel vendió la tarjeta de **Vice City Narcos** por unos **$6,000** en la tienda de **Hamlet**.
+- **La [carta coleccionable](../cartas-coleccionables-ubicaciones-gta-6/):** GrandTheftIntel vendió la tarjeta de **Vice City Narcos** por unos **$6,000** en la tienda de **Hamlet**.
 - **Guarda el resto en casa:** al principio no hay cajero. Guarda tu efectivo bajo la tabla del piso de Jason, porque si mueres pierdes el dinero de tu cartera.
 
-En total, GrandTheftIntel llegó cerca de **$20,000** antes de la primera misión, y Rodwenn termina en lo mismo: poco menos de $20,000 después de vender la tarjeta. Para más formas de juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+En total, GrandTheftIntel llegó cerca de **$20,000** antes de la primera misión, y Rodwenn termina en lo mismo: poco menos de $20,000 después de vender la tarjeta. Para más formas de juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/). Lo demás que conviene hacer al inicio está en [antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/).
