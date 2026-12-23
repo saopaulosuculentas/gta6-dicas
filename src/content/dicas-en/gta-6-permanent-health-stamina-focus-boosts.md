@@ -3,7 +3,7 @@ titulo: "GTA 6 Permanent Health, Stamina and Focus Boosts: The 5 Easter Eggs Tha
 titulo_seo: "GTA 6: How to Permanently Boost Health, Stamina and Focus"
 resumo: "Five GTA 6 secrets permanently boost health, stamina or focus: the aliens, hell, Kyle's strawberry, the mushroom parkour and the No Flushers sewer. Here's what each gives and how to do it."
 categoria: easter-eggs
-status: em-verificacao
+status: confirmado
 plataformas: [ps5, xbox]
 pt: "aumentar-vida-folego-foco-gta-6"
 imagens:
@@ -16,9 +16,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "0:37", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-19T06:38:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Now confirmed: Shacknews and Dexerto list the same five boosts, including the strawberry and the sewer, and Shacknews also has the iguana bet. Those used to rest on one channel each. The table now includes Project Rumba and the shooting ranges." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Still unverified as a whole: the mushroom, Project Rumba and Mill Station boosts have two sources, but the strawberry, sewer and iguana bet boosts each come from a single channel." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Added the Mill Station Radar Base lab, which gives max health plus the Boomer grenade launcher and a Super 400 shotgun (Arekkz Gaming and MrDalekJD), and the iguana bet for max focus (MrDalekJD report)." }
   - { data: "2026-12-02T04:36:00-03:00", nota: "IGN named the mushroom parkour location (Rushwood Logging) and the tattoo reward. RageGamingVideos showed the shooting range rewards: max focus and three exclusive weapons." }
@@ -33,7 +36,7 @@ perguntas:
 
 **Five secrets in GTA 6 permanently boost your health, stamina or focus.** The **alien** one improves everything. **Hell** gives max health. And three give max stamina: **Kyle's strawberry**, the **mushroom parkour** and the **No Flushers sewer**.
 
-The five secrets and their boosts come from Arekkz Gaming's video. PowerPyx confirms the name of the sewer mission.
+Those five come from Arekkz Gaming's video, and Shacknews and Dexerto list the same boosts. Below them are the extra ones that turned up later. Don't expect a huge jump: Shacknews says each boost is small.
 
 ## Summary
 
@@ -45,7 +48,9 @@ The five secrets and their boosts come from Arekkz Gaming's video. PowerPyx conf
 | Mushroom parkour | Max stamina | Any time |
 | No Flushers sewer | Max stamina | Any time |
 | Mill Station Radar Base lab | Max health, a grenade launcher and a scoped shotgun | Any time |
-| Iguana bet (report) | Max focus | Any time |
+| Project Rumba | Max focus | After President Russo's bunkers |
+| Shooting ranges, all golds | Max focus | Any time |
+| Iguana bet | Max focus | Any time |
 
 ## 1. Aliens: every stat
 
@@ -127,9 +132,9 @@ Arekkz Gaming and MrDalekJD both show a guarded drug lab, the **Mill Station Rad
 5. In the **small side room with a big chair**, grab the **experimental drug** (a syringe) from the cart next to the chair and use it. The character you're playing gets the max health boost right away.
 6. In the next room, by the roof access, there's a custom **Super 400** shotgun with a scope and stock.
 
-## Iguana bet: focus (report)
+## Iguana bet: focus
 
-According to MrDalekJD, some rednecks run a shooting range near **Port Gellhorn**. Hit their fixed targets and they'll bet you **$250** on who can shoot the most iguanas. Win and you keep the cash and your **max focus** goes up for good. So far only he has shown it.
+According to MrDalekJD, some rednecks run a shooting range near **Port Gellhorn**. Hit their fixed targets and they'll bet you **$250** on who can shoot the most iguanas. Win and you keep the cash and your **max focus** goes up for good. Shacknews lists the same boost and puts the challenge **east of Port Gellhorn**.
 
 ## See also
 

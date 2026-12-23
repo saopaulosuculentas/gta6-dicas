@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-garage-locations/", titulo: "GTA 6 All Garage Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=qlZqZp2pGqE&t=130s", titulo: "DON'T Buy Garages in GTA 6 Until You Unlock These Secret Free Ones…", minuto: "2:10", data: "2026-12-16T14:00:08-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-17T12:33:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Settled: you can't buy a house in GTA 6 (Beebom and Dexerto). Linked the new guide to the 5 safehouses." }
   - { data: "2026-12-17T12:33:00-03:00", nota: "Verified. The table mixed full prices and discounted prices; it now has both columns. AlibiGator shows each full price and the 20% BuckMe Gold price on screen ($200,000 vs $160,000 in total); PowerPyx lists the same discounted prices and the same $160,000 total, and GameSpot gives the full price for Persistence Road ($9,500) and Vela Rota ($30,000). Added the free garages and parking spot counts." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added the GTA+ members-only single-car garage in Crosstown, which comes with the '90s Annis Venturas Blvd Elegy (GamesRadar+ and PC Gamer). Linked the Grotti Itali RSX, a rare car on Vespucci Island." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Garage list and prices from GameSpot; buying through the real estate app also mentioned by PC Gamer." }
@@ -28,7 +31,7 @@ perguntas:
   - { p: "What is the cheapest garage in GTA 6?", r: "Mitchell Auto Center in Kelly County: $5,000, or $4,000 with BuckMe Gold. Several others are free through the story and secrets." }
   - { p: "How much do all garages cost in GTA 6?", r: "The 8 garages for sale add up to $200,000. With BuckMe Gold's 20% discount the total drops to $160,000." }
   - { p: "How many cars fit in a GTA 6 garage?", r: "The 8 garages for sale hold one car each. Some story garages hold more: Thompson Court and NE 15th Street have two spots, Pegassi Residences has three." }
-  - { p: "Can you buy a house in GTA 6?", r: "So far only garages have shown up for sale in the real estate app. No source has shown a house for sale early in the game." }
+  - { p: "Can you buy a house in GTA 6?", r: "No. GTA 6 has 5 safehouses that unlock with the story, one per chapter. What you can buy in the real estate app is garages." }
 ---
 
 GTA 6 has **8 garages for sale** in the **Vice City Real Estate** phone app. Together they cost **$200,000**. Once you have **BuckMe Gold**, every one of them is **20% cheaper** and the total drops to **$160,000**. On top of those, a long list of garages comes **free** through the story and side secrets.
@@ -101,4 +104,4 @@ A garage is only as good as what's inside it. One of the rare finds is the **Gro
 
 ## Can you buy a house?
 
-The real estate app sells **garages**. No source has shown a house for sale. The places you live change with the story.
+**No.** The real estate app only sells **garages**, Beebom and Dexerto confirm. There are five safehouses, one per chapter, and the story gives you all of them. See [each one and what's inside](../gta-6-safehouse-locations/).

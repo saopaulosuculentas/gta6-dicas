@@ -80,7 +80,6 @@ Feito nesta rodada: 2ª fonte de Palmer 1886, Sunrise 6769 e Biker Hideout 1982;
 - Revólver "Scorpio Akulus" no Palmer Fishing (LunarGaming 0:33): parece outra arma única, diferente do Kingfishers Akulus do Sunrise. Falta 2ª fonte.
 - Canais "de slides" (Saul Guides, Malq, Recoil Mojo, KizzleGTA): reaproveitam gameplay de outros canais (o Saul usa as cenas do HarryNinetyFour). Não contar como fonte independente.
 - Carroça de Saint Denis no Red Apple Orchard entrou na página do pomar (Mon Facts e Postmode); falta pôr na lista de referências de Red Dead quando ela existir.
-- Fuzil dourado do Palmer Fishing: o Vice Signal chama de "gold La Polilla Negra KZ-59" e o Bawsarnold de "Golden KZ-59". Com quadro do nome na tela, dá para pôr o nome na página das armas únicas.
 
 ## Sobrou da rodada de 17/12 (3ª, 12:26 a 12:56)
 
@@ -132,7 +131,6 @@ Entregue em `agente/trabalho/novos11` (vale depois de publicado): restaurar carr
 - Espalhador de esterco: segue descartado. O GamesRadar+ escreve "basically a glitch". Não reabrir.
 - Placa nova tira a procura policial? Ninguém da lista testou.
 - Botão de recarregar: só o Gfinity 21/11 (quadrado, X no Xbox). Falta 2ª fonte para pôr em `controles.json`.
-- Lista de crimes: falta um 2º teste além do Any Austin para virar confirmada.
 - YouTube voltou com pedidos espaçados. O erro `falhou` do `transcrever.py` já está corrigido no arquivo (linha 185).
 - Placa BOB RU (Insider Gaming 21/12): 1 fonte, e a matéria trata como defeito do jogo.
 - Chapéu de capitão da Lucia no telhado do Ocean View Poolside Bar, depois das 23h (DogManX `JhDY0bY8iM4` 0:18): 1 canal.
@@ -149,9 +147,8 @@ Entregue em `agente/trabalho/novos12` (vale depois de publicado): 80 desafios, 1
 - Drift Setup: preço sem quadro. O `kYKzZ3UlHqY` 3:02 já mostra "Applied", e o menu está com 10% de desconto nos outros kits. Os US$ 5.000 são só da fala do StevieWunderKid.
 - Dolores depois do capítulo 1: só o Shacknews. Falta 2ª fonte.
 - Cop Tow com defeito: só o Jojo. Falta 2ª fonte.
-- Desafios que ainda dão guia próprio: Balanced Workout e Mugging Spree.
 - Mapa: marcar bancos, lojas Payday Loans e descobertas subaquáticas a partir dos mapas mostrados nos vídeos (`G6c_6uRzW-8`, `ph1DWhmtJkw`).
-- Outras ideias com busca: ícones de procurado, Lot6 Warehouse (senha sorteada, segundo o WoW Quests).
+- Outra ideia com busca: Lot6 Warehouse (senha sorteada, segundo o WoW Quests).
 - Meta de ouro do Boone Speedway e da reta do Mud Club: nenhuma fonte dá o número exato.
 - Sem patch depois de 08/12 e sem evento de Natal no GTA 6 até 23/12, 07:43 UTC. As notas oficiais não foram abertas.
 
@@ -165,7 +162,26 @@ Entregue em `agente/trabalho/novos13` (vale depois de publicado): onde está o R
 - Motos: Crushed Velvet Double-T, Smokescreen e Memorial Sanchez sem ficha no Dexerto; conferir se alguma passa de 7,6. Sunset Sanchez (8,1 na terra) só com o TheGigaDad `5ohZsWQumKU` 12:11.
 - Cestas: a divisão por condado (18, 49, 14, 14 e 5) é só do PowerPyx, e os botões, do All Things How. Falta 2ª fonte.
 - Marombeiro: o nome D-Bag, a Shore Drive e o "não oferece de novo" seguem só com o MrBossFTW.
-- Pistas de 1 canal: foco mostra dados do inimigo (KhrazeGaming `ybLS7j-i50U` 0:15; o MrRoflWaffles `eIwEkz-vkj4` 8:20 explica diferente); Pixel Elegy num contêiner em Capri (MrRoflWaffles 16:11); máquina do táxi no capítulo 4 (MrRoflWaffles 1:44).
+- Pistas de 1 canal: foco mostra dados do inimigo (KhrazeGaming `ybLS7j-i50U` 0:15; o MrRoflWaffles `eIwEkz-vkj4` 8:20 explica diferente); máquina do táxi no capítulo 4 (MrRoflWaffles 1:44).
 - O KhrazeGaming `ybLS7j-i50U` também ensina a atravessar parede de banco: é falha, não entra.
-- Continuam em verificação: lista de carros e lista de crimes, roupas prontas, vida e fôlego, Xbox (envio automático), Skyline secreto, praia e supostos códigos.
 - Sem patch depois de 08/12 e sem evento de Natal até 23/12, 10:50 UTC. Suporte e Newswire da Rockstar não abrem na leitura automática.
+
+## Sobrou da 4ª rodada de 23/12 (10h15 a 10h50 de Brasília)
+
+Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por capítulo, minijogo do cofre (Safe Word), golfe nos campos grandes, Mugging Spree, Balanced Workout, ícones de procurado, imagem borrada e HDR, silenciador, em PT, EN e ES. Viram confirmadas com o lote: lista de carros e Xbox (3 línguas), Skyline (PT e ES), vida e fôlego (EN). O fuzil preto e dourado do Arekkz ganhou nome: La Polilla Negra VF-G1. É a mesma arma do esconderijo Watson Bay (conferido em quadro). As mudanças em `src/data` se aplicam com `agente/trabalho/novos14/aplicar_extras.py`, e depois rodam `mapa_pontos.py`, `mini_mapas.py` e `mapas_imagem.py`. O `mapa-pontos.json` é gerado: mexer sempre em `dados/mapa-pontos-curadoria.json`.
+
+- Continuam em verificação: lista de crimes, roupas prontas, praia e supostos códigos.
+- Lista de crimes: o L321 `MiWiwrvpEaY` serviu de 2º teste só para o caça (5 estrelas) e a invasão. O total de 35 ainda é só do Any Austin. O Any Austin fala em 43 testados.
+- Roupas prontas: o Dexerto tem mais 2 conjuntos que não estão na nossa página (Plaid Shirt & Utility Pants, US$ 109, Hamlet Thrift; Cross Strap Bikini & Joggers, US$ 125, Aline's). Falta saber se têm peça exclusiva. Os outros 7 do TJRH seguem sem 2ª fonte.
+- Skyline: o ponto do quintal de Key Lento continua só com o GQ Games. A venda do Drifter Elegy diverge (Dexerto US$ 3.725, Gfinity US$ 4.235).
+- Carros: Oceanic, Grotti Cheetah Classic e Albany Buccaneer Custom não estão no catálogo do Dexerto. A página tem os 277 modelos base: 19 estão só no PowerPyx e aparecem marcados. Anos que divergem: Impaler '20 (Dexerto) ou '29 (PowerPyx), Interstate Benson '97 ou '95. O Dexerto chama o Stanier da pré-venda de '59 no título e '55 no texto; ficou '55, como na imprensa toda.
+- Balanced Workout: o PowerPyx diz que só dá com a Lucia, o IAMLEGEND091 conclui com o Jason. Kettlebell com força nível 2: só a Gaming With Josie (o Jojo fez com nível 1).
+- Mugging Spree: 2º ponto do homem da aposta, ao lado da academia Muscle Sands, é relato de jogador repassado pelo IAMLEGEND091.
+- Minijogo do cofre: o GamesFuze diz que a opção simplificada facilita tudo; o Jay Dunna achou a parte do cabo pior. A pistola do cofre de treino só o Jay Dunna mostrou.
+- Casas: missões resolvidas com o PowerPyx. O canal "GTA 6 Leonida" usa arte gerada e narração sintética: não contar como fonte. O aluguel de US$ 900 do Starlet é só do PowerPyx.
+- Armas silenciadas: as 12 estão no PowerPyx (`gta-6-all-weapon-variants-locations`), que lista todas as variantes numeradas e serve para completar a página das armas únicas.
+- Lugares que divergem nas armas únicas: Palmer Fishing (nossa página: Bobcat Key; PowerPyx e Dexerto: Watson Bay) e Drug Mule KZ-59 (nossa página: sul de Key Lento; PowerPyx: nordeste de Riquezas Key). Ver o mapa em quadro antes de trocar o texto e o ponto.
+- Silenciador: o preço muda com a arma (Fix369: Mediator US$ 730, Laird 350 US$ 765 e 895 com a ordem invertida). Falta tabela por arma.
+- Mapa: as casas dos capítulos 2 a 5 e os dois campos de golfe podem virar ponto (falta medir).
+- Vídeos sem legenda: `iZKAdAYspnk`, `7dOofdNz3dg`, `HJ07kErZcjU` (deste só os quadros).
+- Sem patch depois de 08/12 e sem novidade da Rockstar até 23/12, 13:45 UTC. Newswire e suporte não abrem na leitura automática.

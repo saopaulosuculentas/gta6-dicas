@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "12:13", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-11-18T17:09:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia das 5 casas." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Onde a Dolores fica depois do capítulo 1 (só o Shacknews, por enquanto)." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Novo: segunda missão da Shirley (carro emprestado), as 5 obras da casa, pesca com L2, banho e cobra dão foco, limite do basquete, pós-treino e compras. Corrigido: o saco de pancada fica guardado no depósito embaixo da casa e se pendura na corrente (antes dizia quintal); na pesca, quem atrai o peixe é L2 com o analógico direito, não o R2. Arekkz fala em 1% por cesta; Gameplayrj e Thalera viram 2%." }
   - { data: "2026-11-19T14:50:00-03:00", nota: "Thalera: barra de proteína da cozinha encurta o tempo entre treinos." }
@@ -159,4 +160,4 @@ A recompensa é um **aumento permanente de foco**, segundo o RageGamingVideos. O
 
 Os números de foco (+3% no livro, +2% por cesta) apareceram na live do Gameplayrj. Ainda não sabemos quanto tempo dura o foco extra nem se há limite de livros por dia. O basquete tem limite por sessão, segundo o Thalera, e o Arekkz fala num teto diário de força nos treinos. O RageGamingVideos conta que os treinos de força, cárdio e foco têm um **tempo de espera** entre uma vez e outra, e que cada personagem tem o seu. Quando algum canal mostrar mais, a página é atualizada.
 
-Veja também [personagens do GTA 6](../personagens-gta-6/) e [que horas o GTA 6 libera](../gta-6-horario-de-lancamento-brasil/).
+Veja também [as outras 4 casas do jogo](../casas-do-gta-6-por-capitulo/), [personagens do GTA 6](../personagens-gta-6/) e [que horas o GTA 6 libera](../gta-6-horario-de-lancamento-brasil/).

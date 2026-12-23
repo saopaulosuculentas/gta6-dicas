@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/", titulo: "How to get into the GTA 6 Bowling Alley safe", data: "2026-11-20T13:55:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Nome da escopeta corrigido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Publicada como confirmada: PC Gamer e GamesRadar+ dão a mesma senha e o mesmo lugar onde ela está anotada." }
 perguntas:
@@ -46,6 +48,6 @@ O cofre também aceita explosivo. Se a opção de plantar estiver cinza, procure
 
 ## Não saia sem a escopeta
 
-Segundo o PC Gamer, a escopeta única **Gutterland Moreland 850** fica em cima da **mesa de sinuca do salão principal**. Veja as outras [armas lendárias e únicas](../armas-unicas-onde-achar-gta-6/).
+Segundo o PC Gamer, a escopeta única **Gutterball Moreland 850** fica em cima da **mesa de sinuca do salão principal**. Veja as outras [armas lendárias e únicas](../armas-unicas-onde-achar-gta-6/).
 
 Para os demais cofres, veja [como descobrir a senha do cofre](../senha-do-cofre-gta-6/). As drogas que saírem do roubo podem ser vendidas ao Dunk, como explica a página de [onde vender itens roubados](../onde-vender-itens-roubados-gta-6/).

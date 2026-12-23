@@ -41,9 +41,15 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/deadringer-1992/", titulo: "GTA 6 Deadringer 1992: Stats & How to Get It", data: "2026-11-25T10:09:59-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/money-bag-1992/", titulo: "GTA 6 Money Bag 1992: Stats & How to Get It", data: "2026-11-25T10:09:55-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=lgyE7nrVkJE", titulo: "GTA 6: HIDDEN Legendary CAMPER Guide! How To Get The \"Deadringer\" & \"Money Bag\" Unique Weapons TODAY", minuto: "0:37", data: "2026-12-22T12:56:48-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/", titulo: "GTA 6 La Polilla Negra VF-G1: Location, Stats & How to Get It", data: "2026-11-22T01:08:31-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-kz-59/", titulo: "GTA 6 La Polilla Negra KZ-59: Location, Stats & How to Get It", data: "2026-11-22T01:08:25-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/cockroach-xtreme-556/", titulo: "GTA 6 Cockroach Xtreme 556: Stats & How to Get It", data: "2026-11-22T01:08:47-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "The black and gold rifle has a name: La Polilla Negra VF-G1, and it's the same gun as the Watson Bay one: the map marker and the on-screen name match in Arekkz's and Vexies' videos. The Palmer KZ59 is La Polilla Negra KZ-59. Fixed the names Gutterball Moreland 850 and Cockroach Xtreme 556, and the suppressor price." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added the Deadringer and Money Bag pistols, in a mobile home by the Moreau River in east Lummox County (Dexerto and Karpo Gaming)." }
   - { data: "2026-12-17T09:03:00-03:00", nota: "The Room 115 safe at the Big Day Motel, next to the Stoner K17, opens with 4242 (Games & More and KizzleGTA)." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Added two unique revolvers from illegal operations, shown in the HarryNinetyFour videos and named by one more channel each: Ride Free H&L .38 at the Biker Hideout (Perfect Score) and Kingfishers Akulus at Sunrise RV Park (Bawsarnold). The Palmer Fishing Warehouse safe code is now checked: 1886." }
@@ -81,10 +87,10 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Vice City (Little Cuba) | [Low Point Nipper .38](../gta-6-lucia-prologue-gun-low-point-nipper/) | Payday Loans roof, round vent (Lucia only) |
 | Mariana County | Combat knife | Same island as the glider |
 | Mariana County | Crabshack VF5 | Giant crab boathouse |
-| Bobcat Key | Gold KZ59 | Palmer Fishing Warehouse |
+| Bobcat Key | La Polilla Negra KZ-59 (gold) | Palmer Fishing Warehouse |
 | Near Ambrosia | Ride Free H&L .38 | Biker Hideout, safe room |
 | Cottonmouth Lake | Kingfishers Akulus | Sunrise RV Park, orange and white trailer |
-| Watson Bay | Suppressed rifle | Watson Bay safe house |
+| Watson Bay | La Polilla Negra VF-G1 (suppressed rifle) | Watson Bay safe house |
 | Grassrivers | Hunter's Laird 350 | Random event west of the highway into Hamlet |
 | Grassrivers | Kingfishers W-22 | Fishing shacks, Wetman Bay |
 | Pelican Valley | Swamp Bait and Cruel Huntsman SM69 | Swamp cabin |
@@ -92,7 +98,7 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Hamlet | Marabunta Grande KZ59 | Nova Auto junkyard |
 | Hamlet | Marabunta Grand Hobo | Warehouse behind the pawn shop |
 | Chapter 1 | Donnie's H&L 38 | Car trunk, before you destroy it |
-| Vice-Dale | Cockroach Extreme | Storage unit above Tequesta |
+| Vice-Dale | Cockroach Xtreme 556 | Storage unit above Tequesta |
 | Balsero | Conspiracist Type 9 | Bunker across from Griffin Shooting Range |
 | Balsero | [Black Eagle Import M306](../gta-6-black-eagle-m306-location/) | Black Eagle store warehouse |
 | Little Cuba | Guardian ES 18 | Port shipping yard |
@@ -100,7 +106,7 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Vespucci Island | [Legendary assault rifle](../gta-6-legendary-weapon-loot-locations/) | Mansion office (unverified) |
 | Port Gellhorn | Clunker 556 | Brooks Boatworks: office at the top of the small building's outside stairs |
 | Port Gellhorn | [Scrapper VF5C](../gta-6-la-cascara-motel-safe-code/) | Rooftop hut at the La Cascara Motel |
-| Port Gellhorn | [Gutterland Moreland 850](../gta-6-bowling-alley-safe-code/) | Kingpin Bowling pool table |
+| Port Gellhorn | [Gutterball Moreland 850](../gta-6-bowling-alley-safe-code/) | Kingpin Bowling pool table |
 | Port Gellhorn | Gold weapon | Brooks Boatworks |
 | Near Ambrosia | Stoner K17 | Motel nightstand |
 | East Lummox County | Deadringer and Money Bag | Mobile home on the south bank of the Moreau River |
@@ -175,13 +181,13 @@ Don't go at night. If an **alligator** grabs you in the water, it kills you in o
 
 Millzaa visited the same cabin. He places the little house, which has no name on the map, **just south of Hamlet**, and you have to wade through a bit of river to reach it. Inside you'll find butchered alligators, a cleaver on the table and a body. The sniper is **on the floor** with a scope already fitted. The **Swamp Bait** revolver isn't out in the open: Millzaa spotted it by zooming in with **Focus**. There's also some footage on the floor showing what happened to the cabin's owner.
 
-## Cockroach Extreme carbine and Dvatek GL40 grenade launcher
+## Cockroach Xtreme 556 carbine and Dvatek GL40 grenade launcher
 
 WiLLiSGaming found both in Vice City, in the Vice-Dale area (he calls it "Dale County"), in the **back storeroom of a store that anyone can walk into**.
 
 1. Go into the store and head for the storeroom.
 2. Knock down the **wall of toilet paper**.
-3. The **Cockroach Extreme** carbine and the **Dvatek GL40** grenade launcher are behind it.
+3. The **Cockroach Xtreme 556** carbine (40 rounds, per Dexerto) and the **Dvatek GL40** grenade launcher are behind it.
 
 The carbine is unique. The grenade launcher isn't, so you lose it if you die.
 
@@ -273,7 +279,7 @@ Only BennyCentral has shown this one so far, and the name comes from his voiceov
 
 ## Gold KZ59 at the Palmer Fishing Warehouse (Bobcat Key)
 
-BennyCentral and Arekkz Gaming have both shown this rifle. It's another gold KZ59 with fine engravings; the full name isn't clear in the voiceover, so we're not printing it. Arekkz doesn't name the place, but he describes a gang fishing warehouse with the same layout: computer with the code downstairs, rifle and safe upstairs.
+BennyCentral and Arekkz Gaming have both shown this rifle. It's another gold KZ59 with fine engravings. Dexerto and PowerPyx call it **La Polilla Negra KZ-59**. Arekkz doesn't name the place, but he describes a gang fishing warehouse with the same layout: computer with the code downstairs, rifle and safe upstairs.
 
 1. Go to the **Palmer Fishing Warehouse** in **Bobcat Key**.
 2. Fight your way through the gang and head up to the **office**: the rifle is in a case.
@@ -294,7 +300,7 @@ RageGamingVideos found this engraved legendary double-barrel shotgun while visit
 
 ## Black and gold suppressed rifle (guarded manor south of Grassrivers)
 
-Arekkz Gaming showed this spot. It's a fully automatic black and gold assault rifle, loaded with attachments and a suppressor. The name in his voiceover isn't clear, so we're not printing it.
+Arekkz Gaming showed this spot. It's a fully automatic black and gold assault rifle, loaded with attachments and a suppressor. The name is on screen in his video: **La Polilla Negra VF-G1**. Dexerto and PowerPyx both place that carbine in the Watson Bay Safehouse illegal operation. It holds 30 rounds.
 
 1. Head to the **guarded manor** marked as an illegal opportunity on the edge of the swamp, just south of Grassrivers.
 2. Bring a gun and, if you have them, armor and meds. Guards are all over the house, and once one spots you the rest come pouring out. With a suppressor you can try to stay sneaky.
@@ -311,14 +317,14 @@ Vexies found a **unique suppressed assault rifle** at the **Watson Bay** illegal
 3. The rifle is **upstairs**. The house also has a watch, about $5,000 in goods and a safe, with the code on the laptop.
 4. Escape in the **special vehicle in the garage**.
 
-This may be the same manor as the black and gold rifle from Arekkz. We haven't compared both maps yet, so they're listed separately.
+**This is the same gun as the one above**, La Polilla Negra VF-G1. Both videos mark the same spot on the map and show the same name on screen. If you already have one, don't bother looking for the other.
 
 ## Shotgun and suppressed pistol in the boat wrecks (near Mile Zero Air Station)
 
 Shown by Arekkz Gaming and later by Vexies. You can grab both right at the start, as Jason.
 
 - **Shotgun:** in the cluster of small islands near **Mile Zero Air Station** and the Southwind port, go to the island with the sandy patch. On the north end, the green side, there's a small boat wreck, and the shotgun is on the ground next to it. He says it fires almost like a semi-auto.
-- **Suppressed Nipper .38 pistol:** at the tip of the pointy island at the south end of the same cluster there's another boat wreck. Climb in and open the **hidden compartment** with the on-screen prompt: the pistol is inside. Arekkz calls it the Assassin Nipper .38. It only holds about 8 rounds, but it's silent and free (a suppressor alone runs about $1,000 in the shop).
+- **Suppressed Nipper .38 pistol:** at the tip of the pointy island at the south end of the same cluster there's another boat wreck. Climb in and open the **hidden compartment** with the on-screen prompt: the pistol is inside. Arekkz calls it the Assassin Nipper .38. It only holds about 8 rounds, but it's silent and free (a suppressor alone runs $730 to $895 in the shop: see [where to buy one](../gta-6-silencer-how-to-get/)).
 
 **Two channels now back this up:** Vexies took both guns from the same wrecks and uses the same names, **Smuggler Gorse 425** and **Assassin Nipper .38**. WAiNK labels the pistol boat a *derelict spy vessel*. Full route: [Assassin Nipper .38 and Smuggler Gorse 425](../gta-6-smuggler-gorse-assassin-nipper-location/).
 
@@ -406,9 +412,9 @@ Both are in the same place: a **mobile home on the south bank of the Moreau Rive
 3. Grab the **Deadringer** off the floor and the **Money Bag** off the couch (Dexerto).
 4. Open the **safe** before you leave: Karpo Gaming found cash and an autographed Quinton collectible card.
 
-## Gutterland Moreland 850 shotgun (Kingpin Bowling)
+## Gutterball Moreland 850 shotgun (Kingpin Bowling)
 
-PC Gamer found it on the **pool table in the main room** of the Port Gellhorn bowling alley. See also the [bowling alley safe code](../gta-6-bowling-alley-safe-code/).
+PC Gamer spells it "Gutterland", but Dexerto and PowerPyx have it as **Gutterball**. PC Gamer found it on the **pool table in the main room** of the Port Gellhorn bowling alley. See also the [bowling alley safe code](../gta-6-bowling-alley-safe-code/).
 
 ## Gold guns at the Kolt & Associates hideouts (Port Gellhorn)
 

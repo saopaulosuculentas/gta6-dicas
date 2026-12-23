@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "0:13", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "5:53", data: "2026-11-20T02:40:14-03:00" }
 descoberto_em: "2026-11-19T16:35:00-03:00"
-atualizado_em: "2026-11-20T11:03:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the guide to sharpness, HDR and brightness." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Added the assist options at the bottom of the Gameplay tab (Accessible Combat, Reduced Vehicle Damage, Simplified Mini Games, Auto Drive), Run as a movement speed pick, lock-on for players who keep missing, and the compass (JuiceHead, BennyCentral, JorRaptor, MrRoflWaffles). Linked the difficulty guide." }
   - { data: "2026-11-19T16:35:00-03:00", nota: "Published as confirmed: movement speed and progress notifications come from both NorZZa and BennyCentral, and the camera zoom shortcut from KhrazeGaming and NorZZa. Menu names checked in frames from NorZZa's video." }
 perguntas:
@@ -96,7 +97,7 @@ Near the end of the UI tab, under **Units of Measurement**, you can set **Distan
 
 ## Motion blur off, vibration on
 
-- **Motion blur:** BennyCentral turns it off right away. It makes things harder to see at speed, and he says the game runs at 30 fps, which makes it worse.
+- **Motion blur:** BennyCentral turns it off right away. It makes things harder to see at speed, and he says the game runs at 30 fps, which makes it worse. For HDR, brightness and sharpness, see [how to fix a blurry picture](../gta-6-blurry-graphics-hdr-brightness-settings/).
 - **Vibration:** keep it on. BennyCentral normally plays without it, but in GTA 6 a sudden strong rumble while you're on foot means something worth scanning is nearby, like a piece of art. Hold **up on the D-pad** to open the Waink app and look around. The same app scans cars for trackers.
 
 ## Camera: height, speed and zoom

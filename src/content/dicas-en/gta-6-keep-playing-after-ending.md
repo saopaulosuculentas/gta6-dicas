@@ -15,7 +15,7 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "VGC", url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/", titulo: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more", data: "2026-12-22T12:00:00-03:00" }
-  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T18:01:23-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/why-is-there-no-postgame-in-gta-6/", titulo: "Why Is There No Postgame in GTA 6? Reasons Explained", data: "2026-12-23T07:37:41-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
 atualizado_em: "2026-12-23T07:47:00-03:00"

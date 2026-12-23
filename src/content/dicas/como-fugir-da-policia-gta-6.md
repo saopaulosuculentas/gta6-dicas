@@ -31,9 +31,11 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "A tabela das estrelas passou de cinco para seis: cinza cheia é \"a caminho\" e cinza piscando é \"perderam de vista\" (tela de ajuda do jogo, mostrada pelo TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Entrou como se abaixar dentro do carro parado e o que a seta cinza e a branca querem dizer (All Things How)." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Pressão explicada do mesmo jeito em todo o site: é o que a polícia sabe de você, e baixa aos poucos quando você sai da região." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Acrescentada a seção das três trocas de roupa na mesma fuga, com a seta branca e preta e o colete que tira a jaqueta (JorRaptor)." }
@@ -94,13 +96,14 @@ A área de busca continuou marcada no mapa, mas sem nenhum ícone: a polícia se
 
 ## As cores das estrelas
 
-As estrelas do GTA 6 mudam de cor e de desenho conforme o que a polícia sabe. O MrBossFTW explicou os cinco jeitos que elas aparecem:
+As estrelas do GTA 6 mudam de cor e de desenho conforme o que a polícia sabe. A tela de ajuda do próprio jogo lista **seis** jeitos. O guia dos [ícones de procurado](../icones-de-procurado-gta-6-significado/) explica cada um e como apagar os símbolos de baixo:
 
 | Estrela | O que quer dizer |
 |---|---|
 | Só o contorno, branco | A polícia sabe que houve um crime, mas não sabe que foi você. |
 | Branca cheia | Sabem que foi você e estão te vendo. É perseguição. |
-| Cinza | Sabem que foi você, mas te perderam de vista. Continuam procurando, então saia da área de busca. |
+| Cinza cheia | O crime foi denunciado e a polícia está a caminho. É a melhor hora de sair. |
+| Cinza piscando | Te perderam de vista, mas continuam procurando. Saia da área de busca. |
 | Só o contorno, vermelho | Houve um crime na área onde você está, mas você não bate mais com a descrição. Não te reconhecem de cara, só que estão atentos. |
 | Vermelha cheia | Sabem que você cometeu o crime nessa área. Te perderam por enquanto, mas os policiais por perto procuram alguém com a sua descrição atual. |
 

@@ -11,9 +11,12 @@ imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "A Vice City street in an official GTA 6 screenshot. This image is for illustration.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series", titulo: "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series", data: "2026-12-15T15:23:12-03:00" }
+  - { tipo: youtube, canal: "Any Austin", url: "https://www.youtube.com/watch?v=BG6G1pl7OVM", titulo: "What's ACTUALLY Illegal in GTA 6?", minuto: "1:10", data: "2026-12-09T16:29:03-03:00" }
+  - { tipo: youtube, canal: "L321", url: "https://www.youtube.com/watch?v=MiWiwrvpEaY", titulo: "I Pushed GTA 6's Police System to Its LIMIT... How Good Is It REALLY??", minuto: "0:30", data: "2026-11-27T14:07:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Added what isn't a crime and how many stars some crimes give, straight from Any Austin's video. L321 confirms the jet's 5 stars and trespassing. The total of 35 still comes from one test." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Published as unconfirmed: the list comes from a single test by Any Austin, reported by GamesRadar+." }
 perguntas:
   - { p: "How many crimes are there in GTA 6?", r: "A test by the channel Any Austin, reported by GamesRadar+, counted 35 that get a police reaction. Thirteen of them are new to the series." }
@@ -59,4 +62,23 @@ Walking into someone's yard can go wrong. It depends on the owner: they might te
 
 Already have a star? See [how to lose the police](../gta-6-how-to-lose-the-police/) and [what changes at six stars](../gta-6-six-star-wanted-level/). How you behave also shapes your [criminal profile](../gta-6-criminal-profile-explained/).
 
-**Still unknown:** what exactly triggers some of these, like blocking a street or littering. We're waiting on a second, independent test.
+## What you can get away with
+
+Any Austin tried 43 things in front of the cops. These **didn't** earn a star:
+
+- **Stealing a bicycle:** he took nine in Key Lento and nobody called it in.
+- **Drunk driving**, even after drinking in front of a cop.
+- **Being drunk in public** or **jaywalking**.
+- **Riding a mobility scooter** down the middle of the road.
+- **Dropping litter.** Throwing it near a cop does set them off, though, and that counts as a crime.
+
+## How many stars you get
+
+| What you do | Stars |
+|---|---|
+| Film a cop | 1, even if you back off when told |
+| Set off an explosive in public | 3 right away |
+| Break into the airport | 3, according to L321 |
+| Steal the military jet | 5, in both Any Austin's and L321's tests |
+
+**Still unknown:** the total. L321 only tested part of the list, so the count of 35 still comes from a single test.

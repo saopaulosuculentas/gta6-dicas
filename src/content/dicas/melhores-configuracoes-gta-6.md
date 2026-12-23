@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia de nitidez, HDR e brilho." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Canhoto corrigido: além dos gatilhos, trocam de lado os analógicos e os botões de ombro (Beebom e Outsider Gaming)." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Entraram as opções de facilitar o fim da aba Jogabilidade (combate acessível, menos dano no carro, minigames simplificados, piloto automático), a velocidade de movimento e o Stand & Sprint (JuiceHead, BennyCentral, JorRaptor, MrRoflWaffles), mira travada para quem erra muito, bússola ligada e desfoque de movimento desligado. Link para a página de dificuldade." }
   - { data: "2026-11-19T16:21:00-03:00", nota: "Publicada como confirmada: os três esquemas de controle e a troca para unidades métricas aparecem no Thalera e no CKX. Menus conferidos nos quadros do vídeo do Thalera." }
@@ -118,7 +119,7 @@ Assim o GPS e as informações do personagem passam a usar quilômetro e quilo. 
 
 O CKX recomenda subir um pouco o **brilho** na aba Tela, porque a noite do GTA 6 é muito escura. Só não exagere, para a imagem não ficar estourada. Se o que incomoda é a sombra nas bordas, veja [dá para tirar a vinheta?](../como-tirar-vinheta-borda-escura-gta-6/).
 
-O BennyCentral desliga o **desfoque de movimento** logo de cara. Sem ele, a imagem fica mais limpa quando você anda rápido.
+O BennyCentral desliga o **desfoque de movimento** logo de cara. Sem ele, a imagem fica mais limpa quando você anda rápido. Para HDR, brilho e o resto da nitidez, veja [como tirar o borrado do GTA 6](../imagem-borrada-gta-6-hdr-brilho/).
 
 ## Áudio: músicas licenciadas
 

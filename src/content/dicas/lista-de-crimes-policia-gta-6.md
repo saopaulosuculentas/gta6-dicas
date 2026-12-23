@@ -10,9 +10,12 @@ imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "Rua de Vice City em imagem oficial do GTA 6. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series", titulo: "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series", data: "2026-12-15T15:23:12-03:00" }
+  - { tipo: youtube, canal: "Any Austin", url: "https://www.youtube.com/watch?v=BG6G1pl7OVM", titulo: "What's ACTUALLY Illegal in GTA 6?", minuto: "1:10", data: "2026-12-09T16:29:03-03:00" }
+  - { tipo: youtube, canal: "L321", url: "https://www.youtube.com/watch?v=MiWiwrvpEaY", titulo: "I Pushed GTA 6's Police System to Its LIMIT... How Good Is It REALLY??", minuto: "0:30", data: "2026-11-27T14:07:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Entraram o que não é crime e quantas estrelas alguns crimes dão, direto do vídeo do Any Austin. O L321 confirma as 5 estrelas do caça e a invasão de terreno. O total de 35 ainda vem de um teste só." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada em verificação: a lista vem de um só teste, o do canal Any Austin, reproduzido pelo GamesRadar+." }
 perguntas:
   - { p: "Quantos crimes existem no GTA 6?", r: "Um teste do canal Any Austin, publicado pelo GamesRadar+, contou 35 que fazem a polícia reagir. Desses, 13 são novos na série." }
@@ -58,4 +61,23 @@ Entrar no quintal de alguém pode dar problema. Depende do dono: ele pode só ma
 
 Já está com estrela? Veja [como fugir da polícia](../como-fugir-da-policia-gta-6/) e [o que muda com seis estrelas](../seis-estrelas-procurado-gta-6/). O jeito como você age também mexe no seu [perfil criminal](../perfil-criminal-honra-gta-6/).
 
-**O que ainda não se sabe:** o que exatamente dispara alguns itens, como bloquear a rua e jogar lixo. Falta um segundo teste independente.
+## O que não dá em nada
+
+O Any Austin testou 43 situações na frente da polícia. Estas **não** renderam estrela:
+
+- **Roubar bicicleta:** ele levou nove em Key Lento e ninguém chamou a polícia.
+- **Dirigir bêbado**, mesmo bebendo na frente do policial.
+- **Andar bêbado** na rua ou **atravessar fora da faixa**.
+- **Andar de scooter de mobilidade** (o carrinho motorizado de quem tem dificuldade para andar) no meio da via.
+- **Largar lixo no chão.** Mas arremessar o lixo perto do policial irrita e conta como crime.
+
+## Quantas estrelas cada um dá
+
+| O que você faz | Estrelas |
+|---|---|
+| Filmar um policial | 1, mesmo se você recuar quando ele mandar |
+| Usar explosivo em público | 3 na hora |
+| Invadir o aeroporto | 3, segundo o L321 |
+| Roubar o caça militar | 5, nos testes do Any Austin e do L321 |
+
+**O que ainda não se sabe:** o total. O L321 testou só uma parte da lista, então os 35 crimes continuam vindo de um teste só.

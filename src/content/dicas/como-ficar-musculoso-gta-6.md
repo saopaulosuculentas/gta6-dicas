@@ -29,8 +29,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia do Balanced Workout." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entrou a escolha dos esteroides na missão Making Gainz (GamesRadar+) e a correção do treino em dupla: na academia, quem vai junto também treina (Kotaku)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Entraram as 9 academias com preço (PowerPyx; o Dexerto confirma o total) e o que acontece quando você para de treinar: o nível cai (Dexerto e All Things How)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige o erro que deixava a barra do levantamento terra da academia sem uso (Kotaku e TechTudo). Link para a página da atualização." }
@@ -170,3 +171,5 @@ O PowerPyx achou nove academias, todas em Vice City. O pagamento é **único**, 
 | Ajax Gym (Lawton Theater) | US$ 1.800 |
 
 No mapa, elas têm o ícone de um haltere azul.
+
+A Ajax Gym é a que você precisa para o desafio [Balanced Workout](../balanced-workout-gta-6-19-exercicios/), que pede 19 aparelhos no mesmo dia.

@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "2:31", data: "2026-11-18T19:01:21-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-19T18:04:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the wanted icons guide." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Now confirmed: MrDalekJD hit six stars with a tank from the military base and saw the police never let up. Also added the instant 5 stars from the tank and the jet, the tank's tracker and the jet's weapons on L1." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: PC Gamer's six star guide. The tank with six stars on screen shows up in a frame from PowerPyx's video." }
 perguntas:
@@ -69,4 +70,4 @@ Both sources agree on the main point: a tank from the base can take you to six s
 - **Dying is the only real exit.** That's PC Gamer's takeaway, since hiding doesn't work.
 - **Your criminal profile takes the hit.** Killing that many cops and soldiers can drag your [criminal profile](../gta-6-criminal-profile-explained/) way down. It works a lot like the honor system in Red Dead Redemption 2.
 
-If you just want to shake off an ordinary chase, see [how to lose the police](../gta-6-how-to-lose-the-police/).
+If you just want to shake off an ordinary chase, see [how to lose the police](../gta-6-how-to-lose-the-police/) and [what each wanted icon means](../gta-6-wanted-icons-star-colors-meaning/).

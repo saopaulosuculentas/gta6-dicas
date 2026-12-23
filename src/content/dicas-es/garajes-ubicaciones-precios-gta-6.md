@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-garage-locations/", titulo: "GTA 6 All Garage Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=qlZqZp2pGqE&t=130s", titulo: "DON'T Buy Garages in GTA 6 Until You Unlock These Secret Free Ones…", minuto: "2:10", data: "2026-12-16T14:00:08-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-12-17T12:51:00-03:00"
-atualizado_em: "2026-12-17T12:51:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Respuesta cerrada: en GTA 6 no se compran casas (Beebom y Dexerto). Se agregó el enlace a la guía de las 5 casas." }
   - { data: "2026-12-17T12:51:00-03:00", nota: "Publicada en español, traducida de la versión en inglés: precios completos y con BuckMe Gold (AlibiGator, PowerPyx y GameSpot) y los garajes gratis." }
 perguntas:
   - { p: "¿Cuántos garajes hay en GTA 6?", r: "Son 20, según el conteo de PowerPyx: 8 a la venta en la app Vice City Real Estate y 12 que consigues gratis con la historia y los secretos." }
@@ -98,4 +101,4 @@ Un garaje vale por lo que hay dentro. Uno de los raros es el **Grotti Itali RSX*
 
 ## ¿Se puede comprar una casa?
 
-La app de inmuebles vende **garajes**. Ninguna fuente ha mostrado una casa a la venta. Las casas donde vives cambian con la historia.
+**No.** La app de inmuebles solo vende **garajes**, confirman Beebom y Dexerto. Hay cinco casas, una por capítulo, y todas te las da la historia. Mira [cuáles son y qué tiene cada una](../casas-de-gta-6-por-capitulo/).

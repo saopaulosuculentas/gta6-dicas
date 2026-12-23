@@ -29,9 +29,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "2:31", data: "2026-11-18T19:01:21-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "The star list now separates solid gray from blinking gray, as on the game's help screen." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "What is the max wanted level in GTA 6?", r: "Six stars. PC Gamer and MrDalekJD got there with a tank stolen from the military base. At six stars, the police never stop." }
@@ -54,10 +56,11 @@ Patrol cars **don't show up on the minimap**. According to MrDalekJD, the police
 
 - **White outline:** a crime happened, but they don't know it was you.
 - **Solid white:** you're being chased.
-- **Gray:** they lost sight of you and are still searching.
+- **Solid gray:** the crime was reported and the cops are on their way.
+- **Blinking gray:** they lost sight of you and are still searching.
 - **Red outline or solid red:** the police are looking for someone who matches your description in the area.
 
-These colors come from MrBossFTW. At **5 stars**, a tank is sent after you. **6 stars** take mass destruction, like stealing a tank from the military base, and from there there's no escape. See [the 6 star wanted level](../../tip/gta-6-six-star-wanted-level/).
+The colors are on the game's help screen and in MrBossFTW's video. Each symbol is covered in [wanted icons](../../tip/gta-6-wanted-icons-star-colors-meaning/). At **5 stars**, a tank is sent after you. **6 stars** take mass destruction, like stealing a tank from the military base, and from there there's no escape. See [the 6 star wanted level](../../tip/gta-6-six-star-wanted-level/).
 
 ## In the game
 

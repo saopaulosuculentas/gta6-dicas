@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "2:31", data: "2026-11-18T19:01:21-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de los íconos de búsqueda." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo llegar a 6 estrellas en GTA 6?", r: "Roba un tanque en la base militar y destruye todo. PC Gamer lo logró volando otros tanques y vehículos, y MrDalekJD, peleando con la seguridad de la base." }
@@ -58,4 +59,4 @@ La sexta pide más: según PC Gamer, solo llega con **destrucción masiva y much
 - **Deja el dinero guardado.** Si mueres, [pierdes el efectivo](../pierdes-dinero-al-morir-gta-6/).
 - **Tu reputación baja.** Tantas muertes golpean tu [perfil criminal](../perfil-criminal-gta-6-niveles/).
 
-¿Solo quieres quitarte unas pocas estrellas? Mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/). Si ya terminaste la historia, el [truco de nivel de búsqueda](../truco-nivel-de-busqueda-gta-6/) las sube sin moverte.
+¿Solo quieres quitarte unas pocas estrellas? Mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/) y [qué significa cada ícono](../iconos-de-busqueda-gta-6-significado/). Si ya terminaste la historia, el [truco de nivel de búsqueda](../truco-nivel-de-busqueda-gta-6/) las sube sin moverte.

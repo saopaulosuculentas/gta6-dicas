@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/", titulo: "How to get into the GTA 6 Bowling Alley safe", data: "2026-11-20T13:55:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Nombre de la escopeta corregido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuál es el código de la caja fuerte del boliche en GTA 6?", r: "Es 0300. PC Gamer dice que este código no es aleatorio." }
@@ -45,6 +47,6 @@ La caja también se puede volar. Si la opción de plantar el explosivo aparece e
 
 ## No te vayas sin la escopeta
 
-Según PC Gamer, la escopeta única **Gutterland Moreland 850** está sobre la **mesa de billar del salón principal**. Mira otras [armas legendarias y únicas](../armas-unicas-ubicaciones-gta-6/).
+Según PC Gamer, la escopeta única **Gutterball Moreland 850** está sobre la **mesa de billar del salón principal**. Mira otras [armas legendarias y únicas](../armas-unicas-ubicaciones-gta-6/).
 
 Para otros robos, revisa [todos los códigos de caja fuerte](../codigos-caja-fuerte-gta-6/). La droga que saques se la puedes vender a Dunk, como explica la guía de [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).

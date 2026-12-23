@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336", titulo: "GTA 6's Vignette Explained: What Is It And Can You Turn It Off", data: "2026-12-15T14:30:28-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-turn-off-vignette-gta-6/", titulo: "What Is Vignette in GTA 6 (And How to Turn It Off)?", data: "2026-12-16T05:34:06-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de nitidez, HDR y brillo." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicado como confirmado: Kotaku y Beebom dicen que no hay forma de desactivar la viñeta en los ajustes. No coinciden sobre dormir, así que la página muestra las dos versiones." }
 perguntas:
   - { p: "¿Se puede desactivar la viñeta en GTA 6?", r: "No. No existe esa opción en PS5 ni en Xbox. Solo puedes bajar los otros efectos que oscurecen los bordes, en los ajustes de Display." }
@@ -69,4 +70,4 @@ Hay muchas teorías en internet. Kotaku menciona pruebas que descartan estas:
 
 Nadie lo sabe. Kotaku le preguntó a Rockstar y no había recibido respuesta. Si llega en una actualización, cambiaremos esta página.
 
-Mientras tanto, deja bien el resto de la imagen con los [mejores ajustes](../mejores-ajustes-gta-6/) y mira [a cuántos FPS corre en cada consola](../gta-6-fps-ps5-pro-xbox-series-s/). Para cambiar todo el aspecto del juego están los [trucos de filtros de pantalla](../trucos-filtros-de-pantalla-gta-6/).
+Mientras tanto, deja bien el resto de la imagen con la [guía de nitidez y HDR](../imagen-borrosa-gta-6-hdr-brillo/) y los [mejores ajustes](../mejores-ajustes-gta-6/) y mira [a cuántos FPS corre en cada consola](../gta-6-fps-ps5-pro-xbox-series-s/). Para cambiar todo el aspecto del juego están los [trucos de filtros de pantalla](../trucos-filtros-de-pantalla-gta-6/).

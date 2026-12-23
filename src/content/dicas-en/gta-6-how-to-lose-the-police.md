@@ -27,9 +27,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "The star table went from five to six: solid gray means they're on the way and blinking gray means they lost you (in-game help screen, shown by TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Added how to duck inside a parked car and what the grey and white arrows mean (All Things How)." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Added a section on stacking three outfit changes in one chase: the white and black arrow, and body armor removing your jacket (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept players from losing their wanted level (Kotaku). Linked to the patch notes page." }
@@ -77,13 +79,14 @@ Next to your wanted stars you get a row of icons showing what the police have on
 
 ## What the star colors mean
 
-Your wanted stars change color and shape depending on what the police know. MrBossFTW breaks down all five:
+Your wanted stars change color and shape depending on what the police know. The in-game help screen lists **six** kinds. Our [wanted icons guide](../gta-6-wanted-icons-star-colors-meaning/) covers each one and how to clear the symbols under them:
 
 | Stars | What it means |
 |---|---|
 | White outline | The police know a crime happened, but not that it was you. |
 | Solid white | They know it was you and they can see you. You're being chased. |
-| Gray | They know it was you but lost sight of you. They're still searching, so get out of the search zone. |
+| Solid gray | The crime was reported and the cops are on their way. Best time to leave. |
+| Blinking gray | They lost sight of you but they're still searching. Get out of the search zone. |
 | Red outline | A crime happened in the area you're in, but you no longer match the description. They won't recognize you right away, though they're on alert. |
 | Solid red | They know you committed a crime in this area. They've lost you for now, but nearby cops are looking for someone who matches how you look right now. |
 

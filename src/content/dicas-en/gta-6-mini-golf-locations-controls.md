@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Harry17P", url: "https://www.youtube.com/watch?v=aiK8HxiFeZU", titulo: "How To Play Mini Golf in GTA 6 (Controls & Tips)", minuto: "0:00", data: "2026-11-23T22:03:18-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=eXEv6w6mZVM", titulo: "How To Get The Golf Rookie Challenge Done - A Few Tips For Every Course! - GTA 6", minuto: "0:00", data: "2026-12-06T15:33:32-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-golf-course-locations/", titulo: "GTA 6 All Golf Course Locations", data: "2026-11-18T09:22:00-03:00" }
+  - { tipo: youtube, canal: "AustinBMX", url: "https://www.youtube.com/watch?v=pLuWBE19kXc", titulo: "You Can Play a Full Round of Golf in GTA 6. Here's How.", minuto: "0:40", data: "2026-12-04T14:00:05-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Fixed which tee starts a round on the full-size courses: the farthest one back (AustinBMX). Linked the new golf guide." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: All Things How and Harry17P agree on how to start and the controls, and Jojo shows the par 42 at King Gator. The 3 mini golf and 2 full-size courses are listed by PowerPyx and All Things How. The Golf Rookie rules match PowerPyx. Videos read through automatic captions." }
 perguntas:
   - { p: "Where can you play golf in GTA 6?", r: "Mini golf: King Gator Adventure Golf and Dino Golf in Kelly County, and Frontier Adventure Golf in Leonard County. Full-size golf: Mount Hailes in Leonard County and Leaf Links in Vice Beach, two private clubs with security." }
@@ -77,7 +79,7 @@ You can play it, but you're trespassing. The in-game help, shown by All Things H
 - **Mount Hailes**, in Leonard County: 18 holes and a driving range.
 - **Leaf Links**, in Vice Beach: 9 holes.
 
-Find a club, walk to the nearest tee and play the holes in any order. Both are private property: at Leaf Links, a guard gave chase as soon as a club came out of the bag. They don't count toward the mini golf line for 100%.
+Find a club, go to the hole's **farthest-back** tee, the one with the club logo, and play in any order. The full steps are in [how to play the big courses](../gta-6-full-size-golf-how-to-play/). Both are private property: at Leaf Links, a guard gave chase as soon as a club came out of the bag. They don't count toward the mini golf line for 100%.
 
 ## Free extras
 

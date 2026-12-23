@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-garage-locations/", titulo: "GTA 6 All Garage Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=qlZqZp2pGqE&t=130s", titulo: "DON'T Buy Garages in GTA 6 Until You Unlock These Secret Free Ones…", minuto: "2:10", data: "2026-12-16T14:00:08-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-11-19T09:22:00-03:00"
-atualizado_em: "2026-12-17T12:33:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Resposta fechada: casa não se compra no GTA 6 (Beebom e Dexerto). Entrou o link para o guia das 5 casas." }
   - { data: "2026-12-17T12:33:00-03:00", nota: "Confirmada. A tabela misturava preço cheio e preço com desconto: agora tem as duas colunas. O AlibiGator mostra na tela o preço cheio de cada garagem e o preço com os 20% do BuckMe Gold (200 mil contra 160 mil no total); o PowerPyx dá os mesmos preços com desconto e os mesmos 160 mil, e o GameSpot dá o preço cheio de Persistence Road (9.500) e Vela Rota (30.000). Entraram as garagens de graça (história, murais 1010, Randy, notebook, Ahol) e o número de vagas." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Entrou a garagem exclusiva do GTA+, de uma vaga, em Crosstown, que vem com o Annis Venturas Blvd Elegy dos anos 90 (GamesRadar+ e PC Gamer). Link para o Grotti Itali RSX, carro raro de Vespucci Island." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Publicada em verificação. Lista de garagens e preços do GameSpot; compra pelo app de imóveis também citada pelo PC Gamer." }
@@ -28,7 +31,7 @@ perguntas:
   - { p: "Qual a garagem mais barata do GTA 6?", r: "A Mitchell Auto Center, no condado de Kelly: US$ 5.000, ou US$ 4.000 com o BuckMe Gold. Várias outras vêm de graça pela história e por segredos." }
   - { p: "Quanto custam todas as garagens do GTA 6?", r: "As 8 garagens à venda somam US$ 200 mil. Com o BuckMe Gold, que dá 20% de desconto, o total cai para US$ 160 mil." }
   - { p: "Quantos carros cabem na garagem do GTA 6?", r: "As 8 garagens à venda têm uma vaga cada. Algumas da história têm mais: Thompson Court e NE 15th Street têm duas, e a Pegassi Residences tem três." }
-  - { p: "Dá para comprar casa no GTA 6?", r: "Até agora só apareceram garagens à venda no app de imóveis. Nenhuma fonte mostrou casa à venda no começo do jogo." }
+  - { p: "Dá para comprar casa no GTA 6?", r: "Não. As 5 casas do GTA 6 liberam com a história, uma por capítulo. O que você compra no app de imóveis são garagens." }
 ---
 
 O GTA 6 tem **8 garagens à venda** no app **Vice City Real Estate**, do celular. Juntas elas custam **US$ 200 mil**. Com o **BuckMe Gold**, todas ficam **20% mais baratas** e o total cai para **US$ 160 mil**. Além delas, há várias garagens que você ganha **de graça** pela história e por segredos.
@@ -101,4 +104,4 @@ Garagem faz mais sentido com carro bom dentro. Um dos raros é o **Grotti Itali 
 
 ## E casa, dá para comprar?
 
-O app de imóveis vende **garagens**. Nenhuma fonte mostrou casa à venda. As casas onde você mora mudam com a história.
+**Não.** O app de imóveis só vende **garagens**, confirmam o Beebom e o Dexerto. São cinco casas, uma por capítulo, e a história entrega todas. Veja [quais são e o que cada uma tem](../casas-do-gta-6-por-capitulo/).

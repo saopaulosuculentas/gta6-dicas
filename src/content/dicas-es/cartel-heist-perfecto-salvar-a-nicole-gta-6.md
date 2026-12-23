@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/", titulo: "Everything you need for a GTA 6 perfect Cartel Heist run", data: "2026-12-09T21:41:20-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", titulo: "GTA 6 The Cartel Heist Walkthrough", data: "2026-11-18T06:44:59-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía del minijuego de la caja." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicado como confirmado: GamesRadar+ y PC Gamer probaron el golpe perfecto y piden los mismos tres preparativos (PC Gamer duda del tercero) y los mismos $10 millones. PowerPyx confirma que abrir la bóveda sin errores termina la misión antes de la fuga larga. Donde los números no coinciden, la página lo dice." }
 perguntas:
   - { p: "¿Se puede salvar a Nicole en GTA 6?", r: "Sí. Solo sobrevive si sacas al menos $10 millones de la bóveda en el Cartel Heist, según GamesRadar+ y PC Gamer. Para eso, los tres preparativos del capítulo 3 tienen que haber salido sin fallos." }
@@ -48,7 +49,7 @@ Si uno de ellos falló, el golpe perfecto ya no es posible y solo lo arregla un 
 ## Prepara el guardado y el equipo
 
 1. **Guarda a mano antes de hablar con Raul.** Las misiones no se pueden repetir, así que ese guardado es tu red de seguridad.
-2. **Practica con la caja fuerte de Safe Word**, la misión con Nicole. La del banco funciona igual.
+2. **Practica con la caja fuerte de Safe Word**, la misión con Nicole. La del banco funciona igual. Mira [cómo pasar el minijuego de la caja](../minijuego-caja-fuerte-safe-word-gta-6/).
 3. **Llénate de Zombix y adrenalina**, sobre todo con Jason.
 4. **Activa los minijuegos simplificados** (Simplified Mini Games) en los [ajustes de jugabilidad](../mejores-ajustes-gta-6/). Los dos sitios lo recomiendan para la bóveda.
 

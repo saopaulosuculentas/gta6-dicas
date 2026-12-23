@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-has-a-surprising-late-game-cameo-that-knocked-me-on-my-ass-2000758623", titulo: "GTA 6 Has A Surprising Late Game Cameo That Knocked Me On My Ass", data: "2026-11-19T23:52:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-features-a-late-game-cameo-thats-worth-avoiding-spoilers-for-years-after-their-actor-said-they-didnt-hate-rockstar-but-didnt-love-their-pay-for-that-very-role/", titulo: "GTA 6 features a late-game cameo that's worth avoiding spoilers for", data: "2026-11-20T08:23:00-03:00" }
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=4vmo-GOEuq8", titulo: "NIKO BELLIC RETURNS IN GTA 6... DADDY'S BACK! (SECRET CAMEO)", minuto: "1:44", data: "2026-11-19T23:17:02-03:00" }
+  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story", titulo: "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story", data: "2026-12-22T18:04:15-03:00" }
 descoberto_em: "2026-11-20T10:39:00-03:00"
-atualizado_em: "2026-11-20T10:39:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Added Rockstar's explanation for Niko's return (Rob Nelson, in an interview quoted by IGN)." }
   - { data: "2026-11-20T10:39:00-03:00", nota: "Published as confirmed: chapter and mission from PC Gamer; Kotaku and GamesRadar+ confirm the cameo and the voice actor; ZacCoxTV's video shows the cutscenes." }
 perguntas:
   - { p: "What mission is Niko Bellic in GTA 6?", r: "Taking Liberties, in Chapter 5 (Top of the World, Ma), close to the end of the story." }
@@ -43,6 +45,10 @@ In the [mission list](../gta-6-mission-list/), Taking Liberties is the **2nd mis
 GTA 4 came out in 2008, and Niko is back **a lot older**. Kotaku and ZacCoxTV's video both show him with **grey hair** in the mission's cutscenes. The channel reacts to footage captured by another player and shows both moments where he appears.
 
 It's a story cameo. None of the sources say you get to play as Niko.
+
+## Why Rockstar brought him back
+
+It wasn't the plan from day one. Rockstar North's Rob Nelson told VGC that the cameo **grew out of the Giorgio storyline**, which is based on a real shipping and smuggling case. IGN reported the quote on December 22 and adds that Nelson was playing a lot of GTA 4 while making GTA 6.
 
 ## The original voice actor is back
 

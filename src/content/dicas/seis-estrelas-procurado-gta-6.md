@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/", data: "2026-11-18T15:00:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "2:31", data: "2026-11-18T19:01:21-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-19T18:04:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia dos ícones de procurado." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Virou confirmada: o MrDalekJD chegou às seis estrelas com o tanque da base militar e viu que a polícia não para. Entraram também as 5 estrelas na hora com o tanque e com o caça, o rastreador do tanque e as armas do jato no L1." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: guia do PC Gamer sobre as seis estrelas. O tanque com seis estrelas na tela aparece no quadro do vídeo do PowerPyx." }
 perguntas:
@@ -69,4 +70,4 @@ As duas fontes concordam no principal: com o tanque da base dá para chegar às 
 - **A única saída é morrer.** É o que o PC Gamer conclui, já que esconder não adianta.
 - **Pesa no seu perfil criminal.** Matar tantos policiais e soldados pode derrubar bastante o seu [perfil criminal](../perfil-criminal-honra-gta-6/), o sistema parecido com a honra do Red Dead Redemption 2.
 
-Se você só quer se livrar de uma perseguição comum, com poucas estrelas, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/).
+Se você só quer se livrar de uma perseguição comum, com poucas estrelas, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/) e [o que cada ícone de procurado quer dizer](../icones-de-procurado-gta-6-significado/).

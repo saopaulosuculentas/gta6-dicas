@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "12:13", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-11-18T17:09:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de las 5 casas." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Dónde está Dolores después del capítulo 1 (solo Shacknews por ahora)." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -123,3 +124,5 @@ El armario tiene cinco atuendos listos. Puedes guardar los tuyos con **Triángul
 - **Espejo del baño** para cambiar la barba y el pelo.
 - **Cocina** con café, refrescos y batidos. Comer antes de salir te deja más fuerte, dice MrDalekJD.
 - [**Libros y revistas**](../revistas-libros-comics-gta-6/) coleccionables. Dónde está cada uno, en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).
+
+¿Dónde vives después? Mira [las 5 casas de la historia](../casas-de-gta-6-por-capitulo/).

@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/", titulo: "All GTA 6 guns and weapons", data: "2026-11-25T13:00:00-03:00" }
 descoberto_em: "2026-12-03T15:23:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the silencer guide." }
   - { data: "2026-12-22T22:19:00-03:00", nota: "Sources reviewed: the second column of picks is now Beebom's, with its prices. The headline is now the Duke 556, the gun GameSpot and Beebom agree on. Unique guns come from PowerPyx and Beebom." }
   - { data: "2026-12-03T15:23:00-03:00", nota: "Published as confirmed, with GameSpot's picks and store tiers from GamesRadar+." }
 perguntas:
@@ -56,7 +57,7 @@ Mixing both lists, a setup that handles almost any mission:
 1. **Sidearm 1:** a pistol, the Girardi ES9. After the Safe Word mission, Gil's Kalinga .50.
 2. **Sidearm 2:** a Hawk & Little revolver or the Scorpio Akulus for when you need more punch.
 3. **Longarm 1:** the **Duke 556** assault rifle. Beebom says it takes a wide range of attachments.
-4. **Longarm 2:** the Drifter shotgun for close fights, or a **sniper** with a suppressor. GameSpot says a silenced sniper makes some missions and side content much easier.
+4. **Longarm 2:** the Drifter shotgun for close fights, or a **sniper** with a suppressor. GameSpot says a silenced sniper makes some missions and side content much easier. Here's [where to get a silencer](../gta-6-silencer-how-to-get/).
 
 ## Should you buy or hunt for unique guns?
 

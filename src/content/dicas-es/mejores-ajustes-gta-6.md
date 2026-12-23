@@ -23,8 +23,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de nitidez, HDR y brillo." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Esquema para zurdos corregido: también cambian de lado los sticks y los botones superiores (Beebom y Outsider Gaming)." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español, con los ajustes de las versiones en portugués y en inglés" }
 perguntas:
@@ -113,7 +114,7 @@ El GPS y los datos del personaje pasan a mostrarse en kilómetros y kilos.
 ## Pantalla y vibración
 
 - **Brillo:** CKX recomienda subirlo un poco, porque la noche de GTA 6 es muy oscura. No exageres, para que la imagen no se vea quemada. Si lo que te molesta es la sombra de los bordes, mira [¿se puede quitar la viñeta?](../quitar-vineta-bordes-oscuros-gta-6/).
-- **Desenfoque de movimiento (motion blur):** BennyCentral lo apaga enseguida. Sin él se ve más limpio cuando vas rápido.
+- **Desenfoque de movimiento (motion blur):** BennyCentral lo apaga enseguida. Sin él se ve más limpio cuando vas rápido. Para HDR, brillo y nitidez, mira [cómo quitar lo borroso](../imagen-borrosa-gta-6-hdr-brillo/).
 - **Vibración:** déjala activada. BennyCentral suele jugar sin ella, pero aquí una vibración fuerte a pie avisa que hay algo cerca para escanear, como una obra de arte. Mantén la **cruceta hacia arriba** para abrir WAiNK It y mira alrededor.
 
 ## Cámara: altura y distancia

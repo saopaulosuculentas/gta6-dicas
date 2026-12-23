@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/", titulo: "Everything you need for a GTA 6 perfect Cartel Heist run", data: "2026-12-09T21:41:20-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", titulo: "GTA 6 The Cartel Heist Walkthrough", data: "2026-11-18T06:44:59-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia do minijogo do cofre." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: o GamesRadar+ e o PC Gamer testaram o assalto perfeito e listam os mesmos três preparos (o PC Gamer sem certeza sobre o terceiro) e os mesmos US$ 10 milhões; o PowerPyx confirma que o cofre sem erro encerra a missão antes da fuga. Onde os números não batem, a página diz." }
 perguntas:
   - { p: "Dá para salvar a Nicole no GTA 6?", r: "Dá. Ela só sobrevive se você tirar pelo menos US$ 10 milhões do cofre no Cartel Heist, segundo o GamesRadar+ e o PC Gamer. Para isso, os três preparos do capítulo 3 precisam ter saído sem falha." }
@@ -47,7 +48,7 @@ Se um deles falhou, o assalto perfeito já não é possível. Só um save antigo
 ## Prepare o save e o equipamento
 
 1. **Salve à mão antes de falar com o Raul.** Não existe [replay de missão](../repetir-missao-gta-6/), então esse save é a sua rede de segurança. Veja [como salvar](../como-salvar-o-jogo-gta-6/).
-2. **Treine o cofre da Safe Word**, a missão com a Nicole. O do banco funciona igual.
+2. **Treine o cofre da Safe Word**, a missão com a Nicole. O do banco funciona igual. Veja [como passar no minijogo do cofre](../minijogo-do-cofre-safe-word-gta-6/).
 3. **Encha o estoque de Zombix e adrenalina**, principalmente do Jason.
 4. **Ligue os minijogos simplificados** (Simplified Mini Games), em Configurações, na aba de jogabilidade. Os dois sites recomendam para a parte do cofre.
 

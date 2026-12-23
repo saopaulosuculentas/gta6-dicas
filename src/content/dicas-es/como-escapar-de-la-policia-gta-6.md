@@ -33,9 +33,11 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "La tabla de estrellas pasó de cinco a seis: gris llena es \"en camino\" y gris parpadeando es \"te perdieron de vista\" (pantalla de ayuda del juego, mostrada por TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo agacharse dentro de un auto estacionado y qué significan la flecha gris y la blanca (All Things How)." }
   - { data: "2026-12-22T21:07:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -90,13 +92,14 @@ La zona de búsqueda siguió en el mapa, pero sin ningún ícono: la policía bu
 
 ## Qué significa cada color de estrella
 
-Las estrellas de GTA 6 cambian de color y de forma según lo que sabe la policía. MrBossFTW explicó las cinco versiones:
+Las estrellas de GTA 6 cambian de color y de forma según lo que sabe la policía. La pantalla de ayuda del juego muestra **seis** versiones. La guía de los [íconos de búsqueda](../iconos-de-busqueda-gta-6-significado/) explica cada una y cómo borrar los símbolos de abajo:
 
 | Estrella | Qué quiere decir |
 |---|---|
 | Solo el contorno, blanco | Saben que hubo un crimen, pero no que fuiste tú. |
 | Blanca llena | Saben que fuiste tú y te están viendo. Es una persecución. |
-| Gris | Saben que fuiste tú, pero te perdieron de vista. Siguen buscando: sal de la zona. |
+| Gris llena | Denunciaron el crimen y la policía va en camino. Es el mejor momento para irte. |
+| Gris parpadeando | Te perdieron de vista, pero siguen buscando. Sal de la zona. |
 | Solo el contorno, rojo | Hubo un crimen en la zona donde estás, pero ya no coincides con la descripción. No te reconocen de entrada, aunque están atentos. |
 | Roja llena | Saben que cometiste un crimen en esa zona. Te perdieron por ahora, pero los policías cercanos buscan a alguien con tu descripción actual. |
 

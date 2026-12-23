@@ -2018,8 +2018,8 @@
    },
    "bairro": "Grassrivers",
    "condado": null,
-   "x": 1192,
-   "y": 2484,
+   "x": 1168,
+   "y": 2411,
    "aprox": true,
    "dica": {
     "pt": "pe-grande-grassrivers-gta-6",
@@ -3002,9 +3002,9 @@
     "es": "Caja del Kingpin Bowling (0300)"
    },
    "resumo": {
-    "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterland Moreland 850.",
-    "en": "A Kolt & Associates bowling alley; the Gutterland Moreland 850 shotgun is on the pool table.",
-    "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterland Moreland 850."
+    "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterball Moreland 850.",
+    "en": "A Kolt & Associates bowling alley; the Gutterball Moreland 850 shotgun is on the pool table.",
+    "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterball Moreland 850."
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
@@ -3338,8 +3338,8 @@
    },
    "bairro": "Grassrivers",
    "condado": null,
-   "x": 1168,
-   "y": 2411,
+   "x": 1146,
+   "y": 2466,
    "aprox": true,
    "dica": {
     "pt": "aumentar-vida-folego-foco-gta-6",
@@ -3518,8 +3518,8 @@
    },
    "bairro": "Grassrivers",
    "condado": null,
-   "x": 1114,
-   "y": 2439,
+   "x": 1192,
+   "y": 2484,
    "aprox": true,
    "dica": {
     "pt": "viaturas-secretas-law-and-order-gta-6",
@@ -5243,66 +5243,6 @@
    "status": "confirmado"
   },
   {
-   "id": "fuzil-do-casarao-vigiado",
-   "categoria": "arma",
-   "titulo": {
-    "pt": "Fuzil do casarão vigiado",
-    "en": "Guarded mansion rifle",
-    "es": "Fusil de la mansión vigilada"
-   },
-   "resumo": {
-    "pt": "Fuzil preto e dourado com silenciador no casarão na beira do pântano, ao sul de Grassrivers.",
-    "en": "A black-and-gold suppressed rifle at the swamp-side mansion south of Grassrivers.",
-    "es": "Fusil negro y dorado con silenciador en la mansión junto al pantano, al sur de Grassrivers."
-   },
-   "bairro": "Grassrivers",
-   "condado": null,
-   "x": 1146,
-   "y": 2466,
-   "aprox": true,
-   "dica": {
-    "pt": "armas-unicas-onde-achar-gta-6",
-    "en": "gta-6-unique-weapons-locations",
-    "es": "armas-unicas-ubicaciones-gta-6"
-   },
-   "dica_titulo": {
-    "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
-    "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
-    "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
-   },
-   "status": "confirmado"
-  },
-  {
-   "id": "fuzil-do-esconderijo-watson-bay",
-   "categoria": "arma",
-   "titulo": {
-    "pt": "Fuzil do esconderijo Watson Bay",
-    "en": "Watson Bay hideout rifle",
-    "es": "Fusil del escondite Watson Bay"
-   },
-   "resumo": {
-    "pt": "Fuzil único com silenciador na operação ilegal Watson Bay, de segurança alta.",
-    "en": "A unique suppressed rifle in the high-security Watson Bay illegal operation.",
-    "es": "Fusil único con silenciador en la operación ilegal Watson Bay, de seguridad alta."
-   },
-   "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
-   "x": 1094,
-   "y": 2621,
-   "aprox": true,
-   "dica": {
-    "pt": "armas-unicas-onde-achar-gta-6",
-    "en": "gta-6-unique-weapons-locations",
-    "es": "armas-unicas-ubicaciones-gta-6"
-   },
-   "dica_titulo": {
-    "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
-    "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
-    "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
-   },
-   "status": "confirmado"
-  },
-  {
    "id": "guardian-es-18-estaleiro",
    "categoria": "arma",
    "titulo": {
@@ -5363,12 +5303,42 @@
    "status": "confirmado"
   },
   {
+   "id": "kingfishers-w-22",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Kingfishers W-22",
+    "en": "Kingfishers W-22",
+    "es": "Kingfishers W-22"
+   },
+   "resumo": {
+    "pt": "Rifle de caça com silenciador nos barracos de pesca de uma ilhota com inimigos.",
+    "en": "A suppressed hunting rifle in the fishing shacks of an enemy-held islet.",
+    "es": "Rifle de caza con silenciador en las chozas de pesca de un islote con enemigos."
+   },
+   "bairro": "Wetman Bay",
+   "condado": "Mariana County",
+   "x": 1180,
+   "y": 2790,
+   "aprox": true,
+   "dica": {
+    "pt": "armas-unicas-onde-achar-gta-6",
+    "en": "gta-6-unique-weapons-locations",
+    "es": "armas-unicas-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
+    "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
+    "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "kz59-dourado-palmer-fishing",
    "categoria": "arma",
    "titulo": {
-    "pt": "KZ59 dourado (Palmer Fishing)",
-    "en": "Gold KZ59 (Palmer Fishing)",
-    "es": "KZ59 dorado (Palmer Fishing)"
+    "pt": "La Polilla Negra KZ-59 (Palmer Fishing)",
+    "en": "La Polilla Negra KZ-59 (Palmer Fishing)",
+    "es": "La Polilla Negra KZ-59 (Palmer Fishing)"
    },
    "resumo": {
     "pt": "Fuzil dourado no armazém de peixe Palmer Fishing Warehouse.",
@@ -5393,22 +5363,22 @@
    "status": "confirmado"
   },
   {
-   "id": "kingfishers-w-22",
+   "id": "fuzil-do-esconderijo-watson-bay",
    "categoria": "arma",
    "titulo": {
-    "pt": "Kingfishers W-22",
-    "en": "Kingfishers W-22",
-    "es": "Kingfishers W-22"
+    "pt": "La Polilla Negra VF-G1 (esconderijo Watson Bay)",
+    "en": "La Polilla Negra VF-G1 (Watson Bay hideout)",
+    "es": "La Polilla Negra VF-G1 (escondite Watson Bay)"
    },
    "resumo": {
-    "pt": "Rifle de caça com silenciador nos barracos de pesca de uma ilhota com inimigos.",
-    "en": "A suppressed hunting rifle in the fishing shacks of an enemy-held islet.",
-    "es": "Rifle de caza con silenciador en las chozas de pesca de un islote con enemigos."
+    "pt": "Fuzil preto e dourado com silenciador, no andar de cima da operação ilegal Watson Bay, de segurança alta.",
+    "en": "A black-and-gold suppressed rifle, upstairs in the high-security Watson Bay illegal operation.",
+    "es": "Fusil negro y dorado con silenciador, arriba en la operación ilegal Watson Bay, de seguridad alta."
    },
-   "bairro": "Wetman Bay",
-   "condado": "Mariana County",
-   "x": 1180,
-   "y": 2790,
+   "bairro": "Watson Bay",
+   "condado": "Vice-Dale County",
+   "x": 1094,
+   "y": 2621,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",

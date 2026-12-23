@@ -29,9 +29,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "2:31", data: "2026-11-18T19:01:21-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "A lista das estrelas agora separa cinza cheia de cinza piscando, como na tela de ajuda do jogo." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Qual é o nível máximo de procurado no GTA 6?", r: "Seis estrelas. O PC Gamer e o MrDalekJD chegaram lá com um tanque roubado na base militar. Com seis estrelas, a polícia não para mais." }
@@ -54,10 +56,11 @@ As viaturas **não aparecem no minimapa**. Segundo o MrDalekJD, a polícia acha 
 
 - **Contorno branco:** houve crime, mas não sabem que foi você.
 - **Branca cheia:** perseguição.
-- **Cinza:** perderam você de vista e continuam procurando.
+- **Cinza cheia:** o crime foi denunciado e a polícia está a caminho.
+- **Cinza piscando:** perderam você de vista e continuam procurando.
 - **Contorno vermelho ou vermelha cheia:** a polícia procura alguém com a sua descrição na área.
 
-Essas cores são do MrBossFTW. Com **5 estrelas**, um tanque é mandado atrás de você. As **6 estrelas** vêm com destruição em massa, como roubar um tanque na base militar, e aí não tem mais fuga. Veja [6 estrelas de procurado](../../dica/seis-estrelas-procurado-gta-6/).
+As cores estão na tela de ajuda do jogo e no vídeo do MrBossFTW. Cada símbolo está em [ícones de procurado](../../dica/icones-de-procurado-gta-6-significado/). Com **5 estrelas**, um tanque é mandado atrás de você. As **6 estrelas** vêm com destruição em massa, como roubar um tanque na base militar, e aí não tem mais fuga. Veja [6 estrelas de procurado](../../dica/seis-estrelas-procurado-gta-6/).
 
 ## No jogo
 

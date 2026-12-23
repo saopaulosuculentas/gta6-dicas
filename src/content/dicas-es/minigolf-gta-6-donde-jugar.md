@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Harry17P", url: "https://www.youtube.com/watch?v=aiK8HxiFeZU", titulo: "How To Play Mini Golf in GTA 6 (Controls & Tips)", minuto: "0:00", data: "2026-11-23T22:03:18-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=eXEv6w6mZVM", titulo: "How To Get The Golf Rookie Challenge Done - A Few Tips For Every Course! - GTA 6", minuto: "0:00", data: "2026-12-06T15:33:32-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-golf-course-locations/", titulo: "GTA 6 All Golf Course Locations", data: "2026-11-18T09:22:00-03:00" }
+  - { tipo: youtube, canal: "AustinBMX", url: "https://www.youtube.com/watch?v=pLuWBE19kXc", titulo: "You Can Play a Full Round of Golf in GTA 6. Here's How.", minuto: "0:40", data: "2026-12-04T14:00:05-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Corregido qué tee abre la partida en los campos grandes: el más alejado (AustinBMX). Enlace a la guía nueva de golf." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: All Things How y Harry17P coinciden en cómo empezar y en los botones, y Jojo muestra el par 42 en King Gator. Los 3 minigolfs y los 2 campos grandes están en PowerPyx y All Things How. Las reglas de Golf Rookie coinciden con PowerPyx. Videos leídos con subtítulos automáticos." }
 perguntas:
   - { p: "¿Dónde se juega golf en GTA 6?", r: "Minigolf: King Gator Adventure Golf y Dino Golf, en el condado de Kelly, y Frontier Adventure Golf, en el condado de Leonard. Golf en campo grande: Mount Hailes, en Leonard, y Leaf Links, en Vice Beach, dos clubes privados con seguridad." }
@@ -77,7 +79,7 @@ Se puede jugar, pero entras sin permiso. La ayuda del juego, que muestra All Thi
 - **Mount Hailes**, en el condado de Leonard: 18 hoyos y zona de práctica.
 - **Leaf Links**, en Vice Beach: 9 hoyos.
 
-Busca un palo, ve al tee más cercano y juega los hoyos en cualquier orden. Los dos son propiedad privada: en Leaf Links, un guardia salió a perseguir al jugador apenas sacó el palo de la bolsa. No suman a la línea del minigolf en el 100%.
+Busca un palo, ve al tee **más alejado** del hoyo, el del logo del club, y juega en el orden que quieras. El paso a paso está en [cómo jugar en los campos grandes](../golf-gta-6-como-jugar-campos-grandes/). Los dos son propiedad privada: en Leaf Links, un guardia salió a perseguir al jugador apenas sacó el palo de la bolsa. No suman a la línea del minigolf en el 100%.
 
 ## Regalos
 

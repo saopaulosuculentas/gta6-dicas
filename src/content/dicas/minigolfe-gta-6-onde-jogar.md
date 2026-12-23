@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Harry17P", url: "https://www.youtube.com/watch?v=aiK8HxiFeZU", titulo: "How To Play Mini Golf in GTA 6 (Controls & Tips)", minuto: "0:00", data: "2026-11-23T22:03:18-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=eXEv6w6mZVM", titulo: "How To Get The Golf Rookie Challenge Done - A Few Tips For Every Course! - GTA 6", minuto: "0:00", data: "2026-12-06T15:33:32-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-golf-course-locations/", titulo: "GTA 6 All Golf Course Locations", data: "2026-11-18T09:22:00-03:00" }
+  - { tipo: youtube, canal: "AustinBMX", url: "https://www.youtube.com/watch?v=pLuWBE19kXc", titulo: "You Can Play a Full Round of Golf in GTA 6. Here's How.", minuto: "0:40", data: "2026-12-04T14:00:05-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Corrigido qual tee abre a partida nos campos grandes: é o mais recuado (AustinBMX). Link para o guia novo de golfe." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: All Things How e Harry17P concordam em como começar e nos botões, e o Jojo mostra o par 42 no King Gator. A lista dos 3 minigolfes e dos 2 campos grandes está no PowerPyx e no All Things How. As regras do Golf Rookie batem com o PowerPyx. Vídeos lidos por legenda automática." }
 perguntas:
   - { p: "Onde jogar golfe no GTA 6?", r: "Minigolfe: King Gator Adventure Golf e Dino Golf, no condado de Kelly, e Frontier Adventure Golf, no condado de Leonard. Golfe de campo grande: Mount Hailes, em Leonard, e Leaf Links, em Vice Beach, dois clubes privados com segurança." }
@@ -76,7 +78,7 @@ Dá para jogar, mas você entra de penetra. A ajuda do jogo, que o All Things Ho
 - **Mount Hailes**, no condado de Leonard: 18 buracos e uma área de treino.
 - **Leaf Links**, em Vice Beach: 9 buracos.
 
-Ache um taco, vá ao tee mais próximo e jogue os buracos em qualquer ordem. Os dois são propriedade privada: no Leaf Links, um segurança foi atrás assim que o taco saiu da bolsa. Eles não entram na conta dos minigolfes do 100%.
+Ache um taco, vá ao tee **mais recuado** do buraco, o do logo do clube, e jogue na ordem que quiser. O passo a passo está em [como jogar nos campos grandes](../golfe-gta-6-como-jogar-campos-grandes/). Os dois são propriedade privada: no Leaf Links, um segurança foi atrás assim que o taco saiu da bolsa. Eles não entram na conta dos minigolfes do 100%.
 
 ## Brindes
 

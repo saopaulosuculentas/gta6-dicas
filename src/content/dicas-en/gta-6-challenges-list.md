@@ -17,9 +17,13 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=yjwyww44QUg", titulo: "I Completed All 70 Challenges in GTA 6: Avoid These 10 Challenges!", minuto: "0:00", data: "2026-12-09T09:16:17-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=LCzhGaCXma0&t=23s", titulo: "GTA 6 Criminal Challenges Guide (Fast & Easy)", minuto: "0:23", data: "2026-11-30T14:30:32-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=Ovngw8_5On0&t=35s", titulo: "GTA 6 Exploration Challenges Guide (Fast & Easy)", minuto: "0:35", data: "2026-12-03T08:30:06-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=hlG9XD4Zx1E", titulo: "I Told You to Skip Mugging Spree in GTA 6. Then I Found This Guy", minuto: "0:28", data: "2026-12-17T10:00:28-03:00" }
+  - { tipo: youtube, canal: "GuideRealm", url: "https://www.youtube.com/watch?v=P6R3YJdr8Cs", titulo: "GTA 6: Mugging Spree Challenge", minuto: "0:32", data: "2026-12-23T04:00:33-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Mugging Spree corrected: looting does count, as IAMLEGEND091 and GuideRealm show. Balanced Workout has also been finished as Jason. Both now have their own guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guides for Train Jump, Oceanarium Jump, Waning Sands Run and the 100 basketball hoops." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: the list and numbers match on PowerPyx and All Things How. Tips come from the Gtamen, Jojo and IAMLEGEND091 videos, read through automatic captions." }
 perguntas:
@@ -67,7 +71,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 
 - **Don't die or get arrested.** That also ruins Mugging Spree, Cop Weapon Theft, Stick Up Spree and all three Carjacking challenges.
 - **Carjacking:** take cars that are being driven. PowerPyx and Gtamen both say parked ones don't count here.
-- **Mugging Spree:** try **Capri**. Gtamen found people carrying up to $150 near the beach. Use Focus as **Lucia**: a green highlight means more cash, and IAMLEGEND091 says only she sees it. The victim has to hand it over, so looting a body doesn't count.
+- **Mugging Spree:** try **Capri**. Gtamen found people carrying up to $150 near the beach. Use Focus as **Lucia**: a green highlight means more cash, and IAMLEGEND091 says only she sees it. Faster still: the **$1,000 bet guy** in the park south of Vice Beach carries $1,053, and looting him **does count**. See the [Mugging Spree guide](../gta-6-mugging-spree-how-to-rob-people/).
 - **Cop Tow, then Cop Car Theft:** do them back to back. You finish the first with a police car and a wanted level already.
 - **Stick Up Spree:** the register is enough, and hair salons count. Gtamen only got it after losing the cops.
 - **Carjacking Pro:** Randy buys up to $70,000 a day until you finish his missions and wish list, per Gtamen. Finish those first.
@@ -106,7 +110,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 | **Tequesta Swim** | Swim from Tequesta Retreat to Starfish Island in under 15 minutes |
 | **Southwind Cycle** | Cycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind in under 22 minutes without falling |
 
-**Balanced Workout** has to wait for Chapter 5, as Lucia: you don't have every machine before that, says PowerPyx. You can stack the others: keep running after Waning Sands Run for Foot Travel, keep swimming after Tequesta Swim for Pro Swimmer, and keep riding after Southwind Cycle for Pro Cyclist.
+**Balanced Workout** has to wait for Chapter 5, since you don't have every machine before that. PowerPyx says you need Lucia, but IAMLEGEND091 finished it as Jason: see [all 19 exercises and where to do them](../gta-6-balanced-workout-19-exercises/). You can stack the others: keep running after Waning Sands Run for Foot Travel, keep swimming after Tequesta Swim for Pro Swimmer, and keep riding after Southwind Cycle for Pro Cyclist.
 
 ## Shopping
 

@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=c6hUJFuDcPs", titulo: "How To Get The Fair Game Trophy - Exact location And Prep Work (Any Chapter after 3) - GTA 6", minuto: "0:37", data: "2026-11-25T15:52:20-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Nombre de la escopeta del boliche corregido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Ubicación de Rodgers Ranch corregida: está al noreste de Port Gellhorn, fuera del pueblo." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -69,7 +71,7 @@ Estos salen rápido y no dependen del final de la historia:
 | **Capital Offense** | Con el **clonador de llaves** (capítulo 3), roba el **Banshee azul** de la concesionaria del sur de Vice City y sal **atravesando la vitrina** |
 | **Sneakthief** | Después de las [joyerías de Yasmani](../codigos-joyerias-yasmani-gta-6/), roba una joyería por atrás con la Snap Gun sin que te vean. Hazlo antes de Retail Therapy |
 | **[Retail Therapy](../trofeo-retail-therapy-gta-6/)** | Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda |
-| **Let's Go Bowling** | En **Kingpin Bowling**, llévate los 3 objetos de valor: el reloj, la escopeta **Gutterland Moreland 850** y lo de la caja fuerte (código **0300**). Mira el [código del boliche](../codigo-caja-fuerte-boliche-gta-6/) |
+| **Let's Go Bowling** | En **Kingpin Bowling**, llévate los 3 objetos de valor: el reloj, la escopeta **Gutterball Moreland 850** y lo de la caja fuerte (código **0300**). Mira el [código del boliche](../codigo-caja-fuerte-boliche-gta-6/) |
 | **Ten Pin** | En moto, derriba a **10 peatones a patadas** en 60 segundos. Hazlo en un lugar lleno, como Ocean Beach |
 | **Bad Luck, I Guess** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la [Payday Loans de Little Cuba](../payday-loans-gta-6-ubicaciones/), róbala otra vez y escapa **a pie** |
 

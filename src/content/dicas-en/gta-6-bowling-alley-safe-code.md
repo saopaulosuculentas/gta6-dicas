@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code-location/", titulo: "GTA 6 Bowling Alley safe code", data: "2026-11-21T10:49:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code/", titulo: "How to get into the GTA 6 Bowling Alley safe", data: "2026-11-20T13:55:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Shotgun name corrected: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Published as confirmed: PC Gamer and GamesRadar+ give the same code and the same place to find it." }
 perguntas:
@@ -46,6 +48,6 @@ The safe takes explosives too. If the plant option is grayed out, pick up the **
 
 ## Don't leave without the shotgun
 
-According to PC Gamer, the unique **Gutterland Moreland 850** shotgun is lying on the **pool table in the main room**. See more [legendary and unique weapons](../gta-6-unique-weapons-locations/).
+According to PC Gamer, the unique **Gutterball Moreland 850** shotgun is lying on the **pool table in the main room**. See more [legendary and unique weapons](../gta-6-unique-weapons-locations/).
 
 For other robberies, read [how safe codes work](../gta-6-safe-codes/). Any narcotics you take can be sold to Dunk, as covered in [fence locations](../gta-6-fence-locations/).

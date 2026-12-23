@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn't Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the Balanced Workout guide." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added the steroid choice in the Making Gainz mission and how Lucia reaches Strength Level 5 (GamesRadar+)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Dexerto, PowerPyx, All Things How and Shacknews agree on how workouts and windows work. Gym count matches between PowerPyx and Dexerto; prices come from PowerPyx." }
 perguntas:
@@ -96,6 +97,7 @@ Neither choice affects the mission, her romance with Jason or her health later o
 - **Eat before you train.** Going in rested and fed gives you more stamina to finish the sets.
 - **Failing the timing?** Turn on **Simplified Mini Games** in the settings. It's explained in the [easy mode guide](../gta-6-difficulty-easy-mode-settings/).
 - **Finish 100 workouts** and you unlock the [body armor cheat](../gta-6-body-armor-cheat/).
+- **Going for every challenge?** [Balanced Workout](../gta-6-balanced-workout-19-exercises/) needs all 19 machines in one day, including the ones at Ajax Gym.
 - **Feeling strong?** Take the [Gym Bro bet](../gta-6-gym-bro-dbag-1000/) for $1,000.
 
 Want to change the scale instead of the muscle? See how [weight and hair growth](../gta-6-hair-growth-weight-system/) work.

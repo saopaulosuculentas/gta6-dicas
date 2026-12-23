@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "0:37", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-03T11:16:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "A aposta das iguanas ganhou segunda fonte: o Shacknews. O Dexerto e o Shacknews também batem com os bônus dos outros segredos." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Acrescentados o laboratório da Mill Station Radar Base, que dá vida máxima, o lança-granadas Boomer e a escopeta Super 400 (Arekkz Gaming e MrDalekJD), e a aposta das iguanas que dá foco (relato do MrDalekJD)." }
   - { data: "2026-12-02T04:36:00-03:00", nota: "O IGN deu o nome do lugar do parkour do cogumelo (Rushwood Logging) e a tatuagem de prêmio. O RageGamingVideos mostrou os prêmios dos estandes de tiro: foco máximo e três armas exclusivas." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entrou o Project Rumba, que aumenta o foco para sempre (GameSpot e WhizL mostram o caminho; o bônus é do GameSpot)." }
@@ -46,7 +49,7 @@ O Arekkz Gaming e o Hayashii mostram os mesmos cinco. **O bônus vale só para o
 | Esgoto dos No Flushers | Fôlego máximo | A qualquer momento |
 | Ouro nos estandes de tiro | Foco máximo (2 vezes) e armas exclusivas | A qualquer momento |
 | Laboratório da Mill Station Radar Base | Vida máxima, lança-granadas e escopeta com luneta | A qualquer momento |
-| Aposta das iguanas (relato) | Foco máximo | A qualquer momento |
+| Aposta das iguanas | Foco máximo | A qualquer momento |
 
 ## 1. Aliens: todos os atributos
 
@@ -128,9 +131,9 @@ Arekkz Gaming e MrDalekJD mostram um laboratório de drogas guardado por homens 
 5. Na **salinha com uma cadeira grande** no meio, pegue a **droga experimental** (uma seringa) no carrinho ao lado da cadeira e use. A vida máxima do personagem que está jogando sobe na hora.
 6. Na sala ao lado, perto da saída para o telhado, tem uma **escopeta Super 400** personalizada, com luneta e coronha.
 
-## 9. Aposta das iguanas: foco (relato)
+## 9. Aposta das iguanas: foco
 
-Segundo o MrDalekJD, perto de **Port Gellhorn** uns caipiras têm um estande de tiro. Acerte os alvos fixos e eles apostam **US$ 250** em quem mata mais iguanas. Ganhando, você fica com o dinheiro e o **foco máximo** sobe para sempre. Por enquanto só ele mostrou.
+Segundo o MrDalekJD, perto de **Port Gellhorn** uns caipiras têm um estande de tiro. Acerte os alvos fixos e eles apostam **US$ 250** em quem mata mais iguanas. Ganhando, você fica com o dinheiro e o **foco máximo** sobe para sempre. O Shacknews lista o mesmo bônus e põe o desafio **a leste de Port Gellhorn**.
 
 ## Veja também
 

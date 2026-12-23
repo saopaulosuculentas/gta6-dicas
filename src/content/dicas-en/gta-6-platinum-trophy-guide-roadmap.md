@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=c6hUJFuDcPs", titulo: "How To Get The Fair Game Trophy - Exact location And Prep Work (Any Chapter after 3) - GTA 6", minuto: "0:37", data: "2026-11-25T15:52:20-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Bowling alley shotgun name corrected: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Fixed the Rodgers Ranch location: it sits northeast of Port Gellhorn, outside town." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Added Fair Game (Jojo Gaming Guides) and Master of None (Gaming With Josie), checked against PowerPyx." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
@@ -71,7 +73,7 @@ These are quick and don't depend on finishing the story:
 | **Capital Offense** | With the **Key Cloner** (Chapter 3), steal the **blue Banshee** from the dealership in south Vice City and drive out **through the showroom window** |
 | **Sneakthief** | After [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/), rob a jewelry store through the back with the Snap Gun without being seen. Do it before Retail Therapy |
 | **Retail Therapy** | Rob 3 stores in a row with your partner without losing your wanted level. See the [Retail Therapy guide](../gta-6-retail-therapy-trophy/) |
-| **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterland Moreland 850** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
+| **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterball Moreland 850** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
 | **Ten Pin** | On a motorcycle, knock down **10 pedestrians with kicks** within 60 seconds. Do it somewhere busy, like Ocean Beach |
 | **Bad Luck, I Guess** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the [Payday Loans in Little Cuba](../gta-6-payday-loans-locations/), rob it again and escape **on foot** |
 

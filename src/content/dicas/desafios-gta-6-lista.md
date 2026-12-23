@@ -16,9 +16,13 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=yjwyww44QUg", titulo: "I Completed All 70 Challenges in GTA 6: Avoid These 10 Challenges!", minuto: "0:00", data: "2026-12-09T09:16:17-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=LCzhGaCXma0&t=23s", titulo: "GTA 6 Criminal Challenges Guide (Fast & Easy)", minuto: "0:23", data: "2026-11-30T14:30:32-03:00" }
   - { tipo: youtube, canal: "Gtamen", url: "https://www.youtube.com/watch?v=Ovngw8_5On0&t=35s", titulo: "GTA 6 Exploration Challenges Guide (Fast & Easy)", minuto: "0:35", data: "2026-12-03T08:30:06-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=hlG9XD4Zx1E", titulo: "I Told You to Skip Mugging Spree in GTA 6. Then I Found This Guy", minuto: "0:28", data: "2026-12-17T10:00:28-03:00" }
+  - { tipo: youtube, canal: "GuideRealm", url: "https://www.youtube.com/watch?v=P6R3YJdr8Cs", titulo: "GTA 6: Mugging Spree Challenge", minuto: "0:32", data: "2026-12-23T04:00:33-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Correção no Mugging Spree: saquear conta, como mostram o IAMLEGEND091 e o GuideRealm. Balanced Workout também foi concluído com o Jason. Os dois ganharam guia próprio." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Links para os guias novos: Train Jump, Oceanarium Jump, Waning Sands Run e as 100 cestas de basquete." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: a lista e os números estão no PowerPyx e no All Things How. As dicas vêm dos vídeos do Gtamen, do Jojo e do IAMLEGEND091, lidos por legenda automática." }
 perguntas:
@@ -66,7 +70,7 @@ Um esconderijo de gangue resolve quase tudo. O IAMLEGEND091 usa o [motel La Casc
 
 - **Não morra nem seja preso.** Isso zera também Mugging Spree, Cop Weapon Theft, Stick Up Spree e os três de Carjacking.
 - **Carjacking:** tem de ser carro com motorista. PowerPyx e Gtamen dizem que carro estacionado não conta aqui.
-- **Mugging Spree:** tente **Capri**. O Gtamen achou gente com até US$ 150 perto da praia. Ligue o foco com a **Lucia**: destaque verde é sinal de mais dinheiro, e o IAMLEGEND091 diz que só ela vê. A pessoa precisa entregar; saquear corpo não conta.
+- **Mugging Spree:** tente **Capri**. O Gtamen achou gente com até US$ 150 perto da praia. Ligue o foco com a **Lucia**: destaque verde é sinal de mais dinheiro, e o IAMLEGEND091 diz que só ela vê. Mais rápido ainda: o **homem da aposta** do parque ao sul de Vice Beach carrega US$ 1.053, e saquear ele **conta**. Veja o [guia do Mugging Spree](../mugging-spree-assaltar-pedestres-gta-6/).
 - **Cop Tow e depois Cop Car Theft:** faça em sequência. O primeiro já termina com uma viatura e nível de procurado.
 - **Stick Up Spree:** basta o caixa, e salão de cabeleireiro conta. Para o Gtamen, só valeu depois de despistar a polícia.
 - **Carjacking Pro:** o Randy compra até US$ 70 mil por dia enquanto você não termina as missões e a lista dele, segundo o Gtamen. Termine isso antes.
@@ -105,7 +109,7 @@ Um esconderijo de gangue resolve quase tudo. O IAMLEGEND091 usa o [motel La Casc
 | **Tequesta Swim** | Nadar do Tequesta Retreat até Starfish Island em menos de 15 minutos |
 | **Southwind Cycle** | Pedalar da Williams Guest House (Grayson) até o Chicky's Tiki Bar (Southwind) em menos de 22 minutos, sem cair |
 
-O **Balanced Workout** só sai a partir do capítulo 5, com a Lucia: antes faltam aparelhos, segundo o PowerPyx. Junte os outros em pares: continue correndo depois do Waning Sands Run para o Foot Travel, nadando depois do Tequesta Swim para o Pro Swimmer e pedalando depois do Southwind Cycle para o Pro Cyclist.
+O **Balanced Workout** só sai a partir do capítulo 5, porque antes faltam aparelhos. O PowerPyx diz que precisa ser com a Lucia, mas o IAMLEGEND091 concluiu com o Jason: veja [os 19 exercícios e onde fazer](../balanced-workout-gta-6-19-exercicios/). Junte os outros em pares: continue correndo depois do Waning Sands Run para o Foot Travel, nadando depois do Tequesta Swim para o Pro Swimmer e pedalando depois do Southwind Cycle para o Pro Cyclist.
 
 ## Compras (Shopping)
 

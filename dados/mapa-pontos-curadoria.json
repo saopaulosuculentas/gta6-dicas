@@ -791,12 +791,13 @@
       "y": 2190
     },
     {
+      "id": "kz59-dourado-palmer-fishing",
       "categoria": "arma",
       "bairro": "Bobcat Key",
       "titulo": {
-        "pt": "KZ59 dourado (Palmer Fishing)",
-        "en": "Gold KZ59 (Palmer Fishing)",
-        "es": "KZ59 dorado (Palmer Fishing)"
+        "pt": "La Polilla Negra KZ-59 (Palmer Fishing)",
+        "en": "La Polilla Negra KZ-59 (Palmer Fishing)",
+        "es": "La Polilla Negra KZ-59 (Palmer Fishing)"
       },
       "resumo": {
         "pt": "Fuzil dourado no armazém de peixe Palmer Fishing Warehouse.",
@@ -805,17 +806,18 @@
       }
     },
     {
+      "id": "fuzil-do-esconderijo-watson-bay",
       "categoria": "arma",
       "bairro": "Watson Bay",
       "titulo": {
-        "pt": "Fuzil do esconderijo Watson Bay",
-        "en": "Watson Bay hideout rifle",
-        "es": "Fusil del escondite Watson Bay"
+        "pt": "La Polilla Negra VF-G1 (esconderijo Watson Bay)",
+        "en": "La Polilla Negra VF-G1 (Watson Bay hideout)",
+        "es": "La Polilla Negra VF-G1 (escondite Watson Bay)"
       },
       "resumo": {
-        "pt": "Fuzil único com silenciador na operação ilegal Watson Bay, de segurança alta.",
-        "en": "A unique suppressed rifle in the high-security Watson Bay illegal operation.",
-        "es": "Fusil único con silenciador en la operación ilegal Watson Bay, de seguridad alta."
+        "pt": "Fuzil preto e dourado com silenciador, no andar de cima da operação ilegal Watson Bay, de segurança alta.",
+        "en": "A black-and-gold suppressed rifle, upstairs in the high-security Watson Bay illegal operation.",
+        "es": "Fusil negro y dorado con silenciador, arriba en la operación ilegal Watson Bay, de seguridad alta."
       }
     },
     {
@@ -956,20 +958,6 @@
         "pt": "Do acampamento do mirante, desça até o carro: a escopeta está no porta-malas.",
         "en": "From the lookout camp, go down to the car: the shotgun is in the trunk.",
         "es": "Desde el campamento del mirador, baja al coche: la escopeta está en el maletero."
-      }
-    },
-    {
-      "categoria": "arma",
-      "bairro": "Grassrivers",
-      "titulo": {
-        "pt": "Fuzil do casarão vigiado",
-        "en": "Guarded mansion rifle",
-        "es": "Fusil de la mansión vigilada"
-      },
-      "resumo": {
-        "pt": "Fuzil preto e dourado com silenciador no casarão na beira do pântano, ao sul de Grassrivers.",
-        "en": "A black-and-gold suppressed rifle at the swamp-side mansion south of Grassrivers.",
-        "es": "Fusil negro y dorado con silenciador en la mansión junto al pantano, al sur de Grassrivers."
       }
     },
     {
@@ -1925,9 +1913,9 @@
         "es": "Caja del Kingpin Bowling (0300)"
       },
       "resumo": {
-        "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterland Moreland 850.",
-        "en": "A Kolt & Associates bowling alley; the Gutterland Moreland 850 shotgun is on the pool table.",
-        "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterland Moreland 850."
+        "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterball Moreland 850.",
+        "en": "A Kolt & Associates bowling alley; the Gutterball Moreland 850 shotgun is on the pool table.",
+        "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterball Moreland 850."
       }
     }
   ],

@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs)", minuto: "0:37", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T21:35:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "La apuesta de las iguanas ya tiene segunda fuente: Shacknews. Dexerto y Shacknews coinciden con los demás aumentos." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo aumento la vida máxima en GTA 6?", r: "Con el easter egg del infierno, el de los extraterrestres y la droga experimental de Mill Station Radar Base. Los tres efectos son permanentes." }
@@ -46,7 +49,7 @@ perguntas:
 | Mill Station Radar Base | Vida | En cualquier momento |
 | Project Rumba | Foco | Después de los búnkeres de Russo |
 | Oro en los campos de tiro | Foco, 2 veces | En cualquier momento |
-| Apuesta de las iguanas (un solo canal) | Foco | En cualquier momento |
+| Apuesta de las iguanas | Foco | En cualquier momento |
 
 Puedes marcar los que ya tienes en [mejoras del personaje](/es/mejoras-del-personaje/).
 
@@ -129,6 +132,6 @@ RageGamingVideos muestra los premios por sacar **oro en todos los retos**:
 
 ## 9. Apuesta de las iguanas: foco
 
-Cerca de **Port Gellhorn** hay un puesto de tiro. Dale a los blancos fijos y te apuestan **$250** a quién mata más iguanas. Si ganas, sube el foco máximo. **Por ahora solo lo mostró MrDalekJD.**
+Cerca de **Port Gellhorn** hay un puesto de tiro. Dale a los blancos fijos y te apuestan **$250** a quién mata más iguanas. Si ganas, sube el foco máximo. Lo mostró MrDalekJD, y Shacknews lo ubica **al este de Port Gellhorn**.
 
 ¿Prefieres algo más tranquilo al principio? Haz los favores de Shirley en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/): el primero también da foco permanente. Aquí tienes [todas las formas de aumentar el foco](../como-aumentar-el-foco-gta-6/). Los demás secretos están en la [lista de easter eggs](../easter-eggs-gta-6-lista/).

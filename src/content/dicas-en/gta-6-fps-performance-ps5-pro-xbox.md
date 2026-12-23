@@ -17,8 +17,9 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/en-us/games/grand-theft-auto-vi/", titulo: "Grand Theft Auto VI - PS5 Games", data: "2026-11-19T09:00:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions", titulo: "Grand Theft Auto VI Platforms, Editions, and Versions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-19T16:55:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the guide to sharpness, HDR and brightness." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: measurements from both Digital Foundry tech reviews, Rockstar's comments to Kotaku and the PS5 Pro features on PlayStation's official page." }
 perguntas:
   - { p: "Does GTA 6 run at 60fps?", r: "No. It runs at 30fps on every console, PS5 Pro included. Rockstar told Kotaku the consoles' processors can't run its simulation any faster." }
@@ -68,4 +69,4 @@ There's no quality versus performance choice. These are the settings Digital Fou
 
 ## Related guides
 
-Wondering where else it runs? See [where you can play GTA 6](../gta-6-pc-ps4-xbox-one-game-pass/). If the game is closing on its own rather than dropping frames, try our [crash and loading screen fixes](../gta-6-crashing-loading-screen-fix/). For everything else, start with our [beginner tips](../gta-6-beginner-tips/) and the [hidden features](../gta-6-hidden-features/) the game doesn't explain.
+Picture looks soft? Here's [how to fix blurry graphics and set HDR](../gta-6-blurry-graphics-hdr-brightness-settings/). Wondering where else it runs? See [where you can play GTA 6](../gta-6-pc-ps4-xbox-one-game-pass/). If the game is closing on its own rather than dropping frames, try our [crash and loading screen fixes](../gta-6-crashing-loading-screen-fix/). For everything else, start with our [beginner tips](../gta-6-beginner-tips/) and the [hidden features](../gta-6-hidden-features/) the game doesn't explain.

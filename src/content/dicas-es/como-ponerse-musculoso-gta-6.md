@@ -30,8 +30,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de Balanced Workout." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entró la elección de los esteroides en la misión Making Gainz (GamesRadar+) y se corrigió el entrenamiento en pareja: quien te acompaña al gimnasio también entrena (Kotaku)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Agregamos los 9 gimnasios con sus precios (PowerPyx; Dexerto confirma el total) y que el nivel baja si dejas de entrenar." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
@@ -108,5 +109,6 @@ Activa **Simplified Mini Games** en la pestaña de jugabilidad. Según JuiceHead
 ## Lo que ganas además
 
 - Al completar **100 entrenamientos** desbloqueas el [truco del chaleco](../truco-chaleco-gta-6/).
+- Si haces los retos, [Balanced Workout](../balanced-workout-gta-6-19-ejercicios/) pide los 19 aparatos en un día, incluidos los de Ajax Gym.
 - Más salud y resistencia: [cómo subir todas las barras](../aumentar-vida-resistencia-foco-gta-6/).
 - Las barras de proteína del armario **se reponen solas**. Hay más por descubrir en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/).

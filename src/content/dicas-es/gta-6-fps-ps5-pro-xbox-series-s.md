@@ -17,8 +17,9 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/en-us/games/grand-theft-auto-vi/", titulo: "Grand Theft Auto VI - PS5 Games", data: "2026-11-19T09:00:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions", titulo: "Grand Theft Auto VI Platforms, Editions, and Versions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de nitidez, HDR y brillo." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿GTA 6 corre a 60 FPS?", r: "No. Corre a 30 FPS en todas las consolas, incluida PS5 Pro. Rockstar le dijo a Kotaku que sus procesadores no alcanzan para más." }
@@ -66,6 +67,6 @@ Su analista jugó más de **50 horas** en la Pro sin notar caídas. Solo bajó a
 | **Sensibilidad de la cámara** | Súbela un poco, porque la cámara es lenta |
 | **120 Hz con VRR** | Actívalo en tu TV con Series X: disimula las caídas. En Series S ayuda menos |
 
-La profundidad de campo y el oscurecimiento de los bordes no se pueden cambiar. Lo que sí puedes bajar está en [¿se puede quitar la viñeta?](../quitar-vineta-bordes-oscuros-gta-6/). El resto del menú está en [los mejores ajustes](../mejores-ajustes-gta-6/).
+La profundidad de campo y el oscurecimiento de los bordes no se pueden cambiar. Lo que sí puedes bajar está en [¿se puede quitar la viñeta?](../quitar-vineta-bordes-oscuros-gta-6/). El resto del menú está en [los mejores ajustes](../mejores-ajustes-gta-6/). Si la imagen se ve borrosa, mira [cómo verla más nítida](../imagen-borrosa-gta-6-hdr-brillo/).
 
 Si el juego se cierra solo, no es un problema de FPS: mira [qué hacer si GTA 6 se cierra o no abre](../gta-6-se-cierra-no-abre-solucion/).

@@ -11,9 +11,12 @@ imagens:
   - { arquivo: "oficial/vice-city-2.webp", legenda: "Una calle de Vice City en una imagen oficial de GTA 6. La imagen es ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series", titulo: "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series", data: "2026-12-15T15:23:12-03:00" }
+  - { tipo: youtube, canal: "Any Austin", url: "https://www.youtube.com/watch?v=BG6G1pl7OVM", titulo: "What's ACTUALLY Illegal in GTA 6?", minuto: "1:10", data: "2026-12-09T16:29:03-03:00" }
+  - { tipo: youtube, canal: "L321", url: "https://www.youtube.com/watch?v=MiWiwrvpEaY", titulo: "I Pushed GTA 6's Police System to Its LIMIT... How Good Is It REALLY??", minuto: "0:30", data: "2026-11-27T14:07:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Se agregó lo que no es delito y cuántas estrellas dan algunos, directo del video de Any Austin. L321 confirma las 5 estrellas del jet y la entrada a terrenos privados. El total de 35 sigue viniendo de una sola prueba." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada en verificación: la lista viene de una sola prueba, la del canal Any Austin, que publicó GamesRadar+." }
 perguntas:
   - { p: "¿Cuántos delitos hay en GTA 6?", r: "Una prueba del canal Any Austin, publicada por GamesRadar+, contó 35 que hacen reaccionar a la policía. De esos, 13 son nuevos en la serie." }
@@ -59,4 +62,23 @@ Meterte en el patio de alguien puede salir mal. Depende del dueño: puede pedirt
 
 ¿Ya tienes una estrella? Mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/) y [qué cambia con seis estrellas](../seis-estrellas-busqueda-gta-6/). Tu conducta también mueve tu [perfil criminal](../perfil-criminal-gta-6-niveles/).
 
-**Lo que todavía no se sabe:** qué activa exactamente algunos puntos, como bloquear la calle o tirar basura. Falta una segunda prueba independiente.
+## Lo que no te trae problemas
+
+Any Austin probó 43 situaciones frente a la policía. Estas **no** dieron estrellas:
+
+- **Robar una bicicleta:** se llevó nueve en Key Lento y nadie avisó.
+- **Manejar borracho**, incluso después de beber frente a un policía.
+- **Andar borracho** por la calle o **cruzar por donde no debes**.
+- **Ir en un scooter de movilidad** (el carrito motorizado para quien camina con dificultad) por el medio de la calle.
+- **Soltar basura en el piso.** Pero si la lanzas cerca de un policía, se enoja y cuenta como delito.
+
+## Cuántas estrellas da cada uno
+
+| Qué haces | Estrellas |
+|---|---|
+| Filmar a un policía | 1, aunque te alejes cuando te lo pide |
+| Usar un explosivo en público | 3 de una vez |
+| Meterte al aeropuerto | 3, según L321 |
+| Robar el jet militar | 5, en las pruebas de Any Austin y de L321 |
+
+**Lo que todavía no se sabe:** el total. L321 probó solo una parte de la lista, así que los 35 delitos siguen saliendo de una sola prueba.

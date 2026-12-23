@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/", titulo: "All GTA 6 guns and weapons", data: "2026-11-25T13:00:00-03:00" }
 descoberto_em: "2026-12-03T15:23:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía del silenciador." }
   - { data: "2026-12-22T22:19:00-03:00", nota: "Fuentes revisadas: la segunda columna de elecciones ahora es de Beebom, con sus precios. El destacado pasó a ser el Duke 556, el arma en la que coinciden GameSpot y Beebom. Las armas únicas vienen de PowerPyx y Beebom." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -56,7 +57,7 @@ Juntando las dos listas, esta combinación resuelve casi cualquier misión:
 1. **Corta 1:** una pistola, la Girardi ES9. Después de la misión Safe Word, la Gil's Kalinga .50.
 2. **Corta 2:** un revólver Hawk & Little o el Scorpio Akulus para cuando necesites más fuerza.
 3. **Larga 1:** el rifle de asalto **Duke 556**. Beebom dice que acepta muchos accesorios.
-4. **Larga 2:** la escopeta Drifter para pelear de cerca, o un **francotirador** con silenciador. GameSpot dice que un francotirador silenciado hace mucho más fáciles varias misiones y actividades.
+4. **Larga 2:** la escopeta Drifter para pelear de cerca, o un **francotirador** con silenciador. GameSpot dice que un francotirador silenciado hace mucho más fáciles varias misiones y actividades. Mira [dónde comprar el silenciador](../silenciador-gta-6-donde-comprar/).
 
 ## ¿Comprar o buscar armas únicas?
 

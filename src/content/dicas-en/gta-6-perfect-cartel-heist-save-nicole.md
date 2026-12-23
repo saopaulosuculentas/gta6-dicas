@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/", titulo: "Everything you need for a GTA 6 perfect Cartel Heist run", data: "2026-12-09T21:41:20-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", titulo: "GTA 6 The Cartel Heist Walkthrough", data: "2026-11-18T06:44:59-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the vault minigame guide." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Published as confirmed: GamesRadar+ and PC Gamer both tested the perfect run and list the same three prep missions (PC Gamer is unsure about the third) and the same $10 million target. PowerPyx confirms that a flawless vault ends the mission before the long escape. Numbers that don't match are flagged." }
 perguntas:
   - { p: "Can you save Nicole in GTA 6?", r: "Yes. She only survives if you take at least $10 million from the vault in the Cartel Heist, according to GamesRadar+ and PC Gamer. That needs three Chapter 3 prep missions done without a slip." }
@@ -48,7 +49,7 @@ If one of these went wrong, a perfect run is already off the table and only an o
 ## Get your save and gear ready
 
 1. **Make a manual save before you talk to Raul.** There's [no mission replay](../gta-6-replay-missions/), so this save is your safety net. Here's [how to save](../gta-6-how-to-save/).
-2. **Practice on the Safe Word safe**, from the mission with Nicole. The bank vault works the same way.
+2. **Practice on the Safe Word safe**, from the mission with Nicole. The bank vault works the same way. Here's [how to beat the vault minigame](../gta-6-vault-minigame-safe-word/).
 3. **Stock up on Zombix and Adrenaline**, especially for Jason.
 4. **Turn on Simplified Mini Games** in the gameplay settings. Both sites recommend it for the vault.
 

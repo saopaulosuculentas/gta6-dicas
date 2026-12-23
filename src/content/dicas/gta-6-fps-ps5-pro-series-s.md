@@ -16,8 +16,9 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/en-us/games/grand-theft-auto-vi/", titulo: "Grand Theft Auto VI - PS5 Games", data: "2026-11-19T09:00:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions", titulo: "Grand Theft Auto VI Platforms, Editions, and Versions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-19T16:55:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia de nitidez, HDR e brilho." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Publicada como confirmada: medições das duas análises técnicas do Digital Foundry, fala da Rockstar ao Kotaku e recursos do PS5 Pro na página oficial do PlayStation." }
 perguntas:
   - { p: "GTA 6 roda a 60 FPS?", r: "Não. O jogo roda a 30 FPS em todos os consoles, inclusive no PS5 Pro, e a Rockstar disse ao Kotaku que o processador desses consoles não dá conta de mais." }
@@ -65,7 +66,7 @@ Não há escolha entre modo qualidade e modo desempenho. Os ajustes que fazem di
 - **120 Hz com VRR:** no Series X, ligar isso na TV disfarça as quedas de quadro. No Series S ajuda menos.
 - **Não dá para mexer:** profundidade de campo e o escurecimento das bordas (vinheta). O que dá para reduzir está em [dá para tirar a vinheta?](../como-tirar-vinheta-borda-escura-gta-6/).
 
-Os nomes das opções estão como o Digital Foundry citou, em inglês; no jogo em português podem aparecer traduzidos. Para o resto do menu, veja [as melhores configurações do GTA 6](../melhores-configuracoes-gta-6/).
+Os nomes das opções estão como o Digital Foundry citou, em inglês; no jogo em português podem aparecer traduzidos. Para o resto do menu, veja [as melhores configurações do GTA 6](../melhores-configuracoes-gta-6/). Imagem embaçada? Veja [como deixar mais nítida](../imagem-borrada-gta-6-hdr-brilho/).
 
 ## Veja também
 

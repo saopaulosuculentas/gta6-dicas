@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "0:49", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T10:59:00-03:00"
 historico:
+  - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the guide to all 5 safehouses." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Where Dolores is after Chapter 1 (only Shacknews so far)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: All Things How, Shacknews, Beebom, Arekkz Gaming, RageGamingVideos and MrDalekJD. Details only one of them gives are credited in the text." }
 perguntas:
@@ -89,4 +90,4 @@ Shirley lives on the corner and yells at you as you go by. After **Pipework**, s
 
 Chapter 1 locks you in once you start **Tourist Trap**. Before that, empty the stash, finish both favors, read the books and magazines and meditate with Lucia. The full list is in [what to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/).
 
-If you go back later in the story, the house is wrapped in police tape. All Things How found that the two fishing rods on the dock still work.
+If you go back later in the story, the house is wrapped in police tape. All Things How found that the two fishing rods on the dock still work. Wondering where you live next? See [all 5 safehouses](../gta-6-safehouse-locations/).

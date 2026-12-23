@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "1e4feddb",
+  "marca": "dd88c80f",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -40,7 +40,7 @@
   ]
  },
  "segredo": {
-  "marca": "1a1e1433",
+  "marca": "85fc44de",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-talaloco-7304",
@@ -70,7 +70,7 @@
   ]
  },
  "veiculo": {
-  "marca": "bcfd9a05",
+  "marca": "e4e7d91d",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -130,7 +130,7 @@
   ]
  },
  "arma": {
-  "marca": "ba217446",
+  "marca": "18858063",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -157,8 +157,7 @@
    "cabana-do-pantano-swamp-bait-e-cruel-huntsman",
    "assassin-nipper-e-smuggler-gorse",
    "kingfishers-w-22",
-   "hunter-s-laird-350-evento-do-todd",
-   "fuzil-do-casarao-vigiado"
+   "hunter-s-laird-350-evento-do-todd"
   ]
  },
  "colecionavel": {
