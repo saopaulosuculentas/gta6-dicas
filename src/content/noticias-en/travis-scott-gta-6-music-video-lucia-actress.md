@@ -1,8 +1,8 @@
 ---
 titulo: "Travis Scott teases a GTA 6 music video starring the actress who plays Lucia"
 titulo_seo: "Travis Scott GTA 6 music video with Lucia's actress"
-descricao_seo: "Travis Scott teased the Burn This Sh*t Down video with Manni L. Perez, who plays Lucia in GTA 6. It was announced for December 23. Here's what we know."
-resumo: "The video for \"Burn This Sh*t Down\", a song from GTA 6, pairs Travis Scott with Lucia actress Manni L. Perez. It was announced for December 23."
+descricao_seo: "Travis Scott teased the Burn This Sh*t Down video with Manni L. Perez, who plays Lucia in GTA 6. It premieres on YouTube December 23 at 3 p.m. ET."
+resumo: "The video for \"Burn This Sh*t Down\", a song from GTA 6, pairs Travis Scott with Lucia actress Manni L. Perez. The YouTube premiere is set for December 23 at 3 p.m. ET."
 tipo: noticia
 assunto: gta-6
 fontes:
@@ -10,19 +10,23 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/the-travis-scott-video-reportedly-shot-in-little-haiti-is-real-and-lu-confirmed-a-december-23-release-f3fb", titulo: "The Travis Scott Video Reportedly Shot in Little Haiti Is Real and \"Lu\" Confirmed a December 23 Release", data: "2026-12-22T19:13:00-03:00" }
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html", titulo: "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans", data: "2026-12-23T08:43:00-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
+  - { tipo: site, canal: "NME", url: "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830", titulo: "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Sh*t Down' music video", data: "2026-12-23T13:41:52-03:00" }
+  - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T14:36:27-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-23T16:46:00-03:00"
+historico:
+  - { data: "2026-12-23T16:46:00-03:00", nota: "The premiere showed up on Scott's official YouTube channel, set for 3 p.m. ET today." }
 perguntas:
-  - { p: "When does Travis Scott's GTA 6 music video come out?", r: "Manni L. Perez announced it for December 23, 2026. She gave no time and didn't say where it would premiere." }
+  - { p: "When does Travis Scott's GTA 6 music video come out?", r: "December 23, 2026 at 3 p.m. ET (8 p.m. in the UK), according to the premiere scheduled on Travis Scott's official YouTube channel." }
   - { p: "Is it an official Rockstar video?", r: "Nobody has said so. The news came from the rapper and the actress, and GTA BOOM notes that her post doesn't say whether Rockstar was involved." }
 pt: "travis-scott-clipe-gta-6-atriz-lucia"
 ---
 
-**Travis Scott is putting out a video for "Burn This Sh\*t Down", one of his songs in GTA 6, and his co-star is Manni L. Perez, the actress behind Lucia.** A teaser went up on Instagram on December 22, with the full video announced for Wednesday, December 23.
+**Travis Scott is putting out a video for "Burn This Sh\*t Down", one of his songs in GTA 6, and his co-star is Manni L. Perez, the actress behind Lucia.** A teaser went up on Instagram on December 22, and the full video is set to premiere on Wednesday, December 23 at 3 p.m. ET (8 p.m. in the UK) on Scott's official YouTube channel.
 
 ## What the teaser shows
 
-It runs for about 70 seconds. The BBC says it opens with Scott calling Perez "Lu", then moves to highways, palm trees, a helicopter and flashing police lights, all very close to the look of Leonida. The post has passed 1.5 million likes.
+It runs for about 70 seconds. The BBC says it opens with Scott calling Perez "Lu", then moves to highways, palm trees, a helicopter and flashing police lights, all very close to the look of Leonida. The post has passed 1.5 million likes. NME says the pair roam Miami and run into police and crime along the way.
 
 ## Is he playing Jason?
 
@@ -30,10 +34,9 @@ It looks that way, according to Notebookcheck, and Reddit had fun with it. Some 
 
 ## What we still don't know
 
-- **Time and platform:** neither was announced. At around 11:30 a.m. ET on December 23, the video wasn't on Scott's YouTube channel yet.
 - **Rockstar's part in it:** we found no comment from the company, and Perez's post doesn't clear it up.
 
-Watch out for fan uploads with "official" in the title. YouTube already has several. The real one should come from Scott's own accounts.
+Watch out for uploads from other accounts with "official" in the title. YouTube has several, and the ones that run **1:11** match the teaser's length, not a full song. The real one is [on Travis Scott's own channel](https://www.youtube.com/watch?v=vpx3xSFXfSo).
 
 ## A soundtrack that became a hit
 

@@ -8,8 +8,13 @@ assunto: gta-online
 fontes:
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/", titulo: "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)", data: "2026-12-23T07:24:17-03:00" }
   - { tipo: site, canal: "TheXboxHub", url: "https://www.thexboxhub.com/gta-online-gets-festive-with-snow-free-cars-and-christmas-chaos-in-december-update/", titulo: "GTA Online Gets Festive With Snow, Free Cars And Christmas Chaos In December Update", data: "2026-12-03T13:04:32-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/", titulo: "How To Get The Rare GTA Online Liberty City Plate This Week", data: "2026-12-23T07:31:37-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-online-gta-6-christmas-update/", titulo: "GTA Online's First Post-GTA 6 Christmas Update Has Officially Landed", data: "2026-12-23T14:59:53-03:00" }
+  - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T16:30:00-03:00"
+historico:
+  - { data: "2026-12-23T16:30:00-03:00", nota: "Entraram o Vapid Clique com a placa rara de Liberty City, a pizza com pagamento 5x, o mata-mata com 3x e o desconto de 40% nas melhorias do Hao." }
 perguntas:
   - { p: "Até quando dá para pegar o MonstroCiti grátis?", r: "Até 6 de janeiro de 2027, no site Southern San Andreas Super Autos, dentro do GTA Online." }
   - { p: "O GTA 6 também tem evento de Natal?", r: "Não. A festa é só do GTA Online, o modo online do GTA 5. A Rockstar não anunciou evento de Natal para o GTA 6." }
@@ -26,12 +31,22 @@ perguntas:
 
 | O quê | Quanto |
 |---|---|
-| Vencer 5 partidas de mata-mata com bola de neve | GTA$ 200 mil |
+| Vencer 5 partidas de mata-mata com bola de neve | GTA$ 200 mil, e a partida já paga 3x |
+| Entregar pizza | GTA$ e RP 5x |
 | Modos Entourage (versão festiva) e Beast vs. Slasher | GTA$ e RP em dobro |
 | Golpe do Kortz Center sem morrer | GTA$ 400 mil a mais |
 | Arquivo prioritário do FIB (Project Breakaway) | pagamento em dobro |
+| Melhorias Hao's Special Works (PS5, Xbox Series e PC Enhanced) | 40% de desconto |
 
 O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti também voltaram.
+
+O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant.
+
+## A placa rara de Liberty City
+
+Quem tem um ferro-velho (Salvage Yard) pode ficar com um **Vapid Clique** que vem com a **placa de Liberty City**, que não aparecia desde o Natal passado. Faça o roubo **The Podium Robbery** até 29 de dezembro e fique com o veículo por GTA$ 20 mil, ou GTA$ 10 mil se você já comprou o escritório de falsificação de documentos.
+
+O modelo vem do Screen Rant e do calendário do gta.guide. O RockstarINTEL chegou a listar o Pegassi Torero, mas esse era o carro da missão na semana anterior, de 17 a 22.
 
 ## De 30 de dezembro a 6 de janeiro
 

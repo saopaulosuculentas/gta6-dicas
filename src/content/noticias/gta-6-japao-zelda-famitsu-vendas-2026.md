@@ -1,0 +1,51 @@
+---
+titulo: "No Japão, GTA 6 perde para Zelda em votação da Famitsu e fica em 8º nas vendas do ano"
+titulo_seo: "GTA 6 no Japão: 2º na Famitsu e 8º nas vendas de 2026"
+descricao_seo: "O remake de Zelda Ocarina of Time venceu o GTA 6 na votação da Famitsu com 186 nomes do Japão. Nas vendas físicas de 2026, o jogo da Rockstar foi o 8º."
+resumo: "O remake de Ocarina of Time ficou à frente do GTA 6 na votação da Famitsu. Nas vendas físicas do ano no Japão, até 6 de dezembro, o jogo da Rockstar foi o 8º."
+tipo: noticia
+assunto: gta-6
+fontes:
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-f7d6", titulo: "GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Time", data: "2026-12-22T23:35:02-03:00" }
+  - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/", titulo: "GTA 6 Barely Made The Top 10 Best-Selling Games Of The Year In Japan", data: "2026-12-23T10:07:19-03:00" }
+  - { tipo: site, canal: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review", titulo: "GamesIndustry.biz presents... the Year In Numbers 2026", data: "2026-12-22T06:00:00-03:00" }
+publicado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-23T16:30:00-03:00"
+perguntas:
+  - { p: "Quem venceu a votação da Famitsu de 2026?", r: "O remake de The Legend of Zelda: Ocarina of Time, do Switch 2. O GTA 6 ficou em segundo, segundo a GTA BOOM." }
+  - { p: "O GTA 6 vendeu mal no Japão?", r: "Não dá para dizer isso. Ele foi o 8º do ano em cópias físicas com menos de três semanas de loja na conta, e a lista não inclui as vendas digitais." }
+---
+
+**O GTA 6 ficou em segundo lugar na votação de fim de ano da revista japonesa Famitsu, atrás do remake de The Legend of Zelda: Ocarina of Time, contou a GTA BOOM.** E no ranking de vendas físicas de 2026 no Japão ele aparece só em oitavo, de acordo com o TheGamer.
+
+## A votação
+
+A Famitsu ouviu 186 criadores de jogos e famosos que gostam de games, como dubladores e autores de mangá. Cada um listou os cinco jogos que mais o prenderam no ano. Não é prêmio da crítica nem lista de vendas.
+
+1. The Legend of Zelda: Ocarina of Time (Switch 2)
+2. **Grand Theft Auto VI**
+3. Resident Evil Requiem
+4. Pokémon Pokopia
+5. Onimusha: Way of the Sword
+
+As respostas completas saem na edição da Weekly Famitsu que chega às lojas em 24 de dezembro. No The Game Awards deu o contrário: [o GTA 6 foi o Jogo do Ano](../gta-6-jogo-do-ano-game-awards-2026/), com Zelda entre os indicados.
+
+## As vendas
+
+O ranking é do GamesIndustry.biz, com dados da Famitsu de 29 de dezembro de 2025 a 6 de dezembro de 2026, e o TheGamer destacou a posição do GTA 6. Entram **só cópias físicas**, sem download.
+
+| Posição | Jogo | Cópias |
+|---|---|---|
+| 1º | Tomodachi Life: Living the Dream | 1.670.707 |
+| 2º | Rhythm Heaven Groove | 1.161.858 |
+| 5º | The Legend of Zelda: Ocarina of Time | 710.887 |
+| 7º | Dragon Quest VII Reimagined | 262.225 |
+| **8º** | **Grand Theft Auto VI** | **260.967** |
+
+Dos sete à frente, seis são da Nintendo. O outro, Dragon Quest VII, passou por apenas 1.258 cópias e ainda aparece de novo em 10º, provavelmente pelas versões separadas de Switch e Switch 2, segundo o TheGamer.
+
+O calendário pesou: o Zelda saiu em 5 de novembro, duas semanas antes do GTA 6. Já o download talvez não mudasse muito, porque o TheGamer acha que a força da Nintendo no Japão manteria o GTA 6 perto dessa posição.
+
+## No resto do mundo é outra história
+
+O mesmo levantamento põe o GTA 6 em primeiro lugar no ano nos Estados Unidos (em valor de vendas, até novembro) e no Reino Unido (só cópias físicas). Veja também [o recorde de lançamento nos EUA](../gta-6-maior-lancamento-eua-circana/) e [quantas cópias o GTA 6 já vendeu](../../dica/quantas-copias-gta-6-vendeu/).

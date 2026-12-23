@@ -9,11 +9,14 @@ fontes:
   - { tipo: site, canal: "Engadget", url: "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/", titulo: "Workers at GTA 6 studio Rockstar Games vote overwhelmingly against union recognition", data: "2026-11-26T13:53:58-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/", titulo: "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded", data: "2026-12-02T18:53:55-03:00" }
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Rockstar-s-union-busting-tribunal-ends-on-the-eve-of-GTA-6-with-the-judge-promising-a-verdict-as-quickly-as-I-possibly-can.1456103.0.html", titulo: "Rockstar's union-busting tribunal ends on the eve of GTA 6", data: "2026-11-21T16:50:00-03:00" }
+  - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes", titulo: "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?", data: "2026-12-15T12:43:10-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T16:30:00-03:00"
+historico:
+  - { data: "2026-12-23T16:30:00-03:00", nota: "Added the timing estimate a lawyer gave Eurogamer (January is most likely). We still found no published ruling." }
 perguntas:
   - { p: "Will Rockstar have a union?", r: "The union still exists and staff can still join it, but after the vote the company isn't required to negotiate with it." }
-  - { p: "What is left to decide in the fired workers case?", r: "The Glasgow employment tribunal's judgment. Hearings ended on November 18, and we found no published ruling as of December 23." }
+  - { p: "What is left to decide in the fired workers case?", r: "The Glasgow employment tribunal's judgment. A lawyer told Eurogamer that January is most likely. Hearings ended on November 18, and we found no published ruling as of December 23." }
 pt: "rockstar-sindicato-votacao-tribunal"
 ---
 
@@ -33,7 +36,15 @@ Jennifer Kolbe, Rockstar's head of publishing, said the result shows strong supp
 
 In October 2025, Rockstar dismissed **34 people** in the UK and Canada. The company says it was gross misconduct for sharing confidential information. The IWGB, which represents 23 of them, says they were targeted for union activity.
 
-Hearings in Glasgow ended on November 18, according to Notebookcheck, and a judgment could take weeks or months. We looked and **found no ruling** as of today.
+Hearings in Glasgow ended on November 18, according to Notebookcheck, and a judgment could take weeks or months. We checked again on the afternoon of December 23 and **found no ruling**.
+
+On December 15, Eurogamer published the views of an employment lawyer who follows the case and of one of the fired workers:
+
+- **Timing:** Seth Roe, a partner at Wiggin, says it could arrive before Christmas but considers **January** more likely.
+- **The lawyer's guess:** he'd be surprised if Rockstar lost.
+- **From the fired workers:** Jack Hoxby is confident, though he admits he's biased.
+
+Those are opinions. The tribunal decides.
 
 ## Does it affect the game?
 
