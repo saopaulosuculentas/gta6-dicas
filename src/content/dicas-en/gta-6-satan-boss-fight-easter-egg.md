@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/", titulo: "How to find Satan in GTA 6", data: "2026-12-22T14:41:22-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/", titulo: "Satan Easter egg", data: "2026-11-24T13:00:24-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=T7oqoGkhAYw", titulo: "GTA 6 Secret Satan Boss Fight Easter Egg Guide (Max Health Boost, Comshot 12 shotgun, Enter Hell)", minuto: "0:26", data: "2026-12-22T20:19:01-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=YpP2HA1DOCM", titulo: "How GTA 6 Made Fun Of Saints Row, Secret Mission- How To Get A Permanent Health Boost And Unique Gun", minuto: "6:12", data: "2026-12-22T05:27:18-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added details from two December 22 videos: the water tower landmark, the parked car that blocks the van, exploders that take out the goats and the shotgun that never needs reloading (TheGamingRevolution and TheProfessional)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "GamesRadar+ (Dec 22) widened the window to 10 p.m. to 4 a.m. and gave the missing requirement: finish the mission Breakfast Run. The dialogue options are in too." }
   - { data: "2026-12-07T20:09:00-03:00", nota: "Shotgun name checked on a frame from a new MrDalekJD video: Hellspawn Comshot 12. He warns you have to pick it up from the throne next to you or it's gone." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added GameSpot as another source for the path to hell and the health boost." }
@@ -37,11 +40,12 @@ One of GTA 6's wildest hidden quests starts in a **Port Gellhorn** garage in the
 - **Finish Breakfast Run first.** The encounter won't trigger before that Chapter 2 mission (GamesRadar+).
 - **Night only,** from 10 p.m. to 4 a.m.
 - **Go alone:** as Jason or as Lucia. With both characters together, it won't start.
+- **Park away from the garage.** A car in the driveway can block the van and break the quest (TheGamingRevolution).
 - **Save first.** The boss fight is tough.
 
 ## 1. The metalheads' house
 
-1. Head to **north Port Gellhorn**, on the streets north of **Gellhorn Avenue** looking out over **Draper Bay**. The house is north of the **Stash House** robbery.
+1. Head to **north Port Gellhorn**, on the streets north of **Gellhorn Avenue** looking out over **Draper Bay**. The house is north of the **Stash House** robbery. Another landmark is the **water tower**: the house is one block south of it, says TheGamingRevolution.
 2. In daylight it's a **faded yellow single-story house** with a yard full of junk and a "welcome to hell" tag sprayed on the front.
 3. Come back **between 10 p.m. and 4 a.m.** When the quest is active, the **garage door is up**, with red lights and metal music blasting. That window is from GamesRadar+. MrDalekJD and Dexerto say **midnight to 4 a.m.**, so if nothing happens at 10, try again after midnight.
 
@@ -63,6 +67,7 @@ One of GTA 6's wildest hidden quests starts in a **Port Gellhorn** garage in the
 
 You wake up holding a shotgun in a level full of demons.
 
+- **Keep firing.** The shotgun never needs reloading down here (TheProfessional).
 - **Keep moving** and grab every health pack and ammo drop. Stand still and you won't last.
 - The **small demon is the fastest**: kill it first. The big ones are armored.
 - If one gets right up close, your character shotguns it in the face on their own.
@@ -74,7 +79,7 @@ You wake up holding a shotgun in a level full of demons.
 At the end you come face to face with **Satan**, and a boss health bar shows up at the bottom of the screen.
 
 1. At first the bar is **black**: he's **invulnerable** and shooting him does nothing.
-2. He sends out **black goats** and **exploding enemies**. Take out the **exploders first**.
+2. He sends out **black goats** and **exploding enemies**. Shoot the **exploders first**: the blast kills the goats around them (TheProfessional).
 3. When his bar turns **red**, he can take damage: **unload everything on him**.
 4. Repeat: clear the wave, wait for the red bar, attack.
 

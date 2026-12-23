@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-17T05:37:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "O Dexerto conta 186 contêineres no mapa e lista mais cinco achados: revólver Cargo H&L .38, Monster Futo, Annis Pixel Elegy, Lagoon Schafter e Oubliette Coquette." }
   - { data: "2026-12-17T05:37:00-03:00", nota: "O Karpo Gaming mostra o mesmo contêiner alto perto de Millport, com os tacos de golfe, e também chama o rifle de Copperhead W14: entrou o passo do caminhão." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Acrescentados os navios de carga e os trens de carga com contêineres e mais três carros raros (Black Widow, Burning Cipher e Penumbra), segundo o Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Publicada como confirmada: SubscribeForTacos e Zancudo mostram que os contêineres amarelos abrem com a ferramenta de corte e guardam armas, dinheiro e carros. Nomes das armas e do relógio conferidos na tela do jogo." }
@@ -62,6 +64,20 @@ O Unknown Player achou o mesmo Cuban Hermes no **sudoeste de Draper Island** e u
 - **Port Gellhorn:** uma versão rara do Übermacht, o **Burning Cipher**.
 - **Gellhorn Raceway:** um **Drake Penumbra** azul.
 - Ainda em Draper Island, outro contêiner atrás de uma caçamba verde guarda armas modificadas, colete, granadas de luz e o lança-granadas **Boomer**.
+
+## Quantos são e quais valem a viagem
+
+O Dexerto marcou **186 contêineres** no mapa. A maioria guarda munição ou drogas. Além dos que já estão acima, ele destaca estes:
+
+| O que tem | Onde |
+|---|---|
+| Revólver **Cargo H&L .38** | Porto de Vice City |
+| **Monster Futo** | Port Gellhorn |
+| **Annis Pixel Elegy** | Capri |
+| **Benefactor Lagoon Schafter** | Ocean Beach |
+| **Invetero Oubliette Coquette** | La Perle |
+
+Porta bloqueada? Procure uma empilhadeira ou um trator por perto. Para ficar com o carro, é preciso **registrar**.
 
 ## Navios de carga e trens
 

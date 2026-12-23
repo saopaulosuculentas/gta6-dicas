@@ -33,7 +33,7 @@ perguntas:
 
 The missions revolve around **Cellerica**, a vape company run like a pyramid scheme. Andy lives in **Belville** and only deals with Lucia.
 
-1. **Climbing the Cellerichain:** three deliveries.
+1. **Climbing the Cellerichain:** three deliveries. Full steps for every mission are in our [Cellerica walkthrough](../gta-6-andy-cellerica-missions/).
 2. **The joining fee:** pay **$5,000** through BuckMe. Andy pays you back at the end.
 3. **Peach!:** the initiation.
 4. **Read the Label:** recover the company van.

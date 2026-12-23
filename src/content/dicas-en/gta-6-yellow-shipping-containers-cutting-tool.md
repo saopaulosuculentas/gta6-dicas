@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-17T05:37:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Dexerto counts 186 containers on the map and lists five more finds: the Cargo H&L .38 revolver, Monster Futo, Annis Pixel Elegy, Lagoon Schafter and Oubliette Coquette." }
   - { data: "2026-12-17T05:37:00-03:00", nota: "Karpo Gaming shows the same high container just outside Millport, golf clubs included, and also calls the rifle the Copperhead W14. Added the truck step." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Added cargo ships and freight trains with containers, plus three more rare cars (Black Widow, Burning Cipher and Penumbra), per Unknown Player." }
   - { data: "2026-12-02T04:40:00-03:00", nota: "Published as confirmed: SubscribeForTacos and Zancudo both show yellow containers opening with the cutting tool and holding weapons, cash and cars. Weapon and watch names checked on the in-game screen." }
@@ -63,6 +65,20 @@ Unknown Player found the same Cuban Hermes in **southwest Draper Island** and us
 - **Port Gellhorn:** a rare Übermacht variant, the **Burning Cipher**.
 - **Gellhorn Raceway:** a blue **Drake Penumbra**.
 - Also on Draper Island, a container behind a green dumpster holds modded weapons, body armor, flashbangs and the **Boomer** grenade launcher.
+
+## How many there are and which are worth the trip
+
+Dexerto pinned **186 containers** on the map. Most hold ammo or drugs. On top of the ones above, it singles out these:
+
+| What's inside | Where |
+|---|---|
+| **Cargo H&L .38** revolver | Port of Vice City |
+| **Monster Futo** | Port Gellhorn |
+| **Annis Pixel Elegy** | Capri |
+| **Benefactor Lagoon Schafter** | Ocean Beach |
+| **Invetero Oubliette Coquette** | La Perle |
+
+Doors blocked? Look for a forklift or bulldozer nearby. To keep a car, you have to **register** it.
 
 ## Cargo ships and freight trains
 

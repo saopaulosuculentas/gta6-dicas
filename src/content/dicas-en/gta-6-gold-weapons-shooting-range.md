@@ -13,13 +13,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/", titulo: "GTA 6 All Shooting Range Gold Medal Challenges", data: "2026-11-18T09:18:37-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-gold-camo-in-gta-6/", titulo: "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)", data: "2026-12-19T04:40:00-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
+  - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added how to spot Rodgers Ranch from the road: a red billboard by a dirt entrance." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Beebom and GamesFuze both show Gold Plating unlocking with all 42 golds, and PowerPyx lists the same 12 challenges. Most shooting tips come from PowerPyx and the store steps from Beebom." }
 perguntas:
   - { p: "How do you get gold guns in GTA 6?", r: "Earn all 42 gold medals at the two shooting ranges. Then go to any Ammu-Nation, customize a weapon and pick Gold Plating under Special Colors." }
-  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in northwest Vice City, on the north side of Balsero, and Rodgers Ranch northeast of Port Gellhorn." }
+  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in northwest Vice City, on the north side of Balsero, and Rodgers Ranch northeast of Port Gellhorn, outside town. Look for the red billboard by the dirt entrance." }
   - { p: "Do you need your own gun at the shooting range?", r: "No. You can use yours if it's the right type, or rent one for $10. PowerPyx says the rentals are good enough for every gold." }
   - { p: "What trophy do the shooting ranges give?", r: "The Shootist, a silver trophy on PS5 and 40G on Xbox. All 42 golds are also required for 100% completion." }
 ---

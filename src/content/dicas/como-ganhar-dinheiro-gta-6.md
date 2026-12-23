@@ -166,7 +166,7 @@ O mapa mostra pontos de ataque de gangue. O Ikoma Games foi a uma base de pescad
 
 ### Corridas de rua
 
-Cada corrida paga uns **US$ 1.500 a US$ 1.900** para o primeiro lugar, segundo o Ikoma Games, e até o terceiro lugar recebe alguma coisa. Não precisa ter carro bom: dá para **alugar** o veículo na hora.
+Cada corrida paga uns **US$ 1.500 a US$ 1.900** para o primeiro lugar, segundo o Ikoma Games, e até o terceiro lugar recebe alguma coisa. Não precisa ter carro bom: dá para **alugar** o veículo na hora. Locais, preços e prêmios estão em [corridas do GTA 6](../corridas-gta-6-locais/).
 
 - **Quadriciclo:** mais rápido, mas mais caro e fácil de derrubar.
 - **Caminhonete:** mais barata, mas acelera pouco.

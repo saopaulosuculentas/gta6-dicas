@@ -118,14 +118,28 @@ Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spid
 - Balão Thicc Herbie some depois do furacão e vira notícia no celular (GosuNoob `TEuPK6t4el8`). Ritual do armazém de Capri dá +5% de cardio e o troféu Truth is Out There (TheGamingRevolution `YWxcSDKsgko`). 1 canal cada.
 - Grotti Dolce Vita RSX em Vespucci Island e Stinger RSX no caminhão do Gelhorn Raceway (Boozineh `BRrGYFouNTo`): 1 canal.
 - Controles escondidos (NIXNE `xy9_bIGlG8Q`): dá página de dicas se aparecer 2ª fonte.
-- Assuntos muito buscados sem página própria: Key Cloner (como conseguir) e jato grátis (MrDalekJD `_xdet198xgg`).
 - Capítulo do avião do Pete: resolvido na conferência de 22/12. É o capítulo 4 (PowerPyx e PC Gamer). O AltChar não está no sites.json: não usar como fonte.
 - Não existem em ES: central de senhas de cofre, cartas colecionáveis, missões de estranhos, snap gun, base militar e curiosidades do WAiNK. A de senhas de cofre é a que mais faz falta.
 
 ## Sobras da rodada de 22/12/2026 (21h30)
 
-- YouTube pediu login para o yt-dlp: nenhum vídeo novo de 19 a 23/12 foi visto e `agente/fila.json` ficou vazia. Rodar `coletar.py` de novo quando voltar.
 - Trocar as imagens oficiais por quadros quando der: cidade submersa (hzoLNz2vBis, 26:18 a 27:55) e jato da Cellerica (vkG_s3hidVw, 1:01).
 - 8554013 (garagem No Flusher): conferido em texto (GamesRadar+ 18/12) e em duas legendas, falta ler os dígitos num quadro (VVRcTAMoLS0, 4:58; N4ANJfwxRgM, 2:13).
 - Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), dicas de roubo do Dunk (PowerPyx 7/12, 1 fonte), presente do Moses (PowerPyx, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
 - Descartado: espalhador de esterco em joalheria (o próprio GamesRadar+ chama de falha do jogo).
+
+## Sobrou da rodada de 23/12 (01h15 a 01h47 de Brasília)
+
+Entregue em `agente/trabalho/novos11` (vale depois de publicado): restaurar carros, carro andar sozinho, cassino, dançar, missões da Andy, lista de crimes (em verificação), neon e corridas, em PT, EN e ES. Fechados: RydeMe (capítulo 1, depois da missão Buck Me: Shacknews e Beebom; GamesRadar+ e PowerPyx dizem capítulo 2, e as páginas avisam), Rodgers Ranch (a nordeste de Port Gellhorn, fora da cidade), Millport, 2ª fonte da restauração de carros.
+
+- Espalhador de esterco: segue descartado. O GamesRadar+ escreve "basically a glitch". Não reabrir.
+- Placa nova tira a procura policial? Ninguém da lista testou.
+- Botão de recarregar: só o Gfinity 21/11 (quadrado, X no Xbox). Falta 2ª fonte para pôr em `controles.json`.
+- Lista de crimes: falta um 2º teste além do Any Austin para virar confirmada.
+- YouTube voltou com pedidos espaçados. O erro `falhou` do `transcrever.py` já está corrigido no arquivo (linha 185).
+- Placa BOB RU (Insider Gaming 21/12): 1 fonte, e a matéria trata como defeito do jogo.
+- Chapéu de capitão da Lucia no telhado do Ocean View Poolside Bar, depois das 23h (DogManX `JhDY0bY8iM4` 0:18): 1 canal.
+- Derrapagem com o botão segurado na curva e barco sem registro (All Things How 21/12): 1 fonte cada.
+- Carros raros do Caspahz (`aW-R8d2mpTk`): comparar com a lista do Randy.
+- Corridas: faltam os prêmios de La Perle, Gloriana Key e Animal Crackers. O total de 40 só tem o PowerPyx entre as fontes aceitas (o Vandal, fora da lista, repete 40; o Dexerto marca 29).
+- Neon: falta confirmar se as laterais abrem antes das nove corridas (Harry17P diz que sim, All Things How viu a trava em toda cor).

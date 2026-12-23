@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies", titulo: "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "MeuPS", url: "https://meups.com.br/noticias/maioria-de-gta-vi-ainda-esta-no-capitulo-3/", titulo: "Apenas 11% dos jogadores concluíram GTA VI; Maioria está no Capítulo 3", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "Adrenaline", url: "https://www.adrenaline.com.br/games/somente-11-dos-jogadores-de-gta-6-completaram-o-jogo-desde-sua-estreia/", titulo: "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/", titulo: "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch", data: "2026-12-21T08:41:01-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/", titulo: "GTA 6 Trophy Data Shows Almost 90% of Players Still Haven't Beaten the Story", data: "2026-12-21T13:27:12-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entraron los capítulos 1 y 2 en la tabla de progreso, el récord de velocidad de 21 h 38 min (Dexerto) y la cifra distinta de Xbox en Beebom." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántas horas dura la historia de GTA 6?", r: "Entre 45 y 90 horas, según quienes ya la terminaron. GamesRadar+ calcula de 60 a 80 horas para la historia principal." }
@@ -34,6 +37,8 @@ perguntas:
 ---
 
 Terminar la historia de GTA 6 toma **de 45 a 90 horas**, según cuánto te detengas en el camino. Con todas las misiones opcionales, calcula **de 80 a 100 horas**. Para encontrar todo y hacer todas las actividades, **más de 200 horas**. Los números vienen de quienes terminaron el juego para sus reseñas y del cálculo de GamesRadar+.
+
+¿Y a toda velocidad? El jugador **EBen** lo terminó en **21 horas y 38 minutos**, la primera marca verificada por debajo de 24 horas, según Dexerto.
 
 ## Cuánto tardó cada uno
 
@@ -73,15 +78,17 @@ Kotaku recuerda que, según HowLongToBeat, GTA 5 toma **32 horas** si vas direct
 
 ## Cuánta gente ya lo terminó
 
-Poca. Un mes después del lanzamiento, **cerca del 11%** de los jugadores registrados en los sitios de trofeos había terminado la historia. En PlayStation, según GameSpot:
+Poca. Un mes después del lanzamiento, **cerca del 11%** de los jugadores registrados en los sitios de trofeos había terminado la historia. En PlayStation, según GameSpot y Dexerto:
 
 | Hasta dónde llegó | Jugadores |
 |---|---|
+| Terminó el capítulo 1 | 65.7% |
+| Terminó el capítulo 2 | 57.3% |
 | Terminó el capítulo 3 | 28.2% |
 | Terminó el capítulo 4 | 13.2% |
 | Terminó la historia | Cerca del 11% |
 
-El platino lo tenían unas **2,100 personas**. En Xbox las fuentes no coinciden: GameSpot habla de 11% y MeuPS, de un poco más de 12%.
+El platino lo tenían unas **2,100 personas**. En Xbox las fuentes no coinciden: GameSpot y Dexerto hablan de 11%, MeuPS, de un poco más de 12%, y Beebom, de 19%.
 
 Toma estos números con calma. Salen de perfiles públicos en dos sitios de trofeos, **PSNProfiles** y **TrueAchievements**, y no de todos los que compraron el juego. Si todavía no cerraste el capítulo 3, estás igual que más del 70% de esos jugadores.
 

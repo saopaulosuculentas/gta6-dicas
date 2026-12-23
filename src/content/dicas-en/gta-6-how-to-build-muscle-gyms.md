@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151398/working-out-gta6", titulo: "How to work out in GTA 6", data: "2026-11-18T08:30:00-03:00" }
   - { tipo: site, canal: "GamerBlurb", url: "https://gamerblurb.com/articles/gta-6-weight-muscle-guide-how-to-gain-and-lose-weight", titulo: "GTA 6 Weight & Muscle Guide: How to Gain and Lose Weight", data: "2026-11-29T21:59:21-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn't Know About", data: "2026-12-16T15:00:26-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added the steroid choice in the Making Gainz mission and how Lucia reaches Strength Level 5 (GamesRadar+)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Dexerto, PowerPyx, All Things How and Shacknews agree on how workouts and windows work. Gym count matches between PowerPyx and Dexerto; prices come from PowerPyx." }
 perguntas:
   - { p: "How do you get muscular in GTA 6?", r: "Do strength exercises until the game says the workout is complete, then repeat every time the Workout Window opens. Eat protein afterward to shorten the wait." }
@@ -78,6 +80,15 @@ Short on cash? Start with **Muscle Sands**, since it doesn't cost a thing.
 In Chapter 1, use the weights on the deck at [Jason's house](../gta-6-jasons-house-things-to-do/). There's a bench, a deadlift bar, squats, a kettlebell and a pull-up bar, plus a punching bag you have to hang up yourself.
 
 For the kettlebell, hold **L2 + R2** (LT + RT on Xbox) to swing up and let go at the top. All Things How needed 14 reps for a set.
+
+## Making Gainz: should you take the steroids?
+
+**It doesn't change the outcome.** In this mission, Nate offers Lucia steroids and you only get a moment to decide. GamesRadar+ tried it:
+
+- **Accept:** the button prompts in the rest of the montage get a little easier.
+- **Decline:** expect more button mashing.
+
+Neither choice affects the mission, her romance with Jason or her health later on. At the end, Lucia reaches **Strength Level 5** if she was already at Level 4 with low body fat. Jason still tops out at 4.
 
 ## Tips to grow faster
 

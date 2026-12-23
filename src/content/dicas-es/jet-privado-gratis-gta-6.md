@@ -33,7 +33,7 @@ perguntas:
 
 Las misiones son de **Cellerica**, una empresa de vapeadores que funciona como pirámide. Andy vive en **Belville** y solo trata con Lucia.
 
-1. **Climbing the Cellerichain:** tres entregas.
+1. **Climbing the Cellerichain:** tres entregas. Los pasos de cada misión están en [misiones de Andy](../misiones-de-andy-cellerica-gta-6/).
 2. **Cuota de ingreso:** paga **$5,000** por BuckMe. Andy te los devuelve al final.
 3. **Peach!:** la iniciación.
 4. **Read the Label:** recupera la camioneta de la empresa.

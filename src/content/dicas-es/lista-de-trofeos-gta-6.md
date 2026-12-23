@@ -59,7 +59,7 @@ El trofeo de cada capítulo lleva el nombre del capítulo que sigue. Para ver en
 
 | Trofeo | Cómo se desbloquea | Tipo | G |
 |---|---|---|---|
-| Road to Rehabilitation | Termina la última misión de Andy | Bronce | 15 |
+| Road to Rehabilitation | Termina la última [misión de Andy](../misiones-de-andy-cellerica-gta-6/) | Bronce | 15 |
 | This Was No Boat Accident | Termina la última misión de Kenton | Bronce | 15 |
 | The Lone Rider | Termina la última misión de Billy | Bronce | 15 |
 | Supply & Demand | Termina la última misión de Randy | Bronce | 20 |

@@ -30,7 +30,7 @@ perguntas:
 
 ## O que fazer antes
 
-As missões são da **Cellerica**, uma empresa de vaporizadores que funciona como pirâmide. A Andy mora em **Belville** e só fala com a Lucia.
+As missões são da **Cellerica**, uma empresa de vaporizadores que funciona como pirâmide. A Andy mora em **Belville** e só fala com a Lucia. O passo a passo está em [missões da Andy](../missoes-da-andy-cellerica-gta-6/).
 
 1. **Climbing the Cellerichain:** três entregas.
 2. **Taxa de entrada:** pague **US$ 5.000** pelo BuckMe. A Andy devolve no fim.

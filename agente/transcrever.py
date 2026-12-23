@@ -182,6 +182,7 @@ def main():
         pasta.mkdir(parents=True, exist_ok=True)
         print(f"\n▶ {v['titulo'][:80]}  ({v['canal']}, {hms(v['duracao'])})", flush=True)
         falas, origem = legenda_do_youtube(v, pasta)
+        falhou = False
         if not falas:
             if v["duracao"] > MAX_ESCUTA_VIDEO or v["duracao"] > saldo:
                 tent = vistos.get(v["id"], {}).get("tentativas", 0) + 1
@@ -192,7 +193,6 @@ def main():
                 print("      sem legenda ainda e longo demais para escutar: " + ("desisti (3ª vez)" if fim else "fica para a próxima rodada"), flush=True)
                 continue
             print("      sem legenda: escutando o áudio aqui no computador…", flush=True)
-            falhou = False
             try:
                 falas, origem = escutar(v, pasta)
             except Exception as e:  # um vídeo com problema não derruba a rodada

@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Zancudo", url: "https://www.youtube.com/watch?v=y1ddBdreVA4", titulo: "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)", minuto: "7:20", data: "2026-12-01T08:53:54-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Dexerto cuenta 186 contenedores en el mapa y suma cinco hallazgos: el revólver Cargo H&L .38, Monster Futo, Annis Pixel Elegy, Lagoon Schafter y Oubliette Coquette." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se abren los contenedores en GTA 6?", r: "Con la herramienta de corte, que recibes en el capítulo 3, en la misión Meet the Heders. Los que se abren en tierra son los amarillos pequeños con candado." }
@@ -60,6 +62,12 @@ La Mercenary LMG 6 conviene tomarla [antes de terminar el capítulo 3](../antes-
 | **Chrome Street Blazer** | Obra al este de Port Gellhorn | Revisa también los otros contenedores |
 | **Burning Cipher** (Übermacht) | Port Gellhorn | Versión rara |
 | **Drake Penumbra** azul | Gellhorn Raceway | |
+| **Monster Futo** | Port Gellhorn | Según Dexerto |
+| **Annis Pixel Elegy** | Capri | Según Dexerto |
+| **Benefactor Lagoon Schafter** | Ocean Beach | Según Dexerto |
+| **Invetero Oubliette Coquette** | La Perle | Según Dexerto |
+
+Dexerto marcó **186 contenedores** en el mapa. La mayoría trae munición o drogas. También hay un revólver **Cargo H&L .38** en el puerto de Vice City.
 
 En Draper Island hay otro contenedor, detrás de un basurero verde, con armas modificadas, chaleco, granadas cegadoras y el lanzagranadas **Boomer**. Marca los autos que ya tienes en [vehículos únicos](/es/vehiculos-unicos/).
 

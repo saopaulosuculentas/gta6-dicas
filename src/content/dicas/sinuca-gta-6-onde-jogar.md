@@ -35,7 +35,7 @@ perguntas:
 | 2 | **Skeeter's** | Ponta sul de Hamlet |
 | 3 | **Zotico's** | Lado oeste de Balsero, em Vice City |
 | 4 | **The Thirsty Wolf** | Noroeste de Belville |
-| 5 | **Jacob's Tavern** | Leste de Milport, ao lado da Pay 'n' Spray |
+| 5 | **Jacob's Tavern** | Leste de Millport, ao lado da Pay 'n' Spray |
 | 6 | **Delights Cabaret** | Port Gellhorn |
 | 7 | **Kowaachobee Cafe & Bar** | Buckskin Swamp, na beira da rodovia |
 

@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/", titulo: "How to find Satan in GTA 6", data: "2026-12-22T14:41:22-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/", titulo: "Satan Easter egg", data: "2026-11-24T13:00:24-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=T7oqoGkhAYw", titulo: "GTA 6 Secret Satan Boss Fight Easter Egg Guide (Max Health Boost, Comshot 12 shotgun, Enter Hell)", minuto: "0:26", data: "2026-12-22T20:19:01-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=YpP2HA1DOCM", titulo: "How GTA 6 Made Fun Of Saints Row, Secret Mission- How To Get A Permanent Health Boost And Unique Gun", minuto: "6:12", data: "2026-12-22T05:27:18-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entraram detalhes de dois vídeos de 22/12: a caixa-d'água como referência, o carro que trava a van, os inimigos que explodem e matam os bodes e a escopeta que não precisa recarregar (TheGamingRevolution e TheProfessional)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "O GamesRadar+ (22/12) ampliou o horário, das 22h às 4h, e trouxe o requisito que faltava: terminar a missão Breakfast Run. Entraram também as opções de conversa." }
   - { data: "2026-12-07T20:09:00-03:00", nota: "Nome da escopeta conferido no quadro de um vídeo novo do MrDalekJD: Hellspawn Comshot 12. Ele avisa que é preciso pegar a arma no trono ao lado, senão ela se perde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou o GameSpot como mais uma fonte do caminho para o inferno e do bônus de vida." }
@@ -36,11 +39,12 @@ O **MrDalekJD** fez o guia completo, e o **T5G** mostrou a mesma casa, o ritual 
 - **Só depois da missão Breakfast Run,** do capítulo 2. Antes dela o encontro não acontece (GamesRadar+).
 - **Só de noite,** das 22h às 4h.
 - **Vá sozinho:** com o Jason ou com a Lucia. Com os dois juntos, não começa.
+- **Estacione longe da garagem.** Um carro parado na entrada pode travar a van e estragar a missão (TheGamingRevolution).
 - **Salve o jogo antes.** A luta final é difícil.
 
 ## 1. A casa dos metaleiros
 
-1. Vá ao **norte de Port Gellhorn**, nas ruas ao norte da **Gellhorn Avenue**, de frente para a **Draper Bay**. A casa fica ao norte do roubo **Stash House**.
+1. Vá ao **norte de Port Gellhorn**, nas ruas ao norte da **Gellhorn Avenue**, de frente para a **Draper Bay**. A casa fica ao norte do roubo **Stash House**. Outra referência é a **caixa-d'água**: a casa está um quarteirão ao sul dela, segundo o TheGamingRevolution.
 2. De dia é uma **casa amarela de um andar**, com o quintal cheio de entulho e uma pichação de boas-vindas ao inferno na frente.
 3. Volte entre **22h e 4 da manhã**. Com a missão ativa, a **garagem fica aberta**, com luz vermelha e música alta. O horário é do GamesRadar+. O MrDalekJD e o Dexerto falam em **meia-noite às 4h**, então, se não abrir às 22h, tente de novo depois da meia-noite.
 
@@ -62,6 +66,7 @@ O **MrDalekJD** fez o guia completo, e o **T5G** mostrou a mesma casa, o ritual 
 
 Você acorda com uma escopeta numa fase cheia de demônios.
 
+- **Atire sem parar.** Ali a escopeta não precisa recarregar (TheProfessional).
 - **Não pare de andar** e pegue toda vida e munição que achar. Parado, você não dura.
 - O demônio **pequeno é o mais rápido**: mate primeiro. Os grandes têm armadura.
 - Quando um chega muito perto, o personagem dá um tiro de escopeta na cara dele automaticamente.
@@ -73,7 +78,7 @@ Você acorda com uma escopeta numa fase cheia de demônios.
 No fim da fase você fica de frente para o **Satanás**, e uma barra de vida de chefe aparece embaixo da tela.
 
 1. No começo a barra fica **preta**: ele é **invulnerável**, e atirar nele não adianta.
-2. Ele solta **bodes pretos** e **inimigos que explodem**. Mate primeiro os que **explodem**.
+2. Ele solta **bodes pretos** e **inimigos que explodem**. Atire primeiro nos que **explodem**: a explosão mata os bodes em volta (TheProfessional).
 3. Quando a barra dele ficar **vermelha**, ele pode levar dano: **descarregue tudo nele**.
 4. Repita: limpe a onda, espere a barra ficar vermelha e ataque.
 

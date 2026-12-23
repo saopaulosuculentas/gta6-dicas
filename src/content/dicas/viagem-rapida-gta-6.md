@@ -13,15 +13,19 @@ fontes:
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-rydeme-app-how-to-book-a-ride/", titulo: "GTA 6 RydeMe App: How to Book a Ride and What It Costs", data: "2026-12-17T19:06:41-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe: o Shacknews diz que o app chega depois da missão Buck Me, a 12ª do capítulo 1, e o Beebom diz o mesmo. GamesRadar+ e PowerPyx falam em capítulo 2, e a página avisa." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o capítulo em que o app libera ficou em aberto, porque dois guias do GamesRadar+ dizem coisas diferentes (capítulo 1 e capítulo 2)." }
   - { data: "2026-11-20T10:46:00-03:00", nota: "Publicada como confirmada: os três jeitos do GamesRadar+, o trem do Kibbles Gaming, a corrida de táxi do Imack Studios e o pulo de US$ 100 do BennyCentral." }
 perguntas:
   - { p: "Tem viagem rápida no GTA 6?", r: "Não de graça. Você paga um táxi ou um carro do RydeMe e mais US$ 100 para pular o trajeto, ou pega ônibus e trem e pula a viagem no ponto." }
   - { p: "Como pular a corrida de táxi no GTA 6?", r: "Dentro do carro, mire no motorista com L2 (LT no Xbox) e peça para pular com triângulo (Y). Custa US$ 100 a mais que a corrida." }
-  - { p: "Quando libera o RydeMe no GTA 6?", r: "O capítulo exato não está fechado: o guia de viagem rápida do GamesRadar+ diz capítulo 2, e o guia do GTA+, do mesmo site, diz capítulo 1. O app cobra da conta BuckMe." }
+  - { p: "Quando libera o RydeMe no GTA 6?", r: "No capítulo 1, depois da missão Buck Me, segundo o Shacknews e o Beebom. GamesRadar+ e PowerPyx falam em capítulo 2. O app cobra da conta BuckMe." }
   - { p: "Dá para andar de trem no GTA 6?", r: "Dá. Espere o trem na estação, entre, sente segurando triângulo (Y) e escolha pular a viagem até outra parada." }
 ---
 
@@ -43,7 +47,7 @@ O táxi só aceita **dinheiro da carteira**. Se estiver sem, passe num caixa ele
 
 ## RydeMe
 
-O app **RydeMe** libera no começo da história: o GamesRadar+ diz capítulo 2 no guia de viagem rápida e capítulo 1 no guia do GTA+. Ele fica no celular, ao lado dos outros apps.
+O app **RydeMe** libera no **capítulo 1**, depois da missão **Buck Me**, a mesma que abre a conta no banco (Shacknews e Beebom). Ele fica no celular, ao lado dos outros apps. O GamesRadar+ e o PowerPyx falam em capítulo 2: se ele ainda não apareceu, siga a história.
 
 - Peça um carro para voltar ao esconderijo ou digite outro destino.
 - A corrida é cobrada da conta **BuckMe**, não da carteira.
@@ -66,7 +70,7 @@ O Kibbles Gaming pulou a viagem de trem até outra parada e foi deixado lá, sem
 | Jeito | Quando libera | Paga com | Pular o trajeto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Dinheiro da carteira | US$ 100 a mais |
-| RydeMe | Capítulo 1 ou 2 (o GamesRadar+ diz os dois) | Conta BuckMe | US$ 100 a mais |
+| RydeMe | Capítulo 1, depois da missão Buck Me | Conta BuckMe | US$ 100 a mais |
 | Ônibus e trem | Não informado | Dinheiro (valor não informado) | Segurar triângulo (Y) |
 
 O táxi é o mais prático porque vem até você. O ônibus e o trem pedem paciência, mas servem quando você já está perto de uma parada. Outros truques de deslocamento, como o piloto automático e a gasolina, estão em [recursos escondidos](../recursos-escondidos-gta-6/). Para guardar dinheiro no BuckMe e pagar o RydeMe, veja o [banco e caixa eletrônico](../banco-caixa-eletronico-gta-6/), e para saber onde fica cada região, o [mapa com as regiões](../mapa-gta-6-regioes-condados/).

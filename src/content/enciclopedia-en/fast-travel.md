@@ -9,7 +9,7 @@ apelidos: ["Fast travel", "Skip trip", "Taxi", "Paradise Taxi"]
 ficha:
   - { k: "Free map fast travel", v: "Doesn't exist" }
   - { k: "Paradise Taxi", v: "Chapter 1, paid in pocket cash" }
-  - { k: "RydeMe", v: "Chapter 2, charged to BuckMe" }
+  - { k: "RydeMe", v: "Chapter 1, after Buck Me; charged to BuckMe" }
   - { k: "Skipping the drive", v: "$100 extra in a taxi or RydeMe" }
   - { k: "Bus and train", v: "Hold Triangle (Y) to skip" }
 relacionados: ["rydeme", "buckme", "auto-drive", "map-index"]
@@ -20,9 +20,12 @@ fontes:
   - { tipo: youtube, canal: "Kibbles Gaming", url: "https://www.youtube.com/watch?v=bx2GmT6V32c", titulo: "GTA 6 Train Guide, How to Use a Train to Explore the Map While AFK and Fast Travel", minuto: "0:15", data: "2026-11-19T20:58:36-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe moved to Chapter 1, after the Buck Me mission (Shacknews and Beebom)." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Does GTA 6 have fast travel?", r: "Not free fast travel from the map. You can skip trips by paying for a taxi or a RydeMe car, or by riding a bus or train." }
@@ -36,7 +39,7 @@ perguntas:
 | Option | Unlocks | Paid with | Skipping |
 |---|---|---|---|
 | Paradise Taxi | Chapter 1 | Pocket cash | $100 extra |
-| RydeMe | Chapter 2 | BuckMe account | $100 extra |
+| RydeMe | Chapter 1, after Buck Me | BuckMe account | $100 extra |
 | Bus and train | Not stated | Cash | Hold Triangle (Y) |
 
 ## In the game

@@ -28,9 +28,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/", titulo: "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected", data: "2026-11-19T14:05:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/", titulo: "GTA 6 Has Aliens, And Here's How To Find Them", data: "2026-11-20T08:26:00-03:00" }
   - { tipo: youtube, canal: "GTA6 Drops", url: "https://www.youtube.com/watch?v=fWgDi82l4w8", titulo: "GTA 6 TROPHY GUIDE: 9 trophies you should unlock first (UFO, tank, cocktail + more)", minuto: "1:13", data: "2026-11-23T10:18:42-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Local do Rodgers Ranch acertado: fica a nordeste de Port Gellhorn, fora da cidade." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Onde fica Port Gellhorn no GTA 6?", r: "No condado de Kelly, em Leonida. É uma das seis regiões que a Rockstar lista na página oficial do jogo." }
@@ -50,7 +52,7 @@ perguntas:
 - **Moses:** a oficina dele registra e compra carros a partir do capítulo 2. Segundo o GameSpot, ele dá de graça a garagem **Port Gellhorn Station**, ao norte da oficina. Veja [como vender carro](../../dica/como-vender-carro-gta-6/).
 - **Dunk:** receptador de Port Gellhorn, liberado no capítulo 2. Veja [onde vender itens roubados](../../dica/onde-vender-itens-roubados-gta-6/).
 - **Gangue Kolt & Associates:** tem três esconderijos com cofre na cidade: o [Motel La Cascara (6969)](../../dica/senha-cofre-motel-la-cascara-gta-6/), o [Brooks Boatworks (6823)](../../dica/senha-cofre-brooks-boatworks-gta-6/) e o [boliche Kingpin Bowling (0300)](../../dica/senha-cofre-boliche-gta-6/).
-- **Estande de tiro:** o Rodgers Ranch fica no nordeste da cidade. Veja [guia da platina](../../dica/guia-platina-gta-6/).
+- **Estande de tiro:** o Rodgers Ranch fica a nordeste, fora da cidade. Veja [guia da platina](../../dica/guia-platina-gta-6/).
 
 ## Curiosidades
 

@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies", titulo: "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "MeuPS", url: "https://meups.com.br/noticias/maioria-de-gta-vi-ainda-esta-no-capitulo-3/", titulo: "Apenas 11% dos jogadores concluíram GTA VI; Maioria está no Capítulo 3", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "Adrenaline", url: "https://www.adrenaline.com.br/games/somente-11-dos-jogadores-de-gta-6-completaram-o-jogo-desde-sua-estreia/", titulo: "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/", titulo: "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch", data: "2026-12-21T08:41:01-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/", titulo: "GTA 6 Trophy Data Shows Almost 90% of Players Still Haven't Beaten the Story", data: "2026-12-21T13:27:12-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entraram os capítulos 1 e 2 na tabela de progresso, o recorde de velocidade de 21 h 38 min (Dexerto) e a leitura diferente do Xbox no Beebom." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou o bloco sobre quanta gente já zerou, um mês depois do lançamento, com dados do PSNProfiles e do TrueAchievements citados pelo GameSpot, Eurogamer, MeuPS e Adrenaline." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Publicada como confirmada: horas de quem zerou no Kotaku, no PC Gamer, no GamesRadar+ e no IGN (via PC Gamer), mais a estimativa do GamesRadar+ para história, missões opcionais e 100%." }
 perguntas:
@@ -34,6 +37,8 @@ perguntas:
 ---
 
 Zerar a história do GTA 6 leva **de 45 a 90 horas**, dependendo de quanto você para no caminho. Com todas as missões opcionais, conte **de 80 a 100 horas**. Para achar tudo e fazer todas as atividades, **mais de 200 horas**. Esses números vêm de quem já terminou o jogo para as reviews e da estimativa do GamesRadar+.
+
+E correndo muito? O jogador **EBen** zerou em **21 horas e 38 minutos**, a primeira marca verificada abaixo de 24 horas, segundo o Dexerto.
 
 Os nomes de lugares e missões estão em inglês, como saíram nos sites. No jogo em português eles podem aparecer traduzidos.
 
@@ -75,15 +80,17 @@ O Kotaku lembra que, pelo site HowLongToBeat, o GTA 5 leva **32 horas** para zer
 
 ## Quanta gente já zerou
 
-Pouca. Um mês depois do lançamento, **cerca de 11%** dos jogadores acompanhados pelos sites de troféus tinham terminado a história. No PlayStation, segundo o GameSpot:
+Pouca. Um mês depois do lançamento, **cerca de 11%** dos jogadores acompanhados pelos sites de troféus tinham terminado a história. No PlayStation, segundo o GameSpot e o Dexerto:
 
 | Até onde chegou | Jogadores |
 |---|---|
+| Terminou o capítulo 1 | 65,7% |
+| Terminou o capítulo 2 | 57,3% |
 | Terminou o capítulo 3 | 28,2% |
 | Terminou o capítulo 4 | 13,2% |
 | Terminou a história | Cerca de 11% |
 
-A platina estava com cerca de **2.100 pessoas**. No Xbox, as fontes não batem: o GameSpot fala em 11% e o MeuPS, em pouco mais de 12%.
+A platina estava com cerca de **2.100 pessoas**. No Xbox, as fontes não batem: o GameSpot e o Dexerto falam em 11%, o MeuPS, em pouco mais de 12%, e o Beebom, em 19%.
 
 Leia esses números com calma. Eles vêm de perfis públicos em dois sites de troféus, o **PSNProfiles** e o **TrueAchievements**, e não de todo mundo que comprou o jogo. Se você ainda não fechou o capítulo 3, está com mais de 70% desses jogadores.
 

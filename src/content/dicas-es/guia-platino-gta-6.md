@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=CiTdEbjcMlk", titulo: "How To Get The Personal Best Trophy - How To Speed Up Your Progression! - GTA 6", minuto: "0:00", data: "2026-11-23T20:10:12-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=c6hUJFuDcPs", titulo: "How To Get The Fair Game Trophy - Exact location And Prep Work (Any Chapter after 3) - GTA 6", minuto: "0:37", data: "2026-11-25T15:52:20-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T21:13:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Ubicación de Rodgers Ranch corregida: está al noreste de Port Gellhorn, fuera del pueblo." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuánto se tarda en sacar el platino de GTA 6?", r: "Unas 200 horas, según PowerPyx: de 60 a 80 horas de historia, unas 100 horas para el 100% y otras 10 de limpieza." }
@@ -74,7 +76,7 @@ Estos salen rápido y no dependen del final de la historia:
 ## Trofeos que piden más tiempo
 
 - **Personal Best:** **fuerza en el nivel 4** con Jason y con Lucia. Si entrenan juntos, tu pareja también gana. Jojo Gaming Guides muestra que en el **capítulo 5** la casa nueva tiene gimnasio: entrena, toma el **batido de proteína** del refrigerador, duerme y repite.
-- **The Shootist:** oro en todos los retos de los **campos de tiro**. Según GTA6 Drops hay dos: **Griffin Shooting Range**, en el noroeste de Vice City, y **Rodgers Ranch**, en el noreste de Port Gellhorn. El pase cuesta **$5**. Son 12 retos y 42 medallas. Consejos para cada uno en [armas doradas y campos de tiro](../armas-doradas-campo-de-tiro-gta-6/).
+- **The Shootist:** oro en todos los retos de los **campos de tiro**. Según GTA6 Drops hay dos: **Griffin Shooting Range**, en el noroeste de Vice City, y **Rodgers Ranch**, al noreste de Port Gellhorn, fuera del pueblo. El pase cuesta **$5**. Son 12 retos y 42 medallas. Consejos para cada uno en [armas doradas y campos de tiro](../armas-doradas-campo-de-tiro-gta-6/).
 - **Fair Game:** haz las cacerías de **Bret**, que pide 3 animales por vez. Después de unas 3 rondas te escribe sobre un ciervo que vio en Snapmatic y marca la zona **Brett's Legendary Buck** en el mapa. Ese ciervo de cornamenta enorme se ve **rojo** en los binoculares. Cázalo con el rifle que te dio Bret, acércate y **tómale una foto**: Bret llama y sale el trofeo. Se puede hacer después de la historia, según Jojo Gaming Guides. Más en [animales legendarios](../animales-legendarios-gta-6/).
 - **Master of None:** haz una vez cada actividad: pesca, caza, golf (devuelve los palos al final), campo de tiro, [billar](../billar-gta-6-donde-jugar/) (la partida de la historia no cuenta), baloncesto, un videojuego, una carrera y una acrobacia. Gaming With Josie hizo la última con un salto en paracaídas entre marcadores; PowerPyx habla de ganar la carrera y de cualquier acrobacia.
 - **Gunslinger:** derriba a 5 enemigos en un solo uso de **Combat Focus**. Come o báñate antes para llenar el Focus, usa adrenalina y un rifle, y busca grupos grandes en operaciones de pandillas.

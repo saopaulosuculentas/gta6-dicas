@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "19:29", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/", titulo: "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies", titulo: "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/", titulo: "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch", data: "2026-12-21T08:41:01-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/", titulo: "GTA 6 Trophy Data Shows Almost 90% of Players Still Haven't Beaten the Story", data: "2026-12-21T13:27:12-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added Chapters 1 and 2 to the progress table, the verified 21h 38m speedrun (Dexerto) and the split over Xbox numbers (Beebom)." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added how many players have finished the story one month after launch, using PSNProfiles and TrueAchievements data reported by GameSpot and Eurogamer." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Published as confirmed: completion times from Kotaku, PC Gamer, GamesRadar+ and IGN (via PC Gamer), plus the GamesRadar+ estimate for story, optional missions and 100%." }
 perguntas:
@@ -33,6 +36,8 @@ perguntas:
 ---
 
 Beating GTA 6's story takes **roughly 45 to 90 hours**, depending on how often you wander off. If you clear every optional mission as well, plan on **80 to 100 hours**. Finding every collectible and finishing every activity pushes it **past 200 hours**. Those numbers come from critics who finished the game for review and from the GamesRadar+ estimate.
+
+And at full speed? Speedrunner **EBen** finished in **21 hours and 38 minutes**, the first verified run under 24 hours, according to Dexerto.
 
 ## How long reviewers took
 
@@ -72,15 +77,17 @@ Kotaku points out that GTA 5 takes **32 hours** to rush through the story, per H
 
 ## How many players have finished it
 
-Not many. One month after launch, **about 11%** of the players tracked by trophy sites had finished the story. On PlayStation, according to GameSpot:
+Not many. One month after launch, **about 11%** of the players tracked by trophy sites had finished the story. On PlayStation, according to GameSpot and Dexerto:
 
 | How far they got | Players |
 |---|---|
+| Finished Chapter 1 | 65.7% |
+| Finished Chapter 2 | 57.3% |
 | Finished Chapter 3 | 28.2% |
 | Finished Chapter 4 | 13.2% |
 | Finished the story | About 11% |
 
-Around **2,100 people** had the platinum trophy.
+Around **2,100 people** had the platinum trophy. On Xbox, sources disagree: Dexerto says about 11% finished the story, Beebom says about 19%.
 
 Take these numbers with some care. They come from public profiles on two tracking sites, **PSNProfiles** and **TrueAchievements**, not from everyone who bought the game. If you haven't finished Chapter 3 yet, neither have more than 70% of those players.
 

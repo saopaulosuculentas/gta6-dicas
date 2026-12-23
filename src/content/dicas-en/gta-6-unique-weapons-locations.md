@@ -38,9 +38,13 @@ fontes:
   - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
   - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=aWZXwbPFTmk", titulo: "GTA 6 - Big Day Motel Room 115 | Safe Code, Stoner K17 MCD & Quinton Allen Card", minuto: "1:54", data: "2026-12-10T08:59:42-03:00" }
   - { tipo: youtube, canal: "KizzleGTA", url: "https://www.youtube.com/watch?v=RPXCpnODFcU", titulo: "GTA 6 - Ambrosia Motel Room 115 Safe Code & Map Location", minuto: "1:07", data: "2026-12-15T16:36:10-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/deadringer-1992/", titulo: "GTA 6 Deadringer 1992: Stats & How to Get It", data: "2026-11-25T10:09:59-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/money-bag-1992/", titulo: "GTA 6 Money Bag 1992: Stats & How to Get It", data: "2026-11-25T10:09:55-03:00" }
+  - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=lgyE7nrVkJE", titulo: "GTA 6: HIDDEN Legendary CAMPER Guide! How To Get The \"Deadringer\" & \"Money Bag\" Unique Weapons TODAY", minuto: "0:37", data: "2026-12-22T12:56:48-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-17T09:03:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added the Deadringer and Money Bag pistols, in a mobile home by the Moreau River in east Lummox County (Dexerto and Karpo Gaming)." }
   - { data: "2026-12-17T09:03:00-03:00", nota: "The Room 115 safe at the Big Day Motel, next to the Stoner K17, opens with 4242 (Games & More and KizzleGTA)." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Added two unique revolvers from illegal operations, shown in the HarryNinetyFour videos and named by one more channel each: Ride Free H&L .38 at the Biker Hideout (Perfect Score) and Kingfishers Akulus at Sunrise RV Park (Bawsarnold). The Palmer Fishing Warehouse safe code is now checked: 1886." }
   - { data: "2026-11-24T06:55:00-03:00", nota: "Clunker 556 now has two channels (ConCon): it's in the Brooks Boatworks office. Added the Scrapper VF5C at the La Cascara Motel (GosuNoob and ConCon)." }
@@ -99,6 +103,7 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Port Gellhorn | [Gutterland Moreland 850](../gta-6-bowling-alley-safe-code/) | Kingpin Bowling pool table |
 | Port Gellhorn | Gold weapon | Brooks Boatworks |
 | Near Ambrosia | Stoner K17 | Motel nightstand |
+| East Lummox County | Deadringer and Money Bag | Mobile home on the south bank of the Moreau River |
 | Far north | Dirty Drifter | Car trunk below the Bonanza lookout |
 
 Details for each are below. Names heard only in a voiceover may be spelled slightly differently in game.
@@ -391,6 +396,15 @@ A **fully automatic pistol**, according to Vexies.
 ## Dirty Drifter shotgun (Bonanza, far north)
 
 A sawed-off double barrel shown by Vexies. Go to the **lookout camp in Bonanza** at the top of the map, take the collectible and scan below with binoculars. Climb down to the **car** you spot and open the **trunk**.
+
+## Deadringer and Money Bag pistols (Moreau River mobile home)
+
+Both are in the same place: a **mobile home on the south bank of the Moreau River**, in east Lummox County. They're versions of the Duke 1922 and hold 8 rounds.
+
+1. Head to the mobile home. It **isn't marked on the map**.
+2. **Just open the door.** You don't have to break in. There are two bodies inside and nobody to fight.
+3. Grab the **Deadringer** off the floor and the **Money Bag** off the couch (Dexerto).
+4. Open the **safe** before you leave: Karpo Gaming found cash and an autographed Quinton collectible card.
 
 ## Gutterland Moreland 850 shotgun (Kingpin Bowling)
 

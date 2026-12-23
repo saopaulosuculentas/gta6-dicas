@@ -104,7 +104,7 @@ Ganó más de **$3,000** en un par de minutos. Benny no dice si necesita la Ulti
 Según BennyCentral, si pasas el cursor sobre un lugar para robar en el mapa, aparece una ficha con su **nivel de seguridad** y el **valor del botín**. Un almacén de seguridad alta, por ejemplo, paga hasta **$6,400**. Empieza por los de seguridad baja y ve subiendo, y usa tus **binoculares** para marcar enemigos a distancia antes de entrar. JorRaptor agrega que estas operaciones ilegales tienen un **tiempo de espera**: después de un rato puedes volver a robarlas, pero con **menos botín** que la primera vez, así que si las haces temprano vuelven antes. Al salir, revisa el ícono en el mapa para ver si te llevaste todo lo de valor.
 
 ### Gellhorn Raceway
-Si repetir los mismos robos te aburre, MrRoflWaffles sugiere correr en **Gellhorn Raceway**, que tiene su propio ícono en el mapa. Rentar un auto cuesta unos **$500**, una victoria paga hasta **$4,000** y una carrera dura unos cinco minutos. También sirve para practicar manejo.
+Si repetir los mismos robos te aburre, MrRoflWaffles sugiere correr en **Gellhorn Raceway**, que tiene su propio ícono en el mapa. Rentar un auto cuesta unos **$500**, una victoria paga hasta **$4,000** y una carrera dura unos cinco minutos. También sirve para practicar manejo. Las demás pistas están en [carreras de GTA 6](../carreras-gta-6-ubicaciones/).
 
 ### Eventos aleatorios en el mar
 Detente cuando pase algo raro. RageGamingVideos vio una explosión frente a la costa **al este de Key Lento**, encontró un tiburón atacando a un hombre, lo mató con el arpón del equipo de buceo y recogió del agua paquetes que pitaban: unos **$2,000** en droga para vender.

@@ -26,9 +26,12 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-gym-locations/", titulo: "GTA 6 All Gym Locations", data: "2026-11-20T00:17:12-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T23:09:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entrou a escolha dos esteroides na missão Making Gainz (GamesRadar+) e a correção do treino em dupla: na academia, quem vai junto também treina (Kotaku)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Entraram as 9 academias com preço (PowerPyx; o Dexerto confirma o total) e o que acontece quando você para de treinar: o nível cai (Dexerto e All Things How)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige o erro que deixava a barra do levantamento terra da academia sem uso (Kotaku e TechTudo). Link para a página da atualização." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "JuiceHead: a opção Simplified Mini Games, na aba Jogabilidade, tira o tempo certo dos gatilhos nos exercícios; e as barras de proteína do armário se repõem sozinhas. Link para a página de dificuldade." }
@@ -124,11 +127,20 @@ Não precisa economizar a barra: segundo o JuiceHead, as **barras de proteína d
 2. **Comece pela casa**, que é de graça, e vá para a academia quando tiver dinheiro.
 3. **Erre pouco.** No agachamento e no supino, errar o tempo falha a série ou machuca. Veja acima a diferença de opinião sobre o peso.
 4. **Respeite o tempo de espera.** O RageGamingVideos explica que cada treino só vale de novo depois que um cronômetro zera. Para subir rápido, faça **um treino de força, um de cárdio e um de foco a cada vez que o tempo zerar**.
-5. **Treine com os dois personagens.** O progresso é separado: o que o Jason treina não conta para a Lucia.
+5. **Leve o outro personagem para a academia.** O progresso é separado, mas quem vai junto **treina também**, segundo o Kotaku. Sozinho, o que o Jason treina não conta para a Lucia.
 6. **Barra de proteína corta a espera.** Segundo o Thalera, comer uma barra de proteína na cozinha da casa do Jason faz o tempo para treinar de novo cair bem mais rápido. A rotina dele: acordar, fazer 3 treinos no deck, bater no saco de pancada (fôlego), alimentar a cobra e arremessar no basquete (foco), e repetir no dia seguinte.
 7. **Cárdio de graça:** qualquer **natação** conta como cárdio. Basta entrar no mar e nadar. O BennyCentral completa o fôlego correndo e nadando depois do saco de pancada.
 8. **Cansou de apertar botão?** O Thalera lembra que em Configurações, na parte de acessibilidade da aba Jogabilidade, há uma assistência para apertar botão que facilita o aperta-aperta da academia. Veja as [melhores configurações do GTA 6](../melhores-configuracoes-gta-6/). Na mesma aba Jogabilidade fica a opção **Simplified Mini Games** (minigames simplificados), que vem desligada. O texto do jogo diz que ela facilita exercícios, ligação direta e basquete. O JuiceHead explica que, nos pesos, ela tira a parte de acertar o tempo nos gatilhos ao levantar e baixar o peso, o que ajuda muito quem treina todo dia. Mais opções desse tipo estão em [modo fácil e dificuldade](../dificuldade-modo-facil-gta-6/).
 9. **Treinar também libera um código.** O [código de colete](../codigo-colete-gta-6/) é liberado ao completar 100 treinos.
+
+## Making Gainz: aceitar ou recusar os esteroides?
+
+**Tanto faz para o resultado.** Nessa missão, o Nate oferece esteroides para a Lucia, e você tem poucos segundos para responder. O GamesRadar+ testou:
+
+- **Aceitar:** os comandos do resto do treino ficam um pouco mais fáceis.
+- **Recusar:** você precisa apertar mais os botões.
+
+Nenhuma escolha muda a missão, o romance com o Jason ou a saúde da Lucia depois. No fim, ela chega à **Força 5** se já estava na Força 4 com pouca gordura. O Jason continua com máximo de 4.
 
 ## O que ainda não se sabe
 

@@ -29,9 +29,12 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Mais 6 atalhos do Kotaku: pegar o saque segurando triângulo, jogar granada mirando, abrir o porta-malas dirigindo, se esconder no banco do carro, entrar no banco de trás e buscar o carro com o saque pelo Scooter Bros. RydeMe: capítulo 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o GamesRadar+ fala em capítulo 1 num guia e em capítulo 2 no outro, então a página não crava mais o capítulo." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Farol: um toque já alterna as luzes, segundo o GameLeap e o Gfinity. A página falava em dois toques, como a Kotaku." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Entraram 4 atalhos do Kotaku: rádio, faróis, gritar com motoristas e andar no convés do barco." }
@@ -71,6 +74,14 @@ O Kotaku listou estes:
 - **Faróis:** no carro, toque em **bolinha** (B no Xbox) para alternar entre apagado, baixo e alto. A Kotaku fala em dois toques; o menu de controles do jogo mostra um toque só.
 - **Gritar com motorista:** clique o **R3** (analógico direito).
 - **Andar no barco em movimento:** pilotando, toque duas vezes em **triângulo** (Y no Xbox): o personagem levanta e anda pelo convés com o barco seguindo.
+- **Pegar dinheiro e joias:** no roubo, **segure triângulo** (Y no Xbox). Não precisa apertar várias vezes. Vale para cofre também.
+- **Jogar granada mirando:** com a arma apontada, **segure R1** (RB no Xbox). Não precisa abrir a roda de armas.
+- **Abrir o porta-malas dirigindo:** segure **L1** (LB no Xbox) e pegue a arma longa sem descer. Trocar de roupa, só parado.
+- **Se esconder no carro:** segure **bolinha** (B no Xbox) e o personagem escorrega no banco. Se a polícia chegar perto demais, ela vê.
+- **Entrar no banco de trás:** segure **triângulo** (Y no Xbox) para sentar no lugar mais próximo.
+- **Buscar o saque sem carregar bolsa:** deixe tudo no carro, vá para um lugar seguro e chame o carro pelo **Scooter Bros**. O saque vem junto.
+
+O carro também pode [andar sozinho com um tijolo no acelerador](../carro-andar-sozinho-acelerador-gta-6/).
 
 ## Sentar em qualquer lugar
 
@@ -115,7 +126,7 @@ O KhrazeGaming diz que outros serviços de táxi liberam mais para a frente na h
 O que o GamesRadar+ acrescenta sobre cada jeito de viajar:
 
 - **Paradise Taxi:** o número chega numa missão do capítulo 1 e fica nos contatos do celular. Só aceita **dinheiro vivo**, então tenha notas na carteira ou passe num caixa eletrônico antes.
-- **RydeMe:** libera no **capítulo 1 ou 2** (o GamesRadar+ diz os dois) e cobra direto da conta **BuckMe**, não da carteira. No capítulo 3 dá para abrir a conta **BuckMe Premium**, que entre outras vantagens dá **20% de desconto** em toda corrida do RydeMe.
+- **RydeMe:** libera no **capítulo 1**, depois da missão Buck Me (o GamesRadar+ e o PowerPyx falam em capítulo 2), e cobra direto da conta **BuckMe**, não da carteira. No capítulo 3 dá para abrir a conta **BuckMe Premium**, que entre outras vantagens dá **20% de desconto** em toda corrida do RydeMe.
 - **Ônibus e trem:** também servem. Segure o **direcional para baixo** para ver os pontos e estações por perto, espere no ponto, embarque, escolha o destino na linha e **segure triângulo** para pular a viagem.
 
 Para ter ideia de preço, o Imack Studios marcou a casa do Jason saindo de Vice City e o Paradise Taxi cobrou **US$ 268** pela corrida. Ele não tinha o dinheiro na hora. Tudo sobre os três jeitos, com os preços, está em [viagem rápida no GTA 6](../viagem-rapida-gta-6/).

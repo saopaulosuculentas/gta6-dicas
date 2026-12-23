@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-change-license-plates/", titulo: "GTA 6: How to Change License Plates", data: "2026-11-23T15:24:24-03:00" }
   - { tipo: site, canal: "Gamer Tweak", url: "https://gamertweak.com/how-to-swap-plates-gta-6/", titulo: "How to Swap Plates in GTA 6", data: "2026-12-04T17:51:40-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "38:50", data: "2026-11-20T00:37:49-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-12-22T23:42:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entrou o aviso sobre carros únicos: ao registrar, eles perdem o nome especial e a placa original (GamesFuze)." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Publicada como confirmada: o caminho Cosmetics e Plates está no GamesFuze e no All Things How. Os preços são do All Things How e batem com os do Gamer Tweak. A troca de placa no registro também aparece no vídeo do Typical Gamer." }
 perguntas:
   - { p: "Onde trocar a placa do carro no GTA 6?", r: "Numa oficina de personalização, como a Coastal Auto Care. No menu, abra Cosmetics e depois Plates." }
@@ -66,6 +68,8 @@ Registre o carro. Na opção **Register**, o jogo avisa que vai trocar as placas
 - **Depois:** qualquer **Pay 'n' Spray**, conforme a história avança.
 - **Preço:** muda com o carro. O Typical Gamer viu **US$ 29.900** num superesportivo.
 - **Vaga:** você precisa de espaço livre na garagem.
+
+**Cuidado com carro único.** Segundo o GamesFuze, ao registrar um carro com **ícone dourado**, ele perde o nome especial e a placa original vira uma comum. As peças ficam. No registro com o Moses, o Hydra BR mostra que o carro precisa ser pintado; a pintura original volta depois, na Vice Auto Customs, por US$ 185.
 
 Carro com rastreador tem regra própria: veja [como registrar com rastreador avançado](../rastreador-avancado-como-registrar-gta-6/). E, se a ideia é lucrar, compare com o [preço de venda do carro](../como-vender-carro-gta-6/).
 

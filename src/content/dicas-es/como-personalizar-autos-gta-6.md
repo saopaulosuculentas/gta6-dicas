@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "GameSpot", url: "https://www.youtube.com/watch?v=dOm2fmIqBYk", titulo: "GTA 6 - How To Become A Carjacking Pro (Everything You Need To Know)", minuto: "2:03", data: "2026-11-19T14:00:35-03:00" }
   - { tipo: youtube, canal: "Android Gamer", url: "https://www.youtube.com/watch?v=ExBgK-R5IMA", titulo: "GTA 6 - COMO PEGAR O CARRO DO BRIAN *Mitsubishi Eclipse* de VELOZES E FURIOSOS [Easter egg]", minuto: "6:05", data: "2026-11-19T13:12:33-03:00" }
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-22T21:08:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Resuelta la duda de la pintura original: el taller ofrece Restore Paint Job después del Pay 'n' Spray (GamesFuze). Enlaces al neón y a la restauración de autos viejos." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se personalizan los autos en GTA 6?", r: "En un taller de personalización. El primero se abre temprano, cerca de la casa de Jason: Coastal Auto Care." }
@@ -56,6 +58,8 @@ En el menú de motor del video de Bombastic, solo **Full Engine** estaba disponi
 
 A Bombastic le sorprendió la cantidad de opciones y se preguntó si todos los autos del juego tienen tantas. Ninguno de los videos muestra el precio de las piezas.
 
+¿Quieres luces debajo del auto? Mira [cómo desbloquear el neón](../luces-de-neon-auto-gta-6/). ¿Encontraste una chatarra? Mira [cómo restaurar autos abandonados](../restaurar-autos-abandonados-gta-6/).
+
 ## El kit de la edición Ultimate
 
 En la sección de kits completos, Bombastic encontró uno que solo estaba ahí porque tiene la **edición Ultimate**, y se lo puso al auto. Camodo Gaming dice lo mismo: quien pagó la edición más cara recibe kits exclusivos.
@@ -73,4 +77,4 @@ Android Gamer llevó al taller un auto que no estaba a su nombre. El juego le co
 
 Un auto chocado no acepta pintura nueva. Camodo Gaming intentó pintar uno abollado y el juego le pidió **repararlo primero**. El taller le avisó lo mismo a Android Gamer: la reparación va antes de cualquier cambio.
 
-Cuidado con la pintura original. Después de pintarlo, Camodo perdió el diseño que traía el auto. Pensó que quizá se podía recuperar en un taller de personalización, pero no lo probó, y dijo que si no, cargaría la partida. Si te gusta la pintura que trae, **guarda antes** de tocar nada: mira [cómo guardar la partida](../como-guardar-la-partida-gta-6/).
+Cuidado con la pintura original. Después de pintarlo, Camodo perdió el diseño que traía el auto. Sí se puede recuperar: según GamesFuze, después del Pay 'n' Spray ve **directo a un taller de personalización** y acepta **Restore Paint Job**, que se paga. Vuelve la pintura que tenía antes de esa visita, pero no todos los diseños únicos. Si te gusta la pintura que trae, **guarda antes** de tocar nada: mira [cómo guardar la partida](../como-guardar-la-partida-gta-6/).

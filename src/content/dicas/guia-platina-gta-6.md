@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=CiTdEbjcMlk", titulo: "How To Get The Personal Best Trophy - How To Speed Up Your Progression! - GTA 6", minuto: "0:00", data: "2026-11-23T20:10:12-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=c6hUJFuDcPs", titulo: "How To Get The Fair Game Trophy - Exact location And Prep Work (Any Chapter after 3) - GTA 6", minuto: "0:37", data: "2026-11-25T15:52:20-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Local do Rodgers Ranch acertado: fica a nordeste de Port Gellhorn, fora da cidade." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Entraram o Fair Game (Jojo Gaming Guides) e o Master of None (Gaming With Josie), conferidos com o PowerPyx." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o roteiro e os números são do PowerPyx; os troféus rápidos (coquetel, tanque, avião, Banshee, OVNI, joalheria e estande de tiro) batem com o vídeo do GTA6 Drops; o Personal Best, com o Jojo Gaming Guides." }
@@ -75,7 +77,7 @@ Estes saem rápido e não dependem do fim da história:
 ## Troféus que pedem mais tempo
 
 - **Personal Best:** **força no nível 4** com o Jason e com a Lucia. Treinando juntos, o parceiro ganha também. O Jojo Gaming Guides mostra que, no **capítulo 5**, a casa nova tem academia: treine, tome o **shake de proteína** da geladeira, durma e repita.
-- **The Shootist:** ouro em todos os desafios dos **estandes de tiro**. Segundo o GTA6 Drops, são dois estandes: o **Griffin Shooting Range**, no noroeste de Vice City, e o **Rodgers Ranch**, no nordeste de Port Gellhorn. O passe custa **US$ 5**. São 12 desafios e 42 medalhas. Dicas de cada um em [arma dourada e estandes de tiro](../arma-dourada-estande-de-tiro-gta-6/).
+- **The Shootist:** ouro em todos os desafios dos **estandes de tiro**. Segundo o GTA6 Drops, são dois estandes: o **Griffin Shooting Range**, no noroeste de Vice City, e o **Rodgers Ranch**, a nordeste de Port Gellhorn, fora da cidade. O passe custa **US$ 5**. São 12 desafios e 42 medalhas. Dicas de cada um em [arma dourada e estandes de tiro](../arma-dourada-estande-de-tiro-gta-6/).
 - **Fair Game:** faça as caçadas do **Bret**, que pede 3 animais por vez. Depois de umas 3 rodadas, ele manda mensagem sobre um cervo que viu no Snapmatic e marca a área **Brett's Legendary Buck** no mapa. Esse cervo de galhada enorme aparece **vermelho** no binóculo. Abata com o rifle que o Bret te deu, vá até o corpo e **tire uma foto**: o Bret liga e o troféu sai. Dá para fazer depois do fim da história, segundo o Jojo Gaming Guides.
 - **Master of None:** faça uma vez cada atividade: pesca, caça, golfe (devolva os tacos no fim), estande de tiro, [sinuca](../sinuca-gta-6-onde-jogar/) (a partida da história não conta), basquete, um videogame, uma corrida e uma manobra. O Gaming With Josie fez a última com um salto de paraquedas por marcadores; o PowerPyx fala em vencer a corrida e em qualquer manobra.
 - **Gunslinger:** derrube 5 inimigos num único uso do **foco de combate**. Coma ou tome banho antes para encher o foco, use adrenalina e um fuzil, e procure grupos grandes em operações de gangue.

@@ -25,13 +25,15 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-12-02T04:37:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Local do Rodgers Ranch acertado: fica a nordeste de Port Gellhorn, fora da cidade." }
   - { data: "2026-12-02T04:37:00-03:00", nota: "Entraram os prêmios das medalhas de ouro (foco máximo e três armas exclusivas), segundo o RageGamingVideos." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde tem estande de tiro no GTA 6?", r: "São dois: o Griffin Shooting Range, em Balsero, a oeste de Vice City, e o Rodgers Ranch, no nordeste de Port Gellhorn." }
+  - { p: "Onde tem estande de tiro no GTA 6?", r: "São dois: o Griffin Shooting Range, em Balsero, a oeste de Vice City, e o Rodgers Ranch, a nordeste de Port Gellhorn, fora da cidade." }
   - { p: "Quanto custa o estande de tiro no GTA 6?", r: "A entrada custa US$ 5, segundo o GTA6 Drops e a ficha do Griffin Shooting Range mostrada pelo Millzaa." }
   - { p: "Como pegar o troféu The Shootist?", r: "Tire ouro em todos os desafios dos dois estandes. São 12 desafios e 42 medalhas." }
 ---
@@ -41,7 +43,7 @@ perguntas:
 ## Onde ficam
 
 - **Griffin Shooting Range:** em **Balsero**, a oeste de Vice City. A ficha do mapa diz que o lugar também **vende armas e acessórios**, e a entrada custa **US$ 5**.
-- **Rodgers Ranch:** no nordeste de **Port Gellhorn**.
+- **Rodgers Ranch:** a nordeste de **Port Gellhorn**, fora da cidade.
 
 Do outro lado da rua do Griffin fica o trailer com o **lança-foguetes** e a pistola-metralhadora única Conspiracist Type 9. Veja [onde achar o lança-foguetes](../../dica/lanca-foguetes-onde-achar-gta-6/).
 

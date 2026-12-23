@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=CiTdEbjcMlk", titulo: "How To Get The Personal Best Trophy - How To Speed Up Your Progression! - GTA 6", minuto: "0:00", data: "2026-11-23T20:10:12-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=c6hUJFuDcPs", titulo: "How To Get The Fair Game Trophy - Exact location And Prep Work (Any Chapter after 3) - GTA 6", minuto: "0:37", data: "2026-11-25T15:52:20-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Fixed the Rodgers Ranch location: it sits northeast of Port Gellhorn, outside town." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Added Fair Game (Jojo Gaming Guides) and Master of None (Gaming With Josie), checked against PowerPyx." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as confirmed: the roadmap and the numbers come from PowerPyx. The quick trophies (cocktail, tank, plane, Banshee, UFO, jewelry store and shooting range) match GTA6 Drops' video, and Personal Best matches Jojo Gaming Guides." }
@@ -76,7 +78,7 @@ These are quick and don't depend on finishing the story:
 ## Trophies that take longer
 
 - **Personal Best:** reach **strength level 4** with both Jason and Lucia. If you train together, your partner gains too. Jojo Gaming Guides shows that in **Chapter 5** the new house has a gym: work out, drink the **protein shake** from the fridge, sleep and repeat.
-- **The Shootist:** gold in every **shooting range** challenge. According to GTA6 Drops, there are two ranges: **Griffin Shooting Range** in northwest Vice City and **Rodgers Ranch** in northeast Port Gellhorn. A pass costs **$5**. There are 12 challenges and 42 medals. Tips for each one are in our [gold weapons and shooting range guide](../gta-6-gold-weapons-shooting-range/).
+- **The Shootist:** gold in every **shooting range** challenge. According to GTA6 Drops, there are two ranges: **Griffin Shooting Range** in northwest Vice City and **Rodgers Ranch**, northeast of Port Gellhorn and outside town. A pass costs **$5**. There are 12 challenges and 42 medals. Tips for each one are in our [gold weapons and shooting range guide](../gta-6-gold-weapons-shooting-range/).
 - **Fair Game:** do **Bret's** hunts, three animals at a time. After about three rounds he texts you about a buck he saw on Snapmatic and marks **Brett's Legendary Buck** on the map. The huge-antlered deer shows up **red** in your binoculars. Take it down with the rifle Bret gave you, walk to the body and **take a photo**: Bret calls and the trophy pops. You can do it after the story ends, according to Jojo Gaming Guides.
 - **Master of None:** try each activity once: fishing, hunting, golf (return the clubs at the end), shooting range, [pool](../gta-6-pool-locations-opponents/) (the story match doesn't count), basketball, a video game, a race and a stunt. Gaming With Josie did the last one with a parachute jump through markers; PowerPyx says to win the race and do any stunt.
 - **Gunslinger:** take down 5 enemies in a single use of **combat Focus**. Eat or shower first to fill your Focus, use adrenaline and a rifle, and look for big groups in gang operations.

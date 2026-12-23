@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-change-license-plates/", titulo: "GTA 6: How to Change License Plates", data: "2026-11-23T15:24:24-03:00" }
   - { tipo: site, canal: "Gamer Tweak", url: "https://gamertweak.com/how-to-swap-plates-gta-6/", titulo: "How to Swap Plates in GTA 6", data: "2026-12-04T17:51:40-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "38:50", data: "2026-11-20T00:37:49-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-12-22T23:42:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Added a warning about one-off cars: registering them removes the special name and the original plate (GamesFuze)." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Published as confirmed: the Cosmetics and Plates menu is in GamesFuze and All Things How. Prices come from All Things How and match Gamer Tweak's. New plates on registration also show up in Typical Gamer's video." }
 perguntas:
   - { p: "Where do you change your license plate in GTA 6?", r: "At a tuning shop such as Coastal Auto Care. Open Cosmetics in the menu, then Plates." }
@@ -65,6 +67,8 @@ Register the car. The **Register** option tells you the game will swap the plate
 - **Later on:** any **Pay 'n' Spray**, as the story moves along.
 - **Price:** depends on the car. Typical Gamer was quoted **$29,900** for a supercar.
 - **Space:** you need an open garage slot.
+
+**Careful with one-off cars.** GamesFuze says registering a car with a **gold icon** removes its special name and swaps the original plate for a generic one. The parts stay.
 
 Cars with trackers follow their own rules: see [how to register advanced tracker cars](../gta-6-advanced-tracker-register-cars/). If you'd rather cash out, compare with [what the car sells for](../gta-6-how-to-sell-cars/).
 

@@ -14,15 +14,19 @@ fontes:
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-rydeme-app-how-to-book-a-ride/", titulo: "GTA 6 RydeMe App: How to Book a Ride and What It Costs", data: "2026-12-17T19:06:41-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe: Shacknews dice que la app llega después de la misión Buck Me, la 12 del capítulo 1, y Beebom dice lo mismo. GamesRadar+ y PowerPyx hablan del capítulo 2, y la página lo avisa." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: el capítulo en que se abre queda sin confirmar, porque dos guías de GamesRadar+ no coinciden (capítulo 1 y capítulo 2)." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Hay viaje rápido en GTA 6?", r: "Gratis, no. Pagas un taxi o un auto de RydeMe y otros $100 para saltarte el trayecto, o tomas el autobús o el tren y saltas el viaje desde adentro." }
   - { p: "¿Cómo se salta el viaje en taxi en GTA 6?", r: "Dentro del auto, enfoca al conductor con L2 (LT en Xbox) y pide saltar con Triángulo (Y). Cuesta $100 además de la tarifa." }
-  - { p: "¿Cuándo se desbloquea RydeMe en GTA 6?", r: "El capítulo exacto no está claro: la guía de viaje rápido de GamesRadar+ dice capítulo 2, y su guía de GTA+ dice capítulo 1. La app cobra de tu cuenta BuckMe." }
+  - { p: "¿Cuándo se desbloquea RydeMe en GTA 6?", r: "En el capítulo 1, después de la misión Buck Me, según Shacknews y Beebom. GamesRadar+ y PowerPyx dicen capítulo 2. La app cobra de tu cuenta BuckMe." }
   - { p: "¿Se puede viajar en tren en GTA 6?", r: "Sí. Espéralo en la estación, sube, siéntate manteniendo Triángulo (Y) y elige saltar el viaje hasta otra parada." }
 ---
 
@@ -42,7 +46,7 @@ El taxi solo acepta **efectivo**. Si no llevas, pasa antes por un cajero. Imack 
 
 ## RydeMe
 
-La app **RydeMe** se abre al principio de la historia: GamesRadar+ dice capítulo 2 en su guía de viaje rápido y capítulo 1 en la de GTA+. Está en el celular, con las demás.
+La app **RydeMe** se abre en el **capítulo 1**, después de **Buck Me**, la misión que te abre la cuenta del banco (Shacknews y Beebom). Está en el celular, con las demás. GamesRadar+ y PowerPyx dicen capítulo 2: si todavía no la tienes, sigue la historia.
 
 - Pide un auto para volver a tu casa o escribe otro destino.
 - El viaje se cobra de tu cuenta **BuckMe**, no de la cartera.
@@ -65,7 +69,7 @@ Kibbles Gaming saltó hasta otra parada y lo dejaron ahí, sin poder volver al m
 | Opción | Cuándo se abre | Se paga con | Saltar el trayecto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Efectivo | $100 más |
-| RydeMe | Capítulo 1 o 2 (GamesRadar+ dice ambos) | Cuenta BuckMe | $100 más |
+| RydeMe | Capítulo 1, después de Buck Me | Cuenta BuckMe | $100 más |
 | Autobús y tren | No se sabe | Efectivo (monto no informado) | Mantener Triángulo (Y) |
 
 El taxi es lo más práctico porque va hasta ti. El autobús y el tren piden paciencia, pero sirven si ya estás cerca de una parada. Si prefieres ir por aire, mira dónde está [el primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/), cerca de la casa de Jason.

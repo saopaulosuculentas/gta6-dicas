@@ -25,9 +25,12 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T00:02:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Six more shortcuts from Kotaku: hold triangle to grab loot, throw a grenade while aiming, open the trunk while driving, hide in your car seat, get in the back seat and have Scooter Bros bring your loot. RydeMe unlocks in Chapter 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: GamesRadar+ says Chapter 1 in one guide and Chapter 2 in another, so the page no longer commits to one." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Headlights: a single tap cycles them, per GameLeap and Gfinity. The page said double-tap, as Kotaku does." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Added 4 Kotaku shortcuts: radio, headlights, yelling at drivers and walking the deck of a moving boat." }
@@ -100,7 +103,7 @@ The button to skip depends on who you ask: Kotaku holds the left trigger to focu
 GamesRadar+ adds a few details on each way to get around:
 
 - **Paradise Taxi:** you get the number during a Chapter 1 mission, and it sits in your phone contacts. It takes **cash only**, so carry some bills or hit an ATM first.
-- **RydeMe:** unlocks in **Chapter 1 or 2** (GamesRadar+ says both) and charges your **BuckMe** bank account rather than your wallet. In Chapter 3 you can sign up for **BuckMe Premium**, and one of its perks is **20% off** every RydeMe trip.
+- **RydeMe:** unlocks in **Chapter 1**, after Buck Me (GamesRadar+ and PowerPyx say Chapter 2), and charges your **BuckMe** bank account rather than your wallet. In Chapter 3 you can sign up for **BuckMe Premium**, and one of its perks is **20% off** every RydeMe trip.
 - **Buses and trains:** they work too. Hold **down on the D-pad** to see nearby stops and stations, wait at the stop, board, pick a destination on the line and **hold Triangle** to skip the journey.
 
 For a sense of cost, Imack Studios set Jason's house as the destination from Vice City and Paradise Taxi wanted **$268** for the ride, which he couldn't cover at the time. Every option, with prices, is in [how to fast travel in GTA 6](../gta-6-fast-travel/).
@@ -180,4 +183,12 @@ Kotaku rounded these up:
 - **Headlights:** in a car, tap **circle** (B on Xbox) to cycle off, low and high beams. Kotaku describes a double-tap, but the game's control menu lists a single press.
 - **Yell at drivers:** click **R3**.
 - **Walk around a moving boat:** while driving one, double-tap **triangle** (Y on Xbox) to stand up and walk the deck as the boat keeps going.
+- **Grab cash and jewelry:** during a robbery, **hold triangle** (Y on Xbox) instead of tapping it. It works on safes too.
+- **Throw a grenade while aiming:** with your gun up, **hold R1** (RB on Xbox). No weapon wheel needed.
+- **Open the trunk while driving:** hold **L1** (LB on Xbox) to grab a long gun without getting out. You can't change outfits this way.
+- **Hide in your car:** hold **circle** (B on Xbox) and your character slides down in the seat. If cops get too close, they'll still spot you.
+- **Get in the back seat:** hold **triangle** (Y on Xbox) to take the nearest seat.
+- **Skip carrying bags:** leave the loot in your car, get somewhere safe and call the car with **Scooter Bros**. The loot comes with it.
+
+You can also make a car [drive itself with a brick on the accelerator](../gta-6-jam-accelerator-car-drives-itself/).
 - **Dropkick someone:** run at them unarmed and tap **square** (X on Xbox) just before contact. The rest are in [fighting moves](../gta-6-fighting-moves-dropkick-suplex-controls/).

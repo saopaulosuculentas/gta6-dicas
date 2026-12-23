@@ -8,7 +8,7 @@ apelidos: ["Fast travel", "Pular viagem", "Táxi"]
 ficha:
   - { k: "Viagem grátis pelo mapa", v: "Não existe" }
   - { k: "Paradise Taxi", v: "Capítulo 1, paga com dinheiro vivo" }
-  - { k: "RydeMe", v: "Capítulo 2, paga pela conta BuckMe" }
+  - { k: "RydeMe", v: "Capítulo 1, depois da missão Buck Me; paga pela conta BuckMe" }
   - { k: "Pular o trajeto", v: "US$ 100 a mais no táxi e no RydeMe" }
   - { k: "Ônibus e trem", v: "Segure triângulo (Y) para pular" }
 relacionados: ["rydeme", "buckme", "piloto-automatico", "indice-do-mapa"]
@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "Kibbles Gaming", url: "https://www.youtube.com/watch?v=bx2GmT6V32c", titulo: "GTA 6 Train Guide, How to Use a Train to Explore the Map While AFK and Fast Travel", minuto: "0:15", data: "2026-11-19T20:58:36-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe passa para o capítulo 1, depois da missão Buck Me (Shacknews e Beebom)." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "O GTA 6 tem viagem rápida?", r: "Não tem viagem rápida grátis clicando no mapa. Dá para pular trajetos pagando o táxi, o RydeMe ou usando ônibus e trem." }
@@ -35,7 +38,7 @@ perguntas:
 | Jeito | Libera | Paga com | Pular o trajeto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Dinheiro da carteira | US$ 100 a mais |
-| RydeMe | Capítulo 2 | Conta BuckMe | US$ 100 a mais |
+| RydeMe | Capítulo 1, depois de Buck Me | Conta BuckMe | US$ 100 a mais |
 | Ônibus e trem | Não informado | Dinheiro | Segurar triângulo (Y) |
 
 ## No jogo

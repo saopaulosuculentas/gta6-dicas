@@ -13,13 +13,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/", titulo: "GTA 6 All Shooting Range Gold Medal Challenges", data: "2026-11-18T09:18:37-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-gold-camo-in-gta-6/", titulo: "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)", data: "2026-12-19T04:40:00-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
+  - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Se agregó cómo reconocer Rodgers Ranch desde la carretera: un cartel rojo en la entrada de tierra." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicado como confirmado: Beebom y GamesFuze muestran que Gold Plating se desbloquea con los 42 oros, y PowerPyx da los mismos 12 retos. La mayoría de los consejos de tiro son de PowerPyx y los pasos en la tienda, de Beebom." }
 perguntas:
   - { p: "¿Cómo se consiguen armas doradas en GTA 6?", r: "Gana las 42 medallas de oro de los dos campos de tiro. Después, en cualquier Ammu-Nation, modifica un arma y elige Gold Plating en Special Colors." }
-  - { p: "¿Dónde están los campos de tiro de GTA 6?", r: "Son dos: Griffin Shooting Range, en el noroeste de Vice City, en la parte norte de Balsero, y Rodgers Ranch, al noreste de Port Gellhorn." }
+  - { p: "¿Dónde están los campos de tiro de GTA 6?", r: "Son dos: Griffin Shooting Range, en el noroeste de Vice City, en la parte norte de Balsero, y Rodgers Ranch, al noreste de Port Gellhorn, fuera del pueblo. Busca el cartel rojo en la entrada de tierra." }
   - { p: "¿Hay que llevar un arma al campo de tiro?", r: "No. Puedes usar la tuya si es del tipo que piden o rentar una por $10. Según PowerPyx, las rentadas alcanzan para todos los oros." }
   - { p: "¿Qué trofeo dan los campos de tiro?", r: "The Shootist, de plata en PS5 y de 40G en Xbox. Los 42 oros también son obligatorios para el 100%." }
 ---

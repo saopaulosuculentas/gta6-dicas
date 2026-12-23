@@ -31,9 +31,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Seis atajos más de Kotaku: tomar el botín manteniendo triángulo, lanzar una granada mientras apuntas, abrir el maletero al manejar, esconderte en el asiento, subir atrás y pedir el auto con el botín por Scooter Bros." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Luces: un solo toque las cambia, según GameLeap y Gfinity. La página decía dos, como Kotaku." }
   - { data: "2026-12-22T21:36:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -54,6 +56,13 @@ GTA 6 tiene muchas funciones que no explica: **enderezar un auto volcado con las
 | Gritarle a otro conductor | Clic en **R3** |
 | Dejar el motor y la radio encendidos | **Triángulo**, dos veces, al bajarte |
 | Caminar por un barco en marcha | **Triángulo**, dos veces, mientras manejas |
+| Tomar dinero y joyas en un robo | **Mantén triángulo**, sin apretar varias veces |
+| Lanzar una granada mientras apuntas | **Mantén R1** |
+| Abrir el maletero mientras manejas | **Mantén L1** (sirve para armas, no para ropa) |
+| Esconderte en el asiento del auto | **Mantén círculo** |
+| Subir al asiento de atrás | **Mantén triángulo** |
+| Traer el botín sin cargar bolsas | Déjalo en el auto y pídelo por **Scooter Bros** |
+| Hacer que el auto avance solo | [Ladrillo en el acelerador](../auto-solo-acelerador-trabado-gta-6/) |
 | Sentarte o apoyarte | Mantén **Círculo** a pie |
 | Direccionales | Cruceta a la izquierda o a la derecha |
 | Escanear con WAiNK | Mantén la cruceta hacia **arriba** |

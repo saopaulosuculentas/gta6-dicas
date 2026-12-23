@@ -62,7 +62,7 @@ Repare que o troféu de cada capítulo leva o nome do capítulo seguinte. Para s
 
 | Troféu | O que fazer | Tipo | G |
 |---|---|---|---|
-| Road to Rehabilitation | Terminar a última missão do Andy | Bronze | 15 |
+| Road to Rehabilitation | Terminar a última [missão da Andy](../missoes-da-andy-cellerica-gta-6/) | Bronze | 15 |
 | This Was No Boat Accident | Terminar a última missão do Kenton | Bronze | 15 |
 | The Lone Rider | Terminar a última missão do Billy | Bronze | 15 |
 | Supply & Demand | Terminar a última missão do Randy | Bronze | 20 |

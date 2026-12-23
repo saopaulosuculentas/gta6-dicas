@@ -26,13 +26,15 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats and how to unlock them for PS5 and Xbox", data: "2026-11-18T12:08:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game - Best Gun & More! (Chapters 1 to 5)", minuto: "0:47", data: "2026-12-01T19:00:25-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-02T04:37:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Fixed the Rodgers Ranch location: it sits northeast of Port Gellhorn, outside town." }
   - { data: "2026-12-02T04:37:00-03:00", nota: "Added the gold medal rewards (max focus and three exclusive weapons), according to RageGamingVideos." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in Balsero, on the west side of Vice City, and Rodgers Ranch in northeast Port Gellhorn." }
+  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in Balsero, on the west side of Vice City, and Rodgers Ranch, northeast of Port Gellhorn." }
   - { p: "How much does the shooting range cost in GTA 6?", r: "A pass costs $5, according to GTA6 Drops and the Griffin Shooting Range map card shown by Millzaa." }
   - { p: "How do you get The Shootist trophy?", r: "Win gold in every challenge at both ranges. There are 12 challenges and 42 medals in total." }
 ---
@@ -42,7 +44,7 @@ perguntas:
 ## Where they are
 
 - **Griffin Shooting Range:** in **Balsero**, on the west side of Vice City. Millzaa opened its map card: the range also **sells guns and gear**, and the waiver costs **$5**.
-- **Rodgers Ranch:** in northeast **Port Gellhorn**, according to GTA6 Drops.
+- **Rodgers Ranch:** northeast of **Port Gellhorn**, outside town, according to GTA6 Drops.
 
 Right across the street from the Griffin range, a trailer hides a cellar with a [rocket launcher](../rocket-launcher/) and the [Conspiracist Type 9](../conspiracist-type-9/). See the [rocket launcher location](../../tip/gta-6-rocket-launcher-location/).
 

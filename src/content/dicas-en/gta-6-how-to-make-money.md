@@ -106,7 +106,7 @@ He made over **$3,000** in a couple of minutes. Benny doesn't say whether it nee
 According to BennyCentral, hovering over a robbery spot on the map brings up a card with its **security level** and **take value**. A high security warehouse, for example, pays up to **$6,400**. Start with the low security ones and work your way up, and use your **binoculars** to tag enemies from a distance before going in. JorRaptor adds that these illegal operations run on a **cooldown**: after a while you can rob them again, but for **less loot** than the first time, so hitting them early means they come back sooner. When you leave, check the icon on the map to see whether you got every valuable.
 
 ### Gellhorn Raceway
-If doing the same robberies over and over gets old, MrRoflWaffles suggests racing at **Gellhorn Raceway**, which has its own icon on the map. Renting a car costs around **$500**, a win pays up to **$4,000** and a race takes about five minutes. It's decent driving practice too.
+If doing the same robberies over and over gets old, MrRoflWaffles suggests racing at **Gellhorn Raceway**, which has its own icon on the map. Renting a car costs around **$500**, a win pays up to **$4,000** and a race takes about five minutes. It's decent driving practice too. For every other track, see [all 40 races](../gta-6-race-locations/).
 
 ### Random events at sea
 Stop when something weird happens. RageGamingVideos saw an explosion off the coast **east of Key Lento**, found a shark attacking a man, killed it with the speargun from the scuba kit and picked up beeping packages from the water: about **$2,000** worth of drugs to sell.

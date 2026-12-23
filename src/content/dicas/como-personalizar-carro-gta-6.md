@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "GameSpot", url: "https://www.youtube.com/watch?v=dOm2fmIqBYk", titulo: "GTA 6 - How To Become A Carjacking Pro (Everything You Need To Know)", minuto: "2:03", data: "2026-11-19T14:00:35-03:00" }
   - { tipo: youtube, canal: "Android Gamer", url: "https://www.youtube.com/watch?v=ExBgK-R5IMA", titulo: "GTA 6 - COMO PEGAR O CARRO DO BRIAN *Mitsubishi Eclipse* de VELOZES E FURIOSOS [Easter egg]", minuto: "6:05", data: "2026-11-19T13:12:33-03:00" }
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-11-20T11:00:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Resolvida a dúvida da pintura original: a oficina oferece Restore Paint Job depois da Pay 'n' Spray (GamesFuze). Links para neon e restauração de carro velho." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Oficina não aceita carro conhecido da polícia em área de busca (aviso na tela na live do Elanip). Link para o Skyline secreto (Annis Elegy 1990), que dá para tunar na Coastal." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Publicada confirmada: oficina e peças mostradas por StevieWunderKid, Bombastic, Camodo Gaming e Android Gamer; vantagens do registro segundo o GameSpot. O aviso da oficina sobre carro que não é seu foi conferido no quadro do vídeo do Android Gamer." }
 perguntas:
@@ -58,6 +60,8 @@ O Bombastic ficou impressionado com a quantidade de opções e se perguntou se t
 
 Um exemplo completo de carro tunado do zero está no [Skyline secreto](../skyline-secreto-gta-6/): um Annis Elegy 1990 enferrujado, sem alarme nem rastreador, que ganhou motor, pneu, aro e pintura nova na Coastal Auto Care. A página traz a ficha antes e depois da primeira fase do motor.
 
+Quer luz embaixo do carro? Veja [como liberar o neon](../neon-no-carro-gta-6/). Achou uma lata-velha? Veja [como restaurar carros abandonados](../restaurar-carros-abandonados-gta-6/).
+
 ## O kit da edição Ultimate
 
 Na seção de kits completos, o Bombastic achou um kit que só estava ali porque ele tem a **edição Ultimate**, e pôs no carro. O Camodo Gaming diz o mesmo: quem pagou pela edição mais cara ganha kits exclusivos. O que mais vem nessa edição está em [bônus da edição Ultimate](../bonus-edicao-ultimate-como-pegar-gta-6/).
@@ -75,4 +79,4 @@ O Android Gamer levou à oficina um carro que não estava no nome dele. O jogo c
 
 Carro batido não aceita pintura nova. O Camodo Gaming tentou repintar um carro amassado e o jogo pediu o **conserto primeiro**. A oficina deu o mesmo aviso ao Android Gamer: o conserto vem antes de qualquer personalização. Preços e lugares de conserto estão em [como abastecer e consertar o carro](../como-abastecer-consertar-carro-gta-6/).
 
-Cuidado com a pintura original. Depois de repintar, o Camodo perdeu o desenho que o carro tinha. Ele achou que talvez desse para recuperar numa oficina de personalização, mas não testou, e disse que senão carregaria o save. Se você gosta da pintura do carro, **salve o jogo antes** de mexer.
+Cuidado com a pintura original. Depois de repintar, o Camodo perdeu o desenho que o carro tinha. Dá para recuperar: segundo o GamesFuze, depois da Pay 'n' Spray, vá **direto a uma oficina de personalização** e aceite **Restore Paint Job**, que é pago. Volta a pintura que o carro tinha antes daquela visita, mas nem todo desenho único volta. Se você gosta da pintura do carro, **salve o jogo antes** de mexer.

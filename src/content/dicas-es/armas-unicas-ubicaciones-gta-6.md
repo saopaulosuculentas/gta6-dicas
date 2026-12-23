@@ -38,9 +38,13 @@ fontes:
   - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
   - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=aWZXwbPFTmk", titulo: "GTA 6 - Big Day Motel Room 115 | Safe Code, Stoner K17 MCD & Quinton Allen Card", minuto: "1:54", data: "2026-12-10T08:59:42-03:00" }
   - { tipo: youtube, canal: "KizzleGTA", url: "https://www.youtube.com/watch?v=RPXCpnODFcU", titulo: "GTA 6 - Ambrosia Motel Room 115 Safe Code & Map Location", minuto: "1:07", data: "2026-12-15T16:36:10-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/deadringer-1992/", titulo: "GTA 6 Deadringer 1992: Stats & How to Get It", data: "2026-11-25T10:09:59-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/pistols/money-bag-1992/", titulo: "GTA 6 Money Bag 1992: Stats & How to Get It", data: "2026-11-25T10:09:55-03:00" }
+  - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=lgyE7nrVkJE", titulo: "GTA 6: HIDDEN Legendary CAMPER Guide! How To Get The \"Deadringer\" & \"Money Bag\" Unique Weapons TODAY", minuto: "0:37", data: "2026-12-22T12:56:48-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-17T09:03:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Entraron las pistolas Deadringer y Money Bag, en la casa rodante del río Moreau, al este de Lummox County (Dexerto y Karpo Gaming)." }
   - { data: "2026-12-17T09:03:00-03:00", nota: "La caja de la habitación 115 del Big Day Motel, junto a la Stoner K17, abre con 4242 (Games & More y KizzleGTA)." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Entraron dos revólveres únicos de operaciones ilegales, vistos en los videos de HarryNinetyFour y nombrados por otro canal cada uno: Ride Free H&L .38 en el Biker Hideout (Perfect Score) y Kingfishers Akulus en el Sunrise RV Park (Bawsarnold). El código de la caja del Palmer Fishing Warehouse ya está revisado: 1886." }
   - { data: "2026-11-24T06:55:00-03:00", nota: "El Clunker 556 ahora tiene dos canales (ConCon): está en la oficina de Brooks Boatworks. Agregamos la Scrapper VF5C en el La Cascara Motel (GosuNoob y ConCon)." }
@@ -99,6 +103,7 @@ No todas las armas únicas están escondidas: algunas se **venden en armerías**
 | Port Gellhorn | Gutterland Moreland 850 | Mesa de billar del [Kingpin Bowling](../codigo-caja-fuerte-boliche-gta-6/) |
 | Port Gellhorn | Arma dorada | Brooks Boatworks |
 | Cerca de Ambrosia | Stoner K17 | Mesita de noche de un motel |
+| Este de Lummox County | Deadringer y Money Bag | Casa rodante en la orilla sur del río Moreau |
 | Extremo norte | Dirty Drifter | Maletero de un auto debajo del mirador de Bonanza |
 
 Los detalles de cada una están abajo. Los nombres que solo se escucharon en una narración pueden escribirse un poco distinto en el juego.
@@ -391,6 +396,15 @@ Una **pistola totalmente automática**, según Vexies.
 ## Escopeta Dirty Drifter (Bonanza, extremo norte)
 
 Una escopeta recortada de doble cañón que mostró Vexies. Ve al **campamento del mirador de Bonanza**, en la parte de arriba del mapa, toma el coleccionable y mira hacia abajo con binoculares. Baja hasta el **auto** que veas y abre el **maletero**.
+
+## Pistolas Deadringer y Money Bag (casa rodante del río Moreau)
+
+Las dos están en el mismo lugar: una **casa rodante en la orilla sur del río Moreau**, al este de Lummox County. Son versiones de la Duke 1922, con 8 balas.
+
+1. Ve a la casa rodante. **No sale en el mapa**.
+2. **Abre la puerta normalmente.** No hace falta forzarla. Adentro hay dos muertos y nadie con quien pelear.
+3. Toma la **Deadringer** del piso y la **Money Bag** del sofá (Dexerto).
+4. Antes de salir, abre la **caja fuerte**: Karpo Gaming encontró dinero y una carta coleccionable autografiada de Quinton.
 
 ## Escopeta Gutterland Moreland 850 (Kingpin Bowling)
 

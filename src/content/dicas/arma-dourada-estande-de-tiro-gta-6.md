@@ -12,13 +12,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/", titulo: "GTA 6 All Shooting Range Gold Medal Challenges", data: "2026-11-18T09:18:37-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-gold-camo-in-gta-6/", titulo: "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)", data: "2026-12-19T04:40:00-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
+  - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Local do Rodgers Ranch acertado: fica a nordeste de Port Gellhorn, fora da cidade." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicada confirmada: Beebom e GamesFuze mostram que o Gold Plating libera com os 42 ouros, e o PowerPyx lista os mesmos 12 desafios. A maioria das dicas de tiro é do PowerPyx e o passo a passo na loja é do Beebom." }
 perguntas:
   - { p: "Como deixar a arma dourada no GTA 6?", r: "Ganhe as 42 medalhas de ouro dos dois estandes de tiro. Depois, em qualquer Ammu-Nation, abra a personalização da arma e escolha Gold Plating em Special Colors." }
-  - { p: "Onde ficam os estandes de tiro do GTA 6?", r: "São dois: o Griffin Shooting Range, no noroeste de Vice City, na parte norte de Balsero, e o Rodgers Ranch, no nordeste de Port Gellhorn." }
+  - { p: "Onde ficam os estandes de tiro do GTA 6?", r: "São dois: o Griffin Shooting Range, no noroeste de Vice City, na parte norte de Balsero, e o Rodgers Ranch, a nordeste de Port Gellhorn, fora da cidade. Procure o outdoor vermelho na entrada de terra." }
   - { p: "Precisa levar arma para o estande de tiro?", r: "Não. Você pode usar a sua, se for do tipo pedido, ou alugar uma por US$ 10. Segundo o PowerPyx, a alugada basta para todos os ouros." }
   - { p: "Que troféu os estandes de tiro dão?", r: "The Shootist, de prata no PS5 e 40G no Xbox. Os 42 ouros também são exigidos para os 100% do jogo." }
 ---

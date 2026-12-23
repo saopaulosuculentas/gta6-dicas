@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/", titulo: "How to find Satan in GTA 6", data: "2026-12-22T14:41:22-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/", titulo: "Satan Easter egg", data: "2026-11-24T13:00:24-03:00" }
+  - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=T7oqoGkhAYw", titulo: "GTA 6 Secret Satan Boss Fight Easter Egg Guide (Max Health Boost, Comshot 12 shotgun, Enter Hell)", minuto: "0:26", data: "2026-12-22T20:19:01-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=YpP2HA1DOCM", titulo: "How GTA 6 Made Fun Of Saints Row, Secret Mission- How To Get A Permanent Health Boost And Unique Gun", minuto: "6:12", data: "2026-12-22T05:27:18-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-23T01:46:00-03:00"
 historico:
+  - { data: "2026-12-23T01:46:00-03:00", nota: "Se agregaron detalles de dos videos del 22/12: el tanque de agua como referencia, el auto que bloquea la camioneta, los enemigos que explotan y matan a las cabras y la escopeta que no necesita recarga (TheGamingRevolution y TheProfessional)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "GamesRadar+ (22/12) amplió el horario, de 10 p. m. a 4 a. m., y dio el requisito que faltaba: terminar la misión Breakfast Run. También agregamos las opciones de diálogo." }
   - { data: "2026-12-07T20:09:00-03:00", nota: "Nombre de la escopeta comprobado en un cuadro de un video nuevo de MrDalekJD: Hellspawn Comshot 12. Avisa que hay que recogerla del trono de al lado o se pierde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Agregamos GameSpot como otra fuente para el camino al infierno y la mejora de salud." }
@@ -37,11 +40,12 @@ Una de las misiones ocultas más locas de GTA 6 empieza en un garaje de **Port G
 - **Termina antes Breakfast Run,** del capítulo 2. Sin esa misión, el encuentro no aparece (GamesRadar+).
 - **Solo de noche,** de 10 p. m. a 4 a. m.
 - **Ve solo:** con Jason o con Lucia. Con los dos personajes juntos no se activa.
+- **Estaciona lejos del garaje.** Un auto en la entrada puede bloquear la camioneta y arruinar la misión (TheGamingRevolution).
 - **Guarda antes.** La pelea contra el jefe es difícil.
 
 ## 1. La casa de los metaleros
 
-1. Ve al **norte de Port Gellhorn**, a las calles al norte de **Gellhorn Avenue** con vista a **Draper Bay**. La casa está al norte del robo de la **Stash House**.
+1. Ve al **norte de Port Gellhorn**, a las calles al norte de **Gellhorn Avenue** con vista a **Draper Bay**. La casa está al norte del robo de la **Stash House**. Otra referencia es el **tanque de agua**: la casa queda una cuadra al sur, según TheGamingRevolution.
 2. De día es una **casa amarilla desteñida de un piso** con el jardín lleno de chatarra y un grafiti de "bienvenido al infierno" en el frente.
 3. Vuelve **entre las 10 p. m. y las 4 a. m.** Cuando la misión está activa, la **puerta del garaje está abierta**, con luces rojas y música metal a todo volumen. El horario es de GamesRadar+. MrDalekJD y Dexerto dicen **de medianoche a 4 a. m.**, así que, si a las 10 no se abre, prueba después de la medianoche.
 
@@ -63,6 +67,7 @@ Una de las misiones ocultas más locas de GTA 6 empieza en un garaje de **Port G
 
 Despiertas con una escopeta en la mano en un nivel lleno de demonios.
 
+- **Dispara sin parar.** Aquí la escopeta no necesita recarga (TheProfessional).
 - **Sigue moviéndote** y toma cada botiquín y munición. Si te quedas quieto, no vas a durar.
 - El **demonio pequeño es el más rápido**: mátalo primero. Los grandes tienen armadura.
 - Si uno se acerca demasiado, tu personaje le dispara con la escopeta en la cara por su cuenta.
@@ -74,7 +79,7 @@ Despiertas con una escopeta en la mano en un nivel lleno de demonios.
 Al final quedas cara a cara con **Satanás**, y aparece una barra de salud de jefe en la parte de abajo de la pantalla.
 
 1. Al principio la barra es **negra**: es **invulnerable** y dispararle no hace nada.
-2. Manda **cabras negras** y **enemigos que explotan**. Elimina **primero a los que explotan**.
+2. Manda **cabras negras** y **enemigos que explotan**. Dispara **primero a los que explotan**: la explosión mata a las cabras cercanas (TheProfessional).
 3. Cuando su barra se pone **roja**, puede recibir daño: **descarga todo sobre él**.
 4. Repite: limpia la oleada, espera la barra roja, ataca.
 
