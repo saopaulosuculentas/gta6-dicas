@@ -1,7 +1,7 @@
 ---
 titulo: "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
 titulo_seo: "Easter eggs de GTA 6: todos los secretos encontrados"
-resumo: "Todos los easter eggs de GTA 6 encontrados hasta ahora: el portal a Vice City, el bloque de Mario, Bigfoot (el Skunk Ape), el huevo de la torre de radio, el perro de la moto de agua, el laboratorio alienígena y Dexter."
+resumo: "Los easter eggs de GTA 6 encontrados: el portal a Vice City, el bloque de Mario, Bigfoot, el huevo de la torre, el laboratorio alienígena, Dexter y más."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -42,8 +42,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-15T05:32:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas en Bonnie y Clyde y en la misión del furry: ahora con PowerPyx y Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "Los tres kraken quedaron confirmados (MrDalekJD, ZacCoxTV y Gator Keys) y tienen página propia, junto con el helicóptero hundido cerca de Key Lento." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Entraron Bonnie y Clyde (Martha y Lyle), el esqueleto de leviatán, la bandera del Mount Kalaga y la misión del furry, todos con página propia confirmada, y la aldea de los gnomos (Arekkz Gaming y MrDalekJD). MrDalekJD cuenta tres krakens en el fondo del mar (en verificación)." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Agregamos el auto de Jurassic Park cerca de Millport (sin verificar)." }
@@ -124,7 +125,7 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **Better Call Saul en un contenedor de basura.** Pasa junto al contenedor correcto y sale un tipo a charlar. Es abogado, y quiere analgésicos. T5G lo lee como una referencia a Better Call Saul (17:06). Sin verificar: T5G.
 - **El camión de Kill Bill.** Mientras robas autos para Kenton, puedes encontrar un camión amarillo pintado y decorado como el de Kill Bill, y te lo puedes llevar (15:35). Sin verificar: T5G.
 - **El chocolate de MrBeast.** Por el mapa puedes recoger una barra de chocolate muy parecida a Feastables, la marca de MrBeast (23:12). Sin verificar: T5G.
-- **Bonnie y Clyde (Martha y Lyle).** En un granero cerca de Bonanza, en Lummox, el Martha's Vamos guarda en la cajuela el revólver Lyle's H&L .38, y la chimenea de una cabaña en Moreau suelta la Martha's 1922 Pistol. Confirmado: MrDalekJD y GTABase. Mira [Bonnie y Clyde en GTA 6](../easter-egg-bonnie-y-clyde-martha-lyle-gta-6/).
+- **Bonnie y Clyde (Martha y Lyle).** En un granero cerca de Bonanza, en Lummox, el Martha's Vamos guarda en la cajuela el revólver Lyle's H&L .38, y la chimenea de una cabaña en Moreau suelta la Martha's 1922 Pistol. Confirmado: MrDalekJD, PowerPyx y Beebom. Mira [Bonnie y Clyde en GTA 6](../easter-egg-bonnie-y-clyde-martha-lyle-gta-6/).
 
 ## Alienígenas y cosas raras
 
@@ -167,7 +168,7 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **Weird Al en la radio.** "Weird Al" Yankovic conduce Vice City FM, la estación de puros años 80. Mira las [estaciones de radio y canciones de GTA 6](../radios-canciones-gta-6/).
 - **Jason con peso máximo.** Come mucha comida rápida y no vayas al gimnasio, y Jason llega a su peso máximo, mientras que Lucia cambia mucho menos. Mira el sistema de cabello y peso.
 - **La bandera en el Mount Kalaga.** Quítale la bandera de EE. UU. a un corredor en los senderos y clávala en el borde del acantilado, en la cima: empieza un show de fuegos artificiales. Confirmado: MrDalekJD y PlayStationGrenade. Mira [el easter egg de la bandera](../easter-egg-bandera-monte-kalaga-fuegos-gta-6/).
-- **El furry acorralado.** De noche, en Crosstown, la policía rodea a un hombre disfrazado de zorro. Sálvalo y gana la Furry DW-9. Confirmado: LunarGaming, MrDalekJD y GTABase. Mira [la misión secreta del furry](../mision-secreta-furry-no-paws-clause-gta-6/).
+- **El furry acorralado.** De noche, en Crosstown, la policía rodea a un hombre disfrazado de zorro. Sálvalo y gana la Furry DW-9. Confirmado: LunarGaming, MrDalekJD y PowerPyx. Mira [la misión secreta del furry](../mision-secreta-furry-no-paws-clause-gta-6/).
 - **La aldea de los gnomos.** En un camino de tierra aislado, en el suroeste de Lummox, un arco de ramas lleva a una aldea de casitas de gnomo en los troncos, con piedras pintadas y hongos. De noche las puertitas se encienden y se apagan cuando te acercas. Se puede escanear con WAiNK. Arekkz Gaming recomienda ir de noche y buscar una casa en llamas en el camino (14:52); MrDalekJD la ubica al sureste de Grayson, en una curva cerrada, y dice que la dirección escaneada es Fairy Lane (31:28). Confirmado: Arekkz Gaming y MrDalekJD.
 
 Varios de estos secretos mejoran a tu personaje: mira [cómo aumentar la vida, la resistencia y el foco](../aumentar-vida-resistencia-foco-gta-6/). Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).

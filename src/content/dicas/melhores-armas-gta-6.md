@@ -1,8 +1,8 @@
 ---
 titulo: "Melhores armas do GTA 6: a melhor pistola, fuzil, escopeta e sniper para comprar"
 titulo_seo: "Melhores armas do GTA 6: o que comprar em cada tipo"
-descricao_seo: "As melhores armas do GTA 6 por tipo, segundo a GameSpot e a GTABase: a melhor pistola, fuzil, escopeta, submetralhadora e sniper, com preços."
-resumo: "As melhores armas para comprar no GTA 6, tipo por tipo, com as escolhas da GameSpot e da GTABase lado a lado: as duas apontam o Fairview FF-50 como o melhor sniper. E como montar os espaços de arma."
+descricao_seo: "As melhores armas do GTA 6 por tipo, segundo a GameSpot e o Beebom: a melhor pistola, fuzil, escopeta, submetralhadora e sniper, com preços."
+resumo: "As melhores armas do GTA 6 por tipo, com a GameSpot e o Beebom lado a lado: os dois escolhem o Duke 556 como melhor fuzil de assalto. Com preços."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -10,21 +10,23 @@ imagens:
   - { arquivo: "melhores-armas-gta-6/armario-de-armas.webp", legenda: "O armário de armas com as variantes de uma submetralhadora e os atributos de cada uma.", canal: "LunarGaming", url: "https://www.youtube.com/watch?v=Jza3XbSmJIw", minuto: "1:41" }
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/best-guns-in-gta-6-and-all-guns-to-buy/", titulo: "Best Guns In GTA 6 And All Guns To Buy", data: "2026-11-20T17:43:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/articles/best-guns-to-buy-in-gta-6", titulo: "GTA 6 Best Guns to Buy: 5 Weapons Worth the Money", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-weapons/", titulo: "Best GTA 6 Weapons, Ranked by Class", data: "2026-11-21T19:30:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/", titulo: "All GTA 6 guns and weapons", data: "2026-11-25T13:00:00-03:00" }
 descoberto_em: "2026-12-03T15:23:00-03:00"
-atualizado_em: "2026-12-03T15:23:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
-  - { data: "2026-12-03T15:23:00-03:00", nota: "Publicada como confirmada: GameSpot e GTABase escolhem o Fairview FF-50 como melhor sniper; as outras escolhas aparecem lado a lado. Tipos de loja da GamesRadar+." }
+  - { data: "2026-12-22T22:19:00-03:00", nota: "Fontes revistas: a segunda coluna de escolhas agora é do Beebom, com os preços dele. O destaque passou a ser o Duke 556, a arma em que a GameSpot e o Beebom concordam. As armas únicas vêm do PowerPyx e do Beebom." }
+  - { data: "2026-12-03T15:23:00-03:00", nota: "Publicada como confirmada, com as escolhas da GameSpot e os tipos de loja da GamesRadar+." }
 perguntas:
-  - { p: "Qual é a melhor arma do GTA 6?", r: "Não existe uma só, porque você leva duas armas curtas e duas longas. A escolha em que a GameSpot e a GTABase concordam é o Fairview FF-50, o sniper com o maior dano da categoria." }
-  - { p: "Qual é a melhor pistola do GTA 6?", r: "A GameSpot escolhe a Girardi ES9, pelos atributos e pelo controle. A GTABase prefere a Duke 1922 no começo: custa 1.050 dólares e tem o segundo maior dano da categoria." }
-  - { p: "Qual é o melhor fuzil de assalto do GTA 6?", r: "A GameSpot escolhe o Duke 556, o mais constante e fácil de controlar, com o ADB FRA logo atrás. A GTABase prefere o Kozlov KZ-59, barato e com o segundo maior dano da categoria." }
-  - { p: "Qual é a melhor escopeta do GTA 6?", r: "A GTABase escolhe a Kozlov KVGA-12, automática, que limpa uma sala rápido. A GameSpot escolhe a semiautomática Girardi AZ1200, ou a Shrewsbury Drifter de dois canos para dano bruto." }
+  - { p: "Qual é a melhor arma do GTA 6?", r: "Não existe uma só, porque você leva duas armas curtas e duas longas. O Beebom põe o sniper Fairview FF-SR, com modificações, em primeiro no geral. A escolha em que a GameSpot e o Beebom concordam é o Duke 556, o melhor fuzil de assalto." }
+  - { p: "Qual é a melhor pistola do GTA 6?", r: "A GameSpot escolhe a Girardi ES9, pelos atributos e pelo controle. O Beebom prefere a Gil's Kalinga .50, que sai de graça na missão Safe Word, no capítulo 3." }
+  - { p: "Qual é o melhor fuzil de assalto do GTA 6?", r: "O Duke 556, na escolha da GameSpot e do Beebom. Custa US$ 1.450 e é fácil de controlar. O ADB FRA, de US$ 2.900, vem logo atrás nas duas listas." }
+  - { p: "Qual é a melhor escopeta do GTA 6?", r: "O Beebom escolhe a Shrewsbury Drifter, de dois canos, por US$ 1.150. A GameSpot também indica a Drifter para dano bruto, e a Girardi AZ1200 para quem quer uma semiautomática." }
   - { p: "Quantas armas dá para carregar no GTA 6?", r: "Duas armas curtas e duas longas. As curtas não aparecem no corpo do personagem; as longas aparecem, então vale escolher com mais cuidado." }
 ---
 
-**A arma em que a GameSpot e a GTABase concordam é o Fairview FF-50**, o fuzil de precisão (sniper) com o maior dano da categoria. No resto, cada site escolhe uma arma diferente, e as duas escolhas são boas. Abaixo estão as escolhas de cada um, tipo por tipo, e como montar seus espaços de arma.
+**A arma em que a GameSpot e o Beebom concordam é o Duke 556**, o melhor fuzil de assalto para comprar: custa **US$ 1.450** e é fácil de controlar. Os dois também colocam o **ADB FRA** logo atrás e elogiam o dano da escopeta **Shrewsbury Drifter**. No resto, cada site escolhe uma arma diferente. Abaixo estão as escolhas de cada um, tipo por tipo, e como montar seus espaços de arma.
 
 ## Como funciona o seu arsenal
 
@@ -34,32 +36,34 @@ perguntas:
 
 ## A melhor arma de cada tipo
 
-| Tipo | Escolha da GameSpot | Escolha da GTABase |
+| Tipo | Escolha da GameSpot | Escolha do Beebom |
 | --- | --- | --- |
-| Pistola | **Girardi ES9**, melhores atributos e mais fácil de controlar | **Duke 1922**, US$ 1.050, segundo maior dano da categoria |
-| Revólver | Revólveres **Hawk & Little**, para ter mais dano no segundo espaço curto | - |
-| Submetralhadora | Evite as pequenas: precisam de tiro demais | **Deever Tech DSG**, rajada de 3 tiros, pente de 30 |
-| Fuzil de assalto | **Duke 556**, o mais constante e fácil de controlar; ADB FRA logo atrás | **Kozlov KZ-59**, barato, segundo maior dano da categoria |
-| Escopeta | **Girardi AZ1200** (semiautomática) ou **Shrewsbury Drifter** (dois canos, mais dano) | **Kozlov KVGA-12**, automática, limpa sala rápido |
-| Sniper | **Fairview FF-50**, melhor dano e precisão; FF-SR para o maior alcance | **Fairview FF-50**, maior dano da categoria, uns US$ 4.000 |
-| Lançador | - | **Hillinger Boomer**, US$ 12.000, para os momentos mais caóticos |
+| Pistola | **Girardi ES9**, melhores atributos e mais fácil de controlar | **Gil's Kalinga .50**, de graça na missão Safe Word (capítulo 3) |
+| Revólver | Revólveres **Hawk & Little**, para ter mais dano no segundo espaço curto | **Scorpio Akulus**, US$ 3.000 |
+| Submetralhadora | Evite as pequenas: precisam de tiro demais | **Vom Feuer VF5**, US$ 2.325; depois a ADB PD-90, US$ 3.350 |
+| Fuzil de assalto | **Duke 556**, o mais constante e fácil de controlar; ADB FRA logo atrás | **Duke 556**, US$ 1.450; depois o ADB FRA, US$ 2.900 |
+| Escopeta | **Girardi AZ1200** (semiautomática) ou **Shrewsbury Drifter** (dois canos, mais dano) | **Shrewsbury Drifter**, US$ 1.150; depois a Mason & Keen Shortstraw, US$ 1.625 |
+| Sniper | **Fairview FF-50**, melhor dano e precisão; FF-SR para o maior alcance | **Fairview FF-SR** modificado, US$ 2.950, a melhor arma no geral; o FF-50 tem mais dano e custa US$ 3.975 |
+| Lançador | - | **Hauners H-AT**, US$ 16.000; depois o Deever Tech GLR40, US$ 15.500 |
+
+**FF-50 ou FF-SR?** São os dois snipers mais bem colocados nas duas listas. Pelos números do Beebom, o FF-50 ganha no dano (8,5 contra 8,0) e o FF-SR ganha na precisão (9 contra 7). O FF-SR também sai **de graça**: está atrás de umas caixas no lado oeste de **Watson Bay**. Isso ajuda, porque na loja ele só libera depois de mais **8 armas compradas**, e o FF-50 depois de mais **13**.
 
 ## Um arsenal que resolve tudo
 
 Juntando as duas listas, uma combinação que dá conta de quase toda missão:
 
-1. **Curta 1:** uma pistola, a Girardi ES9 ou a Duke 1922. Com **silenciador**, a Duke 1922 serve para ação furtiva, e aceita pente de até 36 balas, segundo a GTABase.
-2. **Curta 2:** um revólver Hawk & Little para quando precisar de mais força.
-3. **Longa 1:** um fuzil de assalto, o Duke 556 ou o Kozlov KZ-59. A GTABase diz que o KZ-59 aceita **pente de 100 balas**.
-4. **Longa 2:** uma escopeta para briga de perto, ou o **FF-50** com silenciador. A GameSpot diz que um sniper silenciado deixa várias missões e atividades bem mais fáceis.
+1. **Curta 1:** uma pistola, a Girardi ES9. Depois da missão Safe Word, a Gil's Kalinga .50.
+2. **Curta 2:** um revólver Hawk & Little ou o Scorpio Akulus para quando precisar de mais força.
+3. **Longa 1:** o fuzil de assalto **Duke 556**. O Beebom diz que ele aceita muitos acessórios.
+4. **Longa 2:** a escopeta Drifter para briga de perto, ou um **sniper** com silenciador. A GameSpot diz que um sniper silenciado deixa várias missões e atividades bem mais fáceis.
 
 ## Comprar ou caçar armas únicas?
 
-Os dois sites concordam que uma boa **arma única ou lendária** achada pelo mapa costuma ser melhor que a da loja, mas comprar é mais rápido no começo, quando falta dinheiro. Algumas versões únicas dessas armas:
+A GameSpot diz que uma boa **arma única ou lendária** achada pelo mapa costuma ser melhor que a da loja, mas comprar é mais rápido no começo, quando falta dinheiro. Algumas versões únicas:
 
-- **Duke 1922:** a 1922 do Brian e a do Monty dá para achar cedo (GTABase).
-- **Kozlov KZ-59:** a **Drug Mule KZ-59** tem mais dano e alcance que a normal (GTABase).
-- **Fairview FF-50:** a **Island Poacher FF-50** é a única variante (GTABase).
+- **Fairview Kalinga .50:** a dourada **Gil's Kalinga .50** sai do cofre da estação da Nicole, no treino de arrombamento da missão Safe Word (Beebom). Dá para perder: o PowerPyx avisa que o treino precisa ser feito antes do fim do capítulo 3.
+- **Kozlov KZ-59:** a **Drug Mule KZ-59** está embaixo d'água, num barco afundado perto de Riquezas Keys (PowerPyx e Beebom).
+- **Fairview FF-50:** a **Island Poacher FF-50** é a única variante na lista do PowerPyx, e dá para perder. Ela sai no [easter egg de Hyde Island](../easter-egg-jogos-mortais-hyde-island-gta-6/).
 
 Onde achar: [armas únicas pelo mapa](../armas-unicas-onde-achar-gta-6/), [armas únicas nas lojas](../armas-unicas-lojas-de-armas-gta-6/) e [locais de arma lendária](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/). Todas as armas do jogo estão em [lista de armas do GTA 6](../armas-gta-6-lista/), e dá para [guardar armas no porta-malas](../como-guardar-armas-no-carro-gta-6/).
 

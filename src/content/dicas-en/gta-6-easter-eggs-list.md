@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Easter Eggs: Every Secret Found So Far"
 titulo_seo: "GTA 6 Easter Eggs: Every Secret Found So Far"
-resumo: "Every GTA 6 easter egg found so far: the Vice City portal, the Mario block, Bigfoot (the Skunk Ape), the radio tower egg, the jet ski dog, the alien lab, Dexter and more."
+resumo: "Every GTA 6 easter egg found so far: the Vice City portal, the Mario block, Bigfoot, the radio tower egg, the jet ski dog, the alien lab, Dexter and more."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -42,8 +42,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-15T05:32:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed for Bonnie and Clyde and the furry mission: now PowerPyx and Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "The three krakens are now confirmed (MrDalekJD, ZacCoxTV and Gator Keys) and have their own page, along with the sunken helicopter near Key Lento." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Added Bonnie and Clyde (Martha and Lyle), the leviathan skeleton, the Mount Kalaga flag and the furry mission, all with their own confirmed pages, plus the gnome village (Arekkz Gaming and MrDalekJD). MrDalekJD counts three krakens on the seabed (unverified)." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Added the Jurassic Park car near Millport (unverified)." }
@@ -124,7 +125,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Better Call Saul in a dumpster.** Walk past the right dumpster and a guy pops out to chat. He's a lawyer, and he wants painkillers. T5G reads it as a Better Call Saul reference (17:06). Unverified: T5G.
 - **The Kill Bill truck.** While stealing cars for Kenton, you may come across a yellow truck painted and decorated like the one in Kill Bill, and you can take it (15:35). Unverified: T5G.
 - **MrBeast's chocolate.** Around the map you can pick up a chocolate bar that looks a lot like Feastables, MrBeast's brand (23:12). Unverified: T5G.
-- **Bonnie and Clyde (Martha and Lyle).** In a barn near Bonanza, Lummox, the Martha's Vamos hides Lyle's H&L .38 revolver in its trunk, and a cabin fireplace in Moreau drops Martha's 1922 Pistol. Confirmed: MrDalekJD and GTABase. See [GTA 6 Bonnie and Clyde easter egg](../gta-6-bonnie-and-clyde-martha-lyle-easter-egg/).
+- **Bonnie and Clyde (Martha and Lyle).** In a barn near Bonanza, Lummox, the Martha's Vamos hides Lyle's H&L .38 revolver in its trunk, and a cabin fireplace in Moreau drops Martha's 1922 Pistol. Confirmed: MrDalekJD, PowerPyx and Beebom. See [GTA 6 Bonnie and Clyde easter egg](../gta-6-bonnie-and-clyde-martha-lyle-easter-egg/).
 
 ## Aliens and strange things
 
@@ -167,7 +168,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Weird Al on the radio.** "Weird Al" Yankovic hosts Vice City FM, the all-'80s station. See [GTA 6 radio stations and songs](../gta-6-radio-stations-songs/).
 - **Max weight Jason.** Eat plenty of fast food and skip the gym and Jason hits his heaviest, while Lucia changes much less. See [the hair and weight system](../gta-6-hair-growth-weight-system/).
 - **The flag on Mount Kalaga.** Take the US flag from a runner on the trails and plant it at the cliff edge on top of the mountain for a fireworks show. Confirmed: MrDalekJD and PlayStationGrenade. See [GTA 6 flag easter egg](../gta-6-american-flag-mount-kalaga-fireworks-easter-egg/).
-- **The cornered furry.** At night in Crosstown, the police surround a man in a fox costume. Save him and earn the Furry DW-9. Confirmed: LunarGaming, MrDalekJD and GTABase. See [GTA 6 furry mission](../gta-6-no-paws-clause-furry-rescue-mission/).
+- **The cornered furry.** At night in Crosstown, the police surround a man in a fox costume. Save him and earn the Furry DW-9. Confirmed: LunarGaming, MrDalekJD and PowerPyx. See [GTA 6 furry mission](../gta-6-no-paws-clause-furry-rescue-mission/).
 - **The gnome village.** On a lonely dirt road in southwest Lummox, a twig archway leads to a village of tiny gnome houses built into tree trunks, with painted rocks and mushrooms. At night the little doors light up and switch off as you walk close. You can scan it with WAiNK. Arekkz Gaming suggests going at night and looking for a burning house down the road (14:52); MrDalekJD places it southeast of Grayson at a hairpin bend and says the scanned address is Fairy Lane (31:28). Confirmed: Arekkz Gaming and MrDalekJD.
 
 Cheats have their own list: [all GTA 6 cheats](../all-gta-6-cheats-list/).

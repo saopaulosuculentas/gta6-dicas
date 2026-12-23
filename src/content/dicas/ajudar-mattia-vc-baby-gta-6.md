@@ -2,7 +2,7 @@
 titulo: "Ajudar o Mattia no GTA 6? O que acontece na missão VC Baby"
 titulo_seo: "Ajudar ou não o Mattia no GTA 6? (missão VC Baby)"
 descricao_seo: "Ajudar o Mattia ou recusar no GTA 6? Ajudar libera a corrida até o hospital da VC Baby e o melhor desfecho para ele e a Kat. O que cada escolha faz."
-resumo: "Ajude o Mattia. Isso libera a corrida até o hospital da VC Baby, um bônus por chegar a tempo e o melhor desfecho para ele e a Kat. Recusar encerra a missão na hora. Nenhuma das duas dá dinheiro."
+resumo: "Ajude o Mattia: libera a corrida até o hospital da VC Baby e o melhor desfecho para ele e a Kat. Recusar encerra a missão. Nenhuma das duas dá dinheiro."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -10,16 +10,17 @@ imagens:
   - { arquivo: "ajudar-mattia-vc-baby-gta-6/corrida-hospital.webp", legenda: "A corrida até o hospital St. Vitus na missão VC Baby.", canal: "WITS Gaming", url: "https://www.youtube.com/watch?v=ZDqz9UBYgBU", minuto: "9:03" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/", titulo: "Should you help Mattia or not in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/vc-baby", titulo: "VC Baby - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/", titulo: "GTA 6 VC Baby (Talk to Mattia) Walkthrough", data: "2026-11-21T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-03T15:32:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
-  - { data: "2026-12-03T15:32:00-03:00", nota: "Publicada confirmada: o que cada escolha faz pelo PC Gamer, conferido com o passo a passo da VC Baby na GTABase." }
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: o passo a passo, o tempo até o hospital e o que acontece ao recusar agora vêm do PowerPyx, junto do PC Gamer. Entrou a cena dos créditos e saiu o número da missão na história." }
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Publicada confirmada: o que cada escolha faz pelo PC Gamer, conferido com o passo a passo da VC Baby." }
 perguntas:
   - { p: "Devo ajudar o Mattia no GTA 6?", r: "Sim, se quiser o melhor desfecho. Ajudar leva à corrida até o hospital da VC Baby e ao final mais feliz para o Mattia, a Kat e o bebê. Nenhuma das escolhas dá dinheiro." }
-  - { p: "O que acontece se não ajudar o Mattia?", r: "A missão acaba na hora. Segundo a GTABase, o Mattia pula da sacada e quebra a perna de propósito, e o Dardan tem de levá-lo ao hospital. Não tem cena de reconciliação." }
+  - { p: "O que acontece se não ajudar o Mattia?", r: "A missão acaba na hora. Segundo o PowerPyx, o Mattia pula da sacada e quebra a perna para ser levado ao hospital. O PC Gamer diz que vocês não fazem as pazes." }
   - { p: "Como pegar a chave do carro na VC Baby?", r: "A Lucia distrai o Dardan e joga o celular dele na piscina. Pegue a chave no sofá onde ele estava sentado e desça pelo elevador de carros até a garagem." }
-  - { p: "Quanto tempo tem para chegar ao hospital na VC Baby?", r: "Um pouco menos de 4 minutos, segundo a GTABase. Sobra tempo se você não bater o carro, e chegar a tempo dá o bônus máximo." }
+  - { p: "Quanto tempo tem para chegar ao hospital na VC Baby?", r: "Um pouco menos de 4 minutos, segundo o PowerPyx. Sobra tempo se você não bater o carro, e chegar a tempo para o parto dá um bônus no perfil criminal." }
   - { p: "Apertar a mão do Mattia muda alguma coisa?", r: "Não. O PC Gamer diz que só muda a cena da despedida." }
 ---
 
@@ -33,21 +34,21 @@ Os nomes de missões estão em inglês, como saíram nos sites. No jogo em portu
 
 | Escolha | O que acontece |
 |---|---|
-| Ajudar | Você joga o resto da missão e leva o Mattia ao hospital. Ele chega a tempo do nascimento do filho, e dá para fazer as pazes com ele |
-| Recusar | A Lucia pergunta ao Jason se eles não merecem uma segunda chance. Recuse de novo e a missão acaba. O Mattia pula da sacada, quebra a perna de propósito e o Dardan leva ele ao hospital. Sem reconciliação |
+| Ajudar | Você joga o resto da missão e leva o Mattia ao hospital. Se for rápido, ele chega a tempo do nascimento do bebê, e dá para fazer as pazes com ele |
+| Recusar | A Lucia pergunta ao Jason se eles não merecem uma segunda chance. Recuse de novo e a missão acaba. O Mattia pula da sacada e quebra a perna para forçar a ida ao hospital. Sem reconciliação |
 
-A missão começa depois de **Taking Liberties**: vá até a Kat e o Mattia na cobertura. A GTABase conta como a missão 104 da história.
+A missão começa depois de **Taking Liberties**: vá até a Kat e o Mattia na cobertura. A escolha não muda nenhuma recompensa na hora, mas o PowerPyx diz que ela muda uma cena dos créditos.
 
 ## Como é a VC Baby se você ajudar
 
-O passo a passo da GTABase, resumido:
+O passo a passo do PowerPyx, resumido:
 
 1. **Pegue a chave.** A Lucia vai para a sala distrair o **Dardan**. Quando ela joga o celular dele na piscina, pegue a **chave do carro no sofá** onde ele estava.
 2. **Escolha um carro.** Volte até o Mattia no **elevador de carros**, desça até a garagem e pegue qualquer carro do Giorgio.
 3. **Dirija até o hospital**, no nordeste da cidade. Você tem **um pouco menos de 4 minutos**, o que sobra se não bater o carro.
 4. Siga o Mattia para dentro. Você volta para a cobertura e a missão termina.
 
-**O bônus:** chegar a tempo dá o bônus máximo da missão. O PC Gamer conta que isso também rende uma nota **Profissional** no seu [perfil criminal](../perfil-criminal-honra-gta-6/).
+**O bônus:** chegar a tempo para o parto dá um bônus de perfil, não dinheiro. O PC Gamer diz que é uma nota **Professional** no seu [perfil criminal](../perfil-criminal-honra-gta-6/), e o PowerPyx diz que é um nível acima disso.
 
 ## O aperto de mão no fim
 

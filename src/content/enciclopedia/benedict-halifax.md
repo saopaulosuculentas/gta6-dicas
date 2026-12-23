@@ -1,7 +1,7 @@
 ---
 nome: "Benedict Halifax"
 titulo_seo: "Benedict Halifax no GTA 6: quem é e o que ele quer"
-resumo: "Benedict Halifax é o negociante de arte que aparece em Capri no capítulo 3 do GTA 6, na missão Dubious Provenance. Ele se interessa pela estátua de bronze do casal. Veja quem é e quem faz."
+resumo: "Benedict Halifax é o negociante de arte que aparece em Capri no capítulo 3 do GTA 6, na missão Dubious Provenance. Veja quem é e quem faz."
 tipo: personagem
 status: confirmado
 spoiler: true
@@ -24,13 +24,18 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "8:41", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=mkImmzgoEr0", titulo: "NÃO termine o capítulo 3 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "4:22", data: "2026-11-25T17:15:04-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/", titulo: "GTA 6 Dubious Provenance (Visit the Antique Store) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-give-statue-trust-benedict-halifax-or-not/", titulo: "Should you give Benedict Halifax the statue in the GTA 6 Dubious Provenance mission?", data: "2026-11-22T08:23:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/should-you-give-the-statue-to-benedict-halifax/", titulo: "Should you give the statue to Benedict Halifax in GTA 6?", data: "2026-11-26T07:34:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-halifax-mission-choices/", titulo: "All GTA 6 Halifax Mission Choices: Which Option to Pick", data: "2026-12-15T08:12:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
+  - { data: "2026-12-22T22:27:00-03:00", nota: "Fontes novas: PowerPyx, GamesRadar+, Dexerto e Beebom. Entrou o nome do relógio e quem recomenda confiar ou não." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quem é Benedict Halifax no GTA 6?", r: "É um homem que se apresenta como alguém que autentica e vende arte. Ele aborda Jason e Lucia em Capri, no capítulo 3, e se oferece para avaliar a estátua de bronze do casal." }
-  - { p: "Devo dar a estátua para o Halifax?", r: "Pode dar. Segundo o PC Gamer, a missão termina do mesmo jeito nas duas escolhas, e recusar só faz você voltar a Capri depois." }
+  - { p: "Devo dar a estátua para o Halifax?", r: "Sim. Você ganha um relógio e a estátua volta no fim. Se recusar, ligue para ele antes do fim do capítulo 3: sem isso, as partes 2 e 3 da missão somem, segundo o PowerPyx." }
   - { p: "Quem faz o Benedict Halifax no GTA 6?", r: "O ator Ian Scott McGregor, segundo os créditos oficiais da Rockstar." }
 ---
 
@@ -46,10 +51,10 @@ perguntas:
 Pule se ainda não chegou ao capítulo 3.
 
 - A dona de um antiquário de Capri recusa a estátua. Do lado de fora, o Halifax aborda o casal escondido dela.
-- Segundo ele, a estátua parece uma **Vênus de bronze** rara, se for verdadeira. Em troca, deixa com você um relógio de garantia, um **Crowex Chronograph de 1972**.
-- **Dar ou recusar:** segundo o PC Gamer, a missão termina igual nas duas escolhas. Recusar só obriga a voltar a Capri depois.
+- Segundo ele, a estátua parece uma **Vênus de bronze** rara, se for verdadeira. Em troca, deixa com você um relógio de garantia, um cronógrafo **Crowex** de 1972. No guarda-roupa ele aparece como **Crowex Octane "Bobby Ambrose"**, segundo o PowerPyx.
+- **Dar ou recusar:** segundo o PC Gamer, a missão termina igual nas duas escolhas. Recusar só obriga a voltar a Capri depois, desde que você ligue para ele a tempo.
 - **Não deixe para trás:** se recusar, dá para ligar de volta para ele enquanto o capítulo 3 não acaba, segundo o KhrazeGaming. Fechar o capítulo sem ligar faz perder a missão. O KhrazeGaming, o ABTW e o Modo Secreto ganharam um hot rod **Vapid Hustler** no fim. Veja [antes de terminar o capítulo 3](../../dica/antes-de-terminar-capitulo-3-gta-6/).
-- **Confiar ou não:** o Caspahz recomenda confiar nele. O GameSpot cita essa decisão como uma das que **talvez** pesem no final, sem confirmação.
+- **Confiar ou não:** o Caspahz e o Beebom recomendam confiar nele. O GamesRadar+ e a Dexerto preferem não confiar, para terminar antes. O GameSpot cita essa decisão como uma das que **talvez** pesem no final, sem confirmação.
 
 ## Curiosidades
 

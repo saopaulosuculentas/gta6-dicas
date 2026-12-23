@@ -1,0 +1,25 @@
+---
+// Índice do guia: aparece fechado, só em guia com 5 ou mais seções.
+import type { MarkdownHeading } from 'astro';
+import { tr, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; titulos: MarkdownHeading[] }
+const { lang, titulos } = Astro.props;
+const itens = titulos.filter((h) => h.depth === 2);
+---
+
+{itens.length >= 5 && (
+  <details class="indice-pagina">
+    <summary>{tr(lang, { pt: 'Nesta página', en: 'On this page', es: 'En esta página' })} <small>{itens.length}</small></summary>
+    <ol>{itens.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+  </details>
+)}
+
+<style>
+  .indice-pagina { margin: 18px 0; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .indice-pagina summary { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px; font-weight: 700; cursor: pointer; }
+  .indice-pagina summary::before { content: '+'; color: var(--ambar); font-size: 1.3rem; line-height: 1; }
+  .indice-pagina[open] summary::before { content: '−'; }
+  .indice-pagina small { color: var(--nevoa); font-weight: 400; }
+  .indice-pagina ol { margin: 0; padding: 0 16px 14px 40px; }
+  .indice-pagina li a { display: inline-block; padding: 8px 0; }
+</style>

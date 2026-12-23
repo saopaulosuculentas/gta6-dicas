@@ -1,7 +1,7 @@
 ---
 nome: "Capri"
 titulo_seo: "Capri in GTA 6: Luxury Shopping, Halifax and the Banshee"
-resumo: "Capri is a ritzy town in Mariana County in GTA 6, with high-end shopping and expensive homes. It has the antique shop from the Halifax statue mission, the Banshee from Randy's list and a hidden ritual."
+resumo: "Capri is a ritzy town in Mariana County in GTA 6. It has the antique shop from the Halifax mission, the Banshee from Randy's list and a hidden ritual."
 tipo: lugar
 status: confirmado
 pt: "capri"
@@ -25,7 +25,7 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "0:00", data: "2026-11-18T22:01:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: Capri is in Mariana County, according to PowerPyx, not Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
@@ -38,7 +38,7 @@ perguntas:
 
 ## In the game
 
-- **Halifax's statue:** in **Dubious Provenance**, a Chapter 3 mission, Benedict Halifax wants the statue at an antique shop in Capri. Refusing just means driving back to Capri later to hand it over. See [give the statue to Halifax or not](../../tip/gta-6-benedict-halifax-statue/).
+- **Halifax's statue:** in **Dubious Provenance**, a Chapter 3 mission, Benedict Halifax wants the statue at an antique shop in Capri. If you refuse, call him before Chapter 3 ends, or the rest of the mission disappears. See [give the statue to Halifax or not](../../tip/gta-6-benedict-halifax-statue/).
 - **Banshee:** the Bravado Banshee from Randy's list is parked outside the **Sweet Bay Inn** on East Buckley Drive, between 3 and 4 a.m. See [Randy's rare cars](../../tip/gta-6-rare-car-locations-randy/).
 - **Garage:** the Vela Rota Drive Garage, $30,000, is in the middle of Capri. The list is still being checked: [garages](../../tip/gta-6-garage-locations-prices/).
 

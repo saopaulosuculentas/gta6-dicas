@@ -2,7 +2,7 @@
 titulo: "Calculadora de dinheiro do GTA 6: quanto paga cada atividade e quantas faltam para a meta"
 titulo_seo: "Calculadora de dinheiro do GTA 6: quanto paga cada roubo"
 descricao_seo: "Calculadora grátis de dinheiro do GTA 6: some o que pagam laboratórios, derby, roubos e cofres de banco e veja quantos faltam para comprar uma garagem."
-resumo: "Uma calculadora de dinheiro do GTA 6: diga quantos laboratórios, derbys, roubos ou cofres de banco vai fazer e veja o total mínimo e máximo, e quantos faltam para comprar uma garagem ou qualquer valor."
+resumo: "Diga quantos laboratórios, derbys, roubos ou cofres vai fazer no GTA 6 e veja o total mínimo e máximo, e quantos faltam para comprar uma garagem."
 categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
@@ -16,10 +16,11 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "3:48", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:00", data: "2026-11-18T21:36:13-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/", titulo: "GTA 6 Spin On This (Shut Down the Labs) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:12:00-03:00"
-atualizado_em: "2026-12-22T19:45:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: o pagamento da Spin On This agora vem do PowerPyx e do PC Gamer. O valor é o mesmo." }
   - { data: "2026-12-22T19:45:00-03:00", nota: "Garagens com o preço cheio: antes a lista misturava preço cheio e preço com o desconto do BuckMe Gold." }
   - { data: "2026-12-03T15:12:00-03:00", nota: "Publicada: calculadora com os valores já confirmados nas nossas páginas de dinheiro, roubos, cofre de banco, carros e Kitty Litter, e os preços das garagens da GameSpot." }
 perguntas:
@@ -41,7 +42,7 @@ O GTA 6 quase nunca paga um valor fixo, então cada atividade mostra o **mínimo
 | [Assalto ao caixa de loja](../como-roubar-loja-gta-6/) | US$ 600 a US$ 1.000 | Desde o começo | KultZ, KhrazeGaming |
 | [Carro comum roubado vendido ao Moses](../como-vender-carro-gta-6/) | US$ 1.000 a US$ 3.000 | Capítulo 2 | PC Gamer |
 | [Laboratório de Kitty Litter](../laboratorios-kitty-litter-gta-6/) | US$ 2.000 a US$ 2.500 cada | Capítulo 3 | PowerPyx |
-| Spin On This, última missão do Tyrone | US$ 10.000, uma vez | Capítulo 3 | GTABase, PC Gamer |
+| Spin On This, última missão do Tyrone | US$ 10.000, uma vez | Capítulo 3 | PowerPyx, PC Gamer |
 | Vitória no derby de demolição, Ambrosia Raceway | US$ 3.800 a US$ 6.300 | A partir do capítulo 2 | PC Gamer |
 | Roubar outros criminosos em fuga | US$ 1.000 a US$ 15.000 | A partir do capítulo 2 | PC Gamer |
 | Roubo de loja pelos fundos | US$ 6.000 a US$ 15.000 | Capítulo 3 | PC Gamer |

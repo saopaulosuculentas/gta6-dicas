@@ -1,7 +1,7 @@
 ---
 titulo: "Capítulo 5 do GTA 6: o que fazer antes do fim para pegar o melhor final (sem spoiler)"
 titulo_seo: "GTA 6 capítulo 5: o que fazer antes do final"
-resumo: "No capítulo 5, salve à mão, ajude quem pede socorro no elevador, não compre munição antes de Operation Savage Glory e, antes de entrar no escritório do Abe, pague o advogado e encha a poupança. A lista, sem spoiler."
+resumo: "No capítulo 5, salve à mão, ajude quem pede socorro no elevador e, antes de entrar no escritório do Abe, pague o advogado e encha a poupança. Sem spoiler."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -13,11 +13,12 @@ fontes:
   - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "0:51", data: "2026-11-25T15:30:25-03:00" }
   - { tipo: youtube, canal: "LARPonomics", url: "https://www.youtube.com/watch?v=-10CeUaf7ds", titulo: "GTA 6 FREEZES Your Checking, Then Tells You to Empty It. DON'T.", minuto: "0:00", data: "2026-11-25T06:31:44-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/protective-custody", titulo: "Protective Custody - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-03T15:32:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
-  - { data: "2026-12-03T15:32:00-03:00", nota: "Entrou a escolha Proceed ou Postpone na porta do Abe, pelo PC Gamer e pela GTABase, e o link para a página completa do Mattia." }
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: a escolha Proceed ou Postpone agora vem do PC Gamer e do PowerPyx. A recomendação não mudou." }
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Entrou a escolha Proceed ou Postpone na porta do Abe, pelo PC Gamer, e o link para a página completa do Mattia." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada com o que aparece em dois canais ou mais (Survitt Studios, GTA6Digest e Doguinho_GTA). O que acontece com a conta corrente divide as fontes, e a página mostra os dois lados." }
 perguntas:
   - { p: "Proceed ou Postpone no encontro com o Abe no GTA 6?", r: "Postpone (adiar), a não ser que já tenha feito tudo desta lista. Proceed começa o final, cerca de uma hora sem poder salvar, até os créditos. Postpone devolve você ao mundo aberto com o Meet Abe ainda no mapa." }
@@ -92,7 +93,7 @@ Entrar em **Meet with Abe** e assinar é o **ponto sem volta**: as duas últimas
 
 ## Proceed ou Postpone na porta do Abe
 
-Quando você vai encontrar o Abe, a Lucia para na porta e o jogo pergunta: **Proceed** (seguir) ou **Postpone** (adiar). Segundo o PC Gamer e a GTABase:
+Quando você vai encontrar o Abe, a Lucia para na porta e o jogo pergunta: **Proceed** (seguir) ou **Postpone** (adiar). Segundo o PC Gamer e o PowerPyx:
 
 | Escolha | O que acontece |
 |---|---|

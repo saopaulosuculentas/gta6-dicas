@@ -1138,3 +1138,6 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 
 /* Mapas numerados lado a lado (Segredos, Arsenal, Veículos) */
 .mapas-lado { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 22px; max-width: 1064px; }
+
+/* o título não fica escondido ao pular pelo índice da página */
+.texto h2[id] { scroll-margin-top: 20px; }

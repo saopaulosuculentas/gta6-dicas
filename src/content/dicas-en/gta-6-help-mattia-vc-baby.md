@@ -2,7 +2,7 @@
 titulo: "Should You Help Mattia in GTA 6? What Happens in VC Baby"
 titulo_seo: "Should You Help Mattia in GTA 6? (VC Baby Choice)"
 descricao_seo: "Help Mattia or refuse him in GTA 6? Helping unlocks the VC Baby hospital drive and the better outcome for him and Kat. What each choice does."
-resumo: "Help Mattia. It unlocks the VC Baby drive to the hospital, a bonus for arriving in time and the better outcome for him and Kat. Refusing ends the mission on the spot. Neither choice pays cash."
+resumo: "Help Mattia: it unlocks the VC Baby hospital drive and the better outcome for him and Kat. Refusing ends the mission there. Neither choice pays cash."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -11,16 +11,17 @@ imagens:
   - { arquivo: "ajudar-mattia-vc-baby-gta-6/corrida-hospital.webp", legenda: "The race to St. Vitus Medical Center in the VC Baby mission.", canal: "WITS Gaming", url: "https://www.youtube.com/watch?v=ZDqz9UBYgBU", minuto: "9:03" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/", titulo: "Should you help Mattia or not in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/vc-baby", titulo: "VC Baby - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/", titulo: "GTA 6 VC Baby (Talk to Mattia) Walkthrough", data: "2026-11-21T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-03T15:32:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
-  - { data: "2026-12-03T15:32:00-03:00", nota: "Published as confirmed: what each choice does from PC Gamer, checked against the GTABase walkthrough of VC Baby." }
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed: the walkthrough, the time limit and what happens if you refuse now come from PowerPyx, alongside PC Gamer. Added the credits scene and removed the mission number." }
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Published as confirmed: what each choice does from PC Gamer, checked against a walkthrough of VC Baby." }
 perguntas:
   - { p: "Should you help Mattia in GTA 6?", r: "Yes, if you want the better outcome. Helping him leads to the VC Baby hospital drive and the happiest result for Mattia, Kat and the baby. Neither choice pays cash." }
-  - { p: "What happens if you don't help Mattia?", r: "The mission ends on the spot. According to GTABase, Mattia jumps off the balcony and breaks his leg on purpose, so Dardan has to drive him to the hospital. There's no reconciliation scene." }
+  - { p: "What happens if you don't help Mattia?", r: "The mission ends on the spot. According to PowerPyx, Mattia jumps off the balcony and breaks his leg so they have to take him to the hospital. PC Gamer says you don't make peace with him." }
   - { p: "How do you get the key fob in VC Baby?", r: "Lucia distracts Dardan and throws his phone into the pool. Grab the key fob from the couch where he was sitting, then take the car elevator down to the garage." }
-  - { p: "How long do you have to reach the hospital in VC Baby?", r: "Just under 4 minutes, according to GTABase. It's plenty if you don't wreck the car, and arriving in time earns the top bonus." }
+  - { p: "How long do you have to reach the hospital in VC Baby?", r: "Just under 4 minutes, according to PowerPyx. It's plenty if you don't wreck the car, and arriving in time for the birth earns a criminal profile bonus." }
   - { p: "Should you shake Mattia's hand?", r: "Up to you. PC Gamer says it doesn't affect anything beyond the farewell scene itself." }
 ---
 
@@ -32,21 +33,21 @@ perguntas:
 
 | Choice | What happens |
 |---|---|
-| Help him | You play the rest of the mission and drive Mattia to the hospital. He makes it in time for the birth of his son, and you can make peace with him |
-| Refuse | Lucia asks Jason if they deserve a second chance. Refuse again and the mission ends. Mattia jumps off the balcony, breaks his leg on purpose and Dardan drives him to the hospital. No reconciliation |
+| Help him | You play the rest of the mission and drive Mattia to the hospital. If you're quick, he makes it in time for the baby's birth, and you can make peace with him |
+| Refuse | Lucia asks Jason if they deserve a second chance. Refuse again and the mission ends. Mattia jumps off the balcony and breaks his leg to force the trip to the hospital. No reconciliation |
 
-The mission starts after **Taking Liberties**: walk over to Kat and Mattia in the penthouse. GTABase lists it as mission 104 of the story.
+The mission starts after **Taking Liberties**: walk over to Kat and Mattia in the penthouse. The choice doesn't change any immediate reward, but PowerPyx says it changes a scene during the credits.
 
 ## How the VC Baby mission goes if you help
 
-GTABase's walkthrough, in short:
+PowerPyx's walkthrough, in short:
 
 1. **Steal the key fob.** Lucia goes to the living room to distract **Dardan**. When she throws his phone into the pool, grab the **key fob from the couch** where he was sitting.
 2. **Pick a car.** Go back to Mattia by the **car elevator**, ride it down to the garage and take any of Giorgio's cars.
 3. **Drive to the hospital** in the northeast of the city. You have **just under 4 minutes**, which is plenty if you don't wreck the car.
 4. Follow Mattia inside. You're taken back to the penthouse and the mission ends.
 
-**The bonus:** reaching the hospital in time earns the mission's top bonus. PC Gamer adds that it gives you a **Professional** rating on your [criminal profile](../gta-6-criminal-profile-explained/).
+**The bonus:** reaching the hospital in time for the birth earns a profile bonus, not cash. PC Gamer calls it a **Professional** rating on your [criminal profile](../gta-6-criminal-profile-explained/), and PowerPyx puts it one level above that.
 
 ## The handshake at the end
 

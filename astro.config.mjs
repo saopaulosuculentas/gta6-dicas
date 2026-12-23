@@ -81,5 +81,7 @@ export default defineConfig({
       },
     }),
   ],
-  server: { port: 4326 },
+  // Só na cópia local (dev e preview): bloqueia anúncio e contador de visitas, para os nossos
+  // testes não entrarem nos números do AdSense. Não muda nada no site publicado.
+  server: { port: 4326, headers: { 'Content-Security-Policy': "script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://challenges.cloudflare.com" } },
 });

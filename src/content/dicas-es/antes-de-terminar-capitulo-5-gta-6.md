@@ -15,10 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "0:51", data: "2026-11-25T15:30:25-03:00" }
   - { tipo: youtube, canal: "LARPonomics", url: "https://www.youtube.com/watch?v=-10CeUaf7ds", titulo: "GTA 6 FREEZES Your Checking, Then Tells You to Empty It. DON'T.", minuto: "0:00", data: "2026-11-25T06:31:44-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/protective-custody", titulo: "Protective Custody - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-22T21:34:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas: la elección Proceed o Postpone ahora viene de PC Gamer y PowerPyx. La recomendación no cambió." }
   - { data: "2026-12-22T21:34:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Proceed o Postpone con Abe en GTA 6?", r: "Postpone, salvo que ya hayas hecho toda la lista. Proceed empieza el final, cerca de una hora sin poder guardar. Postpone te devuelve al mundo abierto y Meet Abe sigue en el mapa." }

@@ -8,6 +8,8 @@ import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
 import VideoNoPonto from '../components/VideoNoPonto.astro';
 import MiniMapa from '../components/MiniMapa.astro';
+import PertoDaqui from '../components/PertoDaqui.astro';
+import IndicePagina from '../components/IndicePagina.astro';
 import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import BarraSocial from '../components/BarraSocial.astro';
@@ -27,7 +29,7 @@ const en = lang === 'en';
 const L = <V,>(v: Record<Lang, V>) => tr(lang, v);
 const t = T[lang];
 const d = dica.data;
-const { Content } = await render(dica);
+const { Content, headings } = await render(dica);
 const c = infoCategoria(d.categoria, lang);
 const linkCat = u(`${prefixo(lang)}/${c.slug}/`);
 const n = canais(dica).length;
@@ -58,7 +60,7 @@ const leia = todas
   .map((r) => r.x);
 const slugPagina = slugDe(dica);
 // páginas de senha apontam para a lista completa (o que entra é o que a tabela da lista linka)
-const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes', es: '' } as const;
+const HUB = { pt: 'senha-do-cofre-gta-6', en: 'gta-6-safe-codes', es: 'codigos-caja-fuerte-gta-6' } as const;
 const hub = todas.find((x) => slugDe(x) === HUB[lang]);
 const linkadasPeloHub = new Set([...(hub?.body ?? '').matchAll(/\]\(\.\.\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]));
 const mostraHub = hub && slugPagina !== HUB[lang] && linkadasPeloHub.has(slugPagina);
@@ -160,11 +162,15 @@ const jsonld = [
       {mostraCalc && <CalculadoraDinheiro lang={lang} />}
       <ChamadaFerramenta lang={lang} slug={slugPt(dica) ?? slugPagina} />
 
+      <IndicePagina lang={lang} titulos={headings} />
+
       <MiniMapa chave={raiz} lang={lang} lugar="antes" />
 
       <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
 
       <MiniMapa chave={raiz} lang={lang} lugar="depois" />
+
+      <PertoDaqui chave={raiz} lang={lang} />
 
       {mostraHub && hub && (
         <a class="ir-hub" href={linkDica(hub)}>
@@ -277,8 +283,23 @@ const jsonld = [
     const es = document.documentElement.lang === 'es';
     let feitos: string[] = [];
     try { feitos = JSON.parse(localStorage.getItem(chave) || '[]'); } catch {}
-    const linhas = [...art.querySelectorAll<HTMLTableRowElement>('table tbody tr')];
+    // se há tabela numerada (#), só ela é lista de marcar; as outras são resumo
+    const tabelas = [...art.querySelectorAll('table')];
+    const numeradas = tabelas.filter((t) => /^(#|N\.?\s?º|No\.)$/i.test(t.querySelector('th')?.textContent?.trim() ?? ''));
+    const linhas = (numeradas.length ? numeradas : tabelas).flatMap((t) => [...t.querySelectorAll<HTMLTableRowElement>('tbody tr')]);
     const idDe = (tr: HTMLTableRowElement) => (tr.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    // a lista mudou de ordem ou de coluna? acha a linha antiga pelo nome (o nome mais comprido que serve)
+    const semNumero = (t: string) => t.replace(/^\d+\s*/, '');
+    const nomeDe = (tr: HTMLTableRowElement) => {
+      const c = [...tr.querySelectorAll('td')].map((x) => (x.textContent || '').replace(/\s+/g, ' ').trim());
+      return (/^\d+$/.test(c[0] ?? '') ? c[1] : c[0]) || '';
+    };
+    const atuais = new Set(linhas.map(idDe));
+    const perdidos = feitos.filter((f) => !atuais.has(f));
+    if (perdidos.length) {
+      const nomes = linhas.map((tr) => ({ id: idDe(tr), nome: nomeDe(tr) })).filter((l, _, todos) => l.nome.length > 3 && todos.filter((o) => o.nome === l.nome).length === 1).sort((x, y) => y.nome.length - x.nome.length);
+      perdidos.forEach((f) => { const l = nomes.find((x) => semNumero(f).startsWith(x.nome)); if (l) feitos.push(l.id); });
+    }
     const barra = document.createElement('div');
     barra.className = 'checklist';
     barra.innerHTML = `<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${en ? 'Clear' : es ? 'Borrar' : 'Limpar'}</button>`;

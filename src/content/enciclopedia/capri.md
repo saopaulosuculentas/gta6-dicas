@@ -1,7 +1,7 @@
 ---
 nome: "Capri"
 titulo_seo: "Capri no GTA 6: compras de luxo, Halifax e Banshee"
-resumo: "Capri é uma cidade chique do condado de Mariana, no GTA 6, com compras de luxo e casas caras. É onde fica o antiquário da missão da estátua do Halifax, o Banshee da lista do Randy e um ritual escondido."
+resumo: "Capri é uma cidade chique do condado de Mariana, no GTA 6. Tem o antiquário da estátua do Halifax, o Banshee da lista do Randy e um ritual escondido."
 tipo: lugar
 status: confirmado
 apelidos: []
@@ -24,7 +24,7 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "0:00", data: "2026-11-18T22:01:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: Capri fica em Mariana County, segundo o PowerPyx, e não em Kelly County." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
@@ -37,7 +37,7 @@ perguntas:
 
 ## No jogo
 
-- **Estátua do Halifax:** na missão **Dubious Provenance**, do capítulo 3, o Benedict Halifax quer a estátua num antiquário de Capri. Recusar só atrasa: você volta a Capri depois para entregar. Veja [dar ou não a estátua ao Halifax](../../dica/estatua-benedict-halifax-gta-6/).
+- **Estátua do Halifax:** na missão **Dubious Provenance**, do capítulo 3, o Benedict Halifax quer a estátua num antiquário de Capri. Se recusar, ligue para ele antes do fim do capítulo 3, ou o resto da missão some. Veja [dar ou não a estátua ao Halifax](../../dica/estatua-benedict-halifax-gta-6/).
 - **Banshee:** o Bravado Banshee da lista do Randy fica na frente do **Sweet Bay Inn**, na East Buckley Drive, entre 3h e 4h da manhã. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
 - **Garagem:** a Vela Rota Drive Garage, por US$ 30.000, fica no meio de Capri. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
 

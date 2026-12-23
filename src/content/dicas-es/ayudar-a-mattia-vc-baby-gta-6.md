@@ -11,14 +11,15 @@ imagens:
   - { arquivo: "ajudar-mattia-vc-baby-gta-6/corrida-hospital.webp", legenda: "La carrera hasta el hospital St. Vitus en la misión VC Baby.", canal: "WITS Gaming", url: "https://www.youtube.com/watch?v=ZDqz9UBYgBU", minuto: "9:03" }
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/", titulo: "Should you help Mattia or not in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/vc-baby", titulo: "VC Baby - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/", titulo: "GTA 6 VC Baby (Talk to Mattia) Walkthrough", data: "2026-11-21T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-22T21:34:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas: el paso a paso, el tiempo hasta el hospital y lo que pasa si te niegas ahora vienen de PowerPyx, junto a PC Gamer. Entró la escena de los créditos." }
   - { data: "2026-12-22T21:34:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Debo ayudar a Mattia en GTA 6?", r: "Sí, si quieres el mejor desenlace para él, Kat y el bebé. También es la única forma de jugar el resto de VC Baby. Ninguna opción da dinero." }
-  - { p: "¿Qué pasa si no ayudo a Mattia en GTA 6?", r: "La misión termina ahí. Mattia se lastima a propósito para que Dardan lo lleve al hospital, y no hay reconciliación." }
+  - { p: "¿Qué pasa si no ayudo a Mattia en GTA 6?", r: "La misión termina ahí. Según PowerPyx, Mattia salta del balcón y se rompe una pierna para que lo lleven al hospital. PC Gamer dice que no hay reconciliación." }
   - { p: "¿Dónde está la llave del auto en VC Baby?", r: "En el sofá donde estaba sentado Dardan. Tómala cuando Lucia lo distraiga y tire su celular a la piscina, y baja al garaje por el ascensor de autos." }
   - { p: "¿Cambia algo darle la mano a Mattia?", r: "No. PC Gamer dice que solo cambia la escena de despedida." }
 ---
@@ -33,24 +34,24 @@ La decisión llega cuando Kat entra en trabajo de parto y todos están encerrado
 
 | Opción | Qué pasa |
 |---|---|
-| Ayudarlo | Juegas el resto de la misión y lo llevas al hospital. Llega al nacimiento de su hijo y pueden hacer las paces |
-| Negarte | Lucia le pregunta a Jason si no merecen una segunda oportunidad. Si te niegas otra vez, la misión termina: Mattia salta del balcón, se rompe una pierna a propósito y Dardan lo lleva. No hay reconciliación |
+| Ayudarlo | Juegas el resto de la misión y lo llevas al hospital. Si eres rápido, llega al nacimiento del bebé, y pueden hacer las paces |
+| Negarte | Lucia le pregunta a Jason si no merecen una segunda oportunidad. Si te niegas otra vez, la misión termina: Mattia salta del balcón y se rompe una pierna para forzar el viaje al hospital. No hay reconciliación |
 
 ## Cómo se juega VC Baby si lo ayudas
 
-La misión se abre después de **Taking Liberties**: acércate a Kat y Mattia en el penthouse.
+La misión se abre después de **Taking Liberties**: acércate a Kat y Mattia en el penthouse. La elección no cambia ninguna recompensa inmediata, pero PowerPyx dice que cambia una escena de los créditos.
 
 1. **Espera la distracción.** Lucia entretiene a **Dardan** en la sala y termina tirando su celular a la piscina.
 2. **Toma la llave.** Está en el **sofá** donde él estaba sentado.
 3. **Baja al garaje** con Mattia por el **ascensor de autos** y elige cualquier auto de Giorgio.
-4. **Maneja hasta el hospital St. Vitus**, en el noreste de la ciudad. Hay un límite de tiempo, de 3 a 4 minutos según Survitt y GTA6Digest.
+4. **Maneja hasta el hospital St. Vitus**, en el noreste de la ciudad. Tienes un poco menos de **4 minutos**, según PowerPyx.
 5. **Sigue a Mattia** adentro. Después vuelves al penthouse y termina la misión.
 
 ## Cómo conseguir el bono
 
-- **Llega a tiempo.** Es lo que da el bono de la misión.
-- **No choques.** El tiempo alcanza si el auto llega entero, y GTA6Digest dice que el bono máximo es para quien llega sin golpes.
-- **También ayuda a tu perfil.** PC Gamer cuenta que llegar a tiempo da una nota **Professional** en el [perfil criminal](../perfil-criminal-gta-6-niveles/), una de las condiciones que se mencionan para el mejor final.
+- **Llega a tiempo.** Llegar para el parto es lo que da el bono. Es un bono de perfil, no dinero.
+- **No choques.** El tiempo alcanza si el auto llega entero.
+- **También ayuda a tu perfil.** PC Gamer cuenta que llegar a tiempo da una nota **Professional** en el [perfil criminal](../perfil-criminal-gta-6-niveles/), y PowerPyx dice que es un nivel por encima. Ese perfil es una de las condiciones que se mencionan para el mejor final.
 
 ## ¿Le doy la mano a Mattia?
 

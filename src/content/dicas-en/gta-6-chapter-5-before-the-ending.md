@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Chapter 5: What to Do Before the End for the Best Ending (No Spoilers)"
 titulo_seo: "GTA 6 Chapter 5: What to Do Before the Ending"
-resumo: "In Chapter 5, save manually, help the person in the elevator, don't buy ammo before Operation Savage Glory and, before you walk into Abe's office, pay the lawyer and fill your savings. The list, spoiler-free."
+resumo: "In Chapter 5, save manually, help the person in the elevator and, before you enter Abe's office, pay the lawyer and fill your savings. Spoiler-free."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -13,11 +13,12 @@ fontes:
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "0:23", data: "2026-11-24T18:41:04-03:00" }
   - { tipo: youtube, canal: "LARPonomics", url: "https://www.youtube.com/watch?v=-10CeUaf7ds", titulo: "GTA 6 FREEZES Your Checking, Then Tells You to Empty It. DON'T.", minuto: "0:00", data: "2026-11-25T06:31:44-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/missions/protective-custody", titulo: "Protective Custody - GTA 6 Mission Guide & Walkthrough", data: "2026-11-18T10:15:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-03T15:32:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
-  - { data: "2026-12-03T15:32:00-03:00", nota: "Added the Proceed or Postpone choice at Abe's office from PC Gamer and GTABase, and a link to the full Mattia page." }
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed: the Proceed or Postpone choice now comes from PC Gamer and PowerPyx. The advice is the same." }
+  - { data: "2026-12-03T15:32:00-03:00", nota: "Added the Proceed or Postpone choice at Abe's office from PC Gamer, and a link to the full Mattia page." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed with what both Survitt Studios and GTA6Digest show. What happens to your checking account splits the sources, and the page gives both sides." }
 perguntas:
   - { p: "Should you proceed or postpone when you meet Abe in GTA 6?", r: "Postpone, unless everything on this list is done. Proceed starts the finale, about an hour with no saving, and runs to the credits. Postpone sends you back to free roam with Meet Abe still on the map." }
@@ -90,7 +91,7 @@ Starting **Meet with Abe** and signing is the **point of no return**: the last t
 
 ## Proceed or Postpone at Abe's door
 
-When you go to meet Abe, Lucia stops at the door and the game asks you to **Proceed** or **Postpone**. According to PC Gamer and GTABase:
+When you go to meet Abe, Lucia stops at the door and the game asks you to **Proceed** or **Postpone**. According to PC Gamer and PowerPyx:
 
 | Choice | What happens |
 |---|---|

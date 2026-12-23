@@ -17,7 +17,7 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-19T06:28:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: o detonado do PowerPyx tem os mesmos capítulos e missões do PC Gamer. Diferenças de nome e de ordem explicadas na página; o total de 91 é a conta do PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Nova nota com aviso de spoiler: o Niko Bellic aparece na Taking Liberties, 2ª missão do capítulo 5, segundo o PC Gamer. Link para a página do Niko." }
@@ -179,7 +179,7 @@ Algumas missões param no meio e pedem uma decisão sua. Estas são três delas.
 |---|---|---|
 | 1 | Hey Arnold! (nº 8) | Matar ou poupar o Arnold no fim da perseguição. Segundo o GamesRadar+, conta para o perfil criminal, e a cena seguinte é a mesma. Veja [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/). |
 | 2 | Roubo ao Delights | O Frankie pergunta se o Jason sabe dançar, e você tem uns dois segundos para responder. Segundo o PC Gamer, o roubo acontece com qualquer resposta. Veja [missão do Delights](../missao-delights-ajudar-frankie-gta-6/). |
-| 3 | Dubious Provenance (nº 4) | Dar ou não a estátua ao Benedict Halifax. Segundo o PC Gamer, recusar só atrasa, porque depois você volta a Capri e entrega do mesmo jeito. Veja [estátua do Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
+| 3 | Dubious Provenance (nº 4) | Dar ou não a estátua ao Benedict Halifax. Segundo o PC Gamer, recusar só atrasa, porque depois você volta a Capri e entrega do mesmo jeito. Mas ligue para ele antes do fim do capítulo 3, ou o resto da missão some (PowerPyx). Veja [estátua do Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
 
 Sobre o Delights: a missão é a nº 10, **Afternoon Delight**, como confirma o passo a passo do PowerPyx.
 

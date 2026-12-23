@@ -17,7 +17,7 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-19T06:28:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's walkthrough has the same chapters and missions as PC Gamer. The page explains the differences in names and order; the total of 91 is PC Gamer's count." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Added a spoiler-flagged note: Niko Bellic appears in Taking Liberties, the second Chapter 5 mission, per PC Gamer. Linked to the Niko page." }
@@ -177,7 +177,7 @@ A few missions stop partway through and ask you to decide something. So far the 
 |---|---|---|
 | 1 | Hey Arnold! (No. 8) | Kill or spare Arnold at the end of the chase. GamesRadar+ says it feeds into your criminal profile and the next cutscene is identical. See [kill or spare Arnold](../gta-6-kill-or-spare-arnold/). |
 | 2 | The Delights robbery | Frankie asks whether Jason can dance, and you get about two seconds to answer. PC Gamer says the robbery happens either way. See [the Delights mission](../gta-6-delights-help-frankie/). |
-| 3 | Dubious Provenance (No. 4) | Hand the statue to Benedict Halifax or keep it. PC Gamer says refusing only delays things, since you end up driving back to Capri to give it to him anyway. See [the Benedict Halifax statue](../gta-6-benedict-halifax-statue/). |
+| 3 | Dubious Provenance (No. 4) | Hand the statue to Benedict Halifax or keep it. PC Gamer says refusing only delays things, since you end up driving back to Capri to give it to him anyway. Just call him before Chapter 3 ends, or the rest of the mission disappears (PowerPyx). See [the Benedict Halifax statue](../gta-6-benedict-halifax-statue/). |
 
 The Delights job is No. 10, **Afternoon Delight**, as PowerPyx's walkthrough confirms.
 

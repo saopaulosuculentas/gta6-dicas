@@ -17,7 +17,7 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-19T06:28:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmado: la guía de PowerPyx tiene los mismos capítulos y misiones que PC Gamer. La página explica las diferencias de nombre y orden; el total de 91 es la cuenta de PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Se agregó una nota con aviso de spoiler: Niko Bellic aparece en Taking Liberties, la segunda misión del capítulo 5, según PC Gamer. Se enlazó la página de Niko." }
@@ -177,7 +177,7 @@ Algunas misiones se detienen a la mitad y te piden decidir algo. Hasta ahora las
 |---|---|---|
 | 1 | Hey Arnold! (N.º 8) | [Matar o perdonar a Arnold](../matar-o-perdonar-a-arnold-gta-6/) al final de la persecución. GamesRadar+ dice que cuenta para tu perfil criminal y que la siguiente escena es idéntica. |
 | 2 | El robo de Delights | Frankie pregunta si Jason sabe bailar, y tienes unos dos segundos para responder. PC Gamer dice que el robo pasa de todas formas. |
-| 3 | Dubious Provenance (N.º 4) | Darle la estatua a Benedict Halifax o quedártela. PC Gamer dice que negarte solo retrasa las cosas, porque igual terminas manejando de vuelta a Capri para dársela. Mira [la estatua de Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
+| 3 | Dubious Provenance (N.º 4) | Darle la estatua a Benedict Halifax o quedártela. PC Gamer dice que negarte solo retrasa las cosas, porque igual terminas manejando de vuelta a Capri para dársela. Pero llámalo antes de que termine el capítulo 3, o el resto de la misión desaparece (PowerPyx). Mira [la estatua de Benedict Halifax](../estatua-benedict-halifax-gta-6/). |
 
 El robo de Delights es la n.º 10, [**Afternoon Delight**](../mision-delights-codigo-caja-fuerte-2008-gta-6/), como confirma la guía de PowerPyx.
 

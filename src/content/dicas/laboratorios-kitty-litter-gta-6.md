@@ -2,7 +2,7 @@
 titulo: "Laboratórios de Kitty Litter do GTA 6: onde ficam todos, a senha 1999 e a Spin On This"
 titulo_seo: "Laboratórios de Kitty Litter do GTA 6: onde ficam todos"
 descricao_seo: "Onde ficam os laboratórios de Kitty Litter do GTA 6 por bairro, como achar e explodir cada um, a senha 1999 de Balsero e quanto paga a missão Spin On This."
-resumo: "O Tyrone paga para você explodir os laboratórios da droga Kitty Litter em Vice City. Veja cada laboratório por bairro, como achar, a senha 1999 e o que ganha ao terminar a Spin On This."
+resumo: "O Tyrone paga para você explodir os laboratórios de Kitty Litter em Vice City. Veja cada um por bairro, a senha 1999 e o que ganha com a Spin On This."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -12,17 +12,19 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/", titulo: "All GTA 6 Kitty Litter lab locations", data: "2026-11-24T13:29:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-kitty-litter-lab-locations", titulo: "GTA 6 All Kitty Litter Lab Locations", data: "2026-11-18T08:26:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/", titulo: "GTA 6 Spin On This (Shut Down the Labs) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/kitty-litter-lab-locations/", titulo: "All Kitty Litter Lab Locations in GTA 6", data: "2026-12-04T08:23:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vP50KIWczbc", titulo: "GTA 6: All 20 Kitty Litter Lab Locations for Tyrone (Secret The Little Friend W-10 SMG Unlock Guide)", minuto: "0:00", data: "2026-12-11T20:35:58-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:04:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-22T22:27:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: o total de 20 laboratórios agora vem do mapa da Dexerto e do vídeo da TheGamingRevolution, e o passo a passo da Spin On This vem do PowerPyx." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou como buscar o presente do Tyrone, pelo guia do PowerPyx de 22/12: é com o Jason, cerca de um dia depois da missão final." }
-  - { data: "2026-12-12T11:51:00-03:00", nota: "A TheGamingRevolution mostrou os 20 laboratórios em vídeo, batendo com o mapa da GTABase, e como o Tyrone entrega a W-10 no balcão do apartamento depois da missão final." }
-  - { data: "2026-12-03T15:04:00-03:00", nota: "Publicada como confirmada: locais da PC Gamer conferidos com a PowerPyx; a senha 1999 aparece nas duas; detalhes da Spin On This da GTABase e da PC Gamer." }
+  - { data: "2026-12-12T11:51:00-03:00", nota: "A TheGamingRevolution mostrou os 20 laboratórios em vídeo, e como o Tyrone entrega a W-10 no balcão do apartamento depois da missão final." }
+  - { data: "2026-12-03T15:04:00-03:00", nota: "Publicada como confirmada: locais da PC Gamer conferidos com a PowerPyx; a senha 1999 aparece nas duas; detalhes da Spin On This pela PC Gamer." }
 perguntas:
-  - { p: "Quantos laboratórios de Kitty Litter tem o GTA 6?", r: "São 20: o mapa da GTABase lista 20 e a TheGamingRevolution mostrou os 20 em vídeo. A PC Gamer achou 19 e a PowerPyx mapeou 14. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns 15." }
+  - { p: "Quantos laboratórios de Kitty Litter tem o GTA 6?", r: "São 20: o mapa da Dexerto marca 20 e a TheGamingRevolution mostrou os 20 em vídeo. A PC Gamer achou 19 e a PowerPyx mapeou 14. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns 15." }
   - { p: "Qual é a senha do laboratório de Kitty Litter no GTA 6?", r: "1999. É o laboratório numa garagem em Balsero, do outro lado do rio, ao sul do Ron's Car Wash and Gas. O número está num outdoor ali perto." }
   - { p: "Como destruir um laboratório de Kitty Litter?", r: "Atire nos botijões de gás ou de propano ou nos frascos rosa, ou jogue um coquetel molotov ou um explosivo na sala, e saia correndo." }
   - { p: "Quanto ganha destruindo os laboratórios de Kitty Litter?", r: "O Tyrone paga de 2.000 a 2.500 dólares por laboratório pelo BuckMe, e a missão final Spin On This paga 10.000. A PC Gamer conta que depois o Tyrone dá a submetralhadora W-10 dourada dele e passa a comprar narcóticos de você pelo melhor preço." }
@@ -31,7 +33,7 @@ perguntas:
 
 No capítulo 3, o Tyrone pede para você acabar com a **Kitty Litter**, uma droga sintética feita em pequenos laboratórios escondidos por Vice City. Cada laboratório explodido paga **de 2.000 a 2.500 dólares**, e depois de uma boa quantidade o Tyrone chama você para o último serviço, a **Spin On This**. Os locais abaixo vêm da PC Gamer e foram conferidos com a PowerPyx.
 
-**Quantos são:** os guias ainda não batem. A PC Gamer conta **19**, a PowerPyx mapeou **14** e o mapa da GTABase lista **20**. A TheGamingRevolution passou pelos **20** em vídeo, o que bate com a GTABase. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns **15**, então não precisa achar todos.
+**Quantos são:** os guias ainda não batem. A PC Gamer conta **19**, a PowerPyx mapeou **14** e o mapa da Dexerto marca **20**. A TheGamingRevolution passou pelos **20** em vídeo, o que bate com a Dexerto. Segundo a PC Gamer, o Tyrone liga com a missão final depois de uns **15**, então não precisa achar todos. A tabela abaixo traz os **19** da PC Gamer; o 20º aparece só no mapa da Dexerto e no vídeo.
 
 ## Como começa
 
@@ -85,15 +87,15 @@ Um dos laboratórios de Balsero fica atrás de um **teclado**. A senha é **1999
 
 ## Spin On This: a missão final
 
-Quando o Tyrone junta o suficiente, ele marca a **Spin On This** numa **lanchonete perto de Grayson, em Lummox County**. O passo a passo da GTABase, resumido:
+Quando o Tyrone junta o suficiente, ele marca a **Spin On This** numa **lanchonete perto de Grayson, em Lummox County**. O passo a passo do PowerPyx, resumido:
 
 1. Ponha colete e escolha uma arma longa **antes** de chegar perto. Você já entra no carro com o Tyrone e o Dook.
 2. No motel, desça a escada até a porta verde e cuide do guarda em silêncio, se der.
 3. Pegue a **chave do alçapão** com o recepcionista, abra o alçapão e desça lutando.
 4. Plante explosivos nos **dois tanques** do andar de cima e derrube a segunda onda.
-5. Entre no cano atrás do Tyrone e corra até o fim. O laboratório explode atrás de você. Depois, persiga o **Rocky** lá fora.
+5. O Tyrone abre uma passagem num cano. Entre atrás do **Rocky** e corra até o fim: o laboratório explode, e a perseguição continua lá fora.
 
-A missão paga **10.000 dólares** e libera o troféu/conquista **Spin On This!** (bronze).
+A missão paga **10.000 dólares** e libera o troféu/conquista **Spin On This!**.
 
 ## O que você ganha no fim
 

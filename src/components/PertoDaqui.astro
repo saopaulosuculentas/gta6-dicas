@@ -1,0 +1,54 @@
+---
+// "Já que você está aí": os lugares confirmados mais próximos no mapa, de outros guias.
+import { MAPA } from '../lib/mapaPontos';
+import { todasDicas, linkDica } from '../lib/util';
+import type { Lang } from '../lib/i18n';
+interface Props { chave?: string | null; lang: Lang }
+const { chave, lang } = Astro.props;
+const L = <T,>(t: { pt: T; en: T; es: T }) => t[lang];
+const certos = MAPA.pontos.filter((p) => p.status === 'confirmado');
+const meus = chave ? certos.filter((p) => p.dica.pt === chave) : [];
+const LONGE = 330; // em pixels do pôster (2609 de largura): dá um bairro e os vizinhos
+const perto: { p: (typeof certos)[number]; href: string }[] = [];
+// Só para guia de um lugar (até 3 pontos): em lista grande não existe "aí"
+if (meus.length > 0 && meus.length <= 3) {
+  const dicas = await todasDicas(lang);
+  const vistos = new Set<string>([chave!]);
+  const ordem = certos
+    .filter((p) => p.dica.pt !== chave && p.dica[lang])
+    .map((p) => ({ p, d: Math.min(...meus.map((m) => Math.hypot(m.x - p.x, m.y - p.y))) }))
+    .filter((r) => r.d <= LONGE)
+    .sort((a, b) => a.d - b.d || a.p.id.localeCompare(b.p.id));
+  for (const { p } of ordem) {
+    if (vistos.has(p.dica.pt!)) continue;
+    const d = dicas.find((x) => x.id === p.dica[lang]);
+    if (!d) continue;
+    vistos.add(p.dica.pt!);
+    perto.push({ p, href: linkDica(d) });
+    if (perto.length === 4) break;
+  }
+}
+---
+
+{perto.length >= 2 && (
+  <section class="perto" aria-labelledby="s-perto">
+    <h2 id="s-perto">{L({ pt: 'Já que você está aí', en: 'While you’re in the area', es: 'Ya que estás por ahí' })}</h2>
+    <p>{L({ pt: 'O que mais tem por perto no mapa:', en: 'What else is nearby on the map:', es: 'Qué más hay cerca en el mapa:' })}</p>
+    <ul>
+      {perto.map(({ p, href }) => (<li><a href={href}><strong>{p.titulo[lang]}</strong><span>{p.resumo[lang]}</span><small>{p.bairro}</small></a></li>))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .perto { margin: 28px 0; padding: 18px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .perto h2 { margin: 0; font-size: 1.5rem; }
+  .perto p { margin: 4px 0 14px; color: var(--nevoa); }
+  .perto ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  @media (min-width: 640px) { .perto ul { grid-template-columns: 1fr 1fr; } }
+  .perto a { display: grid; align-content: start; gap: 2px; height: 100%; padding: 12px 14px; color: var(--papel); background: var(--asfalto); border: 1px solid var(--linha); border-radius: 10px; text-decoration: none; }
+  .perto a:hover { border-color: var(--ambar); }
+  .perto strong { color: var(--ambar); }
+  .perto span { font-size: 0.95rem; }
+  .perto small { color: var(--nevoa); }
+</style>

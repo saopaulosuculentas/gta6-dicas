@@ -9,7 +9,7 @@ import SemCodigos from '../components/SemCodigos.astro';
 import Cortes from '../components/Cortes.astro';
 import Carrossel from '../components/Carrossel.astro';
 import Pesquisa from '../components/Pesquisa.astro';
-import { ROTAS_FERRAMENTAS, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_PROGRESSO, ROTAS_ESCOLHAS, ROTAS_MEU_JOGO, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_DESAFIO, ROTAS_QUIZ, ROTAS_QUAL_FINAL, ROTAS_QUE_CODIGO } from '../lib/rotas-conta';
+import { ROTAS_FERRAMENTAS, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_PROGRESSO, ROTAS_ESCOLHAS, ROTAS_MEU_JOGO, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_DESAFIO, ROTAS_QUIZ, ROTAS_QUAL_FINAL, ROTAS_QUE_CODIGO, ROTAS_MAPAS_IMAGEM } from '../lib/rotas-conta';
 import { todosVerbetes, linkEnc } from '../lib/enciclopedia';
 import { SITE, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, hora, diaCurto, linkDica, slugDe } from '../lib/util';
@@ -174,6 +174,7 @@ const alternativa = { pt: u(PAGINAS.inicio.pt), en: u(PAGINAS.inicio.en), es: u(
         <ul class="capa__ferramentas">
           <li><a href={u(ROTAS_DESAFIO[lang])}>{en ? 'Today’s map challenge' : es ? 'Desafío del mapa de hoy' : 'Desafio do mapa de hoje'}</a></li>
           <li><a href={u(ROTAS_QUIZ[lang])}>{en ? 'GTA 6 quiz' : es ? 'Quiz de GTA 6' : 'Quiz do GTA 6'}</a></li>
+          <li><a href={u(ROTAS_MAPAS_IMAGEM[lang])}>{en ? 'Printable maps' : es ? 'Mapas para imprimir' : 'Mapas para baixar e imprimir'}</a></li>
           <li><a href={u(ROTAS_QUAL_FINAL[lang])}>{en ? 'Which ending will you get?' : es ? '¿Qué final te va a tocar?' : 'Que final você vai pegar?'}</a></li>
           <li><a href={u(ROTAS_QUE_CODIGO[lang])}>{en ? 'What cheat is this?' : es ? '¿Qué truco es este?' : 'Que código é este?'}</a></li>
           <li><a href={u(ROTAS_MEU_JOGO[lang])}>{en ? 'What should I do now?' : es ? '¿Qué hago ahora?' : 'O que fazer agora?'}</a></li>

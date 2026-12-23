@@ -2,7 +2,7 @@
 titulo: "GTA 6 Money Calculator: What Each Job Pays and How Many You Need for Your Goal"
 titulo_seo: "GTA 6 Money Calculator: Payouts and How Many Jobs You Need"
 descricao_seo: "Free GTA 6 money calculator: add up what labs, derbies, robberies and bank vaults pay, and see how many jobs you need for a garage or any goal."
-resumo: "A GTA 6 money calculator: set how many labs, derbies, robberies or bank vaults you plan to do and see the low and high total, plus how many more you need to afford a garage or any amount."
+resumo: "Set how many labs, derbies, robberies or bank vaults you plan to do in GTA 6, see the low and high total, and how many more you need for a garage."
 categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
@@ -17,10 +17,11 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "0:41", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "3:48", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=N_yUb7vc5mY", titulo: "GTA 6 FAST CASH Method! Do This ASAP!", minuto: "1:00", data: "2026-11-18T21:36:13-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/strangers/spin-on-this", titulo: "Spin On This", data: "2026-11-18T19:31:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/", titulo: "GTA 6 Spin On This (Shut Down the Labs) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:12:00-03:00"
-atualizado_em: "2026-12-22T19:45:00-03:00"
+atualizado_em: "2026-12-22T22:15:00-03:00"
 historico:
+  - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed: the Spin On This payout now comes from PowerPyx and PC Gamer. The amount is the same." }
   - { data: "2026-12-22T19:45:00-03:00", nota: "Garages now show full prices: the list used to mix full prices with BuckMe Gold discounts." }
   - { data: "2026-12-03T15:12:00-03:00", nota: "Published: calculator with the payouts already confirmed on our money, robbery, vault, car and Kitty Litter pages, and the garage prices from GameSpot." }
 perguntas:
@@ -42,7 +43,7 @@ GTA 6 rarely pays a fixed amount, so every job shows a **low and a high figure**
 | [Store register holdup](../gta-6-how-to-rob-stores/) | $600 to $1,000 | From the start | KultZ, KhrazeGaming |
 | [Everyday stolen car to Moses](../gta-6-how-to-sell-cars/) | $1,000 to $3,000 | Chapter 2 | PC Gamer |
 | [Kitty Litter lab](../gta-6-kitty-litter-lab-locations/) | $2,000 to $2,500 each | Chapter 3 | PowerPyx |
-| Spin On This, Tyrone's last mission | $10,000, once | Chapter 3 | GTABase, PC Gamer |
+| Spin On This, Tyrone's last mission | $10,000, once | Chapter 3 | PowerPyx, PC Gamer |
 | Demolition derby win, Ambrosia Raceway | $3,800 to $6,300 | Chapter 2 on | PC Gamer |
 | Robbing other criminals mid-escape | $1,000 to $15,000 | Chapter 2 on | PC Gamer |
 | Store robbery through the back | $6,000 to $15,000 | Chapter 3 | PC Gamer |

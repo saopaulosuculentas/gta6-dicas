@@ -87,7 +87,8 @@ def escutar(v, pasta):
     if not list(pasta.glob("audio.*")):
         cod, _, erro = ytdlp(["-f", "ba/b", "-x", "--no-playlist", "-q", "-o", str(pasta / "audio.%(ext)s"), v["url"]], timeout=1800)
         if cod != 0:
-            return None, None
+            linhas_erro = [l for l in (erro or "").splitlines() if "ERROR" in l] or ["erro sem detalhe"]
+            raise RuntimeError(linhas_erro[-1][:160])
     audio = next(p for p in pasta.glob("audio.*") if p.suffix not in (".part", ".wav"))
     wav = pasta / "audio16k.wav"
     if not wav.exists():
@@ -173,6 +174,7 @@ def main():
     TRECHOS.mkdir(parents=True, exist_ok=True)
     saldo = a.minutos_escuta * 60
     prontos = 0
+    bloqueios = 0
     for v in fila[: a.max]:
         if v["id"] in vistos and vistos[v["id"]].get("resultado") != "adiado":
             continue
@@ -215,6 +217,17 @@ def main():
                 prontos += 1
                 print("      vídeo sem fala: deixei o pedido de quadros em agente/trechos/", flush=True)
                 continue
+        if falhou:
+            # falha de acesso (ex.: YouTube limitou os pedidos) não é "vídeo sem fala": tenta de novo depois
+            tent = vistos.get(v["id"], {}).get("tentativas", 0) + 1
+            vistos[v["id"]] = {"quando": agora_iso(), "titulo": v["titulo"], "canal": v["canal"], "tentativas": tent,
+                               "resultado": "sem-transcricao" if tent >= 3 else "adiado"}
+            gravar_json(VISTOS, vistos)
+            bloqueios += 1
+            if bloqueios >= 2:
+                print("      o YouTube não está liberando os vídeos agora: parei aqui, o resto fica para a próxima rodada", flush=True)
+                break
+            continue
         if not falas:
             vistos[v["id"]] = {"quando": agora_iso(), "titulo": v["titulo"], "canal": v["canal"], "resultado": "sem-transcricao"}
             gravar_json(VISTOS, vistos)

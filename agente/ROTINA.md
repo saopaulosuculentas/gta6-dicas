@@ -202,3 +202,10 @@ powershell -ExecutionPolicy Bypass -File publicar.ps1 "3 dicas novas, 1 confirma
 ## Mini mapas
 Depois de rodar `agente/mapa_pontos.py`, rode `python -X utf8 agente/mini_mapas.py`: ele refaz as imagens de `public/img/mini-mapa/` e `src/data/mini-mapas.json`.
 Depois rode também `python -X utf8 agente/mapas_imagem.py`, que refaz os mapas numerados para baixar (`public/img/mapas/`).
+
+## Testes sem sujar o AdSense (desde 22/12/2026)
+
+Em 22/12 o relatório mostrou 258 de 368 visualizações vindas de Portugal: eram os nossos testes.
+- Teste de tela sempre na cópia local (`gta6-dist` ou `gta6-dicas`): ela bloqueia anúncio e contador de visitas (astro.config.mjs, `server.headers`).
+- Site no ar: conferir só com curl (endereço, título, ads.txt). Abrir página no navegador só quando não houver outro jeito, uma vez, e nunca clicar em anúncio.
+- Se o navegador já abriu a página antes, ponha `?t=1` no fim do endereço: a cópia guardada ainda carrega o anúncio.
