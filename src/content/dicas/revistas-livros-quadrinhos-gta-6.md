@@ -11,13 +11,14 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-magazines-books-comics-locations-guide/", titulo: "All Magazines, Books, And Comics In GTA 6", data: "2026-11-20T05:54:00-03:00" }
   - { tipo: youtube, canal: "Christian Konopatzki", url: "https://www.youtube.com/watch?v=lZ_xgoJGC5Y", titulo: "GTA 6 ASHES OF GLORY LOCATION MAGAZINES BOOKS COMICS COLLECTIBLES", minuto: "0:22", data: "2026-11-18T10:50:06-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", titulo: "GTA 6 All Magazines, Books & Comics Locations", data: "2026-12-01T12:00:08-03:00" }
 descoberto_em: "2026-11-20T10:41:00-03:00"
 atualizado_em: "2026-11-20T10:41:00-03:00"
 historico:
   - { data: "2026-11-20T10:41:00-03:00", nota: "Publicada como confirmada: seis locais pelo GameSpot; o Ashes of Glory no quarto do Jason e o contador de 27 aparecem no vídeo do Christian Konopatzki." }
 perguntas:
-  - { p: "Quantas revistas, livros e quadrinhos tem no GTA 6?", r: "O contador do jogo marca 27. Ele aparece no canto da tela quando você pega o primeiro." }
-  - { p: "Dá para perder as revistas da casa do Jason no GTA 6?", r: "O GameSpot recomenda ler todos os livros e revistas da casa antes do fim do capítulo 1. Não deixe para depois." }
+  - { p: "Quantas revistas, livros e quadrinhos tem no GTA 6?", r: "O contador do jogo marca 27. Para os 100% entram também 7 trocas de livros (Book Swaps): por isso aquela lista fala em 34 e pede 30, segundo o PowerPyx." }
+  - { p: "Dá para perder as revistas da casa do Jason no GTA 6?", r: "O GameSpot recomenda ler todos os livros e revistas da casa antes do fim do capítulo 1. Se passar, o PowerPyx diz que os que somem com a história também aparecem em outros lugares." }
   - { p: "Onde fica a revista RX-Men no GTA 6?", r: "Na prateleira de revistas da loja de conveniência 24/7 que fica a leste da avenida principal de Key Lento." }
   - { p: "Para que serve ler revista no GTA 6?", r: "Algumas marcam pontos de interesse no mapa. Outras só contam piadas ou falam da vida em Leonida, mas todas entram na coleção." }
 ---
@@ -36,7 +37,7 @@ Os títulos estão em inglês, como no GameSpot. No jogo em português eles pode
 | Body Copy | Mesa da varanda dos fundos, perto da área de treino |
 | Reel Talk | Dentro do depósito embaixo da casa |
 
-O GameSpot não explica o que acontece com os da casa depois do capítulo 1, só pede para não deixar para depois. Por via das dúvidas, pegue os cinco logo no começo.
+O mais prático é ler os cinco logo no começo. Se algum passar, o PowerPyx diz que os que somem com a história também aparecem em outros lugares.
 
 No vídeo do Christian Konopatzki, o **Ashes of Glory** foi pego durante a missão **Feng Shui**, quando o Jason volta para casa para encontrar o Cal. Ao pegar o livro, o canto da tela mostrou **Magazines, Books & Comics 1 / 27**.
 
@@ -46,7 +47,7 @@ No vídeo do Christian Konopatzki, o **Ashes of Glory** foi pego durante a miss�
 |---|---|
 | RX-Men | Prateleira de revistas da loja 24/7 a leste da avenida principal de Key Lento |
 
-O RX-Men é uma paródia dos X-Men. O GameSpot ainda está atualizando a lista; por enquanto só os seis acima têm local publicado.
+O RX-Men é uma paródia dos X-Men. Os seis acima são os do GameSpot. O PowerPyx já achou os 27, vários deles em mais de um lugar.
 
 ## Como ler
 

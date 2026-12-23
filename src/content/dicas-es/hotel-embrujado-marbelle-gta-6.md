@@ -67,4 +67,4 @@ Mientras vaciaba la caja, saltó el trofeo **"The Truth Is Out There"**. Es el m
 
 Robbin Rams volvió más tarde. Los textos no aparecieron, la puerta no se abrió sola y la niebla no regresó, aunque seguía siendo de noche. En la azotea ahora había dos cuadernos idénticos.
 
-Más lugares raros en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
+También puedes buscar a [La Llorona](../la-llorona-mujer-fantasma-gta-6/). Más lugares raros en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).

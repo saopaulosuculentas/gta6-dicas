@@ -69,7 +69,7 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Collectible card sets | 15 of 18 |
 | WAiNK locations scanned | 100 |
 | Underwater discoveries | 33 of 33 |
-| Magazines, books and comics | 30 of 34 |
+| Magazines, books and comics (27) plus Book Swaps (7) | 30 of 34 |
 | Meditation spots | 15 of 18 |
 | Cocaine flamingos destroyed | 100 of 125 |
 | Unique playlists | 2 of 2 |

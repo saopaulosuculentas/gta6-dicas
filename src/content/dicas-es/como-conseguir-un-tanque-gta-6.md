@@ -55,7 +55,7 @@ Arekkz Gaming probó varios autos y casi todos pasaron. Los camiones grandes pue
 
 ## Qué pasa después
 
-En cuanto MrDalekJD se subió a un tanque dentro de la base, ya tenía **5 estrellas**. Cuando empezó a causar destrozos, llegó a **6 estrellas**. A partir de ahí aparecen tanques más ligeros, otros Rhino, autos que intentan encerrarte y **helicópteros con cohetes**, que son la verdadera amenaza. Al final el motor no aguanta y el tanque **explota**.
+En cuanto MrDalekJD se subió a un tanque dentro de la base, ya tenía **5 estrellas**. Cuando empezó a causar destrozos, llegó a [**6 estrellas**](../seis-estrellas-busqueda-gta-6/). A partir de ahí aparecen tanques más ligeros, otros Rhino, autos que intentan encerrarte y **helicópteros con cohetes**, que son la verdadera amenaza. Al final el motor no aguanta y el tanque **explota**.
 
 El tanque también tiene **rastreador**, así que la policía sabe dónde está aunque salgas de la base. La sugerencia de Arekkz Gaming es entrar sin disparar y salir manejando directo, para irte con menos estrellas.
 

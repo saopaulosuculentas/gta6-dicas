@@ -98,7 +98,7 @@ MrBossFTW says the cap **rises with the story**. Hazard explains it differently:
 | How much you save | Account limit | Extra perk |
 |---|---|---|
 | $5,000 | $15,000 | |
-| $10,000 | $100,000 | 20% off RideMe trips |
+| $10,000 | $100,000 | 20% off RydeMe trips |
 | $100,000 or more | $500,000 | 20% off garage purchases |
 
 That table comes from Hazard's voiceover alone; the app screen isn't shown in his video. Still, the first tier matches the "Account Limit $15,000" Elanip saw. See [garage locations and prices](../gta-6-garage-locations-prices/).

@@ -55,7 +55,7 @@ Hazlo cada vez que vuelvas con la cartera llena. En las primeras horas es el **�
 
 La cuenta se abre en el capítulo 1, en la misión **Buck Me**, junto con la app del mismo nombre.
 
-- **Solo se deposita en cajeros automáticos.** Desde el celular no se puede, así que no salvas tu dinero en medio de un tiroteo.
+- **Solo se deposita en [cajeros automáticos](../banco-cajero-automatico-depositar-dinero-gta-6/).** Desde el celular no se puede, así que no salvas tu dinero en medio de un tiroteo.
 - **Para encontrar uno cerca,** abre BuckMe en el celular y baja por el menú.
 - **Pasa antes de cada misión o robo.** Es la costumbre de MrDalekJD.
 

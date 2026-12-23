@@ -80,7 +80,7 @@ Puedes ir bien armado sin gastar mucho. Cerca del inicio hay rifles de francotir
 
 Es opcional: ella es tu compañera de crimen de cualquier manera. Si quieres [mejorar la relación](../relacion-jason-y-lucia-gta-6/), contesta sus llamadas, arregla la casa (los escalones, la cerca del patio, el balcón, la pintura de la recámara) y lleva algo de efectivo cuando la recojas para poder invitarle una cerveza. Otra forma de subirla es [el árbol Old Goliath](../arbol-old-goliath-relacion-gta-6/).
 
-Arekkz Gaming cuenta **cinco arreglos** en la casa, y cada uno le da un empujón a la relación:
+Arekkz Gaming cuenta [**cinco arreglos**](../reparar-casa-de-jason-baranda-gta-6/) en la casa, y cada uno le da un empujón a la relación:
 
 - repara la pared de la recámara;
 - pinta la recámara (eliges el color cuando la pared ya está arreglada);

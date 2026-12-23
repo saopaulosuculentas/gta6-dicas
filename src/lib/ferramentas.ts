@@ -3,7 +3,7 @@ import { linkAba } from './estilo';
 import { u } from './util';
 import { tr, type Lang } from './i18n';
 import { ROTAS_REGIAO } from './regioes';
-import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ, ROTAS_QUAL_FINAL } from './rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ, ROTAS_QUAL_FINAL, ROTAS_MAPAS_IMAGEM } from './rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 export type Ferramenta = { id: string; href: string; nome: string; texto: string; busca: string[] };
@@ -265,6 +265,17 @@ export function ferramentas(lang: Lang): Ferramenta[] {
       es: 'Indica la relación, los ahorros y el perfil criminal y mira qué falta para el mejor final. Sin spoilers.',
     }),
     busca: L({ pt: ['final', 'finais', 'melhor final', 'final bom'], en: ['ending', 'endings', 'best ending', 'good ending'], es: ['final', 'finales', 'mejor final', 'final bueno'] }),
+  },
+  {
+    id: 'mapas-imagem',
+    href: u(ROTAS_MAPAS_IMAGEM[lang]),
+    nome: L({ pt: 'Mapas para baixar e imprimir', en: 'Printable maps', es: 'Mapas para descargar e imprimir' }),
+    texto: L({
+      pt: 'Oito mapas em alta resolução, um por assunto, com os lugares numerados e a legenda.',
+      en: 'Eight high-res maps, one per topic, with numbered spots and a legend.',
+      es: 'Ocho mapas en alta resolución, uno por tema, con los lugares numerados y la leyenda.',
+    }),
+    busca: L({ pt: ['mapa para baixar', 'imprimir mapa', 'mapa hd', 'mapa em imagem'], en: ['printable map', 'map download', 'hd map', 'map image'], es: ['mapa para imprimir', 'descargar mapa', 'mapa hd'] }),
   },
   {
     id: 'quiz',

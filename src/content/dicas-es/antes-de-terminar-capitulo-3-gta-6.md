@@ -71,7 +71,7 @@ Caspahz y ABTW muestran que llegar a **$100,000 en los ahorros de la familia** t
 ## Mencionado por un solo canal
 
 - **Misión Safe Word:** si abandonas la bóveda de práctica, Caspahz dice que puedes volver después y abrirla para conseguir dinero y un arma.
-- **Mercenary LMG 6:** Caspahz toma una ametralladora única de un **contenedor amarillo** durante la misión de cortar candados. RageGamingVideos consiguió la misma arma después en modo libre, así que puede que no se pierda.
+- **Mercenary LMG 6:** Caspahz toma una ametralladora única de un [**contenedor amarillo**](../contenedores-amarillos-herramienta-de-corte-gta-6/) durante la misión de cortar candados. RageGamingVideos consiguió la misma arma después en modo libre, así que puede que no se pierda.
 - **Estacionamientos del apartamento:** Caspahz recomienda registrar o [vender los autos](../como-vender-autos-gta-6/) estacionados ahí antes de que termine el capítulo.
 
 ## Mira también

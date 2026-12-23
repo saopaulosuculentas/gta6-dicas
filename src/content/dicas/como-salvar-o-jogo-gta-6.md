@@ -26,7 +26,7 @@ perguntas:
   - { p: "Por que não consigo salvar no GTA 6?", r: "Se você usou algum código, o salvamento fica desligado até sair do jogo. Saia sem salvar e entre de novo." }
 ---
 
-No GTA 6 dá para salvar quando quiser. O jeito mais direto é pelo **menu principal**: entre em **Jogo** e escolha **Salvar jogo**. São **15 espaços de save manual**, segundo o PC Gamer e o ZoneX. Dormir na cama de casa também salva, como mostrou o BelotoPlays.
+No GTA 6 dá para salvar quase quando quiser: só não no meio de missão, em combate ou fugindo da polícia. O jeito mais direto é pelo **menu principal**: entre em **Jogo** e escolha **Salvar jogo**. São **15 espaços de save manual**, segundo o PC Gamer e o ZoneX. Dormir na cama de casa também salva, como mostrou o BelotoPlays.
 
 ## Salvar pelo menu
 

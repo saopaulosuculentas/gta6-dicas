@@ -30,7 +30,7 @@ cortes: []
 
 Lo que gana cada personaje:
 
-- **Jason:** peinados y **barbas**.
+- **Jason:** peinados y **barbas** (que [no crecen solos](../crece-el-pelo-peso-musculos-gta-6/)).
 - **Lucia:** peinados y **maquillaje**.
 - **Los dos:** **tatuajes**. Algunas revistas desbloquean un diseño distinto para cada uno (PowerPyx lista parejas como "Wandering Cowboy & Wandering Cowgirl").
 

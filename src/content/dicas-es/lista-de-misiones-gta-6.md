@@ -167,7 +167,7 @@ Paso a paso en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).
 | 6 | Protective Custody | La pareja se une. |
 | 7 | (nombre oculto) | El final. |
 
-**Aviso de spoiler:** según PC Gamer, **Taking Liberties**, la segunda misión del capítulo 5, tiene un cameo de **Niko Bellic**, de GTA 4. No vamos a decir qué pasa.
+**Aviso de spoiler:** según PC Gamer, **Taking Liberties**, la segunda misión del capítulo 5, tiene un cameo de [**Niko Bellic**](../niko-bellic-gta-6/), de GTA 4. No vamos a decir qué pasa.
 
 ## Misiones con decisión
 

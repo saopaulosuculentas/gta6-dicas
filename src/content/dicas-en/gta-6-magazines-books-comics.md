@@ -12,13 +12,14 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-magazines-books-comics-locations-guide/", titulo: "All Magazines, Books, And Comics In GTA 6", data: "2026-11-20T05:54:00-03:00" }
   - { tipo: youtube, canal: "Christian Konopatzki", url: "https://www.youtube.com/watch?v=lZ_xgoJGC5Y", titulo: "GTA 6 ASHES OF GLORY LOCATION MAGAZINES BOOKS COMICS COLLECTIBLES", minuto: "0:22", data: "2026-11-18T10:50:06-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/", titulo: "GTA 6 All Magazines, Books & Comics Locations", data: "2026-12-01T12:00:08-03:00" }
 descoberto_em: "2026-11-20T10:41:00-03:00"
 atualizado_em: "2026-11-20T10:41:00-03:00"
 historico:
   - { data: "2026-11-20T10:41:00-03:00", nota: "Published as confirmed: six locations from GameSpot; Ashes of Glory in Jason's bedroom and the 27-item counter show up in Christian Konopatzki's video." }
 perguntas:
-  - { p: "How many magazines, books and comics are in GTA 6?", r: "The in-game counter says 27. It pops up in the corner of the screen when you grab your first one." }
-  - { p: "Can you miss the magazines in Jason's house in GTA 6?", r: "GameSpot says to read every book and magazine in the house before the end of Chapter 1. Don't leave them for later." }
+  - { p: "How many magazines, books and comics are in GTA 6?", r: "The in-game counter says 27. The 100% list also counts 7 Book Swaps, which is why it shows 34 and asks for 30, according to PowerPyx." }
+  - { p: "Can you miss the magazines in Jason's house in GTA 6?", r: "GameSpot says to read every book and magazine in the house before the end of Chapter 1. If you miss one, PowerPyx says the ones lost to story progress also turn up in other places." }
   - { p: "Where is the RX-Men comic in GTA 6?", r: "On the magazine rack of the 24/7 store just east of the main road through Key Lento." }
   - { p: "Why read magazines in GTA 6?", r: "Some of them mark points of interest on your map. The rest are jokes or bits of Leonida lore, and they all count toward the collection." }
 ---
@@ -35,7 +36,7 @@ There are **27 magazines, books and comics** to collect in GTA 6, going by the c
 | Body Copy | Table on the back porch, by the workout area |
 | Reel Talk | Inside the shed under the house |
 
-GameSpot doesn't say exactly what happens to these after Chapter 1, only that you shouldn't put them off. Grab all five early to be safe.
+The easy move is to read all five early. If you miss one, PowerPyx says the ones lost to story progress also turn up in other places.
 
 In Christian Konopatzki's video, **Ashes of Glory** gets picked up during the mission **Feng Shui**, when Jason heads home to catch up with Cal. The moment he takes it, the corner of the screen reads **Magazines, Books & Comics 1 / 27**.
 
@@ -45,7 +46,7 @@ In Christian Konopatzki's video, **Ashes of Glory** gets picked up during the mi
 |---|---|
 | RX-Men | Magazine rack in the 24/7 store east of Key Lento's main road |
 
-RX-Men is a spoof of the X-Men. GameSpot is still adding to its list, so these six are the only published locations for now.
+RX-Men is a spoof of the X-Men. These six are the ones GameSpot lists. PowerPyx has since located all 27, many of them in more than one place.
 
 ## How to read one
 

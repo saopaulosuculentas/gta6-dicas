@@ -48,7 +48,7 @@ La máscara es tuya para siempre y aparece en **Accesorios > Máscaras**. MrDale
 ## Otras prendas secretas confirmadas
 
 - **Camiseta Circles of Hell:** se gana al vencer a Satanás. Mira [el easter egg del infierno](../easter-egg-satanas-infierno-gta-6/).
-- **Gorras de Mario, sombrero de Arthur Morgan, camisa de Tony Montana y camisa de Tommy Vercetti:** cada una sale de un easter egg que ya tiene guía en portugués y en inglés.
+- **Gorras de Mario, [sombrero de Arthur Morgan](../sombrero-arthur-morgan-gta-6/), [camisa de Tony Montana](../scarface-tony-montana-gta-6/) y camisa de Tommy Vercetti:** cada una sale de un easter egg que ya tiene guía en portugués y en inglés.
 
 ## Más ropa secreta confirmada
 

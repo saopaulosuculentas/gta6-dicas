@@ -1135,3 +1135,6 @@ html:has(.janela-busca[open]) { overflow: hidden; }
 .telacheia__pe button { font: 700 1.1rem var(--f-corpo); padding: 14px; border-radius: var(--raio); border: 1px solid var(--linha); background: var(--placa-2); color: var(--papel); cursor: pointer; }
 .telacheia__pe button:last-child { background: var(--menta); color: var(--tinta); border-color: var(--menta); }
 .telacheia__pe button:disabled { opacity: 0.4; cursor: default; }
+
+/* Mapas numerados lado a lado (Segredos, Arsenal, Veículos) */
+.mapas-lado { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 22px; max-width: 1064px; }

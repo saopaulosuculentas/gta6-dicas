@@ -67,8 +67,8 @@ Solo cinco cosas piden el 100% de verdad: los **robos** (operaciones de pandilla
 | Colecciones de cartas | 15 de 18 |
 | Lugares escaneados con WAiNK It | 100 |
 | Descubrimientos submarinos | 33 de 33 |
-| Revistas, libros y cómics | 30 de 34 |
-| Puntos de meditación | 15 de 18 |
+| Revistas, libros y cómics (27) e intercambios de libros (7 Book Swaps) | 30 de 34 |
+| [Puntos de meditación](../puntos-de-meditacion-gta-6/) | 15 de 18 |
 | Flamencos de cocaína destruidos | 100 de 125 |
 | Listas de reproducción únicas | 2 de 2 |
 | Estilos de ropa descubiertos | 70 de 79 |

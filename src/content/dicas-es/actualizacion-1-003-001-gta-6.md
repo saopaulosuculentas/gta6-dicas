@@ -53,4 +53,4 @@ El parche figura como **01.003.001** en PS5, pero Rockstar no le dio una página
 
 ## ¿Sigues atascado?
 
-Cierra el juego por completo, sin usar el modo de reposo, y ábrelo otra vez. Revisa también el orden en la [lista de misiones](../lista-de-misiones-gta-6/).
+Cierra el juego por completo, sin usar el modo de reposo, y ábrelo otra vez. Si se cierra solo o no abre, sigue [estos pasos](../gta-6-se-cierra-no-abre-solucion/). Revisa también el orden en la [lista de misiones](../lista-de-misiones-gta-6/).

@@ -70,7 +70,7 @@ Justo debajo hay dos más. **Combat Movement Speed** hace lo mismo durante los c
 
 ## Opciones que hacen el juego más fácil
 
-GTA 6 no tiene niveles de dificultad, pero el final de la pestaña Gameplay cumple esa función:
+GTA 6 no tiene [niveles de dificultad](../dificultad-modo-facil-gta-6/), pero el final de la pestaña Gameplay cumple esa función:
 
 - **Accessible Combat:** recibes mucho menos daño. MrRoflWaffles lo usa para no morir en plena misión y perder el efectivo, pero avisa que el juego queda demasiado fácil. JuiceHead aguantó cinco estrellas al principio con esta opción.
 - **Reduced Vehicle Damage:** JuiceHead chocó varias veces y el auto siguió entero.
@@ -119,7 +119,7 @@ La pestaña Camera tiene ajustes separados para **ir a pie** y **manejar**. Pued
 
 La distancia no está en el menú: **mantén la cruceta hacia abajo y presiona Cuadrado** para pasar entre sobre el hombro, media y lejos. KhrazeGaming lo muestra, y se guarda por separado a pie y en vehículos.
 
-**No hay modo en primera persona**, aclara MrDalekJD. La única excepción es apuntar con ciertos accesorios en el arma.
+**No hay [modo en primera persona](../primera-persona-gta-6/)**, aclara MrDalekJD. La única excepción es apuntar con ciertos accesorios en el arma.
 
 ## Audio: música con licencia
 

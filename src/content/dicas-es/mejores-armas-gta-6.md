@@ -31,7 +31,7 @@ perguntas:
 
 - Llevas **dos armas cortas** (pistolas, revólveres y subfusiles pequeños) y **dos armas largas** (rifles, escopetas y subfusiles grandes).
 - Las **cortas no se ven** en el cuerpo del personaje, así que no hay desventaja en llevarlas. Las largas sí se ven.
-- Casi todo se compra en **Ammu-Nation**. GamesRadar+ cuenta cuatro tipos de tienda: Everyday, Premium, Hunting y Pawn, y algunas venden armas que las otras no tienen.
+- Casi todo se compra en **Ammu-Nation**. GamesRadar+ cuenta cuatro tipos de tienda: Everyday, Premium, Hunting y Pawn, y algunas venden [armas que las otras no tienen](../armas-exclusivas-tiendas-de-armas-gta-6/).
 
 ## La mejor arma de cada tipo
 

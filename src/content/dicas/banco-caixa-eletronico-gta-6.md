@@ -100,7 +100,7 @@ O MrBossFTW diz que esse limite **sobe com a história**. O Hazard explica de ou
 | Quanto você guarda | Limite da conta | Vantagem extra |
 |---|---|---|
 | US$ 5.000 | US$ 15.000 | |
-| US$ 10.000 | US$ 100.000 | 20% de desconto nas corridas do RideMe |
+| US$ 10.000 | US$ 100.000 | 20% de desconto nas corridas do RydeMe |
 | US$ 100.000 ou mais | US$ 500.000 | 20% de desconto na compra de garagens |
 
 Essa tabela veio só da fala do Hazard, sem a tela do app no vídeo. Mas o primeiro degrau bate com o "Account Limit $15,000" que apareceu para o Elanip. Ver [garagens e preços](../garagens-gta-6-locais-e-precos/).

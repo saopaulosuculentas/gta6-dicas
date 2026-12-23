@@ -26,7 +26,7 @@ O GTA 6 pede no mínimo 212 GB livres no PS5. O número está na página oficial
 - **PS5:** mínimo de 212 GB livres (oficial).
 - **Xbox Series X|S:** ainda não encontramos o número em página oficial. Conte com algo na mesma faixa.
 
-Para comparar: 212 GB é quase um terço do espaço útil de um PS5 de 825 GB. No Xbox Series S, que tem armazenamento menor, o jogo ocupa uma fatia ainda maior.
+Para comparar: 212 GB é pouco mais de um quarto dos 825 GB de um PS5 padrão. No Xbox Series S, que tem armazenamento menor, o jogo ocupa uma fatia ainda maior.
 
 ## A caixa não tem disco
 

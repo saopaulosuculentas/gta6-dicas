@@ -58,7 +58,7 @@ PC Gamer comparó las que Rockstar mostró con nombre antes del lanzamiento:
 
 ## Dónde conseguir armas
 
-1. **Ammu-Nation.** Es la tienda de armas. En el mapa, las que tienen inventario **Expanded** venden más modelos.
+1. **Ammu-Nation.** Es la tienda de armas. En el mapa, las que tienen inventario **Expanded** venden más modelos. Lo que no puedas llevar encima, [guárdalo en el auto](../como-guardar-armas-en-el-auto-gta-6/).
 2. **Patrullas de policía.** PC Gamer muestra que el maletero puede traer rifle de asalto, escopeta y hasta [chaleco antibalas](../donde-conseguir-chaleco-antibalas-gta-6/), todo gratis.
 3. **Al principio del juego.** Hay un rifle en el [almacén con dinero](../almacen-dinero-rifle-inicio-gta-6/), cerca de la casa de Jason.
 4. **Escondidas en el mapa.** Las variantes únicas tienen su propia guía: [ubicaciones de armas únicas](../armas-unicas-ubicaciones-gta-6/).

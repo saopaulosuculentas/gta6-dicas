@@ -32,7 +32,7 @@ perguntas:
 
 ## Cómo desbloquearlos
 
-1. Haz los **trabajos de caza de Bret** (los Target Decks). La pantera, el coyote y el zorro blanco son parte de ellos.
+1. Haz los [**trabajos de caza de Bret**](../pesca-y-caza-gta-6/) (los Target Decks). La pantera, el coyote y el zorro blanco son parte de ellos.
 2. Después Bret **te manda por mensaje una pista** para cada uno de los demás. Revisa tus mensajes: **si no tienes la pista, el animal no está**.
 3. **Desaparecen cuando llueve.** Espera a que haga tiempo seco.
 4. Usa **focus** para ver los rastros de olor y el contorno rojo del animal desde lejos.

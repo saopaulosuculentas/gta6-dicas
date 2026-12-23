@@ -25,7 +25,7 @@ perguntas:
   - { p: "¿Cómo se sale de GTA 6?", r: "El juego no tiene opción para salir. Guarda, vuelve a la pantalla de inicio de la PS5 o la Xbox y ciérralo desde ahí." }
 ---
 
-En GTA 6 puedes guardar cuando quieras. Lo más directo es el **menú principal**: entra en **Game** y elige **Save Game**. Hay **15 espacios de guardado manual**, según PC Gamer y ZoneX. Dormir en la cama de tu casa también guarda, como mostró BelotoPlays.
+En GTA 6 puedes guardar casi cuando quieras: no en plena misión, en combate ni con la policía detrás. Lo más directo es el **menú principal**: entra en **Game** y elige **Save Game**. Hay **15 espacios de guardado manual**, según PC Gamer y ZoneX. Dormir en la cama de tu casa también guarda, como mostró BelotoPlays.
 
 ## Guardar desde el menú
 
@@ -57,7 +57,7 @@ El menú **no tiene opción para salir**. Según GamesRadar+, hay que volver a l
 
 ## El guardado automático
 
-Además de los 15 espacios manuales hay un **espacio 16** solo para el guardado automático. Graba después de las misiones, cuando mueres o te arrestan y después de algunos eventos grandes del mundo abierto. Pasa menos veces de lo que parece, así que no dependas de él.
+Además de los 15 espacios manuales hay un **espacio 16** solo para el [guardado automático](../guardado-automatico-gta-6/). Graba después de las misiones, cuando mueres o te arrestan y después de algunos eventos grandes del mundo abierto. Pasa menos veces de lo que parece, así que no dependas de él.
 
 Durante una **misión** no puedes guardar desde el menú. Con Start sí puedes **reiniciar la misión** desde el principio o desde el último punto de control.
 

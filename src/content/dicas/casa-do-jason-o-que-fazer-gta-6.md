@@ -51,7 +51,7 @@ O foco é uma das barras do personagem, junto com saúde e fôlego. Ao pegar o p
 | O que fazer | O que aparece na tela |
 |---|---|
 | Examinar um livro | Foco melhorado, Foco +3% |
-| Fazer uma cesta no basquete | Foco +2% por cesta |
+| Fazer uma cesta no basquete | Foco +2% por cesta (1% segundo o Arekkz) |
 | Lavar o rosto no banheiro | Foco melhorado |
 | Tomar um café (beber com R1) | Foco e fôlego melhorados |
 | Ver a cobra Dolores comer | Foco melhorado |

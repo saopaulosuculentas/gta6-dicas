@@ -1,0 +1,35 @@
+---
+// Mapa numerado de um assunto, com botão para baixar. Imagens feitas por agente/mapas_imagem.py.
+import indice from '../data/mapas-imagem.json';
+import { MAPA } from '../lib/mapaPontos';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_MAPAS_IMAGEM } from '../lib/rotas-conta';
+interface Props { lang: Lang; assunto: string; legenda?: boolean }
+const { lang, assunto, legenda = true } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const it = (indice as Record<string, { marca: string; mb: number; pontos: string[] }>)[assunto];
+const nome = MAPA.categorias.find((c) => c.id === assunto)!.nome[lang];
+const n = it.pontos.length;
+const mb = it.mb.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR');
+const cheio = u(`/img/mapas/${assunto}.jpg?v=${it.marca}`);
+const alt = L({ pt: `Mapa do GTA 6 com ${n} pontos numerados: ${nome}`, en: `GTA 6 map with ${n} numbered spots: ${nome}`, es: `Mapa de GTA 6 con ${n} puntos numerados: ${nome}` });
+---
+
+<figure class="mapa-imagem">
+  <a href={cheio} aria-label={L({ pt: `Abrir o mapa grande: ${nome}`, en: `Open the full-size map: ${nome}`, es: `Abrir el mapa grande: ${nome}` })}><img src={u(`/img/mapas/${assunto}-p.webp?v=${it.marca}`)} alt={alt} width="900" height="1257" loading="lazy" decoding="async" /></a>
+  <figcaption>
+    <a class="mapa-imagem__baixar" href={cheio} download={`gta-6-${assunto}.jpg`}>{L({ pt: 'Baixar em tamanho grande', en: 'Download full size', es: 'Descargar en grande' })} <small>JPG, {mb} MB</small></a>
+    {!legenda && <a href={`${u(ROTAS_MAPAS_IMAGEM[lang])}#${assunto}`}>{L({ pt: 'Ver o que é cada número', en: 'See what each number is', es: 'Ver qué es cada número' })}</a>}
+    <small>{L({ pt: 'O número marca a área, não o ponto exato. Mapa: Rockstar Games.', en: 'Numbers mark the area, not the exact spot. Map: Rockstar Games.', es: 'El número marca la zona, no el punto exacto. Mapa: Rockstar Games.' })}</small>
+  </figcaption>
+</figure>
+
+<style>
+  .mapa-imagem { margin: 0 0 24px; max-width: 520px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; }
+  .mapa-imagem img { display: block; width: 100%; height: auto; }
+  .mapa-imagem figcaption { display: grid; gap: 10px; padding: 14px 16px; }
+  .mapa-imagem figcaption > a { color: var(--ambar); font-weight: 700; }
+  .mapa-imagem figcaption > small { color: var(--nevoa); }
+  .mapa-imagem figcaption > a.mapa-imagem__baixar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; min-height: 50px; padding: 8px 16px; color: var(--tinta); background: var(--ambar); border-radius: 10px; text-decoration: none; }
+</style>

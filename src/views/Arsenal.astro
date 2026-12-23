@@ -3,6 +3,7 @@
 // Filtro por tipo no navegador; sem JavaScript a lista aparece inteira.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import MapaImagem from '../components/MapaImagem.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Selo from '../components/Selo.astro';
 import Comparador, { type ItemComparar } from '../components/Comparador.astro';
@@ -198,6 +199,8 @@ const jsonld = [
         <a href={u(ROTAS_DESBLOQUEIOS[lang])}>{L({ pt: 'desbloqueios por capítulo', en: 'unlocks by chapter', es: 'desbloqueos por capítulo' })}</a>.
       </p>
     </section>
+  <h2>{L({ pt: 'Mapa numerado para baixar', en: 'Numbered map to download', es: 'Mapa numerado para descargar' })}</h2>
+    <div class="mapas-lado"><MapaImagem lang={lang} assunto="arma" legenda={false} /></div>
   </main>
   <Comparador lang={lang} campos={camposComparar} itens={itensComparar} />
 </Base>

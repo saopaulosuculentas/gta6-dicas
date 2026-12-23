@@ -41,7 +41,7 @@ GTA 6 no está en PS4, no tiene fecha para PC y tampoco viene en Game Pass. Solo
 | Dispositivo | ¿Funciona? |
 |---|---|
 | PS5 | Sí |
-| PS5 Pro | Sí, con mejoras de imagen |
+| PS5 Pro | Sí, [con mejoras de imagen](../gta-6-fps-ps5-pro-xbox-series-s/) |
 | Xbox Series X | Sí |
 | Xbox Series S | Sí |
 | PS4 | No |
@@ -81,4 +81,4 @@ En PS5 Pro, la página oficial lista una imagen más nítida (superresolución) 
 
 ## Antes de comprarlo
 
-Revisa el espacio libre: pide un mínimo de 212 GB en PS5. Y si buscas jugar con amigos, mira primero [si GTA 6 tiene modo online](../gta-6-modo-online-multijugador/).
+Revisa el espacio libre: pide un [mínimo de 212 GB en PS5](../cuanto-pesa-gta-6-descarga/). Y si buscas jugar con amigos, mira primero [si GTA 6 tiene modo online](../gta-6-modo-online-multijugador/).

@@ -201,3 +201,4 @@ powershell -ExecutionPolicy Bypass -File publicar.ps1 "3 dicas novas, 1 confirma
 
 ## Mini mapas
 Depois de rodar `agente/mapa_pontos.py`, rode `python -X utf8 agente/mini_mapas.py`: ele refaz as imagens de `public/img/mini-mapa/` e `src/data/mini-mapas.json`.
+Depois rode também `python -X utf8 agente/mapas_imagem.py`, que refaz os mapas numerados para baixar (`public/img/mapas/`).

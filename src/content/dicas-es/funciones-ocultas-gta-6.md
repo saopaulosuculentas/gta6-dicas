@@ -67,7 +67,7 @@ Kotaku lo hace un poco distinto: clic en **L3** y después mantiene Cuadrado. No
 
 ### 2. Piloto automático
 
-Marca un destino, **mantén la cruceta hacia abajo** y presiona **Círculo** (BennyCentral). KhrazeGaming mantiene Círculo para abrir la cámara de cine y lo activa desde ahí. Puedes regular la velocidad. Rinde más **en barco**: en la calle respeta todos los semáforos.
+Marca un destino, **mantén la cruceta hacia abajo** y presiona **Círculo** (BennyCentral). KhrazeGaming mantiene Círculo para abrir la cámara de cine y lo activa desde ahí. Puedes regular la velocidad: mira [cómo activarlo paso a paso](../piloto-automatico-gta-6/). Rinde más **en barco**: en la calle respeta todos los semáforos.
 
 ### 3. El menú del auto
 

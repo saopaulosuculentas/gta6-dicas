@@ -37,6 +37,7 @@ Plenty of players learned this the hard way. Kotaku reports that people who spen
 
 - **After a main story mission.** In Kotaku's test, stealing a car from the impound lot for Cal and getting away from the cops, as part of the story, triggered a save.
 - **After a larger side mission.**
+- **When you get wasted, busted or hit a major open world encounter**, according to GamesRadar+. Kotaku's test doesn't cover those.
 
 ## When it doesn't
 

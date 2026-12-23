@@ -1,0 +1,103 @@
+---
+// Mapas do GTA 6 em imagem: um por assunto, numerado, para baixar ou imprimir, com a legenda ligada aos guias.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import MapaImagem from '../components/MapaImagem.astro';
+import Anuncio from '../components/Anuncio.astro';
+import indice from '../data/mapas-imagem.json';
+import { MAPA, type PontoMapa } from '../lib/mapaPontos';
+import { ABAS } from '../lib/estilo';
+import { u, todasDicas, linkDica } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_MAPAS_IMAGEM, ROTAS_SEGREDOS, ROTAS_ARSENAL, ROTAS_VEICULOS } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const dicas = await todasDicas(lang);
+const guia = (p: PontoMapa) => { const d = p.dica[lang] ? dicas.find((x) => x.id === p.dica[lang]) : undefined; return d ? linkDica(d) : `${u(ABAS.mapa[lang])}#p-${p.id}`; };
+const mapas = Object.entries(indice as Record<string, { pontos: string[] }>).map(([id, m]) => {
+  const pontos = m.pontos.map((x, i) => ({ n: i + 1, p: MAPA.pontos.find((q) => q.id === x)! })).filter((x) => x.p);
+  const condados = [...new Set(pontos.map((x) => x.p.condado ?? 'Leonida'))].map((c) => ({ c, itens: pontos.filter((x) => (x.p.condado ?? 'Leonida') === c) }));
+  return { id, nome: MAPA.categorias.find((c) => c.id === id)!.nome[lang], total: pontos.length, condados };
+});
+const total = mapas.reduce((s, m) => s + m.total, 0);
+const lista: Record<string, string> = { 'easter-egg': u(ROTAS_SEGREDOS[lang]), segredo: u(ROTAS_SEGREDOS[lang]), arma: u(ROTAS_ARSENAL[lang]), veiculo: u(ROTAS_VEICULOS[lang]) };
+
+const titulo = L({ pt: 'Mapas do GTA 6 para baixar e imprimir', en: 'Printable GTA 6 maps', es: 'Mapas de GTA 6 para descargar e imprimir' });
+const tituloSeo = L({ pt: 'Mapa do GTA 6 para baixar em alta: segredos, carros, armas', en: 'GTA 6 Printable Maps: Secrets, Cars, Weapons & Collectibles', es: 'Mapa de GTA 6 para descargar en HD: secretos, autos y armas' });
+const descricao = L({
+  pt: `${mapas.length} mapas de Leonida em alta resolução, com ${total} lugares numerados: easter eggs, segredos, carros, armas, colecionáveis e mais. Baixe grátis, com legenda.`,
+  en: `${mapas.length} high-res Leonida maps with ${total} numbered spots: easter eggs, secrets, cars, weapons, collectibles and more. Free to download, with a full legend.`,
+  es: `${mapas.length} mapas de Leonida en alta resolución con ${total} lugares numerados: easter eggs, secretos, autos, armas, coleccionables y más. Descarga gratis con leyenda.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Como imprimir o mapa do GTA 6?', en: 'How do I print the GTA 6 map?', es: '¿Cómo imprimo el mapa de GTA 6?' }), r: L({
+    pt: 'Baixe a imagem grande e imprima numa folha A4 em pé, com a opção "ajustar à página". Em A3 os números ficam mais fáceis de ler.',
+    en: 'Download the full-size image and print it in portrait with "fit to page" turned on. Numbers are easier to read on tabloid or A3 paper.',
+    es: 'Descarga la imagen grande e imprímela en vertical con la opción "ajustar a la página". En A3 los números se leen mejor.' }) },
+  { p: L({ pt: 'Os lugares são exatos?', en: 'Are the locations exact?', es: '¿Los lugares son exactos?' }), r: L({
+    pt: 'O número marca o bairro ou a área. O caminho até o ponto certo está no guia de cada item, ligado na legenda.',
+    en: 'Each number marks the neighborhood or area. The way to the exact spot is in the guide linked from the legend.',
+    es: 'El número marca el barrio o la zona. El camino hasta el punto exacto está en la guía de cada elemento, enlazada en la leyenda.' }) },
+  { p: L({ pt: 'O mapa mostra tudo o que existe no jogo?', en: 'Does the map show everything in the game?', es: '¿El mapa muestra todo lo que hay en el juego?' }), r: L({
+    pt: 'Não. Só entram lugares que já confirmamos nos guias do site. Quando entra lugar novo, a imagem é refeita.',
+    en: 'No. It only includes places we have confirmed in our guides. The images are redrawn whenever new spots are added.',
+    es: 'No. Solo entran lugares que ya confirmamos en las guías del sitio. Cuando se agrega un lugar nuevo, la imagen se rehace.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_MAPAS_IMAGEM, titulo, perguntas)} alternativa={alternativas(ROTAS_MAPAS_IMAGEM)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Mapas para baixar', en: 'Printable maps', es: 'Mapas para descargar' })} titulo={titulo}>
+    {L({ pt: `São ${mapas.length} mapas em alta resolução, um por assunto, com ${total} lugares numerados e legenda. Contém spoiler de segredos e easter eggs.`, en: `${mapas.length} high-resolution maps, one per topic, with ${total} numbered spots and a legend. Secrets and easter eggs are spoiled here.`, es: `Son ${mapas.length} mapas en alta resolución, uno por tema, con ${total} lugares numerados y leyenda. Contiene spoilers de secretos y easter eggs.` })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <nav class="mapas__indice" aria-label={L({ pt: 'Escolha o mapa', en: 'Pick a map', es: 'Elige el mapa' })}>
+      {mapas.map((m) => <a href={`#${m.id}`}>{m.nome} <small>{m.total}</small></a>)}
+    </nav>
+    <p class="texto"><a href={u(ABAS.mapa[lang])}>{L({ pt: 'Prefere dar zoom e marcar o que já achou? Abra o mapa interativo', en: 'Want to zoom in and tick off what you’ve found? Open the interactive map', es: '¿Prefieres hacer zoom y marcar lo que ya encontraste? Abre el mapa interactivo' })}</a></p>
+    {mapas.map((m, i) => (
+      <>
+        <section class="mapas__um" id={m.id}>
+          <h2>{L({ pt: `Mapa: ${m.nome}`, en: `${m.nome} map`, es: `Mapa: ${m.nome}` })} <small>({m.total})</small></h2>
+          <div class="mapas__par">
+            <MapaImagem lang={lang} assunto={m.id} />
+            <div class="mapas__legenda">
+              {m.condados.map(({ c, itens }) => (
+                <>
+                  <h3>{c}</h3>
+                  <ul>{itens.map(({ n, p }) => <li><b>{n}</b><span><a href={guia(p)}>{p.titulo[lang]}</a> <small>{p.bairro}</small></span></li>)}</ul>
+                </>
+              ))}
+              {lista[m.id] && <p><a href={lista[m.id]}>{L({ pt: 'Lista completa com caixinha para marcar', en: 'Full checklist you can tick off', es: 'Lista completa con casillas para marcar' })}</a></p>}
+            </div>
+          </div>
+        </section>
+        {(i === 1 || i === 4) && <Anuncio formato="artigo" />}
+      </>
+    ))}
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas sobre os mapas', en: 'Questions about the maps', es: 'Preguntas sobre los mapas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+    </section>
+  </main>
+</Base>
+
+<style>
+  .mapas__indice { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+  .mapas__indice a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; font-weight: 700; color: var(--papel); background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; text-decoration: none; }
+  .mapas__indice a:hover { border-color: var(--ambar); }
+  .mapas__indice small, .mapas__um h2 small { color: var(--nevoa); font-weight: 400; }
+  .mapas__um { margin: 34px 0; scroll-margin-top: 90px; }
+  .mapas__par { display: grid; gap: 22px; }
+  @media (min-width: 900px) { .mapas__par { grid-template-columns: minmax(0, 520px) minmax(0, 1fr); align-items: start; } }
+  .mapas__legenda { min-width: 0; }
+  .mapas__legenda h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--ambar); }
+  .mapas__legenda ul { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px 18px; }
+  @media (min-width: 1100px) { .mapas__legenda ul { grid-template-columns: 1fr 1fr; } }
+  .mapas__legenda li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; }
+  .mapas__legenda b { display: grid; place-items: center; height: 28px; font-size: 0.9rem; background: var(--placa-2); border-radius: 14px; }
+  .mapas__legenda li small { display: block; color: var(--nevoa); }
+  .mapas__legenda a { color: var(--papel); }
+</style>

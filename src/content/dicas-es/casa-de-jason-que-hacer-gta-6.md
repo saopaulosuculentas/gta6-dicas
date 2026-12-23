@@ -65,7 +65,7 @@ Arekkz cuenta cinco, y cada uno mejora la [relación con Lucia](../relacion-jaso
 | Qué hacer | Qué da |
 |---|---|
 | Examinar un libro | Foco +3% |
-| Encestar | Foco +2% por canasta |
+| Encestar | Foco +2% por canasta (1% según Arekkz) |
 | Pescar | 5% por pez, según Arekkz |
 | Tomar café | Foco y resistencia |
 | Ducharte o lavarte la cara | Foco. La ducha también recupera el que gastaste (Thalera) |
@@ -118,4 +118,4 @@ El armario tiene cinco atuendos listos. Puedes guardar los tuyos con **Triángul
 - **Televisión, radio y ventilador** que funcionan.
 - **Espejo del baño** para cambiar la barba y el pelo.
 - **Cocina** con café, refrescos y batidos. Comer antes de salir te deja más fuerte, dice MrDalekJD.
-- **Libros y revistas** coleccionables. Dónde está cada uno, en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).
+- [**Libros y revistas**](../revistas-libros-comics-gta-6/) coleccionables. Dónde está cada uno, en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).

@@ -4,6 +4,7 @@
 // Sem JavaScript a lista aparece inteira; o filtro, o contador e o "esconder os vistos" só ligam com JavaScript.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import MapaImagem from '../components/MapaImagem.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Selo from '../components/Selo.astro';
 import { u, linkSlug } from '../lib/util';
@@ -185,6 +186,8 @@ const jsonld = [
         <a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a>.
       </p>
     </section>
+  <h2>{L({ pt: 'Mapa numerado para baixar', en: 'Numbered map to download', es: 'Mapa numerado para descargar' })}</h2>
+    <div class="mapas-lado"><MapaImagem lang={lang} assunto="easter-egg" legenda={false} /><MapaImagem lang={lang} assunto="segredo" legenda={false} /></div>
   </main>
 </Base>
 

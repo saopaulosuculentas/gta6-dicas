@@ -25,7 +25,7 @@ atualizado_em: "2026-11-30T19:45:00-03:00"
 historico:
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Quantas revistas, livros e quadrinhos tem no GTA 6?", r: "O contador do jogo marca 27 ao pegar o primeiro. O checklist do 100% do PowerPyx fala em 34 e pede 30. O número exato ainda não está fechado." }
+  - { p: "Quantas revistas, livros e quadrinhos tem no GTA 6?", r: "O contador do jogo marca 27 ao pegar o primeiro. O checklist do 100% do PowerPyx soma mais 7 trocas de livros (Book Swaps), chega a 34 e pede 30." }
   - { p: "Onde ficam as primeiras revistas do GTA 6?", r: "Na casa do Jason, em Key Lento: são cinco, entre a sala, o quarto, a varanda e o depósito embaixo da casa." }
   - { p: "Para que serve ler revista no GTA 6?", r: "Algumas leituras marcam pontos de interesse no mapa, segundo o GameSpot. Todas contam para a coleção." }
 ---
@@ -36,7 +36,7 @@ perguntas:
 
 - **Casa do Jason, em Key Lento:** cinco títulos, como **Lethal By Design**, **Ashes of Glory** e **Reel Talk**. O GameSpot manda ler todos **antes do fim do capítulo 1**.
 - **Loja 24/7 de Key Lento:** o quadrinho **RX-Men**, uma paródia dos X-Men, fica na prateleira de revistas.
-- O resto ainda está sendo mapeado. Veja [onde achar revistas, livros e quadrinhos](../../dica/revistas-livros-quadrinhos-gta-6/).
+- O PowerPyx já achou os 27. Veja [onde achar revistas, livros e quadrinhos](../../dica/revistas-livros-quadrinhos-gta-6/).
 
 ## No jogo
 
@@ -46,5 +46,5 @@ perguntas:
 
 ## Curiosidades
 
-- O contador que aparece ao pegar o primeiro item marca **27**, enquanto o checklist do PowerPyx fala em 34. As fontes ainda não explicam a diferença.
+- O contador que aparece ao pegar o primeiro item marca **27**, enquanto o checklist do PowerPyx fala em 34. A diferença são as 7 trocas de livros (Book Swaps).
 - No vídeo do Christian Konopatzki, o **Ashes of Glory** foi pego durante a missão Feng Shui, com o aviso "1 / 27" na tela.

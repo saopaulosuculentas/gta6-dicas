@@ -25,7 +25,7 @@ atualizado_em: "2026-12-01T05:20:00-03:00"
 historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "How many magazines, books and comics are in GTA 6?", r: "The in-game counter says 27 when you pick up the first one. PowerPyx's 100% checklist lists 34 and asks for 30. The exact total isn't settled yet." }
+  - { p: "How many magazines, books and comics are in GTA 6?", r: "The in-game counter says 27 when you pick up the first one. PowerPyx's 100% checklist adds 7 Book Swaps, which makes 34, and asks for 30." }
   - { p: "Can you miss the magazines in Jason's house?", r: "GameSpot says to read every book and magazine in the house before the end of Chapter 1. Don't leave them for later." }
   - { p: "Why read magazines in GTA 6?", r: "Some of them mark points of interest on your map, according to GameSpot. They all count toward the collection." }
 ---
@@ -36,7 +36,7 @@ perguntas:
 
 - **Jason's house in Key Lento:** five titles, like **Lethal By Design**, **Ashes of Glory** and **Body Copy**. GameSpot says to read them all **before Chapter 1 ends**. GamesRadar+ counts four in the house, so the two sites disagree a little about the downstairs storage room.
 - **The 24/7 in Key Lento:** the **RX-Men** comic, a spoof of the X-Men, sits on the magazine rack.
-- The rest are still being mapped. See [magazines, books and comics](../../tip/gta-6-magazines-books-comics/).
+- PowerPyx has located all 27. See [magazines, books and comics](../../tip/gta-6-magazines-books-comics/).
 
 ## In the game
 
@@ -46,5 +46,5 @@ perguntas:
 
 ## Trivia
 
-- The counter that pops up with your first pickup reads **27**, while PowerPyx's checklist lists 34. No source explains the gap yet.
+- The counter that pops up with your first pickup reads **27**, while PowerPyx's checklist lists 34. The difference is the 7 Book Swaps.
 - In Christian Konopatzki's video, **Ashes of Glory** is picked up during the mission Feng Shui, with "1 / 27" on screen. The house's collectibles are also covered in the [Chapter 1 walkthrough](../../tip/gta-6-chapter-1-walkthrough/).

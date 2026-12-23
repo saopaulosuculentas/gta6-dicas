@@ -9,7 +9,7 @@ import MapaAchados from '../components/MapaAchados.astro';
 import { u } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
-import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA, ROTAS_INCORPORAR } from '../lib/rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA, ROTAS_INCORPORAR, ROTAS_MAPAS_IMAGEM } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
 
@@ -32,7 +32,7 @@ const catAchados = categorias.map((c) => ({ id: c.id, nome: c.nome[lang], total:
 const icones = { ...ICONE_TIPO, ...Object.fromEntries(categorias.map((c) => [`c-${c.id}`, visualCategoria(c.id).icone])) };
 const cores = { ...COR_TIPO, ...Object.fromEntries(categorias.map((c) => [`c-${c.id}`, visualCategoria(c.id).cor])) };
 const titulo = tr(lang, { pt: 'Mapa completo do GTA 6', en: 'GTA 6 Interactive Map', es: 'Mapa completo de GTA 6' });
-const tituloSeo = tr(lang, { pt: 'Mapa do GTA 6: lojas, colecionáveis e segredos', en: 'GTA 6 Map: Stores, Collectibles & Secrets', es: 'Mapa de GTA 6: tiendas, coleccionables y secretos' });
+const tituloSeo = tr(lang, { pt: 'Mapa interativo do GTA 6: segredos, itens e lojas', en: 'GTA 6 Interactive Map: Secrets, Collectibles & Stores', es: 'Mapa interactivo de GTA 6: secretos y coleccionables' });
 const descricao = tr(lang, {
   pt: 'Mapa interativo de Leonida com tudo o que já foi confirmado no GTA 6: lojas de roupa, salões, tatuagem, colecionáveis, easter eggs, segredos e mais. Filtre, busque e abra a dica de cada ponto.',
   en: 'Interactive Leonida map with everything confirmed so far in GTA 6: clothing stores, salons, tattoo parlors, collectibles, easter eggs, secrets and more. Filter, search and open the guide for each pin.',
@@ -131,6 +131,7 @@ const jsonld = {
       es: 'Arrastra para moverte, usa la rueda del ratón o los dedos para acercar y toca un pin para ver qué es y abrir el truco. Los botones de arriba muestran una categoría a la vez. Solo entra en el mapa lo confirmado (dos fuentes independientes o la propia Rockstar). Por ahora la mayoría de los pines está en el barrio, según las fuentes; el punto exacto entra a medida que lo revisamos en video. Las tiendas sin barrio conocido solo aparecen en la lista.',
     })}</p>
     <p>{tr(lang, { pt: 'Quer marcar o que já pegou? Use o', en: 'Want to check off what you already have? Use the', es: '¿Quieres marcar lo que ya tienes? Usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a> {tr(lang, { pt: 'Ou veja o', en: 'Or open the', es: 'O mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>.</p>
+    <p>{tr(lang, { pt: 'Quer o mapa em papel?', en: 'Want a paper copy?', es: '¿Quieres el mapa en papel?' })} <a href={u(ROTAS_MAPAS_IMAGEM[lang])}>{tr(lang, { pt: 'Baixe os mapas numerados para imprimir', en: 'Download the numbered printable maps', es: 'Descarga los mapas numerados para imprimir' })}</a></p>
     <p>{tr(lang, { pt: 'Tem blog ou fórum?', en: 'Running a blog or forum?', es: '¿Tienes un blog o foro?' })} <a href={u(ROTAS_INCORPORAR[lang])}>{tr(lang, { pt: 'Coloque este mapa no seu site', en: 'Add this map to your site', es: 'Pon este mapa en tu sitio' })}</a>.</p>
     <p>{tr(lang, { pt: 'Procurando um lugar pelo nome? Veja o', en: 'Looking for a place by name? See the', es: '¿Buscas un lugar por su nombre? Mira el' })} <a href={u(ROTAS_ONDE_FICA[lang])}>{tr(lang, { pt: 'índice Onde fica?, de A a Z', en: 'Where is it? index, A to Z', es: 'índice ¿Dónde está?, de la A a la Z' })}</a>.</p>
     <p>{tr(lang, { pt: 'Quer a lista completa com fontes? Veja a aba', en: 'Want the full list with sources? See the', es: '¿Quieres la lista completa con fuentes? Mira la pestaña' })} <a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores tab', es: 'Tiendas' })}</a>.</p>

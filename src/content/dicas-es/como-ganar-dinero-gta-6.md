@@ -69,7 +69,7 @@ WiLLiSGaming, que ya pasó el capítulo 2, avisa que **tu efectivo vuelve a cero
 ## Inicio del juego (capítulo 1)
 
 ### Buceo en naufragios con Kenton
-Kenton, un instructor de buceo, te manda por mensaje ubicaciones de naufragios. Bucea con su equipo y un detector de metales, junta el tesoro y véndeselo a él. Hasta $4,000 por inmersión, y paga más cuanto más haces.
+Kenton, un instructor de buceo, te manda por mensaje ubicaciones de naufragios. Bucea con su equipo y un detector de metales, junta el tesoro y véndeselo a él. Hasta $4,000 por inmersión, y paga más cuanto más haces. Aquí están [los naufragios y sus tesoros](../tesoro-fondo-del-mar-gta-6/).
 
 ### Dog Island
 Nada sin bote en medio de Gambit Bay hasta que un perro en moto acuática te rescate. En su isla, un perro desentierra unos $1,200.

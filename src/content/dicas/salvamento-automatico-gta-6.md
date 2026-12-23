@@ -36,6 +36,7 @@ Muita gente descobriu isso do pior jeito. O Kotaku conta que jogadores que fizer
 
 - **Ao terminar uma missão da história.** No teste do Kotaku, roubar um carro do pátio de apreensão para o Cal e fugir da polícia, numa missão principal, salvou o jogo.
 - **Ao terminar uma missão paralela maior.**
+- **Quando você morre, é preso ou passa por um evento grande no mundo aberto**, segundo o GamesRadar+. O teste do Kotaku não fala desses casos.
 
 ## Quando o jogo não salva sozinho
 

@@ -48,7 +48,7 @@ Según JorRaptor:
 
 ## Dónde encontrarlo gratis
 
-- **Patrulla de la policía:** BennyCentral abrió el maletero de una patrulla en el depósito de la policía de Hamlet y se llevó un rifle, una escopeta y un chaleco. Guarda la partida antes, porque a la policía no le gusta.
+- **[Patrulla de la policía](../armas-gratis-patrulla-de-policia-gta-6/):** BennyCentral abrió el maletero de una patrulla en el depósito de la policía de Hamlet y se llevó un rifle, una escopeta y un chaleco. Guarda la partida antes, porque a la policía no le gusta.
 - **Casa del coleccionista de armas:** según BennyCentral, una casa sobre pilotes en Key Lento, parecida a la de Jason, tiene chaleco, ametralladora y rifle, además del rifle de francotirador único Gun Nut SMS01. El dueño está adentro y te ataca.
 - **Mansiones:** Typical Gamer entró a robar en una mansión cualquiera, abrió una caja fuerte y salió con un chaleco, un rifle raro y dinero.
 - **Truco:** existe el [truco de chaleco](../truco-chaleco-gta-6/), que solo se desbloquea después de 100 entrenamientos.

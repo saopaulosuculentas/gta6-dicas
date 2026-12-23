@@ -68,7 +68,7 @@ Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, ba
 | Coleções de cartas | 15 de 18 |
 | Lugares escaneados com o WAiNK | 100 |
 | Descobertas subaquáticas | 33 de 33 |
-| Revistas, livros e quadrinhos | 30 de 34 |
+| Revistas, livros e quadrinhos (27) e trocas de livros (7 Book Swaps) | 30 de 34 |
 | Pontos de meditação | 15 de 18 |
 | Flamingos de cocaína destruídos | 100 de 125 |
 | Playlists únicas | 2 de 2 |

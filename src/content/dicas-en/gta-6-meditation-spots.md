@@ -12,11 +12,12 @@ imagens:
   - { arquivo: "pontos-de-meditacao-gta-6/meditando-na-praia.webp", legenda: "Meditating at Smooth Sand Meditation, west of Capri.", canal: "PowerPyx", url: "https://www.youtube.com/watch?v=uIQRGbXrQGM", minuto: "2:03" }
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://powerpyx.com/gta-6-all-meditation-spot-locations", titulo: "GTA 6 All Meditation Spot Locations", data: "2026-11-18T09:25:00-03:00" }
-  - { tipo: site, canal: "GTABase", url: "https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards", titulo: "How to Meditate in GTA 6: All Meditation Locations and Rewards", data: "2026-11-26T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-meditation-spots-locations/", titulo: "All GTA 6 Meditation Spots Locations", data: "2026-11-19T02:52:33-03:00" }
 descoberto_em: "2026-12-03T15:00:00-03:00"
-atualizado_em: "2026-12-03T15:00:00-03:00"
+atualizado_em: "2026-12-22T22:05:00-03:00"
 historico:
-  - { data: "2026-12-03T15:00:00-03:00", nota: "Published as confirmed: PowerPyx and GTABase list the same 10 spots, 18 sessions and 15 needed for 100%." }
+  - { data: "2026-12-22T22:05:00-03:00", nota: "Second source is now Beebom, which lists the same 10 spots." }
+  - { data: "2026-12-03T15:00:00-03:00", nota: "Published as confirmed: PowerPyx and Beebom list the same 10 spots, 18 sessions and 15 needed for 100%." }
 perguntas:
   - { p: "How many meditation spots are in GTA 6?", r: "There are 10 places to visit, worth 18 meditations in total. Eight spots count twice, once with Jason and once with Lucia, plus the Chapter 1 session at Jason's house and the final Ascent spot on Mount Kalaga." }
   - { p: "How many meditations do you need for 100% in GTA 6?", r: "15 of the 18. The Positive Mental Attitude trophy is stricter: it asks you to meditate at every spot across Leonida." }
@@ -25,7 +26,7 @@ perguntas:
   - { p: "Where is the last meditation spot in GTA 6?", r: "The Ascent spot is in a stone circle at the very top of Mount Kalaga, in Lummox County. It only appears on the map after you finish all the other meditations." }
 ---
 
-GTA 6 has **10 meditation spots**, and together they're worth **18 meditations**. The trick is that Jason and Lucia each have to meditate at the same spot, so eight of the spots count twice. PowerPyx and GTABase list the same spots and the same numbers.
+GTA 6 has **10 meditation spots**, and together they're worth **18 meditations**. The trick is that Jason and Lucia each have to meditate at the same spot, so eight of the spots count twice. PowerPyx and Beebom list the same spots and the same numbers.
 
 ## What meditating gives you
 
@@ -68,7 +69,7 @@ Most spots are in the **north half of the map**, and four of them (Water Wheel, 
 
 ## The last spot: Ascent
 
-The Ascent spot **isn't on the map at the start**. Shortly after you finish every other meditation, a notification says a new purple icon was added. It's in the **stone circle at the top of Mount Kalaga**, so you have to climb all the way up. GTABase notes that this one needs **both Jason and Lucia**.
+The Ascent spot **isn't on the map at the start**. Shortly after you finish every other meditation, a notification says a new purple icon was added. It's in the **stone circle at the top of Mount Kalaga**, so you have to climb all the way up.
 
 ## Tracking your progress
 
