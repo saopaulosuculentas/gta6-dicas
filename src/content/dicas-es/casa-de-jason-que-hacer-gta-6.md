@@ -20,9 +20,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "16:36", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "12:13", data: "2026-11-19T00:06:06-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-11-18T17:09:00-03:00"
-atualizado_em: "2026-12-22T21:35:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Dónde está Dolores después del capítulo 1 (solo Shacknews por ahora)." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se guarda el dinero en la casa de Jason?", r: "Bajo las tablas del piso, en la recámara. Ahí guardas dinero y objetos, y el total aparece en la esquina de la pantalla." }
@@ -74,6 +76,8 @@ Arekkz cuenta cinco, y cada uno mejora la [relación con Lucia](../relacion-jaso
 La mayoría son aumentos **temporales**. Los que duran para siempre están en [aumentar vida, resistencia y foco](../aumentar-vida-resistencia-foco-gta-6/).
 
 **La serpiente no se puede alimentar en la mañana:** Thalera avisa que la opción sale hacia la mitad del día.
+
+**¿Dónde está Dolores después del capítulo 1? (spoiler)** Shacknews dice que sobrevive. Vuelve a la casa de Key Lento cuando la policía se haya ido y mira **debajo de la escalera de atrás**: está ahí con sus huevos. Por ahora es la única fuente.
 
 ### Baloncesto
 

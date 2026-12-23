@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=8xUEwCgqFMs", titulo: "GTA 6 - The First 10 Things You Should Do! (Free Weapons, Money & Upgrades)", minuto: "7:12", data: "2026-11-19T13:00:22-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=5q7mIEIrK7c", titulo: "Grand Theft Auto VI - Get Rich Early, Unlock Best Vehicle Fast, Stat Boosts & Reviews - GTA 6 Guide!", minuto: "4:49", data: "2026-11-18T21:00:37-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "0:49", data: "2026-11-19T07:27:23-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Where Dolores is after Chapter 1 (only Shacknews so far)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: All Things How, Shacknews, Beebom, Arekkz Gaming, RageGamingVideos and MrDalekJD. Details only one of them gives are credited in the text." }
 perguntas:
   - { p: "Where is Jason's house in GTA 6?", r: "On Gambit Bay in northwest Key Lento, a short walk southwest of The Rusty Anchor bar. Look for the teal house icon on the map." }
@@ -60,6 +62,8 @@ Focus is the purple bar that slows time down in a fight. At the house you can bu
 - **Fishing.** Arekkz Gaming rates it the fastest way early on, at about 5% per fish.
 - **Shooting hoops** at the basket under the house. Arekkz counts 1% per basket.
 - **Feeding Dolores**, once a day, according to RageGamingVideos.
+
+**Where is Dolores after Chapter 1? (spoiler)** Shacknews says she survives. Go back to the Key Lento house once the police are gone and look **under the stairs near the back**: she is there with her eggs. It is the only source so far.
 - **Doing Shirley's first favor**, below. That boost is permanent.
 
 The other methods are in [how to increase focus](../gta-6-how-to-increase-focus/).

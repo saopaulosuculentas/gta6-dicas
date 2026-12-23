@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "16:36", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "12:13", data: "2026-11-19T00:06:06-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151720/where-to-find-dolores-after-chapter-1-in-gta-6", titulo: "Where to find Dolores after Chapter 1 in GTA 6", data: "2026-12-18T21:43:00-03:00" }
 descoberto_em: "2026-11-18T17:09:00-03:00"
-atualizado_em: "2026-11-19T16:16:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Onde a Dolores fica depois do capítulo 1 (só o Shacknews, por enquanto)." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Novo: segunda missão da Shirley (carro emprestado), as 5 obras da casa, pesca com L2, banho e cobra dão foco, limite do basquete, pós-treino e compras. Corrigido: o saco de pancada fica guardado no depósito embaixo da casa e se pendura na corrente (antes dizia quintal); na pesca, quem atrai o peixe é L2 com o analógico direito, não o R2. Arekkz fala em 1% por cesta; Gameplayrj e Thalera viram 2%." }
   - { data: "2026-11-19T14:50:00-03:00", nota: "Thalera: barra de proteína da cozinha encurta o tempo entre treinos." }
   - { data: "2026-11-19T11:52:00-03:00", nota: "RageGamingVideos: missão da vizinha Shirley (rum dá foco permanente), alimentar a cobra uma vez por dia dá foco, treinos têm tempo de espera." }
@@ -131,6 +133,7 @@ Antes, esta página dizia para atrair o peixe com R2. Pelo vídeo do Thalera, o 
 ## Outras coisas para fazer
 
 - **Alimentar a cobra de estimação**, que se chama Dolores. Ela come um ratinho. Segundo o RageGamingVideos, alimentar a cobra **uma vez por dia** aumenta o foco. O Thalera avisa que a opção **não aparece de manhã**: ela surge mais ou menos no meio do dia. Dá até para dar zoom na hora em que ela come.
+- **Achar a Dolores depois do capítulo 1 (spoiler).** Segundo o Shacknews, ela sobrevive. Volte à casa em Key Lento quando a polícia já tiver saído e olhe **embaixo da escada dos fundos**: ela está ali com os ovos. Só essa fonte mostrou até agora.
 - **Ligar a TV** e trocar de canal, **ouvir rádio** e **ligar o ventilador**.
 - **Espelho do banheiro:** mudar barba e cabelo. Na live, só o corte raspado estava liberado.
 - **Tomar banho:** a ducha dá foco, como mostrado acima.

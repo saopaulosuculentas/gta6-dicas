@@ -75,6 +75,8 @@ GTA 6 tiene muchas funciones que no explica: **enderezar un auto volcado con las
 2. Cuando el personaje ponga las manos, presiona **Cuadrado** varias veces.
 3. Si pesa mucho, **mantén Cuadrado** para empujar más fuerte, o prueba por el otro lado.
 
+Para el reinicio gratis y el precio de la grúa, mira [auto volcado o atascado](../auto-volcado-o-atascado-gta-6/).
+
 Kotaku lo hace un poco distinto: clic en **L3** y después mantiene Cuadrado. No funciona sin **resistencia** o en una **pendiente fuerte**. Con el mismo movimiento empujas un auto **sin gasolina** o devuelves un **bote** al agua.
 
 ### 2. Piloto automático

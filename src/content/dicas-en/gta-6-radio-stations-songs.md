@@ -13,9 +13,13 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/yes-youre-hearing-weird-al-yankovic-hosting-a-radio-station-in-gta-6/", titulo: "Yes, you're hearing 'Weird Al' Yankovic hosting a radio station in GTA 6", data: "2026-11-19T14:07:18-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-pop-and-classic-rock-radio-stations-contain-150-songs-more-than-all-of-vice-citys-radio-stations-combined-2000758551", titulo: "GTA 6′s Pop And Classic Rock Radio Stations Contain 150 Songs, More Than All Of Vice City’s Radio Stations Combined", data: "2026-11-19T19:02:25-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/", titulo: "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them", data: "2026-11-20T21:46:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-unlock-secret-radio-stations-the-vault-the-sniper-of-la-perle", titulo: "GTA 6: How to Unlock Secret Radio Stations", data: "2026-11-26T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=spgE1XHEyg4", titulo: "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)", minuto: "0:00", data: "2026-11-28T13:00:21-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Secret playlists: how to scan, where to play each one and three more sources for the posters (Gfinity, Arekkz and Maka91)." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: how to unlock the secret playlists The Sniper of La Perle and The Vault Radio." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Now confirmed: PC Gamer and Kotaku, both working from the official credits, cover the stations in the released game. Added Weird Al's Vice City FM, Kaleidoscope FM, the celebrity hosts and the 150 songs on Flash FM and V-Rock." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: PC Gamer. Which song plays on which station is still unknown." }
@@ -178,6 +182,10 @@ PC Gamer found that two playlists start locked and open up when you **scan poste
 4. **Jack of Hearts:** in the second floor recording studio, on the table next to a fan. It only opens in Chapter 3.
 
 **The Vault Radio**, hosted by DJ Pretzel, needs **one poster**: at The Vault club near Downtown Vice City, on the back wall past the entrance corridor.
+
+**How to scan:** hold **up on the d-pad** to open WAiNK, point it at the poster and hold **R1** (RB).
+
+**Where to play them:** in a car, hold **left on the d-pad**. The Kodak Black one is a mixtape, so it sits under **On Demand**: switch over from Radio with the right stick. The Vault shows up as a radio station, according to Gfinity and Maka91. Gfinity counts 22 songs on the Kodak Black one and 24 on The Vault.
 
 ## More to explore
 

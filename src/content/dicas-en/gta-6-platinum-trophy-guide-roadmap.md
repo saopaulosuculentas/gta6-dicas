@@ -73,7 +73,7 @@ These are quick and don't depend on finishing the story:
 | **Retail Therapy** | Rob 3 stores in a row with your partner without losing your wanted level. See the [Retail Therapy guide](../gta-6-retail-therapy-trophy/) |
 | **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterland Moreland 850** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
 | **Ten Pin** | On a motorcycle, knock down **10 pedestrians with kicks** within 60 seconds. Do it somewhere busy, like Ocean Beach |
-| **Bad Luck, I Guess** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the **Payday Loans in Little Cuba**, rob it again and escape **on foot** |
+| **Bad Luck, I Guess** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the [Payday Loans in Little Cuba](../gta-6-payday-loans-locations/), rob it again and escape **on foot** |
 
 ## Trophies that take longer
 

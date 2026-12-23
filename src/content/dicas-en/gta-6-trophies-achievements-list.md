@@ -81,7 +81,7 @@ Each chapter trophy is named after the chapter that comes next. To see where eac
 | Positive Mental Attitude | Meditate at every spot in Leonida (18 in all) | Bronze | 10 |
 | Don't Touch My Deck | Complete 3 Collectible Card sets | Silver | 30 |
 | You WAiNKer! | Use WAiNK It at 100 locations | Silver | 30 |
-| One Last Thing | Clear 50 Challenges | Bronze | 5 |
+| One Last Thing | Clear 50 [Challenges](../gta-6-challenges-list/) | Bronze | 5 |
 | The Goodtime State | Explore all of Leonida | Bronze | 20 |
 
 **You WAiNKer!** asks for 100 scans, and the game has more than that. According to vAnother Level's guide there are **108**: 23 sculptures, 31 landmarks, 35 curiosities, 15 NoFlusher tags and 4 billboards, so you can skip a few. Locations are in [WAiNK sculptures](../gta-6-waink-sculptures/) and [WAiNK curiosities and landmarks](../gta-6-waink-curiosities-landmarks/).

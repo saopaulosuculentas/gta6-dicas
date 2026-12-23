@@ -62,6 +62,8 @@ MrBossFTW combines the two: start by walking into the car, and if it's too heavy
 
 It won't work if the car is **too heavy**, you run out of **stamina**, or you're on a **steep slope**. The same move lets you **push a car that's out of gas** and shove a **boat or jet ski** off the sand into the water. It saves you a towing fee, and it's handy mid-chase, because the police block the app that brings your car to you.
 
+For the free reset and tow prices, see [flipped or stuck car](../gta-6-flip-car-stuck-tow/).
+
 ## Sit anywhere
 
 On foot, **hold Circle**. On grass or sand your character **sits down**; elsewhere they rest on one foot; near a wall, they **lean** on it. It can work on a parked car too: see [how to lean on a car](../gta-6-lean-on-car/). No gameplay reason, but great for watching the beach or a campfire at night.

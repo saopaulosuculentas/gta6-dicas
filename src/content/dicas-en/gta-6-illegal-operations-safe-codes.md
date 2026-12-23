@@ -20,9 +20,13 @@ fontes:
   - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
   - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
+  - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
+  - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: three videos show different codes (9842, 1028 and 1552), which confirms it is random." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added 1426, the Staff Only door code at Palmis Liquor (Cigar Import Front), read in the in-game Notes in the ZHUBA and BearReaper videos. It's a door, so the safe count stays at 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Second source for the last three codes: Biker Hideout 1982 and Sunrise RV Park 6769 typed on the keypad in the HarryNinetyFour videos (we checked 1, 9, 8 and 6, 7, 6, 9 on the frames and the safe opens), Palmer Fishing 1886 in the in-game Notes and on the keypad in the Vice Signal video. All 13 codes now have two sources." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Published as confirmed with 13 codes. Ten are in both the GamesRadar+ list and the LunarGaming video, where we checked the typed numbers on the frames; the Cottonmouth Lake trailer is in GamesRadar+ and the Ruba video. Palmer Fishing (1886) and Sunrise RV (6769) come only from the keypad in the LunarGaming video, and Biker Hideout (1982) only from GamesRadar+." }
@@ -85,4 +89,4 @@ Codes that already have their own guide still apply: [Kingpin Bowling 0300](../g
 - **Shops and banks are different.** Shop, bank and pawn shop safes usually roll a random code. For those, see how to find a code on site in [all GTA 6 safe codes](../gta-6-safe-codes/).
 - **No code? Blow it.** Every safe also offers the explosive option, but it's loud.
 - **You can still find codes on site.** At the Illegal Sneaker Trade, a character says the number out loud. Focus mode (L3 and R3) highlights notes too.
-- GamesRadar+ says **Carter Mining Boathouse** is the one operation with a random code: it changes every visit and sits on a note on the desk nearby.
+- GamesRadar+ says **Carter Mining Boathouse** is the one operation with a random code: it changes every visit and sits on a note on the desk nearby. Videos back up that it's random: WoW Quests got 9842, ZaFrostPet got 1028 and Tutorialy got 1552. Look for the **green sticky note** on the edge of the table, and turn on **Focus** (L3 and R3) to spot it faster.

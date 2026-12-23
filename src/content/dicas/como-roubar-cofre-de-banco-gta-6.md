@@ -54,6 +54,8 @@ O GameSpot e o PowerPyx descrevem o mesmo método.
 | Caixa e cofre pequeno do mesmo banco | Mais US$ 25 mil a 50 mil, segundo o GameSpot |
 | Máximo num banco | Até **US$ 205 mil**, segundo o PowerPyx |
 
+Veja quanto rende cada um dos [22 bancos](../bancos-para-roubar-gta-6-locais/).
+
 ## Câmeras na nuvem
 
 Nos lugares de **segurança alta**, o ícone de câmera com uma **nuvem** quer dizer que a gravação vai para a nuvem e **não dá para apagar**, segundo o GameSpot. A saída é destruir as câmeras pelo caminho. Se uma te pegar, a polícia só recebe a imagem quando o alarme tocar ou você sair.

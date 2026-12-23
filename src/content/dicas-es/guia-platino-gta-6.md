@@ -71,7 +71,7 @@ Estos salen rápido y no dependen del final de la historia:
 | **[Retail Therapy](../trofeo-retail-therapy-gta-6/)** | Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda |
 | **Let's Go Bowling** | En **Kingpin Bowling**, llévate los 3 objetos de valor: el reloj, la escopeta **Gutterland Moreland 850** y lo de la caja fuerte (código **0300**). Mira el [código del boliche](../codigo-caja-fuerte-boliche-gta-6/) |
 | **Ten Pin** | En moto, derriba a **10 peatones a patadas** en 60 segundos. Hazlo en un lugar lleno, como Ocean Beach |
-| **Bad Luck, I Guess** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la **Payday Loans de Little Cuba**, róbala otra vez y escapa **a pie** |
+| **Bad Luck, I Guess** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la [Payday Loans de Little Cuba](../payday-loans-gta-6-ubicaciones/), róbala otra vez y escapa **a pie** |
 
 ## Trofeos que piden más tiempo
 

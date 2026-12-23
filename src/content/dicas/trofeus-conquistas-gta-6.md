@@ -84,7 +84,7 @@ Repare que o troféu de cada capítulo leva o nome do capítulo seguinte. Para s
 | Positive Mental Attitude | Meditar em todos os pontos de Leonida (são 18) | Bronze | 10 |
 | Don't Touch My Deck | Completar 3 coleções de cartas colecionáveis | Prata | 30 |
 | You WAiNKer! | Usar o WAiNK It em 100 lugares | Prata | 30 |
-| One Last Thing | Completar 50 desafios | Bronze | 5 |
+| One Last Thing | Completar 50 [desafios](../desafios-gta-6-lista/) | Bronze | 5 |
 | The Goodtime State | Explorar Leonida inteira | Bronze | 20 |
 
 **You WAiNKer!** pede 100 escaneamentos, e o jogo tem mais do que isso. Segundo o guia do vAnother Level, são **108**: 23 esculturas, 31 pontos turísticos, 35 curiosidades, 15 marcas NoFlusher e 4 outdoors. Dá para deixar alguns de fora. Os locais estão em [esculturas do WAiNK](../esculturas-waink-gta-6/) e em [curiosidades e pontos turísticos do WAiNK](../curiosidades-pontos-turisticos-waink-gta-6/).

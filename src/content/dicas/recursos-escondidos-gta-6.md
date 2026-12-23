@@ -66,6 +66,8 @@ O MrBossFTW junta as duas ideias: comece empurrando andando contra o carro e, se
 
 Não funciona se o carro for **pesado demais**, se acabar o **fôlego** ou numa **ladeira forte**. O mesmo comando serve para **empurrar carro sem gasolina** e para jogar um **barco ou jet ski** da areia para a água. Você não precisa pagar reboque, e isso é útil numa fuga: com a polícia atrás de você, o app de chamar o carro fica bloqueado.
 
+Para o reset grátis e o preço do reboque, veja [carro capotado ou preso](../carro-capotado-ou-preso-gta-6/).
+
 ## Atalhos de controle que o jogo não ensina
 
 O Kotaku listou estes:

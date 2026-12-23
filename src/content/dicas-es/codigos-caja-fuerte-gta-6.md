@@ -34,13 +34,20 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/", titulo: "GTA 6 Mall Rats Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Gamingzone", url: "https://www.youtube.com/watch?v=qICw4CijwtM&t=2s", titulo: "GTA 6 First Impressions - Meeting Raul, Garage Code 2404 & Police Chase [PS5 4K 60FPS]", minuto: "0:02", data: "2026-11-28T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/", titulo: "GTA 6 First Impressions (Meeting with Raul) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Gacha Chief", url: "https://www.youtube.com/watch?v=i5Juz7_9Fkw&t=22s", titulo: "GTA 6 - Payline Loans 247 Safe Code", minuto: "0:22", data: "2026-12-03T08:26:51-03:00" }
+  - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=WeWEPMaygYE&t=28s", titulo: "GTA 6: How To Find Payline Loans 247 SAFE CODE (FULL GUIDE)", minuto: "0:28", data: "2026-12-08T09:59:14-03:00" }
+  - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0&t=316s", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "5:16", data: "2026-11-29T19:40:32-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Se agregaron el 1046 de Payline Loans 247 (leído en la pantalla en tres videos) y el 8554013 del garaje No Flusher (leído en la pantalla). Avery Pawn: código aleatorio." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregaron ocho códigos, revisados en los videos: 62412 (lavandería de Belville), 1426 (puerta de Palmis Liquor), 2532 (ICEGEM, solo en el trabajo del collar), 6156 (garaje de Nancy), 3612 (búnker de Frampton Island), 4207 (misión Mall Rats), 0521 (barco de Leonida Bay) y 2404 (misión First Impressions)." }
   - { data: "2026-12-22T20:04:00-03:00", nota: "Publicado en español con todos los códigos ya confirmados en el sitio." }
 perguntas:
   - { p: "¿Cuál es el código de la caja fuerte de Mall Rats en GTA 6?", r: "4207. Billy lo dice después de presionar al dueño de la joyería. Solo sirve en la misión: en un atraco libre el código es aleatorio." }
+  - { p: "¿Cuál es el código de la caja fuerte de Avery Pawn en GTA 6?", r: "No tiene código fijo: es aleatorio. Amenaza al empleado de la tienda, en Port Gellhorn, y elige Safe Code para que te diga el tuyo." }
   - { p: "¿Cuál es el código del búnker de Frampton Island en GTA 6?", r: "3612. El teclado está junto a la puerta de metal cubierta de plantas. Lleva una linterna." }
   - { p: "¿Cuáles son los códigos de las cajas fuertes de GTA 6?", r: "Los fijos más buscados son Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, las joyerías de Yasmani 1680, 6815 y 0104, y el Hotel Marbelle 955214. La tabla de esta página tiene todos." }
   - { p: "¿Hay un código que abra todas las cajas fuertes?", r: "No. Cada caja tiene el suyo. Muchos son fijos y otros cambian, así que en esos hay que buscar la nota en el lugar." }
@@ -100,6 +107,8 @@ Si un código fijo no funciona en tu partida, busca la nota en el lugar.
 | Base submarina BURG Facility 1, al oeste de Mile Zero Air Station | **80085** | Caja fuerte con un meteorito dentro | [Bases submarinas BURG](../bases-submarinas-burg-codigo-caja-fuerte-gta-6/) |
 | Cabaña en Lake Talaloco | **7304** | Teclado (misterio de los Four Horsemen) | [Cuatro Jinetes](../misterio-cuatro-jinetes-cuchillo-gta-6/) |
 | Garaje 1010 | **1010** | Teclado, después de los 5 murales | [Murales 1010](../murales-1010-grotti-cheetah-gta-6/) |
+| Payline Loans 247, Hamlet | **1046** | Caja de la tienda de préstamos | [Payday Loans](../payday-loans-gta-6-ubicaciones/) |
+| Garaje No Flusher, Ocean Beach | **8554013** | Garaje con el Truffade Thrax | [Marcas No Flusher](../marcas-no-flusher-ubicaciones-gta-6/) |
 | Depósito de Brian, South Key Lento | **7700** | Teclado del depósito | [Dónde vender](../donde-vender-objetos-robados-gta-6/) |
 | Laptop del apartamento del capítulo 3 | **Muffins, Queen, 15** | Laptop, que da el **92665** de un depósito en La Perle | [Laptop del capítulo 3](../contrasena-laptop-capitulo-3-gta-6/) |
 | Búnkeres del presidente | **010317**, **2975**, **085355** | Puerta del búnker de la isla, su caja fuerte y escotilla del árbol | [Búnker secreto y tanque](../tanque-gratis-bunker-secreto-gta-6/) |
@@ -119,6 +128,8 @@ También puedes filtrar todo esto, junto con los trucos, en [claves y códigos](
 ## Cómo encontrar un código que no está en la lista
 
 **Búscalo escrito.** Suele estar en una nota, en un **tablero de la oficina trasera**, o lo lleva un **guardia** que dejaste inconsciente. Activa el **modo Focus** (**L3 y R3** a la vez): resalta las notas con códigos, los enemigos detrás de las paredes y la propia caja fuerte.
+
+**Los bancos y la tienda Avery Pawn usan códigos aleatorios.** En Avery Pawn, en Port Gellhorn, un video muestra 1488, pero el tuyo será otro. En Fleeca VCIA, a un jugador le salió 8794 y a otro 1641. Mira los [22 bancos](../bancos-para-robar-gta-6-ubicaciones/).
 
 **Amenaza a un empleado.** Apúntale con el arma y elige **Safe Code**. En algunos atracos también vacía la caja registradora.
 

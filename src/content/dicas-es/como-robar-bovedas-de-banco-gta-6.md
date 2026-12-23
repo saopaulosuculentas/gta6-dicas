@@ -54,6 +54,8 @@ GameSpot y PowerPyx describen el mismo método.
 | Cajas registradoras y caja fuerte pequeña del mismo banco | Otros $25,000 a $50,000, según GameSpot |
 | Máximo en un banco | Hasta **$205,000**, según PowerPyx |
 
+Mira cuánto da cada uno de los [22 bancos](../bancos-para-robar-gta-6-ubicaciones/).
+
 ## Cámaras en la nube
 
 En los lugares de **seguridad alta**, el ícono de cámara con una **nube** quiere decir que la grabación se sube y **no se puede borrar**, según GameSpot. La salida es destruir las cámaras a tu paso. Si una te graba, la policía solo recibe la imagen cuando suena la alarma o cuando te vas.

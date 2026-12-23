@@ -113,18 +113,15 @@ Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spid
 
 - Meteoritos: 37 pontos da tabela têm 1 canal só (quase todos do Koes, partes 1 e 2). Quando outro canal mostrar um deles, subir para a tabela de duas fontes. O Mature Minded Gamers está fazendo a série ilha por ilha (faltavam Maroon Key e o fundo do mar): bom candidato. Total oficial não existe, e os sites divergem muito.
 - Missão "Locate Underwater Meteorite" (Robbin Rams `zyWszhA3Upw`): ninguém mostrou o fim.
-- Senhas já vistas em vídeo, faltando conferir dígito por dígito em 2 canais: lavanderia abandonada de Belville 62412 (Bobsta `w-RHnq8_J_8`, tomlamparde75 `G6S_hKH3VyQ`); Icegem 4228 (Fullgrain `Q1e1iy3XH1g`, SimDEX `YQFrvLqsqPY`); porta 1426 da Palmis Liquor / Cigar Import (ZHUBA `UWNX1pOiHYE`, GuidingLight `MDRcTa8bp7E`); Gloriana Key 4567; Savannah Storage 2404#; garagem da Moreau House (Gacha Chief `kU9FPudOnUU`); Payline Loans (`i5Juz7_9Fkw`); Sinfrontera National Bank (Incredilags `EVEvAjeHtGI`). O Gibson Brothers Bank (Bawsarnold `uGiwMONad1c`) parece ser sorteado: não publicar número fixo.
-- Bunker do presidente: 5297 na conversa do Russo (Techzamazing `N3TX09FFhJM` 7:43, só legenda automática). Conferir no quadro antes de pôr na página do tanque.
+- Gloriana Key 4567: três buscas em 23/12 e nenhum vídeo que mostre. Só reabrir com fonte nova.
 - Balão Thicc Herbie some depois do furacão e vira notícia no celular (GosuNoob `TEuPK6t4el8`). Ritual do armazém de Capri dá +5% de cardio e o troféu Truth is Out There (TheGamingRevolution `YWxcSDKsgko`). 1 canal cada.
 - Grotti Dolce Vita RSX em Vespucci Island e Stinger RSX no caminhão do Gelhorn Raceway (Boozineh `BRrGYFouNTo`): 1 canal.
 - Controles escondidos (NIXNE `xy9_bIGlG8Q`): dá página de dicas se aparecer 2ª fonte.
 - Capítulo do avião do Pete: resolvido na conferência de 22/12. É o capítulo 4 (PowerPyx e PC Gamer). O AltChar não está no sites.json: não usar como fonte.
-- Não existem em ES: central de senhas de cofre, cartas colecionáveis, missões de estranhos, snap gun, base militar e curiosidades do WAiNK. A de senhas de cofre é a que mais faz falta.
 
 ## Sobras da rodada de 22/12/2026 (21h30)
 
 - Trocar as imagens oficiais por quadros quando der: cidade submersa (hzoLNz2vBis, 26:18 a 27:55) e jato da Cellerica (vkG_s3hidVw, 1:01).
-- 8554013 (garagem No Flusher): conferido em texto (GamesRadar+ 18/12) e em duas legendas, falta ler os dígitos num quadro (VVRcTAMoLS0, 4:58; N4ANJfwxRgM, 2:13).
 - Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), dicas de roubo do Dunk (PowerPyx 7/12, 1 fonte), presente do Moses (PowerPyx, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
 - Descartado: espalhador de esterco em joalheria (o próprio GamesRadar+ chama de falha do jogo).
 
@@ -139,7 +136,23 @@ Entregue em `agente/trabalho/novos11` (vale depois de publicado): restaurar carr
 - YouTube voltou com pedidos espaçados. O erro `falhou` do `transcrever.py` já está corrigido no arquivo (linha 185).
 - Placa BOB RU (Insider Gaming 21/12): 1 fonte, e a matéria trata como defeito do jogo.
 - Chapéu de capitão da Lucia no telhado do Ocean View Poolside Bar, depois das 23h (DogManX `JhDY0bY8iM4` 0:18): 1 canal.
-- Derrapagem com o botão segurado na curva e barco sem registro (All Things How 21/12): 1 fonte cada.
+- Barco sem registro (All Things How 21/12): 1 fonte.
 - Carros raros do Caspahz (`aW-R8d2mpTk`): comparar com a lista do Randy.
 - Corridas: faltam os prêmios de La Perle, Gloriana Key e Animal Crackers. O total de 40 só tem o PowerPyx entre as fontes aceitas (o Vandal, fora da lista, repete 40; o Dexerto marca 29).
 - Neon: falta confirmar se as laterais abrem antes das nove corridas (Harry17P diz que sim, All Things How viu a trava em toda cor).
+
+## Sobrou da 2ª rodada de 23/12 (04h15 a 05h de Brasília)
+
+Entregue em `agente/trabalho/novos12` (vale depois de publicado): 80 desafios, 13 desafios de corrida, 33 descobertas subaquáticas, 7 lojas Payday Loans, 22 bancos, drift, carro capotado ou preso e minigolfe, em PT, EN e ES. Fechadas: 8554013 (lida no visor), 1046 da Payline Loans 247 (lida no visor, fixa), 62412, 1426, 2404 e 5297 (já resolvidas no site). As lacunas em ES listadas antes já estão todas no ar.
+
+- Regra que ficou clara: bancos, lojas de penhor e joalherias em roubo comum têm senha sorteada. Icegem 4228 é um desses números: não publicar como fixa.
+- Garagem da Nancy 6156: segue sem 2ª fonte. O `kU9FPudOnUU` em 0:40 e 1:20 não mostra teclado; tentar 0:05 (o quadro não baixou).
+- Drift Setup: ler o preço (US$ 5.000) num quadro do StevieWunderKid `kYKzZ3UlHqY` 2:58 a 3:06. Por enquanto é só legenda.
+- "Where is Rafa" (missão Child's Play, capítulo 4): fontes prontas (Beebom e All Things How de 18/12, ConCon `IlqynRGmIzk`, GuidingLight `KwL4uUv9Ma4`). Falta escrever com aviso de spoiler.
+- Dolores depois do capítulo 1: só o Shacknews. Falta 2ª fonte.
+- Cop Tow com defeito: só o Jojo. Falta 2ª fonte.
+- Desafios que dão guia próprio, com vários vídeos: Train Jump (`Mx5RiToMbaA`, `mn45GtbRIGc`), Oceanarium Jump (`aWeMGZLxwTY`), Waning Sands Run (`wCxh6rpwrnI`, `Y3W7eMsqrtQ`), Balanced Workout, Mugging Spree.
+- Mapa: marcar bancos, lojas Payday Loans e descobertas subaquáticas a partir dos mapas mostrados nos vídeos (`G6c_6uRzW-8`, `ph1DWhmtJkw`).
+- Outras ideias com busca: 100 cestas de basquete, motos mais rápidas, ícones de procurado, Lot6 Warehouse (senha sorteada, segundo o WoW Quests).
+- Meta de ouro do Boone Speedway e da reta do Mud Club: nenhuma fonte dá o número exato.
+- Sem patch depois de 08/12 e sem evento de Natal no GTA 6 até 23/12, 07:43 UTC. As notas oficiais não foram abertas.

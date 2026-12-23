@@ -19,9 +19,13 @@ fontes:
   - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
   - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
+  - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
+  - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: três vídeos mostram senhas diferentes (9842, 1028 e 1552), o que confirma o sorteio." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a senha 1426 da porta Staff Only da Palmis Liquor (Cigar Import Front), lida nas Notas do jogo nos vídeos do ZHUBA e do BearReaper. É uma porta, então a conta de cofres continua em 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fonte para as três senhas que faltavam: Biker Hideout 1982 e Sunrise RV Park 6769 digitadas no teclado do vídeo do HarryNinetyFour (conferimos 1, 9, 8 e 6, 7, 6, 9 no quadro e o cofre abre), Palmer Fishing 1886 nas Notas do jogo e no teclado do vídeo do Vice Signal. Agora as 13 têm duas fontes." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada com 13 senhas. Dez estão na lista do GamesRadar+ e no vídeo do LunarGaming, onde conferimos os números digitados no quadro; o trailer do Cottonmouth Lake está no GamesRadar+ e no vídeo do Ruba. Palmer Fishing (1886) e Sunrise RV (6769) vêm só do teclado no vídeo do LunarGaming, e Biker Hideout (1982) só do GamesRadar+." }
@@ -84,4 +88,4 @@ As senhas que já tinham página própria continuam valendo: [Kingpin Bowling 03
 - **Loja e banco são diferentes.** Cofre de loja, banco e casa de penhores costuma ter número sorteado. Para esses, veja como achar a senha no local em [todas as senhas de cofre](../senha-do-cofre-gta-6/).
 - **Sem a senha, dá para explodir.** O cofre também oferece a opção de explosivo, mas faz barulho.
 - **Achar a senha no local também funciona.** Na Illegal Sneaker Trade, por exemplo, um personagem fala o número em voz alta. Use o modo foco (L3 e R3) para destacar bilhetes.
-- O GamesRadar+ diz que o **Carter Mining Boathouse** é a única operação com senha sorteada: o número muda a cada visita e fica num bilhete na mesa ao lado.
+- O GamesRadar+ diz que o **Carter Mining Boathouse** é a única operação com senha sorteada: o número muda a cada visita e fica num bilhete na mesa ao lado. Os vídeos confirmam que ele é sorteado: saiu 9842 para o WoW Quests, 1028 para o ZaFrostPet e 1552 para o Tutorialy. Procure o **adesivo verde** na beirada da mesa e ligue o **foco** (L3 e R3) para achar mais rápido.

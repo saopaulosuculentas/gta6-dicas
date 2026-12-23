@@ -74,6 +74,11 @@ export const SENHAS: LinhaSenha[] = [
     nota: { pt: 'Só vale na missão. No roubo livre a senha é sorteada.', en: 'Mission only. In a regular robbery the code is random.', es: 'Solo sirve en la misión. En un atraco libre la clave es aleatoria.' },
   },
   {
+    id: 'payline-loans-247', tipo: 'cofre', dica: 'lojas-payday-loans-gta-6-locais', valor: '1046',
+    oQue: { pt: 'Cofre da Payline Loans 247 (loja de empréstimo)', en: 'Payline Loans 247 safe (loan store)', es: 'Caja fuerte de Payline Loans 247 (tienda de préstamos)' },
+    onde: { pt: 'Hamlet. A pista são os números destacados nos quadros da sala roxa dos fundos', en: 'Hamlet. The clue is the highlighted numbers on the boards in the purple back room', es: 'Hamlet. La pista son los números resaltados en los tableros del cuarto morado de atrás' },
+  },
+  {
     id: 'uncle-jacks-liquor', tipo: 'cofre', dica: 'senha-do-cofre-gta-6', valor: '7869', ponto: 'cofre-da-uncle-jack-s-liquor-7869',
     oQue: { pt: 'Cofre da loja de bebidas Uncle Jack’s Liquor', en: 'Uncle Jack’s Liquor store safe', es: 'Caja fuerte de la licorería Uncle Jack’s Liquor' },
     onde: { pt: 'Bayside, Vice City, na sala dos fundos. A senha está num e-mail no notebook', en: 'Bayside, Vice City, in the back office. The code is in an email on the laptop', es: 'Bayside, Vice City, en la oficina del fondo. La clave está en un correo en el portátil' },
@@ -321,6 +326,11 @@ export const SENHAS: LinhaSenha[] = [
     oQue: { pt: 'Depósito da torre de vigia (coisas de caçador de OVNI)', en: 'Watchtower shed (UFO hunter’s stuff)', es: 'Depósito de la torre de vigilancia (cosas de cazador de ovnis)' },
     onde: { pt: 'Mount Kalaga, embaixo da escada da torre. O bilhete fica no topo', en: 'Mount Kalaga, under the tower stairs. The note is at the top', es: 'Mount Kalaga, bajo la escalera de la torre. La nota está arriba' },
     nota: { pt: 'Confira o bilhete no seu jogo: não se sabe se o número é igual para todos.', en: 'Check the note in your game: it is not known if the number is the same for everyone.', es: 'Revisa la nota en tu partida: no se sabe si el número es igual para todos.' },
+  },
+  {
+    id: 'garagem-no-flusher', tipo: 'porta', dica: 'marcas-no-flusher-onde-ficam-gta-6', valor: '8554013', ponto: 'galpao-das-marcas-no-flusher-8554013', regiao: 'vice-city',
+    oQue: { pt: 'Garagem das marcas No Flusher, com o Truffade Thrax', en: 'No Flusher garage, with the Truffade Thrax', es: 'Garaje de las marcas No Flusher, con el Truffade Thrax' },
+    onde: { pt: 'Ocean Beach. O número está no verso do papel colado ao lado do teclado', en: 'Ocean Beach. The number is on the back of the note taped next to the keypad', es: 'Ocean Beach. El número está al dorso del papel pegado junto al teclado' },
   },
   {
     id: 'laboratorio-alien', tipo: 'porta', dica: 'laboratorio-alienigena-codigo-2314-gta-6', ponto: 'laboratorio-alienigena',

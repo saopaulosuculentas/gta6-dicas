@@ -14,9 +14,13 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/yes-youre-hearing-weird-al-yankovic-hosting-a-radio-station-in-gta-6/", titulo: "Yes, you're hearing 'Weird Al' Yankovic hosting a radio station in GTA 6", data: "2026-11-19T14:07:18-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-pop-and-classic-rock-radio-stations-contain-150-songs-more-than-all-of-vice-citys-radio-stations-combined-2000758551", titulo: "GTA 6′s Pop And Classic Rock Radio Stations Contain 150 Songs, More Than All Of Vice City’s Radio Stations Combined", data: "2026-11-19T19:02:25-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/", titulo: "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them", data: "2026-11-20T21:46:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-unlock-secret-radio-stations-the-vault-the-sniper-of-la-perle", titulo: "GTA 6: How to Unlock Secret Radio Stations", data: "2026-11-26T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=spgE1XHEyg4", titulo: "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)", minuto: "0:00", data: "2026-11-28T13:00:21-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-22T21:32:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Listas secretas: cómo escanear, dónde suena cada una y tres fuentes más para los carteles (Gfinity, Arekkz y Maka91)." }
   - { data: "2026-12-22T21:32:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Qué radios hay en GTA 6?", r: "The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM, Dirty South Classics, V-Rock, Vice City FM, Kaleidoscope FM, Emotion 98.3 y Gloriana Blues Radio, entre otras." }
@@ -58,6 +62,10 @@ Son cuatro carteles, en La Perle y Crosstown:
 ### The Vault Radio, con DJ Pretzel
 
 Un solo cartel: en el club **The Vault**, cerca del centro de Vice City, en la pared del fondo después del pasillo de entrada.
+
+**Cómo escanear:** mantén **arriba en la cruceta** para abrir WAiNK, apunta al cartel y mantén **R1** (RB).
+
+**Dónde suenan:** en el auto, mantén **izquierda en la cruceta**. La de Kodak Black es un mixtape y está en **On Demand**: pasa de Radio a esa sección con el stick derecho. La de The Vault aparece como una estación de radio, dicen Gfinity y Maka91. Gfinity cuenta 22 canciones en la de Kodak Black y 24 en la de The Vault.
 
 Si nunca usaste la app, mira cómo se escanea en las [esculturas WAiNK](../esculturas-waink-ubicaciones-gta-6/).
 

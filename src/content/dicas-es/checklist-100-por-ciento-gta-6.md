@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-22T21:13:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Enlaces a las guías nuevas: bancos, Payday Loans, descubrimientos submarinos, retos de carrera, minigolf y los 80 retos." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde veo el 100% en GTA 6?", r: "En Progress > Stats > 100% Completion. La lista solo aparece después de terminar la historia, pero todo lo que haces antes ya cuenta." }
@@ -49,8 +50,8 @@ Solo cinco cosas piden el 100% de verdad: los **robos** (operaciones de pandilla
 | Historia | Terminarla |
 | Tareas opcionales | 100 cualesquiera |
 | Operaciones ilegales de pandillas | 39 de 39 |
-| Bancos | 22 de 22 |
-| Payday Loans | 7 de 7 |
+| [Bancos](../bancos-para-robar-gta-6-ubicaciones/) | 22 de 22 |
+| [Payday Loans](../payday-loans-gta-6-ubicaciones/) | 7 de 7 |
 | Joyerías y casas de empeño (Smash 'N' Grab) | 34 de 35 |
 | Robos a tiendas (Stick Up) | 50 de 91 |
 | Drogas vendidas a peristas | $100,000 |
@@ -66,22 +67,22 @@ Solo cinco cosas piden el 100% de verdad: los **robos** (operaciones de pandilla
 | Conjuntos de tesoros de Kenton | 5 de 7 |
 | Colecciones de cartas | 15 de 18 |
 | Lugares escaneados con WAiNK It | 100 |
-| Descubrimientos submarinos | 33 de 33 |
+| [Descubrimientos submarinos](../descubrimientos-submarinos-gta-6-ubicaciones/) | 33 de 33 |
 | Revistas, libros y cómics (27) e intercambios de libros (7 Book Swaps) | 30 de 34 |
 | [Puntos de meditación](../puntos-de-meditacion-gta-6/) | 15 de 18 |
 | Flamencos de cocaína destruidos | 100 de 125 |
 | Listas de reproducción únicas | 2 de 2 |
 | Estilos de ropa descubiertos | 70 de 79 |
 | Carreras distintas ganadas | 30 de 40 |
-| Medallas de oro en retos de carreras | 10 de 13 |
+| [Medallas de oro en retos de carreras](../retos-de-carrera-medallas-de-oro-gta-6/) | 10 de 13 |
 | Medallas de oro en el campo de tiro | 42 de 42 |
 | Videojuegos jugados | 4 de 4 |
 | Rivales de billar vencidos | 5 de 7 |
-| Campos de minigolf jugados | 2 de 3 |
+| [Campos de minigolf jugados](../minigolf-gta-6-donde-jugar/) | 2 de 3 |
 | Aros de baloncesto | 90 de 100 |
 | Carreras de drones contrarreloj | 42 de 42 |
 | Acrobacias (saltos, pasar bajo puentes, vuelos entre edificios, base jumps) | 300 de 397 |
-| Retos | 70 de 80 |
+| [Retos](../retos-gta-6-lista/) | 70 de 80 |
 | Cacerías de Bret (Target Decks) | 15 de 15 |
 
 ### Descubrimientos

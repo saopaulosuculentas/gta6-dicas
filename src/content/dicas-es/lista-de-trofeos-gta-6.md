@@ -83,7 +83,7 @@ Las 8 líneas que cuentan están en [misiones de extraños](../misiones-de-extra
 | Positive Mental Attitude | Medita en todos los puntos de Leonida (son 18) | Bronce | 10 |
 | Don't Touch My Deck | Completa 3 colecciones de cartas coleccionables | Plata | 30 |
 | You WAiNKer! | Usa WAiNK It en 100 lugares | Plata | 30 |
-| One Last Thing | Completa 50 retos | Bronce | 5 |
+| One Last Thing | Completa 50 [retos](../retos-gta-6-lista/) | Bronce | 5 |
 | The Goodtime State | Explora todo Leonida | Bronce | 20 |
 
 **You WAiNKer!** pide 100 escaneos, y el juego tiene más que eso. Según la guía de vAnother Level hay **108**: [23 esculturas](../esculturas-waink-ubicaciones-gta-6/), [31 lugares emblemáticos, 35 curiosidades](../curiosidades-lugares-emblematicos-waink-gta-6/), 15 marcas de NoFlusher y 4 carteles publicitarios, así que puedes saltarte algunos.

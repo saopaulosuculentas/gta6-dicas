@@ -34,9 +34,15 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/", titulo: "GTA 6 Mall Rats Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Gamingzone", url: "https://www.youtube.com/watch?v=qICw4CijwtM&t=2s", titulo: "GTA 6 First Impressions - Meeting Raul, Garage Code 2404 & Police Chase [PS5 4K 60FPS]", minuto: "0:02", data: "2026-11-28T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/", titulo: "GTA 6 First Impressions (Meeting with Raul) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Gacha Chief", url: "https://www.youtube.com/watch?v=i5Juz7_9Fkw&t=22s", titulo: "GTA 6 - Payline Loans 247 Safe Code", minuto: "0:22", data: "2026-12-03T08:26:51-03:00" }
+  - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=WeWEPMaygYE&t=28s", titulo: "GTA 6: How To Find Payline Loans 247 SAFE CODE (FULL GUIDE)", minuto: "0:28", data: "2026-12-08T09:59:14-03:00" }
+  - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0&t=316s", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "5:16", data: "2026-11-29T19:40:32-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Added the 1046 code for Payline Loans 247 (read on the keypad in three videos) and 8554013 for the No Flusher garage (read on the keypad). Avery Pawn: random code." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added seven codes checked on the footage: 62412 (Belville laundromat), 1426 (Palmis Liquor door), 2532 (ICEGEM, necklace job only), 3612 (Frampton Island bunker), 4207 (Mall Rats), 0521 (Leonida Bay shipwreck) and 2404 (First Impressions). Nancy's garage code, 6156, is listed as unverified until a second English source shows up." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Added four codes read on the keypad in two videos each, or in a video plus a guide: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (Deserted Home) and 3718 (Pete's plane)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Added the Delights safe code 2008 (Horizon Gaming and PowerPyx) and the Declasse Vamos shed code 2727 in Grayson (ConCon, Chappie and PowerPyx)." }
@@ -53,6 +59,7 @@ historico:
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: PC Gamer." }
 perguntas:
   - { p: "What is the Mall Rats safe code in GTA 6?", r: "4207. Billy says it after pressuring the store owner. It only works in the mission: in a regular robbery the code is random." }
+  - { p: "What is the Avery Pawn safe code in GTA 6?", r: "There is no fixed code: it is random. Threaten the clerk at the Port Gellhorn store and pick Safe Code to get yours." }
   - { p: "What is the Frampton Island bunker code in GTA 6?", r: "3612. The keypad is next to the metal door covered in plants. Bring a light." }
   - { p: "What are all the safe codes in GTA 6?", r: "The fixed ones confirmed so far: Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, Yasmani's stores 1680, 6815 and 0104, Chatfield Storage 5800 and the Marbelle Hotel 955214. The table on this page has the keypad codes too." }
   - { p: "What is the safe code in GTA 6?", r: "No single code opens them all. Each safe has its own, and many robbery codes are fixed: Kingpin Bowling is 0300, La Cascara Motel is 6969 and Brooks Boatworks is 6823. In story missions the game gives it to you." }
@@ -111,6 +118,8 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | BURG Facility 1 underwater lab, west of Mile Zero Air Station | **80085** | Safe with a meteorite inside | [BURG underwater facilities](../gta-6-burg-underwater-facilities-safe-code/) |
 | Cabin at Lake Talaloco | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
 | 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
+| Payline Loans 247, Hamlet | **1046** | Loan store safe | [Payday Loans](../gta-6-payday-loans-locations/) |
+| No Flusher garage, Ocean Beach | **8554013** | Garage with the Truffade Thrax | [No Flusher tags](../gta-6-no-flusher-tags-locations/) |
 | Brian's lockup, South Key Lento | **7700** | Lockup keypad | [Fence locations](../gta-6-fence-locations/) |
 | Chapter 3 apartment laptop | **Muffins, Queen, 15** | Laptop, which gives **92665** for a La Perle lock-up | [Chapter 3 laptop](../gta-6-chapter-3-laptop-password/) |
 | President's bunkers | **010317**, **2975**, **085355** | Island bunker door, its safe and the tree hatch | [Secret bunker and tank](../gta-6-free-tank-secret-bunker/) |
@@ -145,6 +154,8 @@ Aim your weapon at an employee. You get **Threaten** and **Safe Code?** prompts.
 According to Arekkz Gaming, some clerks will even let you know the store has a safe and give up the combination once you pull a gun on them. In the staff area at the back of a shop, Focus also highlights the **safe itself** and anything else you can interact with.
 
 ## Some codes are fixed
+
+**Banks and the Avery Pawn store still use random codes.** At Avery Pawn, in Port Gellhorn, one video shows 1488, but yours will differ, so ask the clerk. At Fleeca VCIA, one player got 8794 and another got 1641. See [all 22 banks](../gta-6-bank-locations-list/).
 
 This page used to say every robbery code was randomized. **That was wrong.** On November 21, PC Gamer reported that the bowling alley code, like many other robbery codes, **isn't randomized**.
 

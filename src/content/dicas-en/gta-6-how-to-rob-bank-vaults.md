@@ -54,6 +54,8 @@ GameSpot and PowerPyx describe the same method.
 | Drawers and small safe at the same bank | Another $25,000 to $50,000, per GameSpot |
 | Top haul from one bank | Up to **$205,000**, per PowerPyx |
 
+See what each of the [22 banks](../gta-6-bank-locations-list/) pays.
+
 ## Cloud cameras
 
 At **high-security** spots, a camera icon with a **cloud** means the footage goes to the cloud and **can't be destroyed**, according to GameSpot. Your only option is to shoot cameras as you go. If one catches you, the cops only get the footage once the alarm goes off or you leave.

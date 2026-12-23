@@ -20,9 +20,13 @@ fontes:
   - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
   - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
+  - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
+  - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: tres videos muestran códigos distintos (9842, 1028 y 1552), lo que confirma que es al azar." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregó el código 1426 de la puerta Staff Only de Palmis Liquor (Cigar Import Front), leído en las Notas del juego en los videos de ZHUBA y BearReaper. Es una puerta, así que las cajas fuertes siguen siendo 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fuente para los tres códigos que faltaban: Biker Hideout 1982 y Sunrise RV Park 6769 tecleados en los videos de HarryNinetyFour (revisamos 1, 9, 8 y 6, 7, 6, 9 en los cuadros y la caja abre), Palmer Fishing 1886 en las Notas del juego y en el teclado del video de Vice Signal. Ahora los 13 tienen dos fuentes." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada con 13 códigos. Diez están en la lista de GamesRadar+ y en el video de LunarGaming, donde revisamos los números en los cuadros; el tráiler del Cottonmouth Lake está en GamesRadar+ y en el video de Ruba. Palmer Fishing (1886) y Sunrise RV (6769) vienen solo del teclado en el video de LunarGaming, y Biker Hideout (1982) solo de GamesRadar+." }
@@ -81,6 +85,6 @@ También puedes forzar la puerta de atrás y no pasar por el mostrador. El núme
 - **Tiendas y bancos son otra cosa.** Las cajas de tiendas, bancos y casas de empeño suelen tener un código al azar que hay que buscar en el lugar.
 - **¿Sin código? Vuélala.** Todas las cajas tienen la opción de explosivo, pero hace ruido.
 - **También puedes encontrar el código en el lugar.** En la Illegal Sneaker Trade, un personaje dice el número en voz alta. El modo enfoque (L3 y R3) resalta las notas.
-- GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio.
+- GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio. Los videos confirman que es al azar: a WoW Quests le salió 9842, a ZaFrostPet 1028 y a Tutorialy 1552. Busca la **nota verde** en el borde de la mesa y activa el **foco** (L3 y R3) para verla más rápido.
 
 Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Links to the new guides: banks, Payday Loans, underwater discoveries, race challenges, mini golf and the 80 Challenges." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Now confirmed: vAnother Level shows the same checklist in game (stick-ups, 33 underwater discoveries, 100 flamingos, 90 hoops, 200 vehicles, 100 animals)." }
   - { data: "2026-11-25T04:55:00-03:00", nota: "Published as unverified: the checklist comes from PowerPyx. We still need a second source with the full list." }
@@ -51,8 +52,8 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Story | Finish it |
 | Optional tasks | Any 100 |
 | Illegal gang operations | 39 of 39 |
-| Bank jobs | 22 of 22 |
-| Payday Loan jobs | 7 of 7 |
+| [Bank jobs](../gta-6-bank-locations-list/) | 22 of 22 |
+| [Payday Loan jobs](../gta-6-payday-loans-locations/) | 7 of 7 |
 | Smash 'N' Grabs (jewelry stores and pawn shops) | 34 of 35 |
 | Stick Ups | 50 of 91 |
 | Narcotics fenced | $100,000 |
@@ -68,22 +69,22 @@ Only five things require full completion: **robberies** (gang operations, banks,
 | Kenton treasure sets | 5 of 7 |
 | Collectible card sets | 15 of 18 |
 | WAiNK locations scanned | 100 |
-| Underwater discoveries | 33 of 33 |
+| [Underwater discoveries](../gta-6-underwater-discoveries-locations/) | 33 of 33 |
 | Magazines, books and comics (27) plus Book Swaps (7) | 30 of 34 |
 | Meditation spots | 15 of 18 |
 | Cocaine flamingos destroyed | 100 of 125 |
 | Unique playlists | 2 of 2 |
 | Discovered styles | 70 of 79 |
 | Unique races won | 30 of 40 |
-| Race challenge gold medals | 10 of 13 |
+| [Race challenge gold medals](../gta-6-race-challenges-gold-medals/) | 10 of 13 |
 | Shooting range gold medals | 42 of 42 |
 | Video games played | 4 of 4 |
 | Pool opponents beaten | 5 of 7 |
-| Mini golf courses played | 2 of 3 |
+| [Mini golf courses played](../gta-6-mini-golf-locations-controls/) | 2 of 3 |
 | Basketball hoops | 90 of 100 |
 | Drone time trials | 42 of 42 |
 | Stunts (jumps, under the bridges, knife flights, base jumps) | 300 of 397 |
-| Challenges | 70 of 80 |
+| [Challenges](../gta-6-challenges-list/) | 70 of 80 |
 | Bret's Target Decks | 15 of 15 |
 
 ### Discovery

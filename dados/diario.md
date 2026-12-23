@@ -55,3 +55,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 23:56** · 262 dicas no ar · 487 vídeos lidos · Busca com resposta rápida nas 3 línguas; ordem dos botões para trocar de personagem corrigida em PT e ES
 - **23/12/2026 00:03** · 262 dicas no ar · 487 vídeos lidos · Respostas que se contradiziam entre páginas foram acertadas em 25 páginas (cura, garagens, meditação, RydeMe, carro mais rápido, tanque)
 - **23/12/2026 02:03** · 270 dicas no ar · 494 vídeos lidos · 8 assuntos novos em 3 linguas (corridas, neon, carros abandonados, Andy, cassino, danca, crimes, carro sozinho) e RydeMe no capitulo 1
+- **23/12/2026 05:08** · 278 dicas no ar · 551 vídeos lidos · Ronda 23/12 (4h15): 80 desafios, ouro nas corridas, descobertas subaquáticas, Payday Loans, bancos, drift, carro capotado e minigolfe em PT, EN e ES; senhas 1046 e 8554013; blocos de anúncio

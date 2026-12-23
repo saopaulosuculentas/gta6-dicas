@@ -35,9 +35,15 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/", titulo: "GTA 6 Mall Rats Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Gamingzone", url: "https://www.youtube.com/watch?v=qICw4CijwtM&t=2s", titulo: "GTA 6 First Impressions - Meeting Raul, Garage Code 2404 & Police Chase [PS5 4K 60FPS]", minuto: "0:02", data: "2026-11-28T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/", titulo: "GTA 6 First Impressions (Meeting with Raul) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Gacha Chief", url: "https://www.youtube.com/watch?v=i5Juz7_9Fkw&t=22s", titulo: "GTA 6 - Payline Loans 247 Safe Code", minuto: "0:22", data: "2026-12-03T08:26:51-03:00" }
+  - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=WeWEPMaygYE&t=28s", titulo: "GTA 6: How To Find Payline Loans 247 SAFE CODE (FULL GUIDE)", minuto: "0:28", data: "2026-12-08T09:59:14-03:00" }
+  - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0&t=316s", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "5:16", data: "2026-11-29T19:40:32-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Entraram a senha 1046 da Payline Loans 247 (lida no visor em três vídeos) e a 8554013 da garagem No Flusher (lida no visor). Avery Pawn: senha aleatória." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entraram oito senhas, conferidas no quadro: 62412 (lavanderia de Belville), 1426 (porta da Palmis Liquor), 2532 (ICEGEM, só no trabalho do colar), 6156 (garagem da Nancy), 3612 (bunker de Frampton Island), 4207 (missão Mall Rats), 0521 (navio da Leonida Bay) e 2404 (missão First Impressions)." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Entraram quatro senhas lidas no teclado em dois vídeos cada ou em vídeo e guia: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (casa abandonada) e 3718 (avião do Pete)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Entraram a senha 2008 do cofre do Delights (Horizon Gaming e PowerPyx) e a 2727 do galpão do Declasse Vamos, em Grayson (ConCon, Chappie e PowerPyx)." }
@@ -58,7 +64,8 @@ perguntas:
   - { p: "Qual é a senha do cofre no GTA 6?", r: "Não existe uma senha que abra todos. Cada cofre tem a sua, e muitas senhas de roubo são fixas: Kingpin Bowling 0300, Motel La Cascara 6969 e Brooks Boatworks 6823. Nas missões da história, o jogo já dá a senha." }
   - { p: "Como descobrir a senha do cofre no GTA 6?", r: "Use o modo foco (L3 e R3) para achar o papel com o código, muitas vezes num quadro do escritório ou com um segurança desacordado. Ou aponte a arma para um funcionário e escolha Senha do cofre." }
   - { p: "Como saber se uma loja tem cofre no GTA 6?", r: "Selecione o lugar no mapa. Ele mostra se tem cofre, o nível de segurança e o valor aproximado do que tem dentro." }
-  - { p: "As senhas de cofre que aparecem nos vídeos funcionam no meu jogo?", r: "Só se for o mesmo cofre e a senha dele for fixa. Na live do Combo Infinito, um cofre abriu com 8794 e outro com 1046. Na dúvida, procure o número no local." }
+  - { p: "As senhas de cofre que aparecem nos vídeos funcionam no meu jogo?", r: "Só se for o mesmo cofre e a senha dele for fixa. O 1046 da Payline Loans 247 vale para todo mundo. Já nos bancos o número muda: no Fleeca do VCIA saiu 8794 para um jogador e 1641 para outro. Na dúvida, procure o número no local." }
+  - { p: "Qual a senha do cofre da Avery Pawn no GTA 6?", r: "Não tem senha fixa: ela é aleatória. Ameace o atendente da loja, em Port Gellhorn, e escolha Safe Code para ele dizer a sua." }
 ---
 
 **No GTA 6 cada cofre tem a sua senha.** Nas missões da história o jogo já te dá o código. Nos **roubos**, você descobre o número no local ou numa pista que pode estar em outro esconderijo. Muitas têm **4 números**. Há dois jeitos, explicados pelo PC Gamer e vistos em vídeo pelo MrDalekJD, pelo Arekkz Gaming e pelo Combo Infinito.
@@ -113,6 +120,8 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Base submarina BURG Facility 1, oeste da Mile Zero Air Station | **80085** | Cofre com um meteorito | [Bases submarinas BURG](../bases-submarinas-burg-cofre-80085-gta-6/) |
 | Cabana do lago Talaloco | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
 | Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |
+| Payline Loans 247, Hamlet | **1046** | Cofre da loja de empréstimo | [Payday Loans](../lojas-payday-loans-gta-6-locais/) |
+| Garagem No Flusher, Ocean Beach | **8554013** | Garagem com o Truffade Thrax | [Marcas No Flusher](../marcas-no-flusher-onde-ficam-gta-6/) |
 | Depósito do Brian, South Key Lento | **7700** | Teclado do depósito | [Onde vender itens roubados](../onde-vender-itens-roubados-gta-6/) |
 | Notebook do apartamento (capítulo 3) | **Muffins, Queen, 15** | Notebook, que dá **92665** para um depósito em La Perle | [Notebook do capítulo 3](../senha-notebook-capitulo-3-gta-6/) |
 | Bunkers do presidente | **010317**, **2975**, **085355** | Porta do bunker da ilha, cofre dele e alçapão da árvore | [Bunker secreto e tanque](../tanque-gratis-bunker-secreto-gta-6/) |
@@ -165,7 +174,7 @@ Isso não quer dizer que todas sejam fixas. Nos roubos comuns de loja e banco, o
 
 ## Não existe senha que sirva para todo cofre
 
-Cada lugar tem a sua. Na mesma live do Combo Infinito, um cofre abriu com **8794** e outro com **1046**. Se você vir um número num vídeo, ele vale só para aquele cofre. Procure a senha no local.
+Cada lugar tem a sua. Os bancos e a loja de penhor **Avery Pawn** sorteiam o número. Na Avery, em Port Gellhorn, um vídeo mostra 1488, mas a sua vai ser outra: pergunte ao atendente. No **Fleeca do VCIA**, saiu 8794 para um jogador e 1641 para outro. O 8794 também abriu um banco menor na live do Combo Infinito, então número repetido não quer dizer senha fixa. Veja os [22 bancos](../bancos-para-roubar-gta-6-locais/).
 
 ## Abrindo o cofre
 

@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-unlock-neon-underglow-for-cars/", titulo: "GTA 6: How to Unlock Neon Underglow for Cars", data: "2026-12-04T12:13:33-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852", titulo: "GTA 6's Rubber-Banding Problem Has Ruined Racing For Me", data: "2026-12-18T20:00:46-03:00" }
   - { tipo: youtube, canal: "Militia Gaming Community", url: "https://www.youtube.com/watch?v=EqquzZpAnGU", titulo: "Street Racing in GTA 6 - Every Race, Every Location, Every Rental Car...(No Story Spoilers)", minuto: "0:37", data: "2026-11-26T18:39:41-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-demolition-derby/", titulo: "GTA 6 Demolition Derby Guide (Ambrosia Raceway)", data: "2026-12-23T00:30:00-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-23T04:56:00-03:00"
 historico:
+  - { data: "2026-12-23T04:56:00-03:00", nota: "Derby de Ambrosia: precio de entrada, vueltas y premio (All Things How)." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: el total de 40 y las victorias que se piden son de PowerPyx, y las ubicaciones, las entradas y los premios vienen de All Things How, GamesFuze, Dexerto y PC Gamer." }
 perguntas:
   - { p: "¿Cuántas carreras tiene GTA 6?", r: "Son 40 carreras distintas, en 6 grupos, según PowerPyx. Para el 100% necesitas ganar 30, y el trofeo Earn Cash, Not Kudos pide 20." }
@@ -81,7 +83,7 @@ Para ver la de tu auto, mantén la **cruceta a la izquierda** y presiona **R3** 
 ## Consejos para ganar
 
 - **No te rindas si quedas atrás.** Kotaku notó que el líder **frena cerca de la meta** y te deja pasar. El juego mantiene la carrera pareja a propósito.
-- **¿Manejas mal? Ve al derby.** En Ambrosia ganas cuando los demás autos quedan destruidos. PC Gamer lo recomienda para quien choca mucho.
+- **¿Manejas mal? Ve al derby.** En Ambrosia ganas si llegas primero o destruyes los otros 11 autos. El auto siempre es rentado: el óvalo cuesta de $680 a $980, tiene 6 vueltas y paga hasta $3,800. Desbloquea la pista en ocho, de $930 a $1,230, con 8 vueltas y hasta $6,300. Si abandonas, no te devuelven la entrada. PC Gamer lo recomienda para quien choca mucho.
 - **Mejora el auto.** Según Militia Gaming Community, con uno rentado la carrera es mucho más dura.
 - **¿Te atoraste?** Usa la opción de reubicar que aparece sobre el auto.
 
@@ -89,6 +91,6 @@ Para ver la de tu auto, mantén la **cruceta a la izquierda** y presiona **R3** 
 
 Quedar entre los 3 primeros en las nueve callejeras desbloquea el [neón para el auto](../luces-de-neon-auto-gta-6/). Las carreras también cuentan para el [100%](../checklist-100-por-ciento-gta-6/) y para los [trofeos](../lista-de-trofeos-gta-6/).
 
-**No las confundas:** los **13 desafíos de carrera**, con medalla, son otra lista. Para el 100% necesitas oro en **10**.
+**No las confundas:** los [13 retos de carrera](../retos-de-carrera-medallas-de-oro-gta-6/), con medalla, son otra lista. Para el 100% necesitas oro en **10**.
 
 **Lo que todavía no se sabe:** el premio de las 40. Militia Gaming Community habla de $4,000 a $12,000 en las callejeras, más que la ficha de Salton que vio All Things How.
