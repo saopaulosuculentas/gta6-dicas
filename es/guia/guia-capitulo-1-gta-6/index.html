@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guía del capítulo 1 de GTA 6: misiones paso a paso</title><meta name="description" content="Guía del capítulo 1 de GTA 6, de Prologue a Unwanted Attention: objetivo de cada misión, botones de PS5 y Xbox, códigos y cómo no fallar."><link rel="canonical" href="https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" href="/icone-192.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso"><meta property="og:description" content="Guía del capítulo 1 de GTA 6, de Prologue a Unwanted Attention: objetivo de cada misión, botones de PS5 y Xbox, códigos y cómo no fallar."><meta property="og:url" content="https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/"><meta property="og:locale" content="es_LA"><meta property="og:image" content="https://macetesgta6.com.br/img/detonado-capitulo-1-gta-6/barco-gone-fishing.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso"><meta name="twitter:description" content="Guía del capítulo 1 de GTA 6, de Prologue a Unwanted Attention: objetivo de cada misión, botones de PS5 y Xbox, códigos y cómo no fallar."><meta name="twitter:image" content="https://macetesgta6.com.br/img/detonado-capitulo-1-gta-6/barco-gone-fishing.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/detonado-capitulo-1-gta-6/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/tip/gta-6-chapter-1-walkthrough/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/tip/gta-6-chapter-1-walkthrough/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (Español)" href="/es/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuál es la primera misión de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Prologue, con Lucia en prisión. La huida del recuerdo siempre termina con ella arrestada, así que no intentes evitarlo."}},{"@type":"Question","name":"¿Cuál es el código de Moonstone Boutique en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"0420, en el teclado de la puerta del laboratorio, al fondo de la tienda. El depósito de Brian, donde dejas la mercancía, se abre con 7700."}},{"@type":"Question","name":"¿Cómo paso Unwanted Attention con menos policía?","acceptedAnswer":{"@type":"Answer","text":"Salta la cerca, avanza agachado y distrae al guardia de la caseta lanzando una botella. Después repara y repinta el Phoenix en Pay 'n' Spray."}},{"@type":"Question","name":"¿Conviene arreglar la casa de Jason?","acceptedAnswer":{"@type":"Answer","text":"Sí. Es opcional, pero GamesRadar+ dice que ayuda a la relación con Lucia más adelante."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso","description":"Guía del capítulo 1 de GTA 6, de Prologue a Unwanted Attention: qué hacer en cada misión, los códigos de Lab Fees y cómo robar el Phoenix.","datePublished":"2026-11-19T19:11:00.000Z","dateModified":"2026-12-23T00:33:00.000Z","inLanguage":"es","mainEntityOfPage":"https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/","image":"https://macetesgta6.com.br/img/detonado-capitulo-1-gta-6/barco-gone-fishing.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/es/acerca-de/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://macetesgta6.com.br/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://macetesgta6.com.br/es/guias/"},{"@type":"ListItem","position":3,"name":"Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso","item":"https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/"}]}</script><link rel="stylesheet" href="/_astro/Base.Cl18pKj7.css"><style>.mini-mapa[data-astro-cid-3km25dv2]{border:1px solid var(--linha);border-radius:var(--raio);background:var(--placa);margin:1.4rem 0;overflow:hidden}.mini-mapa[data-astro-cid-3km25dv2] img[data-astro-cid-3km25dv2]{aspect-ratio:16/9;width:100%;height:auto;display:block}.mini-mapa[data-astro-cid-3km25dv2] figcaption[data-astro-cid-3km25dv2]{padding:.8rem 1rem .9rem;font-size:.92rem}.mini-mapa__lista[data-astro-cid-3km25dv2]{gap:.3rem 1.6rem;margin:0 0 .6rem;padding-left:1.4rem;display:grid}.mini-mapa__lista--um[data-astro-cid-3km25dv2]{padding-left:0;list-style:none}.mini-mapa__lista[data-astro-cid-3km25dv2] small[data-astro-cid-3km25dv2]{opacity:.75}.mini-mapa[data-astro-cid-3km25dv2] p[data-astro-cid-3km25dv2]{opacity:.85;margin:0}@media (width>=640px){.mini-mapa__lista[data-astro-cid-3km25dv2]:not(.mini-mapa__lista--um){grid-template-columns:1fr 1fr}}
+</style><link rel="stylesheet" href="/_astro/Dica.Bry1H2T5.css"></head><body data-contas="{&quot;url&quot;:&quot;https://yzuxiarewygymabfhupl.supabase.co&quot;,&quot;chave&quot;:&quot;sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp&quot;,&quot;google&quot;:false,&quot;email&quot;:true,&quot;smtp&quot;:false}" data-base><header class="topo"><div class="miolo"><a class="marca" href="/es/" aria-label="Macetes GTA 6, página de inicio"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Secciones"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Buscar</button><a href="/es/trucos/">Trucos</a><a href="/es/easter-eggs/">Easter eggs</a><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a><a href="/es/dinero/">Dinero</a><a href="/es/consejos/">Consejos</a><a href="/es/guias/">Guías</a><a href="/es/mapa-de-tiendas/">Mapa</a><a href="/es/regiones/">Regiones</a><a href="/es/herramientas/">Herramientas</a><a href="/es/mi-partida/">Mi partida</a><a href="/es/progreso-100/">100%</a><a href="/es/ropa/">Ropa</a><a href="/es/muro/">Muro</a><a href="/es/novedades/">Novedades</a><a class="menu__salvas" href="/es/guardados/" data-menu-salvas hidden aria-label="Guías guardadas">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/dica/detonado-capitulo-1-gta-6/" hreflang="pt-BR" lang="pt-BR" aria-label="Idioma: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/en/tip/gta-6-chapter-1-walkthrough/" hreflang="en" lang="en" aria-label="Idioma: English" title="English"><b>EN</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Última revisión: <strong>22 dic, 21:53 BRT</strong></span><span><strong>173</strong> guías publicadas</span><span><strong>172</strong> confirmadas</span><span><strong>484</strong> videos y directos revisados</span></div></div></header><div class="miolo"></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="Estás en"><a href="/es/">Inicio</a> <span>/</span> <a href="/es/guias/">Guías</a></nav><h1>Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso</h1><p class="dica__resumo">Guía del capítulo 1 de GTA 6, de Prologue a Unwanted Attention: qué hacer en cada misión, los códigos de Lab Fees y cómo robar el Phoenix.</p><div class="dica__meta"><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado · 5 fuentes</span><span>Actualizado el <time datetime="2026-12-23T00:33:00.000Z">22 dic, 21:33 BRT</time></span><span>PS5 y Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/" data-titulo="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso" data-texto="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso" data-lang="es"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F&amp;text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`),p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/detonado-capitulo-1-gta-6/barco-gone-fishing.webp" alt="Jason en la lancha al comienzo de Gone Fishing, su primera misión del capítulo 1." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>Jason en la lancha al comienzo de Gone Fishing, su primera misión del capítulo 1.<span>Imagen: LaazrGaming · <a href="https://www.youtube.com/watch?v=_wSP3w6NjBk&amp;t=150s" target="_blank" rel="noopener nofollow">ver el video (2:30)</a></span></figcaption></figure><a class="chamada-ferramenta" href="/es/misiones/" data-astro-cid-gofsv75p><small data-astro-cid-gofsv75p>Herramienta gratis</small><strong data-astro-cid-gofsv75p>¿Cuánto falta para terminar?</strong><span data-astro-cid-gofsv75p>Elige en qué misión vas y mira cuántas faltan hasta el final, sin spoilers.</span></a><figure class="mini-mapa" data-astro-cid-3km25dv2><a href="/es/mapa-de-tiendas/#p-pay-n-spray-de-hamlet" aria-label="Abrir en el mapa interactivo" data-astro-cid-3km25dv2><img src="/img/mini-mapa/detonado-capitulo-1-gta-6.webp?v=67baab7b" alt="Mapa de GTA 6 que muestra: Pay 'n' Spray de Hamlet (Boone Speedway)" width="960" height="540" loading="lazy" decoding="async" data-astro-cid-3km25dv2></a><figcaption data-astro-cid-3km25dv2><ol class="mini-mapa__lista mini-mapa__lista--um" data-astro-cid-3km25dv2><li data-astro-cid-3km25dv2><a href="/es/mapa-de-tiendas/#p-pay-n-spray-de-hamlet" data-astro-cid-3km25dv2>Pay &#39;n&#39; Spray de Hamlet</a> <small data-astro-cid-3km25dv2>Boone Speedway, Vice-Dale County</small></li></ol><p data-astro-cid-3km25dv2>El marcador señala la zona, no el punto exacto. Mapa: Rockstar Games. <a href="/es/mapa-de-tiendas/#p-pay-n-spray-de-hamlet" data-astro-cid-3km25dv2>Abrir en el mapa interactivo</a></p></figcaption></figure><article class="texto"><p>El capítulo 1 de GTA 6 empieza con Lucia en prisión y sigue con Jason en Leonida Keys. Esta guía cubre las <strong>7 primeras misiones</strong>, de Prologue a Unwanted Attention: qué hacer, qué botones usar y cómo no fallar. La base es la guía de GamesRadar+, que por ahora llega hasta la misión 7.</p>
+<p>Los botones van en el orden <strong>PS5 / Xbox</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>N.º</th>
+<th>Misión</th>
+<th>Objetivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Prologue</td>
+<td>Aprender los controles con Lucia</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gone Fishing</td>
+<td>Recoger 3 paquetes y rescatar a Donnie</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Gear Up</td>
+<td>Comprar un arma larga</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Just a Scratch</td>
+<td>Reparar el Ganado</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Lab Fees</td>
+<td>Cobrar la renta en Moonstone Boutique</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Pipework</td>
+<td>Cobrarle a Mandy</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Unwanted Attention</td>
+<td>Sacar el Phoenix del depósito de la policía</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-prologue">1. Prologue</h2>
+<ol>
+<li>Mantén <strong>L2 / LT</strong> para mirar a una compañera de celda y presiona <strong>X / A</strong> para hablar.</li>
+<li>Sigue a la guardia hasta el área A102 y espera.</li>
+<li>En la oficina del consejero Gates empieza un recuerdo de un robo a un banco. Apunta con <strong>L2 / LT</strong>, amenaza con <strong>Cuadrado / X</strong> y toma el dinero con <strong>Triángulo / Y</strong>.</li>
+<li>Un cliente agarra a Lucia: presiona <strong>Cuadrado / X</strong> rápido para soltarte.</li>
+<li>Huye por los techos. <strong>X / A</strong> salta y escala, <strong>L3</strong> corre y otra vez <strong>L3</strong> acelera.</li>
+</ol>
+<p><strong>No te preocupes por escapar.</strong> Con 2 estrellas no hay salida: siempre la arrestan, es parte de la historia.</p>
+<h2 id="2-gone-fishing">2. Gone Fishing</h2>
+<h3 id="los-3-paquetes">Los 3 paquetes</h3>
+<ul>
+<li><strong>R2 / RT</strong> acelera la lancha, <strong>L2 / LT</strong> frena y <strong>X / A</strong> da vueltas cerradas. Sigue el círculo rosa del minimapa.</li>
+<li>Cerca de un paquete, presiona <strong>L3 + R3</strong> para usar <strong>Focus</strong> y ver los anillos. Acércate y Cal lo engancha.</li>
+<li>¿Desapareció el minimapa? Presiona la cruceta hacia <strong>abajo</strong>.</li>
+</ul>
+<h3 id="el-rescate-de-donnie">El rescate de Donnie</h3>
+<ol>
+<li>Ve al muelle pequeño, a unos 800 m. Ahí usas los <strong>binoculares</strong>: mantén <strong>L1 / LB</strong>, elígelos en la rueda y mira con <strong>L2 / LT</strong>.</li>
+<li>Entra en <strong>Sunrise RV Park</strong> con sigilo. <strong>Círculo / B</strong> te agacha. Ve por la <strong>izquierda</strong>, lejos del camino principal, y vigila la <strong>barra amarilla</strong> sobre los enemigos.</li>
+<li>Cuando Donnie mencione una turbina, mantén <strong>R3</strong> para ubicarla al oeste. Él está en la cabaña de al lado.</li>
+<li>Adentro hay pelea a golpes: <strong>Cuadrado / X</strong> pega y <strong>X / A</strong> justo antes del golpe contraataca. Hay un frasco de <strong>Zombix</strong> encima del terrario.</li>
+<li>A la salida hay tiroteo. <strong>R1 / RB</strong> te cubre.</li>
+<li><strong>Opcional:</strong> el signo de dólar verde marca el <strong>dinero de Brian</strong>, en una casa rodante blanca y roja. Adentro te espera un enemigo.</li>
+<li>Escapa en el hidroavión <strong>Dodo</strong>: <strong>R2 / RT</strong> acelera y el stick izquierdo sube o baja la nariz. Para aterrizar en la marina de Brian, mantén <strong>L2 / LT</strong> y baja despacio.</li>
+</ol>
+<p>Al final, lleva a Cal a su casa y vuelve a la de Jason.</p>
+<h2 id="antes-de-gear-up-la-casa-de-jason">Antes de Gear Up: la casa de Jason</h2>
+<p>Nada es obligatorio, pero conviene:</p>
+<ul>
+<li><strong>Haz los 5 arreglos:</strong> baranda, escalones, techo, pared de la recámara y su pintura. Ayudan a la relación con Lucia.</li>
+<li><strong>Guarda tu dinero:</strong> según GamesRadar+, Jason lleva hasta <strong>$2,000</strong> encima y la tabla suelta junto a la cama guarda hasta <strong>$20,000</strong>.</li>
+<li><strong>Lee las revistas y los libros.</strong> GameSpot pide hacerlo <strong>antes de que termine el capítulo 1</strong>.</li>
+</ul>
+<p>Todo está en <a href="../casa-de-jason-que-hacer-gta-6/">qué hacer en la casa de Jason</a>. La lista de lecturas cambia según el sitio:</p>
+<table>
+<thead>
+<tr>
+<th>Título</th>
+<th>Según GamesRadar+</th>
+<th>Según GameSpot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ashes of Glory</td>
+<td>Cómoda de la recámara</td>
+<td>Mesita junto a la cama</td>
+</tr>
+<tr>
+<td>Lethal By Design</td>
+<td>Mesa del comedor</td>
+<td>Mesa de centro de la sala</td>
+</tr>
+<tr>
+<td>Orca: A Whole Different Animal</td>
+<td>Librero con la radio</td>
+<td>Mesa junto a una radio y una pila de libros</td>
+</tr>
+<tr>
+<td>Body Copy</td>
+<td>No la menciona</td>
+<td>Mesa del porche trasero</td>
+</tr>
+<tr>
+<td>Off the Hook</td>
+<td>Depósito de abajo</td>
+<td>No la menciona</td>
+</tr>
+<tr>
+<td>Reel Talk</td>
+<td>No la menciona</td>
+<td>Depósito de abajo</td>
+</tr>
+</tbody>
+</table>
+<p>En el depósito no coinciden, así que revisa todo lo que puedas tomar ahí.</p>
+<h2 id="3-gear-up">3. Gear Up</h2>
+<ol>
+<li>Revisa el <strong>buzón</strong> antes de salir: ahí llegan los pagos.</li>
+<li>Ve a <strong>Chuck’s</strong>, la Ammu-Nation, y habla con él en el mostrador.</li>
+<li>Compra un arma larga. GamesRadar+ sugiere la escopeta <strong>Fortune &amp; Son Moreland</strong>, de <strong>$350</strong>. El rifle <strong>Duke 556</strong> cuesta <strong>$1,450</strong> y se lleva casi todo tu dinero.</li>
+<li>Guarda el arma en el casillero del fondo o en el maletero: llevarla a la vista llama la atención.</li>
+<li>A la salida empieza una pelea. Resuélvela <strong>a golpes</strong> para que no venga la policía. Mantén <strong>X / A</strong> para bloquear y presiónalo para esquivar.</li>
+</ol>
+<h2 id="4-just-a-scratch">4. Just a Scratch</h2>
+<ol>
+<li>En el índice, marca <strong>Fix Your Car</strong>. Al salir de la tienda, gira a la izquierda.</li>
+<li>Detente en la puerta verde de <strong>Coastal Auto Care</strong>, mantén la cruceta hacia <strong>arriba</strong> para hablar con Joey y entra.</li>
+<li>En <strong>Full Engine</strong>, elige <strong>Stock Engine</strong> por <strong>$100</strong>.</li>
+<li>En <strong>Cosmetics</strong>, la pintura (<strong>Respray</strong>) es gratis.</li>
+</ol>
+<p><strong>Con la Ultimate Edition</strong>, el <strong>Retro Build</strong> también es gratis, en <strong>Pro Builds &gt; Full Kits</strong>, y mejora la velocidad.</p>
+<h2 id="5-lab-fees">5. Lab Fees</h2>
+<ol>
+<li>Antes de entrar en <strong>Moonstone Boutique</strong>, llama a Brian. Te cuenta que la tienda esconde un laboratorio.</li>
+<li><strong>No entres disparando</strong> si cuidas tu <a href="../perfil-criminal-gta-6-niveles/">perfil criminal</a>. Mira al empleado con <strong>L2 / LT</strong> y elige calmar (<strong>X / A</strong>) o amenazar (<strong>Cuadrado / X</strong>).</li>
+<li>Cuando saque un bate, quítaselo con <strong>Triángulo / Y</strong>. Te da el código y huye.</li>
+<li>En la puerta del fondo escribe <strong>0420</strong> y toma el ácido. Usa Focus para ver los objetos.</li>
+<li>Lleva la mercancía al depósito de Brian. El código es <strong>7700</strong>.</li>
+<li>Cobra después en el buzón de Jason.</li>
+</ol>
+<p>Bombastic y Musty Sky usaron los mismos códigos en sus partidas. Hay más en los <a href="../codigos-caja-fuerte-gta-6/">códigos de caja fuerte</a>.</p>
+<h2 id="6-pipework">6. Pipework</h2>
+<ol>
+<li>Contesta la llamada de Brian con la cruceta hacia <strong>arriba</strong>.</li>
+<li>Busca la casa de Mandy, cerca de la de Jason: <strong>auto verde en la entrada</strong> y <strong>bandera de Estados Unidos</strong>.</li>
+<li>Mírala con <strong>L2 / LT</strong> y pídele un destapacaños con <strong>Cuadrado / X</strong>. Está junto al inodoro.</li>
+<li>En el fregadero, presiona <strong>R3</strong> varias veces. Después mantén <strong>R2 / RT</strong> para girar la llave, cinco veces.</li>
+</ol>
+<p>Más sobre ella en <a href="../mandy-casa-alquiler-gta-6/">la casa de Mandy</a>.</p>
+<h2 id="7-unwanted-attention">7. Unwanted Attention</h2>
+<ol>
+<li>Encuentra a Cal debajo del puente y maneja su <strong>95 Bison 900</strong> hasta Hamlet, unos 5 minutos.</li>
+<li><strong>No fuerces el portón</strong>, hace ruido. Salta la cerca con <strong>X / A</strong> y agáchate de inmediato.</li>
+<li>Ve al fondo del patio. Frente a una van blanca hay <strong>cajas apiladas</strong>: súbete y salta la otra cerca.</li>
+<li>Hay <strong>3 policías</strong>: uno mira un barco a la izquierda, otro un auto en el garaje y otro está en la caseta de la derecha.</li>
+<li><strong>Lanza una botella</strong> con <strong>R2 / RT</strong> cerca de la caseta, entra agachado y abre el portón desde los controles.</li>
+<li>El Phoenix está elevado en medio del patio. Para hacer el puente, alinea los dos sticks con los puntos que brillan.</li>
+<li>Al salir recibes <strong>2 estrellas</strong>. Sal rápido del círculo rojo.</li>
+<li>En el <strong>Pay ‘n’ Spray</strong> detrás de Boone Speedway, <strong>repara</strong> el auto (te pagan más) y <strong>repíntalo</strong> para que no lo reconozcan.</li>
+<li>Déjalo en el garaje de Brian y cobra en la oficina del fondo.</li>
+</ol>
+<p>Quítate la gorra y los lentes o compra ropa en la Ammu-Nation cercana ($59 a $96) para que la policía deje de reconocerte. Más en <a href="../como-escapar-de-la-policia-gta-6/">cómo escapar de la policía</a>.</p>
+<h2 id="qué-sigue">Qué sigue</h2>
+<p>El capítulo tiene más misiones: están en orden en la <a href="../lista-de-misiones-gta-6/">lista de misiones</a>. Antes de llegar a la última, revisa <a href="../antes-de-terminar-capitulo-1-gta-6/">qué hacer antes de terminar el capítulo 1</a>, porque hay dinero y un arma que se pierden.</p>
+</article><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/es/guia/guia-capitulo-1-gta-6/" data-titulo="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso" data-texto="Guía del capítulo 1 de GTA 6: las 7 primeras misiones paso a paso" data-lang="es"><p class="partilha__chamada">¿Te sirvió? Pásaselo a quien esté jugando:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F&amp;text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Gu%C3%ADa%20del%20cap%C3%ADtulo%201%20de%20GTA%206%3A%20las%207%20primeras%20misiones%20paso%20a%20paso&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fes%2Fguia%2Fguia-capitulo-1-gta-6%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartir</button><button type="button" class="partilha__btn" data-copiar-link>Copiar enlace</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Guardar guía</span></button></div></div><div class="barra" data-barra="d:detonado-capitulo-1-gta-6" data-lang="es" hidden><button type="button" data-acao="curtir" aria-pressed="false" title="Me gusta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 14h5v6h6v-6h5L12 4Z"></path></svg><span class="so-leitor">Me gusta</span><b data-n="curtidas">0</b></button><button type="button" data-acao="descurtir" aria-pressed="false" title="No me gusta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 10h5V4h6v6h5l-8 10Z"></path></svg><span class="so-leitor">No me gusta</span><b data-n="descurtidas">0</b></button><button type="button" data-acao="subir" aria-pressed="false" title="Subir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M6 19l6-6 6 6"></path></svg><span>Subir</span><b data-n="subidas">0</b></button><button type="button" data-acao="repostar" aria-pressed="false" title="Repostear"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5"></path></svg><span>Repostear</span><b data-n="reposts">0</b></button><form class="barra__repost" data-form hidden><label><span class="so-leitor">Comentario (opcional, hasta 280 letras)</span><textarea name="c" maxlength="280" rows="2" placeholder="Comentario (opcional, hasta 280 letras)"></textarea></label><div><button type="submit" class="botao-conta">Repostear en mi perfil</button><button type="button" class="botao-conta botao-conta--fantasma" data-desfazer hidden>Quitar del perfil</button></div></form><p class="barra__aviso" data-aviso hidden></p></div><script type="module" src="/_astro/BarraSocial.astro_astro_type_script_index_0_lang.Pt46uaxn.js"></script><figure class="figura"><img src="/img/revistas-livros-quadrinhos-gta-6/ashes-of-glory.webp" alt="El libro Ashes of Glory, una de las lecturas de la casa de Jason, en su mano en la recámara." width="1200" height="675" loading="lazy" decoding="async"><figcaption>El libro Ashes of Glory, una de las lecturas de la casa de Jason, en su mano en la recámara.<span>Imagen: Christian Konopatzki · <a href="https://www.youtube.com/watch?v=lZ_xgoJGC5Y&amp;t=27s" target="_blank" rel="noopener nofollow">ver el video (0:27)</a></span></figcaption></figure><figure class="video"><div class="video__moldura"><button class="video__botao" type="button" data-video="Tgfo_s87AUA" data-inicio="2048" aria-label="Reproducir el video de Bombastic desde 34:08"><span class="video__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"></path></svg></span><b>Ver en el minuto 34:08</b><small>Canal Bombastic</small></button></div><figcaption>&quot;GTA 6 - RANDOM Details I Found in the OPEN WORLD&quot;, de Bombastic. El video pertenece a su creador y se reproduce directo desde YouTube.</figcaption></figure><script>
+  document.querySelectorAll('.video__botao').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&start=' + (b.dataset.inicio || 0);
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = b.getAttribute('aria-label');
+      b.replaceWith(f);
+    });
+  });
+</script><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Preguntas rápidas</h2><details><summary>¿Cuál es la primera misión de GTA 6?</summary><p>Prologue, con Lucia en prisión. La huida del recuerdo siempre termina con ella arrestada, así que no intentes evitarlo.</p></details><details><summary>¿Cuál es el código de Moonstone Boutique en GTA 6?</summary><p>0420, en el teclado de la puerta del laboratorio, al fondo de la tienda. El depósito de Brian, donde dejas la mercancía, se abre con 7700.</p></details><details><summary>¿Cómo paso Unwanted Attention con menos policía?</summary><p>Salta la cerca, avanza agachado y distrae al guardia de la caseta lanzando una botella. Después repara y repinta el Phoenix en Pay &#39;n&#39; Spray.</p></details><details><summary>¿Conviene arreglar la casa de Jason?</summary><p>Sí. Es opcional, pero GamesRadar+ dice que ayuda a la relación con Lucia más adelante.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Lee también</h2></div><div class="grade"><a class="cartao" href="/es/guia/project-rumba-gta-6/"><div class="cartao__img"><img src="/img/project-rumba-gta-6/relogio-da-recepcao.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Easter eggs</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Project Rumba en GTA 6: el secreto del búnker que aumenta tu Focus para siempre</h3><p>Guía de Project Rumba en GTA 6: los códigos 09-06-07 y 0612, el orden de las opciones, la pistola Brainwasher 1922 y el aumento de Focus al final.</p><div class="cartao__pe"><time datetime="2026-12-22T23:23:00.000Z" data-relativo>22 dic, 20:23 BRT</time><span>6 fuentes</span></div></a><a class="cartao" href="/es/guia/antes-de-terminar-capitulo-1-gta-6/"><div class="cartao__img"><img src="/img/casa-do-jason-o-que-fazer-gta-6/deck.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Consejos</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Qué hacer antes de terminar el capítulo 1 de GTA 6: dinero y revólver único</h3><p>Al terminar el capítulo 1 de GTA 6 desaparece tu dinero, salvo los ahorros familiares. Mira qué arma y qué misiones se pierden también.</p><div class="cartao__pe"><time datetime="2026-12-23T00:33:00.000Z" data-relativo>22 dic, 21:33 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/cartel-heist-perfecto-salvar-a-nicole-gta-6/"><div class="cartao__img"><img src="/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Cartel Heist perfecto en GTA 6: cómo llevarte $10 millones y salvar a Nicole</h3><p>Para salvar a Nicole en GTA 6, saca $10 millones de la bóveda en el Cartel Heist. Mira los 3 preparativos obligatorios y cada paso del golpe perfecto.</p><div class="cartao__pe"><time datetime="2026-12-22T23:35:00.000Z" data-relativo>22 dic, 20:35 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/antes-de-terminar-capitulo-2-gta-6/"><div class="cartao__img"><img src="/img/antes-de-terminar-capitulo-2-gta-6/port-gellhorn-carro.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Consejos</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Qué hacer antes de terminar el capítulo 2 de GTA 6: cartas del motel y collar</h3><p>El capítulo 2 de GTA 6 termina al tomar la maleta en el Starlet Motel. Antes, págale a Linda, toma las dos cartas del motel y guarda aparte.</p><div class="cartao__pe"><time datetime="2026-12-23T00:33:00.000Z" data-relativo>22 dic, 21:33 BRT</time><span>3 fuentes</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">Más en Guías</h2></div><div class="grade"><a class="cartao" href="/es/guia/actualizacion-1-003-001-gta-6/"><div class="cartao__img"><img src="/img/oficial/vice-city-1.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Actualización 1.003.001 de GTA 6: qué cambió en el parche del 8 de diciembre</h3><p>El parche del 8 de diciembre de GTA 6 (1.003.001) desbloquea Fully Catered, Power Play y The Cartel Heist, mejora el guardado automático y corrige errores de policía y de gráficos.</p><div class="cartao__pe"><time datetime="2026-12-23T00:44:00.000Z" data-relativo>22 dic, 21:44 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/gta-6-navidad-nieve-evento/"><div class="cartao__img"><img src="/img/oficial/leonida-keys.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>¿GTA 6 tiene evento de Navidad o nieve? Lo que anunció Rockstar y la casa navideña</h3><p>Al 22/12, Rockstar no anunció nieve ni evento de Navidad en GTA 6: la fiesta es en GTA Online. Pero el mapa tiene una casa navideña en Key Lento.</p><div class="cartao__pe"><time datetime="2026-12-23T00:44:00.000Z" data-relativo>22 dic, 21:44 BRT</time><span>3 fuentes</span></div></a><a class="cartao" href="/es/guia/clonador-de-llaves-gta-6/"><div class="cartao__img"><img src="/img/grotti-itali-rsx-onde-achar-gta-6/itali-rsx-garagem.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guías</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Clonador de llaves en GTA 6: en qué misión se consigue y cómo abrir autos de lujo</h3><p>El clonador de llaves llega solo a mitad del capítulo 3, en la misión del Zorrusso para Randy. Mira los pasos de la misión y cómo usarlo.</p><div class="cartao__pe"><time datetime="2026-12-23T00:42:00.000Z" data-relativo>22 dic, 21:42 BRT</time><span>4 fuentes</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>Fuentes</h2><ul class="fontes"><li><b>GamesRadar+</b><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/" target="_blank" rel="noopener nofollow">GTA 6 Chapter 1 Walkthrough</a><small>19 de noviembre de 2026</small></li><li><b>Bombastic</b><a href="https://www.youtube.com/watch?v=Tgfo_s87AUA&amp;t=2048s" target="_blank" rel="noopener nofollow">GTA 6 - RANDOM Details I Found in the OPEN WORLD (minuto 34:08)</a><small>18 de noviembre de 2026</small></li><li><b>Musty Sky</b><a href="https://www.youtube.com/watch?v=UzFtMo_ZDAo&amp;t=286s" target="_blank" rel="noopener nofollow">How to Make $20,000+ in 3 Minutes Early in GTA 6! *Easy* (2 Insane Methods/Guides) (minuto 4:46)</a><small>19 de noviembre de 2026</small></li><li><b>GameSpot</b><a href="https://www.gamespot.com/articles/gta-6-magazines-books-comics-locations-guide/" target="_blank" rel="noopener nofollow">All Magazines, Books, And Comics In GTA 6</a><small>20 de noviembre de 2026</small></li><li><b>Christian Konopatzki</b><a href="https://www.youtube.com/watch?v=lZ_xgoJGC5Y&amp;t=22s" target="_blank" rel="noopener nofollow">GTA 6 ASHES OF GLORY LOCATION MAGAZINES BOOKS COMICS COLLECTIBLES (minuto 0:22)</a><small>18 de noviembre de 2026</small></li></ul></div><div class="caixa"><h2>Estado</h2><p><strong style="color: var(--menta)">Confirmado.</strong> La información aparece en 5 fuentes distintas.</p><ul class="historico"><li><time datetime="2026-12-23T00:33:00.000Z">22 dic, 21:33 BRT</time>Publicado en español</li></ul></div><div class="caixa mais-lidas"><h2>Lo más leído de la semana</h2><ol><li><a href="/es/guia/meteorito-ubicacion-vender-gta-6/">Meteoritos en GTA 6: precio (50 $), ubicaciones y dónde venderlos</a></li><li><a href="/es/guia/sueno-alienigena-gta-6/">Sueño alienígena de GTA 6: cómo conseguir el código del laboratorio secreto</a></li><li><a href="/es/guia/cangrejo-gigante-codigos-gta-6/">Misterio del cangrejo gigante de GTA 6: contraseña, código de la caja fuerte y recompensa</a></li><li><a href="/es/guia/laboratorio-alienigena-codigo-2314-gta-6/">Laboratorio alienígena secreto de GTA 6: ubicación, código del teclado y cómo liberar al alien</a></li><li><a href="/es/guia/casa-ovni-gta-6/">Easter egg de la casa OVNI en GTA 6: dónde está la casa de San Andreas y cómo entrar</a></li><li><a href="/es/guia/lista-de-misiones-gta-6/">Lista de misiones de GTA 6: todos los capítulos y cuántas misiones hay</a></li></ol></div></aside></div><dialog class="janela-busca" aria-label="Buscar"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Cerrar la búsqueda">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;es&quot;,&quot;indice&quot;:&quot;/es/search.json&quot;,&quot;termos&quot;:[&quot;trucos&quot;,&quot;dinero infinito&quot;,&quot;casa de Mandy&quot;,&quot;lista de misiones&quot;,&quot;autos de Randy&quot;,&quot;animales legendarios&quot;,&quot;meteorito&quot;,&quot;armas únicas&quot;,&quot;helicóptero&quot;,&quot;ovni&quot;,&quot;estatua&quot;,&quot;capítulo 3&quot;,&quot;DaCity&quot;,&quot;munición infinita&quot;,&quot;chaleco&quot;,&quot;nivel de búsqueda&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;¿Buscas algo específico? ¿O estás perdido?&quot;,&quot;chamada&quot;:&quot;Busca aquí&quot;,&quot;exemplo&quot;:&quot;Arma, auto, caja fuerte, misión...&quot;,&quot;buscar&quot;:&quot;Buscar&quot;,&quot;limpar&quot;:&quot;Borrar&quot;,&quot;mais&quot;:&quot;Lo más buscado&quot;,&quot;maisNota&quot;:&quot;en Google&quot;,&quot;tambem&quot;:&quot;También buscan&quot;,&quot;recentes&quot;:&quot;Tus últimas búsquedas&quot;,&quot;esquecer&quot;:&quot;Borrar&quot;,&quot;perdido&quot;:&quot;¿Estás perdido? Empieza por una sección&quot;,&quot;sugestoes&quot;:&quot;Sugerencias&quot;,&quot;tudo&quot;:&quot;Todo&quot;,&quot;confirmadas&quot;:&quot;Solo confirmadas&quot;,&quot;carregando&quot;:&quot;Buscando...&quot;,&quot;um&quot;:&quot;1 resultado&quot;,&quot;varios&quot;:&quot;{n} resultados&quot;,&quot;parcial&quot;:&quot;Nada con todas las palabras. Estos son los más parecidos:&quot;,&quot;correcao&quot;:&quot;Mostrando resultados para \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.&quot;,&quot;erro&quot;:&quot;La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.&quot;,&quot;melhor&quot;:&quot;Mejor resultado&quot;,&quot;confirmado&quot;:&quot;Confirmado&quot;,&quot;verificacao&quot;:&quot;En verificación&quot;,&quot;verMais&quot;:&quot;Ver más resultados&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">¿Buscas algo específico? ¿O estás perdido? <span class="sol">Busca aquí</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Arma, auto, caja fuerte, misión..." aria-label="¿Buscas algo específico? ¿O estás perdido? Busca aquí" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Borrar" hidden>×</button><button class="pesquisa__botao" type="submit">Buscar</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Tus últimas búsquedas <button type="button" data-esquecer>Borrar</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Lo más buscado <small>en Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="trucos" data-nav><i aria-hidden="true">1</i>trucos</button></li><li><button type="button" data-termo="dinero infinito" data-nav><i aria-hidden="true">2</i>dinero infinito</button></li><li><button type="button" data-termo="casa de Mandy" data-nav><i aria-hidden="true">3</i>casa de Mandy</button></li><li><button type="button" data-termo="lista de misiones" data-nav><i aria-hidden="true">4</i>lista de misiones</button></li><li><button type="button" data-termo="autos de Randy" data-nav><i aria-hidden="true">5</i>autos de Randy</button></li><li><button type="button" data-termo="animales legendarios" data-nav><i aria-hidden="true">6</i>animales legendarios</button></li><li><button type="button" data-termo="meteorito" data-nav><i aria-hidden="true">7</i>meteorito</button></li><li><button type="button" data-termo="armas únicas" data-nav><i aria-hidden="true">8</i>armas únicas</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">También buscan</p><div class="pesquisa__chips"><button type="button" data-termo="helicóptero" data-nav>helicóptero</button><button type="button" data-termo="ovni" data-nav>ovni</button><button type="button" data-termo="estatua" data-nav>estatua</button><button type="button" data-termo="capítulo 3" data-nav>capítulo 3</button><button type="button" data-termo="DaCity" data-nav>DaCity</button><button type="button" data-termo="munición infinita" data-nav>munición infinita</button><button type="button" data-termo="chaleco" data-nav>chaleco</button><button type="button" data-termo="nivel de búsqueda" data-nav>nivel de búsqueda</button></div></div><nav class="pesquisa__bloco" aria-label="¿Estás perdido? Empieza por una sección"><p class="pesquisa__rotulo">¿Estás perdido? Empieza por una sección</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/es/trucos/" data-nav>Trucos</a><a href="/es/easter-eggs/" data-nav>Easter eggs</a><a href="/es/secretos-y-ubicaciones/" data-nav>Secretos y ubicaciones</a><a href="/es/dinero/" data-nav>Dinero</a><a href="/es/consejos/" data-nav>Consejos</a><a href="/es/guias/" data-nav>Guías</a><a href="/es/novedades/" data-nav>Novedades</a></div></nav></div><div data-achados hidden><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Sugerencias"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Ver más resultados</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.CWvNG-sb.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Sitio independiente de fans. Cada guía muestra de dónde salió y si más de una fuente ya la confirmó.</p><p>Sin relación con Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus dueños.</p></div><div><h2>Secciones</h2><ul><li><a href="/es/trucos/">Trucos</a></li><li><a href="/es/easter-eggs/">Easter eggs</a></li><li><a href="/es/secretos-y-ubicaciones/">Secretos y ubicaciones</a></li><li><a href="/es/dinero/">Dinero</a></li><li><a href="/es/consejos/">Consejos</a></li><li><a href="/es/guias/">Guías</a></li><li><a href="/es/novedades/">Novedades</a></li><li><a href="/es/ropa/">Ropa de GTA 6</a></li><li><a href="/es/tiendas/">Tiendas</a></li><li><a href="/es/mapa-de-tiendas/">Mapa de GTA 6</a></li><li><a href="/es/herramientas/">Todas las herramientas</a></li><li><a href="/es/mi-partida/">Mi partida</a></li><li><a href="/es/desafio-del-mapa/">Desafío del mapa</a></li><li><a href="/es/trofeos/">Trofeos</a></li><li><a href="/es/misiones/">Misiones de la historia</a></li><li><a href="/es/meteoritos/">Meteoritos</a></li><li><a href="/es/planificador-de-dinero/">Planificador de dinero</a></li><li><a href="/es/que-edicion-comprar/">Qué edición comprar</a></li><li><a href="/es/regiones/">Regiones de Leonida</a></li><li><a href="/es/progreso-100/">Progreso 100%</a></li><li><a href="/es/claves-y-codigos/">Claves y códigos</a></li><li><a href="/es/donde-esta/">¿Dónde está? Lugares de la A a la Z</a></li><li><a href="/es/desbloqueos-por-capitulo/">Desbloqueos por capítulo</a></li><li><a href="/es/decisiones-y-finales/">Decisiones y finales</a></li><li><a href="/es/vehiculos-unicos/">Vehículos únicos</a></li><li><a href="/es/arsenal/">Arsenal: armas únicas</a></li><li><a href="/es/secretos-y-easter-eggs/">Secretos y easter eggs</a></li><li><a href="/es/mejoras-del-personaje/">Mejoras del personaje</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Síguenos en X</a></li></ul></div><div><h2>El sitio</h2><ul><li><a href="/es/como-verificamos/">Cómo verificamos</a></li><li><a href="/es/en-verificacion/">En verificación</a></li><li><a href="/es/acerca-de/">Acerca de</a></li><li><a href="/es/contacto/">Contacto</a></li><li><a href="/es/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/dica/detonado-capitulo-1-gta-6/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/tip/gta-6-chapter-1-walkthrough/" hreflang="en" lang="en">English</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Texto propio; los videos insertados pertenecen a sus creadores.</div></div></footer><script>(function(){const lingua = "es";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table tbody tr`)],o=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),s=document.createElement(`div`);s.className=`checklist`,s.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let c=s.querySelector(`.checklist__txt`),l=s.querySelector(`i`),u=()=>{let e=a.filter(e=>e.classList.contains(`feito`)).length;c.textContent=n?`Your progress: ${e} of ${a.length} (saved on this device)`:r?`Tu progreso: ${e} de ${a.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${a.length} (fica salvo neste aparelho)`,l.style.width=`${a.length?e/a.length*100:0}%`},d=()=>{i=a.filter(e=>e.classList.contains(`feito`)).map(o);try{localStorage.setItem(t,JSON.stringify(i))}catch{}u()};a.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(o(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),d()}),t.prepend(a)}),a.length&&(e.prepend(s),s.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),a.forEach(e=>e.classList.remove(`feito`)),d()}),u())}</script>
