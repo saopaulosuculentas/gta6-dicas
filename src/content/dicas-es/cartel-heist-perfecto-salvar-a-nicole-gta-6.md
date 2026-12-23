@@ -50,7 +50,7 @@ Si uno de ellos falló, el golpe perfecto ya no es posible y solo lo arregla un 
 1. **Guarda a mano antes de hablar con Raul.** Las misiones no se pueden repetir, así que ese guardado es tu red de seguridad.
 2. **Practica con la caja fuerte de Safe Word**, la misión con Nicole. La del banco funciona igual.
 3. **Llénate de Zombix y adrenalina**, sobre todo con Jason.
-4. **Activa los minijuegos simplificados** (Simplified Mini Games) en los ajustes de jugabilidad. Los dos sitios lo recomiendan para la bóveda.
+4. **Activa los minijuegos simplificados** (Simplified Mini Games) en los [ajustes de jugabilidad](../mejores-ajustes-gta-6/). Los dos sitios lo recomiendan para la bóveda.
 
 ## El golpe, paso a paso
 

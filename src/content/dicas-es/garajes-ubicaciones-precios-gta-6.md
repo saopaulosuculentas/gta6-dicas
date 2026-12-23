@@ -21,6 +21,7 @@ atualizado_em: "2026-12-17T12:51:00-03:00"
 historico:
   - { data: "2026-12-17T12:51:00-03:00", nota: "Publicada en español, traducida de la versión en inglés: precios completos y con BuckMe Gold (AlibiGator, PowerPyx y GameSpot) y los garajes gratis." }
 perguntas:
+  - { p: "¿Cuántos garajes hay en GTA 6?", r: "Son 20, según el conteo de PowerPyx: 8 a la venta en la app Vice City Real Estate y 12 que consigues gratis con la historia y los secretos." }
   - { p: "¿Cuál es el garaje más barato de GTA 6?", r: "Mitchell Auto Center, en el condado de Kelly: 5.000 $, o 4.000 $ con BuckMe Gold. Varios otros son gratis con la historia y con secretos." }
   - { p: "¿Cuánto cuestan todos los garajes de GTA 6?", r: "Los 8 garajes a la venta suman 200.000 $. Con el 20% de descuento de BuckMe Gold, el total baja a 160.000 $." }
   - { p: "¿Cuántos autos caben en un garaje de GTA 6?", r: "Los 8 garajes a la venta tienen un espacio cada uno. Algunos de la historia tienen más: Thompson Court y NE 15th Street tienen dos, y Pegassi Residences tiene tres." }

@@ -53,7 +53,7 @@ Si no está, guarda y vuelve a cargar o regresa más tarde. Boozineh avisa que e
 2. El Tempesta verde con diseño de carreras está estacionado junto a la **entrada principal**.
 3. Si no está, vuelve hacia las **19 h** o recarga tu partida.
 
-Según las notas del juego, es el más rápido de los cuatro. Cuenta para la colección **Street Racer**. Si quieres conservar su diseño original, guarda a mano antes de llevarlo a un taller.
+Según las notas del juego, es el más rápido de los cuatro. Cuenta para la colección **Street Racer**. Si quieres conservar su diseño original, guarda a mano antes de [llevarlo a un taller](../como-personalizar-autos-gta-6/).
 
 ## Valiant Tempesta (policía, Washington Beach)
 

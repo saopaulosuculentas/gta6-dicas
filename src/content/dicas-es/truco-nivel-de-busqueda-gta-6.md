@@ -27,7 +27,7 @@ perguntas:
   - { p: "¿Hay truco para bajar el nivel de búsqueda en GTA 6?", r: "No en las listas publicadas hasta ahora. Solo hay trucos para subir tu nivel de búsqueda y tu heat." }
 ---
 
-El truco para subir el nivel de búsqueda en GTA 6 es **Izquierda, Abajo, Derecha, Abajo, Arriba, Derecha, Arriba**. Qué hace: sube tu nivel de búsqueda (estrellas de policía). No hay truco para quitar estrellas en las listas publicadas hasta ahora. Para perder a la policía, tienes que escapar jugando.
+El truco para subir el nivel de búsqueda en GTA 6 es **Izquierda, Abajo, Derecha, Abajo, Arriba, Derecha, Arriba**. Qué hace: sube tu nivel de búsqueda (estrellas de policía). No hay truco para quitar estrellas en las listas publicadas hasta ahora. Para [perder a la policía](../como-escapar-de-la-policia-gta-6/), tienes que escapar jugando.
 
 ## Cómo escribirlo
 

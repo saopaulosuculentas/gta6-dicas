@@ -46,11 +46,11 @@ Caspahz y RageGamingVideos muestran la misma arma. Caspahz dice que la misión s
 
 ## 2. No rechaces a Halifax para siempre
 
-En **Dubious Providence**, la segunda misión de historia del Capítulo 3, **Halifax** quiere tu estatua en una tienda de antigüedades en **Capri** y ofrece un reloj a cambio.
+En **Dubious Provenance**, la 4.ª misión de historia del Capítulo 3, **Halifax** quiere tu estatua en una tienda de antigüedades en **Capri** y ofrece un reloj a cambio.
 
 - **Si la rechazas,** la misión desaparece. Pero puedes **volver a llamarlo** mientras el Capítulo 3 no termine, según KhrazeGaming. Caspahz dice que sigas llamando hasta que Jason y Lucia decidan ir a buscarlo.
 - **Si terminas el capítulo sin llamar,** la pierdes para siempre, junto con lo que te da.
-- **La recompensa,** según KhrazeGaming: dinero, el **reloj Crowax** y un **Vapid Hustler**, un hot rod con el motor a la vista. ABTW también consiguió el **hot rod** y unos **$2,500 en joyas**.
+- **La recompensa,** según KhrazeGaming: dinero, el **reloj Crowex** y un **Vapid Hustler**, un hot rod con el motor a la vista. ABTW también consiguió el **hot rod** y unos **$2,500 en joyas**.
 
 Cuando el juego te pregunta si confías en él, Caspahz dice que **confíes**. Más sobre [Benedict Halifax](../estatua-benedict-halifax-gta-6/).
 
@@ -66,13 +66,13 @@ En el apartamento del Capítulo 3, la laptop se abre con **Muffins, Queen, 15** 
 
 ## 5. Llega a $100,000 de ahorro
 
-Caspahz y ABTW muestran que llegar a **$100,000 en los ahorros de la familia** te da un **20% de descuento**. Caspahz menciona propiedades; ABTW menciona garajes y viajes de RydeMe. ABTW también recibió **$20,000 de intereses** de BuckMe. Recuerda: el dinero de los ahorros no se puede retirar.
+Caspahz y ABTW muestran que llegar a **$100,000 en los ahorros de la familia** te da un **20% de descuento**. Caspahz menciona propiedades; ABTW menciona garajes y viajes de [RydeMe](../viaje-rapido-gta-6/). ABTW también recibió **$20,000 de intereses** de BuckMe. Recuerda: el dinero de los ahorros no se puede retirar.
 
 ## Mencionado por un solo canal
 
 - **Misión Safe Word:** si abandonas la bóveda de práctica, Caspahz dice que puedes volver después y abrirla para conseguir dinero y un arma.
 - **Mercenary LMG 6:** Caspahz toma una ametralladora única de un **contenedor amarillo** durante la misión de cortar candados. RageGamingVideos consiguió la misma arma después en modo libre, así que puede que no se pierda.
-- **Estacionamientos del apartamento:** Caspahz recomienda registrar o vender los autos estacionados ahí antes de que termine el capítulo.
+- **Estacionamientos del apartamento:** Caspahz recomienda registrar o [vender los autos](../como-vender-autos-gta-6/) estacionados ahí antes de que termine el capítulo.
 
 ## Mira también
 

@@ -25,7 +25,7 @@ perguntas:
 cortes: []
 ---
 
-**En GTA 6, Jason y Lucia pueden grabar J+L en un árbol gigante llamado Old Goliath, en Ambrosia, y eso sube su relación.** Lleva a tu pareja y un **cuchillo** en el inventario. Después del grabado aparece en el lado derecho de la pantalla un **corazón con llamas**, que indica un punto más de relación.
+**En GTA 6, Jason y Lucia pueden grabar J+L en un árbol gigante llamado Old Goliath, en Ambrosia, y eso [sube su relación](../relacion-jason-y-lucia-gta-6/).** Lleva a tu pareja y un **cuchillo** en el inventario. Después del grabado aparece en el lado derecho de la pantalla un **corazón con llamas**, que indica un punto más de relación.
 
 WITS Gaming y Karpo Gaming hacen el grabado en video, cada uno en su partida, y el corazón J+L queda en el tronco.
 

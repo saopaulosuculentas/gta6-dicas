@@ -6,6 +6,7 @@ import Selo from '../components/Selo.astro';
 import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Figura from '../components/Figura.astro';
+import MiniMapa from '../components/MiniMapa.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import Votacao from '../components/Votacao.astro';
 import MaisLidas from '../components/MaisLidas.astro';
@@ -109,7 +110,10 @@ const jsonld = [
         <p class="aviso-spoiler" role="note">{en ? '⚠ This entry has story spoilers, marked where they start.' : '⚠ Este verbete tem spoiler da história, marcado onde começa.'}</p>
       )}
 
+      <MiniMapa chave={`v-${en ? d.pt : verbete.id}`} lang={lang} lugar="antes" />
+
       <article class="texto"><Content /></article>
+      <MiniMapa chave={`v-${en ? d.pt : verbete.id}`} lang={lang} lugar="depois" />
 
       {regiaoGuia && (
         <p class="regiao__chamada"><a href={linkRegiao(regiaoGuia, lang)}>{en ? `${regiaoGuia.nome} guide: a route and all ${pontosDaRegiao(regiaoGuia.id).length} confirmed spots, place by place →` : `Guia de ${regiaoGuia.nome}: roteiro e os ${pontosDaRegiao(regiaoGuia.id).length} pontos confirmados, lugar por lugar →`}</a></p>

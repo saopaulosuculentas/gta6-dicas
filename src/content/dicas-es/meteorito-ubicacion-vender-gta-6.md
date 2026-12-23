@@ -112,7 +112,7 @@ Lo único más que hay por ahí son unas **botellas**. Robbin Rams buscó más b
 
 En su video, Robbin Rams llama al lugar "Mount Chiliad". Esa es la montaña de GTA San Andreas y GTA 5. En GTA 6, la gran montaña del norte es **Mount Kalaga**, dentro del Mount Kalaga National Park en Lummox County.
 
-Robbin Rams también dice que está en "Lumas County", que es Lummox, y Milo también ubica el impacto en Lummox County. GTA 6 tiene cinco condados.
+Robbin Rams también dice que está en "Lumas County", que es Lummox, y Milo también ubica el impacto en Lummox County. GTA 6 tiene [cinco condados](../mapa-gta-6-regiones-condados/).
 
 ## Cómo recogerlo
 

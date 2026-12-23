@@ -1,19 +1,32 @@
 ---
-// Dois atalhos para quem está na lista de códigos ou de senhas: treinar e imprimir.
+// Atalhos de quem está na lista de códigos ou de senhas: identificar, treinar, imprimir e guardar no aparelho.
 import { u } from '../lib/util';
 import { tr, type Lang } from '../lib/i18n';
-import { ROTAS_TREINO, ROTAS_FOLHA } from '../lib/rotas-conta';
+import SemInternet from './SemInternet.astro';
+import { ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO } from '../lib/rotas-conta';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 ---
 
-<p class="atalhos-codigos">
+<div class="atalhos-codigos">
+  <a href={u(ROTAS_QUE_CODIGO[lang])}>{tr(lang, { pt: 'Que código é este?', en: 'What cheat is this?', es: '¿Qué truco es este?' })}</a>
   <a href={u(ROTAS_TREINO[lang])}>{tr(lang, { pt: 'Treinar os códigos', en: 'Practice the cheats', es: 'Practicar los trucos' })}</a>
-  <a href={u(ROTAS_FOLHA[lang])}>{tr(lang, { pt: 'Imprimir ou salvar em PDF', en: 'Print or save as PDF', es: 'Imprimir o guardar en PDF' })}</a>
-</p>
+  <a href={u(ROTAS_FOLHA[lang])}>{tr(lang, { pt: 'Imprimir ou PDF', en: 'Print or PDF', es: 'Imprimir o PDF' })}</a>
+  <SemInternet lang={lang} />
+</div>
 
-<style>
+<style is:global>
   .atalhos-codigos { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
-  .atalhos-codigos a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--papel); background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; font-weight: 700; text-decoration: none; }
-  .atalhos-codigos a:hover { border-color: var(--menta); }
+  .atalhos-codigos > a, .atalhos-codigos button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 6px 16px; font: inherit; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; color: var(--papel); background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; cursor: pointer; }
+  .atalhos-codigos > a:hover, .atalhos-codigos button:hover { border-color: var(--menta); }
+  .atalhos-codigos button[hidden] { display: none; }
+  .atalhos-codigos [data-sem-internet] { display: contents; }
+  .atalhos-codigos [data-sem-internet].espera { visibility: hidden; }
+  .atalhos-codigos [role='status'] { flex: 1 1 100%; color: var(--nevoa); font-size: 0.92rem; }
+  .atalhos-codigos [role='status']:empty { position: absolute; }
+  @media (max-width: 620px) {
+    .atalhos-codigos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .atalhos-codigos > a, .atalhos-codigos button { padding: 6px 8px; font-size: 0.95rem; }
+    .atalhos-codigos [role='status'] { grid-column: 1 / -1; }
+  }
 </style>

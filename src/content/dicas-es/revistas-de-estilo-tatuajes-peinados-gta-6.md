@@ -55,4 +55,4 @@ La calavera de la revista es un diseño distinto del tatuaje que ganas al vencer
 
 ## Para qué sirven
 
-Además de los estilos nuevos, las revistas cuentan para completar el juego. PowerPyx dice que el 100% pide **70 de los 79** estilos descubribles de cuatro categorías, así que puedes saltarte algunas. Más easter eggs en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
+Además de los estilos nuevos, las revistas cuentan para completar el juego. PowerPyx dice que [el 100%](../checklist-100-por-ciento-gta-6/) pide **70 de los 79** estilos descubribles de cuatro categorías, así que puedes saltarte algunas. Más easter eggs en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).

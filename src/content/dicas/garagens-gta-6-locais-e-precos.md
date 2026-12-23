@@ -23,6 +23,7 @@ historico:
   - { data: "2026-11-20T11:00:00-03:00", nota: "Entrou a garagem exclusiva do GTA+, de uma vaga, em Crosstown, que vem com o Annis Venturas Blvd Elegy dos anos 90 (GamesRadar+ e PC Gamer). Link para o Grotti Itali RSX, carro raro de Vespucci Island." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Publicada em verificação. Lista de garagens e preços do GameSpot; compra pelo app de imóveis também citada pelo PC Gamer." }
 perguntas:
+  - { p: "Quantas garagens tem no GTA 6?", r: "São 20, pela contagem do PowerPyx: 8 à venda no app Vice City Real Estate e 12 que vêm de graça pela história e por segredos." }
   - { p: "Como comprar garagem no GTA 6?", r: "Pelo app Vice City Real Estate do celular ou indo até a garagem. Algumas vêm de graça pela história." }
   - { p: "Qual a garagem mais barata do GTA 6?", r: "A Mitchell Auto Center, no condado de Kelly: US$ 5.000, ou US$ 4.000 com o BuckMe Gold. Várias outras vêm de graça pela história e por segredos." }
   - { p: "Quanto custam todas as garagens do GTA 6?", r: "As 8 garagens à venda somam US$ 200 mil. Com o BuckMe Gold, que dá 20% de desconto, o total cai para US$ 160 mil." }

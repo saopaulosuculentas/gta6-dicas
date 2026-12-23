@@ -25,7 +25,7 @@ perguntas:
   - { p: "¿Cómo se sigue el progreso de los saltos en GTA 6?", r: "En el mapa, abre el filtro de exploración (la lupa) y ve a Stunt Spots > Stunt Jumps: los encontrados salen en morado y los completados en blanco. El menú de progreso también muestra cuántos llevas por región." }
 ---
 
-GTA 6 tiene **130 saltos acrobáticos** (stunt jumps) repartidos en los cinco condados de Leonida. GTABase y PowerPyx cuentan los mismos 130 con la misma división por condado, y cada salto tiene su nombre y un pequeño **desafío extra**. La lista completa está abajo, con una casilla para marcar cada uno.
+GTA 6 tiene **130 saltos acrobáticos** (stunt jumps) repartidos en los [cinco condados de Leonida](../mapa-gta-6-regiones-condados/). GTABase y PowerPyx cuentan los mismos 130 con la misma división por condado, y cada salto tiene su nombre y un pequeño **desafío extra**. La lista completa está abajo, con una casilla para marcar cada uno.
 
 ## Cuántos necesitas de verdad
 
@@ -40,7 +40,7 @@ Los saltos son uno de los **cuatro tipos de acrobacia**, y todos se suman:
 | **Total** | **397** |
 
 - Trofeo o logro **Cunning Stunts**: **250 acrobacias** de cualquier tipo.
-- **100% del juego:** **300 de las 397**. Sobran 97, así que puedes saltarte las más incómodas. El resto de lo que cuenta está en [progreso 100%](/es/progreso-100/).
+- **[100% del juego](../checklist-100-por-ciento-gta-6/):** **300 de las 397**. Sobran 97, así que puedes saltarte las más incómodas. El resto de lo que cuenta está en [progreso 100%](/es/progreso-100/).
 
 ## Cómo funciona un salto
 

@@ -41,7 +41,7 @@ No hay ícono en el mapa, y el menú (Progreso, Colecciones, Exploración, Flame
 
 - **Dinero:** el paquete va a tu bolsa como botín y se puede vender a un [perista](../donde-vender-objetos-robados-gta-6/). En el video de Game Guides Channel, un paquete aparece en pantalla con un valor de **$600**.
 - **Truco:** destruir **50 flamencos** desbloquea el truco del flamenco inflable, como está en nuestra [lista completa de trucos](../trucos-gta-6-lista-completa/).
-- **100%:** la lista del 100% pide **100 de los 125**. Los otros 25 son de sobra.
+- **100%:** la [lista del 100%](../checklist-100-por-ciento-gta-6/) pide **100 de los 125**. Los otros 25 son de sobra.
 
 ## Cuántos hay en cada condado
 

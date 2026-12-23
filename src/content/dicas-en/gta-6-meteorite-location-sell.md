@@ -1,6 +1,7 @@
 ---
-titulo: "GTA 6 Meteorite Price and Locations: $50 Each, Where They Are and Who Buys"
-titulo_seo: "GTA 6 Meteorite Price ($50 Each) and 50+ Locations"
+titulo: "GTA 6 Meteorites: 50+ Locations, What They Sell For and Who Buys"
+titulo_seo: "GTA 6 Meteorite Locations (50+), Price and Best Buyers"
+descricao_seo: "50+ GTA 6 meteorite locations in two tables, what each one sells for, who pays for them and why night is the best time to look."
 resumo: "Each GTA 6 meteorite sells for $50, to Kenton or at a pawn shop. See 50+ locations in two tables: 16 shown by two sources, the rest as tips."
 categoria: segredos-e-locais
 status: confirmado

@@ -29,7 +29,7 @@ perguntas:
   - { p: "¿La lista de trofeos de GTA 6 tiene spoilers?", r: "Casi nada. Los trofeos de la historia usan nombres de capítulos y misiones, y algunos tienen descripciones enigmáticas, pero ninguno revela el final." }
 ---
 
-GTA 6 tiene **55 trofeos** en PS5, incluido el platino **Vice Got a Price!**, y los logros de Xbox suman **1,000 de Gamerscore**. GamesRadar+ los divide así: **1 de platino, 2 de oro, 6 de plata y 46 de bronce**, y la lista de PC Gamer tiene los mismos.
+GTA 6 tiene **55 trofeos** en PS5, incluido el [platino](../guia-platino-gta-6/) **Vice Got a Price!**, y los logros de Xbox suman **1,000 de Gamerscore**. GamesRadar+ los divide así: **1 de platino, 2 de oro, 6 de plata y 46 de bronce**, y la lista de PC Gamer tiene los mismos.
 
 Buena parte sale solo con jugar la historia. Otros piden muchas horas, como el del **100% del juego**. PC Gamer aclara que la lista es la de la versión de consola y que el platino podría cambiar cuando el juego llegue a PC.
 
@@ -51,7 +51,7 @@ Los nombres van en inglés, como los publicaron los sitios. En el [seguimiento d
 | DWNFALL | Termina Headliners | Bronce | 15 |
 | Hi-Jacked | Termina VCIA Takedown | Bronce | 25 |
 | Snow Storm | Termina Operation Savage Glory | Bronce | 25 |
-| A Long Road | Llega al 100% del juego | Oro | 100 |
+| A Long Road | Llega al [100% del juego](../checklist-100-por-ciento-gta-6/) | Oro | 100 |
 
 El trofeo de cada capítulo lleva el nombre del capítulo que sigue. Para ver en qué punto de la historia está cada misión, revisa la [lista de misiones de GTA 6](../lista-de-misiones-gta-6/).
 

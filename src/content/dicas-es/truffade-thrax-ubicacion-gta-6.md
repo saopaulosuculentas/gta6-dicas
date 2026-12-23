@@ -75,3 +75,4 @@ GameSpot dice que un tercer Thrax puede aparecer cerca de **Boone Speedway**, pe
 ## Mira también
 
 - [La lista de autos raros de Randy](../autos-raros-lista-de-randy-gta-6/)
+- [Los mejores autos de GTA 6](../mejores-autos-gta-6/)

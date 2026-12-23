@@ -1,0 +1,98 @@
+---
+// "Que código é este?": a pessoa digita a sequência que viu e o site diz qual código é. Dados: src/data/senhas.ts.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Direcional from '../components/Direcional.astro';
+import Botoes from '../components/Botoes.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { SENHAS } from '../data/senhas';
+import { u, todasDicas, linkDica } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { nomesDir, textosControle } from '../lib/direcionalTextos';
+import { ROTAS_QUE_CODIGO, ROTAS_TREINO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const dicas = await todasDicas(lang);
+const acha = (slug: string) => dicas.find((d) => (lang === 'pt' ? d.id : (d.data as { pt?: string }).pt) === slug);
+const lista = acha('todos-os-codigos-gta-6-lista-completa')!;
+const codigos = SENHAS.filter((s) => s.seq).map((s) => ({ id: s.id, nome: s.oQue[lang], onde: s.onde[lang], seq: s.seq!, href: linkDica(acha(s.dica) ?? lista) }));
+const n = codigos.length;
+const pagCodigos = L({ pt: '/codigos/', en: '/en/cheats/', es: '/es/trucos/' });
+const txt = {
+  ...nomesDir(lang), ...textosControle(lang),
+  vazio: L({ pt: 'Digite a sequência. A lista diminui a cada botão.', en: 'Enter the sequence. The list gets shorter with every press.', es: 'Escribe la secuencia. La lista se acorta con cada botón.' }),
+  achou: L({ pt: 'É este:', en: 'It’s this one:', es: 'Es este:' }),
+  faltam: L({ pt: 'Só pode ser este. Faltam {n} botões.', en: 'It can only be this one. {n} presses to go.', es: 'Solo puede ser este. Faltan {n} botones.' }),
+  falta1: L({ pt: 'Só pode ser este. Falta 1 botão.', en: 'It can only be this one. 1 press to go.', es: 'Solo puede ser este. Falta 1 botón.' }),
+  comecam: L({ pt: '{n} códigos começam assim.', en: '{n} cheats start like this.', es: '{n} trucos empiezan así.' }),
+  meio1: L({ pt: 'Nenhum código começa assim, mas 1 tem essa parte no meio.', en: 'No cheat starts like this, but 1 has this part further in.', es: 'Ningún truco empieza así, pero 1 tiene esta parte en medio.' }),
+  meio: L({ pt: 'Nenhum código começa assim, mas {n} têm essa parte no meio.', en: 'No cheat starts like this, but {n} have this part further in.', es: 'Ningún truco empieza así, pero {n} tienen esta parte en medio.' }),
+  nada: L({ pt: `Nenhum dos ${n} códigos do GTA 6 tem essa sequência. Confira o último botão, ou desconfie de onde você viu.`, en: `None of the ${n} GTA 6 cheats has this sequence. Check your last press. If it’s right, the place you saw it may be wrong.`, es: `Ninguno de los ${n} trucos de GTA 6 tiene esta secuencia. Revisa el último botón, o desconfía de donde la viste.` }),
+};
+const titulo = L({ pt: 'Que código do GTA 6 é este?', en: 'What GTA 6 cheat is this?', es: '¿Qué truco de GTA 6 es este?' });
+const tituloSeo = L({ pt: 'Que código do GTA 6 é este? Descubra pelas setas', en: 'What GTA 6 Cheat Is This? Find It by Button Sequence', es: '¿Qué truco de GTA 6 es este? Búscalo por flechas' });
+const descricao = L({
+  pt: `Viu uma sequência de setas num vídeo? Digite aqui e descubra qual dos ${n} códigos do GTA 6 é, o que ele faz e como liberar.`,
+  en: `Saw a D-pad sequence in a video? Enter it here to find out which of the ${n} GTA 6 cheats it is, what it does and how to unlock it.`,
+  es: `¿Viste una secuencia de flechas en un video? Escríbela aquí y descubre cuál de los ${n} trucos de GTA 6 es, qué hace y cómo se desbloquea.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Os códigos do GTA 5 funcionam no GTA 6?', en: 'Do GTA 5 cheats work in GTA 6?', es: '¿Los trucos de GTA 5 funcionan en GTA 6?' }), r: L({ pt: `Não conte com isso. O menu do GTA 6 traz ${n} códigos próprios, só com o direcional. Digite a sequência acima: se não aparecer nada, ela não é um deles.`, en: `Don't count on it. The GTA 6 menu has its own ${n} cheats, all entered on the D-pad. Enter the sequence above: if nothing comes up, it isn't one of them.`, es: `No cuentes con eso. El menú de GTA 6 tiene sus propios ${n} trucos, solo con la cruceta. Escribe la secuencia arriba: si no sale nada, no es uno de ellos.` }) },
+  { p: L({ pt: 'E se eu só lembrar de uma parte?', en: 'What if I only remember part of it?', es: '¿Y si solo recuerdo una parte?' }), r: L({ pt: 'Digite o pedaço que você lembra. Se nenhum código começar assim, a busca procura essa parte no meio das sequências.', en: 'Enter the part you remember. If no cheat starts that way, the search looks for it in the middle of the sequences.', es: 'Escribe la parte que recuerdas. Si ningún truco empieza así, te mostramos los que tienen esa parte en medio.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_QUE_CODIGO, titulo, perguntas)} alternativa={alternativas(ROTAS_QUE_CODIGO)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Que código é este?', en: 'What cheat is this?', es: '¿Qué truco es este?' })} titulo={titulo}>
+    {L({ pt: 'Digite as setas que você viu num vídeo ou anotou num papel. O site diz qual é o código.', en: 'Enter the arrows you saw in a video or wrote down. We tell you which cheat it is.', es: 'Escribe las flechas que viste en un video o anotaste. Te decimos qué truco es.' })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="qual" data-qual data-txt={JSON.stringify(txt)}>
+      <ol class="botoes qual__trilha" data-trilha></ol>
+      <Direcional lang={lang} />
+      <p class="qual__acoes"><button type="button" data-apaga>{L({ pt: 'Apagar o último', en: 'Undo last', es: 'Borrar el último' })}</button><button type="button" data-limpa>{L({ pt: 'Limpar', en: 'Clear', es: 'Limpiar' })}</button></p>
+      <p class="qual__dica">{L({ pt: 'No computador, clique aqui e use as setas do teclado.', en: 'On a computer, click here and use your arrow keys.', es: 'En la computadora, haz clic aquí y usa las flechas del teclado.' })}</p>
+      <p class="qual__dica" data-controle>{txt.semControle}</p>
+    </div>
+    <p class="qual__conta" role="status" data-conta>{txt.vazio}</p>
+    <ul class="qual__lista" data-lista>
+      {codigos.map((c) => (
+        <li data-seq={c.seq.join(' ')}><a href={c.href}>{c.nome}</a><Botoes console="ps5" seq={c.seq} /><small>{c.onde}</small></li>
+      ))}
+    </ul>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <p><a href={u(pagCodigos)}>{L({ pt: `Ver os ${n} códigos por grupo`, en: `See all ${n} cheats by group`, es: `Ver los ${n} trucos por grupo` })}</a> · <a href={u(ROTAS_TREINO[lang])}>{L({ pt: 'Treinar os códigos', en: 'Practice the cheats', es: 'Practicar los trucos' })}</a></p>
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  .qual { max-width: 620px; margin: 0 auto 18px; padding: 20px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); display: grid; gap: 14px; justify-items: center; text-align: center; }
+  .qual__trilha { justify-content: center; min-height: 44px; }
+  .qual__acoes { margin: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .qual__acoes button { min-height: 46px; padding: 0 16px; font: inherit; font-weight: 700; color: var(--papel); background: var(--placa-2); border: 1px solid var(--linha); border-radius: 10px; cursor: pointer; }
+  .qual__acoes button:hover { border-color: var(--menta); }
+  .qual__dica { margin: 0; color: var(--nevoa); font-size: 0.9rem; }
+  @media (hover: none) { .qual__dica:not([data-controle]) { display: none; } }
+  .qual__conta { max-width: 620px; margin: 0 auto 14px; font-weight: 700; text-align: center; }
+  .qual__lista { list-style: none; margin: 0 auto 28px; padding: 0; max-width: 820px; display: grid; gap: 10px; }
+  .qual__lista > li { display: grid; justify-items: start; gap: 8px; padding: 14px 16px; background: var(--placa); border: 1px solid var(--linha); border-radius: 12px; }
+  .qual__lista > li[hidden] { display: none; }
+  .qual__lista > li.certo { border-color: var(--menta); box-shadow: inset 4px 0 0 var(--menta); }
+  .qual__lista a { font-weight: 700; color: var(--papel); }
+  .qual__lista small { color: var(--nevoa); font-size: 0.9rem; }
+</style>
+
+<script>
+  import { iniciaQueCodigo } from '../lib/queCodigo';
+  const raiz = document.querySelector<HTMLElement>('[data-qual]');
+  if (raiz) iniciaQueCodigo(raiz);
+</script>

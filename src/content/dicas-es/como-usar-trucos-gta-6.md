@@ -40,7 +40,7 @@ Cuando terminas la historia, aparece una opción nueva en el menú de pausa: ve 
 
 Algunos ejemplos:
 
-- [Dinero ($250,000)](../truco-dinero-gta-6/), [foco ilimitado](../truco-foco-ilimitado-gta-6/) y [fuerza de ataque](../truco-fuerza-de-ataque-gta-6/): se desbloquean al terminar la historia.
+- [Dinero ($250,000)](../truco-dinero-gta-6/), [foco ilimitado](../truco-foco-ilimitado-gta-6/) y [fuerza de ataque](../truco-fuerza-de-ataque-gta-6/): se desbloquean [al terminar la historia](../seguir-jugando-despues-del-final-gta-6/).
 - [Chaleco](../truco-chaleco-gta-6/): completa 100 entrenamientos.
 - [Munición máxima](../truco-municion-maxima-gta-6/), [munición infinita](../truco-municion-infinita-gta-6/) y [sin recarga](../truco-sin-recarga-gta-6/): 25 medallas de bronce, plata y oro en campos de tiro.
 - [Cambiar el clima](../truco-cambiar-clima-gta-6/): revela todo el mapa.

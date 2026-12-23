@@ -1,0 +1,125 @@
+---
+// Quiz do GTA 6: 10 perguntas por partida (5 de fatos, 3 de senha, 2 de código). Tudo sai de dica confirmada.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { QUIZ } from '../data/quiz';
+import { SENHAS } from '../data/senhas';
+import { u, todasDicas, linkDica } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { nomesDir } from '../lib/direcionalTextos';
+import { ROTAS_QUIZ, ROTAS_DESAFIO, ROTAS_SENHAS } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const dicas = await todasDicas(lang);
+const acha = (slug: string) => dicas.find((d) => (lang === 'pt' ? d.id : (d.data as { pt?: string }).pt) === slug);
+const link = (slug: string) => { const d = acha(slug); return d ? linkDica(d) : null; };
+const diz = (o: string | { pt: string; en: string; es: string }) => (typeof o === 'string' ? o : o[lang]);
+
+// só entra pergunta de guia confirmado que exista nesta língua: quem erra sempre recebe o link
+const dicasPt = lang === 'pt' ? dicas : await todasDicas('pt');
+const ok = (slug: string) => dicasPt.find((d) => d.id === slug)?.data.status === 'confirmado' && (acha(slug)?.data.status ?? 'confirmado') === 'confirmado';
+const fatos = QUIZ.filter((q) => ok(q.dica) && acha(q.dica)).map((q) => ({ p: q.p[lang], o: q.o.map(diz), h: link(q.dica) }));
+const senhas = SENHAS.filter((s) => s.tipo !== 'codigo' && s.tipo !== 'notebook' && typeof s.valor === 'string' && /^\d{4,6}$/.test(s.valor) && !s.nota && !s.oQue[lang].includes(s.valor) && ok(s.dica))
+  .map((s) => ({ n: s.oQue[lang], v: s.valor as string, h: link(s.dica) ?? u(ROTAS_SENHAS[lang]) }));
+const codigos = SENHAS.filter((s) => s.seq && ok(s.dica)).map((s) => ({ n: s.oQue[lang], s: s.seq!, h: link(s.dica) }));
+
+const txt = {
+  ...nomesDir(lang),
+  de: L({ pt: 'Pergunta {a} de {b}', en: 'Question {a} of {b}', es: 'Pregunta {a} de {b}' }),
+  senha: L({ pt: 'Qual é a senha? {n}', en: 'What’s the code? {n}', es: '¿Cuál es la clave? {n}' }),
+  codigo: L({ pt: 'O que esta sequência faz?', en: 'What does this sequence do?', es: '¿Qué hace esta secuencia?' }),
+  certo: L({ pt: 'Certo!', en: 'Right!', es: '¡Correcto!' }),
+  errado: L({ pt: 'Não. A certa é: {r}', en: 'No. The right answer is: {r}', es: 'No. La correcta es: {r}' }),
+  guia: L({ pt: 'Ver o guia', en: 'See the guide', es: 'Ver la guía' }),
+  proxima: L({ pt: 'Próxima', en: 'Next', es: 'Siguiente' }),
+  resultado: L({ pt: 'Ver resultado', en: 'See my score', es: 'Ver resultado' }),
+  fim: L({ pt: 'Você acertou {a} de {b}', en: 'You got {a} out of {b}', es: 'Acertaste {a} de {b}' }),
+  n3: L({ pt: 'Você manda em Leonida.', en: 'You run Leonida.', es: 'Mandas en Leonida.' }),
+  n2: L({ pt: 'Conhece bem o mapa. Falta pouco.', en: 'You know your way around. Almost there.', es: 'Conoces bien el mapa. Te falta poco.' }),
+  n1: L({ pt: 'Ainda tem muita coisa escondida para achar.', en: 'There’s still plenty hidden out there for you.', es: 'Todavía te queda mucho escondido por encontrar.' }),
+  melhor: L({ pt: 'Seu melhor até hoje: {m} de {b}', en: 'Your best so far: {m} out of {b}', es: 'Tu mejor resultado: {m} de {b}' }),
+  rever: L({ pt: 'O que você errou', en: 'What you missed', es: 'Lo que fallaste' }),
+  partilha: L({ pt: 'Acertei {a} de {b} no quiz do GTA 6. E você?', en: 'I got {a} out of {b} on this GTA 6 quiz. Can you beat me?', es: 'Acerté {a} de {b} en el quiz de GTA 6. ¿Y tú?' }),
+  copiado: L({ pt: 'Resultado copiado.', en: 'Score copied.', es: 'Resultado copiado.' }),
+};
+const titulo = L({ pt: 'Quiz do GTA 6', en: 'GTA 6 quiz', es: 'Quiz de GTA 6' });
+const tituloSeo = L({ pt: 'Quiz do GTA 6: 10 perguntas para testar o que você sabe', en: 'GTA 6 Quiz: 10 Questions to Test What You Know', es: 'Quiz de GTA 6: 10 preguntas para ver cuánto sabes' });
+const descricao = L({
+  pt: 'Dez perguntas sobre o mapa, as senhas, os códigos e os segredos do GTA 6. Sem spoiler do final, e com perguntas sorteadas a cada partida.',
+  en: 'Ten questions on the GTA 6 map, safe codes, cheats and secrets. No ending spoilers, and a new mix every time you play.',
+  es: 'Diez preguntas sobre el mapa, las claves, los trucos y los secretos de GTA 6. Sin spoilers del final y con preguntas al azar en cada partida.',
+});
+const total = fatos.length + senhas.length + codigos.length;
+const perguntas = [
+  { p: L({ pt: 'O quiz tem spoiler?', en: 'Does the quiz have spoilers?', es: '¿El quiz tiene spoilers?' }), r: L({ pt: 'Não fala do final da história. Mas tem senhas de cofres, códigos e lugares secretos, que alguns preferem achar sozinhos.', en: 'It never mentions the ending. It does include safe codes, cheats and secret places, which some people prefer to find on their own.', es: 'No menciona el final. Pero incluye claves de cajas fuertes, trucos y lugares secretos que algunos prefieren encontrar por su cuenta.' }) },
+  { p: L({ pt: 'De onde vêm as respostas?', en: 'Where do the answers come from?', es: '¿De dónde salen las respuestas?' }), r: L({ pt: `São ${total} perguntas possíveis, todas tiradas dos guias confirmados do site. Quando você erra, aparece o link do guia com a fonte.`, en: `There are ${total} possible questions, all taken from confirmed guides on this site. When you miss one, you get a link to the guide and its sources.`, es: `Hay ${total} preguntas posibles, todas sacadas de guías confirmadas del sitio. Cuando fallas, aparece el enlace a la guía con su fuente.` }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_QUIZ, titulo, perguntas)} alternativa={alternativas(ROTAS_QUIZ)}>
+  <CabecaFerramenta lang={lang} trilho="Quiz" titulo={titulo}>
+    {L({ pt: 'Dez perguntas sobre o mapa, as senhas e os códigos. Sem final da história.', en: 'Ten questions on the map, the safe codes and the cheats. No ending spoilers.', es: 'Diez preguntas sobre el mapa, las claves y los trucos. Sin spoilers del final.' })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="quiz" data-quiz data-txt={JSON.stringify(txt)}>
+      <div data-jogo hidden>
+        <p class="quiz__conta" data-conta></p>
+        <div class="quiz__barra" aria-hidden="true"><i data-barra></i></div>
+        <h2 class="quiz__p" data-pergunta tabindex="-1"></h2>
+        <ol class="botoes quiz__seq" data-seq hidden></ol>
+        <div class="quiz__o" data-opcoes></div>
+        <p class="quiz__r" role="status" data-resposta></p>
+        <button type="button" class="quiz__segue" data-segue hidden></button>
+      </div>
+      <div data-fim hidden>
+        <h2 class="quiz__p" data-placar tabindex="-1"></h2>
+        <p data-frase></p>
+        <p class="quiz__conta" data-melhor></p>
+        <p class="quiz__acoes"><button type="button" class="quiz__segue" data-outra>{L({ pt: 'Jogar de novo', en: 'Play again', es: 'Jugar otra vez' })}</button><button type="button" class="quiz__leve" data-partilha>{L({ pt: 'Compartilhar', en: 'Share', es: 'Compartir' })}</button></p>
+        <p role="status" data-copiado></p>
+        <div data-erros></div>
+      </div>
+      <noscript>{L({ pt: 'O quiz precisa de JavaScript ligado no navegador.', en: 'The quiz needs JavaScript turned on in your browser.', es: 'El quiz necesita JavaScript activado en el navegador.' })}</noscript>
+    </div>
+    <script type="application/json" id="quiz-dados" set:html={JSON.stringify({ fatos, senhas, codigos }).replace(/</g, '\\u003c')} />
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas sobre o quiz', en: 'About the quiz', es: 'Preguntas sobre el quiz' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <p><a href={u(ROTAS_DESAFIO[lang])}>{L({ pt: 'Jogar também o desafio do mapa, com 5 pistas por dia', en: 'Try the map challenge too, with 5 clues a day', es: 'Jugar también el desafío del mapa, con 5 pistas al día' })}</a></p>
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  .quiz { max-width: 640px; min-height: 420px; margin: 0 auto 28px; padding: 22px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .quiz__conta { margin: 0 0 8px; color: var(--nevoa); font-size: 0.92rem; }
+  .quiz__barra { height: 6px; border-radius: 6px; background: var(--placa-2); overflow: hidden; }
+  .quiz__barra i { display: block; height: 100%; width: 0; background: var(--menta); transition: width 0.25s; }
+  .quiz__p { margin: 18px 0 14px; font-size: 1.35rem; line-height: 1.25; outline: none; }
+  .quiz__seq { margin-bottom: 16px; }
+  .quiz__o { display: grid; gap: 10px; }
+  .quiz__o button { min-height: 52px; padding: 12px 16px; font: inherit; font-weight: 700; text-align: left; color: var(--papel); background: var(--asfalto); border: 2px solid var(--linha); border-radius: 12px; cursor: pointer; }
+  .quiz__o button:not(:disabled):hover { border-color: var(--ambar); }
+  .quiz__o button:disabled { cursor: default; opacity: 0.65; }
+  .quiz__o button.certa { opacity: 1; color: var(--tinta); background: var(--menta); border-color: var(--menta); }
+  .quiz__o button.errada { opacity: 1; border-color: #ff5b5b; }
+  .quiz__r { min-height: 1.6em; margin: 14px 0; font-weight: 700; }
+  .quiz__r a, .quiz [data-erros] a { color: var(--ambar); }
+  .quiz__segue { min-height: 50px; padding: 0 24px; font: inherit; font-weight: 700; color: var(--tinta); background: var(--ambar); border: 0; border-radius: 10px; cursor: pointer; }
+  .quiz__leve { min-height: 50px; padding: 0 20px; font: inherit; font-weight: 700; color: var(--papel); background: var(--placa-2); border: 1px solid var(--linha); border-radius: 10px; cursor: pointer; }
+  .quiz__acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+  .quiz [data-erros] li { margin-bottom: 10px; }
+</style>
+
+<script>
+  import { iniciaQuiz } from '../lib/quiz';
+  const raiz = document.querySelector<HTMLElement>('[data-quiz]');
+  if (raiz) iniciaQuiz(raiz);
+</script>

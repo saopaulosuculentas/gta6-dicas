@@ -1,6 +1,6 @@
 ---
 titulo: "¿Debes darle la estatua a Benedict Halifax en GTA 6?"
-titulo_seo: "¿Dar o rechazar la estatua en GTA 6? Qué pasa después"
+titulo_seo: "¿Dar la estatua o no en GTA 6? Lo que puedes perderte"
 descricao_seo: "Dale la estatua a Benedict Halifax: rechazarla te quita su reloj Crowex y puede bloquear las partes 2 y 3. Qué pasa después, confiar o no, matar o perdonar."
 resumo: "Dale la estatua a Benedict Halifax. Huye con ella, lo persigues y la recuperas igual, pero rechazarla te hace perder su reloj y puede bloquear las partes 2 y 3 de la misión."
 categoria: guias
@@ -73,6 +73,6 @@ Recuperas la estatua de cualquier forma. Dársela la primera vez es la única fo
 
 ## ¿Cambia el final?
 
-No. PowerPyx dice que la elección **no tiene impacto en el resultado de la historia**, porque siempre terminas con la estatua de nuevo. Lo que se sabe de los finales está en la guía de cuántos finales tiene GTA 6.
+No. PowerPyx dice que la elección **no tiene impacto en el resultado de la historia**, porque siempre terminas con la estatua de nuevo. Lo que se sabe de los finales está en la guía de [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
 
-Otra elección de la historia donde la escena siguiente casi no cambia es si matar o perdonar a Arnold en el Capítulo 1. Más adelante también eliges si llamar a Valentina o esperar, y si ayudar a Mattia. El lugar de la misión en la historia está en la [lista de misiones](../lista-de-misiones-gta-6/).
+Otra elección de la historia donde la escena siguiente casi no cambia es si [matar o perdonar a Arnold](../matar-o-perdonar-a-arnold-gta-6/) en el Capítulo 1. Más adelante también eliges si llamar a Valentina o esperar, y si ayudar a Mattia. El lugar de la misión en la historia está en la [lista de misiones](../lista-de-misiones-gta-6/).

@@ -30,7 +30,7 @@ perguntas:
   - { p: "¿Puedo quedarme con los autos de Randy?", r: "Sí. Entregárselos a Randy es opcional. Para quedarte con uno, regístralo con Moses en Port Gellhorn." }
 ---
 
-**Randy**, el comprador de autos de alta gama en Balsero (se desbloquea en el Capítulo 3), tiene una **lista de deseos** de autos raros. Cada uno está en un lugar fijo, a veces solo a cierta hora. How to Everything y Nerpah cubren los mismos autos, con los mismos lugares y horarios. La mayoría se abre con el **clonador de llaves**; mira la guía de cómo robar autos para saber cuándo lo consigues. Cuando se desbloquea la lista, Nerpah la sigue desde el mapa en **Robberies > Randy's Wish List**.
+**Randy**, el comprador de autos de alta gama en Balsero (se desbloquea en el Capítulo 3), tiene una **lista de deseos** de autos raros. Cada uno está en un lugar fijo, a veces solo a cierta hora. How to Everything y Nerpah cubren los mismos autos, con los mismos lugares y horarios. La mayoría se abre con el **clonador de llaves**; mira la guía de [cómo robar autos](../como-robar-autos-gta-6/) para saber cuándo lo consigues. Cuando se desbloquea la lista, Nerpah la sigue desde el mapa en **Robberies > Randy's Wish List**.
 
 No tienes que entregarlos: puedes quedarte con el auto. Para saber dónde está Randy, mira la guía de puntos de venta de objetos robados.
 

@@ -1,0 +1,21 @@
+---
+// As quatro setas na tela. O comportamento fica em src/lib/direcional.ts.
+import { type Lang } from '../lib/i18n';
+import { nomesDir } from '../lib/direcionalTextos';
+interface Props { lang: Lang }
+const nomeDir = nomesDir(Astro.props.lang);
+---
+
+<div class="cruz" data-cruz>
+  {(['cima', 'esquerda', 'direita', 'baixo'] as const).map((d) => (
+    <button type="button" data-dir={d} class={`d-${d}`} aria-label={nomeDir[d]}><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d={{ cima: 'M9 3 3.5 10h3.7v5h3.6v-5h3.7z', baixo: 'M9 15 3.5 8h3.7V3h3.6v5h3.7z', esquerda: 'M3 9l7-5.5v3.7h5v3.6h-5v3.7z', direita: 'M15 9 8 3.5v3.7H3v3.6h5v3.7z' }[d]} /></svg></button>
+  ))}
+</div>
+
+<style is:global>
+  .cruz { display: grid; grid-template: repeat(3, 76px) / repeat(3, 76px); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  .cruz button { display: grid; place-items: center; color: var(--papel); background: var(--tinta); border: 2px solid var(--linha); border-radius: 14px; cursor: pointer; touch-action: none; }
+  .cruz button:active { background: var(--rosa); }
+  .cruz svg { width: 38px; height: 38px; }
+  .cruz .d-cima { grid-area: 1 / 2; } .cruz .d-esquerda { grid-area: 2 / 1; } .cruz .d-direita { grid-area: 2 / 3; } .cruz .d-baixo { grid-area: 3 / 2; }
+</style>

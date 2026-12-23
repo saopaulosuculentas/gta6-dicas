@@ -1,6 +1,7 @@
 ---
-titulo: "GTA 6 BURG Underwater Facilities: Safe Code (80085) and All 5 Locations"
-titulo_seo: "GTA 6 Underwater Base Safe Code: 80085"
+titulo: "GTA 6 BURG Underwater Facilities: Safe Code and All 5 Locations"
+titulo_seo: "GTA 6 Underwater Base: Safe Code and All 5 BURG Labs"
+descricao_seo: "How to find the 5 BURG labs on the GTA 6 seabed, get inside Facility 1 and open the safe, with the code seen on the keypad and what is in it."
 resumo: "The safe code in the GTA 6 underwater BURG facility is 80085. There are 5 labs on the seabed under yellow buoys, and the safe in BURG Facility 1 holds a meteorite."
 categoria: segredos-e-locais
 status: confirmado

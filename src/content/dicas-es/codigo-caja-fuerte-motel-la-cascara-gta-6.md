@@ -64,6 +64,6 @@ El subfusil único **Scrapper VF5C**, un modelo militar compacto, está **sobre 
 
 Hay tanto botín que vas a llenar una segunda bolsa. Mantén **derecha en la cruceta** y presiona **Círculo** (B en Xbox) junto a Lucia para pasársela.
 
-Para salir, ConCon baja por el lado derecho y se va en auto con Lucia. Accelerated Ideas avisa que después te va a tocar perder a la policía. Las pastillas se pueden vender, como explica la guía de [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
+Para salir, ConCon baja por el lado derecho y se va en auto con Lucia. Accelerated Ideas avisa que después te va a tocar [perder a la policía](../como-escapar-de-la-policia-gta-6/). Las pastillas se pueden vender, como explica la guía de [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
 
 Para otros robos, revisa [todos los códigos de caja fuerte](../codigos-caja-fuerte-gta-6/).

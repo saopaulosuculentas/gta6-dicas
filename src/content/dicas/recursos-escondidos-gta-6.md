@@ -70,7 +70,7 @@ O Kotaku listou estes:
 
 ## Sentar em qualquer lugar
 
-A pé, **segure bolinha**. Na grama ou na areia o personagem **senta**; em outros lugares ele descansa apoiado num pé; perto de uma parede, ele **se encosta**. Não serve para nada no jogo, mas é ótimo para ver a praia ou uma fogueira de noite.
+A pé, **segure bolinha**. Na grama ou na areia o personagem **senta**; em outros lugares ele descansa apoiado num pé; perto de uma parede, ele **se encosta**. Dá para fazer no carro também: veja [como encostar no carro](../como-encostar-no-carro-gta-6/). Não serve para nada no jogo, mas é ótimo para ver a praia ou uma fogueira de noite.
 
 ## O carro tem menu próprio
 

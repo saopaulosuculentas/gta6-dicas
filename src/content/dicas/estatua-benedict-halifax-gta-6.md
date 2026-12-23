@@ -1,6 +1,6 @@
 ---
 titulo: "Dar ou não a estátua para o Benedict Halifax no GTA 6?"
-titulo_seo: "Dar ou recusar a estátua no GTA 6? O que acontece depois"
+titulo_seo: "Dar a estátua ou não no GTA 6? O que você pode perder"
 descricao_seo: "Dê a estátua ao Halifax: recusar faz perder o relógio e pode travar as partes 2 e 3. O que vem depois, confiar ou não e matar ou poupar."
 resumo: "Pode dar a estátua para o Benedict Halifax. Ele foge com ela e você recupera de qualquer jeito, mas recusar faz perder o relógio dele e pode travar as partes 2 e 3 da missão."
 categoria: guias

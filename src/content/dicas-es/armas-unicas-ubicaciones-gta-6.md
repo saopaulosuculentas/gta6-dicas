@@ -411,4 +411,4 @@ Cada armería vende una o dos variantes exclusivas, marcadas con el ícono de ar
 
 ## Consejo
 
-Según KhrazeGaming, **los escondites enemigos se renuevan** cada pocos días del juego y vuelven a tener mercancía y armas. Para comprar y personalizar todo lo demás, mira la lista de armas de GTA 6.
+Según KhrazeGaming, **los escondites enemigos se renuevan** cada pocos días del juego y vuelven a tener mercancía y armas. Para comprar y personalizar todo lo demás, mira [las mejores armas de GTA 6](../mejores-armas-gta-6/).

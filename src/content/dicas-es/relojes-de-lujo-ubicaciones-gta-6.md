@@ -69,4 +69,4 @@ Wizzite toma un **B&G Ark Royal Quantum "Titanium & Grey"** que PowerPyx no incl
 
 ## ¿Vale la pena?
 
-Para el 100% no necesitas todos. Pero varios relojes están en lugares que también tienen dinero y objetos para robar, como la bolera y el puerto. Si quieres más ideas para juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+Para [el 100%](../checklist-100-por-ciento-gta-6/) no necesitas todos. Pero varios relojes están en lugares que también tienen dinero y objetos para robar, como la bolera y el puerto. Si quieres más ideas para juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).

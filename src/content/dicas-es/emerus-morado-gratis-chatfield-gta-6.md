@@ -19,7 +19,7 @@ historico:
 perguntas:
   - { p: "¿Dónde está el Emerus morado en GTA 6?", r: "En Chatfield Storage & Logistics, una operación de pandilla en los muelles de Waxman Island, en Vice-Dale. El auto, el Progen Purple Drank Emerus, está entre los contenedores." }
   - { p: "¿Cuál es el código de la caja fuerte de Chatfield Storage en GTA 6?", r: "5800. Está en una laptop con pantalla de privacidad dentro de un contenedor. La caja está en la oficina principal, junto a la pistola legendaria." }
-  - { p: "¿El Purple Drank Emerus tiene rastreador?", r: "No. Está sin seguro y sin rastreador. LunarGaming dice que es el único superauto que no lo tiene, y por eso puedes quedártelo." }
+  - { p: "¿El Purple Drank Emerus tiene rastreador?", r: "No. Está sin seguro y sin rastreador. Por eso puedes quedártelo." }
   - { p: "¿Cuánto cuesta registrar el Emerus morado?", r: "En el video de Bosco Play, el registro costó $29,900, y Moses pagaba $33,000 por comprarlo." }
 ---
 
@@ -38,7 +38,7 @@ Maxemilio Gaming y Bosco Play muestran la ruta y el código. LunarGaming muestra
 
 ## Paso a paso
 
-1. **Guarda la partida** antes y lleva un arma con **silenciador**, como recomienda Bosco Play. Hay bastantes guardias.
+1. **[Guarda la partida](../como-guardar-la-partida-gta-6/)** antes y lleva un arma con **silenciador**, como recomienda Bosco Play. Hay bastantes guardias.
 2. Ve a **Chatfield Storage & Logistics**, en **Waxman Island**, y entra por el punto más débil: Maxemilio encontró un lado con **un solo guardia** y Bosco Play subió por la cerca de los contenedores. Avanza **sin que te vean** para que no suene la alarma.
 3. **Encuentra la laptop.** Está **dentro de un contenedor**, con una pantalla de privacidad que la esconde bien. Maxemilio pasó de largo la primera vez. El código es **5800**.
 4. **Sube a la oficina principal.** Ahí están la **pistola legendaria** y la **caja fuerte**. Ábrela con **5800**.
@@ -46,7 +46,7 @@ Maxemilio Gaming y Bosco Play muestran la ruta y el código. LunarGaming muestra
 
 ## Quedarte con el auto
 
-- **Sin rastreador:** según LunarGaming, es el **único superauto sin rastreador**, y por eso puedes quedártelo.
+- **Sin rastreador:** LunarGaming lo muestra en pantalla, y por eso puedes quedártelo. Hay otro superauto así: el Royal Ruby Emerus.
 - **Registro:** en el video de Bosco Play costó **$29,900**. Con **Moses** puedes registrar autos desde el **capítulo 2**. Desde el capítulo 3, el **Pay 'n' Spray de Waxman Island**, ahí al lado, también lo registra, como muestra el video de LunarGaming.
 - **Venta:** Moses pagaba **$33,000**, según Bosco Play.
 - **Se puede tomar en el capítulo 1**, como dice el título de LunarGaming, pero cuídalo: un auto sin registrar que se destruye o se pierde no vuelve.

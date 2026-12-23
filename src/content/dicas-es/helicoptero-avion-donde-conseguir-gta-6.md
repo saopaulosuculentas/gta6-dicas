@@ -86,7 +86,7 @@ LunarGaming deja la ciudad fuera de su lista. Según él, la mayoría de los edi
 
 ## Tu primer vuelo
 
-Southwind, la primera parada de la lista, está cerca de la casa de Jason. La ruta hasta ahí, y lo que hay en el hangar y en el muelle, está en la guía del primer avión y helicóptero. Para ubicarte en los condados mencionados aquí, mira la guía del mapa de GTA 6.
+Southwind, la primera parada de la lista, está cerca de la casa de Jason. La ruta hasta ahí, y lo que hay en el hangar y en el muelle, está en la guía del [primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/). Para ubicarte en los condados mencionados aquí, mira la guía del [mapa de GTA 6](../mapa-gta-6-regiones-condados/).
 
 ## Trucos de aeronaves
 

@@ -30,7 +30,7 @@ cortes: []
 
 La mayoría de las armas legendarias de GTA 6 se pueden recoger cuando quieras. Algunas no: solo aparecen **una vez**, dentro de una misión o un evento secreto, y si te vas sin ellas, **las pierdes para siempre**. MrDalekJD reunió las que más sorprenden a la gente. Aquí están en el orden en que las encuentras. La lista de variantes de PowerPyx también marca como perdibles la CPD Moreland 850, la Furry DW-9, la de Safe Word, la Francisco's LMG 6 y la Dwnply's K17. La Hellspawn y la Brainwasher no llevan ese aviso ahí, así que en esas dos la alerta viene solo de MrDalekJD.
 
-**La regla que te salva:** una vez que recoges un arma legendaria, es tuya para siempre. Si la pierdes, la recuperas en el **casillero de cualquier Ammu-Nation** o en el **maletero del auto**. Pero si nunca la tomaste, no hay nada que recuperar. Como no se pueden repetir misiones, el único remedio es una **partida guardada a mano** de antes. Haz una antes de cada misión de esta lista y consérvala hasta tener el arma.
+**La regla que te salva:** una vez que recoges un arma legendaria, es tuya para siempre. Si la pierdes, la recuperas en el **casillero de cualquier Ammu-Nation** o en el **maletero del auto**. Pero si nunca la tomaste, no hay nada que recuperar. Como [no se pueden repetir misiones](../repetir-misiones-gta-6/), el único remedio es una **[partida guardada a mano](../como-guardar-la-partida-gta-6/)** de antes. Haz una antes de cada misión de esta lista y consérvala hasta tener el arma.
 
 ## 1. Hellspawn Comshot 12 (easter egg de Satanás, desde el capítulo 2)
 

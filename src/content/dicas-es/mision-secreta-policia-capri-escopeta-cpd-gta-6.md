@@ -50,6 +50,6 @@ Cuando caen todos, un último policía suplica por su vida diciendo que es nuevo
 
 ## No la pierdas
 
-Es la única oportunidad de conseguir esta escopeta. Si tomas solo tu equipo y te vas, desaparece para siempre. Guarda la partida antes de ir a Capri para tener un respaldo.
+Es la única oportunidad de conseguir esta escopeta. Si tomas solo tu equipo y te vas, desaparece para siempre. [Guarda la partida](../como-guardar-la-partida-gta-6/) antes de ir a Capri para tener un respaldo.
 
 Más armas así en [armas únicas](../armas-unicas-ubicaciones-gta-6/).

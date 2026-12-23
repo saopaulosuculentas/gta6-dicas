@@ -49,7 +49,7 @@ Los dos videos escanean el auto y obtienen la misma ficha:
 | Seguridad | Con alarma (Alarmed) |
 | Rastreador | Avanzado (Advanced) |
 
-En la puerta del conductor aparecen dos avisos: **Clone Key** (clonar llave) o **Smash Window** (romper la ventana). Romper la ventana no alcanza, porque un auto que necesita el clonador no arranca con un puente. El clonador se desbloquea más adelante en la historia; la guía de cómo robar autos en GTA 6 explica cuándo lo consigues.
+En la puerta del conductor aparecen dos avisos: **Clone Key** (clonar llave) o **Smash Window** (romper la ventana). Romper la ventana no alcanza, porque un auto que necesita el clonador no arranca con un puente. El clonador se desbloquea más adelante en la historia; la guía de [cómo robar autos en GTA 6](../como-robar-autos-gta-6/) explica cuándo lo consigues.
 
 El **rastreador avanzado** es el verdadero problema. Imack Studios avisa que hace mucho más difícil escapar con este auto, porque revela dónde está. Ninguno de los dos videos llega a sacar el RSX del garaje.
 

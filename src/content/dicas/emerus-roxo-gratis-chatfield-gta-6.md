@@ -18,7 +18,7 @@ historico:
 perguntas:
   - { p: "Onde achar o Emerus roxo no GTA 6?", r: "Na Chatfield Storage & Logistics, uma operação de gangue nas docas de Waxman Island, em Vice-Dale. O carro, o Progen Purple Drank Emerus, fica entre os contêineres." }
   - { p: "Qual a senha do cofre da Chatfield Storage no GTA 6?", r: "5800. Ela está num notebook com tela de privacidade dentro de um contêiner. O cofre fica no escritório principal, junto com a pistola lendária." }
-  - { p: "O Emerus roxo tem rastreador?", r: "Não. Ele vem destrancado e sem rastreador. O LunarGaming diz que é o único supercarro sem rastreador, por isso dá para ficar com ele." }
+  - { p: "O Emerus roxo tem rastreador?", r: "Não. Ele vem destrancado e sem rastreador. Por isso dá para ficar com ele." }
   - { p: "Quanto custa registrar o Emerus roxo?", r: "No vídeo do Bosco Play, o registro custou US$ 29.900, e o Moses pagaria US$ 33 mil para comprar." }
 ---
 
@@ -45,7 +45,7 @@ O Maxemilio Gaming e o Bosco Play mostram o caminho e a senha. O LunarGaming mos
 
 ## Ficar com o carro
 
-- **Sem rastreador:** segundo o LunarGaming, é o **único supercarro sem rastreador**, por isso dá para ficar com ele.
+- **Sem rastreador:** o LunarGaming mostra isso na tela, e por isso dá para ficar com ele. Tem outro supercarro assim: o Royal Ruby Emerus.
 - **Registro:** no vídeo do Bosco Play, custou **US$ 29.900**. O registro com o **Moses** libera no **capítulo 2**. A partir do capítulo 3, o **Pay 'n' Spray de Waxman Island**, ao lado, também registra, como aparece no vídeo do LunarGaming.
 - **Vender:** o Moses pagaria **US$ 33 mil**, segundo o Bosco Play.
 - **Dá para pegar no capítulo 1**, como diz o título do LunarGaming, mas guarde bem: carro sem registro destruído ou perdido não volta.

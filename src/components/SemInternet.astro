@@ -1,0 +1,29 @@
+---
+// Botão "Usar sem internet": códigos, senhas, folha, treino e a busca por sequência. Só aparece com JavaScript.
+// O estilo está em AtalhosCodigos.astro.
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_TREINO, ROTAS_FOLHA, ROTAS_SENHAS, ROTAS_QUE_CODIGO } from '../lib/rotas-conta';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (o: { pt: string; en: string; es: string }) => tr(lang, o);
+const paginas = [L({ pt: '/codigos/', en: '/en/cheats/', es: '/es/trucos/' }), ROTAS_SENHAS[lang], ROTAS_FOLHA[lang], ROTAS_TREINO[lang], ROTAS_QUE_CODIGO[lang]].map((p) => u(p));
+const txt = {
+  guardando: L({ pt: 'Guardando...', en: 'Saving...', es: 'Guardando...' }),
+  pronto: L({ pt: 'Guardado neste aparelho. Códigos, senhas, treino e folha abrem sem internet, neste mesmo endereço. Os guias ainda precisam dela.', en: 'Saved on this device. Cheats, codes, the trainer and the printable sheet work offline at this same address. The guides still need a connection.', es: 'Guardado en este dispositivo. Los trucos, las claves, la práctica y la hoja funcionan sin internet, en esta misma dirección. Las guías sí la necesitan.' }),
+  falhou: L({ pt: 'Não deu para guardar. Veja a internet e tente de novo. Em janela anônima pode não funcionar.', en: 'Couldn’t save it. Check your connection and try again. It may not work in a private window.', es: 'No se pudo guardar. Revisa tu conexión e inténtalo de nuevo. En una ventana privada puede no funcionar.' }),
+  tirado: L({ pt: 'Cópia apagada deste aparelho.', en: 'Copy removed from this device.', es: 'Copia borrada de este dispositivo.' }),
+};
+---
+
+<div class="espera" data-sem-internet data-lingua={lang} data-txt={JSON.stringify(txt)} data-paginas={JSON.stringify(paginas)}>
+  <button type="button" data-guarda>{L({ pt: 'Usar sem internet', en: 'Use offline', es: 'Usar sin internet' })}</button>
+  <button type="button" data-tira hidden>{L({ pt: 'Apagar a cópia', en: 'Remove the copy', es: 'Borrar la copia' })}</button>
+  <span role="status" data-aviso-offline></span>
+</div>
+
+<script>
+  import { iniciaSemInternet } from '../lib/semInternet';
+  const raiz = document.querySelector<HTMLElement>('[data-sem-internet]');
+  if (raiz) iniciaSemInternet(raiz);
+</script>

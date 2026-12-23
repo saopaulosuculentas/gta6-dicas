@@ -1,6 +1,6 @@
 ---
 nome: "Bellville"
-titulo_seo: "Bellville no GTA 6: a casa do OVNI e o que mais tem"
+titulo_seo: "Onde fica Bellville no GTA 6: mapa e o que tem lá"
 resumo: "Bellville é uma cidadezinha do condado de Leonard, logo ao norte de Vice City, no GTA 6. É onde fica a casa do OVNI de San Andreas, com meteorito e carta colecionável, e uma garagem barata."
 tipo: lugar
 status: confirmado
@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-localizacao-carros-randy-edjogos.ghtml", titulo: "GTA 6 | Localização dos carros do Randy: saiba onde encontrar e dicas", data: "2026-11-23T00:02:00-03:00" }
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "0:00", data: "2026-11-18T22:01:31-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-22T21:14:00-03:00"
 historico:
+  - { data: "2026-12-22T21:14:00-03:00", nota: "Entrou o mapa do lugar." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Onde fica Bellville no GTA 6?", r: "No sul do condado de Leonard, logo ao norte de Vice City e do condado de Vice-Dale." }

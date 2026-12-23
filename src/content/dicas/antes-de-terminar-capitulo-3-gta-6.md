@@ -46,11 +46,11 @@ O Caspahz, o RageGamingVideos e o Modo Secreto mostram a mesma arma. O Caspahz c
 
 ## 2. Não recuse o Halifax de vez
 
-Na missão **Dubious Providence**, a segunda da história do capítulo 3, o **Halifax** quer sua estátua num antiquário em **Capri** e oferece um relógio em troca.
+Na missão **Dubious Provenance**, a 4ª da história do capítulo 3, o **Halifax** quer sua estátua num antiquário em **Capri** e oferece um relógio em troca.
 
 - **Se recusar,** a missão some. Mas dá para **ligar de volta** para ele enquanto o capítulo 3 não acabar, segundo o KhrazeGaming. O Caspahz diz que é só continuar ligando até o Jason e a Lucia decidirem ir atrás dele.
 - **Se fechar o capítulo sem ligar,** perde a missão de vez, com o que ela dá.
-- **O prêmio,** segundo o KhrazeGaming: dinheiro, o **relógio Crowax** e um **Vapid Hustler**, um hot rod com o motor à mostra. O ABTW e o Modo Secreto também ganharam o **hot rod** e cerca de **US$ 2.500 em joias**. O Modo Secreto avisa que um canal diz o contrário: que recusar encerra a missão. Na dúvida, aceite de primeira.
+- **O prêmio,** segundo o KhrazeGaming: dinheiro, o **relógio Crowex** e um **Vapid Hustler**, um hot rod com o motor à mostra. O ABTW e o Modo Secreto também ganharam o **hot rod** e cerca de **US$ 2.500 em joias**. O Modo Secreto avisa que um canal diz o contrário: que recusar encerra a missão. Na dúvida, aceite de primeira.
 
 Quando o jogo perguntar se você confia nele, o Caspahz recomenda **confiar**. Veja mais em [Benedict Halifax](../estatua-benedict-halifax-gta-6/).
 

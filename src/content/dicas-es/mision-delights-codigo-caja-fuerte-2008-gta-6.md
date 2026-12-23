@@ -67,7 +67,7 @@ Los dos caminos terminan en el robo y pagan lo mismo. Lo que cambia, según Powe
 
 Si solo quieres el golpe, di que no. PC Gamer cree que las dos versiones valen la pena, pero que ayudar es **la más graciosa**, sobre todo por la reacción de Lucia.
 
-¿Quieres ver las dos? GTA 6 no deja repetir una misión terminada, así que guarda la partida a mano antes de entrar al club.
+¿Quieres ver las dos? GTA 6 no deja [repetir una misión terminada](../repetir-misiones-gta-6/), así que [guarda la partida a mano](../como-guardar-la-partida-gta-6/) antes de entrar al club.
 
 ## Más códigos de caja fuerte
 

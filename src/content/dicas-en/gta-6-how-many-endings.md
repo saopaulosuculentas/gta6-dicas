@@ -15,14 +15,15 @@ fontes:
   - { tipo: youtube, canal: "Survitt Studios", url: "https://www.youtube.com/watch?v=c7c2C3Z17JY", titulo: "GTA 6: 8 Things You MUST Do In Chapter 5 (Best Ending)", minuto: "2:50", data: "2026-11-26T23:00:17-03:00" }
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "3:54", data: "2026-11-24T18:41:04-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-22T21:15:00-03:00"
 historico:
+  - { data: "2026-12-22T21:15:00-03:00", nota: "Fixed the criminal profile question, which contradicted the text, and the statue note, with what PowerPyx says." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Added the third best-ending condition: Jason and Lucia both on the Professional criminal profile (Survitt Studios and GTA6Digest)." }
   - { data: "2026-11-20T10:44:00-03:00", nota: "Published as confirmed: ending count and what drives it from GameSpot; scene variations from GamesRadar+; Kotaku saw two different endings." }
 perguntas:
   - { p: "How many endings does GTA 6 have?", r: "At least 4, based on reviewers and players who have finished it, as reported by GameSpot. Rockstar confirmed there's more than one." }
   - { p: "How do you get the best ending in GTA 6?", r: "According to GameSpot, reach the finale with Jason and Lucia at the top relationship level and the couple's savings maxed out at $2 million." }
-  - { p: "Does the criminal profile affect the GTA 6 ending?", r: "Nobody knows yet. Some players think so, but no source has confirmed it." }
+  - { p: "Does the criminal profile affect the GTA 6 ending?", r: "It looks that way. Survitt Studios and GTA6Digest list both characters on the Professional profile as a condition for the best ending. Rockstar hasn't confirmed it." }
   - { p: "Can you see another ending without starting over?", r: "Yes. After the credits, the game takes you back to just before the final mission, and its marker stays on the map." }
 ---
 
@@ -56,8 +57,8 @@ To raise the relationship, see [Jason and Lucia's romance guide](../gta-6-romanc
 
 ## What isn't confirmed yet
 
-- **Criminal profile.** Some players think each character's [criminal profile](../gta-6-criminal-profile-explained/) counts too, since it shifts depending on whether you kill or spare people. Nobody knows yet whether it touches the ending.
-- **Mission choices.** GameSpot says some story decisions could matter at the end, such as [whether you give the statue to Benedict Halifax](../gta-6-benedict-halifax-statue/). That hasn't been confirmed either.
+- **How much the criminal profile weighs.** Two channels list a clean [criminal profile](../gta-6-criminal-profile-explained/) among the best-ending conditions, but Rockstar hasn't confirmed it, and nobody has shown what happens when that's the only one you miss.
+- **Mission choices.** GameSpot says some story decisions could matter at the end, such as [whether you give the statue to Benedict Halifax](../gta-6-benedict-halifax-statue/). On the statue, PowerPyx says the choice has no impact on the story outcome, because you get it back either way.
 
 ## Scenes change along the way, too
 

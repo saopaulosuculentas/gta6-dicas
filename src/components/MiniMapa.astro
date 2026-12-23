@@ -1,0 +1,50 @@
+---
+// Pedaço do mapa de Leonida com os lugares desta página marcados. Imagem pronta, feita por agente/mini_mapas.py.
+import { MAPA } from '../lib/mapaPontos';
+import indice from '../data/mini-mapas.json';
+import type { Lang } from '../lib/i18n';
+import { ABAS } from '../lib/estilo';
+import { u } from '../lib/util';
+interface Props { chave?: string | null; lang: Lang; lugar: 'antes' | 'depois' }
+const { chave, lang, lugar } = Astro.props;
+const item = chave ? (indice as Record<string, { marca: string; pontos: string[] }>)[chave] : undefined;
+const pontos = item ? item.pontos.map((id) => MAPA.pontos.find((p) => p.id === id)).filter((p) => !!p) : [];
+// Poucos lugares: o mapa vem antes do texto. Lista grande: depois, para não empurrar a resposta para baixo.
+const mostra = pontos.length > 0 && (pontos.length <= 3 ? 'antes' : 'depois') === lugar;
+const L = <T,>(t: { pt: T; en: T; es: T }) => t[lang];
+const numera = pontos.length > 1 && pontos.length <= 12;
+const mapa = u(ABAS.mapa[lang]);
+const alt = pontos.length <= 3
+  ? L({ pt: 'Mapa do GTA 6 mostrando: ', en: 'GTA 6 map showing: ', es: 'Mapa de GTA 6 que muestra: ' }) + pontos.map((p) => `${p.titulo[lang]} (${p.bairro})`).join(', ')
+  : L({ pt: `Mapa do GTA 6 com ${pontos.length} lugares marcados`, en: `GTA 6 map with ${pontos.length} spots marked`, es: `Mapa de GTA 6 con ${pontos.length} lugares marcados` });
+---
+
+{mostra && item && (
+  <figure class="mini-mapa">
+    <a href={`${mapa}#p-${pontos[0].id}`} aria-label={L({ pt: 'Abrir no mapa interativo', en: 'Open in the interactive map', es: 'Abrir en el mapa interactivo' })}>
+      <img src={u(`/img/mini-mapa/${chave}.webp?v=${item.marca}`)} alt={alt} width="960" height="540" loading="lazy" decoding="async" />
+    </a>
+    <figcaption>
+      {pontos.length <= 12 && (
+        <ol class:list={['mini-mapa__lista', { 'mini-mapa__lista--um': !numera }]}>
+          {pontos.map((p) => (<li><a href={`${mapa}#p-${p.id}`}>{p.titulo[lang]}</a> <small>{p.bairro}{p.condado ? `, ${p.condado}` : ''}</small></li>))}
+        </ol>
+      )}
+      <p>
+        {L({ pt: 'O alfinete marca a área, não o ponto exato. Mapa: Rockstar Games.', en: 'The pin marks the area, not the exact spot. Map: Rockstar Games.', es: 'El marcador señala la zona, no el punto exacto. Mapa: Rockstar Games.' })}{' '}
+        <a href={`${mapa}#p-${pontos[0].id}`}>{L({ pt: 'Abrir no mapa interativo', en: 'Open in the interactive map', es: 'Abrir en el mapa interactivo' })}</a>
+      </p>
+    </figcaption>
+  </figure>
+)}
+
+<style>
+  .mini-mapa { margin: 1.4rem 0; border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; background: var(--placa); }
+  .mini-mapa img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .mini-mapa figcaption { padding: 0.8rem 1rem 0.9rem; font-size: 0.92rem; }
+  .mini-mapa__lista { margin: 0 0 0.6rem; padding-left: 1.4rem; display: grid; gap: 0.3rem 1.6rem; }
+  .mini-mapa__lista--um { list-style: none; padding-left: 0; }
+  .mini-mapa__lista small { opacity: 0.75; }
+  .mini-mapa p { margin: 0; opacity: 0.85; }
+  @media (min-width: 640px) { .mini-mapa__lista:not(.mini-mapa__lista--um) { grid-template-columns: 1fr 1fr; } }
+</style>

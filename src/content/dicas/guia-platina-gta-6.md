@@ -68,7 +68,7 @@ Estes saem rápido e não dependem do fim da história:
 | **Capital Offense** | Com o **clonador de chave** (capítulo 3), roube a **Banshee azul** da concessionária do sul de Vice City e saia **atravessando a vitrine** |
 | **Sneakthief** | Depois das [joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/), roube uma joalheria pelos fundos com a snap gun, sem ser visto. Faça antes do Retail Therapy |
 | **Retail Therapy** | Roube 3 lojas seguidas com o parceiro sem perder o nível de procurado. Veja o [guia do Retail Therapy](../trofeu-retail-therapy-gta-6/) |
-| **Let's Go Bowling** | No **Kingpin Bowling**, pegue os 3 objetos de valor: o relógio, a escopeta **Gutterball** e o cofre (senha **0300**). Veja a [senha do boliche](../senha-cofre-boliche-gta-6/) |
+| **Let's Go Bowling** | No **Kingpin Bowling**, pegue os 3 objetos de valor: o relógio, a escopeta **Gutterland Moreland 850** e o cofre (senha **0300**). Veja a [senha do boliche](../senha-cofre-boliche-gta-6/) |
 | **Ten Pin** | De moto, derrube **10 pedestres com chutes** em até 60 segundos. Faça em lugar cheio, como Ocean Beach |
 | **Bad Luck, I Guess** | Depois da missão **Credit Check** (capítulo 3), volte com a **Lucia sozinha** à **Payday Loans de Little Cuba**, roube de novo e fuja **a pé** |
 

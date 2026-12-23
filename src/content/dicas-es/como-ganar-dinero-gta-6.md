@@ -51,8 +51,8 @@ WiLLiSGaming, que ya pasó el capítulo 2, avisa que **tu efectivo vuelve a cero
 | Método | Pago mostrado | Fuente |
 |---|---|---|
 | [Entregas de Pilot Pete](../mision-avion-de-pete-codigo-3718-gta-6/) (capítulo 4) | $10,000 a $20,000 | PC Gamer |
-| Robar una tienda por atrás (capítulo 3) | $6,000 a $15,000 | PC Gamer |
-| Vender autos robados (desde el capítulo 2) | $1,000 a $20,000 | PC Gamer |
+| [Robar una tienda](../como-robar-tiendas-gta-6/) por atrás (capítulo 3) | $6,000 a $15,000 | PC Gamer |
+| [Vender autos robados](../como-vender-autos-gta-6/) (desde el capítulo 2) | $1,000 a $20,000 | PC Gamer |
 | Robar a otros criminales mientras huyen | $1,000 a $15,000 | PC Gamer |
 | Derby de demolición en Ambrosia Raceway | $3,800 a $6,300 por victoria | PC Gamer |
 | Una tarjeta rara en una casa de empeño | $6,000 | LoDj1c |

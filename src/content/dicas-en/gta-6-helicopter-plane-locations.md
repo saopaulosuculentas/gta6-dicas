@@ -15,12 +15,14 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "3:28", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T20:02:00-03:00"
+atualizado_em: "2026-12-22T21:14:00-03:00"
 historico:
+  - { data: "2026-12-22T21:14:00-03:00", nota: "Added a section on the helicopter and planes near Port Gellhorn." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Added a link to the aircraft cheats." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmed: PowerPyx also says the helipads on the map almost always have a helicopter and that stealing at the airport brings fighter jets. Added 5 of its spots and the elevator route. The page says which spots have one source." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: locations read off the in-game map shown in LunarGaming's video, which only has commentary in the intro. ZoneX backs up the crop duster tip." }
 perguntas:
+  - { p: "Where is the helicopter in Port Gellhorn in GTA 6?", r: "On the airstrip south of town, next to a plane, according to PowerPyx. The grass airfield to the east has the crop duster instead." }
   - { p: "Where can you get a helicopter without the cops in GTA 6?", r: "At any helipad marked on the map, like the pier in Southwind or the north tip of Vice Beach. LunarGaming says they almost always have a helicopter and nobody calls the police." }
   - { p: "Where is the crop duster in GTA 6?", r: "On a grass airfield east of Port Gellhorn, with the McKittrick Farm logo on the plane. Someone there asks if you're there for a dusting job." }
   - { p: "Does stealing a plane at the airport give you a wanted level in GTA 6?", r: "Yes. LunarGaming says the international airport, the military base and the lifeguard stations all get you wanted." }
@@ -53,6 +55,13 @@ A few more spots show up without a readable name on the map:
 - an airstrip on an island with a beach, home to a black and orange stunt plane with **Black Dragon** painted on the wings;
 - a seaplane base with a hangar and a dock;
 - a helipad with a **Bottcher Buzzard**. Climbing in made the game show a **Military Vehicles 1/8** counter.
+
+## Port Gellhorn: helicopter and planes
+
+Two different airstrips serve the town, and people mix them up:
+
+- **South of Port Gellhorn:** PowerPyx puts a **helicopter and a plane side by side** on this airstrip. If you want a helicopter near town, start here.
+- **East of Port Gellhorn:** the grass airfield with the **McKittrick Farm crop duster**. LunarGaming's video shows a plane there, not a helicopter.
 
 ## Where not to go
 

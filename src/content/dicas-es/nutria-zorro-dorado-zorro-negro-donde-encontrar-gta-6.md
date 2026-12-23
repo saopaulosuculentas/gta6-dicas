@@ -78,4 +78,4 @@ Es tan raro como el dorado, huye todavía más rápido y su pelo oscuro se pierd
 
 ## Después de estos tres
 
-Son 15 encargos en total y todos cuentan para el 100%. Los animales que más pagan están en [animales legendarios](../animales-legendarios-gta-6/). Para otras formas de juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+Son 15 encargos en total y todos cuentan para [el 100%](../checklist-100-por-ciento-gta-6/). Los animales que más pagan están en [animales legendarios](../animales-legendarios-gta-6/). Para otras formas de juntar dinero, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).

@@ -57,7 +57,7 @@ It won't work if the car is **too heavy**, you run out of **stamina**, or you're
 
 ## Sit anywhere
 
-On foot, **hold Circle**. On grass or sand your character **sits down**; elsewhere they rest on one foot; near a wall, they **lean** on it. No gameplay reason, but great for watching the beach or a campfire at night.
+On foot, **hold Circle**. On grass or sand your character **sits down**; elsewhere they rest on one foot; near a wall, they **lean** on it. It can work on a parked car too: see [how to lean on a car](../gta-6-lean-on-car/). No gameplay reason, but great for watching the beach or a campfire at night.
 
 ## Your car has its own menu
 

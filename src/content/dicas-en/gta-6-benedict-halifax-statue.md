@@ -1,6 +1,6 @@
 ---
 titulo: "Should You Give the Statue to Benedict Halifax in GTA 6?"
-titulo_seo: "Give or Reject the Statue in GTA 6? What Happens Next"
+titulo_seo: "GTA 6: Give the Statue or Not? What You Can Miss for Good"
 descricao_seo: "Give Benedict Halifax the statue: rejecting costs you his Crowex watch and can lock parts 2 and 3. What happens next, trust him or not, and kill or spare."
 resumo: "Give Benedict Halifax the statue. He runs off with it, you chase him down and get it back either way, but rejecting costs you his watch and can lock parts 2 and 3 of the mission."
 categoria: guias

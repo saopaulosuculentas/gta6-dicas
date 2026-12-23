@@ -45,4 +45,4 @@ cortes: []
 | Sin suscripción | Compras horas de nube cuando las necesites |
 | Gratis con anuncios | No pagas por las horas, pero ves anuncios |
 
-En los tres casos tienes que haber comprado el juego. La copia de **PS5** no sirve aquí, porque el servicio es de Xbox.
+En los tres casos tienes que haber comprado el juego. La copia de **PS5** no sirve aquí, porque el servicio es de Xbox. Las demás plataformas están en [dónde se puede jugar GTA 6](../gta-6-ps4-xbox-one-pc/).

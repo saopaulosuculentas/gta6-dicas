@@ -3,7 +3,7 @@ import { linkAba } from './estilo';
 import { u } from './util';
 import { tr, type Lang } from './i18n';
 import { ROTAS_REGIAO } from './regioes';
-import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA } from './rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ } from './rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 export type Ferramenta = { id: string; href: string; nome: string; texto: string; busca: string[] };
@@ -243,6 +243,28 @@ export function ferramentas(lang: Lang): Ferramenta[] {
       es: 'Los 61 trucos y las claves fijas en hasta 2 páginas, para imprimir o guardar en PDF.',
     }),
     busca: L({ pt: ['imprimir codigos', 'pdf codigos', 'folha'], en: ['printable cheats', 'cheats pdf', 'cheat sheet'], es: ['imprimir trucos', 'trucos pdf', 'hoja'] }),
+  },
+  {
+    id: 'que-codigo',
+    href: u(ROTAS_QUE_CODIGO[lang]),
+    nome: L({ pt: 'Que código é este?', en: 'What cheat is this?', es: '¿Qué truco es este?' }),
+    texto: L({
+      pt: 'Digite as setas que você viu num vídeo e descubra qual código é e como liberar.',
+      en: 'Enter the arrows you saw in a video to find out which cheat it is and how to unlock it.',
+      es: 'Escribe las flechas que viste en un video y descubre qué truco es y cómo se desbloquea.',
+    }),
+    busca: L({ pt: ['que codigo e este', 'identificar codigo', 'sequencia'], en: ['identify cheat', 'what cheat', 'sequence'], es: ['que truco es', 'identificar truco', 'secuencia'] }),
+  },
+  {
+    id: 'quiz',
+    href: u(ROTAS_QUIZ[lang]),
+    nome: L({ pt: 'Quiz do GTA 6', en: 'GTA 6 quiz', es: 'Quiz de GTA 6' }),
+    texto: L({
+      pt: 'Dez perguntas sobre mapa, senhas e códigos, sem final da história.',
+      en: 'Ten questions on the map, safe codes and cheats, with no ending spoilers.',
+      es: 'Diez preguntas sobre el mapa, las claves y los trucos, sin spoilers del final.',
+    }),
+    busca: L({ pt: ['quiz', 'perguntas', 'teste'], en: ['quiz', 'trivia', 'test'], es: ['quiz', 'preguntas', 'trivia'] }),
   },
   {
     id: 'incorporar',

@@ -64,3 +64,9 @@ export const ROTAS_TREINO = { pt: '/treinar-codigos/', en: '/en/cheat-trainer/',
 
 /** Folha para imprimir ou salvar em PDF: códigos e senhas fixas. */
 export const ROTAS_FOLHA = { pt: '/codigos-para-imprimir/', en: '/en/printable-cheat-sheet/', es: '/es/trucos-para-imprimir/' } as const;
+
+/** "Que código é este?": busca o código pela sequência de setas. */
+export const ROTAS_QUE_CODIGO = { pt: '/que-codigo-e-este/', en: '/en/identify-cheat/', es: '/es/que-truco-es/' } as const;
+
+/** Quiz do GTA 6: 10 perguntas sorteadas. */
+export const ROTAS_QUIZ = { pt: '/quiz-gta-6/', en: '/en/gta-6-quiz/', es: '/es/quiz-gta-6/' } as const;

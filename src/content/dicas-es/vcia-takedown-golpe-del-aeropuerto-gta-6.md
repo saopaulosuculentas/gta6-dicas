@@ -84,6 +84,6 @@ Solo el perfil criminal, y las fuentes le dan nombres distintos. Para GamesRadar
 - **Francisco's LMG 6**, si la tomaste.
 - **Trofeo Hi-Jacked**, según PowerPyx. Está en la [lista de trofeos](../lista-de-trofeos-gta-6/).
 - **Camiseta negra "He's my Swolemate"** para Lucia, según GamesRadar+.
-- **Bóvedas de banco:** Yasmani te llama para That's Where The Money Is..., que te enseña el primer robo. Más formas de ganar en [cómo ganar dinero](../como-ganar-dinero-gta-6/).
+- **[Bóvedas de banco](../como-robar-bovedas-de-banco-gta-6/):** Yasmani te llama para That's Where The Money Is..., que te enseña el primer robo. Más formas de ganar en [cómo ganar dinero](../como-ganar-dinero-gta-6/).
 
 Poco después viene otra decisión, llamar a Valentina o esperar. La explicamos en [decisiones y finales](../../decisiones-y-finales/).

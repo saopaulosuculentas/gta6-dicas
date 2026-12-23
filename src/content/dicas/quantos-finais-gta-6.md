@@ -17,15 +17,16 @@ fontes:
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "3:54", data: "2026-11-24T18:41:04-03:00" }
   - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "7:21", data: "2026-11-25T15:30:25-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-22T21:15:00-03:00"
 historico:
+  - { data: "2026-12-22T21:15:00-03:00", nota: "Corrigida a pergunta sobre o perfil criminal, que contradizia o texto, e a parte da estátua, com o que diz o PowerPyx." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Entrou a terceira condição do melhor final: Jason e Lucia no perfil criminal Professional (Survitt, GTA6Digest e Doguinho_GTA)." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Entrou o TechTudo de 24/11: 7 finais já descobertos, 4 mais comuns, e as condições ainda não estão claras; perfis Psycho e Irredeemable ligados a finais ruins." }
   - { data: "2026-11-20T10:44:00-03:00", nota: "Publicada confirmada: número de finais e o que pesa neles pelo GameSpot; variações de cena pelo GamesRadar+; o Kotaku viu dois finais diferentes." }
 perguntas:
   - { p: "Quantos finais tem o GTA 6?", r: "Pelo menos 4, segundo jogadores e jornalistas que já zeraram, citados pelo GameSpot. A Rockstar confirmou que existe mais de um." }
   - { p: "Como pegar o melhor final do GTA 6?", r: "Segundo o GameSpot, chegue ao final com Jason e Lucia no nível mais alto de relacionamento e com a poupança do casal no máximo, de US$ 2 milhões." }
-  - { p: "O perfil criminal muda o final do GTA 6?", r: "Ainda não se sabe. Jogadores desconfiam que sim, mas nenhuma fonte confirmou." }
+  - { p: "O perfil criminal muda o final do GTA 6?", r: "Tudo indica que sim. Survitt Studios, GTA6Digest e Doguinho_GTA põem Jason e Lucia no perfil Professional como condição do melhor final. A Rockstar não confirmou." }
   - { p: "Dá para ver outro final sem começar o jogo de novo?", r: "Dá. Depois dos créditos, o jogo volta para antes da missão final, e o marcador dela continua no mapa." }
 ---
 
@@ -61,8 +62,8 @@ Para subir o relacionamento, veja [relacionamento entre Jason e Lucia](../relaci
 
 ## O que ainda não está confirmado
 
-- **Perfil criminal.** Jogadores desconfiam que o [perfil criminal](../perfil-criminal-honra-gta-6/) de cada um também conte, porque ele muda conforme você mata ou poupa gente. Ninguém sabe ainda se isso mexe no final.
-- **Escolhas nas missões.** O GameSpot diz que é possível que algumas decisões da história pesem no fim, como [dar ou não a estátua para o Benedict Halifax](../estatua-benedict-halifax-gta-6/). Também não foi confirmado.
+- **Quanto o perfil criminal pesa.** Três canais colocam o [perfil criminal](../perfil-criminal-honra-gta-6/) limpo entre as condições do melhor final, mas a Rockstar não confirmou, e ninguém mostrou ainda o que acontece se só essa condição faltar.
+- **Escolhas nas missões.** O GameSpot diz que é possível que algumas decisões da história pesem no fim, como [dar ou não a estátua para o Benedict Halifax](../estatua-benedict-halifax-gta-6/). No caso da estátua, o PowerPyx diz que a escolha não muda o rumo da história, porque ela volta para você de qualquer jeito.
 
 ## Cenas que mudam no caminho
 

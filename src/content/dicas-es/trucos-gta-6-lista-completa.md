@@ -33,7 +33,7 @@ perguntas:
   - { p: "¿Puedo guardar después de usar un truco en GTA 6?", r: "No. Usar un truco desactiva el guardado, los trofeos y los logros hasta que salgas del juego." }
 ---
 
-GTA 6 tiene **61 trucos** para PS5 y Xbox Series X|S. Pero no funcionan desde el inicio: primero tienes que **terminar la historia principal**, y después cada truco se desbloquea con su propio reto. Abajo está la lista completa, con la secuencia de botones de cada uno y lo que necesitas hacer para desbloquearlo.
+GTA 6 tiene **61 trucos** para PS5 y [Xbox Series X|S](../gta-6-ps4-xbox-one-pc/). Pero no funcionan desde el inicio: primero tienes que **[terminar la historia principal](../cuanto-dura-gta-6/)**, y después cada truco se desbloquea con su propio reto. Abajo está la lista completa, con la secuencia de botones de cada uno y lo que necesitas hacer para desbloquearlo.
 
 **Las 61 secuencias están aquí y todas están confirmadas** en más de una fuente: GamesRadar+, PowerPyx y PC Gamer, el video de Sernando, que usa los 61 en el juego, y el de Incredilags, que muestra el menú de trucos del propio juego (ahí comprobamos 59; Borracho y Foco ilimitado coinciden en las otras fuentes).
 

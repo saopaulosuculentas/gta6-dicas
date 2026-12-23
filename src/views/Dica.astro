@@ -7,6 +7,7 @@ import Botoes from '../components/Botoes.astro';
 import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
 import VideoNoPonto from '../components/VideoNoPonto.astro';
+import MiniMapa from '../components/MiniMapa.astro';
 import Figura from '../components/Figura.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import BarraSocial from '../components/BarraSocial.astro';
@@ -159,7 +160,11 @@ const jsonld = [
       {mostraCalc && <CalculadoraDinheiro lang={lang} />}
       <ChamadaFerramenta lang={lang} slug={slugPt(dica) ?? slugPagina} />
 
+      <MiniMapa chave={raiz} lang={lang} lugar="antes" />
+
       <article class="texto" data-checklist={d.checklist ? `${lang}:${slugPagina}` : undefined}><Content /></article>
+
+      <MiniMapa chave={raiz} lang={lang} lugar="depois" />
 
       {mostraHub && hub && (
         <a class="ir-hub" href={linkDica(hub)}>

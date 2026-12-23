@@ -40,7 +40,7 @@ LunarGaming y MrDalekJD la juegan en video, y GTABase tiene el mismo paso a paso
 
 1. Busca la escena: **patrullas alrededor de un hombre con traje de zorro**.
 2. Acércate y **ofrécele que suba** rápido. Si tardas o te vas, la policía le dispara y la misión desaparece.
-3. Al subir te ganas un **nivel de búsqueda**. No intentes perder a la policía tú solo: Chase te manda a un **estacionamiento** cercano donde esperan sus amigos. En el video de LunarGaming está en **Del Rio Boulevard**.
+3. Al subir te ganas un **nivel de búsqueda**. No intentes [perder a la policía](../como-escapar-de-la-policia-gta-6/) tú solo: Chase te manda a un **estacionamiento** cercano donde esperan sus amigos. En el video de LunarGaming está en **Del Rio Boulevard**.
 4. Entrar al estacionamiento **borra tu nivel de búsqueda**, según GTABase. Después de un enfrentamiento, uno de los furries se lleva **tu auto** para distraer a las patrullas.
 5. **Maneja la camioneta** con el grupo hasta su escondite, una mansión. GTABase y MrDalekJD la ubican en **Starfish Island**. Maneja con calma para no llamar la atención.
 6. Al llegar, todavía en la camioneta, Chase te ofrece **dinero o su arma**. Elige la **Furry DW-9**. GTABase dice que si no eliges nada, te quedas con el arma.
@@ -55,7 +55,7 @@ Quédate con el arma. La oferta en efectivo cambia entre las fuentes: **12 500 d
 
 - **El escondite queda abierto.** GTABase dice que puedes volver y tomar armas, munición y chaleco de la armería de los furries.
 - **Si pierdes el arma después de tomarla**, la recuperas en el casillero de Ammu-Nation o en la cajuela de tu auto.
-- Esta misión está en la lista de [armas legendarias que se pierden para siempre](../armas-legendarias-que-se-pierden-gta-6/). Haz un guardado manual antes, por si acaso.
+- Esta misión está en la lista de [armas legendarias que se pierden para siempre](../armas-legendarias-que-se-pierden-gta-6/). Haz un [guardado manual](../como-guardar-la-partida-gta-6/) antes, por si acaso.
 
 ## Mira también
 

@@ -12,6 +12,8 @@ const REGRAS: [RegExp, string][] = [
   [/garagens-|como-ganhar-dinheiro|calculadora-de-dinheiro|poupanca|buckme/, 'planejador'],
   [/preco-edicoes|gta-6-fps|roda-no-ps4|bonus-edicao/, 'edicoes'],
   [/^checklist-100/, 'meu-jogo'],
+  [/^lista-supostos-codigos|^codigos-gta-6-como-usar/, 'que-codigo'],
+  [/^mapa-gta-6-regioes|^personagens-gta-6|^recursos-escondidos/, 'quiz'],
   [/^codigos?-|^todos-os-codigos/, 'treino'],
 ];
 const id = REGRAS.find(([r]) => r.test(slug))?.[1];

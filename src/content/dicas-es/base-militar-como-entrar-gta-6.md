@@ -80,7 +80,7 @@ Haz un **guardado extra antes de entrar**. Con el sistema de perfil criminal de 
 
 Antes de ir, TGG sugiere:
 
-- comprar **chaleco antibalas** en Ammu-Nation (hasta 3, en el mostrador, en Equipment);
+- comprar **[chaleco antibalas](../donde-conseguir-chaleco-antibalas-gta-6/)** en Ammu-Nation (hasta 3, en el mostrador, en Equipment);
 - llevar **Zombix** y **adrenalina** para curarte en el camino;
 - **guardar la partida**, porque si mueres con efectivo encima, lo pierdes.
 
@@ -88,4 +88,4 @@ Una vez adentro, los militares intentan **encerrarte**: ve directo a los jets. E
 
 Si te ven dentro de la base, ganas **nivel de búsqueda** y empieza un tiroteo inmediato. El plan: entra por la rampa, ve directo al vehículo que quieres y vete. Si tomaste el jet, vuela bajo para que te vean menos.
 
-Si solo quieres un avión para explorar, en Southwind, justo al lado de la base, hay hidroaviones y un helicóptero que nadie vigila: mira [dónde conseguir helicóptero y avión](../helicoptero-avion-donde-conseguir-gta-6/).
+Si solo quieres un avión para explorar, en Southwind, justo al lado de la base, hay [hidroaviones y un helicóptero](../primer-avion-y-helicoptero-gta-6/) que nadie vigila: mira [dónde conseguir helicóptero y avión](../helicoptero-avion-donde-conseguir-gta-6/).

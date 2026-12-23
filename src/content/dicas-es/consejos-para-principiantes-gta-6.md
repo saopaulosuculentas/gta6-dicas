@@ -67,7 +67,7 @@ GTA 6 cambia mucho respecto a GTA 5, y algunos de esos cambios te cuestan caro s
 
 ## Equipo gratis al principio
 
-Puedes ir bien armado sin gastar mucho. Cerca del inicio hay rifles de francotirador, un [lanzacohetes](../lanzacohetes-ubicacion-gta-6/), [armas únicas](../armas-unicas-ubicaciones-gta-6/) y bolsas de dinero escondidas, como la del [almacén del inicio](../almacen-dinero-rifle-inicio-gta-6/). Y antes de cualquier tiroteo, ponte chaleco antibalas.
+Puedes ir bien armado sin gastar mucho. Cerca del inicio hay rifles de francotirador, un [lanzacohetes](../lanzacohetes-ubicacion-gta-6/), [armas únicas](../armas-unicas-ubicaciones-gta-6/) y bolsas de dinero escondidas, como la del [almacén del inicio](../almacen-dinero-rifle-inicio-gta-6/). Y antes de cualquier tiroteo, ponte [chaleco antibalas](../donde-conseguir-chaleco-antibalas-gta-6/).
 
 ## Policía y tiempo
 
@@ -76,7 +76,7 @@ Puedes ir bien armado sin gastar mucho. Cerca del inicio hay rifles de francotir
 
 ## La relación con Lucia
 
-Es opcional: ella es tu compañera de crimen de cualquier manera. Si quieres mejorar la relación, contesta sus llamadas, arregla la casa (los escalones, la cerca del patio, el balcón, la pintura de la recámara) y lleva algo de efectivo cuando la recojas para poder invitarle una cerveza. Otra forma de subirla es [el árbol Old Goliath](../arbol-old-goliath-relacion-gta-6/).
+Es opcional: ella es tu compañera de crimen de cualquier manera. Si quieres [mejorar la relación](../relacion-jason-y-lucia-gta-6/), contesta sus llamadas, arregla la casa (los escalones, la cerca del patio, el balcón, la pintura de la recámara) y lleva algo de efectivo cuando la recojas para poder invitarle una cerveza. Otra forma de subirla es [el árbol Old Goliath](../arbol-old-goliath-relacion-gta-6/).
 
 Arekkz Gaming cuenta **cinco arreglos** en la casa, y cada uno le da un empujón a la relación:
 

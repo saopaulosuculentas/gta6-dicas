@@ -52,7 +52,7 @@ La palabra importante es **líneas** (strands): un mismo extraño puede tener m�
 
 ## Las 8 que cuentan
 
-PowerPyx y Jojo Gaming Guides llegaron a la **misma lista de 8**. No todo favor cuenta: según PowerPyx, las líneas de Moses, Tyrone, Yasmani, Andy, Billy y Eddie **no cuentan** como extraños. Todas siguen disponibles después de la historia.
+PowerPyx y Jojo Gaming Guides llegaron a la **misma lista de 8**. No todo favor cuenta: según PowerPyx, las líneas de Moses, Tyrone, Yasmani, Andy, Billy y Eddie **no cuentan** como extraños. Todas siguen disponibles [después de la historia](../seguir-jugando-despues-del-final-gta-6/).
 
 | Extraño | Misiones | Cuándo se abre, según Jojo |
 |---|---|---|

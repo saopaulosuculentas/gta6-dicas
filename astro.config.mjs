@@ -11,6 +11,10 @@ const CAT_EN = { cheats: 'codigos', 'easter-eggs': 'easter-eggs', 'secrets-and-l
 const CAT_ES = { trucos: 'codigos', 'easter-eggs': 'easter-eggs', 'secretos-y-ubicaciones': 'segredos-e-locais', dinero: 'dinheiro', consejos: 'dicas', guias: 'guias' };
 const atualizacoes = {};
 const categoriaDe = {};
+// Imagens de cada dica (quadros e mini mapa), para a busca por imagens do Google.
+const imagensDe = {};
+const miniMapas = JSON.parse(readFileSync(new URL('./src/data/mini-mapas.json', import.meta.url), 'utf8'));
+const endImg = (arq) => new URL(`${temDominio ? '' : SITE.provisorio.base}/img/${arq}`, temDominio ? SITE.dominio : SITE.provisorio.site).href;
 for (const [pasta, prefixo] of [['./src/content/dicas/', ''], ['./src/content/dicas-en/', 'en:'], ['./src/content/dicas-es/', 'es:']]) {
   const url = new URL(pasta, import.meta.url);
   let arquivos = [];
@@ -23,6 +27,13 @@ for (const [pasta, prefixo] of [['./src/content/dicas/', ''], ['./src/content/di
     const slug = prefixo + arq.replace(/\.md$/, '');
     if (data) atualizacoes[slug] = new Date(data);
     if (cat) categoriaDe[slug] = cat;
+    const cabeca = texto.split('\n---')[0];
+    const slugPt = prefixo ? cabeca.match(/^pt:\s*"([^"]+)"/m)?.[1] : slug;
+    const mini = slugPt && miniMapas[slugPt];
+    imagensDe[slug] = [
+      ...[...cabeca.matchAll(/arquivo:\s*"([^"]+)"/g)].map((m) => endImg(m[1])),
+      ...(mini ? [endImg(`mini-mapa/${slugPt}.webp?v=${mini.marca}`)] : []),
+    ];
   }
 }
 const maisRecente = (lista) => (lista.length ? new Date(Math.max(...lista.map((d) => d.getTime()))) : undefined);
@@ -53,6 +64,7 @@ export default defineConfig({
           item.lastmod = atualizacoes[dica].toISOString();
           item.priority = 0.8;
           item.changefreq = 'daily';
+          if (imagensDe[dica]?.length) item.img = imagensDe[dica].map((url) => ({ url }));
         } else if (categoria && porCategoria[categoria]) {
           item.lastmod = maisRecente(porCategoria[categoria]).toISOString();
           item.priority = 0.9;

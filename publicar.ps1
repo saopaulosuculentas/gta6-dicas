@@ -15,8 +15,9 @@ $exemplo = Get-ChildItem dist -Recurse -Filter *.html | Select-String -Pattern '
 if ($exemplo) { Write-Host "PAREI: tem dica de exemplo no site montado."; exit 1 }
 
 # 1) guarda o conteudo (branch main)
-git add -A
-if (git status --porcelain) { git commit -q -m $Mensagem -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" }
+for ($i = 0; $i -lt 30; $i++) { git add -A 2>$null; if ($LASTEXITCODE -eq 0) { break }; Start-Sleep -Seconds 1 }
+if ($LASTEXITCODE -ne 0) { Write-Host "PAREI: nao consegui guardar o conteudo (git add falhou 30 vezes)."; exit 1 }
+if (git status --porcelain) { git commit -q -m $Mensagem -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" }
 git push -q origin main
 if ($LASTEXITCODE -ne 0) { Start-Sleep -Seconds 8; git push -q origin main }
 if ($LASTEXITCODE -ne 0) { Write-Host "PAREI: nao consegui enviar para o GitHub (tentei duas vezes)."; exit 1 }

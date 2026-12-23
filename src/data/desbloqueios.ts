@@ -104,7 +104,7 @@ export const DESBLOQUEIOS: ItemDesbloqueio[] = [
     oQue: { pt: 'Pistola dourada Monty’s 1922, no chão da sala da sessão de fotos', en: 'Gold Monty’s 1922 pistol, on the floor of the photo shoot room', es: 'Pistola dorada Monty’s 1922, en el suelo de la sala de la sesión de fotos' } },
   { id: 'halifax', cap: 3, tipo: 'perde', dica: 'antes-de-terminar-capitulo-3-gta-6',
     oQue: { pt: 'Missão do Halifax (estátua, relógio e hot rod): se recusou, ligue de volta antes do capítulo acabar', en: 'Halifax’s mission (statue, watch and hot rod): if you refused, call him back before the chapter ends', es: 'Misión de Halifax (estatua, reloj y hot rod): si la rechazaste, vuelve a llamarle antes de que acabe el capítulo' },
-    quando: { pt: 'Missão Dubious Providence', en: 'Dubious Providence mission', es: 'Misión Dubious Providence' } },
+    quando: { pt: 'Missão Dubious Provenance', en: 'Dubious Provenance mission', es: 'Misión Dubious Provenance' } },
   { id: 'yago', cap: 3, tipo: 'perde', dica: 'antes-de-terminar-capitulo-3-gta-6',
     oQue: { pt: 'Race Against Yago tem ampulheta e some se o tempo acabar', en: 'Race Against Yago has an hourglass and disappears when time runs out', es: 'Race Against Yago tiene reloj de arena y desaparece si se acaba el tiempo' } },
 

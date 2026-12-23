@@ -1,6 +1,6 @@
 ---
 nome: "Bellville"
-titulo_seo: "Bellville in GTA 6: The UFO House and More"
+titulo_seo: "Where Is Bellville in GTA 6? Map and What to Do There"
 resumo: "Bellville is a small town in Leonard County, just north of Vice City, in GTA 6. It's home to the San Andreas UFO house, with a meteorite and a trading card inside, plus a cheap garage."
 tipo: lugar
 status: confirmado
@@ -21,15 +21,16 @@ fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=bCKm934JnY0", titulo: "50 GTA 6 Easter Eggs & Secrets!", minuto: "12:25", data: "2026-11-19T05:47:12-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-garage-locations-and-prices-in-gta-6/", titulo: "All Garage Locations And Prices In GTA 6", data: "2026-11-18T08:00:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-22T21:14:00-03:00"
 historico:
+  - { data: "2026-12-22T21:14:00-03:00", nota: "Added the map and the official spelling." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Where is Bellville in GTA 6?", r: "In southern Leonard County, just north of Vice City and Vice-Dale County." }
   - { p: "Where is the UFO house in GTA 6?", r: "In Bellville. It's a yellow house with a double garage and a for-sale sign. The front door won't open, but you can get in through the garage." }
 ---
 
-**Bellville** is a small town in **Leonard County**, north of [Vice City](../vice-city/). It's a little neighborhood of houses with white picket fences.
+**Bellville** is a small town in **Leonard County**, north of [Vice City](../vice-city/). It's a little neighborhood of houses with white picket fences. Rockstar's official map spells the name **Belville**, with one L in the middle.
 
 ## In the game
 

@@ -18,7 +18,7 @@ historico:
 perguntas:
   - { p: "Where is the Purple Drank Emerus in GTA 6?", r: "At Chatfield Storage & Logistics, a gang operation on the Waxman Island docks in Vice-Dale. The car, the Progen Purple Drank Emerus, sits among the shipping containers." }
   - { p: "What is the Chatfield Storage safe code in GTA 6?", r: "5800. It's on a laptop with a privacy screen inside a shipping container. The safe is in the main office, next to the legendary pistol." }
-  - { p: "Does the Purple Drank Emerus have a tracker?", r: "No. It's unlocked and has no tracker. LunarGaming says it's the only supercar without one, which is why you can keep it." }
+  - { p: "Does the Purple Drank Emerus have a tracker?", r: "No. It's unlocked and has no tracker. That's why you can keep it." }
 ---
 
 **The Purple Drank Emerus in GTA 6 is at Chatfield Storage & Logistics, on the Waxman Island docks in Vice-Dale.** It's a **Progen Emerus** supercar that comes **unlocked with no tracker**. The same spot has a **legendary silenced pistol** and a **safe with the code 5800**.
@@ -44,7 +44,7 @@ Maxemilio Gaming shows the route and the code. LunarGaming shows the location an
 
 ## Keeping the car
 
-- **No tracker:** according to LunarGaming, it's the **only supercar without a tracker**, which is why you can keep it.
+- **No tracker:** LunarGaming shows it on screen, and that's why you can keep it. It isn't the only one: the Royal Ruby Emerus has none either.
 - **Registering:** you register cars with **Moses** from **Chapter 2**. From Chapter 3, the **Pay 'n' Spray on Waxman Island**, right next door, can register it too, as LunarGaming's video shows.
 - **You can grab it in Chapter 1**, as LunarGaming's title says, but keep it safe: an unregistered car that gets destroyed or lost doesn't come back.
 

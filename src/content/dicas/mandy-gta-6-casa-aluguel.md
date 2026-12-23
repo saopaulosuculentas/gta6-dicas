@@ -1,6 +1,6 @@
 ---
 titulo: "Mandy no GTA 6: onde fica a casa dela e como cobrar o aluguel"
-titulo_seo: "Onde fica a casa da Mandy no GTA 6 e a missão do aluguel"
+titulo_seo: "Casa da Mandy no GTA 6: onde fica no mapa e a missão"
 descricao_seo: "Onde fica a casa da Mandy no GTA 6, como achar pelo índice, o passo a passo para cobrar o aluguel e o que sai da pia dela."
 resumo: "A casa da Mandy fica perto da casa do Jason: procure o carro verde na entrada e a bandeira dos EUA. Veja como achar pelo índice e o passo a passo da missão Pipework."
 categoria: guias
@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me/", titulo: "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'", data: "2026-11-20T09:26:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-22T21:14:00-03:00"
 historico:
+  - { data: "2026-12-22T21:14:00-03:00", nota: "Entrou o mapa com a região da casa." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Pia: entrou a leitura do PC Gamer (parece um dedo, e a Mandy toma o objeto do Jason)." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entrou o que sai da pia: no vídeo do Apex Films, um objeto pequeno e sujo que não dá para identificar, com o aviso da chave inglesa no RT do Xbox. Pelo GameSpot, o fim da missão (a Mandy tenta fazer o Jason ficar e ele vai embora) e a volta à casa dela depois. Link para a página sobre namorar a Mandy." }
   - { data: "2026-11-19T16:36:00-03:00", nota: "Publicada confirmada: casa, sinais e passo a passo da Pipework pelo GamesRadar+; a chegada ao carro verde aparece no vídeo do GTA Series Videos; KultZ confirma o fim embaixo da pia; posição na lista de missões pelo PC Gamer." }
@@ -30,7 +31,7 @@ perguntas:
   - { p: "O que sai da pia da Mandy no GTA 6?", r: "Um objeto pequeno e imundo, preso no cano da cozinha. O Jason tira, olha de perto e faz careta, mas não dá para identificar o que é. O GameSpot só fala em item curioso." }
 ---
 
-A casa da Mandy fica **perto da casa do Jason**, a uma viagem curta de carro. O sinal para reconhecer é o **carro verde parado na entrada** e a **bandeira dos EUA** hasteada, segundo o GamesRadar+. Nenhuma das fontes dá o nome da rua, então o jeito mais rápido de chegar é marcar a missão como destino no índice do mapa.
+A casa da Mandy fica em **Key Lento**, **perto da casa do Jason**, a uma viagem curta de carro. O mapa desta página mostra a região. O sinal para reconhecer é o **carro verde parado na entrada** e a **bandeira dos EUA** hasteada, segundo o GamesRadar+. Nenhuma das fontes dá o nome da rua, então o jeito mais rápido de chegar é marcar a missão como destino no índice do mapa.
 
 A Mandy aparece na missão **Pipework**, do capítulo 1: o Brian manda o Jason cobrar o aluguel atrasado dela. Os nomes de missões estão em inglês, como saíram nos sites. No jogo em português podem aparecer traduzidos.
 

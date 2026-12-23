@@ -46,11 +46,11 @@ Caspahz and RageGamingVideos show the same gun. Caspahz names the mission **The 
 
 ## 2. Don't turn Halifax down for good
 
-In **Dubious Providence**, the second Chapter 3 story mission, **Halifax** wants your statue at an antique shop in **Capri** and offers a watch in exchange.
+In **Dubious Provenance**, the 4th Chapter 3 story mission, **Halifax** wants your statue at an antique shop in **Capri** and offers a watch in exchange.
 
 - **If you refuse,** the mission goes away. But you can **call him back** as long as Chapter 3 isn't over, according to KhrazeGaming. Caspahz says to keep calling until Jason and Lucia decide to go find him.
 - **If you finish the chapter without calling,** it's gone for good, along with what it gives you.
-- **The reward,** per KhrazeGaming: cash, the **Crowax watch** and a **Vapid Hustler**, a hot rod with an exposed engine. ABTW also got the **hot rod** and about **$2,500 in jewelry**.
+- **The reward,** per KhrazeGaming: cash, the **Crowex watch** and a **Vapid Hustler**, a hot rod with an exposed engine. ABTW also got the **hot rod** and about **$2,500 in jewelry**.
 
 When the game asks whether you trust him, Caspahz says to **trust him**. More on [Benedict Halifax](../gta-6-benedict-halifax-statue/).
 

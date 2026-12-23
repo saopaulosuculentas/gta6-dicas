@@ -23,6 +23,7 @@ historico:
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added the GTA+ members-only single-car garage in Crosstown, which comes with the '90s Annis Venturas Blvd Elegy (GamesRadar+ and PC Gamer). Linked the Grotti Itali RSX, a rare car on Vespucci Island." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Garage list and prices from GameSpot; buying through the real estate app also mentioned by PC Gamer." }
 perguntas:
+  - { p: "How many garages are there in GTA 6?", r: "20, by PowerPyx's count: 8 for sale in the Vice City Real Estate app and 12 you get for free from the story and secrets." }
   - { p: "How do you buy a garage in GTA 6?", r: "Through the Vice City Real Estate app on your phone, or by going to the garage in person. Some come free with the story." }
   - { p: "What is the cheapest garage in GTA 6?", r: "Mitchell Auto Center in Kelly County: $5,000, or $4,000 with BuckMe Gold. Several others are free through the story and secrets." }
   - { p: "How much do all garages cost in GTA 6?", r: "The 8 garages for sale add up to $200,000. With BuckMe Gold's 20% discount the total drops to $160,000." }

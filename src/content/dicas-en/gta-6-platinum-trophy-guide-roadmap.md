@@ -69,7 +69,7 @@ These are quick and don't depend on finishing the story:
 | **Capital Offense** | With the **Key Cloner** (Chapter 3), steal the **blue Banshee** from the dealership in south Vice City and drive out **through the showroom window** |
 | **Sneakthief** | After [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/), rob a jewelry store through the back with the Snap Gun without being seen. Do it before Retail Therapy |
 | **Retail Therapy** | Rob 3 stores in a row with your partner without losing your wanted level. See the [Retail Therapy guide](../gta-6-retail-therapy-trophy/) |
-| **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterball** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
+| **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterland Moreland 850** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
 | **Ten Pin** | On a motorcycle, knock down **10 pedestrians with kicks** within 60 seconds. Do it somewhere busy, like Ocean Beach |
 | **Bad Luck, I Guess** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the **Payday Loans in Little Cuba**, rob it again and escape **on foot** |
 
