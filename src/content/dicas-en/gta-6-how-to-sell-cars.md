@@ -115,7 +115,7 @@ The three tiers come from PowerPyx, and GamesRadar+ backs up the Mamba GT missio
 - **Unregistered means still stolen.** The police keep treating the car as stolen until it's registered, MrDalekJD says.
 - **Unlocks in Chapter 2**, after the main story mission **Moses** in Port Gellhorn.
 - **Where:** at a **Pay 'n' Spray**, per PC Gamer and GamingBolt. DPJ drove his car back to Moses and registered it there.
-- **Cost:** Waink It shows the price for each car. DPJ paid **around $6,750** to register a rare car, and registering it **swapped the license plate**.
+- **Cost:** Waink It shows the price for each car. DPJ paid **around $6,750** to register a rare car, and registering it **swapped the license plate**. To change only the design, see [how to change your license plate](../gta-6-change-license-plate/).
 - **Size limits:** GamingBolt found a **monster truck** that wouldn't fit inside the Pay 'n' Spray, so it couldn't be registered.
 
 ### Inside the La Perle Pay 'n' Spray

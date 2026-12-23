@@ -81,4 +81,4 @@ En PS5 Pro, la página oficial lista una imagen más nítida (superresolución) 
 
 ## Antes de comprarlo
 
-Revisa el espacio libre: pide un [mínimo de 212 GB en PS5](../cuanto-pesa-gta-6-descarga/). Y si buscas jugar con amigos, mira primero [si GTA 6 tiene modo online](../gta-6-modo-online-multijugador/).
+Revisa el espacio libre: pide un [mínimo de 212 GB en PS5](../cuanto-pesa-gta-6-descarga/). ¿Es para un menor? Revisa [para qué edad es GTA 6](../clasificacion-por-edad-gta-6/). Y si buscas jugar con amigos, mira primero [si GTA 6 tiene modo online](../gta-6-modo-online-multijugador/).

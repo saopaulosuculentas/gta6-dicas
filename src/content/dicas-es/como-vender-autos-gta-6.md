@@ -110,7 +110,7 @@ Los tres niveles son de PowerPyx, y GamesRadar+ confirma la misión del Mamba GT
 - **Sin registro, sigue siendo robado.** La policía lo trata así hasta que lo registres, según MrDalekJD.
 - **Se abre en el capítulo 2**, después de la misión principal **Moses**, en Port Gellhorn.
 - **Dónde registrar:** en un **Pay 'n' Spray**, según PC Gamer y GamingBolt. DPJ llevó el suyo a Moses y lo registró ahí.
-- **Cuánto cuesta:** WAiNK It muestra el precio de cada auto. DPJ pagó **unos $6,750** por uno raro, y el registro **le cambió las placas**.
+- **Cuánto cuesta:** WAiNK It muestra el precio de cada auto. DPJ pagó **unos $6,750** por uno raro, y el registro **le cambió las placas**. Si solo quieres otro diseño, mira [cómo cambiar la placa](../como-cambiar-la-placa-del-auto-gta-6/).
 - **No todo cabe:** GamingBolt encontró un **monster truck** que no entró en el Pay 'n' Spray y no se pudo registrar.
 
 ### El menú del Pay 'n' Spray de La Perle

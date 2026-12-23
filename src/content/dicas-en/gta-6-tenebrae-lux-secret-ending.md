@@ -39,7 +39,7 @@ Kotaku covered the secret ending and the puzzles, PowerPyx explains where and wh
 - **Chapter 2:** the console isn't available.
 - **Chapter 3 onward:** the game is back and you can play it freely.
 
-The same console has two more games, **Street Trash III** and **Time Jackers Rewind**. A fourth one, **Bang For Your Buck**, is on arcade machines around the map, according to PowerPyx.
+The same console has two more games, **Street Trash III** and **Time Jackers Rewind**. A fourth one, **Bang For Your Buck**, is on [arcade machines](../gta-6-arcade-machines-stick-fiddler/) around the map, according to PowerPyx.
 
 ## Is there a trophy?
 

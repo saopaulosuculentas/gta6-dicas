@@ -200,7 +200,7 @@ Na superfície, toque no botão de **correr** para nadar mais rápido. Isso gast
 - **Faça carinho em cachorro e gato:** segure L2 no bicho e escolha elogiar ou fazer carinho. Aumenta o foco e dá pontos de bom comportamento. Dá também para **analisar** o bicho de perto: ele entra no catálogo em Menu, Progresso, Animais (Thalera).
 - **Jogue o lixo fora:** também dá foco e pontos de bom comportamento.
 - **Conserte o carro no posto:** qualquer bomba de gasolina conserta por uma taxa pequena, mais barato que o Scooter Bros. O Thalera nem usa, porque o Joey conserta de graça.
-- **Zombix:** o remédio de cura do jogo. Se não estiver na prateleira, peça ao atendente da loja de conveniência.
+- **Zombix:** o remédio de cura do jogo. Veja [todos os jeitos de se curar](../como-se-curar-gta-6/). Se não estiver na prateleira, peça ao atendente da loja de conveniência.
 - **Barba e cabelo em casa:** no espelho do banheiro dá para aparar barba e cabelo. Para mudar o corte, só no salão.
 
 Para o resto do começo do jogo, veja as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/) e o [índice do mapa](../indice-do-mapa-como-achar-missoes-gta-6/).

@@ -4600,5 +4600,107 @@
         "es": "Estacionamiento de un motel, al suroeste de la fábrica de papel."
       }
     }
+  ],
+  "sinuca-gta-6-onde-jogar": [
+    {
+      "categoria": "atividade",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Sinuca: The Rusty Anchor",
+        "en": "Pool: The Rusty Anchor",
+        "es": "Billar: The Rusty Anchor"
+      },
+      "resumo": {
+        "pt": "A primeira mesa da história. O adversário nem sempre está lá: volte mais tarde.",
+        "en": "The first table in the story. The opponent isn't always there, so check back later.",
+        "es": "La primera mesa de la historia. El rival no siempre está: vuelve más tarde."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Hamlet",
+      "titulo": {
+        "pt": "Sinuca: Skeeter's",
+        "en": "Pool: Skeeter's",
+        "es": "Billar: Skeeter's"
+      },
+      "resumo": {
+        "pt": "Mesa com adversário, na ponta sul de Hamlet.",
+        "en": "Table with an opponent, at the south end of Hamlet.",
+        "es": "Mesa con rival, en el extremo sur de Hamlet."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Balsero",
+      "titulo": {
+        "pt": "Sinuca: Zotico's",
+        "en": "Pool: Zotico's",
+        "es": "Billar: Zotico's"
+      },
+      "resumo": {
+        "pt": "Mesa com adversário, no lado oeste de Balsero.",
+        "en": "Table with an opponent, on the west side of Balsero.",
+        "es": "Mesa con rival, en el lado oeste de Balsero."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Belville",
+      "titulo": {
+        "pt": "Sinuca: The Thirsty Wolf",
+        "en": "Pool: The Thirsty Wolf",
+        "es": "Billar: The Thirsty Wolf"
+      },
+      "resumo": {
+        "pt": "Mesa com adversário, no noroeste de Belville. A aposta vista ali foi de US$ 50.",
+        "en": "Table with an opponent, in northwest Belville. The bet seen there was $50.",
+        "es": "Mesa con rival, en el noroeste de Belville. La apuesta vista ahí fue de $50."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Sinuca: Delights Cabaret",
+        "en": "Pool: Delights Cabaret",
+        "es": "Billar: Delights Cabaret"
+      },
+      "resumo": {
+        "pt": "Mesa com adversário. O lugar fecha por um tempo durante a história.",
+        "en": "Table with an opponent. The place closes for a while during the story.",
+        "es": "Mesa con rival. El local cierra un tiempo durante la historia."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Buckskin Swamp",
+      "titulo": {
+        "pt": "Sinuca: Kowaachobee Cafe & Bar",
+        "en": "Pool: Kowaachobee Cafe & Bar",
+        "es": "Billar: Kowaachobee Cafe & Bar"
+      },
+      "resumo": {
+        "pt": "Mesa com adversário, na beira da rodovia.",
+        "en": "Table with an opponent, right by the highway.",
+        "es": "Mesa con rival, junto a la carretera."
+      }
+    }
+  ],
+  "fliperama-gta-6-trofeu-stick-fiddler": [
+    {
+      "categoria": "atividade",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Fliperama: Bargain World",
+        "en": "Arcade: Bargain World",
+        "es": "Arcade: Bargain World"
+      },
+      "resumo": {
+        "pt": "Máquina do Bang For Your Buck do lado de fora da loja. Serve para o troféu Meia-lua e soco.",
+        "en": "A Bang For Your Buck cabinet outside the store. It counts for the Stick Fiddler trophy.",
+        "es": "Máquina de Bang For Your Buck afuera de la tienda. Sirve para el trofeo Toquetea la palanca."
+      }
+    }
   ]
 }

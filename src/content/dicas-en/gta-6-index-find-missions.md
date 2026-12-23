@@ -16,9 +16,12 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "5:22", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "NorZZa", url: "https://www.youtube.com/watch?v=Q6Zzn6VfaLA", titulo: "Change These Setting Before You Play Grand Theft Auto 6! | GTA6 Beginner's Guide & Tips", minuto: "4:25", data: "2026-11-19T01:00:18-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "11:02", data: "2026-11-19T09:16:55-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-11-19T16:28:00-03:00"
+atualizado_em: "2026-12-22T23:42:00-03:00"
 historico:
+  - { data: "2026-12-22T23:42:00-03:00", nota: "Buildings you can enter: Dexerto and GamesRadar+ confirm the darker blue. Added the trespassing warning." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "Added which buildings you can enter (BennyCentral), the map fog (MrDalekJD and KhrazeGaming) and neighbor favors in the Exploration tab. BennyCentral, GamingBolt and NorZZa back up Quick Navigation." }
   - { data: "2026-11-19T14:38:00-03:00", nota: "Published as confirmed: index tabs from GamesRadar+; the hold-Down Quick Navigation shortcut is also described by Kotaku." }
 perguntas:
@@ -66,6 +69,10 @@ The game never tells you, but BennyCentral worked out what the building colors o
 
 - **Dark blue:** there's a way in somewhere. Sometimes it's only a garage or a small corridor.
 - **Light blue:** you can't go in.
+
+Dexerto and GamesRadar+ confirm the colors. According to GamesRadar+, Rockstar puts the number at **more than 1,000 enterable buildings**, and plenty of them hold cash, weapons and collectibles.
+
+**Be careful:** going in can count as **trespassing or robbery**. Keep a low profile and use **Focus** (**L3 and R3** together, or LS and RS on Xbox) to highlight what you can grab.
 
 To find the door, **rotate the map** and look around the building. Out in the world, the interact prompt pops up once you're close to a door that opens.
 

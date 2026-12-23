@@ -81,6 +81,6 @@ Congela el momento exacto de la pausa, incluso en una persecución. Está dispon
 
 ### Dónde quedan las fotos
 
-Como **capturas de la consola**, en PS5 y en Xbox.
+Como **capturas de la consola**, en PS5 y en Xbox. En Xbox, los clips que grabas se suben solos: mira [cómo desactivarlo](../xbox-desactivar-subida-automatica-clips-gta-6/).
 
 Para mejores fondos, mira el [mapa de regiones](../mapa-gta-6-regiones-condados/). Y si quieres más trucos del celular, pasa por las [funciones ocultas](../funciones-ocultas-gta-6/).

@@ -117,7 +117,7 @@ Os três níveis são do PowerPyx, e o GamesRadar+ confirma a missão do Mamba G
 - **Sem registro, o carro continua roubado.** A polícia segue tratando o carro como roubado até você registrar, segundo o MrDalekJD.
 - **Libera no capítulo 2**, depois da missão principal **Moses**, em Port Gellhorn.
 - **Onde registrar:** numa **Pay 'n' Spray**, segundo o PC Gamer e o GamingBolt. O DPJ levou o carro dele até o Moses e registrou lá.
-- **Quanto custa:** o Waink It mostra o preço de cada carro. O DPJ pagou **cerca de US$ 6.750** para registrar um carro raro, e o registro **trocou a placa** do carro.
+- **Quanto custa:** o Waink It mostra o preço de cada carro. O DPJ pagou **cerca de US$ 6.750** para registrar um carro raro, e o registro **trocou a placa** do carro. Para mudar só o desenho, veja [como trocar a placa](../como-trocar-placa-do-carro-gta-6/).
 - **Nem tudo passa:** o GamingBolt achou um **monster truck** que não coube na Pay 'n' Spray e não pôde ser registrado.
 
 ### O menu da Pay 'n' Spray de La Perle

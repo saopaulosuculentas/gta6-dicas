@@ -142,7 +142,7 @@ More in [how to lose the police](../gta-6-how-to-lose-the-police/).
 
 ## Use focus (click both sticks)
 
-- **Hear shouting?** If you hear shouting, sirens or a loud argument, turn on focus to find the source. It's often a random event or a side quest, from a drug deal gone wrong to a man looking for his wife who vanished after a night out. That's how BennyCentral found a crashed plane full of loot.
+- **Hear shouting?** If you hear shouting, sirens or a loud argument, turn on focus to find the source. It's often a random event or a side quest, from a drug deal gone wrong to a man looking for his wife who vanished after a night out. That's how BennyCentral found a [crashed plane full of loot](../gta-6-plane-crash-random-event/).
 - **Doors:** in focus, a **white door** means you can go in and a **red door** is **alarmed**, according to MrDalekJD. Kotaku also says alarmed doors glow red. On a job, look for another way in.
 
 ## Rooftops, guard dogs and pet snacks
@@ -166,7 +166,7 @@ At the surface, tap **sprint** to swim faster, which drains stamina. Once it's e
 - **Pet dogs and cats:** hold the left trigger on the animal and choose to praise or pet it. It buffs focus and adds good behavior points.
 - **Throw away your garbage:** also boosts focus and good behavior.
 - **Repair at gas stations:** any pump fixes your car for a small fee, cheaper than Scooter Bros. Joey is free, though.
-- **Zombix:** the game's healing item. If it's not on the shelf, ask the clerk.
+- **Zombix:** the game's healing item. See [every way to heal](../gta-6-how-to-heal/). If it's not on the shelf, ask the clerk.
 - **Shave at home:** the mirror in your safehouse bathroom trims your beard and hair. New styles need a barber.
 
 For the rest of the early game, see the [beginner tips](../gta-6-beginner-tips/) and the [GTA 6 index guide](../gta-6-index-find-missions/).

@@ -38,7 +38,7 @@ O Kotaku explicou o final secreto e os quebra-cabeças, o PowerPyx diz onde e qu
 - **Capítulo 2:** o console fica fora de alcance.
 - **Do capítulo 3 em diante:** o jogo volta a ficar disponível para jogar à vontade.
 
-O mesmo console tem mais dois jogos, **Street Trash III** e **Time Jackers Rewind**. Um quarto, **Bang For Your Buck**, fica nas máquinas de fliperama espalhadas pelo mapa, segundo o PowerPyx.
+O mesmo console tem mais dois jogos, **Street Trash III** e **Time Jackers Rewind**. Um quarto, **Bang For Your Buck**, fica nas máquinas de [fliperama](../fliperama-gta-6-trofeu-stick-fiddler/) espalhadas pelo mapa, segundo o PowerPyx.
 
 ## Vale troféu?
 

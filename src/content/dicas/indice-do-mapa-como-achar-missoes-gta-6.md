@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "11:02", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "12:58", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "Combo Infinito", url: "https://www.youtube.com/watch?v=JpGbwdHM6lE", titulo: "GTA 6 AO VIVO: Explorando Leonida, Fazendo Assaltos e Caçando Segredos SEM SPOILERS! PS5 base", minuto: "7:30", data: "2026-11-19T11:39:01-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-11-19T16:28:00-03:00"
+atualizado_em: "2026-12-22T23:42:00-03:00"
 historico:
+  - { data: "2026-12-22T23:42:00-03:00", nota: "Prédios com entrada: o Dexerto e o GamesRadar+ confirmam o azul mais escuro. Entrou o aviso de invasão." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "Entraram as cores das missões no índice (Thalera), os prédios azul-escuros que dão para entrar (BennyCentral e Combo Infinito), a névoa do mapa (MrDalekJD e KhrazeGaming) e os favores dos vizinhos na aba Exploração. BennyCentral, GamingBolt e NorZZa confirmam a navegação rápida." }
   - { data: "2026-11-19T14:38:00-03:00", nota: "Publicada como confirmada: abas do índice pelo GamesRadar+; navegação rápida segurando o direcional para baixo também descrita pelo Kotaku." }
 perguntas:
@@ -76,6 +79,10 @@ O jogo não explica, mas a cor dos prédios no mapa diz onde dá para entrar:
 
 - **Azul-escuro:** tem entrada em algum ponto. Segundo o BennyCentral, às vezes é só a garagem ou um corredor pequeno.
 - **Azul-claro:** não dá para entrar.
+
+O Dexerto e o GamesRadar+ confirmam as cores. Segundo o GamesRadar+, a Rockstar fala em **mais de 1.000 prédios com interior**, e muitos guardam dinheiro, armas e colecionáveis.
+
+**Cuidado:** entrar pode contar como **invasão ou roubo**. Vá sem chamar atenção e use o **foco** (**L3 e R3** juntos, ou LS e RS no Xbox) para destacar o que dá para pegar.
 
 Para achar a porta, **gire o mapa** e procure a entrada no prédio. Na rua, a opção de interagir aparece quando você chega perto de uma porta que abre. O Combo Infinito deu a mesma dica numa live, mas depois achou um prédio que parecia ter a cor certa e estava fechado. Então pode haver exceção.
 

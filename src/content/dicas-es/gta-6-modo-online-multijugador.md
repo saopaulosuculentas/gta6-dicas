@@ -29,7 +29,7 @@ perguntas:
   - { p: "¿Se puede jugar GTA 6 sin internet?", r: "Sí. PlayStation indica que el juego sin conexión está habilitado. Solo necesitas internet para descargarlo." }
 ---
 
-No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre como un **juego para un jugador**. Las preguntas frecuentes de PlayStation y la página oficial de Xbox lo describen igual: una experiencia individual.
+No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre como un **juego para un jugador**, y aun así [batió récords de ventas](../cuantas-copias-vendio-gta-6/). Las preguntas frecuentes de PlayStation y la página oficial de Xbox lo describen igual: una experiencia individual.
 
 ## Qué está confirmado
 

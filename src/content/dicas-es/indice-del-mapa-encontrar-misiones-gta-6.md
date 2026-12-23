@@ -16,9 +16,12 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "5:22", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "NorZZa", url: "https://www.youtube.com/watch?v=Q6Zzn6VfaLA", titulo: "Change These Setting Before You Play Grand Theft Auto 6! | GTA6 Beginner's Guide & Tips", minuto: "4:25", data: "2026-11-19T01:00:18-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "11:02", data: "2026-11-19T09:16:55-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-22T23:42:00-03:00"
 historico:
+  - { data: "2026-12-22T23:42:00-03:00", nota: "Edificios con entrada: Dexerto y GamesRadar+ confirman el azul más oscuro. Se agregó el aviso de allanamiento." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se abre el índice en GTA 6?", r: "Con el mapa abierto (panel táctil en PS5), presiona la cruceta a la derecha. El índice sale a un lado, dividido en pestañas." }
@@ -62,6 +65,10 @@ El juego no lo explica, pero BennyCentral descubrió qué significan los colores
 
 - **Azul oscuro:** tiene alguna entrada. A veces es solo un garaje o un pasillo.
 - **Azul claro:** no se puede entrar.
+
+Dexerto y GamesRadar+ confirman los colores. Según GamesRadar+, Rockstar habla de **más de 1,000 edificios con interior**, y muchos guardan dinero, armas y coleccionables.
+
+**Cuidado:** entrar puede contar como **allanamiento o robo**. No llames la atención y usa el **foco** (**L3 y R3** a la vez, o LS y RS en Xbox) para resaltar lo que puedes llevarte.
 
 **Gira el mapa** para ver dónde está la puerta. Combo Infinito encontró un edificio con el color correcto que estaba cerrado, así que hay excepciones.
 

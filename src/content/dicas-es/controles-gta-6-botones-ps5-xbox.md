@@ -88,7 +88,7 @@ Fíjate en el amarillo: derribar sin matar mejora tu [perfil criminal](../perfil
 
 ## Curarte en medio de un tiroteo
 
-- **Zombix:** mantén **L1** (LB) y presiona **Cuadrado** (X). Según MrBossFTW llevas hasta 5, y curan más cuando tienes poca vida.
+- **Zombix:** mantén **L1** (LB) y presiona **Cuadrado** (X). Según MrBossFTW llevas hasta 5, y curan más cuando tienes poca vida. Dónde comprarlo: [cómo curarse](../como-curarse-gta-6/).
 - **Adrenalina:** con la rueda abierta, presiona **Triángulo** (Y). La jeringa llena las barras de vida, resistencia y foco por encima del máximo.
 
 Fuera del combate, comer y dormir en casa también recuperan vida.

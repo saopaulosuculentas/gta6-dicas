@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "ee0381f0",
+  "marca": "1e4feddb",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -40,7 +40,7 @@
   ]
  },
  "segredo": {
-  "marca": "da459651",
+  "marca": "1a1e1433",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-talaloco-7304",
@@ -49,9 +49,9 @@
    "cofre-do-biker-hideout-1982",
    "burg-facility-3-base-submarina",
    "garagem-do-red-apple-orchard-360782",
+   "cofre-do-brooks-boatworks-6823",
    "cofre-do-motel-la-cascara-6969",
    "cofre-do-kingpin-bowling-0300",
-   "cofre-do-brooks-boatworks-6823",
    "burg-facility-2-base-submarina",
    "bunker-do-freddie",
    "bunker-da-shark-tooth-island",
@@ -70,7 +70,7 @@
   ]
  },
  "veiculo": {
-  "marca": "26812625",
+  "marca": "bcfd9a05",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -80,12 +80,12 @@
    "trash-rebel",
    "devil-s-rope-gauntlet-hog-stars-garage",
    "cuban-hermes-conteiner",
-   "mud-crasher-rancher",
-   "love-buggy-outlaw",
-   "smuggler-caracara",
-   "cheshire-rebel",
    "beer-nuts-yosemite",
    "truth-justice-caracara",
+   "love-buggy-outlaw",
+   "cheshire-rebel",
+   "mud-crasher-rancher",
+   "smuggler-caracara",
    "sludge-wraith-injection",
    "beer-buggy-bandito",
    "jato-particular-gratis-shamal",
@@ -130,7 +130,7 @@
   ]
  },
  "arma": {
-  "marca": "7b32590f",
+  "marca": "ba217446",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -162,7 +162,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "1eaaad55",
+  "marca": "f283ba8c",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -221,7 +221,7 @@
   ]
  },
  "atividade": {
-  "marca": "89cbbfbd",
+  "marca": "68098363",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -237,6 +237,7 @@
    "derby-do-ambrosia-raceway",
    "meditacao-swamp",
    "animal-lendario-jacare-do-pantano",
+   "sinuca-kowaachobee-cafe-bar",
    "salto-acrobatico-draper-island",
    "meditacao-worn-stone",
    "salto-acrobatico-gellhorn-international-raceway",
@@ -246,17 +247,22 @@
    "salto-acrobatico-manifest-canyon-trail",
    "meditacao-red-rocks",
    "3-lojas-vizinhas-para-o-retail-therapy",
+   "fliperama-bargain-world",
    "rogers-ranch",
+   "sinuca-delights-cabaret",
    "salto-acrobatico-mud-club-pond",
    "thrillbilly-mud-club",
    "animal-lendario-javali",
    "animal-lendario-coiote",
+   "sinuca-the-thirsty-wolf",
    "salto-acrobatico-lake-leonida-lock",
    "meditacao-seaside",
    "salto-acrobatico-thundergolf-lake-bonner",
+   "sinuca-zotico-s",
    "griffin-shooting-range",
    "salto-acrobatico-dalton-island-sculpture-park",
    "base-jump-maven-residences-building",
+   "sinuca-skeeter-s",
    "animal-lendario-jacare-do-golfe",
    "bar-do-terraco-do-ocean-view",
    "salto-acrobatico-ocean-beach",
@@ -267,8 +273,9 @@
    "animal-lendario-pantera",
    "meditacao-smooth-sand",
    "animal-lendario-jacare",
-   "salto-acrobatico-key-lento-bridge",
    "loja-de-mergulho-do-kenton",
+   "salto-acrobatico-key-lento-bridge",
+   "sinuca-the-rusty-anchor",
    "meditacao-jason-s-house",
    "animal-lendario-urso-negro",
    "salto-acrobatico-southpoint-airfield",
@@ -277,12 +284,12 @@
   ]
  },
  "servico": {
-  "marca": "8ab9eb34",
+  "marca": "2914b240",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
-   "dunk-receptador",
    "moses-watkins-auto-parts",
+   "dunk-receptador",
    "one-eyed-willie-s-ultimate",
    "randy-leonida-auto-world",
    "pay-n-spray-de-hamlet",
@@ -299,7 +306,7 @@
   ]
  },
  "propriedade": {
-  "marca": "56a583e8",
+  "marca": "bb41b719",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",

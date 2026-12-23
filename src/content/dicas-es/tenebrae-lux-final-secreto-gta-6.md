@@ -39,7 +39,7 @@ Kotaku explicó el final secreto y los acertijos, PowerPyx dice dónde y cuándo
 - **Capítulo 2:** la consola no está disponible.
 - **Desde el capítulo 3:** el juego vuelve y puedes jugarlo cuando quieras.
 
-La misma consola tiene otros dos juegos, **Street Trash III** y **Time Jackers Rewind**. Un cuarto, **Bang For Your Buck**, está en las máquinas de arcade del mapa, según PowerPyx.
+La misma consola tiene otros dos juegos, **Street Trash III** y **Time Jackers Rewind**. Un cuarto, **Bang For Your Buck**, está en las [máquinas de arcade](../arcade-gta-6-trofeo-stick-fiddler/) del mapa, según PowerPyx.
 
 ## ¿Da trofeo?
 

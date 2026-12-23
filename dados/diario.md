@@ -51,3 +51,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 22:46** · 252 dicas no ar · 487 vídeos lidos · Ferramenta nova: planejador de rota, com a melhor ordem de visita no mapa, 6 rotas prontas e link para o celular
 - **22/12/2026 23:02** · 255 dicas no ar · 487 vídeos lidos · 3 guias novos (picapes off-road raras, golpes de luta, roupas com peças exclusivas), 81 ajustes, 15 picapes no mapa e botão Montar rota nos guias
 - **22/12/2026 23:28** · 258 dicas no ar · 487 vídeos lidos · 18 guias novos, localizador de botões com 100 comandos, controles e capítulo 1 corrigidos, Rodgers Ranch
+- **22/12/2026 23:48** · 262 dicas no ar · 487 vídeos lidos · 17 guias novos (cura, placa, sinuca, fliperama e versões em espanhol), 7 pinos de sinuca e fliperama, páginas do Xbox atualizadas

@@ -123,7 +123,7 @@ En el mapa, los de color **azul oscuro** tienen alguna entrada, según BennyCent
 ## Con el foco (L3 + R3)
 
 - **14. Puertas con alarma:** la **blanca** se puede abrir y la **roja** tiene alarma.
-- **15. Misiones escondidas:** si oyes gritos o sirenas, el foco muestra de dónde vienen. Muchas veces es un evento o una [misión de extraños](../misiones-de-extranos-gta-6/).
+- **15. Misiones escondidas:** si oyes gritos o sirenas, el foco muestra de dónde vienen. Muchas veces es un evento, como [el avión que cae](../avion-que-cae-evento-aleatorio-gta-6/), o una [misión de extraños](../misiones-de-extranos-gta-6/).
 - **16. Quién habla:** se ven las ondas de sonido de la persona.
 
 ## Hablando con la gente (L2)

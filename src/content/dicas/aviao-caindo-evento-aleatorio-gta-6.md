@@ -1,7 +1,7 @@
 ---
 titulo: "Avião caindo no GTA 6: o evento aleatório do acidente aéreo"
 titulo_seo: "Avião caindo no GTA 6: evento aleatório de acidente"
-resumo: "No GTA 6 aviões pequenos podem cair do nada no mapa, e três canais viram a queda logo depois de atravessar uma ponte. No local do acidente há sobrevivente, carga ilegal e armas."
+resumo: "No GTA 6 um avião pequeno pode cair perto da ponte ao norte dos Keys. No local há sobrevivente, carga ilegal e armas, mas a gangue chega logo."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -24,7 +24,7 @@ historico:
   - { data: "2026-11-19T08:30:00-03:00", nota: "Confirmado: o Ikoma Games também chegou ao local de um avião caído, com sobrevivente, carga e armas. Acrescentado o naufrágio de barco." }
   - { data: "2026-11-18T18:17:00-03:00", nota: "Publicada em verificação: o SanInPlay mostrou o local do acidente de perto e o Gigaton Games viu uma queda de longe." }
 perguntas:
-  - { p: "Avião cai sozinho no GTA 6?", r: "Sim. Seis canais viram aviões caírem durante o jogo livre, sem fazer parte de missão. Por isso é tratado como evento aleatório." }
+  - { p: "Avião cai sozinho no GTA 6?", r: "Sim. Sete canais viram um avião cair ou acharam o acidente durante o jogo livre, sem fazer parte de missão. Por isso é tratado como evento aleatório." }
   - { p: "Onde o avião cai no GTA 6?", r: "Quatro canais viram a queda a partir de uma ponte. O KhrazeGaming estava indo de Key Lento para Hamlet, e o avião caiu nos pântanos de Grassrivers; o RageGaming estava na ponte principal que sai dos Keys para o norte. O Arekkz Gaming diz que o evento aparece depois que você conhece a Mandy na história." }
   - { p: "O que tem no avião que cai no GTA 6?", r: "No vídeo do SanInPlay havia um sobrevivente ferido nos destroços e carga ilegal. Ele também achou um revólver no local. A carga pode ser vendida no depósito do Brian." }
 ---
