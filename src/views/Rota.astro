@@ -1,0 +1,214 @@
+---
+// Planejador de rota: a pessoa escolhe lugares do mapa e recebe a melhor ordem de visita, desenhada e em lista.
+// O cálculo roda no navegador (src/lib/rota.ts). "Já peguei" usa a mesma marca do mapa e do Progresso 100%.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { MAPA, linkDicaPonto, type PontoMapa } from '../lib/mapaPontos';
+import { ABAS } from '../lib/estilo';
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_ROTA, ROTAS_MAPAS_IMAGEM, ROTAS_PROGRESSO, ROTAS_MEU_JOGO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const mapa = u(ABAS.mapa[lang]);
+const pontos = MAPA.pontos.filter((p) => p.status === 'confirmado').sort((a, b) => a.titulo[lang].localeCompare(b.titulo[lang]));
+const cats = MAPA.categorias.map((c) => ({ id: c.id, nome: c.nome[lang], n: pontos.filter((p) => p.categoria === c.id).length })).filter((c) => c.n);
+const nomeCond = (p: PontoMapa) => p.condado ?? L({ pt: 'Sem condado', en: 'No county', es: 'Sin condado' });
+const condados = [...new Set(pontos.map(nomeCond))].sort((a, b) => a.localeCompare(b));
+// ponto de partida: o meio dos lugares de cada bairro
+const bairros = condados.map((c) => ({ c, itens: [...new Set(pontos.filter((p) => nomeCond(p) === c).map((p) => p.bairro))].filter(Boolean).sort((a, b) => a.localeCompare(b)).map((b) => {
+  const ps = pontos.filter((p) => nomeCond(p) === c && p.bairro === b);
+  return { b, chave: `${ps[0].condado ?? ''}|${b}`, x: Math.round(ps.reduce((s, p) => s + p.x, 0) / ps.length), y: Math.round(ps.reduce((s, p) => s + p.y, 0) / ps.length) };
+}) })).filter((g) => g.itens.length);
+// rotas prontas: um guia inteiro ou uma categoria inteira
+const doGuia = (s: string) => pontos.filter((p) => p.dica.pt === s).map((p) => p.id);
+const daCat = (c: string) => pontos.filter((p) => p.categoria === c).map((p) => p.id);
+const prontas = [
+  { nome: L({ pt: 'Esculturas do WAiNK', en: 'WAiNK sculptures', es: 'Esculturas WAiNK' }), ids: doGuia('esculturas-waink-gta-6'), de: 23 /* duas só têm o nome da estrada, sem bairro para pôr no mapa */ },
+  { nome: L({ pt: 'Laboratórios Kitty Litter', en: 'Kitty Litter labs', es: 'Laboratorios Kitty Litter' }), ids: doGuia('laboratorios-kitty-litter-gta-6').filter((id) => id !== 'spin-on-this-lanchonete') /* a lanchonete é a missão final, não um laboratório */ },
+  { nome: L({ pt: 'Armas únicas', en: 'Unique weapons', es: 'Armas únicas' }), ids: daCat('arma') },
+  { nome: L({ pt: 'Veículos', en: 'Vehicles', es: 'Vehículos' }), ids: daCat('veiculo') },
+  { nome: 'Easter eggs', ids: daCat('easter-egg') },
+  { nome: L({ pt: 'Segredos', en: 'Secrets', es: 'Secretos' }), ids: daCat('segredo') },
+].filter((r) => r.ids.length > 2) as { nome: string; ids: string[]; de?: number }[];
+
+const titulo = L({ pt: 'Planejador de rota do GTA 6', en: 'GTA 6 Route Planner', es: 'Planificador de ruta de GTA 6' });
+const tituloSeo = L({ pt: 'Rota do GTA 6: a melhor ordem para pegar tudo no mapa', en: 'GTA 6 Route Planner: Best Order to Collect Everything', es: 'Ruta de GTA 6: el mejor orden para recoger todo' });
+const descricao = L({
+  pt: `Escolha entre ${pontos.length} lugares confirmados do GTA 6 e veja a ordem de visita que anda menos, com o caminho no mapa e a lista para marcar.`,
+  en: `Pick from ${pontos.length} confirmed GTA 6 locations and get the visiting order with the least travel, drawn on the map with a list to tick off.`,
+  es: `Elige entre ${pontos.length} lugares confirmados de GTA 6 y mira el orden de visita con menos recorrido, con el camino en el mapa y la lista para marcar.`,
+});
+const txt = {
+  titulo: L({ pt: 'Sua rota: {n} paradas', en: 'Your route: {n} stops', es: 'Tu ruta: {n} paradas' }),
+  fala: L({ pt: 'Comece em {a} e termine em {b}.', en: 'Start at {a} and finish at {b}.', es: 'Empieza en {a} y termina en {b}.' }),
+  peguei: L({ pt: 'Já peguei', en: 'Found it', es: 'Ya lo tengo' }),
+  verMapa: L({ pt: 'ver no mapa', en: 'see on map', es: 'ver en el mapa' }),
+  copiado: L({ pt: 'Link copiado. Quem abrir vê a mesma rota.', en: 'Link copied. Anyone who opens it sees the same route.', es: 'Enlace copiado. Quien lo abra ve la misma ruta.' }),
+  quebrado: L({ pt: 'Este link não tem lugares que conhecemos. Escolha os seus na lista.', en: 'This link has no places we recognize. Pick your own from the list.', es: 'Este enlace no tiene lugares que conozcamos. Elige los tuyos en la lista.' }),
+  copie: L({ pt: 'Copie o link da rota:', en: 'Copy the route link:', es: 'Copia el enlace de la ruta:' }),
+};
+const perguntas = [
+  { p: L({ pt: 'Como a melhor ordem é calculada?', en: 'How is the best order worked out?', es: '¿Cómo se calcula el mejor orden?' }), r: L({
+    pt: 'A página mede a distância em linha reta entre os lugares que você escolheu e procura a ordem com menos caminho, sem cruzar o mapa à toa. Ela não segue as ruas: de carro, uma ponte ou um canal pode mudar um trecho.',
+    en: 'The page measures the straight-line distance between the places you picked and looks for the order with the least travel. It doesn’t follow roads, so a bridge or a canal can change a leg when you drive.',
+    es: 'La página mide la distancia en línea recta entre los lugares que elegiste y busca el orden con menos recorrido. No sigue las calles: en auto, un puente o un canal puede cambiar un tramo.' }) },
+  { p: L({ pt: 'O número marca o lugar exato?', en: 'Do the numbers mark the exact spot?', es: '¿El número marca el lugar exacto?' }), r: L({
+    pt: 'Não. Ele marca o bairro ou a área, então a ordem entre paradas do mesmo bairro é só uma sugestão. O caminho até o ponto certo está no guia de cada parada, ligado na lista.',
+    en: 'No. They mark the neighborhood or area, so the order of stops within the same neighborhood is only a suggestion. The way to the exact spot is in the guide linked from each stop.',
+    es: 'No. Marca el barrio o la zona, así que el orden entre paradas del mismo barrio es solo una sugerencia. El camino hasta el punto exacto está en la guía de cada parada, enlazada en la lista.' }) },
+  { p: L({ pt: 'Dá para usar a rota no celular enquanto jogo?', en: 'Can I use the route on my phone while I play?', es: '¿Puedo usar la ruta en el celular mientras juego?' }), r: L({
+    pt: 'Dá. Monte no computador, toque em "Copiar link" e abra no celular. O que você marcar como "Já peguei" fica salvo só no aparelho em que marcou.',
+    en: 'Yes. Build it on your computer, hit "Copy link" and open it on your phone. Anything you mark as "Found it" is saved only on the device you used.',
+    es: 'Sí. Ármala en la computadora, toca "Copiar enlace" y ábrela en el celular. Lo que marques como "Ya lo tengo" se guarda solo en el aparato donde lo marcaste.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_ROTA, titulo, perguntas)} alternativa={alternativas(ROTAS_ROTA)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Rota', en: 'Route planner', es: 'Ruta' })} titulo={titulo}>
+    {L({ pt: 'Marque os lugares que quer visitar e a página diz em que ordem ir para andar menos. Os nomes dos lugares podem contar segredos do jogo.', en: 'Tick the places you want to visit and get the order that keeps travel to a minimum. Place names can give away some of the game’s secrets.', es: 'Marca los lugares que quieres visitar y la página te dice en qué orden ir para recorrer menos. Los nombres de los lugares pueden revelar secretos del juego.' })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="rota" data-rota data-txt={JSON.stringify(txt)} data-mapa={mapa} data-fundo={u('/img/mapas/fundo.webp')}>
+      <section class="rota__escolha" aria-labelledby="rota-h">
+        <h2 id="rota-h">{L({ pt: 'Escolha os lugares', en: 'Pick your places', es: 'Elige los lugares' })}</h2>
+        <p class="rota__erro" data-erro role="status"></p>
+        <div class="rota__prontas" role="group" aria-label={L({ pt: 'Rotas prontas', en: 'Ready-made routes', es: 'Rutas listas' })}>
+          {prontas.map((r) => <button type="button" data-pronta={r.ids.join('.')}>{r.nome} <small>{r.de && r.de > r.ids.length ? L({ pt: `${r.ids.length} de ${r.de}`, en: `${r.ids.length} of ${r.de}`, es: `${r.ids.length} de ${r.de}` }) : r.ids.length}</small></button>)}
+        </div>
+        <div class="rota__filtros">
+          <label><span>{L({ pt: 'Tipo', en: 'Type', es: 'Tipo' })}</span><select data-cat><option value="">{L({ pt: 'Todos', en: 'All', es: 'Todos' })}</option>{cats.map((c) => <option value={c.id}>{c.nome} ({c.n})</option>)}</select></label>
+          <label><span>{L({ pt: 'Condado', en: 'County', es: 'Condado' })}</span><select data-cond><option value="">{L({ pt: 'Todos', en: 'All', es: 'Todos' })}</option>{condados.map((c) => <option value={c}>{c}</option>)}</select></label>
+          <label class="rota__largo"><span>{L({ pt: 'Buscar lugar ou bairro', en: 'Search place or area', es: 'Buscar lugar o barrio' })}</span><input type="search" data-busca autocomplete="off" /></label>
+          <label class="rota__caixa rota__largo"><input type="checkbox" data-esconde checked /><span>{L({ pt: 'Esconder o que já peguei', en: 'Hide what I already found', es: 'Ocultar lo que ya tengo' })}</span></label>
+        </div>
+        <ul class="rota__lugares" tabindex="0" aria-label={L({ pt: 'Lugares', en: 'Places', es: 'Lugares' })}>
+          {pontos.map((p) => (
+            <li data-lugar data-x={p.x} data-y={p.y} data-k={p.categoria} data-c={nomeCond(p)} data-b={p.bairro}>
+              <label><input type="checkbox" value={p.id} /><span><b>{p.titulo[lang]}</b><small>{p.bairro}</small></span></label>
+              <a href={linkDicaPonto(p, lang) ?? `${mapa}#p-${p.id}`} aria-label={`${L({ pt: 'Guia', en: 'Guide', es: 'Guía' })}: ${p.titulo[lang]} (${p.bairro})`}>{L({ pt: 'guia', en: 'guide', es: 'guía' })}</a>
+            </li>
+          ))}
+        </ul>
+        <p class="rota__vazio" data-vazio hidden>{L({ pt: 'Nenhum lugar com esse filtro.', en: 'No places match that filter.', es: 'Ningún lugar con ese filtro.' })}</p>
+        <div class="rota__linha">
+          <button type="button" data-todos>{L({ pt: 'Marcar os da lista', en: 'Select the listed ones', es: 'Marcar los de la lista' })} (<span data-v>{pontos.length}</span>)</button>
+          <button type="button" data-limpar disabled>{L({ pt: 'Limpar', en: 'Clear', es: 'Limpiar' })}</button>
+        </div>
+        <label class="rota__partida"><span>{L({ pt: 'De onde você sai', en: 'Where you start', es: 'Desde dónde sales' })}</span>
+          <select data-inicio>
+            <option value="">{L({ pt: 'Tanto faz: escolha o melhor começo', en: 'Anywhere: pick the best start', es: 'Me da igual: elige el mejor comienzo' })}</option>
+            {bairros.map((g) => <optgroup label={g.c}>{g.itens.map((b) => <option value={b.chave} data-x={b.x} data-y={b.y}>{b.b}</option>)}</optgroup>)}
+          </select>
+        </label>
+        <button type="button" class="rota__montar" data-montar disabled>{L({ pt: 'Montar rota', en: 'Build route', es: 'Armar ruta' })} (<span data-n>0</span>)</button>
+        <noscript>{L({ pt: 'Para montar a rota, ligue o JavaScript. A lista de lugares e os guias funcionam sem ele.', en: 'Building a route needs JavaScript. The list of places and the guides work without it.', es: 'Para armar la ruta, activa JavaScript. La lista de lugares y las guías funcionan sin él.' })}</noscript>
+      </section>
+
+      <section class="rota__saida" data-saida hidden>
+        <div role="status"><h2 data-titulo tabindex="-1"></h2><p data-fala></p></div>
+        <svg class="rota__mapa-img" data-desenho role="img" aria-label={L({ pt: 'Mapa de Leonida com a rota numerada', en: 'Leonida map with the numbered route', es: 'Mapa de Leonida con la ruta numerada' })}></svg>
+        <p class="rota__credito">{L({ pt: 'O número marca o bairro, e o caminho é em linha reta, sem seguir as ruas. Mapa: Rockstar Games.', en: 'Numbers mark the neighborhood, and the path is a straight line, not a road. Map: Rockstar Games.', es: 'El número marca el barrio, y el camino es en línea recta, sin seguir las calles. Mapa: Rockstar Games.' })}</p>
+        <div class="rota__linha">
+          <button type="button" data-copiar>{L({ pt: 'Copiar link', en: 'Copy link', es: 'Copiar enlace' })}</button>
+          <button type="button" data-imprimir>{L({ pt: 'Imprimir', en: 'Print', es: 'Imprimir' })}</button>
+          <button type="button" data-tirar hidden>{L({ pt: 'Tirar os que já peguei', en: 'Drop the ones I found', es: 'Quitar los que ya tengo' })}</button>
+        </div>
+        <p data-aviso role="status"></p>
+        <ol class="rota__paradas" data-paradas></ol>
+      </section>
+    </div>
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas sobre a rota', en: 'Questions about the route', es: 'Preguntas sobre la ruta' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <h2>{L({ pt: 'Continue daqui', en: 'Where to go next', es: 'Sigue desde aquí' })}</h2>
+      <ul>
+        <li><a href={mapa}>{L({ pt: 'Mapa interativo com todos os lugares', en: 'Interactive map with every place', es: 'Mapa interactivo con todos los lugares' })}</a></li>
+        <li><a href={u(ROTAS_MAPAS_IMAGEM[lang])}>{L({ pt: 'Mapas numerados para baixar', en: 'Numbered maps to download', es: 'Mapas numerados para descargar' })}</a></li>
+        <li><a href={u(ROTAS_PROGRESSO[lang])}>{L({ pt: 'Progresso 100%: tudo o que falta pegar', en: '100% tracker: everything you still need', es: 'Progreso 100%: todo lo que falta' })}</a></li>
+        <li><a href={u(ROTAS_MEU_JOGO[lang])}>{L({ pt: 'Meu jogo: o que fazer agora', en: 'My game: what to do next', es: 'Mi partida: qué hacer ahora' })}</a></li>
+      </ul>
+    </section>
+  </main>
+</Base>
+
+<script>
+  import { iniciaRota } from '../lib/rota';
+  iniciaRota();
+</script>
+
+<style is:global>
+  .rota { display: grid; gap: 24px; margin-bottom: 28px; }
+  .rota > section { min-width: 0; padding: 20px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .rota h2:focus { outline: none; }
+  .rota h2 { margin: 0 0 12px; font-size: 1.7rem; line-height: 1.1; }
+  @media (min-width: 960px) { .rota { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; } .rota:has([data-saida][hidden]) { grid-template-columns: minmax(0, 720px); } }
+  .rota button, .rota select, .rota input[type='search'] { min-height: 46px; font: inherit; color: var(--papel); background: var(--asfalto); border: 1px solid var(--linha); border-radius: 10px; padding: 0 14px; }
+  .rota button { font-weight: 700; cursor: pointer; }
+  .rota button:hover:not(:disabled) { border-color: var(--ambar); }
+  .rota button:disabled { opacity: 0.5; cursor: not-allowed; }
+  .rota button.rota__montar { width: 100%; min-height: 54px; margin-top: 16px; font-size: 1.1rem; color: var(--tinta); background: var(--ambar); border-color: var(--ambar); }
+  .rota__prontas, .rota__linha { display: flex; flex-wrap: wrap; gap: 10px; }
+  .rota__prontas { margin-bottom: 16px; }
+  .rota__prontas small { color: var(--nevoa); font-weight: 400; }
+  .rota__filtros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .rota__filtros label, .rota__partida { display: grid; gap: 6px; min-width: 0; font-weight: 700; }
+  .rota__filtros select, .rota__filtros input[type='search'], .rota__partida select { width: 100%; min-width: 0; }
+  .rota__largo { grid-column: 1 / -1; }
+  .rota__filtros .rota__caixa { display: flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 400; cursor: pointer; }
+  .rota input[type='checkbox'] { width: 22px; height: 22px; flex: none; margin: 0; accent-color: var(--ambar); }
+  .rota__lugares { list-style: none; margin: 0 0 14px; padding: 0; max-height: 380px; overflow-y: auto; border: 1px solid var(--linha); border-radius: 12px; }
+  .rota__lugares li { display: flex; align-items: center; border-bottom: 1px solid var(--linha); }
+  .rota__lugares li[hidden] { display: none; }
+  .rota__lugares li:last-child { border-bottom: 0; }
+  .rota__lugares label { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 9px 12px; cursor: pointer; }
+  .rota__lugares label b, .rota__lugares label small { display: block; font-weight: 600; line-height: 1.25; }
+  .rota__lugares label small { font-weight: 400; color: var(--nevoa); }
+  .rota__lugares a { display: grid; place-items: center; min-height: 44px; padding: 0 14px; color: var(--ambar); }
+  .rota__lugares li.pego b { text-decoration: line-through; color: var(--nevoa); }
+  .rota__erro:empty { display: none; }
+  .rota__erro { margin: 0 0 14px; color: var(--ambar); }
+  .rota__partida { margin-top: 16px; }
+  .rota__saida { scroll-margin-top: 90px; }
+  .rota__mapa-img { display: block; width: 100%; aspect-ratio: 2609 / 3645; max-height: 80vh; background: #0d0916; border-radius: 12px; }
+  .rota__credito { margin: 8px 0 14px; font-size: 0.9rem; color: var(--nevoa); }
+  .rota__sombra { fill: none; stroke: #0d0916; stroke-linejoin: round; stroke-linecap: round; }
+  .rota__linha:is(polyline) { fill: none; stroke: #ffd23f; stroke-linejoin: round; stroke-linecap: round; }
+  .rota__inicio { fill: #fff; stroke: #0d0916; }
+  .rota__pino circle { fill: #ff3e96; stroke: #fff; }
+  .rota__pino text { fill: #fff; font-weight: 700; font-family: Arial, sans-serif; }
+  .rota__pino.feito circle { fill: #5a5266; }
+  .rota__paradas { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+  .rota__paradas li { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 12px; background: var(--asfalto); border: 1px solid var(--linha); border-radius: 12px; }
+  .rota__paradas li > b { display: grid; place-items: center; height: 32px; background: var(--placa-2); border-radius: 16px; }
+  .rota__paradas li.proxima { border-color: var(--ambar); }
+  .rota__paradas li.proxima > b { color: var(--tinta); background: var(--ambar); }
+  .rota__paradas li.feito > div > a { text-decoration: line-through; color: var(--nevoa); }
+  .rota__paradas li > div > a { color: var(--papel); font-weight: 600; }
+  .rota__paradas small { display: block; color: var(--nevoa); }
+  .rota__paradas small a { color: var(--ambar); }
+  .rota__paradas label { display: flex; align-items: center; gap: 8px; min-height: 44px; font-size: 0.9rem; cursor: pointer; }
+  @media (max-width: 420px) { .rota__paradas li { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 10px; } .rota__paradas label { flex-direction: column; justify-content: center; gap: 4px; font-size: 0.8rem; } }
+  @media print {
+    .topo, .rodape, .trilho, .plantao, .rota__escolha, .rota__saida div.rota__linha, .rota__mapa, .cabeca-pagina p, .rota ~ * { display: none !important; }
+    html, body, .cabeca-pagina, .rota > section, .rota__paradas li, .rota__paradas li > b { background: #fff !important; }
+    body::before, body::after, .cabeca-pagina::before, .cabeca-pagina::after { display: none !important; }
+    .cabeca-pagina h1, .rota__saida h2, .rota__saida p, .rota__paradas li > b, .rota__paradas a, .rota__paradas small, .rota__paradas label { color: #000 !important; }
+    .cabeca-pagina { padding: 0; border: 0; }
+    .rota { display: block; }
+    .rota > section { padding: 0; border: 0; }
+    .rota__mapa-img { max-height: 60vh; background: none; }
+    .rota__paradas li { font-size: 0.82rem; line-height: 1.2; }
+    .rota__paradas { grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    .rota__paradas li { break-inside: avoid; padding: 4px 0; border: 0; border-bottom: 1px solid #bbb !important; border-radius: 0; }
+    .rota__paradas a { text-decoration: none; }
+    .rota__paradas label { min-height: 0; }
+  }
+</style>

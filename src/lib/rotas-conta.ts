@@ -72,3 +72,5 @@ export const ROTAS_QUE_CODIGO = { pt: '/que-codigo-e-este/', en: '/en/identify-c
 export const ROTAS_MAPAS_IMAGEM = { pt: '/mapas-gta-6-para-baixar/', en: '/en/gta-6-printable-maps/', es: '/es/mapas-gta-6-para-imprimir/' } as const;
 export const ROTAS_QUAL_FINAL = { pt: '/qual-final-gta-6/', en: '/en/gta-6-ending-checker/', es: '/es/que-final-gta-6/' } as const;
 export const ROTAS_QUIZ = { pt: '/quiz-gta-6/', en: '/en/gta-6-quiz/', es: '/es/quiz-gta-6/' } as const;
+// Planejador de rota: escolhe os lugares do mapa e calcula a melhor ordem.
+export const ROTAS_ROTA = { pt: '/planejador-de-rota/', en: '/en/gta-6-route-planner/', es: '/es/planificador-de-ruta/' } as const;

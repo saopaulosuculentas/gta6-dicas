@@ -9,7 +9,7 @@ import MapaAchados from '../components/MapaAchados.astro';
 import { u } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { ESTILO, TIPOS_LOJA, NOME_TIPO_LOJA, COR_TIPO, ICONE_TIPO, svgIcone, contaPor, linkAba, alternativasAba, ancoraLoja } from '../lib/estilo';
-import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA, ROTAS_INCORPORAR, ROTAS_MAPAS_IMAGEM } from '../lib/rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_ONDE_FICA, ROTAS_INCORPORAR, ROTAS_MAPAS_IMAGEM, ROTAS_ROTA } from '../lib/rotas-conta';
 import { ROTAS_REGIAO } from '../lib/regioes';
 import { MAPA, visualCategoria, svgCategoria, linkDicaPonto } from '../lib/mapaPontos';
 
@@ -131,6 +131,7 @@ const jsonld = {
       es: 'Arrastra para moverte, usa la rueda del ratón o los dedos para acercar y toca un pin para ver qué es y abrir el truco. Los botones de arriba muestran una categoría a la vez. Solo entra en el mapa lo confirmado (dos fuentes independientes o la propia Rockstar). Por ahora la mayoría de los pines está en el barrio, según las fuentes; el punto exacto entra a medida que lo revisamos en video. Las tiendas sin barrio conocido solo aparecen en la lista.',
     })}</p>
     <p>{tr(lang, { pt: 'Quer marcar o que já pegou? Use o', en: 'Want to check off what you already have? Use the', es: '¿Quieres marcar lo que ya tienes? Usa el' })} <a href={u(ROTAS_PROGRESSO[lang])}>{tr(lang, { pt: 'Progresso 100%', en: '100% tracker', es: 'Progreso 100%' })}</a> {tr(lang, { pt: 'Ou veja o', en: 'Or open the', es: 'O mira la' })} <a href={u(ROTAS_REGIAO[lang])}>{tr(lang, { pt: 'guia de cada região', en: 'guide to each region', es: 'guía de cada región' })}</a>.</p>
+    <p>{tr(lang, { pt: 'Vai visitar vários lugares?', en: 'Visiting several spots?', es: '¿Vas a visitar varios lugares?' })} <a href={u(ROTAS_ROTA[lang])}>{tr(lang, { pt: 'Monte a rota com a melhor ordem', en: 'Plan a route with the best order', es: 'Arma la ruta con el mejor orden' })}</a></p>
     <p>{tr(lang, { pt: 'Quer o mapa em papel?', en: 'Want a paper copy?', es: '¿Quieres el mapa en papel?' })} <a href={u(ROTAS_MAPAS_IMAGEM[lang])}>{tr(lang, { pt: 'Baixe os mapas numerados para imprimir', en: 'Download the numbered printable maps', es: 'Descarga los mapas numerados para imprimir' })}</a></p>
     <p>{tr(lang, { pt: 'Tem blog ou fórum?', en: 'Running a blog or forum?', es: '¿Tienes un blog o foro?' })} <a href={u(ROTAS_INCORPORAR[lang])}>{tr(lang, { pt: 'Coloque este mapa no seu site', en: 'Add this map to your site', es: 'Pon este mapa en tu sitio' })}</a>.</p>
     <p>{tr(lang, { pt: 'Procurando um lugar pelo nome? Veja o', en: 'Looking for a place by name? See the', es: '¿Buscas un lugar por su nombre? Mira el' })} <a href={u(ROTAS_ONDE_FICA[lang])}>{tr(lang, { pt: 'índice Onde fica?, de A a Z', en: 'Where is it? index, A to Z', es: 'índice ¿Dónde está?, de la A a la Z' })}</a>.</p>

@@ -75,6 +75,10 @@ def main():
             pv.resize((900, round(900 * H / W)), Image.LANCZOS).save(SAIDA / f'{cat}-p.webp', 'WEBP', quality=80, method=6)
             feitos += 1
         saida[cat] = {'marca': marca, 'mb': round(arq.stat().st_size / 1048576, 1), 'pontos': [p['id'] for p in ps]}
+    fundo = SAIDA / 'fundo.webp'   # mapa limpo, sem números: usado pelo planejador de rota (src/views/Rota.astro)
+    if not fundo.exists():
+        mapa = mapa or base().crop((DX, DY, DX + W, DY + H))
+        mapa.resize((1600, round(1600 * H / W)), Image.LANCZOS).save(fundo, 'WEBP', quality=72, method=6)
     INDICE.write_text(json.dumps(saida, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
     print({c: (len(v['pontos']), v['mb']) for c, v in saida.items()}, feitos, 'refeitos')
 

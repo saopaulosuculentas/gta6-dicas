@@ -3,7 +3,7 @@ import { linkAba } from './estilo';
 import { u } from './util';
 import { tr, type Lang } from './i18n';
 import { ROTAS_REGIAO } from './regioes';
-import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ, ROTAS_QUAL_FINAL, ROTAS_MAPAS_IMAGEM } from './rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA, ROTAS_QUE_CODIGO, ROTAS_QUIZ, ROTAS_QUAL_FINAL, ROTAS_MAPAS_IMAGEM, ROTAS_ROTA } from './rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 export type Ferramenta = { id: string; href: string; nome: string; texto: string; busca: string[] };
@@ -100,6 +100,17 @@ export function ferramentas(lang: Lang): Ferramenta[] {
       en: `${nPontos} confirmed spots across Leonida, with type filters and a direct link to each one.`,
       es: `${nPontos} puntos confirmados en Leonida, con filtro por tipo y enlace directo a cada uno.`,
     }),
+  },
+  {
+    id: 'rota',
+    href: u(ROTAS_ROTA[lang]),
+    nome: L({ pt: 'Planejador de rota', en: 'Route planner', es: 'Planificador de ruta' }),
+    texto: L({
+      pt: 'Escolha os lugares que quer visitar e receba a ordem que anda menos, desenhada no mapa.',
+      en: 'Pick the places you want to visit and get the order with the least travel, drawn on the map.',
+      es: 'Elige los lugares que quieres visitar y recibe el orden con menos recorrido, dibujado en el mapa.',
+    }),
+    busca: L({ pt: ['rota', 'roteiro', 'caminho', 'melhor ordem', 'rota de coleta'], en: ['route', 'route planner', 'best order', 'farming route'], es: ['ruta', 'recorrido', 'mejor orden', 'planificador de ruta'] }),
   },
   {
     id: 'onde-fica',

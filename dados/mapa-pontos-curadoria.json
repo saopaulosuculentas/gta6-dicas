@@ -165,7 +165,7 @@
   "disco-voador-abducao-gta-6": [
     {
       "categoria": "easter-egg",
-      "bairro": "Leste de Port Gellhorn",
+      "bairro": "East Port Gellhorn",
       "titulo": {
         "pt": "Abdução do disco voador",
         "en": "UFO abduction",
@@ -339,7 +339,7 @@
     },
     {
       "categoria": "segredo",
-      "bairro": "Lago Talaloco",
+      "bairro": "Lake Talaloco",
       "titulo": {
         "pt": "Cabana do lago Talaloco (7304)",
         "en": "Talaloco lake cabin (7304)",
@@ -689,7 +689,7 @@
     },
     {
       "categoria": "easter-egg",
-      "bairro": "Lago Talaloco",
+      "bairro": "Lake Talaloco",
       "titulo": {
         "pt": "Parkour do cogumelo (Rushwood)",
         "en": "Mushroom parkour (Rushwood)",
@@ -2365,7 +2365,7 @@
     },
     {
       "categoria": "colecionavel",
-      "bairro": "Lago Talaloco",
+      "bairro": "Lake Talaloco",
       "titulo": {
         "pt": "Escultura: Mother Rushwood",
         "en": "Sculpture: Mother Rushwood",
@@ -2733,7 +2733,7 @@
     },
     {
       "categoria": "atividade",
-      "bairro": "Lago Talaloco",
+      "bairro": "Lake Talaloco",
       "titulo": {
         "pt": "Meditação: Waterfall",
         "en": "Meditation: Waterfall",
