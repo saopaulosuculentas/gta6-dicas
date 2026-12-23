@@ -33,9 +33,9 @@ export const SITE = {
   // o banco só aceita as funções votar() e placar(), sem leitura nem escrita direta nas tabelas.
   votos: { url: 'https://yzuxiarewygymabfhupl.supabase.co', chave: 'sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp' },   // Google Analytics 4 (conta pardinhocortes)
 
-  // Números dos blocos de anúncio criados no painel do AdSense (opcional).
-  // Vazio = só anúncios automáticos (ligados no painel em 22/11/2026), sem espaço reservado. Exemplo: { faixa: '1234567890', retangulo: '2345678901' }
-  adsBlocos: {},
+  // Números dos blocos criados no painel do AdSense em 23/12/2026 (macetes-faixa, -retangulo, -lateral, -artigo e -lista).
+  // Convivem com os anúncios automáticos. Para desligar um deles, deixe o número vazio.
+  adsBlocos: { faixa: '1065027319', retangulo: '7247292282', arranha: '3419727914', artigo: '2924903895', grade: '2106646242' },
 
   // Contas e mural (mesmo projeto Supabase dos votos). Desligado = barra social, entrar e mural ficam escondidos.
   // turnstile = site key do Cloudflare Turnstile (pública, vazio = sem). google = provedor Google ligado no Supabase Auth.

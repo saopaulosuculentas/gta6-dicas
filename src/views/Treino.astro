@@ -70,8 +70,6 @@ const perguntas = [
     </div>
     <script type="application/json" id="treino-dados" set:html={JSON.stringify(codigos).replace(/</g, '\\u003c')} />
 
-    <Anuncio formato="artigo" />
-
     <section class="secao texto">
       <h2>{L({ pt: 'Para decorar mais rápido', en: 'Memorize them faster', es: 'Para memorizar más rápido' })}</h2>
       <p>{L({ pt: 'Os códigos vêm em famílias. Os 21 que fazem aparecer um veículo começam com esquerda, cima, direita, baixo, esquerda: decore essa parte e só os três últimos toques mudam. Todos os filtros de tela começam com baixo, baixo, cima, direita, direita, cima, esquerda, esquerda.', en: 'Cheats come in families. All 21 cheats that spawn a vehicle start with Left, Up, Right, Down, Left: learn that part and only the last three presses change. Every screen filter starts with Down, Down, Up, Right, Right, Up, Left, Left.', es: 'Los trucos vienen en familias. Los 21 que hacen aparecer un vehículo empiezan con Izquierda, Arriba, Derecha, Abajo, Izquierda: apréndete esa parte y solo cambian los tres últimos botones. Todos los filtros de pantalla empiezan con Abajo, Abajo, Arriba, Derecha, Derecha, Arriba, Izquierda, Izquierda.' })}</p>
@@ -79,6 +77,8 @@ const perguntas = [
       <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
       {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
     </section>
+
+    <Anuncio formato="artigo" />
   </main>
 </Base>
 

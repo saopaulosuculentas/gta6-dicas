@@ -106,8 +106,6 @@ const perguntas = [
       </div>
     </div>
 
-    <Anuncio formato="artigo" />
-
     <section class="secao texto">
       <h2>{L({ pt: 'Como jogar', en: 'How to play', es: 'Cómo jugar' })}</h2>
       <p>{L({
@@ -117,6 +115,8 @@ const perguntas = [
       })}</p>
       {perguntas.map((q) => (<><h3>{q.p}</h3><p>{q.r}</p></>))}
     </section>
+
+    <Anuncio formato="artigo" />
     <script type="application/json" id="desafio-dados" set:html={JSON.stringify(pistas).replace(/</g, '\\u003c')}></script>
   </main>
 </Base>

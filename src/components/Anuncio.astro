@@ -1,12 +1,14 @@
 ---
 // Espaço de anúncio do Google AdSense.
 // - Sem adsenseId em site.config.mjs: no ar não aparece nada; no modo de teste aparece uma caixa mostrando o lugar.
-// - Com adsenseId e número do bloco (adsBlocos): desenha o bloco.
+// - Com adsenseId e número do bloco (adsBlocos): desenha o bloco. O tamanho vem do global.css (altura reservada, a página não pula).
 // - Sem número do bloco: não desenha nada. Quem mostra anúncio é o Auto ads, pelo script do Base.astro
 //   (um <ins> sem data-ad-slot deixa buraco de 280 a 600 px e dá erro de push).
+// - meio: sobe para antes do 3º subtítulo do texto da dica; em texto curto (menos de 4 subtítulos) não aparece.
+// - Espaço escondido na tela (ex.: coluna alta no celular) é retirado sem pedir anúncio, como o Google manda.
 import { SITE } from '../../site.config.mjs';
-interface Props { formato: 'faixa' | 'retangulo' | 'arranha' | 'artigo' | 'grade' }
-const { formato } = Astro.props;
+interface Props { formato: 'faixa' | 'retangulo' | 'arranha' | 'artigo' | 'grade'; meio?: boolean }
+const { formato, meio = false } = Astro.props;
 const NOMES = {
   faixa: 'Faixa horizontal (728×90 no PC, 320×100 no celular)',
   retangulo: 'Retângulo 300×250',
@@ -16,22 +18,35 @@ const NOMES = {
 };
 const bloco = SITE.adsBlocos?.[formato] ?? '';
 const demo = !SITE.adsenseId && import.meta.env.DEV;
+const fluido = formato === 'artigo';
 ---
 
 {
   SITE.adsenseId && bloco && (
-    <div class={`anuncio anuncio--${formato}`}>
+    <div class={`anuncio anuncio--${formato}`} data-meio={meio ? '' : undefined}>
       <ins
         class="adsbygoogle"
-        style="display:block"
+        style={fluido ? 'display:block;text-align:center' : 'display:inline-block'}
         data-ad-client={SITE.adsenseId}
         data-ad-slot={bloco}
-        data-ad-format={formato === 'artigo' ? 'fluid' : 'auto'}
-        data-ad-layout={formato === 'artigo' ? 'in-article' : undefined}
-        data-full-width-responsive="true"
+        data-ad-format={fluido ? 'fluid' : undefined}
+        data-ad-layout={fluido ? 'in-article' : undefined}
       />
-      <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+      <script is:inline>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script>
     </div>
   )
 }
-{demo && <div class={`anuncio anuncio--${formato} anuncio--demo`}><span>Espaço de anúncio<br /><small>{NOMES[formato]}</small></span></div>}
+{demo && !meio && <div class={`anuncio anuncio--${formato} anuncio--demo`}><span>Espaço de anúncio<br /><small>{NOMES[formato]}</small></span></div>}

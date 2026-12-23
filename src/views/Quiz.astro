@@ -87,13 +87,13 @@ const perguntas = [
     </div>
     <script type="application/json" id="quiz-dados" set:html={JSON.stringify({ fatos, senhas, codigos }).replace(/</g, '\\u003c')} />
 
-    <Anuncio formato="artigo" />
-
     <section class="secao texto">
       <h2>{L({ pt: 'Perguntas sobre o quiz', en: 'About the quiz', es: 'Preguntas sobre el quiz' })}</h2>
       {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
       <p><a href={u(ROTAS_DESAFIO[lang])}>{L({ pt: 'Jogar também o desafio do mapa, com 5 pistas por dia', en: 'Try the map challenge too, with 5 clues a day', es: 'Jugar también el desafío del mapa, con 5 pistas al día' })}</a></p>
     </section>
+
+    <Anuncio formato="artigo" />
   </main>
 </Base>
 

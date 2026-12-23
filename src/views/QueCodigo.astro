@@ -64,13 +64,13 @@ const perguntas = [
       ))}
     </ul>
 
-    <Anuncio formato="artigo" />
-
     <section class="secao texto">
       <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
       {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
       <p><a href={u(pagCodigos)}>{L({ pt: `Ver os ${n} códigos por grupo`, en: `See all ${n} cheats by group`, es: `Ver los ${n} trucos por grupo` })}</a> · <a href={u(ROTAS_TREINO[lang])}>{L({ pt: 'Treinar os códigos', en: 'Practice the cheats', es: 'Practicar los trucos' })}</a></p>
     </section>
+
+    <Anuncio formato="artigo" />
   </main>
 </Base>
 

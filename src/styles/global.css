@@ -307,7 +307,9 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 .texto a { color: var(--ambar); text-underline-offset: 3px; }
 .texto strong { color: #fff; }
 .texto blockquote { margin: 1.2em 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--coral); color: var(--nevoa); }
-.lateral { display: grid; gap: 18px; position: sticky; top: 18px; }
+.lateral { display: flex; flex-direction: column; gap: 18px; align-self: stretch; }
+.lateral > * { flex: none; }
+.lateral > .anuncio--arranha { position: sticky; top: 18px; }
 .caixa { background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px; }
 .caixa h2 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
 .caixa p { margin: 0 0 8px; font-size: 0.92rem; color: #cfc8da; }
@@ -347,11 +349,30 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 /* a altura fica reservada para a página não pular quando o anúncio carrega */
 .anuncio { margin: 26px auto; text-align: center; width: 100%; }
 .anuncio::before { content: 'Publicidade'; display: block; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: #6f6883; margin-bottom: 6px; }
-.anuncio--faixa { min-height: 112px; max-width: 970px; }
-.anuncio--retangulo { min-height: 272px; max-width: 336px; }
-.anuncio--arranha { min-height: 622px; max-width: 300px; }
-.anuncio--artigo, .anuncio--grade { min-height: 272px; }
-.anuncio--grade { grid-column: 1 / -1; margin-block: 6px; }
+html[lang^='en'] .anuncio::before { content: 'Advertisement'; }
+html[lang^='es'] .anuncio::before { content: 'Publicidad'; }
+/* tamanho exato por largura de tela (jeito recomendado pelo Google para não pular a página) */
+.anuncio ins.adsbygoogle { max-width: 100%; }
+.anuncio--faixa { min-height: 120px; }
+.anuncio--faixa ins.adsbygoogle { width: 320px; height: 100px; }
+.anuncio--retangulo { min-height: 270px; max-width: 336px; }
+.anuncio--retangulo ins.adsbygoogle, .anuncio--grade ins.adsbygoogle { width: 300px; height: 250px; }
+.anuncio--arranha { min-height: 620px; max-width: 300px; }
+.anuncio--arranha ins.adsbygoogle { width: 300px; height: 600px; }
+.anuncio--artigo { min-height: 272px; }
+.anuncio--grade { grid-column: 1 / -1; margin-block: 6px; min-height: 270px; }
+@media (min-width: 800px) {
+  .anuncio--faixa { min-height: 110px; }
+  .anuncio--faixa ins.adsbygoogle { width: 728px; height: 90px; }
+}
+@media (min-width: 1200px) {
+  .anuncio--grade { min-height: 110px; }
+  .anuncio--grade ins.adsbygoogle { width: 728px; height: 90px; }
+  .loja--anuncio .anuncio--grade { min-height: 270px; }
+  .loja--anuncio .anuncio--grade ins.adsbygoogle { width: 300px; height: 250px; }
+}
+/* sem anúncio para mostrar: o espaço some, sem buraco na página */
+.anuncio:has(> ins.adsbygoogle[data-ad-status='unfilled']), .anuncio--sem { display: none; }
 .lateral .anuncio { margin-block: 0; }
 .anuncio--demo { position: relative; }
 .anuncio--demo span { display: grid; place-content: center; border: 1px dashed #5a4f78; border-radius: 10px; background: repeating-linear-gradient(-45deg, rgba(255, 181, 63, 0.05) 0 12px, transparent 12px 24px); color: var(--nevoa); font-size: 0.9rem; font-weight: 600; line-height: 1.5; padding: 10px; }
@@ -363,7 +384,6 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 
 /* ---------- duas colunas: informação + lateral de anúncio ---------- */
 .duas { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; align-items: start; }
-.duas > .lateral { top: 18px; }
 .duas .secao:first-child { padding-top: 12px; }
 .lista-trilhas { list-style: none; margin: 0; padding: 0; display: grid; }
 .lista-trilhas a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px dashed var(--linha); text-decoration: none; font-weight: 600; }
@@ -402,7 +422,6 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
   .dica { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .duas { grid-template-columns: 1fr; gap: 10px; }
   .anuncio--arranha { display: none; }
-  .lateral { position: static; }
   .rodape .miolo { grid-template-columns: 1fr; gap: 24px; }
   .codigo-linha { grid-template-columns: 1fr; gap: 12px; }
 }
@@ -497,12 +516,7 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 800; line-height: 0.95; 
 .carrossel__pontos span.ativo { background: var(--por-do-sol); width: 20px; border-radius: 4px; }
 .carrossel__credito { text-align: center; margin: 6px 0 0; font-size: 0.72rem; color: var(--nevoa); }
 @media (max-width: 640px) { .carrossel__item { aspect-ratio: 16 / 10; } .carrossel__texto { padding: 36px 14px 12px; } }
-html[lang='en'] .anuncio::before { content: 'Advertisement'; }
 
-/* Enquanto o AdSense não preenche o espaço (site em análise ou sem anúncio), nada aparece: sem rótulo e sem altura reservada.
-   Quando o anúncio carrega, o Google marca o bloco como "filled" e o rótulo e o espaço voltam sozinhos. */
-.anuncio:not(.anuncio--demo):not(:has(ins[data-ad-status='filled'])) { min-height: 0; margin-block: 0; }
-.anuncio:not(.anuncio--demo):not(:has(ins[data-ad-status='filled']))::before { display: none; }
 /* recomendação do próprio AdSense para esconder bloco sem anúncio */
 ins.adsbygoogle[data-ad-status='unfilled'] { display: none !important; }
 
