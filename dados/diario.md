@@ -59,3 +59,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **23/12/2026 08:11** · 284 dicas no ar · 561 vídeos lidos · Ronda 23/12 07h15: Rafa em Child's Play, DLC de historia, motos mais rapidas, cestas de basquete, pilotar helicoptero e aviao, tres desafios de salto e corrida (PT, EN, ES) e 152 ajustes
 - **23/12/2026 11:26** · 292 dicas no ar · 595 vídeos lidos · Ronda 23/12 10h15: casas por capitulo, minijogo do cofre, golfe, Mugging Spree, Balanced Workout, icones de procurado, imagem borrada e HDR, silenciador (PT, EN, ES), 285 ajustes, arsenal e mapa
 - **23/12/2026 11:55** · 292 dicas no ar · 595 vídeos lidos · Nova secao Noticias e rumores em PT, EN e ES (13 noticias, etiqueta Oficial, Noticia ou Rumor); guias do GTA 6 no PC corrigidos
+- **23/12/2026 12:41** · 298 dicas no ar · 596 vídeos lidos · Ronda de 23/12, 12h: 6 guias novos em 3 línguas (BuckMe, Red Dead, taser, gastar dinheiro, tamanho do mapa, Casa Guardia) e 118 ajustes

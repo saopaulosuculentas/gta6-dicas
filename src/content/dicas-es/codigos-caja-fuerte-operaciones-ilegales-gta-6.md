@@ -24,8 +24,9 @@ fontes:
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: tres videos muestran códigos distintos (9842, 1028 y 1552), lo que confirma que es al azar." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregó el código 1426 de la puerta Staff Only de Palmis Liquor (Cigar Import Front), leído en las Notas del juego en los videos de ZHUBA y BearReaper. Es una puerta, así que las cajas fuertes siguen siendo 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fuente para los tres códigos que faltaban: Biker Hideout 1982 y Sunrise RV Park 6769 tecleados en los videos de HarryNinetyFour (revisamos 1, 9, 8 y 6, 7, 6, 9 en los cuadros y la caja abre), Palmer Fishing 1886 en las Notas del juego y en el teclado del video de Vice Signal. Ahora los 13 tienen dos fuentes." }
@@ -50,7 +51,7 @@ cortes: []
 | Janjak's Garage | **4444** | Taller en Vice City que la San4San usa como tapadera de una plantación de marihuana |
 | Illegal Sneaker Trade | **4124** | Tienda de la San4San que vende tenis robados. El propio juego menciona la caja de la habitación 12 y dice el código |
 | Leonida Carrier Warehouse | **9256** | Almacén en Vice-Dale County, con la caja en un cuarto lleno de carteles de armas |
-| [Casa Guardia](../lugares-para-saquear-armas-legendarias-gta-6/) | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
+| [Casa Guardia](../casa-guardia-gta-6-codigo-caja-fuerte-1965/) | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
 | Saber Shipping Facility | **1122** | Oficina con una planta junto a la caja |
 | Saber Shipping Yard | **8046** | Oficina de madera en el patio, con un fusil y dinero en la caja |
 | Watson Bay Safehouse | **1819** | Escondite cerca de Watson Bay y Grassrivers. Al encontrar el código, aparece en la esquina de la pantalla, en Notas |

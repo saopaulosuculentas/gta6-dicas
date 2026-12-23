@@ -36,7 +36,6 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 
 ## Sobrou da rodada de 07/12 (1 canal só, sem compromisso)
 
-- Referências de Red Dead no GTA 6 (MrBossFTW `f7pnQl1baIk`): placas de New Austin, livro do Flaco Hernandez na marina do Brian, placa da Appleseed Timber no Crossroads Inn, carroça de Saint Denis no Red Apple Orchard, casinha de cachorro igual à mansão Braithwaite em Capri, Adler Creek em Lummox. Página-lista PT/EN se aparecer 2ª fonte.
 - Ficaram sem transcrição: MrRoflWaffles `S8yKQ5ZooHU` (17 veículos secretos), Nobreza Games `Y_QFjBnustw` (Liberty City, longo), Nerpah `IymEFW4NtRM` (como liberar todos os códigos).
 
 ## Sobrou da rodada de 12/12 (1 canal só, sem compromisso)
@@ -85,7 +84,6 @@ Feito nesta rodada: 2ª fonte de Palmer 1886, Sunrise 6769 e Biker Hideout 1982;
 - Slum house 9790: o WoW Quests (`SvDLvjPTLOk`) diz que a senha do Crosstown Slum House é sorteada e vem de um bilhete. Contradiz o número fixo do GTABase: não publicar número fixo; se entrar, explicar que é sorteada.
 - Revólver "Scorpio Akulus" no Palmer Fishing (LunarGaming 0:33): parece outra arma única, diferente do Kingfishers Akulus do Sunrise. Falta 2ª fonte.
 - Canais "de slides" (Saul Guides, Malq, Recoil Mojo, KizzleGTA): reaproveitam gameplay de outros canais (o Saul usa as cenas do HarryNinetyFour). Não contar como fonte independente.
-- Carroça de Saint Denis no Red Apple Orchard entrou na página do pomar (Mon Facts e Postmode); falta pôr na lista de referências de Red Dead quando ela existir.
 
 ## Sobrou da rodada de 17/12 (3ª, 12:26 a 12:56)
 
@@ -186,8 +184,16 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 - Minijogo do cofre: o GamesFuze diz que a opção simplificada facilita tudo; o Jay Dunna achou a parte do cabo pior. A pistola do cofre de treino só o Jay Dunna mostrou.
 - Casas: missões resolvidas com o PowerPyx. O canal "GTA 6 Leonida" usa arte gerada e narração sintética: não contar como fonte. O aluguel de US$ 900 do Starlet é só do PowerPyx.
 - Armas silenciadas: as 12 estão no PowerPyx (`gta-6-all-weapon-variants-locations`), que lista todas as variantes numeradas e serve para completar a página das armas únicas.
-- Lugares que divergem nas armas únicas: Palmer Fishing (nossa página: Bobcat Key; PowerPyx e Dexerto: Watson Bay) e Drug Mule KZ-59 (nossa página: sul de Key Lento; PowerPyx: nordeste de Riquezas Key). Ver o mapa em quadro antes de trocar o texto e o ponto.
 - Silenciador: o preço muda com a arma (Fix369: Mediator US$ 730, Laird 350 US$ 765 e 895 com a ordem invertida). Falta tabela por arma.
 - Mapa: as casas dos capítulos 2 a 5 e os dois campos de golfe podem virar ponto (falta medir).
 - Vídeos sem legenda: `iZKAdAYspnk`, `7dOofdNz3dg`, `HJ07kErZcjU` (deste só os quadros).
 - Sem patch depois de 08/12 e sem novidade da Rockstar até 23/12, 13:45 UTC. Newswire e suporte não abrem na leitura automática.
+
+## Sobrou da ronda de 23/12, 12h às 13h (novos15 publicado; próxima pasta: novos16)
+
+- Resolvido: Palmer Fishing fica na ponta de Bobcat Key, ao lado da ponte para Watson Bay (os dois nomes aparecem nas fontes). Drug Mule KZ-59 fica no mar de Riquezas Key, a noroeste da Mile Zero Air Station. O mapa já foi corrigido.
+- Assuntos prontos para pesquisar: os três telhados dos rifles do ovni (PowerPyx 23/12), 17 revistas de tatuagem (Polygon 23/12), o que muda ao esvaziar a Dawson Dam (Game Rant 23/12), chapéu e óculos do Cal (só Game Rant 23/12), Love Fist no hangar da VCIA (só All Things How).
+- Falta 2ª fonte: prêmios das cestas, Dolores, botão de recarregar, como recarregar o taser, nove armas do PowerPyx na página de armas únicas, tirar o carro da Casa Guardia sem ser visto (só o ConCon).
+- Página de suporte da Rockstar sobre dinheiro pendente não abriu: tentar de novo e, se abrir, entra como fonte oficial.
+- Limite do BuckMe sobe com a história, não com a poupança: já acertado nas páginas de capítulo 1 e 2, dinheiro e verbete. Não voltar atrás sem quadro do jogo.
+- Agente: download de página vai para a pasta do lote, nunca para src/content (nesta ronda um html foi parar lá). E conferente não apaga a pasta tmp do lote, só o que ele criou.

@@ -12,8 +12,9 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", titulo: "DON'T Finish Chapter 2 in GTA 6 Until You Do THIS!", minuto: "0:22", data: "2026-11-22T13:00:31-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-time-passes-in-gta-6-and-all-missable-content/", titulo: "How Time Passes In GTA 6 And All Missable Content", data: "2026-11-20T11:13:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-25T08:59:00-03:00"
+atualizado_em: "2026-12-23T12:40:00-03:00"
 historico:
+  - { data: "2026-12-23T12:40:00-03:00", nota: "Fixed: the account limit goes up with the story, not with the savings goal." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Now confirmed: GameSpot also says the Chapter 2 safehouse becomes inaccessible once the chapter ends, matching ABTW." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as unverified: for now this comes from ABTW's video only. It shows the point of no return (all main missions and $15,000), the two motel cards, Linda and the necklace, and the $5,000 savings goal." }
 perguntas:
@@ -52,7 +53,7 @@ See the rest in [collectible cards](../gta-6-collectible-cards/).
 
 ## 4. Hit the savings goal
 
-In the **BuckMe** app, complete the **$5,000** family savings goal. The bank deposits about **$2,000**, the account moves up to **silver** and the limit goes up to **$100,000**. Keep in mind that money in savings **can't be taken back out**.
+In the **BuckMe** app, complete the **$5,000** family savings goal. The bank deposits about **$2,000** in interest. The **$100,000** limit (silver account) arrives around the same time, but the story unlocks it, in the mission Coffee Break: see [pending money and BuckMe limits](../gta-6-pending-payments-buckme-limit/). Keep in mind that money in savings **can't be taken back out**.
 
 ## 5. Make the most of Moses's free registration
 

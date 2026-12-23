@@ -40,8 +40,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "6156, the code for Nancy's garage, moved into the table: we read it on the keypad in a second video, by Gacha Chief." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Added the 1046 code for Payline Loans 247 (read on the keypad in three videos) and 8554013 for the No Flusher garage (read on the keypad). Avery Pawn: random code." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added seven codes checked on the footage: 62412 (Belville laundromat), 1426 (Palmis Liquor door), 2532 (ICEGEM, necklace job only), 3612 (Frampton Island bunker), 4207 (Mall Rats), 0521 (Leonida Bay shipwreck) and 2404 (First Impressions). Nancy's garage code, 6156, is listed as unverified until a second English source shows up." }
@@ -83,7 +84,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Janjak's Garage, Vice City | **4444** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Illegal Sneaker Trade (room 12) | **4124** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Leonida Carrier Warehouse | **9256** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
-| Casa Guardia | **1965** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
+| [Casa Guardia](../gta-6-casa-guardia-safe-code/) | **1965** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Saber Shipping Facility | **1122** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Saber Shipping Yard | **8046** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Farm Fix Meth Lab, Leonard County | **2121** | Illegal operation safe | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |

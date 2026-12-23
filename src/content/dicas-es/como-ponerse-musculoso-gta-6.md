@@ -30,15 +30,16 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "La pregunta sobre dónde hay gimnasio ahora incluye los nueve y el ícono del mapa (PowerPyx)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de Balanced Workout." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entró la elección de los esteroides en la misión Making Gainz (GamesRadar+) y se corrigió el entrenamiento en pareja: quien te acompaña al gimnasio también entrena (Kotaku)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Agregamos los 9 gimnasios con sus precios (PowerPyx; Dexerto confirma el total) y que el nivel baja si dejas de entrenar." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo ponerse musculoso en GTA 6?", r: "Entrena con regularidad en el gimnasio o en los aparatos de la casa de Jason. Haz tres ejercicios distintos por sesión y repite cuando se abra otra vez la ventana de entrenamiento." }
-  - { p: "¿Dónde hay un gimnasio en GTA 6?", r: "Uno está en el Grand Majestic Aparthotel, donde pagas la membresía en la recepción. La casa de Jason tiene aparatos gratis en la terraza." }
+  - { p: "¿Dónde hay un gimnasio en GTA 6?", r: "Hay nueve, todos en Vice City. Busca en el mapa el ícono de mancuerna azul. Muscle Sands es gratis y los demás cobran una sola vez, de $250 (Grand Majestic) a $1,800 (Ajax). La casa de Jason tiene aparatos gratis en la terraza." }
   - { p: "¿Cómo veo mi nivel de fuerza en GTA 6?", r: "En la app de fitness del celular. Muestra fuerza, cardio y foco, cada uno del 1 al 4, y la ventana de entrenamiento." }
   - { p: "¿Lo que entrena Jason cuenta para Lucia?", r: "Si Jason va solo, no: el progreso es separado. Pero si van juntos al gimnasio, los dos entrenan, según Kotaku." }
 ---

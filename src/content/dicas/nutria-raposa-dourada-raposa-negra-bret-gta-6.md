@@ -19,7 +19,7 @@ atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: a nútria tem o mesmo lugar e a mesma arma no GamesRadar+ e no PC Gamer; as raposas estão no GamesRadar+ e no PowerPyx, que discordam na arma da dourada. Os preços por animal são do GamesRadar+." }
 perguntas:
-  - { p: "Onde encontrar a nútria no GTA 6?", r: "Na beira da água do Buckskin Swamp, a sudeste de Port Gellhorn. O Bret marca as áreas no mapa. Outra opção é o Pelican Valley, ao sul de Hamlet, segundo o GamesRadar+." }
+  - { p: "Como achar a nútria no GTA 6?", r: "Na beira da água do Buckskin Swamp, a sudeste de Port Gellhorn. O Bret marca as áreas no mapa. Outra opção é o Pelican Valley, ao sul de Hamlet, segundo o GamesRadar+." }
   - { p: "Por que a nútria não aparece com o nome no foco?", r: "Porque, enquanto você não estudou uma, o rastro dela aparece só como \"Rodent\" (roedor), segundo o PC Gamer. Siga o rastro e estude o animal para confirmar." }
   - { p: "Onde fica a raposa dourada no GTA 6?", r: "Nas matas do norte de Kelly County, a leste de Port Gellhorn, perto do Kelly River e da prisão estadual, segundo o GamesRadar+. Ela é rara e parece uma raposa comum." }
   - { p: "Qual arma usar na raposa negra?", r: "O fuzil Hawk & Little Mediator, com tiro na cabeça. O GamesRadar+ e o PowerPyx indicam a mesma arma. Na falta dele, o W-22 serve se a mira for perfeita, segundo o PowerPyx." }

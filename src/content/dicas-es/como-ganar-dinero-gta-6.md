@@ -26,8 +26,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "13:22", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T11:09:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlaces a las guías de qué comprar y de pagos pendientes." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Se agregaron las carreras de Gellhorn Raceway que pagan hasta $4,000 (MrRoflWaffles); la trap house de Southside, las fichas del mapa con seguridad y valor del botín, el aviso de los paquetes de tinta en los bancos y Donnie pagando $800 más que Brian (BennyCentral); las operaciones ilegales que vuelven con menos botín (JorRaptor). Se enlazó la guía de objetos secretos del inicio." }
   - { data: "2026-11-19T16:25:00-03:00", nota: "Se agregó KultZ (el trabajo Lab Fees de Brian que paga $600 al buzón, el asalto a la isla de los King Fishers por unos $2,000, robos a tiendas de noche), KhrazeGaming (unos $1,000 de una caja registradora), Milo (bote destruido por un tiburón) y MrDalekJD (depósitos en cajeros). Se enlazó el escondite del loro." }
   - { data: "2026-11-19T14:44:00-03:00", nota: "Se enlazó la nueva guía del almacén (GrandTheftIntel); se agregó ImBones sobre las recompensas en el buzón." }
@@ -147,3 +148,5 @@ En el capítulo 3 consigues una herramienta para forzar cerraduras. Desde ahí, 
 ## Protege tu dinero
 
 Si mueres o te arrestan con efectivo en el bolsillo, [lo pierdes](../pierdes-dinero-al-morir-gta-6/). Guárdalo en casa. Cuando el banco se desbloquea en la misión Buck Me del capítulo 1, MrDalekJD también pasa por un cajero antes de cada trabajo, porque el dinero en tu cuenta está seguro; solo puedes depositar en un cajero, no desde el teléfono.
+
+¿Ya tienes el dinero? Mira [en qué gastarlo](../en-que-gastar-dinero-gta-6/). Y si un pago no llega, lee [dinero pendiente y límite de BuckMe](../dinero-pendiente-limite-buckme-gta-6/).

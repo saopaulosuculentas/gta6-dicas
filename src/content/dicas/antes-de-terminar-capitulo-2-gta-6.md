@@ -12,8 +12,9 @@ fontes:
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=M-PwPtXVxxI", titulo: "NÃO termine o capítulo 2 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "0:47", data: "2026-11-23T17:15:06-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-time-passes-in-gta-6-and-all-missable-content/", titulo: "How Time Passes In GTA 6 And All Missable Content", data: "2026-11-20T11:13:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-25T09:05:00-03:00"
+atualizado_em: "2026-12-23T12:40:00-03:00"
 historico:
+  - { data: "2026-12-23T12:40:00-03:00", nota: "Corrigido: o limite da conta sobe com a história, não com a meta da poupança." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Link para a página do capítulo 3." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Entrou o GameSpot: ao terminar o capítulo 2, o esconderijo dele fica inacessível, como no capítulo 1." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o ABTW e o Modo Secreto mostram o mesmo ponto sem volta (todas as missões principais e US$ 15 mil), as duas cartas do motel, o colar da Linda e a meta de US$ 5 mil da poupança." }
@@ -53,7 +54,7 @@ Veja as outras em [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
 
 ## 4. Bata a meta da poupança
 
-No app **BuckMe**, complete a meta de **US$ 5 mil** da poupança da família. O banco deposita uns **US$ 2 mil**, a conta vira **prata** e o limite sobe para **US$ 100 mil**. Lembre: o dinheiro da poupança **não sai mais**.
+No app **BuckMe**, complete a meta de **US$ 5 mil** da poupança da família. O banco deposita uns **US$ 2 mil** de juros. O limite de **US$ 100 mil** (conta prata) chega nessa mesma fase, mas quem libera é a história, na missão Coffee Break: veja [dinheiro pendente e limite do BuckMe](../dinheiro-pendente-limite-buckme-gta-6/). Lembre: o dinheiro da poupança **não sai mais**.
 
 ## 5. Use bem o registro grátis do Moses
 

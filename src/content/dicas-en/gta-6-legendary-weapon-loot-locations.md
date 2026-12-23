@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "mrgunsenburner (TikTok)", url: "https://www.tiktok.com/@mrgunsenburner/video/7710735542647868686", titulo: "This SECRET MANSION Has a FREE SUPERCAR + LEGENDARY BURST AR In GTA 6", data: "2026-11-21T18:12:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:00:00-03:00"
-atualizado_em: "2026-12-19T06:28:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx puts the Guardia Brothers FRA in Casa Guardia and the Kingpin Heathen in Vespucci Mansion. Corrected the gun and place names." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Published as unverified: each spot was shown by one TikTok creator." }
 perguntas:
@@ -30,7 +31,7 @@ PowerPyx's weapon list puts a legendary gun in both places and gives their offic
 
 ## Casa Guardia, just north of Little Cuba (Guardia Brothers FRA)
 
-PowerPyx puts the gun in the same spot: the ground floor armory, in the southwest corner of **Casa Guardia**. Its safe opens with **1965**, as listed in [illegal operation safe codes](../gta-6-illegal-operations-safe-codes/).
+PowerPyx puts the gun in the same spot: the ground floor armory, in the southwest corner of **Casa Guardia**. Its safe opens with **1965**, as listed in [illegal operation safe codes](../gta-6-illegal-operations-safe-codes/). For all four key valuables, see the [Casa Guardia guide](../gta-6-casa-guardia-safe-code/).
 
 Shown by **1deflay**, who says the whole run takes about two minutes and adds up to roughly $50,000 counting the car.
 

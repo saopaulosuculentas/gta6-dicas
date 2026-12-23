@@ -16,14 +16,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Added where Hamlet is and a link to the size comparison with GTA 5." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: Ambrosia is in Kelly County, both on the in-game map and in PowerPyx. PC Gamer says Leonard." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx lists the same 5 counties. Correction: Capri is in Mariana County, not Kelly County as this page said." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: 4 minutes and 18 seconds to fly across the map." }
   - { data: "2026-11-20T10:22:00-03:00", nota: "Added Rockstar's official full map (direct link) and why it helps, per PC Gamer: fog of war on the in-game map, a zoom that never shows everything, and small roads only visible up close. New questions on the full, official and interactive map." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: PC Gamer's GTA 6 map guide." }
 perguntas:
+  - { p: "Where is Hamlet in GTA 6?", r: "In the south of Vice-Dale County, north of Key Lento, on the way from the Keys to Vice City. The highway out of Key Lento runs through it." }
   - { p: "How many counties are on the GTA 6 map?", r: "Five: Vice-Dale, Leonard, Kelly, Lummox and Mariana. PC Gamer and PowerPyx list the same ones." }
   - { p: "Where can I see the full official GTA 6 map?", r: "On Rockstar's website. On November 19 it posted the full map of Leonida in high resolution, with the small roads, highways and neighborhoods. The link is in the Full official map section of this page." }
   - { p: "Is there an interactive GTA 6 map?", r: "The official map Rockstar posted is one big image, not an interactive map. In the game, the pause menu map lets you zoom, set waypoints and look up shops and missions through the Index, but it starts out covered in fog until you explore." }
@@ -32,7 +34,7 @@ perguntas:
 
 The GTA 6 map of Leonida is split into **5 counties**: **Vice-Dale, Leonard, Kelly, Lummox and Mariana**. Each one has at least one landmark worth knowing, from the packed streets of Vice City down to the Key Lento islands where the story opens.
 
-It's a lot of ground. Rockstar called the map twice the size of GTA 5's, and PC Gamer says it feels even bigger than that: crossing it takes ages, even in a plane. According to PC Gamer, Rockstar also said it beats Red Dead Redemption 2's map, and the two older maps combined. On November 19, 2026, Rockstar put the **full map up** on its website in high resolution (more below).
+It's a lot of ground. Rockstar called the map twice the size of GTA 5's, and PC Gamer says it feels even bigger than that: crossing it takes ages, even in a plane. According to PC Gamer, Rockstar also said it beats Red Dead Redemption 2's map, and the two older maps combined. On November 19, 2026, Rockstar put the **full map up** on its website in high resolution (more below). The full comparison, with square mile estimates, is in [GTA 6 map size](../gta-6-map-size-vs-gta-5/).
 
 ## Full official map
 
@@ -60,6 +62,7 @@ From what PC Gamer shows, Rockstar's release is an image rather than an interact
 
 - **Vice City:** the centerpiece, packed with jewelry, cars and drugs to steal. It's by far the densest part of the map.
 - **Vice Beach:** a long run of beachfront east of downtown.
+- **Hamlet:** a town in the south of the county, north of Key Lento. It has a pawn shop, a gun store and the police station with the [free stun gun](../gta-6-stun-gun-location/).
 - **VCIA Airport:** where the planes sit until somebody takes one. Our [airport guide](../gta-6-airport-steal-plane/) covers how to get in.
 
 ## Leonard County

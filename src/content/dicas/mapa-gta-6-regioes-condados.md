@@ -15,14 +15,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Entrou onde fica Hamlet e o link para a comparação de tamanho com o GTA 5." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: Ambrosia fica em Kelly County, no mapa do jogo e no PowerPyx. O PC Gamer diz Leonard." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: o PowerPyx lista os mesmos 5 condados. Correção: Capri fica em Mariana County, e não em Kelly County como a página dizia." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: 4 minutos e 18 segundos para atravessar o mapa de avião." }
   - { data: "2026-11-20T10:22:00-03:00", nota: "Entrou o mapa completo oficial da Rockstar (link direto) e por que ele ajuda, segundo o PC Gamer: névoa no mapa do jogo, zoom que não mostra tudo e ruas pequenas só de perto. Perguntas sobre mapa completo, oficial e interativo." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada em verificação: condados e lugares principais segundo o guia de mapa do PC Gamer." }
 perguntas:
+  - { p: "Onde fica Hamlet no GTA 6?", r: "No sul de Vice-Dale County, ao norte de Key Lento, no caminho das Keys para Vice City. A rodovia que sai de Key Lento passa por lá." }
   - { p: "Quantos condados tem o mapa do GTA 6?", r: "Cinco: Vice-Dale, Leonard, Kelly, Lummox e Mariana. O PC Gamer e o PowerPyx listam os mesmos." }
   - { p: "Onde ver o mapa completo oficial do GTA 6?", r: "No site da Rockstar. Em 19 de novembro ela publicou o mapa completo de Leonida em alta resolução, com ruas, rodovias e bairros. O link está na parte Mapa completo oficial desta página." }
   - { p: "O GTA 6 tem mapa interativo?", r: "O mapa oficial que a Rockstar publicou é uma imagem grande, não um mapa interativo. No jogo, o mapa do menu deixa dar zoom, marcar destino e achar lojas e missões pelo Índice, mas começa coberto por névoa até você explorar." }
@@ -31,7 +33,7 @@ perguntas:
 
 O mapa do GTA 6, Leonida, é dividido em **5 condados**: **Vice-Dale, Leonard, Kelly, Lummox e Mariana**. Cada um tem um ou mais lugares que chamam atenção, de Vice City, a cidade grande, até as ilhas de Key Lento, onde a história começa.
 
-O tamanho assusta. A Rockstar disse que o mapa tem o dobro do tamanho do GTA 5, e o PC Gamer conta que a sensação é de ser ainda maior: atravessar tudo demora, mesmo de avião. Segundo o PC Gamer, a Rockstar também avisou que ele é maior que o do Red Dead Redemption 2 e maior que os mapas dos dois jogos somados. No dia 19 de novembro de 2026 a Rockstar publicou no site dela o **mapa completo em alta resolução** (veja abaixo).
+O tamanho assusta. A Rockstar disse que o mapa tem o dobro do tamanho do GTA 5, e o PC Gamer conta que a sensação é de ser ainda maior: atravessar tudo demora, mesmo de avião. Segundo o PC Gamer, a Rockstar também avisou que ele é maior que o do Red Dead Redemption 2 e maior que os mapas dos dois jogos somados. No dia 19 de novembro de 2026 a Rockstar publicou no site dela o **mapa completo em alta resolução** (veja abaixo). A comparação completa, com as estimativas em km², está em [tamanho do mapa](../tamanho-do-mapa-gta-6-comparacao-gta-5/).
 
 Os nomes dos lugares estão em inglês, como saíram no PC Gamer. No jogo em português podem aparecer traduzidos.
 
@@ -61,6 +63,7 @@ Pelo que o PC Gamer mostra, o que a Rockstar publicou é uma imagem, não um map
 
 - **Vice City:** a joia do jogo, cheia de joias, carros e drogas para roubar. É a parte mais densa do mapa, de longe.
 - **Vice Beach:** uma faixa enorme de praia a leste do centro da cidade.
+- **Hamlet:** cidade no sul do condado, ao norte de Key Lento. Tem loja de penhores, loja de armas e a delegacia com o [taser grátis](../arma-de-choque-taser-gta-6-onde-pegar/).
 - **VCIA Airport:** o aeroporto, onde os aviões ficam parados até alguém roubar. Veja [como invadir o aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/).
 
 ## Leonard County

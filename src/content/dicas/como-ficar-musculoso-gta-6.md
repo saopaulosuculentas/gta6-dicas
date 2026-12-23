@@ -29,8 +29,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "A pergunta sobre onde tem academia agora responde com as nove e o ícone no mapa (PowerPyx)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia do Balanced Workout." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entrou a escolha dos esteroides na missão Making Gainz (GamesRadar+) e a correção do treino em dupla: na academia, quem vai junto também treina (Kotaku)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Entraram as 9 academias com preço (PowerPyx; o Dexerto confirma o total) e o que acontece quando você para de treinar: o nível cai (Dexerto e All Things How)." }
@@ -43,7 +44,7 @@ historico:
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada como confirmada: a academia e o app de fitness aparecem em vídeos do Canal do Nego, do BelotoPlays e do Gameplayrj. Tela do app e afiliação da academia conferidas nos quadros." }
 perguntas:
   - { p: "Como ficar musculoso no GTA 6?", r: "Treinando regularmente na academia ou nos aparelhos da casa do Jason. O próprio jogo avisa: treine com regularidade para melhorar o físico." }
-  - { p: "Onde tem academia no GTA 6?", r: "Uma delas fica no Grand Majestic Aparthotel, onde você paga a afiliação na recepção. A casa do Jason também tem aparelhos no deck." }
+  - { p: "Onde tem academia no GTA 6?", r: "São nove, todas em Vice City. No mapa, procure o ícone de haltere azul. A Muscle Sands é grátis, e as outras cobram uma taxa única, de US$ 250 (Grand Majestic) a US$ 1.800 (Ajax). A casa do Jason também tem aparelhos no deck." }
   - { p: "Como ver o nível de treino no GTA 6?", r: "No app de fitness do celular. Ele mostra treino de força, treino de cárdio e foco, cada um de 1 a 4, e a janela de treino." }
   - { p: "Comer muito deixa o personagem gordo no GTA 6?", r: "O app de fitness mostra massa muscular, gordura corporal e equilíbrio de calorias, então a comida conta. Quanto exatamente cada refeição muda o corpo ainda não foi medido." }
 ---

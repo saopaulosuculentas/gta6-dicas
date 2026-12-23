@@ -42,8 +42,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la lista de referencias de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas en Bonnie y Clyde y en la misión del furry: ahora con PowerPyx y Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "Los tres kraken quedaron confirmados (MrDalekJD, ZacCoxTV y Gator Keys) y tienen página propia, junto con el helicóptero hundido cerca de Key Lento." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Entraron Bonnie y Clyde (Martha y Lyle), el esqueleto de leviatán, la bandera del Mount Kalaga y la misión del furry, todos con página propia confirmada, y la aldea de los gnomos (Arekkz Gaming y MrDalekJD). MrDalekJD cuenta tres krakens en el fondo del mar (en verificación)." }
@@ -174,3 +175,5 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 Varios de estos secretos mejoran a tu personaje: mira [cómo aumentar la vida, la resistencia y el foco](../aumentar-vida-resistencia-foco-gta-6/). Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).
 
 Dos secretos más con página propia: el [robot Domestobot](../robot-domestobot-ubicacion-gta-6/), que solo se abre con el dedo medio, y [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), el juego de la consola de la casa con final secreto.
+
+Los guiños a Red Dead también tienen su lista: [referencias de Red Dead en GTA 6](../referencias-red-dead-redemption-gta-6/), con el lugar de cada una.

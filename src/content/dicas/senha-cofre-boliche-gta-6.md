@@ -20,7 +20,7 @@ historico:
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Publicada como confirmada: PC Gamer e GamesRadar+ dão a mesma senha e o mesmo lugar onde ela está anotada." }
 perguntas:
-  - { p: "Qual é a senha do cofre do boliche no GTA 6?", r: "É 0300. Segundo o PC Gamer, ela não é sorteada." }
+  - { p: "Qual é o código do cofre do boliche no GTA 6?", r: "É 0300. Segundo o PC Gamer, ela não é sorteada." }
   - { p: "Onde fica anotada a senha do boliche?", r: "No mapa da parede de um escritório do Brooks Boatworks, o esconderijo da gangue no noroeste de Port Gellhorn." }
   - { p: "Dá para abrir o cofre sem a senha?", r: "Dá. Segundo o GamesRadar+, há bombas adesivas na sala ao lado do cofre para explodir a porta." }
 ---

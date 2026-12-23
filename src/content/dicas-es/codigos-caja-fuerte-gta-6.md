@@ -40,8 +40,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Se agregaron el 1046 de Payline Loans 247 (leído en la pantalla en tres videos) y el 8554013 del garaje No Flusher (leído en la pantalla). Avery Pawn: código aleatorio." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregaron ocho códigos, revisados en los videos: 62412 (lavandería de Belville), 1426 (puerta de Palmis Liquor), 2532 (ICEGEM, solo en el trabajo del collar), 6156 (garaje de Nancy), 3612 (búnker de Frampton Island), 4207 (misión Mall Rats), 0521 (barco de Leonida Bay) y 2404 (misión First Impressions)." }
   - { data: "2026-12-22T20:04:00-03:00", nota: "Publicado en español con todos los códigos ya confirmados en el sitio." }
@@ -70,7 +71,7 @@ Si un código fijo no funciona en tu partida, busca la nota en el lugar.
 | Janjak's Garage, Vice City | **4444** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
 | Illegal Sneaker Trade (cuarto 12) | **4124** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
 | Leonida Carrier Warehouse | **9256** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
-| Casa Guardia | **1965** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
+| [Casa Guardia](../casa-guardia-gta-6-codigo-caja-fuerte-1965/) | **1965** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
 | Saber Shipping Facility | **1122** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
 | Saber Shipping Yard | **8046** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |
 | Farm Fix Meth Lab, Leonard County | **2121** | Caja fuerte de operación ilegal | [Operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) |

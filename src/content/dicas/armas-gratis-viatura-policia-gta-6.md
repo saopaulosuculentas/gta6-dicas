@@ -12,8 +12,9 @@ fontes:
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "6:12", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "5:24", data: "2026-11-19T20:37:45-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-20T10:48:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da arma de choque." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Confirmada: o Milo saqueou o porta-malas de uma viatura parada na rua e saiu com fuzis, escopeta e munição. O JuiceHead acrescenta a dica da viatura de trás numa abordagem de trânsito e o alarme ignorado à noite." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: guia do PC Gamer sobre armas no porta-malas das viaturas. O porta-malas com fuzil aparece no quadro do vídeo do JFM." }
 perguntas:
@@ -35,7 +36,7 @@ A polícia às vezes usa picapes, como a **Bravado Bison**. Elas aparecem tanto 
 
 1. Suba na **caçamba** da picape.
 2. Abra a **caixa de equipamento**.
-3. Pegue as armas, a munição e o que mais tiver. Pode aparecer até **Stun Gun** (arma de choque).
+3. Pegue as armas, a munição e o que mais tiver. Pode aparecer até **Stun Gun** (arma de choque). Quer uma garantida? Veja [onde pegar o taser](../arma-de-choque-taser-gta-6-onde-pegar/).
 
 Nenhum alarme dispara. É o jeito mais fácil.
 

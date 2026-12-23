@@ -33,8 +33,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "13:22", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-11-20T11:09:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Links para o guia do que comprar primeiro." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Acrescentados: corridas no Gellhorn Raceway, até US$ 4.000 (MrRoflWaffles); trap house de Southside, a ficha do mapa com segurança e valor do roubo, o aviso sobre tinta explosiva nos bancos e o Donnie pagando US$ 800 a mais que o Brian (BennyCentral); operações ilegais que voltam com menos carga (JorRaptor). Link para os itens secretos do começo." }
   - { data: "2026-11-19T16:25:00-03:00", nota: "Acrescentados: assalto a loja de conveniência e operações ilegais no mapa (Thalera), passo a passo do BuckMe, cobrança Lab Fees do Brian e base dos King Fishers na ilha (KultZ), barco atacado por tubarão (Milo), banco na hora do carro-forte (CKX e Combo Infinito) e a opinião do CKX sobre porta-malas. Link para o roubo do papagaio." }
   - { data: "2026-11-19T14:44:00-03:00", nota: "Link para a página do galpão (GrandTheftIntel e RWGC Gameplays); ImBones sobre as recompensas na caixa de correio." }
@@ -61,7 +62,7 @@ Esta página junta o que já foi mostrado em gameplay e vai crescendo conforme o
 
 ## Antes de tudo: o dinheiro do capítulo 1 zera
 
-Segundo o WiLLiSGaming, que já passou do capítulo 2: **quando o capítulo 2 começa, o dinheiro volta a zero**. Só fica a **poupança da família**, os **US$ 5.000** que a história pede para juntar no app **BuckMe** (o Jason tem o nome sujo, e o banco dá o app para ele construir crédito). Então, no capítulo 1, junte os US$ 5.000 e siga a história; não vale passar horas acumulando.
+Segundo o WiLLiSGaming, que já passou do capítulo 2: **quando o capítulo 2 começa, o dinheiro volta a zero**. Só fica a **poupança da família**, a do app **BuckMe**, com primeira meta de **US$ 5.000** (o Jason tem o nome sujo, e o banco dá o app para ele construir crédito). O GamesFuze diz que dá para seguir sem bater a meta, mas o que não estiver na poupança se perde. Então, no capítulo 1, junte os US$ 5.000 e siga a história; não vale passar horas acumulando.
 
 Como colocar o dinheiro na poupança, pelo vídeo do Thalera:
 
@@ -249,7 +250,7 @@ Quando você zerar a história, o código de dinheiro dá US$ 250.000 de uma vez
 
 ## Onde gastar com cuidado
 
-A oficina deixa personalizar quase tudo no carro, e a loja de armas está aberta desde cedo. No começo, priorize o que ajuda a sobreviver às missões: arma melhor e colete. Pintura e peça estética podem esperar.
+A oficina deixa personalizar quase tudo no carro, e a loja de armas está aberta desde cedo. No começo, priorize o que ajuda a sobreviver às missões: arma melhor e colete. Pintura e peça estética podem esperar. A ordem completa está em [o que comprar primeiro](../como-gastar-dinheiro-gta-6-o-que-comprar/).
 
 Outros gastos que pegam de surpresa: no GTA 6 o carro **quebra** e precisa de **combustível**, e conserto custa. Arma também é cara: pegue as que aparecem em eventos aleatórios em vez de comprar.
 

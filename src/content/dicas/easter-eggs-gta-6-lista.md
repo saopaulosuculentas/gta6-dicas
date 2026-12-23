@@ -46,8 +46,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Link para a lista de referências de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas em Bonnie e Clyde e na missão do furry: agora com PowerPyx e Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "Os três krakens viraram confirmados (MrDalekJD, ZacCoxTV e Gator Keys) e ganharam página própria, com o helicóptero afundado perto de Key Lento." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Entraram Bonnie e Clyde (Martha e Lyle), o esqueleto de leviatã, a bandeira no Mount Kalaga e a missão do furry, todos com página própria confirmada, e a vila dos gnomos (Arekkz Gaming e MrDalekJD). O MrDalekJD conta três krakens no fundo do mar (em verificação)." }
@@ -186,3 +187,5 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 Os códigos de trapaça estão em outra lista: [todos os códigos do GTA 6](../todos-os-codigos-gta-6-lista-completa/).
 
 Mais dois segredos com página própria: o [robô Domestobot](../robo-domestobot-relogio-gta-6/), que só abre com o dedo do meio, e o jogo [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), com final secreto no console de casa.
+
+As homenagens a Red Dead também têm lista: [referências de Red Dead no GTA 6](../referencias-red-dead-redemption-gta-6/), com o lugar de cada uma.

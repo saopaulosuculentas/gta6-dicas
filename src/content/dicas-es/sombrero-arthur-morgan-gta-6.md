@@ -14,13 +14,15 @@ fontes:
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=HAIx2b9ThL8", titulo: "How to Find Arthur Morgan's Hat in GTA 6 | Red Dead Redemption 2 Easter Egg", minuto: "1:00", data: "2026-11-19T21:56:03-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=f7pnQl1baIk&t=470s", titulo: "ALL Red Dead Redemption Easter Eggs, Secrets & References You Can Find In GTA 6!", minuto: "7:50", data: "2026-12-07T14:01:33-03:00" }
   - { tipo: youtube, canal: "Cross", url: "https://www.youtube.com/watch?v=EMziAGMTRjs", titulo: "GTA 6: INSANO!! RESGATEI UM ALIEN REAL NA AREA 51 E PEGUEI O CHAPEU DO ARTHUR MORGAN! (EASTER EGG)", minuto: "2:12", data: "2026-11-19T17:52:34-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=P8P-d-UTp0k", titulo: "I just found this Red Dead Redemption Secret Hidden in GTA 6", minuto: "0:00", data: "2026-12-23T03:20:29-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "El sombrero del techo del minigolf puede no estar: BiiG gta6 subió y no lo encontró. Enlace a las otras referencias de Red Dead." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el sombrero de Arthur Morgan en GTA 6?", r: "En una venta de garaje de Port Gellhorn, en Kelly County, junto a Wild Hog Point. La casa es azul y tiene una bandera alta de EE. UU. al frente." }
-  - { p: "¿Se puede conseguir gratis el sombrero de Arthur?", r: "Sí, según MrBossFTW: está sobre una caja en un techo del minigolf Frontier Adventure Golf. Por ahora solo lo mostró un canal." }
+  - { p: "¿Se puede conseguir gratis el sombrero de Arthur?", r: "Sí, según MrBossFTW: está sobre una caja en un techo del minigolf Frontier Adventure Golf. Pero no siempre aparece: BiiG gta6 encontró el techo vacío." }
   - { p: "¿Cuánto cuesta el sombrero de Arthur en GTA 6?", r: "$35 en los videos de IGN y de Cross. PC Gamer escribió $5, pero en pantalla la etiqueta dice $35." }
   - { p: "¿Cómo se llama el sombrero de Arthur en GTA 6?", r: "Genuine Cowboy Hat, y es de cuero café." }
   - { p: "¿Jason puede usar el sombrero de Arthur Morgan?", r: "Sí. En el video de MrBossFTW, Jason lo toma en el minigolf y se lo pone en el momento. Lucia también puede usarlo." }
@@ -74,3 +76,5 @@ Por ahora lo mostró **un solo canal**. Si no lo encuentras, te queda la venta d
 IGN lo puso al lado de una imagen de Arthur: el mismo **cuero café** y la misma **cinta trenzada**. Solo le falta desgaste. Para PC Gamer, visto de espaldas no hay duda.
 
 ¿Te gusta coleccionar ropa rara? Mira la [ropa secreta de GTA 6](../ropa-secreta-gta-6/) y la [lista de easter eggs](../easter-eggs-gta-6-lista/).
+
+Hay más de diez guiños a Red Dead en el juego: mira [todas las referencias de Red Dead en GTA 6](../referencias-red-dead-redemption-gta-6/).

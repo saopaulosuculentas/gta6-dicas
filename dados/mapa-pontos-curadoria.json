@@ -762,17 +762,19 @@
     },
     {
       "categoria": "arma",
-      "bairro": "Key Lento",
+      "bairro": "Riquezas Keys",
       "titulo": {
         "pt": "Drug Mule KZ-59 (naufrágio)",
         "en": "Drug Mule KZ-59 (shipwreck)",
         "es": "Drug Mule KZ-59 (naufragio)"
       },
       "resumo": {
-        "pt": "Embaixo de um barco afundado no mar perto de Key Lento; use o foco para achar.",
-        "en": "Under a sunken boat off Key Lento; use focus to spot it.",
-        "es": "Bajo un barco hundido frente a Key Lento; usa el foco para verlo."
-      }
+        "pt": "Embaixo de um barco afundado no mar de Riquezas Key, a noroeste da Mile Zero Air Station; use o foco para achar.",
+        "en": "Under a sunken boat off Riquezas Key, northwest of Mile Zero Air Station; use focus to spot it.",
+        "es": "Bajo un barco hundido frente a Riquezas Key, al noroeste de Mile Zero Air Station; usa el foco para verlo."
+      },
+      "x": 611,
+      "y": 2933
     },
     {
       "categoria": "arma",
@@ -803,7 +805,9 @@
         "pt": "Fuzil dourado no armazém de peixe Palmer Fishing Warehouse.",
         "en": "A gold rifle in the Palmer Fishing Warehouse.",
         "es": "Fusil dorado en el almacén de pescado Palmer Fishing Warehouse."
-      }
+      },
+      "x": 977,
+      "y": 2542
     },
     {
       "id": "fuzil-do-esconderijo-watson-bay",
@@ -4246,7 +4250,9 @@
         "pt": "Armazém de pesca da La Polilla Negra. A senha 1886 está no computador do térreo; o cofre fica no andar de cima.",
         "en": "La Polilla Negra fishing warehouse. Code 1886 is on the ground-floor computer; the safe is upstairs.",
         "es": "Almacén de pesca de La Polilla Negra. El código 1886 está en la computadora de abajo; la caja está arriba."
-      }
+      },
+      "x": 993,
+      "y": 2542
     }
   ],
   "senha-garagem-red-apple-orchard-gta-6": [

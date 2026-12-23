@@ -19,9 +19,14 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "8:31", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "6:36", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:05-03:00" }
+  - { tipo: youtube, canal: "kevinsmak", url: "https://www.youtube.com/watch?v=tJ4oID9eIuw", titulo: "GTA 6 Can't Put More Money in BuckMe? Bank Limit Explained (Rockstar's Answer)", minuto: "0:26", data: "2026-11-20T20:20:15-03:00" }
+  - { tipo: youtube, canal: "Vitorini", url: "https://www.youtube.com/watch?v=dkXkSKd0AME", titulo: "GTA 6 BuckMe Bank Limit Explained: Why Payments Stay Pending and How to Make Room", minuto: "0:44", data: "2026-11-30T11:00:38-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-buckme-limit-increase/", titulo: "GTA 6: How to Increase the BuckMe Limit When You Can't Deposit More Money", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-11-20T11:11:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Tabela do limite corrigida: ele sobe com a história, e não com o que você guarda (resposta do suporte da Rockstar, lida pelo kevinsmak e citada pelo All Things How). Metas da poupança: capítulos pelo Mr Lawrence, telas do Vitorini. Link para o guia do dinheiro pendente." }
   - { data: "2026-11-20T11:11:00-03:00", nota: "Entraram o teto de US$ 2 milhões da poupança do casal e o peso dela no final (GameSpot), o aviso \"Account Limit $15,000\" no caixa e a conta cheia (Elanip), as vantagens do BuckMe por faixa de poupança e quando a missão Buck Me aparece (Hazard), o app que aponta o caixa mais perto (BennyCentral) e assalto longe do caixa (Milo)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Conferido nos quadros do vídeo sem fala do Mr Lawrence: a tela Your Account do caixa (Deposit, Withdraw e Transactions), os botões e os dois saldos no canto da tela." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Confirmada: o MrBossFTW mostra a conta BuckMe (serve aos dois personagens, não se perde ao morrer ou ser preso, limite de depósito que sobe com a história) e o Mr Lawrence e o Vice City Dispatch repetem o limite de US$ 20 mil na mão. Perda ao morrer e meta de poupança agora mostram as duas versões (US$ 5.000 do WiLLiSGaming e metas maiores citadas pelo Vice City Dispatch)." }
@@ -29,6 +34,7 @@ historico:
 perguntas:
   - { p: "Como abrir conta no banco no GTA 6?", r: "A conta é liberada na missão Buck Me, do capítulo 1. A partir daí os caixas eletrônicos aceitam depósito." }
   - { p: "Onde tem caixa eletrônico no GTA 6?", r: "No mapa, procure o ícone de uma mão com um cartão de crédito. Chegue perto do caixa e interaja para depositar." }
+  - { p: "Como aumentar o limite do banco no GTA 6?", r: "Avançando na história. Ele começa em US$ 15.000 e sobe para US$ 100.000, US$ 500.000 e US$ 2 milhões, um degrau por capítulo." }
   - { p: "Quanto dinheiro dá para carregar no GTA 6?", r: "Até US$ 20 mil na carteira, segundo o PC Gamer, o Mr Lawrence e o Vice City Dispatch. Passando disso, guarde em casa ou no banco." }
   - { p: "Vale depositar todo o dinheiro no GTA 6?", r: "Não. Deixe algumas centenas na carteira para subornos, partidas de sinuca, vendedores que só aceitam dinheiro vivo e outros encontros na rua." }
 ---
@@ -95,15 +101,18 @@ A rotina que ele sugere: no começo, deixe quase tudo no esconderijo da casa. Qu
 
 A conta tem um **teto de depósito**. O Elanip, perto do fim do capítulo 1, viu na tela do caixa o aviso **"Account Limit $15,000"** (limite da conta de US$ 15.000). Pouco depois a conta encheu, e o caixa não deixou depositar mais: ele ficou com o dinheiro vivo na mão, fugindo da polícia.
 
-O MrBossFTW diz que esse limite **sobe com a história**. O Hazard explica de outro jeito: as vantagens do app BuckMe crescem conforme você **guarda dinheiro**. Pela conta dele:
+O limite **sobe com a história**. É a resposta do suporte da Rockstar, lida no vídeo do kevinsmak e citada pelo All Things How:
 
-| Quanto você guarda | Limite da conta | Vantagem extra |
+| Conta | Limite | Quando libera |
 |---|---|---|
-| US$ 5.000 | US$ 15.000 | |
-| US$ 10.000 | US$ 100.000 | 20% de desconto nas corridas do RydeMe |
-| US$ 100.000 ou mais | US$ 500.000 | 20% de desconto na compra de garagens |
+| Comum | US$ 15.000 | Capítulo 1, missão Buck Me |
+| Silver | US$ 100.000 | Capítulo 2, missão Coffee Break |
+| Gold | US$ 500.000 | Capítulo 3, depois de Credit Check |
+| Black | US$ 2.000.000 | Começo do capítulo 4 |
 
-Essa tabela veio só da fala do Hazard, sem a tela do app no vídeo. Mas o primeiro degrau bate com o "Account Limit $15,000" que apareceu para o Elanip. Ver [garagens e preços](../garagens-gta-6-locais-e-precos/).
+O Mr Lawrence dá os quatro valores, e o All Things How confirma os três maiores. Já os descontos vêm do que você **guarda na poupança**: **20% no RydeMe** com US$ 10.000, **20% na compra de garagens** com US$ 100.000 e **10% nas pinturas da Vice Vinyl** com US$ 500.000. A conta Black traz os três. Ver [garagens e preços](../garagens-gta-6-locais-e-precos/).
+
+Se um pagamento aparecer como **pendente**, a conta encheu. Veja [como liberar o dinheiro pendente](../dinheiro-pendente-limite-buckme-gta-6/).
 
 ## A poupança do casal e o final
 
@@ -113,14 +122,14 @@ Segundo o GameSpot, a **poupança conjunta** do Jason e da Lucia tem um **máxim
 
 Na prática: o que você guarda na poupança não serve só para não perder dinheiro. Ele conta para o fim do jogo.
 
-## Metas de poupança: duas versões
+## Metas de poupança
 
-Os canais ainda não batem sobre quanto a história pede para guardar:
+A meta cresce com os capítulos:
 
-- **US$ 5.000:** o WiLLiSGaming conta que, no começo, o jogo pede para juntar US$ 5.000 no BuckMe, e que a história só segue depois disso. É a versão que aparece em [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/).
-- **Metas por capítulo:** o Vice City Dispatch, que monta os vídeos com trechos de reviews, diz que o BuckMe põe uma meta de poupança em cada capítulo e dá uma recompensa a quem bate. Segundo uma review citada por ele, a poupança da família começa em US$ 100.000, passa para US$ 500.000, e o que entra nela não pode ser sacado.
+- **US$ 5.000** no capítulo 1. O GamesFuze avisa que não precisa bater a meta para passar ao capítulo 2. Ela só rende juros, e o Vitorini recebeu US$ 2.000.
+- **US$ 100.000** e depois **US$ 500.000**, nos capítulos 2 e 3, segundo o Mr Lawrence. O vídeo do Vitorini mostra as duas no app.
 
-As duas podem valer juntas, com os valores maiores em capítulos mais à frente, mas nenhum vídeo mostrou essas metas maiores na tela. Repare que os US$ 100.000 e US$ 500.000 do Vice City Dispatch são os mesmos números que o Hazard dá como **limites da conta**, não como metas. E o teto da poupança do casal, pelo GameSpot, é de **US$ 2 milhões**. Por enquanto, siga a meta que o seu jogo pedir. E repare que o caixa eletrônico tem a opção de sacar: se a trava de saque citada pelo Vice City Dispatch existir, ela vale para essa poupança da família, não para a conta comum.
+O teto da poupança do casal, pelo GameSpot, é de **US$ 2 milhões**. O que entra ali **não pode ser sacado**: o jogo avisa antes de você confirmar. Já o dinheiro da conta comum sai no caixa eletrônico quando você quiser.
 
 ## Não deposite tudo
 

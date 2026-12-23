@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/arthur-morgan-hat-location-rdr2/", titulo: "I just found a verrrry familiar-looking hat in GTA 6, and it was in the last place I would have expected", data: "2026-11-19T14:05:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=HAIx2b9ThL8", titulo: "How to Find Arthur Morgan's Hat in GTA 6 | Red Dead Redemption 2 Easter Egg", minuto: "1:00", data: "2026-11-19T21:56:03-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=f7pnQl1baIk&t=470s", titulo: "ALL Red Dead Redemption Easter Eggs, Secrets & References You Can Find In GTA 6!", minuto: "7:50", data: "2026-12-07T14:01:33-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=P8P-d-UTp0k", titulo: "I just found this Red Dead Redemption Secret Hidden in GTA 6", minuto: "0:00", data: "2026-12-23T03:20:29-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-07T20:05:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "The mini golf rooftop hat may not be there: BiiG gta6 climbed up and found nothing. Linked the other Red Dead references." }
   - { data: "2026-12-07T20:05:00-03:00", nota: 'Second spot added: MrBossFTW grabbed the hat for free on a rooftop at the Wild West mini golf course, playing as Jason. Only one channel has shown this spot so far.' }
   - { data: "2026-11-20T10:47:00-03:00", nota: "Published as confirmed: location from PC Gamer; the house, price and buttons shown in IGN's video." }
 perguntas:
@@ -23,7 +25,7 @@ perguntas:
   - { p: "How much is Arthur's hat in GTA 6?", r: "IGN's video shows a $35 price tag. PC Gamer mentioned $5, but bring $35 to be safe." }
   - { p: "What is Arthur Morgan's hat called in GTA 6?", r: "Genuine Cowboy Hat, in brown leather." }
   - { p: "Can Jason wear Arthur Morgan's hat?", r: "Yes. In MrBossFTW's video, Jason picks up the Genuine Cowboy Hat on the mini golf rooftop and puts it on right away." }
-  - { p: "Can you get Arthur Morgan's hat for free?", r: "According to MrBossFTW, yes: it sits on a crate on a rooftop at the Wild West mini golf course (Frontier Adventure Golf). Only one channel has shown this spot so far." }
+  - { p: "Can you get Arthur Morgan's hat for free?", r: "According to MrBossFTW, yes: it sits on a crate on a rooftop at the Wild West mini golf course (Frontier Adventure Golf). It does not always show up, though: BiiG gta6 found the roof empty." }
 ---
 
 Arthur Morgan's hat from Red Dead Redemption 2 is for sale at a **yard sale in Port Gellhorn**, in **Kelly County**. In GTA 6 it's called the **Genuine Cowboy Hat**, and it costs **$35** in IGN's footage of the purchase.
@@ -62,7 +64,7 @@ MrBossFTW found a second spot, which he says is a guaranteed spawn, unlike the y
 3. The hat sits on a **crate** next to some paint cans. Walk up and press the prompt (**Triangle** on PS5 in the video).
 4. You get **"+ Genuine Cowboy Hat"** and your character puts it on, **for free**.
 
-Only one channel has shown this spot so far. If the hat isn't on the roof, the Port Gellhorn yard sale still works. MrBossFTW also spotted **black and pink versions** of the same hat on pedestrians around Ocean Beach, but he says the genuine one is the mini golf hat.
+**It isn't always there.** On December 23, BiiG gta6 climbed the same roof and found nothing. If that happens to you, the Port Gellhorn yard sale still works. MrBossFTW also spotted **black and pink versions** of the same hat on pedestrians around Ocean Beach, but he says the genuine one is the mini golf hat.
 
 ## Why it's Arthur's hat
 
@@ -71,3 +73,5 @@ IGN's video puts the hat side by side with a shot of Arthur in Red Dead Redempti
 ## Who can wear it
 
 In IGN's footage, **Lucia** is the one who tries it on and buys it. MrBossFTW grabbed it at the mini golf course as **Jason** and it went straight on his head, so both of them can wear it. Other clothing and accessory shops are in [mask, clothes, tattoo and barber shops](../gta-6-mask-clothes-tattoo-barber-shops/), and more nods to other Rockstar games are in the [easter eggs list](../gta-6-easter-eggs-list/).
+
+There are more than ten Red Dead nods in the game: see [every Red Dead Redemption reference in GTA 6](../gta-6-red-dead-redemption-easter-eggs/).

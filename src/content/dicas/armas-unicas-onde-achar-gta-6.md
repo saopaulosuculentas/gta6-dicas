@@ -47,9 +47,14 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/cockroach-xtreme-556/", titulo: "GTA 6 Cockroach Xtreme 556: Stats & How to Get It", data: "2026-11-22T01:08:47-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
+  - { tipo: youtube, canal: "ShabbyGamer", url: "https://www.youtube.com/watch?v=4MsUMEWWQrE", titulo: "GTA 6: How to Get the Drug Mule KZ-59 | FREE Unique Assault Rifle in Chapter 1!", minuto: "0:44", data: "2026-12-04T09:00:11-03:00" }
+  - { tipo: youtube, canal: "100% Guides", url: "https://www.youtube.com/watch?v=10sYwUR0ads", titulo: "GTA 6 Unique Weapon Location: Drug Mule KZ-59", minuto: "0:04", data: "2026-11-20T01:12:45-03:00" }
+  - { tipo: youtube, canal: "Perfect Score", url: "https://www.youtube.com/watch?v=FsJA36k9Wd0", titulo: "GTA 6 - Palmer Fishing Warehouse 100% Stealth Raid (Safe Code & All Key Valuables Walkthrough)", minuto: "0:04", data: "2026-12-04T19:30:09-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-palmer-fishing-warehouse-safe-code/", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code and Location", data: "2026-11-24T13:09:22-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Dois lugares ajustados com o mapa dos vídeos: a Drug Mule KZ-59 fica em Riquezas Key, a noroeste da Mile Zero Air Station, e o Palmer Fishing Warehouse na ponta de Bobcat Key, ao lado de Watson Bay. O fuzil da Casa Guardia ganhou nome e guia, e entraram nove linhas da lista do PowerPyx." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "O fuzil preto e dourado ganhou nome: La Polilla Negra VF-G1, e é o mesmo do esconderijo Watson Bay: o ponto do mapa e o nome na tela são iguais nos vídeos do Arekkz e do Vexies. O KZ59 do Palmer é o La Polilla Negra KZ-59. Corrigidos os nomes Gutterball Moreland 850 e Cockroach Xtreme 556 e o preço do silenciador." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entraram as pistolas Deadringer e Money Bag, no trailer do rio Moreau, a leste de Lummox County (Dexerto e Karpo Gaming)." }
   - { data: "2026-12-17T09:03:00-03:00", nota: "O cofre do quarto 115 do Big Day Motel, junto da Stoner K17, abre com 4242 (Games & More e KizzleGTA)." }
@@ -81,14 +86,14 @@ Nem toda arma única fica escondida: algumas são **vendidas nas lojas de armas*
 |---|---|---|
 | Key Lento | Sniper do colecionador | Casa do colecionador de armas |
 | Key Lento | Escopeta única | Banheiro da casa verde, ao lado da estátua do leão-marinho |
-| Mar perto de Key Lento | Drug Mule KZ-59 | Embaixo de um barco afundado |
+| Riquezas Key (mar) | Drug Mule KZ-59 | Barco afundado, a noroeste da Mile Zero Air Station |
 | Mariana County | [Assassin Nipper .38](../smuggler-gorse-assassin-nipper-onde-achar-gta-6/) | Compartimento do barco, na ilhota do sul |
 | Mariana County | [Smuggler Gorse 425](../smuggler-gorse-assassin-nipper-onde-achar-gta-6/) | Barco na ilha com faixa de areia |
 | Mariana County | Turnt Nipper .38 | Planador preso na árvore, em Bobcat Bight |
 | Vice City (Little Cuba) | [Low Point Nipper .38](../pistola-da-lucia-prologo-gta-6/) | Telhado da Payday Loans, saída de ar redonda (só com a Lucia) |
 | Mariana County | Faca de combate | Mesma ilha do planador |
 | Mariana County | Crabshack VF5 | Casa de barcos do caranguejo gigante |
-| Bobcat Key | La Polilla Negra KZ-59 (dourado) | Palmer Fishing Warehouse |
+| Bobcat Key, ao lado de Watson Bay | La Polilla Negra KZ-59 (dourado) | Palmer Fishing Warehouse |
 | Perto de Ambrosia | Ride Free H&L .38 | Biker Hideout, sala do cofre |
 | Cottonmouth Lake | Kingfishers Akulus | Sunrise RV Park, trailer laranja e branco |
 | Watson Bay | La Polilla Negra VF-G1 (fuzil com silenciador) | Esconderijo Watson Bay |
@@ -105,8 +110,8 @@ Nem toda arma única fica escondida: algumas são **vendidas nas lojas de armas*
 | Balsero | [Submetralhadora lendária com silenciador e mira](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/) | Maleta no prédio dos contêineres, no sudeste (em verificação) |
 | Docas a leste de Vice City | [Pistola lendária com silenciador](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/) | Chatfield Storage & Logistics, prédio central (em verificação) |
 | Little Cuba | Guardian ES 18 | Estaleiro do porto |
-| Norte de Little Cuba | [Fuzil lendário Guardian Brothers](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/) | Casa com portão (em verificação) |
-| Vespucci Island | [Fuzil lendário](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/) | Escritório da mansão (em verificação) |
+| Little Cuba | [Guardia Brothers FRA](../casa-guardia-gta-6-cofre-1965/) | Casa Guardia, depósito do térreo |
+| Vespucci Island | [Kingpin Heathen](../locais-de-roubo-arma-lendaria-dinheiro-gta-6/) | Vespucci Mansion, escritório |
 | Port Gellhorn | Clunker 556 | Brooks Boatworks: escritório no alto da escada externa do prédio pequeno |
 | Port Gellhorn | [Scrapper VF5C](../senha-cofre-motel-la-cascara-gta-6/) | Casinha do terraço do La Cascara Motel |
 | Port Gellhorn | [Gutterball Moreland 850](../senha-cofre-boliche-gta-6/) | Mesa de sinuca do Kingpin Bowling |
@@ -280,11 +285,11 @@ Só o BennyCentral mostrou até agora, e o nome veio da fala dele. É um fuzil d
 4. Na garagem, o cofre da sala dos fundos abre com **777**, número escrito logo acima dele.
 5. Um botão na parede abre a porta da garagem. Saia com o **lowrider** que está lá dentro: segundo o Benny, ele não tem rastreador.
 
-## Fuzil KZ59 dourado do Palmer Fishing Warehouse (Bobcat Key)
+## Fuzil KZ59 dourado do Palmer Fishing Warehouse (Bobcat Key, ao lado de Watson Bay)
 
 O BennyCentral e o Arekkz Gaming mostraram este fuzil. É outro KZ59 dourado, com gravações finas. No Dexerto e no PowerPyx, o nome é **La Polilla Negra KZ-59**. O Arekkz não diz o nome do lugar, mas descreve um armazém de pesca de gangue com o mesmo esquema: computador com a senha embaixo, fuzil e cofre no andar de cima.
 
-1. Vá ao armazém de peixe **Palmer Fishing Warehouse**, em **Bobcat Key**.
+1. Vá ao armazém de peixe **Palmer Fishing Warehouse**, em **Bobcat Key**. Ele fica na ponta de terra da Loggerhead Rd, ao lado da ponte para **Watson Bay**. Por isso o PowerPyx lista o lugar como Watson Bay.
 2. Abra caminho pela gangue e suba ao **escritório**: o fuzil está num estojo.
 3. O computador do térreo mostra a senha do cofre do escritório: **1886**. Conferimos o número digitado no teclado nos vídeos do LunarGaming e do Vice Signal (veja [as senhas das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/)). O cofre deu entre US$ 3.000 e US$ 5.000 ao Arekkz, e ele acha que se renova depois de alguns dias.
 4. O caminho do Arekkz é pela água, do lado da ponte: suba pelo pequeno cais dos fundos, que funciona como porta dos fundos do prédio principal. Embaixo da escada há um **lança-granadas** (comum: guarde no porta-malas) e, no andar de cima, um **relógio de luxo** na mesa, que vale bem na loja de penhores.
@@ -368,7 +373,14 @@ Mostrada pelo Vexies, com dano **7,7**, maior que o das escopetas de loja compar
 
 ## Fuzil Drug Mule KZ-59 (barco afundado)
 
-Também do Vexies. Saia do sul de Key Lento, de barco ou nadando, e vá para a **direita das duas porções de terra** marcadas no mapa do vídeo. Mergulhe no **barco afundado**, use o foco e procure **embaixo do casco**. A mesma descida rendeu **US$ 3.600 em mercadoria**. Equipamento de mergulho ajuda, mas no vídeo não foi preciso.
+O ponto fica no mar da **Riquezas Key**, a **noroeste da pista da Mile Zero Air Station**. O mapa do vídeo do 100% Guides mostra a posição, e o ShabbyGamer e o PowerPyx descrevem o mesmo lugar.
+
+1. Vá de barco. O do Jason fica no píer da casa dele, e dá para ir assim que o modo livre abre.
+2. Procure **caixas e entulho boiando** na água.
+3. Mergulhe **bem embaixo** deles, até o barco afundado. Ligue o foco se não achar.
+4. O fuzil está sob a **borda norte** do barco. Leve também os pacotes de cocaína.
+
+A carga em volta varia: o ShabbyGamer fala em cerca de US$ 1.600, e o Vexies tirou US$ 3.600. Equipamento de mergulho ajuda, mas dá para fazer sem.
 
 ## Faca de combate (ilha do planador)
 
@@ -433,6 +445,22 @@ A narração não diz o nome de nenhuma das duas.
 ## Armas únicas à venda nas lojas
 
 Cada loja de armas vende 1 ou 2 variantes exclusivas, marcadas com o ícone de arma dourada. A Chuck's Tackle & Shot, em Key Lento, tem a **Mahi Nipper .38** por **US$ 1.160**, e a Big Shots, em Hamlet, a **The Silver 1922** por **US$ 2.210**: o Arekkz Gaming e o BennyCentral deram os mesmos preços. A lista completa, com os pacotes, está em [armas únicas nas lojas de armas](../armas-unicas-lojas-de-armas-gta-6/).
+
+## Mais armas únicas grátis (lista do PowerPyx)
+
+Estas vêm da lista de variantes do **PowerPyx**. A gente ainda não viu cada uma em outra fonte, então use como pista:
+
+| Arma | Onde está |
+|---|---|
+| Couch Potato Mustang .357 | Port Gellhorn, em frente ao trailer do Dunk: atire nas cordas do sofá pendurado na árvore e sente nele |
+| Unpacked Comshot 12 | Key Lento, casa a noroeste do Mini Mart: banheiro do andar de cima, atrás da porta |
+| Double Cross Vatra | Fundo do mar, embaixo de um iate a oeste de Bobcat Key |
+| Donnie's Knife | Big Pine, em Grassrivers: cravada na mesa do matadouro, depois da missão Swamped |
+| EJ's K17 | Manifest Canyon, perto da moto batida do EJ, depois da missão Twist Wrist, Smash, Grab |
+| Buntosaurus Bat | Frogswater: gaiola de rebatidas do Dino Golf abandonado |
+| Martha's 1922 | Moreau: lareira da casa em ruínas perto do Buck Creek County Store |
+| Cargo H&L .38 e Mercenary LMG 6 | Port Vice City, nordeste do porto: contêineres SCOOP, com a ferramenta de corte |
+| Candy Suxxx Bat | Garagem da mansão do Gil, em Peacock Bay, depois da missão Safe Word |
 
 ## Dica
 

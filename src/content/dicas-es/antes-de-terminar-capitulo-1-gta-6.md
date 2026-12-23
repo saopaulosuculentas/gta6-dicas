@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-22T23:28:00-03:00"
+atualizado_em: "2026-12-23T12:40:00-03:00"
 historico:
+  - { data: "2026-12-23T12:40:00-03:00", nota: "Corregido: el límite de la cuenta sube con la historia, no con la meta de ahorro." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx y Game Rant ahora son fuente del punto sin retorno y del dinero. Nuevo: los $5,000 y las fotos en la casa quemada." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom y GameRiv ahora son fuentes: confirman que Tourist Trap es el punto sin retorno, además del dinero, el revólver y los favores de Shirley. Corregido el nombre de la misión Ring the Bell!." }
   - { data: "2026-12-22T21:33:00-03:00", nota: "Publicado en español" }
@@ -57,7 +58,7 @@ La lista sale de tres canales (**Play Zone**, **Killão** y **CJ RINDO**), y Pow
 2. Deposita en **Family Savings** hasta llegar a **$5,000**, la meta del capítulo.
 3. Lo que te sobre, gástalo en **armas y ropa**, que sí pasan. No lo gastes en modificar la camioneta.
 
-Lo que entra en los ahorros **no se puede sacar**. Cada meta sube el límite de la cuenta (Play Zone). Y deja los robos grandes para el capítulo 2: no sirve juntar una fortuna que vas a perder. Más sobre esto en [dónde guardar el dinero](../pierdes-dinero-al-morir-gta-6/).
+Lo que entra en los ahorros **no se puede sacar**. Cumplir las metas da intereses; el [límite de la cuenta](../dinero-pendiente-limite-buckme-gta-6/) sube con la historia. Y deja los robos grandes para el capítulo 2: no sirve juntar una fortuna que vas a perder. Más sobre esto en [dónde guardar el dinero](../pierdes-dinero-al-morir-gta-6/).
 
 ## 2. Toma el revólver del auto de Donnie
 

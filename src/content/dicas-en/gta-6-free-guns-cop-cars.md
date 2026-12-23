@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "6:12", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "5:24", data: "2026-11-19T20:37:45-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-20T10:48:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the stun gun guide." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Confirmed: Milo looted a cruiser parked on the street and came away with rifles, a shotgun and ammo. JuiceHead adds the tip about the rear car at a traffic stop and alarms nobody reacts to at night." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: PC Gamer's guide to guns in cop car trunks. The trunk with a rifle shows up in a frame from JFM's video." }
 perguntas:
@@ -34,7 +35,7 @@ Cops sometimes drive pickup trucks such as the **Bravado Bison**. You'll see the
 
 1. Climb into the **truck bed**.
 2. Open the **storage crate**.
-3. Take the weapons, ammo and anything else inside. You might even find a **Stun Gun**.
+3. Take the weapons, ammo and anything else inside. You might even find a **Stun Gun**. For a guaranteed one, see [where to get the stun gun](../gta-6-stun-gun-location/).
 
 Nothing goes off, which makes pickups the easy option.
 

@@ -16,10 +16,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-world-map-revealed/", titulo: "GTA 6 Full World Map Revealed", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-22T21:09:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Agregamos dónde está Hamlet y el enlace a la comparación de tamaño con GTA 5." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Dónde está Hamlet en GTA 6?", r: "En el sur de Vice-Dale County, al norte de Key Lento, en el camino de los Keys a Vice City. La carretera que sale de Key Lento pasa por ahí." }
   - { p: "¿Cuántos condados tiene el mapa de GTA 6?", r: "Cinco: Vice-Dale, Leonard, Kelly, Lummox y Mariana. PC Gamer y PowerPyx listan los mismos." }
   - { p: "¿Dónde puedo ver el mapa oficial completo de GTA 6?", r: "En el sitio de Rockstar. El 19 de noviembre publicó el mapa completo de Leonida en alta resolución, con calles, carreteras y barrios. El enlace está en la sección Mapa oficial completo de esta página." }
   - { p: "¿GTA 6 tiene mapa interactivo?", r: "El mapa oficial que publicó Rockstar es una imagen grande, no un mapa interactivo. En el juego, el mapa del menú deja acercar, marcar un destino y buscar tiendas y misiones en el índice, pero empieza cubierto de niebla hasta que explores." }
@@ -28,7 +30,7 @@ perguntas:
 
 El mapa de GTA 6, Leonida, se divide en **5 condados**: **Vice-Dale, Leonard, Kelly, Lummox y Mariana**. Cada uno tiene al menos un lugar que vale la pena conocer, desde Vice City, la gran ciudad, hasta las islas de Key Lento, donde empieza la historia.
 
-El tamaño impresiona. Rockstar dijo que tiene el doble del tamaño del mapa de GTA 5, y PC Gamer cuenta que se siente todavía mayor: cruzarlo toma tiempo hasta en avión. Según PC Gamer, Rockstar también avisó que es más grande que el de Red Dead Redemption 2 y que los mapas de los dos juegos sumados. El 19 de noviembre de 2026 publicó en su sitio el **mapa completo en alta resolución**.
+El tamaño impresiona. Rockstar dijo que tiene el doble del tamaño del mapa de GTA 5, y PC Gamer cuenta que se siente todavía mayor: cruzarlo toma tiempo hasta en avión. Según PC Gamer, Rockstar también avisó que es más grande que el de Red Dead Redemption 2 y que los mapas de los dos juegos sumados. El 19 de noviembre de 2026 publicó en su sitio el **mapa completo en alta resolución**. La comparación completa, con estimaciones en km², está en [tamaño del mapa](../tamano-del-mapa-gta-6-vs-gta-5/).
 
 ## Mapa oficial completo
 
@@ -56,6 +58,7 @@ Por lo que muestra PC Gamer, lo que publicó Rockstar es una imagen y no un mapa
 
 - **Vice City:** la joya del juego, llena de joyas, autos y drogas para robar. Es, por lejos, la parte más densa del mapa.
 - **Vice Beach:** una franja enorme de playa al este del centro.
+- **Hamlet:** ciudad al sur del condado, al norte de Key Lento. Tiene casa de empeño, armería y la comisaría con el [táser gratis](../pistola-electrica-taser-gta-6-donde-conseguir/).
 - **VCIA Airport:** el aeropuerto, donde los aviones esperan a que alguien se los lleve. Mira [dónde conseguir aviones y helicópteros](../helicoptero-avion-donde-conseguir-gta-6/).
 
 ## Leonard County

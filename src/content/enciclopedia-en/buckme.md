@@ -10,7 +10,7 @@ ficha:
   - { k: "What it is", v: "Jason and Lucia's banking app" }
   - { k: "Unlocks", v: "Chapter 1, mission Buck Me" }
   - { k: "Deposits", v: "ATMs only, not from your phone" }
-  - { k: "First goal", v: "Save $5,000 for the story to move on" }
+  - { k: "First goal", v: "$5,000 in family savings" }
   - { k: "Starting limit", v: "$15,000, rising later" }
   - { k: "Premium", v: "Chapter 3; 20% off RydeMe rides" }
 relacionados: ["save-for-the-future", "rydeme", "scooter-bros", "waink", "jason-lucia-relationship", "jason-duval", "lucia-caminos"]
@@ -52,8 +52,8 @@ perguntas:
 
 ## In the game
 
-- **$5,000 goal:** early on, the story asks you to save this amount in the app before it moves on.
-- **Family savings:** they live inside BuckMe and are the only money that carries over from Chapter 1 to Chapter 2. Hitting the Chapter 2 goal moves the account up to **silver**, per ABTW. See [before finishing Chapter 2](../../tip/gta-6-before-finishing-chapter-2/).
+- **$5,000 goal:** this is the first family savings goal. GamesFuze says you can move on without it, but only savings carry over to Chapter 2.
+- **Family savings:** they live inside BuckMe and are the only money that carries over from Chapter 1 to Chapter 2. The **silver** account arrives in Chapter 2, with the story. See [BuckMe limits](../../tip/gta-6-pending-payments-buckme-limit/). See [before finishing Chapter 2](../../tip/gta-6-before-finishing-chapter-2/).
 - **Shops and services:** gun stores, car registration and **RydeMe** rides charge your BuckMe balance, not your wallet. See [gun store weapons](../../tip/gta-6-gun-store-unique-weapons/) and [fast travel](../../tip/gta-6-fast-travel/).
 - **BuckMe Premium:** opens in Chapter 3 and takes 20% off RydeMe rides.
 - **Chapter 4 bill:** if no main mission shows up, there may be a BuckMe payment to cover. You can pay it in parts. See [Chapter 4 mistakes and missables](../../tip/gta-6-chapter-4-mistakes-missables/).

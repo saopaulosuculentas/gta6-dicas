@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:00:00-03:00"
-atualizado_em: "2026-12-19T06:28:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia. Palmer Fishing Warehouse: Bobcat Key, ao lado de Watson Bay (o Beebom usa o primeiro nome, e o PowerPyx, o segundo)." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada em três dos quatro locais: o PowerPyx põe a mesma arma na Chatfield Storage, na Casa Guardia (Guardia Brothers FRA) e na Vespucci Mansion (Kingpin Heathen). Nome da arma corrigido. O prédio de Balsero segue com uma fonte, e a página avisa." }
   - { data: "2026-11-25T09:02:00-03:00", nota: "A Chatfield Storage ficou confirmada: o Maxemilio Gaming e o Bosco Play acham a mesma senha 5800, a pistola lendária e o Emerus roxo. Link para a página nova do Emerus." }
   - { data: "2026-11-23T20:00:00-03:00", nota: "Publicada em verificação: cada local foi mostrado por um perfil do TikTok. A senha 5800 da Chatfield Storage aparece na tela do vídeo." }
@@ -56,7 +57,7 @@ O Maxemilio Gaming e o Bosco Play mostram o mesmo lugar, a mesma senha **5800** 
 
 ## E a AK dourada perto de Watson Bay?
 
-O Garcia Gamer e o T5G também mostraram um "local secreto" com **fuzil dourado**, lança-granadas, relógio e cofre perto de Watson Bay, entrando pelo buraco da cerca. É o **Palmer Fishing Warehouse**, em Bobcat Key, que já está na página de armas: veja o caminho em [fuzil KZ59 dourado do Palmer Fishing Warehouse](../armas-unicas-onde-achar-gta-6/).
+O Garcia Gamer e o T5G também mostraram um "local secreto" com **fuzil dourado**, lança-granadas, relógio e cofre perto de Watson Bay, entrando pelo buraco da cerca. É o **Palmer Fishing Warehouse**, em Bobcat Key, ao lado de Watson Bay, que já está na página de armas: veja o caminho em [fuzil KZ59 dourado do Palmer Fishing Warehouse](../armas-unicas-onde-achar-gta-6/).
 
 ## Prédio dos contêineres no sudeste de Balsero (submetralhadora lendária)
 
@@ -72,7 +73,7 @@ Também do **Garcia Gamer**.
 
 ## Casa Guardia, ao norte de Little Cuba (fuzil Guardia Brothers FRA)
 
-Mostrado pelo **1deflay**, em vídeo em inglês. O PowerPyx põe a arma no mesmo lugar: a sala de armas do térreo, no canto sudoeste da **Casa Guardia**. O cofre de lá abre com **1965**, como está em [senhas das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/).
+Mostrado pelo **1deflay**, em vídeo em inglês. O PowerPyx põe a arma no mesmo lugar: a sala de armas do térreo, no canto sudoeste da **Casa Guardia**. O cofre de lá abre com **1965**, como está em [senhas das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/). O roteiro com os quatro itens valiosos está em [Casa Guardia](../casa-guardia-gta-6-cofre-1965/).
 
 1. Vá ao ponto **logo acima de Little Cuba**, em Vice City. Uma van marrom entra numa área com portão.
 2. Siga até os fundos e pule o **muro sem espetos**. Desse lado não há inimigos.

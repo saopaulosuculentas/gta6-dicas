@@ -24,8 +24,9 @@ fontes:
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: three videos show different codes (9842, 1028 and 1552), which confirms it is random." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added 1426, the Staff Only door code at Palmis Liquor (Cigar Import Front), read in the in-game Notes in the ZHUBA and BearReaper videos. It's a door, so the safe count stays at 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Second source for the last three codes: Biker Hideout 1982 and Sunrise RV Park 6769 typed on the keypad in the HarryNinetyFour videos (we checked 1, 9, 8 and 6, 7, 6, 9 on the frames and the safe opens), Palmer Fishing 1886 in the in-game Notes and on the keypad in the Vice Signal video. All 13 codes now have two sources." }
@@ -50,7 +51,7 @@ cortes: []
 | Janjak's Garage | **4444** | Vice City garage San4San uses as a cover for a weed operation |
 | Illegal Sneaker Trade | **4124** | San4San store moving stolen sneakers. The game itself mentions the safe in room 12 and says the code |
 | Leonida Carrier Warehouse | **9256** | Vice-Dale County warehouse, safe in a small room covered in gun posters |
-| Casa Guardia | **1965** | Vice-Dale County. The safe sits in a messy room next to a window |
+| [Casa Guardia](../gta-6-casa-guardia-safe-code/) | **1965** | Vice-Dale County. The safe sits in a messy room next to a window |
 | Saber Shipping Facility | **1122** | Office with a potted plant next to the safe |
 | Saber Shipping Yard | **8046** | Wooden office in the yard, with a rifle and cash in the safe |
 | Watson Bay Safehouse | **1819** | Hideout near Watson Bay and Grassrivers. Once you find the code, it shows in the corner of the screen under Notes |

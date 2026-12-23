@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=HAIx2b9ThL8", titulo: "How to Find Arthur Morgan's Hat in GTA 6 | Red Dead Redemption 2 Easter Egg", minuto: "1:00", data: "2026-11-19T21:56:03-03:00" }
   - { tipo: youtube, canal: "Cross", url: "https://www.youtube.com/watch?v=EMziAGMTRjs", titulo: "GTA 6: INSANO!! RESGATEI UM ALIEN REAL NA AREA 51 E PEGUEI O CHAPEU DO ARTHUR MORGAN! (EASTER EGG)", minuto: "2:12", data: "2026-11-19T17:52:34-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=f7pnQl1baIk&t=470s", titulo: "ALL Red Dead Redemption Easter Eggs, Secrets & References You Can Find In GTA 6!", minuto: "7:50", data: "2026-12-07T14:01:33-03:00" }
+  - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=P8P-d-UTp0k", titulo: "I just found this Red Dead Redemption Secret Hidden in GTA 6", minuto: "0:00", data: "2026-12-23T03:20:29-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-07T20:05:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "O chapéu do telhado do minigolfe pode não aparecer: o BiiG gta6 subiu lá e não achou. Link para as outras referências de Red Dead." }
   - { data: "2026-12-07T20:05:00-03:00", nota: "Segundo local acrescentado: o MrBossFTW pegou o chapéu de graça no telhado do minigolfe de faroeste, jogando com o Jason. Um canal só para esse local." }
   - { data: "2026-11-20T10:47:00-03:00", nota: "Publicada confirmada: local pelo PC Gamer; casa, preço e botões no vídeo do IGN; nome do item no jogo em português e compra no Xbox no vídeo do Cross." }
 perguntas:
@@ -67,7 +69,7 @@ O MrBossFTW achou um segundo lugar, que segundo ele aparece sempre, ao contrári
 3. Em cima de um **caixote**, ao lado de latas de tinta, está o chapéu. Chegue perto e aperte o botão que aparece (no PS5 do vídeo, **triângulo**).
 4. O jogo mostra **"+ Genuine Cowboy Hat"** e o personagem já sai usando, **sem pagar nada**.
 
-Esse local só foi mostrado por um canal até agora. Se não achar o chapéu no telhado, o bazar de Port Gellhorn continua valendo. O MrBossFTW também viu **versões preta e rosa** do mesmo chapéu na cabeça de pedestres em Ocean Beach, mas a original, segundo ele, é a do minigolfe.
+**Nem sempre ele está lá.** Em 23/12, o BiiG gta6 subiu no mesmo telhado e não achou nada. Se acontecer com você, o bazar de Port Gellhorn continua valendo. O MrBossFTW também viu **versões preta e rosa** do mesmo chapéu na cabeça de pedestres em Ocean Beach, mas a original, segundo ele, é a do minigolfe.
 
 ## Por que é o chapéu do Arthur
 
@@ -76,3 +78,5 @@ No vídeo do IGN, o chapéu aparece ao lado de uma imagem do Arthur em Red Dead 
 ## Quem pode usar
 
 Nos vídeos do IGN e do Cross, quem compra e prova o chapéu é a **Lucia**. O MrBossFTW pegou o chapéu no minigolfe jogando com o **Jason**, e ele saiu usando na hora, então os dois podem usar. Outras lojas de roupa e acessórios estão em [lojas de máscara, roupa, tatuagem e cabelo](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/), e mais referências a outros jogos da Rockstar estão na [lista de easter eggs](../easter-eggs-gta-6-lista/).
+
+Só de Red Dead são mais de dez: veja [todas as referências de Red Dead no GTA 6](../referencias-red-dead-redemption-gta-6/).

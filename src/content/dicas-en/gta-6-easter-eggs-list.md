@@ -42,8 +42,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Red Dead reference list." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed for Bonnie and Clyde and the furry mission: now PowerPyx and Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "The three krakens are now confirmed (MrDalekJD, ZacCoxTV and Gator Keys) and have their own page, along with the sunken helicopter near Key Lento." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Added Bonnie and Clyde (Martha and Lyle), the leviathan skeleton, the Mount Kalaga flag and the furry mission, all with their own confirmed pages, plus the gnome village (Arekkz Gaming and MrDalekJD). MrDalekJD counts three krakens on the seabed (unverified)." }
@@ -174,3 +175,5 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 Cheats have their own list: [all GTA 6 cheats](../all-gta-6-cheats-list/).
 
 Two more secrets with their own page: the [Domestobot robot](../gta-6-domestobot-robot-location/), which only opens when you flip it off, and [Tenebrae Lux](../gta-6-tenebrae-lux-secret-ending/), the home console game with a secret ending.
+
+The Red Dead nods have a list of their own: [Red Dead Redemption Easter eggs in GTA 6](../gta-6-red-dead-redemption-easter-eggs/), with every location.

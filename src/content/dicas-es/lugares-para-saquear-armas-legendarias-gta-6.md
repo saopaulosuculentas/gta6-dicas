@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Bosco Play", url: "https://www.youtube.com/watch?v=98M9bicQoco", titulo: "Como pegar CARRO LENDÁRIO e DINHEIRO FÁCIL no GTA 6 (Progen Emerus)", minuto: "2:30", data: "2026-11-21T19:43:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-11-23T20:00:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde hay armas legendarias en GTA 6?", r: "Muchas están dentro de las operaciones ilegales del mapa. Chatfield Storage & Logistics tiene una pistola legendaria con silenciador, Casa Guardia el fusil Guardia Brothers FRA y Vespucci Mansion el Kingpin Heathen." }
@@ -64,7 +65,7 @@ Lo mostró Garcia Gamer.
 
 ## 3. Casa Guardia
 
-Lo mostró 1deflay. La caja fuerte se abre con **1965**, como verás en [códigos de operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/).
+Lo mostró 1deflay. La caja fuerte se abre con **1965**, como verás en [códigos de operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/). Los cuatro objetos valiosos están en la [guía de Casa Guardia](../casa-guardia-gta-6-codigo-caja-fuerte-1965/).
 
 1. Ve justo **arriba de Little Cuba**. Una van café entra a un patio con portón.
 2. Rodea por atrás y salta el **muro sin púas**. De ese lado no hay nadie.

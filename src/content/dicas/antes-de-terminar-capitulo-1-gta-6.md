@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-22T23:28:00-03:00"
+atualizado_em: "2026-12-23T12:40:00-03:00"
 historico:
+  - { data: "2026-12-23T12:40:00-03:00", nota: "Corrigido: o limite da conta sobe com a história, não com a meta da poupança." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx e Game Rant viraram fonte do ponto sem volta e do dinheiro. Novo: os US$ 5.000 e as fotos na casa queimada." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom e GameRiv viraram fontes: confirmam a Tourist Trap como ponto sem volta. Corrigido o nome da missão Ring the Bell!." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
@@ -40,7 +41,7 @@ A lista saiu de três canais brasileiros (**Play Zone**, **Killão** e **CJ RIND
 - No fim do capítulo 1 somem o **dinheiro no bolso**, o **escondido embaixo do piso** da casa e o **saldo comum do BuckMe**. Os três canais avisam isso.
 - O que fica é a **poupança da família** (Family Savings), dentro do app **BuckMe**. Ela libera na missão Buck Me, pouco depois de a Lucia chegar.
 - A **meta do capítulo 1 é de US$ 5.000** (Play Zone e Killão).
-- **O que entra na poupança não sai mais.** Não some, mas também não dá para sacar. Cada meta cumprida aumenta o limite da conta, e as seguintes dão desconto em compras (Play Zone).
+- **O que entra na poupança não sai mais.** Não some, mas também não dá para sacar. Bater as metas rende juros, e as seguintes dão desconto em compras (Play Zone). O [limite da conta](../dinheiro-pendente-limite-buckme-gta-6/) sobe com a história.
 - **Deixe os roubos grandes para o capítulo 2.** Não adianta juntar uma bolada agora e perder tudo uma missão depois.
 - **Não gaste fortuna tunando a picape do Jason:** ela não vai junto para o capítulo 2 (Play Zone).
 

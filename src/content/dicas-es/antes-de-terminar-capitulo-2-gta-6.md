@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=M-PwPtXVxxI", titulo: "NÃO termine o capítulo 2 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "0:47", data: "2026-11-23T17:15:06-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-time-passes-in-gta-6-and-all-missable-content/", titulo: "How Time Passes In GTA 6 And All Missable Content", data: "2026-11-20T11:13:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T21:33:00-03:00"
+atualizado_em: "2026-12-23T12:40:00-03:00"
 historico:
+  - { data: "2026-12-23T12:40:00-03:00", nota: "Corregido: el límite de la cuenta sube con la historia, no con la meta de ahorro." }
   - { data: "2026-12-22T21:33:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuándo termina el capítulo 2 de GTA 6?", r: "Cuando entras en el cuarto del Starlet Motel y tomas la maleta. La tarea aparece al terminar las misiones principales del capítulo y juntar $15,000." }
@@ -63,7 +64,7 @@ Las demás están en [cartas coleccionables](../cartas-coleccionables-ubicacione
 
 ### 4. Llega a la meta de ahorro
 
-En **BuckMe**, completa los **$5,000** de ahorros familiares. El banco te deposita unos **$2,000**, la cuenta sube a **plata** y el límite pasa a **$100,000**. Recuerda que ese dinero **no se puede sacar**.
+En **BuckMe**, completa los **$5,000** de ahorros familiares. El banco te deposita unos **$2,000** de intereses. El límite de **$100,000** (cuenta plata) llega en esa misma etapa, pero lo libera la historia, en la misión Coffee Break: mira [dinero pendiente y límite de BuckMe](../dinero-pendiente-limite-buckme-gta-6/). Recuerda que ese dinero **no se puede sacar**.
 
 ### 5. Lee los folletos de la recepción
 

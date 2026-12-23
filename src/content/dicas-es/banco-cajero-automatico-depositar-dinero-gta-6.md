@@ -20,9 +20,14 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "8:31", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "6:36", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:05-03:00" }
+  - { tipo: youtube, canal: "kevinsmak", url: "https://www.youtube.com/watch?v=tJ4oID9eIuw", titulo: "GTA 6 Can't Put More Money in BuckMe? Bank Limit Explained (Rockstar's Answer)", minuto: "0:26", data: "2026-11-20T20:20:15-03:00" }
+  - { tipo: youtube, canal: "Vitorini", url: "https://www.youtube.com/watch?v=dkXkSKd0AME", titulo: "GTA 6 BuckMe Bank Limit Explained: Why Payments Stay Pending and How to Make Room", minuto: "0:44", data: "2026-11-30T11:00:38-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-buckme-limit-increase/", titulo: "GTA 6: How to Increase the BuckMe Limit When You Can't Deposit More Money", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Tabla del límite corregida: sube con la historia, no con lo que ahorras (respuesta del soporte de Rockstar, leída por kevinsmak y citada por All Things How). Metas de ahorro: capítulos según Mr Lawrence, pantallas de Vitorini. Enlace a la guía de pagos pendientes." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se abre una cuenta de banco en GTA 6?", r: "Se abre sola en la misión Buck Me, del capítulo 1. Desde ahí, los cajeros automáticos aceptan depósitos." }
@@ -74,15 +79,18 @@ Las joyas, las drogas y los billetes marcados van en el **maletero de tu auto**.
 
 ## Límite de la cuenta y ventajas
 
-La cuenta tiene un **tope**. A Elanip, casi al final del capítulo 1, el cajero le mostró **"Account Limit $15,000"** y dejó de aceptar depósitos. Para MrBossFTW, el tope **sube con la historia**. Hazard lo explica por lo que vas ahorrando:
+La cuenta tiene un **tope**. A Elanip, casi al final del capítulo 1, el cajero le mostró **"Account Limit $15,000"** y dejó de aceptar depósitos. El tope **sube con la historia**, según la respuesta del soporte de Rockstar que lee kevinsmak y cita All Things How:
 
-| Cuánto guardas | Límite de la cuenta | Ventaja extra |
+| Cuenta | Límite | Cuándo se desbloquea |
 |---|---|---|
-| $5,000 | $15,000 | |
-| $10,000 | $100,000 | 20% menos en los viajes de RydeMe |
-| $100,000 o más | $500,000 | 20% menos al comprar garajes |
+| Normal | $15,000 | Capítulo 1, misión Buck Me |
+| Silver | $100,000 | Capítulo 2, misión Coffee Break |
+| Gold | $500,000 | Capítulo 3, después de Credit Check |
+| Black | $2,000,000 | Inicio del capítulo 4 |
 
-La tabla sale solo de lo que cuenta Hazard, sin la app en pantalla, aunque el primer nivel coincide con el aviso de Elanip. Mira [los garajes y sus precios](../garajes-ubicaciones-precios-gta-6/).
+Mr Lawrence da los cuatro números, y All Things How confirma los tres mayores. Los descuentos dependen de lo que **guardas en los ahorros**: **20% en RydeMe** con $10,000, **20% al comprar garajes** con $100,000 y **10% en los diseños de Vice Vinyl** con $500,000. La cuenta Black trae los tres. Mira [los garajes y sus precios](../garajes-ubicaciones-precios-gta-6/).
+
+Si un pago sale como **pendiente**, tu cuenta está llena. Mira [cómo cobrar el dinero pendiente](../dinero-pendiente-limite-buckme-gta-6/).
 
 Tener cuenta también **desbloquea algunas armas** a la venta, según PC Gamer.
 
@@ -90,12 +98,12 @@ Tener cuenta también **desbloquea algunas armas** a la venta, según PC Gamer.
 
 **Aviso de spoiler:** esta parte habla de cómo se decide el final, sin contar la historia. Según GameSpot, los **ahorros compartidos** de Jason y Lucia llegan a un máximo de **$2 millones**. Llenarlos, con la relación también al máximo, te da el **mejor final**. Más en [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
 
-¿Cuánto pide ahorrar la historia? Hay dos versiones:
+La meta de ahorro crece con los capítulos:
 
-- **$5,000 al principio**, según WiLLiSGaming: hasta juntarlos, la historia no avanza.
-- **Una meta por capítulo**, según una reseña que cita Vice City Dispatch: empieza en $100,000, sigue en $500,000 y ese dinero no se puede retirar.
+- **$5,000** en el capítulo 1. Según GamesFuze, no hace falta llegar para pasar al capítulo 2. Solo paga intereses: Vitorini recibió $2,000.
+- **$100,000** y luego **$500,000**, en los capítulos 2 y 3, según Mr Lawrence. El video de Vitorini muestra las dos en la app. Ese dinero **no se puede retirar**.
 
-Ningún video mostró esas metas grandes en pantalla. Sigue la que te pida tu partida. Y antes de cerrar el primer capítulo, lee [qué hacer antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/), porque ahí el dinero también está en juego.
+Antes de cerrar el primer capítulo, lee [qué hacer antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/), porque ahí el dinero también está en juego.
 
 ## No deposites todo
 

@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "6:12", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "5:24", data: "2026-11-19T20:37:45-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de la pistola eléctrica." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo conseguir armas gratis en GTA 6?", r: "Abre el maletero de una patrulla vacía. Puede tener un rifle de asalto, una escopeta, munición o un chaleco." }
@@ -31,7 +32,7 @@ La policía a veces usa pickups, como la **Bravado Bison**. Salen en el campo y 
 
 1. Súbete a la **parte de atrás**.
 2. Abre la **caja de equipo**.
-3. Toma las armas y la munición. Puede salir hasta una **Stun Gun** (pistola eléctrica).
+3. Toma las armas y la munición. Puede salir hasta una **Stun Gun** (pistola eléctrica). Si quieres una segura, mira [dónde conseguir el táser](../pistola-electrica-taser-gta-6-donde-conseguir/).
 
 No suena nada. Es la forma más fácil.
 

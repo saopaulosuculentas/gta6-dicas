@@ -9,7 +9,7 @@ ficha:
   - { k: "O que é", v: "App do banco do Jason e da Lucia" }
   - { k: "Quando libera", v: "Capítulo 1, missão Buck Me" }
   - { k: "Depósito", v: "Só em caixa eletrônico, não pelo celular" }
-  - { k: "Primeira meta", v: "Juntar US$ 5.000 para a história seguir" }
+  - { k: "Primeira meta", v: "US$ 5.000 na poupança da família" }
   - { k: "Limite inicial", v: "US$ 15.000, que sobe depois" }
   - { k: "Premium", v: "Capítulo 3; 20% de desconto no RydeMe" }
 relacionados: ["poupanca-da-familia", "rydeme", "scooter-bros", "waink", "relacionamento-jason-lucia", "jason-duval", "lucia-caminos"]
@@ -52,8 +52,8 @@ perguntas:
 
 ## No jogo
 
-- **Meta de US$ 5.000:** no começo, a história pede para juntar esse valor no app para seguir.
-- **Poupança da família:** fica dentro do BuckMe e é a única parte do dinheiro que passa do capítulo 1 para o 2. Completar a meta do capítulo 2 sobe a conta para **prata**, segundo o ABTW. Veja [antes de terminar o capítulo 2](../../dica/antes-de-terminar-capitulo-2-gta-6/).
+- **Meta de US$ 5.000:** é a primeira meta da poupança da família. O GamesFuze diz que dá para seguir a história sem bater, mas só a poupança passa para o capítulo 2.
+- **Poupança da família:** fica dentro do BuckMe e é a única parte do dinheiro que passa do capítulo 1 para o 2. A conta **prata** chega no capítulo 2, com a história. Veja [os limites do BuckMe](../../dica/dinheiro-pendente-limite-buckme-gta-6/). Veja [antes de terminar o capítulo 2](../../dica/antes-de-terminar-capitulo-2-gta-6/).
 - **Compras e serviços:** lojas de armas, o registro de carro e as corridas do **RydeMe** cobram do saldo do BuckMe, não da carteira. Veja [lojas de armas](../../dica/armas-unicas-lojas-de-armas-gta-6/) e [viagem rápida](../../dica/viagem-rapida-gta-6/).
 - **BuckMe Premium:** abre no capítulo 3 e dá 20% de desconto nas corridas do RydeMe.
 - **Cobrança no capítulo 4:** se nenhuma missão aparecer, pode haver uma cobrança no app para pagar. Dá para pagar em partes. Veja [antes de terminar o capítulo 4](../../dica/antes-de-terminar-capitulo-4-gta-6/).

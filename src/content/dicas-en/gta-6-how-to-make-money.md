@@ -26,8 +26,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "13:22", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T11:09:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the guides on what to buy and pending payments." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Added Gellhorn Raceway races paying up to $4,000 (MrRoflWaffles); the Southside trap house, map cards showing security and take value, the dye pack warning for banks and Donnie paying $800 more than Brian (BennyCentral); illegal operations coming back with less loot (JorRaptor). Linked the secret early items guide." }
   - { data: "2026-11-19T16:25:00-03:00", nota: "Added KultZ (Brian's Lab Fees job paying $600 to the mailbox, the King Fishers island raid for about $2,000, night store robberies), KhrazeGaming (about $1,000 from a register), Milo (boat blown up by a shark) and MrDalekJD (bank deposits at ATMs). Linked the parrot stash." }
   - { data: "2026-11-19T14:44:00-03:00", nota: "Linked the new warehouse walkthrough (GrandTheftIntel); added ImBones on mailbox rewards." }
@@ -149,3 +150,5 @@ In chapter 3 you get a tool to pick locks. From then on, pick stores with a **ba
 ## Protect your money
 
 If you die or get busted with cash in your pocket, you lose it. Stash it at home. Once the bank unlocks in the chapter 1 mission Buck Me, MrDalekJD also stops at an ATM before every job, since money in your account is safe; you can only deposit at an ATM, not from your phone. See [do you lose money when you die in GTA 6](../gta-6-lose-money-when-you-die/).
+
+Got the cash? Here are the [best things to buy](../gta-6-best-things-to-buy/). And if a payment is stuck, see [pending payments and the BuckMe limit](../gta-6-pending-payments-buckme-limit/).

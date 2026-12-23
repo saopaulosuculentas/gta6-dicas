@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "dd88c80f",
+  "marca": "8f8a17c5",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -40,7 +40,7 @@
   ]
  },
  "segredo": {
-  "marca": "85fc44de",
+  "marca": "dbe6e4ee",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-talaloco-7304",
@@ -130,7 +130,7 @@
   ]
  },
  "arma": {
-  "marca": "18858063",
+  "marca": "8664fd52",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -151,17 +151,17 @@
    "revolver-kingfishers-akulus-sunrise-rv-park",
    "torre-badger-r-d-sniper-cartas-e-paraquedas",
    "escopeta-da-casa-do-leao-marinho",
-   "drug-mule-kz-59-naufragio",
    "sniper-do-colecionador",
    "manatee-motel-kingfishers-laird-350",
    "cabana-do-pantano-swamp-bait-e-cruel-huntsman",
+   "drug-mule-kz-59-naufragio",
    "assassin-nipper-e-smuggler-gorse",
    "kingfishers-w-22",
    "hunter-s-laird-350-evento-do-todd"
   ]
  },
  "colecionavel": {
-  "marca": "f283ba8c",
+  "marca": "7c311c24",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -201,12 +201,12 @@
    "escultura-the-grand-turkey-of-capri",
    "waink-goose-key-carcass",
    "revista-rx-men-loja-24-7",
-   "escultura-fatal-incursion-plaque",
    "escultura-triangler-sculpture",
    "escultura-the-wonder-whale",
+   "escultura-fatal-incursion-plaque",
+   "waink-plunge-masters-deep-sea-chalet",
    "waink-badger-r-d-tower",
    "waink-christmas-house",
-   "waink-plunge-masters-deep-sea-chalet",
    "waink-thicc-herbie",
    "waink-fingerpost",
    "waink-derelict-spy-vessel",
@@ -220,7 +220,7 @@
   ]
  },
  "atividade": {
-  "marca": "68098363",
+  "marca": "6a77c127",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -272,9 +272,9 @@
    "animal-lendario-pantera",
    "meditacao-smooth-sand",
    "animal-lendario-jacare",
+   "sinuca-the-rusty-anchor",
    "loja-de-mergulho-do-kenton",
    "salto-acrobatico-key-lento-bridge",
-   "sinuca-the-rusty-anchor",
    "meditacao-jason-s-house",
    "animal-lendario-urso-negro",
    "salto-acrobatico-southpoint-airfield",
@@ -283,7 +283,7 @@
   ]
  },
  "servico": {
-  "marca": "2914b240",
+  "marca": "8c0802d7",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
@@ -299,13 +299,13 @@
    "tyrone-receptador",
    "yasmani-receptador",
    "balsa-para-dalton-island",
-   "trailer-do-donnie",
    "deposito-do-brian-7700",
+   "trailer-do-donnie",
    "coastal-auto-care-oficina-do-joey"
   ]
  },
  "propriedade": {
-  "marca": "bb41b719",
+  "marca": "33015437",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",

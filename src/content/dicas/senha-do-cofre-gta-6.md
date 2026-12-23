@@ -41,8 +41,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-23T12:20:00-03:00"
 historico:
+  - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Entraram a senha 1046 da Payline Loans 247 (lida no visor em três vídeos) e a 8554013 da garagem No Flusher (lida no visor). Avery Pawn: senha aleatória." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entraram oito senhas, conferidas no quadro: 62412 (lavanderia de Belville), 1426 (porta da Palmis Liquor), 2532 (ICEGEM, só no trabalho do colar), 6156 (garagem da Nancy), 3612 (bunker de Frampton Island), 4207 (missão Mall Rats), 0521 (navio da Leonida Bay) e 2404 (missão First Impressions)." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Entraram quatro senhas lidas no teclado em dois vídeos cada ou em vídeo e guia: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (casa abandonada) e 3718 (avião do Pete)." }
@@ -83,7 +84,7 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Janjak's Garage, Vice City | **4444** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Illegal Sneaker Trade (quarto 12) | **4124** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Leonida Carrier Warehouse | **9256** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
-| Casa Guardia | **1965** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
+| [Casa Guardia](../casa-guardia-gta-6-cofre-1965/) | **1965** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Saber Shipping Facility | **1122** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Saber Shipping Yard | **8046** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Farm Fix Meth Lab, Leonard County | **2121** | Cofre da operação ilegal | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
