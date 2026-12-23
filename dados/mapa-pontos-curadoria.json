@@ -719,15 +719,16 @@
       "categoria": "atividade",
       "bairro": "Port Gellhorn",
       "titulo": {
-        "pt": "Rogers Ranch",
-        "en": "Rogers Ranch",
-        "es": "Rogers Ranch"
+        "pt": "Rodgers Ranch",
+        "en": "Rodgers Ranch",
+        "es": "Rodgers Ranch"
       },
       "resumo": {
         "pt": "Estande de tiro a nordeste de Port Gellhorn; ouro em tudo dá foco e o fuzil Nightmare KZ-59.",
         "en": "Shooting range northeast of Port Gellhorn; all golds give focus and the Nightmare KZ-59.",
         "es": "Campo de tiro al noreste de Port Gellhorn; todo en oro da foco y el fusil Nightmare KZ-59."
-      }
+      },
+      "id": "rogers-ranch"
     }
   ],
   "armas-unicas-onde-achar-gta-6": [

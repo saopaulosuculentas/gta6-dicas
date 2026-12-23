@@ -1,0 +1,5696 @@
+[
+ {
+  "id": "andar",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Andar",
+   "en": "Walk",
+   "es": "Caminar"
+  },
+  "passos": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Na aba Jogabilidade dá para mudar a velocidade: de andar até correr.",
+   "en": "You can raise the default pace under Settings, Gameplay, Movement Speed.",
+   "es": "En los ajustes puedes subir la velocidad: de caminar a correr."
+  },
+  "busca": {
+   "pt": [
+    "andar",
+    "mover",
+    "caminhar"
+   ],
+   "en": [
+    "walk",
+    "move",
+    "movement"
+   ],
+   "es": [
+    "caminar",
+    "mover",
+    "moverse"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "correr",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Correr",
+   "en": "Run / sprint",
+   "es": "Correr"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "É um clique no analógico esquerdo, não precisa segurar.",
+   "en": "Click the left stick once. No need to hold it.",
+   "es": "Es un clic en el stick izquierdo, no hace falta mantenerlo."
+  },
+  "busca": {
+   "pt": [
+    "correr",
+    "sprint",
+    "disparar",
+    "corrida",
+    "rápido",
+    "correr rápido",
+    "sprintar"
+   ],
+   "en": [
+    "run",
+    "sprint",
+    "faster",
+    "how to run"
+   ],
+   "es": [
+    "correr",
+    "sprint",
+    "esprintar",
+    "rápido",
+    "correr rápido"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "olhar-camera",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Olhar em volta",
+   "en": "Look around",
+   "es": "Mirar alrededor"
+  },
+  "passos": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "ld"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "câmera",
+    "olhar",
+    "virar câmera",
+    "girar"
+   ],
+   "en": [
+    "camera",
+    "look",
+    "turn camera"
+   ],
+   "es": [
+    "cámara",
+    "mirar",
+    "girar cámara"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "pular-escalar",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Pular ou escalar",
+   "en": "Jump or climb",
+   "es": "Saltar o escalar"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "pular",
+    "escalar",
+    "subir",
+    "muro",
+    "pulo"
+   ],
+   "en": [
+    "jump",
+    "climb",
+    "vault",
+    "wall"
+   ],
+   "es": [
+    "saltar",
+    "escalar",
+    "trepar",
+    "muro"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "agachar",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Agachar",
+   "en": "Crouch",
+   "es": "Agacharte"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "agachar",
+    "abaixar",
+    "furtivo",
+    "silêncio",
+    "stealth",
+    "andar agachado"
+   ],
+   "en": [
+    "crouch",
+    "sneak",
+    "stealth",
+    "duck",
+    "squat"
+   ],
+   "es": [
+    "agacharse",
+    "sigilo",
+    "agacharte",
+    "agachado"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "interagir",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Interagir ou pegar item",
+   "en": "Interact or pick up",
+   "es": "Interactuar o recoger"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Às vezes o jogo pede para segurar. Veja o aviso na tela.",
+   "en": "Some actions need a hold. Watch the on-screen prompt.",
+   "es": "A veces el juego pide mantenerlo. Mira el aviso en pantalla."
+  },
+  "busca": {
+   "pt": [
+    "interagir",
+    "pegar",
+    "abrir porta",
+    "entrar",
+    "usar",
+    "comprar"
+   ],
+   "en": [
+    "interact",
+    "pick up",
+    "open door",
+    "enter",
+    "use",
+    "buy"
+   ],
+   "es": [
+    "interactuar",
+    "recoger",
+    "abrir puerta",
+    "entrar",
+    "usar",
+    "comprar"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "entrar-veiculo",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Entrar num veículo",
+   "en": "Get in a vehicle",
+   "es": "Subirte a un vehículo"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Chegue perto da porta. Serve para carro, barco, avião e tanque.",
+   "en": "Stand by the door. Works for cars, boats, planes and tanks.",
+   "es": "Acércate a la puerta. Sirve para autos, barcos, aviones y tanques."
+  },
+  "busca": {
+   "pt": [
+    "entrar no carro",
+    "roubar carro",
+    "subir",
+    "veículo",
+    "moto",
+    "pegar carro",
+    "entrar"
+   ],
+   "en": [
+    "enter car",
+    "get in",
+    "steal car",
+    "vehicle",
+    "motorcycle",
+    "drive"
+   ],
+   "es": [
+    "entrar al auto",
+    "robar auto",
+    "subir",
+    "vehículo",
+    "moto",
+    "subir al auto",
+    "agarrar auto"
+   ]
+  },
+  "guia": "como-roubar-carro-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "foco",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Ligar o foco",
+   "en": "Use Focus",
+   "es": "Activar el foco"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3",
+     "r3"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Aperte os dois analógicos juntos. Destaca itens, pistas e inimigos.",
+   "en": "Click both sticks together. Highlights loot, clues and enemies.",
+   "es": "Presiona los dos sticks a la vez. Resalta objetos, pistas y enemigos."
+  },
+  "busca": {
+   "pt": [
+    "foco",
+    "focus",
+    "câmera lenta",
+    "habilidade",
+    "slow motion",
+    "pista",
+    "L3 R3"
+   ],
+   "en": [
+    "focus",
+    "slow motion",
+    "slow mo",
+    "ability",
+    "special",
+    "clue",
+    "L3 R3"
+   ],
+   "es": [
+    "foco",
+    "focus",
+    "cámara lenta",
+    "habilidad",
+    "pista",
+    "L3 R3"
+   ]
+  },
+  "guia": "como-aumentar-o-foco-gta-6",
+  "fontes": [
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.youtube.com/watch?v=8fWEQcOpHys"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "falar-focar-pessoa",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Falar com alguém",
+   "en": "Talk to someone",
+   "es": "Hablar con alguien"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Sem arma na mão. As opções aparecem na tela, cada uma num botão.",
+   "en": "Holster your gun first. Options show up, each on its own button.",
+   "es": "Sin arma en la mano. Las opciones salen en pantalla con su botón."
+  },
+  "busca": {
+   "pt": [
+    "falar",
+    "conversar",
+    "cumprimentar",
+    "saudar",
+    "npc",
+    "pessoa",
+    "elogiar"
+   ],
+   "en": [
+    "talk",
+    "greet",
+    "speak",
+    "npc",
+    "chat",
+    "interact"
+   ],
+   "es": [
+    "hablar",
+    "saludar",
+    "conversar",
+    "npc",
+    "persona"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.shacknews.com/article/151644/how-yell-at-npcs-gta6",
+   "https://www.youtube.com/watch?v=pTApeSMIw8k"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "olhar-para-tras",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Olhar para trás",
+   "en": "Look behind you",
+   "es": "Mirar hacia atrás"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Vale a pé, no carro e na água. Um clique rápido no carro grita.",
+   "en": "Works on foot, driving and swimming. A quick click in a car yells.",
+   "es": "Sirve a pie, en auto y nadando. Un clic rápido en el auto grita."
+  },
+  "busca": {
+   "pt": [
+    "olhar para trás",
+    "atrás",
+    "retrovisor",
+    "ré"
+   ],
+   "en": [
+    "look behind",
+    "rear view",
+    "back"
+   ],
+   "es": [
+    "mirar atrás",
+    "atrás",
+    "retrovisor"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "distancia-camera",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Mudar a distância da câmera",
+   "en": "Change camera distance",
+   "es": "Cambiar la distancia de la cámara"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "baixo"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "São 3 distâncias, salvas em separado a pé e em cada veículo.",
+   "en": "Three distances, saved separately on foot and per vehicle.",
+   "es": "Son 3 distancias, guardadas aparte a pie y en cada vehículo."
+  },
+  "busca": {
+   "pt": [
+    "câmera",
+    "zoom",
+    "distância",
+    "longe",
+    "perto"
+   ],
+   "en": [
+    "camera",
+    "zoom",
+    "distance",
+    "far",
+    "close"
+   ],
+   "es": [
+    "cámara",
+    "zoom",
+    "distancia",
+    "lejos",
+    "cerca"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.youtube.com/watch?v=Dwe1TB8Y5A0",
+   "https://www.youtube.com/watch?v=Q6Zzn6VfaLA"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "descansar-sentar",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Sentar ou encostar na parede",
+   "en": "Sit or lean on a wall",
+   "es": "Sentarte o apoyarte en la pared"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Na grama ou na areia senta; perto de parede, encosta.",
+   "en": "Sits on grass or sand, leans next to a wall.",
+   "es": "En el pasto o la arena se sienta; junto a una pared, se apoya."
+  },
+  "busca": {
+   "pt": [
+    "sentar",
+    "encostar",
+    "descansar",
+    "relaxar",
+    "parede"
+   ],
+   "en": [
+    "sit",
+    "lean",
+    "rest",
+    "relax",
+    "wall"
+   ],
+   "es": [
+    "sentarse",
+    "apoyarse",
+    "descansar",
+    "pared"
+   ]
+  },
+  "guia": "como-encostar-no-carro-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "desvirar-carro",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Desvirar um carro capotado",
+   "en": "Flip a car back over",
+   "es": "Voltear un auto volcado"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Encoste na lateral do carro. Serve para barco e jet ski.",
+   "en": "Stand against its side. Works on boats and jet skis too.",
+   "es": "Apóyate en un costado. Sirve también para barcos y motos de agua."
+  },
+  "busca": {
+   "pt": [
+    "desvirar",
+    "capotado",
+    "virar carro",
+    "de cabeça para baixo"
+   ],
+   "en": [
+    "flip car",
+    "upside down",
+    "overturned",
+    "roll"
+   ],
+   "es": [
+    "voltear",
+    "volcado",
+    "dar vuelta",
+    "auto"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "empurrar-carro",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Empurrar um carro parado",
+   "en": "Push a stalled car",
+   "es": "Empujar un auto parado"
+  },
+  "passos": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "cima"
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Fique atrás do carro e ande na direção dele.",
+   "en": "Stand behind the car and walk into it.",
+   "es": "Ponte detrás del auto y camina hacia él."
+  },
+  "busca": {
+   "pt": [
+    "empurrar",
+    "carro",
+    "sem gasolina",
+    "atolado"
+   ],
+   "en": [
+    "push",
+    "car",
+    "out of gas",
+    "stuck"
+   ],
+   "es": [
+    "empujar",
+    "auto",
+    "sin gasolina",
+    "atascado"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.youtube.com/watch?v=bCKm934JnY0",
+   "https://nerdzap.com/news/gta-6-tips-and-tricks/",
+   "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "primeira-pessoa",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Olhar em primeira pessoa",
+   "en": "First-person look",
+   "es": "Mirar en primera persona"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Parado e sem arma. Não dá para andar; R2 aproxima.",
+   "en": "Stand still, unarmed. You can't walk; R2 zooms in.",
+   "es": "Quieto y sin arma. No puedes caminar; R2 acerca."
+  },
+  "busca": {
+   "pt": [
+    "primeira pessoa",
+    "inspecionar",
+    "ler placa",
+    "zoom"
+   ],
+   "en": [
+    "first person",
+    "inspect",
+    "read sign",
+    "zoom"
+   ],
+   "es": [
+    "primera persona",
+    "inspeccionar",
+    "leer cartel",
+    "zoom"
+   ]
+  },
+  "guia": "primeira-pessoa-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "provocar",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Provocar alguém",
+   "en": "Taunt someone",
+   "es": "Provocar a alguien"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Pode acabar em briga. No carro, o alvo é com direcional para cima.",
+   "en": "It can start a fight. In a car, lock on with D-pad Up instead.",
+   "es": "Puede acabar en pelea. En el auto, apunta con cruceta arriba."
+  },
+  "busca": {
+   "pt": [
+    "provocar",
+    "zombar",
+    "xingar",
+    "insultar"
+   ],
+   "en": [
+    "taunt",
+    "provoke",
+    "insult",
+    "antagonize"
+   ],
+   "es": [
+    "provocar",
+    "burlarse",
+    "insultar"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151644/how-yell-at-npcs-gta6",
+   "https://www.youtube.com/watch?v=Qx9Fg-rDj2k"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "dedo-do-meio",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Mostrar o dedo do meio",
+   "en": "Flip someone off",
+   "es": "Sacar el dedo del medio"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Só funciona sem arma na mão.",
+   "en": "Only works while unarmed.",
+   "es": "Solo funciona sin arma en la mano."
+  },
+  "busca": {
+   "pt": [
+    "dedo do meio",
+    "gesto",
+    "ofender",
+    "robô",
+    "domestobot"
+   ],
+   "en": [
+    "middle finger",
+    "flip off",
+    "bird",
+    "gesture",
+    "domestobot"
+   ],
+   "es": [
+    "dedo medio",
+    "gesto",
+    "ofender",
+    "robot",
+    "domestobot"
+   ]
+  },
+  "guia": "robo-domestobot-relogio-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "carinho-animal",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Fazer carinho num animal",
+   "en": "Pet an animal",
+   "es": "Acariciar un animal"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Se a opção não aparecer, elogie o bicho antes.",
+   "en": "If the option is missing, praise the animal first.",
+   "es": "Si la opción no aparece, elogia antes al animal."
+  },
+  "busca": {
+   "pt": [
+    "carinho",
+    "cachorro",
+    "gato",
+    "animal",
+    "bicho",
+    "pet"
+   ],
+   "en": [
+    "pet",
+    "dog",
+    "cat",
+    "animal"
+   ],
+   "es": [
+    "acariciar",
+    "perro",
+    "gato",
+    "animal",
+    "mascota"
+   ]
+  },
+  "guia": "fazer-carinho-animais-gta-6",
+  "fontes": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pet-animals/",
+   "https://allthings.how/gta-6-controls/",
+   "https://www.youtube.com/watch?v=ycTDlLhWlTo"
+  ],
+  "status": "em-verificacao"
+ },
+ {
+  "id": "deslizar-capo",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Deslizar no capô do carro",
+   "en": "Slide across a car hood",
+   "es": "Deslizarte por el capó"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Corra na direção do capô e pule pouco antes de encostar.",
+   "en": "Sprint at the hood and jump right before you reach it.",
+   "es": "Corre hacia el capó y salta justo antes de tocarlo."
+  },
+  "busca": {
+   "pt": [
+    "deslizar",
+    "capô",
+    "carro",
+    "escorregar"
+   ],
+   "en": [
+    "hood slide",
+    "slide",
+    "car"
+   ],
+   "es": [
+    "deslizar",
+    "capó",
+    "auto",
+    "cofre"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trocar-mao",
+  "grupo": "a-pe",
+  "acao": {
+   "pt": "Trocar bebida ou lanche de mão",
+   "en": "Switch hands with a drink or snack",
+   "es": "Cambiar de mano la bebida"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "esquerda"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "A outra mão precisa estar vazia.",
+   "en": "Your other hand must be empty.",
+   "es": "La otra mano tiene que estar libre."
+  },
+  "busca": {
+   "pt": [
+    "trocar de mão",
+    "bebida",
+    "copo",
+    "lanche"
+   ],
+   "en": [
+    "switch hands",
+    "drink",
+    "snack",
+    "cup"
+   ],
+   "es": [
+    "cambiar de mano",
+    "bebida",
+    "vaso"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "mirar",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Mirar",
+   "en": "Aim",
+   "es": "Apuntar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "mirar",
+    "mira",
+    "apontar"
+   ],
+   "en": [
+    "aim",
+    "target"
+   ],
+   "es": [
+    "apuntar",
+    "mira"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "atirar",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Atirar",
+   "en": "Shoot",
+   "es": "Disparar"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Na aba Jogabilidade dá para ligar o saque rápido: L2 e logo R2.",
+   "en": "Turn on quick draw under Settings, Gameplay: L2, then R2.",
+   "es": "En los ajustes puedes activar el desenfunde rápido: L2 y luego R2."
+  },
+  "busca": {
+   "pt": [
+    "atirar",
+    "tiro",
+    "disparar"
+   ],
+   "en": [
+    "shoot",
+    "fire"
+   ],
+   "es": [
+    "disparar",
+    "tiro"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "roda-de-armas",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Abrir a roda de armas",
+   "en": "Open the weapon wheel",
+   "es": "Abrir la rueda de armas"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Escolha com o analógico direito e solte o botão.",
+   "en": "Pick with the right stick, then let go.",
+   "es": "Elige con el stick derecho y suelta el botón."
+  },
+  "busca": {
+   "pt": [
+    "roda de armas",
+    "trocar arma",
+    "inventário",
+    "armas",
+    "equipamento",
+    "selecionar arma"
+   ],
+   "en": [
+    "weapon wheel",
+    "loadout",
+    "inventory",
+    "change weapon",
+    "select weapon"
+   ],
+   "es": [
+    "rueda de armas",
+    "cambiar arma",
+    "inventario",
+    "equipo",
+    "elegir arma"
+   ]
+  },
+  "guia": "como-guardar-armas-no-carro-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "guardar-arma",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Guardar ou sacar a arma",
+   "en": "Holster or draw your weapon",
+   "es": "Guardar o sacar el arma"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "guardar arma",
+    "sacar arma",
+    "desarmar",
+    "coldre"
+   ],
+   "en": [
+    "holster",
+    "put away",
+    "draw gun",
+    "unarmed"
+   ],
+   "es": [
+    "guardar arma",
+    "sacar arma",
+    "desarmado"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "cobertura",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Entrar e sair da cobertura",
+   "en": "Take or leave cover",
+   "es": "Cubrirte o salir de la cobertura"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "cobertura",
+    "proteger",
+    "esconder",
+    "parede"
+   ],
+   "en": [
+    "cover",
+    "hide",
+    "wall"
+   ],
+   "es": [
+    "cobertura",
+    "cubrirse",
+    "esconderse"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "curar",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Se curar com Zombix",
+   "en": "Heal with Zombix",
+   "es": "Curarte con Zombix"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Precisa ter Zombix no inventário. Vende em mercadinho.",
+   "en": "You need a Zombix in your loadout. Grocery stores sell them.",
+   "es": "Necesitas un Zombix en el inventario. Lo venden en tiendas."
+  },
+  "busca": {
+   "pt": [
+    "curar",
+    "vida",
+    "zombix",
+    "remédio",
+    "saúde",
+    "cura",
+    "recuperar vida",
+    "kit médico"
+   ],
+   "en": [
+    "heal",
+    "health",
+    "zombix",
+    "pills",
+    "medkit",
+    "restore health",
+    "medicine"
+   ],
+   "es": [
+    "curar",
+    "vida",
+    "zombix",
+    "salud",
+    "pastillas",
+    "curarse",
+    "recuperar vida",
+    "botiquín"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/",
+   "https://www.youtube.com/watch?v=yjiEbYMk9ko",
+   "https://www.youtube.com/watch?v=chge7GrCNc0",
+   "https://beebom.com/how-to-heal-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trocar-arma-mirando",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Trocar de arma mirando",
+   "en": "Swap weapons while aiming",
+   "es": "Cambiar de arma al apuntar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Alterna entre a arma longa e a pistola sem abrir a roda.",
+   "en": "Switches between your long gun and sidearm, no wheel needed.",
+   "es": "Alterna entre el arma larga y la pistola sin abrir la rueda."
+  },
+  "busca": {
+   "pt": [
+    "trocar arma",
+    "pistola",
+    "troca rápida"
+   ],
+   "en": [
+    "swap weapon",
+    "quick swap",
+    "sidearm",
+    "pistol"
+   ],
+   "es": [
+    "cambiar arma",
+    "pistola",
+    "cambio rápido"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://www.youtube.com/watch?v=yjiEbYMk9ko"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "adrenalina",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Usar adrenalina",
+   "en": "Use adrenaline",
+   "es": "Usar adrenalina"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Enche vida, fôlego e foco acima do máximo por um tempo.",
+   "en": "Briefly fills health, stamina and focus past their max.",
+   "es": "Llena vida, resistencia y foco por encima del máximo por un rato."
+  },
+  "busca": {
+   "pt": [
+    "adrenalina",
+    "seringa",
+    "fôlego",
+    "resistência"
+   ],
+   "en": [
+    "adrenaline",
+    "shot",
+    "stamina",
+    "buff"
+   ],
+   "es": [
+    "adrenalina",
+    "jeringa",
+    "resistencia"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://allthings.how/gta-6-how-to-heal-with-l1-and-square-on-ps5/",
+   "https://www.youtube.com/watch?v=yjiEbYMk9ko",
+   "https://beebom.com/how-to-heal-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "render-alvo",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Ameaçar alguém com a arma",
+   "en": "Threaten someone at gunpoint",
+   "es": "Amenazar a alguien con el arma"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Numa loja, é assim que o atendente entrega o dinheiro do caixa.",
+   "en": "In a store, this makes the clerk empty the register.",
+   "es": "En una tienda, así el empleado entrega el dinero de la caja."
+  },
+  "busca": {
+   "pt": [
+    "render",
+    "assaltar",
+    "ameaçar",
+    "mãos ao alto",
+    "refém",
+    "roubar loja",
+    "roubar",
+    "assalto"
+   ],
+   "en": [
+    "threaten",
+    "rob",
+    "hold up",
+    "hands up",
+    "surrender",
+    "rob store",
+    "robbery"
+   ],
+   "es": [
+    "amenazar",
+    "asaltar",
+    "manos arriba",
+    "rendirse",
+    "robar",
+    "robar tienda",
+    "asalto"
+   ]
+  },
+  "guia": "detonado-capitulo-1-gta-6",
+  "fontes": [
+   "https://www.gfinityesports.com/article/gta-6-robbery-guide-how-to-rob-stores-banks-and-npcs",
+   "https://stealthygaming.com/gta-6-how-to-rob-stores/",
+   "https://www.youtube.com/watch?v=Qx9Fg-rDj2k"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "luneta",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Usar a luneta da arma",
+   "en": "Aim down the scope",
+   "es": "Usar la mira telescópica"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Só em arma com mira ou luneta.",
+   "en": "Only on guns with a sight or scope.",
+   "es": "Solo en armas con mira o telescopio."
+  },
+  "busca": {
+   "pt": [
+    "luneta",
+    "mira",
+    "sniper",
+    "primeira pessoa",
+    "scope"
+   ],
+   "en": [
+    "scope",
+    "sights",
+    "ads",
+    "sniper",
+    "zoom"
+   ],
+   "es": [
+    "mira telescópica",
+    "francotirador",
+    "sniper",
+    "zoom"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=yjiEbYMk9ko",
+   "https://beebom.com/gta-6-secret-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "arremesso-rapido",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Arremessar explosivo rápido",
+   "en": "Quick-throw an explosive",
+   "es": "Lanzar un explosivo rápido"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Joga o explosivo que você tem equipado, sem trocar de arma.",
+   "en": "Throws your equipped explosive without switching weapons.",
+   "es": "Lanza el explosivo que tienes equipado sin cambiar de arma."
+  },
+  "busca": {
+   "pt": [
+    "granada",
+    "bomba",
+    "explosivo",
+    "arremessar",
+    "molotov"
+   ],
+   "en": [
+    "grenade",
+    "explosive",
+    "throw",
+    "molotov",
+    "bomb"
+   ],
+   "es": [
+    "granada",
+    "bomba",
+    "explosivo",
+    "lanzar",
+    "molotov"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://twistedvoxel.com/gta-6-tips-tricks-hidden-controls-guide/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trocar-ombro",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Trocar o ombro da mira",
+   "en": "Switch aiming shoulder",
+   "es": "Cambiar el hombro al apuntar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "esquerda"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "ombro",
+    "mira",
+    "trocar lado",
+    "câmera"
+   ],
+   "en": [
+    "shoulder",
+    "aim",
+    "switch side",
+    "camera"
+   ],
+   "es": [
+    "hombro",
+    "mira",
+    "cambiar lado",
+    "cámara"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://www.youtube.com/watch?v=yjiEbYMk9ko"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "roda-itens",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Ver a aba de itens",
+   "en": "Open the items tab",
+   "es": "Abrir la pestaña de objetos"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Fica na roda de armas. É onde se muda boné, óculos e máscara.",
+   "en": "Inside the weapon wheel. Hats, glasses and masks live here.",
+   "es": "Está en la rueda de armas. Ahí cambias gorra, lentes y máscara."
+  },
+  "busca": {
+   "pt": [
+    "itens",
+    "inventário",
+    "boné",
+    "máscara",
+    "óculos",
+    "disfarce"
+   ],
+   "en": [
+    "items",
+    "inventory",
+    "hat",
+    "mask",
+    "glasses",
+    "disguise"
+   ],
+   "es": [
+    "objetos",
+    "inventario",
+    "gorra",
+    "máscara",
+    "lentes",
+    "disfraz"
+   ]
+  },
+  "guia": "como-fugir-da-policia-gta-6",
+  "fontes": [
+   "https://allthings.how/gta-6-how-the-weapon-wheel-and-inventory-work/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manage-loadout/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "zoom-luneta-mais",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Aproximar o zoom da luneta",
+   "en": "Zoom the scope in",
+   "es": "Acercar el zoom de la mira"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "cima"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Direcional para baixo afasta.",
+   "en": "D-pad Down zooms back out.",
+   "es": "Cruceta abajo aleja."
+  },
+  "busca": {
+   "pt": [
+    "zoom",
+    "luneta",
+    "sniper",
+    "aproximar"
+   ],
+   "en": [
+    "zoom in",
+    "scope",
+    "sniper"
+   ],
+   "es": [
+    "zoom",
+    "mira",
+    "sniper",
+    "acercar"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "detonar",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Detonar explosivos",
+   "en": "Detonate explosives",
+   "es": "Detonar explosivos"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "direita"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "A pé ou mirando.",
+   "en": "On foot or while aiming.",
+   "es": "A pie o apuntando."
+  },
+  "busca": {
+   "pt": [
+    "detonar",
+    "explosivo",
+    "bomba adesiva",
+    "c4"
+   ],
+   "en": [
+    "detonate",
+    "explosive",
+    "sticky bomb",
+    "c4"
+   ],
+   "es": [
+    "detonar",
+    "explosivo",
+    "bomba",
+    "c4"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "soco",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Dar soco ou chute",
+   "en": "Punch or kick",
+   "es": "Golpear o patear"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Segure o botão para um golpe forte.",
+   "en": "Hold the button for a heavy hit.",
+   "es": "Mantén el botón para un golpe fuerte."
+  },
+  "busca": {
+   "pt": [
+    "soco",
+    "chute",
+    "bater",
+    "briga",
+    "golpe"
+   ],
+   "en": [
+    "punch",
+    "kick",
+    "hit",
+    "melee",
+    "fight"
+   ],
+   "es": [
+    "golpe",
+    "puñetazo",
+    "patada",
+    "pelea"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "bloquear",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Bloquear golpes",
+   "en": "Block",
+   "es": "Bloquear golpes"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Um toque rápido esquiva.",
+   "en": "A quick tap dodges instead.",
+   "es": "Un toque rápido esquiva."
+  },
+  "busca": {
+   "pt": [
+    "bloquear",
+    "defender",
+    "defesa",
+    "esquivar"
+   ],
+   "en": [
+    "block",
+    "guard",
+    "dodge",
+    "defend"
+   ],
+   "es": [
+    "bloquear",
+    "defender",
+    "defensa",
+    "esquivar"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "agarrar",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Agarrar",
+   "en": "Grab",
+   "es": "Agarrar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "agarrar",
+    "segurar",
+    "grapple",
+    "briga"
+   ],
+   "en": [
+    "grab",
+    "grapple",
+    "hold",
+    "fight"
+   ],
+   "es": [
+    "agarrar",
+    "sujetar",
+    "pelea"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "travar-inimigo",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Travar no inimigo",
+   "en": "Lock on to an enemy",
+   "es": "Fijar al enemigo"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "travar",
+    "mira",
+    "briga",
+    "inimigo"
+   ],
+   "en": [
+    "lock on",
+    "strafe",
+    "fight",
+    "enemy"
+   ],
+   "es": [
+    "fijar",
+    "pelea",
+    "enemigo"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "contra-ataque",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Contra-atacar",
+   "en": "Counter",
+   "es": "Contraatacar"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "O primeiro toque é logo antes de o golpe chegar.",
+   "en": "Tap the first button right before the hit lands.",
+   "es": "El primer toque va justo antes de que llegue el golpe."
+  },
+  "busca": {
+   "pt": [
+    "contra-ataque",
+    "esquivar",
+    "defesa",
+    "briga"
+   ],
+   "en": [
+    "counter",
+    "parry",
+    "dodge",
+    "fight"
+   ],
+   "es": [
+    "contraataque",
+    "esquivar",
+    "defensa",
+    "pelea"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://beebom.com/gta-6-controls/",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "nocaute-furtivo",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Nocaute silencioso por trás",
+   "en": "Stealth takedown",
+   "es": "Noqueo sigiloso por la espalda"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Agache, chegue por trás e agarre sem ser visto.",
+   "en": "Crouch, come up from behind and grab them unseen.",
+   "es": "Agáchate, acércate por la espalda y agarra sin que te vean."
+  },
+  "busca": {
+   "pt": [
+    "furtivo",
+    "nocaute",
+    "silencioso",
+    "por trás",
+    "stealth"
+   ],
+   "en": [
+    "stealth",
+    "takedown",
+    "silent",
+    "behind"
+   ],
+   "es": [
+    "sigilo",
+    "noquear",
+    "silencioso",
+    "espalda"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "voadora",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Dar uma voadora",
+   "en": "Dropkick",
+   "es": "Patada voladora"
+  },
+  "passos": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "cima"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "cima"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Corra sem clicar o L3 e aperte pouco antes de encostar.",
+   "en": "Run without clicking L3 and tap just before contact.",
+   "es": "Corre sin hacer clic en L3 y presiona justo antes de tocarlo."
+  },
+  "busca": {
+   "pt": [
+    "voadora",
+    "chute",
+    "dropkick",
+    "correr"
+   ],
+   "en": [
+    "dropkick",
+    "flying kick",
+    "running kick"
+   ],
+   "es": [
+    "patada voladora",
+    "dropkick",
+    "patada"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://beebom.com/all-gta-6-wrestling-moves/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "estrangular",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Aplicar um mata-leão",
+   "en": "Chokehold",
+   "es": "Aplicar una llave al cuello"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "mata-leão",
+    "estrangular",
+    "desmaiar",
+    "nocaute"
+   ],
+   "en": [
+    "chokehold",
+    "choke",
+    "knock out"
+   ],
+   "es": [
+    "estrangular",
+    "llave",
+    "noquear",
+    "desmayar"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://beebom.com/gta-6-controls/",
+   "https://beebom.com/gta-6-secret-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "arremessar-pessoa",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Arremessar quem você agarrou",
+   "en": "Throw someone you grabbed",
+   "es": "Lanzar a quien agarraste"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Aponte o analógico para onde quer jogar: grade, água, parede.",
+   "en": "Push the stick where you want them to go: rail, water, wall.",
+   "es": "Mueve el stick hacia donde quieres lanzarlo: baranda, agua."
+  },
+  "busca": {
+   "pt": [
+    "arremessar",
+    "jogar",
+    "empurrar",
+    "água",
+    "briga"
+   ],
+   "en": [
+    "throw",
+    "toss",
+    "railing",
+    "water",
+    "fight"
+   ],
+   "es": [
+    "lanzar",
+    "tirar",
+    "empujar",
+    "agua",
+    "pelea"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trombada",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Derrubar com uma trombada",
+   "en": "Running tackle (spear)",
+   "es": "Derribar con una embestida"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Dispare na direção da pessoa e segure ao chegar.",
+   "en": "Sprint at them and hold the button as you arrive.",
+   "es": "Corre hacia la persona y mantén el botón al llegar."
+  },
+  "busca": {
+   "pt": [
+    "trombada",
+    "tackle",
+    "derrubar",
+    "spear"
+   ],
+   "en": [
+    "spear",
+    "tackle",
+    "takedown",
+    "running"
+   ],
+   "es": [
+    "embestida",
+    "tackle",
+    "derribar"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "suplex",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Suplex alemão (só Jason)",
+   "en": "German suplex (Jason only)",
+   "es": "Suplex alemán (solo Jason)"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "baixo"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "baixo"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Agarre por trás. Solte o botão antes de puxar o analógico.",
+   "en": "Grab from behind. Let go of the button before pulling the stick.",
+   "es": "Agarra por la espalda. Suelta el botón antes de mover el stick."
+  },
+  "busca": {
+   "pt": [
+    "suplex",
+    "jason",
+    "golpe",
+    "wrestling"
+   ],
+   "en": [
+    "suplex",
+    "german suplex",
+    "jason",
+    "wrestling"
+   ],
+   "es": [
+    "suplex",
+    "jason",
+    "golpe",
+    "lucha"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "triangulo-voador",
+  "grupo": "luta",
+  "acao": {
+   "pt": "Triângulo voador (só Lucia)",
+   "en": "Flying triangle choke (Lucia only)",
+   "es": "Triángulo volador (solo Lucia)"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "baixo"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ],
+    "direcao": "baixo"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   },
+   {
+    "modo": "repetir",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Agarre a pessoa de frente.",
+   "en": "Grab them from the front.",
+   "es": "Agarra a la persona de frente."
+  },
+  "busca": {
+   "pt": [
+    "triângulo voador",
+    "lucia",
+    "golpe",
+    "finalização"
+   ],
+   "en": [
+    "flying triangle",
+    "triangle choke",
+    "lucia"
+   ],
+   "es": [
+    "triángulo volador",
+    "lucia",
+    "golpe",
+    "llave"
+   ]
+  },
+  "guia": "como-dar-voadora-golpes-luta-gta-6",
+  "fontes": [
+   "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "acelerar",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Acelerar",
+   "en": "Accelerate",
+   "es": "Acelerar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "acelerar",
+    "dirigir",
+    "andar com o carro"
+   ],
+   "en": [
+    "accelerate",
+    "gas",
+    "drive",
+    "throttle"
+   ],
+   "es": [
+    "acelerar",
+    "manejar",
+    "conducir"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "frear-re",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Frear ou dar ré",
+   "en": "Brake or reverse",
+   "es": "Frenar o dar reversa"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "frear",
+    "freio",
+    "ré",
+    "marcha a ré",
+    "parar"
+   ],
+   "en": [
+    "brake",
+    "reverse",
+    "stop",
+    "back up"
+   ],
+   "es": [
+    "frenar",
+    "freno",
+    "reversa",
+    "parar"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "freio-de-mao",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Puxar o freio de mão",
+   "en": "Handbrake",
+   "es": "Freno de mano"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Bom para curva fechada em alta velocidade.",
+   "en": "Great for tight turns at speed.",
+   "es": "Bueno para curvas cerradas a alta velocidad."
+  },
+  "busca": {
+   "pt": [
+    "freio de mão",
+    "drift",
+    "curva",
+    "derrapar"
+   ],
+   "en": [
+    "handbrake",
+    "drift",
+    "e-brake",
+    "turn"
+   ],
+   "es": [
+    "freno de mano",
+    "derrapar",
+    "drift",
+    "curva"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "sair-veiculo",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Sair do veículo",
+   "en": "Exit the vehicle",
+   "es": "Salir del vehículo"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "sair",
+    "descer",
+    "carro",
+    "veículo",
+    "sair do carro"
+   ],
+   "en": [
+    "exit",
+    "get out",
+    "leave car",
+    "get out of car"
+   ],
+   "es": [
+    "salir",
+    "bajar",
+    "auto",
+    "vehículo",
+    "salir del auto",
+    "bajar del auto"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "radio-trocar",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Abrir rádio e menu do veículo",
+   "en": "Radio and vehicle menu",
+   "es": "Radio y menú del vehículo"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "esquerda"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Analógico direito para cima: janelas, porta-malas, teto, faróis.",
+   "en": "Right stick up: windows, trunk, roof and lights.",
+   "es": "Stick derecho arriba: ventanas, cajuela, techo y luces."
+  },
+  "busca": {
+   "pt": [
+    "rádio",
+    "música",
+    "estação",
+    "janela",
+    "porta-malas",
+    "teto",
+    "conversível"
+   ],
+   "en": [
+    "radio",
+    "music",
+    "station",
+    "windows",
+    "trunk",
+    "roof",
+    "convertible"
+   ],
+   "es": [
+    "radio",
+    "música",
+    "estación",
+    "ventanas",
+    "cajuela",
+    "techo"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "atirar-carro",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Atirar de dentro do carro",
+   "en": "Shoot from a car",
+   "es": "Disparar desde el auto"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No tanque Rhino, o mesmo botão dispara o canhão.",
+   "en": "In the Rhino tank, the same button fires the cannon.",
+   "es": "En el tanque Rhino, el mismo botón dispara el cañón."
+  },
+  "busca": {
+   "pt": [
+    "atirar",
+    "carro",
+    "drive-by",
+    "tanque",
+    "canhão"
+   ],
+   "en": [
+    "drive-by",
+    "shoot",
+    "car",
+    "tank",
+    "cannon"
+   ],
+   "es": [
+    "disparar",
+    "auto",
+    "tanque",
+    "cañón"
+   ]
+  },
+  "guia": "como-pegar-tanque-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "buzina-nitro",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Buzinar ou usar o nitro",
+   "en": "Horn or nitrous",
+   "es": "Tocar la bocina o usar el nitro"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "O nitro sai acelerando, num carro que tem o equipamento.",
+   "en": "Nitrous fires while you accelerate in a car that has it.",
+   "es": "El nitro sale al acelerar, en un auto que lo tenga."
+  },
+  "busca": {
+   "pt": [
+    "buzina",
+    "buzinar",
+    "nitro",
+    "turbo",
+    "nos"
+   ],
+   "en": [
+    "horn",
+    "honk",
+    "nitrous",
+    "nitro",
+    "boost"
+   ],
+   "es": [
+    "bocina",
+    "claxon",
+    "nitro",
+    "turbo"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "farol",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Ligar ou trocar o farol",
+   "en": "Headlights",
+   "es": "Encender o cambiar las luces"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Alterna entre apagado, baixo e alto. A Kotaku fala em 2 toques.",
+   "en": "Cycles off, on and high beams. Kotaku says to double-tap.",
+   "es": "Alterna apagadas, bajas y altas. Kotaku habla de 2 toques."
+  },
+  "busca": {
+   "pt": [
+    "farol",
+    "luz",
+    "farol alto",
+    "luzes",
+    "acender farol"
+   ],
+   "en": [
+    "headlights",
+    "lights",
+    "high beams",
+    "turn on lights"
+   ],
+   "es": [
+    "luces",
+    "faros",
+    "luz alta",
+    "prender luces"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "abaixar-carro",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Se abaixar dentro do carro",
+   "en": "Duck inside the car",
+   "es": "Agacharte dentro del auto"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "Pare o carro fora da vista da polícia e continue segurando.",
+   "en": "Stop out of sight of the police and keep holding.",
+   "es": "Detente fuera de la vista de la policía y sigue presionando."
+  },
+  "busca": {
+   "pt": [
+    "abaixar",
+    "esconder",
+    "polícia",
+    "carro"
+   ],
+   "en": [
+    "duck",
+    "hide",
+    "police",
+    "car"
+   ],
+   "es": [
+    "agacharse",
+    "esconderse",
+    "policía",
+    "auto"
+   ]
+  },
+  "guia": "como-encostar-no-carro-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "piloto-automatico",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Ligar o piloto automático",
+   "en": "Turn on auto-drive",
+   "es": "Activar el piloto automático"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "baixo"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "options"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "classico_incerto": true,
+  "nota": {
+   "pt": "Marque um destino no mapa antes. Vale para carro e barco.",
+   "en": "Set a waypoint first. Works for cars and boats.",
+   "es": "Marca un destino antes. Sirve para auto y barco."
+  },
+  "busca": {
+   "pt": [
+    "piloto automático",
+    "dirigir sozinho",
+    "auto drive",
+    "dirigir automático"
+   ],
+   "en": [
+    "auto drive",
+    "autopilot",
+    "self driving",
+    "autodrive",
+    "drive itself"
+   ],
+   "es": [
+    "piloto automático",
+    "manejar solo",
+    "auto drive",
+    "autopiloto"
+   ]
+  },
+  "guia": "piloto-automatico-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-controls/",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://nerdzap.com/news/gta-6-tips-and-tricks/",
+   "https://www.youtube.com/watch?v=Dwe1TB8Y5A0"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "sair-motor-ligado",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Sair com o motor ligado",
+   "en": "Get out with the engine running",
+   "es": "Salir con el motor encendido"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Dois toques rápidos. Em movimento, o carro segue sozinho.",
+   "en": "Two quick taps. If it's moving, the car keeps rolling.",
+   "es": "Dos toques rápidos. En movimiento, el auto sigue solo."
+  },
+  "busca": {
+   "pt": [
+    "motor ligado",
+    "sair",
+    "rádio ligado",
+    "pular do carro"
+   ],
+   "en": [
+    "engine running",
+    "exit",
+    "bail out",
+    "jump out"
+   ],
+   "es": [
+    "motor encendido",
+    "salir",
+    "saltar del auto"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "radio-liga-desliga",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Ligar ou desligar o rádio",
+   "en": "Turn the radio on or off",
+   "es": "Encender o apagar la radio"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "esquerda"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "esquerda"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Dois toques rápidos. A pé, precisa do fone de ouvido.",
+   "en": "Two quick taps. On foot you need headphones.",
+   "es": "Dos toques rápidos. A pie necesitas los audífonos."
+  },
+  "busca": {
+   "pt": [
+    "rádio",
+    "desligar",
+    "música",
+    "mudo"
+   ],
+   "en": [
+    "radio",
+    "turn off",
+    "music",
+    "mute"
+   ],
+   "es": [
+    "radio",
+    "apagar",
+    "música",
+    "silenciar"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100",
+   "https://twistedvoxel.com/gta-6-tips-tricks-hidden-controls-guide/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "seta",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Dar seta",
+   "en": "Turn signals",
+   "es": "Poner la direccional"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "esquerda"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Direita liga a outra seta. Toque de novo para desligar.",
+   "en": "D-pad Right for the other side. Tap again to turn it off.",
+   "es": "Derecha para el otro lado. Toca de nuevo para apagarla."
+  },
+  "busca": {
+   "pt": [
+    "seta",
+    "pisca",
+    "sinalizar",
+    "luz de seta"
+   ],
+   "en": [
+    "turn signal",
+    "blinker",
+    "indicator"
+   ],
+   "es": [
+    "direccional",
+    "intermitente",
+    "luz de giro"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "camera-cinema",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Câmera cinematográfica",
+   "en": "Cinematic camera",
+   "es": "Cámara cinematográfica"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "baixo"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "options"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Dirigindo. É por ela que se liga o piloto automático.",
+   "en": "While driving. Auto-drive is switched on from here.",
+   "es": "Mientras manejas. Desde ahí se activa el piloto automático."
+  },
+  "busca": {
+   "pt": [
+    "câmera",
+    "cinema",
+    "cinematográfica"
+   ],
+   "en": [
+    "cinematic",
+    "camera",
+    "view"
+   ],
+   "es": [
+    "cámara",
+    "cine",
+    "cinematográfica"
+   ]
+  },
+  "guia": "piloto-automatico-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://nerdzap.com/news/gta-6-tips-and-tricks/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "falar-do-carro",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Falar com alguém de dentro do carro",
+   "en": "Talk to people from your car",
+   "es": "Hablar con alguien desde el auto"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "cima"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Com a pessoa em foco, escolha a opção na tela.",
+   "en": "Once someone is targeted, pick an option on screen.",
+   "es": "Con la persona enfocada, elige la opción en pantalla."
+  },
+  "busca": {
+   "pt": [
+    "falar",
+    "carro",
+    "pedestre",
+    "provocar",
+    "interagir"
+   ],
+   "en": [
+    "talk",
+    "car",
+    "pedestrian",
+    "taunt",
+    "interact"
+   ],
+   "es": [
+    "hablar",
+    "auto",
+    "peatón",
+    "provocar",
+    "interactuar"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151644/how-yell-at-npcs-gta6",
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "porta-chute",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Bater com a porta ou chutar na moto",
+   "en": "Door hit, or kick on a bike",
+   "es": "Golpe con la puerta o patada en moto"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "No carro abre a porta em quem está ao lado; na moto, chuta.",
+   "en": "Swings the door in a car; kicks sideways on a motorcycle.",
+   "es": "En auto abre la puerta contra otros; en moto da una patada."
+  },
+  "busca": {
+   "pt": [
+    "porta",
+    "chute",
+    "moto",
+    "bater",
+    "derrubar"
+   ],
+   "en": [
+    "car door",
+    "kick",
+    "motorcycle",
+    "melee"
+   ],
+   "es": [
+    "puerta",
+    "patada",
+    "moto",
+    "golpe"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "gritar-motorista",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Gritar com outros motoristas",
+   "en": "Yell at drivers",
+   "es": "Gritarles a otros conductores"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "r3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Clique rápido. Segurar o R3 olha para trás.",
+   "en": "A quick click. Holding R3 looks behind you.",
+   "es": "Un clic rápido. Mantener R3 mira hacia atrás."
+  },
+  "busca": {
+   "pt": [
+    "gritar",
+    "xingar",
+    "motorista",
+    "trânsito",
+    "raiva"
+   ],
+   "en": [
+    "yell",
+    "shout",
+    "road rage",
+    "driver"
+   ],
+   "es": [
+    "gritar",
+    "insultar",
+    "conductor",
+    "tráfico"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "bicicleta-pedalar",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Pedalar a bicicleta",
+   "en": "Pedal a bicycle",
+   "es": "Pedalear la bicicleta"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "nota": {
+   "pt": "No Padrão, o botão de baixo (X no PS5, A no Xbox) acelera mais.",
+   "en": "On Default, the bottom face button (Cross or A) sprints.",
+   "es": "En Estándar, el botón de abajo (X en PS5, A en Xbox) acelera más."
+  },
+  "busca": {
+   "pt": [
+    "bicicleta",
+    "bike",
+    "pedalar"
+   ],
+   "en": [
+    "bicycle",
+    "bike",
+    "pedal"
+   ],
+   "es": [
+    "bicicleta",
+    "bici",
+    "pedalear"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "bicicleta-pulo",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Pular com a bicicleta",
+   "en": "Bunny hop on a bicycle",
+   "es": "Saltar con la bicicleta"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "bicicleta",
+    "pular",
+    "bunny hop"
+   ],
+   "en": [
+    "bicycle",
+    "bike",
+    "bunny hop",
+    "jump"
+   ],
+   "es": [
+    "bicicleta",
+    "bici",
+    "saltar",
+    "bunny hop"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "helicoptero-subir",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Subir com o helicóptero",
+   "en": "Helicopter: go up",
+   "es": "Helicóptero: subir"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Soltando tudo, ele fica parado no ar.",
+   "en": "Let go of everything and it hovers.",
+   "es": "Si sueltas todo, se queda flotando."
+  },
+  "busca": {
+   "pt": [
+    "helicóptero",
+    "subir",
+    "decolar",
+    "voar"
+   ],
+   "en": [
+    "helicopter",
+    "fly",
+    "take off",
+    "climb",
+    "up"
+   ],
+   "es": [
+    "helicóptero",
+    "subir",
+    "despegar",
+    "volar"
+   ]
+  },
+  "guia": "helicoptero-aviao-onde-pegar-gta-6",
+  "fontes": [
+   "https://allthings.how/gta-6-how-to-fly-helicopter/",
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "helicoptero-descer",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Descer com o helicóptero",
+   "en": "Helicopter: go down",
+   "es": "Helicóptero: bajar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Para pousar, use toques curtos sobre um lugar plano.",
+   "en": "To land, use short presses over a flat spot.",
+   "es": "Para aterrizar, usa toques cortos sobre un lugar plano."
+  },
+  "busca": {
+   "pt": [
+    "helicóptero",
+    "descer",
+    "pousar"
+   ],
+   "en": [
+    "helicopter",
+    "land",
+    "descend",
+    "down"
+   ],
+   "es": [
+    "helicóptero",
+    "bajar",
+    "aterrizar"
+   ]
+  },
+  "guia": "helicoptero-aviao-onde-pegar-gta-6",
+  "fontes": [
+   "https://allthings.how/gta-6-how-to-fly-helicopter/",
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "inclinar-aeronave",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Inclinar a aeronave",
+   "en": "Pitch and roll",
+   "es": "Inclinar la aeronave"
+  },
+  "passos": [
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No helicóptero, é o que leva para a frente e para os lados.",
+   "en": "In a helicopter, this moves you forward and sideways.",
+   "es": "En helicóptero, es lo que te mueve hacia adelante y a los lados."
+  },
+  "busca": {
+   "pt": [
+    "inclinar",
+    "avião",
+    "helicóptero",
+    "pilotar",
+    "frente"
+   ],
+   "en": [
+    "pitch",
+    "roll",
+    "plane",
+    "helicopter",
+    "steer"
+   ],
+   "es": [
+    "inclinar",
+    "avión",
+    "helicóptero",
+    "pilotar"
+   ]
+  },
+  "guia": "helicoptero-aviao-onde-pegar-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "girar-aeronave-esquerda",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Girar a aeronave para a esquerda",
+   "en": "Turn (yaw) aircraft left",
+   "es": "Girar la aeronave a la izquierda"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Vale para helicóptero e avião.",
+   "en": "Works for helicopters and planes.",
+   "es": "Sirve para helicópteros y aviones."
+  },
+  "busca": {
+   "pt": [
+    "girar",
+    "helicóptero",
+    "avião",
+    "leme",
+    "esquerda"
+   ],
+   "en": [
+    "yaw",
+    "turn",
+    "rudder",
+    "helicopter",
+    "plane",
+    "left"
+   ],
+   "es": [
+    "girar",
+    "helicóptero",
+    "avión",
+    "timón",
+    "izquierda"
+   ]
+  },
+  "guia": "helicoptero-aviao-onde-pegar-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/",
+   "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "girar-aeronave-direita",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Girar a aeronave para a direita",
+   "en": "Turn (yaw) aircraft right",
+   "es": "Girar la aeronave a la derecha"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "circulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Vale para helicóptero e avião.",
+   "en": "Works for helicopters and planes.",
+   "es": "Sirve para helicópteros y aviones."
+  },
+  "busca": {
+   "pt": [
+    "girar",
+    "helicóptero",
+    "avião",
+    "leme",
+    "direita"
+   ],
+   "en": [
+    "yaw",
+    "turn",
+    "rudder",
+    "helicopter",
+    "plane",
+    "right"
+   ],
+   "es": [
+    "girar",
+    "helicóptero",
+    "avión",
+    "timón",
+    "derecha"
+   ]
+  },
+  "guia": "helicoptero-aviao-onde-pegar-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/",
+   "https://gamingpromax.com/how-to-get-helicopter-in-gta-6/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "aviao-acelerar",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Acelerar o avião",
+   "en": "Plane: speed up",
+   "es": "Avión: acelerar"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Ganhe velocidade na pista e puxe o analógico para trás.",
+   "en": "Build speed on the runway, then pull the stick back.",
+   "es": "Gana velocidad en la pista y tira del stick hacia atrás."
+  },
+  "busca": {
+   "pt": [
+    "avião",
+    "jato",
+    "decolar",
+    "acelerar",
+    "voar"
+   ],
+   "en": [
+    "plane",
+    "jet",
+    "take off",
+    "throttle",
+    "fly"
+   ],
+   "es": [
+    "avión",
+    "jet",
+    "despegar",
+    "acelerar",
+    "volar"
+   ]
+  },
+  "guia": "primeiro-aviao-e-helicoptero-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "aviao-desacelerar",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Reduzir a velocidade do avião",
+   "en": "Plane: slow down",
+   "es": "Avión: reducir la velocidad"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "avião",
+    "jato",
+    "pousar",
+    "frear",
+    "reduzir"
+   ],
+   "en": [
+    "plane",
+    "jet",
+    "land",
+    "slow",
+    "throttle down"
+   ],
+   "es": [
+    "avión",
+    "jet",
+    "aterrizar",
+    "frenar"
+   ]
+  },
+  "guia": "primeiro-aviao-e-helicoptero-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trem-de-pouso",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Baixar ou subir o trem de pouso",
+   "en": "Landing gear",
+   "es": "Tren de aterrizaje"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No menu do jogo aparece como Undercarriage.",
+   "en": "The game menu calls it Undercarriage.",
+   "es": "En el menú del juego aparece como Undercarriage."
+  },
+  "busca": {
+   "pt": [
+    "trem de pouso",
+    "avião",
+    "pousar",
+    "roda"
+   ],
+   "en": [
+    "landing gear",
+    "undercarriage",
+    "plane",
+    "wheels"
+   ],
+   "es": [
+    "tren de aterrizaje",
+    "avión",
+    "aterrizar"
+   ]
+  },
+  "guia": "primeiro-aviao-e-helicoptero-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "saltar-aeronave",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Saltar da aeronave",
+   "en": "Bail out of an aircraft",
+   "es": "Saltar de la aeronave"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "O jogo já põe um paraquedas em você ao entrar na aeronave.",
+   "en": "You get a parachute automatically when you board.",
+   "es": "El juego te pone un paracaídas al subir a la aeronave."
+  },
+  "busca": {
+   "pt": [
+    "saltar",
+    "sair",
+    "avião",
+    "helicóptero",
+    "paraquedas"
+   ],
+   "en": [
+    "jump out",
+    "exit",
+    "bail",
+    "plane",
+    "parachute"
+   ],
+   "es": [
+    "saltar",
+    "salir",
+    "avión",
+    "helicóptero",
+    "paracaídas"
+   ]
+  },
+  "guia": "paraquedas-gta-6-onde-pegar",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "paraquedas-abrir",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Abrir o paraquedas",
+   "en": "Open the parachute",
+   "es": "Abrir el paracaídas"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "paraquedas",
+    "abrir",
+    "saltar",
+    "base jump"
+   ],
+   "en": [
+    "parachute",
+    "open",
+    "jump",
+    "base jump"
+   ],
+   "es": [
+    "paracaídas",
+    "abrir",
+    "saltar",
+    "salto base"
+   ]
+  },
+  "guia": "paraquedas-gta-6-onde-pegar",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "paraquedas-soltar",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Soltar o paraquedas",
+   "en": "Detach the parachute",
+   "es": "Soltar el paracaídas"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Solte logo acima do chão. No base jump, pousar com ele falha.",
+   "en": "Let go just above the ground. Base jumps fail if you land with it.",
+   "es": "Suéltalo justo sobre el suelo. En el salto base, aterrizar con él es fallar."
+  },
+  "busca": {
+   "pt": [
+    "paraquedas",
+    "soltar",
+    "pousar",
+    "base jump"
+   ],
+   "en": [
+    "parachute",
+    "detach",
+    "land",
+    "base jump"
+   ],
+   "es": [
+    "paracaídas",
+    "soltar",
+    "aterrizar",
+    "salto base"
+   ]
+  },
+  "guia": "locais-de-base-jump-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gamespot.com/articles/all-gta-6-base-jump-locations/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "paraquedas-freio",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Frear o paraquedas",
+   "en": "Brake with the parachute",
+   "es": "Frenar el paracaídas"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2",
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "L2 freia o lado esquerdo e R2 o direito.",
+   "en": "L2 brakes the left side, R2 the right side.",
+   "es": "L2 frena el lado izquierdo y R2 el derecho."
+  },
+  "busca": {
+   "pt": [
+    "paraquedas",
+    "frear",
+    "freio",
+    "precisão"
+   ],
+   "en": [
+    "parachute",
+    "brake",
+    "slow",
+    "precision"
+   ],
+   "es": [
+    "paracaídas",
+    "frenar",
+    "freno",
+    "precisión"
+   ]
+  },
+  "guia": "paraquedas-gta-6-onde-pegar",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "atirar-aeronave",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Atirar da aeronave",
+   "en": "Shoot from an aircraft",
+   "es": "Disparar desde la aeronave"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "atirar",
+    "míssil",
+    "jato",
+    "helicóptero"
+   ],
+   "en": [
+    "shoot",
+    "missile",
+    "jet",
+    "helicopter"
+   ],
+   "es": [
+    "disparar",
+    "misil",
+    "jet",
+    "helicóptero"
+   ]
+  },
+  "guia": "seis-estrelas-procurado-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "armas-aeronave",
+  "grupo": "aereo",
+  "acao": {
+   "pt": "Escolher a arma da aeronave",
+   "en": "Pick an aircraft weapon",
+   "es": "Elegir el arma de la aeronave"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Só em aeronave armada. O caça sai sem arma escolhida.",
+   "en": "Armed aircraft only. The jet starts with nothing selected.",
+   "es": "Solo en aeronaves armadas. El caza sale sin arma elegida."
+  },
+  "busca": {
+   "pt": [
+    "míssil",
+    "metralhadora",
+    "jato",
+    "caça",
+    "arma"
+   ],
+   "en": [
+    "missile",
+    "machine gun",
+    "jet",
+    "weapon"
+   ],
+   "es": [
+    "misil",
+    "ametralladora",
+    "jet",
+    "caza",
+    "arma"
+   ]
+  },
+  "guia": "seis-estrelas-procurado-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=iO_WVL3jVx8"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "nadar-rapido",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Nadar mais rápido",
+   "en": "Swim faster",
+   "es": "Nadar más rápido"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "l3"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "nadar rápido",
+    "água",
+    "velocidade"
+   ],
+   "en": [
+    "swim faster",
+    "sprint",
+    "water"
+   ],
+   "es": [
+    "nadar rápido",
+    "agua",
+    "velocidad"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "mergulhar",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Mergulhar",
+   "en": "Dive underwater",
+   "es": "Bucear"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Continue segurando para ir mais fundo.",
+   "en": "Keep holding to go deeper.",
+   "es": "Sigue presionando para bajar más."
+  },
+  "busca": {
+   "pt": [
+    "mergulhar",
+    "mergulho",
+    "fundo do mar",
+    "descer"
+   ],
+   "en": [
+    "dive",
+    "underwater",
+    "scuba"
+   ],
+   "es": [
+    "bucear",
+    "sumergirse",
+    "fondo del mar"
+   ]
+  },
+  "guia": "tesouro-fundo-do-mar-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "voltar-superficie",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Voltar para a superfície",
+   "en": "Swim up to the surface",
+   "es": "Volver a la superficie"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "quadrado"
+    ]
+   }
+  ],
+  "nota": null,
+  "busca": {
+   "pt": [
+    "superfície",
+    "subir",
+    "respirar",
+    "oxigênio"
+   ],
+   "en": [
+    "surface",
+    "swim up",
+    "breathe",
+    "oxygen"
+   ],
+   "es": [
+    "superficie",
+    "subir",
+    "respirar",
+    "oxígeno"
+   ]
+  },
+  "guia": "tesouro-fundo-do-mar-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "barco-acelerar",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Pilotar o barco",
+   "en": "Drive a boat",
+   "es": "Manejar un barco"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "le"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Os botões são os do carro: L2 freia e dá ré.",
+   "en": "Same buttons as a car: L2 brakes and reverses.",
+   "es": "Los mismos botones del auto: L2 frena y da reversa."
+  },
+  "busca": {
+   "pt": [
+    "barco",
+    "lancha",
+    "jet ski",
+    "pilotar"
+   ],
+   "en": [
+    "boat",
+    "jet ski",
+    "drive",
+    "sail"
+   ],
+   "es": [
+    "barco",
+    "lancha",
+    "moto de agua",
+    "manejar"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "barco-andar-conves",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Largar o leme com o barco andando",
+   "en": "Leave the wheel, boat keeps going",
+   "es": "Soltar el timón con el barco andando"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Dois toques rápidos. Você anda no convés e o barco segue reto.",
+   "en": "Two quick taps. Walk the deck while it goes straight.",
+   "es": "Dos toques rápidos. Caminas por cubierta y el barco sigue recto."
+  },
+  "busca": {
+   "pt": [
+    "barco",
+    "convés",
+    "andar",
+    "leme"
+   ],
+   "en": [
+    "boat",
+    "deck",
+    "walk",
+    "helm"
+   ],
+   "es": [
+    "barco",
+    "cubierta",
+    "caminar",
+    "timón"
+   ]
+  },
+  "guia": "recursos-escondidos-gta-6",
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "mapa",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Abrir o mapa",
+   "en": "Open the map",
+   "es": "Abrir el mapa"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "touchpad"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No PS5 dá para trocar o touchpad por câmera nas configurações.",
+   "en": "On PS5 you can set the touchpad to Camera instead in Settings.",
+   "es": "En PS5 puedes cambiar el touchpad a cámara en los ajustes."
+  },
+  "busca": {
+   "pt": [
+    "mapa",
+    "gps",
+    "touchpad",
+    "destino",
+    "abrir mapa",
+    "marcar destino"
+   ],
+   "en": [
+    "map",
+    "gps",
+    "touchpad",
+    "waypoint",
+    "open map"
+   ],
+   "es": [
+    "mapa",
+    "gps",
+    "touchpad",
+    "destino",
+    "abrir mapa"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "celular",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Abrir o celular",
+   "en": "Open the phone",
+   "es": "Abrir el celular"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cima"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Não abre enquanto você nada.",
+   "en": "It won't open while you swim.",
+   "es": "No se abre mientras nadas."
+  },
+  "busca": {
+   "pt": [
+    "celular",
+    "telefone",
+    "contatos",
+    "mensagem",
+    "ligar"
+   ],
+   "en": [
+    "phone",
+    "cellphone",
+    "contacts",
+    "messages",
+    "call"
+   ],
+   "es": [
+    "celular",
+    "teléfono",
+    "contactos",
+    "mensajes",
+    "llamar"
+   ]
+  },
+  "guia": "dicas-para-iniciantes-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=-VcGiEnvQAk"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "pausa",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Pausar o jogo",
+   "en": "Pause",
+   "es": "Pausar el juego"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "options"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": null,
+  "busca": {
+   "pt": [
+    "pausa",
+    "pausar",
+    "menu",
+    "configurações",
+    "salvar"
+   ],
+   "en": [
+    "pause",
+    "menu",
+    "settings",
+    "save"
+   ],
+   "es": [
+    "pausa",
+    "pausar",
+    "menú",
+    "ajustes",
+    "guardar"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "lugares-proximos",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Ver lugares próximos",
+   "en": "See nearby places",
+   "es": "Ver lugares cercanos"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "baixo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Marca destino sem abrir o mapa. L1 e R1 passam pelas opções.",
+   "en": "Sets a waypoint without the map. L1 and R1 cycle options.",
+   "es": "Marca destino sin abrir el mapa. L1 y R1 pasan las opciones."
+  },
+  "busca": {
+   "pt": [
+    "lugares próximos",
+    "perto",
+    "loja",
+    "posto",
+    "destino",
+    "navegação rápida"
+   ],
+   "en": [
+    "nearby",
+    "quick navigation",
+    "store",
+    "gas station",
+    "waypoint"
+   ],
+   "es": [
+    "lugares cercanos",
+    "cerca",
+    "tienda",
+    "gasolinera",
+    "destino"
+   ]
+  },
+  "guia": "indice-do-mapa-como-achar-missoes-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "minimapa",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Mostrar minimapa e objetivo",
+   "en": "Show minimap and objective",
+   "es": "Mostrar minimapa y objetivo"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "baixo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Também mostra vida, fôlego, dinheiro e gasolina.",
+   "en": "Also shows health, stamina, cash and fuel.",
+   "es": "También muestra vida, resistencia, dinero y gasolina."
+  },
+  "busca": {
+   "pt": [
+    "minimapa",
+    "objetivo",
+    "vida",
+    "gasolina",
+    "dinheiro",
+    "hud"
+   ],
+   "en": [
+    "minimap",
+    "objective",
+    "health",
+    "fuel",
+    "money",
+    "hud"
+   ],
+   "es": [
+    "minimapa",
+    "objetivo",
+    "vida",
+    "gasolina",
+    "dinero",
+    "hud"
+   ]
+  },
+  "guia": "controles-gta-6-o-que-mudou",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "digitar-codigo",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Digitar um código (cheat)",
+   "en": "Enter a cheat code",
+   "es": "Ingresar un truco"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "cima"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l1",
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Com L1 e R1 seguros, faça a sequência no direcional.",
+   "en": "Keep L1 and R1 held and enter the code on the D-pad.",
+   "es": "Con L1 y R1 presionados, haz la secuencia en la cruceta."
+  },
+  "busca": {
+   "pt": [
+    "código",
+    "cheat",
+    "macete",
+    "trapaça",
+    "senha",
+    "códigos",
+    "colocar código"
+   ],
+   "en": [
+    "cheat",
+    "code",
+    "cheats",
+    "how to enter",
+    "enter cheats",
+    "cheat codes"
+   ],
+   "es": [
+    "truco",
+    "código",
+    "cheat",
+    "clave",
+    "trucos",
+    "códigos",
+    "poner truco"
+   ]
+  },
+  "guia": "todos-os-codigos-gta-6-lista-completa",
+  "fontes": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+   "https://www.powerpyx.com/gta-6-all-cheats/"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "waink",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Abrir o WAiNK",
+   "en": "Open WAiNK",
+   "es": "Abrir WAiNK"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "cima"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "A pé e de paraquedas. No carro, abra pelo celular.",
+   "en": "On foot or parachuting. In a car, open it from the phone.",
+   "es": "A pie y en paracaídas. En el auto, ábrelo desde el celular."
+  },
+  "busca": {
+   "pt": [
+    "waink",
+    "escanear",
+    "app",
+    "scanner"
+   ],
+   "en": [
+    "waink",
+    "scan",
+    "app",
+    "scanner"
+   ],
+   "es": [
+    "waink",
+    "escanear",
+    "app",
+    "escáner"
+   ]
+  },
+  "guia": "esculturas-waink-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "waink-escanear",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Escanear com o WAiNK",
+   "en": "Scan with WAiNK",
+   "es": "Escanear con WAiNK"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "cima"
+    ]
+   },
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No carro mostra tranca, alarme e rastreador. R3 dá detalhes.",
+   "en": "On cars it shows locks, alarm and tracker. R3 for details.",
+   "es": "En autos muestra cerradura, alarma y rastreador. R3 da detalles."
+  },
+  "busca": {
+   "pt": [
+    "waink",
+    "escanear",
+    "carro",
+    "alarme",
+    "rastreador",
+    "escultura"
+   ],
+   "en": [
+    "waink",
+    "scan",
+    "car",
+    "alarm",
+    "tracker",
+    "sculpture"
+   ],
+   "es": [
+    "waink",
+    "escanear",
+    "auto",
+    "alarma",
+    "rastreador",
+    "escultura"
+   ]
+  },
+  "guia": "como-roubar-carro-gta-6",
+  "fontes": [
+   "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "indice",
+  "grupo": "celular-e-menus",
+  "acao": {
+   "pt": "Abrir o índice do mapa",
+   "en": "Open the map index",
+   "es": "Abrir el índice del mapa"
+  },
+  "passos": [
+   {
+    "modo": "toque",
+    "botoes": [
+     "touchpad"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "direita"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Lista missões, lojas e atividades por aba.",
+   "en": "Lists missions, stores and activities by tab.",
+   "es": "Lista misiones, tiendas y actividades por pestaña."
+  },
+  "busca": {
+   "pt": [
+    "índice",
+    "missões",
+    "lojas",
+    "mapa",
+    "lista"
+   ],
+   "en": [
+    "index",
+    "missions",
+    "stores",
+    "map",
+    "list"
+   ],
+   "es": [
+    "índice",
+    "misiones",
+    "tiendas",
+    "mapa",
+    "lista"
+   ]
+  },
+  "guia": "indice-do-mapa-como-achar-missoes-gta-6",
+  "fontes": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-index-how-to-find-your-missions-objectives/",
+   "https://www.youtube.com/watch?v=pTApeSMIw8k"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "trocar-personagem",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Trocar entre Jason e Lucia",
+   "en": "Switch between Jason and Lucia",
+   "es": "Cambiar entre Jason y Lucia"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "direita"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "r1"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Continue segurando a direita. A troca livre só libera no capítulo 2.",
+   "en": "Keep holding Right. Free switching unlocks in Chapter 2.",
+   "es": "No sueltes la derecha. El cambio libre se desbloquea en el capítulo 2."
+  },
+  "busca": {
+   "pt": [
+    "trocar personagem",
+    "jason",
+    "lucia",
+    "mudar",
+    "trocar de personagem",
+    "trocar de boneco"
+   ],
+   "en": [
+    "switch character",
+    "swap",
+    "jason",
+    "lucia",
+    "change character",
+    "switch to lucia"
+   ],
+   "es": [
+    "cambiar personaje",
+    "jason",
+    "lucia",
+    "cambiar de personaje"
+   ]
+  },
+  "guia": "como-trocar-de-personagem-gta-6",
+  "fontes": [
+   "https://www.powerpyx.com/gta-6-how-to-switch-between-playing-as-lucia-jason/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-switch-characters-between-jason-and-lucia/",
+   "https://ixbt.games/en/articles/2026/11/26/kak-vyzat-maksimum-iz-otnosenii-dzeisona-i-lusii-v-gta-vi-vse-vzaimodeistviia-i-propuskaemye-sceny.amp.html",
+   "https://www.youtube.com/watch?v=_yFd9YrgxGE"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "menu-parceiro",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Abrir o menu do parceiro",
+   "en": "Open the partner menu",
+   "es": "Abrir el menú de pareja"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "direita"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Ordens para a outra pessoa. Também mostra o nível da relação.",
+   "en": "Orders for your partner. Also shows your relationship level.",
+   "es": "Órdenes para tu pareja. También muestra el nivel de relación."
+  },
+  "busca": {
+   "pt": [
+    "parceiro",
+    "lucia",
+    "jason",
+    "ordem",
+    "seguir",
+    "relação"
+   ],
+   "en": [
+    "partner",
+    "orders",
+    "lucia",
+    "jason",
+    "follow",
+    "relationship"
+   ],
+   "es": [
+    "pareja",
+    "órdenes",
+    "lucia",
+    "jason",
+    "seguir",
+    "relación"
+   ]
+  },
+  "guia": "relacionamento-jason-lucia-gta-6",
+  "fontes": [
+   "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+   "https://www.shacknews.com/article/151419/gta-6-xbox-controls",
+   "https://beebom.com/gta-6-controls/",
+   "https://outsidergaming.com/gta-6-controls/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "beijar-abracar",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Beijar ou abraçar o parceiro",
+   "en": "Kiss or hug your partner",
+   "es": "Besar o abrazar a tu pareja"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Chegue perto e escolha a opção com o ícone de coração.",
+   "en": "Get close and pick the option with the heart icon.",
+   "es": "Acércate y elige la opción con el ícono de corazón."
+  },
+  "busca": {
+   "pt": [
+    "beijar",
+    "abraçar",
+    "carinho",
+    "lucia",
+    "jason",
+    "romance"
+   ],
+   "en": [
+    "kiss",
+    "hug",
+    "romance",
+    "lucia",
+    "jason",
+    "affection"
+   ],
+   "es": [
+    "besar",
+    "abrazar",
+    "cariño",
+    "lucia",
+    "jason",
+    "romance"
+   ]
+  },
+  "guia": "relacionamento-jason-lucia-gta-6",
+  "fontes": [
+   "https://www.youtube.com/watch?v=pTApeSMIw8k",
+   "https://www.xboxygen.com/en/news-en/378704-gta-6-sex-romance-jason-lucia-relationship",
+   "https://ixbt.games/en/articles/2026/11/26/kak-vyzat-maksimum-iz-otnosenii-dzeisona-i-lusii-v-gta-vi-vse-vzaimodeistviia-i-propuskaemye-sceny.amp.html"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "dar-a-mao",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Andar de mãos dadas",
+   "en": "Hold hands",
+   "es": "Caminar de la mano"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "r2"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Andem lado a lado e continue segurando.",
+   "en": "Walk side by side and keep holding the button.",
+   "es": "Caminen lado a lado y sigue presionando."
+  },
+  "busca": {
+   "pt": [
+    "dar a mão",
+    "mãos dadas",
+    "namorar",
+    "romance",
+    "casal"
+   ],
+   "en": [
+    "hold hands",
+    "couple",
+    "romance",
+    "holding hands"
+   ],
+   "es": [
+    "tomar de la mano",
+    "manos",
+    "pareja",
+    "romance",
+    "ir de la mano"
+   ]
+  },
+  "guia": "relacionamento-jason-lucia-gta-6",
+  "fontes": [
+   "https://www.xboxygen.com/en/news-en/378704-gta-6-sex-romance-jason-lucia-relationship",
+   "https://ixbt.games/en/articles/2026/11/26/kak-vyzat-maksimum-iz-otnosenii-dzeisona-i-lusii-v-gta-vi-vse-vzaimodeistviia-i-propuskaemye-sceny.amp.html"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "passar-bolsa",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Passar a bolsa para o parceiro",
+   "en": "Give the bag to your partner",
+   "es": "Pasarle la bolsa a tu pareja"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "O GameLeap também mostra um jeito pelo menu do parceiro.",
+   "en": "GameLeap also lists a way through the partner menu.",
+   "es": "GameLeap también muestra una forma desde el menú de pareja."
+  },
+  "busca": {
+   "pt": [
+    "bolsa",
+    "passar",
+    "dinheiro",
+    "roubo",
+    "saque"
+   ],
+   "en": [
+    "bag",
+    "stash",
+    "hand over",
+    "loot",
+    "robbery"
+   ],
+   "es": [
+    "bolsa",
+    "pasar",
+    "botín",
+    "robo",
+    "dinero"
+   ]
+  },
+  "guia": "senha-cofre-motel-la-cascara-gta-6",
+  "fontes": [
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q",
+   "https://ixbt.games/en/articles/2026/11/26/kak-vyzat-maksimum-iz-otnosenii-dzeisona-i-lusii-v-gta-vi-vse-vzaimodeistviia-i-propuskaemye-sceny.amp.html"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "porta-parceiro",
+  "grupo": "casal",
+  "acao": {
+   "pt": "Abrir a porta do carro para o parceiro",
+   "en": "Hold the car door for your partner",
+   "es": "Abrirle la puerta a tu pareja"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "triangulo"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Do lado de fora da porta do passageiro.",
+   "en": "Stand outside the passenger door.",
+   "es": "Desde afuera de la puerta del copiloto."
+  },
+  "busca": {
+   "pt": [
+    "porta",
+    "carro",
+    "gentileza",
+    "lucia",
+    "romance"
+   ],
+   "en": [
+    "car door",
+    "hold door",
+    "lucia",
+    "romance"
+   ],
+   "es": [
+    "puerta",
+    "auto",
+    "copiloto",
+    "lucia",
+    "romance"
+   ]
+  },
+  "guia": null,
+  "fontes": [
+   "https://beebom.com/gta-6-secret-controls/",
+   "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ }
+]

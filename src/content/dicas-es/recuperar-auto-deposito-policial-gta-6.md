@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016", titulo: "32 Spoiler-Free Tips As You Hop Into Grand Theft Auto 6", data: "2026-11-18T14:00:31-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/", titulo: "Bank your cash in GTA 6, but always keep a few hundred on you", data: "2026-11-19T07:11:17-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "6:54", data: "2026-11-19T00:06:06-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scooter-bros-app/", titulo: "GTA 6 Scooter Bros App: How to Request Your Car (and the $12,500 Premium)", data: "2026-11-26T03:20:40-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Agregamos los precios de rescate vistos en pantalla ($550 a $734) y la diferencia entre la app (5 usos gratis) y el menú de ayuda (3), de All Things How." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo saco mi auto del depósito en GTA 6?", r: "Paga la app Scooter Bros para que lo saque o ve al depósito y llévatelo. El índice del mapa muestra en cuál está." }
@@ -41,7 +43,7 @@ El **último auto que usaste**, aunque sea robado, también queda marcado, con u
 
 ## Opción 1: pagar a Scooter Bros
 
-La app trae tu auto, lo repara y **lo saca del depósito**. GamesRadar+ habla de una tarifa alta, sin dar la cantidad. Con **Premium** pagas **$12,500** una vez y tienes **3 usos gratis por día** del juego. Kotaku y BennyCentral lo recomiendan apenas puedas pagarlo.
+La app trae tu auto, lo repara y **lo saca del depósito**. GamesRadar+ habla de una tarifa alta, y All Things How vio en pantalla rescates de **$550 a $734**, según la distancia. Todos los precios están en [cómo llamar a tu auto](../como-llamar-tu-auto-scooter-bros-gta-6/). Con **Premium** pagas **$12,500** una vez y tienes **3 usos gratis por día** del juego. La pantalla de la app habla de **5 créditos al día**, según All Things How; el menú de ayuda dice 3. Puede ser la suscripción GTA+, que suma **2 créditos al día**. Kotaku y BennyCentral lo recomiendan apenas puedas pagarlo.
 
 ## Opción 2: ir por él
 

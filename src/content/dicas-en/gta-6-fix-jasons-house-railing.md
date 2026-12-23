@@ -97,6 +97,6 @@ You can start as soon as Gear Up begins. KultZ suggests the day Lucia calls with
 
 The hard limit is the prison run. Per GameSpot, once you commit to picking Lucia up, there's no going back to the projects.
 
-While you're home, grab the magazines and books lying around too: GameSpot counts 5 in the house and says to read them all before Chapter 1 wraps up. See where they are in the [magazines, books and comics guide](../gta-6-magazines-books-comics/).
+While you're home, grab the magazines and books lying around too: GameSpot counts 5 in the house and says to read them all before Chapter 1 wraps up. See where they are in the [magazines, books and comics guide](../gta-6-magazines-books-comics/). For the stash, the mailbox and the rest, see [everything to do at Jason's house](../gta-6-jasons-house-things-to-do/).
 
 To keep building the relationship after that, see the [Jason and Lucia romance guide](../gta-6-romance-jason-lucia/). The early missions are covered in the [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/).

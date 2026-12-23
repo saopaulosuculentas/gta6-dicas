@@ -50,7 +50,7 @@ perguntas:
 - **Moses:** a oficina dele registra e compra carros a partir do capítulo 2. Segundo o GameSpot, ele dá de graça a garagem **Port Gellhorn Station**, ao norte da oficina. Veja [como vender carro](../../dica/como-vender-carro-gta-6/).
 - **Dunk:** receptador de Port Gellhorn, liberado no capítulo 2. Veja [onde vender itens roubados](../../dica/onde-vender-itens-roubados-gta-6/).
 - **Gangue Kolt & Associates:** tem três esconderijos com cofre na cidade: o [Motel La Cascara (6969)](../../dica/senha-cofre-motel-la-cascara-gta-6/), o [Brooks Boatworks (6823)](../../dica/senha-cofre-brooks-boatworks-gta-6/) e o [boliche Kingpin Bowling (0300)](../../dica/senha-cofre-boliche-gta-6/).
-- **Estande de tiro:** o Rogers Ranch fica no nordeste da cidade. Veja [guia da platina](../../dica/guia-platina-gta-6/).
+- **Estande de tiro:** o Rodgers Ranch fica no nordeste da cidade. Veja [guia da platina](../../dica/guia-platina-gta-6/).
 
 ## Curiosidades
 

@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "4:43", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=I4t3oYrytWQ", titulo: "GTA 6 - EXPLORANDO a casa do JASON", minuto: "13:34", data: "2026-11-18T11:40:38-03:00" }
   - { tipo: youtube, canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", titulo: "TUDO QUE DÁ PRA FAZER DENTRO DE CASA NO GTA 6! GUARDAR DINHEIRO, REFORMAR E MOTO SECRETA!", minuto: "0:34", data: "2026-11-18T16:56:29-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "El músculo baja si pierdes varias ventanas de entrenamiento (Dexerto y All Things How)." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Crece el pelo en GTA 6?", r: "No. El pelo y la barba de Jason y Lucia se quedan igual hasta que los cambias en el espejo de casa o en una peluquería." }
@@ -67,10 +69,9 @@ Es el método de un jugador, no una regla de Rockstar. El mismo jugador mostró 
 
 ## Cómo ganar músculo
 
-Haz lo contrario: entrena. Según MrDalekJD, las **pesas** suben la fuerza y la vida, y la **cinta, correr y el saco de boxeo** suben la resistencia. Los aparatos gratis están en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/). Los bonos que duran para siempre van aparte: [aumentar vida, resistencia y foco](../aumentar-vida-resistencia-foco-gta-6/).
+Haz lo contrario: entrena. Según MrDalekJD, las **pesas** suben la fuerza y la vida, y la **cinta, correr y el saco de boxeo** suben la resistencia. El músculo **baja si dejas de entrenar**: según Dexerto, perder varias ventanas de entrenamiento te hace bajar de nivel. Los aparatos gratis están en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/). Los bonos que duran para siempre van aparte: [aumentar vida, resistencia y foco](../aumentar-vida-resistencia-foco-gta-6/).
 
 ## Lo que todavía no se sabe
 
 - Cuánto tarda el cuerpo en cambiar a simple vista.
-- Si pierdes músculo cuando dejas de entrenar.
 - Si el peso afecta al correr o al pelear.

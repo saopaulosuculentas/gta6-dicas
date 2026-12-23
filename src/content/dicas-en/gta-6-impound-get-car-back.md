@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016", titulo: "32 Spoiler-Free Tips As You Hop Into Grand Theft Auto 6", data: "2026-11-18T14:00:31-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/", titulo: "Bank your cash in GTA 6, but always keep a few hundred on you", data: "2026-11-19T07:11:17-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "6:54", data: "2026-11-19T00:06:06-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scooter-bros-app/", titulo: "GTA 6 Scooter Bros App: How to Request Your Car (and the $12,500 Premium)", data: "2026-11-26T03:20:40-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-11-19T16:49:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Added retrieval prices seen on screen ($550 to $734) and the mismatch between the app (5 free uses) and the Help menu (3), from All Things How." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Published as confirmed: impound rules and the Personal tab from GamesRadar+; Scooter Bros and Premium from Kotaku and BennyCentral; trunk contraband from PC Gamer." }
 perguntas:
   - { p: "How do you get your car out of impound in GTA 6?", r: "Pay the Scooter Bros app to release it, or go to the impound lot and take it back yourself. The map index shows which lot it's in." }
@@ -46,9 +48,9 @@ More on shaking the cops in [how to lose the police](../gta-6-how-to-lose-the-po
 
 **Scooter Bros** is an app on Jason's and Lucia's phones. It brings your car to you, repairs it and **gets it out of the police impound**. Kotaku and BennyCentral both walk through those three uses.
 
-- **It's pricey.** GamesRadar+ calls it a significant fee, and Kotaku says impound recovery isn't cheap. Neither gives an exact number.
+- **It's pricey.** GamesRadar+ calls it a significant fee, and Kotaku says impound recovery isn't cheap. All Things How saw retrievals from **$550 to $734** on screen, depending on distance. Every price is in [how to call your car](../gta-6-how-to-call-your-car-scooter-bros/).
 - **Risk to your loot:** going through Scooter Bros may cost you any **stash bags** hidden in the trunk, per GamesRadar+.
-- **Premium:** for **$12,500** you get **three free uses every in-game day**. Kotaku and BennyCentral both recommend it once you can afford it, since it pays for itself over time.
+- **Premium:** for **$12,500** you get **three free uses every in-game day**. The app's own screen says **5 credits a day**, per All Things How, while the Help menu says three. It could be the GTA+ subscription, which adds **two credits a day**. Kotaku and BennyCentral both recommend it once you can afford it, since it pays for itself over time.
 
 ## Option 2: go get it
 

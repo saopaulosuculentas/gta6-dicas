@@ -75,7 +75,7 @@ Repare que o troféu de cada capítulo leva o nome do capítulo seguinte. Para s
 | Troféu | O que fazer | Tipo | G |
 |---|---|---|---|
 | Master of None | Experimentar cada tipo de atividade uma vez (são 9) | Bronze | 20 |
-| The Shootist | Medalha de ouro em todos os desafios de estande de tiro (são 42) | Prata | 40 |
+| The Shootist | Medalha de ouro em todos os [desafios de estande de tiro](../arma-dourada-estande-de-tiro-gta-6/) (são 42) | Prata | 40 |
 | Top Fun | Vencer uma corrida de drone Top Fun em cada local (são 14) | Bronze | 15 |
 | Earn Cash, Not Kudos | Vencer 20 corridas diferentes | Bronze | 20 |
 | Cunning Stunts | Fazer 250 manobras | Prata | 40 |

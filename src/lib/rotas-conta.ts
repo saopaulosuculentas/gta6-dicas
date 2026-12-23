@@ -74,3 +74,6 @@ export const ROTAS_QUAL_FINAL = { pt: '/qual-final-gta-6/', en: '/en/gta-6-endin
 export const ROTAS_QUIZ = { pt: '/quiz-gta-6/', en: '/en/gta-6-quiz/', es: '/es/quiz-gta-6/' } as const;
 // Planejador de rota: escolhe os lugares do mapa e calcula a melhor ordem.
 export const ROTAS_ROTA = { pt: '/planejador-de-rota/', en: '/en/gta-6-route-planner/', es: '/es/planificador-de-ruta/' } as const;
+
+/** Localizador de botões: busca por ação ou por botão, no PS5 e no Xbox (src/data/controles.json). */
+export const ROTAS_COMANDOS = { pt: '/comandos-gta-6/', en: '/en/gta-6-button-finder/', es: '/es/comandos-gta-6/' } as const;

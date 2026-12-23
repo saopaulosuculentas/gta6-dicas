@@ -38,7 +38,7 @@ Getting a tackle or a clothesline instead? NIXNE's advice is to press **slightly
 
 ## Basic melee controls
 
-Both characters can do these. Buttons are for the Default control scheme.
+Both characters can do these. Buttons are for the Default control scheme. The rest of the buttons are in [GTA 6 controls](../gta-6-controls-ps5-xbox/).
 
 | Move | PS5 | Xbox |
 |---|---|---|

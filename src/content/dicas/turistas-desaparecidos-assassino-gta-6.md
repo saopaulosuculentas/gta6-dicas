@@ -10,10 +10,12 @@ imagens:
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, onde começa a investigação. A imagem é ilustrativa e não mostra a missão.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-turistas-desaparecidos-edjogos.ghtml", titulo: "GTA 6 | Turistas desaparecidos de Port Gellhorn: como resolver o mistério", data: "2026-11-23T00:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/", titulo: "GTA 6 Gellhorn's Missing Tourists Walkthrough", data: "2026-11-23T13:01:57-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=ZLG6TsGYrjU", titulo: "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!", minuto: "1:26", data: "2026-12-01T16:11:03-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-02T04:27:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "PowerPyx virou fonte: local da mina, recompensa, outros cartazes e o ponto exato de cada corpo." }
   - { data: "2026-12-02T04:27:00-03:00", nota: "O MrBossFTW mostrou o mesmo caso e virou a 2ª fonte. Entraram o final com o casal, o perigo de voltar à caverna e o relato da quarta foto." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Publicada em verificação, com o guia do TechTudo." }
@@ -35,7 +37,7 @@ O passo a passo segue o guia do TechTudo, publicado em 23/11, e o vídeo do MrBo
 
 - A partir do **capítulo 2**, quando Jason e Lucia estão no Starlet Motel.
 - Dá para jogar com o Jason ou com a Lucia.
-- Vale fazer **antes de fechar o capítulo 2**: quando a história segue, o casal deixa o motel.
+- **Não é perdível.** Se você já saiu do motel, há outros cartazes na cidade, como na parede de fora do **24/7** logo ao sul do Delights, segundo o PowerPyx.
 
 ## 1. Os cartazes do motel
 
@@ -53,9 +55,9 @@ Não há ordem certa. Use as fotos do esconderijo para achar cada lugar.
 
 | Onde | O que fazer |
 |---|---|
-| **Parque de trailers** | Entre na casa abandonada e examine as **tábuas soltas do piso**. O corpo está embaixo. |
-| **Ferro-velho** | Ache um carro antigo, estilo anos 50, com **rabo de peixe**, e abra o **porta-malas**. É preciso invadir o ferro-velho. |
-| **Beira da água** | Ao lado de uma **árvore grande e isolada** há um carro velho **meio afundado**. Limpe o vidro para ver o corpo. |
+| **Parque de trailers** | Entre na casa abandonada e examine as **tábuas soltas do piso**. O corpo está embaixo. O parque fica perto da caixa-d'água, a oeste do Hank's Waffles. |
+| **Ferro-velho** | Ache um carro antigo, estilo anos 50, com **rabo de peixe**, e abra o **porta-malas**. É preciso invadir o ferro-velho, que fica logo a leste do Pay 'n' Spray. O carro é rosa. |
+| **Beira da água** | Ao lado de uma **árvore grande e isolada** há um carro velho **meio afundado**. Limpe o vidro para ver o corpo. O PowerPyx dá o ponto: a lagoa pequena em forma de **C**, entre a pista de pouso e a cidade. |
 
 A cada corpo, aperte o botão que aparece para **denunciar**: o personagem liga para a linha 555-MISSING dos cartazes.
 
@@ -67,7 +69,6 @@ Aqui o caso se divide:
 
 - **Indo sozinho** (só o Jason ou só a Lucia), você tem o final normal, descrito abaixo.
 - **Indo com os dois juntos**, o final muda. Veja "Final com o casal" mais abaixo.
-- **Ignorando a ligação**, o caso pode ganhar uma quarta vítima. Veja "A quarta foto".
 
 ## 5. O assassino (spoiler)
 
@@ -78,7 +79,7 @@ Na mina acontece o confronto final:
 - **Não dá para levá-lo vivo.**
 - Não demore: se a luta se arrastar, ele pode usar um **ataque fatal**.
 
-O TechTudo não cita recompensa nem o local exato da mina.
+Segundo o PowerPyx, a mina fica no **Kalaga Reservoir, em Lummox County**. Não há dinheiro nem arma de prêmio: a missão melhora o **relacionamento** de Jason e Lucia e conta para o troféu **Strangers & Freaks**.
 
 ## Final com o casal
 
@@ -87,17 +88,6 @@ O MrBossFTW voltou à sala de troféus com **Jason e Lucia juntos**. Um deles en
 ## Não volte à caverna
 
 Depois do final normal, voltar sozinho à caverna onde foi a luta é uma armadilha. No fundo há um **buraco enorme**, parecido com um poço. Uma voz chama o personagem pelo nome, uma figura aparece e **puxa você para dentro**, e a queda mata. O MrBossFTW testou com o Jason e com a Lucia e morreu nas duas vezes. Granadas no buraco não revelaram nada.
-
-## A quarta foto (relato)
-
-O MrBossFTW repassa um relato de um jogador no Reddit, que ele mesmo não gravou:
-
-1. Ache os três corpos e **ignore** a ligação que pede para voltar à sala de troféus.
-2. Siga a história. O jogador do relato achou os corpos no começo do capítulo 2 e só recebeu a nova ligação no **capítulo 4**.
-3. Chega uma foto nova pela linha de denúncia, mostrando a área da **roda-gigante de Port Gellhorn**.
-4. No local há um quarto corpo. Segundo o relato, é o **Zach**, o hóspede esquisito do Starlet Motel.
-
-Como ninguém mostrou isso em vídeo, trate como não confirmado.
 
 ## Veja também
 

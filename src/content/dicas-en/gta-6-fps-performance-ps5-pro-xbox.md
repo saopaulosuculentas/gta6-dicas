@@ -64,7 +64,7 @@ There's no quality versus performance choice. These are the settings Digital Fou
 - **Motion blur:** goes from 0 to 10, with 3 as the default. Maxed out, motion looks smoother; turned off, the image is clearer but choppier.
 - **Camera sensitivity:** the camera feels sluggish, and raising sensitivity helps a bit.
 - **120Hz with VRR:** on Series X, enabling this on your TV smooths over dropped frames. It helps less on Series S.
-- **Locked:** depth of field and the edge vignette can't be changed.
+- **Locked:** depth of field and the edge vignette can't be changed. What you can tone down is in [the GTA 6 vignette explained](../gta-6-turn-off-vignette-dark-edges/).
 
 ## Related guides
 

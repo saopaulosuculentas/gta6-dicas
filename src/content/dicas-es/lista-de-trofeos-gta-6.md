@@ -74,7 +74,7 @@ Las 8 líneas que cuentan están en [misiones de extraños](../misiones-de-extra
 | Trofeo | Cómo se desbloquea | Tipo | G |
 |---|---|---|---|
 | Master of None | Prueba una vez cada tipo de actividad (son 9) | Bronce | 20 |
-| The Shootist | Medalla de oro en todos los retos del campo de tiro (son 42) | Plata | 40 |
+| The Shootist | Medalla de oro en todos los [retos del campo de tiro](../armas-doradas-campo-de-tiro-gta-6/) (son 42) | Plata | 40 |
 | Top Fun | Gana una carrera de drones Top Fun en cada lugar (son 14) | Bronce | 15 |
 | Earn Cash, Not Kudos | Gana 20 carreras distintas | Bronce | 20 |
 | Cunning Stunts | Haz 250 acrobacias | Plata | 40 |

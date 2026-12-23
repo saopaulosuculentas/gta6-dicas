@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/", titulo: "Bank your cash in GTA 6, but always keep a few hundred on you", data: "2026-11-19T07:11:17-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "6:54", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "30:18", data: "2026-11-18T22:26:16-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scooter-bros-app/", titulo: "GTA 6 Scooter Bros App: How to Request Your Car (and the $12,500 Premium)", data: "2026-11-26T03:20:40-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-11-19T16:49:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Valores do resgate na tela (US$ 550 a US$ 734) e a diferença entre o app (5 usos grátis) e o menu de ajuda (3), pelo All Things How." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Publicada confirmada: pátio e aba Pessoal pelo GamesRadar+; Scooter Bros e Premium pelo Kotaku e pelo BennyCentral; carga no porta-malas pelo PC Gamer; ícone cinza pelo Thalera." }
 perguntas:
   - { p: "Como tirar o carro do pátio da polícia no GTA 6?", r: "Pague para o app Scooter Bros tirar o carro de lá ou vá até o pátio e pegue o carro de volta. O índice do mapa mostra em qual pátio ele está." }
@@ -48,9 +50,9 @@ Mais sobre despistar a polícia em [como fugir da polícia](../como-fugir-da-pol
 
 O **Scooter Bros** é um app do celular do Jason e da Lucia. Ele traz o seu carro até você, conserta e **tira do pátio da polícia**. O Kotaku e o BennyCentral mostram as três funções.
 
-- **Custa caro.** O GamesRadar+ fala em uma taxa alta e o Kotaku diz que tirar do pátio não sai barato. Nenhum dos dois dá o valor exato.
+- **Custa caro.** O GamesRadar+ fala em uma taxa alta e o Kotaku diz que tirar do pátio não sai barato. O All Things How viu na tela resgates de **US$ 550 a US$ 734**, conforme a distância. Todos os preços estão em [como chamar o carro](../como-chamar-o-carro-scooter-bros-gta-6/).
 - **Risco para a carga:** pelo Scooter Bros, você pode **perder as bolsas** que estavam escondidas no porta-malas, segundo o GamesRadar+.
-- **Premium:** por **US$ 12.500**, você ganha **3 usos grátis por dia** do jogo. O Kotaku e o BennyCentral recomendam assim que o dinheiro deixar, porque se paga com o tempo.
+- **Premium:** por **US$ 12.500**, você ganha **3 usos grátis por dia** do jogo. A tela do app fala em **5 créditos por dia**, segundo o All Things How; o menu de ajuda do jogo diz 3. Pode ser a assinatura GTA+, que soma **2 créditos por dia**. O Kotaku e o BennyCentral recomendam assim que o dinheiro deixar, porque se paga com o tempo.
 
 ## Jeito 2: buscar no pátio
 

@@ -122,10 +122,10 @@ RageGamingVideos muestra los premios por sacar **oro en todos los retos**:
 | Campo | Oros | Premio |
 |---|---|---|
 | **Griffin**, al noroeste de Vice City | 18 | Más foco máximo y el subfusil **Pocketblast DSG** a la venta |
-| **Rogers Ranch**, al noreste de Port Gellhorn | 24 | Más foco máximo y el rifle **Nightmare KZ-59** |
+| **Rodgers Ranch**, al noreste de Port Gellhorn | 24 | Más foco máximo y el rifle **Nightmare KZ-59** |
 | **Los dos** | 42 | El rifle **Hillinger M306 TMR** |
 
-**Consejos:** usa tu propia arma con el **cargador más grande**, bebe **refresco** entre intentos para llenar el foco y, en Rogers Ranch, activa el foco al principio para subir el combo.
+**Consejos:** usa tu propia arma con el **cargador más grande**, bebe **refresco** entre intentos para llenar el foco y, en Rodgers Ranch, activa el foco al principio para subir el combo.
 
 ## 9. Apuesta de las iguanas: foco
 

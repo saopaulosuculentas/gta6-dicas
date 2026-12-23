@@ -109,7 +109,7 @@ MrDalekJD answers a question people keep asking: there is **no first-person mode
 
 ## Control scheme
 
-If the controls feel odd and you're used to the older games, BennyCentral suggests switching the control scheme to **Classic** so it plays more like past GTAs.
+If the controls feel odd and you're used to the older games, BennyCentral suggests switching the control scheme to **Classic** so it plays more like past GTAs. Every button in each scheme is in [GTA 6 controls for PS5 and Xbox](../gta-6-controls-ps5-xbox/).
 
 ## Phone settings
 

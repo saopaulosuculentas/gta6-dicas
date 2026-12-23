@@ -63,7 +63,7 @@ Não há escolha entre modo qualidade e modo desempenho. Os ajustes que fazem di
 - **Motion blur (desfoque de movimento):** vai de 0 a 10, e o padrão é 3. No máximo a imagem parece mais suave; desligado fica mais nítida, mas menos fluida.
 - **Sensibilidade da câmera:** a câmera é lenta; subir a sensibilidade ajuda um pouco.
 - **120 Hz com VRR:** no Series X, ligar isso na TV disfarça as quedas de quadro. No Series S ajuda menos.
-- **Não dá para mexer:** profundidade de campo e o escurecimento das bordas (vinheta).
+- **Não dá para mexer:** profundidade de campo e o escurecimento das bordas (vinheta). O que dá para reduzir está em [dá para tirar a vinheta?](../como-tirar-vinheta-borda-escura-gta-6/).
 
 Os nomes das opções estão como o Digital Foundry citou, em inglês; no jogo em português podem aparecer traduzidos. Para o resto do menu, veja [as melhores configurações do GTA 6](../melhores-configuracoes-gta-6/).
 

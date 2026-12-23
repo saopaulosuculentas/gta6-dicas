@@ -28,9 +28,14 @@ fontes:
   - { tipo: youtube, canal: "Bombastic", url: "https://www.youtube.com/watch?v=Tgfo_s87AUA", titulo: "GTA 6 - RANDOM Details I Found in the OPEN WORLD", minuto: "30:59", data: "2026-11-18T15:17:20-03:00" }
   - { tipo: youtube, canal: "CH4P4X", url: "https://www.youtube.com/watch?v=0Fb550QZKRw", titulo: "ACHEI O ECLIPSE SECRETO DO PAUL WALKER NO GTA 6!", minuto: "17:11", data: "2026-11-19T15:34:54-03:00" }
   - { tipo: youtube, canal: "kevinsmak", url: "https://www.youtube.com/watch?v=-VcGiEnvQAk", titulo: "GTA 6 Classic vs Default Controls: Which Is Better? (PS5)", minuto: "0:58", data: "2026-11-19T18:33:23-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151396/gta6-ps5-controls", titulo: "GTA 6 PS5 controls", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151419/gta-6-xbox-controls", titulo: "GTA 6 Xbox controls", data: "2026-11-18T22:35:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
+  - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-22T21:30:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Corregido: el helicóptero gira con Cuadrado y Círculo, no con el stick (Shacknews y Outsider Gaming). El esquema clásico también cambia botones en el auto." }
   - { data: "2026-12-22T21:30:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se corre en GTA 6?", r: "Con el esquema estándar, haciendo clic en el stick izquierdo (L3 en PS5, LS en Xbox). El juego lo avisa en la primera pantalla y puedes cambiarlo en los ajustes." }
@@ -41,6 +46,8 @@ perguntas:
 ---
 
 En GTA 6 **corres haciendo clic en el stick izquierdo** (L3 en PS5, LS en Xbox), no manteniendo un botón. El mapa se abre con el panel táctil en PS5 o el botón de vista en Xbox, y te curas manteniendo L1 (LB) y presionando Cuadrado (X). Son los tres cambios que más confunden a quien viene de GTA 5.
+
+¿Buscas un solo botón? Usa el [buscador de botones](../../comandos-gta-6/): escribe la acción y mira el comando en PS5 o Xbox.
 
 ## Los botones que más cambiaron
 
@@ -92,7 +99,7 @@ Fuera del combate, comer y dormir en casa también recuperan vida.
 - **Bocina:** clic en el **stick izquierdo**. MrBossFTW cuenta que insistir puede hacer que el auto de adelante se quite, o que el conductor se baje a pelear.
 - **Empujar:** si te quedas atascado o [sin gasolina](../como-cargar-gasolina-reparar-auto-gta-6/), bájate, ponte detrás del auto y camina hacia él.
 
-En **helicóptero** ya no giras sobre tu eje con los botones superiores, como en GTA 5: SanInPlay notó que todo se hace con el stick.
+En **helicóptero** ya no giras sobre tu eje con los botones superiores, como en GTA 5. Ahora mantén **Cuadrado** (X) para girar a la izquierda y **Círculo** (B) para girar a la derecha. **R2** (RT) sube y **L2** (LT) baja, según Shacknews y Outsider Gaming.
 
 ## Cámara: distancia, altura y primera persona
 
@@ -110,7 +117,7 @@ Pausa el juego y entra en los ajustes. La primera pestaña es **Control Scheme**
 | Clásico (Classic) | Correr con **X** (A), saltar y escalar con **Cuadrado** (X), pelear con **Círculo** (B), agacharte con **L3** (LS) |
 | Zurdo (Left-handed) | Caminas con el stick derecho y mueves la cámara con el izquierdo. Disparas con **L2** (LT), apuntas con **R2** (RT) y corres con **R3** (RS) |
 
-El **clásico** solo cambia esos cuatro botones y es el que BennyCentral sugiere a los veteranos de GTA. Lo malo, dice kevinsmak: el pulgar que corre es el mismo que mueve la cámara.
+A pie, el **clásico** solo cambia esos cuatro botones. En el auto también mueve las luces y agacharte a **Cuadrado** (X). Es el que BennyCentral sugiere a los veteranos de GTA. Lo malo, dice kevinsmak: el pulgar que corre es el mismo que mueve la cámara.
 
 **¿Prefieres el estándar pero te cansa el clic?** En la pestaña Gameplay, pon la **velocidad de movimiento** en correr. Así, con el stick empujado hasta el fondo ya corres, sin presionar L3.
 

@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=yjiEbYMk9ko", titulo: "GTA 6 ULTIMATE Beginner's Guide - Everything You NEED To Know Before Starting The Game!", minuto: "13:15", data: "2026-11-19T14:01:31-03:00" }
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "4:21", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "4:43", data: "2026-11-19T07:27:23-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-11-20T10:23:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Muscle does fade if you keep missing Workout Windows (Dexerto and All Things How). Link to the new muscle and gym guide." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Added Kotaku: weight changes show up more on Jason than on Lucia." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Published as confirmed: the GamesRadar+ review says hair and beards don't grow naturally, and Kotaku explains the home mirror can only shave or trim. The weight gain method comes from a player, reported by GamesRadar+." }
 perguntas:
@@ -67,10 +69,9 @@ This is a player's method passed along by GamesRadar+, not an official rule from
 
 ## Building muscle instead
 
-Going the other way means training. MrDalekJD explains that weights build strength and health, while the treadmill, running and the punching bag build stamina. Want an extra reason to hit the gym? Try the [Gym Bro challenge](../gta-6-gym-bro-dbag-1000/) for $1,000, and check the [beginner tips](../gta-6-beginner-tips/) for more early-game advice.
+Going the other way means training. MrDalekJD explains that weights build strength and health, while the treadmill, running and the punching bag build stamina. Muscle does fade: Dexerto says regularly missing your Workout Windows makes your fitness levels drop. Gyms, prices and the full routine are in [how to build muscle](../gta-6-how-to-build-muscle-gyms/). Want an extra reason to hit the gym? Try the [Gym Bro challenge](../gta-6-gym-bro-dbag-1000/) for $1,000, and check the [beginner tips](../gta-6-beginner-tips/) for more early-game advice.
 
 ## Still unknown
 
 - How long it takes for body changes to become clearly visible.
-- Whether muscle fades if you stop training. Nobody has shown that in the released game yet.
 - Whether weight affects running or fighting.

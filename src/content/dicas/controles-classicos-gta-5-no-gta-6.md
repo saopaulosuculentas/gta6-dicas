@@ -11,19 +11,24 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/", titulo: "How to get classic GTA 5 controls in GTA 6", data: "2026-11-18T15:17:00-03:00" }
   - { tipo: youtube, canal: "kevinsmak", url: "https://www.youtube.com/watch?v=-VcGiEnvQAk", titulo: "GTA 6 Classic vs Default Controls: Which Is Better? (PS5)", minuto: "0:58", data: "2026-11-19T18:33:23-03:00" }
   - { tipo: youtube, canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=2u4xttewMmY", titulo: "How to Change Controls in GTA 6 - Get Classic GTA 5 Controls (Step by Step)", minuto: "0:15", data: "2026-11-18T22:57:01-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
+  - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-11-20T10:27:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Completado: o Clássico também muda farol, abaixar e golpe no carro, e nadar rápido e subir na água (Beebom e Outsider Gaming)." }
   - { data: "2026-11-20T10:27:00-03:00", nota: "Publicada como confirmada: caminho do menu e botões do clássico pelo GamesRadar+, mostrados no PS5 pelo kevinsmak e pelo Checkmark Academy." }
 perguntas:
   - { p: "Como colocar os controles do GTA 5 no GTA 6?", r: "Abra a pausa, entre em Configurações e troque o Esquema de controle para Clássico. Correr vai para o X (A no Xbox) e pular para o quadrado (X no Xbox)." }
   - { p: "Como correr no X no GTA 6?", r: "Mude o esquema de controle para Clássico nas configurações. No esquema padrão, correr fica no L3, clicando o analógico esquerdo." }
-  - { p: "O que muda no esquema clássico do GTA 6?", r: "Só quatro botões: correr, pular, briga e agachar. Tiro, mira, cobertura e interação ficam iguais." }
+  - { p: "O que muda no esquema clássico do GTA 6?", r: "A pé, quatro ações: correr, pular, brigar e agachar. Também mudam o farol, o abaixar e o golpe no carro, e nadar rápido e subir na água. Tiro, mira, cobertura e interação ficam iguais." }
 ---
 
 Para jogar o GTA 6 com os botões do GTA 5, abra o menu de pausa, entre em **Configurações** e troque o **Esquema de controle** de **Padrão** para **Clássico**. Correr volta para o **X** (A no Xbox) e pular volta para o **quadrado** (X no Xbox), como no GTA 5. O GamesRadar+ explicou a troca, e o kevinsmak e o Checkmark Academy mostraram o menu num PS5.
 
 Nos vídeos, os menus aparecem em inglês (Settings, Control Scheme, Classic). No jogo em português eles vêm traduzidos.
+
+Para ver cada comando no Clássico, use o [localizador de botões](../../comandos-gta-6/) e escolha o esquema no alto da página.
 
 ## Como trocar para o clássico
 
@@ -35,7 +40,7 @@ Nos vídeos, os menus aparecem em inglês (Settings, Control Scheme, Classic). N
 
 Para voltar ao padrão, é o mesmo caminho.
 
-## O que muda: só 4 botões
+## O que muda: 4 botões a pé, mais carro e água
 
 O kevinsmak comparou os dois esquemas botão por botão. Só quatro ações trocam de lugar:
 
@@ -47,6 +52,8 @@ O kevinsmak comparou os dois esquemas botão por botão. Só quatro ações troc
 | Agachar | Bolinha (B) | L3 (LS) |
 
 Entre parênteses está o botão do Xbox. O GamesRadar+ deu a mesma lista do clássico para os dois consoles.
+
+No carro, o farol e o abaixar vão para o **quadrado** (X) e o golpe com a porta para a **bolinha** (B). Na água, nadar rápido vai para o **X** (A) e voltar à superfície para o **quadrado** (X). Quem lista essas trocas são o Beebom e o Outsider Gaming.
 
 O resto fica igual nos dois esquemas, a pé: **R2** atira, **L2** mira, **R1** cobertura, **L1** guarda a arma, **triângulo** interage e **R3** olha para trás.
 

@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "4:43", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: youtube, canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", titulo: "TUDO QUE DÁ PRA FAZER DENTRO DE CASA NO GTA 6! GUARDAR DINHEIRO, REFORMAR E MOTO SECRETA!", minuto: "0:34", data: "2026-11-18T16:56:29-03:00" }
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=I4t3oYrytWQ", titulo: "GTA 6 - EXPLORANDO a casa do JASON", minuto: "13:34", data: "2026-11-18T11:40:38-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-11-20T10:23:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "O músculo cai se você perder várias janelas de treino (Dexerto e All Things How)." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Entrou o Kotaku: o peso mexe mais no corpo do Jason do que no da Lucia." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Publicada como confirmada: o review do GamesRadar+ diz que cabelo e barba não crescem sozinhos, e o Kotaku explica que o espelho de casa só raspa ou encurta. O método para engordar é de um jogador, citado pelo GamesRadar+." }
 perguntas:
@@ -73,10 +75,9 @@ Esse passo a passo é de um jogador, repassado pelo GamesRadar+. A Rockstar não
 
 ## Músculo
 
-O caminho contrário é treinar. Segundo o MrDalekJD, pesos dão força e vida, e esteira, corrida e saco de pancada dão fôlego. Tudo aparece no app de fitness. O passo a passo dos aparelhos está em [como ficar musculoso](../como-ficar-musculoso-gta-6/), e os aparelhos de graça da casa estão em [o que fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
+O caminho contrário é treinar. Segundo o MrDalekJD, pesos dão força e vida, e esteira, corrida e saco de pancada dão fôlego. E o músculo **cai se você parar**: segundo o Dexerto, perder várias janelas de treino faz o nível baixar. Tudo aparece no app de fitness. O passo a passo dos aparelhos está em [como ficar musculoso](../como-ficar-musculoso-gta-6/), e os aparelhos de graça da casa estão em [o que fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
 
 ## O que ainda não se sabe
 
 - Quanto tempo o corpo leva para mudar de forma visível.
-- Se o músculo some quando você para de treinar. Nenhum vídeo mostrou isso no jogo lançado.
 - Se o peso afeta a corrida ou a briga.

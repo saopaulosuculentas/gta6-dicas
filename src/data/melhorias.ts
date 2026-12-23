@@ -128,7 +128,7 @@ export const MELHORIAS: Melhoria[] = [
   },
   {
     id: 'estande-rogers',
-    nome: { pt: 'Ouro no estande Rogers Ranch', en: 'Gold at Rogers Ranch range', es: 'Oro en el campo Rogers Ranch' },
+    nome: { pt: 'Ouro no estande Rodgers Ranch', en: 'Gold at Rodgers Ranch range', es: 'Oro en el campo Rodgers Ranch' },
     atributos: ['foco'],
     como: {
       pt: 'Tire ouro nos 24 níveis do estande a nordeste de Port Gellhorn. O foco máximo sobe e libera o fuzil Nightmare KZ-59. Com os dois estandes no ouro, sai o Hillinger M306 TMR.',

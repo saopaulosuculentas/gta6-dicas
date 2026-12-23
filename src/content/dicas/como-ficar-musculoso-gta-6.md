@@ -24,9 +24,12 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "7:52", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-gym-locations/", titulo: "GTA 6 All Gym Locations", data: "2026-11-20T00:17:12-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Entraram as 9 academias com preço (PowerPyx; o Dexerto confirma o total) e o que acontece quando você para de treinar: o nível cai (Dexerto e All Things How)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige o erro que deixava a barra do levantamento terra da academia sem uso (Kotaku e TechTudo). Link para a página da atualização." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "JuiceHead: a opção Simplified Mini Games, na aba Jogabilidade, tira o tempo certo dos gatilhos nos exercícios; e as barras de proteína do armário se repõem sozinhas. Link para a página de dificuldade." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "BelotoPlays também abriu o app de fitness: força, cárdio e foco com descrição de cada um, musculatura, gordura corporal e equilíbrio calórico." }
@@ -130,7 +133,28 @@ Não precisa economizar a barra: segundo o JuiceHead, as **barras de proteína d
 ## O que ainda não se sabe
 
 - Quanto tempo leva para o Jason ficar visivelmente mais forte.
-- Se o corpo volta ao normal quando você para de treinar.
 - De quanto é o teto diário de força que o Arekkz cita.
 
 Quando algum canal mostrar o antes e depois, esta página é atualizada.
+
+## Parou de treinar, perde
+
+Se a janela de treino fechar com o treino pela metade, você **perde o ganho daquela sessão**. E perder várias janelas faz o **nível cair**, segundo o Dexerto. O All Things How viu o aviso na tela do jogo. Por isso, só comece se der tempo de ir até o aviso de treino completo.
+
+## As 9 academias e os preços
+
+O PowerPyx achou nove academias, todas em Vice City. O pagamento é **único**, não mensal.
+
+| Academia | Preço |
+|---|---|
+| **Muscle Sands** | Grátis |
+| Grand Majestic Gym | US$ 250 |
+| Vice Seven Condominiums Gym | US$ 450 |
+| Dynamix Fitness | US$ 600 |
+| Venus Fitness | US$ 600 |
+| Zenith | US$ 750 |
+| Aichi Condominiums Outdoor Gym | US$ 950 |
+| Y Hotel Fitness Club | US$ 1.200 |
+| Ajax Gym (Lawton Theater) | US$ 1.800 |
+
+No mapa, elas têm o ícone de um haltere azul.

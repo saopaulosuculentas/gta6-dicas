@@ -9,10 +9,13 @@ imagens:
   - { arquivo: "fim-do-mapa-gta-6/barco-no-mar.webp", legenda: "Indo de barco em direção ao fim do mapa, em mar aberto.", canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=-p9V4ivrBnI", minuto: "12:52" }
 fontes:
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=-p9V4ivrBnI", titulo: "GTA 6 - O que tem no FIM DO MUNDO (decepcionante)", minuto: "12:52", data: "2026-11-18T12:00:28-03:00" }
+  - { tipo: site, canal: "Vida Extra", url: "https://www.vidaextra.com/accion/que-pasa-cuando-llegas-al-limite-mapa-gta-6", titulo: "Qué pasa cuando llegas al límite del mapa en GTA 6", data: "2026-11-18T17:38:22-03:00" }
+  - { tipo: site, canal: "Journal du Geek", url: "https://www.journaldugeek.com/2026/11/18/gta-6-quest-ce-quil-se-passe-quand-on-essaye-de-traverser-locean-atlantique/", titulo: "GTA 6 : qu'est-ce qu'il se passe quand on essaye de traverser l'océan Atlantique ?", data: "2026-11-18T13:07:55-03:00" }
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6  | Dicas, truques e mais", minuto: "9:20", data: "2026-11-18T18:18:15-03:00" }
 descoberto_em: "2026-11-18T16:03:00-03:00"
-atualizado_em: "2026-11-19T16:16:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Vida Extra e Journal du Geek confirmam o mesmo final; em um dos vídeos o barco também pega fogo." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Confirmada por um segundo canal (CKX): o barco desliga, o personagem perde vida na água até morrer e não aparece tubarão." }
   - { data: "2026-11-18T16:03:00-03:00", nota: "Dica publicada, em verificação. Fonte: live do Gameplayrj." }
 perguntas:
@@ -46,7 +49,7 @@ A reação dele resume bem: achou o fim do mapa do GTA 5 mais divertido.
 
 ## Outro canal chegou ao mesmo resultado
 
-O canal brasileiro CKX tentou sair do mapa e contou o mesmo final: o barco simplesmente desliga, ele pulou na água para seguir nadando e o personagem foi perdendo vida até morrer e voltar. Segundo o CKX, também não apareceu tubarão nem nada de especial. A dica dele é não gastar tempo com isso. Com dois canais vendo a mesma coisa, a página passou a "confirmado".
+O canal brasileiro CKX tentou sair do mapa e contou o mesmo final: o barco simplesmente desliga, ele pulou na água para seguir nadando e o personagem foi perdendo vida até morrer e voltar. Segundo o CKX, também não apareceu tubarão nem nada de especial. A dica dele é não gastar tempo com isso. Com dois canais vendo a mesma coisa, a página passou a "confirmado". Lá fora, a Vida Extra e o Journal du Geek contaram a mesma história. No vídeo mostrado pela Vida Extra, o barco, depois de falhar, também **pega fogo**.
 
 ## O que ainda falta conferir
 

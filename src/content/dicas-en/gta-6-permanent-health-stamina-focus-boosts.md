@@ -111,10 +111,10 @@ According to RageGamingVideos, getting **gold on every challenge** at both shoot
 | Range | Golds | Reward |
 |---|---|---|
 | **Griffin**, northwest of Vice City | 18 (3 difficulties per challenge) | Higher max focus and the **Pocketblast DSG**, a tactical SMG with a scope and suppressor, sold at the range store |
-| **Rogers Ranch**, northeast of Port Gellhorn | 24 (4 difficulties per challenge) | Higher max focus and the **Nightmare KZ-59** assault rifle, with a zombie wrap |
+| **Rodgers Ranch**, northeast of Port Gellhorn | 24 (4 difficulties per challenge) | Higher max focus and the **Nightmare KZ-59** assault rifle, with a zombie wrap |
 | **Both ranges** | 42 | The **Hillinger M306 TMR**, an elite version of the tactical rifle that he rates as the best in the game |
 
-His tips: buy your own weapon and fit the **biggest magazine** you can, since reloading is what costs you gold. Drink **soda** between attempts to refill focus (at Griffin, the vending machine in the main building sells it). At Rogers Ranch, hitting without missing builds a **combo**, so pop focus early. Weapon names were checked on the in-game screen.
+His tips: buy your own weapon and fit the **biggest magazine** you can, since reloading is what costs you gold. Drink **soda** between attempts to refill focus (at Griffin, the vending machine in the main building sells it). At Rodgers Ranch, hitting without missing builds a **combo**, so pop focus early. Weapon names were checked on the in-game screen.
 
 ## Mill Station Radar Base: max health
 

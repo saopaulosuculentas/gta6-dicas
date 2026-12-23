@@ -23,9 +23,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/", titulo: "GTA 6 fast travel: How to get around the map quickly", data: "2026-11-18T21:00:00-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-11-24T07:50:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Headlights: a single tap cycles them, per GameLeap and Gfinity. The page said double-tap, as Kotaku does." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Added 4 Kotaku shortcuts: radio, headlights, yelling at drivers and walking the deck of a moving boat." }
   - { data: "2026-11-20T11:06:00-03:00", nota: "Headphones: the store sign reads Zeke's Gadgets (the page said Zeke's Electronics, per NorZZa); Clef Earbuds for $119, toggled from your loadout, with audio kept separate from the car (JuiceHead). Double-tap Triangle when getting out to leave the engine and radio running (JuiceHead). Cop car sirens clear traffic (Milo). Travel: Paradise Taxi takes cash only, RydeMe bills BuckMe, BuckMe Premium knocks 20% off RydeMe, buses and trains let you skip too (GamesRadar+); a $268 cab from Vice City to Jason's house (Imack Studios). Linked the auto drive and fast travel guides." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "MrBossFTW: $5 tolls (free in a stolen or borrowed car), scaring off attack dogs by shooting the ground, pet snacks at store counters, rooftop entrances and holding Square to shove a heavy car." }
@@ -39,7 +42,7 @@ perguntas:
   - { p: "How do you use turn signals in GTA 6?", r: "While driving, tap Left or Right on the D-pad. Kotaku noticed other drivers seem to react to them." }
 ---
 
-GTA 6 has a lot of controls it never really explains. These come from Kotaku, whose writer had played over 140 hours when he wrote them up, and from YouTube guides by MrDalekJD, BennyCentral, KhrazeGaming and others. Controls are listed for PS5; on Xbox, Square is X, Circle is B and Triangle is Y.
+GTA 6 has a lot of controls it never really explains. These come from Kotaku, whose writer had played over 140 hours when he wrote them up, and from YouTube guides by MrDalekJD, BennyCentral, KhrazeGaming and others. Controls are listed for PS5; on Xbox, Square is X, Circle is B and Triangle is Y. For the standard buttons, see the [full GTA 6 controls list](../gta-6-controls-ps5-xbox/).
 
 ## Flip your car back over (and push boats)
 
@@ -173,7 +176,7 @@ For the rest of the early game, see the [beginner tips](../gta-6-beginner-tips/)
 Kotaku rounded these up:
 
 - **Radio:** double-tap **left on the d-pad** to turn it on or off.
-- **Headlights:** in a car, double-tap **circle** (B on Xbox) to cycle off, low and high beams.
+- **Headlights:** in a car, tap **circle** (B on Xbox) to cycle off, low and high beams. Kotaku describes a double-tap, but the game's control menu lists a single press.
 - **Yell at drivers:** click **R3**.
 - **Walk around a moving boat:** while driving one, double-tap **triangle** (Y on Xbox) to stand up and walk the deck as the boat keeps going.
 - **Dropkick someone:** run at them unarmed and tap **square** (X on Xbox) just before contact. The rest are in [fighting moves](../gta-6-fighting-moves-dropkick-suplex-controls/).

@@ -11,10 +11,12 @@ imagens:
   - { arquivo: "oficial/port-gellhorn.webp", legenda: "Port Gellhorn, donde empieza la investigación. La imagen es ilustrativa y no muestra la misión.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-turistas-desaparecidos-edjogos.ghtml", titulo: "GTA 6 | Turistas desaparecidos de Port Gellhorn: como resolver o mistério", data: "2026-11-23T00:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/", titulo: "GTA 6 Gellhorn's Missing Tourists Walkthrough", data: "2026-11-23T13:01:57-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=ZLG6TsGYrjU", titulo: "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!", minuto: "1:26", data: "2026-12-01T16:11:03-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "PowerPyx ahora es fuente: ubicación de la mina, recompensa, otros carteles y el punto exacto de cada cuerpo." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo empieza la misión de los turistas desaparecidos en GTA 6?", r: "Desde el capítulo 2, examina los carteles de personas desaparecidas en la recepción del Starlet Motel. Después ve al almacén abandonado frente al garaje de Moses, en Port Gellhorn." }
@@ -24,7 +26,7 @@ perguntas:
 ---
 La misión de los turistas desaparecidos empieza en los **carteles de la recepción del Starlet Motel**, en Port Gellhorn, **desde el capítulo 2**. Es secreta: no aparece en la historia. Encuentras un escondite, **tres cuerpos** y al asesino. Seguimos la guía de TechTudo y el video de MrBossFTW.
 
-**Hazla antes de terminar el capítulo 2,** porque después la pareja deja el motel. Puedes jugarla con Jason o con Lucia.
+**No te la puedes perder.** Si ya dejaste el motel, hay otros carteles en el pueblo, como en la pared exterior del **24/7** al sur de Delights, según PowerPyx. Puedes jugarla con Jason o con Lucia.
 
 ## 1. Los carteles
 
@@ -42,9 +44,9 @@ Ve en el orden que quieras. En cada uno, presiona el botón que aparece para **d
 
 | Dónde | Qué hacer |
 |---|---|
-| **Parque de tráileres** | Entra a la casa abandonada y examina las **tablas sueltas del piso** |
-| **Deshuesadero** | Cuélate, busca un auto antiguo **con aletas**, estilo años 50, y abre el maletero |
-| **Orilla del agua** | Junto a un **árbol grande y solitario** hay un auto **medio hundido**. Limpia el vidrio |
+| **Parque de tráileres** | Entra a la casa abandonada y examina las **tablas sueltas del piso**. Queda junto a la torre de agua, al oeste de Hank's Waffles |
+| **Deshuesadero** | Cuélate, busca un auto antiguo **con aletas**, estilo años 50, y abre el maletero. Está justo al este del Pay 'n' Spray y el auto es rosa |
+| **Orilla del agua** | Junto a un **árbol grande y solitario** hay un auto **medio hundido**. Limpia el vidrio. Es la laguna con forma de **C**, entre la pista de aterrizaje y el pueblo |
 
 ## 4. La llamada y los dos finales (spoiler)
 
@@ -53,15 +55,11 @@ La línea te llama por una posible **nueva víctima** y te pide volver al escond
 - **Solo:** te captura. Tu pareja recibe un mensaje y va a una **mina abandonada**, donde es la pelea. No puedes atraparlo vivo, y si tardas puede matarte de un golpe.
 - **Con Jason y Lucia juntos:** West ataca al que entra, pero el otro llega y **lo mata ahí mismo**. No hay secuestro ni mina. Es el camino más corto.
 
-TechTudo no menciona ninguna recompensa.
+La mina está en **Kalaga Reservoir, en Lummox County**, según PowerPyx. No hay dinero ni arma de premio: la misión mejora la **relación** de Jason y Lucia y cuenta para el trofeo **Strangers & Freaks**.
 
 ## No vuelvas a la cueva
 
 Después del final en solitario, regresar es una trampa. Al fondo hay un **pozo enorme**: una voz dice tu nombre, una figura **te jala** y la caída te mata. MrBossFTW murió con los dos personajes.
-
-## La cuarta foto (sin confirmar)
-
-MrBossFTW cuenta el caso de un jugador de Reddit que **ignoró la llamada** y siguió con la historia. En el **capítulo 4** le llegó otra foto, de la zona de la **rueda de la fortuna** de Port Gellhorn, con un cuarto cuerpo. Nadie lo ha mostrado en video.
 
 ## Más casos
 

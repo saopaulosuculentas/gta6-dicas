@@ -9,12 +9,19 @@ imagens:
   - { arquivo: "casa-do-jason-o-que-fazer-gta-6/deck.webp", legenda: "O deck da casa do Jason, onde o capítulo 1 começa.", canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", minuto: "7:45" }
   - { arquivo: "oficial/leonida-keys.webp", legenda: "Leonida Keys, onde fica a casa do Jason no capítulo 1. A imagem é ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-chapter-1-missable-items-activities/", titulo: "All Missable Things to Do Before GTA 6 Chapter 1 Ends", data: "2026-11-20T07:31:05-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-all-points-of-no-return/", titulo: "GTA 6 All Points of No Return: Everything You Can Miss in Each Chapter", data: "2026-12-01T16:02:23-03:00" }
   - { tipo: site, canal: "Play Zone (TikTok)", url: "https://www.tiktok.com/@play.zone/video/7711019487214013716", titulo: "Todo o seu dinheiro some no Capítulo 2 de GTA 6, então faça isso!", data: "2026-11-22T12:33:56-03:00" }
   - { tipo: site, canal: "Killão (TikTok)", url: "https://www.tiktok.com/@killaobr/video/7711024372756172050", titulo: "7 COISAS QUE VOCÊ PODE PERDER NO CAPÍTULO 1 DE GTA 6!", data: "2026-11-22T12:52:56-03:00" }
   - { tipo: site, canal: "CJ RINDO (TikTok)", url: "https://www.tiktok.com/@_cjrindo/video/7711130051038809362", titulo: "VOCÊ SAIU DA CASA DO JASON SEM FAZER ISSO?!", data: "2026-11-22T19:43:20-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/", titulo: "GTA 6 Tourist Trap (Take Up Mattia's Offer) Walkthrough", data: "2026-11-18T07:45:31-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T23:28:00-03:00"
 historico:
+  - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx e Game Rant viraram fonte do ponto sem volta e do dinheiro. Novo: os US$ 5.000 e as fotos na casa queimada." }
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom e GameRiv viraram fontes: confirmam a Tourist Trap como ponto sem volta. Corrigido o nome da missão Ring the Bell!." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-24T07:35:00-03:00", nota: "Publicada confirmada: Play Zone, Killão e CJ RINDO mostram que o dinheiro fora da poupança some no fim do capítulo 1; o revólver do Donnie, os favores da Shirley e a meditação aparecem em dois deles. Itens citados por um canal só estão marcados no texto." }
 perguntas:
@@ -26,7 +33,7 @@ perguntas:
 
 **Antes de fechar o capítulo 1 do GTA 6, guarde o dinheiro na poupança da família.** Quando o capítulo acaba, vão embora o dinheiro na mão, o que está escondido em casa e o saldo comum da conta. Algumas coisas também não voltam: uma arma única, duas tarefas da Shirley e a meditação na casa do Jason.
 
-Três canais brasileiros do TikTok mostraram isso: **Play Zone**, **Killão** e **CJ RINDO**. O que só um deles cita está marcado.
+A lista saiu de três canais brasileiros (**Play Zone**, **Killão** e **CJ RINDO**), e o PowerPyx e o Game Rant confirmam o ponto sem volta e a perda do dinheiro. O que só um deles cita está marcado.
 
 ## 1. Dinheiro: só a poupança passa
 
@@ -38,6 +45,10 @@ Três canais brasileiros do TikTok mostraram isso: **Play Zone**, **Killão** e 
 - **Não gaste fortuna tunando a picape do Jason:** ela não vai junto para o capítulo 2 (Play Zone).
 
 Tudo sobre a conta está em [banco e caixa eletrônico no GTA 6](../banco-caixa-eletronico-gta-6/).
+
+### Volte à casa queimada: tem US$ 5.000 lá
+
+Já no capítulo 2, volte às ruínas da casa do Jason e olhe **embaixo do piso**. Segundo o Game Rant, há **US$ 5.000** esperando, e o valor é sempre esse, não importa quanto você tinha escondido. No mesmo lugar dá para pegar **fotos do casal**, que passam a enfeitar os seus esconderijos. Espere sumir a **área vermelha** da polícia em volta da casa.
 
 ### O que continua com você
 
@@ -62,12 +73,12 @@ Quando a Lucia chamar, **medite com ela**. O CJ RINDO fala do píer; o Killão, 
 
 ## 6. Missões opcionais (citadas pelo Killão)
 
-- **Ring da Bell:** depois da missão Day Release, atenda o chamado para o **Rusty Anchor**. Faça antes de seguir com a história do Brian, porque ela libera uma camiseta e um boné do Rusty Anchor para comprar.
+- **Ring the Bell!:** depois da missão Day Release, atenda o chamado para o **Rusty Anchor**. Faça antes de seguir com a história do Brian, porque ela libera uma camiseta e um boné do Rusty Anchor para comprar.
 - **As duas missões das drogas perdidas:** uma aparece depois de "Caindo na real" e leva a quatro áreas do pântano; a outra envolve um barco afundado.
 
 ## 7. Salve antes da reta final
 
-O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa para **salvar antes do trabalho em Key Lento**, porque dali são três missões seguidas. O Killão cita a missão **Tourist Trap** como o ponto sem retorno. Faça um **save manual separado** antes: assim, se esqueceu algo, dá para voltar.
+O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa para **salvar antes do trabalho em Key Lento**, porque dali são três missões seguidas. O Killão cita a missão **Tourist Trap** como o ponto sem retorno. O Beebom e o GameRiv confirmam: começou a **Tourist Trap**, acabou o mundo aberto até o fim do capítulo. Faça um **save manual separado** antes: assim, se esqueceu algo, dá para voltar.
 
 Veja também a [lista de missões do GTA 6](../lista-de-missoes-gta-6/) e as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).
 

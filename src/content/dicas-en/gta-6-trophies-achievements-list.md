@@ -72,7 +72,7 @@ Each chapter trophy is named after the chapter that comes next. To see where eac
 | Trophy | How to unlock | Grade | G |
 |---|---|---|---|
 | Master of None | Try every activity type once (9 in all) | Bronze | 20 |
-| The Shootist | Gold medal in every Shooting Range challenge (42 in all) | Silver | 40 |
+| The Shootist | Gold medal in every [Shooting Range challenge](../gta-6-gold-weapons-shooting-range/) (42 in all) | Silver | 40 |
 | Top Fun | Win a Top Fun Drone Race at every location (14 in all) | Bronze | 15 |
 | Earn Cash, Not Kudos | Win 20 different races | Bronze | 20 |
 | Cunning Stunts | Pull off 250 stunts | Silver | 40 |

@@ -61,7 +61,7 @@ PowerPyx and Jojo Gaming Guides landed on the **same list of 8**. Not every favo
 |---|---|---|
 | **Kirk** (Skunk Ape) | Search for the Skunk Ape, the tree effigies and Mr. Mangrove | Chapter 1 |
 | **Kyle** | McKittrick Farm, collecting chemicals and checking on him | Chapter 2 |
-| **Alvan** | Gellhorn's missing tourists and the trophy room | Chapter 2 |
+| **Alvan** | [Gellhorn's missing tourists](../gta-6-missing-tourists-serial-killer/) and the trophy room | Chapter 2 |
 | **Yago** | A street race, mentoring him, racing him and backing him up | Chapter 3 |
 | **Pilot Pete** | [Recovering Pete's plane](../gta-6-recover-petes-plane-safe-code-3718/) and the deliveries | Early in Chapter 4, per PowerPyx and PC Gamer |
 | **Dr. Merle** (No Flushers) | The Final Flush, at Frank's Waffles | Any chapter |

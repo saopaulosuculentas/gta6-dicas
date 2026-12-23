@@ -29,9 +29,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/", titulo: "GTA 6 fast travel: How to get around the map quickly", data: "2026-11-18T21:00:00-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-22T21:36:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Luces: un solo toque las cambia, según GameLeap y Gfinity. La página decía dos, como Kotaku." }
   - { data: "2026-12-22T21:36:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se endereza un auto volcado en GTA 6?", r: "Camina contra el costado hasta que el personaje ponga las manos y presiona Cuadrado (X en Xbox). Si pesa mucho, mantén el botón. No funciona sin resistencia o en una pendiente fuerte." }
@@ -47,7 +50,7 @@ GTA 6 tiene muchas funciones que no explica: **enderezar un auto volcado con las
 | Función | Cómo se hace |
 |---|---|
 | Encender o apagar la radio | Cruceta a la **izquierda**, dos veces |
-| Cambiar las luces del auto | **Círculo**, dos veces |
+| Cambiar las luces del auto | **Círculo** (Kotaku habla de dos toques) |
 | Gritarle a otro conductor | Clic en **R3** |
 | Dejar el motor y la radio encendidos | **Triángulo**, dos veces, al bajarte |
 | Caminar por un barco en marcha | **Triángulo**, dos veces, mientras manejas |

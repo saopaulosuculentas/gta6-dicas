@@ -11,12 +11,19 @@ imagens:
   - { arquivo: "casa-do-jason-o-que-fazer-gta-6/deck.webp", legenda: "La terraza de la casa de Jason, donde empieza el capítulo 1.", canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", minuto: "7:45" }
   - { arquivo: "oficial/leonida-keys.webp", legenda: "Leonida Keys, donde está la casa de Jason en el capítulo 1. Imagen ilustrativa.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-chapter-1-missable-items-activities/", titulo: "All Missable Things to Do Before GTA 6 Chapter 1 Ends", data: "2026-11-20T07:31:05-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-all-points-of-no-return/", titulo: "GTA 6 All Points of No Return: Everything You Can Miss in Each Chapter", data: "2026-12-01T16:02:23-03:00" }
   - { tipo: site, canal: "Play Zone (TikTok)", url: "https://www.tiktok.com/@play.zone/video/7711019487214013716", titulo: "Todo o seu dinheiro some no Capítulo 2 de GTA 6, então faça isso!", data: "2026-11-22T12:33:56-03:00" }
   - { tipo: site, canal: "Killão (TikTok)", url: "https://www.tiktok.com/@killaobr/video/7711024372756172050", titulo: "7 COISAS QUE VOCÊ PODE PERDER NO CAPÍTULO 1 DE GTA 6!", data: "2026-11-22T12:52:56-03:00" }
   - { tipo: site, canal: "CJ RINDO (TikTok)", url: "https://www.tiktok.com/@_cjrindo/video/7711130051038809362", titulo: "VOCÊ SAIU DA CASA DO JASON SEM FAZER ISSO?!", data: "2026-11-22T19:43:20-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/", titulo: "GTA 6 Tourist Trap (Take Up Mattia's Offer) Walkthrough", data: "2026-11-18T07:45:31-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-22T21:33:00-03:00"
+atualizado_em: "2026-12-22T23:28:00-03:00"
 historico:
+  - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx y Game Rant ahora son fuente del punto sin retorno y del dinero. Nuevo: los $5,000 y las fotos en la casa quemada." }
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom y GameRiv ahora son fuentes: confirman que Tourist Trap es el punto sin retorno, además del dinero, el revólver y los favores de Shirley. Corregido el nombre de la misión Ring the Bell!." }
   - { data: "2026-12-22T21:33:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Se pierde el dinero al pasar al capítulo 2 de GTA 6?", r: "Sí. Al final del capítulo 1 desaparecen el efectivo, lo escondido en casa y el saldo común de BuckMe. Solo pasan los ahorros familiares (Family Savings)." }
@@ -27,20 +34,22 @@ perguntas:
 
 **Antes de terminar el capítulo 1 de GTA 6, pon tu dinero en los ahorros familiares.** Cuando el capítulo acaba desaparecen el efectivo, lo que escondiste en casa y el saldo común de la cuenta. También se pierden un arma única, dos favores de Shirley y una meditación con Lucia.
 
-La lista sale de tres canales: **Play Zone**, **Killão** y **CJ RINDO**. Lo que menciona uno solo está marcado.
+La lista sale de tres canales (**Play Zone**, **Killão** y **CJ RINDO**), y PowerPyx y Game Rant confirman el punto sin retorno y la pérdida del dinero. Lo que menciona uno solo está marcado.
 
 ## Qué se pierde y qué conservas
 
 | Cosa | ¿Pasa al capítulo 2? |
 |---|---|
 | Efectivo de la cartera | No |
-| Dinero bajo el piso de la casa | No |
+| Dinero bajo el piso de la casa | No (pero hay $5,000 esperándote, mira abajo) |
 | Saldo común de BuckMe | No |
 | **Ahorros familiares** (Family Savings) | **Sí** |
 | Armas compradas y únicas | Sí (Play Zone) |
 | Ropa y tatuajes | Sí (Play Zone) |
 | Relación con Lucia | Sí (Play Zone) |
 | Camioneta de Jason | No (Play Zone) |
+
+**Vuelve a la casa quemada.** Ya en el capítulo 2, regresa a las ruinas de la casa de Jason y busca **bajo el piso**. Según Game Rant, siempre hay **$5,000**, sin importar cuánto habías escondido, y también **fotos de la pareja** que luego aparecen en tus refugios. Espera a que desaparezca la **zona roja** de la policía.
 
 ## 1. Llega a $5,000 de ahorro
 
@@ -74,9 +83,9 @@ Cómo hacer cada cosa está en la [casa de Jason](../casa-de-jason-que-hacer-gta
 
 ## 6. Misiones opcionales
 
-Las menciona solo Killão:
+Las mencionan Killão y Beebom:
 
-- **Ring da Bell:** después de Day Release, contesta la llamada para ir al **Rusty Anchor**. Abre una camiseta y una gorra del lugar para comprar.
+- **Ring the Bell!:** después de Day Release, contesta la llamada para ir al **Rusty Anchor**. Abre una camiseta y una gorra del lugar para comprar.
 - **Las dos misiones de la droga perdida:** una te lleva a cuatro zonas del pantano y la otra, a un barco hundido.
 
 ## 7. Guarda antes del punto sin retorno

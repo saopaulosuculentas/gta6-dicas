@@ -1,0 +1,62 @@
+---
+// Desenha os passos de um comando ("Segure L1, toque quadrado") nos botões do console pedido.
+// Nos dados os botões têm nome de PlayStation; o Xbox sai pela tabela abaixo.
+import { tr, type Lang } from '../lib/i18n';
+import type { Passo } from '../lib/comandos';
+interface Props { lang: Lang; console: 'ps5' | 'xbox'; passos: readonly Passo[] }
+const { lang, console: qual, passos } = Astro.props;
+const L = (pt: string, en: string, es: string) => tr(lang, { pt, en, es });
+const xb = qual === 'xbox';
+
+const SETA: Record<string, [string, string]> = {
+  cima: [L('direcional para cima', 'D-pad up', 'cruceta arriba'), 'M9 3 3.5 10h3.7v5h3.6v-5h3.7z'],
+  baixo: [L('direcional para baixo', 'D-pad down', 'cruceta abajo'), 'M9 15 3.5 8h3.7V3h3.6v5h3.7z'],
+  esquerda: [L('direcional para a esquerda', 'D-pad left', 'cruceta a la izquierda'), 'M3 9l7-5.5v3.7h5v3.6h-5v3.7z'],
+  direita: [L('direcional para a direita', 'D-pad right', 'cruceta a la derecha'), 'M15 9 8 3.5v3.7H3v3.6h5v3.7z'],
+};
+const FORMA: Record<string, [string, string, string, string, string]> = {
+  cruz: ['X', 'bt--xis', '<path d="M4 4l10 10M14 4 4 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>', 'A', 'bt--a'],
+  circulo: [L('círculo', 'Circle', 'Círculo'), 'bt--cir', '<circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.9"/>', 'B', 'bt--b'],
+  quadrado: [L('quadrado', 'Square', 'Cuadrado'), 'bt--qua', '<rect x="3.5" y="3.5" width="11" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.9"/>', 'X', 'bt--xx'],
+  triangulo: [L('triângulo', 'Triangle', 'Triángulo'), 'bt--tri', '<path d="M9 3 15.5 14.5h-13z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>', 'Y', 'bt--y'],
+};
+const TEXTO: Record<string, [string, string]> = {
+  l1: ['L1', 'LB'], r1: ['R1', 'RB'], l2: ['L2', 'LT'], r2: ['R2', 'RT'], l3: ['L3', 'LS'], r3: ['R3', 'RS'],
+  le: [L('Analógico esq.', 'Left stick', 'Stick izq.'), L('Analógico esq.', 'Left stick', 'Stick izq.')],
+  ld: [L('Analógico dir.', 'Right stick', 'Stick der.'), L('Analógico dir.', 'Right stick', 'Stick der.')],
+  touchpad: [L('Touchpad', 'Touchpad', 'Panel táctil'), L('Visualização', 'View', 'Vista')],
+  options: ['Options', 'Menu'],
+};
+const MODO: Record<string, string> = {
+  toque: L('Toque', 'Press', 'Presiona'),
+  segurar: L('Segure', 'Hold', 'Mantén'),
+  repetir: L('Aperte várias vezes', 'Mash', 'Presiona varias veces'),
+  mover: L('Mova', 'Move', 'Mueve'),
+};
+// L3 e R3 são o clique do analógico, não um botão à parte
+const verbo = (p: Passo, i: number) => {
+  const v = p.modo === 'toque' && p.botoes.length === 1 && /^[lr]3$/.test(p.botoes[0]) ? L('Clique', 'Click', 'Haz clic en') : MODO[p.modo];
+  return i > 0 ? v.toLowerCase() : v;
+};
+const DIR: Record<string, string> = { cima: L('para cima', 'up', 'hacia arriba'), baixo: L('para baixo', 'down', 'hacia abajo'), esquerda: L('para a esquerda', 'left', 'a la izquierda'), direita: L('para a direita', 'right', 'a la derecha') };
+const peca = (b: string) => {
+  if (SETA[b]) return { nome: SETA[b][0], classe: '', svg: `<path d="${SETA[b][1]}" fill="currentColor"/>`, txt: '' };
+  if (FORMA[b]) return xb ? { nome: FORMA[b][3], classe: `bt--redondo ${FORMA[b][4]}`, svg: '', txt: FORMA[b][3] } : { nome: FORMA[b][0], classe: `bt--redondo ${FORMA[b][1]}`, svg: FORMA[b][2], txt: '' };
+  const t = TEXTO[b]?.[xb ? 1 : 0];
+  if (!t) throw new Error(`Passos.astro: botão desconhecido "${b}"`);
+  return { nome: t, classe: '', svg: '', txt: t };
+};
+---
+
+<span class="passos">
+  {passos.map((p, i) => (
+    <span class="passos__um">
+      {i > 0 && <i aria-hidden="true">›</i>}
+      <small>{verbo(p, i)}</small>
+      {p.botoes.map((b, k) => { const x = peca(b); return (
+        <>{k > 0 && <b aria-hidden="true">+</b>}{x.svg ? <span class={`bt ${x.classe}`} role="img" aria-label={x.nome}><svg viewBox="0 0 18 18" aria-hidden="true" set:html={x.svg} /></span> : <span class={`bt ${x.classe}`}>{x.txt}</span>}</>
+      ); })}
+      {p.direcao && <small>{DIR[p.direcao]}</small>}
+    </span>
+  ))}
+</span>

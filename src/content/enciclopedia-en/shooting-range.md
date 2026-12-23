@@ -1,20 +1,20 @@
 ---
 nome: "Shooting ranges"
 titulo_seo: "GTA 6 Shooting Range: Locations, Medals and Cheats"
-resumo: "GTA 6 has two shooting ranges, Griffin Shooting Range and Rogers Ranch, with 12 challenges and 42 medals. Where they are, what a pass costs, and the trophy and cheats the medals unlock."
+resumo: "GTA 6 has two shooting ranges, Griffin Shooting Range and Rodgers Ranch, with 12 challenges and 42 medals. Where they are, what a pass costs, and the trophy and cheats the medals unlock."
 tipo: atividade
 status: confirmado
 pt: "estande-de-tiro"
-apelidos: ["shooting range", "gun range", "Griffin Shooting Range", "Rogers Ranch"]
+apelidos: ["shooting range", "gun range", "Griffin Shooting Range", "Rodgers Ranch"]
 ficha:
-  - { k: "Ranges", v: "Griffin Shooting Range and Rogers Ranch" }
+  - { k: "Ranges", v: "Griffin Shooting Range and Rodgers Ranch" }
   - { k: "Pass", v: "$5" }
   - { k: "Challenges", v: "12, with 42 medals" }
   - { k: "Trophy", v: "The Shootist (gold in every challenge)" }
   - { k: "100%", v: "42 of 42 gold medals" }
 relacionados: ["ammu-nation", "balsero", "port-gellhorn", "conspiracist-type-9", "rocket-launcher", "black-eagle-m306"]
 dicas: ["gta-6-permanent-health-stamina-focus-boosts", "gta-6-platinum-trophy-guide-roadmap", "gta-6-rocket-launcher-location", "gta-6-100-percent-completion-checklist"]
-termos: ["shooting range", "Griffin Shooting Range", "Rogers Ranch", "The Shootist"]
+termos: ["shooting range", "Griffin Shooting Range", "Rodgers Ranch", "The Shootist"]
 fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "GTA6 Drops", url: "https://www.youtube.com/watch?v=fWgDi82l4w8", titulo: "GTA 6 TROPHY GUIDE: 9 trophies you should unlock first (UFO, tank, cocktail + more)", minuto: "1:13", data: "2026-11-23T10:18:42-03:00" }
@@ -32,7 +32,7 @@ historico:
   - { data: "2026-12-02T04:37:00-03:00", nota: "Added the gold medal rewards (max focus and three exclusive weapons), according to RageGamingVideos." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in Balsero, on the west side of Vice City, and Rogers Ranch in northeast Port Gellhorn." }
+  - { p: "Where are the shooting ranges in GTA 6?", r: "There are two: Griffin Shooting Range in Balsero, on the west side of Vice City, and Rodgers Ranch in northeast Port Gellhorn." }
   - { p: "How much does the shooting range cost in GTA 6?", r: "A pass costs $5, according to GTA6 Drops and the Griffin Shooting Range map card shown by Millzaa." }
   - { p: "How do you get The Shootist trophy?", r: "Win gold in every challenge at both ranges. There are 12 challenges and 42 medals in total." }
 ---
@@ -42,7 +42,7 @@ perguntas:
 ## Where they are
 
 - **Griffin Shooting Range:** in **Balsero**, on the west side of Vice City. Millzaa opened its map card: the range also **sells guns and gear**, and the waiver costs **$5**.
-- **Rogers Ranch:** in northeast **Port Gellhorn**, according to GTA6 Drops.
+- **Rodgers Ranch:** in northeast **Port Gellhorn**, according to GTA6 Drops.
 
 Right across the street from the Griffin range, a trailer hides a cellar with a [rocket launcher](../rocket-launcher/) and the [Conspiracist Type 9](../conspiracist-type-9/). See the [rocket launcher location](../../tip/gta-6-rocket-launcher-location/).
 
@@ -61,7 +61,7 @@ Right across the street from the Griffin range, a trailer hides a cellar with a 
 According to RageGamingVideos, golds also raise your **max focus** and unlock exclusive weapons (names checked on screen):
 
 - **Griffin (18 golds):** higher max focus and the **Pocketblast DSG** tactical SMG for sale.
-- **Rogers Ranch (24 golds):** more max focus and the **Nightmare KZ-59** assault rifle.
+- **Rodgers Ranch (24 golds):** more max focus and the **Nightmare KZ-59** assault rifle.
 - **All 42 golds:** the **Hillinger M306 TMR**, an elite version of the tactical rifle.
 
 Each challenge also unlocks a weapon wrap. More in [permanent health, stamina and focus boosts](../../tip/gta-6-permanent-health-stamina-focus-boosts/).

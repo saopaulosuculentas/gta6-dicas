@@ -25,9 +25,12 @@ fontes:
   - { tipo: youtube, canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", titulo: "15 Secret Features GTA 6 Never Tells You About (Day 1 Tips)", minuto: "7:52", data: "2026-11-19T20:37:45-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-gym-locations/", titulo: "GTA 6 All Gym Locations", data: "2026-11-20T00:17:12-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-22T23:09:00-03:00"
 historico:
+  - { data: "2026-12-22T23:09:00-03:00", nota: "Agregamos los 9 gimnasios con sus precios (PowerPyx; Dexerto confirma el total) y que el nivel baja si dejas de entrenar." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo ponerse musculoso en GTA 6?", r: "Entrena con regularidad en el gimnasio o en los aparatos de la casa de Jason. Haz tres ejercicios distintos por sesión y repite cuando se abra otra vez la ventana de entrenamiento." }
@@ -43,6 +46,8 @@ Para ponerte musculoso en GTA 6, haz **tres ejercicios distintos por sesión** y
 |---|---|---|
 | **Casa de Jason**, terraza y planta baja | Gratis | Mancuernas, press de banca, peso muerto, sentadilla, barra fija y saco de boxeo |
 | **Grand Majestic Aparthotel** | Membresía (Canal do Nego pagó $250) | Pesas, cintas, bicicletas y barras de proteína a la venta |
+
+PowerPyx encontró **nueve gimnasios**, todos en Vice City y con **pago único**: Muscle Sands (gratis), Grand Majestic ($250), Vice Seven Condominiums ($450), Dynamix Fitness ($600), Venus Fitness ($600), Zenith ($750), Aichi Condominiums ($950), Y Hotel ($1,200) y Ajax Gym ($1,800). En el mapa tienen un ícono de mancuerna azul.
 
 ## La rutina
 
@@ -82,7 +87,7 @@ Al principio no está colgado. Búscalo en el **depósito debajo de la casa**, l
 
 ## La app de fitness
 
-Muestra **fuerza, cardio y foco**, del **1 al 4**, la ventana de entrenamiento, la masa muscular, la grasa y el balance de calorías. Mira cuál tienes más baja y entrena esa. La comida también cuenta: más sobre eso en [peso, pelo y músculos](../crece-el-pelo-peso-musculos-gta-6/).
+Muestra **fuerza, cardio y foco**, del **1 al 4**, la ventana de entrenamiento, la masa muscular, la grasa y el balance de calorías. Mira cuál tienes más baja y entrena esa. Si pierdes varias ventanas, **bajas de nivel**, según Dexerto. La comida también cuenta: más sobre eso en [peso, pelo y músculos](../crece-el-pelo-peso-musculos-gta-6/).
 
 ## Si los botones te cansan
 

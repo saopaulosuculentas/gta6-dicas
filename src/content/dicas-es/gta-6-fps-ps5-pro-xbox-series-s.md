@@ -66,6 +66,6 @@ Su analista jugó más de **50 horas** en la Pro sin notar caídas. Solo bajó a
 | **Sensibilidad de la cámara** | Súbela un poco, porque la cámara es lenta |
 | **120 Hz con VRR** | Actívalo en tu TV con Series X: disimula las caídas. En Series S ayuda menos |
 
-La profundidad de campo y el oscurecimiento de los bordes no se pueden cambiar. El resto del menú está en [los mejores ajustes](../mejores-ajustes-gta-6/).
+La profundidad de campo y el oscurecimiento de los bordes no se pueden cambiar. Lo que sí puedes bajar está en [¿se puede quitar la viñeta?](../quitar-vineta-bordes-oscuros-gta-6/). El resto del menú está en [los mejores ajustes](../mejores-ajustes-gta-6/).
 
 Si el juego se cierra solo, no es un problema de FPS: mira [qué hacer si GTA 6 se cierra o no abre](../gta-6-se-cierra-no-abre-solucion/).

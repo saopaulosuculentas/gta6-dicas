@@ -16,9 +16,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "15:03", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "0:13", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "5:53", data: "2026-11-20T02:40:14-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
+  - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-11-20T11:03:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Canhoto corrigido: além dos gatilhos, trocam de lado os analógicos e os botões de ombro (Beebom e Outsider Gaming)." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Entraram as opções de facilitar o fim da aba Jogabilidade (combate acessível, menos dano no carro, minigames simplificados, piloto automático), a velocidade de movimento e o Stand & Sprint (JuiceHead, BennyCentral, JorRaptor, MrRoflWaffles), mira travada para quem erra muito, bússola ligada e desfoque de movimento desligado. Link para a página de dificuldade." }
   - { data: "2026-11-19T16:21:00-03:00", nota: "Publicada como confirmada: os três esquemas de controle e a troca para unidades métricas aparecem no Thalera e no CKX. Menus conferidos nos quadros do vídeo do Thalera." }
 perguntas:
@@ -40,7 +43,7 @@ A primeira aba das configurações tem três esquemas:
 |---|---|
 | Padrão | Corre clicando o analógico esquerdo (L3). É o que vem ligado. |
 | Clássico | Corre no X (A no Xbox), como nos GTAs antigos. Muda vários botões. |
-| Canhoto | Igual ao padrão, mas atira no L2 em vez do R2. |
+| Canhoto | O padrão espelhado: trocam de lado os analógicos, os gatilhos e os botões de ombro. |
 
 Antes de escolher, dá para ver como cada esquema fica a pé, dentro do carro e em aeronave. O Thalera acha que quem jogou os GTAs anteriores pode preferir o clássico, mas ele usa o padrão. O CKX lembra que os botões ainda podem ser personalizados.
 
@@ -113,7 +116,7 @@ Assim o GPS e as informações do personagem passam a usar quilômetro e quilo. 
 
 ## Tela: brilho um pouco mais alto
 
-O CKX recomenda subir um pouco o **brilho** na aba Tela, porque a noite do GTA 6 é muito escura. Só não exagere, para a imagem não ficar estourada.
+O CKX recomenda subir um pouco o **brilho** na aba Tela, porque a noite do GTA 6 é muito escura. Só não exagere, para a imagem não ficar estourada. Se o que incomoda é a sombra nas bordas, veja [dá para tirar a vinheta?](../como-tirar-vinheta-borda-escura-gta-6/).
 
 O BennyCentral desliga o **desfoque de movimento** logo de cara. Sem ele, a imagem fica mais limpa quando você anda rápido.
 

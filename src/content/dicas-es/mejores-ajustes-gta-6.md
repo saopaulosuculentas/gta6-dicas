@@ -20,9 +20,12 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "5:53", data: "2026-11-20T02:40:14-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "0:12", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6 | Dicas, truques e mais", minuto: "3:10", data: "2026-11-18T18:18:15-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-controls/", titulo: "GTA 6 Controls for All PS5 and Xbox Button Layouts", data: "2026-11-30T01:49:41-03:00" }
+  - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-22T21:13:00-03:00"
+atualizado_em: "2026-12-22T23:25:00-03:00"
 historico:
+  - { data: "2026-12-22T23:25:00-03:00", nota: "Esquema para zurdos corregido: también cambian de lado los sticks y los botones superiores (Beebom y Outsider Gaming)." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español, con los ajustes de las versiones en portugués y en inglés" }
 perguntas:
   - { p: "¿Cuál es la mejor puntería en GTA 6?", r: "Partial, según Thalera: acerca la mira al objetivo sin fijarla, y así es más fácil dar tiros no letales, como en la pierna. Si pierdes los tiroteos, BennyCentral recomienda Lock-on." }
@@ -44,7 +47,7 @@ La primera pestaña tiene tres esquemas:
 |---|---|
 | Estándar | Corres presionando la palanca izquierda (L3). Es el que viene activado. |
 | Clásico (Classic) | Corres con X (A en Xbox), como en los GTA anteriores. Cambia varios botones. |
-| Zurdo | Igual que el estándar, pero disparas con L2 en vez de R2. |
+| Zurdo | El estándar en espejo: cambian de lado los sticks, los gatillos y los botones superiores. |
 
 Antes de elegir puedes ver cómo queda cada uno a pie, en auto y en aeronaves. Thalera y BennyCentral creen que quien viene de los GTA anteriores puede preferir [el clásico](../controles-clasicos-gta-5-en-gta-6/), aunque Thalera usa el estándar. CKX recuerda que además puedes personalizar los botones. La lista completa está en [controles de GTA 6](../controles-gta-6-botones-ps5-xbox/).
 
@@ -109,7 +112,7 @@ El GPS y los datos del personaje pasan a mostrarse en kilómetros y kilos.
 
 ## Pantalla y vibración
 
-- **Brillo:** CKX recomienda subirlo un poco, porque la noche de GTA 6 es muy oscura. No exageres, para que la imagen no se vea quemada.
+- **Brillo:** CKX recomienda subirlo un poco, porque la noche de GTA 6 es muy oscura. No exageres, para que la imagen no se vea quemada. Si lo que te molesta es la sombra de los bordes, mira [¿se puede quitar la viñeta?](../quitar-vineta-bordes-oscuros-gta-6/).
 - **Desenfoque de movimiento (motion blur):** BennyCentral lo apaga enseguida. Sin él se ve más limpio cuando vas rápido.
 - **Vibración:** déjala activada. BennyCentral suele jugar sin ella, pero aquí una vibración fuerte a pie avisa que hay algo cerca para escanear, como una obra de arte. Mantén la **cruceta hacia arriba** para abrir WAiNK It y mira alrededor.
 

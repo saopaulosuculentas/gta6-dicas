@@ -85,4 +85,4 @@ PC Gamer cronometró **4 minutos y 18 segundos** en un hidroavión Mammoth Dodo,
 
 ## Para ubicarte en el mapa
 
-El mapa del juego te deja marcar destinos y encontrar tiendas y misiones desde su índice. Y si no quieres manejar tanto, mira cómo funciona el [viaje rápido](../viaje-rapido-gta-6/).
+El mapa del juego te deja marcar destinos y encontrar tiendas y misiones desde su índice. ¿Quieres saber qué hay más allá del agua? Lo probaron en barco: [qué pasa en el límite del mapa](../limite-del-mapa-gta-6/). Y si no quieres manejar tanto, mira cómo funciona el [viaje rápido](../viaje-rapido-gta-6/).

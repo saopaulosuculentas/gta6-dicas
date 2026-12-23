@@ -74,4 +74,5 @@ Unlike Chapter 1, this time **your money and your car come with you** to Vice Ci
 ## See also
 
 - [Moses drop-off locations](../gta-6-moses-drop-off-locations/)
+- [What to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/)
 - [GTA 6 safe codes: the fixed ones and how to find the rest](../gta-6-safe-codes/)

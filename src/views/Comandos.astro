@@ -1,0 +1,233 @@
+---
+// Localizador de botões: a pessoa busca uma ação (ou aperta um botão do controle desenhado) e vê o comando
+// no PS5 ou no Xbox, no esquema padrão ou no clássico. Dados: src/data/controles.json. Sem JavaScript, a lista aparece inteira.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Passos from '../components/Passos.astro';
+import { u, linkSlug } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_COMANDOS, ROTAS_TREINO, ROTAS_SENHAS } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+import { COMANDOS, botoesDe, limpa, notaXbox } from '../lib/comandos';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+
+// guia ligado a cada comando, na língua da página (sem tradução, o comando fica sem link)
+const lista = lang === 'pt' ? await getCollection('dicas') : lang === 'en' ? await getCollection('dicasEn') : await getCollection('dicasEs');
+const guia = (slug: string | null) => {
+  if (!slug) return null;
+  const d = lista.find((x) => (lang === 'pt' ? x.id : (x.data as { pt?: string }).pt) === slug);
+  return d ? linkSlug(d.id, lang) : null;
+};
+const GRUPOS = [
+  { id: 'a-pe', nome: L({ pt: 'A pé', en: 'On foot', es: 'A pie' }) },
+  { id: 'combate', nome: L({ pt: 'Armas e combate', en: 'Guns and combat', es: 'Armas y combate' }) },
+  { id: 'luta', nome: L({ pt: 'Luta sem arma', en: 'Hand-to-hand fighting', es: 'Pelea sin armas' }) },
+  { id: 'carro', nome: L({ pt: 'Carro e moto', en: 'Cars and bikes', es: 'Auto y moto' }) },
+  { id: 'aereo', nome: L({ pt: 'Helicóptero e avião', en: 'Helicopters and planes', es: 'Helicóptero y avión' }) },
+  { id: 'agua', nome: L({ pt: 'Na água', en: 'In the water', es: 'En el agua' }) },
+  { id: 'casal', nome: L({ pt: 'Jason e Lucia juntos', en: 'Jason and Lucia together', es: 'Jason y Lucia juntos' }) },
+  { id: 'celular-e-menus', nome: L({ pt: 'Celular, mapa e menus', en: 'Phone, map and menus', es: 'Celular, mapa y menús' }) },
+].map((g) => ({ ...g, itens: COMANDOS.filter((c) => c.grupo === g.id) })).filter((g) => g.itens.length);
+const total = GRUPOS.reduce((n, g) => n + g.itens.length, 0);
+if (total !== COMANDOS.length) throw new Error('controles.json tem comando com grupo desconhecido');
+
+const PAD: { id: string; ps: string; xb: string; nome?: string }[][] = [
+  [{ id: 'l2', ps: 'L2', xb: 'LT' }, { id: 'l1', ps: 'L1', xb: 'LB' }, { id: 'r1', ps: 'R1', xb: 'RB' }, { id: 'r2', ps: 'R2', xb: 'RT' }],
+  [{ id: 'cima', ps: '↑', xb: '↑', nome: L({ pt: 'Direcional para cima', en: 'D-pad up', es: 'Cruceta arriba' }) }, { id: 'baixo', ps: '↓', xb: '↓', nome: L({ pt: 'Direcional para baixo', en: 'D-pad down', es: 'Cruceta abajo' }) }, { id: 'esquerda', ps: '←', xb: '←', nome: L({ pt: 'Direcional para a esquerda', en: 'D-pad left', es: 'Cruceta a la izquierda' }) }, { id: 'direita', ps: '→', xb: '→', nome: L({ pt: 'Direcional para a direita', en: 'D-pad right', es: 'Cruceta a la derecha' }) }],
+  [{ id: 'quadrado', ps: '□', xb: 'X', nome: L({ pt: 'Quadrado, ou X no Xbox', en: 'Square, or X on Xbox', es: 'Cuadrado, o X en Xbox' }) }, { id: 'triangulo', ps: '△', xb: 'Y', nome: L({ pt: 'Triângulo, ou Y no Xbox', en: 'Triangle, or Y on Xbox', es: 'Triángulo, o Y en Xbox' }) }, { id: 'circulo', ps: '○', xb: 'B', nome: L({ pt: 'Círculo, ou B no Xbox', en: 'Circle, or B on Xbox', es: 'Círculo, o B en Xbox' }) }, { id: 'cruz', ps: '✕', xb: 'A', nome: L({ pt: 'X, ou A no Xbox', en: 'X, or A on Xbox', es: 'X, o A en Xbox' }) }],
+  [{ id: 'l3', ps: 'L3', xb: 'LS' }, { id: 'r3', ps: 'R3', xb: 'RS' }, { id: 'touchpad', ps: L({ pt: 'Touchpad', en: 'Touchpad', es: 'Panel táctil' }), xb: L({ pt: 'Visualização', en: 'View', es: 'Vista' }) }, { id: 'options', ps: 'Options', xb: 'Menu' }],
+];
+const usados = new Set(COMANDOS.flatMap((c) => [...c.passos, ...(c.xbox_passos ?? []), ...(c.classico ?? [])].flatMap((p) => p.botoes)));
+
+const titulo = L({ pt: 'Comandos do GTA 6: ache o botão certo', en: 'GTA 6 Button Finder', es: 'Comandos de GTA 6: encuentra el botón' });
+const tituloSeo = L({ pt: 'Comandos do GTA 6: todos os botões no PS5 e no Xbox', en: 'GTA 6 Button Finder: Every PS5 and Xbox Command', es: 'Comandos de GTA 6: todos los botones de PS5 y Xbox' });
+const descricao = L({
+  pt: `Digite o que quer fazer e veja o botão: ${total} comandos do GTA 6 no PS5 e no Xbox, a pé, no carro, na luta e voando, no esquema padrão e no clássico.`,
+  en: `Type what you want to do and get the button: ${total} GTA 6 commands for PS5 and Xbox, on foot, driving, fighting and flying, Default or Classic layout.`,
+  es: `Escribe lo que quieres hacer y mira el botón: ${total} comandos de GTA 6 en PS5 y Xbox, a pie, en auto, en peleas y volando, en estándar o clásico.`,
+});
+const perguntas = [
+  { p: L({ pt: 'O que muda no esquema clássico?', en: 'What changes in the Classic layout?', es: '¿Qué cambia en el esquema clásico?' }), r: L({
+    pt: 'A pé, quatro botões trocam de lugar: correr vai para X (A no Xbox), pular e escalar para quadrado (X), brigar para círculo (B) e agachar para L3 (LS). No carro e na água mudam outros, como o farol: ligue o Clássico no alto da página para ver cada um. A troca fica na primeira aba das configurações.',
+    en: 'On foot, four buttons move: running goes to X (A on Xbox), jumping and climbing to Square (X), fighting to Circle (B) and crouching to L3 (LS). A few more change in cars and in the water, like the headlights: switch to Classic at the top of this page to see them all. You can switch in the first tab of the settings.',
+    es: 'A pie, cuatro botones cambian de lugar: correr pasa a X (A en Xbox), saltar y escalar a Cuadrado (X), pelear a Círculo (B) y agacharte a L3 (LS). En el auto y en el agua cambian otros, como las luces: elige Clásico arriba para verlos todos. Se cambia en la primera pestaña de los ajustes.' }) },
+  { p: L({ pt: 'Dá para mudar botão por botão no GTA 6?', en: 'Can you remap buttons in GTA 6?', es: '¿Se puede cambiar botón por botón en GTA 6?' }), r: L({
+    pt: 'Dentro do jogo, não. Você escolhe entre três esquemas prontos nas configurações: Padrão, Clássico e Canhoto. No PS5, dá também para usar o touchpad como câmera.',
+    en: 'Not inside the game. You pick one of three ready-made layouts in the settings: Default, Classic or Left-handed. On PS5 you can also set the touchpad to control the camera.',
+    es: 'Dentro del juego, no. Eliges entre tres esquemas listos en los ajustes: Estándar, Clásico y Zurdo. En PS5 también puedes usar el panel táctil como cámara.' }) },
+];
+const controles = guia('controles-gta-6-o-que-mudou');
+const classicos = guia('controles-classicos-gta-5-no-gta-6');
+const ajustes = guia('melhores-configuracoes-gta-6');
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_COMANDOS, titulo, perguntas)} alternativa={alternativas(ROTAS_COMANDOS)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Comandos', en: 'Button finder', es: 'Comandos' })} titulo={titulo}>
+    {L({ pt: 'Escreva o que quer fazer, como "curar", "voadora" ou "buzina". Ou toque num botão do controle para ver tudo o que ele faz.', en: 'Type what you want to do, like "heal", "dropkick" or "horn". Or tap a button on the controller to see everything it does.', es: 'Escribe lo que quieres hacer, como "curar", "patada" o "bocina". O toca un botón del control para ver todo lo que hace.' })}
+  </CabecaFerramenta>
+  <main class="miolo comandos" data-comandos data-console="ps5" data-esquema="padrao">
+    <section class="comandos__painel" data-painel hidden aria-label={L({ pt: 'Filtros', en: 'Filters', es: 'Filtros' })}>
+      <input class="busca" type="search" data-busca autocomplete="off" placeholder={L({ pt: 'O que você quer fazer?', en: 'What do you want to do?', es: '¿Qué quieres hacer?' })} aria-label={L({ pt: 'Buscar comando', en: 'Search commands', es: 'Buscar comando' })} />
+      <div class="comandos__trocas">
+        <div class="troca" role="group" aria-label="Console">
+          <button type="button" data-qual="ps5" aria-pressed="true">PS5</button>
+          <button type="button" data-qual="xbox" aria-pressed="false">Xbox</button>
+        </div>
+        <div class="troca" role="group" aria-label={L({ pt: 'Esquema de controle', en: 'Control layout', es: 'Esquema de control' })}>
+          <button type="button" data-modo="padrao" aria-pressed="true">{L({ pt: 'Padrão', en: 'Default', es: 'Estándar' })}</button>
+          <button type="button" data-modo="classico" aria-pressed="false">{L({ pt: 'Clássico', en: 'Classic', es: 'Clásico' })}</button>
+        </div>
+      </div>
+      <div class="comandos__pad" role="group" aria-label={L({ pt: 'O que este botão faz?', en: 'What does this button do?', es: '¿Qué hace este botón?' })}>
+        {PAD.map((l) => <div>{l.filter((b) => usados.has(b.id)).map((b) => <button type="button" data-botao={b.id} aria-pressed="false" aria-label={b.nome} title={b.nome}><span class={`so-ps${"□△○✕".includes(b.ps) ? " forma" : ""}`}>{b.ps}</span><span class="so-xb">{b.xb}</span></button>)}</div>)}
+      </div>
+      <p role="status"><b data-n>{total}</b> <span data-pl>{L({ pt: 'comandos.', en: 'commands.', es: 'comandos.' })}</span><span data-sg hidden>{L({ pt: 'comando.', en: 'command.', es: 'comando.' })}</span> {L({ pt: 'L3 e R3 (LS e RS) são o clique dos analógicos.', en: 'L3 and R3 (LS and RS) mean clicking the sticks in.', es: 'L3 y R3 (LS y RS) son el clic de los sticks.' })} <button type="button" data-limpar hidden>{L({ pt: 'Limpar', en: 'Clear', es: 'Limpiar' })}</button></p>
+    </section>
+
+    {GRUPOS.map((g, i) => (
+      <>
+        <section class="comandos__grupo" data-grupo aria-labelledby={`g-${g.id}`}>
+          <h2 id={`g-${g.id}`}>{g.nome}</h2>
+          <ul>
+            {g.itens.map((c) => {
+              const xp = c.xbox_passos ?? c.passos;
+              const cp = c.classico ?? c.passos;
+              const xc = c.xbox_classico ?? (c.classico ? c.classico : xp);
+              const href = guia(c.guia);
+              return (
+                <li id={c.id} data-item data-t={' ' + limpa([c.acao[lang], c.nota?.[lang] ?? '', g.nome, ...c.busca[lang]].join(' '))} data-bp={botoesDe(c.passos)} data-bc={botoesDe(cp)}>
+                  <div class="comandos__acao">
+                    <h3>{c.acao[lang]}</h3>
+                    {c.nota && (notaXbox(c.nota[lang]) === c.nota[lang] ? <p>{c.nota[lang]}</p> : <><p class="so-ps">{c.nota[lang]}</p><p class="so-xb">{notaXbox(c.nota[lang])}</p></>)}
+                    {(href || c.status !== 'confirmado') && <p>{c.status !== 'confirmado' && <span class="comandos__duvida">{L({ pt: 'Em verificação', en: 'Not confirmed yet', es: 'En verificación' })}</span>}{href && <a href={href} aria-label={`${L({ pt: 'Ver o guia', en: 'Read the guide', es: 'Ver la guía' })}: ${c.acao[lang]}`}>{L({ pt: 'Ver o guia', en: 'Read the guide', es: 'Ver la guía' })}</a>}</p>}
+                  </div>
+                  <div class="comandos__botoes">
+                    <div class="v v--ps v--padrao"><em>PS5</em><Passos lang={lang} console="ps5" passos={c.passos} /></div>
+                    <div class="v v--xb v--padrao"><em>Xbox</em><Passos lang={lang} console="xbox" passos={xp} /></div>
+                    {c.classico && <div class="v v--ps v--classico"><em>PS5, {L({ pt: 'clássico', en: 'Classic', es: 'clásico' })}</em><Passos lang={lang} console="ps5" passos={cp} /></div>}
+                    {c.classico && <div class="v v--xb v--classico"><em>Xbox, {L({ pt: 'clássico', en: 'Classic', es: 'clásico' })}</em><Passos lang={lang} console="xbox" passos={xc} /></div>}
+                    {c.classico_incerto && <p class="comandos__incerto">{L({ pt: 'Ainda não confirmamos este comando no Clássico.', en: 'We haven’t confirmed this one on the Classic layout yet.', es: 'Aún no confirmamos este comando en el Clásico.' })}</p>}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+        {i === 1 && <Anuncio formato="artigo" />}
+      </>
+    ))}
+    <p class="comandos__nada" data-nada hidden>{L({ pt: 'Nenhum comando com essa busca. Tente outra palavra ou limpe o filtro.', en: 'No commands match. Try another word or clear the filter.', es: 'Ningún comando con esa búsqueda. Prueba otra palabra o limpia el filtro.' })}</p>
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Perguntas sobre os controles', en: 'Questions about the controls', es: 'Preguntas sobre los controles' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <h2>{L({ pt: 'Continue daqui', en: 'Where to go next', es: 'Sigue desde aquí' })}</h2>
+      <ul>
+        {controles && <li><a href={controles}>{L({ pt: 'O que mudou nos controles do GTA 6', en: 'GTA 6 controls explained', es: 'Qué cambió en los controles de GTA 6' })}</a></li>}
+        {classicos && <li><a href={classicos}>{L({ pt: 'Como voltar aos controles do GTA 5', en: 'How to get GTA 5 controls back', es: 'Cómo volver a los controles de GTA 5' })}</a></li>}
+        {ajustes && <li><a href={ajustes}>{L({ pt: 'Melhores configurações do GTA 6', en: 'Best GTA 6 settings', es: 'Mejores ajustes de GTA 6' })}</a></li>}
+        <li><a href={u(ROTAS_TREINO[lang])}>{L({ pt: 'Treine os códigos do jogo', en: 'Practice the game’s cheat codes', es: 'Practica los trucos del juego' })}</a></li>
+        <li><a href={u(ROTAS_SENHAS[lang])}>{L({ pt: 'Tabela de senhas e códigos', en: 'Codes and passwords table', es: 'Tabla de claves y códigos' })}</a></li>
+      </ul>
+    </section>
+  </main>
+</Base>
+
+<script>
+  const raiz = document.querySelector<HTMLElement>('[data-comandos]');
+  if (raiz) {
+    const limpa = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    const VAZIAS = new Set('a o as os de do da dos das no na em um uma com para por como que eu the to an in on of my how do i el la los las un una del al en y e me se'.split(' '));
+    const q = <T extends HTMLElement>(s: string) => raiz.querySelector<T>(s)!;
+    const itens = [...raiz.querySelectorAll<HTMLElement>('[data-item]')];
+    const grupos = [...raiz.querySelectorAll<HTMLElement>('[data-grupo]')];
+    const busca = q<HTMLInputElement>('[data-busca]');
+    let botao = '';
+    const marca = (sel: string, chave: string, v: string) => raiz.querySelectorAll<HTMLElement>(sel).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[chave] === v)));
+    const aplica = () => {
+      const todas = limpa(busca.value).split(' ').filter(Boolean);
+      const cheias = todas.filter((t) => !VAZIAS.has(t));
+      const termos = cheias.length ? cheias : todas;
+      const tem = (i: HTMLElement, t: string) => i.dataset.t!.includes(` ${t.length > 6 ? t.slice(0, -2) : t.length > 4 ? t.replace(/s$/, '') : t}`);
+      // primeiro o que tem todas as palavras; se nada tiver, o que tem alguma
+      const estrito = itens.some((i) => termos.every((t) => tem(i, t)));
+      const classico = raiz.dataset.esquema === 'classico';
+      let n = 0;
+      itens.forEach((i) => {
+        const usa = (classico ? i.dataset.bc! : i.dataset.bp!).split(' ');
+        const ok = (!termos.length || (estrito ? termos.every((t) => tem(i, t)) : termos.some((t) => tem(i, t)))) && (!botao || usa.includes(botao));
+        i.hidden = !ok; if (ok) n++;
+      });
+      grupos.forEach((g) => { g.hidden = !g.querySelector('[data-item]:not([hidden])'); });
+      q('[data-n]').textContent = String(n);
+      q('[data-pl]').hidden = n === 1;
+      q('[data-sg]').hidden = n !== 1;
+      q('[data-nada]').hidden = n > 0;
+      q('[data-limpar]').hidden = !termos.length && !botao;
+      marca('[data-botao]', 'botao', botao);
+    };
+    const console_ = (c: string) => { raiz.dataset.console = c; marca('[data-qual]', 'qual', c); };
+    const esquema = (m: string) => { raiz.dataset.esquema = m; marca('[data-modo]', 'modo', m); };
+    const guarda = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} };
+    try {
+      const c = localStorage.getItem('console'); if (c === 'xbox') console_(c);
+      if (localStorage.getItem('macetes-esquema') === 'classico') esquema('classico');
+    } catch {}
+    raiz.querySelectorAll<HTMLElement>('[data-qual]').forEach((b) => b.addEventListener('click', () => { console_(b.dataset.qual!); guarda('console', b.dataset.qual!); }));
+    raiz.querySelectorAll<HTMLElement>('[data-modo]').forEach((b) => b.addEventListener('click', () => { esquema(b.dataset.modo!); guarda('macetes-esquema', b.dataset.modo!); aplica(); }));
+    raiz.querySelectorAll<HTMLElement>('[data-botao]').forEach((b) => b.addEventListener('click', () => { botao = botao === b.dataset.botao ? '' : b.dataset.botao!; aplica(); }));
+    q('[data-limpar]').addEventListener('click', () => { botao = ''; busca.value = ''; aplica(); busca.focus(); });
+    busca.addEventListener('input', aplica);
+    q('[data-painel]').hidden = false;
+    raiz.classList.add('comandos--vivo');
+    aplica();
+  }
+</script>
+
+<style is:global>
+  .comandos__painel { display: grid; gap: 14px; padding: 18px; margin-bottom: 26px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); }
+  .comandos__painel[hidden], .comandos [data-item][hidden], .comandos__grupo[hidden] { display: none; }
+  .comandos__painel .busca { min-height: 52px; font-size: 1.1rem; background: var(--tinta); width: 100%; box-sizing: border-box; }
+  .comandos__trocas { display: flex; flex-wrap: wrap; gap: 10px; }
+  .comandos__trocas .troca button { min-height: 40px; padding-inline: 12px; }
+  .comandos__pad { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+  .comandos__pad > div { display: flex; gap: 6px; }
+  .comandos__pad button { min-width: 44px; min-height: 44px; padding: 0 11px; font: 700 1rem var(--f-corpo); color: var(--papel); background: var(--placa-2); border: 1px solid var(--linha); border-radius: 10px; cursor: pointer; }
+  .comandos__pad .forma { font-size: 1.45rem; line-height: 1; }
+  .comandos__pad button:hover { border-color: var(--ambar); }
+  .comandos__pad button[aria-pressed='true'] { background: var(--ambar); border-color: var(--ambar); color: var(--tinta); }
+  .comandos__painel p { margin: 0; color: var(--nevoa); }
+  .comandos__painel p b { color: var(--papel); }
+  .comandos__painel p button { min-height: 32px; margin-left: 8px; padding: 0 12px; font: 600 0.9rem var(--f-corpo); color: var(--papel); background: none; border: 1px solid var(--linha); border-radius: 8px; cursor: pointer; }
+  .comandos[data-console='ps5'] .so-xb, .comandos[data-console='xbox'] .so-ps { display: none; }
+  .comandos__grupo { margin-bottom: 30px; }
+  .comandos__grupo h2 { margin: 0 0 6px; }
+  .comandos__grupo ul { list-style: none; margin: 0; padding: 0; }
+  .comandos__grupo li { display: grid; gap: 10px 24px; padding: 14px 0; border-top: 1px solid var(--linha); scroll-margin-top: 90px; }
+  .comandos__grupo li:target { background: var(--placa); box-shadow: -14px 0 0 var(--placa), 14px 0 0 var(--placa); }
+  .comandos__acao h3 { margin: 0; font: 700 1.08rem/1.3 var(--f-corpo); letter-spacing: 0; text-transform: none; color: var(--papel); }
+  .comandos__acao p { margin: 3px 0 0; font-size: 0.94rem; line-height: 1.45; color: var(--nevoa); }
+  .comandos__acao a { color: var(--ambar); }
+  .comandos__duvida { display: inline-block; margin-right: 10px; padding: 1px 9px; font-size: 0.82rem; color: var(--ambar); border: 1px solid var(--ambar); border-radius: 99px; }
+  .comandos__botoes .v { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .comandos__botoes .v + .v { margin-top: 8px; }
+  .comandos__botoes em { font-style: normal; font-size: 0.82rem; color: var(--nevoa); min-width: 42px; }
+  .passos { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .passos__um { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .passos small { font-size: 0.92rem; color: var(--papel); }
+  .passos i { font-style: normal; font-weight: 700; color: var(--ambar); }
+  .passos b { color: var(--nevoa); }
+  .comandos__incerto { margin: 6px 0 0; font-size: 0.9rem; color: var(--ambar); }
+  .comandos:not([data-esquema='classico']) .comandos__incerto { display: none; }
+  .comandos--vivo .comandos__botoes em { display: none; }
+  .comandos--vivo .comandos__botoes .v { margin-top: 0; }
+  .comandos--vivo[data-console='ps5'] .v--xb, .comandos--vivo[data-console='xbox'] .v--ps { display: none; }
+  .comandos--vivo[data-esquema='padrao'] .v--classico { display: none; }
+  .comandos--vivo[data-esquema='classico'] .comandos__botoes:has(.v--classico) .v--padrao { display: none; }
+  @media (min-width: 760px) { .comandos__grupo li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; } }
+</style>

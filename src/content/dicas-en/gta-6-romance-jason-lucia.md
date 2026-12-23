@@ -65,7 +65,7 @@ You can lose points too. It didn't happen often in PC Gamer's run, and these wer
 
 Rockstar's advice is that a strong relationship needs both sides. Be good to Lucia while you play as Jason, and be good to Jason while you play as Lucia. PC Gamer's writer finished the story at 4/4 after spending almost the same amount of time with each character.
 
-They each have solo missions, storylines and activities, and some of those are required. You can spend long stretches with one character. Just check in with your partner now and then, answer their texts, and switch over every so often.
+They each have solo missions, storylines and activities, and some of those are required. You can spend long stretches with one character. Just check in with your partner now and then, answer their texts, and switch over every so often. Not sure how? See [how to switch characters](../gta-6-how-to-switch-characters/).
 
 ## What you get out of it
 

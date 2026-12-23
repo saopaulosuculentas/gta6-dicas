@@ -112,10 +112,10 @@ Segundo o RageGamingVideos, tirar **ouro em todos os desafios** dos dois estande
 | Estande | Ouros | Prêmio |
 |---|---|---|
 | **Griffin**, a noroeste de Vice City | 18 (3 níveis por desafio) | Foco máximo maior e a **Pocketblast DSG**, uma SMG tática com luneta e silenciador, à venda na loja do estande |
-| **Rogers Ranch**, a nordeste de Port Gellhorn | 24 (4 níveis por desafio) | Foco máximo maior e o fuzil **Nightmare KZ-59**, com pintura de zumbi |
+| **Rodgers Ranch**, a nordeste de Port Gellhorn | 24 (4 níveis por desafio) | Foco máximo maior e o fuzil **Nightmare KZ-59**, com pintura de zumbi |
 | **Os dois juntos** | 42 | O **Hillinger M306 TMR**, versão de elite do rifle tático, que ele considera o melhor do jogo |
 
-Dicas do canal: compre a arma e coloque o **maior pente** possível, porque recarregar é o que mais faz perder ouro. Beba **refrigerante** entre as tentativas para encher o foco (no Griffin, a máquina do prédio principal vende). No Rogers Ranch, acertar sem errar sobe um **combo**: use o foco logo no começo. Os nomes das armas foram conferidos na tela do jogo.
+Dicas do canal: compre a arma e coloque o **maior pente** possível, porque recarregar é o que mais faz perder ouro. Beba **refrigerante** entre as tentativas para encher o foco (no Griffin, a máquina do prédio principal vende). No Rodgers Ranch, acertar sem errar sobe um **combo**: use o foco logo no começo. Os nomes das armas foram conferidos na tela do jogo.
 
 ## 8. Mill Station Radar Base: vida máxima
 

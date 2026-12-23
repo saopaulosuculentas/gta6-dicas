@@ -72,4 +72,4 @@ There is hardly any traffic on the water, so a boat on auto drive gets there fas
 
 In a police car with the **siren on**, auto drive moves more freely through traffic, though it still sticks to the rules where it can, according to JuiceHead. Milo tested the siren while driving himself: the cars ahead and a group of people in his path moved aside.
 
-For more controls the game never explains, like flipping your car back over and listening to the radio on foot, see [GTA 6 hidden features](../gta-6-hidden-features/). New to the game? Start with the [beginner tips](../gta-6-beginner-tips/).
+Every driving button is in [GTA 6 controls for PS5 and Xbox](../gta-6-controls-ps5-xbox/). For more controls the game never explains, like flipping your car back over and listening to the radio on foot, see [GTA 6 hidden features](../gta-6-hidden-features/). New to the game? Start with the [beginner tips](../gta-6-beginner-tips/).
