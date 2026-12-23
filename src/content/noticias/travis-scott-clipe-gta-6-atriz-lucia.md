@@ -1,8 +1,8 @@
 ---
-titulo: "Travis Scott anuncia clipe de música do GTA 6 com a atriz que faz a Lucia"
-titulo_seo: "Travis Scott: clipe do GTA 6 com a atriz da Lucia"
-descricao_seo: "Travis Scott mostrou a prévia do clipe de Burn This Sh*t Down, do GTA 6, com Manni L. Perez, a Lucia. A estreia no YouTube é às 17h de 23 de dezembro."
-resumo: "O clipe de \"Burn This Sh*t Down\", música do GTA 6, tem Travis Scott e Manni L. Perez, a Lucia do jogo. A estreia no YouTube está marcada para 23 de dezembro, às 17h de Brasília."
+titulo: "Travis Scott lança clipe de música do GTA 6 com a atriz que faz a Lucia"
+titulo_seo: "Travis Scott lança clipe do GTA 6 com a atriz da Lucia"
+descricao_seo: "Saiu o clipe de Burn This Sh*t Down, música do GTA 6, com Travis Scott e Manni L. Perez, a Lucia. Tem 5min22s: veja o que aparece e onde assistir."
+resumo: "O clipe de \"Burn This Sh*t Down\", música do GTA 6, estreou em 23 de dezembro com Travis Scott e Manni L. Perez, a Lucia do jogo."
 tipo: noticia
 assunto: gta-6
 fontes:
@@ -13,29 +13,38 @@ fontes:
   - { tipo: site, canal: "NME", url: "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830", titulo: "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Sh*t Down' music video", data: "2026-12-23T13:41:52-03:00" }
   - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T14:36:27-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T16:46:00-03:00"
+atualizado_em: "2026-12-23T17:12:00-03:00"
 historico:
+  - { data: "2026-12-23T17:12:00-03:00", nota: "O clipe estreou às 17h de Brasília no canal oficial do Travis Scott. Texto atualizado com o que aparece no vídeo." }
   - { data: "2026-12-23T16:46:00-03:00", nota: "A estreia apareceu no canal oficial do cantor no YouTube, marcada para as 17h de Brasília de hoje." }
 perguntas:
-  - { p: "Quando sai o clipe do Travis Scott com a Lucia do GTA 6?", r: "Em 23 de dezembro de 2026, às 17h de Brasília, segundo a estreia marcada no canal oficial do Travis Scott no YouTube." }
-  - { p: "O clipe é oficial da Rockstar?", r: "Ninguém disse. O anúncio partiu do cantor e da atriz, e a publicação dela não diz se a Rockstar participou, segundo a GTA BOOM." }
+  - { p: "Onde assistir ao clipe do Travis Scott com a Lucia do GTA 6?", r: "No canal oficial do Travis Scott no YouTube. Ele estreou em 23 de dezembro de 2026, às 17h de Brasília, e tem 5min22s." }
+  - { p: "O clipe é oficial da Rockstar?", r: "É oficial do cantor. O título cita o álbum do GTA 6, mas a descrição do vídeo não menciona a Rockstar, e não achamos comentário da empresa." }
 ---
 
-**Travis Scott vai lançar um clipe para "Burn This Sh\*t Down", uma das músicas dele no GTA 6, e quem contracena com ele é Manni L. Perez, a atriz que interpreta a Lucia.** A prévia saiu no Instagram em 22 de dezembro, e a estreia do vídeo completo está marcada para esta quarta, dia 23, às 17h de Brasília, no canal oficial do cantor no YouTube.
+**Saiu o clipe de "Burn This Sh\*t Down", uma das músicas do Travis Scott no GTA 6, e quem contracena com ele é Manni L. Perez, a atriz que interpreta a Lucia.** O vídeo estreou nesta quarta, 23 de dezembro, às 17h de Brasília, [no canal oficial do cantor no YouTube](https://www.youtube.com/watch?v=vpx3xSFXfSo). A prévia tinha saído no Instagram um dia antes.
 
-## O que aparece na prévia
+## O que aparece no clipe
 
-São cerca de 70 segundos. Segundo a BBC, o cantor abre chamando a atriz de "Lu", e depois vêm estradas, palmeiras, um helicóptero e viaturas com a luz acesa, num clima bem parecido com o de Leonida. A publicação passou de 1,5 milhão de curtidas. A NME conta que a dupla circula por Miami e lida com a polícia e o crime.
+São **5min22s**, com cara de filme de crime:
+
+- Começa com fogo e uma ligação entre os dois. Ela está machucada, com sangue na roupa.
+- Depois vêm uma oficina, dinheiro contado na mesa, armas e carros de polícia à noite. Uma das cenas dela imita câmera de segurança de loja.
+- No fim, um carro explode e os dois encaram a câmera.
+
+É ator de verdade o tempo todo: nos quadros que vimos não aparece imagem do jogo. O vídeo tem violência e sangue.
+
+A prévia de cerca de 70 segundos já passava de 1,5 milhão de curtidas, segundo a BBC, e nela o cantor chama a atriz de "Lu".
 
 ## Ele faz o papel do Jason?
 
 É o que parece, de acordo com o Notebookcheck, e foi isso que rendeu piada no Reddit: parte dos fãs queria ver Dylan Rourke, o ator que faz o Jason no jogo. **O cantor e a atriz não explicaram os papéis.** A GTA BOOM lembra que a legenda de Manni L. Perez não diz se ela aparece como Lucia ou como ela mesma.
 
-## O que ainda falta saber
+## A Rockstar participou?
 
-- **Participação da Rockstar:** não achamos comentário da empresa, e o anúncio da atriz também não esclarece.
+Não dá para afirmar. O título do vídeo diz que a música é do álbum do GTA 6, mas a descrição não cita a empresa, e não achamos comentário dela.
 
-Cuidado com vídeo de outras contas com "oficial" no título: há vários no YouTube, e os de **1min11** têm a mesma duração da prévia, não de uma música inteira. O verdadeiro é [o do canal do Travis Scott](https://www.youtube.com/watch?v=vpx3xSFXfSo).
+Cuidado com vídeo de outras contas com "oficial" no título: antes da estreia já havia vários no YouTube, e os de **1min11** têm a mesma duração da prévia. O completo é o do canal do cantor.
 
 ## A trilha que virou sucesso
 

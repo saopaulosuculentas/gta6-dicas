@@ -63,7 +63,7 @@ Transcrições em `agente/trechos/feitos/`.
 - Bases BURG: só a Facility 1 tem cofre conferido (80085). Em 17/12 a busca na web não achou código para a 4ª e a 5ª em site da lista de imprensa (os guias que aparecem só dão a 1ª, e um deles diz que só a 1ª tem cofre). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
 - Selkie Hole: o número de meteoritos diverge (ShaunStatic 5, The Meg and Mo Show 8). Postmode `dYEn8IYW320` não gerou texto.
 - MrDalekJD `hzoLNz2vBis` (1 canal): jato do Fatal Incursion e memorial dos palhaços em Key Lento, cidade submersa "Atlantis" em Leonida Bay, faca na gaiola do tubarão.
-- Pfister Comet "Gentrifier" depois do ovo da torre de rádio e laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios); "gliding man" das torres de vigia de Lummox com código num bilhete (Jaac, sem número).
+- Laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios); "gliding man" das torres de vigia de Lummox com código num bilhete (Jaac, sem número).
 - HarryNinetyFour `pvjbP5wPoDs` (sem legenda) não terminou de transcrever.
 
 ## Sobrou da rodada de 17/12
@@ -118,14 +118,13 @@ Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spid
 - Missão "Locate Underwater Meteorite" (Robbin Rams `zyWszhA3Upw`): ninguém mostrou o fim.
 - Gloriana Key 4567: três buscas em 23/12 e nenhum vídeo que mostre. Só reabrir com fonte nova.
 - Balão Thicc Herbie some depois do furacão e vira notícia no celular (GosuNoob `TEuPK6t4el8`). Ritual do armazém de Capri dá +5% de cardio e o troféu Truth is Out There (TheGamingRevolution `YWxcSDKsgko`). 1 canal cada.
-- Grotti Dolce Vita RSX em Vespucci Island e Stinger RSX no caminhão do Gelhorn Raceway (Boozineh `BRrGYFouNTo`): 1 canal.
 - Controles escondidos (NIXNE `xy9_bIGlG8Q`): dá página de dicas se aparecer 2ª fonte.
 - Capítulo do avião do Pete: resolvido na conferência de 22/12. É o capítulo 4 (PowerPyx e PC Gamer). O AltChar não está no sites.json: não usar como fonte.
 
 ## Sobras da rodada de 22/12/2026 (21h30)
 
 - Trocar as imagens oficiais por quadros quando der: cidade submersa (hzoLNz2vBis, 26:18 a 27:55) e jato da Cellerica (vkG_s3hidVw, 1:01).
-- Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), dicas de roubo do Dunk (PowerPyx 7/12, 1 fonte), presente do Moses (PowerPyx, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
+- Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
 - Descartado: espalhador de esterco em joalheria (o próprio GamesRadar+ chama de falha do jogo).
 
 ## Sobrou da rodada de 23/12 (01h15 a 01h47 de Brasília)
@@ -163,7 +162,7 @@ Entregue em `agente/trabalho/novos13` (vale depois de publicado): onde está o R
 - Prêmios de 10 e 50 cestas (boné e tatuagens): só o TrophyDork `rZo_tGE0318`. Falta 2ª fonte.
 - SFB 1000 numa casa de Capri: o TheGigaDad achou (6:24), o Saintsfan encontrou uma Alvino no mesmo lugar. Conferir antes de publicar.
 - KD's SFB 1000: o PowerPyx libera depois de todas as missões do Dre'Quan; o All Things How, depois de Photo/Shoot. O guia segue o segundo e avisa do primeiro.
-- Motos: Crushed Velvet Double-T, Smokescreen e Memorial Sanchez sem ficha no Dexerto; conferir se alguma passa de 7,6. Sunset Sanchez (8,1 na terra) só com o TheGigaDad `5ohZsWQumKU` 12:11.
+- Motos: o local da Crushed Velvet Double-T, da Smokescreen e da Memorial Sanchez já está na lista dos 281 (novos17); falta só a velocidade, sem ficha no Dexerto (conferir se alguma passa de 7,6). Sunset Sanchez (8,1 na terra) só com o TheGigaDad `5ohZsWQumKU` 12:11.
 - Cestas: a divisão por condado (18, 49, 14, 14 e 5) é só do PowerPyx, e os botões, do All Things How. Falta 2ª fonte.
 - Marombeiro: o nome D-Bag, a Shore Drive e o "não oferece de novo" seguem só com o MrBossFTW.
 - Pistas de 1 canal: foco mostra dados do inimigo (KhrazeGaming `ybLS7j-i50U` 0:15; o MrRoflWaffles `eIwEkz-vkj4` 8:20 explica diferente); máquina do táxi no capítulo 4 (MrRoflWaffles 1:44).
@@ -206,3 +205,19 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 - Mapa: faltam 13 das 14 vans de drone e as 35 lojas de Smash 'n' Grab.
 - Recarregar no esquema Clássico: ainda não conferido.
 - The Tab de 15/12 sobre roupa de NPC copia o gtafits: não usar.
+
+## Sobrou da rodada de 23/12 (16h20)
+
+Entregue em `agente/trabalho/novos17` (vale depois de publicado): lista dos 281 carros Standout, escolhas e consequências, Piccia Furia, pontes e knife flights, tatuagem igual do casal e dicas de roubo do Dunk, em PT, EN e ES. Fechados: Dunk (são 4 lugares: o PowerPyx esquece o posto 247, os outros esquecem o Starlet), presente do Moses (é o Moses' Sultan, já na página das entregas), Dolce Vita RSX (Vespucci Island) e Status RSX no guincho do Gellhorn Raceway (PowerPyx e AlcastHQ).
+
+- **Speedrun muda rápido:** em 23/12, 19:51 UTC, o recorde era 19:46:21 (HazelPietro, sem pular missões) e 19:50:23 (EBen, pulando missões), lidos na API do speedrun.com. O GameRant só traz o antigo, 21:38:14. Quando a notícia `gta-6-speedrun-recorde-menos-de-20-horas` estiver no ar, ligar no parágrafo do recorde das 3 páginas de duração.
+- Standout com local em uma lista só (nota 2 da página): Circles of Hell Youga, Donk Versus, Crushed Velvet Double-T, Beast Chino, Dogfight FCR, Sal's Chino e Gentrifier Comet. Um vídeo de cada fecha.
+- Standout com local divergente (nota 1): Anarchist Dominator, Cultist Nightblade, Diamond Jubilee, Murica Dominator, Pink Licorice Astron, Venomous Marshall, e se a Tropical Manchez é mesmo só da Ultimate.
+- US$ 10 mil por poupar o Arnold: GAMES.GG e TechWiser afirmam, o VeyronGTA procurou e não achou gravação. Falta um vídeo.
+- Dobbs e o tubarão (Island Dreams) aumentarem a barra de foco: só o VeyronGTA `Sd7-rTfqacw` 4:06. Com 2ª fonte, entra em vida, fôlego e foco.
+- Dar US$ 5.000 à Lorena (Mami Knows Best) sobe a relação: só o TechWiser.
+- Tatuagem igual: o nível 4 de relação é só do Dexerto.
+- Pontes: falta o lugar exato de cada hangar com o Lapwing Mallard (Kelly e Leonard) e os pontos no mapa. Vídeos longos sem transcrição: 100% Guides `CY8t7eZpnno`, HarryNinetyFour `7zMhqqJnuEE`, PowerPyx `hj31Dm1o3EM`.
+- Ainda sem página: cenas secretas do casal (Dexerto, 1 fonte), passar item ao parceiro (PowerPyx), prédios em que dá para entrar (Dexerto).
+- Mapa: os três pontos da Furia e o trailer do Dunk podem virar ponto (falta medir).
+- O `--teste` do aplicar_lote.py não confere o limite de 160 letras da `descricao_seo` nem os 95 do título. `agente/trabalho/novos17/tmp/checa.py` confere links, datas e palavras; o tamanho está em `tmp/comum.py`.
