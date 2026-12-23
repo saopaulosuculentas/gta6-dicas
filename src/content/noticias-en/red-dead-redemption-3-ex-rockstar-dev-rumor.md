@@ -8,8 +8,13 @@ assunto: rockstar
 fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/red-dead-redemption-3-development-hopes-ex-rockstar-dev/", titulo: "Red Dead Redemption 3 Given Fresh Hope By Former Rockstar Developer", data: "2026-12-23T11:17:35-03:00" }
   - { tipo: oficial, canal: "Take-Two Interactive", url: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", titulo: "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "Wccftech", url: "https://wccftech.com/ex-rockstar-dev-ai-grand-theft-auto-vi-last-human-engineered-game/", titulo: "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months", data: "2026-12-23T08:48:34-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/", titulo: "Ex-GTA dev says Rockstar will outdo GTA 6 by using AI to make Red Dead Redemption 3", data: "2026-12-23T11:27:43-03:00" }
+  - { tipo: site, canal: "SkyCoach", url: "https://skycoach.gg/blog/gta-6/articles/joe-rubino-interview", titulo: "\"None of them came close\": GTA V veteran on Rockstar, Xbox and the AI that shrinks game teams", data: "2026-12-17T12:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T13:30:00-03:00"
+historico:
+  - { data: "2026-12-23T13:30:00-03:00", nota: "Added what Rubino said about AI in the same interview (Wccftech and Dexerto, December 23)." }
 perguntas:
   - { p: "Is Red Dead Redemption 3 confirmed?", r: "No. Rockstar has never announced it. All that exists is speculation from former staff and rumors." }
   - { p: "What is Rockstar's next game after GTA 6?", r: "Rockstar hasn't said. Joe Rubino expects Red Dead Redemption 3, but he frames it as a guess." }
@@ -21,6 +26,12 @@ pt: "red-dead-redemption-3-ex-rockstar-rumor"
 ## What he said
 
 Rubino said the studio is probably working on the game, "probably for a while now", and that it will have to outdo GTA 6. In his view Rockstar can't wait another eight years, the gap between Red Dead Redemption 2 and GTA 6. He expects it to move faster with the help of technology, including AI.
+
+## "Probably 90% human engineered"
+
+The same December 17 interview produced another bold line. Rubino thinks GTA 6 is probably the last game of its kind to be about **90% human-made**, Wccftech reports. He means how it was made: as an experience, he calls it the first of its kind.
+
+He also expects a team of 10 to 30 people to put out something along the lines of Fortnite, and "maybe a GTA-lite", within 12 to 18 months, using AI tools. Keep his job in mind here: Dexerto notes that he co-founded an AI production platform after leaving Rockstar.
 
 ## Why it's only an opinion
 

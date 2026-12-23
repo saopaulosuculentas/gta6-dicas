@@ -30,7 +30,7 @@ perguntas:
   - { p: "Quais são as rádios do GTA 6?", r: "Antes do lançamento a Rockstar mostrou 6: The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM e Dirty South Classics. No jogo há outras, como V-Rock, Vice City FM, Kaleidoscope FM e Emotion 98.3." }
   - { p: "Quem faz a trilha sonora do GTA 6?", r: "A trilha oficial tem músicas do Justice, como Flower in a Hurricane e Pusher, segundo o PC Gamer." }
   - { p: "Todas essas músicas tocam no rádio do GTA 6?", r: "A lista antiga do PC Gamer veio de vídeos oficiais e não garante. Mas várias já foram achadas nas rádios: Mine O' Mine e Sexy Magic tocam na Flash FM, e Love Is a Long Road, na V-Rock, segundo o Kotaku." }
-  - { p: "Quantas músicas tem o GTA 6?", r: "O total ainda não saiu. Só a Flash FM (80) e a V-Rock (70) somam 150 músicas, segundo o Kotaku, mais do que todas as rádios do GTA Vice City juntas." }
+  - { p: "Quantas músicas tem o GTA 6?", r: "Não há total oficial. Só a Flash FM (80) e a V-Rock (70) somam 150 músicas, segundo o Kotaku, mais do que todas as rádios do GTA Vice City juntas." }
 ---
 
 O GTA 6 saiu com muito mais rádio do que a Rockstar mostrou antes do lançamento. Na época eram **6 rádios**: The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM e Dirty South Classics. Com o jogo nas lojas, os **créditos oficiais** revelaram outras estações e locutores, como o **"Weird Al" Yankovic na Vice City FM**, e o Kotaku contou **150 músicas só na Flash FM e na V-Rock**.
