@@ -31,6 +31,8 @@ const FRASES = {
     correcao: 'Mostrando resultados para "{q}".',
     nada: 'Não achei nada com isso. Tente outra palavra ou escolha uma das opções abaixo.',
     erro: 'A busca não carregou. Confira a conexão e tente de novo.',
+    resposta: 'Resposta rápida',
+    completo: 'Ver o guia completo',
     melhor: 'Melhor resultado',
     confirmado: 'Confirmado',
     verificacao: 'Em verificação',
@@ -58,6 +60,8 @@ const FRASES = {
     correcao: 'Showing results for "{q}".',
     nada: 'Nothing found for that. Try another word or pick one of the options below.',
     erro: 'Search did not load. Check your connection and try again.',
+    resposta: 'Quick answer',
+    completo: 'See the full guide',
     melhor: 'Best match',
     confirmado: 'Confirmed',
     verificacao: 'Unverified',
@@ -85,6 +89,8 @@ const FRASES = {
     correcao: 'Mostrando resultados para "{q}".',
     nada: 'No encontré nada con eso. Prueba otra palabra o elige una de las opciones de abajo.',
     erro: 'La búsqueda no cargó. Revisa tu conexión e inténtalo de nuevo.',
+    resposta: 'Respuesta rápida',
+    completo: 'Ver la guía completa',
     melhor: 'Mejor resultado',
     confirmado: 'Confirmado',
     verificacao: 'En verificación',
@@ -155,6 +161,7 @@ const id = `pesquisa-${modo}`;
     </div>
 
     <div data-achados hidden>
+      <a class="resposta-rapida" data-resposta data-nav hidden></a>
       <div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label={f.sugestoes}></div>
       <div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div>
       <ul class="pesquisa__lista" data-lista></ul>
@@ -204,6 +211,7 @@ const id = `pesquisa-${modo}`;
     const sugestoes = el('[data-sugestoes]');
     const filtros = el('[data-filtros]');
     const lista = el('[data-lista]');
+    const resposta = el<HTMLAnchorElement>('[data-resposta]');
     const mais = el<HTMLButtonElement>('[data-mais]');
     const limpar = el<HTMLButtonElement>('[data-limpar]');
     const recentes = el('[data-recentes]');
@@ -270,6 +278,18 @@ const id = `pesquisa-${modo}`;
       });
       sugestoes.replaceChildren(...iguais.slice(0, 4).map(chip));
       sugestoes.hidden = !iguais.length;
+    }
+
+    function mostrarResposta(r: Resultado['resposta']) {
+      resposta.hidden = !r;
+      if (!r) return resposta.replaceChildren();
+      resposta.href = r.item.u;
+      const topo = criar('span', 'achado__topo');
+      topo.append(
+        criar('em', '', frases.resposta),
+        criar('span', r.item.ok ? 'achado__ok' : 'achado__espera', r.item.ok ? frases.confirmado : frases.verificacao),
+      );
+      resposta.replaceChildren(topo, criar('b', '', r.pergunta), criar('span', 'resposta-rapida__texto', r.texto), criar('span', 'resposta-rapida__ver', `${frases.completo} →`));
     }
 
     function mostrarFiltros(achados: Achado[]) {
@@ -372,6 +392,7 @@ const id = `pesquisa-${modo}`;
         resultado = buscar(q);
         if (!resultado.achados.length) return mostrarInicio(frases.nada);
         mostrarSugestoes(q);
+        mostrarResposta(resultado.resposta);
         desenhar();
         painel.scrollTop = 0;
       } catch {
@@ -424,7 +445,7 @@ const id = `pesquisa-${modo}`;
         } catch {}
         mostrarInicio();
         campo.focus({ preventScroll: true });
-      } else if (alvo.closest('a.achado')) {
+      } else if (alvo.closest('a.achado, a.resposta-rapida')) {
         guardar();
       }
     });

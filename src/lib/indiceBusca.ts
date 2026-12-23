@@ -19,6 +19,9 @@ const semMarcacao = (s: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+/** Perguntas prontas da página: viram a "Resposta rápida" da busca. */
+const prontas = (lista: { p: string; r: string }[]): Item['q'] => (lista.length ? lista.map((q) => [semMarcacao(q.p), semMarcacao(q.r)]) : undefined);
+
 /** Divide o texto pelos subtítulos, com a mesma âncora que a página usa. */
 async function partes(dica: Dica): Promise<Item['p']> {
   const { headings } = await render(dica);
@@ -37,7 +40,6 @@ async function partes(dica: Dica): Promise<Item['p']> {
     d.efeito,
     d.codigo?.telefone,
     d.codigo?.texto,
-    ...d.perguntas.map((q) => `${q.p} ${q.r}`),
     ...d.imagens.map((i) => i.legenda),
   ].filter((x): x is string => Boolean(x));
   if (extras.length) saida.push({ l: extras });
@@ -59,6 +61,7 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
         ok: d.status === 'confirmado',
         b: fixas.length ? fixas : undefined,
         p: await partes(dica),
+        q: prontas(d.perguntas),
       };
     }),
   );
@@ -78,6 +81,7 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
       ok: d.status === 'confirmado',
       b: d.apelidos.length ? [d.nome, ...d.apelidos] : [d.nome],
       p: [{ l: [...d.ficha.map((f) => `${f.k}: ${f.v}`), ...linhas] }],
+      q: prontas(d.perguntas),
     });
   }
   return new Response(JSON.stringify(itens), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });

@@ -9,11 +9,14 @@ export type Item = {
   ok: boolean; // confirmada
   b?: string[]; // buscas em que esta página é a resposta certa
   p: { a?: string; h?: string; l: string[] }[]; // partes do texto: âncora, subtítulo e linhas
+  q?: [string, string][]; // perguntas prontas da página: pergunta e resposta
 };
 
 /** Uma página achada e, quando ajuda, o trecho exato em que está a resposta. */
 export type Achado = { item: Item; trecho?: { texto: string; titulo?: string; ancora?: string } };
+export type Resposta = { item: Item; pergunta: string; texto: string };
 export type Resultado = {
+  resposta?: Resposta; // resposta pronta, quando uma pergunta do site bate com a busca
   achados: Achado[];
   parcial: boolean; // nenhuma página tinha todas as palavras
   correcao?: string; // pergunta com a grafia corrigida
@@ -119,7 +122,12 @@ function recortar(linha: string, bate: (p: string) => boolean): string {
   return `${ini ? '…' : ''}${linha.slice(ini, fim).trim()}${fim < linha.length ? '…' : ''}`;
 }
 
-export function criarBusca(itens: Item[], lang: 'pt' | 'en' | 'es') {
+// "onde" e "como" não ajudam a achar a página, mas ajudam a escolher entre duas perguntas dela
+const INTERROGATIVAS = lista('onde como quando quanto quantos quantas qual quais where how when much many what which donde cuando cuanto cuantos cuantas cual cuales');
+
+export function criarBusca(originais: Item[], lang: 'pt' | 'en' | 'es') {
+  // as perguntas prontas também contam como texto da página
+  const itens = originais.map((item) => (item.q ? { ...item, p: [...item.p, { l: item.q.map((q) => q.join(' ')) }] } : item));
   const paginas = itens.map((item) => ({
     item,
     titulo: normalizar(item.t),
@@ -164,6 +172,27 @@ export function criarBusca(itens: Item[], lang: 'pt' | 'en' | 'es') {
       }
     }
     return melhor;
+  }
+
+  /** Escolhe a pergunta pronta que diz o mesmo que a busca. Na dúvida, não responde nada. */
+  function responder(achados: Achado[], aceita: ((p: string) => boolean)[], digitadas: string[]): Resposta | undefined {
+    // "carro" sozinho está em 200 páginas: qualquer resposta seria chute
+    if (aceita.length === 1 && achados.length > 40) return;
+    const tipo = digitadas.filter((p) => INTERROGATIVAS.has(p));
+    let melhor: { nota: number; resposta: Resposta } | undefined;
+    achados.forEach(({ item }, n) => {
+      for (const [pergunta, texto] of item.q ?? []) {
+        const todas = normalizar(pergunta).split(' ');
+        const uteis = [...new Set(todas.filter((p) => !IGNORAR[lang].has(p)).map(raiz))];
+        if (!uteis.length || !aceita.every((f) => uteis.some(f))) continue;
+        // quanto da pergunta a pessoa digitou: uma palavra solta só vale se a pergunta for quase só ela
+        const parte = uteis.filter((p) => aceita.some((f) => f(p))).length / uteis.length;
+        if (parte < (aceita.length > 1 ? 0.4 : 0.5)) continue;
+        const nota = parte * 10 + (tipo.some((t) => todas.includes(t)) ? 2 : 0) + (item.ok ? 1 : 0) - Math.min(n, 20) * 0.4;
+        if (!melhor || nota > melhor.nota) melhor = { nota, resposta: { item, pergunta, texto } };
+      }
+    });
+    return melhor?.resposta;
   }
 
   return function procurar(pergunta: string): Resultado {
@@ -256,6 +285,7 @@ export function criarBusca(itens: Item[], lang: 'pt' | 'en' | 'es') {
       });
 
     return {
+      resposta: maior === termos.length ? responder(achados, aceita, digitadas) : undefined,
       achados,
       parcial: maior < termos.length,
       correcao: trocas.size ? digitadas.map((p) => trocas.get(p) ?? p).join(' ') : undefined,
