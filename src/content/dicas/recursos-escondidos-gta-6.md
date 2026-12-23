@@ -30,8 +30,9 @@ fontes:
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o GamesRadar+ fala em capítulo 1 num guia e em capítulo 2 no outro, então a página não crava mais o capítulo." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Farol: um toque já alterna as luzes, segundo o GameLeap e o Gfinity. A página falava em dois toques, como a Kotaku." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Entraram 4 atalhos do Kotaku: rádio, faróis, gritar com motoristas e andar no convés do barco." }
   - { data: "2026-11-20T11:06:00-03:00", nota: "Fone: na tela a loja é Zeke's Gadgets (a página dizia Zeke's Electronics, pelo NorZZa); Clef Earbuds por US$ 119, como ligar e desligar pelo inventário e áudio separado do carro (JuiceHead). Tocar duas vezes em triângulo ao sair mantém motor e rádio ligados (JuiceHead). Sirene da viatura abre caminho (Milo). Viagem: Paradise Taxi só aceita dinheiro vivo, RydeMe cobra do BuckMe, BuckMe Premium dá 20% no RydeMe, ônibus e trem também pulam a viagem (GamesRadar+); táxi de Vice City à casa do Jason por US$ 268 (Imack Studios). Links para as páginas de piloto automático e viagem rápida." }
@@ -114,7 +115,7 @@ O KhrazeGaming diz que outros serviços de táxi liberam mais para a frente na h
 O que o GamesRadar+ acrescenta sobre cada jeito de viajar:
 
 - **Paradise Taxi:** o número chega numa missão do capítulo 1 e fica nos contatos do celular. Só aceita **dinheiro vivo**, então tenha notas na carteira ou passe num caixa eletrônico antes.
-- **RydeMe:** libera no **capítulo 2** e cobra direto da conta **BuckMe**, não da carteira. No capítulo 3 dá para abrir a conta **BuckMe Premium**, que entre outras vantagens dá **20% de desconto** em toda corrida do RydeMe.
+- **RydeMe:** libera no **capítulo 1 ou 2** (o GamesRadar+ diz os dois) e cobra direto da conta **BuckMe**, não da carteira. No capítulo 3 dá para abrir a conta **BuckMe Premium**, que entre outras vantagens dá **20% de desconto** em toda corrida do RydeMe.
 - **Ônibus e trem:** também servem. Segure o **direcional para baixo** para ver os pontos e estações por perto, espere no ponto, embarque, escolha o destino na linha e **segure triângulo** para pular a viagem.
 
 Para ter ideia de preço, o Imack Studios marcou a casa do Jason saindo de Vice City e o Paradise Taxi cobrou **US$ 268** pela corrida. Ele não tinha o dinheiro na hora. Tudo sobre os três jeitos, com os preços, está em [viagem rápida no GTA 6](../viagem-rapida-gta-6/).

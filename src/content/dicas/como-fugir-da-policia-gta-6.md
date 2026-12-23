@@ -31,8 +31,9 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-03T11:11:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Pressão explicada do mesmo jeito em todo o site: é o que a polícia sabe de você, e baixa aos poucos quando você sai da região." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Acrescentada a seção das três trocas de roupa na mesma fuga, com a seta branca e preta e o colete que tira a jaqueta (JorRaptor)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige um erro em que não dava para perder o nível de procurado (Kotaku e TechTudo). Link para a página da atualização." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Furar sinal vermelho na frente da viatura não deu nada (Milo). Oficina de personalização recusa carro conhecido numa área de busca, com o aviso na tela (Elanip). Fuga de cinco estrelas de barco pela costa, com o combate acessível ligado (JuiceHead)." }
@@ -42,7 +43,7 @@ historico:
   - { data: "2026-11-18T18:05:00-03:00", nota: "Publicada como confirmada: o sistema de pressão aparece nos vídeos do Gameplayrj e do Gigaton Games." }
 perguntas:
   - { p: "Como perder as estrelas no GTA 6?", r: "Saia da área marcada no mapa e depois troque de roupa, de aparência e de carro. Enquanto a polícia puder te reconhecer, ela continua procurando na área." }
-  - { p: "O que é pressão no GTA 6?", r: "É o quanto a polícia está atrás de você numa região. Ela continua depois que a perseguição acaba e diminui aos poucos. O mapa mostra as áreas onde ainda há pressão." }
+  - { p: "O que é pressão no GTA 6?", r: "É o que a polícia sabe de você: roupa, aparência, carro e outras pistas. Em inglês, o jogo chama isso de heat. A pressão continua na região depois que a perseguição acaba e baixa aos poucos." }
   - { p: "Trocar de roupa ajuda a fugir da polícia no GTA 6?", r: "Sim. Na loja de roupas o jogo avisa que comprar um traje novo remove a pressão do traje. Roupa, aparência e veículo contam para a polícia te reconhecer." }
   - { p: "O que são as estrelas vazadas no GTA 6?", r: "Segundo o KhrazeGaming, estrela vazada (só o contorno, vermelho ou branco) quer dizer que a polícia não tem a sua descrição. Dá para ficar na área, desde que você não faça nada suspeito." }
 ---

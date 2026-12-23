@@ -11,14 +11,15 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-19T06:36:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "A resposta sobre o salvamento automático agora conta as duas correções: a de 23/11 e a de 08/12." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Aviso do terceiro patch, de 08/12 (1.003.001)." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Entrou o aviso do segundo patch (1.003), de 30/11, com link para a página dele." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Publicada como confirmada: Kotaku e TechTudo trazem a mesma lista de sete correções da Rockstar. Versão e tamanho vêm do TechTudo." }
 perguntas:
   - { p: "O GTA 6 recebeu atualização?", r: "Sim. A primeira desde o lançamento saiu em 23 de novembro, para PS5 e Xbox Series X|S. Segundo o TechTudo, é a versão 01.002.002 no PS5 e 1.0.2.2 no Xbox." }
-  - { p: "A atualização do GTA 6 corrige o salvamento automático?", r: "Sim. A Rockstar lista a correção de um erro que fazia o jogo não salvar sozinho direito. Mesmo assim, continue salvando à mão antes de desligar." }
+  - { p: "A atualização do GTA 6 corrige o salvamento automático?", r: "Em parte. A de 23/11 corrigiu um erro que fazia o jogo não salvar sozinho direito, e a de 08/12 melhorou mais casos, segundo a Rockstar. Mesmo assim, salve à mão antes de desligar." }
   - { p: "A atualização corrige o erro CE-108255-1?", r: "As notas não citam esse código. Elas falam em vários problemas que faziam o jogo fechar, e o Kotaku diz que não está claro se esse erro foi resolvido." }
   - { p: "Qual o tamanho da atualização do GTA 6?", r: "Segundo o TechTudo, 603,8 MB no PS5. No Xbox Series X|S o download chega a 1,6 GB." }
 ---

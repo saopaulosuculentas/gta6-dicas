@@ -21,7 +21,7 @@ historico:
   - { data: "2026-12-22T23:56:00-03:00", nota: "Corregimos el orden de los botones: primero mantén la cruceta a la derecha y después presiona R1 (RB)." }
   - { data: "2026-12-22T21:30:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Cómo cambio de personaje en GTA 6?", r: "Mantén la cruceta hacia la derecha y, sin soltar, presiona R1 en PS5 o RB en Xbox. El cambio libre llega en el capítulo 2." }
+  - { p: "¿Cómo cambiar de personaje en GTA 6?", r: "Mantén la cruceta hacia la derecha y, sin soltar, presiona R1 en PS5 o RB en Xbox. El cambio libre llega en el capítulo 2." }
   - { p: "¿Cuándo se puede jugar con Lucia en GTA 6?", r: "La primera vez es en la misión Day Release, al final del capítulo 1, según MrDalekJD. El cambio libre entre los dos llega en el capítulo 2." }
   - { p: "¿Por qué no puedo cambiar de personaje en GTA 6?", r: "Porque todavía no llegas a ese punto de la historia o porque la misión actual obliga a usar a uno de los dos. Sigue con la historia principal y el cambio se desbloquea." }
 ---

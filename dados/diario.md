@@ -53,3 +53,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 23:28** · 258 dicas no ar · 487 vídeos lidos · 18 guias novos, localizador de botões com 100 comandos, controles e capítulo 1 corrigidos, Rodgers Ranch
 - **22/12/2026 23:48** · 262 dicas no ar · 487 vídeos lidos · 17 guias novos (cura, placa, sinuca, fliperama e versões em espanhol), 7 pinos de sinuca e fliperama, páginas do Xbox atualizadas
 - **22/12/2026 23:56** · 262 dicas no ar · 487 vídeos lidos · Busca com resposta rápida nas 3 línguas; ordem dos botões para trocar de personagem corrigida em PT e ES
+- **23/12/2026 00:03** · 262 dicas no ar · 487 vídeos lidos · Respostas que se contradiziam entre páginas foram acertadas em 25 páginas (cura, garagens, meditação, RydeMe, carro mais rápido, tanque)

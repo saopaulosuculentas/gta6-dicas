@@ -28,12 +28,13 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "Ikoma Games", url: "https://www.youtube.com/watch?v=fHX_Xw1NZjI", titulo: "GTA 6: Como Ganhar DINHEIRO RÁPIDO no Começo (7 Dicas)", minuto: "1:45", data: "2026-11-18T15:45:05-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Entrou a exceção da cadeia: a missão secreta com a polícia de Capri." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Perde dinheiro quando morre no GTA 6?", r: "Perde. Morrer ou ser preso zera o dinheiro da carteira. O que está no banco ou no esconderijo de casa fica a salvo." }
-  - { p: "Tem cadeia no GTA 6?", r: "Nenhum vídeo ou guia mostrou o personagem cumprindo pena. Depois da tela Busted, ele aparece solto na rua, com a carteira zerada." }
+  - { p: "Tem cadeia no GTA 6?", r: "Numa prisão comum, não: depois da tela Busted, você aparece solto na rua, com a carteira zerada. A exceção é uma missão secreta com a polícia de Capri, em que você fica trancado numa jaula." }
   - { p: "Perde as armas quando é preso no GTA 6?", r: "Só as que você pegou de inimigos ou achou pelo mapa. As compradas na Ammu-Nation voltam para você." }
 ---
 
@@ -54,6 +55,7 @@ perguntas:
 
 ## No jogo
 
+- **Cadeia:** não há pena para cumprir numa prisão comum. A exceção é a [missão secreta de Capri](../../dica/missao-secreta-capri-prisao-escopeta-cpd-gta-6/), que tranca você numa jaula.
 - O salvamento automático grava quando você é preso ou morre. Veja [salvamento](../salvamento/).
 - Com 1 estrela, dá para conversar com o policial e escolher acalmar, segundo o Kotaku.
 - Guarde o dinheiro antes de roubos e missões de tiroteio. Veja [o que acontece quando é preso](../../dica/o-que-acontece-quando-e-preso-gta-6/) e [dinheiro ao morrer](../../dica/dinheiro-ao-morrer-guardar-em-casa-gta-6/).

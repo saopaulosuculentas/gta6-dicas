@@ -10,15 +10,16 @@ imagens:
 fontes:
   - { tipo: site, canal: "Fascinamos (Instagram)", url: "https://www.instagram.com/p/Df4y892Eeg7/", titulo: "Esses são os códigos de trapaça do GTA 6", data: "2026-11-18T13:00:00-03:00" }
 descoberto_em: "2026-11-19T01:01:00-03:00"
-atualizado_em: "2026-12-19T06:38:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Tanque: existe um código de verdade, o do Hauners Rhino, e a resposta agora traz a sequência. A que circula nas redes é outra." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Segue em verificação porque a lista das redes não tem fonte conhecida. Os códigos que funcionam são os publicados pelo GamesRadar+ e pelo PC Gamer, e nenhum bate com ela." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Os códigos de verdade do GTA 6 foram publicados pelo GamesRadar+ e pelo PC Gamer, e nenhum bate com a lista das redes." }
   - { data: "2026-11-19T01:01:00-03:00", nota: "Página criada com a lista que circula nas redes. Nenhum código foi visto funcionando ainda." }
 perguntas:
   - { p: "A lista de códigos do GTA 6 do Instagram é verdadeira?", r: "Não. Os códigos de verdade do GTA 6 já saíram e são outros: usam só o direcional. Ninguém mostrou esses códigos funcionando no GTA 6, a própria página que publicou a lista avisa que eles não foram confirmados, e várias sequências são códigos do GTA 5 e do GTA San Andreas com botões trocados." }
   - { p: "Tem código de jetpack no GTA 6?", r: "Não há nenhum confirmado. O código de jetpack que aparece nas listas é parecido com o do GTA San Andreas (esquerda, direita, L1, L2, R1, R2, cima, baixo, esquerda, direita)." }
-  - { p: "Tem código de tanque no GTA 6?", r: "Nenhum confirmado até agora. A sequência que circula não foi vista funcionando em nenhum vídeo." }
+  - { p: "Tem código de tanque no GTA 6?", r: "Tem, mas não é o desta lista. O código de verdade é do Hauners Rhino Tank: esquerda, cima, direita, baixo, esquerda, direita, esquerda, cima. Ele libera ao completar todos os desafios de sobrevivência." }
   - { p: "Os códigos do GTA 5 funcionam no GTA 6?", r: "Não há nenhuma prova disso. Os códigos de cada GTA são diferentes, e os poucos códigos do GTA 6 divulgados até agora usam outro jeito de digitar, pelo celular do personagem." }
 ---
 

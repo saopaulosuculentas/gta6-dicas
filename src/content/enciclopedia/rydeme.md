@@ -7,7 +7,7 @@ status: confirmado
 apelidos: ["Ryde Me", "RideMe"]
 ficha:
   - { k: "O que é", v: "App de corrida, tipo carro de aplicativo" }
-  - { k: "Quando libera", v: "Capítulo 2, segundo o GamesRadar+" }
+  - { k: "Quando libera", v: "Capítulo 1 ou 2 (o GamesRadar+ diz os dois)" }
   - { k: "Pagamento", v: "Conta BuckMe, não a carteira" }
   - { k: "Pular a viagem", v: "L2 no motorista e triângulo, por US$ 100 a mais" }
   - { k: "Tipos de corrida", v: "Padrão e Premium" }
@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Ficha igual ao texto: o GamesRadar+ fala em capítulo 1 num guia e em capítulo 2 no outro." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quando libera o RydeMe no GTA 6?", r: "No capítulo 2, segundo o guia de viagem rápida do GamesRadar+. O mesmo site, no guia do GTA+, fala que o app chega no capítulo 1, então o capítulo exato ainda não está fechado." }

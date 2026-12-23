@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Cars List: Every Make, Model and Vehicle Type So Far"
 titulo_seo: "GTA 6 Cars List: Makes, Models and Motorbikes"
-resumo: "Every GTA 6 car and motorbike spotted so far, by make and model, from Jason's Vapid Ganado to the '95 Grotti Cheetah. The fastest cars in the game are still unknown."
+resumo: "Every GTA 6 car and motorbike spotted so far, by make and model, from Jason's Vapid Ganado to the '95 Grotti Cheetah. The fastest stock car is the Truffade Thrax, according to GameSpot."
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
@@ -11,14 +11,16 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-19T06:36:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Fastest car answered: it's the Truffade Thrax, according to GameSpot. The page still said nobody knew." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Added PowerPyx's total of 558 vehicles. Still unverified: PC Gamer identified many of these names from trailers. Each model still has to be checked against the in-game vehicle menu." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Published as unverified: PC Gamer's list (updated November 9, 2026), built largely from trailers and official images. The Vapid Ganado shows up in a frame from DPJ's video." }
 perguntas:
   - { p: "What is Jason's car in GTA 6?", r: "The Vapid Ganado, a two-door coupe based on the 1970 Ford Ranchero. The Ultimate Edition adds a retro body kit for it." }
-  - { p: "What is the fastest car in GTA 6?", r: "Nobody knows yet. PC Gamer only spotted three of GTA 5's fastest cars in the trailers: the Vapid Dominator, Grotti Cheetah and Bravado Banshee." }
+  - { p: "What is the fastest car in GTA 6?", r: "The Truffade Thrax, according to GameSpot. It's the fastest stock car. Upgraded cars can beat it." }
   - { p: "Are there motorbikes in GTA 6?", r: "Yes. The Alvino V1, Nagasaki Carbon RS, Dinka Enduro and the Sanchez and Manchez dirt bikes have all been spotted, and there are ATVs too." }
 ---
 
@@ -73,7 +75,9 @@ The trailers show motorboats, kayaks, jet skis, airboats, yachts and even cruise
 
 ## Which cars are the best?
 
-**Nobody has clocked GTA 6's fastest cars yet.** PC Gamer checked the trailers for the fastest cars in GTA 5's story mode:
+**The fastest stock car is the Truffade Thrax**, according to GameSpot. See [where to find the Thrax](../gta-6-truffade-thrax-location/) and the [best cars in GTA 6](../gta-6-best-cars/).
+
+Before launch, PC Gamer checked the trailers for the fastest cars in GTA 5's story mode:
 
 | GTA 5 car | Seen in GTA 6? |
 |---|---|

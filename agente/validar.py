@@ -131,6 +131,19 @@ def main():
 
     for a in avisos:
         print(f"AVISO  {a}")
+    # verbetes da enciclopédia: os limites que quebram o build
+    for arq in sorted(DICAS.parent.glob("enciclopedia*/*.md")):
+        partes = arq.read_text(encoding="utf-8").replace("\r\n", "\n").split("---\n", 2)
+        try:
+            v = yaml.safe_load(partes[1])
+        except Exception as e:
+            erros.append(f"{arq.parent.name}/{arq.name}: cabeçalho quebrado ({e})")
+            continue
+        if not 40 <= len(str(v.get("resumo", ""))) <= 220:
+            erros.append(f"{arq.parent.name}/{arq.name}: 'resumo' precisa ter de 40 a 220 letras")
+        if len(str(v.get("titulo_seo") or "")) > 62:
+            erros.append(f"{arq.parent.name}/{arq.name}: 'titulo_seo' com mais de 62 letras")
+
     for e in erros:
         print(f"ERRO   {e}")
     print(f"\n{len(arquivos)} dica(s) conferida(s): {len(erros)} erro(s), {len(avisos)} aviso(s)")

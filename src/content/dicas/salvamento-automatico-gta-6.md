@@ -12,15 +12,16 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/12/gta-6-recebe-nova-atualizacao-veja-patch-notes-e-tamanho-do-update-edjogos.ghtml", titulo: "GTA 6 recebe nova atualização; veja patch notes e tamanho do update", data: "2026-12-08T11:20:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "A resposta sobre o salvamento automático agora conta as duas correções: a de 23/11 e a de 08/12." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Entrou o patch de 08/12, que melhora o salvamento automático. Segue em verificação: falta uma segunda fonte testar em que momentos o jogo salva sozinho depois dos patches. Hoje só o Kotaku testou, antes deles." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige um erro em que o jogo não salvava sozinho direito. Segundo o Kotaku, isso explica pelo menos parte das queixas. Link para a página da atualização." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada em verificação: quando o jogo salva sozinho e quando não dá para salvar, segundo os testes do Kotaku." }
 perguntas:
   - { p: "O GTA 6 tem salvamento automático?", r: "Tem, mas só depois de missões da história e de missões paralelas maiores. Tarefas pequenas e atividades livres não são salvas sozinhas." }
   - { p: "O GTA 6 salva no meio da missão?", r: "Não. Segundo o Kotaku, o jogo não salva durante missões, então tudo entre o começo e o fim se perde se o console desligar." }
-  - { p: "A atualização do GTA 6 corrige o salvamento automático?", r: "Sim. A atualização de 23/11 corrige um erro que fazia o jogo não salvar sozinho direito. Mesmo assim, salve à mão antes de desligar." }
+  - { p: "A atualização do GTA 6 corrige o salvamento automático?", r: "Em parte. A de 23/11 corrigiu um erro que fazia o jogo não salvar sozinho direito, e a de 08/12 melhorou mais casos, segundo a Rockstar. Mesmo assim, salve à mão antes de desligar." }
   - { p: "Quando não dá para salvar no GTA 6?", r: "Durante missões, em combate, fugindo da polícia ou com o personagem em movimento, como pulando de uma ponte. Pare num lugar calmo e salve." }
 ---
 

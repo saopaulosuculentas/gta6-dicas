@@ -28,12 +28,13 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "2:54", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Added the one exception to no jail time: the secret mission with the Capri police." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Do you lose money when you die in GTA 6?", r: "Yes. Dying or getting arrested wipes your pocket cash. Money in the bank or in the stash at home stays safe." }
-  - { p: "Is there jail time in GTA 6?", r: "No video or guide has shown a character serving a sentence. After the Busted screen, you're back on the street, free, with an empty wallet." }
+  - { p: "Is there jail time in GTA 6?", r: "Not after a normal arrest: once the Busted screen clears, you're back on the street with an empty wallet. The exception is a secret mission with the Capri police, where you get locked in a cage." }
   - { p: "Do you lose your guns when you get arrested in GTA 6?", r: "Only the ones you picked up from enemies or found around the map. The ones you bought at Ammu-Nation come back to you." }
 ---
 
@@ -54,6 +55,7 @@ perguntas:
 
 ## In the game
 
+- **Jail time:** a normal arrest has no sentence to serve. The exception is the [secret Capri police mission](../../tip/gta-6-capri-police-secret-mission-cpd-shotgun/), which locks you in a cage.
 - The autosave kicks in when you're arrested or die. See [save system](../save-system/).
 - At 1 star, you can talk to the officer and choose to defuse, according to Kotaku.
 - Stash your money before robberies and shootouts. See [what happens when you get arrested](../../tip/gta-6-what-happens-when-arrested/) and [losing money when you die](../../tip/gta-6-lose-money-when-you-die/).

@@ -18,15 +18,16 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "8:07", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "24:12", data: "2026-11-19T20:45:16-03:00" }
 descoberto_em: "2026-11-18T17:10:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "A resposta sobre o pé grande agora separa a criatura (o Skunk Ape) da figura de madeira, que é uma efígie dele." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Entrou o caminho do InkTV: começa num barraco em Pelican Valley com um celular no chão, atravessa a água até uma ilha e segue o grunhido até a oferenda. Mais dois pontos citados: ao sul de Hamlet (RageGamingVideos, que também achou um cartaz do Skunk Ape perto da casa do Jason) e o Cottonmouth Lake (BennyCentral)." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Entrou o caminho do PC Gamer: de barco, saindo do cais da primeira casa do Jason e atravessando a Gambit Bay até uma rua sem saída; o modo Foco guia até a criatura. Também o cheiro verde que derruba o personagem e os cartazes do Skunk Ape pelo mapa." }
   - { data: "2026-11-19T08:21:00-03:00", nota: "A figura é uma efígie do Skunk Ape e começa uma missão secreta (JFM, T5G e ZacCoxTV). Link para o passo a passo da missão." }
   - { data: "2026-11-18T17:10:00-03:00", nota: "Publicado como confirmado: a mesma figura aparece em dois canais diferentes (Punish e Gameplayrj)." }
   - { data: "2026-11-18T17:21:00-03:00", nota: "Terceira fonte (SanInPlay), que encontrou a figura à noite. Incluído que ela aparece de dia e de noite." }
 perguntas:
-  - { p: "Tem pé grande no GTA 6?", r: "Tem uma criatura que os jogadores chamam de pé grande: uma figura humana feita de tronco e cipó, escondida no mangue de Grassrivers. Ela aparece em vídeos de três canais diferentes." }
+  - { p: "Tem pé grande no GTA 6?", r: "Tem. É o Skunk Ape, a criatura peluda que vive nos pântanos de Grassrivers. A figura de tronco e cipó escondida no mangue é uma efígie dele, e examinar a figura começa uma missão secreta que dá um rifle sniper camuflado." }
   - { p: "Onde fica o pé grande do GTA 6?", r: "No mangue, longe do asfalto. O PC Gamer dá um caminho: pegue o barco no cais da primeira casa do Jason, atravesse a Gambit Bay até a rua sem saída do lado de dentro da península e siga os barulhos com o modo Foco." }
   - { p: "O que acontece quando você examina o pé grande?", r: "A tela fica turva, escurece e o Jason apaga. É o começo de uma missão secreta do Skunk Ape, que dá um rifle sniper camuflado." }
   - { p: "O pé grande do GTA 6 é o Skunk Ape?", r: "Sim. A figura de madeira é uma efígie, e a criatura peluda que anda pelos pântanos de Grassrivers é o Skunk Ape, chamado de Mr. Mangrove na missão." }

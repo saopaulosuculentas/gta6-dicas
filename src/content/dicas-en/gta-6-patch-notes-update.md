@@ -12,15 +12,16 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression", titulo: "Grand Theft Auto VI Update Addresses Bugs Affecting Autosaving, Weather, Story Progression, And More", data: "2026-11-24T11:48:00-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:25:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "The autosave answer now covers both fixes: November 23 and December 8." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Verified: Game Informer lists the same seven fixes as Kotaku." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Pointer to the December 8 patch added. Still unverified: the seven fixes come only from Kotaku. We need a second English source we can open, or the Rockstar Support notes, to confirm the list." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Added a pointer to the second patch (1.003), released November 30." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Published as unverified: Rockstar's seven fixes as reported by Kotaku. Version number and download size not yet confirmed by an English source we could read." }
 perguntas:
   - { p: "Did GTA 6 get an update?", r: "Yes. The first post-launch patch arrived on November 23, four days after release, with seven fixes listed in Rockstar's patch notes." }
-  - { p: "Does the GTA 6 patch fix autosave?", r: "It fixes an issue that kept the game from autosaving correctly. Kotaku says that bug explains at least part of the complaints, but you should still save manually before you quit." }
+  - { p: "Does the GTA 6 patch fix autosave?", r: "Partly. The November 23 patch fixed an issue that kept the game from autosaving correctly, and the December 8 patch improved more cases, according to Rockstar. Still, save manually before you turn the console off." }
   - { p: "Does the update fix error CE-108255-1?", r: "Rockstar doesn't mention that code in the notes. They only say several crash causes were fixed, and Kotaku says it's unclear whether this one is among them." }
 ---
 

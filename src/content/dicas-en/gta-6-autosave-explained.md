@@ -13,15 +13,16 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-19T06:36:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "The autosave answer now covers both fixes: November 23 and December 8." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Added the December 8 patch, which improves autosave. Still unverified: we need a second source testing when the game autosaves after the patches. Only Kotaku has tested it, before they came out." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes a bug that kept the game from autosaving correctly. Kotaku says it explains at least some of the complaints. Linked to the patch notes page." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: Kotaku's autosave testing." }
 perguntas:
   - { p: "Does GTA 6 have autosave?", r: "Yes, but it only kicks in after story missions and larger side missions. Small errands and free roam activity aren't saved automatically." }
   - { p: "Does GTA 6 save during a mission?", r: "No. According to Kotaku, nothing between starting and finishing a mission is kept if the console shuts off." }
-  - { p: "Did the GTA 6 update fix autosave?", r: "Yes. The November 23 patch fixes an issue that kept the game from autosaving correctly. Still, save manually before you turn the console off." }
+  - { p: "Did the GTA 6 update fix autosave?", r: "Partly. The November 23 patch fixed an issue that kept the game from autosaving correctly, and the December 8 patch improved more cases, according to Rockstar. Still, save manually before you turn the console off." }
   - { p: "When can't you save in GTA 6?", r: "During missions, in combat, while the cops are chasing you, or while your character is moving, like mid-jump off a bridge. Stop somewhere quiet and save." }
 ---
 

@@ -12,12 +12,13 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "La respuesta sobre el guardado automático ahora incluye los dos arreglos: el del 23 de noviembre y el del 8 de diciembre." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿GTA 6 recibió una actualización?", r: "Sí. La primera desde el lanzamiento salió el 23 de noviembre para PS5 y Xbox Series X|S. Según TechTudo, es la versión 01.002.002 en PS5 y la 1.0.2.2 en Xbox. Después llegaron la 1.003 y la 1.003.001." }
-  - { p: "¿La actualización de GTA 6 arregla el guardado automático?", r: "Sí. Rockstar corrigió un error que impedía que el juego guardara solo como debía. De todos modos, guarda a mano antes de apagar la consola." }
+  - { p: "¿La actualización de GTA 6 arregla el guardado automático?", r: "En parte. El parche del 23 de noviembre corrigió un error que impedía guardar bien, y el del 8 de diciembre mejoró más casos, según Rockstar. Aun así, guarda a mano antes de apagar la consola." }
   - { p: "¿La actualización corrige el error CE-108255-1?", r: "Las notas no mencionan ese código. Hablan de varios problemas que cerraban el juego, y Kotaku dice que no está claro si este quedó resuelto." }
   - { p: "¿Cuánto pesa la primera actualización de GTA 6?", r: "Según TechTudo, 603.8 MB en PS5. En Xbox Series X|S la descarga llega a 1.6 GB." }
 ---

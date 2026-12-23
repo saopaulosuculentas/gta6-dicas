@@ -8,7 +8,7 @@ pt: "rydeme"
 apelidos: ["Ryde Me", "RideMe"]
 ficha:
   - { k: "What it is", v: "Rideshare app on your phone" }
-  - { k: "Unlocks", v: "Chapter 2, according to GamesRadar+" }
+  - { k: "Unlocks", v: "Chapter 1 or 2 (GamesRadar+ says both)" }
   - { k: "Payment", v: "BuckMe account, not your wallet" }
   - { k: "Skip the trip", v: "L2 on the driver, then Triangle, for $100 more" }
   - { k: "Discount", v: "20% with BuckMe Premium; GTA+ also cuts fares" }
@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Fact box now matches the text: GamesRadar+ says Chapter 1 in one guide and Chapter 2 in another." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "When do you unlock RydeMe in GTA 6?", r: "In Chapter 2, according to GamesRadar+'s fast travel guide. The same site's GTA+ guide says you get the app in Chapter 1, so the exact chapter isn't settled yet." }

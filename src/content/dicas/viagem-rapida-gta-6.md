@@ -12,14 +12,16 @@ fontes:
   - { tipo: youtube, canal: "Kibbles Gaming", url: "https://www.youtube.com/watch?v=bx2GmT6V32c", titulo: "GTA 6 Train Guide, How to Use a Train to Explore the Map While AFK and Fast Travel", minuto: "0:15", data: "2026-11-19T20:58:36-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-11-20T10:46:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o capítulo em que o app libera ficou em aberto, porque dois guias do GamesRadar+ dizem coisas diferentes (capítulo 1 e capítulo 2)." }
   - { data: "2026-11-20T10:46:00-03:00", nota: "Publicada como confirmada: os três jeitos do GamesRadar+, o trem do Kibbles Gaming, a corrida de táxi do Imack Studios e o pulo de US$ 100 do BennyCentral." }
 perguntas:
   - { p: "Tem viagem rápida no GTA 6?", r: "Não de graça. Você paga um táxi ou um carro do RydeMe e mais US$ 100 para pular o trajeto, ou pega ônibus e trem e pula a viagem no ponto." }
   - { p: "Como pular a corrida de táxi no GTA 6?", r: "Dentro do carro, mire no motorista com L2 (LT no Xbox) e peça para pular com triângulo (Y). Custa US$ 100 a mais que a corrida." }
-  - { p: "Quando libera o RydeMe no GTA 6?", r: "No capítulo 2, segundo o GamesRadar+. O app cobra da conta BuckMe, e a conta Premium do capítulo 3 dá 20% de desconto nas corridas." }
+  - { p: "Quando libera o RydeMe no GTA 6?", r: "O capítulo exato não está fechado: o guia de viagem rápida do GamesRadar+ diz capítulo 2, e o guia do GTA+, do mesmo site, diz capítulo 1. O app cobra da conta BuckMe." }
   - { p: "Dá para andar de trem no GTA 6?", r: "Dá. Espere o trem na estação, entre, sente segurando triângulo (Y) e escolha pular a viagem até outra parada." }
 ---
 
@@ -39,9 +41,9 @@ O número do Paradise Taxi chega numa missão do capítulo 1 e fica nos **contat
 
 O táxi só aceita **dinheiro da carteira**. Se estiver sem, passe num caixa eletrônico antes. O Imack Studios chamou um táxi em Vice City para voltar à casa do Jason, e a corrida saiu por **US$ 268**.
 
-## RydeMe (capítulo 2)
+## RydeMe
 
-O app **RydeMe** libera no capítulo 2, segundo o GamesRadar+. Ele fica no celular, ao lado dos outros apps.
+O app **RydeMe** libera no começo da história: o GamesRadar+ diz capítulo 2 no guia de viagem rápida e capítulo 1 no guia do GTA+. Ele fica no celular, ao lado dos outros apps.
 
 - Peça um carro para voltar ao esconderijo ou digite outro destino.
 - A corrida é cobrada da conta **BuckMe**, não da carteira.
@@ -64,7 +66,7 @@ O Kibbles Gaming pulou a viagem de trem até outra parada e foi deixado lá, sem
 | Jeito | Quando libera | Paga com | Pular o trajeto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Dinheiro da carteira | US$ 100 a mais |
-| RydeMe | Capítulo 2 | Conta BuckMe | US$ 100 a mais |
+| RydeMe | Capítulo 1 ou 2 (o GamesRadar+ diz os dois) | Conta BuckMe | US$ 100 a mais |
 | Ônibus e trem | Não informado | Dinheiro (valor não informado) | Segurar triângulo (Y) |
 
 O táxi é o mais prático porque vem até você. O ônibus e o trem pedem paciência, mas servem quando você já está perto de uma parada. Outros truques de deslocamento, como o piloto automático e a gasolina, estão em [recursos escondidos](../recursos-escondidos-gta-6/). Para guardar dinheiro no BuckMe e pagar o RydeMe, veja o [banco e caixa eletrônico](../banco-caixa-eletronico-gta-6/), e para saber onde fica cada região, o [mapa com as regiões](../mapa-gta-6-regioes-condados/).

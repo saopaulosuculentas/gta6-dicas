@@ -13,14 +13,16 @@ fontes:
   - { tipo: youtube, canal: "Kibbles Gaming", url: "https://www.youtube.com/watch?v=bx2GmT6V32c", titulo: "GTA 6 Train Guide, How to Use a Train to Explore the Map While AFK and Fast Travel", minuto: "0:15", data: "2026-11-19T20:58:36-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=eoeUJUSH_RE", titulo: "HOW TO FAST TRAVEL ANYWHERE IN GTA 6!", minuto: "1:47", data: "2026-11-19T06:10:04-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "21:34", data: "2026-11-19T20:45:16-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: el capítulo en que se abre queda sin confirmar, porque dos guías de GamesRadar+ no coinciden (capítulo 1 y capítulo 2)." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Hay viaje rápido en GTA 6?", r: "Gratis, no. Pagas un taxi o un auto de RydeMe y otros $100 para saltarte el trayecto, o tomas el autobús o el tren y saltas el viaje desde adentro." }
   - { p: "¿Cómo se salta el viaje en taxi en GTA 6?", r: "Dentro del auto, enfoca al conductor con L2 (LT en Xbox) y pide saltar con Triángulo (Y). Cuesta $100 además de la tarifa." }
-  - { p: "¿Cuándo se desbloquea RydeMe en GTA 6?", r: "En el capítulo 2, según GamesRadar+. La app cobra de tu cuenta BuckMe, y la cuenta Premium del capítulo 3 da 20% de descuento en los viajes." }
+  - { p: "¿Cuándo se desbloquea RydeMe en GTA 6?", r: "El capítulo exacto no está claro: la guía de viaje rápido de GamesRadar+ dice capítulo 2, y su guía de GTA+ dice capítulo 1. La app cobra de tu cuenta BuckMe." }
   - { p: "¿Se puede viajar en tren en GTA 6?", r: "Sí. Espéralo en la estación, sube, siéntate manteniendo Triángulo (Y) y elige saltar el viaje hasta otra parada." }
 ---
 
@@ -38,9 +40,9 @@ El número de Paradise Taxi llega en una misión del capítulo 1 y queda en los 
 
 El taxi solo acepta **efectivo**. Si no llevas, pasa antes por un cajero. Imack Studios pidió uno en Vice City para volver a la casa de Jason, y el viaje salió en **$268**.
 
-## RydeMe (capítulo 2)
+## RydeMe
 
-La app **RydeMe** se abre en el capítulo 2, según GamesRadar+. Está en el celular, con las demás.
+La app **RydeMe** se abre al principio de la historia: GamesRadar+ dice capítulo 2 en su guía de viaje rápido y capítulo 1 en la de GTA+. Está en el celular, con las demás.
 
 - Pide un auto para volver a tu casa o escribe otro destino.
 - El viaje se cobra de tu cuenta **BuckMe**, no de la cartera.
@@ -63,7 +65,7 @@ Kibbles Gaming saltó hasta otra parada y lo dejaron ahí, sin poder volver al m
 | Opción | Cuándo se abre | Se paga con | Saltar el trayecto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Efectivo | $100 más |
-| RydeMe | Capítulo 2 | Cuenta BuckMe | $100 más |
+| RydeMe | Capítulo 1 o 2 (GamesRadar+ dice ambos) | Cuenta BuckMe | $100 más |
 | Autobús y tren | No se sabe | Efectivo (monto no informado) | Mantener Triángulo (Y) |
 
 El taxi es lo más práctico porque va hasta ti. El autobús y el tren piden paciencia, pero sirven si ya estás cerca de una parada. Si prefieres ir por aire, mira dónde está [el primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/), cerca de la casa de Jason.

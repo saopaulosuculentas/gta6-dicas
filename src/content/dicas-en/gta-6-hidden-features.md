@@ -26,8 +26,9 @@ fontes:
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: GamesRadar+ says Chapter 1 in one guide and Chapter 2 in another, so the page no longer commits to one." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Headlights: a single tap cycles them, per GameLeap and Gfinity. The page said double-tap, as Kotaku does." }
   - { data: "2026-11-24T07:50:00-03:00", nota: "Added 4 Kotaku shortcuts: radio, headlights, yelling at drivers and walking the deck of a moving boat." }
   - { data: "2026-11-20T11:06:00-03:00", nota: "Headphones: the store sign reads Zeke's Gadgets (the page said Zeke's Electronics, per NorZZa); Clef Earbuds for $119, toggled from your loadout, with audio kept separate from the car (JuiceHead). Double-tap Triangle when getting out to leave the engine and radio running (JuiceHead). Cop car sirens clear traffic (Milo). Travel: Paradise Taxi takes cash only, RydeMe bills BuckMe, BuckMe Premium knocks 20% off RydeMe, buses and trains let you skip too (GamesRadar+); a $268 cab from Vice City to Jason's house (Imack Studios). Linked the auto drive and fast travel guides." }
@@ -99,7 +100,7 @@ The button to skip depends on who you ask: Kotaku holds the left trigger to focu
 GamesRadar+ adds a few details on each way to get around:
 
 - **Paradise Taxi:** you get the number during a Chapter 1 mission, and it sits in your phone contacts. It takes **cash only**, so carry some bills or hit an ATM first.
-- **RydeMe:** unlocks in **Chapter 2** and charges your **BuckMe** bank account rather than your wallet. In Chapter 3 you can sign up for **BuckMe Premium**, and one of its perks is **20% off** every RydeMe trip.
+- **RydeMe:** unlocks in **Chapter 1 or 2** (GamesRadar+ says both) and charges your **BuckMe** bank account rather than your wallet. In Chapter 3 you can sign up for **BuckMe Premium**, and one of its perks is **20% off** every RydeMe trip.
 - **Buses and trains:** they work too. Hold **down on the D-pad** to see nearby stops and stations, wait at the stop, board, pick a destination on the line and **hold Triangle** to skip the journey.
 
 For a sense of cost, Imack Studios set Jason's house as the destination from Vice City and Paradise Taxi wanted **$268** for the ride, which he couldn't cover at the time. Every option, with prices, is in [how to fast travel in GTA 6](../gta-6-fast-travel/).

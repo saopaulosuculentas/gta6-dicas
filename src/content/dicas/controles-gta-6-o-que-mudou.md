@@ -1,7 +1,7 @@
 ---
 titulo: "Controles do GTA 6: o que mudou e os botões que ninguém te conta"
 titulo_seo: "Controles do GTA 6: correr, mapa, curar e esconder"
-resumo: "No GTA 6 você corre clicando o analógico esquerdo, abre o mapa pelo botão de visualização e se cura comendo. Veja os botões e as opções que valem ajustar no começo."
+resumo: "No GTA 6 você corre clicando o analógico esquerdo, abre o mapa pelo botão de visualização e se cura segurando L1 e apertando quadrado (LB e X no Xbox). Veja os botões e as opções que valem ajustar no começo."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -32,8 +32,9 @@ fontes:
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-controller-settings/", titulo: "GTA 6 Best Controller Settings", data: "2026-11-19T17:53:28-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-22T23:25:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Cura explicada pelo botão certo: L1 e quadrado (LB e X no Xbox) tomam um Zombix. Comer e dormir são os outros jeitos. Link para a página de cura." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corrigido: o helicóptero gira com quadrado e círculo, não pelo analógico (Shacknews e Outsider Gaming). O Clássico também muda botões no carro e na água, e o jogo não deixa remapear botão por botão (Beebom)." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "kevinsmak: os 3 esquemas (Padrão, Clássico e Canhoto) com os botões que mudam em cada um, mapa no touchpad do PS5 (fim do 'ainda não confirmado' da tabela) e velocidade de movimento em correr. Link para a página dos controles clássicos." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Primeira pessoa corrigida: não há opção no menu (MrDalekJD e CH4P4X), mas pegar o celular dirigindo leva a câmera para primeira pessoa (StevieWunderKid, MrBossFTW e Bombastic). Novos: luneta com L2 e R3, trocar ombro e arma mirando, cor do marcador de acerto (MrBossFTW; o amarelo também no Bombastic), Zombix e adrenalina na roda de armas, briga sem arma e buzina (MrBossFTW)." }
@@ -44,7 +45,7 @@ perguntas:
   - { p: "Como dar seta no carro no GTA 6?", r: "Dirigindo, aperte o direcional para a esquerda ou para a direita. Segundo o ZacCoxTV, é a primeira vez que um GTA tem seta." }
   - { p: "Como correr no GTA 6?", r: "No controle padrão, clicando o analógico esquerdo (L3 no PS5, LS no Xbox). O próprio jogo avisa isso na primeira tela e deixa trocar nas configurações." }
   - { p: "Como abrir o mapa no GTA 6?", r: "No Xbox, pelo botão de visualização (o botão pequeno da esquerda). No PS5, pelo touchpad. Ele não troca mais a câmera, como no GTA 5." }
-  - { p: "Como se curar no GTA 6?", r: "Comendo ou usando itens de cura do inventário. Na live do Gameplayrj, o jogo pediu para segurar LB e apertar X no Xbox (L1 e quadrado no PS5)." }
+  - { p: "Como se curar no GTA 6?", r: "No PS5, segure L1 e aperte quadrado. No Xbox, segure LB e aperte X. O personagem toma um Zombix, então você precisa ter um guardado. Comer e dormir em casa também recuperam vida." }
   - { p: "Dá para tirar o sangue e o desmembramento do GTA 6?", r: "Sim. Segundo o SanInPlay, há uma opção para ligar ou desligar o desmembramento e escolher um nível de violência mais leve." }
 ---
 
@@ -61,7 +62,7 @@ Procurando um botão só? Use o [localizador de botões](../../comandos-gta-6/):
 | Abrir o mapa | Botão de visualização | Touchpad | Não troca mais a câmera. |
 | Ver lugares por perto | Segurar direcional para baixo | Segurar direcional para baixo | Marca destino sem abrir o mapa. |
 | Abrir o inventário | LB | L1 | |
-| Se curar | Segurar LB + X | Segurar L1 + quadrado | Usa comida e itens de cura. |
+| Se curar | Segurar LB + X | Segurar L1 + quadrado | Toma um Zombix, se você tiver um guardado. |
 | Se proteger (cobertura) | RB | R1 | |
 
 A coluna do Xbox é a que apareceu na tela da live do Gameplayrj. A do PS5 é a troca direta de botões (LB = L1, B = círculo, X = quadrado) e ainda não vimos todas na tela de um PS5. O SanInPlay, que joga no PS5, mostrou quadrado para guardar traje no porta-malas e R2 para arremessar, o que bate com essa troca.
@@ -121,7 +122,7 @@ O Bombastic mostrou o amarelo num policial que caiu segurando o braço e saiu se
 
 ## Curar e comer
 
-Vida não volta sozinha toda. O personagem pega itens de cura pelo caminho (na live apareceu "+ Zombix" ao recolher um) e come para recuperar vida, segurando o botão do inventário e apertando o de usar. Dormir em casa também recupera vida e energia.
+Vida não volta sozinha toda. O personagem pega itens de cura pelo caminho (na live apareceu "+ Zombix" ao recolher um) e toma um segurando **L1** e apertando **quadrado** (LB e X no Xbox). Comer e dormir em casa também recuperam vida. Veja [todos os jeitos de se curar](../como-se-curar-gta-6/).
 
 No meio de um tiroteio, a cura sai pela roda de armas:
 

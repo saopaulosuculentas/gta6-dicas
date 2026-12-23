@@ -1,7 +1,7 @@
 ---
 titulo: "Lista de carros do GTA 6: marcas, modelos e categorias"
 titulo_seo: "Carros do GTA 6: lista de marcas, modelos e motos"
-resumo: "Os carros e motos já vistos no GTA 6, com marca e modelo: do Vapid Ganado do Jason ao Grotti Cheetah de 1995. Quais são os mais rápidos do jogo ainda não se sabe."
+resumo: "Os carros e motos já vistos no GTA 6, com marca e modelo: do Vapid Ganado do Jason ao Grotti Cheetah de 1995. O mais rápido de fábrica é o Truffade Thrax, segundo o GameSpot."
 categoria: guias
 status: em-verificacao
 plataformas: [ps5, xbox]
@@ -10,14 +10,16 @@ imagens:
 fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-vehicles-cars/", titulo: "GTA 6 All Vehicles (Cars)", data: "2026-11-25T12:00:00-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/", titulo: "How To Find The Truffade Thrax In GTA 6", data: "2026-11-24T17:54:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-19T06:36:00-03:00"
+atualizado_em: "2026-12-23T00:02:00-03:00"
 historico:
+  - { data: "2026-12-23T00:02:00-03:00", nota: "Carro mais rápido respondido: é o Truffade Thrax, segundo o GameSpot. A página ainda dizia que não se sabia." }
   - { data: "2026-12-19T06:36:00-03:00", nota: "Entrou o total do PowerPyx: 558 veículos. Segue em verificação: muitos nomes da lista foram reconhecidos pelo PC Gamer em trailers. Falta conferir cada modelo no menu de veículos do jogo." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada em verificação: lista do PC Gamer (atualizada em 9/11/2026), montada em boa parte com trailers e imagens oficiais. O Vapid Ganado aparece no quadro do vídeo do DPJ." }
 perguntas:
   - { p: "Qual é o carro do Jason no GTA 6?", r: "É o Vapid Ganado, um cupê de duas portas inspirado no Ford Ranchero de 1970. Na edição Ultimate ele ganha um kit retrô." }
-  - { p: "Qual é o carro mais rápido do GTA 6?", r: "Ainda não se sabe. O PC Gamer só achou nos trailers três dos carros mais rápidos do GTA 5: Vapid Dominator, Grotti Cheetah e Bravado Banshee." }
+  - { p: "Qual é o carro mais rápido do GTA 6?", r: "O Truffade Thrax, segundo o GameSpot: é o carro de fábrica mais rápido. Carros com melhorias podem passar dele." }
   - { p: "Tem moto no GTA 6?", r: "Tem. Já apareceram a Alvino V1, a Nagasaki Carbon RS, a Dinka Enduro e as motos de trilha Sanchez e Manchez, além de quadriciclos." }
 ---
 
@@ -72,7 +74,9 @@ Nos trailers aparecem lanchas, caiaques, jet skis, barcos de pântano, iates e a
 
 ## Quais são os melhores carros
 
-**Os mais rápidos do GTA 6 ainda não foram medidos.** O PC Gamer procurou nos trailers os carros mais rápidos do modo história do GTA 5:
+**O carro de fábrica mais rápido é o Truffade Thrax**, segundo o GameSpot. Veja [onde achar o Thrax](../truffade-thrax-onde-achar-gta-6/) e os [melhores carros do GTA 6](../melhores-carros-gta-6/).
+
+Antes do lançamento, o PC Gamer procurou nos trailers os carros mais rápidos do modo história do GTA 5:
 
 | Carro do GTA 5 | Aparece no GTA 6? |
 |---|---|
