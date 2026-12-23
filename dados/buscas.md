@@ -1,79 +1,80 @@
 # Buscas reais sobre GTA 6 (Google, português do Brasil)
 
-Gerado em 14/12/2026 13:00 por `agente/buscas.py` a partir das sugestões do autocompletar do Google.
+Gerado em 23/12/2026 12:04 por `agente/buscas.py` a partir das sugestões do autocompletar do Google.
 Cada linha é algo que as pessoas digitam. `✔ nome-da-dica` = o site já tem página que responde. `✘` = falta página.
 O agente usa esta lista para escolher o que publicar primeiro e para escrever títulos com as palavras das pessoas.
 Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida fica esperando.
 
-## Códigos e macetes (65)
+## Códigos e macetes (66)
 
 - ✔ gta 6 cheats → `todos-os-codigos-gta-6-lista-completa`
-- ✔ gta 6 codigo → `caranguejo-gigante-senhas-gta-6`
 - ✘ macete gta 6
-- ✔ gta 6 codigos → `codigos-gta-6-como-usar`
+- ✔ gta 6 codigos → `codigo-aviao-jato-helicoptero-gta-6`
 - ✘ gta 6 macetes
-- ✘ gta 6 cheating
-- ✔ codigo gta 6 ps5 → `codigos-gta-6-como-usar`
+- ✔ codigo gta 6 ps5 → `codigo-paraquedas-gta-6`
 - ✘ gta 6 cheats ps5
-- ✔ gta 6 codigo ps5 → `codigos-gta-6-como-usar`
+- ✔ gta 6 codigo ps5 → `codigo-paraquedas-gta-6`
 - ✘ macete gta 6 ps5
-- ✔ codigo gta 6 xbox → `codigos-gta-6-como-usar`
+- ✔ codigo gta 6 xbox → `codigo-paraquedas-gta-6`
 - ✘ gta 6 cheat codes
+- ✘ gta 6 cheats list
 - ✘ gta 6 cheats xbox
-- ✔ gta 6 codigo xbox → `codigos-gta-6-como-usar`
-- ✔ gta 6 codigos ps5 → `codigos-gta-6-como-usar`
+- ✔ gta 6 codigo xbox → `codigo-paraquedas-gta-6`
+- ✔ gta 6 codigos ps5 → `codigos-de-carros-gta-6`
 - ✘ gta 6 macetes ps5
-- ✔ gta 6 tem codigos → `codigos-gta-6-como-usar`
+- ✔ gta 6 tem codigos → `codigos-armas-explosivas-gta-6`
+- ✘ gta 6 tem macetes
 - ✘ macete gta 6 arma
 - ✘ macete gta 6 xbox
 - ✘ macete para gta 6
-- ✔ gta 6 codigos xbox → `codigos-gta-6-como-usar`
-- ✘ gta 6 tera codigos
+- ✘ macetes gta 6 ps4
+- ✘ gta 6 cheat engine
+- ✔ gta 6 codigos xbox → `codigos-de-carros-gta-6`
+- ✘ gta 6 tera macetes
+- ✘ gta 6 terá codigos
 - ✘ macetes gta 6 xbox
-- ✔ codigo gta 6 policia → `codigo-nivel-de-heat-gta-6`
+- ✔ codigo gta 6 xbox s → `codigo-paraquedas-gta-6`
+- ✔ gta 6 codigos armas → `codigos-armas-explosivas-gta-6`
 - ✘ gta 6 cheat dinheiro
 - ✘ gta 6 codigo boliche
 - ✘ gta 6 codigo digital
 - ✘ gta 6 codigos cofres
 - ✘ codigo arma gta 6 ps5
-- ✔ codigo gta 6 para ps5 → `codigos-gta-6-como-usar`
+- ✔ codigo gta 6 para ps5 → `codigo-paraquedas-gta-6`
 - ✔ codigo gta 6 xbox 360 → `codigos-gta-6-como-usar`
 - ✘ codigo gta 6 xbox one
 - ✘ gta 6 cheat code list
-- ✘ gta 6 cheat code xbox
 - ✘ gta 6 cheat codes ps5
 - ✔ gta 6 codigo do cofre → `caranguejo-gigante-senhas-gta-6`
-- ✔ gta 6 codigo na caixa → `gta-6-travando-como-resolver`
-- ✘ gta 6 vai ter codigos
 - ✘ gta 6 vai ter macetes
-- ✘ macete de armas gta 6
 - ✘ macete gta 6 dinheiro
-- ✔ gta 6 codigo para xbox → `codigos-gta-6-como-usar`
+- ✔ codigo para gta 6 xbox → `codigo-paraquedas-gta-6`
+- ✔ gta 6 codigos dinheiro → `todos-os-codigos-gta-6-lista-completa`
 - ✘ gta 6 cheating on lucia
 - ✘ gta 6 codigo 25 digitos
-- ✘ codigo gta 6 ps5 comprar
-- ✘ codigo gta 6 xbox gratis
+- ✘ codigo digital gta 6 ps5
 - ✘ codigo gta 6 xbox series
 - ✘ gta 6 codigos de trapaça
-- ✘ codigo de armas gta 6 ps5
+- ✔ gta 6 código de dinheiro → `codigo-dinheiro-gta-6`
+- ✘ macete helicoptero gta 6
 - ✘ codigo desconto gta 6 ps5
+- ✘ codigo gta 6 ps5 de graça
 - ✘ codigo gta 6 ps5 dinheiro
-- ✘ codigo resgate gta 6 xbox
-- ✘ codigo trapaca gta 6 xbox
+- ✘ comprar codigo gta 6 xbox
 - ✘ codigo dinheiro gta 6 xbox
 - ✘ codigo gta 6 xbox series s
+- ✘ codigo gta 6 xbox series x
 - ✘ gta 6 codigo cofre boliche
-- ✘ gta 6 codigo cofre trailer
 - ✘ macete gta 6 xbox series s
 - ✘ macete tirar policia gta 6
-- ✘ codigo de resgate gta 6 ps5
+- ✘ gta 6 codigos xbox series s
 - ✘ macetes gta 6 xbox series s
 - ✘ codigo gta 6 ps5 helicóptero
-- ✘ codigo promocional gta 6 ps5
-- ✘ gta 6 tem codigos de trapaça
-- ✘ gta 6 vai ter codigos de trapaça
+- ✘ resgatar código do gta 6 ps5
+- ✘ codigo desconto gta 6 ps5 psn
+- ✔ gta 6 codigo do cofre motel la cascara → `senha-cofre-motel-la-cascara-gta-6`
 
-## Dinheiro (29)
+## Dinheiro (30)
 
 - ✔ gta 6 dinheiro → `antes-de-terminar-capitulo-1-gta-6`
 - ✔ gta 6 dinheiro real → `como-ganhar-dinheiro-gta-6`
@@ -89,6 +90,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 dinheiro capitulo 1 → `antes-de-terminar-capitulo-1-gta-6`
 - ✔ como ganhar dinheiro gta 6 → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
 - ✔ gta 6 como ganhar dinheiro → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
+- ✘ gta 6 como gastar dinheiro
 - ✔ gta 6 como guardar dinheiro → `casa-do-jason-o-que-fazer-gta-6`
 - ✘ gta 6 como conseguir dinheiro
 - ✔ gta 6 como depositar dinheiro → `banco-caixa-eletronico-gta-6`
@@ -97,54 +99,54 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 como ganhar muito dinheiro → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
 - ✔ como ganhar dinheiro inicio gta 6 → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
 - ✔ como ganhar dinheiro rapido gta 6 → `como-ganhar-dinheiro-gta-6`
-- ✔ como ganhar bastante dinheiro gta 6 → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
 - ✔ gta 6 como guardar dinheiro no banco → `dinheiro-ao-morrer-guardar-em-casa-gta-6`
 - ✔ como ganhar dinheiro gta 6 capitulo 2 → `como-ganhar-dinheiro-gta-6`
 - ✔ gta 6 como depositar dinheiro no banco → `banco-caixa-eletronico-gta-6`
 - ✔ como ganhar dinheiro no gta 6 capitulo 1 → `como-ganhar-dinheiro-gta-6`
 - ✘ como ganhar dinheiro no gta 6 sem.roubar
-- ✔ como ganhar dinheiro honestamente no gta 6 → `cachorro-jet-ski-ilha-dos-cachorros-gta-6`
+- ✘ como ganhar dinheiro com gta 6 na vida real
+- ✔ como ganhar dinheiro no gta 6 sem fazer missão → `repetir-missao-gta-6`
 
 ## Easter eggs e segredos (21)
 
 - ✔ gta 6 alien → `easter-eggs-gta-6-lista`
 - ✔ gta 6 segredos → `easter-eggs-gta-6-lista`
 - ✔ gta 6 easter egg → `aumentar-vida-folego-foco-gta-6`
-- ✔ gta 6 easter eggs → `aumentar-vida-folego-foco-gta-6`
 - ✘ mandy gta 6 segredo
 - ✘ mapa gta 6 segredos
-- ✘ gta 6 alien location
-- ✘ gta 6 easter egg map
 - ✔ gta 6 carros secretos → `carros-raros-lista-do-randy-gta-6`
 - ✘ gta 6 easter egg band
 - ✘ gta 6 easter eggs map
 - ✘ gta 6 missao do alien
 - ✘ como achar alien gta 6
 - ✘ gta 6 easter egg alien
+- ✘ gta 6 easter eggs list
 - ✔ gta 6 missao pe grande → `missao-skunk-ape-rifle-sniper-gta-6`
+- ✔ gta 6 easter eggs alien → `easter-eggs-gta-6-lista`
+- ✘ gta 6 missão alienígena
 - ✘ gta 6 easter eggs reddit
+- ✔ gta 6 easter egg scarface → `scarface-tony-montana-gta-6`
 - ✔ gta 6 missão do pé grande → `missao-skunk-ape-rifle-sniper-gta-6`
 - ✔ gta 6 easter egg vice city → `portal-vice-city-ps2-easter-egg-gta-6`
 - ✘ gta 6 localização do alien
-- ✘ gta 6 easter egg davy jones
-- ✔ gta 6 easter eggs vice city → `portal-vice-city-ps2-easter-egg-gta-6`
+- ✔ gta 6 easter eggs gta vice city → `portal-vice-city-ps2-easter-egg-gta-6`
 
-## Locais e mapa (56)
+## Locais e mapa (58)
 
 - ✔ gta 6 mapa → `controles-gta-6-o-que-mudou`
 - ✔ gta 6 local → `laboratorio-alienigena-codigo-2314-gta-6`
 - ✘ gta 6 mapa ign
 - ✘ gta 6 onde roda
 - ✔ onde fica gta 6 → `apartamento-dexter-gta-6`
-- ✔ gta 6 onde jogar → `mulher-fantasma-la-llorona-gta-6`
+- ✔ gta 6 onde jogar → `minigolfe-gta-6-onde-jogar`
 - ✔ gta 6 localização → `armas-unicas-onde-achar-gta-6`
 - ✘ gta 6 mapa fisico
 - ✘ gta 6 mapa vazado
+- ✔ gta 6 mapa comprar → `locais-de-base-jump-gta-6`
 - ✔ gta 6 mapa oficial → `mapa-gta-6-regioes-condados`
 - ✘ gta 6 mapa tamanho
 - ✔ gta 6 onde comprar → `armas-gta-6-lista`
 - ✔ gta 6 mapa completo → `mapa-gta-6-regioes-condados`
-- ✔ gta 6 mapa vs gta 5 → `controles-gta-6-o-que-mudou`
 - ✔ gta 6 onde se passa → `antes-de-terminar-capitulo-2-gta-6`
 - ✘ gta 6 onde vai rodar
 - ✘ gta 6 mapa comparação
@@ -152,25 +154,24 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 tamanho do mapa
 - ✘ onde fica boate gta 6
 - ✔ onde fica capri gta 6 → `missao-secreta-capri-prisao-escopeta-cpd-gta-6`
-- ✘ gta 6 onde posso jogar
 - ✘ onde fica hamlet gta 6
 - ✘ como achar nutria gta 6
 - ✘ gta 6 da pra jogar onde
 - ✘ gta 6 especificações pc
+- ✘ onde fica balsero gta 6
 - ✘ como achar guincho gta 6
 - ✘ como achar halifax gta 6
 - ✔ como achar missoes gta 6 → `indice-do-mapa-como-achar-missoes-gta-6`
 - ✔ como achar tesouro gta 6 → `tesouro-fundo-do-mar-gta-6`
-- ✘ gta 6 casa da mandy mapa
+- ✔ gta 6 casa da mandy mapa → `mandy-gta-6-casa-aluguel`
 - ✘ gta 6 localização carros
 - ✘ gta 6 onde vai se passar
 - ✘ onde fica academia gta 6
 - ✔ onde fica ambrosia gta 6 → `tunel-secreto-prisao-codigo-garagem-gta-6`
 - ✘ como achar academia gta 6
-- ✘ como achar cangamba gta 6
+- ✘ como achar kangamba gta 6
 - ✔ onde fica aeroporto gta 6 → `como-invadir-aeroporto-roubar-aviao-gta-6`
-- ✘ onde fica nine1nine gta 6
-- ✘ onde fica sapatinho gta 6
+- ✘ onde fica ballpoint gta 6
 - ✘ onde fica zoologico gta 6
 - ✘ como achar gta 6 no roblox
 - ✘ como achar o gta 6 no xbox
@@ -178,9 +179,12 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ como desbloquear mapa gta 6
 - ✔ gta 6 como ficar com a mandy → `como-pegar-tanque-gta-6`
 - ✘ gta 6 localização das efigies
+- ✘ gta 6 onde comprar adrenalina
+- ✔ gta 6 classificação indicativa → `gta-6-classificacao-indicativa-idade`
 - ✘ gta 6 localização das esfinges
 - ✘ gta 6 localização porsche rosa
 - ✘ gta 6 onde comprar mais barato
+- ✘ gta 6 casa da mandy localização
 - ✘ gta 6 localização casa da mandy
 - ✔ gta 6 onde fica a casa da mandy → `mandy-gta-6-casa-aluguel`
 - ✔ gta 6 como ficar com carro roubado → `como-roubar-carro-gta-6`
@@ -188,56 +192,60 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 localização do carro do brian
 - ✘ gta 6 localização das pessoas desaparecidas
 
-## Carros, armas e itens (46)
+## Carros, armas e itens (50)
 
-- ✔ gta 6 arma → `antes-de-terminar-capitulo-1-gta-6`
 - ✔ gta 6 armas → `antes-de-terminar-capitulo-3-gta-6`
 - ✔ gta 6 carros → `antes-de-terminar-capitulo-3-gta-6`
+- ✔ gta 6 carro rosa → `senha-notebook-capitulo-3-gta-6`
 - ✔ gta 6 carros raros → `carros-raros-lista-do-randy-gta-6`
 - ✘ gta 6 carros reais
 - ✘ gta 6 armazenamento
 - ✘ gta 6 arma de choque
-- ✘ gta 6 carro blindado
-- ✘ gta 6 carro comet s2
 - ✔ gta 6 carro do brian → `carro-paul-walker-eclipse-gta-6`
-- ✘ gta 6 arma brasileira
 - ✔ gta 6 armas lendarias → `armas-lendarias-que-somem-gta-6`
 - ✔ gta 6 carros do randy → `carros-raros-lista-do-randy-gta-6`
 - ✘ gta 6 armazenamento pc
 - ✘ gta 6 carro do toretto
+- ✘ gta 6 carros blindados
 - ✘ gta 6 armazenamento ps5
 - ✔ gta 6 carro mais rapido → `carros-gta-6-lista`
 - ✔ gta 6 como guardar arma → `como-guardar-armas-no-carro-gta-6`
 - ✘ gta 6 como salvar armas
 - ✘ gta 6 como vender armas
 - ✔ gta 6 como vender carro → `como-vender-carro-gta-6`
-- ✘ gta 6 como empinar carro
 - ✔ gta 6 como guardar armas → `como-guardar-armas-no-carro-gta-6`
 - ✘ gta 6 como salvar carros
 - ✘ gta 6 como virar o carro
-- ✘ gta 6 como chamar o carro
 - ✔ gta 6 como comprar carros → `garagens-gta-6-locais-e-precos`
-- ✔ gta 6 como desvirar carro → `recursos-escondidos-gta-6`
 - ✘ gta 6 como empurrar carro
-- ✘ gta 6 como guardar carros
-- ✘ gta 6 arma com silenciador
+- ✔ gta 6 como guardar carros → `viaturas-secretas-law-and-order-gta-6`
+- ✔ gta 6 arma com silenciador → `silenciador-gta-6-onde-comprar`
 - ✘ gta 6 armadilha de turista
+- ✘ gta 6 como empinar o carro
+- ✔ gta 6 armas com silenciador → `silenciador-gta-6-onde-comprar`
+- ✔ gta 6 como chamar seu carro → `carro-capotado-ou-preso-gta-6`
+- ✔ gta 6 como desvirar o carro → `carro-capotado-ou-preso-gta-6`
 - ✘ gta 6 como rebaixar o carro
-- ✘ gta 6 como encostar no carro
-- ✘ gta 6 como registrar veiculo
+- ✔ gta 6 como encostar no carro → `como-encostar-no-carro-gta-6`
+- ✔ gta 6 como recuperar o carro → `como-guardar-armas-no-carro-gta-6`
 - ✔ gta 6 como registrar um carro → `carro-paul-walker-eclipse-gta-6`
-- ✔ gta 6 como salvar carro roubado → `como-personalizar-carro-gta-6`
+- ✔ gta 6 como salvar carro roubado → `como-chamar-o-carro-scooter-bros-gta-6`
+- ✘ gta 6 armas lendarias capitulo 1
 - ✘ gta 6 como abastecer helicóptero
-- ✘ gta 6 como trocar placa do carro
+- ✔ gta 6 como trocar placa do carro → `como-trocar-placa-do-carro-gta-6`
 - ✔ gta 6 como guardar roupa no carro → `como-guardar-armas-no-carro-gta-6`
+- ✔ gta 6 como pegar o carro do brian → `carro-paul-walker-eclipse-gta-6`
 - ✔ gta 6 como vender carros roubados → `onde-vender-itens-roubados-gta-6`
+- ✔ gta 6 como trocar de roupa no carro → `como-fugir-da-policia-gta-6`
+- ✔ gta 6 como tirar rastreador do carro → `como-roubar-carro-gta-6`
 - ✔ gta 6 como recuperar carro apreendido → `o-que-acontece-quando-e-preso-gta-6`
-- ✔ gta 6 como tirar o rastreador do carro → `como-roubar-carro-gta-6`
-- ✔ gta 6 como recuperar veiculo apreendido → `o-que-acontece-quando-e-preso-gta-6`
-- ✔ gta 6 como registrar um carro com rastreador → `como-roubar-carro-gta-6`
-- ✘ gta 6 como registrar carro com rastreador avançado
+- ✔ gta 6 como roubar carro com rastreador → `como-roubar-carro-gta-6`
+- ✔ gta 6 como vender carro com rastreador → `rastreador-avancado-como-registrar-gta-6`
+- ✔ gta 6 como sair do carro e deixar ligado → `carro-andar-sozinho-acelerador-gta-6`
+- ✔ gta 6 como registrar um carro com rastreador → `rastreador-avancado-como-registrar-gta-6`
+- ✔ gta 6 como registrar carro com rastreador avançado → `rastreador-avancado-como-registrar-gta-6`
 
-## Missões, troféus e progresso (43)
+## Missões, troféus e progresso (47)
 
 - ✔ gta 6 missão → `ajudar-mattia-vc-baby-gta-6`
 - ✔ gta 6 platina → `guia-platina-gta-6`
@@ -245,15 +253,15 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 missao kirk
 - ✘ gta 6 platina ps5
 - ✔ gta 6 platina guia → `guia-platina-gta-6`
+- ✘ gta 6 platina xbox
 - ✘ gta 6 como platinar
-- ✘ gta 6 missao esgoto
-- ✘ gta 6 mission final
 - ✔ gta 6 missão da pia → `mandy-gta-6-casa-aluguel`
 - ✔ gta 6 platina tempo → `guia-platina-gta-6`
 - ✘ gta 6 trofeu strike
 - ✘ gta 6 missão do kirk
-- ✘ gta 6 missão da boate
+- ✔ gta 6 missao mergulho → `tesouro-fundo-do-mar-gta-6`
 - ✔ gta 6 missão da mandy → `mandy-gta-6-casa-aluguel`
+- ✘ gta 6 missão do eddie
 - ✔ gta 6 trofeu perdivel → `guia-platina-gta-6`
 - ✔ gta 6 dicas capitulo 1 → `dicas-para-iniciantes-gta-6`
 - ✔ gta 6 dicas capitulo 2 → `dicas-para-iniciantes-gta-6`
@@ -261,8 +269,8 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 platina powerpyx
 - ✘ gta 6 trofeu mais leve
 - ✘ gta 6 trofeu no inicio
-- ✔ como fazer missao gta 6 → `gta-6-continuar-jogando-depois-do-final`
-- ✘ gta 6 missão da estatua
+- ✔ como fazer missao gta 6 → `carros-classicos-wyman-gta-6`
+- ✘ gta 6 missao da estatua
 - ✘ gta 6 missão da piscina
 - ✘ gta 6 trofeus perdiveis
 - ✔ gta 6 platina dificuldade → `guia-platina-gta-6`
@@ -270,58 +278,56 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 tem trofeu perdivel → `guia-platina-gta-6`
 - ✘ gta 6 trofeu azar eu acho
 - ✘ gta 6 como ter o final bom
+- ✔ gta 6 quantos capitulos tem → `lista-de-missoes-gta-6`
+- ✔ gta 6 sao quantos capitulos → `lista-de-missoes-gta-6`
+- ✔ gta 6 tem quantos capítulos → `lista-de-missoes-gta-6`
 - ✔ gta 6 como fazer o final bom → `gta-6-continuar-jogando-depois-do-final`
 - ✔ gta 6 como pegar o final bom → `quantos-finais-gta-6`
-- ✔ gta 6 como ter o melhor final → `quantos-finais-gta-6`
+- ✘ gta 6 vai ter mais capitulos
 - ✔ gta 6 como fazer o melhor final → `antes-de-terminar-capitulo-5-gta-6`
 - ✔ gta 6 como pegar o melhor final → `quantos-finais-gta-6`
-- ✘ gta 6 trofeu estranhos e doidos
+- ✘ gta 6 trofeu tanquinho invejavel
 - ✘ gta 6 missão palavra de segurança
 - ✘ gta 6 missão procedência duvidosa
 - ✔ gta 6 como conseguir o melhor final → `quantos-finais-gta-6`
 - ✔ gta 6 como fazer o final verdadeiro → `gta-6-continuar-jogando-depois-do-final`
 - ✔ gta 6 trofeu a verdade esta la fora → `disco-voador-abducao-gta-6`
 - ✘ gta 6 trofeu melhor fazer do que falar
+- ✔ gta 6 qual a ultima missao do capitulo 3 → `atualizacao-1-003-001-gta-6`
 
-## Como fazer (92)
+## Como fazer (87)
 
 - ✔ gta 6 como é → `ajudar-mattia-vc-baby-gta-6`
-- ✔ gta 6 como vem → `hulk-vermelho-gta-6`
-- ✔ gta 6 como está → `carro-paul-walker-eclipse-gta-6`
-- ✘ gta 6 como sera
-- ✔ gta 6 como jogar → `como-trocar-de-personagem-gta-6`
-- ✔ gta 6 como baixar → `gta-6-horario-de-lancamento-brasil`
 - ✔ gta 6 como pescar → `pesca-e-caca-gta-6`
-- ✔ gta 6 como salvar → `casa-do-jason-o-que-fazer-gta-6`
-- ✔ gta 6 como comprar → `como-pegar-colete-gta-6`
+- ✔ gta 6 como comprar → `casas-do-gta-6-por-capitulo`
 - ✘ gta 6 como escreve
 - ✔ gta 6 como meditar → `como-aumentar-o-foco-gta-6`
-- ✘ gta 6 como se joga
 - ✘ gta 6 como vai ser
 - ✘ gta 6 como assobiar
 - ✔ gta 6 como dar seta → `controles-gta-6-o-que-mudou`
 - ✘ gta 6 como dar tapa
 - ✔ gta 6 como engordar → `cabelo-cresce-peso-corpo-gta-6`
-- ✔ gta 6 como funciona → `codigos-gta-6-como-usar`
+- ✔ gta 6 como funciona → `carro-andar-sozinho-acelerador-gta-6`
 - ✔ gta 6 como é o jogo → `casa-do-jason-o-que-fazer-gta-6`
 - ✘ como fazer foto gta 6
 - ✘ gta 6 como dar mortal
-- ✘ como fazer drift gta 6
-- ✘ gta 6 como dar voadora
+- ✔ gta 6 como dar voadora → `como-dar-voadora-golpes-luta-gta-6`
+- ✔ gta 6 como desbloquear → `codigos-gta-6-como-usar`
 - ✘ gta 6 como ganhar peso
+- ✘ gta 6 como salvar yago
 - ✘ gta 6 como usar o foco
 - ✘ como fazer gta 6 chover
 - ✘ gta 6 como clonar chave
 - ✔ gta 6 como sair do jogo → `como-salvar-o-jogo-gta-6`
 - ✘ gta 6 como ser abduzido
 - ✘ como fazer compras gta 6
-- ✘ gta 6 como pegar a mandy
+- ✘ como fazer upgrade gta 6
 - ✔ gta 6 como salvar o jogo → `casa-do-jason-o-que-fazer-gta-6`
-- ✘ gta 6 como tirar vinheta
+- ✔ gta 6 como tirar vinheta → `como-tirar-vinheta-borda-escura-gta-6`
 - ✘ gta 6 como vai funcionar
 - ✘ gta 6 como mudar a camera
-- ✔ gta 6 como passar o tempo → `dicas-para-iniciantes-gta-6`
-- ✘ gta 6 como trocar a placa
+- ✔ gta 6 como passar o tempo → `como-passar-o-tempo-gta-6`
+- ✔ gta 6 como trocar a placa → `como-trocar-placa-do-carro-gta-6`
 - ✘ gta 6 como vender relogio
 - ✔ gta 6 como aumentar o foco → `aumentar-vida-folego-foco-gta-6`
 - ✔ gta 6 como comprar garagem → `garagens-gta-6-locais-e-precos`
@@ -329,56 +335,57 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 como matar o demonio
 - ✘ gta 6 como melhorar o foco
 - ✘ gta 6 como pegar a bugatti
-- ✘ gta 6 como salvar a nicole
-- ✘ gta 6 como atirar dirigindo
-- ✔ gta 6 como comprar garagens → `garagens-gta-6-locais-e-precos`
-- ✔ gta 6 como fugir da policia → `como-fugir-da-policia-gta-6`
+- ✔ gta 6 como salvar a nicole → `cartel-heist-perfeito-salvar-nicole-gta-6`
+- ✘ gta 6 como desativar alarme
+- ✔ gta 6 como entrar no bunker → `bunker-freddie-furacao-gta-6`
+- ✘ gta 6 como escanear qr code
 - ✘ gta 6 como prender o cabelo
-- ✔ gta 6 como tirar rastreador → `como-roubar-carro-gta-6`
 - ✘ gta 6 como vai rodar no ps5
 - ✘ como desbloquear chuva gta 6
+- ✘ como desbloquear clima gta 6
 - ✘ como fazer gta 6 rodar no pc
 - ✔ gta 6 como abrir caixa forte → `banco-caixa-eletronico-gta-6`
 - ✔ gta 6 como trocar para lucia → `como-trocar-de-personagem-gta-6`
 - ✘ como fazer gta 6 rodar no ps4
-- ✘ gta 6 como encostar na parede
+- ✔ gta 6 como abrir o paraquedas → `paraquedas-gta-6-onde-pegar`
 - ✘ gta 6 como remover rastreador
 - ✔ gta 6 como roubar caixa forte → `como-roubar-cofre-de-banco-gta-6`
+- ✔ gta 6 como tirar o rastreador → `como-roubar-carro-gta-6`
 - ✘ como desbloquear furacao gta 6
 - ✘ como desbloquear garagem gta 6
-- ✘ como desbloquear o randy gta 6
 - ✘ gta 6 como entrar no aeroporto
 - ✔ gta 6 como mudar de personagem → `dificuldade-modo-facil-gta-6`
 - ✘ como desbloquear academia gta 6
 - ✘ como desbloquear furacoes gta 6
-- ✘ como desbloquear lockpick gta 6
 - ✘ como desbloquear tornados gta 6
 - ✘ como fazer gta 6 rodar a 60 fps
 - ✘ gta 6 como desativar rastreador
+- ✔ gta 6 como fazer o tempo passar → `como-passar-o-tempo-gta-6`
 - ✔ gta 6 como funciona a pre venda → `bonus-edicao-ultimate-como-pegar-gta-6`
 - ✔ gta 6 como trocar de personagem → `como-trocar-de-personagem-gta-6`
+- ✘ gta 6 como conseguir rebarbadora
 - ✔ gta 6 como pescar o peixe enxada → `pesca-e-caca-gta-6`
+- ✔ gta 6 como ver o perfil criminal → `perfil-criminal-honra-gta-6`
 - ✘ como desbloquear tempestade gta 6
 - ✔ gta 6 como abrir caixa eletronico → `banco-caixa-eletronico-gta-6`
-- ✘ gta 6 como mostrar o dedo do meio
+- ✔ gta 6 como abrir o cofre do banco → `como-roubar-cofre-de-banco-gta-6`
+- ✔ gta 6 como mostrar o dedo do meio → `robo-domestobot-relogio-gta-6`
 - ✘ como fazer gta 6 rodar no xbox one
 - ✔ gta 6 como mudar de milhas para km → `codigo-mudar-clima-gta-6`
 - ✔ gta 6 como roubar caixa eletronico → `roubar-caixa-eletronico-guincho-gta-6`
-- ✘ gta 6 como aumentar limite da conta
-- ✘ gta 6 como aumentar o relacionamento
+- ✔ gta 6 como aumentar o relacionamento → `arvore-old-goliath-relacionamento-gta-6`
 - ✘ gta 6 como melhorar o relacionamento
 - ✔ gta 6 como pegar o clonador de chave → `como-roubar-carro-gta-6`
-- ✔ gta 6 como tirar rastreador avançado → `como-roubar-carro-gta-6`
+- ✔ gta 6 como tirar rastreador avançado → `rastreador-avancado-como-registrar-gta-6`
 - ✘ gta 6 como aumentar o limite da conta
 - ✘ gta 6 como aumentar o limite do banco
 - ✔ gta 6 como colocar em primeira pessoa → `primeira-pessoa-gta-6`
 - ✔ gta 6 como diminuir o perfil criminal → `perfil-criminal-honra-gta-6`
-- ✔ gta 6 como dirigir em primeira pessoa → `primeira-pessoa-gta-6`
 - ✔ gta 6 como melhorar o perfil criminal → `perfil-criminal-honra-gta-6`
-- ✘ gta 6 como vai rodar no xbox series s
-- ✔ gta 6 como conseguir o clonador de chave → `como-roubar-carro-gta-6`
+- ✔ gta 6 como conseguir o clonador de chave → `clonador-de-chave-gta-6`
+- ✘ gta 6 como sair de hostil para profissional
 
-## Plataforma, preço e lançamento (136)
+## Plataforma, preço e lançamento (134)
 
 - ✘ gta 6 gb
 - ✘ gta 6 pc
@@ -390,25 +397,26 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 preço → `chapeu-arthur-morgan-gta-6`
 - ✘ gta 6 valor
 - ✔ gta 6 no ps4 → `codigos-gta-6-como-usar`
-- ✔ gta 6 online → `gta-6-tem-modo-online`
+- ✔ gta 6 online → `gta-6-natal-neve-evento`
 - ✔ gta 6 dublado → `atores-dublagem-elenco-gta-6`
-- ✔ gta 6 no xbox → `atualizacao-1-003-gta-6`
 - ✔ gta 6 para pc → `ajudar-mattia-vc-baby-gta-6`
 - ✔ gta 6 pc port → `senha-cofre-motel-la-cascara-gta-6`
 - ✘ gta 6 ps4 pro
 - ✔ gta 6 ps4 tem → `codigos-gta-6-como-usar`
 - ✔ gta 6 ps5 pro → `gta-6-fps-ps5-pro-series-s`
-- ✔ gta 6 tamanho → `atualizacao-gta-6-patch-notas`
+- ✔ gta 6 tamanho → `atualizacao-1-003-001-gta-6`
 - ✔ gta 6 pc preço → `chapeu-arthur-morgan-gta-6`
 - ✘ gta 6 pc vodka
 - ✔ gta 6 preço pc → `chapeu-arthur-morgan-gta-6`
 - ✘ gta 6 ps4 port
 - ✘ gta 6 ps4 slim
 - ✘ gta 6 ps5 slim
+- ✘ gta 6 vodka pc
+- ✔ gta 6 xbox 360 → `codigos-gta-6-como-usar`
 - ✔ gta 6 xbox one → `gta-6-game-pass`
-- ✔ gta 6 online pc → `gta-6-tem-modo-online`
-- ✔ gta 6 pc baixar → `gta-6-horario-de-lancamento-brasil`
+- ✔ gta 6 online pc → `gta-6-natal-neve-evento`
 - ✘ gta 6 preço eua
+- ✘ gta 6 preço ps4
 - ✘ gta 6 preço ps5
 - ✘ gta 6 preço psn
 - ✘ gta 6 ps4 preço
@@ -416,19 +424,20 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 recomp pc
 - ✘ gta 6 valor ps5
 - ✔ gta 6 lançamento → `gta-6-horario-de-lancamento-brasil`
+- ✘ gta 6 online mod
 - ✘ gta 6 preço xbox
 - ✘ gta 6 qual valor
 - ✔ gta 6 quantos gb → `animais-lendarios-gta-6`
-- ✔ gta 6 tamanho gb → `atualizacao-gta-6-patch-notas`
-- ✔ gta 6 tamanho pc → `atualizacao-gta-6-patch-notas`
+- ✔ gta 6 roda no pc → `gta-6-fps-ps5-pro-series-s`
+- ✔ gta 6 tamanho gb → `atualizacao-1-003-001-gta-6`
+- ✔ gta 6 tamanho pc → `atualizacao-1-003-001-gta-6`
 - ✘ gta 6 tem pra pc
 - ✔ gta 6 xbox one s → `gta-6-game-pass`
 - ✘ gta 6 xbox preço
 - ✘ gta 6 digital ps5
 - ✘ gta 6 foi lançado
 - ✔ gta 6 no xbox one → `gta-6-game-pass`
-- ✘ gta 6 online mode
-- ✘ gta 6 online site
+- ✔ gta 6 pc rockstar → `cassino-gta-6-da-para-entrar`
 - ✔ gta 6 ps4 vai ter → `gta-6-roda-no-ps4-xbox-one-pc`
 - ✘ gta 6 ps5 comprar
 - ✘ gta 6 ps5 digital
@@ -438,55 +447,53 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 tem pra ps4
 - ✔ gta 6 xbox series → `gta-6-fps-ps5-pro-series-s`
 - ✘ gta 6 lança quando
+- ✘ gta 6 navegador pc
+- ✘ gta 6 online leaks
+- ✘ gta 6 ps5 promoção
 - ✘ gta 6 quando lança
 - ✔ gta 6 tamanho xbox → `atualizacao-gta-6-patch-notas`
-- ✘ gta 6 tem pra xbox
-- ✘ gta 6 ja tem pra pc
 - ✔ gta 6 lançamento pc → `gta-6-horario-de-lancamento-brasil`
 - ✔ gta 6 pc lançamento → `gta-6-horario-de-lancamento-brasil`
+- ✘ gta 6 pc port vodka
 - ✘ gta 6 pc requisitos
 - ✔ gta 6 que dia lança → `gta-6-horario-de-lancamento-brasil`
-- ✘ gta 6 requisitos pc
+- ✔ gta 6 tamanho gb pc → `atualizacao-1-003-001-gta-6`
 - ✔ gta 6 xbox series s → `gta-6-fps-ps5-pro-series-s`
 - ✔ gta 6 xbox series x → `gta-6-fps-ps5-pro-series-s`
+- ✘ gta 6 ja saiu pra pc
 - ✘ gta 6 preço em dolar
 - ✔ gta 6 tamanho gb ps5 → `atualizacao-gta-6-patch-notas`
 - ✔ gta 6 tem quantos gb → `animais-lendarios-gta-6`
 - ✘ gta 6 online previsão
 - ✘ gta 6 pc release date
 - ✔ gta 6 preço no brasil → `gta-6-preco-edicoes-brasil`
-- ✘ gta 6 preço pre venda
 - ✔ gta 6 tem modo online → `gta-6-tem-modo-online`
 - ✘ gta 6 lançamento preço
 - ✘ gta 6 midia fisica ps5
+- ✘ gta 6 online navegador
 - ✘ gta 6 pc port progress
 - ✘ gta 6 pode jogar no pc
-- ✘ gta 6 pode sair pra pc
 - ✘ gta 6 ps4 desbloqueado
 - ✘ gta 6 ps4 midia fisica
 - ✘ gta 6 ps5 midia fisica
 - ✔ gta 6 roda no xbox one → `gta-6-roda-no-ps4-xbox-one-pc`
-- ✘ gta 6 tamanho estimado
 - ✘ gta 6 vai rodar no ps4
-- ✔ gta 6 dia de lançamento → `gta-6-horario-de-lancamento-brasil`
-- ✘ gta 6 midia digital ps5
+- ✘ gta 6 vai sair para pc
+- ✘ gta 6 download pc build
 - ✘ gta 6 midia fisica xbox
+- ✘ gta 6 online lançamento
 - ✔ gta 6 online sai quando → `gta-6-tem-modo-online`
 - ✘ gta 6 pode jogar no ps4
 - ✘ gta 6 pode rodar no ps4
 - ✘ gta 6 pode vir para ps4
 - ✘ gta 6 ps4 midia digital
 - ✘ gta 6 ps5 mercado livre
-- ✘ gta 6 ps5 midia digital
-- ✘ gta 6 qual pc vai rodar
 - ✘ gta 6 quando vai lançar
-- ✘ gta 6 xbox cloud gaming
 - ✘ gta 6 xbox midia fisica
 - ✘ gta 6 data de lançamento
 - ✘ gta 6 quando foi lançado
 - ✘ gta 6 da pra jogar online
 - ✔ gta 6 dá para jogar no pc → `atualizacao-1-003-gta-6`
-- ✘ gta 6 online release date
 - ✘ gta 6 online vai ser pago
 - ✘ gta 6 preço xbox series s
 - ✘ gta 6 tamanho da campanha
@@ -499,12 +506,10 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 ultimate edition ps5
 - ✔ gta 6 dá para jogar no xbox → `atualizacao-1-003-gta-6`
 - ✔ gta 6 horario de lançamento → `gta-6-horario-de-lancamento-brasil`
-- ✘ gta 6 pc data de lançamento
 - ✔ gta 6 roda no xbox series s → `gta-6-fps-ps5-pro-series-s`
 - ✘ gta 6 tamanho xbox series s
 - ✘ gta 6 ultimate edition xbox
 - ✔ gta 6 vai rodar no xbox one → `gta-6-roda-no-ps4-xbox-one-pc`
-- ✘ gta 6 online vai sair quando
 - ✘ gta 6 qual o tamanho do jogo
 - ✘ gta 6 online vai ter crossplay
 - ✔ gta 6 dá para jogar no xbox 360 → `atualizacao-1-003-gta-6`
@@ -517,22 +522,21 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 da para jogar no xbox series s → `gta-6-fps-ps5-pro-series-s`
 - ✘ gta 6 ultimate edition xbox series s
 
-## Outras (239)
+## Outras (236)
 
 - ✘ gta 6
 - ✘ gta 6 cd
-- ✘ gta 6 dlc
-- ✘ gta 6 fit
-- ✘ gta 6 hud
-- ✘ gta 6 ico
+- ✔ gta 6 dlc → `gta-6-vai-ter-dlc-historia`
+- ✘ gta 6 gif
+- ✘ gta 6 ign
 - ✘ gta 6 map
+- ✘ gta 6 mod
 - ✘ gta 6 psn
 - ✔ gta 6 base → `base-militar-gta-6-como-entrar`
 - ✘ gta 6 capa
 - ✘ gta 6 cars
-- ✘ gta 6 fits
 - ✔ gta 6 foco → `aumentar-vida-folego-foco-gta-6`
-- ✘ gta 6 goty
+- ✘ gta 6 girl
 - ✔ gta 6 hulk → `hulk-vermelho-gta-6`
 - ✘ gta 6 icon
 - ✘ gta 6 imdb
@@ -541,46 +545,46 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 mods
 - ✔ gta 6 port → `senha-cofre-motel-la-cascara-gta-6`
 - ✘ gta 6 site
+- ✘ gta 6 album
 - ✘ gta 6 billy
 - ✘ gta 6 casal
-- ✘ gta 6 casas
+- ✔ gta 6 casas → `casas-do-gta-6-por-capitulo`
 - ✔ gta 6 dicas → `dicas-para-iniciantes-gta-6`
 - ✘ gta 6 eneba
 - ✔ gta 6 fotos → `murais-1010-grotti-cheetah-gta-6`
+- ✘ gta 6 gigas
+- ✘ gta 6 guide
 - ✘ gta 6 hydra
 - ✔ gta 6 idade → `gta-6-classificacao-indicativa-idade`
-- ✔ gta 6 jason → `atores-dublagem-elenco-gta-6`
+- ✔ gta 6 jason → `arvore-old-goliath-relacionamento-gta-6`
 - ✘ gta 6 leaks
-- ✔ gta 6 lucia → `atores-dublagem-elenco-gta-6`
+- ✔ gta 6 lucia → `arvore-old-goliath-relacionamento-gta-6`
 - ✘ gta 6 steam
 - ✔ gta 6 thrax → `truffade-thrax-onde-achar-gta-6`
 - ✘ gta 6 adiado
 - ✘ gta 6 amazon
 - ✔ gta 6 atores → `atores-dublagem-elenco-gta-6`
+- ✘ gta 6 banner
 - ✘ gta 6 barato
 - ✔ gta 6 brasil → `gta-6-horario-de-lancamento-brasil`
 - ✔ gta 6 bunker → `bunker-freddie-furacao-gta-6`
 - ✘ gta 6 deluxe
-- ✔ gta 6 donnie → `armas-unicas-onde-achar-gta-6`
 - ✔ gta 6 elenco → `atores-dublagem-elenco-gta-6`
 - ✔ gta 6 emerus → `emerus-roxo-gratis-chatfield-gta-6`
 - ✘ gta 6 fisico
 - ✘ gta 6 flopou
 - ✘ gta 6 github
-- ✘ gta 6 gloves
-- ✘ gta 6 hacker
-- ✘ gta 6 imagem
+- ✔ gta 6 hamlet → `lojas-payday-loans-gta-6-locais`
+- ✔ gta 6 imagem → `imagem-borrada-gta-6-hdr-brilho`
 - ✘ gta 6 lançou
-- ✘ gta 6 mobile
+- ✔ gta 6 musica → `recursos-escondidos-gta-6`
 - ✘ gta 6 nuuvem
-- ✘ gta 6 outfit
 - ✔ gta 6 quando → `antes-de-terminar-capitulo-2-gta-6`
 - ✔ gta 6 quanto → `ajudar-mattia-vc-baby-gta-6`
 - ✘ gta 6 recomp
 - ✘ gta 6 rx 580
 - ✘ gta 6 sultan
 - ✘ gta 6 update
-- ✘ gta 6 vendas
 - ✘ gta 6 android
 - ✔ gta 6 comprar → `armas-gta-6-lista`
 - ✘ gta 6 digital
@@ -589,141 +593,138 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 growler
 - ✔ gta 6 halifax → `antes-de-terminar-capitulo-3-gta-6`
 - ✘ gta 6 imagens
-- ✘ gta 6 impaler
 - ✘ gta 6 ja saiu
 - ✔ gta 6 o que é → `ajudar-mattia-vc-baby-gta-6`
 - ✘ gta 6 outfits
 - ✔ gta 6 policia → `armas-gratis-viatura-policia-gta-6`
-- ✘ gta 6 trailer
-- ✘ gta 6 belpoint
+- ✘ gta 6 spotify
+- ✔ gta 6 trailer → `senhas-cofres-operacoes-ilegais-gta-6`
+- ✘ gta 6 all cars
 - ✘ gta 6 consoles
-- ✔ gta 6 controle → `melhores-configuracoes-gta-6`
+- ✔ gta 6 controle → `esvaziar-lago-represa-dawson-dam-gta-6`
+- ✘ gta 6 expansão
 - ✘ gta 6 gameplay
 - ✘ gta 6 graficos
 - ✔ gta 6 historia → `antes-de-terminar-capitulo-4-gta-6`
 - ✘ gta 6 logo png
-- ✘ gta 6 na nuvem
-- ✘ gta 6 policial
+- ✘ gta 6 missions
+- ✔ gta 6 na nuvem → `icones-de-procurado-gta-6-significado`
+- ✘ gta 6 platinum
+- ✔ gta 6 policial → `lista-de-crimes-policia-gta-6`
 - ✔ gta 6 series s → `gta-6-fps-ps5-pro-series-s`
-- ✘ gta 6 speedrun
 - ✘ gta 6 switch 2
-- ✘ gta 6 tempesta
 - ✔ gta 6 ultimate → `bonus-edicao-ultimate-como-pegar-gta-6`
 - ✘ gta 6 best cars
-- ✘ gta 6 countdown
+- ✘ gta 6 dominator
 - ✔ gta 6 game pass → `gta-6-game-pass`
 - ✘ gta 6 já lançou
-- ✘ gta 6 map genie
 - ✘ gta 6 modo foco
 - ✘ gta 6 no xcloud
 - ✘ gta 6 orçamento
-- ✘ gta 6 vazamento
 - ✘ gta 6 americanas
-- ✔ gta 6 elegy 1990 → `skyline-secreto-gta-6`
+- ✘ gta 6 background
 - ✘ gta 6 foi adiado
 - ✘ gta 6 imagens 4k
-- ✘ gta 6 jason ator
 - ✘ gta 6 jason meme
 - ✘ gta 6 metacritic
+- ✔ gta 6 no celular → `primeira-pessoa-gta-6`
+- ✘ gta 6 optijuegos
 - ✔ gta 6 personagem → `cabelo-cresce-peso-corpo-gta-6`
 - ✔ gta 6 qual idade → `gta-6-classificacao-indicativa-idade`
 - ✔ gta 6 sai quando → `gta-6-pc-build-vazada-cyberleek`
 - ✘ gta 6 tulip 1972
-- ✘ gta 6 tv samsung
-- ✘ gta 6 all endings
-- ✔ gta 6 atualização → `atualizacao-1-003-gta-6`
+- ✔ gta 6 atualização → `atualizacao-1-003-001-gta-6`
 - ✘ gta 6 best ending
 - ✘ gta 6 casas bahia
-- ✘ gta 6 dicas cap 2
 - ✘ gta 6 faturamento
+- ✘ gta 6 foco maximo
+- ✔ gta 6 hyde island → `easter-egg-jogos-mortais-hyde-island-gta-6`
 - ✘ gta 6 ja se pagou
+- ✘ gta 6 jason actor
 - ✘ gta 6 jason duval
+- ✘ gta 6 jogar agora
 - ✘ gta 6 lucia atriz
 - ✔ gta 6 personagens → `personagens-gta-6`
 - ✘ gta 6 qual cidade
-- ✘ gta 6 screenshots
 - ✘ gta 6 black friday
 - ✘ gta 6 casa guardia
-- ✘ gta 6 casa noturna
-- ✘ gta 6 cloud gaming
+- ✔ gta 6 cloud gaming → `jogar-gta-6-tv-samsung-sem-console`
 - ✘ gta 6 dicas inicio
+- ✘ gta 6 faixa etaria
+- ✘ gta 6 idade minima
 - ✘ gta 6 investimento
+- ✘ gta 6 jason mullet
 - ✘ gta 6 midia fisica
+- ✘ gta 6 mobile nuvem
 - ✔ gta 6 no game pass → `gta-6-game-pass`
 - ✔ gta 6 qual console → `gta-6-classificacao-indicativa-idade`
-- ✔ gta 6 quanto custa → `calculadora-de-dinheiro-gta-6`
+- ✔ gta 6 quanto custa → `balanced-workout-gta-6-19-exercicios`
 - ✘ gta 6 quantos dias
 - ✘ gta 6 release date
-- ✘ gta 6 ser policial
+- ✘ gta 6 treinar foco
 - ✘ gta 6 trophy guide
 - ✔ gta 6 aumentar foco → `aumentar-vida-folego-foco-gta-6`
 - ✔ gta 6 casa da mandy → `mandy-gta-6-casa-aluguel`
 - ✔ gta 6 casa do jason → `casa-do-jason-o-que-fazer-gta-6`
 - ✘ gta 6 foco infinito
 - ✘ gta 6 horas de jogo
-- ✔ gta 6 hulk vermelho → `hulk-vermelho-gta-6`
-- ✔ gta 6 jason e lucia → `atores-dublagem-elenco-gta-6`
+- ✔ gta 6 jason e lucia → `arvore-old-goliath-relacionamento-gta-6`
+- ✘ gta 6 jason outfits
 - ✘ gta 6 lucia actress
 - ✘ gta 6 lucia caminos
-- ✘ gta 6 lucia outfits
-- ✘ gta 6 melhorar foco
+- ✔ gta 6 lucia e jason → `arvore-old-goliath-relacionamento-gta-6`
 - ✘ gta 6 mercado livre
-- ✘ gta 6 na tv samsung
-- ✘ gta 6 quanto lucrou
+- ✘ gta 6 missions list
 - ✘ gta 6 quantos gigas
+- ✔ gta 6 tempo de jogo → `como-passar-o-tempo-gta-6`
 - ✘ gta 6 casa de sapato
-- ✔ gta 6 casa do dexter → `apartamento-dexter-gta-6`
 - ✘ gta 6 deluxe edition
 - ✘ gta 6 dicas de pesca
-- ✘ gta 6 jason autistic
-- ✘ gta 6 jason haircuts
-- ✘ gta 6 jason policial
 - ✘ gta 6 loja de sapato
-- ✘ gta 6 ocelot jugular
 - ✘ gta 6 platinum guide
 - ✘ gta 6 quais consoles
 - ✔ gta 6 quantos finais → `quantos-finais-gta-6`
-- ✘ gta 6 thrax location
 - ✔ gta 6 truffade thrax → `truffade-thrax-onde-achar-gta-6`
 - ✘ gta 6 dicas e truques
 - ✔ gta 6 edição ultimate → `bonus-edicao-ultimate-como-pegar-gta-6`
+- ✘ gta 6 foco de combate
+- ✔ gta 6 foco permanente → `como-aumentar-o-foco-gta-6`
 - ✘ gta 6 interactive map
 - ✘ gta 6 ja da pra jogar
 - ✘ gta 6 jason é autista
-- ✘ gta 6 lucia and jason
 - ✘ gta 6 lucia sem blusa
 - ✘ gta 6 lucia vazamento
+- ✘ gta 6 nintendo switch
 - ✘ gta 6 pode jogar de 2
 - ✘ gta 6 qual plataforma
 - ✘ gta 6 qual video game
 - ✘ gta 6 adiado para 2027
-- ✔ gta 6 grotti itali rsx → `grotti-itali-rsx-onde-achar-gta-6`
+- ✘ gta 6 dicas de combate
 - ✘ gta 6 how long to beat
-- ✘ gta 6 impaler policial
 - ✔ gta 6 ja vendeu quanto → `quantas-copias-gta-6-vendeu`
-- ✘ gta 6 jason max muscle
+- ✘ gta 6 jason hairstyles
 - ✘ gta 6 lucia de biquini
+- ✘ gta 6 lucia hairstyles
 - ✔ gta 6 personagem lucia → `cabelo-cresce-peso-corpo-gta-6`
 - ✘ gta 6 personagem mandy
 - ✘ gta 6 personagem negro
-- ✔ gta 6 polícia de capri → `missao-secreta-capri-prisao-escopeta-cpd-gta-6`
+- ✔ gta 6 policia de capri → `missao-secreta-capri-prisao-escopeta-cpd-gta-6`
 - ✔ gta 6 quanto ja vendeu → `quantas-copias-gta-6-vendeu`
 - ✘ gta 6 tem midia fisica
 - ✘ gta 6 ultimate edition
-- ✘ simbolos gta 6 policia
 - ✘ gta 6 custo de produção
-- ✘ gta 6 dicas para pescar
-- ✘ gta 6 gauntlet hellfire
+- ✘ gta 6 da pra jogar de 2
+- ✘ gta 6 dicas sem spoiler
+- ✔ gta 6 esta no game pass → `gta-6-game-pass`
+- ✘ gta 6 hurricane mission
 - ✘ gta 6 jason voice actor
-- ✘ gta 6 nintendo switch 2
 - ✘ gta 6 policial corrupto
 - ✔ gta 6 qual console roda → `gta-6-fps-ps5-pro-series-s`
 - ✘ gta 6 quando pode jogar
-- ✔ gta 6 da para jogar de 2 → `atualizacao-1-003-gta-6`
 - ✘ gta 6 falta quantos dias
+- ✘ gta 6 foi adiado de novo
 - ✘ gta 6 requisitos minimos
 - ✔ gta 6 tem quantos finais → `quantos-finais-gta-6`
-- ✘ gta 6 já lançou no brasil
 - ✘ gta 6 lucia tomando banho
 - ✘ gta 6 personagem feminina
 - ✘ gta 6 personagem italiano
@@ -731,7 +732,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 qual versao comprar
 - ✘ gta 6 quantos dias faltam
 - ✘ gta 6 se passa em que ano
-- ✔ gta 6 da para comprar casa → `garagens-gta-6-locais-e-precos`
+- ✔ gta 6 da para comprar casa → `casas-do-gta-6-por-capitulo`
 - ✘ gta 6 foi adiado para 2027
 - ✘ gta 6 personagem masculino
 - ✘ gta 6 personagem principal
@@ -742,19 +743,20 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 personagem brasileiro
 - ✘ gta 6 pode jogar no celular
 - ✘ gta 6 quantas horas de jogo
+- ✘ gta 6 casa guardia safe code
 - ✘ gta 6 edição de colecionador
+- ✘ gta 6 pode ser compartilhado
 - ✘ gta 6 dá para jogar no play 4
 - ✘ gta 6 pode ser adiado de novo
 - ✔ gta 6 dá para jogar no celular → `primeira-pessoa-gta-6`
+- ✘ gta 6 policial sendo torturado
 - ✔ gta 6 quanto custou para fazer → `antes-de-terminar-capitulo-1-gta-6`
-- ✘ gta 6 bravado gauntlet hellfire
+- ✘ gta 6 pode ser banido do brasil
+- ✔ gta 6 tem quantas horas de jogo → `cartas-colecionaveis-gta-6`
+- ✘ gta 6 dá para jogar duas pessoas
 - ✘ gta 6 quando comecou a ser feito
 - ✘ gta 6 ultimate edition diferença
 - ✔ gta 6 ultimate edition o que vem → `gta-6-preco-edicoes-brasil`
-- ✘ gta 6 pode concorrer ao goty 2026
 - ✘ gta 6 vai rodar em quais consoles
 - ✘ gta 6 ultimate edition vale a pena
-- ✘ gta 6 dá para jogar de duas pessoas
 - ✘ gta 6 ultimate edition midia fisica
-- ✘ gta 6 vai ter dublagem em português
-- ✔ gta 6 tem quantos finais sem spoiler → `quantos-finais-gta-6`

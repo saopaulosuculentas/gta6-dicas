@@ -9,8 +9,11 @@ fontes:
   - { tipo: site, canal: "GTA6 Times", url: "https://gta6times.com/news/take-two-dmca-gta-6-pc-port-takedowns-december", titulo: "Take-Two files 39 GTA 6 takedowns on GitHub in December", data: "2026-12-23T00:20:15-03:00" }
   - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
   - { tipo: site, canal: "TechJuice", url: "https://www.techjuice.pk/take-two-sends-cease-and-desist-notices-to-gta-6-pc-port-developers/", titulo: "Take-Two Sends Cease-and-Desist Notices to GTA 6 PC Port Developers", data: "2026-12-21T12:44:43-03:00" }
+  - { tipo: site, canal: "XDA", url: "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/", titulo: "Rockstar's biggest GTA 6 DMCA takedown yet wipes 7,800 unofficial PC ports off GitHub", data: "2026-12-01T22:31:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T12:11:00-03:00"
+historico:
+  - { data: "2026-12-23T12:11:00-03:00", nota: "Entrou o histórico das ondas anteriores: 3.007 repositórios em novembro e cerca de 7.800 no começo de dezembro (XDA)." }
 perguntas:
   - { p: "A Take-Two confirmou o GTA 6 para PC?", r: "Não deu data nem anúncio. O pedido fala de uma versão feita antes de qualquer lançamento oficial para a plataforma, sem dizer quando ele viria." }
   - { p: "É seguro baixar um port de fã do GTA 6?", r: "Não. Esses projetos usam arquivos vazados, o que a Take-Two trata como violação de direitos autorais, e a CNBC lembra que eles não são oficiais." }
@@ -25,6 +28,10 @@ O texto afirma que, desde cerca de 20 de novembro, terceiros conseguiram e espal
 Alguns desses projetos dizem que não entregam o jogo e pedem que cada pessoa use os próprios arquivos. A Take-Two não aceita o argumento: para ela, os arquivos em questão só podem ser os vazados.
 
 O GitHub derrubou a rede inteira porque ela passava de 100 cópias e a empresa alegou que todas, ou a maioria, tinham o mesmo problema. O mesmo documento mira outros projetos, inclusive de multiplayer.
+
+## Não foi a primeira vez
+
+Em novembro, um pedido parecido derrubou 3.007 repositórios, segundo o XDA. No começo de dezembro, outra leva de 11 pedidos tirou do ar cerca de 7.800. Parte das equipes contesta e diz que não usou código da Rockstar.
 
 ## A pressão chegou às pessoas
 

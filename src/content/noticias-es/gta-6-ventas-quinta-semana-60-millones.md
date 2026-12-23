@@ -11,10 +11,13 @@ fontes:
   - { tipo: site, canal: "GamesBeat", url: "https://gamesbeat.com/gta-vi-has-sold-53m-copies-after-a-week-alinea-analytics/", titulo: "GTA VI has sold 53M copies after a week", data: "2026-11-27T15:24:00-03:00" }
   - { tipo: site, canal: "Gadget Review", url: "https://www.gadgetreview.com/third-party-estimate-puts-gta-6-near-60-million-sales-in-three-weeks", titulo: "Third-Party Estimate Puts GTA 6 Near 60 Million Sales in Three Weeks", data: "2026-12-10T16:19:49-03:00" }
   - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/", titulo: "GTA 6 made $3.79 billion on day one, Take-Two confirms", data: "2026-11-21T04:45:00-03:00" }
+  - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/", titulo: "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update", data: "2026-12-16T10:01:11-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T12:11:00-03:00"
+historico:
+  - { data: "2026-12-23T12:11:00-03:00", nota: "Se sumó el total que Alinea calculó hasta el 14 de diciembre (61,4 millones de copias y US$ 5.400 millones), con el reparto entre PS5 y Xbox, según VICE." }
 perguntas:
-  - { p: "¿Cuántas copias vendió GTA 6 hasta ahora?", r: "La estimación de Alinea supera los 60 millones. El dato oficial de Take-Two es de 32,5 millones y cuenta solo lo vendido antes del estreno." }
+  - { p: "¿Cuántas copias vendió GTA 6 hasta ahora?", r: "Alinea estima 61,4 millones hasta el 14 de diciembre. El dato oficial de Take-Two es de 32,5 millones y cuenta solo lo vendido antes del estreno." }
   - { p: "¿GTA 6 vendió más en PS5 o en Xbox?", r: "En PS5. Según Alinea, el 78,4% de las copias de la quinta semana fueron para la consola de Sony." }
 pt: "gta-6-vendas-quinta-semana-60-milhoes"
 ---
@@ -26,11 +29,13 @@ pt: "gta-6-vendas-quinta-semana-60-milhoes"
 | Período | Estimación |
 |---|---|
 | Primera semana | 53 millones de copias |
+| Total hasta el 14 de diciembre | 61,4 millones de copias |
+| Ingresos hasta el 14 de diciembre | US$ 5.400 millones |
 | Quinta semana | más de 1,5 millones de copias |
 | Ingresos de la quinta semana | casi US$ 125 millones |
 | Parte de PS5 en la quinta semana | 78,4% |
 
-Tech4Gamers habla de **más de 60 millones** en total. Alinea ya calculaba 60 millones en las tres primeras semanas, según Gadget Review. Para comparar, Alinea dice que el juego ganó más en esa sola semana que Marathon y Gears of War: E-Day juntos desde que salieron.
+Tech4Gamers habla de **más de 60 millones** en total. Alinea ya calculaba 60 millones en las tres primeras semanas, según Gadget Review. Hasta el 14 de diciembre serían 46,8 millones en PS5 y 14,6 millones en Xbox Series, de acuerdo con VICE. Para comparar, Alinea dice que el juego ganó más en esa sola semana que Marathon y Gears of War: E-Day juntos desde que salieron.
 
 ## Qué es oficial
 

@@ -9,8 +9,11 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/", titulo: "GTA 6 PC Release Date Rumor Surfaces Over PS5 Controller Leak", data: "2026-12-20T10:17:50-03:00" }
   - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
   - { tipo: site, canal: "GamesBeat", url: "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/", titulo: "Grand Theft Auto VI's PC release is slated for Q1 2027", data: "2026-10-13T10:00:00-03:00" }
+  - { tipo: site, canal: "GameGPU", url: "https://en.gamegpu.com/news/igry/insajder-raskryl-novye-plany-rockstar-games-po-podderzhke-gta-vi-i-vykhodu-versii-dlya-pk-v-2027-godu", titulo: "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027", data: "2026-12-22T21:34:52-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T12:11:00-03:00"
+historico:
+  - { data: "2026-12-23T12:11:00-03:00", nota: "Se sumó el insider DarthKhaedron, que también habla de PC y online en 2027, sin dar un mes (GameGPU, 22/12)." }
 perguntas:
   - { p: "¿Cuándo sale GTA 6 en PC?", r: "No hay fecha oficial. El plazo de enero a marzo de 2027 viene de fuentes anónimas citadas por GamesBeat en octubre." }
   - { p: "¿El rumor del DualSense confirma GTA 6 en PC?", r: "No. Las fuentes solo hablaron de publicidad del mando para jugadores de PC. La relación con GTA 6 la dedujeron los conductores del podcast." }
@@ -30,6 +33,8 @@ Sony tiene un acuerdo de publicidad con Rockstar por GTA 6, y los conductores un
 El reporte con más peso es el de GamesBeat, del 13 de octubre. Dice que la versión de PC estaba prevista para el primer trimestre de 2027 y que Rockstar no respondió al pedido de comentarios.
 
 Doug Creutz, analista de TD Cowen, dijo a CNBC que espera el juego en PC en 2027, sin dar un mes.
+
+El 22 de diciembre, GameGPU publicó que el insider DarthKhaedron también apunta a 2027 para el PC y para el nuevo modo online. No dio un mes ni mostró pruebas.
 
 ## Por qué tomarlo con calma
 

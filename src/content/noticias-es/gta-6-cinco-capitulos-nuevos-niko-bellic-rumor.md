@@ -10,8 +10,11 @@ fontes:
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/16/is-gta-6-really-getting-more-chapters-everything-rockstar-has-confirmed", titulo: "Is GTA 6 really getting more chapters? Everything Rockstar has confirmed", data: "2026-12-16T07:21:24-03:00" }
   - { tipo: site, canal: "Around Prague", url: "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know", titulo: "GTA 6 Rumor: 5 More Chapters in January and Niko Bellic's Return? What We Know", data: "2026-12-12T18:56:30-03:00" }
   - { tipo: site, canal: "Central Xbox", url: "https://centralxbox.com.br/2026/12/23/gta-6-pode-receber-cinco-novos-capitulos-e-o-retorno-de-niko-bellic-em-janeiro/", titulo: "GTA 6 pode receber cinco novos capítulos e o retorno de Niko Bellic em janeiro", data: "2026-12-23T10:24:18-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-story-expansion-leaks-rumors/", titulo: "GTA 6 Leaked Story Expansion Sounds Too Good To Be True", data: "2026-12-23T08:00:20-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T12:11:00-03:00"
+historico:
+  - { data: "2026-12-23T12:11:00-03:00", nota: "Screen Rant también trató el rumor el 23/12 y dice que todo sigue siendo especulación." }
 perguntas:
   - { p: "¿GTA 6 tendrá cinco capítulos nuevos en enero de 2027?", r: "No hay nada oficial. El rumor viene de cuentas de fans, sin video, documento ni fuente con nombre." }
   - { p: "¿Se podrá jugar con Niko Bellic en GTA 6?", r: "Rockstar no lo anunció. La cuenta que lanzó la idea avisó que era un rumor sin confirmar." }
@@ -38,6 +41,7 @@ Hay una parte real en todo esto. Jason Schreier, de Bloomberg, contó que Rockst
 - Duplicar la historia dos meses después del estreno sería algo que Rockstar nunca hizo.
 - GTA 5 y Red Dead Redemption 2 no tuvieron DLC de historia.
 - The Tab, que también revisó el rumor, ve poco probable la versión de los cinco capítulos.
+- Screen Rant escribió el 23 de diciembre que la historia suena demasiado buena para ser cierta y que Rockstar no la confirmó ni la insinuó.
 - Según Central Xbox, CNET consultó a Take-Two y no tuvo respuesta.
 
 Para lo oficial, mira [¿GTA 6 tendrá DLC de historia?](../../guia/gta-6-tendra-dlc-historia/). Sobre el personaje, lee [Niko Bellic en GTA 6](../../guia/niko-bellic-gta-6/) (tiene spoilers).
