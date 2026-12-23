@@ -75,6 +75,8 @@ Raised suspension and big tires make it the off-road pick for GamesRadar+, and i
 
 It's in the garage of a **gang hideout northeast of Watson Bay**, in Grassrivers. The front gate is guarded, so go in over the back fence by the blue tarp, take out the gang quietly, hotwire it and drive out the front gate.
 
+Want more dirt options? Here's where to find the [rare off-road trucks](../gta-6-rare-off-road-trucks-locations/).
+
 ## Before you go stealing
 
 - The best cars need tools you unlock later: the **Key Cloner**, the **Snap Gun** and the **cutting tool**. See [how to steal cars](../gta-6-how-to-steal-cars/).

@@ -74,6 +74,8 @@ Suspensão alta e pneus grandes fazem dele a escolha da GamesRadar+ para a terra
 
 Fica na garagem de um **esconderijo de gangue a nordeste de Watson Bay**, em Grassrivers. O portão da frente tem guardas, então entre pela cerca dos fundos, perto da lona azul, derrube a gangue em silêncio, faça a ligação direta e saia pelo portão da frente.
 
+Quer mais opções para o barro? Veja onde ficam as [picapes e carros off-road raros](../picapes-off-road-raras-onde-achar-gta-6/).
+
 ## Antes de sair roubando
 
 - Os melhores carros pedem ferramentas que você só libera depois: o **Key Cloner**, a **Snap Gun** e a **ferramenta de corte**. Veja [como roubar carro](../como-roubar-carro-gta-6/).

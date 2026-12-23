@@ -75,6 +75,8 @@ La suspensión alta y las llantas grandes lo hacen la elección de GamesRadar+ p
 
 Está en el garaje de un **escondite de una pandilla al noreste de Watson Bay**, en Grassrivers. El portón del frente tiene guardias: entra por la cerca de atrás, junto a la lona azul, elimina a la pandilla en silencio, haz el puente y sal por el portón.
 
+¿Quieres más opciones para el barro? Mira dónde están las [camionetas todoterreno raras](../camionetas-todoterreno-raras-ubicaciones-gta-6/).
+
 ## Antes de salir a robar
 
 - Los mejores autos piden herramientas que consigues más adelante: el **clonador de llaves** (Key Cloner), la **Snap Gun** y la **herramienta de corte**. Mira [cómo robar autos](../como-robar-autos-gta-6/).

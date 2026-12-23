@@ -12,15 +12,18 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=ccnkCxGBHKc", titulo: "GTA 6 SECRET SATAN BOSS FIGHT EASTER EGG GUIDE! (PERMANENT Health Boost & Legendary Shotgun)", minuto: "0:27", data: "2026-11-22T22:58:07-03:00" }
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=-NVWgFahF6Q", titulo: "30 Secrets & Easter Eggs In GTA 6! #2", minuto: "5:38", data: "2026-11-22T20:18:41-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/", titulo: "How to find Satan in GTA 6", data: "2026-12-22T14:41:22-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/", titulo: "Satan Easter egg", data: "2026-11-24T13:00:24-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-12-07T20:09:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "GamesRadar+ (22/12) amplió el horario, de 10 p. m. a 4 a. m., y dio el requisito que faltaba: terminar la misión Breakfast Run. También agregamos las opciones de diálogo." }
   - { data: "2026-12-07T20:09:00-03:00", nota: "Nombre de la escopeta comprobado en un cuadro de un video nuevo de MrDalekJD: Hellspawn Comshot 12. Avisa que hay que recogerla del trono de al lado o se pierde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Agregamos GameSpot como otra fuente para el camino al infierno y la mejora de salud." }
   - { data: "2026-11-23T20:15:00-03:00", nota: "Publicado como confirmado: la guía completa de MrDalekJD y T5G muestran la misma casa de Port Gellhorn, el ritual y la pelea contra Satanás." }
 perguntas:
   - { p: "¿Dónde está la casa del easter egg de Satanás en GTA 6?", r: "En el norte de Port Gellhorn, en las calles al norte de Gellhorn Avenue con vista a Draper Bay, al norte del robo de la Stash House. Es una casa amarilla desteñida de un piso con el jardín lleno de chatarra." }
-  - { p: "¿Por qué el garaje está cerrado en el easter egg de Satanás de GTA 6?", r: "Solo se abre entre la medianoche y las 4 a. m., y no en todas las horas. Si está cerrado, aléjate entre media milla y una milla y vuelve a la hora siguiente." }
+  - { p: "¿Por qué el garaje está cerrado en el easter egg de Satanás de GTA 6?", r: "Solo se abre entre las 10 p. m. y las 4 a. m., después de la misión Breakfast Run, y no en todas las horas. Si está cerrado, aléjate entre media milla y una milla y vuelve a la hora siguiente." }
   - { p: "¿Qué ganas por vencer a Satanás en GTA 6?", r: "Según MrDalekJD: la escopeta única Hellspawn Comshot 12 (recógela del trono de al lado antes de irte), una camiseta Circles of Hell, nuevos diseños de tatuajes y una pequeña mejora permanente de la salud máxima." }
 ---
 
@@ -31,7 +34,8 @@ Una de las misiones ocultas más locas de GTA 6 empieza en un garaje de **Port G
 ## Antes de ir
 
 - **Sin marcador en el mapa.** Nada te avisa que esto existe.
-- **Solo de noche.**
+- **Termina antes Breakfast Run,** del capítulo 2. Sin esa misión, el encuentro no aparece (GamesRadar+).
+- **Solo de noche,** de 10 p. m. a 4 a. m.
 - **Ve solo:** con Jason o con Lucia. Con los dos personajes juntos no se activa.
 - **Guarda antes.** La pelea contra el jefe es difícil.
 
@@ -39,13 +43,13 @@ Una de las misiones ocultas más locas de GTA 6 empieza en un garaje de **Port G
 
 1. Ve al **norte de Port Gellhorn**, a las calles al norte de **Gellhorn Avenue** con vista a **Draper Bay**. La casa está al norte del robo de la **Stash House**.
 2. De día es una **casa amarilla desteñida de un piso** con el jardín lleno de chatarra y un grafiti de "bienvenido al infierno" en el frente.
-3. Vuelve **entre la medianoche y las 4 a. m.** Cuando la misión está activa, la **puerta del garaje está abierta**, con luces rojas y música metal a todo volumen. MrDalekJD escuchó de gente que también lo activó cerca de las 10 p. m.
+3. Vuelve **entre las 10 p. m. y las 4 a. m.** Cuando la misión está activa, la **puerta del garaje está abierta**, con luces rojas y música metal a todo volumen. El horario es de GamesRadar+. MrDalekJD y Dexerto dicen **de medianoche a 4 a. m.**, así que, si a las 10 no se abre, prueba después de la medianoche.
 
 **¿Garaje cerrado?** No esperes afuera. Aléjate entre media milla y una milla y vuelve **a la hora siguiente**. ¿Cerrado a medianoche? Prueba a la 1 a. m., luego a las 2 a. m., y así. No aparece todas las horas.
 
 ## 2. La invitación
 
-1. Dos metaleros pasan el rato en el garaje. Te ofrecen una cerveza y te preguntan si quieres quedarte antes de su ritual. Elige la opción de **seguirles la corriente** y **sentarte a escuchar**.
+1. Dos metaleros pasan el rato en el garaje. Te ofrecen una cerveza y te preguntan si quieres quedarte antes de su ritual. Elige la opción de **seguirles la corriente** y **sentarte a escuchar**. GamesRadar+ da los nombres: mantén **L2** (LT), elige **Rock On** y, cuando pregunten por la canción, **It's Good**.
 2. **Muy importante:** no los golpees, no choques con ellos ni saques un arma. Si los asustas, todo se cancela.
 3. Después de un rato llega su amigo. Acepta cuando te inviten y **súbete atrás de la camioneta** que tiene la parca pintada al costado.
 
@@ -80,7 +84,7 @@ Despiertas a la mañana siguiente **sentado en el trono de Satanás**. Según Mr
 
 - La escopeta única **Hellspawn Comshot 12**, la misma que usas en el infierno, en un **trono más pequeño junto al tuyo**. Recógela a mano antes de irte: ganar la pelea no la pone en tu inventario, y si te vas caminando la pierdes (MrDalekJD, en un video del 6/12, 3:16; el nombre aparece en pantalla).
 - Una camiseta **Circles of Hell**, que tu personaje ya lleva puesta.
-- **Diseños de tatuajes exclusivos** en el estudio de tatuajes: uno en el pecho, la espalda, el brazo izquierdo y la pierna izquierda, todos con tema del infierno.
+- **Diseños de tatuajes exclusivos** en el estudio de tatuajes: uno en el pecho, la espalda, el brazo izquierdo y la pierna izquierda, todos con tema del infierno. GamesRadar+ menciona la espalda, el brazo izquierdo, el **brazo derecho** y la pierna izquierda, así que revisa los dos lugares.
 - **Un aumento permanente de la salud máxima.** Míralo arriba a la izquierda cuando te levantes del trono. A diferencia de la salud que ganas en el gimnasio, esta mejora nunca se pierde.
 
 Después también puedes sentarte en el altísimo trono de Satanás.

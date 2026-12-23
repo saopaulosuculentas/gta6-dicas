@@ -11,15 +11,18 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=ccnkCxGBHKc", titulo: "GTA 6 SECRET SATAN BOSS FIGHT EASTER EGG GUIDE! (PERMANENT Health Boost & Legendary Shotgun)", minuto: "0:27", data: "2026-11-22T22:58:07-03:00" }
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=-NVWgFahF6Q", titulo: "30 Secrets & Easter Eggs In GTA 6! #2", minuto: "5:38", data: "2026-11-22T20:18:41-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-how-to-go-to-hell-and-fight-satan/", titulo: "GTA 6: How To Go To Hell And Fight Satan", data: "2026-11-24T10:50:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/", titulo: "How to find Satan in GTA 6", data: "2026-12-22T14:41:22-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/", titulo: "Satan Easter egg", data: "2026-11-24T13:00:24-03:00" }
 descoberto_em: "2026-11-23T20:15:00-03:00"
-atualizado_em: "2026-12-07T20:09:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "O GamesRadar+ (22/12) ampliou o horário, das 22h às 4h, e trouxe o requisito que faltava: terminar a missão Breakfast Run. Entraram também as opções de conversa." }
   - { data: "2026-12-07T20:09:00-03:00", nota: "Nome da escopeta conferido no quadro de um vídeo novo do MrDalekJD: Hellspawn Comshot 12. Ele avisa que é preciso pegar a arma no trono ao lado, senão ela se perde." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou o GameSpot como mais uma fonte do caminho para o inferno e do bônus de vida." }
   - { data: "2026-11-23T20:15:00-03:00", nota: "Publicada confirmada: MrDalekJD (guia completo) e T5G mostram a mesma casa de Port Gellhorn, o ritual e a luta com o Satanás." }
 perguntas:
   - { p: "Onde fica a casa do Satanás no GTA 6?", r: "No norte de Port Gellhorn, nas ruas ao norte da Gellhorn Avenue, de frente para a Draper Bay, ao norte do roubo Stash House. É uma casa amarela de um andar, com o quintal cheio de entulho." }
-  - { p: "Que horas abre a garagem do ritual no GTA 6?", r: "Entre meia-noite e 4 da manhã. Com a garagem aberta há luz vermelha e música alta. Se estiver fechada, afaste-se uns 1 km e volte na hora seguinte." }
+  - { p: "Que horas abre a garagem do ritual no GTA 6?", r: "Entre 22h e 4 da manhã, e só depois da missão Breakfast Run. Com a garagem aberta há luz vermelha e música alta. Se estiver fechada, afaste-se uns 1 km e volte na hora seguinte." }
   - { p: "O que ganha ao vencer o Satanás no GTA 6?", r: "Segundo o MrDalekJD, a escopeta única Hellspawn Comshot 12 (pegue no trono ao lado antes de sair), a camiseta Circles of Hell, tatuagens novas e um aumento de vida que não se perde." }
 ---
 
@@ -30,7 +33,8 @@ O **MrDalekJD** fez o guia completo, e o **T5G** mostrou a mesma casa, o ritual 
 ## Antes de ir
 
 - **Não aparece no mapa.** Não há marcador de missão.
-- **Só de noite.**
+- **Só depois da missão Breakfast Run,** do capítulo 2. Antes dela o encontro não acontece (GamesRadar+).
+- **Só de noite,** das 22h às 4h.
 - **Vá sozinho:** com o Jason ou com a Lucia. Com os dois juntos, não começa.
 - **Salve o jogo antes.** A luta final é difícil.
 
@@ -38,13 +42,13 @@ O **MrDalekJD** fez o guia completo, e o **T5G** mostrou a mesma casa, o ritual 
 
 1. Vá ao **norte de Port Gellhorn**, nas ruas ao norte da **Gellhorn Avenue**, de frente para a **Draper Bay**. A casa fica ao norte do roubo **Stash House**.
 2. De dia é uma **casa amarela de um andar**, com o quintal cheio de entulho e uma pichação de boas-vindas ao inferno na frente.
-3. Volte entre **meia-noite e 4 da manhã**. Com a missão ativa, a **garagem fica aberta**, com luz vermelha e música alta. O MrDalekJD ouviu relatos de gente que conseguiu por volta das 22h.
+3. Volte entre **22h e 4 da manhã**. Com a missão ativa, a **garagem fica aberta**, com luz vermelha e música alta. O horário é do GamesRadar+. O MrDalekJD e o Dexerto falam em **meia-noite às 4h**, então, se não abrir às 22h, tente de novo depois da meia-noite.
 
 **A garagem está fechada?** Não fique esperando na porta. Dirija para longe, de meio a um quilômetro, e volte **na hora cheia seguinte**. Se fechou à meia-noite, volte à 1h; se continuar fechada, às 2h, e assim por diante. Ela não aparece toda hora.
 
 ## 2. O convite
 
-1. Na garagem estão dois metaleiros. Eles oferecem cerveja e perguntam se você quer ficar antes do ritual. Escolha a opção de **concordar** e **sente para ouvir**.
+1. Na garagem estão dois metaleiros. Eles oferecem cerveja e perguntam se você quer ficar antes do ritual. Escolha a opção de **concordar** e **sente para ouvir**. No GamesRadar+ o caminho é segurar **L2** (LT), escolher **Rock On** e, quando perguntarem da música, **It's Good**.
 2. **Muito importante:** não bata, não esbarre e não saque arma ali dentro. Se assustar os dois, a missão some.
 3. Depois de um tempo chega um amigo deles. Aceite o convite e **entre na traseira da van** com uma caveira pintada na lateral.
 
@@ -79,7 +83,7 @@ Você acorda na manhã seguinte **sentado no trono** do Satanás. Segundo o MrDa
 
 - **Escopeta única Hellspawn Comshot 12**, a mesma que você usa no inferno, num **trono menor ao lado** do seu. Pegue com a mão antes de ir embora: vencer a luta não coloca a arma no inventário, e quem sai andando perde a escopeta (MrDalekJD, num vídeo de 06/12, 3:16; o nome aparece na tela).
 - **Camiseta Circles of Hell**, que o personagem já acorda vestindo.
-- **Tatuagens exclusivas** no estúdio de tatuagem: uma no peito, uma nas costas, uma no braço esquerdo e uma na perna esquerda, todas com tema do inferno.
+- **Tatuagens exclusivas** no estúdio de tatuagem: uma no peito, uma nas costas, uma no braço esquerdo e uma na perna esquerda, todas com tema do inferno. O GamesRadar+ lista costas, braço esquerdo, **braço direito** e perna esquerda, então confira os dois lugares no estúdio.
 - **Mais vida máxima, para sempre.** Ao levantar do trono, veja no canto de cima à esquerda: a vida máxima sobe um pouco. Diferente do que você ganha [malhando](../como-ficar-musculoso-gta-6/), esse aumento não se perde.
 
 Depois dá para sentar no trono altíssimo do Satanás.

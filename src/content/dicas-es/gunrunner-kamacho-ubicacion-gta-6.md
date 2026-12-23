@@ -54,7 +54,7 @@ La **caja fuerte** del almacén abre con un código fijo, **9256**. Los demás e
 | Todoterreno | 7.2 |
 | Resistencia | 5.4 |
 
-Es una camioneta para tierra: en el asfalto patina.
+Es una camioneta para tierra: en el asfalto patina. Hay 18 más en [camionetas todoterreno raras](../camionetas-todoterreno-raras-ubicaciones-gta-6/).
 
 ## Cómo quedártela
 

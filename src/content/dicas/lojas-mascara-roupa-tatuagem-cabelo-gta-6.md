@@ -72,7 +72,7 @@ Segundo o PC Gamer, a primeira máscara fica no **Chuck's Tackle & Shot**, perto
 - **Provador serve de guarda-roupa.** Segundo o Kotaku, em qualquer loja de roupa com provador você monta roupas novas, organiza as que tem e guarda roupa no **porta-malas** do seu carro, sem voltar para casa.
 - **Dê nome às roupas.** O jogo deixa renomear cada roupa montada com palavras prontas, como "clubbing" ou "hunting". Ajuda a saber o que está no porta-malas.
 - **Vá às compras com os dois.** Com Jason e Lucia juntos, você compra para os dois e prova em qualquer um. Comprar roupa para o parceiro ainda dá pontos no [relacionamento](../relacionamento-jason-lucia-gta-6/).
-- **Cada loja tem exclusivos.** O Kotaku conta que a maioria das lojas de roupa e dos salões tem peças e cortes que só existem ali. Vale passear.
+- **Cada loja tem exclusivos.** O Kotaku conta que a maioria das lojas de roupa e dos salões tem peças e cortes que só existem ali. Vale passear. Algumas nem ficam na arara: só vêm no [conjunto completo do manequim](../roupas-prontas-pecas-exclusivas-gta-6/).
 - **Ammu-Nation também vende roupa.** No guia do GamesRadar+ para a missão Unwanted Attention, do capítulo 1, a dica para despistar a polícia é entrar numa Ammu-Nation e comprar uma roupa dos manequins, por **US$ 59 a US$ 96**.
 - **Roubar loja de roupa.** O MrBossFTW lembra que, ao assaltar uma loja de roupa, dá para levar uma roupa temporária. Ela some quando você troca.
 

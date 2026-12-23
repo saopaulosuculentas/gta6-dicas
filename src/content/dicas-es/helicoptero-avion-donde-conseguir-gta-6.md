@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/", titulo: "How to get a jet in GTA 6", data: "2026-11-20T15:19:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-register-helicopters-in-gta-6/", titulo: "How to Register Helicopters in GTA 6", data: "2026-12-21T08:59:00-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la respuesta sobre el registro: las aeronaves no se pueden registrar ni guardar (Beebom, 21/12, y Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos el jet privado al norte de Belville que no da nivel de búsqueda (GamesRadar+ y TheGamingRevolution), con enlace a la guía nueva." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Se agregó el enlace a los trucos de aeronaves." }
   - { data: "2026-12-19T06:25:00-03:00", nota: "Confirmado: PowerPyx también dice que casi siempre hay helicóptero en los helipuertos del mapa y que robar en el aeropuerto trae cazas. Agregamos 5 lugares suyos y la ruta del elevador. La página avisa qué puntos tienen una sola fuente." }
@@ -92,6 +95,12 @@ LunarGaming deja la ciudad fuera de su lista. Según él, la mayoría de los edi
 ## Tu primer vuelo
 
 Southwind, la primera parada de la lista, está cerca de la casa de Jason. La ruta hasta ahí, y lo que hay en el hangar y en el muelle, está en la guía del [primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/). Para ubicarte en los condados mencionados aquí, mira la guía del [mapa de GTA 6](../mapa-gta-6-regiones-condados/).
+
+## ¿Se puede registrar o guardar un helicóptero?
+
+**No.** Beebom llevó un helicóptero a Pay 'n' Spray y no se lo aceptaron. Tampoco se pueden comprar aeronaves, y Arekkz Gaming recuerda que no hay hangar ni helipuerto a la venta para guardarlas. Lo mejor es aprenderte un punto donde siempre aparezca uno y tomar otro cuando lo necesites.
+
+¿Vas a hacer un robo? Deja el helicóptero cerca antes de empezar y úsalo para escapar. Con los autos es distinto: mira [cómo registrarlos](../como-vender-autos-gta-6/).
 
 ## Trucos de aeronaves
 

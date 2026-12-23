@@ -40,7 +40,7 @@
   ]
  },
  "segredo": {
-  "marca": "30ca3c52",
+  "marca": "da459651",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-talaloco-7304",
@@ -49,9 +49,9 @@
    "cofre-do-biker-hideout-1982",
    "burg-facility-3-base-submarina",
    "garagem-do-red-apple-orchard-360782",
+   "cofre-do-motel-la-cascara-6969",
    "cofre-do-kingpin-bowling-0300",
    "cofre-do-brooks-boatworks-6823",
-   "cofre-do-motel-la-cascara-6969",
    "burg-facility-2-base-submarina",
    "bunker-do-freddie",
    "bunker-da-shark-tooth-island",
@@ -70,17 +70,29 @@
   ]
  },
  "veiculo": {
-  "marca": "06a9c627",
+  "marca": "26812625",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
+   "gravekeeper-walton",
+   "tactical-caddy",
    "alpha-bison-da-policia",
+   "trash-rebel",
    "devil-s-rope-gauntlet-hog-stars-garage",
    "cuban-hermes-conteiner",
+   "mud-crasher-rancher",
+   "love-buggy-outlaw",
+   "smuggler-caracara",
+   "cheshire-rebel",
+   "beer-nuts-yosemite",
+   "truth-justice-caracara",
+   "sludge-wraith-injection",
+   "beer-buggy-bandito",
    "jato-particular-gratis-shamal",
    "pegassi-vitello-mansao",
    "gunrunner-kamacho-armazem-leonida-carrier",
    "thrax-do-autodromo",
+   "blood-moon-bandito",
    "pegassi-infernus-delegacia",
    "lacewing-maverick-telhado-da-delegacia",
    "thrax-do-randy-dalton-island-club",
@@ -103,8 +115,11 @@
    "heliponto-de-vice-beach",
    "lancha-shitzu-squalo-ultimate",
    "valiant-tempesta-evento-da-policia",
+   "black-moth-kamacho",
+   "mountain-yosemite",
    "emerus-roxo-chatfield-storage",
    "carro-do-tony-montana",
+   "flamingo-bobcat",
    "enforcer-coquette-delegacia-de-capri",
    "bravado-banshee-sweet-bay-inn",
    "tanque-rhino",
@@ -147,7 +162,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "a8d0ce88",
+  "marca": "1eaaad55",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -206,15 +221,15 @@
   ]
  },
  "atividade": {
-  "marca": "72bcec87",
+  "marca": "89cbbfbd",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
    "animal-lendario-cervo",
    "meditacao-waterfall",
    "salto-acrobatico-macalister-gold-mine",
-   "meditacao-water-wheel",
    "salto-acrobatico-moreau-broken-bridge",
+   "meditacao-water-wheel",
    "meditacao-jutting-cliff",
    "paraquedas-do-pico-do-kalaga",
    "meditacao-ascent",
@@ -232,8 +247,8 @@
    "meditacao-red-rocks",
    "3-lojas-vizinhas-para-o-retail-therapy",
    "rogers-ranch",
-   "thrillbilly-mud-club",
    "salto-acrobatico-mud-club-pond",
+   "thrillbilly-mud-club",
    "animal-lendario-javali",
    "animal-lendario-coiote",
    "salto-acrobatico-lake-leonida-lock",
@@ -284,7 +299,7 @@
   ]
  },
  "propriedade": {
-  "marca": "f9b259b6",
+  "marca": "56a583e8",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",

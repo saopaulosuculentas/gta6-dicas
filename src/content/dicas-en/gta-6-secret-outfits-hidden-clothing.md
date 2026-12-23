@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU&t=12s", titulo: "GTA 6 - Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:12", data: "2026-11-30T18:30:37-03:00" }
   - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
   - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Added the missable Don't Trip jacket (Grand Theft Guides and Beebom) and a link to outfits with exclusive pieces." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Five items left the unverified list with a second channel: the red coveralls (Maxemilio Gaming and Grand Theft Guides), Donnie's aviators, the yacht sunglasses and the Rusty Anchor shirt and cap (Grand Theft Guides), and the US flag aviators (BiiG gta6). Only Lucia's mask is still unverified." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Published as confirmed for the Luchador Mask, shown by MrDalekJD, TJRH and Hakiii. The other items either come from pages that are already confirmed or are marked as unverified, with a single channel." }
 perguntas:
@@ -93,8 +95,18 @@ Turn the invite down and the items never appear. Grand Theft Guides warns that i
 
 In a **hut on stilts** out in the water in **Mariana County**, on the sandbars to the right of the military base on the map, with boats all around. Climb onto the wooden deck: the sunglasses are on the **round table in the middle**. Shown by: TJRH and BiiG gta6.
 
+### Don't Trip jacket (Lucia, Home Sweet Home)
+
+A black leather jacket with a skeleton and a palm tree on the back. You get it at the end of **Chapter 1**:
+
+1. During **Home Sweet Home**, lose the cops and **call Andy** from Lucia's phone.
+2. Stay low on the way to the car. Guides disagree on whether being seen matters, so play it safe. Andy hands over the jacket at the hospital.
+3. **Save the outfit right away.** Stop at a clothing store and save Lucia's look **before you go back to the motel** after Girls' Trip, early in Chapter 2. Players report the jacket disappearing at that point. Saving usually helps, but it isn't guaranteed.
+
+Shown by: Grand Theft Guides and Beebom.
+
 ## Unverified (one channel so far)
 
 - **Lucia-only mask:** on a table at the back of a house in Capri. Unverified: Hakiii.
 
-Regular clothing, mask and tattoo shops are in [where to buy masks, clothes and tattoos](../gta-6-mask-clothes-tattoo-barber-shops/).
+Some pieces only come with a full mannequin outfit: see [outfits that unlock exclusive clothing](../gta-6-outfits-exclusive-clothing-pieces/). Regular clothing, mask and tattoo shops are in [where to buy masks, clothes and tattoos](../gta-6-mask-clothes-tattoo-barber-shops/).

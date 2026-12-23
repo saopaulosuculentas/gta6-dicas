@@ -67,7 +67,7 @@ Para comprar la de **Chuck's Tackle & Shot**, según PC Gamer:
 - **El probador es un clóset.** Ahí armas atuendos, los organizas y guardas ropa en el **maletero** sin volver a casa.
 - **Ponles nombre** a los atuendos, como "clubbing" o "hunting", para encontrarlos rápido.
 - **Ve con tu pareja.** Con Jason y Lucia juntos compras para los dos, y regalar ropa suma puntos en la [relación](../relacion-jason-y-lucia-gta-6/).
-- **Cada tienda tiene exclusivos**, según Kotaku.
+- **Cada tienda tiene exclusivos**, según Kotaku. Algunas prendas solo vienen con el [conjunto completo del maniquí](../conjuntos-ropa-prendas-exclusivas-gta-6/).
 - **Ammu-Nation también vende ropa**, de **$59 a $96** en los maniquíes. Sirve para perder a la policía en la misión Unwanted Attention.
 - **Si asaltas una tienda de ropa**, puedes llevarte un atuendo temporal. Desaparece al cambiarte.
 

@@ -10,9 +10,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sales-are-almost-at-25-million-as-rockstar-earns-usd2-36-billion-in-revenue-analysts-estimate/", titulo: "GTA 6 sales are almost at 25 million as Rockstar earns $2.36 billion in revenue, analysts estimate", data: "2026-11-20T08:43:00-03:00" }
   - { tipo: oficial, canal: "Take-Two Interactive", url: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", titulo: "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026", titulo: "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History", data: "2026-12-17T11:00:55-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou o recorde nos EUA: maior lançamento de um videogame no país, em dólares, segundo a Circana (Kotaku, 17/12)." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Saiu o número oficial da Take-Two: 32,5 milhões de cópias antes do lançamento e US$ 3,79 bilhões no primeiro dia. A estimativa da Sensor Tower ficou abaixo." }
   - { data: "2026-11-20T10:27:00-03:00", nota: "Publicada em verificação: números da Sensor Tower divulgados pelo GamesRadar+. São estimativas, não dados oficiais." }
 perguntas:
@@ -44,6 +46,16 @@ Antes do comunicado, esta página trazia a estimativa da **Sensor Tower**, que *
 | Fatia do Xbox Series X/S | 25% das cópias |
 
 Se a divisão de 75% e 25% valer para o total, dá algo perto de **18,4 milhões de cópias no PS5** e **6,1 milhões no Xbox**. Essa conta é nossa, feita com os números acima, e não da Sensor Tower.
+
+## Recorde nos Estados Unidos
+
+Em 17 de dezembro, o Kotaku publicou os dados da **Circana**, que mede as vendas de jogos nos EUA. Pelas contas dela, foi o **maior lançamento de um videogame na história do país, em dólares**.
+
+- Foi o jogo mais vendido de **novembro**, à frente de The Legend of Zelda: Ocarina of Time. Os dois juntos fizeram mais de **93%** das vendas do top 10 do mês.
+- Entre os jogos de **PS5** e **Xbox Series** que a Circana acompanha, nenhum faturou tanto nos EUA com o mesmo tempo de loja.
+- A Circana espera que ele termine 2026 como o mais vendido do ano por lá.
+
+A matéria não traz o número de cópias nem o valor em dólares. É um dado só dos Estados Unidos, diferente do total mundial da Take-Two.
 
 ## De onde vem esse número
 

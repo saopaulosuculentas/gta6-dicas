@@ -5,6 +5,7 @@ import indice from '../data/mini-mapas.json';
 import type { Lang } from '../lib/i18n';
 import { ABAS } from '../lib/estilo';
 import { u } from '../lib/util';
+import { ROTAS_ROTA } from '../lib/rotas-conta';
 interface Props { chave?: string | null; lang: Lang; lugar: 'antes' | 'depois' }
 const { chave, lang, lugar } = Astro.props;
 const item = chave ? (indice as Record<string, { marca: string; pontos: string[] }>)[chave] : undefined;
@@ -14,6 +15,11 @@ const mostra = pontos.length > 0 && (pontos.length <= 3 ? 'antes' : 'depois') ==
 const L = <T,>(t: { pt: T; en: T; es: T }) => t[lang];
 const numera = pontos.length > 1 && pontos.length <= 12;
 const mapa = u(ABAS.mapa[lang]);
+// três bairros ou mais: vale montar a rota (a lanchonete do Kitty Litter é a missão final, não uma parada)
+const paradas = pontos.filter((p) => p.id !== 'spin-on-this-lanchonete');
+// lugares de vender (basta ir a um) e mistérios com passo a passo ou que não precisam de todos os pontos ficam sem o botão
+const SEM_ROTA = ['como-vender-carro-gta-6', 'onde-vender-itens-roubados-gta-6', 'misterio-quatro-cavaleiros-faca-gta-6', 'tanque-gratis-bunker-secreto-gta-6', 'truffade-thrax-onde-achar-gta-6', 'animais-lendarios-gta-6'];
+const rota = !SEM_ROTA.includes(chave ?? '') && new Set(paradas.map((p) => p.bairro)).size >= 3 ? `${u(ROTAS_ROTA[lang])}#r=${paradas.map((p) => p.id).join('.')}` : null;
 const alt = pontos.length <= 3
   ? L({ pt: 'Mapa do GTA 6 mostrando: ', en: 'GTA 6 map showing: ', es: 'Mapa de GTA 6 que muestra: ' }) + pontos.map((p) => `${p.titulo[lang]} (${p.bairro})`).join(', ')
   : L({ pt: `Mapa do GTA 6 com ${pontos.length} lugares marcados`, en: `GTA 6 map with ${pontos.length} spots marked`, es: `Mapa de GTA 6 con ${pontos.length} lugares marcados` });
@@ -34,6 +40,7 @@ const alt = pontos.length <= 3
         {L({ pt: 'O alfinete marca a área, não o ponto exato. Mapa: Rockstar Games.', en: 'The pin marks the area, not the exact spot. Map: Rockstar Games.', es: 'El marcador señala la zona, no el punto exacto. Mapa: Rockstar Games.' })}{' '}
         <a href={`${mapa}#p-${pontos[0].id}`}>{L({ pt: 'Abrir no mapa interativo', en: 'Open in the interactive map', es: 'Abrir en el mapa interactivo' })}</a>
       </p>
+      {rota && <a class="mini-mapa__rota" href={rota}>{L({ pt: `Montar rota com ${paradas.length} lugares`, en: `Plan a route with ${paradas.length} stops`, es: `Armar ruta con ${paradas.length} lugares` })}</a>}
     </figcaption>
   </figure>
 )}
@@ -46,5 +53,6 @@ const alt = pontos.length <= 3
   .mini-mapa__lista--um { list-style: none; padding-left: 0; }
   .mini-mapa__lista small { opacity: 0.75; }
   .mini-mapa p { margin: 0; opacity: 0.85; }
+  .mini-mapa a.mini-mapa__rota { display: inline-flex; align-items: center; min-height: 46px; margin-top: 0.8rem; padding: 0 18px; font-weight: 700; color: var(--tinta); background: var(--ambar); border-radius: 10px; text-decoration: none; }
   @media (min-width: 640px) { .mini-mapa__lista:not(.mini-mapa__lista--um) { grid-template-columns: 1fr 1fr; } }
 </style>

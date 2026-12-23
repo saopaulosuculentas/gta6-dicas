@@ -12,9 +12,11 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-or-outdoors-do-peewees-saiba-localizacao-e-como-resolver-enigma-edjogos.ghtml", titulo: "GTA 6 | Outdoors do Peewees: saiba localização e como resolver enigma", data: "2026-11-22T00:03:00-03:00" }
   - { tipo: youtube, canal: "PowerPyx", url: "https://www.youtube.com/watch?v=InRbr6N0W3k", titulo: "GTA 6 - All Peewees Billboards Locations (Waink Scans)", minuto: "0:00", data: "2026-11-22T19:53:39-03:00" }
   - { tipo: youtube, canal: "Jun Guides", url: "https://www.youtube.com/watch?v=n5soDOSSiFE", titulo: "GTA 6 Peewees Grand Prize Puzzle Solution (+Calorie Maxxing T-Shirt & Cap)", minuto: "1:26", data: "2026-11-22T12:16:21-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/", titulo: "Where to find the Peewees Billboards in GTA 6", data: "2026-12-22T14:39:17-03:00" }
 descoberto_em: "2026-11-23T20:10:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "O GamesRadar+ (22/12) mostrou como falar com o gerente, de onde sai a palavra BELVILLE e o melhor do prêmio: com o boné e a camiseta, a comida do Peewees sai de graça." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-23T20:10:00-03:00", nota: "Publicada como confirmada: o TechTudo e o vídeo do PowerPyx dão os mesmos 4 condados e o mesmo prêmio de roupa; o Jun Guides mostra o boné e a camiseta Calorie Maxxing." }
 perguntas:
@@ -47,7 +49,11 @@ As descrições vêm do TechTudo. O PowerPyx e o Jun Guides passam pelos mesmos 
 
 Com os quatro escaneados, vá ao **restaurante Peewees de Belville**. Lá sai o prêmio: o boné e a camiseta. O Jun Guides mostra o prêmio aos 1:26 do vídeo e chama o conjunto de **Calorie Maxxing**. O PowerPyx o chama de roupa do Peewees.
 
-Os guias tratam isso como um enigma, e a resposta é justamente esse endereço: o Peewees de Belville.
+O restaurante fica a **noroeste de Belville**. Lá dentro, vá até o gerente de **camisa preta**, segure **L2** (LT) e escolha **Collect Prize** (GamesRadar+).
+
+**De onde sai a resposta?** Cada foto de pista esconde **duas letras** embaixo dos desenhos de frango. Juntas, as oito formam **BELVILLE**.
+
+**Use o prêmio para comer de graça.** Com o **boné e a camiseta** vestidos ao mesmo tempo, a comida sai grátis em qualquer Peewees, segundo o GamesRadar+. Basta um dos dois personagens estar com o conjunto.
 
 ## Conta para troféu?
 

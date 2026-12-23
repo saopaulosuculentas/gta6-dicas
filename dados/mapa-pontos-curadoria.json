@@ -4387,5 +4387,217 @@
         "es": "Pintura verde azulada en las aceras. Diez marcas abren la pista del Truffade Thrax."
       }
     }
+  ],
+  "picapes-off-road-raras-onde-achar-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Truth & Justice Caracara",
+        "en": "Truth & Justice Caracara",
+        "es": "Truth & Justice Caracara"
+      },
+      "resumo": {
+        "pt": "No June Warehouse, só enquanto a gangue está ativa.",
+        "en": "At June Warehouse, only while the gang is active.",
+        "es": "En el June Warehouse, solo mientras la pandilla sigue activa."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Love Buggy Outlaw",
+        "en": "Love Buggy Outlaw",
+        "es": "Love Buggy Outlaw"
+      },
+      "resumo": {
+        "pt": "Garagem no nordeste da cidade, pela porta verde lateral (capítulo 3).",
+        "en": "Garage in the northeast of town, through the green side door (Chapter 3).",
+        "es": "Garaje en el noreste de la ciudad, por la puerta verde del costado (capítulo 3)."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Thrillbilly Mud Club",
+      "titulo": {
+        "pt": "Sludge Wraith Injection",
+        "en": "Sludge Wraith Injection",
+        "es": "Sludge Wraith Injection"
+      },
+      "resumo": {
+        "pt": "Na beira do rio, ao norte do clube.",
+        "en": "By the river, north of the club.",
+        "es": "A la orilla del río, al norte del club."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Smuggler Caracara",
+        "en": "Smuggler Caracara",
+        "es": "Smuggler Caracara"
+      },
+      "resumo": {
+        "pt": "Laranja, no pátio do Brooks Boatworks, com guardas.",
+        "en": "Orange, in the guarded yard at Brooks Boatworks.",
+        "es": "Naranja, en el patio vigilado de Brooks Boatworks."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Wild Hog Point",
+      "titulo": {
+        "pt": "Beer Buggy Bandito",
+        "en": "Beer Buggy Bandito",
+        "es": "Beer Buggy Bandito"
+      },
+      "resumo": {
+        "pt": "Ao lado de uma casa na praia, no noroeste.",
+        "en": "Next to a beach house in the northwest corner.",
+        "es": "Junto a una casa de playa, en el noroeste."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Beer Nuts Yosemite",
+        "en": "Beer Nuts Yosemite",
+        "es": "Beer Nuts Yosemite"
+      },
+      "resumo": {
+        "pt": "Em frente à casa vizinha da garagem do Love Buggy.",
+        "en": "Outside the house next door to the Love Buggy garage.",
+        "es": "Frente a la casa al lado del garaje del Love Buggy."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Mud Crasher Rancher",
+        "en": "Mud Crasher Rancher",
+        "es": "Mud Crasher Rancher"
+      },
+      "resumo": {
+        "pt": "Garagem aberta de porta laranja, no norte da cidade.",
+        "en": "Open garage with an orange door, north side of town.",
+        "es": "Garaje abierto con puerta naranja, en el norte de la ciudad."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Cheshire Rebel",
+        "en": "Cheshire Rebel",
+        "es": "Cheshire Rebel"
+      },
+      "resumo": {
+        "pt": "Picape roxa num celeiro com a porta meio aberta, a nordeste da cidade.",
+        "en": "Purple truck in a barn with a half-open door, northeast of town.",
+        "es": "Camioneta morada en un granero con la puerta a medio abrir, al noreste de la ciudad."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Trash Rebel",
+        "en": "Trash Rebel",
+        "es": "Trash Rebel"
+      },
+      "resumo": {
+        "pt": "Atrás de um trailer.",
+        "en": "Behind a trailer home.",
+        "es": "Detrás de una casa rodante."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Watson Bay",
+      "titulo": {
+        "pt": "Black Moth Kamacho",
+        "en": "Black Moth Kamacho",
+        "es": "Black Moth Kamacho"
+      },
+      "resumo": {
+        "pt": "Garagem embaixo da casa, no esconderijo La Polilla Negra.",
+        "en": "Garage under the house at the La Polilla Negra hideout.",
+        "es": "Garaje debajo de la casa, en el escondite La Polilla Negra."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Watson Bay",
+      "titulo": {
+        "pt": "Mountain Yosemite",
+        "en": "Mountain Yosemite",
+        "es": "Mountain Yosemite"
+      },
+      "resumo": {
+        "pt": "Vaga coberta ao lado de uma casa, a leste da cidade.",
+        "en": "Under the carport of a house, east of town.",
+        "es": "Bajo el techo para autos de una casa, al este del pueblo."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Belpoint",
+      "titulo": {
+        "pt": "Flamingo Bobcat",
+        "en": "Flamingo Bobcat",
+        "es": "Flamingo Bobcat"
+      },
+      "resumo": {
+        "pt": "Na praia do sul da ilha, com flamingos na caçamba.",
+        "en": "On the beach at the south end of the island, flamingos in the bed.",
+        "es": "En la playa del sur de la isla, con flamencos en la caja."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Boone Speedway",
+      "titulo": {
+        "pt": "Blood Moon Bandito",
+        "en": "Blood Moon Bandito",
+        "es": "Blood Moon Bandito"
+      },
+      "resumo": {
+        "pt": "Buggy vermelho-escuro embaixo da tenda azul do pátio externo.",
+        "en": "Dark red buggy under the blue tent in the outer paddock.",
+        "es": "Buggy rojo oscuro bajo la carpa azul del patio exterior."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Grayson",
+      "titulo": {
+        "pt": "Gravekeeper Walton",
+        "en": "Gravekeeper Walton",
+        "es": "Gravekeeper Walton"
+      },
+      "resumo": {
+        "pt": "Picape com caveira gigante, num quintal a leste da vidente.",
+        "en": "Truck with a giant skull, in a backyard east of the palm reader.",
+        "es": "Camioneta con una calavera gigante, en un patio al este de la vidente."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Moreau",
+      "titulo": {
+        "pt": "Tactical Caddy",
+        "en": "Tactical Caddy",
+        "es": "Tactical Caddy"
+      },
+      "resumo": {
+        "pt": "Vaga de um motel, a sudoeste da fábrica de papel.",
+        "en": "Motel parking space, southwest of the paper mill.",
+        "es": "Estacionamiento de un motel, al suroeste de la fábrica de papel."
+      }
+    }
   ]
 }

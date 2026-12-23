@@ -17,9 +17,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/ps5-error-ce-108255-1-is-ruining-gta-6-for-some-players-and-rockstar-and-sony-arent-very-helpful-try-updating-your-game/", titulo: 'PS5 error CE-108255-1 is ruining GTA 6 for some players, and Rockstar and Sony aren''t very helpful: "Try updating your game"', data: "2026-11-19T18:35:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou o caminho do suporte do Xbox para jogar a história sem conexão quando o serviço cai." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Novo: a primeira atualização do GTA 6, de 23/11, corrige vários travamentos (Kotaku e TechTudo). As notas não citam o erro CE-108255-1. Link para a página da atualização." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Novo: o erro CE-108255-1 do PS5, que derruba o jogo depois de cenas do começo da história e não sai com os passos comuns, segundo o GamesRadar+. Link para a página do erro." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Publicada como confirmada: passos das páginas de suporte do GTA VI da PlayStation, do suporte do Xbox e da Rockstar." }
@@ -41,7 +44,7 @@ Em 23 de novembro saiu a primeira atualização do GTA 6, a 01.002.002 no PS5 e 
 ## Primeiro: veja se o problema é seu
 
 - **PS5:** abra a página de status da PlayStation. Se houver alerta, espere o serviço voltar e tente de novo.
-- **Xbox:** veja a página de status do Xbox e a lista de problemas conhecidos de lançamentos.
+- **Xbox:** veja a página de status do Xbox e a lista de problemas conhecidos de lançamentos. Serviço fora do ar? O suporte do Xbox ensina a jogar sozinho sem conexão: botão Xbox > **Perfil e sistema** > **Configurações** > **Geral** > **Configurações de rede** > **Ficar offline** (Go offline). O console precisa ser o seu **Xbox principal**. Depois, volte ao modo online: o suporte avisa que é assim que ele reconecta sozinho.
 - O jogo liberou à meia-noite de 19 de novembro, no horário local. Antes disso ele não abre, mesmo baixado.
 
 ## PS5: o jogo não abre ou dá erro de licença

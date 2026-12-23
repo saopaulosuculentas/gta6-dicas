@@ -71,7 +71,7 @@ PC Gamer says the earliest mask is at **Chuck's Tackle & Shot**, near Jason's ho
 - **Changing rooms work like a closet.** Kotaku and BennyCentral both point out that any clothing store with a changing room lets you build outfits, manage what you own and stash clothes in your car's **trunk**, so you don't have to drive home.
 - **Name your outfits.** You can rename custom outfits with preset words like "clubbing" or "hunting", which makes the trunk much easier to sort through.
 - **Shop as a couple.** Bring Jason and Lucia together and you can buy and try on clothes for both. Buying for your partner also earns [romance](../gta-6-romance-jason-lucia/) points.
-- **Every store has exclusives.** Kotaku says most clothing stores and salons carry a few items you won't find anywhere else.
+- **Every store has exclusives.** Kotaku says most clothing stores and salons carry a few items you won't find anywhere else. Some never reach the racks and only come with a [full mannequin outfit](../gta-6-outfits-exclusive-clothing-pieces/).
 - **Ammu-Nation sells outfits too.** In the GamesRadar+ walkthrough for the Chapter 1 mission Unwanted Attention, you shake off the cops by buying an outfit from the mannequins at an Ammu-Nation for **$59 to $96**.
 - **Robbing a clothing store.** MrBossFTW notes you can grab a temporary outfit during the robbery. It's gone for good once you change out of it.
 

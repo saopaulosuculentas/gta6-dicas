@@ -54,7 +54,7 @@ Abra o mapa e procure **Balsero**, a oeste do centro de Vice City. O armazém é
 | Fora de estrada | 7,2 |
 | Resistência | 5,4 |
 
-É um carro de terra: no asfalto ele escorrega. Para comparar com a outra Kamacho famosa, a Black Moth, veja [os melhores carros do GTA 6](../melhores-carros-gta-6/).
+É um carro de terra: no asfalto ele escorrega. Para comparar com a outra Kamacho famosa, a Black Moth, veja [os melhores carros do GTA 6](../melhores-carros-gta-6/). Outras 18 estão nas [picapes e carros off-road raros](../picapes-off-road-raras-onde-achar-gta-6/).
 
 ## Como ficar com ela
 

@@ -176,3 +176,4 @@ Kotaku rounded these up:
 - **Headlights:** in a car, double-tap **circle** (B on Xbox) to cycle off, low and high beams.
 - **Yell at drivers:** click **R3**.
 - **Walk around a moving boat:** while driving one, double-tap **triangle** (Y on Xbox) to stand up and walk the deck as the boat keeps going.
+- **Dropkick someone:** run at them unarmed and tap **square** (X on Xbox) just before contact. The rest are in [fighting moves](../gta-6-fighting-moves-dropkick-suplex-controls/).

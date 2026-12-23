@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU&t=12s", titulo: "GTA 6 - Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:12", data: "2026-11-30T18:30:37-03:00" }
   - { tipo: youtube, canal: "Grand Theft Guides", url: "https://www.youtube.com/watch?v=AlYGKjObIkM&t=185s", titulo: "GTA 6 Secret Outfits & Clothing Locations | 16 Hidden & Missable Items", minuto: "3:05", data: "2026-12-13T19:35:28-03:00" }
   - { tipo: youtube, canal: "BiiG gta6", url: "https://www.youtube.com/watch?v=Kl6dzW8ZtHY&t=94s", titulo: "How To Get Every Hidden Outfit in GTA 6 (Secret Clothing & Accesories)", minuto: "1:34", data: "2026-12-08T10:30:21-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la chaqueta Don't Trip, que se puede perder al inicio del capítulo 2 (Grand Theft Guides y Beebom), y el enlace a los conjuntos con prendas exclusivas." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco prendas salieron de la verificación con un segundo canal: el overol rojo (Maxemilio Gaming y Grand Theft Guides), los lentes de Donnie, los lentes del yate y la camiseta y gorra del Rusty Anchor (Grand Theft Guides) y los lentes con la bandera de EE. UU. (BiiG gta6). Solo la máscara de Lucia sigue en verificación." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada por la máscara de luchador, mostrada por MrDalekJD, TJRH y Hakiii. Las demás prendas vienen de páginas ya confirmadas o están marcadas como en verificación, con un solo canal." }
 perguntas:
@@ -84,6 +86,18 @@ Si rechazas la invitación, las prendas no aparecen. Grand Theft Guides avisa qu
 
 En una **cabaña sobre pilotes** en el mar de **Mariana County**, en los bancos de arena a la derecha de la [base militar](../base-militar-como-entrar-gta-6/) en el mapa, rodeada de botes. Sube a la terraza de madera: los lentes están en la **mesa redonda del medio**. Lo mostraron: TJRH y BiiG gta6.
 
+### Chaqueta Don't Trip (Lucia, misión Home Sweet Home)
+
+Chaqueta de cuero negra con un esqueleto y una palmera en la espalda. Se consigue al final del **capítulo 1**:
+
+1. En la misión **Home Sweet Home**, pierde a la policía y **llama a Andy** desde el celular de Lucia.
+2. Ve agachado hasta el auto y evita que te vean: las guías no coinciden en si eso afecta. Andy te da la chaqueta en el hospital.
+3. **Guarda el atuendo enseguida.** Entra a una tienda de ropa y guarda el look de Lucia **antes de volver al motel** después de Girls' Trip, al inicio del capítulo 2. Varios jugadores cuentan que ahí desaparece. Guardarlo suele servir, pero no es seguro.
+
+Lo mostraron: Grand Theft Guides y Beebom.
+
 ## En verificación (un solo canal)
 
 - **Máscara exclusiva de Lucia:** sobre una mesa en el fondo de una casa de Capri. En verificación: Hakiii.
+
+Algunas prendas solo vienen con el conjunto del maniquí: mira los [conjuntos que desbloquean ropa exclusiva](../conjuntos-ropa-prendas-exclusivas-gta-6/).

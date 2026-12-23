@@ -54,7 +54,7 @@ The warehouse **safe** opens with a fixed code, **9256**. The keypad and the oth
 | Off-road handling | 7.2 |
 | Strength | 5.4 |
 
-This is a truck for dirt, and it slides around on asphalt. For the other well-known Kamacho, the Black Moth, see the [best cars in GTA 6](../gta-6-best-cars/).
+This is a truck for dirt, and it slides around on asphalt. For the other well-known Kamacho, the Black Moth, see the [best cars in GTA 6](../gta-6-best-cars/). There are 18 more in [rare off-road trucks](../gta-6-rare-off-road-trucks-locations/).
 
 ## How to keep it
 

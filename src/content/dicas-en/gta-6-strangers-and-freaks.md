@@ -26,9 +26,13 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "4:46", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "0:53", data: "2026-11-24T16:41:10-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
+  - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T11:05:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "New street encounter: Caleb, the drunk tractor driver who hands over a Stanley Engines cap (Dexerto and Sally Plays; manure controls from GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correction: Pilot Pete's strand opens early in Chapter 4, not after it, per PowerPyx and PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the 8 strands that count for the trophy (PowerPyx and Jojo Gaming Guides match 8 for 8). Shirley, Kenton and characters with their own trophy do not count." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "New street encounter: Jimmy, the drunk in a captain's hat who tries to rob you with a Bullhead spear gun; you can take both the spear gun and the hat (BennyCentral)." }
@@ -101,6 +105,7 @@ These pop up in the open world. It's not known whether they count toward the tro
 - **Todd and the sniper:** west of the highway into Hamlet, near Grassrivers, you'll hear a gunshot. It's two hunters, one of them **Todd**, with a sniper rifle on the ground. Drive them to the hospital and one of them **hands you the rifle**, per KhrazeGaming. More in [unique weapons](../gta-6-unique-weapons-locations/).
 - **The missing spouse:** Kotaku describes someone who needs help finding their spouse after a night of partying. It's one of the random events you can stumble into while exploring.
 - **Jimmy and the spear gun:** BennyCentral describes a drunk named **Jimmy**, wearing a **captain's hat** and carrying a **Bullhead** spear gun, who tries to rob you at a spot he marks on the map (the place name isn't clear in the audio). Don't fight him right away. Follow him to the **pool**, and while he's distracted, grab the spear gun, which is great for diving. If you want the hat too, knock him out and pick it up off the ground. That's two free items from one encounter.
+- **Caleb and the manure tractor:** in Chapter 2, watch for a tractor swerving through traffic on the road from the Starlet Motel toward **Frogswater**, Kelly County. Dexerto maps three possible spots, and Sally Plays ran into him very early in the morning. Offer to drive, head to his ex-boss Stacey's place at the Howe farm and spray manure over the house, the car and the pool. GamesRadar+ has the controls: hold **L1** (LB), pick **Manure Spray**, then hold **R1** (RB). It only sprays from the **right side**. Drop Caleb off afterward and he gives you a **Stanley Engines cap**.
 
 ## Other strands on the trophy list
 

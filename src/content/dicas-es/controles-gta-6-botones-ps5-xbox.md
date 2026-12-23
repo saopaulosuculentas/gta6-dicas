@@ -65,7 +65,7 @@ En PS5, según la pantalla de botones que mostró kevinsmak, además: L1 guarda 
 - **Mira telescópica:** con un arma que la tenga, mantén **L2** (LT) y haz clic en **R3** (RS) para cambiar la vista (MrBossFTW).
 - **Cambiar de hombro:** mientras apuntas, presiona la cruceta hacia la **izquierda**.
 - **Cambiar de arma sin abrir la rueda:** mientras apuntas, presiona **Triángulo** (Y).
-- **Pelea sin armas:** **Cuadrado** (X) da una cachetada o un empujón. Si el otro se pone agresivo, el mismo botón pasa a ser puñetazo o patada. **R2** (RT) agarra y, si lo presionas otra vez, lanza.
+- **Pelea sin armas:** **Cuadrado** (X) da una cachetada o un empujón. Si el otro se pone agresivo, el mismo botón pasa a ser puñetazo o patada. **R2** (RT) agarra y, si lo presionas otra vez, lanza. La patada voladora y el suplex están en [golpes de pelea](../como-pelear-gta-6-patada-voladora-suplex/).
 
 ### El color de la marca de impacto
 

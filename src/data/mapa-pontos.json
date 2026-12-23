@@ -1088,8 +1088,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1507,
-   "y": 1242,
+   "x": 1441,
+   "y": 1335,
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
@@ -1118,8 +1118,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 786,
-   "y": 1350,
+   "x": 653,
+   "y": 1272,
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
@@ -2948,8 +2948,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1441,
-   "y": 1335,
+   "x": 1426,
+   "y": 1212,
    "aprox": true,
    "dica": {
     "pt": "senhas-cofres-operacoes-ilegais-gta-6",
@@ -2978,8 +2978,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 852,
-   "y": 1248,
+   "x": 755,
+   "y": 1381,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-brooks-boatworks-gta-6",
@@ -3008,8 +3008,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 682,
-   "y": 1223,
+   "x": 838,
+   "y": 1190,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-boliche-gta-6",
@@ -3038,8 +3038,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 704,
-   "y": 1348,
+   "x": 685,
+   "y": 1179,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-motel-la-cascara-gta-6",
@@ -3158,8 +3158,8 @@
    },
    "bairro": "Watson Bay",
    "condado": "Vice-Dale County",
-   "x": 1162,
-   "y": 2572,
+   "x": 1081,
+   "y": 2542,
    "aprox": true,
    "dica": {
     "pt": "senhas-cofres-operacoes-ilegais-gta-6",
@@ -3188,8 +3188,8 @@
    },
    "bairro": "Belpoint",
    "condado": "Mariana County",
-   "x": 396,
-   "y": 1973,
+   "x": 420,
+   "y": 2046,
    "aprox": true,
    "dica": {
     "pt": "senha-cofre-iate-belpoint-gta-6",
@@ -3458,8 +3458,8 @@
    },
    "bairro": "Moreau",
    "condado": "Lummox County",
-   "x": 1297,
-   "y": 529,
+   "x": 1397,
+   "y": 507,
    "aprox": true,
    "dica": {
     "pt": "viaturas-secretas-law-and-order-gta-6",
@@ -3560,6 +3560,126 @@
     "pt": "Base militar do GTA 6: onde fica e como entrar na Mile Zero Air Station",
     "en": "GTA 6 Military Base Location: How to Get Into Mile Zero Air Station",
     "es": "Base militar de GTA 6: dónde está y cómo entrar a la Mile Zero Air Station"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "beer-buggy-bandito",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Beer Buggy Bandito",
+    "en": "Beer Buggy Bandito",
+    "es": "Beer Buggy Bandito"
+   },
+   "resumo": {
+    "pt": "Ao lado de uma casa na praia, no noroeste.",
+    "en": "Next to a beach house in the northwest corner.",
+    "es": "Junto a una casa de playa, en el noroeste."
+   },
+   "bairro": "Wild Hog Point",
+   "condado": "Kelly County",
+   "x": 573,
+   "y": 1415,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "beer-nuts-yosemite",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Beer Nuts Yosemite",
+    "en": "Beer Nuts Yosemite",
+    "es": "Beer Nuts Yosemite"
+   },
+   "resumo": {
+    "pt": "Em frente à casa vizinha da garagem do Love Buggy.",
+    "en": "Outside the house next door to the Love Buggy garage.",
+    "es": "Frente a la casa al lado del garaje del Love Buggy."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 704,
+   "y": 1348,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "black-moth-kamacho",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Black Moth Kamacho",
+    "en": "Black Moth Kamacho",
+    "es": "Black Moth Kamacho"
+   },
+   "resumo": {
+    "pt": "Garagem embaixo da casa, no esconderijo La Polilla Negra.",
+    "en": "Garage under the house at the La Polilla Negra hideout.",
+    "es": "Garaje debajo de la casa, en el escondite La Polilla Negra."
+   },
+   "bairro": "Watson Bay",
+   "condado": "Vice-Dale County",
+   "x": 1162,
+   "y": 2572,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "blood-moon-bandito",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Blood Moon Bandito",
+    "en": "Blood Moon Bandito",
+    "es": "Blood Moon Bandito"
+   },
+   "resumo": {
+    "pt": "Buggy vermelho-escuro embaixo da tenda azul do pátio externo.",
+    "en": "Dark red buggy under the blue tent in the outer paddock.",
+    "es": "Buggy rojo oscuro bajo la carpa azul del patio exterior."
+   },
+   "bairro": "Boone Speedway",
+   "condado": "Vice-Dale County",
+   "x": 1421,
+   "y": 2601,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
    },
    "status": "confirmado"
   },
@@ -3774,6 +3894,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cheshire-rebel",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Cheshire Rebel",
+    "en": "Cheshire Rebel",
+    "es": "Cheshire Rebel"
+   },
+   "resumo": {
+    "pt": "Picape roxa num celeiro com a porta meio aberta, a nordeste da cidade.",
+    "en": "Purple truck in a barn with a half-open door, northeast of town.",
+    "es": "Camioneta morada en un granero con la puerta a medio abrir, al noreste de la ciudad."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 840,
+   "y": 1335,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cuban-hermes-conteiner",
    "categoria": "veiculo",
    "titulo": {
@@ -3894,6 +4044,36 @@
    "status": "confirmado"
   },
   {
+   "id": "flamingo-bobcat",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Flamingo Bobcat",
+    "en": "Flamingo Bobcat",
+    "es": "Flamingo Bobcat"
+   },
+   "resumo": {
+    "pt": "Na praia do sul da ilha, com flamingos na caçamba.",
+    "en": "On the beach at the south end of the island, flamingos in the bed.",
+    "es": "En la playa del sur de la isla, con flamencos en la caja."
+   },
+   "bairro": "Belpoint",
+   "condado": "Mariana County",
+   "x": 396,
+   "y": 1973,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "furia-palomino-lane",
    "categoria": "veiculo",
    "titulo": {
@@ -3950,6 +4130,36 @@
     "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
     "en": "GTA 6 Tempesta Locations: the Gold Lamborghini, the Police One and Other Rare Tempestas",
     "es": "Tempesta en GTA 6: dónde está el Lamborghini dorado, el de policía y los otros raros"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "gravekeeper-walton",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Gravekeeper Walton",
+    "en": "Gravekeeper Walton",
+    "es": "Gravekeeper Walton"
+   },
+   "resumo": {
+    "pt": "Picape com caveira gigante, num quintal a leste da vidente.",
+    "en": "Truck with a giant skull, in a backyard east of the palm reader.",
+    "es": "Camioneta con una calavera gigante, en un patio al este de la vidente."
+   },
+   "bairro": "Grayson",
+   "condado": "Lummox County",
+   "x": 917,
+   "y": 728,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
    },
    "status": "confirmado"
   },
@@ -4193,6 +4403,36 @@
    "status": "confirmado"
   },
   {
+   "id": "love-buggy-outlaw",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Love Buggy Outlaw",
+    "en": "Love Buggy Outlaw",
+    "es": "Love Buggy Outlaw"
+   },
+   "resumo": {
+    "pt": "Garagem no nordeste da cidade, pela porta verde lateral (capítulo 3).",
+    "en": "Garage in the northeast of town, through the green side door (Chapter 3).",
+    "es": "Garaje en el noreste de la ciudad, por la puerta verde del costado (capítulo 3)."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 682,
+   "y": 1223,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "mamba-gt-mansao-de-leaf-links",
    "categoria": "veiculo",
    "titulo": {
@@ -4249,6 +4489,66 @@
     "pt": "Tempesta no GTA 6: onde achar a Lamborghini dourada, a de polícia e os outros Tempestas raros",
     "en": "GTA 6 Tempesta Locations: the Gold Lamborghini, the Police One and Other Rare Tempestas",
     "es": "Tempesta en GTA 6: dónde está el Lamborghini dorado, el de policía y los otros raros"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "mountain-yosemite",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Mountain Yosemite",
+    "en": "Mountain Yosemite",
+    "es": "Mountain Yosemite"
+   },
+   "resumo": {
+    "pt": "Vaga coberta ao lado de uma casa, a leste da cidade.",
+    "en": "Under the carport of a house, east of town.",
+    "es": "Bajo el techo para autos de una casa, al este del pueblo."
+   },
+   "bairro": "Watson Bay",
+   "condado": "Vice-Dale County",
+   "x": 1096,
+   "y": 2665,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "mud-crasher-rancher",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Mud Crasher Rancher",
+    "en": "Mud Crasher Rancher",
+    "es": "Mud Crasher Rancher"
+   },
+   "resumo": {
+    "pt": "Garagem aberta de porta laranja, no norte da cidade.",
+    "en": "Open garage with an orange door, north side of town.",
+    "es": "Garaje abierto con puerta naranja, en el norte de la ciudad."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 747,
+   "y": 1168,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
    },
    "status": "confirmado"
   },
@@ -4403,6 +4703,96 @@
    "status": "confirmado"
   },
   {
+   "id": "sludge-wraith-injection",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Sludge Wraith Injection",
+    "en": "Sludge Wraith Injection",
+    "es": "Sludge Wraith Injection"
+   },
+   "resumo": {
+    "pt": "Na beira do rio, ao norte do clube.",
+    "en": "By the river, north of the club.",
+    "es": "A la orilla del río, al norte del club."
+   },
+   "bairro": "Thrillbilly Mud Club",
+   "condado": "Kelly County",
+   "x": 1231,
+   "y": 1125,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "smuggler-caracara",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Smuggler Caracara",
+    "en": "Smuggler Caracara",
+    "es": "Smuggler Caracara"
+   },
+   "resumo": {
+    "pt": "Laranja, no pátio do Brooks Boatworks, com guardas.",
+    "en": "Orange, in the guarded yard at Brooks Boatworks.",
+    "es": "Naranja, en el patio vigilado de Brooks Boatworks."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 852,
+   "y": 1248,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "tactical-caddy",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Tactical Caddy",
+    "en": "Tactical Caddy",
+    "es": "Tactical Caddy"
+   },
+   "resumo": {
+    "pt": "Vaga de um motel, a sudoeste da fábrica de papel.",
+    "en": "Motel parking space, southwest of the paper mill.",
+    "es": "Estacionamiento de un motel, al suroeste de la fábrica de papel."
+   },
+   "bairro": "Moreau",
+   "condado": "Lummox County",
+   "x": 1351,
+   "y": 501,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "tanque-rhino",
    "categoria": "veiculo",
    "titulo": {
@@ -4477,8 +4867,8 @@
    },
    "bairro": "Boone Speedway",
    "condado": "Vice-Dale County",
-   "x": 1421,
-   "y": 2601,
+   "x": 1443,
+   "y": 2546,
    "aprox": true,
    "dica": {
     "pt": "truffade-thrax-onde-achar-gta-6",
@@ -4489,6 +4879,36 @@
     "pt": "Onde achar o Truffade Thrax no GTA 6, o carro mais rápido: os locais e quanto custa registrar",
     "en": "Where to Find the Truffade Thrax in GTA 6, the Fastest Car: Locations and Registration Cost",
     "es": "Dónde encontrar el Truffade Thrax en GTA 6, el auto más rápido: ubicaciones y costo de registro"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "trash-rebel",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Trash Rebel",
+    "en": "Trash Rebel",
+    "es": "Trash Rebel"
+   },
+   "resumo": {
+    "pt": "Atrás de um trailer.",
+    "en": "Behind a trailer home.",
+    "es": "Detrás de una casa rodante."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Kelly County",
+   "x": 1507,
+   "y": 1242,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
    },
    "status": "confirmado"
   },
@@ -4519,6 +4939,36 @@
     "pt": "Onde achar o Truffade Thrax no GTA 6, o carro mais rápido: os locais e quanto custa registrar",
     "en": "Where to Find the Truffade Thrax in GTA 6, the Fastest Car: Locations and Registration Cost",
     "es": "Dónde encontrar el Truffade Thrax en GTA 6, el auto más rápido: ubicaciones y costo de registro"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "truth-justice-caracara",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Truth & Justice Caracara",
+    "en": "Truth & Justice Caracara",
+    "es": "Truth & Justice Caracara"
+   },
+   "resumo": {
+    "pt": "No June Warehouse, só enquanto a gangue está ativa.",
+    "en": "At June Warehouse, only while the gang is active.",
+    "es": "En el June Warehouse, solo mientras la pandilla sigue activa."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 786,
+   "y": 1350,
+   "aprox": true,
+   "dica": {
+    "pt": "picapes-off-road-raras-onde-achar-gta-6",
+    "en": "gta-6-rare-off-road-trucks-locations",
+    "es": "camionetas-todoterreno-raras-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
+    "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
+    "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
    },
    "status": "confirmado"
   },
@@ -5497,8 +5947,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 747,
-   "y": 1168,
+   "x": 878,
+   "y": 1284,
    "aprox": true,
    "dica": {
     "pt": "trofeu-retail-therapy-gta-6",
@@ -6247,8 +6697,8 @@
    },
    "bairro": "Moreau",
    "condado": "Lummox County",
-   "x": 1351,
-   "y": 501,
+   "x": 1375,
+   "y": 574,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -6697,8 +7147,8 @@
    },
    "bairro": "Moreau",
    "condado": "Lummox County",
-   "x": 1375,
-   "y": 574,
+   "x": 1297,
+   "y": 529,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -6757,8 +7207,8 @@
    },
    "bairro": "Thrillbilly Mud Club",
    "condado": "Kelly County",
-   "x": 1231,
-   "y": 1125,
+   "x": 1253,
+   "y": 1070,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -6937,8 +7387,8 @@
    },
    "bairro": "Thrillbilly Mud Club",
    "condado": "Kelly County",
-   "x": 1253,
-   "y": 1070,
+   "x": 1277,
+   "y": 1143,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -7594,8 +8044,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1426,
-   "y": 1212,
+   "x": 1527,
+   "y": 1298,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -7623,8 +8073,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1527,
-   "y": 1298,
+   "x": 1386,
+   "y": 1303,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -8730,8 +9180,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 840,
-   "y": 1335,
+   "x": 660,
+   "y": 1338,
    "aprox": true,
    "dica": {
     "pt": "turistas-desaparecidos-assassino-gta-6",

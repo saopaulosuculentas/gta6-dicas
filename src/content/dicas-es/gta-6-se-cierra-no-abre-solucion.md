@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Digital Foundry", url: "https://www.youtube.com/watch?v=F3lxGD8HX2k", titulo: "Grand Theft Auto 6 - Xbox Series X|S Versions Finally Revealed - DF Tech Review", minuto: "10:49", data: "2026-11-18T10:36:39-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/ps5-error-ce-108255-1-is-ruining-gta-6-for-some-players-and-rockstar-and-sony-arent-very-helpful-try-updating-your-game/", titulo: "PS5 error CE-108255-1 is ruining GTA 6 for some players, and Rockstar and Sony aren't very helpful: \"Try updating your game\"", data: "2026-11-19T18:35:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos los pasos del soporte de Xbox para jugar la historia sin conexión cuando el servicio se cae." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Qué hago si GTA 6 no abre en PS5?", r: "Confirma que estás en la cuenta que lo compró y restaura las licencias en Settings > Users and Accounts > Other > Restore Licenses. Si la descarga falló, bórrala y empieza otra vez." }
@@ -50,7 +53,7 @@ El **23 de noviembre** llegó el primer parche, que según Kotaku corrige **vari
 ## 2. Descarta una caída de la red
 
 - **PS5:** abre la página de estado de PlayStation.
-- **Xbox:** revisa la página de estado y la lista de problemas conocidos.
+- **Xbox:** revisa la página de estado y la lista de problemas conocidos. ¿El servicio está caído? El soporte de Xbox explica cómo jugar solo y sin conexión: botón Xbox > **Perfil y sistema** > **Configuración** > **General** > **Configuración de red** > **Ir al modo sin conexión** (Go offline). La consola tiene que ser tu **Xbox principal**. Después vuelve al modo en línea: así se reconecta sola.
 
 Si hay una alerta, espera a que vuelva el servicio.
 

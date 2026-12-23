@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sales-are-almost-at-25-million-as-rockstar-earns-usd2-36-billion-in-revenue-analysts-estimate/", titulo: "GTA 6 sales are almost at 25 million as Rockstar earns $2.36 billion in revenue, analysts estimate", data: "2026-11-20T08:43:00-03:00" }
   - { tipo: oficial, canal: "Take-Two Interactive", url: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", titulo: "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026", titulo: "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History", data: "2026-12-17T11:00:55-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Added the U.S. record: the biggest video game launch in the country's history by dollar sales, according to Circana (Kotaku, Dec 17)." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Take-Two's official figures are out: 32.5 million copies before release and $3.79 billion on day one. The Sensor Tower estimate was lower." }
   - { data: "2026-11-20T10:27:00-03:00", nota: "Published as unverified: Sensor Tower figures reported by GamesRadar+. These are estimates, not official data." }
 perguntas:
@@ -45,6 +47,16 @@ Before the announcement, this page carried a **Sensor Tower** estimate that **tu
 | Xbox Series X/S share | 25% of copies |
 
 If that 75/25 split holds for the whole total, it works out to around **18.4 million copies on PS5** and **6.1 million on Xbox**. That math is ours, based on the figures above, not something Sensor Tower published.
+
+## A U.S. launch record
+
+On December 17, Kotaku reported numbers from **Circana**, which tracks game sales in the United States. By its count, GTA 6 had the **biggest video game launch in U.S. history by dollar sales**.
+
+- It was **November's** best-selling game, ahead of The Legend of Zelda: Ocarina of Time. Together, those two made up more than **93%** of the month's top 10 sales.
+- Among the **PS5** and **Xbox Series** games Circana has data for, none has earned as much in the U.S. after the same amount of time on sale.
+- Circana expects it to finish 2026 as the country's best seller of the year.
+
+The report doesn't give a unit count or a dollar figure. It also covers the U.S. only, unlike Take-Two's worldwide numbers.
 
 ## Where the number comes from
 

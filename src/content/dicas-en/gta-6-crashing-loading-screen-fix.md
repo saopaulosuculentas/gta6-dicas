@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Digital Foundry", url: "https://www.youtube.com/watch?v=F3lxGD8HX2k", titulo: "Grand Theft Auto 6 - Xbox Series X|S Versions Finally Revealed - DF Tech Review", minuto: "10:49", data: "2026-11-18T10:36:39-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/ps5-error-ce-108255-1-is-ruining-gta-6-for-some-players-and-rockstar-and-sony-arent-very-helpful-try-updating-your-game/", titulo: 'PS5 error CE-108255-1 is ruining GTA 6 for some players, and Rockstar and Sony aren''t very helpful: "Try updating your game"', data: "2026-11-19T18:35:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
+  - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-23T20:05:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Added Xbox Support's steps for playing the story offline when the service is down." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Added the first GTA 6 patch (November 23), which fixes several crashes according to Kotaku. The notes don't mention CE-108255-1. Linked to the patch notes page." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Added the PS5 error CE-108255-1, which crashes the game after early story scenes and survives the usual fixes, per GamesRadar+. Linked to the error page." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: steps from PlayStation's GTA VI support pages, Xbox Support and Rockstar Support." }
@@ -41,7 +44,7 @@ GTA 6 got its first patch on November 23. According to Rockstar's notes, as repo
 ## Step one: rule out an outage
 
 - **PS5:** check the PlayStation status page. If there's an alert, wait for the service to come back before trying again.
-- **Xbox:** check the Xbox status page and the known issues list for new game launches.
+- **Xbox:** check the Xbox status page and the known issues list for new game launches. If the service is down, Xbox Support says you can still play solo offline: Xbox button > **Profile & system** > **Settings** > **General** > **Network settings** > **Go offline**. The console has to be set as your **home Xbox**. Switch back online afterward, since that's what lets it reconnect on its own.
 - GTA 6 unlocked at midnight local time on November 19. Before that, it won't start even if it's fully installed.
 
 ## PS5: won't launch or license problems

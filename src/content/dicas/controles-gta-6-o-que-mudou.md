@@ -97,7 +97,7 @@ O BennyCentral acrescenta que, enquanto você segura, o tempo do jogo fica mais 
 - **Luneta:** com uma arma que tenha luneta, segure **L2** (LT no Xbox) para mirar e clique **R3** (RS) para trocar a visão da mira. Quem mostrou foi o MrBossFTW.
 - **Trocar de ombro:** mirando, aperte o direcional para a **esquerda** e a câmera passa para o outro ombro.
 - **Trocar de arma sem abrir a roda:** mirando, aperte **triângulo** (Y).
-- **Briga sem arma:** fora de combate, **quadrado** (X) dá um tapa ou um empurrão. Se a pessoa ficar mais agressiva, o mesmo botão vira soco ou chute. Durante a briga, **R2** (RT) agarra, e R2 de novo arremessa.
+- **Briga sem arma:** fora de combate, **quadrado** (X) dá um tapa ou um empurrão. Se a pessoa ficar mais agressiva, o mesmo botão vira soco ou chute. Durante a briga, **R2** (RT) agarra, e R2 de novo arremessa. Voadora, suplex e contra-ataque estão em [golpes de luta](../como-dar-voadora-golpes-luta-gta-6/).
 
 ### A cor do marcador de acerto
 

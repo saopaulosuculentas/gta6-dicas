@@ -27,9 +27,13 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "4:46", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "0:53", data: "2026-11-24T16:41:10-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
+  - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T11:05:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Novo encontro na rua: Caleb, o bêbado do trator, que dá o boné Stanley Engines (Dexerto e Sally Plays; botões do esterco pelo GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correção: a linha do Pilot Pete abre no começo do capítulo 4, e não depois dele, segundo o PowerPyx e o PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou a lista das 8 sequências que contam para o troféu (PowerPyx e Jojo Gaming Guides batem 8 de 8). Shirley, Kenton e os personagens com troféu próprio não contam." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "Novo encontro na rua: Jimmy, o bêbado de quepe de capitão que tenta assaltar você com o arpão Bullhead; dá para pegar o arpão e o quepe (BennyCentral)." }
@@ -108,6 +112,7 @@ Estes aparecem do nada no mapa. Não se sabe se contam para o troféu.
 - **Todd e o sniper:** a oeste da rodovia que vai para Hamlet, perto de Grassrivers, você ouve um tiro. São dois caçadores, um deles o **Todd**, com um sniper caído no chão. Leve os dois ao hospital e um deles **dá o rifle** para você, segundo o KhrazeGaming. Mais em [armas únicas](../armas-unicas-onde-achar-gta-6/).
 - **O homem que perdeu a esposa:** um homem parado com o carro no meio do nada pede ajuda para achar a mulher, que sumiu depois de uma noite de festa. O Kotaku e o Thalera citam o mesmo encontro. Segundo o Thalera, esses pedidos rendem um dinheirinho a mais.
 - **Jimmy, o bêbado do arpão:** segundo o BennyCentral, num ponto que ele mostra no mapa (o nome do lugar não ficou claro na fala), um bêbado chamado **Jimmy**, de **quepe de capitão** e com um arpão **Bullhead**, tenta assaltar você. Não brigue logo de cara. Siga o Jimmy até a **piscina** e, enquanto ele se distrai, pegue o arpão, que é ótimo para mergulhar. Se quiser o quepe também, derrube o Jimmy e pegue do chão. São dois itens de graça no mesmo encontro.
+- **Caleb, o bêbado do trator:** no capítulo 2, repare num trator ziguezagueando na estrada que vai do motel Starlet para **Frogswater**, em Kelly County. O Dexerto marca três pontos possíveis, e a Sally Plays achou o Caleb de manhã bem cedo. Aceite dirigir no lugar dele até a fazenda Howe, da ex-chefe Stacey, e espalhe esterco na casa, no carro e na piscina. Segundo o GamesRadar+, segure **L1** (LB), escolha **Manure Spray** e segure **R1** (RB); o jato sai só pelo **lado direito** do trator. Deixe o Caleb onde ele pedir e você ganha o **boné Stanley Engines**.
 
 ## Outras sequências na lista de troféus
 

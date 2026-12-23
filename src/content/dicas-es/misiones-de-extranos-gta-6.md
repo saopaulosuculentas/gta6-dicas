@@ -28,9 +28,13 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "4:46", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "0:53", data: "2026-11-24T16:41:10-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
+  - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Nuevo encuentro en la calle: Caleb, el borracho del tractor, que regala la gorra Stanley Engines (Dexerto y Sally Plays; botones del estiércol según GamesRadar+)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántas misiones de extraños hay en GTA 6?", r: "El trofeo Strangers & Freaks pide 8 líneas. Según PowerPyx y Jojo Gaming Guides, las que cuentan son las de Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie y Papa Audacity." }
@@ -104,6 +108,7 @@ Estos aparecen de repente en el mapa. No se sabe si cuentan para el trofeo.
 - **Todd y el francotirador:** al oeste de la autopista que va a Hamlet, cerca de Grassrivers, vas a oír un disparo. Son dos cazadores, uno de ellos **Todd**, con un rifle de francotirador en el suelo. Llévalos al hospital y uno de ellos **te regala el rifle**, según KhrazeGaming. Más en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
 - **La esposa desaparecida:** un hombre parado con su auto en medio de la nada pide ayuda para encontrar a su esposa, que desapareció después de una noche de fiesta. Kotaku y Thalera cuentan el mismo encuentro. Según Thalera, estos encargos dejan un poco de dinero extra.
 - **Jimmy y el arpón:** BennyCentral describe a un borracho llamado **Jimmy**, con **gorra de capitán** y un arpón **Bullhead**, que intenta asaltarte en un punto que él marca en el mapa (el nombre del lugar no se entiende bien en el audio). No pelees de entrada. Síguelo hasta la **piscina** y, mientras está distraído, toma el arpón, que es ideal para bucear. Si también quieres la gorra, noquéalo y recógela del suelo. Son dos objetos gratis en un solo encuentro.
+- **Caleb, el borracho del tractor:** en el capítulo 2, busca un tractor que va en zigzag por la carretera del motel Starlet hacia **Frogswater**, en Kelly County. Dexerto marca tres puntos posibles y Sally Plays lo encontró muy temprano en la mañana. Acepta manejar por él hasta la granja Howe, de su exjefa Stacey, y rocía estiércol sobre la casa, el auto y la piscina. Según GamesRadar+, mantén **L1** (LB), elige **Manure Spray** y mantén **R1** (RB); solo sale por el **lado derecho**. Deja a Caleb donde te pida y te regala la **gorra Stanley Engines**.
 
 ## Otras líneas en la lista de trofeos
 

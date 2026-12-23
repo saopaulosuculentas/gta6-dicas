@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jet-how-to-get/", titulo: "How to get a jet in GTA 6", data: "2026-11-20T15:19:00-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-register-helicopters-in-gta-6/", titulo: "How to Register Helicopters in GTA 6", data: "2026-12-21T08:59:00-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-22T22:52:00-03:00"
 historico:
+  - { data: "2026-12-22T22:52:00-03:00", nota: "Added the registration answer: aircraft can't be registered or stored (Beebom, Dec 21, and Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Added the private jet north of Belville that doesn't give a wanted level (GamesRadar+ and TheGamingRevolution), with a link to the new guide." }
   - { data: "2026-12-22T21:14:00-03:00", nota: "Added a section on the helicopter and planes near Port Gellhorn." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Added a link to the aircraft cheats." }
@@ -101,6 +104,12 @@ LunarGaming leaves the city out of his list. According to him, most tall buildin
 ## Your first flight
 
 Southwind, the first stop on the list, is close to Jason's house. The route there, plus what's in the hangar and on the dock, is in [first plane and helicopter](../gta-6-first-plane-and-helicopter/). To get your bearings on the counties mentioned here, see the [GTA 6 map guide](../gta-6-map-regions-counties/).
+
+## Can you register or store a helicopter?
+
+**No.** Beebom took a helicopter to a Pay 'n' Spray and got turned away. You can't buy aircraft either, and Arekkz Gaming points out there's no hangar or helipad for sale to keep one in. Your best bet is to learn a reliable spawn and grab another when you need it.
+
+Planning a robbery? Land a helicopter nearby before you start and use it to get out. Cars are a different story: here's [how to register them](../gta-6-how-to-sell-cars/).
 
 ## Cheats for aircraft
 
