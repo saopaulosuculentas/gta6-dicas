@@ -19,11 +19,11 @@ descoberto_em: "2026-11-19T16:11:00-03:00"
 atualizado_em: "2026-11-20T11:01:00-03:00"
 historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Reads in Jason's house: GameSpot lists 5 (including Body Copy and Reel Talk), GamesRadar+ lists 4 (including Off the Hook). Both lists now sit side by side because they disagree about the downstairs storage room. Added a shot of Ashes of Glory in the bedroom (Christian Konopatzki)." }
-  - { data: "2026-11-19T18:04:00-03:00", nota: "Confirmed through Lab Fees: Bombastic plays the boutique rent job, gets the acid and opens the safe with 0420; Musty Sky opens Brian's lockup with 7700." }
+  - { data: "2026-11-19T18:04:00-03:00", nota: "Confirmed through Lab Fees: Bombastic plays the boutique rent job, gets the acid and opens the lab door with 0420; Musty Sky opens Brian's lockup with 7700." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: based on GamesRadar+'s walkthrough of Chapter 1 missions 1 to 7. Their guide is still in progress." }
 perguntas:
   - { p: "What is the first mission in GTA 6?", r: "Prologue, with Lucia in prison. The flashback chase always ends with her getting caught, so don't waste time trying to escape." }
-  - { p: "What is the Moonstone Boutique safe code in GTA 6?", r: "0420. Brian's lockup, where you drop the goods right after, opens with 7700." }
+  - { p: "What is the Moonstone Boutique code in GTA 6?", r: "0420, on the keypad of the lab door in the back. The game notes it as a safe code, but it opens a door. Brian's lockup, where you drop the goods right after, opens with 7700." }
   - { p: "How do you get through Unwanted Attention with less police heat?", r: "Hop the fence, stay crouched and throw a bottle to distract the cop in the guard station. After the theft, repair and respray the Phoenix at Pay 'n' Spray." }
   - { p: "Is it worth repairing Jason's house in GTA 6?", r: "Yes. It's optional, but GamesRadar+ says it improves your relationship with Lucia later on." }
 ---
@@ -106,10 +106,10 @@ For the downstairs storage room, this page used to list **Off the Hook**, as Gam
 - Before going in, call Brian (**up** on the D-pad, then Contacts). He explains the shop is a front for a drug lab.
 - Want a more professional Criminal Profile? **Don't storm in shooting.** Target the clerk with **L2 / LT** and pick **X / A** to defuse or **Square / X** to threaten.
 - When he pulls a baseball bat, take it with **Triangle / Y**. Leave his face alone and he hands over the code before running off.
-- The safe is in the back: code **0420**. Use Focus (**L3 + R3**) to find items, and empty the register on your way out.
+- There's a door with a keypad in the back: enter **0420** to get into the lab and take the acid. Use Focus (**L3 + R3**) to find items, and empty the register on your way out.
 - Brian wants the goods in his lockup. The door code is **7700**. Drop everything in the box and collect your pay from Jason's mailbox later.
 
-**How it went for Bombastic:** he tried talking first. The clerk claimed he had no rent money, and only after Jason got aggressive did he offer the acid instead and give up the code **0420**. The safe was in the back room, and the register only had a few dollars in it. Musty Sky uses the same **7700** to open Brian's lockup when he drops off stolen goods.
+**How it went for Bombastic:** he tried talking first. The clerk claimed he had no rent money, and only after Jason got aggressive did he offer the acid instead and give up the code **0420**. The keypad door was in the back room, and the register only had a few dollars in it. Musty Sky uses the same **7700** to open Brian's lockup when he drops off stolen goods.
 
 More codes are on our [GTA 6 safe codes](../gta-6-safe-codes/) page, and selling stolen goods is covered in [fence locations](../gta-6-fence-locations/).
 

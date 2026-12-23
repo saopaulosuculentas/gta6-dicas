@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Tylarious", url: "https://www.youtube.com/watch?v=umrx86xI-dw", titulo: "***WARNING*** DO THIS BEFORE YOU COMPLETE CHAPTER 3 IN GTA VI", minuto: "0:36", data: "2026-11-24T20:18:00-03:00" }
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Enlace a la guía del Cartel Heist perfecto." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Enlace al Capítulo 4." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Agregamos ABTW: confirma el hot rod de Halifax y el descuento por la meta de ahorro de $100,000." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Agregamos una imagen del juego antes de la foto ilustrativa." }
@@ -35,7 +36,7 @@ perguntas:
 - corre la **Race Against Yago** antes de que venza;
 - reclama el **Growler rosa** en el garaje de La Perle.
 
-Esta lista solo incluye lo que muestran **dos o más canales**. Lo que menciona un solo canal está marcado. Haz un guardado aparte antes de la misión final del capítulo.
+Esta lista solo incluye lo que muestran **dos o más canales**. Lo que menciona un solo canal está marcado. Haz un guardado aparte antes de la misión final del capítulo: su resultado depende de tres misiones anteriores, como explica la guía del [Cartel Heist perfecto](../cartel-heist-perfecto-salvar-a-nicole-gta-6/) (con spoilers).
 
 ## 1. La Monty's 1922 dorada
 
@@ -57,7 +58,7 @@ Cuando el juego te pregunta si confías en él, Caspahz dice que **confíes**. M
 
 **Yago** tiene una cadena de **4 carreras**: Join a Street Race, la mentoría, **Race Against Yago** y Brother to Brother. **Race Against Yago** muestra un **reloj de arena** en el mapa: si se acaba el tiempo, la pierdes. Caspahz y KhrazeGaming avisan de esto.
 
-Según KhrazeGaming, terminar las cuatro te deja el **auto de carreras de Yago**, inspirado en el Nissan Skyline, que desaparece cuando llegas al Capítulo 4. Solo él menciona el auto. La cadena de Yago también cuenta para Strangers & Freaks.
+Según KhrazeGaming, terminar las cuatro te deja el **auto de carreras de Yago**, inspirado en el Nissan Skyline, que desaparece cuando llegas al Capítulo 4. Solo él menciona el auto. La cadena de Yago también cuenta para [Strangers & Freaks](../misiones-de-extranos-gta-6/).
 
 ## 4. El Growler rosa y el garaje gratis
 

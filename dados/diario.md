@@ -42,3 +42,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 11:07** · 229 dicas no ar · 484 vídeos lidos · Ronda 22/12 (2): senhas 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (casa abandonada) e 3718 (aviao do Pete) em PT/EN/ES, meteoritos com 53 pontos, Delights em espanhol
 - **22/12/2026 20:11** · 236 dicas no ar · 484 vídeos lidos · Funções novas: troféus, missões, meteoritos, meu jogo, planejador, qual comprar, desafio do mapa, mapa para outros sites; 61 códigos completos; 7 páginas de códigos x3; senhas de cofre em espanhol
 - **22/12/2026 20:25** · 236 dicas no ar · 484 vídeos lidos · Correção: a senha do cofre do laboratório do caranguejo é 0072 (quatro números), lida no visor em dois vídeos
+- **22/12/2026 21:01** · 243 dicas no ar · 484 vídeos lidos · Treino de códigos, folha para imprimir, 22 guias em espanhol, 7 guias novos, 8 senhas novas e releitura de todas as senhas

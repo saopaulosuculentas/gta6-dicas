@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=mkImmzgoEr0", titulo: "NÃO termine o capítulo 3 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "4:22", data: "2026-11-25T17:15:04-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Link para o guia do Cartel Heist perfeito." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Link para o capítulo 4." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entraram o ABTW e o Modo Secreto: o Modo Secreto confirma a Monty's 1922, o cofre do Safe Word e a metralhadora do contêiner, que saíram da lista de um canal só; o ABTW confirma o hot rod do Halifax e a meta de US$ 100 mil da poupança." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
@@ -35,7 +36,7 @@ perguntas:
 - faça a **corrida contra o Yago** antes do prazo;
 - resgate o **Growler rosa** da garagem de La Perle.
 
-Esta lista só tem o que aparece em **dois canais ou mais**. O que um canal só cita está marcado. Salve num espaço separado antes da missão final do capítulo.
+Esta lista só tem o que aparece em **dois canais ou mais**. O que um canal só cita está marcado. Salve num espaço separado antes da missão final do capítulo: o resultado dela depende de três missões anteriores, como explica o guia do [Cartel Heist perfeito](../cartel-heist-perfeito-salvar-nicole-gta-6/) (com spoiler).
 
 ## 1. A pistola dourada Monty's 1922
 

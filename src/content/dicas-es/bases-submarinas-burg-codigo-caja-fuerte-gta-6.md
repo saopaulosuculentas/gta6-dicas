@@ -33,13 +33,13 @@ BURG Facility 1 es una de las **cinco bases submarinas** de Burg Industries repa
 ## Cómo abrir la caja fuerte
 
 1. Consigue un **equipo de buceo**. MrDalekJD lo toma del bote de **Kenton**, en Key Lento, donde siempre aparece. Póntelo antes de salir, porque la inmersión es profunda.
-2. Ve en bote hacia el **suroeste**, pasando la base militar **Mile Zero Air Station**, hasta mar abierto. Busca la **boya amarilla**.
+2. Ve en bote hacia el **suroeste**, pasando la [base militar](../base-militar-como-entrar-gta-6/) **Mile Zero Air Station**, hasta mar abierto. Busca la **boya amarilla**.
 3. Bucea hasta el fondo. La base es grande, oxidada y llena de carteles de advertencia.
 4. La entrada está **por debajo**: nada bajo la base y sube por la **rejilla abierta** del piso.
 5. La caja está **junto a la laptop**, sobre la mesa. Usa la opción para marcar el código y escribe **80085**.
 6. Saca el **meteorito** de la caja.
 
-Lee los correos de la laptop mientras estás ahí (R1 en PS5, RB en Xbox para pasar). Las paredes de esta base están cubiertas de **símbolos extraños**, y uno de los correos es parte del misterio de los Cuatro Jinetes, que termina con el teclado 7304 en una cabaña del norte.
+Lee los correos de la laptop mientras estás ahí (R1 en PS5, RB en Xbox para pasar). Las paredes de esta base están cubiertas de **símbolos extraños**, y uno de los correos es parte del misterio de los [Cuatro Jinetes](../misterio-cuatro-jinetes-cuchillo-gta-6/), que termina con el teclado 7304 en una cabaña del norte.
 
 ## Dónde están las 5 bases
 

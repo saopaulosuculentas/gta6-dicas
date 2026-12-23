@@ -68,4 +68,4 @@ El garaje queda como tuyo, así que también ganas un espacio más para guardar 
 
 - **No cuenta para el 100%** ni para trofeos, según PowerPyx. Lo haces por el auto y el garaje.
 - Aunque se escanean con WAiNK, estas piezas **no entran en los 100 lugares de WAiNK** de la lista del 100%.
-- No lo confundas con los murales de 1010, otro artista de Vice City: son 5 murales que fotografías con la cámara y dan el Grotti Cheetah.
+- No lo confundas con los [murales de 1010](../murales-1010-grotti-cheetah-gta-6/), otro artista de Vice City: son 5 murales que fotografías con la cámara y dan el Grotti Cheetah.

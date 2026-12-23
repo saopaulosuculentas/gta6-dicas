@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Tylarious", url: "https://www.youtube.com/watch?v=umrx86xI-dw", titulo: "***WARNING*** DO THIS BEFORE YOU COMPLETE CHAPTER 3 IN GTA VI", minuto: "0:36", data: "2026-11-24T20:18:00-03:00" }
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Link to the perfect Cartel Heist guide." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Link to Chapter 4." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added ABTW: it confirms the Halifax hot rod and the $100,000 savings goal discount." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
@@ -35,7 +36,7 @@ perguntas:
 - run the **Race Against Yago** before it expires;
 - claim the **pink Growler** in the La Perle garage.
 
-This list only includes what **two or more channels** show. Anything only one channel mentions is flagged. Make a separate save before the chapter's final mission.
+This list only includes what **two or more channels** show. Anything only one channel mentions is flagged. Make a separate save before the chapter's final mission: how it ends depends on three earlier missions, as our [perfect Cartel Heist guide](../gta-6-perfect-cartel-heist-save-nicole/) explains (spoilers).
 
 ## 1. The golden Monty's 1922
 

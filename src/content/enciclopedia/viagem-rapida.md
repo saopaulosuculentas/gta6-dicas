@@ -1,6 +1,6 @@
 ---
 nome: "Viagem rápida"
-titulo_seo: "Viagem rápida no GTA 6: táxi, RydeMe, ônibus e trem"
+titulo_seo: "Viagem rápida (GTA 6): ficha, preços e como pular o trajeto"
 resumo: "O GTA 6 não tem viagem rápida grátis pelo mapa. Para pular um trajeto você paga: táxi Paradise Taxi, app RydeMe ou ônibus e trem, que deixam pular a viagem segurando triângulo."
 tipo: sistema
 status: confirmado

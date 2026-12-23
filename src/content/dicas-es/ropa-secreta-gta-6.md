@@ -60,7 +60,7 @@ Cada una de estas prendas la mostraron dos canales. Ojo con las que se pueden **
 2. Sube al piso de los trasteros (elevador, escaleras o escalera de mano). El personal se queja, pero no llama a la policía.
 3. Busca el **único trastero que se puede abrir**: persiana azul con una **calcomanía roja** junto al teclado.
 4. Adentro hay un **vaso con bebida morada** y un aviso de que te están grabando. Bébelo.
-5. Te desmayas, oyes a un grupo de bromistas burlándose de ti y despiertas **cayendo del cielo de noche** con un **overol rojo**. Abre el paracaídas cuando aparezca el botón.
+5. Te desmayas, oyes a un grupo de bromistas burlándose de ti y despiertas **cayendo del cielo de noche** con un **overol rojo**. Abre el [paracaídas](../paracaidas-donde-conseguir-gta-6/) cuando aparezca el botón.
 
 El overol queda en el armario. Lo mostraron: Hakiii, Maxemilio Gaming y Grand Theft Guides. Maxemilio da un extra: antes de beber, sube a la **azotea** y abre la caja del **teléfono de emergencia**. Puede tener dinero, una tarjeta coleccionable o medicinas.
 
@@ -82,7 +82,7 @@ Si rechazas la invitación, las prendas no aparecen. Grand Theft Guides avisa qu
 
 ### Lentes de aviador con la bandera de EE. UU.
 
-En una **cabaña sobre pilotes** en el mar de **Mariana County**, en los bancos de arena a la derecha de la base militar en el mapa, rodeada de botes. Sube a la terraza de madera: los lentes están en la **mesa redonda del medio**. Lo mostraron: TJRH y BiiG gta6.
+En una **cabaña sobre pilotes** en el mar de **Mariana County**, en los bancos de arena a la derecha de la [base militar](../base-militar-como-entrar-gta-6/) en el mapa, rodeada de botes. Sube a la terraza de madera: los lentes están en la **mesa redonda del medio**. Lo mostraron: TJRH y BiiG gta6.
 
 ## En verificación (un solo canal)
 

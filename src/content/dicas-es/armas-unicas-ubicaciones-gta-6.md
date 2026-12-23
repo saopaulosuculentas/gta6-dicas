@@ -94,9 +94,9 @@ No todas las armas únicas están escondidas: algunas se **venden en armerías**
 | Little Cuba | Guardian ES 18 | Patio de contenedores del puerto |
 | Norte de Little Cuba | Rifle de asalto legendario Guardian Brothers | Casa cerrada (sin verificar) |
 | Vespucci Island | Rifle de asalto legendario | Oficina de la mansión (sin verificar) |
-| Port Gellhorn | Clunker 556 | Brooks Boatworks: oficina arriba de la escalera exterior del edificio pequeño |
-| Port Gellhorn | Scrapper VF5C | Caseta en el techo del La Cascara Motel |
-| Port Gellhorn | Gutterland Moreland 850 | Mesa de billar del Kingpin Bowling |
+| Port Gellhorn | Clunker 556 | [Brooks Boatworks](../codigo-caja-fuerte-brooks-boatworks-gta-6/): oficina arriba de la escalera exterior del edificio pequeño |
+| Port Gellhorn | Scrapper VF5C | Caseta en el techo del [La Cascara Motel](../codigo-caja-fuerte-motel-la-cascara-gta-6/) |
+| Port Gellhorn | Gutterland Moreland 850 | Mesa de billar del [Kingpin Bowling](../codigo-caja-fuerte-boliche-gta-6/) |
 | Port Gellhorn | Arma dorada | Brooks Boatworks |
 | Cerca de Ambrosia | Stoner K17 | Mesita de noche de un motel |
 | Extremo norte | Dirty Drifter | Maletero de un auto debajo del mirador de Bonanza |
@@ -107,7 +107,7 @@ Los detalles de cada una están abajo. Los nombres que solo se escucharon en una
 
 - **Ícono amarillo en el mapa.** Según WiLLiSGaming, aparece un pequeño **ícono amarillo de arma** en el mapa cuando estás cerca de un arma única. Arekkz Gaming lo llama un ícono de arma dorada, y dentro de las armerías aparece en el minimapa.
 - **Sin modificaciones.** OutlawGarry pensaba que un arma **azul** es tuya y se puede personalizar, mientras que una **amarilla** es única y no, pero no estaba seguro. Arekkz Gaming y BennyCentral ahora dicen lo mismo: las variantes de armas **no se pueden modificar**. Lo que encuentras es lo que hay, por eso las que vienen con mira y silenciador son tan útiles al inicio.
-- **No todo es único.** Los lanzagranadas y lanzacohetes que encuentras tirados son armas normales: si mueres con ellos, los pierdes (WiLLiSGaming). El francotirador SM-69 de la torre de radio de Key Lento y los rifles Duke 5.56 de los escondites también son normales, según Arekkz Gaming, Rodwenn y RageGamingVideos. Guárdalos en el maletero.
+- **No todo es único.** Los lanzagranadas y [lanzacohetes](../lanzacohetes-ubicacion-gta-6/) que encuentras tirados son armas normales: si mueres con ellos, los pierdes (WiLLiSGaming). El francotirador SM-69 de la torre de radio de Key Lento y los rifles Duke 5.56 de los escondites también son normales, según Arekkz Gaming, Rodwenn y RageGamingVideos. Guárdalos en el maletero.
 
 Varios lugares ya los mostró más de un canal: el Kingfishers W-22, el francotirador del motel del tigre, las armas de la cabaña del pantano, la Conspiracist Type 9, la pistola del planeador, la Crabshack VF5, el rifle M306 y la KZ59 dorada del almacén de pesca. Cuando un lugar lo mostró un solo canal, el texto dice quién.
 
@@ -237,7 +237,7 @@ Arekkz Gaming encontró un francotirador con mira en lo alto de una **torre de r
 
 Ya sabemos cuál es la torre. Es la de **Key Lento**, a unas 0.36 millas de la casa de Jason, según Millzaa. Arekkz dice que está cerca del tráiler de Donnie y cuenta como uno de los 31 puntos de referencia del juego, así que escanéala con tu teléfono antes de subir. Millzaa, Arekkz y BennyCentral llaman al arma **SM-69**.
 
-Ojo: este francotirador es un arma **normal**, no una variante única. Arekkz y Rodwenn señalan que lo pierdes si mueres. En la misma subida encuentras **2 cartas coleccionables** y el paracaídas de arriba, que solo funciona una vez. Mira las guías de cartas coleccionables y paracaídas.
+Ojo: este francotirador es un arma **normal**, no una variante única. Arekkz y Rodwenn señalan que lo pierdes si mueres. En la misma subida encuentras **2 cartas coleccionables** y el [paracaídas](../paracaidas-donde-conseguir-gta-6/) de arriba, que solo funciona una vez. Mira las guías de cartas coleccionables y paracaídas.
 
 El primer video no dejaba claro si es la misma torre del [easter egg de la torre de radio](../easter-egg-torre-de-radio-gta-6/). Por las ubicaciones, no lo es: la torre del huevo está cerca de Hamlet, mientras que esta está en Key Lento.
 

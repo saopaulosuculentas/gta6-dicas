@@ -45,9 +45,9 @@ PC Gamer dejó **3 nombres de misiones** fuera de la lista para evitar spoilers:
 | 5 | Top of the World, Ma | 7 |
 | **Total** | | **91** |
 
-**Las mismas misiones en otra guía:** la guía de PowerPyx tiene los mismos capítulos y nombres, con pocas diferencias. Usa Car Service en lugar de Car Services, y Clonin' Keys, Makin' GS para la del auto de Randy. El orden también cambia un poco, porque varias misiones de mitad de capítulo se abren juntas y tú eliges cuál hacer primero. No separa la misión Tyrone e incluye los Yasmani's Jewelry Jobs. También cuenta tareas cortas, como depositar en BuckMe, que PC Gamer deja fuera. Por eso el total de 91 es la cuenta de PC Gamer.
+**Las mismas misiones en otra guía:** la guía de PowerPyx tiene los mismos capítulos y nombres, con pocas diferencias. Usa Car Service en lugar de Car Services, y Clonin' Keys, Makin' GS para la del auto de Randy. El orden también cambia un poco, porque varias misiones de mitad de capítulo se abren juntas y tú eliges cuál hacer primero. No separa la misión Tyrone e incluye los [Yasmani's Jewelry Jobs](../codigos-joyerias-yasmani-gta-6/). También cuenta tareas cortas, como depositar en BuckMe, que PC Gamer deja fuera. Por eso el total de 91 es la cuenta de PC Gamer.
 
-Aquí solo cuentan las misiones de historia. Las misiones de extraños, las actividades secundarias y los eventos aleatorios del mapa no forman parte de esta lista.
+Aquí solo cuentan las misiones de historia. Las [misiones de extraños](../misiones-de-extranos-gta-6/), las actividades secundarias y los eventos aleatorios del mapa no forman parte de esta lista.
 
 ## Capítulo 1: Just Like Paradise (22 misiones)
 

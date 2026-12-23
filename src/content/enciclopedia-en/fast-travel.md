@@ -1,6 +1,6 @@
 ---
 nome: "Fast Travel"
-titulo_seo: "GTA 6 Fast Travel: Taxis, RydeMe, Buses and Trains"
+titulo_seo: "Fast Travel (GTA 6): Costs and How to Skip the Ride"
 resumo: "GTA 6 has no free fast travel from the map. To skip a trip you pay: a Paradise Taxi, a RydeMe car, or a bus or train, where you hold Triangle to jump ahead."
 tipo: sistema
 status: confirmado

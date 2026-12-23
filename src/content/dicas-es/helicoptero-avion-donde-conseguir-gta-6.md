@@ -59,7 +59,7 @@ Algunos lugares más aparecen sin un nombre legible en el mapa:
 - La **base militar**, los **puestos de salvavidas** y el **aeropuerto internacional** tienen aeronaves, pero LunarGaming dice que te darán nivel de búsqueda.
 - ZoneX agrega que las zonas amarillas que aparecen en el mapa al acercarte son áreas restringidas, como la base y el aeropuerto, y las estrellas llegan casi al instante.
 
-Si de verdad quieres un jet, revisa las guías de cómo robar un avión en el aeropuerto y cómo entrar a la base militar.
+Si de verdad quieres un jet, revisa las guías de cómo robar un avión en el aeropuerto y cómo entrar a la [base militar](../base-militar-como-entrar-gta-6/).
 
 ## Lo que PowerPyx confirma y agrega
 

@@ -17,12 +17,17 @@ fontes:
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:18", data: "2026-12-03T12:22:26-03:00" }
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "1:41", data: "2026-11-22T12:23:44-03:00" }
   - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-17T08:45:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregó el código 1426 de la puerta Staff Only de Palmis Liquor (Cigar Import Front), leído en las Notas del juego en los videos de ZHUBA y BearReaper. Es una puerta, así que las cajas fuertes siguen siendo 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fuente para los tres códigos que faltaban: Biker Hideout 1982 y Sunrise RV Park 6769 tecleados en los videos de HarryNinetyFour (revisamos 1, 9, 8 y 6, 7, 6, 9 en los cuadros y la caja abre), Palmer Fishing 1886 en las Notas del juego y en el teclado del video de Vice Signal. Ahora los 13 tienen dos fuentes." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada con 13 códigos. Diez están en la lista de GamesRadar+ y en el video de LunarGaming, donde revisamos los números en los cuadros; el tráiler del Cottonmouth Lake está en GamesRadar+ y en el video de Ruba. Palmer Fishing (1886) y Sunrise RV (6769) vienen solo del teclado en el video de LunarGaming, y Biker Hideout (1982) solo de GamesRadar+." }
 perguntas:
+  - { p: "¿Cuál es el código de la puerta de Palmis Liquor en GTA 6?", r: "1426. Abre la puerta verde Staff Only, atrás de la tienda. La caja fuerte de adentro no tiene código: se abre girando el stick." }
   - { p: "¿Cuál es el código de la caja fuerte del Janjak's Garage en GTA 6?", r: "Es 4444. La caja está en la oficina del taller, que la San4San usa para tapar una plantación de marihuana en Vice City." }
   - { p: "¿Cuál es el código de la caja fuerte del Nova Auto Junkyard en GTA 6?", r: "Es 7777. El deshuesadero está en Hamlet y es la base de metanfetamina de la pandilla M7." }
   - { p: "¿Los códigos de las operaciones ilegales cambian en cada partida?", r: "No. Son fijos y sirven para todos, a diferencia de las cajas de tiendas y bancos, que suelen tener un código al azar." }
@@ -31,7 +36,7 @@ perguntas:
 cortes: []
 ---
 
-**Las cajas fuertes de las operaciones ilegales de GTA 6 tienen código fijo**, el mismo en cualquier partida. Las operaciones ilegales son los escondites de pandilla que aparecen en el mapa con el símbolo de la banda, el nivel de seguridad y el botín estimado. La tabla trae 13 códigos. Revisamos cada uno en la lista de GamesRadar+ o en el teclado de la caja en los videos de LunarGaming y Ruba, y la mayoría aparece en los dos.
+**Las cajas fuertes de las operaciones ilegales de GTA 6 tienen código fijo**, el mismo en cualquier partida. Las operaciones ilegales son los escondites de pandilla que aparecen en el mapa con el símbolo de la banda, el nivel de seguridad y el botín estimado. La tabla trae 13 códigos de caja fuerte, y después viene el de una puerta, el **1426** de Palmis Liquor. Revisamos cada uno en la lista de GamesRadar+ o en el teclado de la caja en los videos de LunarGaming y Ruba, y la mayoría aparece en los dos.
 
 ## Códigos confirmados
 
@@ -52,6 +57,17 @@ cortes: []
 | Tráiler cerca del Cottonmouth Lake | **44017** | Tráiler común al sur de Grassrivers, con la caja debajo del microondas. Tiene 5 números |
 
 Palmer Fishing, Sunrise RV Park y Biker Hideout ya tienen dos fuentes: Palmer Fishing (1886) se ve tecleado en los videos de LunarGaming y Vice Signal, Sunrise RV Park (6769) en los de LunarGaming y HarryNinetyFour, y Biker Hideout (1982) está en GamesRadar+ y en el teclado del video de HarryNinetyFour. Si alguno no abre, avísanos por la página de contacto.
+
+## La puerta de Palmis Liquor: 1426
+
+El **Cigar Import Front** está escondido detrás de la licorería **Palmis Liquor**, en **La Perle**, Vice City. El **1426** abre la **puerta verde Staff Only**, no la caja fuerte.
+
+1. Entra, apunta al empleado y pide el código de la puerta de atrás. El número queda en las **Notas** del juego.
+2. Escribe **1426** en el teclado junto a la puerta.
+3. Cuidado: en el cuarto de los puros hay **hombres armados**.
+4. La **caja fuerte pequeña** está en la esquina y no tiene código. Se abre girando el stick.
+
+También puedes forzar la puerta de atrás y no pasar por el mostrador. El número se ve en las Notas en los videos de ZHUBA y BearReaper. GamesRadar+ confirma la operación, con seguridad baja, pero no da el código.
 
 ## Cómo usarlos
 

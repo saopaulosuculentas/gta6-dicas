@@ -28,7 +28,7 @@ Para pegar um tanque no GTA 6, vá à base militar **Mile Zero Air Station**, no
 
 Os nomes de veículos e do troféu estão em inglês. No jogo em português eles podem aparecer traduzidos.
 
-> **Quer um tanque sem invadir a base?** Uma missão secreta que começa num memorial de Vice City termina num bunker com um tanque que fica seu para sempre. Veja [tanque grátis no bunker secreto](../tanque-gratis-bunker-secreto-gta-6/).
+> **Quer um tanque sem invadir a base?** Uma missão secreta que começa num memorial de Vice City termina num bunker com um tanque de graça. Veja [tanque grátis no bunker secreto](../tanque-gratis-bunker-secreto-gta-6/).
 
 ## Antes de ir
 

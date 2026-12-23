@@ -11,24 +11,26 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-break-into-bank-vaults-in-gta-6/", titulo: "How To Open Bank Vaults In GTA 6", data: "2026-11-25T17:27:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-11-26T04:05:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Entrou o ponto exato em que a missão dos cofres aparece: depois do VCIA Takedown (PowerPyx)." }
   - { data: "2026-11-26T04:05:00-03:00", nota: "Publicada como confirmada: o GameSpot e o PowerPyx descrevem o mesmo método (seguir o carro-forte, dica do Yasmani por US$ 10 mil, entrar quando o cofre abre) e o capítulo em que libera." }
 perguntas:
-  - { p: "Como abrir o cofre do banco no GTA 6?", r: "Não dá para abrir com senha nem explosivo. Espere um carro-forte parar no banco: o segurança leva a maleta e abre o cofre por alguns segundos. É aí que você entra." }
+  - { p: "Como abrir o cofre do banco no GTA 6?", r: "No roubo comum, não dá para abrir com senha nem explosivo, segundo o GameSpot. Espere um carro-forte parar no banco: o segurança leva a maleta e abre o cofre por alguns segundos. É aí que você entra." }
   - { p: "Quando dá para roubar cofre de banco no GTA 6?", r: "No capítulo 4, depois da missão opcional That's Where The Money Is..., que ensina o roubo, segundo o PowerPyx." }
   - { p: "Quanto rende roubar o cofre de um banco no GTA 6?", r: "O GameSpot fala em US$ 80 mil a 100 mil em notas marcadas só do cofre, e mais US$ 25 mil a 50 mil roubando caixa e cofre pequeno. O PowerPyx viu até US$ 205 mil num banco." }
   - { p: "Como achar carro-forte no GTA 6?", r: "Eles rodam por Vice City, mas o jeito certo é pagar US$ 10 mil ao Yasmani por uma dica. O carro-forte aparece com um ícone roxo no mapa." }
 ---
 
-**O cofre dos bancos grandes do GTA 6 não abre com senha nem com explosivo: ele só abre quando um carro-forte faz a entrega.** Você segue o carro-forte até o banco, espera o segurança entrar com a maleta e abrir o cofre, e entra logo atrás. Segundo o GameSpot, é o jeito que mais dá dinheiro no jogo.
+**O cofre dos bancos grandes do GTA 6 não abre com senha nem com explosivo: ele só abre quando um carro-forte faz a entrega.** Você segue o carro-forte até o banco, espera o segurança entrar com a maleta e abrir o cofre, e entra logo atrás. Segundo o GameSpot, é o jeito que mais dá dinheiro no jogo. A exceção é a missão That's Where The Money Is...: segundo o PowerPyx, nela dá para abrir com explosivo a passagem dos fundos do banco.
 
 O GameSpot e o PowerPyx descrevem o mesmo método.
 
 ## Quando libera
 
-- Os roubos de **cofre** liberam no **capítulo 4**, com a missão opcional **That's Where The Money Is...**, que ensina o primeiro roubo, segundo o PowerPyx.
+- Os roubos de **cofre** liberam no **capítulo 4**, com a missão opcional **That's Where The Money Is...**, que ensina o primeiro roubo, segundo o PowerPyx. Ela só aparece depois do [VCIA Takedown](../vcia-takedown-assalto-aeroporto-gta-6/), o grande golpe do capítulo.
 - Antes, você precisa do **bloqueador de tinta**, do capítulo 3, para as notas marcadas não estragarem. Veja os [equipamentos](../equipamentos-gta-6/).
 - Para comprar dicas do **Yasmani**, o PowerPyx diz que é preciso ter feito as tarefas anteriores dele, como roubar duas **Payday Loans**.
 

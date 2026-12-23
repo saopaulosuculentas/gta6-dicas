@@ -1,7 +1,7 @@
 // Escolhas da história e o que cada opção muda: cada decisão sai de uma dica CONFIRMADA (o slug em `dica`).
 // Nada aqui é nosso: missão, opções e efeitos estão escritos na dica indicada. Quando a dica não diz o efeito, o texto diz isso.
 // O selo e o link saem da dica no build (src/views/Escolhas.astro); se a dica deixar de ser confirmada, a decisão some.
-// Ficaram de fora: Nicole (nenhuma dica confirmada), Frankie/Delights (dica em verificação) e a escolha do carro grátis do cap. 4 (não é decisão de história).
+// Ficaram de fora: Nicole (depende de fazer o Cartel Heist perfeito, não é uma opção na tela), Gustavo em Child's Play (só o GamesRadar+ fala da escolha), Frankie/Delights (dica em verificação) e a escolha do carro grátis do cap. 4 (não é decisão de história).
 type Txt = { pt: string; en: string; es: string };
 
 export type Opcao = {
@@ -105,6 +105,26 @@ export const ESCOLHAS: Decisao[] = [
         efeito: { pt: 'Libera um trabalho novo. A dica não diz qual.', en: 'Unlocks a new job. The guide does not say which.', es: 'Desbloquea un trabajo nuevo. La guía no dice cuál.' } },
     ],
     final: NAO_DIZ_FINAL },
+  { id: 'headliners-convidados', cap: 4, dica: 'headliners-quem-deixar-entrar-gta-6',
+    missao: { pt: 'Missão Headliners, na porta do clube VYB', en: 'Headliners mission, at the door of the VYB club', es: 'Misión Headliners, en la puerta del club VYB' },
+    pergunta: { pt: 'Quem deixar entrar na boate?', en: 'Who should you let into the club?', es: '¿A quién dejar entrar al club?' },
+    opcoes: [
+      { sugerida: true, nome: { pt: 'Donatello Lambrini, KD e Game Developer', en: 'Donatello Lambrini, KD and Game Developer', es: 'Donatello Lambrini, KD y Game Developer' },
+        efeito: { pt: 'O trio que o GamesRadar+ e o PowerPyx recomendam: o Donatello tem de longe mais seguidores, o KD vem em segundo e o Game Developer paga US$ 50.000 na porta.', en: 'The trio GamesRadar+ and PowerPyx recommend: Donatello has by far the most followers, KD is second and the Game Developer pays $50,000 at the door.', es: 'El trío que recomiendan GamesRadar+ y PowerPyx: Donatello tiene de lejos más seguidores, KD es segundo y el Game Developer paga 50.000 $ en la puerta.' } },
+      { nome: { pt: 'Jimmy De Santa ou VIP', en: 'Jimmy De Santa or the VIP', es: 'Jimmy De Santa o el VIP' },
+        efeito: { pt: 'Oferecem US$ 35.000 e US$ 20.000 na porta, mas têm bem menos seguidores que o Donatello e o KD, e eles contam no dinheiro da noite.', en: 'They offer $35,000 and $20,000 at the door, but have far fewer followers than Donatello and KD, and followers count toward the night’s money.', es: 'Ofrecen 35.000 $ y 20.000 $ en la puerta, pero tienen muchos menos seguidores que Donatello y KD, y eso cuenta para el dinero de la noche.' } },
+    ],
+    final: { pt: 'Só muda o dinheiro do fim da missão, segundo o GamesRadar+.', en: 'Only changes the money at the end of the mission, according to GamesRadar+.', es: 'Solo cambia el dinero del final de la misión, según GamesRadar+.' } },
+  { id: 'headliners-mesa', cap: 4, dica: 'headliners-quem-deixar-entrar-gta-6',
+    missao: { pt: 'Headliners, quando a Sexxy Red chega', en: 'Headliners, when Sexxy Red arrives', es: 'Headliners, cuando llega Sexxy Red' },
+    pergunta: { pt: 'Quem tirar da mesa VIP?', en: 'Who should you move off the VIP table?', es: '¿A quién sacar de la mesa VIP?' },
+    opcoes: [
+      { sugerida: true, nome: { pt: 'Game Developer', en: 'Game Developer', es: 'Game Developer' },
+        efeito: { pt: 'Já pagou na porta, tem poucos seguidores e sai sem reclamar. O Jimmy De Santa também serve, segundo o GamesRadar+.', en: 'Already paid at the door, has few followers and leaves without a fuss. Jimmy De Santa also works, according to GamesRadar+.', es: 'Ya pagó en la puerta, tiene pocos seguidores y se va sin quejarse. Jimmy De Santa también sirve, según GamesRadar+.' } },
+      { nome: { pt: 'Donatello Lambrini ou KD', en: 'Donatello Lambrini or KD', es: 'Donatello Lambrini o KD' },
+        efeito: { pt: 'São os que trazem mais seguidores, e convidado famoso insatisfeito pesa contra a casa, segundo o GamesRadar+.', en: 'They bring the most followers, and an unhappy famous guest hurts the club, according to GamesRadar+.', es: 'Son los que traen más seguidores, y un famoso descontento perjudica al club, según GamesRadar+.' } },
+    ],
+    final: { pt: 'Só muda o dinheiro do fim da missão, segundo o GamesRadar+.', en: 'Only changes the money at the end of the mission, according to GamesRadar+.', es: 'Solo cambia el dinero del final de la misión, según GamesRadar+.' } },
   { id: 'valentina', cap: 4, dica: 'ligar-para-valentina-ou-esperar-gta-6',
     missao: { pt: 'Depois de VCIA Takedown (objetivo Call Valentina Back)', en: 'After VCIA Takedown (Call Valentina Back objective)', es: 'Después de VCIA Takedown (objetivo Call Valentina Back)' },
     pergunta: { pt: 'Ligar para a Valentina ou esperar o leilão do HD?', en: 'Call Valentina back or wait on the hard drive auction?', es: '¿Llamar a Valentina o esperar la subasta del disco duro?' },

@@ -50,7 +50,7 @@ Al principio el mapa está borroso por ahí. Haz zoom y pon un marcador, o ve ha
 4. **Fuerza la puerta** y entra. Los cuerpos ya están en el piso.
 5. **Bolsa:** la bolsa grande vale unos **$6,000** (DPJ encontró una con $4,800). Arekkz, FuriousFade y Rodwenn también encontraron una bolsa de $6,000 sobre la mesa.
 6. **Armas:** revisa los cuerpos. Hay una **SMG**, pistolas y, más adentro, un **rifle** (DPJ consiguió un Duke 5.56). Arekkz aclara que el Duke 5.56 de aquí no es un arma única, así que lo pierdes si mueres. Rodwenn también encontró una pistola Desert Eagle en la sala central.
-7. **Contrabando:** agarra la droga que está por ahí. Se vuelve dinero con un perista. Cada ladrillo vale **$400**: la cifra aparece en la pantalla de Arekkz, y Rodwenn y FuriousFade dan el mismo número. Hay más ladrillos en un segundo camión detrás de otra puerta y en la sala lateral.
+7. **Contrabando:** agarra la droga que está por ahí. Se vuelve dinero con un [perista](../donde-vender-objetos-robados-gta-6/). Cada ladrillo vale **$400**: la cifra aparece en la pantalla de Arekkz, y Rodwenn y FuriousFade dan el mismo número. Hay más ladrillos en un segundo camión detrás de otra puerta y en la sala lateral.
 8. **Caja registradora:** en la oficina, vacía la caja.
 9. **Caja fuerte:** está en la misma oficina. No necesitas código: **gira el stick derecho** hasta que el círculo se llene rápido y la cerradura se rompa. Adentro hay efectivo, más droga y una **tarjeta coleccionable**.
 

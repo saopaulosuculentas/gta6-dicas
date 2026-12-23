@@ -71,7 +71,7 @@ PowerPyx cuenta **20 garajes** en total. Además de los 8 a la venta:
 | Thompson Court Garage | 2 | Historia: Company Cars, capítulo 4 |
 | NE 15th Street Garage | 2 | Historia: Operation Savage Glory, capítulo 5 |
 | Pegassi Residences Garage | 3 | Historia: Operation Savage Glory, capítulo 5 |
-| Southside Storage | 1 | Encuentra los 5 murales de 1010: trae el Grotti Cheetah único |
+| Southside Storage | 1 | Encuentra los 5 [murales de 1010](../murales-1010-grotti-cheetah-gta-6/): trae el Grotti Cheetah único |
 | Del Rio Boulevard Garage | 1 | Código 92665, sacado del portátil del apartamento del capítulo 3 |
 | Domestic Timbers | 1 | Termina la [lista de Randy](../autos-raros-lista-de-randy-gta-6/): trae el Tempesta |
 | Diablo Roofing | 1 | Escanea las 112 piezas del [arte callejero de Ahol](../arte-callejero-ahol-gta-6/): trae el Ahol Blista |

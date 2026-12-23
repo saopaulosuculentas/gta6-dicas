@@ -16,8 +16,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/", titulo: "GTA 6 Legendary Animals: How to find the unique black bear", data: "2026-12-01T12:00:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=80cf7FdnfII", titulo: "GTA 6 - All Snapmatic Animal Locations - Leonida's Legendary Animals", minuto: "8:20", data: "2026-12-03T22:36:48-03:00" }
 descoberto_em: "2026-12-04T10:00:00-03:00"
-atualizado_em: "2026-12-04T10:00:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Enlace a la guía de la nutria y los zorros de Bret." }
   - { data: "2026-12-04T10:00:00-03:00", nota: "Publicado como confirmado: los 9 animales, pistas y recompensas de PowerPyx; el oso negro revisado con PC Gamer (misma zona y recompensa); el video de IGN muestra en pantalla el valor de $8,600 a $15,000 de la pantera y el SM-69." }
 perguntas:
   - { p: "¿Cuántos animales legendarios hay en GTA 6?", r: "9 animales únicos de Snapmatic, según PowerPyx: una pantera, un oso negro, tres caimanes, un coyote, un zorro blanco, un jabalí y un ciervo macho." }
@@ -64,4 +65,4 @@ Cuando cae, puedes **mandarle a Bret una foto de Snapmatic** del cuerpo (él va 
 - **Caimán del pantano:** en los bancos de barro cerca de la choza hundida en medio del pantano. Mantén focus activo para que no te sorprenda desde el agua.
 - **Ciervo macho:** en el claro del bosque pasando los acantilados de la costa. Dale un disparo limpio a la cabeza antes de que huya y luego llévalo en auto a Bret.
 
-Para el resto de la caza y la pesca, mira la guía de pesca y caza de GTA 6. Para otras formas de ganar, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+Si te falta un encargo normal de Bret, mira [dónde están la nutria, el zorro dorado y el zorro negro](../nutria-zorro-dorado-zorro-negro-donde-encontrar-gta-6/). Para otras formas de ganar, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).

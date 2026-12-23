@@ -1,0 +1,19 @@
+---
+// Dois atalhos para quem está na lista de códigos ou de senhas: treinar e imprimir.
+import { u } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_TREINO, ROTAS_FOLHA } from '../lib/rotas-conta';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+
+<p class="atalhos-codigos">
+  <a href={u(ROTAS_TREINO[lang])}>{tr(lang, { pt: 'Treinar os códigos', en: 'Practice the cheats', es: 'Practicar los trucos' })}</a>
+  <a href={u(ROTAS_FOLHA[lang])}>{tr(lang, { pt: 'Imprimir ou salvar em PDF', en: 'Print or save as PDF', es: 'Imprimir o guardar en PDF' })}</a>
+</p>
+
+<style>
+  .atalhos-codigos { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+  .atalhos-codigos a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--papel); background: var(--placa); border: 1px solid var(--linha); border-radius: 10px; font-weight: 700; text-decoration: none; }
+  .atalhos-codigos a:hover { border-color: var(--menta); }
+</style>

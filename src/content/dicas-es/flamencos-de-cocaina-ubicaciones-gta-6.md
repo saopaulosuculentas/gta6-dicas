@@ -39,7 +39,7 @@ No hay ícono en el mapa, y el menú (Progreso, Colecciones, Exploración, Flame
 
 ## Qué ganas
 
-- **Dinero:** el paquete va a tu bolsa como botín y se puede vender a un perista. En el video de Game Guides Channel, un paquete aparece en pantalla con un valor de **$600**.
+- **Dinero:** el paquete va a tu bolsa como botín y se puede vender a un [perista](../donde-vender-objetos-robados-gta-6/). En el video de Game Guides Channel, un paquete aparece en pantalla con un valor de **$600**.
 - **Truco:** destruir **50 flamencos** desbloquea el truco del flamenco inflable, como está en nuestra [lista completa de trucos](../trucos-gta-6-lista-completa/).
 - **100%:** la lista del 100% pide **100 de los 125**. Los otros 25 son de sobra.
 
@@ -60,7 +60,7 @@ Según el conteo de PowerPyx:
 Esta página no da el punto exacto de cada uno de los 125, solo dónde se concentran. Los lugares con muchos flamencos juntos rinden más por viaje:
 
 - **Belpoint (10):** la isla abandonada cerca de Capri. Hay flamencos en el muelle del sureste, frente a las casas, en lo alto del **faro**, en la playa oeste cerca de la pila en llamas y de los contenedores (uno está sobre un contenedor amarillo medio metido en el agua) y en el muelle del norte. Combínalo con el [misterio de Belpoint](../misterio-isla-belpoint-max-manhours-gta-6/) y la [caja fuerte del yate](../codigo-caja-fuerte-yate-belpoint-gta-6/).
-- **Port Gellhorn (10):** repartidos por el pueblo, frente a casas de colores, en una piscina de patio, cerca del Motel La Cascara y en el techo de una casa amarilla junto a un sofá.
+- **Port Gellhorn (10):** repartidos por el pueblo, frente a casas de colores, en una piscina de patio, cerca del [Motel La Cascara](../codigo-caja-fuerte-motel-la-cascara-gta-6/) y en el techo de una casa amarilla junto a un sofá.
 - **Featherstone Islands (8):** en el norte, muchos alrededor del naufragio Meerwunder.
 - **Ambrosia, Capri, Watson Bay y Waning Sands (6 cada uno).**
 

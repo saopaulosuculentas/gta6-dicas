@@ -733,7 +733,11 @@
             "es": "Jason y Lucia ayudan a mover un cargamento de armas."
           },
           "escolha": false,
-          "dica": null,
+          "dica": {
+            "pt": "cartel-heist-perfeito-salvar-nicole-gta-6",
+            "en": "gta-6-perfect-cartel-heist-save-nicole",
+            "es": "cartel-heist-perfecto-salvar-a-nicole-gta-6"
+          },
           "trofeu": null
         },
         {
@@ -801,7 +805,11 @@
             "es": "Jason y Lucia se encargan de la preparación."
           },
           "escolha": false,
-          "dica": null,
+          "dica": {
+            "pt": "cartel-heist-perfeito-salvar-nicole-gta-6",
+            "en": "gta-6-perfect-cartel-heist-save-nicole",
+            "es": "cartel-heist-perfecto-salvar-a-nicole-gta-6"
+          },
           "trofeu": null
         },
         {
@@ -814,9 +822,9 @@
           },
           "escolha": false,
           "dica": {
-            "pt": "antes-de-terminar-capitulo-3-gta-6",
-            "en": "gta-6-before-finishing-chapter-3",
-            "es": "antes-de-terminar-capitulo-3-gta-6"
+            "pt": "cartel-heist-perfeito-salvar-nicole-gta-6",
+            "en": "gta-6-perfect-cartel-heist-save-nicole",
+            "es": "cartel-heist-perfecto-salvar-a-nicole-gta-6"
           },
           "trofeu": "vice-city-baby"
         }
@@ -1042,11 +1050,11 @@
             "en": "The Dimez play a show at VYB.",
             "es": "The Dimez dan un show en VYB."
           },
-          "escolha": false,
+          "escolha": true,
           "dica": {
-            "pt": "armas-lendarias-que-somem-gta-6",
-            "en": "gta-6-missable-legendary-weapons",
-            "es": "armas-legendarias-que-se-pierden-gta-6"
+            "pt": "headliners-quem-deixar-entrar-gta-6",
+            "en": "gta-6-headliners-who-to-let-in-club",
+            "es": "headliners-a-quien-dejar-entrar-gta-6"
           },
           "trofeu": "dwnfall"
         },
@@ -1071,7 +1079,11 @@
             "es": "Jason se infiltra."
           },
           "escolha": false,
-          "dica": null,
+          "dica": {
+            "pt": "vcia-takedown-assalto-aeroporto-gta-6",
+            "en": "gta-6-vcia-takedown-airport-heist-guide",
+            "es": "vcia-takedown-golpe-del-aeropuerto-gta-6"
+          },
           "trofeu": null
         },
         {
@@ -1108,9 +1120,9 @@
           },
           "escolha": false,
           "dica": {
-            "pt": "armas-lendarias-que-somem-gta-6",
-            "en": "gta-6-missable-legendary-weapons",
-            "es": "armas-legendarias-que-se-pierden-gta-6"
+            "pt": "vcia-takedown-assalto-aeroporto-gta-6",
+            "en": "gta-6-vcia-takedown-airport-heist-guide",
+            "es": "vcia-takedown-golpe-del-aeropuerto-gta-6"
           },
           "trofeu": "hi-jacked"
         },

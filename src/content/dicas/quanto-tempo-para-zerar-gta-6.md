@@ -16,11 +16,17 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/", titulo: "Grand Theft Auto 6 review roundup", data: "2026-11-18T09:16:29-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", titulo: "GTA 6 mission list", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "19:29", data: "2026-11-19T07:27:23-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/", titulo: "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It", data: "2026-12-21T12:00:00-03:00" }
+  - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies", titulo: "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "MeuPS", url: "https://meups.com.br/noticias/maioria-de-gta-vi-ainda-esta-no-capitulo-3/", titulo: "Apenas 11% dos jogadores concluíram GTA VI; Maioria está no Capítulo 3", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "Adrenaline", url: "https://www.adrenaline.com.br/games/somente-11-dos-jogadores-de-gta-6-completaram-o-jogo-desde-sua-estreia/", titulo: "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-19T16:56:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou o bloco sobre quanta gente já zerou, um mês depois do lançamento, com dados do PSNProfiles e do TrueAchievements citados pelo GameSpot, Eurogamer, MeuPS e Adrenaline." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Publicada como confirmada: horas de quem zerou no Kotaku, no PC Gamer, no GamesRadar+ e no IGN (via PC Gamer), mais a estimativa do GamesRadar+ para história, missões opcionais e 100%." }
 perguntas:
+  - { p: "Quantas pessoas já zeraram o GTA 6?", r: "Cerca de 11% dos jogadores com perfil nos sites de troféus terminaram a história no primeiro mês. A conta não inclui quem não usa esses sites." }
   - { p: "Quantas horas tem a história do GTA 6?", r: "Entre 45 e 90 horas, segundo quem já zerou. O GamesRadar+ estima de 60 a 80 horas para a história principal." }
   - { p: "Quanto tempo para fazer 100% no GTA 6?", r: "Mais de 200 horas, pela estimativa do GamesRadar+ para achar todos os colecionáveis e fazer todas as atividades." }
   - { p: "Quantas missões tem o GTA 6?", r: "São 91 missões na história principal, divididas em 5 capítulos, segundo a lista do PC Gamer." }
@@ -66,6 +72,20 @@ Para ter uma ideia do ritmo: o MrDalekJD conta que o **capítulo 1** termina, na
 ## Comparando com o GTA 5
 
 O Kotaku lembra que, pelo site HowLongToBeat, o GTA 5 leva **32 horas** para zerar a história correndo e passa de **50** com as atividades paralelas. Pelos números acima, o GTA 6 pede bem mais tempo que isso.
+
+## Quanta gente já zerou
+
+Pouca. Um mês depois do lançamento, **cerca de 11%** dos jogadores acompanhados pelos sites de troféus tinham terminado a história. No PlayStation, segundo o GameSpot:
+
+| Até onde chegou | Jogadores |
+|---|---|
+| Terminou o capítulo 3 | 28,2% |
+| Terminou o capítulo 4 | 13,2% |
+| Terminou a história | Cerca de 11% |
+
+A platina estava com cerca de **2.100 pessoas**. No Xbox, as fontes não batem: o GameSpot fala em 11% e o MeuPS, em pouco mais de 12%.
+
+Leia esses números com calma. Eles vêm de perfis públicos em dois sites de troféus, o **PSNProfiles** e o **TrueAchievements**, e não de todo mundo que comprou o jogo. Se você ainda não fechou o capítulo 3, está com mais de 70% desses jogadores.
 
 ## Depois dos créditos
 

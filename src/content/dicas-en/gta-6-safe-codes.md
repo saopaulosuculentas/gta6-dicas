@@ -23,9 +23,21 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=-viAI_yA7fU", titulo: "Uncle Jack's Liquor Bayside Safe Code - GTA 6", minuto: "0:44", data: "2026-11-24T07:03:14-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=z2ehjREkgZg", titulo: "Vice City Bayside Uncle Jack's Liquor Safe Code GTA 6", minuto: "1:18", data: "2026-12-03T11:47:36-03:00" }
+  - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=9BV7UVNe6qo&t=45s", titulo: "GTA 6 ICEGEM Robbery! Yasmani's Necklace Job", minuto: "0:45", data: "2026-12-07T12:00:00-03:00" }
+  - { tipo: youtube, canal: "MetaForge", url: "https://www.youtube.com/watch?v=hgChOQeXxTk&t=21s", titulo: "GTA 6 Yasmani's Necklace Job: ICEGEM Safe Code 2532 + Fuego Necklace", minuto: "0:21", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: youtube, canal: "No-Nonsense Guides", url: "https://www.youtube.com/watch?v=6zEISzkEFwU&t=8s", titulo: "GTA6 Frampton Island Bunker Code", minuto: "0:08", data: "2026-11-24T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=0yV2R4TJtJA&t=43s", titulo: "GTA 6 SECRET BUNKER FOUND ON FRAMPTON ISLAND", minuto: "0:43", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: youtube, canal: "PinkSmokeClips", url: "https://www.youtube.com/watch?v=ehJpwc55nMQ&t=222s", titulo: "GTA 6 - Mall Rats Mission Walkthrough (Billy's Jewelry Store Heist) | No Commentary", minuto: "3:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "lowkeychud", url: "https://www.youtube.com/watch?v=gBRYsNN0zdo&t=54s", titulo: "Stop Blowing the Mall Jewelry Safe - Make the Owner Give Up 4207 (GTA 6)", minuto: "0:54", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/", titulo: "GTA 6 Mall Rats Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Gamingzone", url: "https://www.youtube.com/watch?v=qICw4CijwtM&t=2s", titulo: "GTA 6 First Impressions - Meeting Raul, Garage Code 2404 & Police Chase [PS5 4K 60FPS]", minuto: "0:02", data: "2026-11-28T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/", titulo: "GTA 6 First Impressions (Meeting with Raul) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T10:35:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Added seven codes checked on the footage: 62412 (Belville laundromat), 1426 (Palmis Liquor door), 2532 (ICEGEM, necklace job only), 3612 (Frampton Island bunker), 4207 (Mall Rats), 0521 (Leonida Bay shipwreck) and 2404 (First Impressions). Nancy's garage code, 6156, is listed as unverified until a second English source shows up." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Added four codes read on the keypad in two videos each, or in a video plus a guide: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (Deserted Home) and 3718 (Pete's plane)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Added the Delights safe code 2008 (Horizon Gaming and PowerPyx) and the Declasse Vamos shed code 2727 in Grayson (ConCon, Chappie and PowerPyx)." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Added code 7869 for the safe at Uncle Jack's Liquor in Bayside: typed on the keypad in Game Guides Channel's video and also shown by WoW Quests." }
@@ -40,6 +52,8 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmed: MrDalekJD shows that Focus highlights notes with safe codes, and Arekkz Gaming shows clerks handing over the combination at gunpoint." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: PC Gamer." }
 perguntas:
+  - { p: "What is the Mall Rats safe code in GTA 6?", r: "4207. Billy says it after pressuring the store owner. It only works in the mission: in a regular robbery the code is random." }
+  - { p: "What is the Frampton Island bunker code in GTA 6?", r: "3612. The keypad is next to the metal door covered in plants. Bring a light." }
   - { p: "What are all the safe codes in GTA 6?", r: "The fixed ones confirmed so far: Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, Yasmani's stores 1680, 6815 and 0104, Chatfield Storage 5800 and the Marbelle Hotel 955214. The table on this page has the keypad codes too." }
   - { p: "What is the safe code in GTA 6?", r: "No single code opens them all. Each safe has its own, and many robbery codes are fixed: Kingpin Bowling is 0300, La Cascara Motel is 6969 and Brooks Boatworks is 6823. In story missions the game gives it to you." }
   - { p: "How do you find a safe code in GTA 6?", r: "Use Focus mode (L3 and R3) to spot the note with the code, often on a board in the back office or on a knocked-out guard. Or aim at an employee and pick Safe Code." }
@@ -76,6 +90,9 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Chatfield Storage, Waxman Island | **5800** | Safe next to the purple Emerus | [Purple Drank Emerus](../gta-6-purple-drank-emerus-chatfield-safe-code/) |
 | Black Eagle warehouse, Balsero | **789987** | Office door | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
 | Black Eagle warehouse, Balsero | **031462** | Office safe, with the Kalinga .50 pistol | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
+| ICEGEM, Downtown (Yasmani's Necklace Job only) | **2532** | Safe with the Fuego Necklace. A regular robbery uses another code | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
+| Legendary Custom Jewelry, at the mall (Mall Rats mission only) | **4207** | Jewelry store safe. A regular robbery uses another code | This page |
+| Palmis Liquor, La Perle, Vice City | **1426** | Staff Only door at the Cigar Import Front (not the safe) | [Illegal operations](../gta-6-illegal-operations-safe-codes/) |
 | Red Apple Orchard garage, Kelly County | **360782** | Garage with the Applesauce Bobcat pickup | [Red Apple Orchard](../gta-6-red-apple-orchard-garage-code/) |
 | Delights, Port Gellhorn (Afternoon Delight mission) | **2008** | Back office safe | [Delights mission](../gta-6-delights-help-frankie/) |
 | Declasse Vamos shed, Grayson | **2727** | Side door of the shed with Moses' car | [Vamos garage code](../gta-6-declasse-vamos-garage-code-2727/) |
@@ -84,6 +101,10 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Deserted Home, Emerald Springs | **23554** | Safe with the gold Quinton Allen card | [Deserted Home](../gta-6-deserted-home-safe-code-23554/) |
 | Pete's hangar, Sundown Private Airfield (Recover Pete's Plane mission) | **3718** | Safe with the goods | [Pete's plane](../gta-6-recover-petes-plane-safe-code-3718/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Back office safe (code in an email on the laptop) | This page |
+| Abandoned laundromat (Wash House), Belville | **62412** | Wall safe, in the building with the trapped dog | [Belville laundromat](../gta-6-belville-laundromat-dog-safe-code-62412/) |
+| Shipwreck, Leonida Bay | **0521** | Safe on the ship's bridge | [Leonida Bay shipwreck](../gta-6-leonida-bay-shipwreck-safe-code-0521/) |
+| Savannah Storage, Waxman Island (First Impressions mission) | **2404** | Garage with the mission car | This page |
+| Hidden bunker on Frampton Island | **3612** | Metal door covered in plants | This page |
 | Capsized yacht at Belpoint, Capri Sound | **731997** | Safe with the B&G Ark Royal Ashore watch | [Belpoint yacht](../gta-6-belpoint-yacht-safe-code/) |
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
 | Giant crab lab, Mariana County | **CLEAVES**, **0072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
@@ -92,13 +113,21 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
 | Brian's lockup, South Key Lento | **7700** | Lockup keypad | [Fence locations](../gta-6-fence-locations/) |
 | Chapter 3 apartment laptop | **Muffins, Queen, 15** | Laptop, which gives **92665** for a La Perle lock-up | [Chapter 3 laptop](../gta-6-chapter-3-laptop-password/) |
-| President's bunkers | **010317**, **085355** | Island bunker door and tree hatch | [Secret bunker and tank](../gta-6-free-tank-secret-bunker/) |
+| President's bunkers | **010317**, **2975**, **085355** | Island bunker door, its safe and the tree hatch | [Secret bunker and tank](../gta-6-free-tank-secret-bunker/) |
 | Kitty Litter lab, Balsero | **1999** | Lab garage door (Tyrone's labs) | [Kitty Litter labs](../gta-6-kitty-litter-lab-locations/) |
 | Project Rumba facility | **09-06-07**; **President, Russo, 0612** | Control room keypad; computer password | [Project Rumba](../gta-6-project-rumba/) |
 | Alien lab, South Point Airfield | Changes per game | Lab keypad (the code is in the alien dream) | [Alien lab](../gta-6-alien-lab-code-2314/) |
 | Abandoned warehouse near Jason's house | No code | Turn the right stick to break the lock | [Early money warehouse](../gta-6-early-money-warehouse/) |
 
+**Still being checked:** 100% Guides opens Nancy's garage in Lummox County with **6156**. See [Nancy's garage and the Canis Crawler](../gta-6-nancy-garage-code-6156-canis-crawler/).
+
 The rest of this page explains how to find a code that isn't on the list.
+
+## Codes without their own guide
+
+- **Mall Rats: 4207.** In this Chapter 3 mission, let Billy get the code out of the jewelry store owner instead of blowing up the safe. He says it out loud and the game writes it down. The job pays $12,000, according to PowerPyx. If you come back later to rob the store on your own, the code is random.
+- **First Impressions: 2404.** This one isn't a safe. It's the panel on the wall of the storage unit in Waxman Island where the mission starts, and it opens the garage with the car you use to pick up Raul.
+- **Frampton Island bunker: 3612.** Look for a metal door covered in plants with a keypad next to it. It leads to a facility called Water Analysis and Testing, which the videos tie to the No Flushers mystery. It's dark, so bring a light, and be ready for a grim mood inside.
 
 ## Option 1: find it written down
 

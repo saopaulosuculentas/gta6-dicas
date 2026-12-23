@@ -66,7 +66,7 @@ La abducción es solo el comienzo. Según GameSpot, un tiempo después el person
 The Truth Is Out There no solo se desbloqueó tras la abducción:
 
 - **Milo** lo consiguió justo después de ver figuras fantasmales pelear en lo alto de un faro de noche, sin abducción en el video.
-- **Robbin Rams** lo consiguió al abrir la caja fuerte del hotel embrujado.
+- **Robbin Rams** lo consiguió al abrir la caja fuerte del [hotel embrujado](../hotel-embrujado-marbelle-gta-6/).
 
 Nadie descubrió la regla todavía. Puede que el trofeo abarque más de uno de los misterios sobrenaturales del juego.
 

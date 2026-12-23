@@ -38,7 +38,7 @@ Los lugares de abajo coinciden en la guía de PowerPyx y en el video de Wizzite,
 
 ## Antes de salir a buscar
 
-Muchos relojes están dentro de casas cerradas. Lleva la snap gun o rompe la puerta. PowerPyx avisa que algunas puertas solo ceden después de la misión de las joyerías de Yasmani, en el **capítulo 3**. En las guaridas de pandillas, ve armado: Wizzite se enfrenta a los guardias antes de tomar el reloj en casi todas.
+Muchos relojes están dentro de casas cerradas. Lleva la snap gun o rompe la puerta. PowerPyx avisa que algunas puertas solo ceden después de la misión de las [joyerías de Yasmani](../codigos-joyerias-yasmani-gta-6/), en el **capítulo 3**. En las guaridas de pandillas, ve armado: Wizzite se enfrenta a los guardias antes de tomar el reloj en casi todas.
 
 ## Relojes confirmados por las dos fuentes
 
@@ -46,8 +46,8 @@ Muchos relojes están dentro de casas cerradas. Lleva la snap gun o rompe la pue
 | --- | --- | --- |
 | B&G Ark Royal Ashore (cerámica negra) | Aeropuerto de Vice City, terminal central, sala Lost & Found | Abre la puerta y tómalo de la mesa del fondo |
 | B&G Ark Royal Ashore | Yate volcado en Belpoint, Capri Sound | Caja fuerte con el código [731997](../codigo-caja-fuerte-yate-belpoint-gta-6/) |
-| Crowex Ambassador "Breakfast" | Marbelle Hotel, Vice City | Caja fuerte de la planta baja, código 955214 |
-| Crowex Octane "Orca" | Bolera Kingpin Bowling, Port Gellhorn | Mesa de la oficina del fondo (caja fuerte 0300) |
+| Crowex Ambassador "Breakfast" | [Marbelle Hotel](../hotel-embrujado-marbelle-gta-6/), Vice City | Caja fuerte de la planta baja, código 955214 |
+| Crowex Octane "Orca" | Bolera [Kingpin Bowling](../codigo-caja-fuerte-boliche-gta-6/), Port Gellhorn | Mesa de la oficina del fondo (caja fuerte 0300) |
 | Crowex Submerge (oro amarillo y verde) | Almacén en Balsero, oeste de Vice City | Dentro del [robot Domestobot](../robot-domestobot-ubicacion-gta-6/) |
 | Crowex Ambassador (oro rosa) | Puerto de Vice City | Estante detrás de una cortina metálica, junto a bolsas de regalo |
 | Crowex Submerge "Ratface" | Edificio alto de Vice Beach | Azotea: elevador al penthouse y luego la zona de la piscina |

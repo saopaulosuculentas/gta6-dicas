@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-17T12:36:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Link to the nutria and fox guide." }
   - { data: "2026-12-17T12:36:00-03:00", nota: "Added Bret's 15 hunting Target Decks: how they start, which rifles to use, photos for big animals, the camo outfit from deck 4 and the Bret's Rebel truck at the end. Sources: PowerPyx and GCROCK XTRA." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Added from DPJ: the 3 reel modes (Settings > Gameplay > Fishing), why channels use different buttons to lure fish, the rumble when a fish bites, reading the bubbles during the fight, and the keep or release choice." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Published as confirmed: fishing technique from KhrazeGaming and Arekkz; focus gains from BennyCentral and GamingBolt; hunting and selling to Bret from PC Gamer; index tabs, trophies and the Fisheye cheat from GamesRadar+ and PC Gamer." }
@@ -113,13 +114,13 @@ After **Veteran Hunted** in Chapter 2, Bret starts **texting you hunting orders*
 
 | Deck | What Bret gives you besides cash |
 |---|---|
-| 1st (deer) | Wartham W-22 rifle |
+| 1st (deer) | Wortham W-22 rifle |
 | 4th (rattlesnake, armadillo, golden fox) | Killtelligence hunting outfit, which camouflages you so animals take longer to spot you |
 | 9th (box turtle, blue iguana and black bobcat) | Shrewsberry SMS-01 rifle and a shirt |
 | 13th, 14th and 15th | Unique animals: a panther on Belpoint Island, a coyote north of Bellville and a white fox near Emerald Springs park |
 | 15th | The **Bret's Rebel** truck, which always waits at his shop if you don't register it |
 
-The last three pay the most (roughly $15,000 to $18,000 each, per PowerPyx). You only need three guns: the SM-69 for big game, the W-22 for small animals and the Hawk & Little Mediator rifle for coyotes, foxes and bobcats.
+The last three pay the most (roughly $15,000 to $18,000 each, per PowerPyx). Stuck on the nutria or the foxes? See [nutria, golden fox and black fox locations](../gta-6-nutria-golden-fox-black-fox-locations/). You only need three guns: the SM-69 for big game, the W-22 for small animals and the Hawk & Little Mediator rifle for coyotes, foxes and bobcats.
 
 ## Where to sell animals
 

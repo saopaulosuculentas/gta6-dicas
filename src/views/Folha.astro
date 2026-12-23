@@ -1,0 +1,119 @@
+---
+// Folha para imprimir (ou salvar em PDF): os códigos e as senhas fixas, sem menu, sem anúncio e em preto no branco.
+// Tudo sai da central de senhas (src/data/senhas.ts), só com linha de dica confirmada.
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import { SENHAS } from '../data/senhas';
+import { u, todasDicas } from '../lib/util';
+import { tr, type Lang } from '../lib/i18n';
+import { ROTAS_FOLHA } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const certas = new Set((await todasDicas('pt')).filter((d) => d.data.status === 'confirmado').map((d) => d.id));
+const linhas = SENHAS.filter((s) => certas.has(s.dica));
+const codigos = linhas.filter((s) => s.seq);
+// as famílias se reconhecem pelo começo da sequência
+const VEICULO = 'esquerda,cima,direita,baixo,esquerda', FILTRO = 'baixo,baixo,cima,direita,direita,cima,esquerda,esquerda';
+const familia = (seq: string[]) => (seq.join().startsWith(FILTRO) ? 'filtro' : seq.join().startsWith(VEICULO) ? 'veiculo' : 'outros');
+const grupos = [
+  { id: 'outros', nome: L({ pt: 'Personagem, polícia, armas e clima', en: 'Player, police, weapons and weather', es: 'Personaje, policía, armas y clima' }) },
+  { id: 'veiculo', nome: L({ pt: 'Veículos', en: 'Vehicles', es: 'Vehículos' }) },
+  { id: 'filtro', nome: L({ pt: 'Filtros de tela', en: 'Screen filters', es: 'Filtros de pantalla' }) },
+].map((g) => ({ ...g, itens: codigos.filter((c) => familia(c.seq!) === g.id) }));
+// valor em texto traduzido é senha que muda a cada jogo (laboratório alienígena): fica fora da folha
+const senhas = linhas.filter((s) => typeof s.valor === 'string');
+const SETA: Record<string, string> = { cima: '\u2191', baixo: '\u2193', esquerda: '\u2190', direita: '\u2192' };
+const DIR: Record<string, string> = { cima: L({ pt: 'cima', en: 'up', es: 'arriba' }), baixo: L({ pt: 'baixo', en: 'down', es: 'abajo' }), esquerda: L({ pt: 'esquerda', en: 'left', es: 'izquierda' }), direita: L({ pt: 'direita', en: 'right', es: 'derecha' }) };
+
+const titulo = L({ pt: 'Códigos do GTA 6 para imprimir', en: 'GTA 6 printable cheat sheet', es: 'Trucos de GTA 6 para imprimir' });
+const tituloSeo = L({ pt: `Códigos do GTA 6 para imprimir ou salvar em PDF`, en: `GTA 6 Cheats PDF: Printable Sheet (PS5, Xbox)`, es: `Trucos de GTA 6 en PDF: hoja para imprimir` });
+const descricao = L({
+  pt: `Os ${codigos.length} códigos do GTA 6 e ${senhas.length} senhas fixas em até 2 páginas, para imprimir ou salvar em PDF. Grátis, sem cadastro.`,
+  en: `All ${codigos.length} GTA 6 cheats plus ${senhas.length} fixed safe and door codes on up to 2 pages, ready to print or save as a PDF. Free, no sign-up.`,
+  es: `Los ${codigos.length} trucos de GTA 6 y ${senhas.length} claves fijas en hasta 2 páginas, para imprimir o guardar en PDF. Gratis, sin registro.`,
+});
+const perguntas = [
+  { p: L({ pt: 'Como salvar os códigos em PDF?', en: 'How do I save the cheats as a PDF?', es: '¿Cómo guardo los trucos en PDF?' }), r: L({ pt: 'Aperte "Imprimir ou salvar em PDF" e, no lugar da impressora, escolha "Salvar como PDF". No iPhone, use Compartilhar e depois Imprimir.', en: 'Press "Print or save as PDF" and pick "Save as PDF" instead of a printer. On iPhone, use Share, then Print.', es: 'Presiona "Imprimir o guardar en PDF" y elige "Guardar como PDF" en lugar de la impresora. En iPhone, usa Compartir y luego Imprimir.' }) },
+  { p: L({ pt: 'A folha serve para PS5 e Xbox?', en: 'Does the sheet work for PS5 and Xbox?', es: '¿La hoja sirve para PS5 y Xbox?' }), r: L({ pt: 'Serve. Todos os códigos usam só o direcional, então a sequência é a mesma. Muda só o que você segura: L1 e R1 no PS5, LB e RB no Xbox.', en: 'Yes. Every cheat uses only the D-pad, so the sequence is the same. Only the buttons you hold change: L1 and R1 on PS5, LB and RB on Xbox.', es: 'Sí. Todos los trucos usan solo la cruceta, así que la secuencia es la misma. Solo cambia lo que mantienes: L1 y R1 en PS5, LB y RB en Xbox.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_FOLHA, titulo, perguntas)} alternativa={alternativas(ROTAS_FOLHA)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Para imprimir', en: 'Printable sheet', es: 'Para imprimir' })} titulo={titulo}>
+    {L({ pt: `Os ${codigos.length} códigos e ${senhas.length} senhas fixas em até 2 páginas limpas (só os códigos cabem em 1), para deixar ao lado da TV.`, en: `All ${codigos.length} cheats and ${senhas.length} fixed codes on up to 2 clean pages (the cheats alone fit on 1) to keep next to your TV.`, es: `Los ${codigos.length} trucos y ${senhas.length} claves fijas en hasta 2 páginas limpias (los trucos solos caben en 1), para dejar junto a la TV.` })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="folha__acoes">
+      <button type="button" data-imprime>{L({ pt: 'Imprimir ou salvar em PDF', en: 'Print or save as PDF', es: 'Imprimir o guardar en PDF' })}</button>
+      <label><input type="checkbox" checked data-parte="senhas" /> {L({ pt: 'Incluir senhas de cofres e portas', en: 'Include safe and door codes', es: 'Incluir claves de cajas fuertes y puertas' })}</label>
+      <label><input type="checkbox" checked data-parte="filtro" /> {L({ pt: 'Incluir filtros de tela', en: 'Include screen filters', es: 'Incluir filtros de pantalla' })}</label>
+    </div>
+
+    <article class="folha">
+      <header>
+        <h2>{L({ pt: 'Códigos do GTA 6', en: 'GTA 6 cheats', es: 'Trucos de GTA 6' })}</h2>
+        <p>{L({ pt: 'Direcional para cima abre o celular. Segure L1 + R1 (Xbox: LB + RB) e digite. Só funciona depois de zerar a história e de liberar o código. Desliga troféus e salvamento até sair do jogo.', en: 'D-pad up opens the phone. Hold L1 + R1 (Xbox: LB + RB) and enter the sequence. Works only after you beat the story and unlock the cheat. Turns off trophies and saving until you quit.', es: 'Cruceta arriba abre el celular. Mantén L1 + R1 (Xbox: LB + RB) y escribe la secuencia. Solo funciona después de terminar la historia y desbloquear el truco. Desactiva trofeos y guardado hasta que salgas.' })}</p>
+      </header>
+      {grupos.map((g) => (
+        <section data-bloco={g.id}>
+          <h3>{g.nome} ({g.itens.length})</h3>
+          <ul>{g.itens.map((c) => <li><span>{c.oQue[lang]}</span><b class="folha__seq" role="img" aria-label={c.seq!.map((d) => DIR[d]).join(', ')}>{c.seq!.map((d) => SETA[d]).join(' ')}</b></li>)}</ul>
+        </section>
+      ))}
+      <section data-bloco="senhas">
+        <h3>{L({ pt: 'Senhas fixas de cofres, portas e notebooks', en: 'Fixed safe, door and laptop codes', es: 'Claves fijas de cajas fuertes, puertas y computadoras' })} ({senhas.length})</h3>
+        <ul>{senhas.map((s) => <li><span>{s.oQue[lang]}</span><b>{s.valor as string}</b></li>)}</ul>
+      </section>
+      <footer>macetesgta6.com.br</footer>
+    </article>
+
+    <section class="secao texto folha__fora">
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+      <p><a href={u(L({ pt: '/codigos/', en: '/en/cheats/', es: '/es/trucos/' }))}>{L({ pt: 'Ver os códigos com busca e o que cada um libera', en: 'Search the cheats and see how to unlock each one', es: 'Buscar los trucos y ver cómo se desbloquea cada uno' })}</a></p>
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  .folha__acoes { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 0 0 18px; }
+  .folha__acoes button { min-height: 48px; padding: 0 22px; font: inherit; font-weight: 700; color: var(--tinta); background: var(--ambar); border: 0; border-radius: 10px; cursor: pointer; }
+  .folha__acoes label { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; cursor: pointer; }
+  .folha__acoes input { width: 20px; height: 20px; accent-color: var(--menta); }
+  .folha { padding: 24px; color: #111; background: #fff; border-radius: 8px; }
+  .folha h2 { margin: 0 0 6px; color: #111; font-size: 1.9rem; }
+  .folha header p { margin: 0; max-width: none; color: #333; font-size: 0.95rem; }
+  .folha h3 { margin: 18px 0 6px; padding-bottom: 4px; color: #111; border-bottom: 2px solid #111; font-size: 1.25rem; }
+  .folha ul { columns: 2 320px; column-gap: 28px; margin: 0; padding: 0; list-style: none; }
+  .folha li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid #ddd; break-inside: avoid; font-size: 0.9rem; line-height: 1.3; }
+  .folha li span { min-width: 0; }
+  .folha li b { flex: none; max-width: 60%; text-align: right; font-size: 1rem; }
+  .folha .folha__seq { font-family: Arial, Roboto, 'Segoe UI Symbol', sans-serif; font-weight: 700; }
+  .folha footer { margin-top: 14px; color: #555; font-size: 0.85rem; }
+  .folha [hidden] { display: none; }
+  @media print {
+    @page { margin: 10mm; }
+    html, body { background: #fff !important; }
+    body *:not(:has(.folha)):not(.folha):not(.folha *) { display: none !important; }
+    body::before, body::after { display: none !important; }
+    main, body :has(.folha) { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+    .folha { padding: 0; border-radius: 0; }
+    .folha [data-bloco='senhas'] { break-before: page; }
+    .folha h2 { font-size: 15pt; } .folha header p { font-size: 8pt; }
+    .folha h3 { margin: 8px 0 3px; font-size: 11pt; break-after: avoid; }
+    .folha ul { columns: 2; column-gap: 18px; }
+    .folha li { padding: 1.5px 0; font-size: 7.5pt; } .folha li b { font-size: 9pt; }
+  }
+</style>
+
+<script>
+  document.querySelector('[data-imprime]')?.addEventListener('click', () => print());
+  document.querySelectorAll<HTMLInputElement>('[data-parte]').forEach((c) => {
+    const pinta = () => { document.querySelector<HTMLElement>(`[data-bloco="${c.dataset.parte}"]`)!.hidden = !c.checked; };
+    c.addEventListener('change', pinta);
+    pinta(); // o navegador pode lembrar a caixa desmarcada
+  });
+</script>

@@ -5,6 +5,7 @@ import Cartao from '../components/Cartao.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Lateral from '../components/Lateral.astro';
 import TabelaCodigos from '../components/TabelaCodigos.astro';
+import AtalhosCodigos from '../components/AtalhosCodigos.astro';
 import SemCodigos from '../components/SemCodigos.astro';
 import { u, todasDicas, linkDica, linkSlug } from '../lib/util';
 import { T, PAGINAS, infoCategoria, prefixo, type Lang, type Categoria } from '../lib/i18n';
@@ -54,6 +55,7 @@ const jsonld = [
       {
         ehCodigos && (
           <section class="secao">
+            {dicas.length > 0 && <AtalhosCodigos lang={lang} />}
             {dicas.length ? <TabelaCodigos dicas={dicas} todos /> : lang === 'pt' && <SemCodigos />}
           </section>
         )

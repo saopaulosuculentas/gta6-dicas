@@ -13,7 +13,7 @@ ficha:
   - { k: "Setup", v: "Sinfrontera National Bank, Security Expert, Safe Word and Hidden Charges" }
   - { k: "Trophy", v: "Break the Bank (bronze)" }
 relacionados: ["jason-duval", "lucia-caminos", "nicole", "vice-city", "thats-where-the-money-is", "strangers-and-freaks"]
-dicas: ["gta-6-mission-list", "gta-6-before-finishing-chapter-3", "gta-6-trophies-achievements-list", "gta-6-1010-murals-grotti-cheetah"]
+dicas: ["gta-6-perfect-cartel-heist-save-nicole", "gta-6-mission-list", "gta-6-before-finishing-chapter-3", "gta-6-trophies-achievements-list", "gta-6-1010-murals-grotti-cheetah"]
 termos: ["Cartel Heist", "Sinfrontera National Bank", "Hidden Charges"]
 imagens:
   - { arquivo: "lista-de-missoes-gta-6/planejamento-cartel-heist.webp", legenda: "The planning meeting before the bank job in The Cartel Heist, a Chapter 3 mission.", canal: "Shirrako", url: "https://www.youtube.com/watch?v=u3uluMK_iuM", minuto: "1:30" }
@@ -24,8 +24,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/", titulo: "Where To Find All 1010 Murals In GTA 6 To Get A Free Car And Garage", data: "2026-11-27T07:49:00-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=90ZyeSdyPPk", titulo: "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)", minuto: "4:24", data: "2026-11-24T11:42:32-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Link to the perfect run guide." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "What chapter is The Cartel Heist in GTA 6?", r: "Chapter 3. It's the 26th and final mission of the chapter, according to PC Gamer's mission list." }
@@ -57,6 +58,7 @@ The full order is in the [mission list](../../tip/gta-6-mission-list/).
 
 - **Safe Word's practice vault:** if you give up on it, Caspahz says you can come back later and open it for cash and a weapon. See [before finishing Chapter 3](../../tip/gta-6-before-finishing-chapter-3/).
 - **1010 murals:** according to GameSpot, 1010's Snapmatic post, which starts the activity, only stays up until the Cartel Heist arc begins. See [1010 murals](../../tip/gta-6-1010-murals-grotti-cheetah/).
+- **A perfect run is possible:** it depends on three earlier missions. The steps, with spoilers, are in our [perfect Cartel Heist guide](../../tip/gta-6-perfect-cartel-heist-save-nicole/).
 
 ## Trivia
 

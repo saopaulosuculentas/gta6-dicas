@@ -19,12 +19,13 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "13:14", data: "2026-12-14T13:00:17-03:00" }
   - { tipo: youtube, canal: "Sernando", url: "https://www.youtube.com/watch?v=_kBKOUa7pYE", titulo: "GTA 6 - All 61 Cheat Codes (Infinite Money, Max Ammo, Spawn Rare Cars & More)", minuto: "9:24", data: "2026-12-09T17:34:53-03:00" }
 descoberto_em: "2026-12-22T20:08:00-03:00"
-atualizado_em: "2026-12-22T20:08:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Correction: the secret bunker tank may not respawn. PowerPyx and the videos disagree, and the page now says so." }
   - { data: "2026-12-22T20:08:00-03:00", nota: "Published as confirmed, with sequences checked against the in-game menu and more than one site." }
 perguntas:
   - { p: "What is the tank cheat in GTA 6?", r: "Left, Up, Right, Down, Left, Right, Left, Up, while holding L1 and R1 (LB and RB on Xbox) with the in-game phone open." }
-  - { p: "Can you get a tank without a cheat?", r: "Yes. There are Rhino tanks at the Mile Zero Air Station military base, and the bunker from the secret memorial quest has a Ridgway that respawns when you return." }
+  - { p: "Can you get a tank without a cheat?", r: "Yes. There are Rhino tanks at the Mile Zero Air Station military base, and the bunker from the secret memorial quest has a Ridgway. Sources disagree on whether it comes back: most say it does, PowerPyx says it seems to disappear after one ride." }
 ---
 
 The tank cheat in GTA 6 is **Left, Up, Right, Down, Left, Right, Left, Up**. It drops a **Hauners Rhino** right next to you, no military base break-in needed.
@@ -50,7 +51,7 @@ The game asks for **all survival challenges**. Five survival challenges already 
 | Route | When | What happens |
 |---|---|---|
 | [Military base](../gta-6-how-to-get-a-tank/) | Any time | 5 to 6 stars, plus the tank trophy |
-| [Secret bunker](../gta-6-free-tank-secret-bunker/) | By following the secret memorial quest | A Ridgway tank that respawns in the bunker every time you return |
+| [Secret bunker](../gta-6-free-tank-secret-bunker/) | By following the secret memorial quest | A free Ridgway tank. Sources disagree on whether it comes back after the first ride |
 | Cheat | After the story | Instant, but no trophies and no saving |
 
 You can only earn the tank trophy without the cheat, because cheats turn trophies off.

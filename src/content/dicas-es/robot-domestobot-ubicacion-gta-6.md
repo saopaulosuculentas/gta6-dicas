@@ -53,7 +53,7 @@ Al apuntar al robot con L2, la pantalla también muestra opciones para hablar (p
 | Droga | $1,200 |
 | Billetes marcados | $1,800 |
 
-Los valores son de GamesRadar+, que también dice que solo **Lucia** puede usar este reloj. Es uno de los 34 [relojes de lujo de GTA 6](../relojes-de-lujo-ubicaciones-gta-6/). La droga y los billetes marcados van a tu bolsa y se pueden vender a un perista.
+Los valores son de GamesRadar+, que también dice que solo **Lucia** puede usar este reloj. Es uno de los 34 [relojes de lujo de GTA 6](../relojes-de-lujo-ubicaciones-gta-6/). La droga y los billetes marcados van a tu bolsa y se pueden vender a un [perista](../donde-vender-objetos-robados-gta-6/).
 
 ## Más secretos parecidos
 

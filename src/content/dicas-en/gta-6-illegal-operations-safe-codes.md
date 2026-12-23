@@ -17,12 +17,17 @@ fontes:
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:18", data: "2026-12-03T12:22:26-03:00" }
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "1:41", data: "2026-11-22T12:23:44-03:00" }
   - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-17T08:45:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Added 1426, the Staff Only door code at Palmis Liquor (Cigar Import Front), read in the in-game Notes in the ZHUBA and BearReaper videos. It's a door, so the safe count stays at 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Second source for the last three codes: Biker Hideout 1982 and Sunrise RV Park 6769 typed on the keypad in the HarryNinetyFour videos (we checked 1, 9, 8 and 6, 7, 6, 9 on the frames and the safe opens), Palmer Fishing 1886 in the in-game Notes and on the keypad in the Vice Signal video. All 13 codes now have two sources." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Published as confirmed with 13 codes. Ten are in both the GamesRadar+ list and the LunarGaming video, where we checked the typed numbers on the frames; the Cottonmouth Lake trailer is in GamesRadar+ and the Ruba video. Palmer Fishing (1886) and Sunrise RV (6769) come only from the keypad in the LunarGaming video, and Biker Hideout (1982) only from GamesRadar+." }
 perguntas:
+  - { p: "What is the Palmis Liquor door code in GTA 6?", r: "1426. It opens the green Staff Only door at the back of the store. The safe inside has no code: turn the stick to open it." }
   - { p: "What is the Janjak's Garage safe code in GTA 6?", r: "4444. The safe is in the garage office, which San4San uses as a front for a weed grow in Vice City." }
   - { p: "What is the Nova Auto Junkyard safe code in GTA 6?", r: "7777. The junkyard is in Hamlet and works as the M7 gang's meth base." }
   - { p: "Do illegal operation safe codes change between saves?", r: "No. These codes are fixed and the same for everyone, unlike most shop and bank safes, which usually roll a random code." }
@@ -31,7 +36,7 @@ perguntas:
 cortes: []
 ---
 
-**Illegal operation safes in GTA 6 use fixed codes**, so the number works in every save. Illegal operations are the gang hideouts marked on the map with the gang's logo, a security rating and an estimated take. The table has 13 codes. We checked each one against the GamesRadar+ list or the safe keypad in the LunarGaming and Ruba videos, and most show up in both.
+**Illegal operation safes in GTA 6 use fixed codes**, so the number works in every save. Illegal operations are the gang hideouts marked on the map with the gang's logo, a security rating and an estimated take. The table has 13 safe codes, followed by one door code, **1426** at Palmis Liquor. We checked each one against the GamesRadar+ list or the safe keypad in the LunarGaming and Ruba videos, and most show up in both.
 
 ## Confirmed codes
 
@@ -52,6 +57,19 @@ cortes: []
 | Trailer near Cottonmouth Lake | **44017** | Ordinary trailer south of Grassrivers, safe under the microwave. It takes 5 digits |
 
 Palmer Fishing, Sunrise RV Park and Biker Hideout now have two sources as well: Palmer Fishing (1886) is typed in both the LunarGaming and Vice Signal videos, Sunrise RV Park (6769) in the LunarGaming and HarryNinetyFour videos, and Biker Hideout (1982) is in GamesRadar+ and on the keypad in the HarryNinetyFour video. If one does not open, let us know through the contact page.
+
+## The Palmis Liquor door: 1426
+
+The **Cigar Import Front** hides behind the **Palmis Liquor** store in **La Perle**, Vice City. **1426** opens the **green Staff Only door**, not the safe.
+
+1. Walk in, aim at the clerk and ask for the back door code. The number goes into your in-game **Notes**.
+2. Enter **1426** on the keypad next to the door.
+3. Watch out: there are **armed men** in the cigar room.
+4. The **small safe** in the corner has no code. It opens when you turn the stick.
+
+You can also break in through the rear door and skip the counter. The number shows up in Notes in both the ZHUBA and BearReaper videos. GamesRadar+ lists the operation, with low security, but doesn't give the code.
+
+## Other codes
 
 Codes that already have their own guide still apply: [Kingpin Bowling 0300](../gta-6-bowling-alley-safe-code/), [La Cascara Motel 6969](../gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks 6823](../gta-6-brooks-boatworks-safe-code/) and [Chatfield Storage 5800](../gta-6-purple-drank-emerus-chatfield-safe-code/). For every code in the game, see [all GTA 6 safe codes](../gta-6-safe-codes/).
 

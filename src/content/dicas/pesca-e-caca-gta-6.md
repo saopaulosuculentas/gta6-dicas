@@ -21,8 +21,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-17T12:36:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Link para o guia da nútria e das raposas do Bret." }
   - { data: "2026-12-17T12:36:00-03:00", nota: "Entrou o guia das 15 encomendas de caça do Bret: como começam, as armas, a foto dos bichos grandes, as roupas de camuflagem da 4ª encomenda e a picape Bret's Rebel no fim. Fontes: PowerPyx e GCROCK XTRA." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Entraram, pelo DPJ, os 3 modos de recolher a linha (Configurações > Jogabilidade > Pesca), o motivo de os canais ensinarem botões diferentes para atrair o peixe, a vibração na fisgada, como ler as bolhas na briga e a escolha de guardar ou devolver o peixe." }
   - { data: "2026-11-19T16:49:00-03:00", nota: "Publicada confirmada: técnica de pesca pelo KhrazeGaming, Arekkz e Thalera; foco pelo BennyCentral; caça e venda para o Bret pelo PC Gamer; pontos no índice, troféus e código Fisheye pelo GamesRadar+ e pelo PC Gamer." }
@@ -116,13 +117,13 @@ Depois da missão **Veteran Hunted**, no capítulo 2, o Bret passa a mandar **en
 
 | Encomenda | O que o Bret dá além do dinheiro |
 |---|---|
-| 1ª (cervos) | Rifle Wartham W-22 |
+| 1ª (cervos) | Rifle Wortham W-22 |
 | 4ª (cascavel, tatu e raposa dourada) | Conjunto de roupas de caça da Killtelligence, que camufla e faz os animais demorarem mais para te ver |
 | 9ª (tartaruga, iguana azul e lince preto) | Rifle Shrewsberry SMS-01 e uma camisa |
 | 13ª, 14ª e 15ª | Animais únicos: pantera de Belpoint Island, coiote ao norte de Bellville e raposa branca perto do parque Emerald Springs |
 | 15ª | A picape **Bret's Rebel**, que fica sempre na loja dele se você não registrar |
 
-As três últimas são as que mais pagam (cerca de US$ 15 mil a 18 mil cada, pelo PowerPyx). As armas usadas são três: o SM-69 para bicho grande, o W-22 para bicho pequeno e o fuzil Hawk & Little Mediator para coiote, raposa e lince.
+As três últimas são as que mais pagam (cerca de US$ 15 mil a 18 mil cada, pelo PowerPyx). Travou na nútria ou nas raposas? Veja [onde achar a nútria, a raposa dourada e a raposa negra](../nutria-raposa-dourada-raposa-negra-bret-gta-6/). As armas usadas são três: o SM-69 para bicho grande, o W-22 para bicho pequeno e o fuzil Hawk & Little Mediator para coiote, raposa e lince.
 
 ## Onde vender os animais
 

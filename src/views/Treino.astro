@@ -1,0 +1,122 @@
+---
+// Treino de códigos: decore a sequência antes de usar no jogo. As sequências vêm da central de senhas (src/data/senhas.ts).
+import Base from '../layouts/Base.astro';
+import CabecaFerramenta from '../components/CabecaFerramenta.astro';
+import Anuncio from '../components/Anuncio.astro';
+import { SENHAS } from '../data/senhas';
+import { u, todasDicas, linkDica } from '../lib/util';
+import { PAGINAS, tr, type Lang } from '../lib/i18n';
+import { ROTAS_TREINO } from '../lib/rotas-conta';
+import { alternativas, jsonldFerramenta } from '../lib/paginaFerramenta';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = <V,>(o: { pt: V; en: V; es: V }) => tr(lang, o);
+const dicas = await todasDicas(lang);
+const acha = (slug: string) => dicas.find((d) => (lang === 'pt' ? d.id : (d.data as { pt?: string }).pt) === slug);
+const lista = acha('todos-os-codigos-gta-6-lista-completa');
+const codigos = SENHAS.filter((s) => s.seq).map((s) => {
+  const d = acha(s.dica) ?? lista;
+  return { id: s.id, nome: s.oQue[lang], seq: s.seq!, href: d ? linkDica(d) : u(PAGINAS.inicio[lang]) };
+});
+const pagCodigos = L({ pt: '/codigos/', en: '/en/cheats/', es: '/es/trucos/' });
+const nomeDir = { cima: L({ pt: 'Cima', en: 'Up', es: 'Arriba' }), baixo: L({ pt: 'Baixo', en: 'Down', es: 'Abajo' }), esquerda: L({ pt: 'Esquerda', en: 'Left', es: 'Izquierda' }), direita: L({ pt: 'Direita', en: 'Right', es: 'Derecha' }) };
+const txt = {
+  ...nomeDir,
+  virgula: L({ pt: ',', en: '.', es: ',' }),
+  comeca: L({ pt: 'O tempo começa no primeiro botão.', en: 'The clock starts on your first press.', es: 'El tiempo empieza con el primer botón.' }),
+  errou: L({ pt: 'Errou. Comece de novo pelo primeiro botão.', en: 'Wrong one. Start again from the first button.', es: 'Fallaste. Empieza de nuevo desde el primer botón.' }),
+  certo: L({ pt: 'Certo!', en: 'Got it!', es: '¡Correcto!' }),
+  recorde: L({ pt: 'Novo recorde seu.', en: 'New personal best.', es: 'Nuevo récord tuyo.' }),
+  erros: L({ pt: 'Erros no caminho:', en: 'Mistakes along the way:', es: 'Errores en el camino:' }),
+  escondida: L({ pt: 'Sequência escondida', en: 'Hidden sequence', es: 'Secuencia oculta' }),
+  semControle: L({ pt: 'Tem controle ligado no computador ou no celular? Aperte qualquer botão nele.', en: 'Got a controller connected to your computer or phone? Press any button on it.', es: '¿Tienes un control conectado a la computadora o al celular? Presiona cualquier botón.' }),
+  controleSegura: L({ pt: 'Controle ligado. Segure L1 e R1 (LB e RB no Xbox), como no jogo.', en: 'Controller connected. Hold L1 and R1 (LB and RB on Xbox), just like in the game.', es: 'Control conectado. Mantén L1 y R1 (LB y RB en Xbox), como en el juego.' }),
+  controlePronto: L({ pt: 'Agora digite no direcional.', en: 'Now enter it on the D-pad.', es: 'Ahora escríbelo en la cruceta.' }),
+};
+const titulo = L({ pt: 'Treine os códigos do GTA 6', en: 'GTA 6 cheat trainer', es: 'Practica los trucos de GTA 6' });
+const tituloSeo = L({ pt: 'Treino de códigos do GTA 6: decore os 61', en: 'GTA 6 Cheat Code Trainer: Memorize All 61', es: 'Practica los trucos de GTA 6: memoriza los 61' });
+const descricao = L({
+  pt: 'Decore os códigos do GTA 6 antes de usar: escolha um dos 61, digite no direcional da tela, no teclado ou no seu controle e tente bater o seu tempo.',
+  en: 'Memorize GTA 6 cheats before you use them: pick one of 61, enter it on the on-screen D-pad, your keyboard or a controller, and beat your time.',
+  es: 'Memoriza los trucos de GTA 6 antes de usarlos: elige uno de los 61, escríbelo en la cruceta en pantalla, el teclado o tu control y mejora tu tiempo.',
+});
+const perguntas = [
+  { p: L({ pt: 'Dá para treinar com o controle do PS5 ou do Xbox?', en: 'Can I practice with a PS5 or Xbox controller?', es: '¿Puedo practicar con un control de PS5 o Xbox?' }), r: L({ pt: 'Dá. Ligue o controle por cabo ou Bluetooth no computador ou no celular, abra esta página e aperte um botão. Como no jogo, é preciso segurar L1 e R1 (LB e RB no Xbox).', en: 'Yes. Connect it to your computer or phone by cable or Bluetooth, open this page and press a button. Just like in the game, you have to hold L1 and R1 (LB and RB on Xbox).', es: 'Sí. Conéctalo por cable o Bluetooth a la computadora o al celular, abre esta página y presiona un botón. Como en el juego, hay que mantener L1 y R1 (LB y RB en Xbox).' }) },
+  { p: L({ pt: 'Treinar aqui ativa o código no jogo?', en: 'Does practicing here activate the cheat?', es: '¿Practicar aquí activa el truco en el juego?' }), r: L({ pt: 'Não. É só treino. No jogo, os códigos funcionam depois de zerar a história e desligam os troféus e o salvamento até você sair.', en: 'No, it is only practice. In the game, cheats work after you beat the story, and they turn off trophies and saving until you quit.', es: 'No, es solo práctica. En el juego, los trucos funcionan después de terminar la historia y desactivan los trofeos y el guardado hasta que salgas.' }) },
+];
+---
+
+<Base titulo={titulo} tituloSeo={tituloSeo} descricao={descricao} jsonld={jsonldFerramenta(lang, Astro.site, ROTAS_TREINO, titulo, perguntas)} alternativa={alternativas(ROTAS_TREINO)}>
+  <CabecaFerramenta lang={lang} trilho={L({ pt: 'Treino de códigos', en: 'Cheat trainer', es: 'Práctica de trucos' })} titulo={titulo}>
+    {L({ pt: 'Escolha um código e digite a sequência. Quando sair sem olhar, você está pronto para o jogo.', en: 'Pick a cheat and enter the sequence. Once you can do it without looking, you are ready for the game.', es: 'Elige un truco y escribe la secuencia. Cuando te salga sin mirar, estás listo para el juego.' })}
+  </CabecaFerramenta>
+  <main class="miolo">
+    <div class="treino" data-treino data-txt={JSON.stringify(txt)}>
+      <div class="treino__topo">
+        <label>{L({ pt: 'Código', en: 'Cheat', es: 'Truco' })}<select data-escolha>{codigos.map((c) => <option value={c.id}>{c.nome}</option>)}</select></label>
+        <button type="button" class="leve" data-sortear>{L({ pt: 'Sortear outro', en: 'Random cheat', es: 'Otro al azar' })}</button>
+        <label class="treino__caixa"><input type="checkbox" data-memoria /> {L({ pt: 'De memória (esconde as setas)', en: 'From memory (hides the arrows)', es: 'De memoria (oculta las flechas)' })}</label>
+      </div>
+      <ol class="botoes treino__trilha" data-trilha></ol>
+      <p class="treino__aviso" role="status" data-aviso></p>
+      <div class="treino__cruz" data-cruz>
+        {(['cima', 'esquerda', 'direita', 'baixo'] as const).map((d) => (
+          <button type="button" data-dir={d} class={`d-${d}`} aria-label={nomeDir[d]}><svg viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d={{ cima: 'M9 3 3.5 10h3.7v5h3.6v-5h3.7z', baixo: 'M9 15 3.5 8h3.7V3h3.6v5h3.7z', esquerda: 'M3 9l7-5.5v3.7h5v3.6h-5v3.7z', direita: 'M15 9 8 3.5v3.7H3v3.6h5v3.7z' }[d]} /></svg></button>
+        ))}
+      </div>
+      <dl class="treino__placar">
+        <div><dt>{L({ pt: 'Seu tempo', en: 'Your time', es: 'Tu tiempo' })}</dt><dd data-tempo>-</dd></div>
+        <div><dt>{L({ pt: 'Seu recorde', en: 'Your best', es: 'Tu récord' })}</dt><dd data-melhor>-</dd></div>
+      </dl>
+      <p class="treino__pe"><button type="button" class="leve" data-de-novo>{L({ pt: 'De novo', en: 'Again', es: 'Otra vez' })}</button> <a data-guia href={u(pagCodigos)}>{L({ pt: 'O que este código faz e como liberar', en: 'What this cheat does and how to unlock it', es: 'Qué hace este truco y cómo se desbloquea' })}</a></p>
+      <p class="treino__controle treino__teclado">{L({ pt: 'No computador, clique no treino e use as setas do teclado.', en: 'On a computer, click the trainer and use your arrow keys.', es: 'En la computadora, haz clic en la práctica y usa las flechas del teclado.' })}</p>
+      <p class="treino__controle" data-controle>{txt.semControle}</p>
+    </div>
+    <script type="application/json" id="treino-dados" set:html={JSON.stringify(codigos).replace(/</g, '\\u003c')} />
+
+    <Anuncio formato="artigo" />
+
+    <section class="secao texto">
+      <h2>{L({ pt: 'Para decorar mais rápido', en: 'Memorize them faster', es: 'Para memorizar más rápido' })}</h2>
+      <p>{L({ pt: 'Os códigos vêm em famílias. Os 21 que fazem aparecer um veículo começam com esquerda, cima, direita, baixo, esquerda: decore essa parte e só os três últimos toques mudam. Todos os filtros de tela começam com baixo, baixo, cima, direita, direita, cima, esquerda, esquerda.', en: 'Cheats come in families. All 21 cheats that spawn a vehicle start with Left, Up, Right, Down, Left: learn that part and only the last three presses change. Every screen filter starts with Down, Down, Up, Right, Right, Up, Left, Left.', es: 'Los trucos vienen en familias. Los 21 que hacen aparecer un vehículo empiezan con Izquierda, Arriba, Derecha, Abajo, Izquierda: apréndete esa parte y solo cambian los tres últimos botones. Todos los filtros de pantalla empiezan con Abajo, Abajo, Arriba, Derecha, Derecha, Arriba, Izquierda, Izquierda.' })}</p>
+      <p><a href={u(pagCodigos)}>{L({ pt: 'Ver os 61 códigos com busca', en: 'See all 61 cheats with search', es: 'Ver los 61 trucos con buscador' })}</a></p>
+      <h2>{L({ pt: 'Perguntas', en: 'Questions', es: 'Preguntas' })}</h2>
+      {perguntas.map((q) => <><h3>{q.p}</h3><p>{q.r}</p></>)}
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  .treino { max-width: 620px; margin: 0 auto 28px; padding: 20px; background: var(--placa); border: 1px solid var(--linha); border-radius: var(--raio); display: grid; gap: 14px; justify-items: center; text-align: center; }
+  .treino__topo { width: 100%; display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: end; }
+  .treino__topo label:first-child { flex: 1 1 220px; min-width: 0; display: grid; gap: 6px; text-align: left; color: var(--nevoa); font-size: 0.9rem; }
+  .treino select { width: 100%; min-height: 46px; padding: 10px 12px; font: inherit; color: var(--papel); background: var(--asfalto); border: 1px solid var(--linha); border-radius: 10px; }
+  .treino__caixa { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+  .treino__caixa input { width: 20px; height: 20px; accent-color: var(--menta); }
+  .treino .leve { min-height: 46px; padding: 0 16px; font: inherit; font-weight: 700; color: var(--papel); background: var(--placa-2); border: 1px solid var(--linha); border-radius: 10px; cursor: pointer; }
+  .treino .leve:hover { border-color: var(--menta); }
+  .treino__trilha { justify-content: center; min-height: 44px; }
+  .treino__trilha .feito { color: var(--tinta); background: var(--menta); border-color: var(--menta); }
+  .treino__trilha .vez { outline: 3px solid var(--ambar); outline-offset: 2px; }
+  .treino__trilha .errou { background: #ff5b5b; color: #fff; }
+  .treino__aviso { margin: 0; min-height: 1.5em; font-weight: 700; }
+  .treino__cruz { display: grid; grid-template: repeat(3, 76px) / repeat(3, 76px); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  .treino__cruz button { display: grid; place-items: center; color: var(--papel); background: var(--tinta); border: 2px solid var(--linha); border-radius: 14px; cursor: pointer; touch-action: none; }
+  .treino__cruz button:active { background: var(--rosa); }
+  .treino__cruz svg { width: 38px; height: 38px; }
+  .d-cima { grid-area: 1 / 2; } .d-esquerda { grid-area: 2 / 1; } .d-direita { grid-area: 2 / 3; } .d-baixo { grid-area: 3 / 2; }
+  .treino__placar { display: flex; gap: 34px; margin: 0; }
+  .treino__placar dt { color: var(--nevoa); font-size: 0.85rem; }
+  .treino__placar dd { margin: 0; font-family: var(--f-titulo); font-size: 1.9rem; line-height: 1.1; }
+  .treino__pe { margin: 0; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: center; }
+  .treino__pe a { color: var(--ambar); }
+  @media (hover: none) { .treino .treino__teclado { display: none; } }
+  .treino__controle { margin: 0; color: var(--nevoa); font-size: 0.9rem; }
+</style>
+
+<script>
+  import { iniciaTreino } from '../lib/treino';
+  const raiz = document.querySelector<HTMLElement>('[data-treino]');
+  if (raiz) iniciaTreino(raiz);
+</script>

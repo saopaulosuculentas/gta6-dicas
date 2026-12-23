@@ -173,7 +173,7 @@ Tick each jump off as you land it. The map shows the same names, so you can chec
 | 11 | Gellhorn Roadworks West | Port Gellhorn | Land the jump with a 2-star wanted level using a Maibatsu Sanchez |
 | 12 | Port Gellhorn Center of Praise & Purpose | Port Gellhorn | Land a backflip over the Center Of Praise & Purpose |
 | 13 | Gellhorn Drive-In Theatre | Port Gellhorn | Land the jump using a quad bike |
-| 14 | Prairie Court | Port Gellhorn | complete the jump with 2 wanted stars on a Maibatsu Sanchez. Challenge: Land the jump with a 2-star wanted level using a Maibatsu Sanchez |
+| 14 | Prairie Court | Port Gellhorn | Land the jump with a 2-star wanted level on a Maibatsu Sanchez |
 | 15 | Abandoned Radio Station | Port Gellhorn | Land a front flip |
 | 16 | Draper Island | Draper Island | Land your jump on Interstate 45 |
 | 17 | Axiom House | Draper Island | Land the jump using a Mer-Can Blast |

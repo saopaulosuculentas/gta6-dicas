@@ -1,6 +1,6 @@
 ---
 nome: "Black Eagle Import M306 TMR"
-titulo_seo: "Black Eagle M306 no GTA 6: onde achar o rifle"
+titulo_seo: "Black Eagle M306 (GTA 6): ficha do rifle"
 resumo: "O Black Eagle Import M306 TMR é um rifle de precisão único do GTA 6, com silenciador e luneta. Fica numa sala escondida do armazém ao lado da loja Black Eagle, perto do Griffin Shooting Range."
 tipo: arma
 status: confirmado

@@ -16,12 +16,17 @@ fontes:
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=kEMQKxyVCiw", titulo: "GTA 6 - Biker Hideout - Stealth Guide (All Key Valuables & Safe Code)", minuto: "1:18", data: "2026-12-03T12:22:26-03:00" }
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=0ahuqi5Zehw", titulo: "GTA 6 - Sunrise RV Park All Key Valuables & Safe Code Locations Guide", minuto: "1:41", data: "2026-11-22T12:23:44-03:00" }
   - { tipo: youtube, canal: "Vice Signal", url: "https://www.youtube.com/watch?v=KgrfPcFL8xw", titulo: "GTA 6 Palmer Fishing Warehouse Safe Code 1886 | Gold AK & Robbery Guide", minuto: "1:45", data: "2026-12-05T10:47:11-03:00" }
+  - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "GTA 6 illegal operations locations and rewards", data: "2026-12-18T12:00:00-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-17T08:45:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a senha 1426 da porta Staff Only da Palmis Liquor (Cigar Import Front), lida nas Notas do jogo nos vídeos do ZHUBA e do BearReaper. É uma porta, então a conta de cofres continua em 13." }
   - { data: "2026-12-17T08:45:00-03:00", nota: "Segunda fonte para as três senhas que faltavam: Biker Hideout 1982 e Sunrise RV Park 6769 digitadas no teclado do vídeo do HarryNinetyFour (conferimos 1, 9, 8 e 6, 7, 6, 9 no quadro e o cofre abre), Palmer Fishing 1886 nas Notas do jogo e no teclado do vídeo do Vice Signal. Agora as 13 têm duas fontes." }
   - { data: "2026-12-17T05:33:00-03:00", nota: "Publicada como confirmada com 13 senhas. Dez estão na lista do GamesRadar+ e no vídeo do LunarGaming, onde conferimos os números digitados no quadro; o trailer do Cottonmouth Lake está no GamesRadar+ e no vídeo do Ruba. Palmer Fishing (1886) e Sunrise RV (6769) vêm só do teclado no vídeo do LunarGaming, e Biker Hideout (1982) só do GamesRadar+." }
 perguntas:
+  - { p: "Qual a senha da porta da Palmis Liquor no GTA 6?", r: "1426. Ela abre a porta verde Staff Only, atrás da loja. O cofre lá dentro não tem senha: abre girando o analógico." }
   - { p: "Qual é a senha do cofre do Janjak's Garage no GTA 6?", r: "É 4444. O cofre fica no escritório da garagem, que a San4San usa para esconder uma plantação de maconha em Vice City." }
   - { p: "Qual é a senha do cofre do Nova Auto Junkyard no GTA 6?", r: "É 7777. O ferro-velho fica em Hamlet e é a base de metanfetamina da gangue M7." }
   - { p: "As senhas das operações ilegais mudam de um jogo para outro?", r: "Estas não. São fixas e servem para todo mundo, ao contrário dos cofres de loja e banco, que costumam ter senha sorteada." }
@@ -30,7 +35,7 @@ perguntas:
 cortes: []
 ---
 
-**Os cofres das operações ilegais do GTA 6 têm senha fixa**, a mesma em todo jogo. Operação ilegal é aquele esconderijo de gangue que aparece no mapa com o símbolo da facção, o nível de segurança e o valor estimado do roubo. A tabela abaixo traz 13 senhas. Conferimos cada uma na lista do GamesRadar+ ou no teclado do cofre nos vídeos do LunarGaming e do Ruba, e a maioria aparece nos dois.
+**Os cofres das operações ilegais do GTA 6 têm senha fixa**, a mesma em todo jogo. Operação ilegal é aquele esconderijo de gangue que aparece no mapa com o símbolo da facção, o nível de segurança e o valor estimado do roubo. A tabela abaixo traz 13 senhas de cofre, e logo depois vem a de uma porta, a **1426** da Palmis Liquor. Conferimos cada uma na lista do GamesRadar+ ou no teclado do cofre nos vídeos do LunarGaming e do Ruba, e a maioria aparece nos dois.
 
 ## Senhas confirmadas
 
@@ -51,6 +56,19 @@ cortes: []
 | Trailer perto do Cottonmouth Lake | **44017** | Trailer comum ao sul de Grassrivers, com o cofre embaixo do micro-ondas. Tem 5 números |
 
 Palmer Fishing, Sunrise RV Park e Biker Hideout também já têm duas fontes: Palmer Fishing (1886) aparece digitada nos vídeos do LunarGaming e do Vice Signal, Sunrise RV Park (6769) nos do LunarGaming e do HarryNinetyFour, e Biker Hideout (1982) está no GamesRadar+ e no teclado do vídeo do HarryNinetyFour. Se alguma não abrir, avise pelo contato.
+
+## A porta da Palmis Liquor: 1426
+
+O **Cigar Import Front** fica escondido atrás da loja de bebidas **Palmis Liquor**, em **La Perle**, Vice City. O número **1426** abre a **porta verde Staff Only**, e não o cofre.
+
+1. Entre na loja, aponte a arma para o balconista e peça o código da porta dos fundos. O número entra nas **Notas** do jogo.
+2. Digite **1426** no teclado ao lado da porta.
+3. Cuidado: na sala dos charutos há **homens armados**.
+4. O **cofre pequeno** fica no canto e não tem senha. Ele abre girando o analógico.
+
+Também dá para arrombar a porta de trás e não passar pelo balcão. O número aparece nas Notas nos vídeos do ZHUBA e do BearReaper. O GamesRadar+ confirma a operação, com segurança baixa, mas não cita a senha.
+
+## Outras senhas
 
 As senhas que já tinham página própria continuam valendo: [Kingpin Bowling 0300](../senha-cofre-boliche-gta-6/), [Motel La Cascara 6969](../senha-cofre-motel-la-cascara-gta-6/), [Brooks Boatworks 6823](../senha-cofre-brooks-boatworks-gta-6/) e [Chatfield Storage 5800](../emerus-roxo-gratis-chatfield-gta-6/). A lista com todas as senhas do jogo está em [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
 

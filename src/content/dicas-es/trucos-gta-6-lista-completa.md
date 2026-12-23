@@ -56,10 +56,10 @@ Atención: usar cualquier truco **desactiva los trofeos, los logros y el guardad
 | [Subir el nivel de búsqueda](../truco-nivel-de-busqueda-gta-6/) | Izquierda, Abajo, Derecha, Abajo, Arriba, Derecha, Arriba | Escapa de un nivel de búsqueda de 3 estrellas 50 veces |
 | [Foco ilimitado](../truco-foco-ilimitado-gta-6/) | Abajo, Arriba, Arriba, Abajo, Arriba, Abajo, Arriba, Abajo, Arriba, Derecha | Termina la historia |
 | [Sin daño por caída](../truco-paracaidas-gta-6/) | Abajo, Arriba, Arriba, Arriba, Arriba, Arriba, Arriba, Arriba, Abajo | Sobrevive a una caída libre de 40 pies 20 veces |
-| [Paracaídas](../truco-paracaidas-gta-6/) | Derecha, Arriba, Izquierda, Arriba, Derecha, Arriba, Izquierda, Arriba, Derecha | 50 saltos en paracaídas o base desde 300 pies o más |
+| [Paracaídas](../truco-paracaidas-gta-6/) | Derecha, Arriba, Izquierda, Arriba, Derecha, Arriba, Izquierda, Arriba, Derecha | 50 saltos en [paracaídas](../paracaidas-donde-conseguir-gta-6/) o base desde 300 pies o más |
 | [Chaleco](../truco-chaleco-gta-6/) | Abajo, Arriba, Izquierda, Arriba, Arriba, Arriba, Arriba, Arriba, Abajo, Abajo | Completa 100 entrenamientos |
 | [Reparar vehículo](../truco-reparar-vehiculo-nitro-gta-6/) | Derecha, Abajo, Abajo, Derecha, Abajo, Derecha, Derecha, Abajo | 1.er lugar en 10 carreras en Gellhorn Raceway, Thrillbilly Mud Club y Boone Speedway |
-| [Nitro ilimitado](../truco-reparar-vehiculo-nitro-gta-6/) | Derecha, Abajo, Abajo, Derecha, Abajo, Derecha, Derecha, Izquierda | Completa 50 saltos acrobáticos |
+| [Nitro ilimitado](../truco-reparar-vehiculo-nitro-gta-6/) | Derecha, Abajo, Abajo, Derecha, Abajo, Derecha, Derecha, Izquierda | Completa 50 [saltos acrobáticos](../saltos-acrobaticos-gta-6/) |
 
 ## Trucos de combate (11)
 

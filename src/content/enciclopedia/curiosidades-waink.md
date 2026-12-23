@@ -1,6 +1,6 @@
 ---
 nome: "Curiosidades e pontos turísticos do WAiNK"
-titulo_seo: "Curiosidades e pontos turísticos do WAiNK no GTA 6"
+titulo_seo: "WAiNK Curiosities e Landmarks (GTA 6): ficha e quantos são"
 resumo: "Curiosidades e pontos turísticos são lugares que o app WAiNK escaneia no GTA 6: são 31 pontos turísticos e, segundo um guia, 35 curiosidades. Veja exemplos e como contam no troféu."
 tipo: colecionavel
 status: confirmado

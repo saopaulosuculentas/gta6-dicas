@@ -58,3 +58,9 @@ export const ROTAS_DESAFIO = { pt: '/desafio-do-mapa/', en: '/en/map-challenge/'
 /** Mapa para outros sites: página com o código de incorporar e o mapa enxuto que vai dentro do iframe (noindex, sem anúncio). */
 export const ROTAS_INCORPORAR = { pt: '/mapa-para-seu-site/', en: '/en/embed-map/', es: '/es/mapa-para-tu-sitio/' } as const;
 export const ROTAS_EMBED = { pt: '/embed/mapa/', en: '/en/embed/map/', es: '/es/embed/mapa/' } as const;
+
+/** Treino de códigos: decorar as sequências com toque, teclado ou controle. */
+export const ROTAS_TREINO = { pt: '/treinar-codigos/', en: '/en/cheat-trainer/', es: '/es/practicar-trucos/' } as const;
+
+/** Folha para imprimir ou salvar em PDF: códigos e senhas fixas. */
+export const ROTAS_FOLHA = { pt: '/codigos-para-imprimir/', en: '/en/printable-cheat-sheet/', es: '/es/trucos-para-imprimir/' } as const;

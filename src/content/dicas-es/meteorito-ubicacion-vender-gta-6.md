@@ -165,7 +165,7 @@ GameSpot encontró un meteorito coleccionable cerca de cada uno de los tres **ca
 | Cadáver | Cómo llegar | Nota |
 |---|---|---|
 | Abismo Key | Toma la carretera al sur-suroeste hasta Abismo Key y después cruza el manglar hacia el sur hasta llegar a la playa | Parece el esqueleto de un alienígena |
-| Goose Key | Dentro de la base militar, Mile Zero Air Station, siguiendo la costa hacia el noreste | Zona restringida, así que mantente fuera de la vista de los soldados |
+| Goose Key | Dentro de la [base militar](../base-militar-como-entrar-gta-6/), Mile Zero Air Station, siguiendo la costa hacia el noreste | Zona restringida, así que mantente fuera de la vista de los soldados |
 | Wetman Bay | En Wetman Bay, en la isla al norte de la playa cubierta de tiburones muertos | Está en una cadena de islas, así que lleva un bote |
 
 Para más alienígenas, ovnis y otros secretos, mira la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).

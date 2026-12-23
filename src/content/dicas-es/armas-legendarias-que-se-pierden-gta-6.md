@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Enlaces a las guías de VCIA Takedown y Headliners." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Monty's 1922: según PowerPyx, se puede encontrar después junto a la piscina si mataste a Monty." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmado: la lista de PowerPyx marca como perdibles cinco de las siete armas. Agregamos el nombre del arma de Safe Word (Gil's Kalinga .50) y otras cinco que solo cita PowerPyx, en su propia sección." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "La DW9 de peluche tiene ahora su propia página confirmada (No Paws Clause); en el video de LunarGaming el nombre en pantalla es Furry DW-9." }
@@ -59,11 +60,11 @@ En Safe Word, una de las misiones de preparación del golpe al banco del cártel
 
 ## 6. Francisco's LMG 6 (VCIA Takedown)
 
-Cerca del final de la parte de Jason en esta misión de la historia, persigues un camión por la ciudad hasta que **choca**. Tras un tiroteo corto, el juego te pide revisar el camión. Mira abajo en la parte trasera: ahí está la **Francisco's LMG 6**, una ametralladora ligera con **100 balas** y mira ya instalada. Tómala enseguida, porque viene un tiroteo más grande. Todavía puedes volver al camión cuando cae la policía, pero cuando te vas en la camioneta, desaparece.
+Cerca del final de la parte de Jason en esta misión de la historia, persigues un camión por la ciudad hasta que **choca**. Tras un tiroteo corto, el juego te pide revisar el camión. Mira abajo en la parte trasera: ahí está la **Francisco's LMG 6**, una ametralladora ligera con **100 balas** y mira ya instalada. Tómala enseguida, porque viene un tiroteo más grande. Todavía puedes volver al camión cuando cae la policía, pero cuando te vas en la camioneta, desaparece. La misión completa está en la [guía de VCIA Takedown](../vcia-takedown-golpe-del-aeropuerto-gta-6/).
 
 ## 7. Dwnply's K17 Pistol (Headliners)
 
-Esta misión de la historia te lleva al **Club VyB**. Entra al **depósito a la izquierda de la escalera de la cabina del DJ**, cruza la siguiente puerta y mira el suelo: ahí está la pistola blanca y dorada **Dwnply's K17 Pistol**. Si sales del club, la pierdes. Quien vuelve después de la misión ya no la encuentra. El auto de esa misión no se pierde, solo el arma.
+Esta misión de la historia te lleva al **Club VyB**. Entra al **depósito a la izquierda de la escalera de la cabina del DJ**, cruza la siguiente puerta y mira el suelo: ahí está la pistola blanca y dorada **Dwnply's K17 Pistol**. Si sales del club, la pierdes. Quien vuelve después de la misión ya no la encuentra. El auto de esa misión no se pierde, solo el arma. En la misma misión eliges a los invitados: mira [a quién dejar entrar al club](../headliners-a-quien-dejar-entrar-gta-6/).
 
 Las armas que puedes recoger cuando quieras están en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
 

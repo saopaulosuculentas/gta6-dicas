@@ -13,13 +13,17 @@ fontes:
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "0:27", data: "2026-11-20T17:54:22-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "VGC", url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/", titulo: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-25T08:59:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a explicação da Rockstar para o jogo voltar para antes do final (entrevista à VGC, também no IGN), com aviso de spoiler." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Virou confirmada: o vAnother Level mostra a mesma volta para antes da missão final. Entraram o que continua disponível, os 4 códigos que liberam ao zerar (PowerPyx) e como ver outro final sem save novo." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entrou o GameSpot: a Rockstar confirmou que há mais de um final, já são pelo menos 4 e o melhor pede relacionamento no máximo e US$ 2 milhões na poupança. Link para a página de finais. A volta para antes da missão final segue só no Kotaku, por isso a página continua em verificação." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: como o jogo trata o final, segundo o Kotaku, que já jogou até o fim." }
 perguntas:
+  - { p: "Por que o GTA 6 volta para antes do final?", r: "A Rockstar contou à VGC que testou continuar a história depois da última missão, mas não funcionou, e preferiu voltar no tempo." }
   - { p: "O GTA 6 acaba depois da missão final?", r: "Não. Depois dos créditos, o jogo volta para o momento antes do final e você segue jogando com Jason e Lucia." }
   - { p: "Dá para ver outro final no GTA 6?", r: "Dá. O marcador da missão final continua no mapa, e o final muda conforme as escolhas que você fez." }
   - { p: "Precisa zerar o GTA 6 para fazer 100%?", r: "Precisa. Segundo o Kotaku, os 100% e os desafios que liberam os códigos só abrem depois da missão final." }
@@ -46,6 +50,14 @@ O GTA 6 tem **mais de um final**, e o caminho depende das suas escolhas. O Kotak
 A própria Rockstar confirmou ao GameSpot que existe mais de um final. A equipe do GameSpot também viu dois e, somando o que outros jogadores contaram, chega a **pelo menos 4**. Segundo o site, o melhor final pede duas coisas: Jason e Lucia no **nível máximo de relacionamento** e a poupança do casal cheia, com **US$ 2 milhões**. Então, antes de refazer o final, vale subir o [relacionamento](../relacionamento-jason-lucia-gta-6/) e juntar dinheiro no banco.
 
 Quantos finais já foram vistos e o que pesa em cada um, sem spoiler, está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/).
+
+## Por que é assim
+
+**Aviso de spoiler:** este trecho fala do rumo da história no final.
+
+A Rockstar **tentou fazer diferente**. Rob Nelson, do estúdio, contou à VGC que a equipe testou deixar o jogo seguir depois da última missão e desistiu. O motivo é da trama: depois do que acontece no final, Jason e Lucia não teriam por que continuar no crime.
+
+A saída foi voltar no tempo, para **antes do encontro com o Abe**. O IGN também publicou a explicação.
 
 ## O que libera depois do final
 

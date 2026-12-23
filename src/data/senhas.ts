@@ -62,6 +62,18 @@ export const SENHAS: LinhaSenha[] = [
     nota: { pt: 'Digite o zero da frente.', en: 'Type the leading zero.', es: 'Escribe el cero inicial.' },
   },
   {
+    id: 'icegem-colar', tipo: 'cofre', dica: 'senhas-joalherias-yasmani-gta-6', valor: '2532', regiao: 'vice-city',
+    oQue: { pt: 'Cofre da ICEGEM (só no Yasmani’s Necklace Job)', en: 'ICEGEM safe (Yasmani’s Necklace Job only)', es: 'Caja fuerte de ICEGEM (solo en Yasmani’s Necklace Job)' },
+    onde: { pt: 'Downtown, Vice City, no escritório, ao lado do arquivo de metal. A senha está no cartão do trabalho no mapa', en: 'Downtown, Vice City, in the office next to the metal filing cabinet. The code is on the job card on the map', es: 'Downtown, Vice City, en la oficina, junto al archivero de metal. La clave está en la ficha del trabajo en el mapa' },
+    nota: { pt: 'No roubo livre a senha é sorteada: já saíram 8005 e 8495.', en: 'In a regular robbery the code is random: 8005 and 8495 have both come up.', es: 'En un atraco libre la clave es aleatoria: ya salieron 8005 y 8495.' },
+  },
+  {
+    id: 'mall-rats-cofre', tipo: 'cofre', dica: 'senha-do-cofre-gta-6', valor: '4207', regiao: 'vice-city',
+    oQue: { pt: 'Cofre da Legendary Custom Jewelry (missão Mall Rats, capítulo 3)', en: 'Legendary Custom Jewelry safe (Mall Rats mission, chapter 3)', es: 'Caja fuerte de Legendary Custom Jewelry (misión Mall Rats, capítulo 3)' },
+    onde: { pt: 'Joalheria do shopping, em Vice City. O Billy arranca o código do dono', en: 'Jewelry store at the mall, in Vice City. Billy gets the code out of the owner', es: 'Joyería del centro comercial, en Vice City. Billy le saca la clave al dueño' },
+    nota: { pt: 'Só vale na missão. No roubo livre a senha é sorteada.', en: 'Mission only. In a regular robbery the code is random.', es: 'Solo sirve en la misión. En un atraco libre la clave es aleatoria.' },
+  },
+  {
     id: 'uncle-jacks-liquor', tipo: 'cofre', dica: 'senha-do-cofre-gta-6', valor: '7869', ponto: 'cofre-da-uncle-jack-s-liquor-7869',
     oQue: { pt: 'Cofre da loja de bebidas Uncle Jack’s Liquor', en: 'Uncle Jack’s Liquor store safe', es: 'Caja fuerte de la licorería Uncle Jack’s Liquor' },
     onde: { pt: 'Bayside, Vice City, na sala dos fundos. A senha está num e-mail no notebook', en: 'Bayside, Vice City, in the back office. The code is in an email on the laptop', es: 'Bayside, Vice City, en la oficina del fondo. La clave está en un correo en el portátil' },
@@ -85,6 +97,17 @@ export const SENHAS: LinhaSenha[] = [
     id: 'aviao-do-pete-cofre', tipo: 'cofre', dica: 'missao-aviao-do-pete-cofre-3718-gta-6', valor: '3718', regiao: 'ambrosia',
     oQue: { pt: 'Cofre do hangar do Pete (missão Recover Pete’s Plane)', en: 'Pete’s hangar safe (Recover Pete’s Plane mission)', es: 'Caja fuerte del hangar de Pete (misión Recover Pete’s Plane)' },
     onde: { pt: 'Sundown Private Airfield, Leonard County. O Pete diz a senha na ligação', en: 'Sundown Private Airfield, Leonard County. Pete says the code on the phone', es: 'Sundown Private Airfield, Leonard County. Pete dice la clave por teléfono' },
+  },
+  {
+    id: 'lavanderia-belville', tipo: 'cofre', dica: 'lavanderia-belville-cachorro-preso-senha-62412-gta-6', valor: '62412', regiao: 'ambrosia',
+    oQue: { pt: 'Cofre da lavanderia abandonada (Wash House)', en: 'Abandoned laundromat safe (Wash House)', es: 'Caja fuerte de la lavandería abandonada (Wash House)' },
+    onde: { pt: 'Belville, Leonard County. Entre pelo telhado; a senha está riscada na prateleira, embaixo da carta', en: 'Belville, Leonard County. Get in through the roof; the code is scratched into the shelf, under the card', es: 'Belville, Leonard County. Entra por el techo; la clave está rayada en el estante, debajo de la carta' },
+  },
+  {
+    id: 'navio-leonida-bay', tipo: 'cofre', dica: 'navio-naufragado-leonida-bay-cofre-0521-gta-6', valor: '0521', regiao: 'leonida-keys',
+    oQue: { pt: 'Cofre do navio naufragado da Leonida Bay', en: 'Leonida Bay shipwreck safe', es: 'Caja fuerte del barco hundido de Leonida Bay' },
+    onde: { pt: 'No mar a oeste de Mariana County, na ponte de comando, ao lado dos mapas', en: 'At sea west of Mariana County, on the bridge next to the charts', es: 'En el mar al oeste de Mariana County, en el puente de mando, junto a los mapas' },
+    nota: { pt: 'Digite o zero da frente.', en: 'Type the leading zero.', es: 'Escribe el cero inicial.' },
   },
   {
     id: 'galpao-vamos', tipo: 'porta', dica: 'senha-garagem-declasse-vamos-2727-gta-6', valor: '2727',
@@ -123,9 +146,14 @@ export const SENHAS: LinhaSenha[] = [
     onde: { pt: 'No laboratório do caranguejo. O bilhete diz “sucesso em dobro”: 36 × 2', en: 'In the crab lab. The note says “double the success”: 36 × 2', es: 'En el laboratorio del cangrejo. La nota dice “el doble del éxito”: 36 × 2' },
   },
   {
-    id: 'moonstone-boutique', tipo: 'cofre', dica: 'detonado-capitulo-1-gta-6', valor: '0420', regiao: 'leonida-keys',
-    oQue: { pt: 'Cofre da Moonstone Boutique (missão Lab Fees, capítulo 1)', en: 'Moonstone Boutique safe (Lab Fees mission, chapter 1)', es: 'Caja fuerte de Moonstone Boutique (misión Lab Fees, capítulo 1)' },
+    id: 'moonstone-boutique', tipo: 'porta', dica: 'detonado-capitulo-1-gta-6', valor: '0420', regiao: 'leonida-keys',
+    oQue: { pt: 'Porta do laboratório da Moonstone Boutique (missão Lab Fees, capítulo 1)', en: 'Moonstone Boutique lab door (Lab Fees mission, chapter 1)', es: 'Puerta del laboratorio de Moonstone Boutique (misión Lab Fees, capítulo 1)' },
     onde: { pt: 'Key Lento, na sala dos fundos da loja', en: 'Key Lento, in the shop’s back room', es: 'Key Lento, en la sala del fondo de la tienda' },
+  },
+  {
+    id: 'bunker-cofre-2975', tipo: 'cofre', dica: 'tanque-gratis-bunker-secreto-gta-6', valor: '2975', ponto: 'bunker-da-shark-tooth-island',
+    oQue: { pt: 'Cofre do bunker da ilha (pistola Russo’s 1922)', en: 'Island bunker safe (Russo’s 1922 pistol)', es: 'Caja fuerte del búnker de la isla (pistola Russo’s 1922)' },
+    onde: { pt: 'A gravação diz 5-2-9-7; o Protocolo 2 muda a ordem para 2975', en: 'The recording says 5-2-9-7; Protocol 2 reorders it to 2975', es: 'La grabación dice 5-2-9-7; el Protocolo 2 cambia el orden a 2975' },
   },
   {
     id: 'burg-facility-1', tipo: 'cofre', dica: 'bases-submarinas-burg-cofre-80085-gta-6', valor: '80085', ponto: 'burg-facility-1-cofre-80085',
@@ -148,6 +176,28 @@ export const SENHAS: LinhaSenha[] = [
     id: 'caranguejo-casa-de-barcos', tipo: 'porta', dica: 'caranguejo-gigante-senhas-gta-6', valor: '0212', ponto: 'laboratorio-do-caranguejo-gigante',
     oQue: { pt: 'Porta da casa de barcos do caranguejo (Crabshack VF5)', en: 'Crab lab boathouse door (Crabshack VF5)', es: 'Puerta de la casa de botes del cangrejo (Crabshack VF5)' },
     onde: { pt: 'Ao lado do laboratório. O número está no bilhete do cofre', en: 'Next to the lab. The number is on the note in the safe', es: 'Junto al laboratorio. El número está en la nota de la caja fuerte' },
+  },
+  {
+    id: 'nancy-garagem', tipo: 'porta', dica: 'garagem-da-nancy-canis-crawler-gta-6', valor: '6156', regiao: 'mount-kalaga',
+    oQue: { pt: 'Garagem da Nancy (Canis Crawler)', en: 'Nancy’s garage (Canis Crawler)', es: 'Garaje de Nancy (Canis Crawler)' },
+    onde: { pt: 'Casa verde dos Moreau, Lummox County. A senha está no computador da cabine da torre de Manifest Canyon', en: 'The Moreaus’ green house, Lummox County. The code is on the computer in the Manifest Canyon tower hut', es: 'Casa verde de los Moreau, Lummox County. La clave está en la computadora de la caseta de la torre de Manifest Canyon' },
+    nota: { pt: 'Abra a cabine da torre antes, ou o carro não aparece.', en: 'Open the tower hut first, or the car won’t be there.', es: 'Abre antes la caseta de la torre, o el auto no aparece.' },
+  },
+  {
+    id: 'palmis-liquor-porta', tipo: 'porta', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '1426', regiao: 'vice-city',
+    oQue: { pt: 'Porta Staff Only da Palmis Liquor (Cigar Import Front)', en: 'Palmis Liquor Staff Only door (Cigar Import Front)', es: 'Puerta Staff Only de Palmis Liquor (Cigar Import Front)' },
+    onde: { pt: 'La Perle, Vice City, atrás da loja de bebidas. O balconista entrega o número', en: 'La Perle, Vice City, at the back of the liquor store. The clerk gives up the number', es: 'La Perle, Vice City, atrás de la licorería. El empleado entrega el número' },
+    nota: { pt: 'Não é a senha do cofre: ele abre girando o analógico.', en: 'It isn’t the safe code: you open the safe by turning the stick.', es: 'No es la clave de la caja fuerte: esa se abre girando el stick.' },
+  },
+  {
+    id: 'first-impressions-garagem', tipo: 'porta', dica: 'senha-do-cofre-gta-6', valor: '2404', regiao: 'vice-city',
+    oQue: { pt: 'Garagem da missão First Impressions (capítulo 3)', en: 'First Impressions mission garage (chapter 3)', es: 'Garaje de la misión First Impressions (capítulo 3)' },
+    onde: { pt: 'Savannah Storage, Waxman Island, no painel da parede. Dentro está o carro para buscar o Raul', en: 'Savannah Storage, Waxman Island, on the wall panel. The car for picking up Raul is inside', es: 'Savannah Storage, Waxman Island, en el panel de la pared. Adentro está el auto para recoger a Raul' },
+  },
+  {
+    id: 'bunker-frampton', tipo: 'porta', dica: 'senha-do-cofre-gta-6', valor: '3612',
+    oQue: { pt: 'Bunker escondido de Frampton Island', en: 'Hidden bunker on Frampton Island', es: 'Búnker escondido de Frampton Island' },
+    onde: { pt: 'Frampton Island, na porta de metal coberta de plantas. Leve uma lanterna', en: 'Frampton Island, at the metal door covered in plants. Bring a light', es: 'Frampton Island, en la puerta de metal cubierta de plantas. Lleva una linterna' },
   },
   {
     id: 'nova-auto-junkyard', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '7777', ponto: 'cofre-do-nova-auto-junkyard-7777',
@@ -232,7 +282,7 @@ export const SENHAS: LinhaSenha[] = [
   },
   {
     id: 'deposito-brian', tipo: 'porta', dica: 'onde-vender-itens-roubados-gta-6', valor: '7700', ponto: 'deposito-do-brian-7700',
-    oQue: { pt: 'Depósito do Brian (receptador)', en: 'Brian’s storage unit (fence)', es: 'Depósito de Brian (perista)' },
+    oQue: { pt: 'Depósito do Brian (receptador)', en: 'Brian’s storage unit (fence)', es: 'Depósito de Brian (comprador de objetos robados)' },
     onde: { pt: 'South Key Lento, teclado na porta', en: 'South Key Lento, keypad on the door', es: 'South Key Lento, teclado en la puerta' },
   },
   {
@@ -282,18 +332,18 @@ export const SENHAS: LinhaSenha[] = [
   // ---------- notebooks e computadores ----------
   {
     id: 'notebook-capitulo-3', tipo: 'notebook', dica: 'senha-notebook-capitulo-3-gta-6', valor: 'Muffins, Queen, 15', ponto: 'apartamento-201-capitulo-3',
-    oQue: { pt: 'Notebook do apartamento 201 (dá o código 92665)', en: 'Apartment 201 laptop (gives code 92665)', es: 'Portátil del apartamento 201 (da el código 92665)' },
+    oQue: { pt: 'Notebook do apartamento 201 (dá o código 92665)', en: 'Apartment 201 laptop (gives code 92665)', es: 'Laptop del apartamento 201 (da el código 92665)' },
     onde: { pt: 'Bayside, no quarto do apartamento do capítulo 3', en: 'Bayside, in the bedroom of the chapter 3 apartment', es: 'Bayside, en el dormitorio del apartamento del capítulo 3' },
     nota: { pt: 'Escolha as três partes nessa ordem no direcional.', en: 'Pick the three parts in this order on the D-pad.', es: 'Elige las tres partes en este orden con la cruceta.' },
   },
   {
     id: 'caranguejo-computador', tipo: 'notebook', dica: 'caranguejo-gigante-senhas-gta-6', valor: 'CLEAVES', ponto: 'laboratorio-do-caranguejo-gigante',
-    oQue: { pt: 'Computador do laboratório do caranguejo', en: 'Crab lab computer', es: 'Ordenador del laboratorio del cangrejo' },
+    oQue: { pt: 'Computador do laboratório do caranguejo', en: 'Crab lab computer', es: 'Computadora del laboratorio del cangrejo' },
     onde: { pt: 'No laboratório. As palavras estão entalhadas na madeira do quarto dos fundos', en: 'In the lab. The words are carved into the wood in the back room', es: 'En el laboratorio. Las palabras están talladas en la madera del cuarto del fondo' },
   },
   {
     id: 'project-rumba-computador', tipo: 'notebook', dica: 'project-rumba-gta-6', valor: 'President, Russo, 0612',
-    oQue: { pt: 'Computador da sala de controle do Project Rumba', en: 'Project Rumba control room computer', es: 'Ordenador de la sala de control de Project Rumba' },
+    oQue: { pt: 'Computador da sala de controle do Project Rumba', en: 'Project Rumba control room computer', es: 'Computadora de la sala de control de Project Rumba' },
     onde: { pt: 'Ao lado do telefone da sala de controle', en: 'Next to the phone in the control room', es: 'Junto al teléfono de la sala de control' },
   },
 

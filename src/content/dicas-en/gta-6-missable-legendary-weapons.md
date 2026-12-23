@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "1:27", data: "2026-12-06T20:59:50-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
 descoberto_em: "2026-12-07T20:10:00-03:00"
-atualizado_em: "2026-12-19T06:52:00-03:00"
+atualizado_em: "2026-12-22T20:35:00-03:00"
 historico:
+  - { data: "2026-12-22T20:35:00-03:00", nota: "Links to the VCIA Takedown and Headliners guides." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Monty's 1922: PowerPyx says it can be found later beside the pool if you killed Monty." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's list flags five of the seven as missable. Added the name of the Safe Word gun (Gil's Kalinga .50) and five more that only PowerPyx lists, kept in their own section." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "The furry DW9 now has its own confirmed page (No Paws Clause); LunarGaming's video shows the on-screen name Furry DW-9." }
@@ -59,11 +60,11 @@ In Safe Word, one of the setup missions for the Cartel bank heist, you practice 
 
 ## 6. Francisco's LMG 6 (VCIA Takedown)
 
-Near the end of Jason's part of this story mission, you chase a truck through the city until it **crashes**. After a short shootout, the game tells you to investigate the truck. Look down at the back: **Francisco's LMG 6** is lying there, a light machine gun with **100 rounds** and a sight already fitted. Pick it up right away, because a bigger firefight starts next. You can still run back for it once the police are down, but when you drive off in the van, it's gone.
+Near the end of Jason's part of this story mission, you chase a truck through the city until it **crashes**. After a short shootout, the game tells you to investigate the truck. Look down at the back: **Francisco's LMG 6** is lying there, a light machine gun with **100 rounds** and a sight already fitted. Pick it up right away, because a bigger firefight starts next. You can still run back for it once the police are down, but when you drive off in the van, it's gone. The whole mission is in our [VCIA Takedown guide](../gta-6-vcia-takedown-airport-heist-guide/).
 
 ## 7. Dwnply's K17 Pistol (Headliners)
 
-This story mission takes you to **Club VyB**. Go into the **storage room to the left of the DJ booth staircase**, through the next door, and look at the floor: the white and gold **Dwnply's K17 Pistol** is there. Once you leave the club, it's gone. Players who come back after the mission won't find it. The car from this mission isn't missable, only the gun.
+This story mission takes you to **Club VyB**. Go into the **storage room to the left of the DJ booth staircase**, through the next door, and look at the floor: the white and gold **Dwnply's K17 Pistol** is there. Once you leave the club, it's gone. Players who come back after the mission won't find it. The car from this mission isn't missable, only the gun. You also pick the guests in this mission: see [who to let into the club](../gta-6-headliners-who-to-let-in-club/).
 
 ## Five more PowerPyx flags as missable
 

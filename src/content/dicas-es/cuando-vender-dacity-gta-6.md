@@ -41,4 +41,4 @@ Después del salto, el valor **se desploma** y lo pierdes todo, según GamesRada
 
 GamesRadar+ agrega que los **autos de lujo** estacionados afuera de la fiesta de lanzamiento están sin seguro y no tienen alarma, y algunos están en la [lista de Randy](../autos-raros-lista-de-randy-gta-6/). Es un buen momento para llevarte uno.
 
-La serie de Papa Audacity también es una de las 8 que cuentan para el trofeo Strangers & Freaks. Para más formas de ganar, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+La serie de Papa Audacity también es una de las 8 que cuentan para el trofeo [Strangers & Freaks](../misiones-de-extranos-gta-6/). Para más formas de ganar, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).

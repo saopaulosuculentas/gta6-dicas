@@ -24,9 +24,21 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=_bM4rxLlmp8", titulo: "GTA 6: All 14 Safe Codes From Illegal Operations (Kingpin Bowling, Sunrise RV & More)", minuto: "0:00", data: "2026-11-22T12:43:17-03:00" }
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=-viAI_yA7fU", titulo: "Uncle Jack's Liquor Bayside Safe Code - GTA 6", minuto: "0:44", data: "2026-11-24T07:03:14-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=z2ehjREkgZg", titulo: "Vice City Bayside Uncle Jack's Liquor Safe Code GTA 6", minuto: "1:18", data: "2026-12-03T11:47:36-03:00" }
+  - { tipo: youtube, canal: "ZHUBA", url: "https://www.youtube.com/watch?v=UWNX1pOiHYE&t=51s", titulo: "GTA 6 Cigar Import Front Robbery - Back Door Code 1426 & Safe (Palmis Liquor)", minuto: "0:51", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: youtube, canal: "BearReaper", url: "https://www.youtube.com/watch?v=F_DgjP3qJyY&t=102s", titulo: "GTA 6 - 'Cigar Import Front' 100% Lethal & Undetected Liquor Store Raid", minuto: "1:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=9BV7UVNe6qo&t=45s", titulo: "GTA 6 ICEGEM Robbery! Yasmani's Necklace Job", minuto: "0:45", data: "2026-12-07T12:00:00-03:00" }
+  - { tipo: youtube, canal: "MetaForge", url: "https://www.youtube.com/watch?v=hgChOQeXxTk&t=21s", titulo: "GTA 6 Yasmani's Necklace Job: ICEGEM Safe Code 2532 + Fuego Necklace", minuto: "0:21", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: youtube, canal: "No-Nonsense Guides", url: "https://www.youtube.com/watch?v=6zEISzkEFwU&t=8s", titulo: "GTA6 Frampton Island Bunker Code", minuto: "0:08", data: "2026-11-24T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=0yV2R4TJtJA&t=43s", titulo: "GTA 6 SECRET BUNKER FOUND ON FRAMPTON ISLAND", minuto: "0:43", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: youtube, canal: "PinkSmokeClips", url: "https://www.youtube.com/watch?v=ehJpwc55nMQ&t=222s", titulo: "GTA 6 - Mall Rats Mission Walkthrough (Billy's Jewelry Store Heist) | No Commentary", minuto: "3:42", data: "2026-12-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "lowkeychud", url: "https://www.youtube.com/watch?v=gBRYsNN0zdo&t=54s", titulo: "Stop Blowing the Mall Jewelry Safe - Make the Owner Give Up 4207 (GTA 6)", minuto: "0:54", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/", titulo: "GTA 6 Mall Rats Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Gamingzone", url: "https://www.youtube.com/watch?v=qICw4CijwtM&t=2s", titulo: "GTA 6 First Impressions - Meeting Raul, Garage Code 2404 & Police Chase [PS5 4K 60FPS]", minuto: "0:02", data: "2026-11-28T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/", titulo: "GTA 6 First Impressions (Meeting with Raul) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T10:35:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Entraram oito senhas, conferidas no quadro: 62412 (lavanderia de Belville), 1426 (porta da Palmis Liquor), 2532 (ICEGEM, só no trabalho do colar), 6156 (garagem da Nancy), 3612 (bunker de Frampton Island), 4207 (missão Mall Rats), 0521 (navio da Leonida Bay) e 2404 (missão First Impressions)." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Entraram quatro senhas lidas no teclado em dois vídeos cada ou em vídeo e guia: 092319 (Spiderweb Coquette), 1818 (Mount Hailes Club), 23554 (casa abandonada) e 3718 (avião do Pete)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Entraram a senha 2008 do cofre do Delights (Horizon Gaming e PowerPyx) e a 2727 do galpão do Declasse Vamos, em Grayson (ConCon, Chappie e PowerPyx)." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Entrou a senha 7869 do cofre da loja de bebidas Uncle Jack's Liquor, em Bayside: digitada no teclado no vídeo do Game Guides Channel e mostrada também pelo WoW Quests." }
@@ -41,6 +53,8 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmada: o MrDalekJD e o Arekkz Gaming mostram o foco destacando a senha e o cofre e o funcionário que entrega o código sob ameaça; o Combo Infinito achou a senha anotada na parede. Acrescentados os exemplos de senha que mudam de um lugar para outro e o aviso de levar tudo do cofre." }
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada em verificação. Como achar a senha, segundo o PC Gamer; o Gameplayrj abriu um cofre de loja na live." }
 perguntas:
+  - { p: "Qual a senha do cofre da missão Mall Rats no GTA 6?", r: "4207. O Billy diz o número depois de pressionar o dono da joalheria. Ela só vale na missão: no roubo livre a senha é sorteada." }
+  - { p: "Qual a senha do bunker de Frampton Island no GTA 6?", r: "3612. O teclado fica ao lado da porta de metal coberta de plantas. Leve uma lanterna." }
   - { p: "Qual é a senha do cofre no GTA 6?", r: "Não existe uma senha que abra todos. Cada cofre tem a sua, e muitas senhas de roubo são fixas: Kingpin Bowling 0300, Motel La Cascara 6969 e Brooks Boatworks 6823. Nas missões da história, o jogo já dá a senha." }
   - { p: "Como descobrir a senha do cofre no GTA 6?", r: "Use o modo foco (L3 e R3) para achar o papel com o código, muitas vezes num quadro do escritório ou com um segurança desacordado. Ou aponte a arma para um funcionário e escolha Senha do cofre." }
   - { p: "Como saber se uma loja tem cofre no GTA 6?", r: "Selecione o lugar no mapa. Ele mostra se tem cofre, o nível de segurança e o valor aproximado do que tem dentro." }
@@ -77,6 +91,9 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Chatfield Storage, Waxman Island | **5800** | Cofre ao lado do Emerus roxo | [Emerus roxo](../emerus-roxo-gratis-chatfield-gta-6/) |
 | Armazém da Black Eagle, Balsero | **789987** | Porta do escritório | [Black Eagle M306](../rifle-black-eagle-m306-onde-achar-gta-6/) |
 | Armazém da Black Eagle, Balsero | **031462** | Cofre do escritório, com a pistola Kalinga .50 | [Black Eagle M306](../rifle-black-eagle-m306-onde-achar-gta-6/) |
+| ICEGEM, Downtown (só no Yasmani's Necklace Job) | **2532** | Cofre com o Fuego Necklace. No roubo livre a senha é outra | [Joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/) |
+| Legendary Custom Jewelry, no shopping (só na missão Mall Rats) | **4207** | Cofre da joalheria. No roubo livre a senha é outra | Nesta página |
+| Palmis Liquor, La Perle, Vice City | **1426** | Porta Staff Only do Cigar Import Front (não é o cofre) | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Garagem do Red Apple Orchard, Kelly County | **360782** | Garagem com a picape Applesauce Bobcat | [Red Apple Orchard](../senha-garagem-red-apple-orchard-gta-6/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Cofre da sala dos fundos (senha no e-mail do notebook) | Nesta página |
 | Delights, Port Gellhorn (missão Afternoon Delight) | **2008** | Cofre do escritório dos fundos | [Missão do Delights](../missao-delights-ajudar-frankie-gta-6/) |
@@ -85,6 +102,11 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Mount Hailes Club, North Leonard County | **1818** | Cofre da loja de golfe | [Mount Hailes Club](../senha-cofre-mount-hailes-club-1818-gta-6/) |
 | Casa abandonada (Deserted Home), Emerald Springs | **23554** | Cofre com a carta dourada do Quinton Allen | [Casa abandonada](../senha-cofre-casa-abandonada-23554-gta-6/) |
 | Hangar do Pete, Sundown Private Airfield (missão Recover Pete's Plane) | **3718** | Cofre com a mercadoria | [Avião do Pete](../missao-aviao-do-pete-cofre-3718-gta-6/) |
+| Lavanderia abandonada (Wash House), Belville | **62412** | Cofre da parede, ao lado do cachorro preso | [Lavanderia de Belville](../lavanderia-belville-cachorro-preso-senha-62412-gta-6/) |
+| Garagem da Nancy, na casa dos Moreau, Lummox County | **6156** | Garagem com o Canis Crawler | [Garagem da Nancy](../garagem-da-nancy-canis-crawler-gta-6/) |
+| Navio naufragado, Leonida Bay | **0521** | Cofre da ponte de comando | [Navio naufragado](../navio-naufragado-leonida-bay-cofre-0521-gta-6/) |
+| Savannah Storage, Waxman Island (missão First Impressions) | **2404** | Garagem com o carro da missão | Nesta página |
+| Bunker escondido de Frampton Island | **3612** | Porta de metal coberta de plantas | Nesta página |
 | Iate virado em Belpoint, Capri Sound | **731997** | Cofre com o relógio B&G Ark Royal Ashore | [Iate de Belpoint](../senha-cofre-iate-belpoint-gta-6/) |
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
 | Laboratório do caranguejo, Mariana County | **CLEAVES**, **0072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
@@ -93,13 +115,19 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |
 | Depósito do Brian, South Key Lento | **7700** | Teclado do depósito | [Onde vender itens roubados](../onde-vender-itens-roubados-gta-6/) |
 | Notebook do apartamento (capítulo 3) | **Muffins, Queen, 15** | Notebook, que dá **92665** para um depósito em La Perle | [Notebook do capítulo 3](../senha-notebook-capitulo-3-gta-6/) |
-| Bunkers do presidente | **010317**, **085355** | Porta do bunker da ilha e alçapão da árvore | [Bunker secreto e tanque](../tanque-gratis-bunker-secreto-gta-6/) |
+| Bunkers do presidente | **010317**, **2975**, **085355** | Porta do bunker da ilha, cofre dele e alçapão da árvore | [Bunker secreto e tanque](../tanque-gratis-bunker-secreto-gta-6/) |
 | Laboratório de Kitty Litter, Balsero | **1999** | Porta da garagem do laboratório (missões do Tyrone) | [Laboratórios de Kitty Litter](../laboratorios-kitty-litter-gta-6/) |
 | Instalação do Project Rumba | **09-06-07**; **President, Russo, 0612** | Teclado da sala de controle; senha do computador | [Project Rumba](../project-rumba-gta-6/) |
 | Laboratório alienígena, South Point Airfield | Muda a cada jogo | Teclado do laboratório (a senha aparece no sonho do alien) | [Laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/) |
 | Galpão abandonado perto da casa do Jason | Sem senha | Gire o analógico direito até a trava quebrar | [Galpão do começo](../galpao-dinheiro-fuzil-inicio-gta-6/) |
 
 O resto desta página explica como achar uma senha que não está na lista.
+
+## As senhas que não têm guia próprio
+
+- **Mall Rats: 4207.** Nesta missão do capítulo 3, espere o Billy arrancar o código do dono da joalheria em vez de explodir o cofre. Ele diz o número em voz alta e o jogo anota. A recompensa é de US$ 12.000, segundo o PowerPyx. Se você voltar para roubar a loja por conta própria, a senha é sorteada.
+- **First Impressions: 2404.** Não é cofre: é o painel na parede do depósito onde a missão começa, em Waxman Island. Ele abre a garagem com o carro usado para buscar o Raul.
+- **Bunker de Frampton Island: 3612.** Procure na ilha uma porta de metal coberta de plantas, com o teclado ao lado. Ela leva a uma instalação chamada Water Analysis and Testing, que os vídeos ligam ao mistério dos No Flushers. É escuro, então leve uma lanterna. O clima lá dentro é pesado.
 
 ## Jeito 1: achar a senha anotada
 

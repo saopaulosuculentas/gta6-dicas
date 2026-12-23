@@ -18,11 +18,11 @@ descoberto_em: "2026-11-19T16:11:00-03:00"
 atualizado_em: "2026-11-20T11:01:00-03:00"
 historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Revistas e livros da casa do Jason: o GameSpot lista 5 (com Body Copy e Reel Talk) e a GamesRadar+ lista 4 (com Off the Hook). As duas listas aparecem lado a lado, porque não batem no depósito de baixo. Imagem do Ashes of Glory no quarto (Christian Konopatzki)." }
-  - { data: "2026-11-19T18:04:00-03:00", nota: "Confirmada pela Lab Fees: o Bombastic jogou a cobrança na boutique, recebeu o ácido e abriu o cofre com 0420; o Musty Sky abre o depósito do Brian com 7700." }
+  - { data: "2026-11-19T18:04:00-03:00", nota: "Confirmada pela Lab Fees: o Bombastic jogou a cobrança na boutique, recebeu o ácido e abriu a porta do laboratório com 0420; o Musty Sky abre o depósito do Brian com 7700." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: detonado da GamesRadar+ das missões 1 a 7 do capítulo 1. O guia deles ainda está em andamento." }
 perguntas:
   - { p: "Qual é a primeira missão do GTA 6?", r: "A Prologue, com a Lucia na prisão. A fuga do flashback sempre termina com ela presa, então não adianta insistir." }
-  - { p: "Qual a senha do cofre da Moonstone Boutique no GTA 6?", r: "0420. O depósito do Brian, onde você deixa a mercadoria logo depois, abre com 7700." }
+  - { p: "Qual a senha da Moonstone Boutique no GTA 6?", r: "0420, no teclado da porta do laboratório, nos fundos. O jogo anota como senha de cofre, mas abre uma porta. O depósito do Brian, onde você deixa a mercadoria logo depois, abre com 7700." }
   - { p: "Como passar da Unwanted Attention com menos polícia?", r: "Entre no pátio pulando a cerca e agachado, e distraia o guarda da guarita jogando uma garrafa. Depois, conserte e repinte o Phoenix no Pay 'n' Spray." }
   - { p: "Vale consertar a casa do Jason no GTA 6?", r: "Vale. É opcional, mas a GamesRadar+ diz que melhora a relação com a Lucia mais para a frente." }
 ---
@@ -107,10 +107,10 @@ Tem mais coisa para fazer lá, como malhar e trocar de roupa. Veja tudo em [o qu
 - Antes de entrar, ligue para o Brian (**cima** no direcional e depois Contatos). Ele conta que a loja esconde um laboratório de droga.
 - Quer um perfil de criminoso mais profissional? **Não entre atirando.** Mire no atendente com **L2 / LT** e escolha **X / A** para acalmar ou **quadrado / X** para ameaçar.
 - Quando ele puxar o taco de beisebol, tome com **triângulo / Y**. Sem bater no rosto dele, ele entrega a senha e foge.
-- O cofre fica nos fundos: senha **0420**. Use o Focus (**L3 + R3**) para achar os itens e passe no caixa da loja para pegar um troco.
+- Nos fundos tem uma porta com teclado: digite **0420** para entrar no laboratório e pegar o ácido. Use o Focus (**L3 + R3**) para achar os itens e passe no caixa da loja para pegar um troco.
 - O Brian manda guardar a mercadoria no depósito dele. A porta abre com **7700**. Deixe tudo na caixa e depois busque o pagamento na caixa de correio do Jason.
 
-**Como foi no vídeo do Bombastic:** ele tentou primeiro na conversa. O atendente disse que não tinha o dinheiro do aluguel, e só depois da ameaça ofereceu o ácido no lugar e passou a senha **0420**. O cofre ficava na sala dos fundos, e o caixa da loja tinha poucos dólares. O Musty Sky usa o mesmo **7700** para abrir o depósito do Brian quando vai entregar mercadoria.
+**Como foi no vídeo do Bombastic:** ele tentou primeiro na conversa. O atendente disse que não tinha o dinheiro do aluguel, e só depois da ameaça ofereceu o ácido no lugar e passou a senha **0420**. O teclado da porta ficava na sala dos fundos, e o caixa da loja tinha poucos dólares. O Musty Sky usa o mesmo **7700** para abrir o depósito do Brian quando vai entregar mercadoria.
 
 Mais senhas estão na página da [senha do cofre](../senha-do-cofre-gta-6/).
 

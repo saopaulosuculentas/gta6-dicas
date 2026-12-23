@@ -39,7 +39,7 @@ perguntas:
   - { p: "What is the first stranger mission in GTA 6?", r: "The easiest is neighbor Shirley, on the corner by Jason's house. She wants a bottle of rum from the Three Sheets liquor store." }
 ---
 
-Stranger missions in GTA 6 are requests from characters you run into around the map, and the **Strangers & Freaks** trophy asks you to finish **8 mission strands** of them. **There's no complete list yet**: neither Rockstar nor the big guide sites have said which eight count. Below is what players have turned up on day one.
+Stranger missions in GTA 6 are requests from characters you run into around the map, and the **Strangers & Freaks** trophy asks you to finish **8 mission strands** of them. The ones that count are **Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity**, according to PowerPyx and Jojo Gaming Guides. Below is where each one starts, plus the other encounters players have found.
 
 ## The trophy
 

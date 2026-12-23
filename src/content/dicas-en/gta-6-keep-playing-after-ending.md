@@ -14,13 +14,17 @@ fontes:
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "0:27", data: "2026-11-20T17:54:22-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cheats/", titulo: "GTA 6 All Cheats", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "VGC", url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/", titulo: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-25T08:59:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Added Rockstar's reason for rewinding to before the finale (VGC interview, also at IGN), with a spoiler warning." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Now confirmed: vAnother Level shows the same return to before the final mission. Added what stays available, the 4 cheats that unlock on finishing (PowerPyx) and how to see another ending without a new save." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Added GameSpot: Rockstar confirmed there's more than one ending, the count is at least 4, and the best one needs a maxed relationship plus $2 million in savings. Linked the endings page. The rewind to before the final mission still rests on Kotaku alone, so the page stays unverified." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: how the game handles its ending, according to Kotaku, which has already played to the end." }
 perguntas:
+  - { p: "Why does GTA 6 go back to before the ending?", r: "Rockstar told VGC it tried carrying the story on past the last mission, but it wasn't working, so the game rewinds instead." }
   - { p: "Does GTA 6 end after the final mission?", r: "No. After the credits, the game takes you back to the moment before the finale and you carry on as Jason and Lucia." }
   - { p: "Can you get a different ending in GTA 6?", r: "Yes. The final mission marker stays on the map, and the ending you get depends on the choices you made." }
   - { p: "Do you need to beat GTA 6 to get 100%?", r: "Yes. According to Kotaku, 100% completion and the challenges that reveal cheat codes only open up after the final mission." }
@@ -45,6 +49,14 @@ GTA 6 has **more than one ending**, and which one you get comes down to your cho
 Rockstar confirmed the multiple endings to GameSpot as well. GameSpot's own team saw two, and with other players' reports added in, it counts **at least 4**. The site says the best ending asks for two things: Jason and Lucia at the **top relationship level** and the couple's savings maxed out at **$2 million**. So before you replay the finale, it's worth raising the [relationship](../gta-6-romance-jason-lucia/) and banking more cash.
 
 For how many endings people have found so far and what drives each one, with no spoilers, see [how many endings GTA 6 has](../gta-6-how-many-endings/).
+
+## Why it works this way
+
+**Spoiler warning:** this part touches on where the story ends up.
+
+Rockstar **tried something else first**. The studio's Rob Nelson told VGC that the team tested letting the game run on past the last mission, then dropped the idea. The reason is the plot: after what happens in the finale, Jason and Lucia would have no reason to stay in crime.
+
+So the game rewinds to **before the meeting with Abe**. IGN covered the explanation too.
 
 ## What unlocks after the finale
 

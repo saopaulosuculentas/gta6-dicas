@@ -3,7 +3,7 @@ import { linkAba } from './estilo';
 import { u } from './util';
 import { tr, type Lang } from './i18n';
 import { ROTAS_REGIAO } from './regioes';
-import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR } from './rotas-conta';
+import { ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA, ROTAS_DESBLOQUEIOS, ROTAS_ESCOLHAS, ROTAS_ARSENAL, ROTAS_VEICULOS, ROTAS_SEGREDOS, ROTAS_MELHORIAS, ROTAS_TROFEUS, ROTAS_MISSOES, ROTAS_METEORITOS, ROTAS_MEU_JOGO, ROTAS_PLANEJADOR, ROTAS_EDICOES, ROTAS_DESAFIO, ROTAS_INCORPORAR, ROTAS_TREINO, ROTAS_FOLHA } from './rotas-conta';
 import MAPA from '../data/mapa-pontos.json';
 
 export type Ferramenta = { id: string; href: string; nome: string; texto: string; busca: string[] };
@@ -221,6 +221,28 @@ export function ferramentas(lang: Lang): Ferramenta[] {
       en: 'Clothing items, stores and ready-made outfits, with the store for each piece.',
       es: 'Prendas, tiendas y conjuntos listos, con la tienda de cada prenda.',
     }),
+  },
+  {
+    id: 'treino',
+    href: u(ROTAS_TREINO[lang]),
+    nome: L({ pt: 'Treino de códigos', en: 'Cheat trainer', es: 'Práctica de trucos' }),
+    texto: L({
+      pt: 'Decore os 61 códigos: digite no direcional da tela, no teclado ou no controle, contra o relógio.',
+      en: 'Memorize all 61 cheats: enter them on the on-screen D-pad, keyboard or controller, against the clock.',
+      es: 'Memoriza los 61 trucos: escríbelos en la cruceta, el teclado o el control, contra el reloj.',
+    }),
+    busca: L({ pt: ['treinar codigos', 'decorar codigo', 'treino'], en: ['cheat trainer', 'practice cheats', 'memorize'], es: ['practicar trucos', 'memorizar trucos'] }),
+  },
+  {
+    id: 'folha',
+    href: u(ROTAS_FOLHA[lang]),
+    nome: L({ pt: 'Códigos para imprimir', en: 'Printable cheat sheet', es: 'Trucos para imprimir' }),
+    texto: L({
+      pt: 'Os 61 códigos e as senhas fixas em até 2 páginas, para imprimir ou salvar em PDF.',
+      en: 'All 61 cheats and the fixed codes on up to 2 clean pages, to print or save as a PDF.',
+      es: 'Los 61 trucos y las claves fijas en hasta 2 páginas, para imprimir o guardar en PDF.',
+    }),
+    busca: L({ pt: ['imprimir codigos', 'pdf codigos', 'folha'], en: ['printable cheats', 'cheats pdf', 'cheat sheet'], es: ['imprimir trucos', 'trucos pdf', 'hoja'] }),
   },
   {
     id: 'incorporar',

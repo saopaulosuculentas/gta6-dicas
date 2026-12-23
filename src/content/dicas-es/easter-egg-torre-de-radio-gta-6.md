@@ -57,7 +57,7 @@ Solo hay **un huevo**. Después de lanzar el suyo, Typical Gamer intentó tomar 
 
 Encima del nido, en el punto más alto de la torre, hay un **desafío de salto base**. Dos **conos** marcan el lugar del salto, y un **paracaídas completo** está ahí para que lo tomes, así que ni siquiera necesitas llevar uno.
 
-- Typical Gamer se equipó el paracaídas, saltó y descubrió que el recorrido **rodea la torre**. Rozó los cables y ahí terminó su intento.
+- Typical Gamer se equipó el [paracaídas](../paracaidas-donde-conseguir-gta-6/), saltó y descubrió que el recorrido **rodea la torre**. Rozó los cables y ahí terminó su intento.
 - ZacCoxTV también subió hasta la punta y saltó desde ahí.
 
 Los otros lugares de salto están en la guía de ubicaciones de salto base de GTA 6.

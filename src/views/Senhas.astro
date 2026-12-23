@@ -7,6 +7,7 @@ import Base from '../layouts/Base.astro';
 import Anuncio from '../components/Anuncio.astro';
 import Botoes from '../components/Botoes.astro';
 import Selo from '../components/Selo.astro';
+import AtalhosCodigos from '../components/AtalhosCodigos.astro';
 import { u, linkSlug } from '../lib/util';
 import { T, PAGINAS, tr, type Lang } from '../lib/i18n';
 import { MAPA } from '../lib/mapaPontos';
@@ -48,13 +49,13 @@ const linhas = SENHAS.map((s) => {
 const TIPOS: { id: TipoSenha; nome: string }[] = [
   { id: 'cofre', nome: L({ pt: 'Cofres', en: 'Safes', es: 'Cajas fuertes' }) },
   { id: 'porta', nome: L({ pt: 'Portas e garagens', en: 'Doors and garages', es: 'Puertas y garajes' }) },
-  { id: 'notebook', nome: L({ pt: 'Notebooks e computadores', en: 'Laptops and computers', es: 'Portátiles y ordenadores' }) },
+  { id: 'notebook', nome: L({ pt: 'Notebooks e computadores', en: 'Laptops and computers', es: 'Laptops y computadoras' }) },
   { id: 'codigo', nome: L({ pt: 'Códigos de trapaça', en: 'Cheat codes', es: 'Trucos' }) },
 ];
 const nomeTipo = (id: TipoSenha) => ({
   cofre: L({ pt: 'Cofre', en: 'Safe', es: 'Caja fuerte' }),
   porta: L({ pt: 'Porta', en: 'Door', es: 'Puerta' }),
-  notebook: L({ pt: 'Notebook', en: 'Laptop', es: 'Portátil' }),
+  notebook: L({ pt: 'Notebook', en: 'Laptop', es: 'Laptop' }),
   codigo: L({ pt: 'Código', en: 'Cheat', es: 'Truco' }),
 })[id];
 const conta = (id: TipoSenha) => linhas.filter((l) => l.tipo === id).length;
@@ -75,9 +76,9 @@ const perguntas = [
   {
     p: L({ pt: 'Quais são os códigos dos cofres do GTA 6?', en: 'What are the GTA 6 safe codes?', es: '¿Cuáles son las claves de las cajas fuertes de GTA 6?' }),
     r: L({
-      pt: 'As senhas fixas confirmadas são: Kingpin Bowling 0300, Motel La Cascara 6969, Brooks Boatworks 6823, joalherias do Yasmani 1680 (Casa de Empeño), 6815 (Richardson) e 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214, laboratório do caranguejo 0072 e Moonstone Boutique 0420. Nos roubos comuns de loja e banco a senha é sorteada: procure o bilhete no local ou ameace um funcionário.',
-      en: 'The confirmed fixed codes are: Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, Yasmani’s jewelry stores 1680 (Casa de Empeño), 6815 (Richardson) and 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214, the crab lab 0072 and Moonstone Boutique 0420. In ordinary store and bank robberies the code is random: look for the note on site or threaten a worker.',
-      es: 'Las claves fijas confirmadas son: Kingpin Bowling 0300, Motel La Cascara 6969, Brooks Boatworks 6823, joyerías de Yasmani 1680 (Casa de Empeño), 6815 (Richardson) y 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214, laboratorio del cangrejo 0072 y Moonstone Boutique 0420. En los robos comunes de tiendas y bancos la clave es aleatoria: busca la nota en el lugar o amenaza a un empleado.',
+      pt: 'As senhas fixas confirmadas são: Kingpin Bowling 0300, Motel La Cascara 6969, Brooks Boatworks 6823, joalherias do Yasmani 1680 (Casa de Empeño), 6815 (Richardson) e 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214 e laboratório do caranguejo 0072. A porta do laboratório da Moonstone Boutique abre com 0420. Nos roubos comuns de loja e banco a senha é sorteada: procure o bilhete no local ou ameace um funcionário.',
+      en: 'The confirmed fixed codes are: Kingpin Bowling 0300, La Cascara Motel 6969, Brooks Boatworks 6823, Yasmani’s jewelry stores 1680 (Casa de Empeño), 6815 (Richardson) and 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214 and the crab lab 0072. The lab door at Moonstone Boutique opens with 0420. In ordinary store and bank robberies the code is random: look for the note on site or threaten a worker.',
+      es: 'Las claves fijas confirmadas son: Kingpin Bowling 0300, Motel La Cascara 6969, Brooks Boatworks 6823, joyerías de Yasmani 1680 (Casa de Empeño), 6815 (Richardson) y 0104 (Donovan Banks), Chatfield Storage 5800, Marbelle Hotel 955214 y laboratorio del cangrejo 0072. La puerta del laboratorio de Moonstone Boutique se abre con 0420. En los robos comunes de tiendas y bancos la clave es aleatoria: busca la nota en el lugar o amenaza a un empleado.',
     }),
   },
   {
@@ -121,6 +122,7 @@ const jsonld = [
   </header>
 
   <main class="miolo senhas" data-senhas>
+    <AtalhosCodigos lang={lang} />
     <section class="texto">
       <p>{L({
         pt: `Esta tabela junta num lugar só as ${nSenhas} senhas de cofre, porta, garagem, notebook e laboratório e os ${nCodigos} códigos de trapaça do modo história que já confirmamos. Cada linha vem de uma dica nossa com fontes, diz onde fica o teclado ou o cofre e leva ao guia da região quando o lugar está no mapa.`,

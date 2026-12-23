@@ -17,11 +17,15 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/", titulo: "Grand Theft Auto 6 review roundup", data: "2026-11-18T09:16:29-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", titulo: "GTA 6 mission list", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "19:29", data: "2026-11-19T07:27:23-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/", titulo: "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It", data: "2026-12-21T12:00:00-03:00" }
+  - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies", titulo: "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3", data: "2026-12-22T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-19T16:56:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Added how many players have finished the story one month after launch, using PSNProfiles and TrueAchievements data reported by GameSpot and Eurogamer." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Published as confirmed: completion times from Kotaku, PC Gamer, GamesRadar+ and IGN (via PC Gamer), plus the GamesRadar+ estimate for story, optional missions and 100%." }
 perguntas:
+  - { p: "How many people have beaten GTA 6?", r: "About 11% of players tracked by trophy sites finished the story in the first month. That leaves out anyone who doesn't use those sites." }
   - { p: "How many hours is GTA 6's story?", r: "Between 45 and 90 hours, based on reviewers who finished it. GamesRadar+ puts the main story at 60 to 80 hours." }
   - { p: "How long does it take to 100% GTA 6?", r: "More than 200 hours, according to the GamesRadar+ estimate for finding every collectible and finishing every activity." }
   - { p: "How many missions are in GTA 6?", r: "The main story has 91 missions across 5 chapters, according to PC Gamer's mission list." }
@@ -65,6 +69,20 @@ For a sense of pacing, MrDalekJD says **Chapter 1** wraps up, with the mission w
 ## Compared to GTA 5
 
 Kotaku points out that GTA 5 takes **32 hours** to rush through the story, per HowLongToBeat, and over **50** with side content. Going by the numbers above, GTA 6 asks for a lot more of your time.
+
+## How many players have finished it
+
+Not many. One month after launch, **about 11%** of the players tracked by trophy sites had finished the story. On PlayStation, according to GameSpot:
+
+| How far they got | Players |
+|---|---|
+| Finished Chapter 3 | 28.2% |
+| Finished Chapter 4 | 13.2% |
+| Finished the story | About 11% |
+
+Around **2,100 people** had the platinum trophy.
+
+Take these numbers with some care. They come from public profiles on two tracking sites, **PSNProfiles** and **TrueAchievements**, not from everyone who bought the game. If you haven't finished Chapter 3 yet, neither have more than 70% of those players.
 
 ## After the credits
 

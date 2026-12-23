@@ -1,6 +1,6 @@
 ---
 titulo: "Senhas dos cofres das joalherias do Yasmani no GTA 6: Casa de Empeño, Richardson e Donovan"
-titulo_seo: "GTA 6: senhas das joalherias do Yasmani (1680, 6815, 0104)"
+titulo_seo: "Senhas das joalherias do GTA 6: 1680, 6815, 0104 e 2532"
 resumo: "Na missão Yasmani's Jewelry Jobs, do capítulo 3, cada joalheria tem um cofre com senha fixa: 1680, 6815 e 0104. Veja onde fica cada cofre, a ordem certa e o que o Yasmani quer."
 categoria: segredos-e-locais
 status: confirmado
@@ -12,12 +12,18 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/", titulo: "GTA 6 Yasmani's Jewelry Jobs Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "EKW the gamer", url: "https://www.youtube.com/watch?v=-eLZbZSZizU", titulo: "GTA 6 Safe Codes: Why Robbery Codes Are Random + 6 Fixed Codes That Work", minuto: "4:33", data: "2026-11-19T21:22:05-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
+  - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=9BV7UVNe6qo&t=45s", titulo: "GTA 6 ICEGEM Robbery! Yasmani's Necklace Job", minuto: "0:45", data: "2026-12-07T12:00:00-03:00" }
+  - { tipo: youtube, canal: "MetaForge", url: "https://www.youtube.com/watch?v=hgChOQeXxTk&t=21s", titulo: "GTA 6 Yasmani's Necklace Job: ICEGEM Safe Code 2532 + Fuego Necklace", minuto: "0:21", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Fullgrain", url: "https://www.youtube.com/watch?v=Q1e1iy3XH1g&t=75s", titulo: "Icegem Diamonds & Watches GTA 6: How to Rob It Undetected (No Alarm, $23K)", minuto: "1:15", data: "2026-12-11T12:00:00-03:00" }
+  - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=YQFrvLqsqPY&t=48s", titulo: "HOW TO ROB ICEGEM DIAMONDS & WATCHES (SAFE CODE, NO POLICE, NO ALARM) in GTA 6", minuto: "0:48", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-25T04:58:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-22T20:38:00-03:00"
 historico:
+  - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a ICEGEM: 2532 no Yasmani's Necklace Job (cartão do trabalho e Notas nos vídeos do GosuNoob e da MetaForge). No roubo livre a senha é sorteada: o Fullgrain achou 8005 e o SimDEX, 8495." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
-  - { data: "2026-11-25T04:58:00-03:00", nota: "Publicada como confirmada: as três senhas estão no passo a passo do PowerPyx e aparecem na tela no vídeo do EKW the gamer." }
+  - { data: "2026-11-25T04:58:00-03:00", nota: "Publicada como confirmada: as três senhas estão no passo a passo do PowerPyx e o EKW the gamer repete os números num cartão, sem mostrar o jogo." }
 perguntas:
+  - { p: "Qual a senha do cofre da ICEGEM no GTA 6?", r: "2532, mas só no Yasmani's Necklace Job. No roubo livre ela é sorteada: ameace a equipe ou leia o bilhete verde na bancada da oficina." }
   - { p: "Qual a senha do cofre da Casa de Empeño no GTA 6?", r: "1680. O cofre fica no escritório pequeno dos fundos, e guarda a corrente de crânio de búfalo que o Yasmani quer." }
   - { p: "Qual a senha do cofre da Richardson Jewelry no GTA 6?", r: "6815. O cofre fica no canto nordeste da sala do meio, e guarda o anel de diamante." }
   - { p: "Qual a senha do cofre da Donovan Banks & Co. no GTA 6?", r: "0104, com o zero na frente. O cofre fica no meio do corredor comprido dos fundos, e guarda o colar de ametista." }
@@ -37,6 +43,17 @@ Isso é diferente dos roubos comuns. Em loja ou banco qualquer, a senha é **sor
 | Donovan Banks & Co. | **0104** | No meio do corredor comprido dos fundos | Colar de ametista |
 
 Na Donovan, digite o **zero da frente**: 0104.
+
+## ICEGEM: 2532, só no trabalho do colar
+
+A **ICEGEM**, no Downtown, é de outro trabalho do Yasmani, o **Yasmani's Necklace Job**. Nele, a senha do cofre é **2532**.
+
+1. Compre a dica na loja do Yasmani. No vídeo da MetaForge ela custa **US$ 5.000**.
+2. Abra o trabalho no mapa: o cartão já mostra **Safe code: 2532**.
+3. O cofre fica no **escritório**, ao lado do arquivo de metal. Dentro está o **Fuego Necklace**.
+4. Leve o colar ao Yasmani. No vídeo da MetaForge ele paga **US$ 35.000**.
+
+**No roubo livre a senha é outra.** Se você assaltar a ICEGEM por conta própria, o número é sorteado: o Fullgrain achou **8005** e o SimDEX, **8495**. Nesse caso, ameace a equipe ou leia o bilhete verde na bancada da oficina.
 
 ## Comece pela Casa de Empeño
 

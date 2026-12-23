@@ -20,7 +20,7 @@ export const CATEGORIAS_EN: Record<Categoria, { slug: string; nome: string; titu
   'easter-eggs': {
     slug: 'easter-eggs',
     nome: 'Easter eggs',
-    titulo: 'GTA 6 Easter Eggs: Every Secret Found So Far',
+    titulo: 'GTA 6 Easter Eggs: Guides to Find Each One',
     descricao: 'Every GTA 6 easter egg found so far: Bigfoot, the radio tower egg, the jet ski dog, the alien lab and more, with the exact location and the video that found it.',
     chamada: 'References, hidden jokes and mysteries in Leonida.',
   },
@@ -66,7 +66,7 @@ export const CATEGORIAS_ES: Record<Categoria, { slug: string; nome: string; titu
   'easter-eggs': {
     slug: 'easter-eggs',
     nome: 'Easter eggs',
-    titulo: 'Easter eggs de GTA 6: todos los secretos encontrados',
+    titulo: 'Easter eggs de GTA 6: guías para encontrar cada uno',
     descricao: 'Todos los easter eggs de GTA 6 encontrados hasta ahora: Bigfoot, la torre de radio, el laboratorio alienígena y más, con la ubicación exacta y el video que lo encontró.',
     chamada: 'Referencias, bromas escondidas y misterios en Leonida.',
   },
