@@ -8,9 +8,14 @@ assunto: gta-6
 fontes:
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T18:01:23-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/why-is-there-no-postgame-in-gta-6/", titulo: "Why Is There No Postgame in GTA 6? Reasons Explained", data: "2026-12-23T07:37:41-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-ending-explained-rockstar-games/", titulo: "GTA 6's Ending Officially Explained By Rockstar Games", data: "2026-12-23T17:00:18-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/", titulo: "Rockstar reveals why GTA 6 players are stuck with the “worst” safe house after finishing the story", data: "2026-12-23T17:57:46-03:00" }
 publicado_em: "2026-12-23T12:11:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-23T19:33:00-03:00"
+historico:
+  - { data: "2026-12-23T19:33:00-03:00", nota: "Entraram outros dois pontos da mesma entrevista: por que o jogo não explica o melhor final e a ideia por trás da casa mais luxuosa (Screen Rant e Dexerto)." }
 perguntas:
+  - { p: "Por que o GTA 6 não avisa como fazer o melhor final?", r: "Porque a Rockstar quis assim. Segundo o Screen Rant, Rob Nelson disse à VGC que queria o jogador em dúvida na hora da decisão." }
   - { p: "Por que o GTA 6 não tem pós-jogo?", r: "Porque o jogo tem finais diferentes e, segundo Rob Nelson, não fazia sentido Jason e Lucia seguirem no crime depois do fim da história." }
   - { p: "Dá para continuar jogando o GTA 6 depois de zerar?", r: "Dá. O jogo volta para antes da última missão, com o mapa aberto, e você pode refazer o final quando quiser." }
 ---
@@ -28,6 +33,12 @@ Quando os créditos acabam, o jogo devolve Jason e Lucia ao momento logo antes d
 - **A história dos dois.** Para ele, não fazia sentido o casal seguir no crime depois da conclusão. A trama precisava de um fim.
 
 A referência boa foi Red Dead, em que a despedida dos personagens tem mais peso.
+
+## O jogo esconde o melhor final de propósito
+
+Outro trecho da entrevista, destacado pelo Screen Rant nesta quarta, dia 23, responde a uma reclamação comum: ninguém avisa como chegar ao melhor final. Isso foi escolha. O jogo deixa claro que juntar dinheiro importa, mas Nelson queria o jogador em dúvida na hora da decisão. Para ele, "a mágica está em não saber".
+
+Ele também falou da casa mais luxuosa do jogo, que parte dos fãs chama de a pior por ser grande demais e ruim de andar. A ideia era virar do avesso a fantasia de poder da série: você tem tudo o que um jogador de GTA quer, menos o que o casal quer. O Dexerto conta que jogadores pedem para dormir em outros lugares e que, por enquanto, nada mudou.
 
 ## Isso quer dizer que vem DLC?
 

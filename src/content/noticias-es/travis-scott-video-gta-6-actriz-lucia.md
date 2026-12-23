@@ -11,10 +11,13 @@ fontes:
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html", titulo: "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans", data: "2026-12-23T08:43:00-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
   - { tipo: site, canal: "NME", url: "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830", titulo: "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Sh*t Down' music video", data: "2026-12-23T13:41:52-03:00" }
-  - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T14:36:27-03:00" }
+  - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T17:00:07-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/", titulo: "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez", data: "2026-12-23T17:38:55-03:00" }
+  - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video", titulo: "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video", data: "2026-12-23T17:40:43-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T17:12:00-03:00"
+atualizado_em: "2026-12-23T19:33:00-03:00"
 historico:
+  - { data: "2026-12-23T19:33:00-03:00", nota: "Corrección: habíamos dicho que el juego no aparece. Aparece unos dos segundos, en una TV, según RockstarINTEL. Sumamos los guiños a GTA 6, la dirección y el lugar de filmación (RockstarINTEL e IGN)." }
   - { data: "2026-12-23T17:12:00-03:00", nota: "El video se estrenó a las 14:00 de Ciudad de México en el canal oficial de Travis Scott. Actualizamos el texto con lo que muestra." }
   - { data: "2026-12-23T16:46:00-03:00", nota: "El estreno apareció en el canal oficial del cantante en YouTube, para hoy a las 14:00 de Ciudad de México." }
 perguntas:
@@ -33,13 +36,26 @@ Dura **5 minutos y 22 segundos** y parece una película de crimen:
 - Luego aparecen un taller, dinero contado en la mesa, armas y patrullas de noche. Una de las escenas de ella imita una cámara de seguridad de tienda.
 - Al final un auto explota y los dos miran a la cámara.
 
-Son actores reales todo el tiempo: en los cuadros que revisamos no hay imágenes del juego. El video tiene violencia y sangre.
+Casi todo es con actores reales. La excepción es breve: cerca del minuto 2:34, una TV en un cuarto oscuro muestra un juego durante unos dos segundos, con un PS5 al lado. No se alcanza a leer nada en la pantalla, pero RockstarINTEL cuenta que es la gente del cantante jugando GTA 6. El video tiene violencia y sangre.
+
+## Lo que viene del juego
+
+RockstarINTEL encontró varios guiños:
+
+- El **vestido dorado** de lentejuelas que ella usa es el que Lucia lleva en el capítulo 1. IGN también lo notó.
+- La ropa y el peinado de una escena recuerdan la misión en la que suena la canción.
+- Una voz de radio saluda a Vice City mientras pasan autos de lujo y un helicóptero.
+- Hay hasta un caimán en un jardín.
+
+El sitio agrega que todo se filmó en Miami, con dirección de Gabriel Moses.
 
 El adelanto, de unos 70 segundos, ya pasaba de 1,5 millones de "me gusta", según la BBC, y en él el cantante llama "Lu" a la actriz.
 
 ## ¿Hace de Jason?
 
-Eso parece, según Notebookcheck, y en Reddit no faltaron las bromas: parte de los fans prefería ver a Dylan Rourke, el actor de Jason en el juego. **Ni el cantante ni la actriz explicaron los papeles.** GTA BOOM señala que el texto de Manni L. Perez no dice si aparece como Lucia o como ella misma.
+Eso parece, según Notebookcheck, y en Reddit no faltaron las bromas: parte de los fans prefería ver a Dylan Rourke, el actor de Jason en el juego. Rourke no aparece en el video, dice RockstarINTEL.
+
+Sobre ella hay menos dudas: IGN y RockstarINTEL tratan al personaje como la **propia Lucia**, en carne y hueso. Aun así, **no encontramos al cantante ni a la actriz explicando los papeles**.
 
 ## ¿Participó Rockstar?
 
