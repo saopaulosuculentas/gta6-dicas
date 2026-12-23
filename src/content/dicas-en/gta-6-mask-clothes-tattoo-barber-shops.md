@@ -90,7 +90,7 @@ Three style shops come with the Ultimate Edition and unlock in Chapter 1, accord
 | Shop | What it sells | Where |
 |---|---|---|
 | Stock 305 | Streetwear | Stockyard, Vice City. Index: Style > Casual & Street |
-| Electric Fang Tattoo Parlor | 50+ tattoos by the art collective FAILE | Stockyard, Vice City. Index: Style > Tattoos |
+| Electric Fang Tattoo Parlor | 50+ tattoos by the art collective FAILE and [a secret one](../gta-6-electric-fang-arcade-secret-tattoo/) | Stockyard, Vice City. Index: Style > Tattoos |
 | Sara's Unisex Salon | Hair, beards, makeup and nails | Hamlet. Index: Style > Hair & Beauty |
 
 Outside those, the regular shops in the same tab sell similar clothes and cuts, each with a few exclusives. The full bonus list is in [Ultimate Edition bonuses](../gta-6-ultimate-edition-bonuses/).

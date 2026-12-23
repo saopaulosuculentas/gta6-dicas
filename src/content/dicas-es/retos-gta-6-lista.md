@@ -152,7 +152,7 @@ Una guarida de pandilla resuelve casi todo. IAMLEGEND091 usa el motel La Cascara
 | **Big Fish** | Pesca un pez de 9 kg (20 libras) o más |
 | **Marksman** | Gana medalla en los dos campos de tiro en un día |
 | **Catch of the Day** | Pesca 3 peces con cada tipo de señuelo en un día |
-| **Zoologist** | Estudia 20 especies |
+| **Zoologist** | Estudia 20 especies ([en el zoológico](../zoologico-gta-6-donde-esta-animales/) es más rápido) |
 | **Angler** | Pesca 4 especies en 6 minutos |
 | **Pro Marksman** | Gana oro en Master en 3 pruebas de tiro seguidas |
 | **Hunting Spree** | Mata un jabalí, una cascabel y una pantera en 15 minutos, sin herirte |
@@ -166,7 +166,7 @@ Los pedidos de pesca de Cal llevan a Big Fish y a Angler. Los 8 objetivos del ú
 | Reto | Qué hacer |
 | --- | --- |
 | **Vehicle Discovery** | Descubre 6 vehículos |
-| **Wheelie** | Mantén un caballito 0.4 km |
+| **Wheelie** | Mantén un caballito 0.4 km ([cómo hacerlo](../como-hacer-caballito-moto-gta-6/)) |
 | **Winning Streak** | Gana 3 carreras: una con muscle, una con deportivo y una con súper |
 | **Throttled** | Mantente por encima de 161 km/h durante 3.2 km |
 | **Drawbridge Jump** | Salta más de 31 m en un puente levadizo 3 veces, con el mismo vehículo |

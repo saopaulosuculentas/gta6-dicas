@@ -41,9 +41,13 @@ fontes:
   - { tipo: youtube, canal: "Jun Guides", url: "https://www.youtube.com/watch?v=n5soDOSSiFE", titulo: "GTA 6 Peewees Grand Prize Puzzle Solution (+Calorie Maxxing T-Shirt & Cap)", minuto: "1:26", data: "2026-11-22T12:16:21-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Added the Backrooms, the Stranger Things cave and the secret Electric Fang tattoo, each with its own page." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Red Dead reference list." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed for Bonnie and Clyde and the furry mission: now PowerPyx and Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "The three krakens are now confirmed (MrDalekJD, ZacCoxTV and Gator Keys) and have their own page, along with the sunken helicopter near Key Lento." }
@@ -170,6 +174,9 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Max weight Jason.** Eat plenty of fast food and skip the gym and Jason hits his heaviest, while Lucia changes much less. See [the hair and weight system](../gta-6-hair-growth-weight-system/).
 - **The flag on Mount Kalaga.** Take the US flag from a runner on the trails and plant it at the cliff edge on top of the mountain for a fireworks show. Confirmed: MrDalekJD and PlayStationGrenade. See [GTA 6 flag easter egg](../gta-6-american-flag-mount-kalaga-fireworks-easter-egg/).
 - **The cornered furry.** At night in Crosstown, the police surround a man in a fox costume. Save him and earn the Furry DW-9. Confirmed: LunarGaming, MrDalekJD and PowerPyx. See [GTA 6 furry mission](../gta-6-no-paws-clause-furry-rescue-mission/).
+- **The Backrooms.** A mushroom hidden in a container at Rushwood Logging drops you into a maze of rooms and a jumping course. See [where the Backrooms are and how to get out](../gta-6-backrooms-mushroom-trip-location/).
+- **The Stranger Things cave.** Next to a train tunnel, an opening in the rock hides a child's bicycle and a flickering light. See [the Stranger Things cave](../gta-6-stranger-things-cave-location/).
+- **The arcade tattoo.** Use the arcade machine at Electric Fang at night and the studio unlocks a secret tattoo (Ultimate Edition only). See [how to unlock it](../gta-6-electric-fang-arcade-secret-tattoo/).
 - **The gnome village.** On a lonely dirt road in southwest Lummox, a twig archway leads to a village of tiny gnome houses built into tree trunks, with painted rocks and mushrooms. At night the little doors light up and switch off as you walk close. You can scan it with WAiNK. Arekkz Gaming suggests going at night and looking for a burning house down the road (14:52); MrDalekJD places it southeast of Grayson at a hairpin bend and says the scanned address is Fairy Lane (31:28). Confirmed: Arekkz Gaming and MrDalekJD.
 
 Cheats have their own list: [all GTA 6 cheats](../all-gta-6-cheats-list/).

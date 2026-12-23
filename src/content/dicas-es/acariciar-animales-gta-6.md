@@ -62,6 +62,8 @@ En el menú, cada animal tiene una ficha con las veces que lo elogiaste, acarici
 - **Argula, el perro de Shirley:** la vecina de Jason. Acariciarlo cuenta como **buena acción** y puede subir tu barra de foco, según tu perfil criminal.
 - **El caimán** de la venta de garaje.
 
+Para ver tigres, monos y guacamayos de cerca, ve al [zoológico de GTA 6](../zoologico-gta-6-donde-esta-animales/). Ahí solo se mira y se estudia.
+
 Hay más formas de subirlo en [cómo aumentar el foco](../como-aumentar-el-foco-gta-6/). Si te gustan los perros con historia, busca al [perro del jet ski](../perro-jet-ski-isla-de-los-perros-gta-6/). Y para los salvajes, mira [pesca y caza](../pesca-y-caza-gta-6/).
 
 **Un consejo para quedar bien con Lucia:** GamesRadar+ sugiere comprar comida en el Mini Mart **antes de recogerla de la cárcel**. De paso conoces al gato. Más en [la relación de Jason y Lucia](../relacion-jason-y-lucia-gta-6/).

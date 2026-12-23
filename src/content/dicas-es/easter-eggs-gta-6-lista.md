@@ -41,9 +41,13 @@ fontes:
   - { tipo: youtube, canal: "Jun Guides", url: "https://www.youtube.com/watch?v=n5soDOSSiFE", titulo: "GTA 6 Peewees Grand Prize Puzzle Solution (+Calorie Maxxing T-Shirt & Cap)", minuto: "1:26", data: "2026-11-22T12:16:21-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Se agregaron los Backrooms, la cueva de Stranger Things y el tatuaje secreto de Electric Fang, cada uno con su página." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la lista de referencias de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas en Bonnie y Clyde y en la misión del furry: ahora con PowerPyx y Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "Los tres kraken quedaron confirmados (MrDalekJD, ZacCoxTV y Gator Keys) y tienen página propia, junto con el helicóptero hundido cerca de Key Lento." }
@@ -170,6 +174,9 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **Jason con peso máximo.** Come mucha comida rápida y no vayas al gimnasio, y Jason llega a su peso máximo, mientras que Lucia cambia mucho menos. Mira el sistema de cabello y peso.
 - **La bandera en el Mount Kalaga.** Quítale la bandera de EE. UU. a un corredor en los senderos y clávala en el borde del acantilado, en la cima: empieza un show de fuegos artificiales. Confirmado: MrDalekJD y PlayStationGrenade. Mira [el easter egg de la bandera](../easter-egg-bandera-monte-kalaga-fuegos-gta-6/).
 - **El furry acorralado.** De noche, en Crosstown, la policía rodea a un hombre disfrazado de zorro. Sálvalo y gana la Furry DW-9. Confirmado: LunarGaming, MrDalekJD y PowerPyx. Mira [la misión secreta del furry](../mision-secreta-furry-no-paws-clause-gta-6/).
+- **Los Backrooms.** Un hongo escondido en un contenedor de Rushwood Logging te lleva a un laberinto de salas y a una prueba de saltos. Mira [dónde están los Backrooms y cómo salir](../backrooms-gta-6-ubicacion-como-salir/).
+- **La cueva de Stranger Things.** Junto a un túnel de tren, una grieta en la roca guarda una bicicleta de niño y una luz que parpadea. Mira [la cueva de Stranger Things](../cueva-stranger-things-gta-6-ubicacion/).
+- **El tatuaje de la maquinita.** De noche, usa la máquina de Electric Fang y el estudio desbloquea un tatuaje secreto (solo en la edición Ultimate). Mira [cómo desbloquearlo](../tatuaje-secreto-electric-fang-gta-6/).
 - **La aldea de los gnomos.** En un camino de tierra aislado, en el suroeste de Lummox, un arco de ramas lleva a una aldea de casitas de gnomo en los troncos, con piedras pintadas y hongos. De noche las puertitas se encienden y se apagan cuando te acercas. Se puede escanear con WAiNK. Arekkz Gaming recomienda ir de noche y buscar una casa en llamas en el camino (14:52); MrDalekJD la ubica al sureste de Grayson, en una curva cerrada, y dice que la dirección escaneada es Fairy Lane (31:28). Confirmado: Arekkz Gaming y MrDalekJD.
 
 Varios de estos secretos mejoran a tu personaje: mira [cómo aumentar la vida, la resistencia y el foco](../aumentar-vida-resistencia-foco-gta-6/). Los trucos tienen su propia lista: [todos los trucos de GTA 6](../trucos-gta-6-lista-completa/).

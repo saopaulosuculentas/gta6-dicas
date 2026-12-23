@@ -38,9 +38,29 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-throwback-standout-vehicle-locations/", titulo: "GTA 6 Throwback Standout Vehicle Locations", data: "2026-12-12T00:19:39-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-topper-standout-vehicle-locations/", titulo: "GTA 6 Topper Standout Vehicle Locations", data: "2026-12-12T00:24:35-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/", titulo: "GTA 6 Ultra-Luxe Standout Vehicle Locations", data: "2026-12-12T00:35:29-03:00" }
+  - { tipo: youtube, canal: "Abseedy", url: "https://www.youtube.com/watch?v=Bi0JKopKz9g", titulo: "Ripped & Shredded 1/13 - Anarchist Dominator - [Standout Vehicles] - GTA 6", minuto: "0:13", data: "2026-11-22T07:10:40-03:00" }
+  - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=JTYg7NvIexQ", titulo: "GTA 6 - Cultist Nightblade - Standout Vehicle Location (Chopper 2/7)", minuto: "0:10", data: "2026-11-26T05:54:13-03:00" }
+  - { tipo: youtube, canal: "LethalLeslie", url: "https://www.youtube.com/watch?v=iv7LoRUGDTw", titulo: "Where to Find the Buckingham Diamond Jubilee in GTA 6 - Standout Vehicle - Ultra-Luxe", minuto: "0:17", data: "2026-12-18T15:50:57-03:00" }
+  - { tipo: youtube, canal: "Abseedy", url: "https://www.youtube.com/watch?v=Yo5lkl4EhT4", titulo: "Swamp Style 5/10 - Gator Shack Bison - [Standout Vehicles] - GTA 6", minuto: "0:18", data: "2026-11-22T09:32:09-03:00" }
+  - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=R1CfWU1Dn5o", titulo: "GTA 6 - Murica Dominator - Standout Vehicle Location (Stock Car 1/7)", minuto: "0:10", data: "2026-11-28T03:49:20-03:00" }
+  - { tipo: youtube, canal: "Abseedy", url: "https://www.youtube.com/watch?v=VYtLxqWNi5U", titulo: "Stock Car 1/7 - Murica Dominator - [Standout Vehicles] - GTA 6", minuto: "0:11", data: "2026-11-28T23:55:16-03:00" }
+  - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=7zORFFiYa0Y", titulo: "GTA 6 - Pink Licorice Astron - Standout Vehicle Location (Girlypop 11/16)", minuto: "0:11", data: "2026-12-04T06:59:48-03:00" }
+  - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=PYHzwdoAf8c", titulo: "GTA 6 - Venomous Marshall - Standout Vehicle Location (Mudder 5/6)", minuto: "0:11", data: "2026-11-27T07:48:50-03:00" }
+  - { tipo: youtube, canal: "LethalLeslie", url: "https://www.youtube.com/watch?v=XXSRIfTvX0Y", titulo: "Where to Find the Vapid Venomous Marshall in GTA 6 - Standout Vehicle - mudder Monster Truck", minuto: "0:10", data: "2026-12-11T01:01:25-03:00" }
+  - { tipo: youtube, canal: "Abseedy", url: "https://www.youtube.com/watch?v=0113vdAPxnc", titulo: "Race Bikes 11/11 - Tropical Manchez - [Standout Vehicles] - GTA 6", minuto: "0:14", data: "2026-11-30T04:13:56-03:00" }
+  - { tipo: youtube, canal: "Abseedy", url: "https://www.youtube.com/watch?v=gBuFrlfiUMk", titulo: "Fine Art 2/17 - Circles of Hell Youga - [Standout Vehicles] - GTA 6", minuto: "0:14", data: "2026-11-26T23:51:54-03:00" }
+  - { tipo: youtube, canal: "How To Gaming", url: "https://www.youtube.com/watch?v=kOHLAq4drms", titulo: "GTA 6 Dinka Donk Verus Location | Vehicle Location Guide", minuto: "1:03", data: "2026-12-14T03:44:41-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=hqTKTT9b8Eg", titulo: "GTA 6 - Dogfight FCR Unique Retro Vehicle Location", minuto: "0:09", data: "2026-12-09T01:00:32-03:00" }
+  - { tipo: youtube, canal: "Gamified", url: "https://www.youtube.com/watch?v=lX_qvCZYAnM", titulo: "GTA 6: How to Get Sal's Chino | Injured Man Location & Rewards", minuto: "0:30", data: "2026-12-03T15:36:03-03:00" }
+  - { tipo: youtube, canal: "Gamer Guru", url: "https://www.youtube.com/watch?v=iqMFQCs3iUI", titulo: "GTA 6 - How To Get The Pfister Gentrifier Comet (Ultra-Luxe Standout Car)", minuto: "0:05", data: "2026-12-02T13:07:53-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=-ntPypP0NRE", titulo: "GTA 6 - How To Get The Pfister Gentrifier Comet (Yellow Comet S2 Easter Egg)", minuto: "0:05", data: "2026-12-16T03:00:25-03:00" }
+  - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=qwB_HXARLiE", titulo: "GTA 6 - Seashell Boomazoom - Standout Vehicle Location (Girlypop 14/16)", minuto: "0:09", data: "2026-12-04T07:01:33-03:00" }
+  - { tipo: youtube, canal: "Gamer Guru", url: "https://www.youtube.com/watch?v=3s4hOsaPFhw", titulo: "GTA 6 - How To Get The Maibatsu Memorial Sanchez (HOA Killer Bike)", minuto: "2:29", data: "2026-12-02T08:51:31-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=0J1LcHfeyr4", titulo: "GTA 6 Dundreary Beast Chino Location, Evergreen Cabin Mystery Code, Tallaloko Knife & Standout Car", minuto: "0:04", data: "2026-12-01T09:05:56-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Checked the flagged vehicles on video: 16 of them were seen in place on screen. The Murica Dominator moved to Ambrosia Raceway, the Donk Verus name was fixed, and we added steps for the Gentrifier Comet and a heads-up on the Crushed Velvet Double-T." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Published as confirmed: the list cross-checks PowerPyx's 25 collection pages against AlcastHQ's list and Dexerto's map. The last two both repeat the in-game description, so they do not count as two sources. Entries that only one list places, or where they disagree, carry note 1 or 2." }
 checklist: true
 perguntas:
@@ -121,7 +141,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Monarch Avarus** | Belville (Leonard) | Gang hideout: The Thirsty Wolf, in the shed |
-| **Cultist Nightblade** | Balsero (Vice-Dale) | Behind a red garage door (note 1) |
+| **Cultist Nightblade** | Balsero (Vice-Dale) | Warehouse with a red garage door |
 | **Emerald Zombie Bobber** | Grayson (Lummox) | Behind a house, near the cliff |
 | **Final Chapter Avarus** | Ambrosia (Kelly) | Outside a house, up north |
 | **Hellraiser Avarus** | Millport (Lummox) | Next to Jacob's Tavern |
@@ -180,7 +200,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Ahol Blista** | Salton (Vice-Dale) | Reward for all 112 Ahol street art pieces ([guide](../gta-6-ahol-street-art-locations/)) |
-| **Circles of Hell Youga** | Port Gellhorn (Kelly) | With the Satanists, at night, after their quest (note 2) |
+| **Circles of Hell Youga** | Port Gellhorn (Kelly) | With the Satanists, at night, after their quest |
 | **Dot Matrix Dibnah** | Vespucci Island (Vice-Dale) | Yacht behind a mansion, up north |
 | **Elven Queen Youga** | South Kelly County | Wall with a rainbow and UFO, near the raceway |
 | **Acid Youga** | South Kelly County | Outside a house, by the river |
@@ -211,10 +231,10 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Ocean Pearl CB69** | Tequesta (Vice-Dale) | Pink yacht at the docks, to the east |
 | **Party Girl Penumbra** | Capri (Mariana) | Hotel parking lot |
 | **Pink Champagne Caddy** | Waning Sands (Leonard) | Street parking, down south |
-| **Pink Licorice Astron** | Vespucci Island (Vice-Dale) | Mansion garage, next to the Bubblegum Growler (note 1) |
+| **Pink Licorice Astron** | Vespucci Island (Vice-Dale) | Mansion garage, next to the Bubblegum Growler |
 | **Princess Jubilee** | Catalan Island (Vice-Dale) | Mansion garage: break the door open |
 | **Pussycat Mammatus** | Grassrivers (Mariana) | Hangar, south of the airstrip |
-| **Seashell Boomazoom** | Waxman Island (Vice-Dale) | Wildland Zoo entrance (note 2) |
+| **Seashell Boomazoom** | Waxman Island (Vice-Dale) | Inside the [Wildland Zoo](../gta-6-zoo-location-animals/), past the entrance, by the gift shop |
 | **She's All That Blista** | Port Gellhorn (Kelly) | Outside the She's All That store |
 | **Vanessa's Growler** | La Perle (Vice-Dale) | Del Rio Boulevard garage. **Chapter 3 only** |
 
@@ -257,7 +277,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Cellerica Caddy** | Belville (Leonard) | Andy's Peach! mission |
 | **Donk Boomazoom** | Vinewood Beach (Leonard) | House entrance |
 | **Donk Caddy** | Vinewood Beach (Leonard) | Roadside, in Dwindle Wood |
-| **Donk Versus** | Rockridge (Vice-Dale) | Yellow container (note 2) |
+| **Donk Verus** | Rockridge (Vice-Dale) | Orange SCOOP container in the junkyard by the water |
 | **DIY Chavos** | La Perle (Vice-Dale) | Lot outside Tyrone's building |
 | **Erotic Journey** | Watson Bay (Mariana) | RV park to the east, flamingo on the roof |
 | **Flamingo Bobcat** | Belpoint (Mariana) | Beach at the south of the island |
@@ -332,11 +352,11 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Burnished Alvino** | Starfish Island (Vice-Dale) | Open garage, left of the mansion |
-| **Crushed Velvet Double-T** | Stockyard (Vice-Dale) | Near Sound4Sound (note 2) |
+| **Crushed Velvet Double-T** | Stockyard (Vice-Dale) | Alley near Sound4Sound (note 1) |
 | **Emilio's Lectro** | Rockridge (Vice-Dale) | Garage behind the gas station, red door |
 | **Highwayman Sanchez** | Story or reward | Billy's 2nd mission |
 | **KD's SFB 1000** | La Perle (Vice-Dale) | Reward for Dre'Quan's missions, in Chapter 4 |
-| **Memorial Sanchez** | Waning Sands (Leonard) | Karen's house, at Lake Bonner ([guide](../gta-6-killer-karen-hoa-serial-killer/)) (note 2) |
+| **Memorial Sanchez** | Waning Sands (Leonard) | Karen's house, at Lake Bonner ([guide](../gta-6-killer-karen-hoa-serial-killer/)) |
 | **Pacific Manchez** | South Kelly County | Gas station garage |
 | **Pharaoh Sanchez** | Wild Hog Point (Kelly) | Behind a house, south of the airstrip |
 | **Royal Sanchez** | North Mariana County | Yellow container, at a ruined house |
@@ -348,9 +368,9 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Applesauce Bobcat** | Manifest Canyon (Kelly) | Code-locked garage at Red Apple Orchard ([guide](../gta-6-red-apple-orchard-garage-code/)) |
-| **Beast Chino** | Lake Tallaloko (Lummox) | Luxury lake resort (note 2) |
+| **Beast Chino** | Lake Tallaloko (Lummox) | Luxury lake resort |
 | **Class Act Comet** | Starfish Island (Vice-Dale) | Side of a mansion |
-| **Dogfight FCR** | VCIA (Vice-Dale) | Flight school (note 2) |
+| **Dogfight FCR** | VCIA (Vice-Dale) | Garage number 2 of a warehouse, east of the airport |
 | **Grady's Slamvan** | Moreau (Lummox) | Behind Grady's General Store |
 | **Holdout Sungrazer** | Ambrosia (Kelly) | Small white garage |
 | **Kyle's Mallard** | Frogswater (Kelly) | Kyle's 1st mission |
@@ -360,7 +380,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Oubliette Coquette** | La Perle (Vice-Dale) | Yellow container, in a parking lot |
 | **Peacock Sovereign** | Grassrivers (Mariana) | Garage behind a convenience store |
 | **Raul's Coquette Classic** | Ocean Beach (Vice-Dale) | Raul's hideout (Chapter 3) or the marina |
-| **Sal's Chino** | Port Gellhorn (Kelly) | Gift from Sal after helping him against the Kolts (note 2) |
+| **Sal's Chino** | Port Gellhorn (Kelly) | Gift from Sal: help the wounded man and drive him home |
 | **Silver Bullet Mallard** | Wild Hog Point (Kelly) | Hangar, daytime only |
 | **Spiderweb Coquette** | Key Lento (Mariana) | Code-locked garage, party house ([guide](../gta-6-spiderweb-coquette-garage-code-092319/)) |
 | **Springtime Sungrazer** | Capri (Mariana) | Street, outside an antique store |
@@ -372,7 +392,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 
 | Vehicle | Area | Where it is |
 |---|---|---|
-| **Anarchist Dominator** | Crosstown (Vice-Dale) | Rooftop of a multi-level parking garage (note 1) |
+| **Anarchist Dominator** | Crosstown (Vice-Dale) | Rooftop of a multi-level parking garage |
 | **Blazin' Phoenix** | Story or reward | Reward for Cal's fishing challenges |
 | **Bloodbath Phoenix** | Salton (Vice-Dale) | Gang hideout: Slator Towing Inc |
 | **Bullion Gauntlet** | Millport (Lummox) | Yellow container, below a red one |
@@ -390,7 +410,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 
 | Vehicle | Area | Where it is |
 |---|---|---|
-| **Murica Dominator** | Port Vice City (Vice-Dale) | Yellow container at the port (note 1) |
+| **Murica Dominator** | Ambrosia (Kelly) | Outside Ambrosia Raceway (note 1) |
 | **Battler Picador** | South Kelly County | Small garage with a green door |
 | **Blue Drake Penumbra** | Ambrosia (Kelly) | South entrance of Ambrosia Raceway |
 | **Burning Cypher** | Port Gellhorn (Kelly) | Yellow container, down south, by the highway |
@@ -428,7 +448,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Bogskimmer Sea Sparrow** | Buckskin Swamp (Kelly) | Helicopter in the swamp, to the southwest |
 | **Camo Caddy** | Buckskin Swamp (Kelly) | Next to a hut, to the northeast |
 | **Dr Sheehan's Airboat** | Pelican Valley (Mariana) | Research outpost dock |
-| **Gator Shack Bison** | Big Pine (Mariana) | Gator Shack restaurant (note 1) |
+| **Gator Shack Bison** | Big Pine (Mariana) | Gator Shack restaurant, next to the gun store |
 | **Kowaachobee Airboat** | Buckskin Swamp (Kelly) | Meditation platform, up north |
 | **Naughty Boy Airboat** | Buckskin Swamp (Kelly) | Wooden dock, middle of the swamp |
 | **Spec Ops Boomazoom** | Manifest Canyon (Kelly) | Lot by the trail restrooms |
@@ -466,12 +486,12 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Avalanche Supervolito** | Tequesta (Vice-Dale) | Roof of Neo Paloma Apartments |
 | **Cellerica Shamal** | Belville (Leonard) | Up north, after Andy's missions |
 | **Dante's Vitello** | Starfish Island (Vice-Dale) | Dante Fresh's garage |
-| **Diamond Jubilee** | Capri (Mariana) | Garage, side door (note 1) |
+| **Diamond Jubilee** | Capri (Mariana) | Garage, side door |
 | **Dolce Vita RSX** | Vespucci Island (Vice-Dale) | Mansion garage, open |
 | **Dragonfly Volatus** | Downtown (Vice-Dale) | New Quay Plaza helipad |
 | **Dragon Gate Furia** | Washington Beach (Vice-Dale) | Y Hotel entrance, in **Chapter 4** ([guide](../gta-6-piccia-furia-location/)) |
 | **Fatstaks Dubsta** | Starfish Island (Vice-Dale) | Outside a mansion |
-| **Gentrifier Comet** | Salton (Vice-Dale) | Outside a motel (note 2) |
+| **Gentrifier Comet** | Salton (Vice-Dale) | Outside a motel, after two steps (note 1) |
 | **Honeycomb Emerus** | Crosstown (Vice-Dale) | Dolos Exotic Car Rental, beside the tent |
 | **Mosaic Dibnah** | Dalton Island (Vice-Dale) | Yacht at a dock, down south |
 | **Purple Drank Emerus** | Waxman Island (Vice-Dale) | Gang hideout: Chatfield Storage & Logistics |
@@ -480,24 +500,24 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Typhoon Squalo** | Ultimate Edition | Ultimate Edition only: Washington Beach, in Chapter 4 |
 | **Preziosa Cheetah** | Ultimate Edition | Ultimate Edition only: garage under Giorgio's penthouse |
 
-## Note 1: where the lists disagree
+## Note 1: five that need a heads-up
 
-Try the spot in the table first, then the second one. The first is where PowerPyx found it. The second comes from AlcastHQ and Dexerto, which repeat the in-game description. For the Gator Shack Bison it is the other way around.
+For four vehicles, the in-game description names another area: **Anarchist Dominator** (Balsero), **Cultist Nightblade** (Salton), **Diamond Jubilee** (Leaf Links) and **Pink Licorice Astron** (Belville). Videos show all four where the table says, so go with the table.
 
-- **Anarchist Dominator:** Crosstown or Balsero.
-- **Cultist Nightblade:** Balsero or Salton.
-- **Diamond Jubilee:** Capri or Leaf Links.
-- **Gator Shack Bison:** the Gator Shack restaurant or, per PowerPyx, outside the Ammu-Nation in Tola Bay.
-- **Murica Dominator:** a container at the port or Ambrosia Raceway.
-- **Pink Licorice Astron:** Vespucci Island or Belville. AlcastHQ's own map also puts it in Vice City, so start with the island.
-- **Venomous Marshall:** Boone Speedway or a barn at Mount Kalaga.
-- **Tropical Manchez:** PowerPyx gives a location without calling it an Ultimate vehicle. AlcastHQ and Dexerto both say it is one.
+Read these five before you go:
 
-## Note 2: placed by a single list
+- **Venomous Marshall:** there are two. One sits outside **Boone Speedway**, and LethalLeslie couldn't get into it, though it still counted for the collection. The other is in a **barn at Mount Kalaga**, in Lummox: that's the one Trophy Tom shows. If you want to drive it, try the barn.
+- **Murica Dominator:** Trophy Tom and Abseedy both found it at **Ambrosia Raceway**. PowerPyx shows it in a yellow container at Port Vice City. Try the track first.
+- **Gentrifier Comet:** it only shows up after a short story, from **Chapter 3** on.
+  1. Climb the tallest **radio tower** and throw the Easter egg you find at the top ([tower guide](../gta-6-radio-tower-easter-egg/)). It hits a realtor's car.
+  2. Destroy the **Kitty Litter lab** at the Salton motel.
+  3. **Sleep** and go back to the motel. The realtor is there with the yellow Comet.
+- **Crushed Velvet Double-T:** its spot is an alley near Sound4Sound, in Stockyard. In December, players reported that it **wasn't showing up there normally**. If you can't find it, try again after a game update.
+- **Tropical Manchez:** AlcastHQ and Dexerto call it an Ultimate Edition vehicle. PowerPyx shows the spot without mentioning that.
 
-Treat these as leads rather than facts: Circles of Hell Youga, Donk Versus, Crushed Velvet Double-T, Beast Chino, Dogfight FCR, Sal's Chino, Gentrifier Comet, Seashell Boomazoom and Memorial Sanchez.
+## Note 2: the two from Papa Audacity
 
-The two **Audacity** vehicles (Sanchez and Sandking) do come from Papa Audacity's missions on both lists. Only PowerPyx says which mission gives which.
+The **Audacity Sanchez** and **Audacity Sandking** come from Papa Audacity's missions on both lists. Only PowerPyx says which mission gives which, so treat that part as a lead.
 
 ## Where to start
 

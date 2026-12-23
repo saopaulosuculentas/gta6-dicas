@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "The mushroom container is orange with white doors, as seen on video. The text said yellow. Added a link to the Backrooms guide." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Now confirmed: Shacknews and Dexerto list the same five boosts, including the strawberry and the sewer, and Shacknews also has the iguana bet. Those used to rest on one channel each. The table now includes Project Rumba and the shooting ranges." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Still unverified as a whole: the mushroom, Project Rumba and Mill Station boosts have two sources, but the strawberry, sewer and iguana bet boosts each come from a single channel." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Added the Mill Station Radar Base lab, which gives max health plus the Boomer grenade launcher and a Super 400 shotgun (Arekkz Gaming and MrDalekJD), and the iguana bet for max focus (MrDalekJD report)." }
@@ -85,9 +87,9 @@ The rest of this story is in [the Red Hulk](../gta-6-red-hulk/).
 
 ## 4. Mushroom parkour: max stamina
 
-It's at **Rushwood Logging**, a logging site by **Lake Talaloco** in the north of the map, according to IGN:
+It's at **Rushwood Logging**, a logging site east of **Lake Tallaloko**, north of Millport. The full route, with the map and the way out, is in our [GTA 6 Backrooms guide](../gta-6-backrooms-mushroom-trip-location/):
 
-1. Behind some men, inside a **yellow container**, there's a **colorful mystery box with eyes** on it. Use it and **eat the mushroom**. IGN describes the box as having three eyes.
+1. Behind some men, inside an **orange container with white doors**, there's a **colorful mystery box with eyes** on it. Use it and **eat the mushroom**. IGN describes the box as having three eyes.
 2. Keep going until you **pull the power lever**.
 3. Follow the **purple light**. At the fork, go **right**, toward the light, not down the dark hallway.
 4. In the **parkour** room, if you fall you start over. Use running jumps and jump between every container: even the smallest gap drops you. You can hop over the row of **barbecues**. Your stamina doesn't drain in the water, but stay away from the jellyfish.

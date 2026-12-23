@@ -91,7 +91,7 @@ Três lojas de estilo fazem parte da edição Ultimate e liberam no capítulo 1,
 | Loja | O que vende | Onde fica |
 |---|---|---|
 | Stock 305 | Roupas de rua | Stockyard, Vice City. Índice: Estilo > Casual & Street |
-| Electric Fang Tattoo Parlor | Mais de 50 tatuagens do coletivo FAILE | Stockyard, Vice City. Índice: Estilo > Tattoos |
+| Electric Fang Tattoo Parlor | Mais de 50 tatuagens do coletivo FAILE e [uma secreta](../tatuagem-secreta-electric-fang-gta-6/) | Stockyard, Vice City. Índice: Estilo > Tattoos |
 | Sara's Unisex Salon | Cabelo, barba, maquiagem e unhas | Hamlet. Índice: Estilo > Hair & Beauty |
 
 Fora delas, há as lojas comuns da mesma aba. Segundo o Kotaku, roupas e cortes parecidos aparecem em todas, e cada uma guarda alguns exclusivos. A lista completa dos bônus está em [bônus da edição Ultimate](../bonus-edicao-ultimate-como-pegar-gta-6/).

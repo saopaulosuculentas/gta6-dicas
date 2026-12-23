@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "El contenedor del hongo es naranja con puertas blancas, como se ve en el video. El texto decía amarillo. Se agregó el enlace a la guía de los Backrooms." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La apuesta de las iguanas ya tiene segunda fuente: Shacknews. Dexerto y Shacknews coinciden con los demás aumentos." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -81,9 +83,9 @@ También ganas la escopeta **Hell Spawn**, tatuajes y una camiseta. **Guarda ant
 
 ## 4. Parkour del hongo: resistencia
 
-Está en **Rushwood Logging**, un aserradero junto al **lago Talaloco**, en el norte del mapa, según IGN.
+Está en **Rushwood Logging**, un aserradero al este de **Lake Tallaloko**, al norte de Millport. La ruta completa, con el mapa y la salida, está en la guía de los [Backrooms de GTA 6](../backrooms-gta-6-ubicacion-como-salir/).
 
-1. Busca un **contenedor amarillo** detrás de unos hombres. Adentro hay una **caja de colores con ojos**: úsala y come el hongo.
+1. Busca un **contenedor naranja de puertas blancas** detrás de unos hombres. Adentro hay una **caja de colores con ojos**: úsala y come el hongo.
 2. Avanza hasta la **palanca** de energía y jálala.
 3. Sigue la **luz morada**. En la bifurcación, ve a la **derecha**.
 4. En la sala de **parkour**, salta corriendo de contenedor en contenedor. Si te caes, empiezas de nuevo.

@@ -151,7 +151,7 @@ O **Balanced Workout** só sai a partir do capítulo 5, porque antes faltam apar
 | **Big Fish** | Pescar um peixe de 9 kg (20 libras) ou mais |
 | **Marksman** | Ganhar medalha nos dois estandes de tiro num dia |
 | **Catch of the Day** | Pegar 3 peixes com cada tipo de isca num dia |
-| **Zoologist** | Estudar 20 espécies |
+| **Zoologist** | Estudar 20 espécies ([no zoológico](../zoologico-gta-6-onde-fica-animais/) é mais rápido) |
 | **Angler** | Pescar 4 espécies em 6 minutos |
 | **Pro Marksman** | Ganhar ouro no Master em 3 provas de tiro seguidas |
 | **Hunting Spree** | Matar um javali, uma cascavel e uma pantera em 15 minutos, sem se ferir |
@@ -165,7 +165,7 @@ Os pedidos de pesca do Cal levam ao Big Fish e ao Angler. Os 8 alvos do último 
 | Desafio | O que fazer |
 | --- | --- |
 | **Vehicle Discovery** | Descobrir 6 veículos |
-| **Wheelie** | Empinar por 0,4 km |
+| **Wheelie** | Empinar por 0,4 km ([como empinar](../como-empinar-moto-gta-6/)) |
 | **Winning Streak** | Vencer 3 corridas: uma com muscle, uma com esportivo e uma com super |
 | **Throttled** | Ficar acima de 161 km/h por 3,2 km |
 | **Drawbridge Jump** | Saltar mais de 31 m numa ponte levadiça 3 vezes, com o mesmo veículo |

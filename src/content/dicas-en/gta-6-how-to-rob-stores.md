@@ -73,7 +73,7 @@ No code? You can use **explosives**. Mr Lawrence warns that the blast damages so
 - **Change your look.** Head back to the trunk, put on a different outfit and take off the cap and sunglasses. The recognition markers go away and you don't even have to leave the area (KhrazeGaming).
 - **Swap cars or respray.** If the cops saw your car, switch vehicles or hit a Pay 'n' Spray. Mr Lawrence points out that a respray costs **$200**, which can eat most of what one store pays.
 - **Leave the red zone.** Once the stars are gone, a red heat zone stays on the map. Get out of it to lose the police for good (Mr Lawrence).
-- **Bring a partner:** GamingBolt recommends robbing as a pair, both masked. One keeps the crowd under control and warns you when the cops are close. If you're carrying several bags, hand one to the other character, who can also pull the police away. Split up when you run.
+- **Bring a partner:** GamingBolt recommends robbing as a pair, both masked. One keeps the crowd under control and warns you when the cops are close. If you're carrying several bags, [hand one to the other character](../gta-6-partner-commands-hand-over-bag/), who can also pull the police away. Split up when you run.
 
 To shake the cops for good, read [how to lose the police](../gta-6-how-to-lose-the-police/). Anything that isn't pocket cash has to go through a fence: see [fence locations](../gta-6-fence-locations/).
 

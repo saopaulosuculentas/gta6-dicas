@@ -55,7 +55,7 @@ jayvee, who shows all three in game, says they **can only be used during Chapter
 | **One-Eyed Willie's** | Off-road custom shop with hand-painted liveries | North Leonard County, just north of Lake Leonida. Index: Vehicles, custom shops tab |
 | **Rideout Customs** | Custom shop for interiors, rims and donk styling | Crosstown, Vice City. Index: Vehicles, custom shops tab |
 | **Stock 305** | Streetwear and skate clothing store | Stockyard, Vice City. Index: Style > Casual & Street |
-| **Electric Fang Tattoo Parlor** | Over 50 signature tattoos designed by the art collective FAILE | Stockyard, Vice City. Index: Style > Tattoos |
+| **Electric Fang Tattoo Parlor** | Over 50 signature tattoos designed by the art collective FAILE, plus [a secret one](../gta-6-electric-fang-arcade-secret-tattoo/) | Stockyard, Vice City. Index: Style > Tattoos |
 | **Vice City Merch** | Clothes and accessories featuring Macca the Gator, from a Leonida TV show | Mannequins at The Wonder Whale, Key Lento. Index: Style > Souvenir & Swimwear |
 | **PTT Youngin$ Compound** | Gang compound raids that pay out cash, special items and contraband | After you've visited Southside. Index: Robberies > Illegal Operations |
 | **Jason's pistol** | Engraved Girardi ES9 | Weapon locker at any Ammu-Nation, Variants section |

@@ -45,9 +45,13 @@ fontes:
   - { tipo: youtube, canal: "Nexxuz World", url: "https://www.youtube.com/watch?v=qlymwZ0Ykrg", titulo: "MÁQUINA del TIEMPO SECRETA EN GTA 6 - EASTER EGG", minuto: "1:40", data: "2026-11-23T19:12:56-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=L8QgWR4oxIM", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2", minuto: "31:28", data: "2026-12-11T18:35:49-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "14:52", data: "2026-12-02T14:00:13-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Entraram os Backrooms, a caverna de Stranger Things e a tatuagem secreta do Electric Fang, cada um com página própria." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para a lista de referências de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas em Bonnie e Clyde e na missão do furry: agora com PowerPyx e Beebom." }
   - { data: "2026-12-15T05:32:00-03:00", nota: "Os três krakens viraram confirmados (MrDalekJD, ZacCoxTV e Gator Keys) e ganharam página própria, com o helicóptero afundado perto de Key Lento." }
@@ -182,6 +186,9 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **O fim do mapa.** Veja [o que acontece no fim do mapa do GTA 6](../fim-do-mapa-gta-6/).
 - **A bandeira no Mount Kalaga.** Tome a bandeira dos EUA de um corredor nas trilhas e finque na beira do penhasco, no alto da montanha: começa um show de fogos. Confirmado: MrDalekJD e PlayStationGrenade. Veja [o easter egg da bandeira](../bandeira-monte-kalaga-fogos-gta-6/).
 - **O furry encurralado.** De noite, em Crosstown, a polícia cerca um homem fantasiado de raposa. Salve ele e ganhe a Furry DW-9. Confirmado: LunarGaming, MrDalekJD e PowerPyx. Veja [a missão secreta do furry](../resgate-furry-no-paws-clause-gta-6/).
+- **Os Backrooms.** Um cogumelo escondido num contêiner da Rushwood Logging leva a um labirinto de salas e a uma prova de pulos. Veja [onde ficam os Backrooms e como sair](../backrooms-gta-6-onde-fica-como-sair/).
+- **A caverna de Stranger Things.** Ao lado de um túnel de trem, uma fenda na pedra guarda uma bicicleta de criança e uma luz que pisca. Veja [a caverna de Stranger Things](../caverna-stranger-things-gta-6-onde-fica/).
+- **A tatuagem do fliperama.** À noite, use a máquina de fliperama do Electric Fang e o estúdio libera uma tatuagem secreta (só na edição Ultimate). Veja [como desbloquear](../tatuagem-secreta-electric-fang-gta-6/).
 - **A vila dos gnomos.** Num trecho de estrada de terra isolado, no sudoeste de Lummox, um arco de galhos leva a uma vila de casinhas de gnomo nos troncos, com pedras pintadas e cogumelos. De noite as portinhas ficam acesas e apagam quando você chega perto. Dá para escanear no WAiNK. O Arekkz Gaming dá a dica da noite e de uma casa pegando fogo na estrada perto (14:52); o MrDalekJD diz que fica a sudeste de Grayson, numa curva fechada, e que o endereço escaneado é Fairy Lane (31:28). Confirmado: Arekkz Gaming e MrDalekJD.
 
 Os códigos de trapaça estão em outra lista: [todos os códigos do GTA 6](../todos-os-codigos-gta-6-lista-completa/).

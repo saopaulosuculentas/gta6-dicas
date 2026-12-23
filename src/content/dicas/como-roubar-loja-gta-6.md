@@ -79,7 +79,7 @@ O mapa mostra até quanto cada alvo pode render. Na live do Combo Infinito, um b
 - **Troque de roupa.** Volte ao porta-malas, vista outro traje e tire o boné e os óculos. Os sinais de reconhecimento somem e você nem precisa sair da área (KhrazeGaming). O Thalera troca de traje pelo inventário antes de sair da loja.
 - **Troque de carro ou pinte.** Se a polícia viu o seu carro, troque de veículo ou passe na Pay 'n' Spray. O Mr Lawrence lembra que a pintura custa **US$ 200**, o que pode levar quase todo o lucro de uma loja.
 - **Saia da área vermelha.** Quando as estrelas somem, fica uma zona vermelha no mapa. Saia dela para a polícia perder você de vez (Mr Lawrence).
-- **Em dupla:** o GamingBolt recomenda roubar com o parceiro, os dois de máscara. Um controla as pessoas e avisa se a polícia está chegando. Com várias bolsas, passe uma para o outro personagem, que ainda pode distrair a polícia. Na fuga, separem-se.
+- **Em dupla:** o GamingBolt recomenda roubar com o parceiro, os dois de máscara. Um controla as pessoas e avisa se a polícia está chegando. Com várias bolsas, [passe uma para o outro personagem](../menu-do-parceiro-gta-6-passar-bolsa-arma/), que ainda pode distrair a polícia. Na fuga, separem-se.
 
 Para despistar de vez, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/). O que não for dinheiro vivo precisa passar por um receptador: veja [onde vender itens roubados](../onde-vender-itens-roubados-gta-6/).
 

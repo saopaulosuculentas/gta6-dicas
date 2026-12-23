@@ -50,7 +50,7 @@ La moto **Dinka Enduro**, el kayak **Crest Kayak** y el **Ganado Retro Build** f
 | **One-Eyed Willie's** | Taller todoterreno con pintura a mano | North Leonard County, al norte de Lake Leonida. Índice: Vehicles |
 | **Rideout Customs** | Taller de interiores, rines y estilo donk | Crosstown, Vice City. Índice: Vehicles |
 | **Stock 305** | Ropa urbana y de skate | Stockyard, Vice City. Índice: Style > Casual & Street |
-| **Electric Fang Tattoo Parlor** | Más de 50 tatuajes del colectivo FAILE | Stockyard, Vice City. Índice: Style > Tattoos |
+| **Electric Fang Tattoo Parlor** | Más de 50 tatuajes del colectivo FAILE, más [uno secreto](../tatuaje-secreto-electric-fang-gta-6/) | Stockyard, Vice City. Índice: Style > Tattoos |
 | **Vice City Merch** | Ropa y accesorios de Macca the Gator | Maniquíes de The Wonder Whale, en Key Lento. Índice: Style > Souvenir & Swimwear |
 | **PTT Youngin$ Compound** | Guarida de pandilla con dinero, objetos y contrabando | Después de visitar Southside. Índice: Robberies > Illegal Operations |
 | **Pistola de Jason** | Girardi ES9 grabada | Armario de armas de cualquier Ammu-Nation, sección Variants |

@@ -49,6 +49,6 @@ Se a meta é juntar dinheiro, há jeitos melhores em [como ganhar dinheiro](../c
 
 ## Outros lugares sem uso na história
 
-O Kotaku cita mais dois lugares muito detalhados que a história não usa: um **zoológico** e um **cemitério** grande.
+O Kotaku cita mais dois lugares muito detalhados que a história não usa: um [zoológico](../zoologico-gta-6-onde-fica-animais/) e um **cemitério** grande. Para saber onde dá para entrar, veja os [prédios abertos do GTA 6](../predios-que-da-para-entrar-gta-6-quantos/).
 
 **O que ainda não se sabe:** se os cassinos têm interior pronto e se algum dia vão abrir.

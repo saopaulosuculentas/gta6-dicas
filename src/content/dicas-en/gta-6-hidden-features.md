@@ -27,9 +27,11 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: youtube, canal: "Just Spawned In", url: "https://www.youtube.com/watch?v=3lWdTV73l6g", titulo: "How to Whistle in GTA 6 (Most Guides Get This Wrong)", minuto: "0:32", data: "2026-11-25T14:34:50-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Added the whistle button: L2 on an enemy, then Triangle (LT and Y on Xbox)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Six more shortcuts from Kotaku: hold triangle to grab loot, throw a grenade while aiming, open the trunk while driving, hide in your car seat, get in the back seat and have Scooter Bros bring your loot. RydeMe unlocks in Chapter 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: GamesRadar+ says Chapter 1 in one guide and Chapter 2 in another, so the page no longer commits to one." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Headlights: a single tap cycles them, per GameLeap and Gfinity. The page said double-tap, as Kotaku does." }
@@ -164,7 +166,7 @@ At the surface, tap **sprint** to swim faster, which drains stamina. Once it's e
 ## Talk your way out
 
 - **Talk to the cop:** at one star, hold the left trigger on the officer **with no gun out** and choose to defuse. The star goes away. BennyCentral says it works on regular people too, though some will still attack you.
-- **Whistle:** GamingBolt says you can whistle to grab an enemy's attention and draw them away, which helps when sneaking. The video doesn't say which button.
+- **Whistle:** target an enemy with **L2** (LT) and press **Triangle** (Y). He leaves his post and walks over to you. The option doesn't appear on regular people. See [how to whistle](../gta-6-how-to-whistle/).
 
 ## Small things with a bonus
 

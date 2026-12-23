@@ -62,6 +62,8 @@ In the animals list in the menu, every entry tracks how many times you've **prai
 - **Argula, Shirley's dog:** Jason's neighbor Shirley has a dog. GamesRadar+ says petting it counts as a **thoughtful action** that can raise your focus bar, depending on your criminal profile.
 - **The yard sale gator**, near Jason's house.
 
+For tigers, monkeys and parrots up close, visit the [GTA 6 zoo](../gta-6-zoo-location-animals/). There you can only look and study.
+
 ## Petting, focus and Lucia
 
 Petting animals is one of the small things that feed your focus. The rest are in [how to increase focus in GTA 6](../gta-6-how-to-increase-focus/), and the wild animals you can hunt or catch are in [GTA 6 fishing and hunting](../gta-6-fishing-hunting/).

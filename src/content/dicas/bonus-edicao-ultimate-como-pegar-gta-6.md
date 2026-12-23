@@ -56,7 +56,7 @@ O jayvee, que mostrou os três no jogo, diz que eles **só podem ser usados dura
 | **One-Eyed Willie's** | Oficina de fora de estrada, com pintura feita à mão | North Leonard County, ao norte do Lake Leonida. Índice: Vehicles, aba das oficinas |
 | **Rideout Customs** | Oficina de interiores, rodas e estilo "donk" | Crosstown, Vice City. Índice: Vehicles, aba das oficinas |
 | **Stock 305** | Loja de roupa de rua e skate | Stockyard, Vice City. Índice: Style > Casual & Street |
-| **Electric Fang Tattoo Parlor** | Mais de 50 tatuagens criadas pelo coletivo de arte FAILE | Stockyard, Vice City. Índice: Style > Tattoos |
+| **Electric Fang Tattoo Parlor** | Mais de 50 tatuagens criadas pelo coletivo de arte FAILE, mais [uma secreta](../tatuagem-secreta-electric-fang-gta-6/) | Stockyard, Vice City. Índice: Style > Tattoos |
 | **Vice City Merch** | Roupas e acessórios do Macca the Gator, personagem de um programa de TV de Leonida | Manequins da loja The Wonder Whale, Key Lento. Índice: Style > Souvenir & Swimwear |
 | **PTT Youngin$ Compound** | Invasões a esconderijos de gangue que rendem dinheiro, itens especiais e contrabando | Depois de visitar Southside. Índice: Robberies > Illegal Operations |
 | **Pistola do Jason** | Girardi ES9 personalizada, com gravações | Armário de armas de qualquer Ammu-Nation, seção Variants |

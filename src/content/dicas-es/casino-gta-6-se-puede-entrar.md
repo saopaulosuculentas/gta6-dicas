@@ -50,6 +50,6 @@ Si buscas ingresos seguros, hay mejores opciones en [cómo ganar dinero](../como
 
 ## Otros lugares que la historia no usa
 
-Kotaku menciona dos lugares más, muy detallados y sin papel en la historia: un **zoológico** y un **cementerio** grande.
+Kotaku menciona dos lugares más, muy detallados y sin papel en la historia: un [zoológico](../zoologico-gta-6-donde-esta-animales/) y un **cementerio** grande. Para saber dónde puedes entrar, mira los [edificios abiertos de GTA 6](../edificios-donde-se-puede-entrar-gta-6/).
 
 **Lo que todavía no se sabe:** si los casinos tienen el interior terminado y si algún día van a abrir.

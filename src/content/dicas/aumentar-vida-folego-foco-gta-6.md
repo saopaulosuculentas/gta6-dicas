@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "35:05", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
+  - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "O contêiner do cogumelo é laranja, com portas brancas, visto no quadro do vídeo. O texto dizia amarelo. Entrou o link para o guia dos Backrooms." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "A aposta das iguanas ganhou segunda fonte: o Shacknews. O Dexerto e o Shacknews também batem com os bônus dos outros segredos." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Acrescentados o laboratório da Mill Station Radar Base, que dá vida máxima, o lança-granadas Boomer e a escopeta Super 400 (Arekkz Gaming e MrDalekJD), e a aposta das iguanas que dá foco (relato do MrDalekJD)." }
   - { data: "2026-12-02T04:36:00-03:00", nota: "O IGN deu o nome do lugar do parkour do cogumelo (Rushwood Logging) e a tatuagem de prêmio. O RageGamingVideos mostrou os prêmios dos estandes de tiro: foco máximo e três armas exclusivas." }
@@ -84,9 +86,9 @@ O resto dessa história está em [Hulk vermelho](../hulk-vermelho-gta-6/).
 
 ## 4. Parkour do cogumelo: fôlego máximo
 
-Na **Rushwood Logging**, uma madeireira à beira do **lago Talaloco**, no norte do mapa, segundo o IGN:
+Na **Rushwood Logging**, uma madeireira a leste do **Lake Tallaloko**, ao norte de Millport. O caminho completo, com o mapa e a saída, está no guia dos [Backrooms do GTA 6](../backrooms-gta-6-onde-fica-como-sair/):
 
-1. Atrás de uns homens, dentro de um **contêiner amarelo**, tem uma **caixa colorida e misteriosa com olhos**. Use e **coma o cogumelo**. O IGN descreve a caixa com três olhos.
+1. Atrás de uns homens, dentro de um **contêiner laranja de portas brancas**, tem uma **caixa colorida e misteriosa com olhos**. Use e **coma o cogumelo**. O IGN descreve a caixa com três olhos.
 2. Siga até **puxar a alavanca** de energia.
 3. Siga a **luz roxa**. Na bifurcação, vá para a **direita**, na direção da luz, e não para o corredor escuro.
 4. Na sala de **parkour**, se cair, você recomeça. Use pulos com corrida e pule de contêiner em contêiner: qualquer vão derruba você. A fileira de **churrasqueiras** dá para pular por cima. Na água o fôlego não desce, mas desvie das águas-vivas.

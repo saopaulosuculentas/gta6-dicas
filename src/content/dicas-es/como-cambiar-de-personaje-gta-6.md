@@ -55,4 +55,4 @@ Algunas misiones están pensadas para uno solo de los dos y ahí el cambio queda
 
 ## Por qué conviene ir en pareja
 
-Además del cambio inmediato, tu pareja ayuda en los robos: controla a la gente mientras tú juntas el dinero. Mira [cómo robar tiendas](../como-robar-tiendas-gta-6/) y [cómo ganar dinero](../como-ganar-dinero-gta-6/). Para saber más de los dos, están los [personajes de GTA 6](../personajes-gta-6-actores/) y la guía de [su relación](../relacion-jason-y-lucia-gta-6/).
+Además del cambio inmediato, tu pareja ayuda en los robos: controla a la gente mientras tú juntas el dinero, y puedes [pasarle la bolsa](../ordenes-al-companero-gta-6-pasar-bolsa/). Mira [cómo robar tiendas](../como-robar-tiendas-gta-6/) y [cómo ganar dinero](../como-ganar-dinero-gta-6/). Para saber más de los dos, están los [personajes de GTA 6](../personajes-gta-6-actores/) y la guía de [su relación](../relacion-jason-y-lucia-gta-6/).

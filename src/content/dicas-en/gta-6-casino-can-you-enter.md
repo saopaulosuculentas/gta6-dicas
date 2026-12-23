@@ -50,6 +50,6 @@ If you're after steady income, try our [money guide](../gta-6-how-to-make-money/
 
 ## Other places the story never uses
 
-Kotaku names two more very detailed spots with no role in the story: a **zoo** and a large **graveyard**.
+Kotaku names two more very detailed spots with no role in the story: a [zoo](../gta-6-zoo-location-animals/) and a large **graveyard**. To see what you can walk into, check the [enterable buildings in GTA 6](../gta-6-enterable-buildings-how-many/).
 
 **Still unknown:** whether the casinos have finished interiors, and whether they'll ever open.

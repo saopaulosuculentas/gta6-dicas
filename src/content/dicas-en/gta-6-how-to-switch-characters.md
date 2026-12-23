@@ -59,6 +59,8 @@ When you're together, holding **Right on the D-pad** also gives your partner ord
 - **Follow me in another car.** Kotaku uses it when stealing cars with trackers: hop in, swap, and have the other one drive behind you.
 - **You drive.** Set a point on the map, hand over the wheel and enjoy the view.
 
+The full menu, including how to hand over a bag, is in [partner commands](../gta-6-partner-commands-hand-over-bag/).
+
 ## They won't be where you left them
 
 The other character keeps living while you're away. Gfinity caught them driving, exercising, shopping, sleeping or in the shower. Kotaku warns that a swap can feel like accidental fast travel to the other side of the map. If you want to choose where you end up, see [how to fast travel](../gta-6-fast-travel/).

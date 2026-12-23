@@ -84,7 +84,7 @@ Cambiarte ayuda a huir: mira [cómo escapar de la policía](../como-escapar-de-l
 | Tienda | Qué vende | Dónde |
 |---|---|---|
 | Stock 305 | Ropa urbana | Stockyard, Vice City |
-| Electric Fang Tattoo Parlor | Más de 50 tatuajes del colectivo FAILE | Stockyard, Vice City |
+| Electric Fang Tattoo Parlor | Más de 50 tatuajes del colectivo FAILE y [uno secreto](../tatuaje-secreto-electric-fang-gta-6/) | Stockyard, Vice City |
 | Sara's Unisex Salon | Pelo, barba, maquillaje y uñas | Hamlet |
 
 Se desbloquean en el capítulo 1. El resto está en [bonos de la edición Ultimate](../bonos-edicion-ultimate-preventa-gta-6/).

@@ -63,6 +63,8 @@ Na lista de animais do menu, cada bicho tem uma ficha que conta quantas vezes vo
 - **Argula, o cachorro da Shirley:** a vizinha do Jason tem um cachorro. Segundo o GamesRadar+, fazer carinho nele conta como **ação atenciosa** e pode aumentar a barra de foco, dependendo do seu perfil criminal. A Shirley e a missão do rum estão em [o que fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
 - **O jacaré do bazar de garagem**, perto da casa do Jason.
 
+Para ver tigre, macaco e arara de perto, vá ao [zoológico do GTA 6](../zoologico-gta-6-onde-fica-animais/). Lá é só para olhar e analisar.
+
 ## Carinho, foco e a Lucia
 
 Carinho em animal entra na lista de ações que ajudam o foco. As outras estão em [como aumentar o foco no GTA 6](../como-aumentar-o-foco-gta-6/).

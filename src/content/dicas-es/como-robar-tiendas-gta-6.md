@@ -77,7 +77,7 @@ El mapa muestra hasta cuánto puede dar cada objetivo. En el directo de Combo In
 - **Cámbiate de ropa.** Vuelve al maletero, ponte otro atuendo y quítate la gorra y los lentes. Los íconos desaparecen y ni siquiera tienes que salir de la zona (KhrazeGaming). Thalera se cambia desde el inventario antes de salir de la tienda.
 - **Cambia de auto o píntalo.** Si la policía lo vio, usa otro o pasa por un Pay 'n' Spray. Mr Lawrence recuerda que pintarlo cuesta **$200**, casi toda la ganancia de una tienda.
 - **Sal de la zona roja.** Cuando se van las estrellas queda una zona roja en el mapa. Aléjate para que te pierdan del todo (Mr Lawrence).
-- **En pareja:** GamingBolt recomienda robar con tu compañero, los dos con máscara. Uno controla a la gente y avisa si llega la policía. Si llevan varias bolsas, pásale una al otro personaje, que además puede distraer a la policía. En la fuga, sepárense.
+- **En pareja:** GamingBolt recomienda robar con tu compañero, los dos con máscara. Uno controla a la gente y avisa si llega la policía. Si llevan varias bolsas, [pásale una al otro personaje](../ordenes-al-companero-gta-6-pasar-bolsa/), que además puede distraer a la policía. En la fuga, sepárense.
 
 Para perderlos del todo, mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/). Lo que no sea efectivo tiene que pasar por un perista: mira [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
 

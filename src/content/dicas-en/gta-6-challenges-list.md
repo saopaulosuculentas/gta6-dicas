@@ -152,7 +152,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 | **Big Fish** | Catch a fish of 20 lb or more |
 | **Marksman** | Win a medal at both shooting ranges in one day |
 | **Catch of the Day** | Catch 3 fish with each lure type in one day |
-| **Zoologist** | Study 20 species |
+| **Zoologist** | Study 20 species ([the zoo](../gta-6-zoo-location-animals/) is the quick way) |
 | **Angler** | Catch 4 species in 6 minutes |
 | **Pro Marksman** | Win Master gold in 3 range events in a row |
 | **Hunting Spree** | Kill a boar, a rattlesnake and a panther in 15 minutes without being hurt |
@@ -166,7 +166,7 @@ Cal's fishing requests lead to Big Fish and Angler. The 8 targets for the last o
 | Challenge | What to do |
 | --- | --- |
 | **Vehicle Discovery** | Discover 6 vehicles |
-| **Wheelie** | Hold a wheelie for 0.25 miles (0.4 km) |
+| **Wheelie** | Hold a wheelie for 0.25 miles or 0.4 km ([how to wheelie](../gta-6-how-to-do-a-wheelie/)) |
 | **Winning Streak** | Win 3 races: one each in a muscle, sports and super car |
 | **Throttled** | Stay above 100 mph (161 km/h) for 2 miles (3.2 km) |
 | **Drawbridge Jump** | Jump over 100 ft (31 m) from a drawbridge 3 times in the same vehicle |

@@ -63,3 +63,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **23/12/2026 13:35** · 298 dicas no ar · 599 vídeos lidos · Ronda de 23/12, 13h20: 4 noticias novas e 1 atualizada em 3 linguas
 - **23/12/2026 14:11** · 304 dicas no ar · 599 vídeos lidos · Ronda de 23/12, 14h15: 6 guias novos em 3 línguas (drones, joalherias, visuais de revista, Love Fist, Burned Man, roupas de NPC) e 110 ajustes
 - **23/12/2026 17:22** · 310 dicas no ar · 625 vídeos lidos · Ronda 23/12 16h20: 6 guias (281 Standout, escolhas, Piccia Furia, pontes e knife flights, tatuagem igual, Dunk), 47 ajustes, 4 noticias novas e 3 atualizadas
+- **23/12/2026 20:39** · 318 dicas no ar · 625 vídeos lidos · Ronda 23/12 19h20: Backrooms, menu do parceiro, caverna de Stranger Things, tatuagem do Electric Fang, empinar moto, zoologico, assobio, predios abertos e Standout revistos em video

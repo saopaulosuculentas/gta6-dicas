@@ -50,7 +50,6 @@ Transcrições em `agente/trechos/feitos/`: MrDalekJD `L8QgWR4oxIM` (#2), Handso
 
 Transcrições em `agente/trechos/feitos/`.
 
-- Caverna do deserto (DeluxPlays `zgAww5HjiKw` 0:25): perto do trilho do trem em North Kelly County, com BMX torta e 48 riscos na parede (referência a 127 Horas) e cartas colecionáveis. O mesmo vídeo ensina multiplicar dinheiro largando a bolsa: é falha, não entra nunca.
 
 ## Sobrou da rodada de 16/12 (1 canal só, sem compromisso)
 
@@ -124,7 +123,7 @@ Feitos nesta rodada: meteoritos com tabela de mais de 50 pontos, garagem da Spid
 ## Sobras da rodada de 22/12/2026 (21h30)
 
 - Trocar as imagens oficiais por quadros quando der: cidade submersa (hzoLNz2vBis, 26:18 a 27:55) e jato da Cellerica (vkG_s3hidVw, 1:01).
-- Pistas ainda não escritas: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte), contêiner do cogumelo laranja ou amarelo (PowerPyx 23/11 discorda da nossa página de vida e fôlego).
+- Pista ainda não escrita: Karin Vectre numa concessionária em Southside (GamesRadar+ 17/12, 1 fonte).
 - Descartado: espalhador de esterco em joalheria (o próprio GamesRadar+ chama de falha do jogo).
 
 ## Sobrou da rodada de 23/12 (01h15 a 01h47 de Brasília)
@@ -210,15 +209,24 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 Publicado (novos17 e noticias17; próximas pastas: novos18 e noticias18): lista dos 281 carros Standout, escolhas e consequências, Piccia Furia, pontes e knife flights, tatuagem igual do casal e dicas de roubo do Dunk, em PT, EN e ES. Fechados: Dunk (são 4 lugares: o PowerPyx esquece o posto 247, os outros esquecem o Starlet), presente do Moses (é o Moses' Sultan, já na página das entregas), Dolce Vita RSX (Vespucci Island) e Status RSX no guincho do Gellhorn Raceway (PowerPyx e AlcastHQ).
 
 - **Speedrun muda rápido:** em 23/12, 19:51 UTC, o recorde era 19:46:21 (HazelPietro, sem pular missões) e 19:50:23 (EBen, pulando missões), lidos na API do speedrun.com. O GameRant só traz o antigo, 21:38:14. A notícia já está no ar e ligada nas 3 páginas de duração: se o recorde cair, atualizar a notícia e as 3 páginas.
-- A conferência de 23/12 subiu para 11 os de fonte única e 8 os divergentes: a lista completa está nas notas da página.
-- Standout com local em uma lista só (nota 2 da página), entre eles: Circles of Hell Youga, Donk Versus, Crushed Velvet Double-T, Beast Chino, Dogfight FCR, Sal's Chino e Gentrifier Comet. Um vídeo de cada fecha.
-- Standout com local divergente (nota 1): Anarchist Dominator, Cultist Nightblade, Diamond Jubilee, Murica Dominator, Pink Licorice Astron, Venomous Marshall, e se a Tropical Manchez é mesmo só da Ultimate.
 - US$ 10 mil por poupar o Arnold: GAMES.GG e TechWiser afirmam, o VeyronGTA procurou e não achou gravação. Falta um vídeo.
 - Dobbs e o tubarão (Island Dreams) aumentarem a barra de foco: só o VeyronGTA `Sd7-rTfqacw` 4:06. Com 2ª fonte, entra em vida, fôlego e foco.
 - Dar US$ 5.000 à Lorena (Mami Knows Best) sobe a relação: só o TechWiser.
 - Tatuagem igual: o nível 4 de relação é só do Dexerto.
 - Pontes: falta o lugar exato de cada hangar com o Lapwing Mallard (Kelly e Leonard) e os pontos no mapa. Vídeos longos sem transcrição: 100% Guides `CY8t7eZpnno`, HarryNinetyFour `7zMhqqJnuEE`, PowerPyx `hj31Dm1o3EM`.
-- Ainda sem página: cenas secretas do casal (Dexerto, 1 fonte), passar item ao parceiro (PowerPyx), prédios em que dá para entrar (Dexerto).
+- Ainda sem página: cenas secretas do casal (Dexerto, 1 fonte).
 - Mapa: os três pontos da Furia e o trailer do Dunk podem virar ponto (falta medir).
 - O `--teste` do aplicar_lote.py não confere o limite de 160 letras da `descricao_seo` nem os 95 do título. `agente/trabalho/novos17/tmp/checa.py` confere links, datas e palavras; o tamanho está em `tmp/comum.py`.
 - Notícias: o clipe do Travis Scott estreou em 23/12 às 17h e a página já foi trocada; olhar se a Rockstar comenta. Faltam a sentença do sindicato (pode sair em janeiro) e a resposta da Rockstar aos médicos. O nome exato do último item do menu do Xbox em espanhol não foi confirmado.
+
+## Sobrou da ronda de 23/12 (19h20)
+
+Publicado (novos18 e noticias18; próximas pastas: novos19 e noticias19): Backrooms, menu do parceiro, caverna de Stranger Things, tatuagem secreta do Electric Fang, empinar moto, zoológico, assobiar e prédios em que dá para entrar, em PT, EN e ES. Standout: 17 dos 19 com nota foram vistos em vídeo; agora são 5 na nota 1 e 2 na nota 2.
+
+- Parceiro: botão de reagrupar no PS5 (uma fonte diz triângulo, o Xbox é X); 10% a menos na venda e o círculo para passar a bolsa são só do Power Up Gaming.
+- Standout: qual missão dá cada Audacity; se a Tropical Manchez é só da Ultimate; Crushed Velvet Double-T não aparece no lugar (só com defeito do jogo, não ensinar). Rever se sair patch.
+- Mapa: medir zoológico, Backrooms, caverna do Manifest Canyon e Electric Fang.
+- Casa Evergreen (com senha): ver se rende guia.
+- Sem fonte em inglês ainda: DeLorean e maquiagem.
+- Gangue "KX" ao lado do Moses, em Port Gellhorn: o Luan perguntou a senha do cofre em 23/12. Nada nas fontes com esse nome; o mais perto é a Kolt & Associates (La Cascara 6969). Procurar em vídeo o que há ao lado da Watkins Auto Parts.
+- Notícias: GAMINGbible deu nome de port, não usar como link. A lista dos 5 capítulos continua sem fonte melhor. A entrevista original da VGC dá 403. Em 19/1 fechar o rumor da neve (`gta-6-neve-19-de-janeiro-rumor`). O clipe do Travis Scott mostra uma TV com o jogo de 2:34 a 2:36: conferir vídeo quadro a quadro antes de escrever que algo "não aparece".

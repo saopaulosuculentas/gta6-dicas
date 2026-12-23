@@ -51,6 +51,8 @@ Se o comando não faz nada, provavelmente você ainda está no começo da histó
 
 Ou seja, ficar preso no Jason no começo é normal. Basta seguir a história principal.
 
+Quando os dois estão juntos, dá para mandar o outro dirigir, esperar ou levar a bolsa: veja o [menu do parceiro](../menu-do-parceiro-gta-6-passar-bolsa-arma/).
+
 ## Uma diferença entre os canais
 
 O PowerPyx e a Gfinity mandam **segurar a direita e apertar R1** (RB). O Saimon, num Xbox, fala na ordem contrária: segurar RB e apertar a direita. O MrDalekJD e o Kotaku citam só **segurar a direita**, sem o botão de ombro. Comece pela direita: é o que quase todos dizem.

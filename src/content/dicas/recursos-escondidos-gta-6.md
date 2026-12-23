@@ -31,9 +31,11 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
+  - { tipo: youtube, canal: "Just Spawned In", url: "https://www.youtube.com/watch?v=3lWdTV73l6g", titulo: "How to Whistle in GTA 6 (Most Guides Get This Wrong)", minuto: "0:32", data: "2026-11-25T14:34:50-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Entrou o botão de assobiar: L2 no inimigo e triângulo (LT e Y no Xbox)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Mais 6 atalhos do Kotaku: pegar o saque segurando triângulo, jogar granada mirando, abrir o porta-malas dirigindo, se esconder no banco do carro, entrar no banco de trás e buscar o carro com o saque pelo Scooter Bros. RydeMe: capítulo 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o GamesRadar+ fala em capítulo 1 num guia e em capítulo 2 no outro, então a página não crava mais o capítulo." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Farol: um toque já alterna as luzes, segundo o GameLeap e o Gfinity. A página falava em dois toques, como a Kotaku." }
@@ -206,7 +208,7 @@ Na superfície, toque no botão de **correr** para nadar mais rápido. Isso gast
 - **Qualquer pessoa:** segure **L2** perto de alguém para ver as opções, como cumprimentar ou zombar. Segurando L2, o **R1** faz um gesto ofensivo, e a pessoa pode partir para a briga (Thalera).
 - **Amenizar:** se você entra correndo numa loja, as pessoas mostram a opção **Amenizar**. Segundo o Thalera, ela acalma o clima e deixa o seu [perfil criminal](../perfil-criminal-honra-gta-6/) mais neutro.
 - **Converse com o policial:** com uma estrela, segure L2 no policial **sem arma na mão** e escolha acalmar a situação. A estrela some. O BennyCentral diz que funciona com gente comum também, mas algumas pessoas atacam assim mesmo.
-- **Assobiar:** segundo o GamingBolt, dá para assobiar para chamar a atenção de um inimigo e tirar ele do lugar, o que ajuda a passar escondido. O vídeo não diz qual é o botão.
+- **Assobiar:** mire num inimigo com **L2** (LT) e aperte **triângulo** (Y). Ele sai do lugar e vem até você. Com gente comum a opção não aparece. Veja [como assobiar](../como-assobiar-gta-6/).
 
 ## Detalhes que dão bônus
 
