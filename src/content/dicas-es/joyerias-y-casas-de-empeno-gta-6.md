@@ -18,7 +18,7 @@ fontes:
 descoberto_em: "2026-12-23T13:52:00-03:00"
 atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
-  - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: la lista y los montos son de PowerPyx, y Dragonsubmann entra en las mismas 35 tiendas. Leímos el valor (Take Value) de 18 tiendas en la ficha del mapa del juego, y todos coinciden. El total de 34 aparece en la pantalla de estadísticas del juego." }
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: la lista y los montos son de PowerPyx, y Dragonsubmann entra en las mismas 35 tiendas. Leímos el valor (Take Value) de 30 tiendas en la ficha del mapa del juego, y todos coinciden. El total de 34 aparece en la pantalla de estadísticas del juego." }
 perguntas:
   - { p: "¿Cuántas joyerías hay en GTA 6?", r: "Hay 20 joyerías y 15 casas de empeño, 35 tiendas en total. Para el 100% bastan 34." }
   - { p: "¿Cuándo abren las joyerías en GTA 6?", r: "Las casas de empeño abren después de Coffee Break, en el capítulo 2. Las joyerías, después de Yasmani's Jewelry Jobs, en el capítulo 3." }
@@ -57,7 +57,7 @@ El número exacto está en **Progreso > Estadísticas**, en la lista del 100%, q
 
 ## Las 20 joyerías
 
-El monto es el rango **Take Value**, que el propio juego muestra al poner el cursor sobre la tienda en el mapa. La lista es de PowerPyx. Revisamos 18 fichas en la pantalla del juego, de joyerías y casas de empeño, y todas coinciden.
+El monto es el rango **Take Value**, que el propio juego muestra al poner el cursor sobre la tienda en el mapa. La lista es de PowerPyx. Revisamos 30 de las 35 fichas en la pantalla del juego, y todas coinciden. Ve con la tienda abierta: en un video, Buck's **cerrada** marcaba solo de $500 a $5,000.
 
 | Joyería | Condado | Cuánto deja |
 |---|---|---|

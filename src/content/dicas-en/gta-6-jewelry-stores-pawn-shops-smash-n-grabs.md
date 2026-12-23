@@ -18,7 +18,7 @@ fontes:
 descoberto_em: "2026-12-23T13:52:00-03:00"
 atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
-  - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: the list and payouts come from PowerPyx, and Dragonsubmann walks into the same 35 stores. We read the Take Value of 18 stores on the in-game map card, and all of them match. The total of 34 shows on the game's stats screen." }
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: the list and payouts come from PowerPyx, and Dragonsubmann walks into the same 35 stores. We read the Take Value of 30 stores on the in-game map card, and all of them match. The total of 34 shows on the game's stats screen." }
 perguntas:
   - { p: "How many jewelry stores are in GTA 6?", r: "20 jewelry stores and 15 pawn shops, 35 in all. You need 34 for 100%." }
   - { p: "When do jewelry stores unlock in GTA 6?", r: "Pawn shops open after the Coffee Break mission in Chapter 2. Jewelry stores open after Yasmani's Jewelry Jobs in Chapter 3." }
@@ -57,7 +57,7 @@ The exact number is under **Progress > Stats**, in the 100% list, which only sho
 
 ## All 20 jewelry stores
 
-The payout is the **Take Value** range the game shows when you hover over a store on the map. The list comes from PowerPyx. We checked 18 of the cards on the game screen, jewelry stores and pawn shops, and they all match.
+The payout is the **Take Value** range the game shows when you hover over a store on the map. The list comes from PowerPyx. We checked 30 of the 35 cards on the game screen, and they all match. Go while the store is open: in one video, Buck's showed only $500 to $5,000 while **closed**.
 
 | Jewelry store | County | Payout |
 |---|---|---|

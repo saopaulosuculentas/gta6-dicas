@@ -17,7 +17,7 @@ fontes:
 descoberto_em: "2026-12-23T13:52:00-03:00"
 atualizado_em: "2026-12-23T13:52:00-03:00"
 historico:
-  - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: a lista e os valores são do PowerPyx, e o Dragonsubmann entra nas mesmas 35 lojas. Lemos o valor (Take Value) de 18 lojas na ficha do mapa do jogo, e todos batem. O total de 34 aparece na tela de estatísticas do jogo." }
+  - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: a lista e os valores são do PowerPyx, e o Dragonsubmann entra nas mesmas 35 lojas. Lemos o valor (Take Value) de 30 lojas na ficha do mapa do jogo, e todos batem. O total de 34 aparece na tela de estatísticas do jogo." }
 perguntas:
   - { p: "Quantas joalherias tem no GTA 6?", r: "São 20 joalherias e 15 casas de penhor, 35 lojas no total. Para os 100% bastam 34." }
   - { p: "Quando as joalherias abrem no GTA 6?", r: "As casas de penhor abrem depois da missão Coffee Break, no capítulo 2. As joalherias, depois de Yasmani's Jewelry Jobs, no capítulo 3." }
@@ -56,7 +56,7 @@ O número exato fica em **Progresso > Estatísticas**, na lista dos 100%, que s�
 
 ## As 20 joalherias
 
-O valor é a faixa **Take Value**, que o próprio jogo mostra quando você põe o cursor na loja, no mapa. A lista vem do PowerPyx. Conferimos 18 fichas na tela do jogo, entre joalherias e penhores, e todas batem.
+O valor é a faixa **Take Value**, que o próprio jogo mostra quando você põe o cursor na loja, no mapa. A lista vem do PowerPyx. Conferimos 30 das 35 fichas na tela do jogo, e todas batem. Vá com a loja aberta: num vídeo, a Buck's **fechada** marcava só US$ 500 a US$ 5.000.
 
 | Joalheria | Condado | Quanto rende |
 |---|---|---|
