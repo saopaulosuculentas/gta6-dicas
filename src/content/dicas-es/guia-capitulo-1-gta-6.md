@@ -39,7 +39,7 @@ Los botones van en el orden **PS5 / Xbox**.
 | 4 | Just a Scratch | Reparar el Ganado |
 | 5 | Lab Fees | Cobrar la renta en Moonstone Boutique |
 | 6 | Pipework | Cobrarle a Mandy |
-| 7 | Unwanted Attention | Sacar el Phoenix del depósito de la policía |
+| 7 | Unwanted Attention | Sacar el Phoenix del [depósito de la policía](../recuperar-auto-deposito-policial-gta-6/) |
 
 ## 1. Prologue
 

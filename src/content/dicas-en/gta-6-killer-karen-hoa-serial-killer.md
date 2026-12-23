@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "Jackknife Finnegan", url: "https://www.youtube.com/watch?v=YSqbSoUT9Ng", titulo: "GTA 6 Killer Karen (HOA Serial Killer) - All 4 Clue Locations", minuto: "0:00", data: "2026-12-02T15:52:15-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=nhUSG3Rs4oQ", titulo: "Never Make Eye Contact With This Woman in GTA 6…", minuto: "5:50", data: "2026-12-01T10:00:21-03:00" }
 descoberto_em: "2026-12-03T11:05:00-03:00"
-atualizado_em: "2026-12-03T11:05:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Added the 9 PM to 5 AM window from Leonida Daily to the main text and Belville as a landmark." }
   - { data: "2026-12-03T11:05:00-03:00", nota: "Published as confirmed: Leonida Daily, Jackknife Finnegan and AlibiGator all walk through the four Lake Bonner victims, the container and Karen's house." }
 perguntas:
   - { p: "Where is Killer Karen in GTA 6?", r: "In Lake Bonner, a neighborhood in Waning Sands, Leonard County. Leonida Daily puts it southeast of the big lake, just south of the mall and the go-kart track. Her house is in the northwest corner." }
@@ -30,8 +31,8 @@ Leonida Daily, Jackknife Finnegan and AlibiGator all show the full route. Heads 
 
 ## Before you go
 
-- **Where:** **Lake Bonner**, in Waning Sands, Leonard County. It's the neighborhood with a **pond in the middle** and one road looping around it.
-- **When:** at night, **after midnight** to be safe. If the bodies aren't there, come back the next night.
+- **Where:** **Lake Bonner**, in Waning Sands, Leonard County, **east of Belville**. It's the neighborhood with a **pond in the middle** and one road looping around it.
+- **When:** at night, **after midnight** to be safe. Leonida Daily gives a window from 9 PM to 5 AM. If the bodies aren't there, come back the next night.
 - **Cutting tool:** you need it for the last victim. It unlocks in **Chapter 3**. See [what else it opens](../gta-6-yellow-shipping-containers-cutting-tool/).
 
 ## The 4 victims

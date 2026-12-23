@@ -1,7 +1,7 @@
 ---
 titulo: "Missão do Skunk Ape (Mr. Mangrove) no GTA 6: como começar e ganhar o rifle sniper camuflado"
 titulo_seo: "Missão do Skunk Ape no GTA 6: rifle sniper único"
-resumo: "O pé grande do GTA 6 é o começo de uma missão secreta, a Skunk Apeology 101. Ache um cartaz do Kirk, ligue para o número e cace o Skunk Ape à noite. O prêmio é US$ 30 mil e um rifle sniper único."
+resumo: "O pé grande do GTA 6 é o começo de uma missão secreta, a Skunk Apeology 101. Ache um cartaz do Kirk, ligue para o número e cace o Skunk Ape à noite. O prêmio é um rifle sniper único, e até US$ 10 mil."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -16,17 +16,19 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/", titulo: "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6", data: "2026-11-19T17:12:34-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "8:19", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-mister-manguezal-edjogos.ghtml", titulo: "Pé Grande em GTA 6: saiba como resolver mistério do Mister Manguezal", data: "2026-11-20T00:01:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "MKP Studios", url: "https://www.youtube.com/watch?v=PoDwQtPOl04", titulo: "GTA 6 SECRET HIDDEN LOCATIONS! (SCARY GTA 6)", minuto: "1:25", data: "2026-11-20T15:19:03-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Prêmio e finais corrigidos: são três finais, e só atirar no Mr. Mangrove paga, US$ 10 mil segundo o PowerPyx. Antes a página trazia os US$ 30 mil do TechTudo." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o guia do TechTudo descreve a missão inteira (Skunk Apeology 101) igual ao JFM, até a escolha final. Entraram onde ficam os cartazes (bar Rusty Anchor, em Key Lento), o encontro perto da Thorpe Adventures por volta das 22h, os US$ 1.000 da primeira caçada, as 3 de 9 efígies, o Noah no helicóptero e o prêmio dos dois finais: US$ 30 mil e o rifle. A bola enorme do passo 3 era um javali gigante, segundo o TechTudo: corrigido." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Entraram o PC Gamer e o RageGamingVideos: depois do avistamento, cartazes do Skunk Ape (um deles na loja de conveniência perto da casa do Jason) levam à missão. É uma versão diferente do bilhete ao lado do caixa eletrônico mostrado pelo JFM; as duas ficam na página. A missão inteira segue só com o JFM, então o selo não muda." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Entrou o The Easter Egg Hunter, que mostra o começo da missão: o recado do Kirk (Pelican Valley, quase toda noite), o encontro com ele, o graveto no caminhão, a luz do drone e o aviso para não atirar. A missão inteira até o rifle segue só com o JFM, por isso continua em verificação." }
   - { data: "2026-11-19T08:21:00-03:00", nota: "Publicada em verificação. O Skunk Ape aparece em três canais (JFM, T5G e ZacCoxTV); a missão completa até o rifle, por enquanto, só no JFM." }
 perguntas:
   - { p: "Como começar a missão do pé grande no GTA 6?", r: "Encontre o Skunk Ape em Grassrivers, entre no mato atrás dele e examine a efígie. Depois que o Jason apagar, procure o bilhete ou o cartaz com um número de telefone (há um na loja de conveniência perto da casa do Jason) e ligue." }
-  - { p: "O que ganha na missão do Skunk Ape no GTA 6?", r: "Segundo o TechTudo, US$ 30 mil e uma variante única do rifle usado na caçada, nos dois finais. O JFM mostra o rifle sniper camuflado no arsenal no fim." }
+  - { p: "O que ganha na missão do Skunk Ape no GTA 6?", r: "O Mister Mangrove Laird 350, um rifle camuflado de dardos que o Kirk entrega antes da escolha final. Se você atirar no Mr. Mangrove no fim, também recebe US$ 10 mil pelo BuckMe." }
   - { p: "Tem Bigfoot no GTA 6?", r: "Tem. O Bigfoot do GTA 6 se chama Skunk Ape (ou Mister Manguezal) e vive nos pântanos de Grassrivers. Ele aparece comendo um cervo na estrada e começa uma missão secreta com o caçador Kirk." }
   - { p: "A missão do Skunk Ape pode ser perdida?", r: "Pode passar despercebida, porque o jogo não indica o próximo passo depois do primeiro encontro. É preciso achar o bilhete sozinho." }
   - { p: "Quem é Mr. Mangrove no GTA 6?", r: "É o nome que os personagens da missão dão ao Skunk Ape, a criatura peluda dos pântanos de Grassrivers." }
@@ -83,16 +85,17 @@ A dica do JFM: pegue um **barco** e ande pela área usando o **modo foco**. As e
 ## Passo 5: helicóptero e o final
 
 1. O novo encontro é perto do **Cottonmouth Lake**. O Kirk entrega um rifle de precisão com **dardos tranquilizantes** (o TechTudo cita o nome Mister Mangrove Laird 350) e vocês sobem num **helicóptero** pilotado pelo **Noah**. Siga o holofote e atire sempre que a criatura aparecer.
-2. Depois de acertar a criatura, encontre ela caída numa das salas da área.
+2. Quando o helicóptero pousar, entre na **cabana da direita**. O Mr. Mangrove cai ali.
 3. Vem uma sequência bem estranha: o personagem vira **sapo** e depois **mosca**, e escuta o Kirk planejando passar você para trás e ficar com todo o dinheiro.
 4. No fim, você escolhe se fica do lado do Kirk ou da criatura. O JFM deixou a criatura atacar o Kirk.
 
-### Os dois finais
+### Os três finais
 
-- **Ficar com o Kirk:** aponte para o Kirk e, quando a criatura tentar levantar, atire nela. O Kirk leva a criatura no helicóptero e deixa você para trás, mas ela acorda no voo e derruba o helicóptero.
-- **Ficar com a criatura:** mire no Kirk em vez de atirar nela. A criatura levanta, leva o Kirk nas costas e some na noite.
+- **Atirar no Mr. Mangrove:** ele vai para o helicóptero, acorda no voo e derruba tudo. É o único final que paga: **US$ 10 mil** pelo BuckMe, segundo o PowerPyx.
+- **Atirar no Kirk:** a criatura levanta, leva o Kirk nas costas e some no pântano. Sem dinheiro.
+- **Não atirar em ninguém:** o Mr. Mangrove mata o Kirk e arrasta o corpo para o pântano. Sem dinheiro.
 
-Segundo o TechTudo, o prêmio é o mesmo nos dois: **US$ 30 mil** e a variante única do rifle. A matéria também revela quem está por baixo do pelo, mas isso a gente deixa para você descobrir.
+O **rifle já é seu antes da escolha**, em qualquer final. O TechTudo fala em US$ 30 mil nos dois finais que descreve; o PowerPyx, que mostra os três, fala em US$ 10 mil e só para quem atira na criatura. Quem está por baixo do pelo, a gente deixa para você descobrir.
 
 A missão termina com o **rifle sniper camuflado** no seu arsenal.
 

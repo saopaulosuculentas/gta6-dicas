@@ -63,9 +63,9 @@ Ainda não dá para dizer. A primeira atualização do GTA 6 saiu em 23 de novem
 
 ## O que dá para fazer agora
 
-1. **Procure atualização do GTA 6** na biblioteca do PS5 e instale a de 23/11. É o único passo que a Sony indica para esse código, mesmo sem garantia de que resolve.
+1. **Procure atualização do GTA 6** na biblioteca do PS5 e instale a mais nova. Depois da de 23/11 já saíram a [1.003](../atualizacao-1-003-gta-6/) e a [1.003.001](../atualizacao-1-003-001-gta-6/). É o único passo que a Sony indica para esse código, mesmo sem garantia de que resolve.
 2. Se o seu problema for outro tipo de travamento, como jogo que não abre, download parado ou erro de licença, siga os passos oficiais em [GTA 6 travando: como resolver](../gta-6-travando-como-resolver/).
-3. Acompanhe a Rockstar e a Sony. As notas da atualização de 23/11 não citam este código, então fique de olho nas próximas.
+3. Acompanhe a Rockstar e a Sony. As notas de 23/11 não citam este código.
 
 ## Não é todo mundo
 

@@ -75,4 +75,5 @@ Nadie descubrió la regla todavía. Puede que el trofeo abarque más de uno de l
 - El [sueño alienígena](../sueno-alienigena-gta-6/), que viene después de la abducción y te da el código del laboratorio.
 - El [laboratorio alienígena secreto](../laboratorio-alienigena-codigo-2314-gta-6/), con un alienígena encerrado.
 - La [casa OVNI de San Andreas](../casa-ovni-gta-6/) en Bellville.
+- El [francotirador abducido de Washington Beach](../rifles-francotirador-legendarios-ovni-gta-6/), con tres rifles únicos.
 - Más en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).

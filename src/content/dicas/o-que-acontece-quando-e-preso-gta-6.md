@@ -20,13 +20,14 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "2:54", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-19T16:56:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Entrou a exceção: render-se à polícia de Capri pode começar uma missão secreta em que você fica trancado numa jaula." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Publicada como confirmada: carteira (PC Gamer, MrDalekJD, MrBossFTW, KultZ), armas sem dono e carro no pátio (GamesRadar+), salvamento automático (GamesRadar+). A tela Busted e a carteira zerada aparecem no vídeo do Dan Allen Gaming. Onde o personagem reaparece e se existe pena de prisão ficaram de fora: nenhuma fonte lida explica." }
 perguntas:
   - { p: "O que você perde quando é preso no GTA 6?", r: "O dinheiro da carteira e as armas que você pegou de inimigos ou do chão. Se estava no seu carro pessoal, ele vai para o pátio da polícia." }
   - { p: "Perde as armas quando é preso no GTA 6?", r: "Só as que não são suas. As armas compradas na Ammu-Nation voltam e ficam no armário de armas da loja ou no porta-malas do seu carro." }
-  - { p: "Tem cadeia no GTA 6?", r: "Nenhum guia ou vídeo que lemos mostra o personagem cumprindo pena. Depois da tela Busted, o jogo segue com você solto e com a carteira zerada." }
+  - { p: "Tem cadeia no GTA 6?", r: "Numa prisão comum, não: depois da tela Busted, o jogo segue com você solto e com a carteira zerada. A exceção é uma missão secreta com a polícia de Capri." }
   - { p: "Como recuperar o carro apreendido no GTA 6?", r: "Pague o app ScooterBros para tirar o carro do pátio ou veja no índice onde ele está e vá buscar. Pelo app, as bolsas no porta-malas podem se perder." }
 ---
 
@@ -56,7 +57,9 @@ Os nomes de apps e menus estão em inglês, como saíram nos sites. No jogo em p
 
 ## Tem cadeia?
 
-Nenhum dos guias e vídeos que lemos mostra o personagem **cumprindo pena**. No vídeo do Dan Allen Gaming, depois da tela Busted a câmera passa por cima das Keys e o Jason já aparece de pé na rua, solto, com a carteira zerada. Onde exatamente o jogo coloca você depois da prisão ainda não foi explicado pelas fontes que lemos.
+Numa prisão comum, nenhum dos guias e vídeos que lemos mostra o personagem **cumprindo pena**. No vídeo do Dan Allen Gaming, depois da tela Busted a câmera passa por cima das Keys e o Jason já aparece de pé na rua, solto, com a carteira zerada. Onde exatamente o jogo coloca você depois da prisão ainda não foi explicado pelas fontes que lemos.
+
+**A exceção é Capri.** Se você se render à polícia de lá com 1 ou 2 estrelas, pode começar uma [missão secreta](../missao-secreta-capri-prisao-escopeta-cpd-gta-6/): em vez da tela de prisão, uma cena leva você para uma jaula.
 
 Duas coisas são certas:
 

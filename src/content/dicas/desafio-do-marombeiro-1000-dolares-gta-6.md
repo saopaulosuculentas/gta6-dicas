@@ -1,7 +1,7 @@
 ---
 titulo: "Desafio do marombeiro no GTA 6: como ganhar US$ 1.000 do D-Bag"
 titulo_seo: "GTA 6: desafio do D-Bag (US$ 1.000 no mata-leão)"
-resumo: "Na Shore Drive, em frente ao Hotel Dixon, um marombeiro chamado D-Bag aposta US$ 1.000 que você não faz ele bater no mata-leão. Aceite e aperte bolinha sem parar. Você só tem uma chance."
+resumo: "Na Shore Drive, em frente ao Hotel Dixon, um marombeiro chamado D-Bag aposta US$ 1.000 que você não faz ele bater no mata-leão. Aceite e aperte bolinha sem parar. Se recusar, ele não oferece de novo."
 categoria: dinheiro
 status: em-verificacao
 plataformas: [ps5, xbox]

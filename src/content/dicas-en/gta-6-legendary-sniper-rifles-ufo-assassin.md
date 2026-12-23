@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-11-30T20:05:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Added how to tell the buildings apart. The videos agree: they just visited the last two in a different order." }
   - { data: "2026-11-30T20:05:00-03:00", nota: "Published as confirmed: CovertMF, SubscribeForTacos and Robbin Rams show the same scene. All three rifle names were checked on the in-game screen." }
 perguntas:
   - { p: "Where is the UFO sniper in GTA 6?", r: "On the top floor of a multi-story parking garage in Washington Beach, Vice City, at night. A man in a blue convertible gets shot, and a UFO appears over the tall red-lit building next door." }
@@ -39,17 +40,17 @@ CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF re
 
 | Rifle | Where |
 |---|---|
-| **Internal Affairs FF-SR Sniper** (suppressed) | Roof of the **red building**. Go in through the **back**, up the ramp that wraps around it, and take the elevator. On the roof, skip the helipad: take the other stairs, follow the catwalk and look on the **north side**, facing the garage |
-| **IAA SMS-01 Sniper** | Roof of one of the neighboring buildings, next to a dead sniper and an open case |
-| **FIB SM-69 Sniper** | Roof of the other neighboring building, with another dead sniper |
+| **Internal Affairs FF-SR Sniper** (suppressed) | Roof of **Crimson Palms Condominiums**, the red building. Go in through the **back**, up the ramp that wraps around it, and take the elevator. On the roof, skip the helipad: take the other stairs, follow the catwalk and look on the **north side**, facing the garage |
+| **IAA SMS-01 Sniper** | Roof of one of the neighboring buildings, on the highest section: climb the ladder. It's by a dead sniper and an open case, with parachutes nearby |
+| **FIB SM-69 Sniper** | Roof of the other neighboring building, around the corner by the railing, with another dead sniper |
 
 - On the red building there's **no body**: just a **chalk outline**, a photo and a **phone** with video of the sniper being **taken by the UFO**. There's also a **helicopter** on that roof.
 - On the other two roofs, each sniper has a **photo** of the person he was watching. The IAA sniper's photo shows the FIB sniper, and the FIB sniper's photo shows the man in the garage.
-- **Which rifle sits on which building differs between videos.** CovertMF got the IAA on the second building and the FIB on the third; SubscribeForTacos found them the other way around. Both buildings are a few minutes' walk from the red one, one of them across the street.
+- **Each rifle is always on the same building.** CovertMF and SubscribeForTacos just visited the last two in a different order. Both are a few minutes' walk from the red one. One of them is right across the street.
 
 ## Tips
 
-- The fastest way between rooftops is the **helicopter** on the red building, or the **parachute** on the last building.
+- The fastest way between rooftops is the **helicopter** on the red building, or the **parachute** on the IAA rifle's roof.
 - Who shot whom is **the channels' theory**: each tells a different version. The game only gives you the photos and the video.
 
 ## See also

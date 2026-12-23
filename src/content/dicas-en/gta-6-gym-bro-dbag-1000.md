@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Gym Bro Challenge: How to Win $1,000 From D-Bag"
 titulo_seo: "GTA 6 D-Bag Choke Challenge ($1,000 Free Money)"
-resumo: "On Shore Drive, across from the Hotel Dixon, a gym bro named D-Bag bets $1,000 you can't choke him out. Take the bet and mash Circle as fast as you can. You only get one shot at the offer."
+resumo: "On Shore Drive, across from the Hotel Dixon, a gym bro named D-Bag bets $1,000 you can't choke him out. Take the bet and mash Circle as fast as you can. Turn him down and he won't offer again."
 categoria: dinheiro
 status: em-verificacao
 plataformas: [ps5, xbox]

@@ -45,7 +45,7 @@ O patch também fecha dois truques que os jogadores usavam: os **60 fps no Xbox*
 
 ## O fim de dois truques
 
-- **60 fps no Xbox:** as notas corrigem a "taxa de quadros incorreta no Xbox Series X e S depois de voltar ao jogo". Esse era o truque com o Quick Resume para passar dos 30 fps. O GameSpot, a IGN e o MrDalekJD dizem que ele parou de funcionar. No PS5 e no PS5 Pro o jogo continua travado em 30 fps.
+- **60 fps no Xbox:** as notas corrigem a "taxa de quadros incorreta no Xbox Series X e S depois de voltar ao jogo". Era essa falha que deixava o jogo passar dos 30 fps. O GameSpot, a IGN e o MrDalekJD dizem que ele parou de funcionar. No PS5 e no PS5 Pro o jogo continua travado em 30 fps.
 - **Primeira pessoa:** o jeito de travar a câmera em primeira pessoa usando o celular do jogo foi fechado. A IGN lembra que o GTA 6 não tem modo oficial de primeira pessoa.
 
 ## Outras correções

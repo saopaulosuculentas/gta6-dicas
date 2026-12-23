@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=7tGuVHmXxXY", titulo: "3 LEGENDARY Sniper Rifles in GTA 6 You NEED (All Locations)", minuto: "0:13", data: "2026-11-30T17:45:56-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=CiOWUDbzV_A", titulo: "GTA 6 Sniper UFO Abduction Mystery Solved!", minuto: "1:40", data: "2026-11-30T00:47:55-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-11-30T20:05:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Entrou como reconhecer o prédio de cada rifle. Os vídeos não discordam: só visitaram os dois últimos em ordem diferente." }
   - { data: "2026-11-30T20:05:00-03:00", nota: "Publicada como confirmada: CovertMF, SubscribeForTacos e Robbin Rams mostram a mesma cena. Os nomes dos 3 rifles foram conferidos na tela do jogo." }
 perguntas:
   - { p: "Onde fica o atirador do OVNI no GTA 6?", r: "No último andar de um estacionamento de vários andares em Washington Beach, em Vice City, à noite. Um homem num conversível azul leva um tiro, e um OVNI aparece sobre o prédio alto de luzes vermelhas ao lado." }
@@ -38,17 +39,17 @@ O CovertMF, o SubscribeForTacos e o Robbin Rams mostram a mesma cena. O CovertMF
 
 | Rifle | Onde fica |
 |---|---|
-| **Internal Affairs FF-SR Sniper** (já com silenciador) | Terraço do **prédio vermelho**. Entre pelos **fundos**, pela rampa que contorna o prédio, e suba de elevador. No terraço, não vá até o heliponto: pegue a outra escada, siga a passarela e procure o **lado norte**, virado para o estacionamento |
-| **IAA SMS-01 Sniper** | Terraço de um dos prédios vizinhos, ao lado de um atirador morto e de uma maleta aberta |
-| **FIB SM-69 Sniper** | Terraço do outro prédio vizinho, com outro atirador morto |
+| **Internal Affairs FF-SR Sniper** (já com silenciador) | Terraço do **Crimson Palms Condominiums**, o prédio vermelho. Entre pelos **fundos**, pela rampa que contorna o prédio, e suba de elevador. No terraço, não vá até o heliponto: pegue a outra escada, siga a passarela e procure o **lado norte**, virado para o estacionamento |
+| **IAA SMS-01 Sniper** | Terraço de um dos prédios vizinhos, na parte mais alta: suba a escada de mão. Está ao lado de um atirador morto e de uma maleta aberta, com paraquedas perto |
+| **FIB SM-69 Sniper** | Terraço do outro prédio vizinho, virando a esquina, junto da grade, com outro atirador morto |
 
 - No prédio vermelho **não tem corpo**: só o **contorno no chão**, uma foto e um **celular** com o vídeo do atirador sendo **levado pelo OVNI**. Tem também um **helicóptero** no terraço.
 - Nos outros dois terraços, cada atirador tem a **foto** de quem ele vigiava. A foto do atirador do IAA mostra o do FIB, e a do FIB mostra o homem do estacionamento.
-- **Qual rifle fica em qual prédio muda entre os vídeos.** O CovertMF pegou o IAA no segundo prédio e o FIB no terceiro; o SubscribeForTacos achou o contrário. Os dois prédios ficam a poucos minutos a pé do vermelho, um deles do outro lado da rua.
+- **Cada rifle fica sempre no mesmo prédio.** O CovertMF e o SubscribeForTacos só visitaram os dois últimos em ordem diferente. Eles ficam a poucos minutos a pé do vermelho. Um deles é do outro lado da rua.
 
 ## Dicas
 
-- O caminho mais rápido entre os terraços é o **helicóptero** do prédio vermelho, ou o **paraquedas** do último prédio.
+- O caminho mais rápido entre os terraços é o **helicóptero** do prédio vermelho, ou o **paraquedas** que fica no terraço do rifle IAA.
 - Quem matou quem é **teoria dos canais**: cada um conta uma versão. O jogo só mostra as fotos e o vídeo.
 
 ## Veja também

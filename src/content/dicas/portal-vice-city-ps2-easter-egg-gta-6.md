@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "Nexxuz World", url: "https://www.youtube.com/watch?v=qlymwZ0Ykrg", titulo: "MÁQUINA del TIEMPO SECRETA EN GTA 6 - EASTER EGG", minuto: "1:40", data: "2026-11-23T19:12:56-03:00" }
   - { tipo: youtube, canal: "TmarTn2", url: "https://www.youtube.com/watch?v=5BW8LOnL1GE", titulo: "GTA 6 - Play as Tommy Vercetti GTA Multiverse Easter Egg Guide", minuto: "16:53", data: "2026-11-23T14:41:02-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-has-a-terrifying-unkillable-npc-heres-how-to-find-him/", titulo: "GTA 6 Has A Terrifying Unkillable NPC, Here's How To Find Him", data: "2026-11-23T14:50:00-03:00" }
+  - { tipo: youtube, canal: "gameranx", url: "https://www.youtube.com/watch?v=Qcs8zj9NPlA", titulo: "GTA 6: Top 20 Secrets & Easter Eggs", minuto: "4:00", data: "2026-11-30T15:45:08-03:00" }
+  - { tipo: youtube, canal: "ItssMrO", url: "https://www.youtube.com/watch?v=HnCk2Cg9hQc", titulo: "LIVE GTA 6 CHEAT CODES | PS5 PRO", minuto: "16:05", data: "2026-12-01T22:00:17-03:00" }
 descoberto_em: "2026-11-23T20:10:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Corrigido o trecho do homem da torre: ele pode ser vencido e deixa US$ 2.000 (ItssMrO e Rubius Z)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou o NPC que não morre, na mesma torre do Passo 1 (só o GameSpot por enquanto)." }
   - { data: "2026-11-23T20:20:00-03:00", nota: "Entrou o vídeo do Dan Allen Gaming: ele e o Nexxuz World dão o mesmo botão em 11 das 12 subestações, e a mensagem Reactor 2 1906 quer dizer das 19h às 6h. O botão da 10ª só aparece no Nexxuz World." }
@@ -100,15 +103,15 @@ Uma cena leva o Jason ao **Malibu Club** do Vice City original, com os bonecos d
 
 Segundo o Nexxuz World, o Jason reaparece no Malibu Club da Leonida de hoje, já com a roupa do Tommy liberada e a moto disponível para guardar.
 
-## Na mesma torre: o homem que não morre
+## Na mesma torre: o homem que te persegue
 
-Segundo o GameSpot, a torre de rádio do Passo 1 esconde outro segredo. **Só o GameSpot mostrou até agora**, então trate como em verificação.
+A torre de rádio do Passo 1 esconde outro segredo, mostrado pelo GameSpot, pelo gameranx, pelo ItssMrO e pelo Rubius Z.
 
 1. Suba a escada até o **topo da torre**.
 2. Mire com qualquer arma e use o zoom para procurar um homem de **camiseta lisa e óculos** lá embaixo.
 3. Atirando ou não, ele olha para você e faz o gesto de **cortar a garganta**. Começa uma música sinistra e ele **corre atrás de você**.
 
-Ele **não morre** com tiro, queda nem distância, e **mata com um soco**. Segundo o GameSpot, a perseguição só acaba quando você morre de outro jeito: quem escreveu o guia se jogou da torre e, depois de voltar, ele não apareceu mais. Não parece ser referência a nada; é uma brincadeira da Rockstar.
+Ele pode **matar com um soco**, e o GameSpot não conseguiu derrubá-lo. Mas **dá para vencer**: o ItssMrO chutou o homem do alto da torre, o Rubius Z também ganhou, e os dois acharam **US$ 2.000** com ele. Se você pular da torre, ele some. O passo a passo está em [o homem da torre de Key Lento](../homem-da-torre-key-lento-gta-6/).
 
 ## O que ainda falta confirmar
 

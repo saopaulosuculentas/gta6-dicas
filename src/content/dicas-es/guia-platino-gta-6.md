@@ -66,7 +66,7 @@ Estos salen rápido y no dependen del final de la historia:
 | **The Truth Is Out There** | De madrugada, encuentra el auto con luces que parpadean y sigue el rastro hasta el ovni. Mira la [abducción](../ovni-abduccion-gta-6/) |
 | **Capital Offense** | Con el **clonador de llaves** (capítulo 3), roba el **Banshee azul** de la concesionaria del sur de Vice City y sal **atravesando la vitrina** |
 | **Sneakthief** | Después de las [joyerías de Yasmani](../codigos-joyerias-yasmani-gta-6/), roba una joyería por atrás con la Snap Gun sin que te vean. Hazlo antes de Retail Therapy |
-| **Retail Therapy** | Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda |
+| **[Retail Therapy](../trofeo-retail-therapy-gta-6/)** | Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda |
 | **Let's Go Bowling** | En **Kingpin Bowling**, llévate los 3 objetos de valor: el reloj, la escopeta **Gutterland Moreland 850** y lo de la caja fuerte (código **0300**). Mira el [código del boliche](../codigo-caja-fuerte-boliche-gta-6/) |
 | **Ten Pin** | En moto, derriba a **10 peatones a patadas** en 60 segundos. Hazlo en un lugar lleno, como Ocean Beach |
 | **Bad Luck, I Guess** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la **Payday Loans de Little Cuba**, róbala otra vez y escapa **a pie** |

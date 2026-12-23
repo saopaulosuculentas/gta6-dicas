@@ -72,7 +72,7 @@ WiLLiSGaming, que ya pasó el capítulo 2, avisa que **tu efectivo vuelve a cero
 Kenton, un instructor de buceo, te manda por mensaje ubicaciones de naufragios. Bucea con su equipo y un detector de metales, junta el tesoro y véndeselo a él. Hasta $4,000 por inmersión, y paga más cuanto más haces. Aquí están [los naufragios y sus tesoros](../tesoro-fondo-del-mar-gta-6/).
 
 ### Dog Island
-Nada sin bote en medio de Gambit Bay hasta que un perro en moto acuática te rescate. En su isla, un perro desentierra unos $1,200.
+Nada sin bote en medio de Gambit Bay hasta que [un perro en moto acuática](../perro-jet-ski-isla-de-los-perros-gta-6/) te rescate. En su isla, un perro desentierra unos $1,200.
 
 ### Los paquetes perdidos de Donnie y el depósito de Brian
 Donnie pierde paquetes que aparecen en tu mapa. Recógelos y llévalos al **tráiler de Donnie**: según WiLLiSGaming, paga más que Brian. Usa el **modo Focus**, porque los paquetes tienen un rastreador que hace un sonido que Focus te puede mostrar. Cualquier otra cosa ilegal que encuentres la puedes vender en el **depósito de Brian** (escribe el código en el teclado y déjala en su caja).
@@ -120,7 +120,7 @@ KultZ hizo el trabajo de venganza contra los King Fishers en una **isla**. Para 
 Puedes robar tiendas desde el principio. KhrazeGaming sacó unos $1,000 de una caja registradora al inicio, y KultZ se llevó casi $600 de una tienda. A KultZ le gusta salir tarde en la noche, cuando las calles están más tranquilas y las tiendas muchas veces están vacías. Lo que sacaba por noche iba de unos cientos de dólares a más de $2,000 en sus mejores noches. Usa lentes de sol y gorra, y lleva ropa de repuesto en la cajuela para cambiarte al salir. Para la caja fuerte del fondo necesitas su código, y después tienes que perder a la policía.
 
 ### El loro detrás de la licorería
-El encargo del ron de Shirley te lleva a una licorería con algo escondido atrás.
+El encargo del ron de Shirley te lleva a [una licorería con algo escondido atrás](../dinero-del-loro-licoreria-gta-6/).
 
 ## Más adelante en la historia (lista de PC Gamer)
 

@@ -60,7 +60,7 @@ En Donovan, escribe el **cero inicial**: 0104.
 El orden es libre, pero PowerPyx recomienda ir primero a **Casa de Empeño**:
 
 1. **No tiene puerta trasera**, así que la alarma va a sonar de todos modos. Es la más pequeña: entras y sales rápido.
-2. Entrégale la cadena a **Yasmani** enseguida. Te da la **snap gun**, que abre puertas cerradas **sin activar la alarma**.
+2. Entrégale la cadena a **Yasmani** enseguida. Te da la **[snap gun](../slim-jim-snap-gun-gta-6/)**, que abre puertas cerradas **sin activar la alarma**.
 3. Con la snap gun, entra por la **puerta trasera** de Richardson y de Donovan sin alertar a los guardias del frente.
 
 ## Dentro de cada tienda

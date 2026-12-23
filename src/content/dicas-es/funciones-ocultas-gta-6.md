@@ -133,7 +133,7 @@ En el mapa, los de color **azul oscuro** tienen alguna entrada, según BennyCent
 
 - **20. Joey repara gratis.** Después de tu primera visita al taller, llámalo: trae tu auto **reparado y sin costo**. Lo muestran Thalera, MrDalekJD y KhrazeGaming.
 - **21. Scooter Bros** también trae y repara el auto, pero cobra. La versión Premium cuesta **$12,500** y da 3 usos gratis por día del juego.
-- **22. Fotos que son pistas.** En Snapmatic, abre las opciones de una foto y elige marcar el destino: algunas ponen un signo de pregunta en el mapa (Thalera).
+- **22. Fotos que son pistas.** En [Snapmatic](../snapmatic-modo-foto-gta-6/), abre las opciones de una foto y elige marcar el destino: algunas ponen un signo de pregunta en el mapa (Thalera).
 - **23. Recordatorios.** Esa pestaña dice a quién llamar o contestar, y suele abrir misiones.
 - **24. Vibración fuerte.** Si el control vibra mucho mientras vas a pie, hay algo para escanear cerca, como una [escultura WAiNK](../esculturas-waink-ubicaciones-gta-6/).
 

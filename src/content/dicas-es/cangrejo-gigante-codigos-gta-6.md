@@ -41,7 +41,7 @@ El misterio del cangrejo gigante de GTA 6 se puede resolver. Está en un laborat
 - **Cómo llegar:** YOUNG DIRK llegó en **avión** para no necesitar un bote. Intenta aterrizar justo en el lugar, porque el agua de alrededor está llena de **caimanes**.
 - **O en bote:** Arekkz Gaming y RageGamingVideos usaron el **bote de Jason**, que está amarrado en el muelle detrás de su casa. Arekkz atracó en el pequeño muelle de la isla y entró caminando por el portón. Es mucho más rápido que ir en auto o cruzar el agua a pie.
 
-El Skunk Ape vive en el mismo condado, en la misión del Skunk Ape.
+[El Skunk Ape](../pie-grande-grassrivers-gta-6/) vive en el mismo condado y tiene [su propia misión](../mision-skunk-ape-rifle-francotirador-gta-6/).
 
 ## Paso a paso
 

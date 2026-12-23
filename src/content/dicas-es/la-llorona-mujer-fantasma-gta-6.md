@@ -58,4 +58,5 @@ La muestran IGN, Lootward, Ray Snakeyes y GAMERLLIL Games.
 - [La voz de niño en el cañaveral](../canaveral-voz-de-nino-gta-6/)
 - [El faro embrujado y el barco fantasma](../faro-embrujado-barco-fantasma-gta-6/)
 - [El hotel embrujado](../hotel-embrujado-marbelle-gta-6/)
+- [Karen, la asesina de Lake Bonner](../karen-asesina-lake-bonner-gta-6/)
 - [Todos los easter eggs](../easter-eggs-gta-6-lista/)

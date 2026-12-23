@@ -235,7 +235,7 @@ Arekkz Gaming encontró un francotirador con mira en lo alto de una **torre de r
 2. Pasa la puerta de arriba y sube la **escalera de mano**: el francotirador está ahí.
 3. Más arriba hay un **paracaídas** para saltar.
 
-Ya sabemos cuál es la torre. Es la de **Key Lento**, a unas 0.36 millas de la casa de Jason, según Millzaa. Arekkz dice que está cerca del tráiler de Donnie y cuenta como uno de los 31 puntos de referencia del juego, así que escanéala con tu teléfono antes de subir. Millzaa, Arekkz y BennyCentral llaman al arma **SM-69**.
+Ya sabemos cuál es la torre. Es la de **Key Lento**, a unas 0.36 millas de la casa de Jason, según Millzaa. Arekkz dice que está cerca del tráiler de Donnie y cuenta como uno de los 31 puntos de referencia del juego, así que escanéala con tu teléfono antes de subir. Millzaa, Arekkz y BennyCentral llaman al arma **SM-69**. Cuidado al apuntar desde ahí: uno de los peatones puede [perseguirte hasta arriba](../hombre-de-la-torre-key-lento-gta-6/).
 
 Ojo: este francotirador es un arma **normal**, no una variante única. Arekkz y Rodwenn señalan que lo pierdes si mueres. En la misma subida encuentras **2 cartas coleccionables** y el [paracaídas](../paracaidas-donde-conseguir-gta-6/) de arriba, que solo funciona una vez. Mira las guías de cartas coleccionables y paracaídas.
 
@@ -315,7 +315,7 @@ Los mostró Arekkz Gaming y después Vexies. Puedes tomar las dos desde el inici
 - **Escopeta:** en el grupo de islitas cerca de **Mile Zero Air Station** y el puerto de Southwind, ve a la isla con la parte de arena. En el extremo norte, el lado verde, hay un pequeño barco naufragado, y la escopeta está en el suelo al lado. Él dice que dispara casi como una semiautomática.
 - **Pistola Nipper .38 con silenciador:** en la punta de la isla puntiaguda al sur del mismo grupo hay otro barco naufragado. Súbete y abre el **compartimento oculto** con el aviso en pantalla: la pistola está adentro. Arekkz la llama Assassin Nipper .38. Solo tiene unas 8 balas, pero es silenciosa y gratis (solo un silenciador cuesta unos $1,000 en la tienda).
 
-**Ya hay dos canales que lo respaldan:** Vexies tomó las dos armas de los mismos naufragios y usa los mismos nombres, **Smuggler Gorse 425** y **Assassin Nipper .38**. WAiNK llama al barco de la pistola *derelict spy vessel* (barco espía abandonado). La ruta completa está en la guía de la Assassin Nipper .38 y la Smuggler Gorse 425.
+**Ya hay dos canales que lo respaldan:** Vexies tomó las dos armas de los mismos naufragios y usa los mismos nombres, **Smuggler Gorse 425** y **Assassin Nipper .38**. WAiNK llama al barco de la pistola *derelict spy vessel* (barco espía abandonado). La ruta completa está en [la guía de la Assassin Nipper .38 y la Smuggler Gorse 425](../smuggler-gorse-assassin-nipper-ubicacion-gta-6/).
 
 ## Pistola de ráfaga en el patio de contenedores de Little Cuba
 

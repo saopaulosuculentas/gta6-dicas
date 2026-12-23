@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Update 1.003 Patch Notes: Progression Blockers, Weather and the Xbox 60fps Trick"
 titulo_seo: "GTA 6 Update 1.003 Patch Notes: What Changed"
-resumo: "GTA 6's second patch, version 01.003.000, fixes progression blockers across every chapter, stuck weather and dozens of bugs, and shuts down the Xbox 60fps trick and the phone first-person glitch."
+resumo: "GTA 6's second patch, version 01.003.000, fixes progression blockers across every chapter, stuck weather and dozens of bugs, and closes off 60fps on Xbox and first person through the phone."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -46,7 +46,7 @@ The patch also closes two tricks players were using: **60fps on Xbox** and **fir
 
 ## Two tricks are gone
 
-- **60fps on Xbox:** the notes fix an "incorrect framerate on Xbox Series X and S consoles after resuming the game". That was the Quick Resume trick for going past 30fps. GameSpot, IGN and MrDalekJD say it no longer works. On PS5 and PS5 Pro the game stays capped at 30fps.
+- **60fps on Xbox:** the notes fix an "incorrect framerate on Xbox Series X and S consoles after resuming the game". That flaw is what let the game run past 30fps. GameSpot, IGN and MrDalekJD say it no longer works. On PS5 and PS5 Pro the game stays capped at 30fps.
 - **First person:** the way to get stuck in first person through the in-game phone has been closed. IGN points out that GTA 6 has no official first-person mode.
 
 ## Other fixes

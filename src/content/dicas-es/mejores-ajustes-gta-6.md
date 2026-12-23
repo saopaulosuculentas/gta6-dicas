@@ -46,7 +46,7 @@ La primera pestaña tiene tres esquemas:
 | Clásico (Classic) | Corres con X (A en Xbox), como en los GTA anteriores. Cambia varios botones. |
 | Zurdo | Igual que el estándar, pero disparas con L2 en vez de R2. |
 
-Antes de elegir puedes ver cómo queda cada uno a pie, en auto y en aeronaves. Thalera y BennyCentral creen que quien viene de los GTA anteriores puede preferir el clásico, aunque Thalera usa el estándar. CKX recuerda que además puedes personalizar los botones. La lista completa está en [controles de GTA 6](../controles-gta-6-botones-ps5-xbox/).
+Antes de elegir puedes ver cómo queda cada uno a pie, en auto y en aeronaves. Thalera y BennyCentral creen que quien viene de los GTA anteriores puede preferir [el clásico](../controles-clasicos-gta-5-en-gta-6/), aunque Thalera usa el estándar. CKX recuerda que además puedes personalizar los botones. La lista completa está en [controles de GTA 6](../controles-gta-6-botones-ps5-xbox/).
 
 ## Puntería y combate (pestaña Gameplay)
 

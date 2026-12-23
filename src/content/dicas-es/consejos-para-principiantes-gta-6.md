@@ -65,7 +65,7 @@ Si todavía te confundes con los botones, ten a mano los [controles de GTA 6](..
 
 - **La pestaña Exploration.** Abre el mapa y revisa la pestaña **Exploration** (exploración). BennyCentral dice que lista **favores para tus vecinos** y otras actividades secundarias fáciles de pasar por alto. La mayor parte del mapa empieza cubierta de niebla, y solo se quita al recorrer cada zona.
 - **Un helicóptero para quitar la niebla.** MrRoflWaffles muestra un helicóptero estacionado en un punto **justo al sur de Hamlet**. Si das una vuelta con él, quitas mucha niebla de una sola vez. A él le aparece con más frecuencia al final de la tarde, entre las **4 y las 5 p. m.** del juego.
-- **Binoculares antes de entrar.** Antes de asaltar un lugar lleno de enemigos, BennyCentral sugiere sacar los **binoculares** y marcar a cada uno desde lejos, para saber dónde están todos antes de moverte.
+- **Binoculares antes de entrar.** Antes de asaltar un lugar lleno de enemigos, BennyCentral sugiere sacar los **[binoculares](../equipamiento-gta-6/)** y marcar a cada uno desde lejos, para saber dónde están todos antes de moverte.
 
 ## Equipo gratis al principio
 

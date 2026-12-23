@@ -21,13 +21,14 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "2:54", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "1:32", data: "2026-11-19T02:20:57-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-11-19T16:56:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Added the exception: surrendering to the Capri police can start a secret mission where you get locked in a cage." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Published as confirmed: pocket cash (PC Gamer, MrDalekJD, MrBossFTW, KultZ), unowned weapons and impounded cars (GamesRadar+), autosave (GamesRadar+). The Busted screen and empty wallet show up in Dan Allen Gaming's video. Where you respawn and whether there's jail time were left out: no source we read explains them." }
 perguntas:
   - { p: "What do you lose when you get arrested in GTA 6?", r: "Your pocket cash and any weapons you took from enemies or found lying around. If you were driving your personal vehicle, it gets impounded." }
   - { p: "Do you lose your guns when you get busted in GTA 6?", r: "Only the ones you don't own. Guns you bought at Ammu-Nation come back and wait in the store's weapons locker or your personal car's trunk." }
-  - { p: "Is there jail time in GTA 6?", r: "None of the guides or videos we read show a character serving time. After the Busted screen you're back on the street with an empty wallet." }
+  - { p: "Is there jail time in GTA 6?", r: "Not after a normal arrest: once the Busted screen clears, you're back on the street with an empty wallet. The one exception is a secret mission with the Capri police." }
   - { p: "How do you get an impounded car back in GTA 6?", r: "Pay the ScooterBros app to pull it from the impound lot, or check the index to see where it's held and go get it yourself. Using the app can cost you any bags in the trunk." }
 ---
 
@@ -55,7 +56,9 @@ Get arrested in GTA 6 and you'll see the **Busted** screen, followed by the bill
 
 ## Is there jail time?
 
-None of the guides or videos we read show a character **serving a sentence**. In Dan Allen Gaming's clip, the camera sweeps over the Keys after the Busted screen and Jason is back on his feet on the street, free, with an empty wallet. Exactly where the game drops you after an arrest isn't explained by any source we could read.
+After a normal arrest, none of the guides or videos we read show a character **serving a sentence**. In Dan Allen Gaming's clip, the camera sweeps over the Keys after the Busted screen and Jason is back on his feet on the street, free, with an empty wallet. Exactly where the game drops you after an arrest isn't explained by any source we could read.
+
+**Capri is the exception.** Surrender to the police there with one or two stars and you can start a [secret mission](../gta-6-capri-police-secret-mission-cpd-shotgun/): instead of the Busted screen, you end up locked in a cage.
 
 Two things are clear:
 

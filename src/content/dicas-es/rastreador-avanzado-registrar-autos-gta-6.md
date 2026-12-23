@@ -55,7 +55,7 @@ El auto es un **Declasse Mamba GT**, y el clonador no funciona con él. Necesita
 
 Paga unos **$12,100**. Poco después, Randy llama para avisar que los Pay 'n' Spray ya aceptan rastreadores avanzados.
 
-**No los confundas:** el Mamba GT de Wyman, de la edición Ultimate, es otro auto.
+**No los confundas:** el [Mamba GT de Wyman](../autos-clasicos-de-wyman-gta-6/), de la edición Ultimate, es otro auto.
 
 ## Qué hacer con el auto mientras tanto
 

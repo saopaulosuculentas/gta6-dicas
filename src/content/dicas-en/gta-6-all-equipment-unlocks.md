@@ -1,7 +1,7 @@
 ---
 titulo: "All GTA 6 Equipment and When It Unlocks: Snap Gun, Key Cloner, Dye Pack Jammer and More"
 titulo_seo: "GTA 6 Equipment: When Each Item Unlocks"
-resumo: "GTA 6 has 12 pieces of equipment, like the Snap Gun, the Key Cloner and the Dye Pack Jammer. They all unlock through the story. Here's which mission gives you each one and what it does."
+resumo: "GTA 6 has 12 pieces of equipment, like the Snap Gun, the Key Cloner and the Dye Pack Jammer. Almost all unlock through the story. Here's which mission gives you each one and what it does."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -25,7 +25,7 @@ perguntas:
   - { p: "Do you need to equip your equipment in GTA 6?", r: "No. It's always on you. You pick some items from the item wheel, next to your weapons, and others kick in on their own when you use something in the world." }
 ---
 
-**GTA 6 has 12 pieces of equipment, and they all unlock through the story.** They're **always on you**, so there's nothing to carry: you pick some from the **item wheel**, next to your weapons, and others kick in on their own when you interact with something, like the Key Cloner when you steal a sports car. The list is under **Progress > Equipment**.
+**GTA 6 has 12 pieces of equipment, and almost all of them unlock through the story.** You buy the headphones at an electronics store. They're **always on you**, so there's nothing to carry: you pick some from the **item wheel**, next to your weapons, and others kick in on their own when you interact with something, like the Key Cloner when you steal a sports car. The list is under **Progress > Equipment**.
 
 The list comes from PowerPyx. GameSpot confirms the missions for the main ones.
 

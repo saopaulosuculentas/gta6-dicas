@@ -58,7 +58,7 @@ InkTV abrió el mismo maletero y encontró algo totalmente distinto: un **revól
 El garaje es el escondite de un vecino paranoico:
 
 - **Tableros de conspiración:** recortes sobre una mujer que atraviesa paredes, "el hombre más abducido de Estados Unidos" y el Skunk Ape. Milo también encontró una nota de periódico sobre esa mujer.
-- **Una revista del Skunk Ape:** Milo la encontró sobre la cama. La portada que muestra InkTV tiene al Skunk Ape parado sobre unas pirámides, con más historias de misterio adentro. Es sobre la criatura que tiene su propia misión en el juego (la misión del Skunk Ape).
+- **Una revista del Skunk Ape:** Milo la encontró sobre la cama. La portada que muestra InkTV tiene al Skunk Ape parado sobre unas pirámides, con más historias de misterio adentro. Es sobre la criatura que tiene su propia misión en el juego ([la misión del Skunk Ape](../mision-skunk-ape-rifle-francotirador-gta-6/)).
 - **Más tableros:** InkTV también señala un dibujo de un OVNI levantando un auto y el símbolo del ojo que todo lo ve, que los jugadores de GTA V van a reconocer.
 - **Radio y comida:** una radio y bocadillos que puedes tomar, incluida una barra de dulce con tema de meteorito.
 - **Un pedazo de meteorito:** puedes tomarlo y venderlo. En el juego, un comprador del mercado de Lifeinvader dice que paga por lo que encuentres.

@@ -47,3 +47,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **22/12/2026 21:53** · 252 dicas no ar · 484 vídeos lidos · 4º lote de 22/12: 8 temas novos em três línguas (Natal, clonador de chave, rastreador avançado, jato grátis, cidade submersa, passar o tempo, névoa do mapa, marcas No Flusher), 24 guias em espanhol, teste de finais e correções
 - **22/12/2026 22:06** · 252 dicas no ar · 484 vídeos lidos · 5º lote de 22/12: 8 mapas numerados para baixar e imprimir, 28 guias em espanhol, títulos do mapa interativo e limpeza do guia de primeira pessoa
 - **22/12/2026 22:30** · 252 dicas no ar · 487 vídeos lidos · 6º lote de 22/12: lugares próximos e índice nos guias, fontes revistas em 10 temas, listas de marcar corrigidas e link dos mapas na capa
+- **22/12/2026 22:33** · 252 dicas no ar · 487 vídeos lidos · 7º lote de 22/12: 36 guias em espanhol (237 no total), 9 contradições resolvidas entre as línguas e links entre guias em rodízio

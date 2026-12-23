@@ -85,7 +85,7 @@ GameSpot también encontró garajes que solo aparecen cuando el juego guarda un 
 
 ## El garaje de GTA+
 
-Según GamesRadar+, los miembros de **GTA+** tienen un **garaje exclusivo de un espacio en Crosstown** (PowerPyx lo llama Caledonia Boulevard Garage). Viene con otra ventaja de la suscripción, un **Annis Venturas Blvd Elegy de los 90**. PC Gamer dice que puedes guardar ahí ese auto o cualquier otro.
+Según GamesRadar+, los miembros de **[GTA+](../gta-plus-gta-6-que-incluye/)** tienen un **garaje exclusivo de un espacio en Crosstown** (PowerPyx lo llama Caledonia Boulevard Garage). Viene con otra ventaja de la suscripción, un **Annis Venturas Blvd Elegy de los 90**. PC Gamer dice que puedes guardar ahí ese auto o cualquier otro.
 
 ## Un auto raro para guardar
 

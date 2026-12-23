@@ -35,7 +35,11 @@ const linkCat = u(`${prefixo(lang)}/${c.slug}/`);
 const n = canais(dica).length;
 const video = d.fontes.find((f) => f.tipo === 'youtube');
 const todas = await todasDicas(lang);
-const outras = todas.filter((x) => x.id !== dica.id && x.data.categoria === d.categoria).slice(0, 3);
+// "Mais em": rodízio. Cada guia mostra os 3 seguintes da mesma seção, em ordem de endereço e dando a volta,
+// para todo guia receber pelo menos 3 links de outros guias (os mais novos já aparecem na capa e na seção).
+const irmas = todas.filter((x) => x.data.categoria === d.categoria && !x.id.startsWith('exemplos/')).sort((a, b) => a.id.localeCompare(b.id));
+const meuLugar = irmas.findIndex((x) => x.id === dica.id);
+const outras = [1, 2, 3].map((k) => irmas[(meuLugar + k) % irmas.length]).filter((x, i, l) => x && x.id !== dica.id && l.indexOf(x) === i);
 const endereco = new URL(linkDica(dica), Astro.site).href;
 const [capa, ...demais] = d.imagens;
 

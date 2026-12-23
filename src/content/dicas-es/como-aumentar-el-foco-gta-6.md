@@ -50,7 +50,7 @@ El foco se activa con **L3 + R3** (LS + RS en Xbox). Pone el tiroteo en cámara 
 | Alimentar a la serpiente Dolores | Sube, sin número | RageGamingVideos y Arekkz Gaming |
 | Ducharte | Sube, y recupera el foco que gastaste | Thalera |
 | Café y agua del refrigerador | Resistencia y foco | Thalera y BennyCentral |
-| Acariciar animales y no tirar basura en la calle | Sube, sin número | Kotaku |
+| [Acariciar animales](../acariciar-animales-gta-6/) y no tirar basura en la calle | Sube, sin número | Kotaku |
 
 ## 1. Pesca: lo que más rinde
 

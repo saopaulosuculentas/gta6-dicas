@@ -42,7 +42,7 @@ En la guía de [cómo guardar la partida](../como-guardar-la-partida-gta-6/) sum
 
 ## Qué cambió con los parches
 
-- **23 de noviembre:** corrige un error que impedía que el juego **guardara solo correctamente**. Según Kotaku, eso explica al menos una parte de las quejas.
+- **[23 de noviembre](../primera-actualizacion-gta-6-notas-del-parche/):** corrige un error que impedía que el juego **guardara solo correctamente**. Según Kotaku, eso explica al menos una parte de las quejas.
 - **8 de diciembre:** la [versión 1.003.001](../actualizacion-1-003-001-gta-6/) mejora más casos en los que fallaba, según las notas de Rockstar.
 
 No está claro si ahora guarda en más momentos.

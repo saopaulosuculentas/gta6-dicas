@@ -33,7 +33,7 @@ perguntas:
 3. Aparece la tarea de mudarte a **Vice City**.
 4. Entras en el cuarto y **tomas la maleta**: empieza la última misión.
 
-Port Gellhorn sigue abierto después. Lo que se cierra es el motel, y GameSpot confirma que ese refugio queda inaccesible.
+Port Gellhorn sigue abierto después. Lo que se cierra es el motel, y GameSpot confirma que ese refugio queda inaccesible. En su recepción están los carteles que inician el caso de los [turistas desaparecidos](../turistas-desaparecidos-asesino-gta-6/).
 
 ## Lista antes de tomar la maleta
 

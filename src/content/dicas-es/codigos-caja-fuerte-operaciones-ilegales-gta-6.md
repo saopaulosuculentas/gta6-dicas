@@ -46,7 +46,7 @@ cortes: []
 | Janjak's Garage | **4444** | Taller en Vice City que la San4San usa como tapadera de una plantación de marihuana |
 | Illegal Sneaker Trade | **4124** | Tienda de la San4San que vende tenis robados. El propio juego menciona la caja de la habitación 12 y dice el código |
 | Leonida Carrier Warehouse | **9256** | Almacén en Vice-Dale County, con la caja en un cuarto lleno de carteles de armas |
-| Casa Guardia | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
+| [Casa Guardia](../lugares-para-saquear-armas-legendarias-gta-6/) | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
 | Saber Shipping Facility | **1122** | Oficina con una planta junto a la caja |
 | Saber Shipping Yard | **8046** | Oficina de madera en el patio, con un fusil y dinero en la caja |
 | Watson Bay Safehouse | **1819** | Escondite cerca de Watson Bay y Grassrivers. Al encontrar el código, aparece en la esquina de la pantalla, en Notas |

@@ -73,7 +73,7 @@ También ganas la escopeta **Hell Spawn**, tatuajes y una camiseta. **Guarda ant
 
 1. En el **capítulo 2**, toma el folleto de **piloto** en la recepción del motel.
 2. Haz el trabajo de **fumigar el campo** en avión.
-3. Espera la llamada de **Kyle** y ve por una **van**. Piden **$5,000**: puedes pagar, negociar o dejarlo a crédito. Arekkz pagó $3,000.
+3. Espera la llamada de **[Kyle](../hulk-rojo-gta-6/)** y ve por una **van**. Piden **$5,000**: puedes pagar, negociar o dejarlo a crédito. Arekkz pagó $3,000.
 4. Llévala con cuidado al **granero** y **come la fresa**.
 
 ## 4. Parkour del hongo: resistencia

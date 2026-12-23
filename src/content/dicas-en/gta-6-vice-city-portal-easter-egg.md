@@ -15,9 +15,12 @@ fontes:
   - { tipo: youtube, canal: "TmarTn2", url: "https://www.youtube.com/watch?v=5BW8LOnL1GE", titulo: "GTA 6 - Play as Tommy Vercetti GTA Multiverse Easter Egg Guide", minuto: "2:20", data: "2026-11-23T14:41:02-03:00" }
   - { tipo: youtube, canal: "Misleading", url: "https://www.youtube.com/watch?v=t3zvakxz0js", titulo: "GTA 6's Secret Portal Takes You Back to Vice City! (Full Guide)", minuto: "0:39", data: "2026-11-23T09:44:53-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-has-a-terrifying-unkillable-npc-heres-how-to-find-him/", titulo: "GTA 6 Has A Terrifying Unkillable NPC, Here's How To Find Him", data: "2026-11-23T14:50:00-03:00" }
+  - { tipo: youtube, canal: "gameranx", url: "https://www.youtube.com/watch?v=Qcs8zj9NPlA", titulo: "GTA 6: Top 20 Secrets & Easter Eggs", minuto: "4:00", data: "2026-11-30T15:45:08-03:00" }
+  - { tipo: youtube, canal: "ItssMrO", url: "https://www.youtube.com/watch?v=HnCk2Cg9hQc", titulo: "LIVE GTA 6 CHEAT CODES | PS5 PRO", minuto: "16:05", data: "2026-12-01T22:00:17-03:00" }
 descoberto_em: "2026-11-23T20:10:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-22T22:25:00-03:00"
 historico:
+  - { data: "2026-12-22T22:25:00-03:00", nota: "Fixed the tower stalker section: he can be beaten and drops $2,000 (ItssMrO and Rubius Z)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the unkillable NPC at the same tower as Step 1 (GameSpot only for now)." }
   - { data: "2026-11-23T20:20:00-03:00", nota: "Published as confirmed: Kotaku played it through and Dan Allen Gaming walks the same route to the same portal and rewards. Switches for 11 of the 12 substations come from Dan Allen's narration; the 10th isn't called out, and exact addresses aren't confirmed in writing yet." }
@@ -96,15 +99,15 @@ Jason ends up in the **Malibu Club** from the original game, with PS2-style anim
 
 Back in the present, the shirt and the bike are yours (TmarTn2 16:53, Misleading 7:27).
 
-## Same tower: the man who won't die
+## Same tower: the man who hunts you down
 
-According to GameSpot, the radio tower from Step 1 hides another secret. **Only GameSpot has shown it so far**, so treat it as unverified.
+The radio tower from Step 1 hides another secret, shown by GameSpot, gameranx, ItssMrO and Rubius Z.
 
 1. Climb the ladder to the **very top of the tower**.
 2. Aim down the sights of any gun and zoom in to look for a man in a **plain t-shirt and glasses** below.
 3. Whether you shoot him or not, he looks at you and makes a **throat-slitting** gesture. Creepy music kicks in and he **sprints after you**.
 
-He **can't be killed** by bullets, falls or distance, and he **kills you with one punch**. According to GameSpot, the chase only ends if you die some other way: the writer jumped off the tower and he didn't come back after the respawn. It doesn't seem to reference anything; it's a Rockstar joke.
+He can **kill you with one punch**, and GameSpot couldn't put him down. But he **can be beaten**: ItssMrO kicked him off the top of the tower, Rubius Z won the fight too, and both found **$2,000** on him. Jump off the tower and he disappears. The full method is in [the Key Lento tower stalker](../gta-6-key-lento-tower-stalker/).
 
 ## What we still don't know
 

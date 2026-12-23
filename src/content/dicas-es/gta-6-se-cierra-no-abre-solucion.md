@@ -41,11 +41,11 @@ Estos pasos salen de las páginas de soporte de PlayStation, Xbox y Rockstar. Lo
 | La descarga no avanza | Pausa y reanuda; si no, bórrala y empieza otra vez |
 | Se congela en Xbox | Apaga la consola 10 segundos |
 | El código no sirve | Revisa la región de tu cuenta |
-| Sale CE-108255-1 | Actualiza y contacta al soporte de PlayStation |
+| Sale [CE-108255-1](../error-ce-108255-1-gta-6/) | Actualiza y contacta al soporte de PlayStation |
 
 ## 1. Actualiza el juego
 
-El **23 de noviembre** llegó el primer parche, que según Kotaku corrige **varios cierres inesperados** y fallas del guardado automático. En diciembre salió otro: mira [qué cambió en la 1.003.001](../actualizacion-1-003-001-gta-6/).
+El **23 de noviembre** llegó el primer parche, que según Kotaku corrige **varios cierres inesperados** y fallas del guardado automático. En diciembre salió otro: mira [qué cambió en la 1.003.001](../actualizacion-1-003-001-gta-6/). Entre los dos llegó el [parche 1.003](../actualizacion-1-003-gta-6/), mucho más grande que el primero.
 
 ## 2. Descarta una caída de la red
 

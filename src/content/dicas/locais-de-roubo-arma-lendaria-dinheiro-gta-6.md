@@ -7,7 +7,7 @@ status: confirmado
 plataformas: [ps5, xbox]
 checklist: true
 imagens:
-  - { arquivo: "oficial/vice-city-2.webp", legenda: "Vice City, onde ficam quatro dos cinco locais. A imagem é ilustrativa e não mostra os locais.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
+  - { arquivo: "oficial/vice-city-2.webp", legenda: "Vice City, onde ficam os quatro locais. A imagem é ilustrativa e não mostra os locais.", canal: "Rockstar Games", url: "https://www.rockstargames.com/VI/downloads/screenshots" }
 fontes:
   - { tipo: site, canal: "Mineirin de Leonida (TikTok)", url: "https://www.tiktok.com/@m1neirin/video/7710713215059086598", titulo: "CARRO SECRETO e mais 10.000$ no GTA 6!", data: "2026-11-21T17:05:00-03:00" }
   - { tipo: site, canal: "Garcia Gamer (TikTok)", url: "https://www.tiktok.com/@garcia.gamerj/video/7711134426893225224", titulo: "Este local secreto de saque no GTA 6 tem $10.000 em dinheiro, uma lendária MP5 com silenciador e mira", data: "2026-11-22T20:00:00-03:00" }

@@ -124,7 +124,7 @@ MrBossFTW explica el color de otra forma: la zona es **azul** mientras no te rel
 
 - **Auto:** llévalo a un **Pay 'n' Spray** y elige **Respray** con otro color. Según MrDalekJD, con la pintura nueva las patrullas pasan de largo. Pintarlo cuesta **$200**, según Mr Lawrence. Después de robar una tienda pequeña eso puede comerse casi toda la ganancia, y cambiar de auto es gratis.
 - **Ropa:** cámbiate en una tienda de ropa, de zapatos o en Ammu-Nation. Las tiendas de conveniencia venden gorras y lentes, mostró Thalera.
-- **Cara:** córtate el pelo en la peluquería o hazte un tatuaje. GamingBolt también sugiere una máscara.
+- **Cara:** córtate el pelo en [la peluquería](../tiendas-mascaras-ropa-tatuajes-peluquerias-gta-6/) o hazte un tatuaje. GamingBolt también sugiere una máscara.
 - **En el momento:** mantén **L1 (LB en Xbox) y presiona R1 (RB)** para quitarte prendas, como la gorra, o cambiar cómo las llevas, mostró DPJ. MrDalekJD confirma el atajo.
 - **Antes del crimen:** MrDalekJD aconseja salir ya con lentes y gorra. Así siempre tienes algo que quitarte cuando necesites desaparecer.
 - **Lleva algo de dinero:** Thalera recuerda que el disfraz se paga, así que no salgas con la cartera vacía.

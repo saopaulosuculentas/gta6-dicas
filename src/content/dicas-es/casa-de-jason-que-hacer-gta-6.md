@@ -94,7 +94,7 @@ Gameplayrj y Thalera vieron 2% por canasta; Arekkz habla de 1%. Después de cier
 - **Fuerza:** press de banca, remo, kettlebell, mancuernas, peso muerto y sentadillas. En las sentadillas presiona a tiempo, porque Jason se puede lastimar.
 - **Resistencia:** el **saco de boxeo** no está colgado. Está **en el depósito de abajo**: llévalo a la cadena y golpéalo con **Cuadrado**. Thalera subió así su cardio al nivel 2.
 
-Entre series hay que esperar a recuperar energía. Una **barra de proteína** del armario alto de la cocina acorta la espera, según Thalera. En la app de fitness del celular ves tu nivel, tus músculos y tus calorías.
+Entre series hay que esperar a recuperar energía. Una **barra de proteína** del armario alto de la cocina acorta la espera, según Thalera. En la app de fitness del celular ves tu nivel, tus músculos y tus calorías. La rutina completa está en [cómo ponerse musculoso](../como-ponerse-musculoso-gta-6/).
 
 ## La vecina Shirley: ron y auto prestado
 

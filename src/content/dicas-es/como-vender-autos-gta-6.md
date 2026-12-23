@@ -88,7 +88,7 @@ Un auto raro es otra historia. Typical Gamer, a mitad de la campaña, encontró 
 
 ### Con GTA+ te pagan 10% más
 
-Según GamesRadar+ y PC Gamer, quien tiene **GTA+** recibe **10% más** al vender en Pay 'n' Spray un auto que ya es suyo. GamesRadar+ señala una excepción: los autos que vienen con la **edición Ultimate no se pueden vender**.
+Según GamesRadar+ y PC Gamer, quien tiene **GTA+** recibe **10% más** al vender en Pay 'n' Spray un auto que ya es suyo. GamesRadar+ señala una excepción: los autos que vienen con la **[edición Ultimate](../bonos-edicion-ultimate-preventa-gta-6/) no se pueden vender**.
 
 ## Quedarte con el auto: el registro
 

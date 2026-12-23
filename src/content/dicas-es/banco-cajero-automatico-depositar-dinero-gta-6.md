@@ -58,7 +58,7 @@ En PS5, **X** elige, **Círculo** sale y **R2** acerca la imagen (en Xbox sería
 
 ## Por qué conviene guardar
 
-- **Si mueres o te arrestan, pierdes dinero.** PC Gamer habla de unos cientos de dólares. MrBossFTW y Vice City Dispatch dicen que se va **todo el efectivo**. Los detalles, en [qué pasa con tu dinero al morir](../pierdes-dinero-al-morir-gta-6/).
+- **Si mueres o [te arrestan](../que-pasa-cuando-te-arrestan-gta-6/), pierdes dinero.** PC Gamer habla de unos cientos de dólares. MrBossFTW y Vice City Dispatch dicen que se va **todo el efectivo**. Los detalles, en [qué pasa con tu dinero al morir](../pierdes-dinero-al-morir-gta-6/).
 - **Te pueden asaltar.** A Milo le pasó frente a una tienda sin cajero. No hace falta estar en un banco.
 - **Hay un tope:** solo puedes llevar **$20,000** encima.
 

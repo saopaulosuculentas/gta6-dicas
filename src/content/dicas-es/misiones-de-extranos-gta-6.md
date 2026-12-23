@@ -67,12 +67,12 @@ PowerPyx y Jojo Gaming Guides llegaron a la **misma lista de 8**. No todo favor 
 
 **Dónde empieza cada una:**
 
-- **Kirk:** escanea una efigie de ramas en el pantano y llama al número que se guarda.
+- **Kirk:** escanea una efigie de ramas en el pantano y llama al número que se guarda. Sigue la [misión del Skunk Ape](../mision-skunk-ape-rifle-francotirador-gta-6/).
 - **Kyle:** es el del Hulk rojo, y empieza con el panfleto de piloto en el motel.
 - **Alvan:** es el caso de los turistas desaparecidos.
 - **Yago:** únete a una carrera callejera; después te pide que seas su mentor. La carrera contra él tiene límite de tiempo.
 - **Dr. Merle:** escanea el código QR del baño público de Corsair Key.
-- **Freddie:** métete en su búnker.
+- **Freddie:** métete en [su búnker](../bunker-de-freddie-huracanes-gta-6/).
 - **Papa Audacity:** haz sus acrobacias; cada una desbloquea la siguiente. Jojo dice que pocos jugadores saben que esta línea cuenta.
 
 Puedes ver cuántas llevas en el **seguimiento del trofeo**, dentro de la lista de trofeos.
@@ -100,7 +100,7 @@ Kenton aparece después de la misión de historia Hey Arnold!, en su tienda de b
 
 Estos aparecen de repente en el mapa. No se sabe si cuentan para el trofeo.
 
-- **D-Bag, el fortachón:** en **Shore Drive**, frente al **Hotel Dixon**, te apuesta **$1,000** a que no logras que se rinda en una llave al cuello. MrBossFTW lo clasifica como encuentro con extraños.
+- **[D-Bag, el fortachón](../reto-d-bag-1000-dolares-gta-6/):** en **Shore Drive**, frente al **Hotel Dixon**, te apuesta **$1,000** a que no logras que se rinda en una llave al cuello. MrBossFTW lo clasifica como encuentro con extraños.
 - **Todd y el francotirador:** al oeste de la autopista que va a Hamlet, cerca de Grassrivers, vas a oír un disparo. Son dos cazadores, uno de ellos **Todd**, con un rifle de francotirador en el suelo. Llévalos al hospital y uno de ellos **te regala el rifle**, según KhrazeGaming. Más en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
 - **La esposa desaparecida:** un hombre parado con su auto en medio de la nada pide ayuda para encontrar a su esposa, que desapareció después de una noche de fiesta. Kotaku y Thalera cuentan el mismo encuentro. Según Thalera, estos encargos dejan un poco de dinero extra.
 - **Jimmy y el arpón:** BennyCentral describe a un borracho llamado **Jimmy**, con **gorra de capitán** y un arpón **Bullhead**, que intenta asaltarte en un punto que él marca en el mapa (el nombre del lugar no se entiende bien en el audio). No pelees de entrada. Síguelo hasta la **piscina** y, mientras está distraído, toma el arpón, que es ideal para bucear. Si también quieres la gorra, noquéalo y recógela del suelo. Son dos objetos gratis en un solo encuentro.

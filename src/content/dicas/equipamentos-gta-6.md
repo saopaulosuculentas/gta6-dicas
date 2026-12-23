@@ -1,7 +1,7 @@
 ---
 titulo: "Equipamentos do GTA 6 e quando liberam: snap gun, clonador de chave e bloqueador de tinta"
 titulo_seo: "Equipamentos do GTA 6: quando libera cada um"
-resumo: "O GTA 6 tem 12 equipamentos, como a snap gun, o clonador de chave e o bloqueador de tinta. Todos liberam pela história. Veja em que missão sai cada um e para que serve."
+resumo: "O GTA 6 tem 12 equipamentos, como a snap gun, o clonador de chave e o bloqueador de tinta. Quase todos liberam pela história. Veja em que missão sai cada um e para que serve."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -24,7 +24,7 @@ perguntas:
   - { p: "Precisa equipar os equipamentos no GTA 6?", r: "Não. Ficam sempre com você. Alguns você escolhe na roda de itens, ao lado das armas; outros entram sozinhos quando você usa algo no mundo." }
 ---
 
-**O GTA 6 tem 12 equipamentos, e todos liberam pela história.** Eles ficam **sempre com você**, sem precisar carregar: alguns você escolhe na **roda de itens**, ao lado das armas, e outros entram sozinhos quando você interage com algo, como o clonador ao roubar um carro esportivo. A lista fica em **Progresso > Equipamentos**.
+**O GTA 6 tem 12 equipamentos, e quase todos liberam pela história.** Os fones de ouvido você compra em loja de eletrônicos. Eles ficam **sempre com você**, sem precisar carregar: alguns você escolhe na **roda de itens**, ao lado das armas, e outros entram sozinhos quando você interage com algo, como o clonador ao roubar um carro esportivo. A lista fica em **Progresso > Equipamentos**.
 
 A lista é do PowerPyx. O GameSpot confirma as missões dos principais.
 

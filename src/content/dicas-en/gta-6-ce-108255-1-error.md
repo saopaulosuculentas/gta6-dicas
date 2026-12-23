@@ -63,9 +63,9 @@ We can't say yet. GTA 6's first patch went out on November 23, and Rockstar's no
 
 ## What you can do right now
 
-1. **Check for a GTA 6 update** in your PS5 game library and install the November 23 patch. It's the only step Sony lists for this code, even if there's no guarantee it helps.
+1. **Check for a GTA 6 update** in your PS5 game library and install the newest one. Two more have come out since November 23: [1.003](../gta-6-update-1-003-patch-notes/) and [1.003.001](../gta-6-update-1-003-001-patch-notes/). It's the only step Sony lists for this code, even if there's no guarantee it helps.
 2. If your problem is a different kind of crash, such as the game not launching, a stuck download or a license error, follow the official steps in [GTA 6 crashing or stuck on loading: how to fix](../gta-6-crashing-loading-screen-fix/).
-3. Keep an eye on Rockstar and Sony. The November 23 patch notes don't name this code, so watch for the next one.
+3. Keep an eye on Rockstar and Sony. The November 23 patch notes don't name this code.
 
 ## It isn't hitting everyone
 

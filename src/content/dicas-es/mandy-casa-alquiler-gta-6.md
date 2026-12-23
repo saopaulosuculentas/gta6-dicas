@@ -47,7 +47,7 @@ Las fuentes no coinciden en el orden. GamesRadar+ pone Pipework justo después d
 3. En la pestaña **Story** (el ícono del diario), selecciona la misión de Mandy y presiona **X** (A en Xbox) para que sea tu destino activo. El GPS traza la ruta.
 4. Al llegar a la calle, busca el **auto verde**. En la partida de GTA Series Videos es un convertible estacionado en la grava de enfrente.
 
-El índice está explicado completo en nuestra guía del índice.
+El índice está explicado completo en [nuestra guía del índice](../indice-del-mapa-encontrar-misiones-gta-6/).
 
 ## Cómo cobrarle el alquiler a Mandy
 
@@ -67,7 +67,7 @@ Para esta última parte, GamesRadar+ solo da los botones de PS5 (R3 y R2). En el
 
 Esta es la parte que hace que tanta gente busque la "misión del fregadero de GTA 6". En el video de Apex Films, Jason afloja el tubo y saca un **objeto pequeño cubierto de mugre**. Lo acerca a su cara y hace una mueca. Dura un segundo y el objeto está asqueroso. PC Gamer dice que parece un **dedo**, y que Mandy se lo quita de la mano a Jason justo después. GameSpot no dice qué es, solo que un objeto curioso tapaba los tubos. Rockstar no lo explicó.
 
-Para ver la escena de cerca con capturas, y por qué nadie confirmó todavía qué es el objeto, mira la sección del fregadero en la guía sobre si puedes engañar a Lucia o tener un romance con Mandy.
+Para ver la escena de cerca con capturas, y por qué nadie confirmó todavía qué es el objeto, mira la sección del fregadero en la guía sobre [si puedes engañar a Lucia o tener un romance con Mandy](../serle-infiel-a-lucia-mandy-gta-6/).
 
 ## Después de Mandy
 
