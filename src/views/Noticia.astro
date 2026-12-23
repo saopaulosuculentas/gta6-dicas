@@ -1,0 +1,137 @@
+---
+// Uma notícia ou rumor, nas três línguas. O aviso do topo diz o que é e quem publicou.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import Compartilhar from '../components/Compartilhar.astro';
+import CartaoNoticia from '../components/CartaoNoticia.astro';
+import EtiquetaNoticia from '../components/EtiquetaNoticia.astro';
+import MaisLidas from '../components/MaisLidas.astro';
+import { SITE } from '../../site.config.mjs';
+import { u, dataHora, dataLonga, linkNoMinuto } from '../lib/util';
+import { T, PAGINAS, HREFLANG } from '../lib/i18n';
+import { TN, ROTAS_NOTICIAS, todasNoticias, linkNoticia, langDaNoticia, alternativaNoticia, avisoNoticia, nomeAssunto, dataDaFonte, type Noticia } from '../lib/noticias';
+
+interface Props { noticia: Noticia }
+const { noticia } = Astro.props;
+const lang = langDaNoticia(noticia);
+const t = T[lang];
+const n = TN[lang];
+const d = noticia.data;
+const { Content } = await render(noticia);
+const abs = (p: string) => new URL(p, Astro.site).href;
+const endereco = abs(linkNoticia(noticia));
+const linkLista = u(ROTAS_NOTICIAS[lang]);
+const demais = (await todasNoticias(lang)).filter((x) => x.id !== noticia.id);
+// primeiro as do mesmo assunto, depois as mais novas
+const mais = [...demais.filter((x) => x.data.assunto === d.assunto), ...demais.filter((x) => x.data.assunto !== d.assunto)].slice(0, 4);
+const alternativa = await alternativaNoticia(noticia);
+const site = { '@type': 'Organization', name: SITE.nome, url: abs(u(PAGINAS.sobre[lang])) };
+const jsonld = [
+  ...(d.perguntas.length
+    ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) }]
+    : []),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'NewsArticle',
+    headline: d.titulo,
+    description: d.resumo,
+    datePublished: d.publicado_em.toISOString(),
+    dateModified: d.atualizado_em.toISOString(),
+    inLanguage: HREFLANG[lang],
+    mainEntityOfPage: endereco,
+    image: abs(u('/og.png')),
+    author: site,
+    publisher: { ...site, logo: { '@type': 'ImageObject', url: abs(u('/logo-512.png')), width: 512, height: 512 } },
+    citation: d.fontes.map((f) => f.url),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.inicio, item: abs(u(PAGINAS.inicio[lang])) },
+      { '@type': 'ListItem', position: 2, name: n.nome, item: abs(linkLista) },
+      { '@type': 'ListItem', position: 3, name: d.titulo, item: endereco },
+    ],
+  },
+];
+---
+
+<Base titulo={d.titulo} tituloSeo={d.titulo_seo} descricao={d.descricao_seo ?? d.resumo} tipo="article" jsonld={jsonld} alternativa={alternativa}>
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+  <div class="miolo dica">
+    <main>
+      <header class="dica__cabeca">
+        <nav class="trilho" aria-label={t.voceEsta}>
+          <a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <a href={linkLista}>{n.nome}</a>
+        </nav>
+        <h1>{d.titulo}</h1>
+        <p class="dica__resumo">{d.resumo}</p>
+        <div class="dica__meta">
+          <EtiquetaNoticia noticia={noticia} />
+          <span>{nomeAssunto(d.assunto, lang)}</span>
+          <span>{n.saiuEm} <time datetime={dataDaFonte(noticia).toISOString()}>{dataLonga(dataDaFonte(noticia), lang)}</time></span>
+          <span>{t.atualizadoEm} <time datetime={d.atualizado_em.toISOString()}>{dataHora(d.atualizado_em, lang)}</time></span>
+        </div>
+      </header>
+
+      <p class={`aviso-noticia aviso-noticia--${d.desfecho ?? d.tipo}`}>{avisoNoticia(noticia)}</p>
+
+      <article class="texto"><Content /></article>
+
+      <Compartilhar titulo={d.titulo} url={endereco} lang={lang} texto={d.titulo} chamada={n.compartilhar} semSalvar />
+      <Anuncio formato="artigo" />
+
+      {
+        d.perguntas.length > 0 && (
+          <section class="perguntas" aria-labelledby="s-perguntas">
+            <h2 id="s-perguntas">{t.perguntas}</h2>
+            {d.perguntas.map((q) => (
+              <details>
+                <summary>{q.p}</summary>
+                <p>{q.r}</p>
+              </details>
+            ))}
+          </section>
+        )
+      }
+
+      {
+        mais.length > 0 && (
+          <section class="secao" aria-labelledby="s-mais">
+            <div class="secao__cabeca"><h2 id="s-mais">{n.mais}</h2><a href={linkLista}>{n.verTodas}</a></div>
+            <div class="grade">{mais.map((x) => <CartaoNoticia noticia={x} />)}</div>
+          </section>
+        )
+      }
+    </main>
+
+    <aside class="lateral">
+      <div class="caixa">
+        <h2>{n.ondeSaiu}</h2>
+        <ul class="fontes">
+          {d.fontes.map((f) => (
+            <li>
+              <b>{f.canal}{f.tipo === 'oficial' ? t.fonteOficial : ''}</b>
+              <a href={f.tipo === 'youtube' ? linkNoMinuto(f.url, f.minuto) : f.url} target="_blank" rel="noopener nofollow">
+                {f.titulo ?? t.abrirFonte}{f.minuto ? ` (${t.minuto} ${f.minuto})` : ''}
+              </a>
+              <small>{dataLonga(f.data, lang)}</small>
+            </li>
+          ))}
+        </ul>
+        {d.historico.length > 0 && (
+          <ul class="historico">
+            {d.historico.map((h) => <li><time datetime={h.data.toISOString()}>{dataHora(h.data, lang)}</time>{h.nota}</li>)}
+          </ul>
+        )}
+      </div>
+      <div class="caixa">
+        <p>{n.dicas}</p>
+        <p><a href={u(PAGINAS.verificamos[lang])}>{n.verificamos}</a></p>
+      </div>
+      <MaisLidas lang={lang} />
+      <Anuncio formato="arranha" />
+    </aside>
+  </div>
+</Base>

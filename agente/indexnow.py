@@ -58,6 +58,17 @@ def main():
             cats_en.add(cat_en.get(cab.get("categoria"), ""))
     if cats_en:
         urls += [f"{base}/en/", f"{base}/en/news/"] + [f"{base}/en/{c}/" for c in sorted(cats_en) if c]
+    # notícias e rumores, nas três línguas
+    for pasta, rota in (("noticias", "noticias-e-rumores"), ("noticias-en", "en/news-and-rumors"), ("noticias-es", "es/noticias-y-rumores")):
+        novas = []
+        for arq in (RAIZ / "src" / "content" / pasta).glob("*.md"):
+            cab = yaml.safe_load(arq.read_text(encoding="utf-8").split("---", 2)[1])
+            data = cab.get("atualizado_em")
+            data = data if isinstance(data, datetime.datetime) else datetime.datetime.fromisoformat(str(data))
+            if (data if data.tzinfo else data.replace(tzinfo=BRT)) >= limite:
+                novas.append(f"{base}/{rota}/{arq.stem}/")
+        if novas:
+            urls += [f"{base}/{rota}/"] + novas
     host = re.sub(r"^https?://", "", base).split("/")[0]
     corpo = {"host": host, "key": CHAVE, "keyLocation": f"{base}/{CHAVE}.txt", "urlList": urls}
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(corpo).encode("utf-8"),

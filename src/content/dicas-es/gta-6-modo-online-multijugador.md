@@ -36,7 +36,7 @@ No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre 
 
 - **Un solo jugador.** La tienda de PlayStation lo lista para **1 jugador**: no hay pantalla dividida ni cooperativo, ni local ni en línea.
 - **Se juega sin conexión.** PlayStation indica que el juego offline está habilitado. Necesitas internet para descargarlo, no para jugarlo.
-- **No hay fecha para el online.** Rockstar no anunció un modo multijugador para GTA 6.
+- **No hay fecha para el online.** Rockstar no anunció un modo multijugador para GTA 6. Lo que cuenta la prensa, todavía como rumor, está en [cuándo sale GTA 6 Online](../../noticias-y-rumores/gta-6-online-cuando-sale-rumor-2027/).
 
 ## Qué se sabe de la fecha
 

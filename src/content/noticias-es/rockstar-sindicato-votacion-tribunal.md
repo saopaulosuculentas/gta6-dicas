@@ -1,0 +1,40 @@
+---
+titulo: "Rockstar: el 75% de los votos en Reino Unido rechaza el sindicato y falta el fallo judicial"
+titulo_seo: "Sindicato en Rockstar: votación, bonos y tribunal"
+descricao_seo: "El personal de Rockstar en Reino Unido votó 1.163 a 381 contra el sindicato. Mira el papel de los bonos de GTA 6 y cómo sigue el caso de los despedidos."
+resumo: "Por 1.163 votos a 381, el personal de Rockstar en Reino Unido rechazó reconocer al sindicato. El caso de los despedidos sigue sin un fallo conocido."
+tipo: noticia
+assunto: rockstar
+fontes:
+  - { tipo: site, canal: "Engadget", url: "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/", titulo: "Workers at GTA 6 studio Rockstar Games vote overwhelmingly against union recognition", data: "2026-11-26T13:53:58-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/", titulo: "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded", data: "2026-12-02T18:53:55-03:00" }
+  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Rockstar-s-union-busting-tribunal-ends-on-the-eve-of-GTA-6-with-the-judge-promising-a-verdict-as-quickly-as-I-possibly-can.1456103.0.html", titulo: "Rockstar's union-busting tribunal ends on the eve of GTA 6", data: "2026-11-21T16:50:00-03:00" }
+publicado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T11:49:00-03:00"
+perguntas:
+  - { p: "¿Rockstar tendrá sindicato?", r: "El sindicato sigue existiendo y el personal puede afiliarse, pero tras la votación la empresa no está obligada a negociar con él." }
+  - { p: "¿Qué falta decidir en el caso de los despedidos?", r: "Falta el fallo del tribunal laboral de Glasgow. Las audiencias terminaron el 18 de noviembre y no hallamos una decisión publicada al 23 de diciembre." }
+pt: "rockstar-sindicato-votacao-tribunal"
+---
+
+**Con 1.163 votos en contra y 381 a favor, el personal de Rockstar en Reino Unido rechazó reconocer al sindicato, informó Engadget citando a IGN.** La votación duró dos semanas, cerró el 26 de noviembre y tuvo más del 93% de participación en cinco ciudades.
+
+## Qué pesó en el voto
+
+GamesRadar+, a partir de un reporte de Bloomberg, publicó el 2 de diciembre que parte del personal temía por su **bono individual de GTA 6**. La dirección habría avisado que, con un sindicato reconocido, la ley exigiría negociar ese tipo de pago en conjunto.
+
+No fue lo único. Algunos sintieron que el sindicato no respondió sus dudas, y otros dijeron que las condiciones mejoraron de verdad durante la producción de GTA 6.
+
+## Qué dice cada parte
+
+Jennifer Kolbe, jefa de publicación de Rockstar, dijo que el resultado muestra apoyo al trato directo con el equipo. El sindicato, parte del IWGB, afirma que seguirá organizado y pidiendo transparencia salarial y pago de horas extra.
+
+## El caso que sigue abierto
+
+En octubre de 2025, Rockstar despidió a **34 personas** en Reino Unido y Canadá. La empresa habla de falta grave por compartir información confidencial. El IWGB, que representa a 23 de ellas, sostiene que las persiguieron por su actividad sindical.
+
+Las audiencias en Glasgow terminaron el 18 de noviembre, según Notebookcheck, y el fallo puede tardar semanas o meses. Buscamos y **no encontramos una decisión** hasta hoy.
+
+## ¿Y para quien juega?
+
+Ninguna de las notas habla de un efecto en el juego. Las correcciones siguen llegando: aquí están [las notas del primer parche de GTA 6](../../guia/primera-actualizacion-gta-6-notas-del-parche/).

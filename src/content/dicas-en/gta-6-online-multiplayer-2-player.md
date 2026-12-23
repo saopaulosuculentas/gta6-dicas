@@ -39,7 +39,7 @@ No, GTA 6 doesn't have an online mode or a 2 player mode. It launched on Novembe
 
 ## What about GTA Online?
 
-On launch day, Kotaku's live coverage noted that players who spent hundreds of hours in GTA Online were still desperate to know what Rockstar has planned for multiplayer in GTA 6. Windows Central's review lists the player count as "single player (for now?)", with a question mark. Until Rockstar says something, any date you see for a GTA 6 online mode is guesswork. The same goes for [story DLC](../gta-6-story-dlc-expansion/).
+On launch day, Kotaku's live coverage noted that players who spent hundreds of hours in GTA Online were still desperate to know what Rockstar has planned for multiplayer in GTA 6. Windows Central's review lists the player count as "single player (for now?)", with a question mark. Until Rockstar says something, any date you see for a GTA 6 online mode is guesswork. The same goes for [story DLC](../gta-6-story-dlc-expansion/). What the press has heard so far, still a rumor, is in [when GTA 6 Online could launch](../../news-and-rumors/gta-6-online-release-date-summer-2027-report/).
 
 ## Remote Play isn't multiplayer
 

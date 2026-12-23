@@ -138,4 +138,33 @@ const esquemaVerbete = z
 const verbetes = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia' }), schema: esquemaVerbete });
 const verbetesEn = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/enciclopedia-en' }), schema: esquemaVerbete });
 
-export const collections = { dicas, dicasEn, dicasEs, verbetes, verbetesEn };
+// ---------- Notícias e rumores: seção à parte das dicas. Aqui uma fonte basta (pedido do Luan, 23/12/2026),
+// por isso não existe selo "confirmado": o campo "tipo" diz o que é, e a página sempre mostra de quem veio.
+export const TIPOS_NOTICIA = ['oficial', 'noticia', 'rumor'] as const;
+export const ASSUNTOS_NOTICIA = ['gta-6', 'gta-online', 'ports', 'rockstar', 'take-two'] as const;
+
+const esquemaNoticia = z.object({
+  titulo: z.string().min(10).max(95),
+  titulo_seo: z.string().max(62).optional(),
+  descricao_seo: z.string().min(70).max(160).optional(),
+  resumo: z.string().min(40).max(220),
+  // oficial = a Rockstar ou a Take-Two disse; noticia = fato apurado por um veículo; rumor = ninguém confirmou
+  tipo: z.enum(TIPOS_NOTICIA),
+  assunto: z.enum(ASSUNTOS_NOTICIA),
+  // o que aconteceu depois com o rumor (troca a etiqueta sem apagar a página)
+  desfecho: z.enum(['confirmado', 'desmentido']).optional(),
+  fontes: z.array(fonte).min(1),
+  publicado_em: z.coerce.date(),
+  atualizado_em: z.coerce.date(),
+  historico: z.array(z.object({ data: z.coerce.date(), nota: z.string() })).default([]),
+  perguntas: z.array(z.object({ p: z.string().min(8), r: z.string().min(20) })).default([]),
+  // só em inglês e espanhol: nome do arquivo da versão em português
+  pt: z.string().optional(),
+});
+
+const pastaNoticias = (base: string) => defineCollection({ loader: glob({ pattern: '**/*.md', base }), schema: esquemaNoticia });
+const noticias = pastaNoticias('./src/content/noticias');
+const noticiasEn = pastaNoticias('./src/content/noticias-en');
+const noticiasEs = pastaNoticias('./src/content/noticias-es');
+
+export const collections = { dicas, dicasEn, dicasEs, verbetes, verbetesEn, noticias, noticiasEn, noticiasEs };

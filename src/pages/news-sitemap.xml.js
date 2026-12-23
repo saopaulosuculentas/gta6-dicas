@@ -1,8 +1,9 @@
-// Mapa de notícias do Google News: só as dicas descobertas nas últimas 48 horas,
+// Mapa de notícias do Google News: as notícias e rumores publicados e as dicas descobertas nas últimas 48 horas,
 // contadas a partir do momento do build (o Google ignora o que for mais velho que 2 dias).
 // Sem dica nova nesse intervalo, sai um urlset vazio, que continua válido.
 import { SITE } from '../../site.config.mjs';
 import { todasDicas, linkDica, langDe } from '../lib/util';
+import { todasNoticias, linkNoticia, langDaNoticia } from '../lib/noticias';
 
 const JANELA_MS = 48 * 60 * 60 * 1000;
 
@@ -14,26 +15,27 @@ const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
 
 export async function GET(context) {
   const agora = Date.now();
-  const dicas = [...(await todasDicas('pt')), ...(await todasDicas('en')), ...(await todasDicas('es'))]
+  const langs = ['pt', 'en', 'es'];
+  const dicas = (await Promise.all(langs.map(todasDicas))).flat()
     .filter((d) => !d.id.startsWith('exemplos/'))
-    .filter((d) => {
-      const t = d.data.descoberto_em.getTime();
-      return t <= agora && agora - t <= JANELA_MS;
-    })
-    .sort((a, b) => b.data.descoberto_em.getTime() - a.data.descoberto_em.getTime());
+    .map((d) => ({ link: linkDica(d), lang: langDe(d), data: d.data.descoberto_em, titulo: d.data.titulo }));
+  const noticias = (await Promise.all(langs.map(todasNoticias))).flat()
+    .map((n) => ({ link: linkNoticia(n), lang: langDaNoticia(n), data: n.data.publicado_em, titulo: n.data.titulo }));
 
-  const itens = dicas
+  const itens = [...noticias, ...dicas]
+    .filter((d) => d.data.getTime() <= agora && agora - d.data.getTime() <= JANELA_MS)
+    .sort((a, b) => b.data.getTime() - a.data.getTime())
     .map((d) => {
-      const loc = new URL(linkDica(d), context.site).href;
+      const loc = new URL(d.link, context.site).href;
       return `  <url>
     <loc>${xml(loc)}</loc>
     <news:news>
       <news:publication>
         <news:name>${xml(SITE.nome)}</news:name>
-        <news:language>${langDe(d)}</news:language>
+        <news:language>${d.lang}</news:language>
       </news:publication>
-      <news:publication_date>${iso(d.data.descoberto_em)}</news:publication_date>
-      <news:title>${xml(d.data.titulo)}</news:title>
+      <news:publication_date>${iso(d.data)}</news:publication_date>
+      <news:title>${xml(d.titulo)}</news:title>
     </news:news>
   </url>`;
     })

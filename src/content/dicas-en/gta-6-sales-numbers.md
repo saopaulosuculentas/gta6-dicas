@@ -33,7 +33,7 @@ GTA 6 sold **32.5 million copies before release** and made **$3.79 billion in da
 | Copies sold before release | 32.5 million |
 | Day one retail sales | $3.79 billion |
 
-The company notes that the dollar figure is its own estimate through the end of November 19, worldwide, and calls it the biggest entertainment launch in history. A copy count including sales since launch isn't out yet.
+The company notes that the dollar figure is its own estimate through the end of November 19, worldwide, and calls it the biggest entertainment launch in history. A copy count including sales since launch isn't out yet. An outside firm [estimates more than 60 million](../../news-and-rumors/gta-6-fifth-week-sales-60-million/).
 
 Before the announcement, this page carried a **Sensor Tower** estimate that **turned out well below the official figure**. It stays below only for the PS5 and Xbox split, which Take-Two hasn't shared.
 

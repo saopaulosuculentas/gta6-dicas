@@ -36,6 +36,21 @@ for (const [pasta, prefixo] of [['./src/content/dicas/', ''], ['./src/content/di
     ];
   }
 }
+// Notícias e rumores: endereço completo -> data da última atualização
+const ROTAS_NOTICIAS = { noticias: '/noticias-e-rumores/', 'noticias-en': '/en/news-and-rumors/', 'noticias-es': '/es/noticias-y-rumores/' };
+const noticiaEm = {};
+for (const [pasta, rota] of Object.entries(ROTAS_NOTICIAS)) {
+  const url = new URL(`./src/content/${pasta}/`, import.meta.url);
+  let arquivos = [];
+  try { arquivos = readdirSync(url); } catch { continue; }
+  for (const arq of arquivos.filter((a) => a.endsWith('.md'))) {
+    const data = readFileSync(new URL(arq, url), 'utf8').match(/^atualizado_em:\s*"?([^"\n]+)"?/m)?.[1];
+    if (!data) continue;
+    const quando = new Date(data);
+    noticiaEm[`${rota}${arq.replace(/\.md$/, '')}/`] = quando;
+    if (!noticiaEm[rota] || noticiaEm[rota] < quando) noticiaEm[rota] = quando;
+  }
+}
 const maisRecente = (lista) => (lista.length ? new Date(Math.max(...lista.map((d) => d.getTime()))) : undefined);
 const geral = maisRecente(Object.values(atualizacoes));
 const porCategoria = {};
@@ -60,7 +75,11 @@ export default defineConfig({
         const dica = slugDica && pre + slugDica;
         const secao = caminho.match(ingles || espanhol ? /^\/e[ns]\/([^/]+)\/$/ : /^\/([^/]+)\/$/)?.[1];
         const categoria = secao && (ingles ? CAT_EN[secao] && 'en:' + CAT_EN[secao] : espanhol ? CAT_ES[secao] && 'es:' + CAT_ES[secao] : secao);
-        if (dica && atualizacoes[dica]) {
+        if (noticiaEm[caminho]) {
+          item.lastmod = noticiaEm[caminho].toISOString();
+          item.priority = Object.values(ROTAS_NOTICIAS).includes(caminho) ? 0.9 : 0.7;
+          item.changefreq = 'hourly';
+        } else if (dica && atualizacoes[dica]) {
           item.lastmod = atualizacoes[dica].toISOString();
           item.priority = 0.8;
           item.changefreq = 'daily';

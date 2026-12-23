@@ -2,6 +2,12 @@
 
 Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele.
 
+## Em TODA rodada, desde 23/12/2026: alimentar Notícias e rumores (não apagar)
+
+- Pedido do Luan: seção com novidade fresca sobre GTA 6, GTA Online, ports, Rockstar e Take-Two. Ali uma fonte basta e rumor pode entrar, sempre com etiqueta e o nome de quem publicou. Regras no passo 1c da ROTINA.md.
+- Primeiro veja se as que estão no ar andaram (rumor confirmado ou desmentido, sentença do tribunal de Glasgow, PC, online). Depois procure de 1 a 4 novas.
+- As dicas continuam com a regra das 2 fontes. Rumor não entra em guia, só um link para a notícia.
+
 ## Sobrou da rodada de 02/12 (sem compromisso)
 
 - 2 vídeos transcritos e ainda não lidos, já em `feitos/`: Leonida Daily `I1pNWf9_tJY`, DPJ `m8touRIwKkQ` (carros de Velozes e Furiosos). Lidos em 03/12: Swrve (o carro de Jurassic Park entrou na lista) e Dynasty `M1TPTuxcmuQ` (bola gigante indestrutível no Mount Kalaga, 1 canal só).

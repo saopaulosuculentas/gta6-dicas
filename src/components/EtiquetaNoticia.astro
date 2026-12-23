@@ -1,0 +1,7 @@
+---
+// Etiqueta da seção Notícias e rumores: Oficial, Notícia, Rumor ou o desfecho do rumor.
+import { rotulo, type Noticia } from '../lib/noticias';
+interface Props { noticia: Noticia }
+const { noticia } = Astro.props;
+---
+<span class={`tipo-noticia tipo-noticia--${noticia.data.desfecho ?? noticia.data.tipo}`}>{rotulo(noticia)}</span>

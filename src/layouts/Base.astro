@@ -5,6 +5,7 @@ import Analytics from '../components/Analytics.astro';
 import { SITE, INDEXAR, CATEGORIAS } from '../../site.config.mjs';
 import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '../lib/util';
 import { linkAba } from '../lib/estilo';
+import { ROTAS_NOTICIAS, TN } from '../lib/noticias';
 import { ROTAS_CONTA, ROTAS_PROGRESSO, ROTAS_SENHAS, ROTAS_ONDE_FICA } from '../lib/rotas-conta';
 import { ROTAS_DESBLOQUEIOS } from '../lib/rotas-conta';
 import { ROTAS_ESCOLHAS } from '../lib/rotas-conta';
@@ -144,6 +145,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
             {t.buscar}
           </button>
           {cats.map((c) => <a href={linkCat(c)} aria-current={ativo(`${prefixo(lang)}/${slugCategoria(c, lang)}/`)}>{nomeCategoria(c, lang)}</a>)}
+          <a href={u(ROTAS_NOTICIAS[lang])} aria-current={ativo(ROTAS_NOTICIAS[lang])}>{TN[lang].nome}</a>
           <a href={linkAba('mapa', lang)} aria-current={caminho === linkAba('mapa', lang) ? 'page' : undefined}>{tr(lang, { pt: 'Mapa', en: 'Map', es: 'Mapa' })}</a>
           <a href={u(ROTAS_REGIAO[lang])} aria-current={caminho.startsWith(u(ROTAS_REGIAO[lang])) ? 'page' : undefined}>{tr(lang, { pt: 'Regiões', en: 'Regions', es: 'Regiones' })}</a>
           <a href={u(ROTAS_FERRAMENTAS[lang])} aria-current={caminho === u(ROTAS_FERRAMENTAS[lang]) ? 'page' : undefined}>{tr(lang, { pt: 'Ferramentas', en: 'Tools', es: 'Herramientas' })}</a>
@@ -192,6 +194,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
           <h2>{t.secoes}</h2>
           <ul>
             {cats.map((c) => <li><a href={linkCat(c)}>{nomeCategoria(c, lang)}</a></li>)}
+            <li><a href={u(ROTAS_NOTICIAS[lang])}>{TN[lang].nome}</a></li>
             <li><a href={pag('novidades')}>{t.novidades}</a></li>
             <li><a href={linkAba('itens', lang)}>{tr(lang, { pt: 'Roupas do GTA 6', en: 'GTA 6 clothes', es: 'Ropa de GTA 6' })}</a></li>
             <li><a href={linkAba('lojas', lang)}>{tr(lang, { pt: 'Lojas', en: 'Stores', es: 'Tiendas' })}</a></li>

@@ -2,8 +2,8 @@
 // Barra de compartilhar (WhatsApp primeiro) e salvar a dica. Funciona sem JavaScript para os links;
 // "Copiar link", "Salvar" e o compartilhar nativo do celular precisam de JavaScript.
 import type { Lang } from '../lib/i18n';
-interface Props { titulo: string; url: string; lang: Lang; texto?: string; chamada?: string; compacto?: boolean }
-const { titulo, url, lang, texto, chamada, compacto = false } = Astro.props;
+interface Props { titulo: string; url: string; lang: Lang; texto?: string; chamada?: string; compacto?: boolean; semSalvar?: boolean }
+const { titulo, url, lang, texto, chamada, compacto = false, semSalvar = false } = Astro.props;
 const en = lang === 'en';
 const es = lang === 'es';
 const msg = texto ?? titulo;
@@ -25,9 +25,11 @@ const redes = [
     ))}
     <button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>{en ? 'Share' : es ? 'Compartir' : 'Compartilhar'}</button>
     <button type="button" class="partilha__btn" data-copiar-link>{en ? 'Copy link' : es ? 'Copiar enlace' : 'Copiar link'}</button>
-    <button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false">
-      <span data-salvar-txt>{en ? '☆ Save tip' : es ? '☆ Guardar guía' : '☆ Salvar dica'}</span>
-    </button>
+    {!semSalvar && (
+      <button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false">
+        <span data-salvar-txt>{en ? '☆ Save tip' : es ? '☆ Guardar guía' : '☆ Salvar dica'}</span>
+      </button>
+    )}
   </div>
 </div>
 
@@ -72,7 +74,8 @@ const redes = [
       });
     });
 
-    const salvar = box.querySelector<HTMLButtonElement>('[data-salvar]')!;
+    const salvar = box.querySelector<HTMLButtonElement>('[data-salvar]');
+    if (!salvar) return;
     const txt = salvar.querySelector<HTMLElement>('[data-salvar-txt]')!;
     const pinta = () => {
       const tem = ler().some((f) => f.u === caminho);

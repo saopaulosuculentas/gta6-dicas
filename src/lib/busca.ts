@@ -7,6 +7,7 @@ export type Item = {
   u: string; // endereço
   i?: string; // imagem pequena
   ok: boolean; // confirmada
+  e?: string; // etiqueta no lugar do selo (notícias e rumores)
   b?: string[]; // buscas em que esta página é a resposta certa
   p: { a?: string; h?: string; l: string[] }[]; // partes do texto: âncora, subtítulo e linhas
   q?: [string, string][]; // perguntas prontas da página: pergunta e resposta

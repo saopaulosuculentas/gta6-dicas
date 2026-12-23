@@ -342,7 +342,7 @@ const id = `pesquisa-${modo}`;
       if (primeiro) topo.append(criar('em', '', frases.melhor));
       topo.append(
         criar('span', '', item.c),
-        criar('span', item.ok ? 'achado__ok' : 'achado__espera', item.ok ? frases.confirmado : frases.verificacao),
+        criar('span', item.ok ? 'achado__ok' : 'achado__espera', item.e ?? (item.ok ? frases.confirmado : frases.verificacao)),
       );
       const titulo = criar('b');
       destacar(titulo, item.t, resultado!.marcar);

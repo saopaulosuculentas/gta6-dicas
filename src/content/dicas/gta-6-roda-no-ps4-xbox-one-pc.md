@@ -15,15 +15,17 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
   - { tipo: oficial, canal: "Xbox Wire em Português", url: "https://news.xbox.com/pt-br/2026/12/08/grand-theft-auto-vi-smart-tv-samsung/", titulo: "Jogue Grand Theft Auto VI na sua Smart TV Samsung sem a necessidade de console", data: "2026-12-08T15:00:42-03:00" }
+  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
 descoberto_em: "2026-11-18T16:11:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-23T11:51:00-03:00"
 historico:
+  - { data: "2026-12-23T11:51:00-03:00", nota: "Correção na parte do PC: versões de fãs já rodam, segundo a CNBC, mas são não oficiais. A frase da Take-Two sobre lançamento comercial é jurídica, não um anúncio." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Correção: desde 08/12 dá para jogar pela nuvem em smart TVs Samsung selecionadas. Antes a página dizia que isso não tinha sido anunciado." }
   - { data: "2026-12-04T10:05:00-03:00", nota: "Atualização: os pedidos de remoção da Take-Two de 1º/12 citam o próprio lançamento comercial no PC (PC Gamer). Sem data." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Entrou a notícia da build vazada pelo Cyberleek (não dá para jogar) e o Remote Play como jeito oficial de jogar no PC." }
 perguntas:
   - { p: "GTA 6 roda no PS4?", r: "Não. A página oficial do PlayStation diz que o jogo não estará disponível para consoles PlayStation 4." }
-  - { p: "GTA 6 vai ter para PC?", r: "Vai, mas sem data. Não há anúncio oficial, mas nos pedidos de remoção de 1º de dezembro a Take-Two citou o próprio lançamento comercial no PC, segundo a PC Gamer. Os vídeos do jogo rodando no PC vêm de uma versão vazada que ainda não dá para jogar." }
+  - { p: "GTA 6 vai ter para PC?", r: "Não foi anunciado. Em pedidos de remoção de 1º de dezembro, a Take-Two citou o próprio lançamento comercial, e a PC Gamer leu isso como sinal da versão de PC. Os vídeos do jogo no PC vêm de cópias não oficiais, feitas com arquivos vazados." }
   - { p: "Dá para jogar GTA 6 no Xbox One?", r: "Só pela nuvem. Segundo o TechTudo, o Xbox Cloud Gaming vai rodar o jogo em consoles Xbox One para quem comprar a versão digital na Microsoft Store." }
   - { p: "GTA 6 roda a 60 FPS?", r: "Não. Segundo o Kotaku, o jogo roda a 30 quadros por segundo em todos os consoles, inclusive no PS5 Pro." }
 ---
@@ -41,17 +43,17 @@ O GTA 6 não roda no PS4. O jogo sai apenas para PS5 e Xbox Series X|S. A págin
 | PS4 | Não |
 | Xbox One | Só pela nuvem |
 | Smart TV Samsung (2021 em diante) | Só pela nuvem, pelo app do Xbox |
-| PC | Vai sair, sem data (a Take-Two citou em 1º/12) |
+| PC | Não (versão ainda não anunciada) |
 
 ## Xbox One: só pela nuvem
 
 O console antigo da Microsoft não roda o jogo instalado. Segundo o TechTudo, ele vai poder acessar o GTA 6 pelo Xbox Cloud Gaming, o serviço de jogo por transmissão. Para isso é preciso comprar a versão digital na Microsoft Store. Em 8 de dezembro o Xbox liberou o mesmo acesso em **smart TVs Samsung** de 2021 em diante, sem console: veja [como jogar GTA 6 na TV Samsung](../jogar-gta-6-tv-samsung-sem-console/). Para PC e celular, a nuvem ainda não foi anunciada.
 
-## PC: vai sair, mas sem data
+## PC: sem anúncio e sem data
 
-Ainda não há anúncio nem data, mas nos pedidos de remoção enviados em 1º de dezembro a Take-Two falou do próprio "lançamento comercial" do GTA 6 no PC, segundo a PC Gamer. Ou seja, a versão de PC está nos planos. Segundo o GameSpot, os rumores falam no começo de 2027.
+A Rockstar não anunciou versão de PC. Nos pedidos de remoção enviados em 1º de dezembro a Take-Two falou do próprio "lançamento comercial" do GTA 6 no PC, segundo a PC Gamer. É linguagem jurídica, mas o site leu como sinal de que a versão de PC está nos planos. Segundo o GameSpot, os rumores falam no começo de 2027.
 
-**E os vídeos do GTA 6 rodando no PC?** Em 23/11, o vazador Cyberleek soltou o executável da versão de Xbox que ele tinha vazado, e grupos de fãs tentam fazer o jogo rodar no computador. Até agora ele só abre com tela preta ou mostra os menus. Não dá para jogar, e todo download de "GTA 6 PC" é falso ou inacabado. Explicamos tudo em [GTA 6 no PC: a build vazada do Cyberleek](../gta-6-pc-build-vazada-cyberleek/).
+**E os vídeos do GTA 6 rodando no PC?** Em 23/11, o vazador Cyberleek soltou o executável da versão de Xbox que ele tinha vazado, e grupos de fãs trabalharam para fazer o jogo rodar no computador. Segundo a CNBC, algumas dessas versões já rodam, a quase 30 quadros. Nenhuma é oficial, todas usam arquivos vazados, e a Take-Two está mandando derrubar. Todo download de "GTA 6 PC" é golpe ou pirataria. Explicamos tudo em [GTA 6 no PC: a build vazada do Cyberleek](../gta-6-pc-build-vazada-cyberleek/).
 
 **Jeito oficial:** quem tem PS5 ou Xbox Series pode transmitir o jogo do próprio console para o PC ou o celular pelo **Remote Play**.
 

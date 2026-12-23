@@ -1,0 +1,45 @@
+---
+titulo: "Estimación: GTA 6 vendió 1,5 millones de copias en su quinta semana y ya supera los 60 millones"
+titulo_seo: "GTA 6 superó los 60 millones de copias, según estimación"
+descricao_seo: "Alinea Analytics estima 1,5 millones de copias de GTA 6 en la quinta semana y más de 60 millones en total. Mira qué es oficial y qué es un cálculo externo."
+resumo: "Alinea Analytics calcula 1,5 millones de copias de GTA 6 en la quinta semana. El dato no es de Take-Two, que no actualiza ventas desde noviembre."
+tipo: rumor
+assunto: gta-6
+fontes:
+  - { tipo: site, canal: "Tech4Gamers", url: "https://tech4gamers.com/gta-6-generated-125-million-in-fifth-week/", titulo: "GTA 6 Generated $125 Million In Its Fifth Week, Selling 1.5 Million Copies", data: "2026-12-22T05:54:49-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/", titulo: "GTA VI Breaks All-Time Sales Records and Surges Console Sales", data: "2026-12-18T07:43:44-03:00" }
+  - { tipo: site, canal: "GamesBeat", url: "https://gamesbeat.com/gta-vi-has-sold-53m-copies-after-a-week-alinea-analytics/", titulo: "GTA VI has sold 53M copies after a week", data: "2026-11-27T15:24:00-03:00" }
+  - { tipo: site, canal: "Gadget Review", url: "https://www.gadgetreview.com/third-party-estimate-puts-gta-6-near-60-million-sales-in-three-weeks", titulo: "Third-Party Estimate Puts GTA 6 Near 60 Million Sales in Three Weeks", data: "2026-12-10T16:19:49-03:00" }
+  - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/", titulo: "GTA 6 made $3.79 billion on day one, Take-Two confirms", data: "2026-11-21T04:45:00-03:00" }
+publicado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T11:49:00-03:00"
+perguntas:
+  - { p: "¿Cuántas copias vendió GTA 6 hasta ahora?", r: "La estimación de Alinea supera los 60 millones. El dato oficial de Take-Two es de 32,5 millones y cuenta solo lo vendido antes del estreno." }
+  - { p: "¿GTA 6 vendió más en PS5 o en Xbox?", r: "En PS5. Según Alinea, el 78,4% de las copias de la quinta semana fueron para la consola de Sony." }
+pt: "gta-6-vendas-quinta-semana-60-milhoes"
+---
+
+**GTA 6 vendió cerca de 1,5 millones de copias en su quinta semana, calcula la firma de análisis Alinea Analytics.** El dato lo compartió el analista Rhys Elliott y lo publicó Tech4Gamers el 22 de diciembre.
+
+## Los números de Alinea
+
+| Período | Estimación |
+|---|---|
+| Primera semana | 53 millones de copias |
+| Quinta semana | más de 1,5 millones de copias |
+| Ingresos de la quinta semana | casi US$ 125 millones |
+| Parte de PS5 en la quinta semana | 78,4% |
+
+Tech4Gamers habla de **más de 60 millones** en total. Alinea ya calculaba 60 millones en las tres primeras semanas, según Gadget Review. Para comparar, Alinea dice que el juego ganó más en esa sola semana que Marathon y Gears of War: E-Day juntos desde que salieron.
+
+## Qué es oficial
+
+Take-Two publicó solo dos datos, el 20 de noviembre: **32,5 millones** de copias vendidas antes del estreno y **US$ 3.790 millones** en ventas el primer día. Desde entonces no hubo actualización.
+
+También está la medición de Circana en Estados Unidos. Según RockstarINTEL, ubica a GTA 6 como el mayor lanzamiento de un videojuego en la historia del país en dólares. Esa nota no da cantidad de copias.
+
+## Por qué lo marcamos como rumor
+
+Una estimación no es un conteo. Estas firmas usan muestras y modelos propios, y los resultados pueden ser muy distintos: Sensor Tower había calculado 24,58 millones en el lanzamiento, bastante menos que el dato oficial. GamesBeat también recuerda que Take-Two no dio un total de la primera semana.
+
+La respuesta podría llegar con el próximo informe de la empresa, esperado para febrero. Los datos oficiales están en [cuántas copias vendió GTA 6](../../guia/cuantas-copias-vendio-gta-6/). Para comparar consolas, mira [los FPS en PS5 y Xbox](../../guia/gta-6-fps-ps5-pro-xbox-series-s/).

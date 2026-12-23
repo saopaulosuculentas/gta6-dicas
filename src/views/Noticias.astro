@@ -1,0 +1,120 @@
+---
+// Notícias e rumores: a lista, com filtro por tipo e por assunto, nas três línguas.
+import Base from '../layouts/Base.astro';
+import Anuncio from '../components/Anuncio.astro';
+import CartaoNoticia from '../components/CartaoNoticia.astro';
+import { u } from '../lib/util';
+import { T, PAGINAS, type Lang } from '../lib/i18n';
+import { TN, ROTAS_NOTICIAS, ORDEM_TIPOS, ORDEM_ASSUNTOS, todasNoticias, linkNoticia, nomeAssunto, nomeTipoNoticia } from '../lib/noticias';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const n = TN[lang];
+const lista = await todasNoticias(lang);
+const alternativa = { pt: u(ROTAS_NOTICIAS.pt), en: u(ROTAS_NOTICIAS.en), es: u(ROTAS_NOTICIAS.es) };
+const abs = (p: string) => new URL(p, Astro.site).href;
+const tipos = ORDEM_TIPOS.map((k) => ({ k, q: lista.filter((x) => x.data.tipo === k).length })).filter((x) => x.q);
+const assuntos = ORDEM_ASSUNTOS.map((k) => ({ k, q: lista.filter((x) => x.data.assunto === k).length })).filter((x) => x.q);
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.inicio, item: abs(u(PAGINAS.inicio[lang])) },
+      { '@type': 'ListItem', position: 2, name: n.nome, item: abs(u(ROTAS_NOTICIAS[lang])) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: n.titulo,
+    itemListElement: lista.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.data.titulo, url: abs(linkNoticia(x)) })),
+  },
+];
+---
+
+<Base titulo={n.titulo} tituloSeo={n.tituloSeo} descricao={n.descricao} jsonld={jsonld} alternativa={alternativa}>
+  <header class="cabeca-pagina miolo">
+    <nav class="trilho" aria-label={t.voceEsta}><a href={u(PAGINAS.inicio[lang])}>{t.inicio}</a> <span>/</span> <span>{n.nome}</span></nav>
+    <h1>{n.titulo}</h1>
+    <p>{n.lide} <strong>{n.regra}</strong></p>
+  </header>
+
+  <div class="miolo"><Anuncio formato="faixa" /></div>
+
+  <div class="miolo duas">
+    <main>
+      <section class="secao">
+        <div class="filtros filtros--coluna" data-filtro-noticias hidden>
+          <div class="filtros__chips" role="group" aria-label={n.filtrarTipo}>
+            <button type="button" data-tipo="" aria-pressed="true">{n.todas} <b>{lista.length}</b></button>
+            {tipos.map((x) => <button type="button" data-tipo={x.k} aria-pressed="false">{nomeTipoNoticia(x.k, lang)} <b>{x.q}</b></button>)}
+          </div>
+          <div class="filtros__chips" role="group" aria-label={n.filtrarAssunto}>
+            <button type="button" data-assunto="" aria-pressed="true">{n.todosAssuntos}</button>
+            {assuntos.map((x) => <button type="button" data-assunto={x.k} aria-pressed="false">{nomeAssunto(x.k, lang)} <b>{x.q}</b></button>)}
+          </div>
+        </div>
+        <div class="grade" data-lista-noticias>
+          {lista.map((x, i) => (
+            <>
+              <CartaoNoticia noticia={x} />
+              {i === 3 && <Anuncio formato="grade" />}
+            </>
+          ))}
+        </div>
+        <p class="aviso" data-sem-noticias hidden role="status">{n.nada}</p>
+      </section>
+    </main>
+
+    <aside class="lateral">
+      <Anuncio formato="retangulo" />
+      <div class="caixa">
+        <h2>{n.comoLer}</h2>
+        <dl class="legenda-noticias">
+          {ORDEM_TIPOS.map((k) => (
+            <div><dt><span class={`tipo-noticia tipo-noticia--${k}`}>{nomeTipoNoticia(k, lang)}</span></dt><dd>{n[k]}</dd></div>
+          ))}
+        </dl>
+      </div>
+      <div class="caixa">
+        <p>{n.dicas}</p>
+        <p><a href={u(PAGINAS.verificamos[lang])}>{n.verificamos}</a></p>
+      </div>
+      <Anuncio formato="arranha" />
+    </aside>
+  </div>
+</Base>
+
+<script>
+  // filtro por tipo e assunto; a escolha fica no endereço para dar para mandar o link
+  const caixa = document.querySelector<HTMLElement>('[data-filtro-noticias]');
+  const cartoes = [...document.querySelectorAll<HTMLElement>('[data-lista-noticias] > .cartao')];
+  const vazio = document.querySelector<HTMLElement>('[data-sem-noticias]');
+  const anuncio = document.querySelector<HTMLElement>('[data-lista-noticias] > .anuncio');
+  if (caixa) {
+    caixa.hidden = false;
+    const chaves = ['tipo', 'assunto'] as const;
+    const botoes = (k: string) => [...caixa.querySelectorAll<HTMLButtonElement>(`button[data-${k}]`)];
+    const ini = new URLSearchParams(location.search);
+    const escolha: Record<string, string> = {};
+    chaves.forEach((k) => { const v = ini.get(k) ?? ''; escolha[k] = botoes(k).some((b) => b.dataset[k] === v) ? v : ''; });
+    const pinta = () => {
+      let vistos = 0;
+      cartoes.forEach((c) => { const ok = chaves.every((k) => !escolha[k] || c.dataset[k] === escolha[k]); c.hidden = !ok; if (ok) vistos++; });
+      chaves.forEach((k) => botoes(k).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[k] === escolha[k]))));
+      if (vazio) vazio.hidden = vistos > 0;
+      // com a lista filtrada curta, o anúncio do meio ficaria sozinho no fim: sai da frente
+      if (anuncio) anuncio.hidden = vistos < 4;
+    };
+    chaves.forEach((k) => botoes(k).forEach((b) => b.addEventListener('click', () => {
+      escolha[k] = b.dataset[k] ?? '';
+      const q = new URLSearchParams();
+      chaves.forEach((x) => { if (escolha[x]) q.set(x, escolha[x]); });
+      history.replaceState(null, '', location.pathname + (q.size ? `?${q}` : ''));
+      pinta();
+    })));
+    pinta();
+  }
+</script>

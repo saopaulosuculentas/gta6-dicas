@@ -37,7 +37,7 @@ O GTA 6 **não tem modo online nem modo para 2 jogadores**. Ele saiu em 19 de no
 
 ## E o GTA Online?
 
-No dia da estreia, o Kotaku contou que quem passou centenas de horas no GTA Online continuava esperando a Rockstar dizer o que vem depois. Enquanto a Rockstar não falar, qualquer data é chute. Vale o mesmo para a [DLC de história](../gta-6-vai-ter-dlc-historia/).
+No dia da estreia, o Kotaku contou que quem passou centenas de horas no GTA Online continuava esperando a Rockstar dizer o que vem depois. Enquanto a Rockstar não falar, qualquer data é chute. Vale o mesmo para a [DLC de história](../gta-6-vai-ter-dlc-historia/). O que a imprensa andou apurando, ainda como rumor, está em [quando sai o GTA 6 Online](../../noticias-e-rumores/gta-6-online-quando-sai-rumor-2027/).
 
 ## Remote Play não é multiplayer
 

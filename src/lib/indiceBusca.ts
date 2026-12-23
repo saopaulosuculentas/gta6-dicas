@@ -6,6 +6,7 @@ import { nomeCategoria, tr, type Categoria, type Lang } from './i18n';
 import type { Item } from './busca';
 import { ferramentas } from './ferramentas';
 import { todosVerbetes, linkVerbete, nomeTipo } from './enciclopedia';
+import { TN, todasNoticias, linkNoticia, rotulo } from './noticias';
 
 const semMarcacao = (s: string) =>
   s
@@ -68,6 +69,11 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
   // as ferramentas (rastreadores, tabelas, mapa) também
   const secao = tr(lang, { pt: 'Ferramenta', en: 'Tool', es: 'Herramienta' });
   for (const f of ferramentas(lang)) itens.push({ t: f.nome, r: f.texto, c: secao, u: f.href, ok: true, b: f.busca, p: [{ l: [f.texto] }] });
+  // notícias e rumores: com a etiqueta própria e sem "Resposta rápida", para rumor nunca sair como resposta certa
+  for (const x of await todasNoticias(lang)) {
+    const linhas = (x.body ?? '').split(/\r?\n/).filter((l) => l.trim() && !/^\s*#/.test(l)).map(semMarcacao);
+    itens.push({ t: x.data.titulo, r: x.data.resumo, c: TN[lang].nome, u: linkNoticia(x), ok: false, e: rotulo(x), p: [{ l: linhas }] });
+  }
   // verbetes da enciclopédia também entram na busca
   for (const v of await todosVerbetes(lang)) {
     const d = v.data;

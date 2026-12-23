@@ -32,7 +32,7 @@ O GTA 6 vendeu **32,5 milhões de cópias antes do lançamento** e fez **US$ 3,7
 | Cópias vendidas antes do lançamento | 32,5 milhões |
 | Vendas no varejo no primeiro dia | US$ 3,79 bilhões |
 
-A empresa avisa que o valor em dólares é uma estimativa dela, contando até o fim de 19 de novembro, no mundo todo. Ela chama o lançamento de o maior da história do entretenimento. O total de cópias somando o que vendeu depois do lançamento ainda não saiu.
+A empresa avisa que o valor em dólares é uma estimativa dela, contando até o fim de 19 de novembro, no mundo todo. Ela chama o lançamento de o maior da história do entretenimento. O total de cópias somando o que vendeu depois do lançamento ainda não saiu. Existe uma [estimativa de mais de 60 milhões](../../noticias-e-rumores/gta-6-vendas-quinta-semana-60-milhoes/), feita por uma empresa de fora.
 
 Antes do comunicado, esta página trazia a estimativa da **Sensor Tower**, que **ficou bem abaixo do número oficial**. Ela continua abaixo só como referência da divisão entre PS5 e Xbox, que a Take-Two não divulgou.
 

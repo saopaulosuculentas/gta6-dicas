@@ -1,0 +1,22 @@
+---
+import EtiquetaNoticia from './EtiquetaNoticia.astro';
+import { linkNoticia, langDaNoticia, nomeAssunto, dataDaFonte, type Noticia } from '../lib/noticias';
+import { dataLonga } from '../lib/util';
+interface Props { noticia: Noticia }
+const { noticia } = Astro.props;
+const d = noticia.data;
+const lang = langDaNoticia(noticia);
+const quando = dataDaFonte(noticia);
+---
+<a class="cartao" href={linkNoticia(noticia)} data-tipo={d.tipo} data-assunto={d.assunto}>
+  <div class="cartao__topo">
+    <span class="etiqueta">{nomeAssunto(d.assunto, lang)}</span>
+    <EtiquetaNoticia noticia={noticia} />
+  </div>
+  <h3>{d.titulo}</h3>
+  <p>{d.resumo}</p>
+  <div class="cartao__pe">
+    <span>{d.fontes[0].canal}</span>
+    <time datetime={quando.toISOString()} data-relativo>{dataLonga(quando, lang)}</time>
+  </div>
+</a>

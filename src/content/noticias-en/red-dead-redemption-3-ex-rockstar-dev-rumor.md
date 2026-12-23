@@ -1,0 +1,39 @@
+---
+titulo: "Ex-Rockstar dev thinks Red Dead Redemption 3 has \"probably\" been in the works for a while"
+titulo_seo: "Red Dead Redemption 3 in development? An ex-dev's guess"
+descricao_seo: "Former Rockstar dev Joe Rubino thinks Red Dead Redemption 3 has been in the works for a while. Here is what he said and why it is only an opinion."
+resumo: "Joe Rubino, who worked at Rockstar, says the studio is probably making Red Dead Redemption 3 already. It's his opinion, not inside information."
+tipo: rumor
+assunto: rockstar
+fontes:
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/red-dead-redemption-3-development-hopes-ex-rockstar-dev/", titulo: "Red Dead Redemption 3 Given Fresh Hope By Former Rockstar Developer", data: "2026-12-23T11:17:35-03:00" }
+  - { tipo: oficial, canal: "Take-Two Interactive", url: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", titulo: "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales", data: "2026-11-20T12:00:00-03:00" }
+publicado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-23T11:49:00-03:00"
+perguntas:
+  - { p: "Is Red Dead Redemption 3 confirmed?", r: "No. Rockstar has never announced it. All that exists is speculation from former staff and rumors." }
+  - { p: "What is Rockstar's next game after GTA 6?", r: "Rockstar hasn't said. Joe Rubino expects Red Dead Redemption 3, but he frames it as a guess." }
+pt: "red-dead-redemption-3-ex-rockstar-rumor"
+---
+
+**Former Rockstar virtual cinematographer and editor Joe Rubino believes Red Dead Redemption 3 is probably already being made.** He shared the view in an interview with SkyCoach, and Screen Rant wrote about it on Wednesday, December 23.
+
+## What he said
+
+Rubino said the studio is probably working on the game, "probably for a while now", and that it will have to outdo GTA 6. In his view Rockstar can't wait another eight years, the gap between Red Dead Redemption 2 and GTA 6. He expects it to move faster with the help of technology, including AI.
+
+## Why it's only an opinion
+
+- "Probably" is his word. Rubino **didn't claim to have inside information**.
+- He is a former employee, so he isn't speaking for the studio.
+- Screen Rant itself says none of this confirms the game and suggests taking it with a grain of salt.
+
+There is some logic behind it. Screen Rant points out that Take-Two CEO Strauss Zelnick has said he wants Rockstar's games made faster. For a game of that size, that would mean starting early.
+
+## What's official
+
+Rockstar has **never announced** Red Dead Redemption 3. There's no title, date or platform. In its November 20 press release, the company said the Red Dead Redemption series has sold in nearly 118 million units, which explains why fans expect more. A successful series still isn't an announcement.
+
+The studio's current focus is GTA 6, which has no online mode or PC version yet. Even if Rubino is right, Screen Rant thinks a release is likely still years away.
+
+Until then, you can get a small dose of the Old West in Leonida with [Arthur Morgan's hat, hidden in GTA 6](../../tip/gta-6-arthur-morgan-hat/).

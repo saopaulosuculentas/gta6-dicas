@@ -36,7 +36,7 @@ perguntas:
 - Es **venta total**, no la ganancia de Rockstar.
 - Take-Two lo llama el **mayor lanzamiento de la historia del entretenimiento**.
 
-**Todavía falta el total.** La empresa no dijo cuántas copias lleva sumando las que vendió después de la salida.
+**Todavía falta el total.** La empresa no dijo cuántas copias lleva sumando las que vendió después de la salida. Existe una [estimación de más de 60 millones](../../noticias-y-rumores/gta-6-ventas-quinta-semana-60-millones/), hecha por una empresa externa.
 
 En inglés verás escrito *3.79 billion*. En español son 3,790 millones, no billones.
 
