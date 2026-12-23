@@ -45,7 +45,7 @@ O próprio jogo avisa: ao pegar dinheiro marcado, aparece a mensagem de que ele 
 |---|---|---|
 | Brian | Key Lento | Capítulo 1: Lab Fees |
 | Donnie | Key Lento | Capítulo 1: Clean Up After Donnie |
-| Dunk | Port Gellhorn, Kelly County | Capítulo 2: Slam Dunk |
+| Dunk | Port Gellhorn, Kelly County | Capítulo 2: Slam Dunk ([ele também passa dicas de roubo](../dicas-de-roubo-do-dunk-gta-6/)) |
 | Tyrone | La Perle, Vice City | Capítulo 3: Here, Kitty Kitty |
 | Yasmani | Little Cuba, Vice City | Capítulo 3: Boobie Time |
 | Moses (carros) | Port Gellhorn, Kelly County | Capítulo 2: Moses |

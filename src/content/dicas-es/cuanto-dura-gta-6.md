@@ -23,9 +23,13 @@ fontes:
   - { tipo: site, canal: "Adrenaline", url: "https://www.adrenaline.com.br/games/somente-11-dos-jogadores-de-gta-6-completaram-o-jogo-desde-sua-estreia/", titulo: "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/", titulo: "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch", data: "2026-12-21T08:41:01-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-trophy-data-reveals-story-completion-rate/", titulo: "GTA 6 Trophy Data Shows Almost 90% of Players Still Haven't Beaten the Story", data: "2026-12-21T13:27:12-03:00" }
+  - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/zg5xv0dy", titulo: "Grand Theft Auto VI: Any% by HazelPietro, 19:46:21", data: "2026-12-20T11:14:07-03:00" }
+  - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/znno9xvz", titulo: "Grand Theft Auto VI: Any% by EBen, 19:50:23", data: "2026-12-23T08:09:52-03:00" }
+  - { tipo: site, canal: "iXBT Games", url: "https://ixbt.games/en/news/2026/12/21/first-full-speedruns-of-gta-vi-emerge-the-game-completed-in-under-24-hours.html", titulo: "First full speedruns of GTA VI emerge: the game completed in under 24 hours", data: "2026-12-20T20:54:00-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-23T16:48:00-03:00"
 historico:
+  - { data: "2026-12-23T16:48:00-03:00", nota: "Récord de speedrun actualizado: 19 horas, 46 minutos y 21 segundos (HazelPietro), verificado en speedrun.com. La marca anterior era de 21 horas y 38 minutos." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entraron los capítulos 1 y 2 en la tabla de progreso, el récord de velocidad de 21 h 38 min (Dexerto) y la cifra distinta de Xbox en Beebom." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -38,7 +42,7 @@ perguntas:
 
 Terminar la historia de GTA 6 toma **de 45 a 90 horas**, según cuánto te detengas en el camino. Con todas las misiones opcionales, calcula **de 80 a 100 horas**. Para encontrar todo y hacer todas las actividades, **más de 200 horas**. Los números vienen de quienes terminaron el juego para sus reseñas y del cálculo de GamesRadar+.
 
-¿Y a toda velocidad? El jugador **EBen** lo terminó en **21 horas y 38 minutos**, la primera marca verificada por debajo de 24 horas, según Dexerto.
+¿Y a toda velocidad? El récord es de **19 horas, 46 minutos y 21 segundos**, de **HazelPietro**, en la categoría sin saltar misiones. En la que permite saltarlas, **EBen** hizo **19 horas, 50 minutos y 23 segundos**. Los dos tiempos están verificados en speedrun.com, revisados el 23 de diciembre. La primera marca por debajo de 24 horas también fue de EBen, con 21 horas y 38 minutos. El ranking está en [récord de speedrun de GTA 6](../../noticias-y-rumores/gta-6-speedrun-record-menos-de-20-horas/), y cambia rápido.
 
 ## Cuánto tardó cada uno
 

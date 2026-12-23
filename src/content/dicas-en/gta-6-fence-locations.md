@@ -46,7 +46,7 @@ The game spells it out: when you pick up marked bills, a prompt tells you to tak
 |---|---|---|
 | Brian | Key Lento | Chapter 1: Lab Fees |
 | Donnie | Key Lento | Chapter 1: Clean Up After Donnie |
-| Dunk | Port Gellhorn, Kelly County | Chapter 2: Slam Dunk |
+| Dunk | Port Gellhorn, Kelly County | Chapter 2: Slam Dunk ([he also gives robbery tips](../gta-6-dunks-robbery-tips-locations/)) |
 | Tyrone | La Perle, Vice City | Chapter 3: Here, Kitty Kitty |
 | Yasmani | Little Cuba, Vice City | Chapter 3: Boobie Time |
 | Moses (cars) | Port Gellhorn, Kelly County | Chapter 2: Moses |

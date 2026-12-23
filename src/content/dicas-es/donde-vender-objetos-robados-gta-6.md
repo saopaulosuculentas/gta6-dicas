@@ -42,7 +42,7 @@ El propio juego lo explica: cuando recoges billetes marcados, un aviso te dice q
 |---|---|---|
 | Brian | Key Lento | Capítulo 1: Lab Fees |
 | Donnie | Key Lento | Capítulo 1: Clean Up After Donnie |
-| Dunk | Port Gellhorn, Kelly County | Capítulo 2: Slam Dunk |
+| Dunk | Port Gellhorn, Kelly County | Capítulo 2: Slam Dunk ([también da pistas de robo](../pistas-de-robo-de-dunk-gta-6/)) |
 | Tyrone | La Perle, Vice City | Capítulo 3: Here, Kitty Kitty |
 | Yasmani | Little Cuba, Vice City | Capítulo 3: Boobie Time |
 | Moses (autos) | Port Gellhorn, Kelly County | Capítulo 2: Moses |

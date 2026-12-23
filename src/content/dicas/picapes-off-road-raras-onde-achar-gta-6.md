@@ -39,7 +39,7 @@ A lista vem por condado. A **nota na terra** é a que aparece na ficha do veícu
 
 ## Como funciona
 
-- São carros **Standout**, versões únicas que ficam sempre no mesmo lugar.
+- São carros **Standout**, versões únicas que ficam sempre no mesmo lugar. Todos os 281 estão na [lista completa](../carros-standout-gta-6-lista-locais/).
 - Para contar no progresso, basta **dirigir uma vez** ou escanear com o **WAiNK** (segure o direcional para cima).
 - **Não está lá?** Faça um salvamento manual e carregue de novo. Às vezes leva algumas tentativas.
 - Garagem trancada e contêiner amarelo pedem ferramentas que só chegam no **capítulo 3**.

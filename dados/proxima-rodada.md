@@ -197,7 +197,6 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 
 ## Sobrou da ronda de 23/12, 13h20 às 14h20 (novos16 publicado; próximas pastas: novos17 e noticias17)
 
-- **Notícia para atualizar primeiro:** o clipe do Travis Scott com a atriz da Lucia (`travis-scott-clipe-gta-6-atriz-lucia` e os pares EN e ES) foi anunciado para 23/12 e ainda não tinha saído às 14h15. Quando sair no canal dele (@TravisScottXX), trocar o texto nas 3 línguas.
 - A promoção da Steam acaba em 4/1: depois disso, dizer na página que acabou.
 - Falta 2ª fonte: prêmios das cestas de basquete (só Dexerto), chapéu e óculos do Cal (só Game Rant), tirar o carro da Casa Guardia sem ser visto (só o ConCon), nome Wash Haus no prédio do rifle do FIB (só GAMES.GG), barco abandonado com US$ 120.000 (só o vídeo do Arkay Gaming Tv).
 - Taser: as fontes divergem sobre a recarga; falta um vídeo que mostre.
@@ -208,10 +207,11 @@ Entregue em `agente/trabalho/novos14` (vale depois de publicado): 5 casas por ca
 
 ## Sobrou da rodada de 23/12 (16h20)
 
-Entregue em `agente/trabalho/novos17` (vale depois de publicado): lista dos 281 carros Standout, escolhas e consequências, Piccia Furia, pontes e knife flights, tatuagem igual do casal e dicas de roubo do Dunk, em PT, EN e ES. Fechados: Dunk (são 4 lugares: o PowerPyx esquece o posto 247, os outros esquecem o Starlet), presente do Moses (é o Moses' Sultan, já na página das entregas), Dolce Vita RSX (Vespucci Island) e Status RSX no guincho do Gellhorn Raceway (PowerPyx e AlcastHQ).
+Publicado (novos17 e noticias17; próximas pastas: novos18 e noticias18): lista dos 281 carros Standout, escolhas e consequências, Piccia Furia, pontes e knife flights, tatuagem igual do casal e dicas de roubo do Dunk, em PT, EN e ES. Fechados: Dunk (são 4 lugares: o PowerPyx esquece o posto 247, os outros esquecem o Starlet), presente do Moses (é o Moses' Sultan, já na página das entregas), Dolce Vita RSX (Vespucci Island) e Status RSX no guincho do Gellhorn Raceway (PowerPyx e AlcastHQ).
 
-- **Speedrun muda rápido:** em 23/12, 19:51 UTC, o recorde era 19:46:21 (HazelPietro, sem pular missões) e 19:50:23 (EBen, pulando missões), lidos na API do speedrun.com. O GameRant só traz o antigo, 21:38:14. Quando a notícia `gta-6-speedrun-recorde-menos-de-20-horas` estiver no ar, ligar no parágrafo do recorde das 3 páginas de duração.
-- Standout com local em uma lista só (nota 2 da página): Circles of Hell Youga, Donk Versus, Crushed Velvet Double-T, Beast Chino, Dogfight FCR, Sal's Chino e Gentrifier Comet. Um vídeo de cada fecha.
+- **Speedrun muda rápido:** em 23/12, 19:51 UTC, o recorde era 19:46:21 (HazelPietro, sem pular missões) e 19:50:23 (EBen, pulando missões), lidos na API do speedrun.com. O GameRant só traz o antigo, 21:38:14. A notícia já está no ar e ligada nas 3 páginas de duração: se o recorde cair, atualizar a notícia e as 3 páginas.
+- A conferência de 23/12 subiu para 11 os de fonte única e 8 os divergentes: a lista completa está nas notas da página.
+- Standout com local em uma lista só (nota 2 da página), entre eles: Circles of Hell Youga, Donk Versus, Crushed Velvet Double-T, Beast Chino, Dogfight FCR, Sal's Chino e Gentrifier Comet. Um vídeo de cada fecha.
 - Standout com local divergente (nota 1): Anarchist Dominator, Cultist Nightblade, Diamond Jubilee, Murica Dominator, Pink Licorice Astron, Venomous Marshall, e se a Tropical Manchez é mesmo só da Ultimate.
 - US$ 10 mil por poupar o Arnold: GAMES.GG e TechWiser afirmam, o VeyronGTA procurou e não achou gravação. Falta um vídeo.
 - Dobbs e o tubarão (Island Dreams) aumentarem a barra de foco: só o VeyronGTA `Sd7-rTfqacw` 4:06. Com 2ª fonte, entra em vida, fôlego e foco.
@@ -221,3 +221,4 @@ Entregue em `agente/trabalho/novos17` (vale depois de publicado): lista dos 281 
 - Ainda sem página: cenas secretas do casal (Dexerto, 1 fonte), passar item ao parceiro (PowerPyx), prédios em que dá para entrar (Dexerto).
 - Mapa: os três pontos da Furia e o trailer do Dunk podem virar ponto (falta medir).
 - O `--teste` do aplicar_lote.py não confere o limite de 160 letras da `descricao_seo` nem os 95 do título. `agente/trabalho/novos17/tmp/checa.py` confere links, datas e palavras; o tamanho está em `tmp/comum.py`.
+- Notícias: o clipe do Travis Scott estreou em 23/12 às 17h e a página já foi trocada; olhar se a Rockstar comenta. Faltam a sentença do sindicato (pode sair em janeiro) e a resposta da Rockstar aos médicos. O nome exato do último item do menu do Xbox em espanhol não foi confirmado.

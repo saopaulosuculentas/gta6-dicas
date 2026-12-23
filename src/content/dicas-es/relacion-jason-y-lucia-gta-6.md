@@ -52,7 +52,7 @@ PC Gamer hizo esta lista y avisa que hay muchas más:
 - **Buenos modales:** abrirle la puerta del auto.
 - **Dinero y crimen:** completar crímenes juntos y depositar dinero en los ahorros de **BuckMe**.
 
-Un punto rápido: lleva a los dos al árbol Old Goliath, en Ambrosia, y graben sus iniciales. El paso a paso está en [árbol Old Goliath](../arbol-old-goliath-relacion-gta-6/).
+Un punto rápido: lleva a los dos al árbol Old Goliath, en Ambrosia, y graben sus iniciales. El paso a paso está en [árbol Old Goliath](../arbol-old-goliath-relacion-gta-6/). Otra escena secreta que sube mucho son los [tatuajes iguales de la pareja](../tatuajes-iguales-jason-y-lucia-gta-6/).
 
 ## Consejo: arregla la casa antes de recoger a Lucia
 

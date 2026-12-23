@@ -77,7 +77,7 @@ Las 8 líneas que cuentan están en [misiones de extraños](../misiones-de-extra
 | The Shootist | Medalla de oro en todos los [retos del campo de tiro](../armas-doradas-campo-de-tiro-gta-6/) (son 42) | Plata | 40 |
 | Top Fun | Gana una carrera de drones Top Fun en cada lugar (son 14) | Bronce | 15 |
 | Earn Cash, Not Kudos | Gana 20 carreras distintas | Bronce | 20 |
-| Cunning Stunts | Haz 250 acrobacias | Plata | 40 |
+| Cunning Stunts | Haz 250 acrobacias ([lista de puentes y knife flights](../pasar-bajo-puentes-knife-flights-gta-6/)) | Plata | 40 |
 | Baited My Tackle | Gánale a Cal en un reto de pesca | Bronce | 10 |
 | Stick Fiddler | Termina un juego de arcade | Bronce | 10 |
 | Positive Mental Attitude | Medita en todos los puntos de Leonida (son 18) | Bronce | 10 |

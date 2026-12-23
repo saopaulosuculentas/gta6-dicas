@@ -75,7 +75,7 @@ Each chapter trophy is named after the chapter that comes next. To see where eac
 | The Shootist | Gold medal in every [Shooting Range challenge](../gta-6-gold-weapons-shooting-range/) (42 in all) | Silver | 40 |
 | Top Fun | Win a Top Fun Drone Race at every location (14 in all) | Bronze | 15 |
 | Earn Cash, Not Kudos | Win 20 different races | Bronze | 20 |
-| Cunning Stunts | Pull off 250 stunts | Silver | 40 |
+| Cunning Stunts | Pull off 250 stunts ([bridges and knife flights list](../gta-6-under-the-bridges-knife-flights/)) | Silver | 40 |
 | Baited My Tackle | Beat Cal in a fishing challenge | Bronze | 10 |
 | Stick Fiddler | Finish an arcade game | Bronze | 10 |
 | Positive Mental Attitude | Meditate at every spot in Leonida (18 in all) | Bronze | 10 |

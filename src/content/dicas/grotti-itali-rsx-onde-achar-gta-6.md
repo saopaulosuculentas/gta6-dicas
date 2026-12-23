@@ -61,4 +61,4 @@ O Imack Studios passou por mais duas casas de Vespucci Island:
 - **Um esportivo vermelho** atrás da cerca de outra casa da ilha. O jogo também oferece clonar a chave ou quebrar o vidro. Ele pede para pular a cerca sem quebrar nada, para não chamar atenção.
 - **Um Furia**, numa mansão perto dali, na mesma ilha, estacionado na entrada. A ficha é igual à do Itali RSX: clonador de chave, alarme e rastreador avançado. A porta da garagem dessa casa abre com um minijogo de fechadura (o jogo pede para achar o ponto certo e encher o círculo rápido). Segundo o Imack Studios, lá dentro há **cartas colecionáveis** numa mesa. Veja quanto elas valem em [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
 
-A [lista do Randy](../carros-raros-lista-do-randy-gta-6/) aponta outro Furia, numa mansão de Peacock Estates.
+A [lista do Randy](../carros-raros-lista-do-randy-gta-6/) aponta outro Furia, numa mansão de Peacock Estates. Os dois, e a versão mais rápida do capítulo 4, estão no guia da [Piccia Furia](../piccia-furia-gta-6-onde-achar/).

@@ -89,4 +89,4 @@ For how many endings there are and what each one needs, see [how many endings GT
 
 No. Jason and Lucia's relationship is the only one the game keeps track of. In a statement to Shacknews, quoted by PC Gamer, Rockstar said everything in the game is there to support the couple's story. That's why there's no way to cheat on Lucia or get together with Mandy. More on that in [can you cheat on Lucia or romance Mandy?](../gta-6-cheat-on-lucia-romance-mandy/).
 
-A quick way to earn a point: take both of them to the Old Goliath tree in Ambrosia and carve your initials. Step by step in [the Old Goliath tree](../gta-6-old-goliath-tree-relationship-boost/).
+A quick way to earn a point: take both of them to the Old Goliath tree in Ambrosia and carve your initials. Step by step in [the Old Goliath tree](../gta-6-old-goliath-tree-relationship-boost/). Another secret scene with a big boost is the couple's [matching tattoos](../gta-6-matching-tattoos-jason-lucia/).

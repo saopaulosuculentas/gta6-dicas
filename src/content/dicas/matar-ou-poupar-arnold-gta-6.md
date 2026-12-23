@@ -66,4 +66,4 @@ Na mesma festa o Brian apresenta o **Kenton**, que abre as missões de mergulho,
 
 O PC Gamer escreve que poupar rende uma aparição **numa missão mais adiante**. O texto é confuso: diz que o **Brian** aparece depois se você deixar "ele" viver. Como o Brian já está na história de qualquer jeito, o mais provável é que fale do Arnold. O guia não diz qual missão nem o que muda nela. Até agora nenhum guia ou vídeo mostrou essa volta, então a consequência de longo prazo **ainda não foi mostrada**. O PC Gamer também diz que poupar não tem desvantagem e matar não dá nada a mais.
 
-Se você ainda vai jogar o capítulo, o [detonado do capítulo 1](../detonado-capitulo-1-gta-6/) explica as outras missões.
+As outras decisões do jogo estão em [escolhas do GTA 6 e o que cada uma muda](../escolhas-gta-6-decisoes-consequencias/). Se você ainda vai jogar o capítulo, o [detonado do capítulo 1](../detonado-capitulo-1-gta-6/) explica as outras missões.

@@ -40,7 +40,7 @@ Everything is sorted by county. The **off-road rating** is the one on the vehicl
 
 ## How these spawns work
 
-- They're **Standout** vehicles: one-off versions that always sit in the same place.
+- They're **Standout** vehicles: one-off versions that always sit in the same place. All 281 are in the [full list](../gta-6-all-standout-vehicles-locations/).
 - To log one, **drive it once** or scan it with **WAiNK** (hold up on the D-pad).
 - **Empty spot?** Make a manual save and reload it. Some take a few tries.
 - Locked garages and yellow containers need tools you don't get until **Chapter 3**.

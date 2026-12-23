@@ -40,7 +40,7 @@ La lista va por condado. La **nota todoterreno** es la de la ficha del vehículo
 
 ## Cómo funcionan
 
-- Son vehículos **Standout**: versiones únicas que siempre están en el mismo lugar.
+- Son vehículos **Standout**: versiones únicas que siempre están en el mismo lugar. Los 281 están en la [lista completa](../autos-standout-gta-6-lista-ubicaciones/).
 - Para que cuenten, basta con **manejarlos una vez** o escanearlos con **WAiNK** (mantén presionado arriba en la cruceta).
 - **¿No está?** Haz un guardado manual y cárgalo. A veces toma varios intentos.
 - Los garajes cerrados y los contenedores amarillos piden herramientas que llegan en el **capítulo 3**.

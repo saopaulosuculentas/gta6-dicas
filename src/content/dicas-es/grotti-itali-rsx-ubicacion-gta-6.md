@@ -60,4 +60,4 @@ Imack Studios se detuvo en dos casas más de Vespucci Island:
 - **Un superauto rojo** detrás de la cerca de otra casa. También ofrece Clone Key o Smash Window. Su consejo es saltar la cerca sin romper nada para no llamar la atención.
 - **Un Furia** en la entrada de una mansión cercana. Su ficha es igual a la del RSX: clonador de llaves, alarma y rastreador avanzado. La puerta de ese garaje se abre con un minijuego de cerradura donde encuentras el punto justo y llenas el círculo rápido. Según Imack Studios, hay **cartas coleccionables** sobre una mesa adentro. Mira cuánto valen en la guía de cartas coleccionables.
 
-La [lista de deseos de Randy](../autos-raros-lista-de-randy-gta-6/) apunta a otro Furia, en una mansión de Peacock Estates.
+La [lista de deseos de Randy](../autos-raros-lista-de-randy-gta-6/) apunta a otro Furia, en una mansión de Peacock Estates. Los dos, y la versión más rápida del capítulo 4, están en la guía de la [Piccia Furia](../piccia-furia-ubicacion-gta-6/).

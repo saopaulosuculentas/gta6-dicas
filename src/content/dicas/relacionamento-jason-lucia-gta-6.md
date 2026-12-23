@@ -104,4 +104,4 @@ Quantos finais existem e o que cada um pede está em [quantos finais tem o GTA 6
 
 Não. A única relação que o jogo acompanha é a de Jason e Lucia. Num comunicado ao site Shacknews, citado pelo PC Gamer, a Rockstar disse que tudo no jogo foi feito para apoiar a história do casal. Por isso não existe opção de trair a Lucia nem de ficar com a Mandy. Veja [dá para trair a Lucia ou namorar a Mandy?](../trair-lucia-namorar-mandy-gta-6/).
 
-Um jeito rápido de ganhar um ponto: leve os dois até a árvore Old Goliath, em Ambrosia, e entalhe as iniciais. O passo a passo está em [árvore Old Goliath](../arvore-old-goliath-relacionamento-gta-6/).
+Um jeito rápido de ganhar um ponto: leve os dois até a árvore Old Goliath, em Ambrosia, e entalhe as iniciais. O passo a passo está em [árvore Old Goliath](../arvore-old-goliath-relacionamento-gta-6/). Outra cena secreta que sobe bastante é a [tatuagem igual do casal](../tatuagem-igual-jason-e-lucia-gta-6/).

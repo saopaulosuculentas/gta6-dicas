@@ -168,4 +168,4 @@ What about the fastest cars from GTA 5? Three of these six are back:
 
 ## Keeping a car
 
-Once you find a car you like, check the [garage locations and prices](../gta-6-garage-locations-prices/) to keep it, or read [how to steal cars](../gta-6-how-to-steal-cars/) to grab one off the street.
+One-off versions with their own paint jobs are in the [list of all 281 Standout Vehicles](../gta-6-all-standout-vehicles-locations/). Once you find a car you like, check the [garage locations and prices](../gta-6-garage-locations-prices/) to keep it, or read [how to steal cars](../gta-6-how-to-steal-cars/) to grab one off the street.

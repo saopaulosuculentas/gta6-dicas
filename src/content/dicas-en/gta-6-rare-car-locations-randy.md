@@ -15,9 +15,13 @@ fontes:
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: youtube, canal: "Caspahz", url: "https://www.youtube.com/watch?v=BFi48UNo5Q8&t=308s", titulo: "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)", minuto: "5:08", data: "2026-12-06T21:40:20-03:00" }
   - { tipo: youtube, canal: "Boozineh", url: "https://www.youtube.com/watch?v=ng1Qoi4M6Cs&t=423s", titulo: "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)", minuto: "7:03", data: "2026-12-11T13:30:15-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", titulo: "GTA 6 Randy's Wish List Car Locations Walkthrough", data: "2026-11-25T17:55:07-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/", titulo: "How to steal the Piccia Furia in GTA 6", data: "2026-12-03T07:37:03-03:00" }
+  - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=bDPegna3oT4", titulo: "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate", minuto: "0:14", data: "2026-11-23T20:00:35-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-12T11:51:00-03:00"
+atualizado_em: "2026-12-23T16:48:00-03:00"
 historico:
+  - { data: "2026-12-23T16:48:00-03:00", nota: "The Furia is made by Piccia, not Pegassi, going by its in-game card. Added the Vespucci Island spot (PowerPyx), the NINE1NINE spot (PC Gamer) and a link to its own guide." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Added Randy's final reward: Raul's Tempesta in a Balsero garage plus the Domestic Timbers garage, shown by Caspahz and Boozineh. Both also show the Mojito Tempesta parked outside the Tequesta Retreat hotel." }
   - { data: "2026-11-23T20:20:00-03:00", nota: "Street names fixed from Nerpah's narration: Flamingo Parkway, Tequesta Retreat and Galerina St. Added where to track the list and that the Growler sits on the top level." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Now verified: Nerpah shows the same cars, spots and times as How to Everything. Police station name fixed to Crosstown (NW 9th Street). Added the Toros (6:30 to 7:30 p.m.) and Banshee (3 to 4 a.m.) time windows, the Dale Mamba mission, the note that the key cloner does not work on the Mamba GT, and that damage lowers Randy's payout." }
@@ -45,7 +49,7 @@ You don't have to hand them over: you can keep the car instead. For where Randy 
 | Bravado Gauntlet Hellfire | M7 junkyard east of Boone Speedway, off Galerina St, Hamlet | Any time |
 | Mamba GT | Mansion in Leaf Links, Vice Beach | Added to the list in the Dale Mamba mission |
 | Ascot Paragon | Outside the Banana Hole bar, Shore Drive, Ocean Beach | Around 6 p.m. |
-| Pegassi Furia | Mansion on Palomino Lane, Peacock Estates, Peacock Bay | Any time |
+| [Piccia Furia](../gta-6-piccia-furia-location/) | Mansion on Palomino Lane, Peacock Estates, Peacock Bay. Also on Vespucci Island (PowerPyx) and outside NINE1NINE (PC Gamer) | Any time |
 | Pegassi Toros | Outside the Pegassi Residence, Bayside Drive, Tequesta Retreat (west of Gloriana Key) | 6:30 to 7:30 p.m. |
 | Pfister Growler | Top level of the multi-story car park on Fig Street, Ocean Beach | Around 5 p.m. |
 

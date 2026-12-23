@@ -60,4 +60,4 @@ Imack Studios stopped at two more houses on Vespucci Island:
 - **A red supercar** behind the fence of another house. It also offers Clone Key or Smash Window. His advice is to jump the fence without breaking anything so you don't draw attention.
 - **A Furia** on the driveway of a mansion close by. Its card matches the RSX: key cloner, alarm and advanced tracker. That garage door opens with a lock minigame where you find the sweet spot and fill the circle fast. According to Imack Studios, there are **collectible cards** on a table inside. See what they sell for in [collectible cards](../gta-6-collectible-cards/).
 
-[Randy's wish list](../gta-6-rare-car-locations-randy/) points to a different Furia, at a mansion in Peacock Estates.
+[Randy's wish list](../gta-6-rare-car-locations-randy/) points to a different Furia, at a mansion in Peacock Estates. Both, plus the faster Chapter 4 version, are in the [Piccia Furia guide](../gta-6-piccia-furia-location/).

@@ -64,4 +64,4 @@ At the same party Brian introduces **Kenton**, who opens up the diving jobs, as 
 
 PC Gamer writes that sparing him leads to an appearance in **a later mission**. The wording is muddled: it says **Brian** shows up later if you let "him" live. Brian is in the story either way, so it most likely means Arnold. It doesn't say which mission or what changes there. No guide or video has shown that return yet, so the long-term payoff **hasn't been shown so far**. PC Gamer adds that there's no downside to sparing him and no bonus for killing him.
 
-Still working through the chapter? The [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/) covers the other missions.
+Every other decision is covered in [GTA 6 choices and consequences](../gta-6-choices-and-consequences/). Still working through the chapter? The [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/) covers the other missions.

@@ -35,8 +35,8 @@ Los saltos son uno de los **cuatro tipos de acrobacia**, y todos se suman:
 | Tipo de acrobacia | Cuántas |
 | --- | --- |
 | Saltos acrobáticos | 130 |
-| Pasar bajo puentes | 202 |
-| Vuelos de cuchillo (knife flights) | 40 |
+| [Pasar bajo puentes](../pasar-bajo-puentes-knife-flights-gta-6/) | 202 |
+| [Vuelos de cuchillo (knife flights)](../pasar-bajo-puentes-knife-flights-gta-6/) | 40 |
 | [Base jumps](../base-jump-ubicaciones-gta-6/) | 25 |
 | **Total** | **397** |
 

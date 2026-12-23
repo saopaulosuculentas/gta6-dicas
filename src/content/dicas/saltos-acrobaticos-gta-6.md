@@ -34,8 +34,8 @@ Os saltos são um dos **quatro tipos de acrobacia**, e todos somam juntos:
 | Tipo | Quantos |
 | --- | --- |
 | Saltos acrobáticos | 130 |
-| Passar por baixo de ponte | 202 |
-| Voo de faca (knife flight) | 40 |
+| [Passar por baixo de ponte](../passar-por-baixo-das-pontes-knife-flights-gta-6/) | 202 |
+| [Voo de faca (knife flight)](../passar-por-baixo-das-pontes-knife-flights-gta-6/) | 40 |
 | [Base jump](../locais-de-base-jump-gta-6/) | 25 |
 | **Total** | **397** |
 

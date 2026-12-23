@@ -35,8 +35,8 @@ Stunt jumps are one of **four stunt types**, and they all add up together:
 | Stunt type | How many |
 | --- | --- |
 | Stunt jumps | 130 |
-| Under the bridges | 202 |
-| Knife flights | 40 |
+| [Under the bridges](../gta-6-under-the-bridges-knife-flights/) | 202 |
+| [Knife flights](../gta-6-under-the-bridges-knife-flights/) | 40 |
 | [Base jumps](../gta-6-base-jump-locations/) | 25 |
 | **Total** | **397** |
 

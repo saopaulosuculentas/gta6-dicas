@@ -152,4 +152,4 @@ Hay 28 barcos y motos acuáticas y 16 aeronaves, según PowerPyx. Para empezar a
 
 ## Cuál elegir y cómo conservarlo
 
-Para velocidad, tierra o uso diario, ve a [los mejores autos de GTA 6](../mejores-autos-gta-6/). Si te falta el auto, mira [cómo robar uno](../como-robar-autos-gta-6/), y para no perderlo, los [garajes con precios](../garajes-ubicaciones-precios-gta-6/). Los que solo existen una vez están en [vehículos únicos](/es/vehiculos-unicos/).
+Las versiones únicas, con pintura propia, están en la [lista de los 281 Standout](../autos-standout-gta-6-lista-ubicaciones/). Para velocidad, tierra o uso diario, ve a [los mejores autos de GTA 6](../mejores-autos-gta-6/). Si te falta el auto, mira [cómo robar uno](../como-robar-autos-gta-6/), y para no perderlo, los [garajes con precios](../garajes-ubicaciones-precios-gta-6/). Los que solo existen una vez están en [vehículos únicos](/es/vehiculos-unicos/).

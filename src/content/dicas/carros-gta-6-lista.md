@@ -167,4 +167,4 @@ E os mais rápidos do GTA 5? Destes seis, três voltaram:
 
 ## Como guardar um carro
 
-Para guardar o carro que você gostou, veja as [garagens e os preços](../garagens-gta-6-locais-e-precos/). Para pegar um na rua, veja [como roubar carro](../como-roubar-carro-gta-6/). E o que vem em cada edição está em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).
+As versões únicas, com pintura própria, estão na [lista dos 281 Standout](../carros-standout-gta-6-lista-locais/). Para guardar o carro que você gostou, veja as [garagens e os preços](../garagens-gta-6-locais-e-precos/). Para pegar um na rua, veja [como roubar carro](../como-roubar-carro-gta-6/). E o que vem em cada edição está em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).

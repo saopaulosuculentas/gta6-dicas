@@ -78,7 +78,7 @@ Repare que o troféu de cada capítulo leva o nome do capítulo seguinte. Para s
 | The Shootist | Medalha de ouro em todos os [desafios de estande de tiro](../arma-dourada-estande-de-tiro-gta-6/) (são 42) | Prata | 40 |
 | Top Fun | Vencer uma corrida de drone Top Fun em cada local (são 14) | Bronze | 15 |
 | Earn Cash, Not Kudos | Vencer 20 corridas diferentes | Bronze | 20 |
-| Cunning Stunts | Fazer 250 manobras | Prata | 40 |
+| Cunning Stunts | Fazer 250 manobras ([lista de pontes e voos de faca](../passar-por-baixo-das-pontes-knife-flights-gta-6/)) | Prata | 40 |
 | Baited My Tackle | Ganhar do Cal num desafio de pesca | Bronze | 10 |
 | Stick Fiddler | Terminar um jogo de fliperama | Bronze | 10 |
 | Positive Mental Attitude | Meditar em todos os pontos de Leonida (são 18) | Bronze | 10 |
