@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GTA 6 Challenges List: All 80 Challenges | Macetes GTA 6</title><meta name="description" content="All 80 GTA 6 Challenges in 8 categories, with what each one asks for. Clear 50 for the One Last Thing trophy and 70 for 100% completion."><link rel="canonical" href="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" href="/icone-192.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip"><meta property="og:description" content="All 80 GTA 6 Challenges in 8 categories, with what each one asks for. Clear 50 for the One Last Thing trophy and 70 for 100% completion."><meta property="og:url" content="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://macetesgta6.com.br/img/quanto-tempo-para-zerar-gta-6/menu-de-pausa.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip"><meta name="twitter:description" content="All 80 GTA 6 Challenges in 8 categories, with what each one asks for. Clear 50 for the One Last Thing trophy and 70 for 100% completion."><meta name="twitter:image" content="https://macetesgta6.com.br/img/quanto-tempo-para-zerar-gta-6/menu-de-pausa.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/desafios-gta-6-lista/"><link rel="alternate" hreflang="en" href="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/"><link rel="alternate" hreflang="es" href="https://macetesgta6.com.br/es/guia/retos-gta-6-lista/"><link rel="alternate" hreflang="x-default" href="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6 (English)" href="/en/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many challenges are in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"80, in 8 categories of 10: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle."}},{"@type":"Question","name":"How many challenges do you need for 100% in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"70 of 80. The One Last Thing trophy asks for less: 50."}},{"@type":"Question","name":"Where do you see challenges in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Pause and go to Progress > Challenges. L1 and R1 switch categories. All of them are listed from the start of the game."}},{"@type":"Question","name":"Which GTA 6 challenges should you skip?","acceptedAnswer":{"@type":"Answer","text":"Jojo and IAMLEGEND091 both finished 70 and left out Rail Tour, Underwater Treasures, Helipad Flyovers, Double Hole in One, Catch of the Day, Pro Angler and Rally Winner."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip","description":"There are 80 Challenges. 50 unlock One Last Thing and 70 count for 100%. Here is the full list, tips and the 10 worth skipping.","datePublished":"2026-12-23T07:56:00.000Z","dateModified":"2026-12-23T07:56:00.000Z","inLanguage":"en","mainEntityOfPage":"https://macetesgta6.com.br/en/tip/gta-6-challenges-list/","image":"https://macetesgta6.com.br/img/quanto-tempo-para-zerar-gta-6/menu-de-pausa.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/en/about/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/en/about/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://macetesgta6.com.br/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://macetesgta6.com.br/en/guides/"},{"@type":"ListItem","position":3,"name":"GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip","item":"https://macetesgta6.com.br/en/tip/gta-6-challenges-list/"}]}</script><link rel="stylesheet" href="/_astro/Base.g1B_4hrU.css"><link rel="stylesheet" href="/_astro/Dica.ZCkDeYmG.css"><style>.mini-mapa[data-astro-cid-3km25dv2]{border:1px solid var(--linha);border-radius:var(--raio);background:var(--placa);margin:1.4rem 0;overflow:hidden}.mini-mapa[data-astro-cid-3km25dv2] img[data-astro-cid-3km25dv2]{aspect-ratio:16/9;width:100%;height:auto;display:block}.mini-mapa[data-astro-cid-3km25dv2] figcaption[data-astro-cid-3km25dv2]{padding:.8rem 1rem .9rem;font-size:.92rem}.mini-mapa__lista[data-astro-cid-3km25dv2]{gap:.3rem 1.6rem;margin:0 0 .6rem;padding-left:1.4rem;display:grid}.mini-mapa__lista--um[data-astro-cid-3km25dv2]{padding-left:0;list-style:none}.mini-mapa__lista[data-astro-cid-3km25dv2] small[data-astro-cid-3km25dv2]{opacity:.75}.mini-mapa[data-astro-cid-3km25dv2] p[data-astro-cid-3km25dv2]{opacity:.85;margin:0}.mini-mapa[data-astro-cid-3km25dv2] a[data-astro-cid-3km25dv2].mini-mapa__rota{min-height:46px;color:var(--tinta);background:var(--ambar);border-radius:10px;align-items:center;margin-top:.8rem;padding:0 18px;font-weight:700;text-decoration:none;display:inline-flex}@media (width>=640px){.mini-mapa__lista[data-astro-cid-3km25dv2]:not(.mini-mapa__lista--um){grid-template-columns:1fr 1fr}}
+</style></head><body data-contas="{&quot;url&quot;:&quot;https://yzuxiarewygymabfhupl.supabase.co&quot;,&quot;chave&quot;:&quot;sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp&quot;,&quot;google&quot;:false,&quot;email&quot;:true,&quot;smtp&quot;:false}" data-base><header class="topo"><div class="miolo"><a class="marca" href="/en/" aria-label="Macetes GTA 6, home page"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Sections"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Search</button><a href="/en/cheats/">Cheats</a><a href="/en/easter-eggs/">Easter eggs</a><a href="/en/secrets-and-locations/">Secrets &amp; locations</a><a href="/en/money/">Money</a><a href="/en/tips/">Tips</a><a href="/en/guides/">Guides</a><a href="/en/store-map/">Map</a><a href="/en/regions/">Regions</a><a href="/en/tools/">Tools</a><a href="/en/my-game/">My game</a><a href="/en/100-percent-tracker/">100%</a><a href="/en/clothes/">Clothes</a><a href="/en/feed/">Feed</a><a href="/en/news/">Latest</a><a href="/en/wiki/">Wiki</a><a class="menu__salvas" href="/en/saved/" data-menu-salvas hidden aria-label="Saved tips">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/dica/desafios-gta-6-lista/" hreflang="pt-BR" lang="pt-BR" aria-label="Language: Português" title="Português"><b>PT</b></a><a class="idioma idioma--junto" href="/es/guia/retos-gta-6-lista/" hreflang="es" lang="es" aria-label="Language: Español" title="Español"><b>ES</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Last check: <strong>Dec 23, 5:08 AM BRT</strong></span><span><strong>268</strong> tips live</span><span><strong>259</strong> confirmed</span><span><strong>551</strong> videos and streams read</span></div></div></header><div class="miolo"><div class="anuncio anuncio--faixa"><ins class="adsbygoogle" style="display:inline-block" data-ad-client="ca-pub-3340639341412766" data-ad-slot="1065027319"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="You are here"><a href="/en/">Home</a> <span>/</span> <a href="/en/guides/">Guides</a></nav><h1>GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip</h1><p class="dica__resumo">There are 80 Challenges. 50 unlock One Last Thing and 70 count for 100%. Here is the full list, tips and the 10 worth skipping.</p><div class="dica__meta"><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed · 6 sources</span><span>Updated <time datetime="2026-12-23T07:56:00.000Z">Dec 23, 4:56 AM BRT</time></span><span>PS5 and Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/" data-titulo="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip" data-texto="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip" data-lang="en"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F&amp;text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><a class="partilha__btn partilha__btn--reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F&amp;title=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip" target="_blank" rel="noopener nofollow" data-rede="reddit">Reddit</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Share</button><button type="button" class="partilha__btn" data-copiar-link>Copy link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Save tip</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`),p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/quanto-tempo-para-zerar-gta-6/menu-de-pausa.webp" alt="The GTA 6 pause menu. Challenges are under the Progress tab." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>The GTA 6 pause menu. Challenges are under the Progress tab.<span>Image: MrDalekJD · <a href="https://www.youtube.com/watch?v=T1vPOG71oHk&amp;t=982s" target="_blank" rel="noopener nofollow">watch the video (16:22)</a></span></figcaption></figure><details class="indice-pagina" data-astro-cid-bwzvchqr><summary data-astro-cid-bwzvchqr>On this page <small data-astro-cid-bwzvchqr>9</small></summary><ol data-astro-cid-bwzvchqr><li data-astro-cid-bwzvchqr><a href="#combat" data-astro-cid-bwzvchqr>Combat</a></li><li data-astro-cid-bwzvchqr><a href="#criminal" data-astro-cid-bwzvchqr>Criminal</a></li><li data-astro-cid-bwzvchqr><a href="#exploration" data-astro-cid-bwzvchqr>Exploration</a></li><li data-astro-cid-bwzvchqr><a href="#fitness" data-astro-cid-bwzvchqr>Fitness</a></li><li data-astro-cid-bwzvchqr><a href="#shopping" data-astro-cid-bwzvchqr>Shopping</a></li><li data-astro-cid-bwzvchqr><a href="#sports" data-astro-cid-bwzvchqr>Sports</a></li><li data-astro-cid-bwzvchqr><a href="#survival" data-astro-cid-bwzvchqr>Survival</a></li><li data-astro-cid-bwzvchqr><a href="#vehicle" data-astro-cid-bwzvchqr>Vehicle</a></li><li data-astro-cid-bwzvchqr><a href="#which-10-to-skip" data-astro-cid-bwzvchqr>Which 10 to skip</a></li></ol></details><article class="texto"><p><strong>GTA 6 has 80 Challenges, split into 8 categories of 10.</strong> Clearing <strong>50</strong> unlocks the <strong>One Last Thing</strong> trophy, and <strong>70 of 80</strong> count toward 100%, so you can skip 10. They’re available from the start: pause and go to <strong>Progress &gt; Challenges</strong>, then switch tabs with <strong>L1/R1</strong> (LB/RB).</p>
+<p>Many clear themselves while you play, so check the menu before you grind anything.</p>
+<h2 id="combat">Combat</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Speed Kills</strong></td>
+<td>Kill 3 enemies in 30 seconds</td>
+</tr>
+<tr>
+<td><strong>Melee Combat</strong></td>
+<td>5 melee kills or knockouts in a row without dying</td>
+</tr>
+<tr>
+<td><strong>Explosive Combat</strong></td>
+<td>Kill or injure 3 enemies with one explosive</td>
+</tr>
+<tr>
+<td><strong>Headshots</strong></td>
+<td>4 headshots in a single Focus use</td>
+</tr>
+<tr>
+<td><strong>Drive-Bys</strong></td>
+<td>5 kills from a vehicle in 1 minute, without getting out</td>
+</tr>
+<tr>
+<td><strong>Stealth Sniping</strong></td>
+<td>7 unalerted enemies with a scoped sniper, without dying or being arrested</td>
+</tr>
+<tr>
+<td><strong>Incendiary</strong></td>
+<td>Kill or injure 5 enemies with fire in 15 seconds</td>
+</tr>
+<tr>
+<td><strong>Revolver Headshots</strong></td>
+<td>6 headshots without reloading or switching weapons</td>
+</tr>
+<tr>
+<td><strong>Long-Range Sniping</strong></td>
+<td>3 kills in 10 seconds from at least 300 ft (91.5 m)</td>
+</tr>
+<tr>
+<td><strong>High Explosive</strong></td>
+<td>Kill or injure 8 enemies with explosives in 20 seconds, taking no damage</td>
+</tr>
+</tbody>
+</table>
+<p>One gang hideout covers most of these. IAMLEGEND091 goes to <a href="../gta-6-la-cascara-motel-safe-code/">La Cascara Motel</a>, and says a pistol whip counts as a melee kill. When you clear a hideout, the gang comes back after a few in-game days.</p>
+<h2 id="criminal">Criminal</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mugging</strong></td>
+<td>Rob 5 pedestrians</td>
+</tr>
+<tr>
+<td><strong>Stick Ups</strong></td>
+<td>Rob 3 stores in one day without dying or being arrested</td>
+</tr>
+<tr>
+<td><strong>Carjacking</strong></td>
+<td>Take 3 stolen vehicles to a Pay ‘n’ Spray in one day</td>
+</tr>
+<tr>
+<td><strong>Mugging Spree</strong></td>
+<td>Take $500 from pedestrians in one day</td>
+</tr>
+<tr>
+<td><strong>Cop Car Theft</strong></td>
+<td>Stay wanted for 5 minutes in a stolen police vehicle</td>
+</tr>
+<tr>
+<td><strong>Cop Weapon Theft</strong></td>
+<td>Steal a weapon from the trunk of 5 police vehicles</td>
+</tr>
+<tr>
+<td><strong>Stick Up Spree</strong></td>
+<td>Rob 2 stores in each of the 5 counties in 20 minutes</td>
+</tr>
+<tr>
+<td><strong>Cop Tow</strong></td>
+<td>Tow an occupied police vehicle for 1 mile without stopping</td>
+</tr>
+<tr>
+<td><strong>Carjacking Spree</strong></td>
+<td>Register or respray stolen cars from 10 manufacturers in 30 minutes</td>
+</tr>
+<tr>
+<td><strong>Carjacking Pro</strong></td>
+<td>Sell $100,000 of stolen vehicles in one day</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Don’t die or get arrested.</strong> That also ruins Mugging Spree, Cop Weapon Theft, Stick Up Spree and all three Carjacking challenges.</li>
+<li><strong>Carjacking:</strong> take cars that are being driven. PowerPyx and Gtamen both say parked ones don’t count here.</li>
+<li><strong>Mugging Spree:</strong> try <strong>Capri</strong>. Gtamen found people carrying up to $150 near the beach. Use Focus as <strong>Lucia</strong>: a green highlight means more cash, and IAMLEGEND091 says only she sees it. The victim has to hand it over, so looting a body doesn’t count.</li>
+<li><strong>Cop Tow, then Cop Car Theft:</strong> do them back to back. You finish the first with a police car and a wanted level already.</li>
+<li><strong>Stick Up Spree:</strong> the register is enough, and hair salons count. Gtamen only got it after losing the cops.</li>
+<li><strong>Carjacking Pro:</strong> Randy buys up to $70,000 a day until you finish his missions and wish list, per Gtamen. Finish those first.</li>
+</ul>
+<h2 id="exploration">Exploration</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>WAiNK Locations</strong></td>
+<td>Scan 4 WAiNK locations</td>
+</tr>
+<tr>
+<td><strong>Skyscrapers</strong></td>
+<td>Reach the top of the 5 tallest buildings in Vice-Dale County</td>
+</tr>
+<tr>
+<td><strong>Collectible Cards</strong></td>
+<td>Find 3 cards in each of 5 counties</td>
+</tr>
+<tr>
+<td><strong>Encyclopedia</strong></td>
+<td>Discover 100 animals, vehicles and weapons in total</td>
+</tr>
+<tr>
+<td><strong>Underwater Discoveries</strong></td>
+<td>Find 25 underwater discoveries</td>
+</tr>
+<tr>
+<td><strong>Rail Tour</strong></td>
+<td>Ride 1 mile by train in each of 5 counties in one day, without skipping</td>
+</tr>
+<tr>
+<td><strong>Underwater Treasures</strong></td>
+<td>Collect 85 underwater treasures</td>
+</tr>
+<tr>
+<td><strong>Black Hole Wrecks</strong></td>
+<td>Find all 11 Black Hole Wrecks</td>
+</tr>
+<tr>
+<td><strong>Road Trip</strong></td>
+<td>Visit every city and town in one day, leaving the vehicle only to refuel</td>
+</tr>
+<tr>
+<td><strong>Helipad Flyovers</strong></td>
+<td>Fly 100 ft or lower over 41 helipads in Vice City and Vice Beach in under 10 minutes</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Road Trip:</strong> Gtamen’s order is Southwind, Key Lento, Hamlet, Vice City, Vice Beach, Waning Sands, Belville, Ambrosia, Millport, Grayson, Port Gellhorn, Capri and Watson Bay. It took about 30 real minutes. PowerPyx also lists <strong>Bonanza</strong>, so drive through it too.</li>
+<li><strong>Rail Tour:</strong> the Amloco train loops around the map, so you can stay seated. PowerPyx says 30 to 40 real minutes, and Gtamen says about an hour.</li>
+<li><strong>Underwater Discoveries:</strong> you need all 33 for 100% anyway. See <a href="../gta-6-underwater-discoveries-locations/">every location</a>.</li>
+</ul>
+<h2 id="fitness">Fitness</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gym Member</strong></td>
+<td>Join a gym</td>
+</tr>
+<tr>
+<td><strong>Foot Travel</strong></td>
+<td>Cover 5 miles (8 km) on foot in one day</td>
+</tr>
+<tr>
+<td><strong>Pro Cyclist</strong></td>
+<td>Cycle 15 miles (24 km) in one day</td>
+</tr>
+<tr>
+<td><strong>Pro Swimmer</strong></td>
+<td>Swim 3 miles (4.9 km) in one day</td>
+</tr>
+<tr>
+<td><strong>Balanced Workout</strong></td>
+<td>Use every type of gym equipment in one day</td>
+</tr>
+<tr>
+<td><strong>Strength Regime</strong></td>
+<td>Keep both characters at strength level 4 for 5 days</td>
+</tr>
+<tr>
+<td><strong>Cardio Regime</strong></td>
+<td>Keep both characters at cardio level 4 for 5 days</td>
+</tr>
+<tr>
+<td><strong>Waning Sands Run</strong></td>
+<td>Go on foot from The Tip’s pier to Waning Sands in under 13 minutes, taking no damage</td>
+</tr>
+<tr>
+<td><strong>Tequesta Swim</strong></td>
+<td>Swim from Tequesta Retreat to Starfish Island in under 15 minutes</td>
+</tr>
+<tr>
+<td><strong>Southwind Cycle</strong></td>
+<td>Cycle from Williams Guest House in Grayson to Chicky’s Tiki Bar in Southwind in under 22 minutes without falling</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Balanced Workout</strong> has to wait for Chapter 5, as Lucia: you don’t have every machine before that, says PowerPyx. You can stack the others: keep running after Waning Sands Run for Foot Travel, keep swimming after Tequesta Swim for Pro Swimmer, and keep riding after Southwind Cycle for Pro Cyclist.</p>
+<h2 id="shopping">Shopping</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vehicle Modder</strong></td>
+<td>Buy 5 vehicle modifications</td>
+</tr>
+<tr>
+<td><strong>Grocery Shopper</strong></td>
+<td>Spend over $250 at convenience or liquor stores in one day</td>
+</tr>
+<tr>
+<td><strong>Well Armed</strong></td>
+<td>Buy 3 sidearms and 3 longarms</td>
+</tr>
+<tr>
+<td><strong>Well Groomed</strong></td>
+<td>Spend over $1,000 on hair</td>
+</tr>
+<tr>
+<td><strong>Stylishly Armed</strong></td>
+<td>Buy cosmetics for 5 sidearms and 5 longarms</td>
+</tr>
+<tr>
+<td><strong>Well Dressed</strong></td>
+<td>Spend over $5,000 on clothes</td>
+</tr>
+<tr>
+<td><strong>Custom Ride</strong></td>
+<td>Spend over $20,000 on one vehicle in a single visit</td>
+</tr>
+<tr>
+<td><strong>Heavily Armed</strong></td>
+<td>Spend over $50,000 at Ammu-Nation</td>
+</tr>
+<tr>
+<td><strong>Serious Modder</strong></td>
+<td>Spend over $125,000 on vehicle modifications</td>
+</tr>
+<tr>
+<td><strong>Nest Egg</strong></td>
+<td>Have $1.5 million in your BuckMe checking account (you need Premium, from Chapter 4)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sports">Sports</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Basketball Rookie</strong></td>
+<td>Score on 3 basketball hoops in one day</td>
+</tr>
+<tr>
+<td><strong>Golf Rookie</strong></td>
+<td>Finish 18 holes in under 30 minutes, 3 under par or better</td>
+</tr>
+<tr>
+<td><strong>Basketball Streak</strong></td>
+<td>Make 10 shots in a row in 2 minutes</td>
+</tr>
+<tr>
+<td><strong>Pool Streak</strong></td>
+<td>Win at pool in 3 places in one day, without losing or quitting</td>
+</tr>
+<tr>
+<td><strong>Basketball Tour</strong></td>
+<td>Score a hoop in every county</td>
+</tr>
+<tr>
+<td><strong>Golf Pro</strong></td>
+<td>Finish 18 holes on both courses in one day, at par or better</td>
+</tr>
+<tr>
+<td><strong>Triple Bank</strong></td>
+<td>Bounce the cue ball off 3 rails before potting a ball</td>
+</tr>
+<tr>
+<td><strong>Basketball Pro</strong></td>
+<td>Score on all 100 hoops</td>
+</tr>
+<tr>
+<td><strong>8-Ball Break</strong></td>
+<td>Win by sinking the 8-ball on the break</td>
+</tr>
+<tr>
+<td><strong>Double Hole in One</strong></td>
+<td>Make two holes in one in a row in the same game</td>
+</tr>
+</tbody>
+</table>
+<p>“Golf” here means <a href="../gta-6-mini-golf-locations-controls/">mini golf</a>, at King Gator and Frontier. For Basketball Streak, turn on <strong>simplified minigames</strong> in the settings: ten in a row gets much easier, says IAMLEGEND091.</p>
+<h2 id="survival">Survival</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alligator Kills</strong></td>
+<td>Kill 3 alligators</td>
+</tr>
+<tr>
+<td><strong>Big Fish</strong></td>
+<td>Catch a fish of 20 lb or more</td>
+</tr>
+<tr>
+<td><strong>Marksman</strong></td>
+<td>Win a medal at both shooting ranges in one day</td>
+</tr>
+<tr>
+<td><strong>Catch of the Day</strong></td>
+<td>Catch 3 fish with each lure type in one day</td>
+</tr>
+<tr>
+<td><strong>Zoologist</strong></td>
+<td>Study 20 species</td>
+</tr>
+<tr>
+<td><strong>Angler</strong></td>
+<td>Catch 4 species in 6 minutes</td>
+</tr>
+<tr>
+<td><strong>Pro Marksman</strong></td>
+<td>Win Master gold in 3 range events in a row</td>
+</tr>
+<tr>
+<td><strong>Hunting Spree</strong></td>
+<td>Kill a boar, a rattlesnake and a panther in 15 minutes without being hurt</td>
+</tr>
+<tr>
+<td><strong>Pro Angler</strong></td>
+<td>Catch every type of fish</td>
+</tr>
+<tr>
+<td><strong>Legendary Hunter</strong></td>
+<td>Hunt all 8 legendary animals</td>
+</tr>
+</tbody>
+</table>
+<p>Cal’s fishing requests lead to Big Fish and Angler. The 8 targets for the last one are in <a href="../gta-6-legendary-animals-locations/">legendary animals</a>.</p>
+<h2 id="vehicle">Vehicle</h2>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vehicle Discovery</strong></td>
+<td>Discover 6 vehicles</td>
+</tr>
+<tr>
+<td><strong>Wheelie</strong></td>
+<td>Hold a wheelie for 0.25 miles (0.4 km)</td>
+</tr>
+<tr>
+<td><strong>Winning Streak</strong></td>
+<td>Win 3 races: one each in a muscle, sports and super car</td>
+</tr>
+<tr>
+<td><strong>Throttled</strong></td>
+<td>Stay above 100 mph (161 km/h) for 2 miles (3.2 km)</td>
+</tr>
+<tr>
+<td><strong>Drawbridge Jump</strong></td>
+<td>Jump over 100 ft (31 m) from a drawbridge 3 times in the same vehicle</td>
+</tr>
+<tr>
+<td><strong>Top Speed</strong></td>
+<td>Reach 175 mph (282 km/h)</td>
+</tr>
+<tr>
+<td><strong>Train Landing</strong></td>
+<td>Land a plane on a moving train</td>
+</tr>
+<tr>
+<td><strong>Oceanarium Jump</strong></td>
+<td>Jump from at least 0.5 miles (0.8 km) up and parachute into an Oceanarium tank</td>
+</tr>
+<tr>
+<td><strong>Rally Winner</strong></td>
+<td>Win 3 races in a row in one day at Mud Club, Gellhorn and Boone</td>
+</tr>
+<tr>
+<td><strong>Train Jump</strong></td>
+<td>Jump a motorcycle 75 ft (23 m) or more onto a moving train twice in 20 minutes</td>
+</tr>
+</tbody>
+</table>
+<p>Jojo and IAMLEGEND091 both use the <a href="../gta-6-truffade-thrax-location/">Truffade Thrax</a> for Top Speed. IAMLEGEND091 did it on the airport runway. For Wheelie, IAMLEGEND091 finds a bicycle easier, while PowerPyx only mentions motorbikes.</p>
+<h2 id="which-10-to-skip">Which 10 to skip</h2>
+<p>Both video creators finished their 70 and left these out: <strong>Rail Tour, Underwater Treasures, Helipad Flyovers, Double Hole in One, Catch of the Day, Pro Angler</strong> and <strong>Rally Winner</strong>. They disagree on the rest: Jojo skips Nest Egg, Legendary Hunter and Winning Streak, while IAMLEGEND091 skips Mugging Spree and Pool Streak.</p>
+<p>For everything else you need, see the <a href="../gta-6-100-percent-completion-checklist/">100% checklist</a>.</p>
+</article><div class="anuncio anuncio--artigo" data-meio><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="ca-pub-3340639341412766" data-ad-slot="2924903895" data-ad-format="fluid" data-ad-layout="in-article"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div><section class="termos" aria-labelledby="s-termos" data-astro-cid-x345ni3q><header class="termos__cabeca" data-astro-cid-x345ni3q><h2 id="s-termos" data-astro-cid-x345ni3q>Terms in this tip</h2><a href="/en/wiki/" data-astro-cid-x345ni3q>Encyclopedia</a></header><ul class="termos__lista" data-astro-cid-x345ni3q><li data-astro-cid-x345ni3q><a href="/en/wiki/basketball/" title="Basketball: cited 8 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎳</span><span class="termos__nome" data-astro-cid-x345ni3q>Basketball</span><small data-astro-cid-x345ni3q>Activity</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/fishing/" title="Fishing: cited 6 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎳</span><span class="termos__nome" data-astro-cid-x345ni3q>Fishing</span><small data-astro-cid-x345ni3q>Activity</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/100-percent-completion/" title="100% Completion: cited 4 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>⚙️</span><span class="termos__nome" data-astro-cid-x345ni3q>100% Completion</span><small data-astro-cid-x345ni3q>Game system</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/hunting/" title="Hunting: cited 4 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎳</span><span class="termos__nome" data-astro-cid-x345ni3q>Hunting</span><small data-astro-cid-x345ni3q>Activity</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/southwind/" title="Southwind: cited 4 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>📍</span><span class="termos__nome" data-astro-cid-x345ni3q>Southwind</span><small data-astro-cid-x345ni3q>Place</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/busted-and-wasted/" title="Busted and Wasted: cited 3 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>⚙️</span><span class="termos__nome" data-astro-cid-x345ni3q>Busted and Wasted</span><small data-astro-cid-x345ni3q>Game system</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/kentons-treasures/" title="Kenton's Treasures: cited 3 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🃏</span><span class="termos__nome" data-astro-cid-x345ni3q>Kenton&#39;s Treasures</span><small data-astro-cid-x345ni3q>Collectible</small></a></li><li data-astro-cid-x345ni3q><a href="/en/wiki/pool/" title="Pool: cited 3 times in this tip" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎳</span><span class="termos__nome" data-astro-cid-x345ni3q>Pool</span><small data-astro-cid-x345ni3q>Activity</small></a></li></ul></section><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/en/tip/gta-6-challenges-list/" data-titulo="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip" data-texto="GTA 6 Challenges List: All 80, What Each One Asks For and Which to Skip" data-lang="en"><p class="partilha__chamada">Helped? Send it to a friend who is playing:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F&amp;text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><a class="partilha__btn partilha__btn--reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fmacetesgta6.com.br%2Fen%2Ftip%2Fgta-6-challenges-list%2F&amp;title=GTA%206%20Challenges%20List%3A%20All%2080%2C%20What%20Each%20One%20Asks%20For%20and%20Which%20to%20Skip" target="_blank" rel="noopener nofollow" data-rede="reddit">Reddit</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Share</button><button type="button" class="partilha__btn" data-copiar-link>Copy link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Save tip</span></button></div></div><div class="barra" data-barra="d:desafios-gta-6-lista" data-lang="en" hidden><button type="button" data-acao="curtir" aria-pressed="false" title="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 14h5v6h6v-6h5L12 4Z"></path></svg><span class="so-leitor">Like</span><b data-n="curtidas">0</b></button><button type="button" data-acao="descurtir" aria-pressed="false" title="Dislike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 10h5V4h6v6h5l-8 10Z"></path></svg><span class="so-leitor">Dislike</span><b data-n="descurtidas">0</b></button><button type="button" data-acao="subir" aria-pressed="false" title="Boost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M6 19l6-6 6 6"></path></svg><span>Boost</span><b data-n="subidas">0</b></button><button type="button" data-acao="repostar" aria-pressed="false" title="Repost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5"></path></svg><span>Repost</span><b data-n="reposts">0</b></button><form class="barra__repost" data-form hidden><label><span class="so-leitor">Comment (optional, up to 280 characters)</span><textarea name="c" maxlength="280" rows="2" placeholder="Comment (optional, up to 280 characters)"></textarea></label><div><button type="submit" class="botao-conta">Repost to my profile</button><button type="button" class="botao-conta botao-conta--fantasma" data-desfazer hidden>Remove from profile</button></div></form><p class="barra__aviso" data-aviso hidden></p></div><script type="module" src="/_astro/BarraSocial.astro_astro_type_script_index_0_lang.Pt46uaxn.js"></script><div class="anuncio anuncio--artigo"><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="ca-pub-3340639341412766" data-ad-slot="2924903895" data-ad-format="fluid" data-ad-layout="in-article"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div><figure class="video"><div class="video__moldura"><button class="video__botao" type="button" data-video="INpjj2vmWCI" data-inicio="13" aria-label="Play the video by Jojo Gaming Guides from 0:13"><span class="video__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"></path></svg></span><b>Watch at 0:13</b><small>Channel Jojo Gaming Guides</small></button></div><figcaption>&quot;Which 70 Challenges You Should Focus On And 10 You Should Ignore - GTA 6&quot; by Jojo Gaming Guides. The video belongs to its creator and plays straight from YouTube.</figcaption></figure><script>
+  document.querySelectorAll('.video__botao').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&start=' + (b.dataset.inicio || 0);
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = b.getAttribute('aria-label');
+      b.replaceWith(f);
+    });
+  });
+</script><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Quick answers</h2><details><summary>How many challenges are in GTA 6?</summary><p>80, in 8 categories of 10: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle.</p></details><details><summary>How many challenges do you need for 100% in GTA 6?</summary><p>70 of 80. The One Last Thing trophy asks for less: 50.</p></details><details><summary>Where do you see challenges in GTA 6?</summary><p>Pause and go to Progress &gt; Challenges. L1 and R1 switch categories. All of them are listed from the start of the game.</p></details><details><summary>Which GTA 6 challenges should you skip?</summary><p>Jojo and IAMLEGEND091 both finished 70 and left out Rail Tour, Underwater Treasures, Helipad Flyovers, Double Hole in One, Catch of the Day, Pro Angler and Rally Winner.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Read next</h2></div><div class="grade"><a class="cartao" href="/en/tip/gta-6-mission-list/"><div class="cartao__img"><img src="/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Mission List: Every Chapter and How Many Missions There Are</h3><p>GTA 6&#39;s story has 91 missions across 5 chapters, according to PC Gamer. Here is every mission in order, with a short spoiler-free note on each one.</p><div class="cartao__pe"><time datetime="2026-12-23T01:27:00.000Z" data-relativo>Dec 22, 10:27 PM BRT</time><span>3 sources</span></div></a><a class="cartao" href="/en/tip/all-gta-6-cheats-list/"><div class="cartao__img"><img src="/img/codigos-gta-6-como-usar/celular-do-jogo.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>All GTA 6 Cheats: Full List of 61 Codes and How to Unlock Each One</h3><p>GTA 6 has 61 cheats for PS5 and Xbox: money, ammo, armor, wanted level, weather, vehicles and screen filters. Here is every sequence and the challenge that unlocks it.</p><div class="cartao__pe"><time datetime="2026-12-22T22:55:00.000Z" data-relativo>Dec 22, 7:55 PM BRT</time><span>6 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-trophies-achievements-list/"><div class="cartao__img"><img src="/img/trofeus-conquistas-gta-6/concessionaria-capital-offense.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Trophy and Achievement List: All 55 and What Each One Asks For</h3><p>GTA 6 has 55 trophies on PS5, platinum included, and its Xbox achievements add up to 1,000 Gamerscore. Here is what each one asks for, grouped by type, no spoilers.</p><div class="cartao__pe"><time datetime="2026-11-25T08:00:00.000Z" data-relativo>Nov 25, 5:00 AM BRT</time><span>8 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-ultimate-edition-bonuses/"><div class="cartao__img"><img src="/img/bonus-edicao-ultimate-como-pegar-gta-6/loja-ultimate.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>How to Get Every GTA 6 Ultimate Edition and Pre-Order Bonus</h3><p>GTA 6&#39;s Ultimate Edition and pre-order bonuses unlock bit by bit from Chapter 1 to Chapter 5. Here&#39;s where to find each car, weapon, shop and outfit, and which ones are Chapter 1 only.</p><div class="cartao__pe"><time datetime="2026-12-15T08:20:00.000Z" data-relativo>Dec 15, 5:20 AM BRT</time><span>4 sources</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">More in Guides</h2></div><div class="grade"><a class="cartao" href="/en/tip/gta-6-chapter-1-walkthrough/"><div class="cartao__img"><img src="/img/detonado-capitulo-1-gta-6/barco-gone-fishing.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Chapter 1 Walkthrough: The First 7 Missions Step by Step</h3><p>A step-by-step guide to GTA 6 Chapter 1, from Prologue to Unwanted Attention: the goal of each mission, the controls the game teaches and how to avoid failing.</p><div class="cartao__pe"><time datetime="2026-11-20T14:01:00.000Z" data-relativo>Nov 20, 11:01 AM BRT</time><span>5 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-characters-voice-actors/"><div class="cartao__img"><img src="/img/oficial/jason-e-lucia.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>GTA 6 Characters and Voice Actors: Who Plays Jason, Lucia and the Cast</h3><p>Dylan Rourke plays Jason and Manni L. Perez plays Lucia in GTA 6. Here are the main characters, the actors from Rockstar&#39;s official credits, who plays Mandy and the famous cameos.</p><div class="cartao__pe"><time datetime="2026-11-20T13:56:00.000Z" data-relativo>Nov 20, 10:56 AM BRT</time><span>3 sources</span></div></a><a class="cartao" href="/en/tip/gta-6-cheat-on-lucia-romance-mandy/"><div class="cartao__img"><img src="/img/trair-lucia-namorar-mandy-gta-6/pia-da-mandy.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guides</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmed</span></div><h3>Can You Cheat on Lucia or Romance Mandy in GTA 6? Plus What&#39;s in Mandy&#39;s Sink</h3><p>No. Jason can&#39;t cheat on Lucia or romance Mandy: he turns down every advance, and Rockstar says that wouldn&#39;t fit the couple&#39;s story. Here&#39;s also what comes out of Mandy&#39;s sink.</p><div class="cartao__pe"><time datetime="2026-11-20T14:01:00.000Z" data-relativo>Nov 20, 11:01 AM BRT</time><span>3 sources</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>Sources</h2><ul class="fontes"><li><b>PowerPyx</b><a href="https://powerpyx.com/gta-6-all-challenges-guide" target="_blank" rel="noopener nofollow">GTA 6 All Challenges Guide (One Last Thing Trophy)</a><small>December 7, 2026</small></li><li><b>All Things How</b><a href="https://allthings.how/gta-6-challenges-list/" target="_blank" rel="noopener nofollow">GTA 6 Challenges List: All 80 Challenges</a><small>November 23, 2026</small></li><li><b>GamesFuze</b><a href="https://gamesfuze.com/guides/gta-6-how-to-complete-the-tequesta-swim-challenge/" target="_blank" rel="noopener nofollow">GTA 6: How to Complete the Tequesta Swim Challenge</a><small>December 4, 2026</small></li><li><b>Jojo Gaming Guides</b><a href="https://www.youtube.com/watch?v=INpjj2vmWCI&amp;t=13s" target="_blank" rel="noopener nofollow">Which 70 Challenges You Should Focus On And 10 You Should Ignore - GTA 6 (at 0:13)</a><small>December 9, 2026</small></li><li><b>IAMLEGEND091</b><a href="https://www.youtube.com/watch?v=yjwyww44QUg" target="_blank" rel="noopener nofollow">I Completed All 70 Challenges in GTA 6: Avoid These 10 Challenges! (at 0:00)</a><small>December 9, 2026</small></li><li><b>Gtamen</b><a href="https://www.youtube.com/watch?v=LCzhGaCXma0&amp;t=23s" target="_blank" rel="noopener nofollow">GTA 6 Criminal Challenges Guide (Fast &amp; Easy) (at 0:23)</a><small>November 30, 2026</small></li><li><b>Gtamen</b><a href="https://www.youtube.com/watch?v=Ovngw8_5On0&amp;t=35s" target="_blank" rel="noopener nofollow">GTA 6 Exploration Challenges Guide (Fast &amp; Easy) (at 0:35)</a><small>December 3, 2026</small></li></ul></div><div class="caixa"><h2>Status</h2><p><strong style="color: var(--menta)">Confirmed.</strong> This shows up in 6 different sources.</p><ul class="historico"><li><time datetime="2026-12-23T07:56:00.000Z">Dec 23, 4:56 AM BRT</time>Published as confirmed: the list and numbers match on PowerPyx and All Things How. Tips come from the Gtamen, Jojo and IAMLEGEND091 videos, read through automatic captions.</li></ul></div><div class="caixa mais-lidas"><h2>Most read this week</h2><ol><li><a href="/en/tip/gta-6-meteorite-location-sell/">GTA 6 Meteorites: 50+ Locations, What They Sell For and Who Buys</a></li><li><a href="/en/tip/gta-6-ufo-house-easter-egg/">GTA 6 UFO House Easter Egg: Where the San Andreas House Is and How to Get In</a></li><li><a href="/en/tip/gta-6-helicopter-plane-locations/">Where to Find Helicopters and Planes in GTA 6 Without the Cops</a></li><li><a href="/en/tip/gta-6-benedict-halifax-statue/">Should You Give the Statue to Benedict Halifax in GTA 6?</a></li><li><a href="/en/tip/gta-6-unique-weapons-locations/">GTA 6 Legendary and Unique Weapons: All the Locations Found So Far</a></li><li><a href="/en/tip/gta-6-rare-car-locations-randy/">GTA 6 Rare Car Locations: Every Car on Randy&#39;s Wish List</a></li></ol></div><div class="anuncio anuncio--arranha"><ins class="adsbygoogle" style="display:inline-block" data-ad-client="ca-pub-3340639341412766" data-ad-slot="3419727914"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div></aside></div><dialog class="janela-busca" aria-label="Search"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Close search">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;en&quot;,&quot;indice&quot;:&quot;/en/search.json&quot;,&quot;termos&quot;:[&quot;Mandy's house&quot;,&quot;chapter 3 missions&quot;,&quot;best car to sell to Moses&quot;,&quot;Paul Walker car&quot;,&quot;Randy's cars&quot;,&quot;mission list&quot;,&quot;sell cars&quot;,&quot;how many chapters&quot;,&quot;bowling alley safe code&quot;,&quot;weapon locations&quot;,&quot;make money&quot;,&quot;good ending&quot;,&quot;key cloner&quot;,&quot;impound&quot;,&quot;how to save&quot;,&quot;cheat codes&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;Looking for something specific? Or feeling lost?&quot;,&quot;chamada&quot;:&quot;Search here&quot;,&quot;exemplo&quot;:&quot;Weapon, car, safe, mission...&quot;,&quot;buscar&quot;:&quot;Search&quot;,&quot;limpar&quot;:&quot;Clear&quot;,&quot;mais&quot;:&quot;Most searched&quot;,&quot;maisNota&quot;:&quot;on Google&quot;,&quot;tambem&quot;:&quot;People also look for&quot;,&quot;recentes&quot;:&quot;Your recent searches&quot;,&quot;esquecer&quot;:&quot;Clear&quot;,&quot;perdido&quot;:&quot;Feeling lost? Start with a section&quot;,&quot;sugestoes&quot;:&quot;Suggestions&quot;,&quot;tudo&quot;:&quot;All&quot;,&quot;confirmadas&quot;:&quot;Confirmed only&quot;,&quot;carregando&quot;:&quot;Searching...&quot;,&quot;um&quot;:&quot;1 result&quot;,&quot;varios&quot;:&quot;{n} results&quot;,&quot;parcial&quot;:&quot;Nothing had every word. These are the closest:&quot;,&quot;correcao&quot;:&quot;Showing results for \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;Nothing found for that. Try another word or pick one of the options below.&quot;,&quot;erro&quot;:&quot;Search did not load. Check your connection and try again.&quot;,&quot;resposta&quot;:&quot;Quick answer&quot;,&quot;completo&quot;:&quot;See the full guide&quot;,&quot;melhor&quot;:&quot;Best match&quot;,&quot;confirmado&quot;:&quot;Confirmed&quot;,&quot;verificacao&quot;:&quot;Unverified&quot;,&quot;verMais&quot;:&quot;Show more results&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">Looking for something specific? Or feeling lost? <span class="sol">Search here</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Weapon, car, safe, mission..." aria-label="Looking for something specific? Or feeling lost? Search here" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Clear" hidden>×</button><button class="pesquisa__botao" type="submit">Search</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Your recent searches <button type="button" data-esquecer>Clear</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Most searched <small>on Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="Mandy's house" data-nav><i aria-hidden="true">1</i>Mandy&#39;s house</button></li><li><button type="button" data-termo="chapter 3 missions" data-nav><i aria-hidden="true">2</i>chapter 3 missions</button></li><li><button type="button" data-termo="best car to sell to Moses" data-nav><i aria-hidden="true">3</i>best car to sell to Moses</button></li><li><button type="button" data-termo="Paul Walker car" data-nav><i aria-hidden="true">4</i>Paul Walker car</button></li><li><button type="button" data-termo="Randy's cars" data-nav><i aria-hidden="true">5</i>Randy&#39;s cars</button></li><li><button type="button" data-termo="mission list" data-nav><i aria-hidden="true">6</i>mission list</button></li><li><button type="button" data-termo="sell cars" data-nav><i aria-hidden="true">7</i>sell cars</button></li><li><button type="button" data-termo="how many chapters" data-nav><i aria-hidden="true">8</i>how many chapters</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">People also look for</p><div class="pesquisa__chips"><button type="button" data-termo="bowling alley safe code" data-nav>bowling alley safe code</button><button type="button" data-termo="weapon locations" data-nav>weapon locations</button><button type="button" data-termo="make money" data-nav>make money</button><button type="button" data-termo="good ending" data-nav>good ending</button><button type="button" data-termo="key cloner" data-nav>key cloner</button><button type="button" data-termo="impound" data-nav>impound</button><button type="button" data-termo="how to save" data-nav>how to save</button><button type="button" data-termo="cheat codes" data-nav>cheat codes</button></div></div><nav class="pesquisa__bloco" aria-label="Feeling lost? Start with a section"><p class="pesquisa__rotulo">Feeling lost? Start with a section</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/en/cheats/" data-nav>Cheats</a><a href="/en/easter-eggs/" data-nav>Easter eggs</a><a href="/en/secrets-and-locations/" data-nav>Secrets &amp; locations</a><a href="/en/money/" data-nav>Money</a><a href="/en/tips/" data-nav>Tips</a><a href="/en/guides/" data-nav>Guides</a><a href="/en/news/" data-nav>Latest</a></div></nav></div><div data-achados hidden><a class="resposta-rapida" data-resposta data-nav hidden></a><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Suggestions"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Show more results</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.DcfQivQ3.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Independent fan site. Every tip shows where it came from and whether more than one source has confirmed it.</p><p>Not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of their owners.</p></div><div><h2>Sections</h2><ul><li><a href="/en/cheats/">Cheats</a></li><li><a href="/en/easter-eggs/">Easter eggs</a></li><li><a href="/en/secrets-and-locations/">Secrets &amp; locations</a></li><li><a href="/en/money/">Money</a></li><li><a href="/en/tips/">Tips</a></li><li><a href="/en/guides/">Guides</a></li><li><a href="/en/news/">Latest</a></li><li><a href="/en/clothes/">GTA 6 clothes</a></li><li><a href="/en/stores/">Stores</a></li><li><a href="/en/store-map/">GTA 6 map</a></li><li><a href="/en/tools/">All tools</a></li><li><a href="/en/my-game/">My game</a></li><li><a href="/en/map-challenge/">Map challenge</a></li><li><a href="/en/trophy-tracker/">Trophy tracker</a></li><li><a href="/en/mission-tracker/">Mission tracker</a></li><li><a href="/en/meteorite-tracker/">Meteorite tracker</a></li><li><a href="/en/money-planner/">Money planner</a></li><li><a href="/en/which-edition/">Which edition to buy</a></li><li><a href="/en/regions/">Leonida regions</a></li><li><a href="/en/100-percent-tracker/">100% tracker</a></li><li><a href="/en/codes-and-passwords/">Codes and passwords</a></li><li><a href="/en/where-is/">Where is it? Places A to Z</a></li><li><a href="/en/unlocks-by-chapter/">Unlocks by chapter</a></li><li><a href="/en/choices-and-endings/">Choices and endings</a></li><li><a href="/en/unique-vehicles/">Unique vehicles</a></li><li><a href="/en/arsenal/">Arsenal: unique weapons</a></li><li><a href="/en/secrets-and-easter-eggs/">Secrets and easter eggs</a></li><li><a href="/en/character-upgrades/">Character upgrades</a></li><li><a href="/en/wiki/">GTA 6 Encyclopedia</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Follow us on X</a></li></ul></div><div><h2>The site</h2><ul><li><a href="/en/how-we-verify/">How we verify</a></li><li><a href="/en/under-review/">Under review</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy-policy/">Privacy policy</a></li><li><a href="/en/terms/">Terms of use</a></li><li><a href="/dica/desafios-gta-6-lista/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/es/guia/retos-gta-6-lista/" hreflang="es" lang="es">Español</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Original text; embedded videos belong to their creators.</div></div></footer><script>(function(){const lingua = "en";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table`)],o=a.filter(e=>/^(#|N\.?\s?º|No\.)$/i.test(e.querySelector(`th`)?.textContent?.trim()??``)),s=(o.length?o:a).flatMap(e=>[...e.querySelectorAll(`tbody tr`)]),c=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),l=e=>e.replace(/^\d+\s*/,``),u=e=>{let t=[...e.querySelectorAll(`td`)].map(e=>(e.textContent||``).replace(/\s+/g,` `).trim());return(/^\d+$/.test(t[0]??``)?t[1]:t[0])||``},d=new Set(s.map(c)),f=i.filter(e=>!d.has(e));if(f.length){let e=s.map(e=>({id:c(e),nome:u(e)})).filter((e,t,n)=>e.nome.length>3&&n.filter(t=>t.nome===e.nome).length===1).sort((e,t)=>t.nome.length-e.nome.length);f.forEach(t=>{let n=e.find(e=>l(t).startsWith(e.nome));n&&i.push(n.id)})}let p=document.createElement(`div`);p.className=`checklist`,p.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let m=p.querySelector(`.checklist__txt`),h=p.querySelector(`i`),g=()=>{let e=s.filter(e=>e.classList.contains(`feito`)).length;m.textContent=n?`Your progress: ${e} of ${s.length} (saved on this device)`:r?`Tu progreso: ${e} de ${s.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${s.length} (fica salvo neste aparelho)`,h.style.width=`${s.length?e/s.length*100:0}%`},_=()=>{i=s.filter(e=>e.classList.contains(`feito`)).map(c);try{localStorage.setItem(t,JSON.stringify(i))}catch{}g()};s.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(c(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),_()}),t.prepend(a)}),s.length&&(e.prepend(p),p.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),s.forEach(e=>e.classList.remove(`feito`)),_()}),g())}</script>
