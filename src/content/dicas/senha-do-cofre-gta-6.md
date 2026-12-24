@@ -119,7 +119,7 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Hotel Marbelle, Vice City | **955214** | Cofre do térreo (senha no caderno do telhado) | [Hotel assombrado](../hotel-assombrado-silent-hill-gta-6/) |
 | Laboratório do caranguejo, Mariana County | **CLEAVES**, **0072**, **0212** | Computador, cofre e casa de barcos | [Caranguejo gigante](../caranguejo-gigante-senhas-gta-6/) |
 | Base submarina BURG Facility 1, oeste da Mile Zero Air Station | **80085** | Cofre com um meteorito | [Bases submarinas BURG](../bases-submarinas-burg-cofre-80085-gta-6/) |
-| Cabana do lago Talaloco | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
+| Cabana do lago Tallaloko | **7304** | Teclado (mistério dos Quatro Cavaleiros) | [Quatro Cavaleiros](../misterio-quatro-cavaleiros-faca-gta-6/) |
 | Garagem do 1010 | **1010** | Teclado, depois dos 5 murais | [Murais do 1010](../murais-1010-grotti-cheetah-gta-6/) |
 | Payline Loans 247, Hamlet | **1046** | Cofre da loja de empréstimo | [Payday Loans](../lojas-payday-loans-gta-6-locais/) |
 | Garagem No Flusher, Ocean Beach | **8554013** | Garagem com o Truffade Thrax | [Marcas No Flusher](../marcas-no-flusher-onde-ficam-gta-6/) |
@@ -161,7 +161,7 @@ Segundo o Arekkz Gaming, alguns atendentes contam por conta própria que a loja 
 
 Esta página dizia que toda senha de roubo era sorteada. **Estava errado.** O PC Gamer publicou em 21/11 que a do boliche, como a de muitos outros roubos, **não é sorteada**.
 
-- **Kingpin Bowling: 0300**, com o mesmo número no PC Gamer e no GamesRadar+. Veja [a senha do cofre do boliche](../senha-cofre-boliche-gta-6/).
+- **Kingpin Bowling: 0300**, com o mesmo número no PC Gamer e no GamesRadar+. Veja [a senha do cofre do boliche](../senha-cofre-boliche-gta-6/). É o lugar da [gangue KX](../gangue-kx-kolt-associates-esconderijos-senhas-gta-6/) ao lado do Moses.
 - **Motel La Cascara: 6969.** Abriu o cofre nos vídeos do GosuNoob, do ConCon e de outros canais. Veja [a senha do cofre do Motel La Cascara](../senha-cofre-motel-la-cascara-gta-6/).
 - **Brooks Boatworks (Manutenção de barcos Brooks): 6823.** O ConCon e o RaidAway abriram o cofre com esse número. Veja [a senha do cofre do Brooks Boatworks](../senha-cofre-brooks-boatworks-gta-6/).
 

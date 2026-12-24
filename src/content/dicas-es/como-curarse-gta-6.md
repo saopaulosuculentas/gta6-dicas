@@ -60,6 +60,8 @@ La jeringa llena las tres barras (vida, resistencia y foco) por encima de lo nor
 
 MrRoflWaffles notó algo más: cuando se acaba el efecto, las barras **se quedan llenas**.
 
+No se vende en tiendas. Mira [dónde encontrar adrenalina](../donde-encontrar-adrenalina-gta-6/).
+
 ## Comida, hambre y sueño
 
 - **Busca el corazón.** En el menú, la comida que afecta la vida lleva ese ícono. Las barras de proteína de Alpha Sports, en el centro de Vice City, cuestan **$3** y suben vida y resistencia, según All Things How.

@@ -225,8 +225,18 @@ Publicado (novos18 e noticias18; próximas pastas: novos19 e noticias19): Backro
 
 - Parceiro: botão de reagrupar no PS5 (uma fonte diz triângulo, o Xbox é X); 10% a menos na venda e o círculo para passar a bolsa são só do Power Up Gaming.
 - Standout: qual missão dá cada Audacity; se a Tropical Manchez é só da Ultimate; Crushed Velvet Double-T não aparece no lugar (só com defeito do jogo, não ensinar). Rever se sair patch.
-- Mapa: medir zoológico, Backrooms, caverna do Manifest Canyon e Electric Fang.
-- Casa Evergreen (com senha): ver se rende guia.
 - Sem fonte em inglês ainda: DeLorean e maquiagem.
-- Gangue "KX" ao lado do Moses, em Port Gellhorn: o Luan perguntou a senha do cofre em 23/12. Nada nas fontes com esse nome; o mais perto é a Kolt & Associates (La Cascara 6969). Procurar em vídeo o que há ao lado da Watkins Auto Parts.
 - Notícias: GAMINGbible deu nome de port, não usar como link. A lista dos 5 capítulos continua sem fonte melhor. A entrevista original da VGC dá 403. Em 19/1 fechar o rumor da neve (`gta-6-neve-19-de-janeiro-rumor`). O clipe do Travis Scott mostra uma TV com o jogo de 2:34 a 2:36: conferir vídeo quadro a quadro antes de escrever que algo "não aparece".
+
+## Sobrou da ronda de 24/12 (14h55)
+
+Publicado (novos19 e noticias19; próximas pastas: novos20 e noticias20): gangue KX (Kolt & Associates, boliche 0300), salão Pearl House, lojas de sapato, missão da orca, adrenalina e fone de ouvido, em PT, EN e ES. 9 pontos novos no mapa.
+
+- Memorial / Fatal Incursion: AlibiGator `eqlVpKTACZc` pode ser a 2ª fonte do MrDalekJD `hzoLNz2vBis`.
+- Sala de controle das pontes levadiças: GAMINGwithTZ `09ENUJQ9aZo` 7:02, 1 canal só.
+- Transcritos e não lidos: FlubbyDubzz `UqIVGDjKXHY`, AhrensburgAlex `ClmzpH-pJlI`. Hecthor Tattoo `HSEwvnRjxhc` (17 revistas, em espanhol).
+- All Things How de 24/12 sem comparação com o site: delegacias, estádio de tênis, lava-rápido, biquíni.
+- Patch: nada depois de 08/12 (1.003.001) até 15h de 24/12.
+- Pinos do Backrooms, caverna, zoológico, Electric Fang e hospital foram postos a olho no pôster.
+- Notícias para acompanhar: neve no GTA 6 (o rumor vence em 19/01), decisão do sindicato (janeiro), resposta da Rockstar à carta dos médicos, promoção da Steam (até 04/01), recorde de speedrun, promoções da PS Store e Xbox (não vistas a fundo), "GTA IV: Revisited" para abril de 2027 (sem origem declarada).
+- Take-Two pediu registro de marca no USPTO em 23/12: a marca é nome usado por projeto de fã, e a regra atual não deixa citar. Só publicar se o Luan liberar.

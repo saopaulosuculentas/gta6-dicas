@@ -7,7 +7,7 @@ status: confirmado
 plataformas: [ps5, xbox]
 imagens:
   - { arquivo: "recursos-escondidos-gta-6/desvirar-carro.webp", legenda: "Carro virado: encostado na lateral, o jogo mostra a opção de empurrar (Shove).", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", minuto: "14:58" }
-  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "Na Zeke's Gadgets, o fone Clef Earbuds custa US$ 119 e vem em 4 cores.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
+  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "Na Zekes Gadgets, o fone Clef Earbuds custa US$ 119 em preto ou branco. São 6 cores.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835", titulo: "Two Cool, Hidden Features GTA 6 Doesn't Explain: Flipping And Sitting", data: "2026-11-19T13:00:38-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016", titulo: "32 Spoiler-Free Tips As You Hop Into Grand Theft Auto 6", data: "2026-11-18T14:00:31-03:00" }
@@ -32,9 +32,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
   - { tipo: youtube, canal: "Just Spawned In", url: "https://www.youtube.com/watch?v=3lWdTV73l6g", titulo: "How to Whistle in GTA 6 (Most Guides Get This Wrong)", minuto: "0:32", data: "2026-11-25T14:34:50-03:00" }
+  - { tipo: youtube, canal: "KnowledgeBase", url: "https://www.youtube.com/watch?v=d9rDQbXpmJo", titulo: "How to Get Headphones and Listen to Music Anywhere in GTA 6", minuto: "0:44", data: "2026-11-19T13:31:05-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Correção: o fone Clef Earbuds vem em 6 cores, não 4; preto e branco custam US$ 119 e as outras, US$ 139 (KnowledgeBase)." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Entrou o botão de assobiar: L2 no inimigo e triângulo (LT e Y no Xbox)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Mais 6 atalhos do Kotaku: pegar o saque segurando triângulo, jogar granada mirando, abrir o porta-malas dirigindo, se esconder no banco do carro, entrar no banco de trás e buscar o carro com o saque pelo Scooter Bros. RydeMe: capítulo 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: o GamesRadar+ fala em capítulo 1 num guia e em capítulo 2 no outro, então a página não crava mais o capítulo." }
@@ -154,11 +156,11 @@ O último veículo que você usou ou roubou (carro, moto, barco ou avião) fica 
 
 ## Ouvir rádio andando a pé
 
-Compre **fones de ouvido** na loja de eletrônicos. Segundo o NorZZa, a primeira que você acha é a **Zeke's Electronics**, em **Hamlet**, ao norte de Key Lento, que também vende capinha de celular. Com o fone, **segure o direcional para a esquerda** a pé e escolha rádio ou podcast. Funciona andando, correndo, em qualquer lugar.
+Compre **fones de ouvido** na loja de eletrônicos. Segundo o NorZZa, a primeira que você acha fica em **Hamlet**, ao norte de Key Lento, que também vende capinha de celular. Com o fone, **segure o direcional para a esquerda** a pé e escolha rádio ou podcast. Funciona andando, correndo, em qualquer lugar.
 
 O JuiceHead comprou o fone numa loja de Hamlet, e na tela dela o nome é **Zeke's Gadgets**. O NorZZa tinha chamado de Zeke's Electronics; vale o nome que aparece no jogo. Segundo ele, a maioria das outras lojas de eletrônicos também vende. O que a tela mostra:
 
-- **Modelo e preço:** **Clef Earbuds**, por **US$ 119**, em **4 cores**.
+- **Modelo e preço:** **Clef Earbuds**, por **US$ 119** em preto ou branco e **US$ 139** nas outras **4 cores**. Preços, capinhas e o que fazer se o rádio não abrir: [fone de ouvido](../fone-de-ouvido-radio-a-pe-capinha-gta-6/).
 - **Ligar e desligar:** depois da compra, o jogo explica que o fone fica no inventário. Segure o **direcional** e aperte **X** (A no Xbox) para ligar ou desligar.
 
 O JuiceHead também conta que o som do fone é separado do carro. Ao entrar no carro, o que você ouvia não continua sozinho, mas o podcast volta de onde parou. Ele diz ainda que o fone abafa um pouco o barulho em volta.

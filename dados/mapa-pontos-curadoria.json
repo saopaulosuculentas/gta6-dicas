@@ -114,7 +114,9 @@
     "arte-de-rua-ahol-gta-6": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
     "carros-classicos-wyman-gta-6": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
     "garagens-gta-6-locais-e-precos": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
-    "slim-jim-snap-gun-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa."
+    "slim-jim-snap-gun-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
+    "lojas-de-sapato-tenis-gta-6-onde-ficam": "Lista de 17 lojas em vários bairros.",
+    "fone-de-ouvido-radio-a-pe-capinha-gta-6": "Lista de 15 lojas de eletrônicos em vários bairros."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -339,16 +341,16 @@
     },
     {
       "categoria": "segredo",
-      "bairro": "Lake Talaloco",
+      "bairro": "Lake Tallaloko",
       "titulo": {
-        "pt": "Cabana do lago Talaloco (7304)",
-        "en": "Talaloco lake cabin (7304)",
-        "es": "Cabaña del lago Talaloco (7304)"
+        "pt": "Cabana do lago Tallaloko (7304)",
+        "en": "Tallaloko lake cabin (7304)",
+        "es": "Cabaña del lago Tallaloko (7304)"
       },
       "resumo": {
-        "pt": "Quarto trancado da cabana no lado oeste do lago: faca Talaloco e cerca de US$ 67 mil em joias.",
-        "en": "Locked room in the cabin on the west shore: the Talaloco knife and about $67K in jewelry.",
-        "es": "Cuarto cerrado de la cabaña al oeste del lago: cuchillo Talaloco y unos US$ 67 mil en joyas."
+        "pt": "Quarto trancado da cabana no lado oeste do lago: faca Tallaloko e cerca de US$ 67 mil em joias.",
+        "en": "Locked room in the cabin on the west shore: the Tallaloko knife and about $67K in jewelry.",
+        "es": "Cuarto cerrado de la cabaña al oeste del lago: cuchillo Tallaloko y unos US$ 67 mil en joyas."
       }
     },
     {
@@ -689,7 +691,7 @@
     },
     {
       "categoria": "easter-egg",
-      "bairro": "Lake Talaloco",
+      "bairro": "Lake Tallaloko",
       "titulo": {
         "pt": "Parkour do cogumelo (Rushwood)",
         "en": "Mushroom parkour (Rushwood)",
@@ -1594,7 +1596,10 @@
         "pt": "Compra e registra carros a partir do capítulo 2; o primeiro registro é de graça.",
         "en": "Buys and registers cars from chapter 2; the first registration is free.",
         "es": "Compra y registra coches desde el capítulo 2; el primer registro es gratis."
-      }
+      },
+      "x": 785,
+      "y": 1372,
+      "aprox": false
     },
     {
       "categoria": "servico",
@@ -1920,7 +1925,10 @@
         "pt": "Boliche da Kolt & Associates; na mesa de sinuca fica a escopeta Gutterball Moreland 850.",
         "en": "A Kolt & Associates bowling alley; the Gutterball Moreland 850 shotgun is on the pool table.",
         "es": "Bolera de Kolt & Associates; en la mesa de billar está la escopeta Gutterball Moreland 850."
-      }
+      },
+      "x": 799,
+      "y": 1384,
+      "aprox": false
     }
   ],
   "senha-cofre-brooks-boatworks-gta-6": [
@@ -1936,7 +1944,10 @@
         "pt": "Estaleiro no noroeste da cidade; o mapa da parede dá as senhas e lá está o fuzil Clunker 556.",
         "en": "A boatyard in the northwest of town; the wall map has the codes and the Clunker 556 rifle is there.",
         "es": "Astillero al noroeste; el mapa de la pared da las claves y allí está el fusil Clunker 556."
-      }
+      },
+      "x": 757,
+      "y": 1180,
+      "aprox": false
     }
   ],
   "senha-cofre-motel-la-cascara-gta-6": [
@@ -1952,7 +1963,10 @@
         "pt": "Cofre no alto do motel, perto da ponte; no terraço fica a Scrapper VF5C.",
         "en": "A safe at the top of the motel, by the bridge; the Scrapper VF5C is on the roof.",
         "es": "Caja en lo alto del motel, junto al puente; en la azotea está la Scrapper VF5C."
-      }
+      },
+      "x": 708,
+      "y": 1250,
+      "aprox": false
     }
   ],
   "meteorito-onde-achar-vender-gta-6": [
@@ -2358,7 +2372,7 @@
     },
     {
       "categoria": "colecionavel",
-      "bairro": "Lake Talaloco",
+      "bairro": "Lake Tallaloko",
       "titulo": {
         "pt": "Escultura: Mother Rushwood",
         "en": "Sculpture: Mother Rushwood",
@@ -2726,7 +2740,7 @@
     },
     {
       "categoria": "atividade",
-      "bairro": "Lake Talaloco",
+      "bairro": "Lake Tallaloko",
       "titulo": {
         "pt": "Meditação: Waterfall",
         "en": "Meditation: Waterfall",
@@ -4713,6 +4727,175 @@
       },
       "x": 1510,
       "y": 1985
+    }
+  ],
+  "backrooms-gta-6-onde-fica-como-sair": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Lake Tallaloko",
+      "titulo": {
+        "pt": "Backrooms (Rushwood Logging)",
+        "en": "Backrooms (Rushwood Logging)",
+        "es": "Backrooms (Rushwood Logging)"
+      },
+      "resumo": {
+        "pt": "Madeireira a leste do lago; a entrada fica na bancada do contêiner.",
+        "en": "A logging yard east of the lake; the way in is the workbench inside the container.",
+        "es": "Aserradero al este del lago; se entra por la mesa del contenedor."
+      },
+      "x": 1709,
+      "y": 690,
+      "aprox": false
+    }
+  ],
+  "zoologico-gta-6-onde-fica-animais": [
+    {
+      "categoria": "atividade",
+      "bairro": "Waxman Island",
+      "titulo": {
+        "pt": "Zoológico (Wildland Zoo)",
+        "en": "Zoo (Wildland Zoo)",
+        "es": "Zoológico (Wildland Zoo)"
+      },
+      "resumo": {
+        "pt": "Dá para ver e analisar os animais do lado de fora da grade.",
+        "en": "See and study the animals from outside the fence.",
+        "es": "Se pueden ver y estudiar los animales desde afuera de la reja."
+      },
+      "x": 2028,
+      "y": 1892,
+      "aprox": false
+    }
+  ],
+  "caverna-stranger-things-gta-6-onde-fica": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Manifest Canyon",
+      "titulo": {
+        "pt": "Caverna de Stranger Things",
+        "en": "Stranger Things cave",
+        "es": "Cueva de Stranger Things"
+      },
+      "resumo": {
+        "pt": "Fenda na pedra vermelha, perto do túnel de trem.",
+        "en": "An opening in the red rock, near the train tunnel.",
+        "es": "Grieta en la roca roja, cerca del túnel del tren."
+      },
+      "x": 995,
+      "y": 991,
+      "aprox": false
+    }
+  ],
+  "tatuagem-secreta-electric-fang-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Stockyard",
+      "titulo": {
+        "pt": "Electric Fang (tatuagem secreta)",
+        "en": "Electric Fang (secret tattoo)",
+        "es": "Electric Fang (tatuaje secreto)"
+      },
+      "resumo": {
+        "pt": "Estúdio com uma máquina de fliperama que acende em neon à noite.",
+        "en": "A parlor with an arcade machine that lights up in neon at night.",
+        "es": "Estudio con una máquina de arcade que se enciende en neón de noche."
+      },
+      "x": 1889,
+      "y": 1629,
+      "aprox": false
+    }
+  ],
+  "gangue-kx-kolt-associates-esconderijos-senhas-gta-6": [
+    {
+      "categoria": "dinheiro",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "June Warehouse (gangue KX)",
+        "en": "June Warehouse (KX gang)",
+        "es": "June Warehouse (pandilla KX)"
+      },
+      "resumo": {
+        "pt": "Cofre sem senha, submetralhadora Vatra e uma picape Vapid.",
+        "en": "A safe with no code, the Vatra SMG and a Vapid pickup.",
+        "es": "Caja sin código, subfusil Vatra y una pickup Vapid."
+      },
+      "x": 775,
+      "y": 1319,
+      "aprox": false
+    },
+    {
+      "categoria": "dinheiro",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Stash House (gangue KX)",
+        "en": "Stash House (KX gang)",
+        "es": "Stash House (pandilla KX)"
+      },
+      "resumo": {
+        "pt": "Cofre sem senha e o fuzil Kolt & Associates 556 na cozinha.",
+        "en": "A safe with no code and the Kolt & Associates 556 rifle in the kitchen.",
+        "es": "Caja sin código y el rifle Kolt & Associates 556 en la cocina."
+      },
+      "x": 797,
+      "y": 1179,
+      "aprox": false
+    }
+  ],
+  "salao-pearl-house-sala-secreta-cofre-gta-6": [
+    {
+      "categoria": "dinheiro",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Sala secreta do salão Pearl House",
+        "en": "Pearl House salon back room",
+        "es": "Cuarto secreto del salón Pearl House"
+      },
+      "resumo": {
+        "pt": "Backroom Weed Front: porta dos fundos, dois homens e cofre sem senha.",
+        "en": "Backroom Weed Front: back door, two men and a safe with no code.",
+        "es": "Backroom Weed Front: puerta trasera, dos hombres y caja sin código."
+      },
+      "x": 809,
+      "y": 1370,
+      "aprox": false
+    }
+  ],
+  "missao-orca-sisters-of-the-sea-gta-6": [
+    {
+      "categoria": "missao",
+      "bairro": "Catalan Key",
+      "titulo": {
+        "pt": "Missão da orca (Rosebud)",
+        "en": "Orca mission (Rosebud)",
+        "es": "Misión de la orca (Rosebud)"
+      },
+      "resumo": {
+        "pt": "Protesto na frente do Vice City Oceanarium; começa Sisters of the Sea.",
+        "en": "Protest outside the Vice City Oceanarium; starts Sisters of the Sea.",
+        "es": "Protesta frente al Vice City Oceanarium; empieza Sisters of the Sea."
+      },
+      "x": 1969,
+      "y": 2285,
+      "aprox": false
+    }
+  ],
+  "onde-achar-adrenalina-gta-6": [
+    {
+      "categoria": "servico",
+      "bairro": "Rockridge",
+      "titulo": {
+        "pt": "Adrenalina no hospital de Vice City",
+        "en": "Adrenaline at Vice City Hospital",
+        "es": "Adrenalina en el hospital de Vice City"
+      },
+      "resumo": {
+        "pt": "Ambulância na entrada e farmácia dentro do prédio.",
+        "en": "An ambulance by the entrance and a pharmacy inside.",
+        "es": "Ambulancia en la entrada y farmacia dentro del edificio."
+      },
+      "x": 1763,
+      "y": 1801,
+      "aprox": false
     }
   ]
 }

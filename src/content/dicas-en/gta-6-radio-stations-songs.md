@@ -195,7 +195,7 @@ PC Gamer found that two playlists start locked and open up when you **scan poste
 
 Tap **left on the D-pad twice**. That also turns it back on, says Kotaku.
 
-The other way is in the radio menu: hold **left**, go to **Radio** with the right stick and press **Cross** (A) on **Turn Off**, says All Things How. On foot you need headphones to hear the radio.
+The other way is in the radio menu: hold **left**, go to **Radio** with the right stick and press **Cross** (A) on **Turn Off**, says All Things How. On foot you need [headphones](../gta-6-headphones-radio-on-foot-phone-cases/) to hear the radio.
 
 ## More to explore
 

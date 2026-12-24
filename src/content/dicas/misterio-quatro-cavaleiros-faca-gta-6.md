@@ -1,7 +1,7 @@
 ---
 titulo: "Mistério dos Quatro Cavaleiros no GTA 6: como abrir o quarto secreto (7304) e pegar a faca"
 titulo_seo: "GTA 6 Quatro Cavaleiros: senha 7304 e a faca"
-resumo: "O monumento dos quatro cavalos é a última pista de um mistério que leva a uma cabana no lago Talaloco. Leia os e-mails certos, digite 7304 no teclado e leve a faca Talaloco e cerca de US$ 67 mil em joias."
+resumo: "O monumento dos quatro cavalos é a última pista de um mistério que leva a uma cabana no lago Tallaloko. Leia os e-mails certos, digite 7304 no teclado e leve a faca Tallaloko e cerca de US$ 67 mil em joias."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -12,18 +12,20 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=PEfuLO8xbRc", titulo: "GTA 6 - Tallaloka Knife and $67,200 Cash Reward Easter Egg Guide (Four Horsemen Mystery)", minuto: "0:23", data: "2026-11-27T15:00:11-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", titulo: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", data: "2026-12-09T11:59:36-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Entrou o nome da cabana, Evergreen Cabin, e o aviso de que ela só abre depois do capítulo 2 (Gfinity)." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada: MrDalekJD e Incredilags fazem o mesmo caminho e digitam 7304 (o número aparece no teclado nos dois vídeos). MrRoflWaffles e WhizL mostram a charada, o e-mail com a cifra e o quarto." }
 perguntas:
-  - { p: "Qual a senha do quarto secreto dos Quatro Cavaleiros no GTA 6?", r: "7304. O teclado fica no andar de cima de uma cabana de madeira de dois andares no lado oeste do lago Talaloco, no norte do mapa. Ele só aceita a senha depois que você lê o e-mail da cifra." }
-  - { p: "O que tem no quarto secreto do GTA 6?", r: "A faca Talaloco, uma versão única da faca de combate com símbolos no cabo, e um cofre com cerca de US$ 67 mil em joias para vender a um receptador." }
+  - { p: "Qual a senha do quarto secreto dos Quatro Cavaleiros no GTA 6?", r: "7304. O teclado fica no andar de cima de uma cabana de madeira de dois andares no lado oeste do lago Tallaloko, no norte do mapa. Ele só aceita a senha depois que você lê o e-mail da cifra." }
+  - { p: "O que tem no quarto secreto do GTA 6?", r: "A faca Tallaloko, uma versão única da faca de combate com símbolos no cabo, e um cofre com cerca de US$ 67 mil em joias para vender a um receptador." }
   - { p: "Precisa escanear os 4 símbolos para abrir o quarto?", r: "Não. Os símbolos só servem para descobrir a senha, e ela é a mesma no jogo de todo mundo. O que não dá para pular é ler o e-mail da cifra no computador da loja Popper's." }
   - { p: "O mistério dos Quatro Cavaleiros acabou?", r: "Ainda não. A porta de bronze nos túneis de Dalton Island continua fechada e ninguém achou o próximo passo. Por enquanto, o prêmio é a faca e as joias." }
 ---
 
-**O monumento dos quatro cavalos não é o começo do mistério: é a última pista.** Ele faz parte de uma trilha de e-mails e símbolos que termina num **quarto trancado** de uma cabana no **lago Talaloco**, no norte do mapa. Lá dentro está a **faca Talaloco** e um cofre com **cerca de US$ 67 mil em joias**.
+**O monumento dos quatro cavalos não é o começo do mistério: é a última pista.** Ele faz parte de uma trilha de e-mails e símbolos que termina num **quarto trancado** de uma cabana no **lago Tallaloko**, no norte do mapa. Lá dentro está a **faca Tallaloko** e um cofre com **cerca de US$ 67 mil em joias**.
 
 O MrDalekJD e o Incredilags fizeram o caminho inteiro e digitaram a mesma senha, **7304**, que aparece no teclado nos dois vídeos. O MrRoflWaffles e o WhizL mostram a charada, o e-mail da cifra e o quarto.
 
@@ -65,15 +67,15 @@ A cifra ensina a transformar os símbolos de quatro monumentos em números. Esca
 
 ### 4. Abra o quarto da cabana
 
-1. Vá ao **lago Talaloco**, no norte do mapa. É área particular, com **seguranças**. Leve arma com silenciador ou entre pelos fundos, sem ser visto.
-2. No **lado oeste** do lago, ache a **cabana de madeira de dois andares**, com deque e guarda-sol branco.
+1. Vá ao **lago Tallaloko**, no norte do mapa. É área particular, com **seguranças**. Leve arma com silenciador ou entre pelos fundos, sem ser visto.
+2. No **lado oeste** do lago, ache a **cabana de madeira de dois andares**, com deque e guarda-sol branco. É a **Evergreen Cabin**. Segundo o Gfinity, ela só abre depois de terminar o **capítulo 2**.
 3. Entre com a Snap Gun. **Arrombar a porta dispara o alarme.** No térreo há dinheiro e uma [carta colecionável](../cartas-colecionaveis-gta-6/).
 4. Suba a escada. Ao lado da porta trancada, digite **7304** no teclado.
 
 ## O que tem no quarto
 
 - Um **círculo de ritual** pintado no chão, velas e um **projetor** com fotos de festas com máscaras. As imagens são pesadas, e os canais preferiram não mostrar tudo.
-- A **faca Talaloco**: uma versão única da faca de combate, com cabo dourado e os símbolos gravados. Não dá para personalizar.
+- A **faca Tallaloko**: uma versão única da faca de combate, com cabo dourado e os símbolos gravados. Não dá para personalizar.
 - Um **cofre** com **cerca de US$ 67 mil em joias**. Venda a um receptador. Os dois canais recomendam o **Yasmani**, que paga melhor.
 
 Ao sair, cuidado com os seguranças e com a polícia.

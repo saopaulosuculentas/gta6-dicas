@@ -56,4 +56,4 @@ O alarme não dispara, mas **continua armado**: chutar outra porta, quebrar uma 
 - **Troféu Sneakthief:** depois das joalherias do Yasmani, roube uma joalheria pelos fundos com a snap gun sem ser visto, segundo o PowerPyx. Veja [as senhas das joalherias do Yasmani](../../dica/senhas-joalherias-yasmani-gta-6/).
 - **Mamba GT:** o Nerpah e o How to Everything usam a snap gun nas portas da mansão de Leaf Links para pegar a chave do carro. Veja o [Mamba GT](../mamba-gt/).
 - **Carro do Paul Walker:** segundo o GamesRadar+, ela abre a garagem sem disparar o alarme. Veja o [Maibatsu Penumbra FF](../maibatsu-penumbra-ff/).
-- **Faca Talaloco:** abre a porta da cabana sem barulho. Veja a [faca Talaloco](../faca-talaloco/).
+- **Faca Tallaloko:** abre a porta da cabana sem barulho. Veja a [faca Tallaloko](../faca-talaloco/).

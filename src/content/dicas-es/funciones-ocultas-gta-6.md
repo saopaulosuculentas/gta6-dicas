@@ -9,7 +9,7 @@ plataformas: [ps5, xbox]
 pt: "recursos-escondidos-gta-6"
 imagens:
   - { arquivo: "recursos-escondidos-gta-6/desvirar-carro.webp", legenda: "Un auto volcado: apoyado en el costado, el juego muestra la opción de empujar (Shove).", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", minuto: "14:58" }
-  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "En Zeke's Gadgets, los audífonos Clef Earbuds cuestan $119 y vienen en 4 colores.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
+  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "En Zekes Gadgets, los audífonos Clef Earbuds cuestan $119 en negro o blanco. Hay 6 colores.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835", titulo: "Two Cool, Hidden Features GTA 6 Doesn't Explain: Flipping And Sitting", data: "2026-11-19T13:00:38-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016", titulo: "32 Spoiler-Free Tips As You Hop Into Grand Theft Auto 6", data: "2026-11-18T14:00:31-03:00" }
@@ -32,9 +32,11 @@ fontes:
   - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know", titulo: "13 Hidden & Secret GTA 6 Controls You Need to Know", data: "2026-12-04T11:39:15-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
+  - { tipo: youtube, canal: "KnowledgeBase", url: "https://www.youtube.com/watch?v=d9rDQbXpmJo", titulo: "How to Get Headphones and Listen to Music Anywhere in GTA 6", minuto: "0:44", data: "2026-11-19T13:31:05-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Corrección: los Clef Earbuds vienen en 6 colores, no 4; negro y blanco cuestan $119 y los demás, $139 (KnowledgeBase)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Seis atajos más de Kotaku: tomar el botín manteniendo triángulo, lanzar una granada mientras apuntas, abrir el maletero al manejar, esconderte en el asiento, subir atrás y pedir el auto con el botín por Scooter Bros." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Luces: un solo toque las cambia, según GameLeap y Gfinity. La página decía dos, como Kotaku." }
   - { data: "2026-12-22T21:36:00-03:00", nota: "Publicado en español" }
@@ -113,7 +115,7 @@ Mantén **Círculo**. En pasto o arena te sientas, junto a una pared te apoyas. 
 
 ### 9. Escucha la radio caminando
 
-Compra los **Clef Earbuds** por **$119** en **Zeke's Gadgets**, en Hamlet. Después mantén la cruceta a la **izquierda**. Para encenderlos o apagarlos, mantén la **cruceta** y presiona **X** (A en Xbox). NorZZa llama a la tienda Zeke's Electronics; en pantalla dice Gadgets.
+Compra los **Clef Earbuds** por **$119** en **Zeke's Gadgets**, en Hamlet. Después mantén la cruceta a la **izquierda**. Para encenderlos o apagarlos, mantén la **cruceta** y presiona **X** (A en Xbox). Más precios y fundas en la guía de [auriculares](../auriculares-radio-a-pie-fundas-gta-6/).
 
 ### 10. Nada más rápido
 

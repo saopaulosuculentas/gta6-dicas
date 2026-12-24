@@ -114,6 +114,6 @@ If the controls feel odd and you're used to the older games, BennyCentral sugges
 
 ## Phone settings
 
-The in-game phone has its own settings. NorZZa shows you can change the **ringtone** or turn it off, and pick a **wallpaper**. Phone **cases** are sold at **Zeke's Electronics** in Hamlet, north of the Keys where the game starts. The same store sells **headphones**, so you can listen to music and podcasts while you walk around.
+The in-game phone has its own settings. NorZZa shows you can change the **ringtone** or turn it off, and pick a **wallpaper**. Phone **cases** are sold at **Zekes Gadgets** in Hamlet, north of the Keys where the game starts. The same store sells **headphones**, so you can listen to music and podcasts while you walk around.
 
 For the rest of the early game, see the [beginner tips](../gta-6-beginner-tips/). For controls the game never explains, like flipping cars and the car menu, see [hidden features](../gta-6-hidden-features/).

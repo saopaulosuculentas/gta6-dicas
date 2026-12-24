@@ -106,6 +106,7 @@ These pop up in the open world. It's not known whether they count toward the tro
 - **The missing spouse:** Kotaku describes someone who needs help finding their spouse after a night of partying. It's one of the random events you can stumble into while exploring.
 - **Jimmy and the spear gun:** BennyCentral describes a drunk named **Jimmy**, wearing a **captain's hat** and carrying a **Bullhead** spear gun, who tries to rob you at a spot he marks on the map (the place name isn't clear in the audio). Don't fight him right away. Follow him to the **pool**, and while he's distracted, grab the spear gun, which is great for diving. If you want the hat too, knock him out and pick it up off the ground. That's two free items from one encounter.
 - **Caleb and the manure tractor:** in Chapter 2, watch for a tractor swerving through traffic on the road from the Starlet Motel toward **Frogswater**, Kelly County. Dexerto maps three possible spots, and Sally Plays ran into him very early in the morning. Offer to drive, head to his ex-boss Stacey's place at the Howe farm and spray manure over the house, the car and the pool. GamesRadar+ has the controls: hold **L1** (LB), pick **Manure Spray**, then hold **R1** (RB). It only sprays from the **right side**. Drop Caleb off afterward and he gives you a **Stanley Engines cap**.
+- **Rosebud and the orca:** she's at the protest outside the Vice City Oceanarium. See [the orca mission](../gta-6-free-the-orca-sisters-of-the-sea/).
 
 ## Other strands on the trophy list
 

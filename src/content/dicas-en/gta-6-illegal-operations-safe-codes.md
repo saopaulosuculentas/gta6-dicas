@@ -76,7 +76,7 @@ You can also break in through the rear door and skip the counter. The number sho
 
 ## Other codes
 
-Codes that already have their own guide still apply: [Kingpin Bowling 0300](../gta-6-bowling-alley-safe-code/), [La Cascara Motel 6969](../gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks 6823](../gta-6-brooks-boatworks-safe-code/) and [Chatfield Storage 5800](../gta-6-purple-drank-emerus-chatfield-safe-code/). For every code in the game, see [all GTA 6 safe codes](../gta-6-safe-codes/).
+The **KX** gang (Kolt & Associates) has [five hideouts, and only three need a code](../gta-6-kolt-and-associates-kx-hideouts-safe-codes/). Codes that already have their own guide still apply: [Kingpin Bowling 0300](../gta-6-bowling-alley-safe-code/), [La Cascara Motel 6969](../gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks 6823](../gta-6-brooks-boatworks-safe-code/) and [Chatfield Storage 5800](../gta-6-purple-drank-emerus-chatfield-safe-code/). For every code in the game, see [all GTA 6 safe codes](../gta-6-safe-codes/).
 
 ## How to use them
 

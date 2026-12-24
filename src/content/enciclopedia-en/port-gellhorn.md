@@ -51,7 +51,7 @@ perguntas:
 
 - **Moses:** his garage registers and buys cars from Chapter 2 on. According to GameSpot, he gives you the **Port Gellhorn Station** garage for free, north of his shop. See [how to sell cars](../../tip/gta-6-how-to-sell-cars/).
 - **Dunk:** the Port Gellhorn fence, unlocked in Chapter 2. See [fence locations](../../tip/gta-6-fence-locations/).
-- **Kolt & Associates:** the gang has three hideouts with safes in town: [La Cascara Motel (6969)](../../tip/gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks (6823)](../../tip/gta-6-brooks-boatworks-safe-code/) and [Kingpin Bowling (0300)](../../tip/gta-6-bowling-alley-safe-code/).
+- **Kolt & Associates (the KX logo on the map):** the gang has [five hideouts with safes](../../tip/gta-6-kolt-and-associates-kx-hideouts-safe-codes/) in town. Three need a code: [La Cascara Motel (6969)](../../tip/gta-6-la-cascara-motel-safe-code/), [Brooks Boatworks (6823)](../../tip/gta-6-brooks-boatworks-safe-code/) and [Kingpin Bowling (0300)](../../tip/gta-6-bowling-alley-safe-code/). June Warehouse and the Stash House open without one.
 - **Shooting range:** Rodgers Ranch is northeast of town. See the [platinum trophy guide](../../tip/gta-6-platinum-trophy-guide-roadmap/).
 
 ## Trivia

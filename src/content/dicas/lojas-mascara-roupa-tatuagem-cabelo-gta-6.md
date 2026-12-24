@@ -24,8 +24,9 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Nome da loja de eletrônicos corrigido: na tela é Zekes Gadgets. Entraram os links das lojas de sapato e do fone." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: onde fica a máscara no Chuck's Tackle & Shot e como subir no rosto." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Publicada como confirmada: aba Estilo do índice (GamesRadar+), dicas de roupa e espelho do Kotaku, lojas 24 horas (Kotaku), bandana na Ammu-Nation (Arekkz Gaming e Game Rant). A loja só de máscaras segue sem confirmação." }
 perguntas:
@@ -98,4 +99,4 @@ Fora delas, há as lojas comuns da mesma aba. Segundo o Kotaku, roupas e cortes 
 
 ## Outra loja útil: eletrônicos
 
-O NorZZa achou a **Zeke's Electronics** em Hamlet, ao norte das Keys. Lá dá para comprar **capinha de celular** e **fone de ouvido**, que deixa ouvir música e podcast andando pelo mapa.
+O NorZZa achou a **Zekes Gadgets** em Hamlet, ao norte das Keys. Lá dá para comprar **capinha de celular** e **fone de ouvido**, que deixa ouvir música e podcast andando pelo mapa. Veja [preços e como ligar](../fone-de-ouvido-radio-a-pe-capinha-gta-6/). Para tênis, veja as [17 lojas de sapato](../lojas-de-sapato-tenis-gta-6-onde-ficam/).

@@ -59,6 +59,8 @@ A seringa enche as três barras (vida, fôlego e foco) acima do normal, segundo 
 
 O MrRoflWaffles notou um bônus: quando o efeito passa, as barras **continuam cheias**.
 
+Ela não é vendida em loja. Veja [onde achar adrenalina](../onde-achar-adrenalina-gta-6/).
+
 ## Comida, fome e sono
 
 - **Procure o coração.** No cardápio, a comida que mexe na vida tem esse ícone. As barrinhas de proteína da Alpha Sports, no Centro de Vice City, custam **US$ 3** e aumentam vida e fôlego, segundo o All Things How.

@@ -106,7 +106,7 @@ Si un código fijo no funciona en tu partida, busca la nota en el lugar.
 | Marbelle Hotel, Vice City | **955214** | Caja fuerte de abajo (el código está en el cuaderno de la azotea) | [Hotel embrujado](../hotel-embrujado-marbelle-gta-6/) |
 | Laboratorio del cangrejo gigante, Mariana County | **CLEAVES**, **0072**, **0212** | Computadora, caja fuerte y cobertizo de botes | [Cangrejo gigante](../cangrejo-gigante-codigos-gta-6/) |
 | Base submarina BURG Facility 1, al oeste de Mile Zero Air Station | **80085** | Caja fuerte con un meteorito dentro | [Bases submarinas BURG](../bases-submarinas-burg-codigo-caja-fuerte-gta-6/) |
-| Cabaña en Lake Talaloco | **7304** | Teclado (misterio de los Four Horsemen) | [Cuatro Jinetes](../misterio-cuatro-jinetes-cuchillo-gta-6/) |
+| Cabaña en Lake Tallaloko | **7304** | Teclado (misterio de los Four Horsemen) | [Cuatro Jinetes](../misterio-cuatro-jinetes-cuchillo-gta-6/) |
 | Garaje 1010 | **1010** | Teclado, después de los 5 murales | [Murales 1010](../murales-1010-grotti-cheetah-gta-6/) |
 | Payline Loans 247, Hamlet | **1046** | Caja de la tienda de préstamos | [Payday Loans](../payday-loans-gta-6-ubicaciones/) |
 | Garaje No Flusher, Ocean Beach | **8554013** | Garaje con el Truffade Thrax | [Marcas No Flusher](../marcas-no-flusher-ubicaciones-gta-6/) |
@@ -136,7 +136,7 @@ También puedes filtrar todo esto, junto con los trucos, en [claves y códigos](
 
 ## Los tres códigos de Port Gellhorn están en un mapa
 
-El 0300 del boliche, el 6969 de La Cascara y el 6823 de Brooks Boatworks están escritos a mano en un **mapa de Port Gellhorn**, en la oficina de Brooks Boatworks, como muestra ConCon. Al examinarlo, el juego guarda los códigos.
+El 0300 del boliche, el 6969 de La Cascara y el 6823 de Brooks Boatworks están escritos a mano en un **mapa de Port Gellhorn**, en la oficina de Brooks Boatworks, como muestra ConCon. Al examinarlo, el juego guarda los códigos. Los tres lugares son de la [pandilla KX](../pandilla-kx-kolt-associates-guaridas-codigos-gta-6/).
 
 ## Antes de ir
 

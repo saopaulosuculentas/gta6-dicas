@@ -196,7 +196,7 @@ Segundo o PC Gamer, duas playlists começam bloqueadas e liberam quando você **
 
 Toque **duas vezes para a esquerda no direcional**. O mesmo comando liga de novo, diz o Kotaku.
 
-O outro jeito é pelo menu do rádio: segure **esquerda**, vá até **Radio** com o analógico direito e aperte **xis** (A) em **Turn Off**, diz o All Things How. A pé, você precisa do fone de ouvido para ouvir.
+O outro jeito é pelo menu do rádio: segure **esquerda**, vá até **Radio** com o analógico direito e aperte **xis** (A) em **Turn Off**, diz o All Things How. A pé, você precisa do [fone de ouvido](../fone-de-ouvido-radio-a-pe-capinha-gta-6/) para ouvir.
 
 ## Onde mais ouvir rádio
 

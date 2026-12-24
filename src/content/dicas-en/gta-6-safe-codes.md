@@ -118,7 +118,7 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Marbelle Hotel, Vice City | **955214** | Safe downstairs (code in the rooftop notebook) | [Haunted hotel](../gta-6-haunted-hotel-silent-hill/) |
 | Giant crab lab, Mariana County | **CLEAVES**, **0072**, **0212** | Computer, safe and boathouse | [Giant crab mystery](../gta-6-giant-crab-mystery-codes/) |
 | BURG Facility 1 underwater lab, west of Mile Zero Air Station | **80085** | Safe with a meteorite inside | [BURG underwater facilities](../gta-6-burg-underwater-facilities-safe-code/) |
-| Cabin at Lake Talaloco | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
+| Cabin at Lake Tallaloko | **7304** | Keypad (Four Horsemen mystery) | [Four Horsemen](../gta-6-four-horsemen-mystery-knife/) |
 | 1010 garage | **1010** | Keypad, after the 5 murals | [1010 murals](../gta-6-1010-murals-grotti-cheetah/) |
 | Payline Loans 247, Hamlet | **1046** | Loan store safe | [Payday Loans](../gta-6-payday-loans-locations/) |
 | No Flusher garage, Ocean Beach | **8554013** | Garage with the Truffade Thrax | [No Flusher tags](../gta-6-no-flusher-tags-locations/) |
@@ -160,7 +160,7 @@ According to Arekkz Gaming, some clerks will even let you know the store has a s
 
 This page used to say every robbery code was randomized. **That was wrong.** On November 21, PC Gamer reported that the bowling alley code, like many other robbery codes, **isn't randomized**.
 
-- **Kingpin Bowling: 0300**, the same number at PC Gamer and GamesRadar+. See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/).
+- **Kingpin Bowling: 0300**, the same number at PC Gamer and GamesRadar+. See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/). It's the [KX gang](../gta-6-kolt-and-associates-kx-hideouts-safe-codes/) spot next to Moses.
 - **La Cascara Motel: 6969.** It opened the safe for GosuNoob, ConCon and other channels. See the [La Cascara Motel safe code](../gta-6-la-cascara-motel-safe-code/).
 - **Brooks Boatworks: 6823.** ConCon and RaidAway both opened the safe with it. See the [Brooks Boatworks safe code](../gta-6-brooks-boatworks-safe-code/).
 

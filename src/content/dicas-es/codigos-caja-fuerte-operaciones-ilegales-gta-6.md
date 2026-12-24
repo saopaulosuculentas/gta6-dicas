@@ -88,4 +88,6 @@ También puedes forzar la puerta de atrás y no pasar por el mostrador. El núme
 - **También puedes encontrar el código en el lugar.** En la Illegal Sneaker Trade, un personaje dice el número en voz alta. El modo enfoque (L3 y R3) resalta las notas.
 - GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio. Los videos confirman que es al azar: a WoW Quests le salió 9842, a ZaFrostPet 1028 y a Tutorialy 1552. Busca la **nota verde** en el borde de la mesa y activa el **foco** (L3 y R3) para verla más rápido.
 
+La pandilla **KX** (Kolt & Associates) tiene [cinco guaridas, y solo tres llevan código](../pandilla-kx-kolt-associates-guaridas-codigos-gta-6/).
+
 Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).

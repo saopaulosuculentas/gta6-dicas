@@ -25,8 +25,9 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Nombre de la tienda de electrónica corregido: en pantalla es Zekes Gadgets. Se agregaron enlaces a zapaterías y auriculares." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se compran máscaras en GTA 6?", r: "La opción confirmada es la bandana de las tiendas Ammu-Nation. Cerca de la casa de Jason, Chuck's Tackle & Shot vende una para el cuello que también tapa la cara." }
@@ -91,4 +92,4 @@ Se desbloquean en el capítulo 1. El resto está en [bonos de la edición Ultima
 
 ## Una tienda útil más
 
-**Zeke's Electronics**, en Hamlet, vende **fundas de celular** y **audífonos** para escuchar música y pódcasts mientras caminas.
+**Zekes Gadgets**, en Hamlet, vende **fundas de celular** y **audífonos** para escuchar música y pódcasts mientras caminas. Mira [precios y cómo usarlos](../auriculares-radio-a-pie-fundas-gta-6/). Para tenis, están las [17 zapaterías](../zapaterias-gta-6-ubicaciones-precios/).

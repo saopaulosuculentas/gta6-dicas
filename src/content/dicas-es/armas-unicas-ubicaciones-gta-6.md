@@ -56,9 +56,12 @@ fontes:
   - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=opYrCBmHud0", titulo: "GTA 6 Donnie's Hat & Legendary Knife Location", minuto: "1:43", data: "2026-12-09T13:17:10-03:00" }
   - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=5hvy3chmveI", titulo: "GTA 6 - How to Get MARTHA'S 1922 PISTOL Early! (Unique Weapon Guide)", minuto: "1:59", data: "2026-11-27T20:00:29-03:00" }
   - { tipo: youtube, canal: "Preferred by Pete", url: "https://www.youtube.com/watch?v=kfr6fic_Ot8", titulo: "GTA 6 Billy Guide | All 5 Jobs, EJ's K17, $7,200 Stash and The Lone Rider Trophy (Spoilers)", minuto: "2:26", data: "2026-12-22T01:42:39-03:00" }
+  - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=yGiMDn3MlAM", titulo: "GTA 6: You NEED to Rob This Kolt & Associates Stash House TWICE (Undetected & Non-Lethal)", minuto: "1:56", data: "2026-12-20T10:30:14-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/", titulo: "Kolt & Associates GTA 6: All 5 Robbery Locations and Codes", data: "2026-12-12T06:25:12-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Las armas de Kolt & Associates ya tienen nombre: 556 en Stash House, Clunker 556 en Brooks Boatworks y Vatra en June Warehouse (GAMES.GG y Ardee Artoo)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Las armas de la lista de PowerPyx ya tienen segunda fuente (Patch Crazy y cinco canales). Corregimos dos lugares: el Donnie's Knife está en el cobertizo junto al chiquero, y la mansión de Gil, en Peacock Estates." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Ajustamos dos lugares con los mapas de los videos: la Drug Mule KZ-59 está en Riquezas Key, al noroeste de Mile Zero Air Station, y el Palmer Fishing Warehouse en la punta de Bobcat Key, junto a Watson Bay. El rifle de Casa Guardia ya tiene nombre y guía, y entraron nueve filas de la lista de PowerPyx." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "El rifle negro y dorado ya tiene nombre: La Polilla Negra VF-G1, y es el mismo de Watson Bay: el punto del mapa y el nombre en pantalla son iguales en los videos de Arekkz y Vexies. La KZ59 de Palmer es La Polilla Negra KZ-59. Corregidos los nombres Gutterball Moreland 850 y Cockroach Xtreme 556 y el precio del silenciador." }
@@ -437,12 +440,13 @@ PC Gamer escribe "Gutterland", pero en Dexerto y PowerPyx es **Gutterball**. PC 
 
 ## Armas doradas en los escondites de Kolt & Associates (Port Gellhorn)
 
-RaidAway encontró dos, durante oportunidades de robo que puedes hacer con tu pareja:
+RaidAway encontró las dos primeras, durante oportunidades de robo que puedes hacer con tu pareja:
 
-- **Escondite de Kolt & Associates cerca del tráiler de Dunk:** un rifle de asalto dorado que aparece con Focus cuando estás adentro.
-- **Brooks Boatworks, noroeste de Port Gellhorn:** otra arma dorada, pasando la entrada estrecha.
+- **Stash House, cerca del tráiler de Dunk:** el rifle **Kolt & Associates 556**, sobre la mesada de la cocina. No está cuando la policía ocupa la casa.
+- **Brooks Boatworks, noroeste de Port Gellhorn:** el rifle **Clunker 556**, en la oficina de lo alto de la escalera exterior.
+- **June Warehouse, al oeste del club Delights:** el subfusil **Kolt & Associates Vatra**, en un maletín abierto del garaje.
 
-Ninguna de las dos armas se nombra en la narración.
+RaidAway no dice los nombres; vienen de GAMES.GG, y el del 556 se ve en pantalla en el video de Ardee Artoo. Mira cómo entrar a cada lugar en la guía de la [pandilla KX](../pandilla-kx-kolt-associates-guaridas-codigos-gta-6/).
 
 ## Armas únicas que puedes comprar
 

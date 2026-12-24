@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Four Horsemen Mystery: How to Open the Secret Room (Code 7304) and Get the Knife"
 titulo_seo: "GTA 6 Four Horsemen Mystery: Code 7304 and Knife"
-resumo: "The four horses monument is the last clue of a mystery that ends in a cabin at Lake Talaloco. Read the right emails, enter 7304 on the keypad and take the Talaloco knife plus about $67,000 in jewelry."
+resumo: "The four horses monument is the last clue of a mystery that ends in a cabin at Lake Tallaloko. Read the right emails, enter 7304 on the keypad and take the Tallaloko knife plus about $67,000 in jewelry."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -13,18 +13,20 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=PEfuLO8xbRc", titulo: "GTA 6 - Tallaloka Knife and $67,200 Cash Reward Easter Egg Guide (Four Horsemen Mystery)", minuto: "0:23", data: "2026-11-27T15:00:11-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", titulo: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", data: "2026-12-09T11:59:36-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-11-30T19:22:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Added the name of the cabin, Evergreen Cabin, and a note that it only opens after Chapter 2 (Gfinity)." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed: MrDalekJD and Incredilags follow the same route and enter 7304 (the number shows on the keypad in both videos). MrRoflWaffles and WhizL show the riddle, the cipher email and the room." }
 perguntas:
-  - { p: "What is the Four Horsemen secret room code in GTA 6?", r: "7304. The keypad is upstairs in a two-story log cabin on the west side of Lake Talaloco, at the top of the map. It only takes the code after you've read the cipher email." }
-  - { p: "What's inside the GTA 6 secret ritual room?", r: "The Talaloco knife, a unique version of the combat knife with symbols on the handle, and a safe with about $67,000 in jewelry to sell to a fence." }
+  - { p: "What is the Four Horsemen secret room code in GTA 6?", r: "7304. The keypad is upstairs in a two-story log cabin on the west side of Lake Tallaloko, at the top of the map. It only takes the code after you've read the cipher email." }
+  - { p: "What's inside the GTA 6 secret ritual room?", r: "The Tallaloko knife, a unique version of the combat knife with symbols on the handle, and a safe with about $67,000 in jewelry to sell to a fence." }
   - { p: "Do you have to scan all four symbols?", r: "No. The symbols only reveal the code, and it's the same in everyone's game. What you can't skip is reading the cipher email on the computer at Popper's." }
   - { p: "Is the Four Horsemen mystery solved?", r: "Not completely. The bronze door in the Dalton Island tunnels is still locked and nobody has found the next step. For now the reward is the knife and the jewelry." }
 ---
 
-**The four horses monument isn't the start of the mystery: it's the final clue.** It belongs to a trail of emails and symbols that ends in a **locked room** inside a cabin at **Lake Talaloco**, at the top of the map. Inside are the **Talaloco knife** and a safe with **about $67,000 in jewelry**.
+**The four horses monument isn't the start of the mystery: it's the final clue.** It belongs to a trail of emails and symbols that ends in a **locked room** inside a cabin at **Lake Tallaloko**, at the top of the map. Inside are the **Tallaloko knife** and a safe with **about $67,000 in jewelry**.
 
 MrDalekJD and Incredilags both ran the full route and entered the same code, **7304**, which shows on the keypad in both videos. MrRoflWaffles and WhizL show the riddle, the cipher email and the room.
 
@@ -66,15 +68,15 @@ The cipher shows how to turn the symbols on four landmarks into numbers. Scannin
 
 ### 4. Open the cabin room
 
-1. Head to **Lake Talaloco** at the top of the map. It's a private area with **security guards**. Bring a suppressed weapon or sneak in from the back.
-2. On the **west side** of the lake, find the **two-story log cabin** with a deck and a white umbrella.
+1. Head to **Lake Tallaloko** at the top of the map. It's a private area with **security guards**. Bring a suppressed weapon or sneak in from the back.
+2. On the **west side** of the lake, find the **two-story log cabin** with a deck and a white umbrella. This is **Evergreen Cabin**. Gfinity says you have to finish **Chapter 2** first.
 3. Get in with the Snap Gun. **Kicking the door in sets off the alarm.** Downstairs there's cash and a [collectible card](../gta-6-collectible-cards/).
 4. Go upstairs. Next to the locked door, enter **7304** on the keypad.
 
 ## What's in the room
 
 - A **ritual circle** painted on the floor, candles and a **projector** with photos of masked parties. The images are disturbing, and the channels chose not to show all of them.
-- The **Talaloco knife**: a unique combat knife with a gold handle and the symbols engraved on it. It can't be customized.
+- The **Tallaloko knife**: a unique combat knife with a gold handle and the symbols engraved on it. It can't be customized.
 - A **safe** with **about $67,000 in jewelry**. Sell it to a fence. Both channels recommend **Yasmani**, who pays the most.
 
 Watch out for the guards and the police on the way out.

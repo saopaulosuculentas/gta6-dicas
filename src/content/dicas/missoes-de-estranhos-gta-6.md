@@ -113,6 +113,7 @@ Estes aparecem do nada no mapa. Não se sabe se contam para o troféu.
 - **O homem que perdeu a esposa:** um homem parado com o carro no meio do nada pede ajuda para achar a mulher, que sumiu depois de uma noite de festa. O Kotaku e o Thalera citam o mesmo encontro. Segundo o Thalera, esses pedidos rendem um dinheirinho a mais.
 - **Jimmy, o bêbado do arpão:** segundo o BennyCentral, num ponto que ele mostra no mapa (o nome do lugar não ficou claro na fala), um bêbado chamado **Jimmy**, de **quepe de capitão** e com um arpão **Bullhead**, tenta assaltar você. Não brigue logo de cara. Siga o Jimmy até a **piscina** e, enquanto ele se distrai, pegue o arpão, que é ótimo para mergulhar. Se quiser o quepe também, derrube o Jimmy e pegue do chão. São dois itens de graça no mesmo encontro.
 - **Caleb, o bêbado do trator:** no capítulo 2, repare num trator ziguezagueando na estrada que vai do motel Starlet para **Frogswater**, em Kelly County. O Dexerto marca três pontos possíveis, e a Sally Plays achou o Caleb de manhã bem cedo. Aceite dirigir no lugar dele até a fazenda Howe, da ex-chefe Stacey, e espalhe esterco na casa, no carro e na piscina. Segundo o GamesRadar+, segure **L1** (LB), escolha **Manure Spray** e segure **R1** (RB); o jato sai só pelo **lado direito** do trator. Deixe o Caleb onde ele pedir e você ganha o **boné Stanley Engines**.
+- **Rosebud, a da orca:** no protesto na frente do Vice City Oceanarium. Veja [a missão da orca](../missao-orca-sisters-of-the-sea-gta-6/).
 
 ## Outras sequências na lista de troféus
 

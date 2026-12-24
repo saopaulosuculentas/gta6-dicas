@@ -1,7 +1,7 @@
 ---
-nome: "Lake Talaloco"
-titulo_seo: "Lake Talaloco in GTA 6: The Knife Cabin and Code 7304"
-resumo: "Lake Talaloco is in the north of the GTA 6 map. It's private land with guards. In a cabin on the west shore, a locked room with the code 7304 holds the Talaloco knife and about $67,000 in jewelry."
+nome: "Lake Tallaloko"
+titulo_seo: "Lake Tallaloko in GTA 6: The Knife Cabin and Code 7304"
+resumo: "Lake Tallaloko is in the north of the GTA 6 map. It's private land with guards. In a cabin on the west shore, a locked room with the code 7304 holds the Tallaloko knife and about $67,000 in jewelry."
 tipo: lugar
 status: confirmado
 pt: "lago-talaloco"
@@ -11,7 +11,7 @@ ficha:
   - { k: "Type", v: "Private property with guards" }
   - { k: "Cabin", v: "Two-story wooden cabin on the west shore" }
   - { k: "Code", v: "7304, upstairs" }
-  - { k: "Reward", v: "Talaloco knife and about $67,000 in jewelry" }
+  - { k: "Reward", v: "Tallaloko knife and about $67,000 in jewelry" }
 relacionados: ["talaloco-knife", "dalton-island", "leonida"]
 dicas: ["gta-6-four-horsemen-mystery-knife"]
 termos: ["Tallaloko"]
@@ -25,16 +25,16 @@ atualizado_em: "2026-12-01T05:20:00-03:00"
 historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where is Lake Talaloco in GTA 6?", r: "In the north of the map. The Four Horsemen cabin is on the west side of the lake." }
-  - { p: "What is the Lake Talaloco cabin code?", r: "7304. The keypad is upstairs in the two-story wooden cabin, next to the locked door." }
+  - { p: "Where is Lake Tallaloko in GTA 6?", r: "In the north of the map. The Four Horsemen cabin is on the west side of the lake." }
+  - { p: "What is the Lake Tallaloko cabin code?", r: "7304. The keypad is upstairs in the two-story wooden cabin, next to the locked door." }
 ---
 
-**Lake Talaloco** is in the **north of the map** in GTA 6. You'll also see it spelled **Tallaloko**. It's **private property** with guards, and it hides the end of the Four Horsemen mystery.
+**Lake Tallaloko** is in the **north of the map** in GTA 6. You'll also see it spelled **Tallaloko**. It's **private property** with guards, and it hides the end of the Four Horsemen mystery.
 
 ## In the game
 
 - **The cabin:** on the **west side** of the lake there's a two-story wooden cabin with a deck and a white umbrella. Don't kick the door in, since that trips the alarm. Upstairs, punch **7304** into the keypad. See [the Four Horsemen mystery](../../tip/gta-6-four-horsemen-mystery-knife/).
-- **The room:** it holds the [Talaloco knife](../talaloco-knife/), a unique combat knife, and a safe with **about $67,000 in jewelry**.
+- **The room:** it holds the [Tallaloko knife](../talaloco-knife/), a unique combat knife, and a safe with **about $67,000 in jewelry**.
 - **Guards:** bring a suppressed weapon or sneak in from the back.
 
 ## Trivia

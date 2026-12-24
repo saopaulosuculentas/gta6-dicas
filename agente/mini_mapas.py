@@ -19,6 +19,11 @@ LARG, ALT = 960, 540
 PERTO = 760      # largura mínima do recorte: mais perto que isso o mapa perde os nomes em volta
 MAX_NUM = 12     # até aqui os alfinetes levam número
 VERSAO = '1'
+# Guia que reúne lugares de outros guias: slug -> guias cujos pontos entram antes dos dele.
+JUNTA = {
+    'gangue-kx-kolt-associates-esconderijos-senhas-gta-6': [
+        'senha-cofre-boliche-gta-6', 'senha-cofre-motel-la-cascara-gta-6', 'senha-cofre-brooks-boatworks-gta-6'],
+}
 ROSA, TINTA, BRANCO = (255, 62, 150), (13, 9, 22), (255, 255, 255)
 
 
@@ -74,6 +79,9 @@ def main(so):
         v = (p.get('verbete') or {}).get('pt')
         if v:
             grupos.setdefault(f'v-{v}', []).append(p)
+    for slug, outros in JUNTA.items():
+        if slug in grupos:
+            grupos[slug] = [p for o in outros for p in grupos.get(o, [])] + grupos[slug]
     antes = json.loads(INDICE.read_text(encoding='utf-8')) if INDICE.exists() else {}
     SAIDA.mkdir(parents=True, exist_ok=True)
     mapa, saida, feitos = None, {}, 0

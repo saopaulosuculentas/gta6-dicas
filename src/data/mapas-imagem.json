@@ -1,16 +1,18 @@
 {
  "easter-egg": {
-  "marca": "8f8a17c5",
+  "marca": "785d0913",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
    "cacada-da-hyde-island-jogos-mortais",
    "parkour-do-cogumelo-rushwood",
+   "backrooms-rushwood-logging",
    "la-llorona",
    "bloco-do-mario",
    "bonnie-e-clyde-cabana-de-martha-e-lyle",
    "bandeira-no-topo-do-mount-kalaga",
    "abducao-do-disco-voador",
+   "caverna-de-stranger-things",
    "monumento-dos-quatro-cavalos",
    "chapeu-do-arthur-morgan",
    "ritual-do-inferno-satanas",
@@ -24,6 +26,7 @@
    "kraken-do-barco",
    "ovo-na-torre-de-radio",
    "cena-do-scarface-bobby-hurricane",
+   "electric-fang-tatuagem-secreta",
    "palhaco-do-elevador-it",
    "atirador-e-ovni-3-rifles-unicos",
    "predio-do-dexter",
@@ -40,10 +43,10 @@
   ]
  },
  "segredo": {
-  "marca": "dbe6e4ee",
+  "marca": "fe1a15c4",
   "mb": 1.4,
   "pontos": [
-   "cabana-do-lago-talaloco-7304",
+   "cabana-do-lago-tallaloko-7304",
    "deposito-da-torre-de-vigia-69185",
    "painel-para-esvaziar-o-lago-da-dawson-dam",
    "cofre-do-biker-hideout-1982",
@@ -70,7 +73,7 @@
   ]
  },
  "veiculo": {
-  "marca": "18521cfb",
+  "marca": "f371c575",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -80,12 +83,12 @@
    "trash-rebel",
    "devil-s-rope-gauntlet-hog-stars-garage",
    "cuban-hermes-conteiner",
+   "mud-crasher-rancher",
+   "love-buggy-outlaw",
+   "smuggler-caracara",
+   "cheshire-rebel",
    "beer-nuts-yosemite",
    "truth-justice-caracara",
-   "love-buggy-outlaw",
-   "cheshire-rebel",
-   "mud-crasher-rancher",
-   "smuggler-caracara",
    "sludge-wraith-injection",
    "beer-buggy-bandito",
    "jato-particular-gratis-shamal",
@@ -162,7 +165,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "7c311c24",
+  "marca": "9c8c94dc",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -221,7 +224,7 @@
   ]
  },
  "atividade": {
-  "marca": "6a77c127",
+  "marca": "bc30b263",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -246,10 +249,10 @@
    "salto-acrobatico-howe-dairy",
    "salto-acrobatico-manifest-canyon-trail",
    "meditacao-red-rocks",
-   "3-lojas-vizinhas-para-o-retail-therapy",
+   "sinuca-delights-cabaret",
    "fliperama-bargain-world",
    "rogers-ranch",
-   "sinuca-delights-cabaret",
+   "3-lojas-vizinhas-para-o-retail-therapy",
    "salto-acrobatico-mud-club-pond",
    "thrillbilly-mud-club",
    "animal-lendario-javali",
@@ -270,6 +273,7 @@
    "salto-acrobatico-vcia",
    "top-fun-drones-de-vice-beach",
    "base-jump-crimson-palms-condominiums",
+   "zoologico-wildland-zoo",
    "animal-lendario-pantera",
    "meditacao-smooth-sand",
    "animal-lendario-jacare",
@@ -284,12 +288,12 @@
   ]
  },
  "servico": {
-  "marca": "8c0802d7",
+  "marca": "9de5baad",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
-   "moses-watkins-auto-parts",
    "dunk-receptador",
+   "moses-watkins-auto-parts",
    "one-eyed-willie-s-ultimate",
    "randy-leonida-auto-world",
    "pay-n-spray-de-hamlet",
@@ -299,6 +303,7 @@
    "pay-n-spray-de-la-perle",
    "tyrone-receptador",
    "yasmani-receptador",
+   "adrenalina-no-hospital-de-vice-city",
    "balsa-para-dalton-island",
    "deposito-do-brian-7700",
    "trailer-do-donnie",

@@ -41,7 +41,7 @@ LUGARES = {
     'Penmarch Isle': (2142, 1602), 'Rialto Islands': (2052, 1697), 'Catalan Island': (2000, 1753),
     'Vespucci Island': (2075, 1775), 'Salton Memorial Island': (2098, 1812), 'Starfish Island': (2107, 1876),
     'Waxman Island': (2065, 1948), 'Port Vice City': (2162, 2038), 'Dalton Island': (2330, 2187),
-    'Tequesta Retreat': (1946, 2177), 'Gloriana Key': (2137, 2305), 'Peacock Estates': (1753, 2437),
+    'Tequesta Retreat': (1946, 2177), 'Catalan Key': (1969, 2285), 'Gloriana Key': (2137, 2305), 'Peacock Estates': (1753, 2437),
     'Fleeca Field': (1685, 1773), 'VCIA': (1450, 2100), 'West Vice-Dale County': (1178, 1960),
     'South Vice-Dale': (1635, 2505), 'Boone Speedway': (1440, 2583),
     # Mariana County
@@ -61,7 +61,7 @@ LUGARES = {
     'Vinewood Beach': (2118, 1187), 'Richard Barebone State Park': (1908, 920), 'Millport': (1750, 785),
     # Lummox County
     'Lummox County': (1300, 670), 'Mount Kalaga': (1297, 770), 'Grayson': (968, 737), 'Moreau': (1348, 538),
-    'Bonanza': (1252, 447), 'MacAlister Gold Mine': (1220, 551), 'Lake Talaloco': (1640, 680),
+    'Bonanza': (1252, 447), 'MacAlister Gold Mine': (1220, 551), 'Lake Tallaloko': (1640, 680),
     'Hyde Island': (1520, 350),
 }
 
@@ -80,7 +80,7 @@ CONDADO = {
                          'Watson Bay', 'Washington Beach', 'Vice Beach', 'Ocean Beach', 'Bayside', 'Leaf Links',
                          'Washington Island', 'Penmarch Isle', 'Rialto Islands', 'Catalan Island', 'Vespucci Island',
                          'Salton Memorial Island', 'Starfish Island', 'Waxman Island', 'Port Vice City', 'Dalton Island',
-                         'Tequesta Retreat', 'Gloriana Key', 'Peacock Estates', 'Fleeca Field', 'VCIA',
+                         'Tequesta Retreat', 'Catalan Key', 'Gloriana Key', 'Peacock Estates', 'Fleeca Field', 'VCIA',
                          'West Vice-Dale County', 'South Vice-Dale', 'Boone Speedway'],
     'Mariana County': ['Key Lento', 'Bobcat Key', 'Pelican Valley', 'South Point Airfield', 'Shoeless Keys', 'Corsair Key',
                        'Cottonmouth Lake', 'Gambit Bay', 'Wetman Bay', 'Goose Key', 'Mile Zero Air Station', 'Southwind',
@@ -91,7 +91,7 @@ CONDADO = {
     'Leonard County': ['Belville', 'Waning Sands', 'North Leonard County', 'Little Hardin Island',
                        'Lake Leonida', 'Vinewood Beach'],
     'Lummox County': ['Lummox County', 'Mount Kalaga', 'Grayson', 'Moreau', 'Bonanza', 'MacAlister Gold Mine',
-                      'Lake Talaloco', 'Hyde Island'],
+                      'Lake Tallaloko', 'Hyde Island'],
 }
 CONDADO_DE = {b: c for c, bs in CONDADO.items() for b in bs}
 

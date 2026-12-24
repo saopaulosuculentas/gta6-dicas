@@ -25,8 +25,9 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Electronics store name corrected: the game shows Zekes Gadgets. Added links to the shoe stores and headphones guides." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: where the mask is in Chuck's Tackle & Shot and how to pull it up." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Published as confirmed: Style tab from GamesRadar+, clothing and mirror tips from Kotaku, 24-hour stores (Kotaku), bandanas at Ammu-Nation (Arekkz Gaming and Game Rant). A dedicated mask shop is still unconfirmed." }
 perguntas:
@@ -97,4 +98,4 @@ Outside those, the regular shops in the same tab sell similar clothes and cuts, 
 
 ## One more useful shop
 
-NorZZa found **Zeke's Electronics** in Hamlet, just north of the Keys. It sells **phone cases** and **headphones**, which let you listen to music and podcasts while you walk around.
+NorZZa found **Zekes Gadgets** in Hamlet, just north of the Keys. It sells **phone cases** and **headphones**, which let you listen to music and podcasts while you walk around. See [prices and how to use them](../gta-6-headphones-radio-on-foot-phone-cases/). For sneakers, see all [17 shoe stores](../gta-6-shoe-stores-locations-prices/).

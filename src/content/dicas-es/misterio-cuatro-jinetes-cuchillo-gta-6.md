@@ -1,7 +1,7 @@
 ---
 titulo: "Misterio de los Cuatro Jinetes en GTA 6: abre el cuarto secreto (7304) y toma el cuchillo"
 titulo_seo: "Cuatro Jinetes de GTA 6: código 7304 y cuchillo"
-resumo: "El misterio de los Cuatro Jinetes de GTA 6 termina en una cabaña de Lake Talaloco. Lee los correos, escribe 7304 y llévate el cuchillo y unos $67,000."
+resumo: "El misterio de los Cuatro Jinetes de GTA 6 termina en una cabaña de Lake Tallaloko. Lee los correos, escribe 7304 y llévate el cuchillo y unos $67,000."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -13,18 +13,20 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=PEfuLO8xbRc", titulo: "GTA 6 - Tallaloka Knife and $67,200 Cash Reward Easter Egg Guide (Four Horsemen Mystery)", minuto: "0:23", data: "2026-11-27T15:00:11-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", titulo: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", data: "2026-12-09T11:59:36-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Se agregó el nombre de la cabaña, Evergreen Cabin, y el aviso de que solo abre después del capítulo 2 (Gfinity)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Cuál es el código del cuarto secreto de los Cuatro Jinetes en GTA 6?", r: "7304. El teclado está en el piso de arriba de una cabaña de troncos de dos pisos, en el lado oeste de Lake Talaloco, en el norte del mapa. Solo acepta el código después de que lees el correo del cifrado." }
-  - { p: "¿Qué hay en el cuarto secreto del ritual de GTA 6?", r: "El cuchillo Talaloco, una versión única del cuchillo de combate con símbolos en el mango, y una caja fuerte con unos $67,000 en joyas para venderle a un perista." }
+  - { p: "¿Cuál es el código del cuarto secreto de los Cuatro Jinetes en GTA 6?", r: "7304. El teclado está en el piso de arriba de una cabaña de troncos de dos pisos, en el lado oeste de Lake Tallaloko, en el norte del mapa. Solo acepta el código después de que lees el correo del cifrado." }
+  - { p: "¿Qué hay en el cuarto secreto del ritual de GTA 6?", r: "El cuchillo Tallaloko, una versión única del cuchillo de combate con símbolos en el mango, y una caja fuerte con unos $67,000 en joyas para venderle a un perista." }
   - { p: "¿Hay que escanear los cuatro símbolos?", r: "No. Los símbolos solo revelan el código, y es el mismo en la partida de todos. Lo que no puedes saltarte es leer el correo del cifrado en la computadora de Popper's." }
   - { p: "¿Ya se resolvió el misterio de los Cuatro Jinetes?", r: "No del todo. La puerta de bronce de los túneles de Dalton Island sigue cerrada y nadie ha encontrado el siguiente paso. Por ahora, el premio son el cuchillo y las joyas." }
 ---
 
-**El monumento de los cuatro caballos no es el principio del misterio: es la última pista.** Es parte de un rastro de correos y símbolos que termina en un **cuarto cerrado** dentro de una cabaña de **Lake Talaloco**, en el norte del mapa. Ahí están el **cuchillo Talaloco** y una caja fuerte con **unos $67,000 en joyas**.
+**El monumento de los cuatro caballos no es el principio del misterio: es la última pista.** Es parte de un rastro de correos y símbolos que termina en un **cuarto cerrado** dentro de una cabaña de **Lake Tallaloko**, en el norte del mapa. Ahí están el **cuchillo Tallaloko** y una caja fuerte con **unos $67,000 en joyas**.
 
 MrDalekJD e Incredilags hicieron la ruta completa y escribieron el mismo código, **7304**, que se ve en el teclado en los dos videos. MrRoflWaffles y WhizL muestran el acertijo, el correo del cifrado y el cuarto.
 
@@ -68,15 +70,15 @@ El cifrado enseña a convertir en números los símbolos de cuatro monumentos. A
 
 ### 4. Abre el cuarto de la cabaña
 
-1. Ve a **Lake Talaloco**, en el norte del mapa. Es una zona privada con **guardias de seguridad**. Lleva un arma con silenciador o entra por atrás sin que te vean.
-2. En el **lado oeste** del lago, busca la **cabaña de troncos de dos pisos**, con terraza y una sombrilla blanca.
+1. Ve a **Lake Tallaloko**, en el norte del mapa. Es una zona privada con **guardias de seguridad**. Lleva un arma con silenciador o entra por atrás sin que te vean.
+2. En el **lado oeste** del lago, busca la **cabaña de troncos de dos pisos**, con terraza y una sombrilla blanca. Es la **Evergreen Cabin**. Según Gfinity, solo abre después de terminar el **capítulo 2**.
 3. Entra con la snap gun. **Tirar la puerta activa la alarma.** Abajo hay efectivo y una carta coleccionable.
 4. Sube. Junto a la puerta cerrada, escribe **7304** en el teclado.
 
 ## Qué hay en el cuarto
 
 - Un **círculo ritual** pintado en el piso, velas y un **proyector** con fotos de fiestas de máscaras. Las imágenes son perturbadoras, y los canales prefirieron no mostrarlas todas.
-- El **cuchillo Talaloco**: un cuchillo de combate único, con mango dorado y los símbolos grabados. No se puede personalizar.
+- El **cuchillo Tallaloko**: un cuchillo de combate único, con mango dorado y los símbolos grabados. No se puede personalizar.
 - Una **caja fuerte** con **unos $67,000 en joyas**. Véndelas a un perista. Los dos canales recomiendan a **Yasmani**, que es el que mejor paga. Mira [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
 
 Al salir, cuidado con los guardias y con la policía.

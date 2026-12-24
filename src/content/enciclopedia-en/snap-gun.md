@@ -57,4 +57,4 @@ The alarm doesn't go off, but it's **still armed**: kicking another door, smashi
 - **Sneakthief trophy:** after Yasmani's jewelry jobs, rob a jewelry store through the back with the Snap Gun without being seen, per PowerPyx. See [Yasmani's jewelry safe codes](../../tip/gta-6-yasmani-jewelry-safe-codes/).
 - **Mamba GT:** Nerpah and How to Everything use it on the doors of the Leaf Links mansion to grab the car key. See the [Mamba GT](../mamba-gt/).
 - **Paul Walker's car:** GamesRadar+ says it gets you into the garage without the alarm. See the [Maibatsu Penumbra FF](../maibatsu-penumbra-ff/).
-- **Talaloco knife:** it opens the cabin door quietly. See the [Talaloco knife](../talaloco-knife/).
+- **Tallaloko knife:** it opens the cabin door quietly. See the [Tallaloko knife](../talaloco-knife/).

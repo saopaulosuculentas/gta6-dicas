@@ -33,7 +33,7 @@ export const SENHAS: LinhaSenha[] = [
   {
     id: 'kingpin-bowling', tipo: 'cofre', dica: 'senha-cofre-boliche-gta-6', valor: '0300', ponto: 'cofre-do-kingpin-bowling-0300',
     oQue: { pt: 'Cofre do boliche Kingpin Bowling (missão Hit Kingpin Bowling, capítulo 2)', en: 'Kingpin Bowling safe (Hit Kingpin Bowling, chapter 2)', es: 'Caja fuerte de la bolera Kingpin Bowling (Hit Kingpin Bowling, capítulo 2)' },
-    onde: { pt: 'Port Gellhorn. A senha está anotada no mapa da parede do Brooks Boatworks', en: 'Port Gellhorn. The code is written on the wall map at Brooks Boatworks', es: 'Port Gellhorn. La clave está escrita en el mapa de la pared de Brooks Boatworks' },
+    onde: { pt: 'Port Gellhorn, ao lado da oficina do Moses (símbolo KX no mapa). A senha está anotada no mapa da parede do Brooks Boatworks', en: 'Port Gellhorn, next to the garage run by Moses (KX logo on the map). The code is written on the wall map at Brooks Boatworks', es: 'Port Gellhorn, junto al taller de Moses (símbolo KX en el mapa). La clave está escrita en el mapa de la pared de Brooks Boatworks' },
   },
   {
     id: 'la-cascara', tipo: 'cofre', dica: 'senha-cofre-motel-la-cascara-gta-6', valor: '6969', ponto: 'cofre-do-motel-la-cascara-6969',
@@ -276,7 +276,7 @@ export const SENHAS: LinhaSenha[] = [
   },
   {
     id: 'cabana-talaloco', tipo: 'porta', dica: 'misterio-quatro-cavaleiros-faca-gta-6', valor: '7304', ponto: 'cabana-do-lago-talaloco-7304',
-    oQue: { pt: 'Quarto secreto da cabana do lago Talaloco (Quatro Cavaleiros)', en: 'Secret room in the Lake Talaloco cabin (Four Horsemen)', es: 'Cuarto secreto de la cabaña del lago Talaloco (Cuatro Jinetes)' },
+    oQue: { pt: 'Quarto secreto da cabana do lago Tallaloko (Quatro Cavaleiros)', en: 'Secret room in the Lake Tallaloko cabin (Four Horsemen)', es: 'Cuarto secreto de la cabaña del lago Tallaloko (Cuatro Jinetes)' },
     onde: { pt: 'Andar de cima da cabana, no lado oeste do lago', en: 'Upstairs in the cabin, on the west side of the lake', es: 'Piso de arriba de la cabaña, en el lado oeste del lago' },
     nota: { pt: 'Só aceita depois que você lê o e-mail da cifra.', en: 'Only accepted after you read the cipher email.', es: 'Solo funciona después de leer el correo del cifrado.' },
   },

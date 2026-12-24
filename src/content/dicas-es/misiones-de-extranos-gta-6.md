@@ -109,6 +109,7 @@ Estos aparecen de repente en el mapa. No se sabe si cuentan para el trofeo.
 - **La esposa desaparecida:** un hombre parado con su auto en medio de la nada pide ayuda para encontrar a su esposa, que desapareció después de una noche de fiesta. Kotaku y Thalera cuentan el mismo encuentro. Según Thalera, estos encargos dejan un poco de dinero extra.
 - **Jimmy y el arpón:** BennyCentral describe a un borracho llamado **Jimmy**, con **gorra de capitán** y un arpón **Bullhead**, que intenta asaltarte en un punto que él marca en el mapa (el nombre del lugar no se entiende bien en el audio). No pelees de entrada. Síguelo hasta la **piscina** y, mientras está distraído, toma el arpón, que es ideal para bucear. Si también quieres la gorra, noquéalo y recógela del suelo. Son dos objetos gratis en un solo encuentro.
 - **Caleb, el borracho del tractor:** en el capítulo 2, busca un tractor que va en zigzag por la carretera del motel Starlet hacia **Frogswater**, en Kelly County. Dexerto marca tres puntos posibles y Sally Plays lo encontró muy temprano en la mañana. Acepta manejar por él hasta la granja Howe, de su exjefa Stacey, y rocía estiércol sobre la casa, el auto y la piscina. Según GamesRadar+, mantén **L1** (LB), elige **Manure Spray** y mantén **R1** (RB); solo sale por el **lado derecho**. Deja a Caleb donde te pida y te regala la **gorra Stanley Engines**.
+- **Rosebud y la orca:** está en la protesta frente al Vice City Oceanarium. Mira [la misión de la orca](../mision-orca-sisters-of-the-sea-gta-6/).
 
 ## Otras líneas en la lista de trofeos
 

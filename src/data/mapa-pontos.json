@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "categorias": [
   {
    "id": "colecionavel",
@@ -426,7 +426,7 @@
     "en": "Wooden statue by a container yard.",
     "es": "Estatua de madera junto a un patio de contenedores."
    },
-   "bairro": "Lake Talaloco",
+   "bairro": "Lake Tallaloko",
    "condado": "Lummox County",
    "x": 1621,
    "y": 698,
@@ -1118,8 +1118,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 838,
-   "y": 1190,
+   "x": 653,
+   "y": 1272,
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
@@ -1734,6 +1734,36 @@
    "status": "confirmado"
   },
   {
+   "id": "backrooms-rushwood-logging",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Backrooms (Rushwood Logging)",
+    "en": "Backrooms (Rushwood Logging)",
+    "es": "Backrooms (Rushwood Logging)"
+   },
+   "resumo": {
+    "pt": "Madeireira a leste do lago; a entrada fica na bancada do contêiner.",
+    "en": "A logging yard east of the lake; the way in is the workbench inside the container.",
+    "es": "Aserradero al este del lago; se entra por la mesa del contenedor."
+   },
+   "bairro": "Lake Tallaloko",
+   "condado": "Lummox County",
+   "x": 1709,
+   "y": 690,
+   "aprox": false,
+   "dica": {
+    "pt": "backrooms-gta-6-onde-fica-como-sair",
+    "en": "gta-6-backrooms-mushroom-trip-location",
+    "es": "backrooms-gta-6-ubicacion-como-salir"
+   },
+   "dica_titulo": {
+    "pt": "Backrooms no GTA 6: onde fica o contêiner do cogumelo e como sair do labirinto",
+    "en": "GTA 6 Backrooms: where the Mushroom Trip starts and how to escape the maze",
+    "es": "Backrooms en GTA 6: dónde está el contenedor del hongo y cómo salir"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "bandeira-no-topo-do-mount-kalaga",
    "categoria": "easter-egg",
    "titulo": {
@@ -1914,6 +1944,36 @@
    "status": "confirmado"
   },
   {
+   "id": "caverna-de-stranger-things",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Caverna de Stranger Things",
+    "en": "Stranger Things cave",
+    "es": "Cueva de Stranger Things"
+   },
+   "resumo": {
+    "pt": "Fenda na pedra vermelha, perto do túnel de trem.",
+    "en": "An opening in the red rock, near the train tunnel.",
+    "es": "Grieta en la roca roja, cerca del túnel del tren."
+   },
+   "bairro": "Manifest Canyon",
+   "condado": "Kelly County",
+   "x": 995,
+   "y": 991,
+   "aprox": false,
+   "dica": {
+    "pt": "caverna-stranger-things-gta-6-onde-fica",
+    "en": "gta-6-stranger-things-cave-location",
+    "es": "cueva-stranger-things-gta-6-ubicacion"
+   },
+   "dica_titulo": {
+    "pt": "Caverna de Stranger Things no GTA 6: onde fica e o que tem dentro",
+    "en": "GTA 6 Stranger Things cave: where it is in Manifest Canyon and what's inside",
+    "es": "Cueva de Stranger Things en GTA 6: dónde está y qué hay adentro"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cacada-da-hyde-island-jogos-mortais",
    "categoria": "easter-egg",
    "titulo": {
@@ -2030,6 +2090,36 @@
     "pt": "A criatura de madeira de Grassrivers, o \"pé grande\" do GTA 6",
     "en": null,
     "es": "Pie Grande en GTA 6: dónde encontrar al Skunk Ape de Grassrivers"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "electric-fang-tatuagem-secreta",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Electric Fang (tatuagem secreta)",
+    "en": "Electric Fang (secret tattoo)",
+    "es": "Electric Fang (tatuaje secreto)"
+   },
+   "resumo": {
+    "pt": "Estúdio com uma máquina de fliperama que acende em neon à noite.",
+    "en": "A parlor with an arcade machine that lights up in neon at night.",
+    "es": "Estudio con una máquina de arcade que se enciende en neón de noche."
+   },
+   "bairro": "Stockyard",
+   "condado": "Vice-Dale County",
+   "x": 1889,
+   "y": 1629,
+   "aprox": false,
+   "dica": {
+    "pt": "tatuagem-secreta-electric-fang-gta-6",
+    "en": "gta-6-electric-fang-arcade-secret-tattoo",
+    "es": "tatuaje-secreto-electric-fang-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Tatuagem secreta do GTA 6: o fliperama do Electric Fang e a camisa grátis",
+    "en": "GTA 6 secret tattoo: the Electric Fang arcade machine and the free Stock 305 shirt",
+    "es": "Tatuaje secreto de GTA 6: la máquina arcade de Electric Fang y la camiseta gratis"
    },
    "status": "confirmado"
   },
@@ -2556,7 +2646,7 @@
     "en": "At Rushwood Logging, the box with eyes leads to a parkour that raises max stamina.",
     "es": "En la maderera Rushwood, la caja con ojos lleva a un parkour que da aliento máximo."
    },
-   "bairro": "Lake Talaloco",
+   "bairro": "Lake Tallaloko",
    "condado": "Lummox County",
    "x": 1640,
    "y": 680,
@@ -2618,8 +2708,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 688,
-   "y": 1298,
+   "x": 829,
+   "y": 1293,
    "aprox": true,
    "dica": {
     "pt": "easter-egg-satanas-inferno-gta-6",
@@ -2874,19 +2964,19 @@
    "status": "confirmado"
   },
   {
-   "id": "cabana-do-lago-talaloco-7304",
+   "id": "cabana-do-lago-tallaloko-7304",
    "categoria": "segredo",
    "titulo": {
-    "pt": "Cabana do lago Talaloco (7304)",
-    "en": "Talaloco lake cabin (7304)",
-    "es": "Cabaña del lago Talaloco (7304)"
+    "pt": "Cabana do lago Tallaloko (7304)",
+    "en": "Tallaloko lake cabin (7304)",
+    "es": "Cabaña del lago Tallaloko (7304)"
    },
    "resumo": {
-    "pt": "Quarto trancado da cabana no lado oeste do lago: faca Talaloco e cerca de US$ 67 mil em joias.",
-    "en": "Locked room in the cabin on the west shore: the Talaloco knife and about $67K in jewelry.",
-    "es": "Cuarto cerrado de la cabaña al oeste del lago: cuchillo Talaloco y unos US$ 67 mil en joyas."
+    "pt": "Quarto trancado da cabana no lado oeste do lago: faca Tallaloko e cerca de US$ 67 mil em joias.",
+    "en": "Locked room in the cabin on the west shore: the Tallaloko knife and about $67K in jewelry.",
+    "es": "Cuarto cerrado de la cabaña al oeste del lago: cuchillo Tallaloko y unos US$ 67 mil en joyas."
    },
-   "bairro": "Lake Talaloco",
+   "bairro": "Lake Tallaloko",
    "condado": "Lummox County",
    "x": 1643,
    "y": 643,
@@ -2978,9 +3068,9 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 685,
-   "y": 1179,
-   "aprox": true,
+   "x": 757,
+   "y": 1180,
+   "aprox": false,
    "dica": {
     "pt": "senha-cofre-brooks-boatworks-gta-6",
     "en": "gta-6-brooks-boatworks-safe-code",
@@ -3008,9 +3098,9 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 755,
-   "y": 1381,
-   "aprox": true,
+   "x": 799,
+   "y": 1384,
+   "aprox": false,
    "dica": {
     "pt": "senha-cofre-boliche-gta-6",
     "en": "gta-6-bowling-alley-safe-code",
@@ -3038,9 +3128,9 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 878,
-   "y": 1284,
-   "aprox": true,
+   "x": 708,
+   "y": 1250,
+   "aprox": false,
    "dica": {
     "pt": "senha-cofre-motel-la-cascara-gta-6",
     "en": "gta-6-la-cascara-motel-safe-code",
@@ -3608,8 +3698,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 747,
-   "y": 1168,
+   "x": 704,
+   "y": 1348,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -3908,8 +3998,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 653,
-   "y": 1272,
+   "x": 840,
+   "y": 1335,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -4417,8 +4507,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 852,
-   "y": 1248,
+   "x": 682,
+   "y": 1223,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -4537,8 +4627,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 840,
-   "y": 1335,
+   "x": 747,
+   "y": 1168,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -4747,8 +4837,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 704,
-   "y": 1348,
+   "x": 852,
+   "y": 1248,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -4957,8 +5047,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 682,
-   "y": 1223,
+   "x": 786,
+   "y": 1350,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -5873,6 +5963,36 @@
    "status": "confirmado"
   },
   {
+   "id": "june-warehouse-gangue-kx",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "June Warehouse (gangue KX)",
+    "en": "June Warehouse (KX gang)",
+    "es": "June Warehouse (pandilla KX)"
+   },
+   "resumo": {
+    "pt": "Cofre sem senha, submetralhadora Vatra e uma picape Vapid.",
+    "en": "A safe with no code, the Vatra SMG and a Vapid pickup.",
+    "es": "Caja sin código, subfusil Vatra y una pickup Vapid."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 775,
+   "y": 1319,
+   "aprox": false,
+   "dica": {
+    "pt": "gangue-kx-kolt-associates-esconderijos-senhas-gta-6",
+    "en": "gta-6-kolt-and-associates-kx-hideouts-safe-codes",
+    "es": "pandilla-kx-kolt-associates-guaridas-codigos-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gangue KX no GTA 6: os 5 esconderijos da Kolt & Associates e as senhas dos cofres",
+    "en": "GTA 6 KX Gang: All 5 Kolt & Associates Hideouts and Safe Codes",
+    "es": "Pandilla KX en GTA 6: las 5 guaridas de Kolt & Associates y sus códigos"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "ptt-youngin-compound-ultimate",
    "categoria": "dinheiro",
    "titulo": {
@@ -5933,6 +6053,66 @@
    "status": "confirmado"
   },
   {
+   "id": "sala-secreta-do-salao-pearl-house",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "Sala secreta do salão Pearl House",
+    "en": "Pearl House salon back room",
+    "es": "Cuarto secreto del salón Pearl House"
+   },
+   "resumo": {
+    "pt": "Backroom Weed Front: porta dos fundos, dois homens e cofre sem senha.",
+    "en": "Backroom Weed Front: back door, two men and a safe with no code.",
+    "es": "Backroom Weed Front: puerta trasera, dos hombres y caja sin código."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 809,
+   "y": 1370,
+   "aprox": false,
+   "dica": {
+    "pt": "salao-pearl-house-sala-secreta-cofre-gta-6",
+    "en": "gta-6-pearl-house-salon-backroom-weed-front",
+    "es": "salon-pearl-house-cuarto-secreto-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Salão Pearl House no GTA 6: como roubar a sala dos fundos em Port Gellhorn",
+    "en": "GTA 6 Pearl House Salon: How to Rob the Backroom Weed Front",
+    "es": "Salón Pearl House en GTA 6: cómo robar el cuarto secreto de Port Gellhorn"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "stash-house-gangue-kx",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "Stash House (gangue KX)",
+    "en": "Stash House (KX gang)",
+    "es": "Stash House (pandilla KX)"
+   },
+   "resumo": {
+    "pt": "Cofre sem senha e o fuzil Kolt & Associates 556 na cozinha.",
+    "en": "A safe with no code and the Kolt & Associates 556 rifle in the kitchen.",
+    "es": "Caja sin código y el rifle Kolt & Associates 556 en la cocina."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 797,
+   "y": 1179,
+   "aprox": false,
+   "dica": {
+    "pt": "gangue-kx-kolt-associates-esconderijos-senhas-gta-6",
+    "en": "gta-6-kolt-and-associates-kx-hideouts-safe-codes",
+    "es": "pandilla-kx-kolt-associates-guaridas-codigos-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gangue KX no GTA 6: os 5 esconderijos da Kolt & Associates e as senhas dos cofres",
+    "en": "GTA 6 KX Gang: All 5 Kolt & Associates Hideouts and Safe Codes",
+    "es": "Pandilla KX en GTA 6: las 5 guaridas de Kolt & Associates y sus códigos"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "3-lojas-vizinhas-para-o-retail-therapy",
    "categoria": "atividade",
    "titulo": {
@@ -5947,8 +6127,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 787,
-   "y": 1146,
+   "x": 755,
+   "y": 1381,
    "aprox": true,
    "dica": {
     "pt": "trofeu-retail-therapy-gta-6",
@@ -6427,8 +6607,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 795,
-   "y": 1194,
+   "x": 688,
+   "y": 1298,
    "aprox": true,
    "dica": {
     "pt": "fliperama-gta-6-trofeu-stick-fiddler",
@@ -6755,7 +6935,7 @@
     "en": "Northwest of Tallaloko, facing a waterfall.",
     "es": "Al noroeste de Tallaloko, frente a una cascada."
    },
-   "bairro": "Lake Talaloco",
+   "bairro": "Lake Tallaloko",
    "condado": "Lummox County",
    "x": 1667,
    "y": 716,
@@ -7417,8 +7597,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 660,
-   "y": 1338,
+   "x": 838,
+   "y": 1190,
    "aprox": true,
    "dica": {
     "pt": "sinuca-gta-6-onde-jogar",
@@ -7641,6 +7821,66 @@
    "status": "confirmado"
   },
   {
+   "id": "zoologico-wildland-zoo",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Zoológico (Wildland Zoo)",
+    "en": "Zoo (Wildland Zoo)",
+    "es": "Zoológico (Wildland Zoo)"
+   },
+   "resumo": {
+    "pt": "Dá para ver e analisar os animais do lado de fora da grade.",
+    "en": "See and study the animals from outside the fence.",
+    "es": "Se pueden ver y estudiar los animales desde afuera de la reja."
+   },
+   "bairro": "Waxman Island",
+   "condado": "Vice-Dale County",
+   "x": 2028,
+   "y": 1892,
+   "aprox": false,
+   "dica": {
+    "pt": "zoologico-gta-6-onde-fica-animais",
+    "en": "gta-6-zoo-location-animals",
+    "es": "zoologico-gta-6-donde-esta-animales"
+   },
+   "dica_titulo": {
+    "pt": "Zoológico do GTA 6: onde fica o Wildland Zoo, quais animais tem e a praia escondida",
+    "en": "GTA 6 zoo: where the Wildland Zoo is, which animals it has and the hidden beach",
+    "es": "Zoológico de GTA 6: dónde está el Wildland Zoo, qué animales tiene y la playa oculta"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "adrenalina-no-hospital-de-vice-city",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Adrenalina no hospital de Vice City",
+    "en": "Adrenaline at Vice City Hospital",
+    "es": "Adrenalina en el hospital de Vice City"
+   },
+   "resumo": {
+    "pt": "Ambulância na entrada e farmácia dentro do prédio.",
+    "en": "An ambulance by the entrance and a pharmacy inside.",
+    "es": "Ambulancia en la entrada y farmacia dentro del edificio."
+   },
+   "bairro": "Rockridge",
+   "condado": "Vice-Dale County",
+   "x": 1763,
+   "y": 1801,
+   "aprox": false,
+   "dica": {
+    "pt": "onde-achar-adrenalina-gta-6",
+    "en": "gta-6-where-to-find-adrenaline",
+    "es": "donde-encontrar-adrenalina-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Onde achar adrenalina no GTA 6: ambulância, hospital e posto",
+    "en": "Where to Find Adrenaline in GTA 6: Ambulances, Hospitals and Gas Stations",
+    "es": "Dónde encontrar adrenalina en GTA 6: ambulancia, hospital y gasolinera"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "balsa-para-dalton-island",
    "categoria": "servico",
    "titulo": {
@@ -7775,8 +8015,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 786,
-   "y": 1350,
+   "x": 795,
+   "y": 1194,
    "aprox": true,
    "dica": {
     "pt": "onde-vender-itens-roubados-gta-6",
@@ -7835,9 +8075,9 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 829,
-   "y": 1293,
-   "aprox": true,
+   "x": 785,
+   "y": 1372,
+   "aprox": false,
    "dica": {
     "pt": "como-vender-carro-gta-6",
     "en": "gta-6-how-to-sell-cars",
@@ -9286,6 +9526,36 @@
    "status": "confirmado"
   },
   {
+   "id": "missao-da-orca-rosebud",
+   "categoria": "missao",
+   "titulo": {
+    "pt": "Missão da orca (Rosebud)",
+    "en": "Orca mission (Rosebud)",
+    "es": "Misión de la orca (Rosebud)"
+   },
+   "resumo": {
+    "pt": "Protesto na frente do Vice City Oceanarium; começa Sisters of the Sea.",
+    "en": "Protest outside the Vice City Oceanarium; starts Sisters of the Sea.",
+    "es": "Protesta frente al Vice City Oceanarium; empieza Sisters of the Sea."
+   },
+   "bairro": "Catalan Key",
+   "condado": "Vice-Dale County",
+   "x": 1969,
+   "y": 2285,
+   "aprox": false,
+   "dica": {
+    "pt": "missao-orca-sisters-of-the-sea-gta-6",
+    "en": "gta-6-free-the-orca-sisters-of-the-sea",
+    "es": "mision-orca-sisters-of-the-sea-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Missão da orca no GTA 6: como começar e fazer Sisters of the Sea",
+    "en": "GTA 6 Sisters of the Sea: How to Start and Free the Orca",
+    "es": "Misión de la orca en GTA 6: cómo empezar y completar Sisters of the Sea"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "missao-do-furry-no-paws-clause",
    "categoria": "missao",
    "titulo": {
@@ -9390,8 +9660,8 @@
    },
    "bairro": "Port Gellhorn",
    "condado": "Kelly County",
-   "x": 823,
-   "y": 1379,
+   "x": 685,
+   "y": 1179,
    "aprox": true,
    "dica": {
     "pt": "turistas-desaparecidos-assassino-gta-6",

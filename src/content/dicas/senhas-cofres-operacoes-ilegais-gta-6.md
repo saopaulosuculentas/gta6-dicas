@@ -75,7 +75,7 @@ Também dá para arrombar a porta de trás e não passar pelo balcão. O número
 
 ## Outras senhas
 
-As senhas que já tinham página própria continuam valendo: [Kingpin Bowling 0300](../senha-cofre-boliche-gta-6/), [Motel La Cascara 6969](../senha-cofre-motel-la-cascara-gta-6/), [Brooks Boatworks 6823](../senha-cofre-brooks-boatworks-gta-6/) e [Chatfield Storage 5800](../emerus-roxo-gratis-chatfield-gta-6/). A lista com todas as senhas do jogo está em [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
+A gangue **KX** (Kolt & Associates) tem [cinco esconderijos, e só três usam senha](../gangue-kx-kolt-associates-esconderijos-senhas-gta-6/). As senhas que já tinham página própria continuam valendo: [Kingpin Bowling 0300](../senha-cofre-boliche-gta-6/), [Motel La Cascara 6969](../senha-cofre-motel-la-cascara-gta-6/), [Brooks Boatworks 6823](../senha-cofre-brooks-boatworks-gta-6/) e [Chatfield Storage 5800](../emerus-roxo-gratis-chatfield-gta-6/). A lista com todas as senhas do jogo está em [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
 
 ## Como usar
 

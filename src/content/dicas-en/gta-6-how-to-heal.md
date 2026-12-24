@@ -60,6 +60,8 @@ The syringe overfills all three bars (health, stamina and focus), according to M
 
 MrRoflWaffles spotted a bonus: once the effect wears off, your bars **stay full**.
 
+Stores don't sell it. See [where to find adrenaline](../gta-6-where-to-find-adrenaline/).
+
 ## Food, hunger and sleep
 
 - **Look for the heart.** Food that affects health has that icon on the menu. The protein bars at Alpha Sports in Downtown cost **$3** and boost health and stamina, according to All Things How.

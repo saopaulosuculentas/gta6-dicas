@@ -275,9 +275,9 @@ export const REGIOES: Regiao[] = [
     verbete: { pt: 'monte-kalaga', en: 'mount-kalaga' },
     tituloSeo: { pt: 'Mount Kalaga no GTA 6: meteorito, torre com senha e caça', en: 'Mount Kalaga in GTA 6: Meteorite, Code Tower and Hunting', es: 'Mount Kalaga en GTA 6: meteorito, torre con clave y caza' },
     descricao: {
-      pt: 'Guia de Mount Kalaga e Lummox County no GTA 6: o meteorito, a torre de vigia com senha 69185, o paraquedas do pico, o Lago Talaloco e tudo o que está confirmado no norte.',
-      en: 'GTA 6 Mount Kalaga and Lummox County guide: the meteorite, the lookout tower code 69185, the summit parachute, Lake Talaloco and everything confirmed up north.',
-      es: 'Guía de Mount Kalaga y Lummox County en GTA 6: el meteorito, la torre de vigilancia con clave 69185, el paracaídas de la cima, el lago Talaloco y todo lo confirmado en el norte.',
+      pt: 'Guia de Mount Kalaga e Lummox County no GTA 6: o meteorito, a torre de vigia com senha 69185, o paraquedas do pico, o Lago Tallaloko e tudo o que está confirmado no norte.',
+      en: 'GTA 6 Mount Kalaga and Lummox County guide: the meteorite, the lookout tower code 69185, the summit parachute, Lake Tallaloko and everything confirmed up north.',
+      es: 'Guía de Mount Kalaga y Lummox County en GTA 6: el meteorito, la torre de vigilancia con clave 69185, el paracaídas de la cima, el lago Tallaloko y todo lo confirmado en el norte.',
     },
     intro: [
       {

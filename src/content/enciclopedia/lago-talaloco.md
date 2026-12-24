@@ -1,16 +1,16 @@
 ---
-nome: "Lago Talaloco"
-titulo_seo: "Lago Talaloco no GTA 6: a cabana da faca e a senha 7304"
-resumo: "O lago Talaloco fica no norte do mapa do GTA 6. É área particular, com seguranças. Numa cabana do lado oeste, o quarto trancado com a senha 7304 guarda a faca Talaloco e cerca de US$ 67 mil em joias."
+nome: "Lago Tallaloko"
+titulo_seo: "Lago Tallaloko no GTA 6: a cabana da faca e a senha 7304"
+resumo: "O lago Tallaloko fica no norte do mapa do GTA 6. É área particular, com seguranças. Numa cabana do lado oeste, o quarto trancado com a senha 7304 guarda a faca Tallaloko e cerca de US$ 67 mil em joias."
 tipo: lugar
 status: confirmado
-apelidos: ["Lake Talaloco", "Lago Tallaloko", "Tallaloko"]
+apelidos: ["Lake Tallaloko", "Lago Tallaloko", "Tallaloko"]
 ficha:
   - { k: "Onde", v: "Norte do mapa" }
   - { k: "Tipo", v: "Área particular, com seguranças" }
   - { k: "Cabana", v: "Madeira, dois andares, no lado oeste do lago" }
   - { k: "Senha", v: "7304, no andar de cima" }
-  - { k: "Prêmio", v: "Faca Talaloco e cerca de US$ 67 mil em joias" }
+  - { k: "Prêmio", v: "Faca Tallaloko e cerca de US$ 67 mil em joias" }
 relacionados: ["faca-talaloco", "dalton-island", "leonida"]
 dicas: ["misterio-quatro-cavaleiros-faca-gta-6"]
 termos: ["Tallaloko"]
@@ -25,16 +25,16 @@ atualizado_em: "2026-12-01T05:20:00-03:00"
 historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde fica o lago Talaloco no GTA 6?", r: "No norte do mapa. A cabana do mistério dos Quatro Cavaleiros fica no lado oeste do lago." }
-  - { p: "Qual a senha da cabana do lago Talaloco?", r: "7304. O teclado fica no andar de cima da cabana de madeira de dois andares, ao lado da porta trancada." }
+  - { p: "Onde fica o lago Tallaloko no GTA 6?", r: "No norte do mapa. A cabana do mistério dos Quatro Cavaleiros fica no lado oeste do lago." }
+  - { p: "Qual a senha da cabana do lago Tallaloko?", r: "7304. O teclado fica no andar de cima da cabana de madeira de dois andares, ao lado da porta trancada." }
 ---
 
-**O lago Talaloco** fica no **norte do mapa** do GTA 6. Também aparece escrito **Tallaloko** em vídeos e em placas. É **área particular**, com seguranças, e esconde o fim do mistério dos Quatro Cavaleiros.
+**O lago Tallaloko** fica no **norte do mapa** do GTA 6. Também aparece escrito **Tallaloko** em vídeos e em placas. É **área particular**, com seguranças, e esconde o fim do mistério dos Quatro Cavaleiros.
 
 ## No jogo
 
 - **A cabana:** no **lado oeste** do lago há uma cabana de madeira de dois andares, com deque e guarda-sol branco. Entre sem arrombar a porta, porque isso dispara o alarme. No térreo há dinheiro e uma carta colecionável. No andar de cima, digite **7304** no teclado. Veja [mistério dos Quatro Cavaleiros](../../dica/misterio-quatro-cavaleiros-faca-gta-6/).
-- **O quarto:** guarda a [faca Talaloco](../faca-talaloco/), uma versão única da faca de combate, e um cofre com **cerca de US$ 67 mil em joias**.
+- **O quarto:** guarda a [faca Tallaloko](../faca-talaloco/), uma versão única da faca de combate, e um cofre com **cerca de US$ 67 mil em joias**.
 - **Seguranças:** leve arma com silenciador ou entre pelos fundos sem ser visto.
 - **Carro raro:** segundo o TechTudo, um Pegassi Tempesta fica na entrada da garagem de uma cabana de madeira no oeste do lago. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
 

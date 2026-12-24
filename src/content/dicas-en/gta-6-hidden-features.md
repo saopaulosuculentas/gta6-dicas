@@ -8,7 +8,7 @@ plataformas: [ps5, xbox]
 pt: "recursos-escondidos-gta-6"
 imagens:
   - { arquivo: "recursos-escondidos-gta-6/desvirar-carro.webp", legenda: "A flipped car: lean on its side and the game offers to shove it back over.", canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", minuto: "14:58" }
-  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "At Zeke's Gadgets, the Clef Earbuds cost $119 and come in 4 colors.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
+  - { arquivo: "recursos-escondidos-gta-6/fone-clef-earbuds.webp", legenda: "At Zekes Gadgets, the Clef Earbuds cost $119 in black or white. There are 6 colors.", canal: "JuiceHead", url: "https://www.youtube.com/watch?v=-w07AtZRddc", minuto: "1:47" }
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835", titulo: "Two Cool, Hidden Features GTA 6 Doesn't Explain: Flipping And Sitting", data: "2026-11-19T13:00:38-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016", titulo: "32 Spoiler-Free Tips As You Hop Into Grand Theft Auto 6", data: "2026-11-18T14:00:31-03:00" }
@@ -28,9 +28,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
   - { tipo: youtube, canal: "Just Spawned In", url: "https://www.youtube.com/watch?v=3lWdTV73l6g", titulo: "How to Whistle in GTA 6 (Most Guides Get This Wrong)", minuto: "0:32", data: "2026-11-25T14:34:50-03:00" }
+  - { tipo: youtube, canal: "KnowledgeBase", url: "https://www.youtube.com/watch?v=d9rDQbXpmJo", titulo: "How to Get Headphones and Listen to Music Anywhere in GTA 6", minuto: "0:44", data: "2026-11-19T13:31:05-03:00" }
 descoberto_em: "2026-11-19T14:40:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T15:22:00-03:00"
 historico:
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Correction: the Clef Earbuds come in 6 colors, not 4; black and white are $119 and the rest are $139 (KnowledgeBase)." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Added the whistle button: L2 on an enemy, then Triangle (LT and Y on Xbox)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Six more shortcuts from Kotaku: hold triangle to grab loot, throw a grenade while aiming, open the trunk while driving, hide in your car seat, get in the back seat and have Scooter Bros bring your loot. RydeMe unlocks in Chapter 1." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: GamesRadar+ says Chapter 1 in one guide and Chapter 2 in another, so the page no longer commits to one." }
@@ -122,11 +124,11 @@ Leonida's highways have toll booths. According to MrBossFTW, each one costs **$5
 
 ## Listen to the radio on foot
 
-Buy **headphones** at an electronics store. NorZZa found them at **Zeke's Electronics** in **Hamlet**, north of the Keys, which also sells phone cases. With headphones on, hold **Left on the D-pad** on foot to play music or podcasts while you walk around.
+Buy **headphones** at an electronics store. NorZZa found them at a store in **Hamlet**, north of the Keys, which also sells phone cases. With headphones on, hold **Left on the D-pad** on foot to play music or podcasts while you walk around.
 
 JuiceHead bought his at a store in Hamlet whose sign on screen reads **Zeke's Gadgets**. NorZZa called it Zeke's Electronics; go by the name the game shows. JuiceHead says most other electronics stores carry them too. What the store screen shows:
 
-- **Model and price:** **Clef Earbuds**, **$119**, in **4 colors**.
+- **Model and price:** **Clef Earbuds**, **$119** in black or white and **$139** in the other **4 colors**. For prices, phone cases and fixes, see [headphones](../gta-6-headphones-radio-on-foot-phone-cases/).
 - **Turning them on and off:** after you buy them, a tip says they live in your loadout. Hold the **D-pad** and press **X** (A on Xbox) to switch them on or off.
 
 According to JuiceHead, the earbuds play separately from your car. Whatever you were listening to doesn't carry over when you get in, but a podcast picks up where you left off. He also notices a slight noise-canceling effect while they're in.
