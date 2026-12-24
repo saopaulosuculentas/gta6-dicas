@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "GamesBeat", url: "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/", titulo: "Grand Theft Auto VI's PC release is slated for Q1 2027", data: "2026-10-13T10:00:00-03:00" }
   - { tipo: site, canal: "GameGPU", url: "https://en.gamegpu.com/news/igry/insajder-raskryl-novye-plany-rockstar-games-po-podderzhke-gta-vi-i-vykhodu-versii-dlya-pk-v-2027-godu", titulo: "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027", data: "2026-12-22T21:34:52-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó la frase sobre el lanzamiento comercial que Take-Two usó en sus pedidos a GitHub." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Se sumó el insider DarthKhaedron, que también habla de PC y online en 2027, sin dar un mes (GameGPU, 22/12)." }
 perguntas:
   - { p: "¿Cuándo sale GTA 6 en PC?", r: "No hay fecha oficial. El plazo de enero a marzo de 2027 viene de fuentes anónimas citadas por GamesBeat en octubre." }
@@ -35,6 +36,8 @@ El reporte con más peso es el de GamesBeat, del 13 de octubre. Dice que la vers
 Doug Creutz, analista de TD Cowen, dijo a CNBC que espera el juego en PC en 2027, sin dar un mes.
 
 El 22 de diciembre, GameGPU publicó que el insider DarthKhaedron también apunta a 2027 para el PC y para el nuevo modo online. No dio un mes ni mostró pruebas.
+
+También hay una pista por escrito. En los pedidos que envió a GitHub el 1 de diciembre, Take-Two habló de su propio "lanzamiento comercial" al referirse a las versiones de fans para PC. Parte de la prensa lo tomó como señal de que el juego llegará, pero es lenguaje legal y **no da fecha**. Mira [qué dicen los pedidos](../take-two-retira-ports-gta-6-pc-github/).
 
 ## Por qué tomarlo con calma
 

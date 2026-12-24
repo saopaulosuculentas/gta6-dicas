@@ -10,7 +10,9 @@ fontes:
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/", titulo: "Grand Theft Auto V Enhanced en Steam", data: "2026-12-23T13:20:00-03:00" }
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html", titulo: "Steam Winter Sale 2026: five big games worth your holiday binge", data: "2026-12-20T00:33:00-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
+historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó el enlace a los precios de PS Store y Xbox, que también tienen ofertas." }
 perguntas:
   - { p: "¿Hasta cuándo duran las ofertas de Rockstar en Steam?", r: "Hasta el 4 de enero de 2027. Las ofertas de invierno de Steam cierran ese día a las 10 a. m., hora del Pacífico." }
   - { p: "¿GTA 6 está en las ofertas de Steam?", r: "No. GTA 6 solo existe para PS5 y Xbox Series X|S, y ninguna tienda vende una versión de PC." }
@@ -35,6 +37,8 @@ pt: "jogos-rockstar-steam-promocao-natal-2026"
 - **L.A. Noire: The VR Case Files:** de 29.99 a 14.99 (50%)
 
 **Ojo:** son precios de Estados Unidos. En tu país pueden ser otros, así que revisa la página del juego con tu cuenta antes de pagar.
+
+¿Juegas en consola? Mira [los precios de Rockstar en PS Store y Xbox](../juegos-rockstar-ps-store-xbox-ofertas-navidad-2026/).
 
 ## Dos detalles antes de comprar
 

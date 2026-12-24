@@ -12,10 +12,11 @@ fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-online-gta-6-christmas-update/", titulo: "GTA Online's First Post-GTA 6 Christmas Update Has Officially Landed", data: "2026-12-23T14:59:53-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
-  - { tipo: site, canal: "GAMINGbible", url: "https://www.gamingbible.com/news/gta-online-red-dead-online-free-christmas-rewards-983894-20261224", titulo: "GTA Online and Red Dead Online are giving away free Christmas gifts, here's how to claim them", data: "2026-12-24T13:00:00-03:00" }
+  - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Added the full Red Dead Online gift calendar, including the emote that unlocks from December 29 (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Added the Vapid Clique with the rare Liberty City plate, 5x pizza deliveries, 3x Snowball Deathmatch and 40% off Hao's upgrades." }
 perguntas:
@@ -39,8 +40,6 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 2. Go to **Southern San Andreas Super Autos**.
 3. Find the Maibatsu MonstroCiti, pick a color and buy it for GTA$0.
 4. Choose a garage. Make sure you have a free space first.
-
-You don't need GTA+, GAMINGbible says.
 
 ## Bonuses for December 23 to 29
 
@@ -71,7 +70,13 @@ The weekly challenge changes. Complete **10 Pizza Deliveries** and you get anoth
 
 ## Playing Red Dead Online?
 
-There are gifts there too, listed by GAMINGbible. Log in between December 22 and 28 for the **Washwood Fur Coat**, and play by January 4 for a winter variant of the Evans Repeater. The variant is just the look, so you need to own the rifle.
+There are gifts there too. Worthplaying has Rockstar's calendar:
+
+- **Until December 28:** log in to get the **Washwood Fur Coat**.
+- **December 29 to January 4:** reach wave 5 in A Merry Call to Arms to get the **Beckon** emote.
+- **Until January 4:** play once to receive the winter variant of the Evans Repeater.
+
+A Merry Call to Arms is also paying triple RDO$, Gold and XP.
 
 ## Does any of this apply to GTA 6?
 

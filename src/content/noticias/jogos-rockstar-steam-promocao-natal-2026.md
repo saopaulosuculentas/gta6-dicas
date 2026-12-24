@@ -11,7 +11,9 @@ fontes:
   - { tipo: site, canal: "Critical Hits", url: "https://criticalhits.com.br/ofertas/steam-coloca-jogos-da-rockstar-em-oferta-com-ate-75-de-desconto/", titulo: "Steam coloca jogos da Rockstar em oferta com até 75% de desconto", data: "2026-12-22T21:38:25-03:00" }
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html", titulo: "Steam Winter Sale 2026: five big games worth your holiday binge", data: "2026-12-20T00:33:00-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
+historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o link para os preços da PS Store e do Xbox, que também estão em promoção." }
 perguntas:
   - { p: "Até quando vai a promoção da Rockstar na Steam?", r: "Até 4 de janeiro de 2027. A promoção de fim de ano da Steam termina às 15h de Brasília nesse dia." }
   - { p: "O GTA 6 está na promoção da Steam?", r: "Não. O GTA 6 só existe para PS5 e Xbox Series X|S e não está à venda para PC em nenhuma loja." }
@@ -34,6 +36,8 @@ perguntas:
 - **L.A. Noire: The VR Case Files:** de R$ 69,00 por R$ 34,50 (50%)
 
 A oferta também foi notada pelo Critical Hits. O preço pode mudar, então confira na página do jogo antes de pagar.
+
+Joga no console? Veja [os preços da Rockstar na PS Store e no Xbox](../jogos-rockstar-ps-store-xbox-promocao-natal-2026/).
 
 ## Dois detalhes antes de comprar
 

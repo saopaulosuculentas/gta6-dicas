@@ -12,12 +12,14 @@ fontes:
   - { tipo: site, canal: "Gadget Review", url: "https://www.gadgetreview.com/third-party-estimate-puts-gta-6-near-60-million-sales-in-three-weeks", titulo: "Third-Party Estimate Puts GTA 6 Near 60 Million Sales in Three Weeks", data: "2026-12-10T16:19:49-03:00" }
   - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/", titulo: "GTA 6 made $3.79 billion on day one, Take-Two confirms", data: "2026-11-21T04:45:00-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/", titulo: "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update", data: "2026-12-16T10:01:11-03:00" }
+  - { tipo: site, canal: "Twisted Voxel", url: "https://twistedvoxel.com/gta-vi-sales-2026-alinea-analytics/", titulo: "GTA VI Sales Estimated at 61.8 Million, Making It the Best-Selling New Game of 2026", data: "2026-12-19T06:08:39-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Added Alinea's latest count, up to December 16: 61.8 million copies, making GTA 6 the best-selling new game of 2026 (Twisted Voxel)." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Added Alinea's running total as of December 14 (61.4 million copies and $5.4 billion) and the PS5 and Xbox split, as reported by VICE." }
 perguntas:
-  - { p: "How many copies has GTA 6 sold so far?", r: "Alinea estimates 61.4 million as of December 14. Take-Two's official figure is 32.5 million, counting only copies sold before launch." }
+  - { p: "How many copies has GTA 6 sold so far?", r: "Alinea estimates 61.8 million as of December 16. Take-Two's official figure is 32.5 million, counting only copies sold before launch." }
   - { p: "Did GTA 6 sell more on PS5 or Xbox?", r: "PS5. By Alinea's count, 78.4% of the copies sold in week five were for Sony's console." }
 pt: "gta-6-vendas-quinta-semana-60-milhoes"
 ---
@@ -30,12 +32,23 @@ pt: "gta-6-vendas-quinta-semana-60-milhoes"
 |---|---|
 | First week | 53 million copies |
 | Total as of December 14 | 61.4 million copies |
+| Total as of December 16 | **61.8 million copies** |
 | Revenue as of December 14 | $5.4 billion |
 | Fifth week | over 1.5 million copies |
 | Fifth-week revenue | nearly $125 million |
 | PS5 share in week five | 78.4% |
 
 Tech4Gamers puts the running total at **more than 60 million**. Alinea already had it at 60 million after three weeks, according to Gadget Review. As of December 14, VICE reports, the split was 46.8 million on PS5 and 14.6 million on Xbox Series. For scale, Alinea says the game made more in that one week than Marathon and Gears of War: E-Day combined since they came out.
+
+## The best-selling new game of 2026
+
+Twisted Voxel also shared Alinea's ranking of this year's new releases, covering January 1 to December 16. These are estimates too. GTA 6 leads by a mile:
+
+1. **GTA 6:** 61.8 million
+2. **Meccha Chameleon:** 20 million
+3. **EA Sports FC 27:** 15.1 million
+
+The list covers Steam, PlayStation and Xbox, and leaves out people who played through a subscription. Call of Duty wasn't part of the analysis, as the series' official account pointed out.
 
 ## What's official
 

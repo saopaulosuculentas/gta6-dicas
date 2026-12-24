@@ -9,8 +9,11 @@ fontes:
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
   - { tipo: site, canal: "ComicBook.com", url: "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game/", titulo: "GTA 6 Leak Reveals Over 500 Cut Songs From Game", data: "2026-12-22T16:04:09-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-leak-points-to-500-missing-songs/", titulo: "GTA 6 Leak Points to Over 500 Missing Songs", data: "2026-12-22T20:35:35-03:00" }
+  - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/27-metal-songs-may-have-been-cut-from-gta-6-after-slayers-kerry-king-admitted-to-vetoing-bands-he-didnt-like/", titulo: "27 Metal Songs May Have Been Cut From 'GTA 6' After Slayer's Kerry King Admitted to Vetoing Bands He Didn't Like", data: "2026-12-24T15:08:29-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
+historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó la radio de metal The Chamber 106.6, con hasta 27 espacios vacíos (VICE)." }
 perguntas:
   - { p: "¿Rockstar cortó 500 canciones de GTA 6?", r: "No está confirmado. La cifra es el cálculo de un usuario de GTAForums, que contó espacios vacíos en los archivos del juego. Rockstar no comentó nada." }
   - { p: "¿GTA 6 tendrá canciones nuevas en las radios?", r: "No hay nada anunciado. IBTimes UK recuerda que GTA 5 sumó estaciones y canciones con actualizaciones, pero esperar lo mismo aquí es especulación." }
@@ -26,6 +29,8 @@ La historia se difundió después de que la cuenta GTA Wiki la publicara en X el
 El usuario miró datos internos del juego, no un anuncio ni un documento de Rockstar. Según IBTimes UK, contó los lugares sin canción en la lista de cada radio y los sumó.
 
 Vice City FM sería la más afectada, con **117** espacios vacíos. CircoLoco Records Radio tendría solo dos. La cuenta varía bastante: para V-Rock, ComicBook.com habla de al menos 32, pero dice que podrían ser hasta 88 según cómo se cuente.
+
+En la radio de metal, The Chamber 106.6, serían hasta **27**, según VICE. Esa tiene su propia historia: el conductor Kerry King, de Slayer, contó que [rechazó bandas que Rockstar le propuso](../kerry-king-avenged-sevenfold-gta-6-canciones-rechazadas/).
 
 Este texto no enumera las canciones que aparecen en los archivos, porque Rockstar no publicó ese material.
 

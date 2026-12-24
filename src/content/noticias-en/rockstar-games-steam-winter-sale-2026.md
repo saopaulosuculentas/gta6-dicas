@@ -10,7 +10,9 @@ fontes:
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/", titulo: "Grand Theft Auto V Enhanced on Steam", data: "2026-12-23T13:20:00-03:00" }
   - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html", titulo: "Steam Winter Sale 2026: five big games worth your holiday binge", data: "2026-12-20T00:33:00-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
+historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Added a link to PS Store and Xbox prices, which are discounted too." }
 perguntas:
   - { p: "When does the Rockstar sale on Steam end?", r: "On January 4, 2027. The Steam Winter Sale closes at 10 a.m. Pacific that day." }
   - { p: "Is GTA 6 in the Steam Winter Sale?", r: "No. GTA 6 is only out on PS5 and Xbox Series X|S, and no store sells a PC version." }
@@ -35,6 +37,8 @@ pt: "jogos-rockstar-steam-promocao-natal-2026"
 - **L.A. Noire: The VR Case Files:** $14.99, down from $29.99 (50% off)
 
 Prices differ by region and can change, so check the game's page before you pay.
+
+On console? See [Rockstar's PS Store and Xbox deals](../rockstar-games-ps-store-xbox-holiday-sale-2026/).
 
 ## Two things to know first
 

@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/grand-theft-auto-6-is-gamespots-game-of-the-year-2026/", titulo: "Grand Theft Auto 6 Is GameSpot's Game Of The Year 2026", data: "2026-12-08T14:00:00-03:00" }
   - { tipo: site, canal: "The A.V. Club", url: "https://www.avclub.com/best-video-games-2026", titulo: "The A.V. Club's best games of 2026", data: "2026-12-16T07:00:48-03:00" }
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
+  - { tipo: site, canal: "KitGuru", url: "https://www.kitguru.net/gaming/joao-silva/2027-bafta-games-awards-list-revealed-with-60-titles-across-17-categories/", titulo: "2027 BAFTA Games Awards list revealed with 60 titles across 17 categories", data: "2026-12-10T13:30:06-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
+  - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o próximo prêmio grande: o GTA 6 aparece 12 vezes na lista prévia do BAFTA Games Awards 2027." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram as listas de fim de ano da imprensa: quem pôs o GTA 6 em primeiro e quem discordou." }
 perguntas:
   - { p: "Quantos prêmios o GTA 6 ganhou no The Game Awards 2026?", r: "Oito, de nove indicações, segundo a Variety. Só perdeu direção de arte, que ficou com The Legend of Zelda: Ocarina of Time." }
@@ -49,6 +51,12 @@ Somando os dois troféus de jogo mais aguardado, de 2024 e 2025, o GTA 6 chega a
 Rob Nelson, chefe da Rockstar North, disse que as pessoas ainda querem "ótimas experiências para um jogador", segundo o GamesRadar+. Ele também falou do tempo e dos recursos que esses jogos exigem.
 
 Alguns fãs leram a frase como pista de mais história para o GTA 6. É interpretação: Nelson não anunciou nada. O que existe de oficial está em [GTA 6 vai ter DLC de história?](../../dica/gta-6-vai-ter-dlc-historia/).
+
+## Próxima parada: BAFTA
+
+O GTA 6 aparece **12 vezes** na lista prévia do BAFTA Games Awards 2027, o prêmio da academia britânica. São nove categorias, entre elas Melhor Jogo e Jogo Britânico, mais três vagas de atuação: Dylan Rourke (Jason), Manni L. Perez (Lucia) e Bobby Moynihan (Cal).
+
+Isso ainda **não é indicação**. A lista tem 60 jogos, os indicados saem em 11 de março de 2027 e a cerimônia é em 14 de abril, segundo o KitGuru.
 
 ## E nas listas da imprensa?
 
