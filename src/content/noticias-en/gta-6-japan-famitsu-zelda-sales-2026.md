@@ -9,8 +9,11 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-f7d6", titulo: "GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Time", data: "2026-12-22T23:35:02-03:00" }
   - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/", titulo: "GTA 6 Barely Made The Top 10 Best-Selling Games Of The Year In Japan", data: "2026-12-23T10:07:19-03:00" }
   - { tipo: site, canal: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review", titulo: "GamesIndustry.biz presents... the Year In Numbers 2026", data: "2026-12-22T06:00:00-03:00" }
+  - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/famitsu-industry-poll-ocarina-of-time-gta-6/", titulo: "Japan's game makers put Ocarina of Time above GTA 6 in 2026", data: "2026-12-23T15:19:07-03:00" }
 publicado_em: "2026-12-23T16:30:00-03:00"
-atualizado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Added how the poll is scored and what Famitsu's editor-in-chief said about the winner (GGRecon)." }
 perguntas:
   - { p: "Which game won Famitsu's 2026 poll?", r: "The Switch 2 remake of The Legend of Zelda: Ocarina of Time. GTA 6 came second, according to GTA BOOM." }
   - { p: "Did GTA 6 sell badly in Japan?", r: "The data doesn't show that. It was eighth for the year in physical copies with less than three weeks of sales counted, and downloads aren't included." }
@@ -29,7 +32,11 @@ Famitsu asked 186 game creators and celebrities who play, including voice actors
 4. Pokémon Pokopia
 5. Onimusha: Way of the Sword
 
-Everyone's picks will be printed in the Weekly Famitsu issue that goes on sale December 24. The Game Awards went the other way, with [GTA 6 winning Game of the Year](../gta-6-game-of-the-year-game-awards-2026/) over Zelda.
+Points depend on where each voter ranks a game, GGRecon explains, and the full top 20 is in the Weekly Famitsu issue that went on sale December 24.
+
+The magazine's editor-in-chief, Hiroko Saga, wrote that so much support for a remake of a 28-year-old game shows how strong the original was. She also noted that Grand Theft Auto turns 30 in 2027. It's the second time in three years that a remake has won, after Dragon Quest III in 2024.
+
+The Game Awards went the other way, with [GTA 6 winning Game of the Year](../gta-6-game-of-the-year-game-awards-2026/) over Zelda.
 
 ## The sales
 

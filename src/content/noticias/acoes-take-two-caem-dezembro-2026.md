@@ -8,8 +8,11 @@ assunto: take-two
 fontes:
   - { tipo: site, canal: "Trefis", url: "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15", titulo: "Why Did Take-Two Stock Fall So Hard On Monday?", data: "2026-12-15T08:15:23-03:00" }
   - { tipo: site, canal: "24/7 Wall St.", url: "https://247wallst.com/investing/2026/12/14/take-two-interactive-slides-7-days-after-openai-launched-an-astra-model-with-native-video-is-ai-coming-for-video-game-makers/", titulo: "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video", data: "2026-12-14T16:11:57-03:00" }
+  - { tipo: site, canal: "Yahoo Finance", url: "https://finance.yahoo.com/quote/TTWO/history/", titulo: "Take-Two Interactive Software (TTWO): historical prices", data: "2026-12-24T15:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Entrou o fechamento de 24 de dezembro: o papel segue perto do preço do dia da queda." }
 perguntas:
   - { p: "Por que as ações da Take-Two caíram em dezembro?", r: "Não há motivo confirmado. As análises citam a possível demora do GTA 6 Online e o receio com ferramentas de inteligência artificial." }
   - { p: "Quando a Take-Two divulga o resultado com o GTA 6?", r: "A Trefis espera o balanço do trimestre de dezembro para fevereiro de 2027. Será o primeiro com as vendas do GTA 6." }
@@ -20,6 +23,10 @@ perguntas:
 ## O que aconteceu
 
 A empresa não divulgou resultado nem registrou comunicado no regulador americano (SEC) naquele dia. O índice S&P 500 também caiu, mas bem menos: 1,2%. Quatro dias antes, em 10 de dezembro, o papel já tinha perdido 6,1%.
+
+## E dez dias depois?
+
+O preço ficou quase no mesmo lugar. Em 24 de dezembro, com a bolsa americana aberta só em meio período, a ação fechou a **US$ 211,25**, segundo o Yahoo Finance. O menor fechamento desde a queda foi o do dia 16, a US$ 201,58.
 
 ## Os motivos citados
 

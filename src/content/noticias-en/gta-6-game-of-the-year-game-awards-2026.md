@@ -8,8 +8,16 @@ assunto: gta-6
 fontes:
   - { tipo: site, canal: "Variety", url: "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/", titulo: "'Grand Theft Auto VI' Breaks the Game Awards' All-Time Record With Game of the Year Victory", data: "2026-12-11T01:11:10-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/", titulo: "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"", data: "2026-12-11T01:56:16-03:00" }
+  - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/best-games-2026/", titulo: "The 50 best games of 2026", data: "2026-12-21T08:01:17-03:00" }
+  - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/best-of-2026/2026/12/22/the-top-ten-games-of-2026", titulo: "The Top Ten Games of 2026", data: "2026-12-22T15:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026/", titulo: "GamesRadar+ GOTY: The 25 Best Games of 2026", data: "2026-12-07T15:00:00-03:00" }
+  - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/grand-theft-auto-6-is-gamespots-game-of-the-year-2026/", titulo: "Grand Theft Auto 6 Is GameSpot's Game Of The Year 2026", data: "2026-12-08T14:00:00-03:00" }
+  - { tipo: site, canal: "The A.V. Club", url: "https://www.avclub.com/best-video-games-2026", titulo: "The A.V. Club's best games of 2026", data: "2026-12-16T07:00:48-03:00" }
+  - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Added the year-end lists: which outlets put GTA 6 first, and which ones did not." }
 perguntas:
   - { p: "How many awards did GTA 6 win at The Game Awards 2026?", r: "Eight out of nine nominations, according to Variety. It only lost art direction, which went to The Legend of Zelda: Ocarina of Time." }
   - { p: "Did Rockstar announce anything new at the show?", r: "The reports we read mention no PC, online or DLC announcement. The speech was about single-player games." }
@@ -42,5 +50,21 @@ This is also Rockstar's first Game of the Year at the event. Red Dead Redemption
 Rockstar North boss Rob Nelson said people still want "great single-player experiences of all shapes and sizes", as quoted by GamesRadar+. He also talked about the time and resources those games need.
 
 Some fans took that as a hint at more GTA 6 story content. That's interpretation, since Nelson didn't announce anything. For what's official, see [will GTA 6 get story DLC?](../../tip/gta-6-story-dlc-expansion/)
+
+## What about the year-end lists?
+
+GTA 6 is number one on most of the ones we read:
+
+| Outlet | Where GTA 6 landed | Next in line |
+|---|---|---|
+| Polygon (50 games) | **1st** | Big Walk |
+| Game Informer (10 games) | **1st** | Resident Evil Requiem |
+| GamesRadar+ (25 games) | **1st** | Resident Evil Requiem |
+| GameSpot | **Game of the Year** | the article only names the winner |
+| The A.V. Club | 5th | Big Walk came first |
+
+VGC picked it as well, according to EGW.News. The same site reports that GTA 6 left the Grand Game Awards empty-handed, with Resident Evil Requiem taking the top prize.
+
+Japan went for Zelda instead. See [the Famitsu poll](../gta-6-japan-famitsu-zelda-sales-2026/).
 
 The game's music won too. Here is [every radio station and song](../../tip/gta-6-radio-stations-songs/).

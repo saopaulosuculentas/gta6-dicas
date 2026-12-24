@@ -8,8 +8,11 @@ assunto: take-two
 fontes:
   - { tipo: site, canal: "Trefis", url: "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15", titulo: "Why Did Take-Two Stock Fall So Hard On Monday?", data: "2026-12-15T08:15:23-03:00" }
   - { tipo: site, canal: "24/7 Wall St.", url: "https://247wallst.com/investing/2026/12/14/take-two-interactive-slides-7-days-after-openai-launched-an-astra-model-with-native-video-is-ai-coming-for-video-game-makers/", titulo: "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video", data: "2026-12-14T16:11:57-03:00" }
+  - { tipo: site, canal: "Yahoo Finance", url: "https://finance.yahoo.com/quote/TTWO/history/", titulo: "Take-Two Interactive Software (TTWO): historical prices", data: "2026-12-24T15:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Added the December 24 close: the stock is still near its price on the day of the drop." }
 perguntas:
   - { p: "Why did Take-Two stock fall in December?", r: "No cause has been confirmed. Analysis pieces point to a possible long wait for GTA 6 Online and to worries about AI tools." }
   - { p: "When will Take-Two report results with GTA 6?", r: "Trefis expects the December quarter report in February 2027. It will be the first one that includes GTA 6 sales." }
@@ -21,6 +24,10 @@ pt: "acoes-take-two-caem-dezembro-2026"
 ## What happened
 
 The company had no earnings report and made no SEC filing that day. The S&P 500 was down too, but only 1.2%. The stock had already lost 6.1% on December 10.
+
+## Ten days later
+
+The price has barely moved. On December 24, a shortened session on the US market, the stock closed at **$211.25**, according to Yahoo Finance. Its lowest close since the drop was $201.58, on December 16.
 
 ## The reasons being cited
 

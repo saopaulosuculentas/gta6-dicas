@@ -11,9 +11,12 @@ fontes:
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/", titulo: "How To Get The Rare GTA Online Liberty City Plate This Week", data: "2026-12-23T07:31:37-03:00" }
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-online-gta-6-christmas-update/", titulo: "GTA Online's First Post-GTA 6 Christmas Update Has Officially Landed", data: "2026-12-23T14:59:53-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
+  - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
+  - { tipo: site, canal: "GAMINGbible", url: "https://www.gamingbible.com/news/gta-online-red-dead-online-free-christmas-rewards-983894-20261224", titulo: "GTA Online and Red Dead Online are giving away free Christmas gifts, here's how to claim them", data: "2026-12-24T13:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
 historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram o passo a passo do MonstroCiti, os itens grátis da Gun Van, os carros do cassino e da LS Car Meet e os presentes do Red Dead Online." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Entraram o Vapid Clique com a placa rara de Liberty City, a pizza com pagamento 5x, o mata-mata com 3x e o desconto de 40% nas melhorias do Hao." }
 perguntas:
   - { p: "Até quando dá para pegar o MonstroCiti grátis?", r: "Até 6 de janeiro de 2027, no site Southern San Andreas Super Autos, dentro do GTA Online." }
@@ -24,8 +27,19 @@ perguntas:
 
 ## O que pegar de graça
 
-- **Maibatsu MonstroCiti**, um carro para terra, no site Southern San Andreas Super Autos. Vale até 6 de janeiro.
+- **Maibatsu MonstroCiti**, um carro para terra, no site Southern San Andreas Super Autos. Vale até 6 de janeiro. Fora da promoção ele custa GTA$ 1.485.000, segundo o IBTimes UK.
 - **Presentes por entrar no jogo:** 20 foguetes de fogos de artifício, lanches, colete e munição cheios, chapéu de rena marrom, pingente de rena prateado e o conjunto Champagne Pop (jaqueta e calça).
+- **Na Gun Van:** lança-fogos, lança-bola de neve e a arma Candy Cane saem de graça.
+- **Chapéu de rena branco:** só para quem assina a lista de e-mails da Rockstar.
+
+### Como resgatar o MonstroCiti
+
+1. No GTA Online, abra a internet no celular do personagem.
+2. Entre no site **Southern San Andreas Super Autos**.
+3. Ache o Maibatsu MonstroCiti, escolha a cor e compre por GTA$ 0.
+4. Escolha a garagem. Deixe uma vaga livre antes.
+
+Não precisa ter GTA+, avisa a GAMINGbible.
 
 ## Bônus de 23 a 29 de dezembro
 
@@ -42,6 +56,8 @@ O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti também voltaram.
 
 O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant.
 
+O desafio do mata-mata também rende 10 mil de RP. No cassino, o carro do pódio é o **Nagasaki Shinobi**, e o prêmio da LS Car Meet é o **Übermacht SC1**, segundo o IBTimes UK.
+
 ## A placa rara de Liberty City
 
 Quem tem um ferro-velho (Salvage Yard) pode ficar com um **Vapid Clique** que vem com a **placa de Liberty City**, que não aparecia desde o Natal passado. Faça o roubo **The Podium Robbery** até 29 de dezembro e fique com o veículo por GTA$ 20 mil, ou GTA$ 10 mil se você já comprou o escritório de falsificação de documentos.
@@ -51,6 +67,10 @@ O modelo vem do Screen Rant e do calendário do gta.guide. O RockstarINTEL chego
 ## De 30 de dezembro a 6 de janeiro
 
 O desafio muda: complete **10 entregas de pizza** e ganhe mais GTA$ 200 mil.
+
+## Joga Red Dead Online?
+
+Lá também tem presente, lista a GAMINGbible. Entrar entre 22 e 28 de dezembro libera o casaco **Washwood Fur Coat**, e jogar até 4 de janeiro dá uma variante de inverno para o rifle Evans Repeater. É só o visual: a arma você precisa ter.
 
 ## Vale para o GTA 6?
 

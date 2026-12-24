@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T17:00:07-03:00" }
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/", titulo: "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez", data: "2026-12-23T17:38:55-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video", titulo: "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video", data: "2026-12-23T17:40:43-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/24/every-gta-6-reference-in-travis-scotts-new-music-video-with-side-by-side-pictures", titulo: "Every GTA 6 reference in Travis Scott's new music video, with side-by-side pictures", data: "2026-12-24T07:38:29-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T19:33:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
 historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Added two more nods to the game spotted by The Tab, plus the view count from the first day." }
   - { data: "2026-12-23T19:33:00-03:00", nota: "Correction: we had said the game never appears. It does for about two seconds, on a TV, according to RockstarINTEL. We also added the GTA 6 references, the director and the filming location (RockstarINTEL and IGN)." }
   - { data: "2026-12-23T17:12:00-03:00", nota: "The video premiered at 3 p.m. ET on Travis Scott's official channel. We updated the story with what it shows." }
   - { data: "2026-12-23T16:46:00-03:00", nota: "The premiere showed up on Scott's official YouTube channel, set for 3 p.m. ET today." }
@@ -47,9 +49,11 @@ RockstarINTEL spotted several links to the game:
 - A radio voice greets Vice City over shots of supercars and a helicopter.
 - There's even an alligator in a yard.
 
-The site adds that everything was shot in Miami, with Gabriel Moses directing.
+The Tab put the video and the game side by side and found two more: the room where she takes the call looks like the **Starlet Motel** from the start of Chapter 2, and the orange supercar resembles the **Progen Itali GTB**.
 
-The teaser, about 70 seconds long, had already passed 1.5 million likes, according to the BBC, and in it Scott calls Perez "Lu".
+RockstarINTEL adds that everything was shot in Miami, with Gabriel Moses directing.
+
+In less than a day the video passed **3.8 million views** on YouTube (we checked at 1 p.m. ET on December 24). The teaser, about 70 seconds long, had already passed 1.5 million likes, according to the BBC, and in it Scott calls Perez "Lu".
 
 ## Is he playing Jason?
 

@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T17:00:07-03:00" }
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/", titulo: "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez", data: "2026-12-23T17:38:55-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video", titulo: "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video", data: "2026-12-23T17:40:43-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/24/every-gta-6-reference-in-travis-scotts-new-music-video-with-side-by-side-pictures", titulo: "Every GTA 6 reference in Travis Scott's new music video, with side-by-side pictures", data: "2026-12-24T07:38:29-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T19:33:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
 historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram mais duas referências ao jogo, apontadas pelo The Tab, e o número de visualizações do clipe no primeiro dia." }
   - { data: "2026-12-23T19:33:00-03:00", nota: "Correção: o texto dizia que o jogo não aparece. Ele aparece por uns dois segundos, numa TV, segundo o RockstarINTEL. Entraram as referências ao GTA 6, a direção e o local de filmagem (RockstarINTEL e IGN)." }
   - { data: "2026-12-23T17:12:00-03:00", nota: "O clipe estreou às 17h de Brasília no canal oficial do Travis Scott. Texto atualizado com o que aparece no vídeo." }
   - { data: "2026-12-23T16:46:00-03:00", nota: "A estreia apareceu no canal oficial do cantor no YouTube, marcada para as 17h de Brasília de hoje." }
@@ -46,9 +48,11 @@ Para o RockstarINTEL, várias cenas conversam com o jogo:
 - Uma voz de rádio cumprimenta Vice City enquanto passam carros caros e um helicóptero.
 - Tem até um jacaré num quintal.
 
-Ainda segundo o site, tudo foi filmado em Miami, com direção de Gabriel Moses.
+O The Tab comparou o clipe e o jogo lado a lado e achou mais duas: o quarto da ligação lembra o **Starlet Motel**, do começo do capítulo 2, e o supercarro laranja parece o **Progen Itali GTB**.
 
-A prévia de cerca de 70 segundos já passava de 1,5 milhão de curtidas, segundo a BBC, e nela o cantor chama a atriz de "Lu".
+Segundo o RockstarINTEL, tudo foi filmado em Miami, com direção de Gabriel Moses.
+
+Em menos de um dia, o clipe passou de **3,8 milhões de visualizações** no YouTube (conferimos às 15h de 24 de dezembro, em Brasília). A prévia de cerca de 70 segundos já passava de 1,5 milhão de curtidas, segundo a BBC, e nela o cantor chama a atriz de "Lu".
 
 ## Ele faz o papel do Jason?
 

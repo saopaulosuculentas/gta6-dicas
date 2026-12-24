@@ -10,8 +10,11 @@ fontes:
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-snow-vice-city-january-miami-anniversary-1840634", titulo: "GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History", data: "2026-12-23T11:29:38-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/", titulo: "GTA 6 snow weather found in game files as modder reveals what it looks like", data: "2026-12-07T08:13:21-03:00" }
   - { tipo: site, canal: "National Weather Service", url: "https://www.weather.gov/media/mfl/news/SnowSouthFlorida45th.pdf", titulo: "45th Anniversary of Snow in South Florida", data: "2022-01-19T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6", data: "2026-12-24T09:05:38-03:00" }
 publicado_em: "2026-12-23T19:33:00-03:00"
-atualizado_em: "2026-12-23T19:33:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "No snow in Leonida this Christmas, according to GamesRadar+. Added what the game does have for the holidays." }
 perguntas:
   - { p: "Will it snow in GTA 6 on Christmas?", r: "Rockstar hasn't announced it. This year's holiday snow belongs to GTA Online, in Los Santos, through January 6." }
   - { p: "Are the clips of snow in Vice City real?", r: "They come from a modified version of the game. Snow isn't available in the regular PS5 and Xbox release." }
@@ -41,6 +44,6 @@ The modder expects snow to arrive with GTA 6's online mode, but that is his own 
 ## What's official
 
 - Holiday snow this year: **GTA Online** only, through January 6. See [the event's gifts and bonuses](../gta-online-christmas-2026-snow-free-car/).
-- GTA 6: nothing announced. What it does have is a decorated house that stays up all year. See [where to find the Christmas House](../../tip/gta-6-christmas-event-snow-christmas-house/).
+- GTA 6: nothing announced. GamesRadar+ wrote on December 24 that Leonida **won't be seeing any snow** this Christmas. What the game does have is a decorated house that stays up all year, with a festive poodle and a speedboat covered in lights outside. See [where to find the Christmas House](../../tip/gta-6-christmas-event-snow-christmas-house/).
 
 If January 19 comes and goes without a flake, we'll say so here.

@@ -9,8 +9,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-f7d6", titulo: "GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Time", data: "2026-12-22T23:35:02-03:00" }
   - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/", titulo: "GTA 6 Barely Made The Top 10 Best-Selling Games Of The Year In Japan", data: "2026-12-23T10:07:19-03:00" }
   - { tipo: site, canal: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review", titulo: "GamesIndustry.biz presents... the Year In Numbers 2026", data: "2026-12-22T06:00:00-03:00" }
+  - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/famitsu-industry-poll-ocarina-of-time-gta-6/", titulo: "Japan's game makers put Ocarina of Time above GTA 6 in 2026", data: "2026-12-23T15:19:07-03:00" }
+  - { tipo: site, canal: "HobbyConsolas", url: "https://www.hobbyconsolas.com/videojuegos/los-grandes-representantes-videojuego-japon-eligen-sus-juegos-ano-con-gta-6-zelda-ocarina-of-time-remake-como-claros-favoritos_7077514_0.html", titulo: "Los grandes representantes del videojuego en Japón eligen sus juegos del año", data: "2026-12-24T14:30:00-03:00" }
 publicado_em: "2026-12-23T16:30:00-03:00"
-atualizado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Sumamos quién votó qué, según HobbyConsolas, y cómo reparte los puntos Famitsu, según GGRecon." }
 perguntas:
   - { p: "¿Qué juego ganó la votación de Famitsu en 2026?", r: "El remake de The Legend of Zelda: Ocarina of Time para Switch 2. GTA 6 quedó segundo, según GTA BOOM." }
   - { p: "¿GTA 6 vendió poco en Japón?", r: "Los datos no dicen eso. Fue octavo del año en copias físicas con menos de tres semanas de ventas contadas, y las descargas no se incluyen." }
@@ -29,7 +33,16 @@ Famitsu consultó a 186 creadores de juegos y famosos aficionados, entre ellos a
 4. Pokémon Pokopia
 5. Onimusha: Way of the Sword
 
-Las respuestas completas salen en la Weekly Famitsu que se vende desde el 24 de diciembre. En The Game Awards pasó lo contrario: [GTA 6 fue el Juego del Año](../gta-6-juego-del-ano-game-awards-2026/), por delante de Zelda.
+Cada voto da puntos según el puesto, explica GGRecon. Las respuestas completas están en la Weekly Famitsu que salió el 24 de diciembre. En The Game Awards pasó lo contrario: [GTA 6 fue el Juego del Año](../gta-6-juego-del-ano-game-awards-2026/), por delante de Zelda.
+
+## Quién eligió qué
+
+HobbyConsolas publicó este jueves 24 una selección de las listas individuales, que un usuario de Bluesky reunió con las respuestas de cerca de cien desarrolladores:
+
+- GTA 6 aparece en listas de gente de **Capcom, Sega, Square Enix, Koei Tecmo, Cygames y Level-5**.
+- Hironobu Sakaguchi, creador de Final Fantasy, y Katsura Hashino, de Metaphor: ReFantazio, pusieron primero a **Zelda**.
+- Yoshinori Kitase, productor de Final Fantasy VII Remake, eligió una parte de GTA 6: el minijuego **Street Trash III Dezombifier**.
+- Yoko Taro, director de NieR, se quedó con **Tetris**.
 
 ## Las ventas
 

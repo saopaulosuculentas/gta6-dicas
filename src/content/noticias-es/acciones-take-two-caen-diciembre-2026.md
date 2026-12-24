@@ -8,8 +8,11 @@ assunto: take-two
 fontes:
   - { tipo: site, canal: "Trefis", url: "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15", titulo: "Why Did Take-Two Stock Fall So Hard On Monday?", data: "2026-12-15T08:15:23-03:00" }
   - { tipo: site, canal: "24/7 Wall St.", url: "https://247wallst.com/investing/2026/12/14/take-two-interactive-slides-7-days-after-openai-launched-an-astra-model-with-native-video-is-ai-coming-for-video-game-makers/", titulo: "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video", data: "2026-12-14T16:11:57-03:00" }
+  - { tipo: site, canal: "Yahoo Finance", url: "https://finance.yahoo.com/quote/TTWO/history/", titulo: "Take-Two Interactive Software (TTWO): historical prices", data: "2026-12-24T15:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Sumamos el cierre del 24 de diciembre: la acción sigue cerca del precio del día de la caída." }
 perguntas:
   - { p: "¿Por qué cayeron las acciones de Take-Two en diciembre?", r: "No hay una causa confirmada. Los análisis citan la posible demora de GTA 6 Online y el temor por las herramientas de inteligencia artificial." }
   - { p: "¿Cuándo presenta Take-Two los resultados con GTA 6?", r: "Trefis espera el informe del trimestre de diciembre para febrero de 2027. Será el primero con las ventas de GTA 6." }
@@ -21,6 +24,10 @@ pt: "acoes-take-two-caem-dezembro-2026"
 ## Qué pasó
 
 Ese día la empresa no presentó resultados ni comunicados al regulador estadounidense (SEC). El índice S&P 500 también bajó, pero mucho menos: 1,2%. El 10 de diciembre la acción ya había perdido 6,1%.
+
+## ¿Y diez días después?
+
+El precio quedó casi igual. El 24 de diciembre, con la bolsa de Estados Unidos abierta solo media jornada, la acción cerró a **US$ 211,25**, según Yahoo Finance. Su cierre más bajo desde la caída fue el del día 16, a US$ 201,58.
 
 ## Los motivos que se citan
 

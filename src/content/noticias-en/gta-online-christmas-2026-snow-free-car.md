@@ -11,9 +11,12 @@ fontes:
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/", titulo: "How To Get The Rare GTA Online Liberty City Plate This Week", data: "2026-12-23T07:31:37-03:00" }
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-online-gta-6-christmas-update/", titulo: "GTA Online's First Post-GTA 6 Christmas Update Has Officially Landed", data: "2026-12-23T14:59:53-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
+  - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
+  - { tipo: site, canal: "GAMINGbible", url: "https://www.gamingbible.com/news/gta-online-red-dead-online-free-christmas-rewards-983894-20261224", titulo: "GTA Online and Red Dead Online are giving away free Christmas gifts, here's how to claim them", data: "2026-12-24T13:00:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
 historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Added the Vapid Clique with the rare Liberty City plate, 5x pizza deliveries, 3x Snowball Deathmatch and 40% off Hao's upgrades." }
 perguntas:
   - { p: "How long is the free MonstroCiti available?", r: "Through January 6, 2027, from the Southern San Andreas Super Autos site inside GTA Online." }
@@ -25,8 +28,19 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 
 ## Free stuff to grab
 
-- **Maibatsu MonstroCiti**, an off-roader, from the Southern San Andreas Super Autos site. Available through January 6.
+- **Maibatsu MonstroCiti**, an off-roader, from the Southern San Andreas Super Autos site. Available through January 6. It normally costs GTA$1,485,000, IBTimes UK notes.
 - **Login gifts:** 20 firework rockets, full snacks, armor and ammo, a brown reindeer hat, a silver reindeer pendant, and the Champagne Pop jacket and pants.
+- **At the Gun Van:** the Firework Launcher, Snowball Launcher and Candy Cane are free.
+- **White reindeer hat:** only for subscribers to Rockstar's mailing list.
+
+### How to claim the MonstroCiti
+
+1. In GTA Online, open the internet browser on your character's phone.
+2. Go to **Southern San Andreas Super Autos**.
+3. Find the Maibatsu MonstroCiti, pick a color and buy it for GTA$0.
+4. Choose a garage. Make sure you have a free space first.
+
+You don't need GTA+, GAMINGbible says.
 
 ## Bonuses for December 23 to 29
 
@@ -43,6 +57,8 @@ The Gooch, the Weazel Plaza Shootout and Yeti Hunt are back as well.
 
 The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant.
 
+The deathmatch challenge also pays 10,000 RP. The casino podium car is the **Nagasaki Shinobi**, and the LS Car Meet prize ride is the **Übermacht SC1**, per IBTimes UK.
+
 ## The rare Liberty City plate
 
 If you own a Salvage Yard, you can get a **Vapid Clique** with a **Liberty City license plate**, last available a year ago. Complete **The Podium Robbery** by December 29 and keep the vehicle for GTA$20,000, or GTA$10,000 if you own the Document Forgery office.
@@ -52,6 +68,10 @@ Screen Rant and gta.guide's event calendar both name the Clique. RockstarINTEL l
 ## December 30 to January 6
 
 The weekly challenge changes. Complete **10 Pizza Deliveries** and you get another GTA$200,000.
+
+## Playing Red Dead Online?
+
+There are gifts there too, listed by GAMINGbible. Log in between December 22 and 28 for the **Washwood Fur Coat**, and play by January 4 for a winter variant of the Evans Repeater. The variant is just the look, so you need to own the rifle.
 
 ## Does any of this apply to GTA 6?
 

@@ -10,8 +10,11 @@ fontes:
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-snow-vice-city-january-miami-anniversary-1840634", titulo: "GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History", data: "2026-12-23T11:29:38-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/", titulo: "GTA 6 snow weather found in game files as modder reveals what it looks like", data: "2026-12-07T08:13:21-03:00" }
   - { tipo: site, canal: "National Weather Service", url: "https://www.weather.gov/media/mfl/news/SnowSouthFlorida45th.pdf", titulo: "45th Anniversary of Snow in South Florida", data: "2022-01-19T12:00:00-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6", data: "2026-12-24T09:05:38-03:00" }
 publicado_em: "2026-12-23T19:33:00-03:00"
-atualizado_em: "2026-12-23T19:33:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "Navidad sin nieve en Leonida, según GamesRadar+. Sumamos lo navideño que sí tiene el juego." }
 perguntas:
   - { p: "¿Va a nevar en GTA 6 en Navidad?", r: "Rockstar no lo anunció. La nieve de este fin de año es de GTA Online, en Los Santos, hasta el 6 de enero." }
   - { p: "¿Son reales los videos con nieve en Vice City?", r: "Salen de una versión modificada del juego. En el GTA 6 normal de PS5 y Xbox la nieve no está disponible." }
@@ -41,6 +44,6 @@ El modder cree que la nieve llegará con el modo en línea de GTA 6, pero es una
 ## Lo oficial
 
 - Nieve este fin de año: solo en **GTA Online**, hasta el 6 de enero. Mira [los regalos y bonos del evento](../gta-online-navidad-2026-nieve-auto-gratis/).
-- En GTA 6: nada anunciado. Lo que sí hay es una casa decorada que está todo el año. Mira [dónde queda la casa navideña](../../guia/gta-6-navidad-nieve-evento/).
+- En GTA 6: nada anunciado. GamesRadar+ escribió el 24 de diciembre que Leonida **no verá nieve** esta Navidad. Lo que sí hay es una casa decorada que está todo el año, con un caniche festivo y una lancha llena de luces afuera. Mira [dónde queda la casa navideña](../../guia/gta-6-navidad-nieve-evento/).
 
 Si llega el 19 de enero y no pasa nada, lo contamos aquí.

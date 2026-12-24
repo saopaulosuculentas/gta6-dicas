@@ -10,11 +10,14 @@ fontes:
   - { tipo: site, canal: "ACEP (carta em PDF)", url: "https://www.acep.org/siteassets/new-pdfs/gta-vi.pdf", titulo: "Carta da ACEP a Sam Houser, da Rockstar Games", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "Chicago Sun-Times", url: "https://chicago.suntimes.com/other-views/2026/12/09/grand-theft-auto-virtual-hospital-mass-shooting-gun-violence-nicholas-cozzi", titulo: "Grand Theft Auto VI's virtual hospital violence is no laughing matter", data: "2026-12-09T09:00:00-03:00" }
   - { tipo: site, canal: "WBEZ Chicago", url: "https://www.wbez.org/in-the-loop/2026/12/15/a-grand-theft-auto-vi-simulation-of-a-hospital-shooting-isnt-just-a-game-for-healthcare-workers", titulo: "A Grand Theft Auto VI simulation of a hospital shooting isn't just a game for healthcare workers", data: "2026-12-15T17:02:46-03:00" }
+  - { tipo: site, canal: "FOX 13 Tampa Bay", url: "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence", titulo: "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence", data: "2026-12-24T00:39:17-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-23T13:30:00-03:00"
+atualizado_em: "2026-12-24T15:10:00-03:00"
+historico:
+  - { data: "2026-12-24T15:10:00-03:00", nota: "A FOX 13 procurou a Rockstar e não teve resposta. Seguimos sem posição pública da empresa." }
 perguntas:
   - { p: "Os médicos querem proibir o GTA 6?", r: "Não. A carta da ACEP diz que o assunto não é a violência nos games em geral. O pedido é só sobre hospitais e profissionais de saúde." }
-  - { p: "A Rockstar vai mudar os hospitais do GTA 6?", r: "Não há nada anunciado. Até 23 de dezembro, não encontramos resposta pública da Rockstar à carta." }
+  - { p: "A Rockstar vai mudar os hospitais do GTA 6?", r: "Não há nada anunciado. Até 24 de dezembro, não encontramos resposta pública da Rockstar à carta." }
 ---
 
 **A associação de médicos de emergência dos Estados Unidos, a ACEP, pediu à Rockstar que retire do GTA 6 as cenas de violência em hospitais.** A carta tem data de 15 de dezembro, é endereçada a Sam Houser, presidente do estúdio, e está publicada no site da entidade, que diz representar 38 mil membros.
@@ -39,6 +42,6 @@ Cozzi deixou claro que não culpa o videogame nem quer proibi-lo. A dúvida dele
 
 ## O que muda para quem joga
 
-Por enquanto, **nada**. Não achamos resposta pública da Rockstar até 23 de dezembro, e a última atualização do jogo é de 8 de dezembro, antes da carta. É um pedido, sem força de lei.
+Por enquanto, **nada**. A emissora americana FOX 13 procurou a Rockstar e diz que a empresa ainda **não respondeu**, nem à carta nem ao pedido de comentário. A matéria é da madrugada de 24 de dezembro, no horário de Brasília. A última atualização do jogo é de 8 de dezembro, antes da carta. É um pedido, sem força de lei.
 
 O caso é diferente do que aconteceu em outros países, onde a decisão veio de órgãos do governo: veja [a proibição do GTA 6 no Irã](../gta-6-proibido-no-ira/).
