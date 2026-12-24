@@ -23,9 +23,12 @@ fontes:
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "29:30", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-buy-bikini/", titulo: "Where to Buy a Bikini in GTA 6 (De'Luge Swimwear in Ocean Beach)", data: "2026-11-26T10:21:32-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou onde comprar roupa de banho: De'Luge Swimwear, em Ocean Beach (All Things How, uma fonte só), e uma loja vizinha da Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Nome da loja de eletrônicos corrigido: na tela é Zekes Gadgets. Entraram os links das lojas de sapato e do fone." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: onde fica a máscara no Chuck's Tackle & Shot e como subir no rosto." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Publicada como confirmada: aba Estilo do índice (GamesRadar+), dicas de roupa e espelho do Kotaku, lojas 24 horas (Kotaku), bandana na Ammu-Nation (Arekkz Gaming e Game Rant). A loja só de máscaras segue sem confirmação." }
@@ -78,6 +81,18 @@ Segundo o PC Gamer, a primeira máscara fica no **Chuck's Tackle & Shot**, perto
 - **Roubar loja de roupa.** O MrBossFTW lembra que, ao assaltar uma loja de roupa, dá para levar uma roupa temporária. Ela some quando você troca.
 
 Roupa também ajuda na fuga. O Thalera, com a polícia atrás, entrou numa loja de roupa e colocou boné e óculos pelo menu de itens (segurando L1), e o jogo marcou a aparência como neutralizada. Veja [como fugir da polícia](../como-fugir-da-policia-gta-6/).
+
+### Roupa de banho: biquíni, maiô e sunga
+
+A loja certa é a **De'Luge Swimwear**, em **Ocean Beach**, Vice City. No mapa, ela fica em **Estilo > Souvenir & Swimwear**.
+
+- **Para a Lucia:** suba a escada. Biquínis, maiôs e saídas de praia ficam no andar de cima. A parte de cima e a de baixo são **vendidas separadas**.
+- **Para o Jason:** o térreo tem shorts e chapéus. O short de banho mesmo, o **Classic Swim Shorts**, é vendido na **Nola**, por **US$ 386**.
+- **Preço:** cada parte de cima custa de **US$ 180 a US$ 283**.
+
+Essas informações vêm só do All Things How. Confira o preço na loja.
+
+O Arekkz Gaming também achou biquíni numa loja de roupa ali perto, vizinha da Ferruccio Tucci.
 
 ## Corte de cabelo, barba e maquiagem
 

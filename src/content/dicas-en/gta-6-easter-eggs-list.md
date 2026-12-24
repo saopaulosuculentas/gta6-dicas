@@ -99,6 +99,8 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Michael's ringtone.** On your phone, go to settings, ringtones, and pick "Wind Chimes". It's Michael's ringtone from GTA 5. Confirmed: T5G and ZacCoxTV.
 - **Fabien, the yoga instructor.** A magazine in Jason's backyard features Fabien from GTA 5, a little older. Unverified: ZacCoxTV.
 - **Floyd and Debra.** In a car with on-demand radio, a true crime podcast says Wade was arrested for the deaths of his cousins in Los Santos, a crime that was Trevor's in GTA 5. Unverified: ZacCoxTV.
+- **Fatal Incursion.** The clown band Wade loved in GTA 5 has a memorial in Key Lento and a jet on the sea floor. Confirmed: AlibiGator, MrDalekJD and others. See [where they are](../gta-6-fatal-incursion-memorial-jet/).
+- **Fountain of Youth.** In Capri, a fountain boosts health, stamina and focus for a while, and a hatch opens late at night. Confirmed: GTA BOOM and SPACE4GAMES. See [the Fountain of Youth](../gta-6-fountain-of-youth-capri/).
 - **Los Santos souvenirs.** A trailer in Grassrivers has Grand Senora Desert and Grapeseed postcards and a newspaper with GTA 5's alien headline. Unverified: ZacCoxTV.
 
 ## References to other GTA games

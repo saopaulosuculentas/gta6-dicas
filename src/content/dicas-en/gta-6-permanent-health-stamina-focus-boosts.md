@@ -143,3 +143,5 @@ According to MrDalekJD, some rednecks run a shooting range near **Port Gellhorn*
 - [GTA 6 easter eggs list](../gta-6-easter-eggs-list/)
 - [Strangers & Freaks missions](../gta-6-strangers-and-freaks/)
 - [How to increase Focus in GTA 6](../gta-6-how-to-increase-focus/)
+
+- [Capri Fountain of Youth](../gta-6-fountain-of-youth-capri/), a temporary boost to all three

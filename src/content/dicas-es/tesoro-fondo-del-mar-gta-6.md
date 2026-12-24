@@ -47,7 +47,7 @@ Para buscar tesoros en el fondo del mar en GTA 6, haz la misión **Island Dreams
 | Bajar | R1 | RB |
 | Subir a la superficie | X | A |
 
-Garrett Lindsay lo mostró en PS5. Los de Xbox son los botones equivalentes, sin video que los confirme. El **oxígeno** está arriba a la izquierda: míralo antes de entrar al barco. El equipo trae **linterna**.
+Garrett Lindsay lo mostró en PS5. Los de Xbox son los botones equivalentes, sin video que los confirme. El **oxígeno** está arriba a la izquierda: míralo antes de entrar al barco. El equipo trae **linterna**. Si perdiste el barco de Jason, mira [dónde encontrar equipo de buceo](../equipo-de-buceo-gta-6-donde-encontrar/).
 
 ## Cómo usar el detector
 

@@ -32,7 +32,7 @@ As posições são do Gfinity e do PowerPyx, menos a do Kraken, que é do All Th
 ## Antes de mergulhar
 
 - Termine **Island Dreams**, a primeira missão do Kenton, no **capítulo 1**. Ela libera o equipamento de mergulho e o detector de metais.
-- Pegue um cilindro cheio no **barco do Kenton**.
+- Pegue um cilindro cheio no **barco do Kenton**. Há outros em [onde achar equipamento de mergulho](../equipamento-de-mergulho-gta-6-onde-achar/).
 - De jet ski você chega mais rápido. Solte a âncora antes de mergulhar.
 - Procure as **boias**: muitos pontos ficam bem embaixo de uma, como a Josie mostra.
 - Cuidado com **tubarão** no mar fundo.

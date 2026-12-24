@@ -137,3 +137,5 @@ RageGamingVideos muestra los premios por sacar **oro en todos los retos**:
 Cerca de **Port Gellhorn** hay un puesto de tiro. Dale a los blancos fijos y te apuestan **$250** a quién mata más iguanas. Si ganas, sube el foco máximo. Lo mostró MrDalekJD, y Shacknews lo ubica **al este de Port Gellhorn**.
 
 ¿Prefieres algo más tranquilo al principio? Haz los favores de Shirley en [la casa de Jason](../casa-de-jason-que-hacer-gta-6/): el primero también da foco permanente. Aquí tienes [todas las formas de aumentar el foco](../como-aumentar-el-foco-gta-6/). Los demás secretos están en la [lista de easter eggs](../easter-eggs-gta-6-lista/).
+
+¿Buscas algo temporal? La [fuente de la juventud de Capri](../fuente-de-la-juventud-capri-gta-6/) sube los tres por un rato.

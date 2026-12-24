@@ -76,3 +76,5 @@ Por isso, vale vender a carga logo num [receptador](../onde-vender-itens-roubado
 ## Só funciona com carro registrado
 
 Pelo GamesRadar+, o Scooter Bros recupera o **carro próprio** perdido, apreendido ou destruído, sempre cobrando. Um carro **não registrado** que é destruído some para sempre, junto com o porta-malas. Para registrar, leve o carro a uma **Pay 'n' Spray** e pague a taxa, que muda conforme o modelo. Carros com rastreador só podem ser registrados mais à frente na história.
+
+Os pátios ficam perto de delegacias. Veja [onde fica cada uma](../delegacias-gta-6-onde-ficam-da-para-entrar/).

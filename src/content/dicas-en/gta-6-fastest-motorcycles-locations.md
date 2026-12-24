@@ -90,3 +90,5 @@ Take a sports bike to **Two Wheel Fury Motorsports**, in the south of Vice City.
 Those numbers come from TheGigaDad's builds, which also swapped the tires.
 
 A bike squeezes through traffic, but it carries less than a car. If you need room for bags, see the [best cars in GTA 6](../gta-6-best-cars/).
+
+Before you hit the gas, see [how to put on a helmet](../gta-6-motorcycle-helmet-how-to-wear/).

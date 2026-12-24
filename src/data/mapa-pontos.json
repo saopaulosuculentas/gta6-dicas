@@ -2184,6 +2184,36 @@
    "status": "confirmado"
   },
   {
+   "id": "fonte-da-juventude",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Fonte da juventude",
+    "en": "Fountain of Youth",
+    "es": "Fuente de la juventud"
+   },
+   "resumo": {
+    "pt": "Coreto num parque pequeno; enche vida, fôlego e foco por um tempo.",
+    "en": "A gazebo in a small park; boosts health, stamina and focus for a while.",
+    "es": "Quiosco en un parque pequeño; sube vida, resistencia y foco por un rato."
+   },
+   "bairro": "Capri",
+   "condado": "Mariana County",
+   "x": 712,
+   "y": 1979,
+   "aprox": false,
+   "dica": {
+    "pt": "fonte-da-juventude-capri-gta-6",
+    "en": "gta-6-fountain-of-youth-capri",
+    "es": "fuente-de-la-juventud-capri-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Fonte da juventude no GTA 6: onde fica em Capri e o que ela faz",
+    "en": "GTA 6 Fountain of Youth: Capri location and what it does",
+    "es": "Fuente de la juventud en GTA 6: dónde está en Capri y qué hace"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "gato-preto-e-cemiterio-de-bichos",
    "categoria": "easter-egg",
    "titulo": {
@@ -2240,6 +2270,36 @@
     "pt": "Kraken no GTA 6: onde ficam as 3 esculturas no fundo do mar (e o helicóptero afundado)",
     "en": "GTA 6 Kraken Locations: Where to Find All 3 Underwater Krakens (and the Sunken Helicopter)",
     "es": "Kraken en GTA 6: dónde están las 3 esculturas del fondo del mar (y el helicóptero hundido)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "jato-da-fatal-incursion",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Jato da Fatal Incursion",
+    "en": "Fatal Incursion jet",
+    "es": "Jet de Fatal Incursion"
+   },
+   "resumo": {
+    "pt": "No fundo do mar, a leste de uma ilha fina. Tem um meteorito dentro.",
+    "en": "On the sea floor, east of a thin island. There is a meteorite inside.",
+    "es": "En el fondo del mar, al este de una isla delgada. Hay un meteorito adentro."
+   },
+   "bairro": "Abismo Key",
+   "condado": "Mariana County",
+   "x": 1356,
+   "y": 3415,
+   "aprox": false,
+   "dica": {
+    "pt": "fatal-incursion-memorial-jato-gta-6",
+    "en": "gta-6-fatal-incursion-memorial-jet",
+    "es": "fatal-incursion-monumento-jet-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Fatal Incursion no GTA 6: onde ficam o memorial da banda e o jato no fundo do mar",
+    "en": "GTA 6 Fatal Incursion easter egg: memorial and sunken jet locations",
+    "es": "Fatal Incursion en GTA 6: dónde están el monumento y el jet hundido de la banda"
    },
    "status": "confirmado"
   },
@@ -2480,6 +2540,36 @@
     "pt": "Hotel assombrado no GTA 6: onde fica o Marbelle Hotel e como abrir o cofre",
     "en": "GTA 6 Haunted Hotel: Marbelle Hotel Location and Safe Code (Silent Hill Easter Egg)",
     "es": "Hotel embrujado de GTA 6: dónde está el Marbelle Hotel y el código de su caja fuerte"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "memorial-da-fatal-incursion",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Memorial da Fatal Incursion",
+    "en": "Fatal Incursion memorial",
+    "es": "Monumento de Fatal Incursion"
+   },
+   "resumo": {
+    "pt": "Cabeças de palhaço de metal no parque da ponta sudoeste.",
+    "en": "Metal clown heads in the park at the southwest tip.",
+    "es": "Cabezas de payaso de metal en el parque de la punta suroeste."
+   },
+   "bairro": "Key Lento",
+   "condado": "Mariana County",
+   "x": 1343,
+   "y": 3220,
+   "aprox": false,
+   "dica": {
+    "pt": "fatal-incursion-memorial-jato-gta-6",
+    "en": "gta-6-fatal-incursion-memorial-jet",
+    "es": "fatal-incursion-monumento-jet-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Fatal Incursion no GTA 6: onde ficam o memorial da banda e o jato no fundo do mar",
+    "en": "GTA 6 Fatal Incursion easter egg: memorial and sunken jet locations",
+    "es": "Fatal Incursion en GTA 6: dónde están el monumento y el jet hundido de la banda"
    },
    "status": "confirmado"
   },
@@ -3320,6 +3410,66 @@
     "pt": "Senhas dos cofres das operações ilegais do GTA 6: Janjak 4444, Nova Auto 7777 e mais",
     "en": "GTA 6 Illegal Operations Safe Codes: Janjak's Garage 4444, Nova Auto 7777 and More",
     "es": "Códigos de caja fuerte de las operaciones ilegales de GTA 6: Janjak 4444, Nova Auto 7777 y más"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "delegacia-de-hamlet",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Delegacia de Hamlet",
+    "en": "Hamlet police station",
+    "es": "Comisaría de Hamlet"
+   },
+   "resumo": {
+    "pt": "Dá para entrar; tem sala de provas com cofre.",
+    "en": "You can go inside; there is an evidence room with a safe.",
+    "es": "Se puede entrar; tiene sala de evidencias con caja fuerte."
+   },
+   "bairro": "Hamlet",
+   "condado": "Vice-Dale County",
+   "x": 1475,
+   "y": 2609,
+   "aprox": false,
+   "dica": {
+    "pt": "delegacias-gta-6-onde-ficam-da-para-entrar",
+    "en": "gta-6-police-station-locations-enter",
+    "es": "comisarias-gta-6-ubicaciones-se-puede-entrar"
+   },
+   "dica_titulo": {
+    "pt": "Delegacias do GTA 6: onde ficam todas e em quais dá para entrar",
+    "en": "GTA 6 police stations: every location and which ones you can enter",
+    "es": "Comisarías de GTA 6: dónde están todas y en cuáles se puede entrar"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "delegacia-de-vice-city",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Delegacia de Vice City",
+    "en": "Vice City police station",
+    "es": "Comisaría de Vice City"
+   },
+   "resumo": {
+    "pt": "Dá para entrar; o elevador leva aos helicópteros no terraço.",
+    "en": "You can go inside; the elevator leads to helicopters on the roof.",
+    "es": "Se puede entrar; el ascensor lleva a los helicópteros de la azotea."
+   },
+   "bairro": "Tequesta",
+   "condado": "Vice-Dale County",
+   "x": 1727,
+   "y": 2224,
+   "aprox": false,
+   "dica": {
+    "pt": "delegacias-gta-6-onde-ficam-da-para-entrar",
+    "en": "gta-6-police-station-locations-enter",
+    "es": "comisarias-gta-6-ubicaciones-se-puede-entrar"
+   },
+   "dica_titulo": {
+    "pt": "Delegacias do GTA 6: onde ficam todas e em quais dá para entrar",
+    "en": "GTA 6 police stations: every location and which ones you can enter",
+    "es": "Comisarías de GTA 6: dónde están todas y en cuáles se puede entrar"
    },
    "status": "confirmado"
   },
@@ -6593,6 +6743,36 @@
    "status": "confirmado"
   },
   {
+   "id": "estadio-de-tenis-courtland-park",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Estádio de tênis (Courtland Park)",
+    "en": "Tennis stadium (Courtland Park)",
+    "es": "Estadio de tenis (Courtland Park)"
+   },
+   "resumo": {
+    "pt": "Ponto turístico do WAiNK, na frente do Oceanarium.",
+    "en": "A WAiNK landmark, across from the Oceanarium.",
+    "es": "Lugar emblemático de WAiNK, frente al Oceanarium."
+   },
+   "bairro": "Catalan Key",
+   "condado": "Vice-Dale County",
+   "x": 1908,
+   "y": 2306,
+   "aprox": false,
+   "dica": {
+    "pt": "curiosidades-pontos-turisticos-waink-gta-6",
+    "en": "gta-6-waink-curiosities-landmarks",
+    "es": "curiosidades-lugares-emblematicos-waink-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Curiosidades e pontos turísticos do WAiNK no GTA 6: onde escanear",
+    "en": "GTA 6 WAiNK Curiosities and Landmarks: Where to Scan Them",
+    "es": "Curiosidades y lugares emblemáticos de WAiNK en GTA 6: dónde escanear"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "fliperama-bargain-world",
    "categoria": "atividade",
    "titulo": {
@@ -8057,6 +8237,186 @@
     "pt": "Cartas colecionáveis do GTA 6: onde achar e quanto valem",
     "en": "GTA 6 Collectible Cards: Locations and How Much They Sell For",
     "es": "Cartas coleccionables de GTA 6: dónde están y cuánto valen"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-park-n-glow-salton",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido Park N Glow (Salton)",
+    "en": "Park N Glow car wash (Salton)",
+    "es": "Lavado de autos Park N Glow (Salton)"
+   },
+   "resumo": {
+    "pt": "A oeste do posto Xero. Lavar custa US$ 10.",
+    "en": "West of the Xero station. A wash costs $10.",
+    "es": "Al oeste de la gasolinera Xero. Lavar cuesta $10."
+   },
+   "bairro": "Salton",
+   "condado": "Vice-Dale County",
+   "x": 1631,
+   "y": 1981,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-ron-balsero",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido RON (Balsero)",
+    "en": "RON car wash (Balsero)",
+    "es": "Lavado de autos RON (Balsero)"
+   },
+   "resumo": {
+    "pt": "Ao lado do posto RON. Lavar custa US$ 10.",
+    "en": "Next to the RON station. A wash costs $10.",
+    "es": "Junto a la gasolinera RON. Lavar cuesta $10."
+   },
+   "bairro": "Balsero",
+   "condado": "Vice-Dale County",
+   "x": 1585,
+   "y": 1757,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-ron-bayside",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido RON (Bayside)",
+    "en": "RON car wash (Bayside)",
+    "es": "Lavado de autos RON (Bayside)"
+   },
+   "resumo": {
+    "pt": "Atrás do posto RON. Lavar custa US$ 10.",
+    "en": "Behind the RON station. A wash costs $10.",
+    "es": "Detrás de la gasolinera RON. Lavar cuesta $10."
+   },
+   "bairro": "Bayside",
+   "condado": "Vice-Dale County",
+   "x": 1944,
+   "y": 1613,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-ron-salton",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido RON (Salton)",
+    "en": "RON car wash (Salton)",
+    "es": "Lavado de autos RON (Salton)"
+   },
+   "resumo": {
+    "pt": "Ao lado do posto RON. Lavar custa US$ 10.",
+    "en": "Next to the RON station. A wash costs $10.",
+    "es": "Junto a la gasolinera RON. Lavar cuesta $10."
+   },
+   "bairro": "Salton",
+   "condado": "Vice-Dale County",
+   "x": 1593,
+   "y": 1930,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-xero-la-perle",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido Xero (La Perle)",
+    "en": "Xero car wash (La Perle)",
+    "es": "Lavado de autos Xero (La Perle)"
+   },
+   "resumo": {
+    "pt": "Dentro da curva da rodovia. Lavar custa US$ 10.",
+    "en": "Inside the highway loop. A wash costs $10.",
+    "es": "Dentro de la curva de la autopista. Lavar cuesta $10."
+   },
+   "bairro": "La Perle",
+   "condado": "Vice-Dale County",
+   "x": 1846,
+   "y": 1622,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "lava-rapido-xero-southside",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Lava-rápido Xero (Southside)",
+    "en": "Xero car wash (Southside)",
+    "es": "Lavado de autos Xero (Southside)"
+   },
+   "resumo": {
+    "pt": "Ao lado do posto Xero. Lavar custa US$ 10.",
+    "en": "Next to the Xero station. A wash costs $10.",
+    "es": "Junto a la gasolinera Xero. Lavar cuesta $10."
+   },
+   "bairro": "Southside",
+   "condado": "Vice-Dale County",
+   "x": 1645,
+   "y": 2359,
+   "aprox": false,
+   "dica": {
+    "pt": "lava-rapido-gta-6-como-lavar-carro",
+    "en": "gta-6-car-wash-locations-how-to-wash-car",
+    "es": "lavado-de-autos-gta-6-ubicaciones-como-lavar"
+   },
+   "dica_titulo": {
+    "pt": "Lava-rápido no GTA 6: onde ficam todos e como lavar o carro",
+    "en": "GTA 6 car wash locations and how to wash your car",
+    "es": "Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto"
    },
    "status": "confirmado"
   },

@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ&t=1126s", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "18:46", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/", titulo: "GTA 6 Hyde Island Kidnapping Easter Egg", data: "2026-11-23" }
+  - { tipo: youtube, canal: "AhrensburgAlex", url: "https://www.youtube.com/watch?v=ClmzpH-pJlI", titulo: "So überlebt ihr das GEHEIME SAW EASTER EGG in GTA 6! (+25.000 $ & legendäre Sniper)", minuto: "0:11", data: "2026-12-23T15:26:48-03:00" }
 descoberto_em: "2026-12-07T19:42:00-03:00"
-atualizado_em: "2026-12-07T19:42:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "La mujer del sofá también aparece en Watson Bay y al oeste de North Mariana County, de noche (AhrensburgAlex, una sola fuente)." }
   - { data: "2026-12-07T19:42:00-03:00", nota: "Publicado como confirmado: Arekkz Gaming lo jugó en video y PowerPyx describe la misma isla, el mismo cazador y el mismo rifle. El reparto del dinero cambia entre los dos, así que la página da el total." }
 perguntas:
   - { p: "¿Cómo se activa el easter egg de Hyde Island en GTA 6?", r: "Toma un bote en el pequeño muelle al sur de Hyde Island, en el extremo norte de Lummox, cruza a la isla y corre unos segundos. Empieza una escena y tu personaje recibe un dardo tranquilizante." }
@@ -35,7 +37,7 @@ GTA 6 esconde una **cacería al estilo Saw** en **Hyde Island**, una isla peque�
 
 Arekkz lo hizo **con Lucia, de noche**. Contó que algunos jugadores dicen que funciona con Jason y otros que no. PowerPyx dice que funciona **con cualquiera de los dos y en cualquier capítulo**. Si no se activa con Jason, cambia a Lucia y prueba de noche.
 
-También hay una forma aleatoria: en **Vice City**, una mujer que no puede subir un **sofá a una camioneta** puede pedirte ayuda. Si la ayudas, ella y sus cómplices te secuestran y te llevan a la isla.
+También hay una forma aleatoria: en **Vice City**, una mujer que no puede subir un **sofá a una camioneta** puede pedirte ayuda. Si la ayudas, ella y sus cómplices te secuestran y te llevan a la isla. AhrensburgAlex encontró a esa mujer en otros dos lugares: cerca de la gasolinera de **Watson Bay** y en **Loggerhead Rd**, al oeste de North Mariana County. Su consejo es ir **de noche**, **solo**, y guardar antes. Solo él muestra esos dos puntos.
 
 ## Cómo sobrevivir a la cacería
 

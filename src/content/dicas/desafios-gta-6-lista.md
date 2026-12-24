@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=hlG9XD4Zx1E", titulo: "I Told You to Skip Mugging Spree in GTA 6. Then I Found This Guy", minuto: "0:28", data: "2026-12-17T10:00:28-03:00" }
   - { tipo: youtube, canal: "GuideRealm", url: "https://www.youtube.com/watch?v=P6R3YJdr8Cs", titulo: "GTA 6: Mugging Spree Challenge", minuto: "0:32", data: "2026-12-23T04:00:33-03:00" }
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
+  - { tipo: youtube, canal: "GAMINGwithTZ", url: "https://www.youtube.com/watch?v=09ENUJQ9aZo", titulo: "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)", minuto: "7:02", data: "2026-12-24T09:59:04-03:00" }
+  - { tipo: youtube, canal: "Glimtrax", url: "https://www.youtube.com/watch?v=dtGlwCdTipg", titulo: "Break the CITY in GTA 6 With 37+ Wild Experiments (Train vs Excavator, Drawbridge + Airport)", minuto: "4:42", data: "2026-12-09T11:20:39-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou como levantar a ponte levadiça pela sala de controle no Drawbridge Jump (PowerPyx, IAMLEGEND091, GAMINGwithTZ e Glimtrax)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Correção no Mugging Spree: saquear conta, como mostram o IAMLEGEND091 e o GuideRealm. Balanced Workout também foi concluído com o Jason. Os dois ganharam guia próprio." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Links para os guias novos: Train Jump, Oceanarium Jump, Waning Sands Run e as 100 cestas de basquete." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: a lista e os números estão no PowerPyx e no All Things How. As dicas vêm dos vídeos do Gtamen, do Jojo e do IAMLEGEND091, lidos por legenda automática." }
@@ -176,6 +179,17 @@ Os pedidos de pesca do Cal levam ao Big Fish e ao Angler. Os 8 alvos do último 
 | **[Train Jump](../train-jump-oceanarium-jump-waning-sands-run-gta-6/)** | Saltar de moto 23 m ou mais e cair num trem em movimento, 2 vezes em 20 minutos |
 
 Jojo e IAMLEGEND091 usam o [Truffade Thrax](../truffade-thrax-onde-achar-gta-6/) no Top Speed. O segundo fez na pista do aeroporto. No Wheelie, o IAMLEGEND091 acha mais fácil de bicicleta; o PowerPyx só fala em moto.
+
+### Drawbridge Jump: levante a ponte você mesmo
+
+Não precisa esperar a ponte abrir. Ela tem uma **cabine de controle**, e dá para entrar.
+
+1. Vá à ponte levadiça entre **Bayside** e **Washington Beach**.
+2. Entre na casinha da ponte, do lado **nordeste**, e suba até a sala de controle. Se estiver trancada, arrombe. Pode haver um funcionário lá dentro.
+3. No painel há um botão para **abrir** e outro para **fechar**. Abra só **até a metade**: se subir demais, a pista vira uma parede.
+4. Pule de um lado para o outro **3 vezes com o mesmo veículo**. Moto é mais fácil.
+
+O PowerPyx e o IAMLEGEND091 fecharam o desafio assim. O GAMINGwithTZ e o Glimtrax também mostram a sala.
 
 ## Quais 10 pular
 

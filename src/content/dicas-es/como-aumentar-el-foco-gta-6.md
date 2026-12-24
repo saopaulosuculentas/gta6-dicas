@@ -23,9 +23,12 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "1:40", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "8:55", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6 | Dicas, truques e mais", minuto: "6:09", data: "2026-11-18T18:18:15-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el favor de Merman Ray en Gambit Bay, que da foco (AlibiGator y PlayStationGrenade)." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuál es la forma más rápida de subir el foco en GTA 6?", r: "Pescar. Arekkz Gaming ganó cerca de 5% de foco por pez con las cañas que están detrás de la casa de Jason." }
@@ -97,3 +100,11 @@ GamingBolt nombra cuatro, todos sin violencia: **pesca, billar, golf y campo de 
 Los secretos que suben la barra para siempre, como Project Rumba, están en [aumentar vida, resistencia y foco](../aumentar-vida-resistencia-foco-gta-6/). Y al terminar la historia se abre el [truco de foco ilimitado](../truco-foco-ilimitado-gta-6/).
 
 **Ojo con los números:** casi todos vienen de un solo canal, y ninguno midió cuánto duran los aumentos temporales.
+
+## El tritón de la playa: un favor rápido
+
+En un islote de **Gambit Bay**, al oeste de Key Lento, hay un hombre vestido de **sirena** haciendo un en vivo: **Merman Ray**. Busca la carpa rosa y blanca. Ve en barco.
+
+Habla con él, toma el **rociador** y mójale la cola. AlibiGator ganó **1% de foco**. PlayStationGrenade dice que el bono es **permanente**.
+
+Su lancha, amarrada ahí mismo, es uno de los [ocho Clout Chasers](../autos-standout-gta-6-lista-ubicaciones/).

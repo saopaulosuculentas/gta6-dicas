@@ -32,9 +32,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-cop-scanner-how-to-get/", titulo: "GTA 6: How to Get the Cop Scanner and Where to Find It on Your Phone", data: "2026-11-24T00:29:41-03:00" }
+  - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
+  - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o Cop Scanner, o rádio da polícia no celular (All Things How, GTA 6 Explained e How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "A tabela das estrelas passou de cinco para seis: cinza cheia é \"a caminho\" e cinza piscando é \"perderam de vista\" (tela de ajuda do jogo, mostrada pelo TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Entrou como se abaixar dentro do carro parado e o que a seta cinza e a branca querem dizer (All Things How)." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Pressão explicada do mesmo jeito em todo o site: é o que a polícia sabe de você, e baixa aos poucos quando você sai da região." }
@@ -216,3 +220,12 @@ O Gigaton Games avisou que pegar carro na rua no GTA 6 tem consequência: algué
 Segundo o CKX, atropelar alguém ou arrumar briga perto de uma loja pode chamar a polícia e deixar a loja fechada por um tempo; ele fala em uns 5 a 10 minutos reais de espera. Por isso ele salva o jogo antes de sair fazendo bagunça. Veja [como salvar o jogo no GTA 6](../como-salvar-o-jogo-gta-6/).
 
 Veja também [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/) e [os códigos do GTA 6](../../codigos/).
+
+## Ouça o rádio da polícia
+
+O celular pode captar o rádio dos policiais. É o **Cop Scanner**, e o **Cal** instala de graça na missão **Unwanted Attention**, do capítulo 1. Depois vale também para a Lucia.
+
+- **Onde ver:** no celular, abra **Settings** e desça até **Third-Party Plugins**. Ele aparece como **cop_scanner_v3.1.9**. A página não tem botão de ligar ou desligar.
+- **No controle:** o som pode sair pelo alto-falante do controle. Pause, abra **Settings > Audio** e ative **Controller Cop Scanner**, que vem **desligado**, segundo o All Things How.
+
+Quer saber onde ficam as viaturas? Veja [as delegacias do mapa](../delegacias-gta-6-onde-ficam-da-para-entrar/).

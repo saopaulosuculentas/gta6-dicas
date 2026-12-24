@@ -55,7 +55,7 @@ O Garrett Lindsay mostra como é o mergulho no PS5:
 
 O vídeo só mostra o PS5. No Xbox, os botões devem ficar na mesma posição do controle (RB e A).
 
-O Garrett achou o equipamento destacado em branco num píer, andando pelo mapa, e pegou com **triângulo**. O nome do lugar não ficou claro no vídeo. A descrição do próprio vídeo liga esse equipamento às atividades de mergulho do Kenton, incluindo a missão Island Dreams, então deve ser o mesmo que o Kenton dá.
+O Garrett achou o equipamento destacado em branco num píer, andando pelo mapa, e pegou com **triângulo**. O nome do lugar não ficou claro no vídeo. A descrição do próprio vídeo liga esse equipamento às atividades de mergulho do Kenton, incluindo a missão Island Dreams, então deve ser o mesmo que o Kenton dá. Hoje já se sabem vários pontos: veja [onde achar equipamento de mergulho](../equipamento-de-mergulho-gta-6-onde-achar/).
 
 ## Como usar o detector de metal
 

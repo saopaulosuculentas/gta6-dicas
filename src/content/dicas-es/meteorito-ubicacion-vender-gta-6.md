@@ -1,7 +1,7 @@
 ---
 titulo: "Meteoritos en GTA 6: precio (50 $), ubicaciones y dónde venderlos"
 titulo_seo: "Meteorito en GTA 6: precio (50 $) y más de 50 ubicaciones"
-resumo: "Cada meteorito de GTA 6 se vende por 50 $, a Kenton o en una casa de empeño. Mira más de 50 ubicaciones: 16 con dos fuentes y el resto como pista."
+resumo: "Cada meteorito de GTA 6 se vende por 50 $, a Kenton o en una casa de empeño. Mira más de 50 ubicaciones: 17 con dos fuentes y el resto como pista."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -25,9 +25,13 @@ fontes:
   - { tipo: youtube, canal: "KR GameTube", url: "https://www.youtube.com/watch?v=xxqGwrM7k4w&t=80s", titulo: "GTA 6 - All 4 Meteorite Locations in Permit Keys (100% Collectible Guide)", minuto: "1:20", data: "2026-11-26T13:00:28-03:00" }
   - { tipo: youtube, canal: "Freaky's Game Room", url: "https://www.youtube.com/watch?v=HbpFYZ2d2Es", titulo: "GTA 6 Meteorite Location : South Kelly County Near Capri (Meteorite Fragment by the Old Boat)", minuto: "0:08", data: "2026-12-01T15:31:08-03:00" }
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=93EzPz7itQw&t=31s", titulo: "GTA 6 Deserted Home Safe Code - Abandoned House in Emerald River", minuto: "0:31", data: "2026-11-25T07:54:30-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=uWGqxHrGwwY", titulo: "GTA 6 Fatal Incursion Jet Location: Underwater Plane Wreck, Meteorite & Clown Band Memorial Plaque", minuto: "0:30", data: "2026-11-29T05:37:19-03:00" }
+  - { tipo: youtube, canal: "El Dios de los Mancos", url: "https://www.youtube.com/watch?v=WwKCfngkJeQ", titulo: "El 'misterio' del accidente aéreo del grupo FATAL INCURSION | GTA 6", minuto: "2:08", data: "2026-12-21T23:00:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-22T11:05:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el meteorito dentro del jet de la banda Fatal Incursion, en el fondo del mar. Es el mismo avión que estaba en la lista de un solo canal, así que cambió de tabla y la cuenta pasó de 16 a 17." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Revisión con los videos: dos puntos al este de Key Lento, el bote viejo cerca de Capri y el estanque del Sands of Time pasaron a la tabla de dos fuentes. Salió un punto repetido y entraron tres más de la costa de South Kelly County." }
   - { data: "2026-12-22T10:30:00-03:00", nota: "Se agregaron dos tablas con más de 50 ubicaciones, de los videos de Koes, Mature Minded Gamers, KR GameTube, Freaky's Game Room y GosuNoob, separando los puntos con dos fuentes de los que mostró un solo canal." }
   - { data: "2026-12-17T04:23:00-03:00", nota: "Se agregó el meteorito de la señora del Sands of Time, en Vinewood Beach, con EKW the gamer y Leonida Daily." }
@@ -43,7 +47,7 @@ perguntas:
   - { p: "¿Cuál es la mejor hora para buscar meteoritos en GTA 6?", r: "De noche. Las rocas brillan en rosa y rojo en la oscuridad, así que se ven desde lejos, incluso bajo el agua." }
 ---
 
-**Cada meteorito de GTA 6 se vende por 50 $.** Los compradores son **Kenton**, en Key Lento, y cualquier **casa de empeño** que acepte coleccionables, y todos pagan lo mismo. El más fácil de encontrar está en un **campamento destruido del lado este de Mount Kalaga**, la gran montaña de **Lummox County** en la parte de arriba del mapa. Puedes recoger un pedazo de la roca y venderlo después. Robbin Rams y Milo encontraron el mismo lugar en video. Y no es el único: las tablas de abajo listan **más de 50 puntos**, 16 de ellos vistos en al menos dos fuentes, y una [cueva en Emerald Springs](../selkie-hole-cueva-submarina-cuchillo-gta-6/) tiene otros.
+**Cada meteorito de GTA 6 se vende por 50 $.** Los compradores son **Kenton**, en Key Lento, y cualquier **casa de empeño** que acepte coleccionables, y todos pagan lo mismo. El más fácil de encontrar está en un **campamento destruido del lado este de Mount Kalaga**, la gran montaña de **Lummox County** en la parte de arriba del mapa. Puedes recoger un pedazo de la roca y venderlo después. Robbin Rams y Milo encontraron el mismo lugar en video. Y no es el único: las tablas de abajo listan **más de 50 puntos**, 17 de ellos vistos en al menos dos fuentes, y una [cueva en Emerald Springs](../selkie-hole-cueva-submarina-cuchillo-gta-6/) tiene otros.
 
 Cuando recoges el primero, el propio juego te avisa: hay doblones y meteoritos por toda Leonida, y se los puedes vender a Kenton o a una casa de empeño.
 
@@ -71,6 +75,7 @@ Las dos tablas juntan las rutas de varios videos. **De noche las rocas brillan e
 | Vinewood Beach | Escritorio de la oficina del Sands of Time | GamesRadar+, Koes parte 2 39:13 |
 | South Kelly County, al noreste de Capri | Al lado de un bote viejo volcado, entre la maleza cerca del agua | Freaky's Game Room 0:08, Koes parte 2 43:25 |
 | Emerald Springs, Kelly County | Dentro de la [casa abandonada](../codigo-caja-fuerte-casa-abandonada-23554-gta-6/) (entra por el techo) | GosuNoob 0:31, Koes parte 2 42:00 |
+| Mar al sur de Key Lento, cerca de Abismo Key | Dentro del [jet de Fatal Incursion](../fatal-incursion-monumento-jet-gta-6/), en el fondo | AlibiGator 4:06, Postmode 0:30, El Dios de los Mancos 2:08, Mature Minded Gamers 1:47 |
 
 ### Mostrados por un solo canal, por ahora
 
@@ -79,7 +84,7 @@ Tómalos como pista: el punto se ve en video, pero todavía falta una segunda fu
 | Zona | Punto exacto | Quién lo muestra |
 |---|---|---|
 | Mar de Key Lento | En el inodoro de un barco hundido, debajo de los flamencos que flotan | Mature Minded Gamers 3:17 |
-| Mar de Abismo Key | Avión caído; coral debajo de la boya verde; coral cerca de esa misma boya | Mature Minded Gamers 1:47, 3:21 y 5:51 |
+| Mar de Abismo Key | Coral debajo de la boya verde; coral cerca de esa misma boya | Mature Minded Gamers 3:21 y 5:51 |
 | Permit Keys | Islote de manglar en el medio del grupo | KR GameTube 2:48 |
 | Riquezas Keys | Manglar de la punta norte, al oeste de Mile Zero | Koes 18:30 |
 | Leonida Bay | Islote con una torre de hierro | Koes 14:39 |

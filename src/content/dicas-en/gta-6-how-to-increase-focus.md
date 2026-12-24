@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "17:26", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "1:40", data: "2026-11-19T19:17:00-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
 descoberto_em: "2026-11-19T16:35:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Merman Ray favor in Gambit Bay, which gives focus (AlibiGator and PlayStationGrenade)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "BennyCentral's second tips video: checking on the snake gives 3% focus, Shirley's favor counts too, fishing is still the quickest way to level it, and water from the fridge buffs stamina and focus. JorRaptor: a Focus +10% pop-up shows on screen during a fishing session." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Added: the Pet prompt only shows up after you praise the animal (icePlaysGTA), and petting Shirley's dog Argula counts as a thoughtful action that can raise focus (GamesRadar+). Linked to the pet guide." }
   - { data: "2026-11-19T16:35:00-03:00", nota: "Published as confirmed: BennyCentral, Arekkz Gaming, KhrazeGaming and GamingBolt all name fishing as a way to raise focus. The 5% per fish and 1% per basket come only from Arekkz Gaming; pets and garbage come from Kotaku." }
@@ -88,3 +91,11 @@ DPJ also lists helping people, feeding pets and feeding your own snake as ways t
 Once you beat the story, the [unlimited focus cheat](../gta-6-unlimited-focus-cheat/) stops the meter from ever running out. For other uses of focus, like finding the source of shouting or spotting alarmed doors, see [hidden features](../gta-6-hidden-features/).
 
 Exact numbers are still thin. The 5% per fish and 1% per basket come only from Arekkz Gaming, and the permanent boosts from pool, golf and the shooting range come only from GamingBolt. The 3% for the snake and for Shirley's favor comes only from BennyCentral.
+
+## The beach merman: a quick favor
+
+On a tiny island in **Gambit Bay**, west of Key Lento, there's a man in a **mermaid costume** doing a livestream: **Merman Ray**. Look for the pink and white tent. You'll need a boat.
+
+Talk to him, pick up the **spray bottle** and wet his tail. AlibiGator got **1% focus** for it. PlayStationGrenade says the boost is **permanent**.
+
+His boat, tied up right there, is one of the [eight Clout Chasers](../gta-6-all-standout-vehicles-locations/).

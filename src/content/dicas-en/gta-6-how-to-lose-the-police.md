@@ -28,9 +28,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-cop-scanner-how-to-get/", titulo: "GTA 6: How to Get the Cop Scanner and Where to Find It on Your Phone", data: "2026-11-24T00:29:41-03:00" }
+  - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
+  - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Cop Scanner, the police radio on your phone (All Things How, GTA 6 Explained and How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "The star table went from five to six: solid gray means they're on the way and blinking gray means they lost you (in-game help screen, shown by TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Added how to duck inside a parked car and what the grey and white arrows mean (All Things How)." }
   - { data: "2026-12-03T11:11:00-03:00", nota: "Added a section on stacking three outfit changes in one chase: the white and black arrow, and body armor removing your jacket (JorRaptor)." }
@@ -176,3 +180,12 @@ PC Gamer adds that a red (advanced) tracker beeps when you slow down and gives y
 ## Raising the heat on purpose
 
 After the story, there are cheats to raise your [heat level](../gta-6-raise-heat-cheat/) and your [wanted level](../gta-6-raise-wanted-level-cheat/). There's no cheat to remove stars.
+
+## Listen to the police radio
+
+Your phone can pick up police chatter. It's called the **Cop Scanner**, and **Cal** installs it for free in the chapter 1 mission **Unwanted Attention**. Lucia can use it too.
+
+- **Where to see it:** open **Settings** on your phone and scroll to **Third-Party Plugins**. It's listed as **cop_scanner_v3.1.9**. The page has no on or off switch.
+- **Controller speaker:** you can hear it from the controller. Pause, open **Settings > Audio** and turn on **Controller Cop Scanner**, which is **off** by default, according to All Things How.
+
+Want to know where the cops are based? See [every police station on the map](../gta-6-police-station-locations-enter/).

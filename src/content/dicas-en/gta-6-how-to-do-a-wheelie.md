@@ -67,3 +67,5 @@ It asks for **0.25 miles (0.4 km)** on one wheel, in one go.
 - Can't do it on a motorcycle? One of the players who finished the list finds it **easier on a bicycle**.
 
 The other goals are in the [full challenge list](../gta-6-challenges-list/).
+
+Before you hit the gas, see [how to put on a helmet](../gta-6-motorcycle-helmet-how-to-wear/).

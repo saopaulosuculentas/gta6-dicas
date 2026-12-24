@@ -33,7 +33,7 @@ Las posiciones son de Gfinity y PowerPyx, menos la del Kraken, que es de All Thi
 ## Antes de bucear
 
 - Termina **Island Dreams**, la primera misión de Kenton, en el **capítulo 1**. Desbloquea el equipo de buceo y el detector de metales.
-- Toma un tanque lleno en el **barco de Kenton**.
+- Toma un tanque lleno en el **barco de Kenton**. Hay más en [dónde encontrar equipo de buceo](../equipo-de-buceo-gta-6-donde-encontrar/).
 - En moto acuática llegas más rápido. Suelta el ancla antes de bucear.
 - Busca las **boyas**: muchos puntos están justo debajo de una, como muestra Josie.
 - Cuidado con los **tiburones** en aguas profundas.

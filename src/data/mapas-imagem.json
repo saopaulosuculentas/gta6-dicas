@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "785d0913",
+  "marca": "6ea4b952",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -31,19 +31,22 @@
    "atirador-e-ovni-3-rifles-unicos",
    "predio-do-dexter",
    "esqueleto-de-leviata-no-mar",
+   "jato-da-fatal-incursion",
    "misterio-de-belpoint-max-manhours-bro",
+   "fonte-da-juventude",
    "torre-do-portal-da-vice-city-do-ps2",
    "helicoptero-afundado-e-esqueleto-na-maca",
    "o-homem-da-torre",
    "barco-do-michael",
    "sala-de-plastico-do-dexter",
+   "memorial-da-fatal-incursion",
    "laboratorio-do-caranguejo-gigante",
    "laboratorio-alienigena",
    "efigie-do-pe-grande"
   ]
  },
  "segredo": {
-  "marca": "fe1a15c4",
+  "marca": "04da0ae3",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-tallaloko-7304",
@@ -60,9 +63,11 @@
    "bunker-da-shark-tooth-island",
    "cofre-da-uncle-jack-s-liquor-7869",
    "tuneis-com-simbolos",
+   "delegacia-de-hamlet",
    "cofre-do-nova-auto-junkyard-7777",
    "apartamento-da-bandeira-de-cuba",
    "galpao-das-marcas-no-flusher-8554013",
+   "delegacia-de-vice-city",
    "cofre-do-watson-bay-safehouse-1819",
    "cofre-do-iate-de-belpoint-731997",
    "cofre-do-palmer-fishing-warehouse-1886",
@@ -224,7 +229,7 @@
   ]
  },
  "atividade": {
-  "marca": "bc30b263",
+  "marca": "5e2f20b6",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -263,6 +268,7 @@
    "salto-acrobatico-thundergolf-lake-bonner",
    "sinuca-zotico-s",
    "griffin-shooting-range",
+   "estadio-de-tenis-courtland-park",
    "salto-acrobatico-dalton-island-sculpture-park",
    "base-jump-maven-residences-building",
    "sinuca-skeeter-s",
@@ -288,22 +294,28 @@
   ]
  },
  "servico": {
-  "marca": "9de5baad",
+  "marca": "d137ea3e",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
    "dunk-receptador",
    "moses-watkins-auto-parts",
    "one-eyed-willie-s-ultimate",
+   "lava-rapido-ron-balsero",
    "randy-leonida-auto-world",
+   "lava-rapido-ron-bayside",
    "pay-n-spray-de-hamlet",
    "rideout-customs-ultimate",
    "zeke-s-gadgets",
    "hamlet-pawn-compra-cartas",
+   "lava-rapido-xero-la-perle",
    "pay-n-spray-de-la-perle",
    "tyrone-receptador",
    "yasmani-receptador",
    "adrenalina-no-hospital-de-vice-city",
+   "lava-rapido-ron-salton",
+   "lava-rapido-park-n-glow-salton",
+   "lava-rapido-xero-southside",
    "balsa-para-dalton-island",
    "deposito-do-brian-7700",
    "trailer-do-donnie",

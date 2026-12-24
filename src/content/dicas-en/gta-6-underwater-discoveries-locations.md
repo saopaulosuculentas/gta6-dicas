@@ -33,7 +33,7 @@ Positions below come from Gfinity and PowerPyx, except the Kraken, which is from
 ## Before you dive
 
 - Finish **Island Dreams**, Kenton's first mission in **Chapter 1**. It unlocks the scuba gear and the metal detector.
-- Grab a fresh tank from **Kenton's boat**.
+- Grab a fresh tank from **Kenton's boat**. For more spots, see [scuba gear locations](../gta-6-scuba-gear-locations/).
 - A jet ski gets you around faster. Drop the anchor before you dive.
 - Look for **buoys** on the surface: many sites sit right under one, as Josie shows.
 - Watch out for **sharks** in deep water.

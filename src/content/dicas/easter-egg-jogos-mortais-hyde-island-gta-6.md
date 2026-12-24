@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=G3A6zixNogQ&t=1126s", titulo: "GTA 6 - 7 Secret Easter Eggs You NEED To Find! (Max Stats, Hidden Weapons, UFOs & More)", minuto: "18:46", data: "2026-12-02T14:00:13-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/", titulo: "GTA 6 Hyde Island Kidnapping Easter Egg", data: "2026-11-23" }
+  - { tipo: youtube, canal: "AhrensburgAlex", url: "https://www.youtube.com/watch?v=ClmzpH-pJlI", titulo: "So überlebt ihr das GEHEIME SAW EASTER EGG in GTA 6! (+25.000 $ & legendäre Sniper)", minuto: "0:11", data: "2026-12-23T15:26:48-03:00" }
 descoberto_em: "2026-12-07T19:42:00-03:00"
-atualizado_em: "2026-12-07T19:42:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "A mulher do sofá também aparece em Watson Bay e a oeste de North Mariana County, de noite (AhrensburgAlex, uma fonte só)." }
   - { data: "2026-12-07T19:42:00-03:00", nota: "Dica publicada como confirmada: o Arekkz Gaming jogou a caçada em vídeo e o PowerPyx descreve a mesma ilha, o mesmo caçador e o mesmo rifle. A divisão do dinheiro muda entre os dois, então a página dá o total." }
 perguntas:
   - { p: "Como ativar o easter egg de Jogos Mortais no GTA 6?", r: "Pegue um barco no pequeno cais ao sul da Hyde Island, no extremo norte de Lummox, atravesse até a ilha e corra alguns segundos por lá. Uma cena começa e o personagem leva um dardo tranquilizante." }
@@ -34,7 +36,7 @@ O GTA 6 tem uma **caçada no estilo Jogos Mortais** na **Hyde Island**, uma ilho
 
 O Arekkz fez **com a Lucia, de noite**. Ele contou que tem gente dizendo que funciona com o Jason e gente dizendo que não. O PowerPyx diz que vale para **qualquer um dos dois, em qualquer capítulo**. Se não ativar com o Jason, troque para a Lucia e tente à noite. Veja [como trocar de personagem](../como-trocar-de-personagem-gta-6/).
 
-Existe também um jeito aleatório: em **Vice City**, uma mulher pode pedir ajuda para colocar um **sofá num caminhão**. Se ajudar, ela e os comparsas te sequestram e te levam para a ilha.
+Existe também um jeito aleatório: em **Vice City**, uma mulher pode pedir ajuda para colocar um **sofá num caminhão**. Se ajudar, ela e os comparsas te sequestram e te levam para a ilha. O AhrensburgAlex achou essa mulher em outros dois lugares: perto do posto de **Watson Bay** e na **Loggerhead Rd**, a oeste de North Mariana County. A dica dele é ir **de noite**, **sozinho**, e salvar antes. Só ele mostra esses dois pontos.
 
 ## Como sobreviver à caçada
 

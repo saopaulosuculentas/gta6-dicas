@@ -1,7 +1,7 @@
 ---
 titulo: "Meteorito no GTA 6: quanto vale (US$ 50), onde achar e onde vender"
 titulo_seo: "Meteorito no GTA 6: preço (US$ 50) e mais de 50 locais"
-resumo: "Cada meteorito do GTA 6 vale US$ 50, com o Kenton ou na loja de penhores. Veja mais de 50 locais em tabela: 16 com duas fontes e o resto como pista."
+resumo: "Cada meteorito do GTA 6 vale US$ 50, com o Kenton ou na loja de penhores. Veja mais de 50 locais em tabela: 17 com duas fontes e o resto como pista."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -26,9 +26,13 @@ fontes:
   - { tipo: youtube, canal: "KR GameTube", url: "https://www.youtube.com/watch?v=xxqGwrM7k4w&t=80s", titulo: "GTA 6 - All 4 Meteorite Locations in Permit Keys (100% Collectible Guide)", minuto: "1:20", data: "2026-11-26T13:00:28-03:00" }
   - { tipo: youtube, canal: "Freaky's Game Room", url: "https://www.youtube.com/watch?v=HbpFYZ2d2Es", titulo: "GTA 6 Meteorite Location : South Kelly County Near Capri (Meteorite Fragment by the Old Boat)", minuto: "0:08", data: "2026-12-01T15:31:08-03:00" }
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=93EzPz7itQw&t=31s", titulo: "GTA 6 Deserted Home Safe Code - Abandoned House in Emerald River", minuto: "0:31", data: "2026-11-25T07:54:30-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=uWGqxHrGwwY", titulo: "GTA 6 Fatal Incursion Jet Location: Underwater Plane Wreck, Meteorite & Clown Band Memorial Plaque", minuto: "0:30", data: "2026-11-29T05:37:19-03:00" }
+  - { tipo: youtube, canal: "El Dios de los Mancos", url: "https://www.youtube.com/watch?v=WwKCfngkJeQ", titulo: "El 'misterio' del accidente aéreo del grupo FATAL INCURSION | GTA 6", minuto: "2:08", data: "2026-12-21T23:00:03-03:00" }
 descoberto_em: "2026-11-19T17:04:00-03:00"
-atualizado_em: "2026-12-22T11:05:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o meteorito dentro do jato da banda Fatal Incursion, no fundo do mar. É o mesmo avião que estava na lista de um canal só, então ele mudou de tabela e a conta passou de 16 para 17." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Conferência nos vídeos: dois pontos a leste de Key Lento, o barco velho perto de Capri e o laguinho do Sands of Time subiram para a tabela de duas fontes. Saiu um ponto repetido e entraram mais três da costa de South Kelly County." }
   - { data: "2026-12-22T10:30:00-03:00", nota: "Entraram duas tabelas com mais de 50 locais, dos vídeos do Koes, Mature Minded Gamers, KR GameTube, Freaky's Game Room e GosuNoob, separando os pontos com duas fontes dos que só um canal mostrou." }
   - { data: "2026-12-17T04:23:00-03:00", nota: "Entrou o meteorito da senhora do Sands of Time, em Vinewood Beach, pelo EKW the gamer e pelo Leonida Daily." }
@@ -44,7 +48,7 @@ perguntas:
   - { p: "Qual a melhor hora para procurar meteorito no GTA 6?", r: "De noite. As pedras brilham em rosa e vermelho no escuro, então dá para ver de longe, até embaixo da água." }
 ---
 
-**Cada meteorito do GTA 6 vale US$ 50.** Quem compra é o **Kenton**, em Key Lento, ou uma **loja de penhores** que aceite colecionáveis, e os dois pagam o mesmo. O mais fácil de achar fica num **acampamento destruído na encosta leste do Mount Kalaga**, a grande montanha do norte do mapa, em **Lummox County**. Dá para pegar um pedaço da pedra e vender depois. O Robbin Rams e o Milo mostraram o mesmo lugar em vídeo. E ele não é o único: as tabelas abaixo listam **mais de 50 pontos**, 16 deles vistos em pelo menos duas fontes, e uma [caverna em Emerald Springs](../selkie-hole-caverna-submersa-faca-gta-6/) tem outros.
+**Cada meteorito do GTA 6 vale US$ 50.** Quem compra é o **Kenton**, em Key Lento, ou uma **loja de penhores** que aceite colecionáveis, e os dois pagam o mesmo. O mais fácil de achar fica num **acampamento destruído na encosta leste do Mount Kalaga**, a grande montanha do norte do mapa, em **Lummox County**. Dá para pegar um pedaço da pedra e vender depois. O Robbin Rams e o Milo mostraram o mesmo lugar em vídeo. E ele não é o único: as tabelas abaixo listam **mais de 50 pontos**, 17 deles vistos em pelo menos duas fontes, e uma [caverna em Emerald Springs](../selkie-hole-caverna-submersa-faca-gta-6/) tem outros.
 
 Quando você pega o primeiro, o próprio jogo avisa: dobrões e meteoritos estão espalhados por Leonida e podem ser vendidos ao Kenton ou numa loja de penhores.
 
@@ -74,6 +78,7 @@ As duas tabelas juntam as rotas de vários vídeos. **De noite as pedras brilham
 | Vinewood Beach | Mesa do escritório do Sands of Time | GamesRadar+, Koes parte 2 39:13 |
 | South Kelly County, a nordeste de Capri | Do lado de um barco velho virado, no mato perto da água | Freaky's Game Room 0:08, Koes parte 2 43:25 |
 | Emerald Springs, Kelly County | Dentro da [casa abandonada](../senha-cofre-casa-abandonada-23554-gta-6/) (entre pelo telhado) | GosuNoob 0:31, Koes parte 2 42:00 |
+| Mar ao sul de Key Lento, perto de Abismo Key | Dentro do [jato da Fatal Incursion](../fatal-incursion-memorial-jato-gta-6/), no fundo | AlibiGator 4:06, Postmode 0:30, El Dios de los Mancos 2:08, Mature Minded Gamers 1:47 |
 
 ### Mostrados por um canal só, por enquanto
 
@@ -82,7 +87,7 @@ Trate como pista: o ponto aparece em vídeo, mas ainda falta uma segunda fonte.
 | Região | Ponto exato | Quem mostra |
 |---|---|---|
 | Mar de Key Lento | No vaso sanitário de um navio afundado, embaixo dos flamingos que boiam | Mature Minded Gamers 3:17 |
-| Mar de Abismo Key | Avião caído; coral embaixo da boia verde; coral perto da mesma boia | Mature Minded Gamers 1:47, 3:21 e 5:51 |
+| Mar de Abismo Key | Coral embaixo da boia verde; coral perto da mesma boia | Mature Minded Gamers 3:21 e 5:51 |
 | Permit Keys | Ilhota de mangue no meio do grupo | KR GameTube 2:48 |
 | Riquezas Keys | Mangue da ponta norte, a oeste da Mile Zero | Koes 18:30 |
 | Leonida Bay | Ilhota com uma torre de ferro | Koes 14:39 |

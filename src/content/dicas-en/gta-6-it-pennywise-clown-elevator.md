@@ -12,9 +12,13 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=Rjv6QvoWq_A", titulo: "GTA 6: How to Find the IT (Pennywise) Easter Egg", minuto: "0:11", data: "2026-12-01T20:39:30-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=vNWto9ttmhI", titulo: "GTA 6 Killer Clown (Pennywise IT Easter Egg)", minuto: "0:02", data: "2026-11-23T18:27:06-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=hPCXw5n_gBU", titulo: "GTA 6: Big House Storage Purple Drink Prank | Scared Sheet Easter Egg Encounter & Outfit Unlock", minuto: "0:24", data: "2026-11-30T18:30:37-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=EY1gMBBuzOA", titulo: "GTA 6 Big House Storage Inc Location: Skydive Drink Prank Inside an Open Storage Unit (Crosstown)", minuto: "3:04", data: "2026-11-25T02:02:49-03:00" }
+  - { tipo: youtube, canal: "How To GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=4PJlUtmqUD4", titulo: "Where To Find Big House Storage In GTA 6", minuto: "0:22", data: "2026-12-11T08:54:07-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
-atualizado_em: "2026-12-19T06:38:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added the second prank by the same crew, at Big House Storage in Crosstown: Maxemilio Gaming, Postmode and How To GTA 6 Tutorials show the storage unit, the purple drink and the jump." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Confirmed: Robbin Rams shows the same Haymarket lobby, the broken left elevator and the balloon elevator. Added the prank show ticket found on the floor." }
   - { data: "2026-12-02T04:30:00-03:00", nota: "Published as unverified: IGN shows the full route. The building name (Haymarket) and the map marker were checked on the in-game screen." }
 perguntas:
@@ -43,6 +47,18 @@ perguntas:
 - In the dark comes the **jump scare** that gives the easter egg its name.
 - Afterward there's a **joke ticket** on the floor from a prank TV show hosted by Benny "Boo" Bedson, good for one clean pair of underwear. So the clown is part of a hidden camera stunt.
 - When the lights come back, the doors open on the top floor, with a nice view over Vice City from the roof.
+
+## The second prank: Big House Storage
+
+The same crew has another trap, and this one comes with an **outfit**.
+
+1. Go to **Big House Storage**, a big yellow building in south **Crosstown**, Vice City. It's near the Pawn & Gun, north of the expressway.
+2. Go **alone**. Maxemilio Gaming says it won't work with your partner around.
+3. Head inside, take the elevator and look for the **only open unit**. On the wall there's a smiley with the words **Smile, you're on camera**.
+4. Drink the **purple cup**. Your character passes out.
+5. You wake up **falling from the sky** in red overalls. Press **X** (A) to open the parachute.
+
+Land in one piece and the outfit is yours. Maxemilio Gaming did it with no time restriction, so there's no need to wait for night. If nothing happens, get further in the story: How To GTA 6 Tutorials says the same building is used in a chapter 3 mission.
 
 ## See also
 

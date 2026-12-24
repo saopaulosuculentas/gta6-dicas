@@ -99,6 +99,8 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **El tono de llamada de Michael.** En tu teléfono, ve a ajustes, tonos de llamada, y elige "Wind Chimes". Es el tono de Michael en GTA 5. Confirmado: T5G y ZacCoxTV.
 - **Fabien, el instructor de yoga.** Una revista en el patio de Jason muestra a Fabien de GTA 5, un poco más viejo. Sin verificar: ZacCoxTV.
 - **Floyd y Debra.** En un auto con radio a pedido, un pódcast de crímenes reales dice que Wade fue arrestado por la muerte de sus primos en Los Santos, un crimen que en GTA 5 fue de Trevor. Sin verificar: ZacCoxTV.
+- **Fatal Incursion.** La banda de payasos que le gustaba a Wade en GTA 5 tiene un monumento en Key Lento y un jet en el fondo del mar. Confirmado: AlibiGator, MrDalekJD y otros. Mira [dónde están](../fatal-incursion-monumento-jet-gta-6/).
+- **Fuente de la juventud.** En Capri, una fuente sube vida, resistencia y foco por un rato, y una tapa se abre de madrugada. Confirmado: GTA BOOM y SPACE4GAMES. Mira [la fuente de la juventud](../fuente-de-la-juventud-capri-gta-6/).
 - **Recuerdos de Los Santos.** Un tráiler en Grassrivers tiene postales del Grand Senora Desert y de Grapeseed y un periódico con el titular alienígena de GTA 5. Sin verificar: ZacCoxTV.
 
 ## Referencias a otros juegos de GTA

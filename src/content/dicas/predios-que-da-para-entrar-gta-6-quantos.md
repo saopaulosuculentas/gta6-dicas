@@ -84,3 +84,5 @@ Entrar na casa dos outros **é crime** no jogo. Pode ter alarme, e o dono pode e
 Vale. O GamesRadar+ achou dinheiro, relógio, carta, arma rara e até carro especial em casas comuns. Um exemplo perto da casa do Jason: a casa de festa com a [Spiderweb Coquette na garagem](../spiderweb-coquette-senha-garagem-092319-gta-6/).
 
 Um lugar que ainda não abre: o [cassino](../cassino-gta-6-da-para-entrar/).
+
+Já nas delegacias, só duas abrem: veja [quais são](../delegacias-gta-6-onde-ficam-da-para-entrar/).

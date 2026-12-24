@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/", titulo: "All WAiNK Landmarks In GTA 6", data: "2026-11-20T06:02:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-12-22T21:31:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el estadio de tenis Courtland Park, en Catalan Key (All Things How, una sola fuente)." }
   - { data: "2026-12-22T21:31:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántos lugares emblemáticos de WAiNK hay en GTA 6?", r: "Son 31, según GameSpot y el video de vAnother Level." }
@@ -79,3 +81,11 @@ vAnother Level recorrió los 108 escaneos del juego. Estos son ejemplos de otras
 **Una diferencia entre las fuentes:** el video pone el Derelict Spy Vessel entre los lugares emblemáticos y GameSpot, entre las curiosidades. El lugar es el mismo.
 
 ¿Vas por todo? Mira la [checklist del 100%](../checklist-100-por-ciento-gta-6/).
+
+## Dónde está el estadio de tenis
+
+Es el **Courtland Park**, en el lado oeste de **Catalan Key**, en Vice City. Está al sur de la autopista, frente al **Oceanarium**. En el mapa, busca un **octágono azul**. La cancha es morada y el edificio es verde claro.
+
+La entrada más fácil es a pie, por las puertas **E y F**, del lado de la autopista. Cuenta como **lugar emblemático** de WAiNK.
+
+Solo All Things How detalló el lugar hasta ahora. Según ese sitio, hay canchas de tenis comunes en el Capri Country Club.

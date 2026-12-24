@@ -19,7 +19,6 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 
 - Fuzil Cold War 5.56 no hangar do tanque (MrDalekJD zqeATur5aBE 11:13): conferir no quadro antes de pôr na página do tanque. (A Brainwasher 1922 já entrou no Project Rumba em 07/12.)
 - Dexter: óculos escuros na caixa amarela do telhado (Arekkz 27:23), faca e baú com dinheiro, Surfside Drive (MrDalekJD 21:48).
-- Palhaço de It, parte 2 (MrDalekJD 31:23): depósito com cartaz "Smile, you're on camera", bebida no altar e salto de paraquedas.
 
 ## Pista de 03/12 (conferir na imprensa antes de usar)
 
@@ -29,7 +28,7 @@ Transcrições em `agente/trechos/feitos/`: Arekkz Gaming `G3A6zixNogQ`, MrDalek
 
 ## Sobrou da rodada de 04/12 (1 canal só, sem compromisso)
 
-- PlayStationGrenade `dq2lolT7Lcw`: influencer da praia atacada por gaivotas (2:52); "sereio" que dá buff permanente se ajudar com a fantasia (4:22); influencer engolida pela cobra no Everglades (4:58). Procurar 2º canal.
+- PlayStationGrenade `dq2lolT7Lcw`: influencer da praia atacada por gaivotas (2:52); influencer engolida pela cobra no Everglades (4:58). Procurar 2º canal.
 - Kloud GTA `N8p0u0BYtQM`: 21 veículos raros, comparar com a lista do Randy.
 - GamesRadar+ de 03 e 04/12 sem página no site: Pegassi Toros para o Randy, "Should you pay into the family savings", "Donnie or Brian". VGC bloqueia leitura automática.
 - A transcrição desta rodada parou em 10 de 17 vídeos (o YouTube limitou os pedidos). Os 7 restantes voltam na próxima coleta.
@@ -230,13 +229,21 @@ Publicado (novos18 e noticias18; próximas pastas: novos19 e noticias19): Backro
 
 ## Sobrou da ronda de 24/12 (14h55)
 
-Publicado (novos19 e noticias19; próximas pastas: novos20 e noticias20): gangue KX (Kolt & Associates, boliche 0300), salão Pearl House, lojas de sapato, missão da orca, adrenalina e fone de ouvido, em PT, EN e ES. 9 pontos novos no mapa.
+Publicado (novos19 e noticias19): gangue KX (Kolt & Associates, boliche 0300), salão Pearl House, lojas de sapato, missão da orca, adrenalina e fone de ouvido, em PT, EN e ES. 9 pontos novos no mapa.
 
-- Memorial / Fatal Incursion: AlibiGator `eqlVpKTACZc` pode ser a 2ª fonte do MrDalekJD `hzoLNz2vBis`.
-- Sala de controle das pontes levadiças: GAMINGwithTZ `09ENUJQ9aZo` 7:02, 1 canal só.
-- Transcritos e não lidos: FlubbyDubzz `UqIVGDjKXHY`, AhrensburgAlex `ClmzpH-pJlI`. Hecthor Tattoo `HSEwvnRjxhc` (17 revistas, em espanhol).
-- All Things How de 24/12 sem comparação com o site: delegacias, estádio de tênis, lava-rápido, biquíni.
 - Patch: nada depois de 08/12 (1.003.001) até 15h de 24/12.
 - Pinos do Backrooms, caverna, zoológico, Electric Fang e hospital foram postos a olho no pôster.
-- Notícias para acompanhar: neve no GTA 6 (o rumor vence em 19/01), decisão do sindicato (janeiro), resposta da Rockstar à carta dos médicos, promoção da Steam (até 04/01), recorde de speedrun, promoções da PS Store e Xbox (não vistas a fundo), "GTA IV: Revisited" para abril de 2027 (sem origem declarada).
+- Notícias para acompanhar: neve no GTA 6 (o rumor vence em 19/01), decisão do sindicato (janeiro), resposta da Rockstar à carta dos médicos, promoção da Steam (até 04/01), recorde de speedrun, promoções da Xbox (até 07/01) e da PS Store (até 09/01), "GTA IV: Revisited" para abril de 2027 (sem origem declarada).
 - Take-Two pediu registro de marca no USPTO em 23/12: a marca é nome usado por projeto de fã, e a regra atual não deixa citar. Só publicar se o Luan liberar.
+
+## Sobrou da ronda de 24/12 (16h20)
+
+Publicado (novos20 e noticias20; próximas pastas: novos21 e noticias21): Fonte da Juventude, delegacias, equipamento de mergulho, capacete de moto, lava-rápido e Fatal Incursion, em PT, EN e ES. 12 pontos novos no mapa.
+
+- Esconderijo do Hotel Shelby e assaltantes de biquíni: ver se rendem guia.
+- Segunda delegacia que dá para roubar, em Vice-Dale County: só o Gfinity cita, sem dizer qual.
+- Pontos de mergulho no mapa (falta medir). Fonte da Juventude: posição só do mapa do libertycity.net.
+- Armas do TmarTn2: vídeo ainda sem comparação com a lista de armas únicas.
+- Uma fonte só, dito no texto: estádio de tênis, lava-rápido de Ambrosia, roupa de banho na De'Luge, mulher do sofá em Hyde Island (sem fonte em inglês).
+- Notícias: tirar o destaque das ofertas depois de 07/01 (Xbox) e 09/01 (PS Store); BAFTA divulga os indicados em 11/03/2027. Projeto de lei 6158/2026 (documento para jogos 18+) parado desde 08/12: só vira página se andar.
+- Agentes: temporários só em agente/trabalho, nunca na raiz (uma página salva da PC Gamer foi parar no repositório em 23/12 e saiu em 24/12).

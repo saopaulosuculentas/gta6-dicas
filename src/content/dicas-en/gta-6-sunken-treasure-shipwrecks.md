@@ -56,7 +56,7 @@ Garrett Lindsay's video shows what diving looks like on PS5:
 
 He only shows the PS5 version. On Xbox the buttons should sit in the same spots on the pad (RB and A).
 
-Garrett found the gear highlighted in white on a pier while exploring the map, and picked it up with **Triangle**. The name of the spot isn't clear in the video. His own video description ties the gear to Kenton's diving activities and the mission Island Dreams, so it's most likely the same kit Kenton gives you.
+Garrett found the gear highlighted in white on a pier while exploring the map, and picked it up with **Triangle**. The name of the spot isn't clear in the video. His own video description ties the gear to Kenton's diving activities and the mission Island Dreams, so it's most likely the same kit Kenton gives you. Several spots are known by now: see [scuba gear locations](../gta-6-scuba-gear-locations/).
 
 ## How to use the metal detector
 

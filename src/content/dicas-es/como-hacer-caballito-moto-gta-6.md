@@ -68,3 +68,5 @@ Pide **0,4 km (400 metros)** en una sola rueda, de una vez.
 - ¿No te sale en moto? A uno de los jugadores que completaron la lista le resultó **más fácil en bicicleta**.
 
 Las demás metas están en la [lista completa de retos](../retos-gta-6-lista/).
+
+Antes de acelerar, mira [cómo ponerte el casco](../casco-de-moto-gta-6-como-ponerse/).

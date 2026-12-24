@@ -42,7 +42,7 @@ GameSpot las encontró durante las primeras misiones, cerca de la casa de Jason:
 | Escultura | Dónde está |
 |---|---|
 | The Wonder Whale | Ballena de colores en el cruce principal de Key Lento, Sunbelt Hwy con Lemon St |
-| Fatal Incursion Plaque | Monumento en el parque de la playa, en la punta suroeste de Key Lento, después de la barbería y la tienda de ropa |
+| [Fatal Incursion Plaque](../fatal-incursion-monumento-jet-gta-6/) | Monumento en el parque de la playa, en la punta suroeste de Key Lento, después de la barbería y la tienda de ropa |
 | Triangler Sculpture | Un marlín dentro del agua, en el punto de encuentro de Go See Cal, al noreste de la casa de Jason |
 | Grassrivers Visitor Center Statue | Estatua de un animal frente al centro de visitantes de Grassrivers, en los Shoeless Keys |
 

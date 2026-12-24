@@ -89,3 +89,5 @@ El proceso para guardar está en [cómo guardar la partida](../como-guardar-la-p
 Hazard cuenta que, antes de abrir la cuenta **BuckMe** en el capítulo 1, ni la gasolinera ni Pay 'n' Spray le aceptaron **efectivo** para reparar, aunque la gasolina sí la pagó así. Es un solo canal: los demás pagaron sin problema. Si te pasa, avanza hasta la misión **Buck Me**, después de la fiesta de Lucia.
 
 Lleva siempre algo de efectivo para la gasolina, pero no todo: [si mueres, lo pierdes](../pierdes-dinero-al-morir-gta-6/).
+
+¿El auto solo está sucio? Mira los [lavados de autos y el precio](../lavado-de-autos-gta-6-ubicaciones-como-lavar/).

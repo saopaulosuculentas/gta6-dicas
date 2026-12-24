@@ -15,9 +15,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "17:26", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "1:40", data: "2026-11-19T19:17:00-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o favor do Merman Ray em Gambit Bay, que dá foco (AlibiGator e PlayStationGrenade)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "BennyCentral: dar uma olhada na cobra dá 3% de foco, o favor da Shirley também conta, pescar é o jeito mais rápido de subir a barra, e a água da geladeira dá fôlego e foco. JorRaptor: aviso Focus +10% na tela durante a pesca." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Novo: o carinho só aparece depois de elogiar o animal (icePlaysGTA), e o carinho no Argula, cachorro da Shirley, conta como gesto atencioso que pode subir o foco (GamesRadar+). Link para a página de carinho em animais." }
   - { data: "2026-11-19T16:21:00-03:00", nota: "Publicada como confirmada: o Thalera e o CKX mostram que atividades e animais aumentam o foco. Meditação, revistas, missões roxas e pesca vêm só do Thalera e estão marcadas no texto." }
@@ -93,3 +96,11 @@ Pescar também faz a barra de foco crescer. Para o BennyCentral, é o jeito **ma
 Fora de casa, jogar o lixo fora também dá foco, como contamos em [recursos escondidos](../recursos-escondidos-gta-6/). E existe o [código de foco ilimitado](../codigo-foco-ilimitado-gta-6/), mas ele só libera depois de terminar a história.
 
 Esses são os jeitos mostrados até agora. Ainda não se sabe ao certo quanto cada atividade dá nem quanto tempo dura o foco extra. Meditação, revistas e missões roxas foram mostradas só pelo Thalera. Os 3% da cobra e do favor da Shirley vêm só do BennyCentral.
+
+## O sereio da praia: um favor rápido
+
+Numa ilhota de **Gambit Bay**, a oeste de Key Lento, há um homem vestido de **sereia** fazendo live, o **Merman Ray**. Procure a barraca rosa e branca. Vá de barco.
+
+Fale com ele, pegue o **borrifador** e molhe a cauda dele. O AlibiGator ganhou **1% de foco**. O PlayStationGrenade diz que o bônus é **permanente**.
+
+A lancha dele, ali do lado, é um dos [oito Clout Chasers](../carros-standout-gta-6-lista-locais/).

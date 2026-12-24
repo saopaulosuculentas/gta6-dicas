@@ -64,3 +64,5 @@ La misión **Unwanted Attention**, del capítulo 1, enseña a entrar a un depós
 - **Vende rápido el botín** en un [perista](../donde-vender-objetos-robados-gta-6/). PC Gamer dice que se puede recuperar del depósito, pero GamesRadar+ avisa que con la app puede perderse.
 - **No guardes nada en un auto ajeno.** Si lo pierdes, pierdes la carga.
 - **Registra el auto que te guste** en **Pay 'n' Spray**. Uno sin registrar que se destruye desaparece para siempre. Los que tienen rastreador se registran más adelante en la historia.
+
+Los depósitos suelen estar cerca de comisarías. Mira [dónde está cada una](../comisarias-gta-6-ubicaciones-se-puede-entrar/).

@@ -84,3 +84,5 @@ Entrar en casa ajena **es un delito** en el juego. Puede haber alarma, y el due�
 Sí. GamesRadar+ encontró dinero, relojes, cartas, armas raras y hasta autos especiales en casas comunes. Un ejemplo cerca de la casa de Jason: la casa de fiesta con la [Spiderweb Coquette en el garaje](../codigo-garaje-spiderweb-coquette-092319-gta-6/).
 
 Un lugar que todavía no abre: el [casino](../casino-gta-6-se-puede-entrar/).
+
+De las comisarías solo abren dos: mira [cuáles son](../comisarias-gta-6-ubicaciones-se-puede-entrar/).

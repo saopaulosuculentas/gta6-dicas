@@ -20,9 +20,12 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=hlG9XD4Zx1E", titulo: "I Told You to Skip Mugging Spree in GTA 6. Then I Found This Guy", minuto: "0:28", data: "2026-12-17T10:00:28-03:00" }
   - { tipo: youtube, canal: "GuideRealm", url: "https://www.youtube.com/watch?v=P6R3YJdr8Cs", titulo: "GTA 6: Mugging Spree Challenge", minuto: "0:32", data: "2026-12-23T04:00:33-03:00" }
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
+  - { tipo: youtube, canal: "GAMINGwithTZ", url: "https://www.youtube.com/watch?v=09ENUJQ9aZo", titulo: "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)", minuto: "7:02", data: "2026-12-24T09:59:04-03:00" }
+  - { tipo: youtube, canal: "Glimtrax", url: "https://www.youtube.com/watch?v=dtGlwCdTipg", titulo: "Break the CITY in GTA 6 With 37+ Wild Experiments (Train vs Excavator, Drawbridge + Airport)", minuto: "4:42", data: "2026-12-09T11:20:39-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added how to raise the drawbridge from its control room for Drawbridge Jump (PowerPyx, IAMLEGEND091, GAMINGwithTZ and Glimtrax)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Mugging Spree corrected: looting does count, as IAMLEGEND091 and GuideRealm show. Balanced Workout has also been finished as Jason. Both now have their own guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guides for Train Jump, Oceanarium Jump, Waning Sands Run and the 100 basketball hoops." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: the list and numbers match on PowerPyx and All Things How. Tips come from the Gtamen, Jojo and IAMLEGEND091 videos, read through automatic captions." }
@@ -177,6 +180,17 @@ Cal's fishing requests lead to Big Fish and Angler. The 8 targets for the last o
 | **[Train Jump](../gta-6-train-jump-oceanarium-waning-sands-challenges/)** | Jump a motorcycle 75 ft (23 m) or more onto a moving train twice in 20 minutes |
 
 Jojo and IAMLEGEND091 both use the [Truffade Thrax](../gta-6-truffade-thrax-location/) for Top Speed. IAMLEGEND091 did it on the airport runway. For Wheelie, IAMLEGEND091 finds a bicycle easier, while PowerPyx only mentions motorbikes.
+
+### Drawbridge Jump: raise the bridge yourself
+
+You don't have to wait for the bridge to open. It has a **control room** you can get into.
+
+1. Go to the drawbridge between **Bayside** and **Washington Beach**.
+2. Enter the bridge house on the **northeast** corner and climb up to the control room. If it's locked, break in. There may be a worker inside.
+3. The desk has one button to **open** and one to **close**. Only raise it **halfway**: any higher and the road turns into a wall.
+4. Jump back and forth **3 times in the same vehicle**. A motorcycle makes it easier.
+
+That's how PowerPyx and IAMLEGEND091 finished the challenge. GAMINGwithTZ and Glimtrax also show the room.
 
 ## Which 10 to skip
 

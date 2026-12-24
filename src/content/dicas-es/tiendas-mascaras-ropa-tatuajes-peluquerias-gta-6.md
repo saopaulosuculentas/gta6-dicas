@@ -24,9 +24,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "5:17", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-buy-bikini/", titulo: "Where to Buy a Bikini in GTA 6 (De'Luge Swimwear in Ocean Beach)", data: "2026-11-26T10:21:32-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entró dónde comprar ropa de playa: De'Luge Swimwear, en Ocean Beach (All Things How, una sola fuente), y una tienda junto a Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Nombre de la tienda de electrónica corregido: en pantalla es Zekes Gadgets. Se agregaron enlaces a zapaterías y auriculares." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -73,6 +76,18 @@ Para comprar la de **Chuck's Tackle & Shot**, según PC Gamer:
 - **Si asaltas una tienda de ropa**, puedes llevarte un atuendo temporal. Desaparece al cambiarte.
 
 Cambiarte ayuda a huir: mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/). Las prendas están en la [lista de ropa](/es/ropa/).
+
+### Ropa de playa: bikinis, trajes de baño y shorts
+
+La tienda correcta es **De'Luge Swimwear**, en **Ocean Beach**, Vice City. En el mapa está en **Estilo > Souvenir & Swimwear**.
+
+- **Para Lucia:** sube la escalera. Los bikinis, trajes de baño y pareos están en el piso de arriba. La parte de arriba y la de abajo se **venden por separado**.
+- **Para Jason:** la planta baja tiene shorts y sombreros. El short de baño, el **Classic Swim Shorts**, se vende en **Nola** por **$386**.
+- **Precio:** cada parte de arriba cuesta de **$180 a $283**.
+
+Estos datos vienen solo de All Things How. Confirma el precio en la tienda.
+
+Arekkz Gaming también encontró un bikini en una tienda de ropa cercana, junto a Ferruccio Tucci.
 
 ## Pelo, barba y maquillaje
 

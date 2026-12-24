@@ -12,9 +12,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/", titulo: "All WAiNK Landmarks In GTA 6", data: "2026-11-20T06:02:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o estádio de tênis Courtland Park, em Catalan Key (All Things How, uma fonte só)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Publicada como confirmada: 12 curiosidades e 3 pontos turísticos de Mariana County pelo GameSpot, que também dá o total de 31 pontos turísticos; o guia do vAnother Level mostra os mesmos locais e conta 35 curiosidades." }
 perguntas:
   - { p: "Quantos pontos turísticos do WAiNK tem no GTA 6?", r: "São 31, segundo o GameSpot e o guia em vídeo do vAnother Level." }
@@ -71,3 +73,11 @@ O vAnother Level passou pelos 108 escaneamentos do jogo. Fora de Mariana County,
 - **Marcas NoFlusher:** 15 símbolos de giz azul-claro na calçada, a maioria em Ocean Beach. O Cal manda uma mensagem perguntando se você já viu símbolos estranhos em tampas de bueiro. Cada marca também conta como escaneamento.
 
 Uma diferença entre as fontes: o vídeo coloca o **Derelict Spy Vessel** entre os pontos turísticos, e o GameSpot, entre as curiosidades. O lugar é o mesmo; só muda a lista em que ele entra.
+
+## Onde fica o estádio de tênis
+
+É o **Courtland Park**, no lado oeste de **Catalan Key**, em Vice City. Fica ao sul da rodovia, na frente do **Oceanarium**. No mapa, procure um **octógono azul**. A quadra é roxa e o prédio é verde claro.
+
+A entrada mais fácil é a pé, pelos portões **E e F**, do lado da rodovia. Ele conta como **ponto turístico** do WAiNK.
+
+Só o All Things How detalhou o lugar até agora. Segundo ele, quem quer quadra de tênis comum acha no Capri Country Club.

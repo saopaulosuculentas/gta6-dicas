@@ -24,9 +24,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "5:17", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "2:21", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-buy-bikini/", titulo: "Where to Buy a Bikini in GTA 6 (De'Luge Swimwear in Ocean Beach)", data: "2026-11-26T10:21:32-03:00" }
+  - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added where to buy swimwear: De'Luge Swimwear in Ocean Beach (All Things How, one source only) and a store near Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Electronics store name corrected: the game shows Zekes Gadgets. Added links to the shoe stores and headphones guides." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: where the mask is in Chuck's Tackle & Shot and how to pull it up." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Published as confirmed: Style tab from GamesRadar+, clothing and mirror tips from Kotaku, 24-hour stores (Kotaku), bandanas at Ammu-Nation (Arekkz Gaming and Game Rant). A dedicated mask shop is still unconfirmed." }
@@ -77,6 +80,18 @@ PC Gamer says the earliest mask is at **Chuck's Tackle & Shot**, near Jason's ho
 - **Robbing a clothing store.** MrBossFTW notes you can grab a temporary outfit during the robbery. It's gone for good once you change out of it.
 
 A fresh look also helps when you're wanted. See [how to lose the police](../gta-6-how-to-lose-the-police/).
+
+### Swimwear: bikinis, swimsuits and shorts
+
+The store you want is **De'Luge Swimwear** in **Ocean Beach**, Vice City. On the map it's under **Style > Souvenir & Swimwear**.
+
+- **For Lucia:** head upstairs. Bikinis, swimsuits and sarongs are on the upper floor. Tops and bottoms are **sold separately**.
+- **For Jason:** the ground floor has shorts and hats. Actual swim shorts, the **Classic Swim Shorts**, are sold at **Nola** for **$386**.
+- **Price:** tops cost from **$180 to $283** each.
+
+All of this comes from All Things How only, so check the price in the store.
+
+Arekkz Gaming also found a bikini at a clothing store nearby, close to Ferruccio Tucci.
 
 ## Haircuts, beards and makeup
 

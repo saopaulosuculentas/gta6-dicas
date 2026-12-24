@@ -89,3 +89,5 @@ Leve a esportiva à **Two Wheel Fury Motorsports**, no sul de Vice City. Compre 
 Esses números são das motos do TheGigaDad, que também trocou os pneus.
 
 Moto passa no meio do trânsito, mas leva menos coisa que um carro. Se precisa de espaço para as bolsas, veja os [melhores carros do GTA 6](../melhores-carros-gta-6/).
+
+Antes de acelerar, veja [como colocar o capacete](../capacete-de-moto-gta-6-como-colocar/).

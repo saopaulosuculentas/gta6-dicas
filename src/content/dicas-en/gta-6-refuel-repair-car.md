@@ -98,3 +98,5 @@ According to Hazard, early in Chapter 1, before you open your **BuckMe** account
 That's one channel's account. The other channels on this page paid for repairs at the pump without running into it. If a station turns down your money early on, open the BuckMe account first: Hazard says it unlocks with the mission Buck Me, right after Lucia's party.
 
 For other car tricks, like shoving a car that ran dry, see [GTA 6 hidden features](../gta-6-hidden-features/). To keep a car you stole, read [how to steal cars](../gta-6-how-to-steal-cars/), and to park your own, check the [garage locations and prices](../gta-6-garage-locations-prices/).
+
+Is the car just dirty? See the [car wash locations and price](../gta-6-car-wash-locations-how-to-wash-car/).

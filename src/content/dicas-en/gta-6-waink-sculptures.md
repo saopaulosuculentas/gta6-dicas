@@ -41,7 +41,7 @@ GameSpot found these four during the opening missions, close to Jason's house:
 | Sculpture | Where it is |
 |---|---|
 | The Wonder Whale | A multicolored whale at Key Lento's main junction, near the rent-collecting job for Brian. It's at Sunbelt Hwy and Lemon St |
-| Fatal Incursion Plaque | A memorial in the beachside park at the southwestern tip of Key Lento, past the barber and the clothing store |
+| [Fatal Incursion Plaque](../gta-6-fatal-incursion-memorial-jet/) | A memorial in the beachside park at the southwestern tip of Key Lento, past the barber and the clothing store |
 | Triangler Sculpture | In the water at the meeting point for Go See Cal, northeast of Jason's house. It's a marlin |
 | Grassrivers Visitor Center Statue | An animal statue outside the Grassrivers Visitor Center in the Shoeless Keys |
 

@@ -106,6 +106,8 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **O toque do Michael.** No celular, vá em configurações, toques, e escolha "Wind Chimes" (sinos de vento). É o toque do Michael no GTA 5. Confirmado: T5G e ZacCoxTV.
 - **Fabien, o professor de ioga.** Numa revista no quintal do Jason aparece o Fabien, o instrutor de ioga do GTA 5, mais velho. Em verificação: ZacCoxTV.
 - **O caso de Floyd e Debra.** Num carro com rádio sob demanda, um podcast de crimes conta que o primo Wade foi preso pela morte dos dois em Los Santos, crime que no GTA 5 foi do Trevor. Em verificação: ZacCoxTV.
+- **Fatal Incursion.** A banda de palhaços de quem o Wade era fã no GTA 5 tem um memorial em Key Lento e um jato no fundo do mar. Confirmado: AlibiGator, MrDalekJD e outros. Veja [onde ficam](../fatal-incursion-memorial-jato-gta-6/).
+- **Fonte da juventude.** Em Capri, uma fonte enche vida, fôlego e foco por um tempo, e uma tampa abre de madrugada. Confirmado: GTA BOOM e SPACE4GAMES. Veja [a fonte da juventude](../fonte-da-juventude-capri-gta-6/).
 - **Lembranças de Los Santos.** Num trailer de Grassrivers há cartões-postais do deserto de Grand Senora e de Grapeseed, e um jornal com a manchete de alienígenas do GTA 5. Em verificação: ZacCoxTV.
 
 ## Referências a outros GTA

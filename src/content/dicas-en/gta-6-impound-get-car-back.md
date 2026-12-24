@@ -74,3 +74,5 @@ So it's worth selling your haul quickly at a [fence](../gta-6-fence-locations/).
 ## Registered cars only
 
 Per GamesRadar+, Scooter Bros recovers your **personal vehicle** when it's lost, impounded or destroyed, always for a fee. An **unowned** car that gets destroyed is gone for good, trunk and all. To register a car, drive it into a **Pay 'n' Spray** and pay the fee, which depends on the make and model. Cars with a standard or advanced tracker can only be registered once you're further into the story.
+
+Impound lots tend to sit near police stations. See [where each station is](../gta-6-police-station-locations-enter/).

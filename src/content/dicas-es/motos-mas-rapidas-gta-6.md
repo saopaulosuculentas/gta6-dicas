@@ -90,3 +90,5 @@ Lleva la deportiva a **Two Wheel Fury Motorsports**, en el sur de Vice City. Com
 Esos números son de las motos de TheGigaDad, que también cambió las llantas.
 
 Una moto pasa entre el tráfico, pero lleva menos cosas que un auto. Si necesitas espacio para los bolsos, mira los [mejores autos de GTA 6](../mejores-autos-gta-6/).
+
+Antes de acelerar, mira [cómo ponerte el casco](../casco-de-moto-gta-6-como-ponerse/).

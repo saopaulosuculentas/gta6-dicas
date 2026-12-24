@@ -2,7 +2,7 @@
 titulo: "GTA 6 Meteorites: 50+ Locations, What They Sell For and Who Buys"
 titulo_seo: "GTA 6 Meteorite Locations (50+), Price and Best Buyers"
 descricao_seo: "50+ GTA 6 meteorite locations in two tables, what each one sells for, who pays for them and why night is the best time to look."
-resumo: "Each GTA 6 meteorite sells for $50, to Kenton or at a pawn shop. See 50+ locations in two tables: 16 shown by two sources, the rest as tips."
+resumo: "Each GTA 6 meteorite sells for $50, to Kenton or at a pawn shop. See 50+ locations in two tables: 17 shown by two sources, the rest as tips."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -26,9 +26,12 @@ fontes:
   - { tipo: youtube, canal: "KR GameTube", url: "https://www.youtube.com/watch?v=xxqGwrM7k4w&t=80s", titulo: "GTA 6 - All 4 Meteorite Locations in Permit Keys (100% Collectible Guide)", minuto: "1:20", data: "2026-11-26T13:00:28-03:00" }
   - { tipo: youtube, canal: "Freaky's Game Room", url: "https://www.youtube.com/watch?v=HbpFYZ2d2Es", titulo: "GTA 6 Meteorite Location : South Kelly County Near Capri (Meteorite Fragment by the Old Boat)", minuto: "0:08", data: "2026-12-01T15:31:08-03:00" }
   - { tipo: youtube, canal: "GosuNoob", url: "https://www.youtube.com/watch?v=93EzPz7itQw&t=31s", titulo: "GTA 6 Deserted Home Safe Code - Abandoned House in Emerald River", minuto: "0:31", data: "2026-11-25T07:54:30-03:00" }
+  - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=uWGqxHrGwwY", titulo: "GTA 6 Fatal Incursion Jet Location: Underwater Plane Wreck, Meteorite & Clown Band Memorial Plaque", minuto: "0:30", data: "2026-11-29T05:37:19-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-22T11:05:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added the meteorite inside the Fatal Incursion band jet on the sea floor. It is the same crashed plane that was in the one source list, so it moved tables and the count went from 16 to 17." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Checked against the videos: two spots east of Key Lento, the old boat near Capri and the Sands of Time pond moved to the two-source table. One duplicate is gone, and three more spots on the South Kelly County coast were added." }
   - { data: "2026-12-22T10:30:00-03:00", nota: "Added two tables with more than 50 locations from the Koes, Mature Minded Gamers, KR GameTube, Freaky's Game Room and GosuNoob videos, separating the ones shown by two sources from the ones with a single channel." }
   - { data: "2026-12-17T04:23:00-03:00", nota: "Added the Sands of Time meteorite lady on Vinewood Beach, from EKW the gamer and Leonida Daily." }
@@ -44,7 +47,7 @@ perguntas:
   - { p: "When is the best time to look for meteorites in GTA 6?", r: "At night. The rocks glow pink and red in the dark, so you can spot them from far away, even underwater." }
 ---
 
-**Every GTA 6 meteorite sells for $50.** The buyers are **Kenton** in Key Lento and any **pawn shop** that takes collectibles, and they all pay the same. The easiest one to find is sitting in a **wrecked campsite on the east side of Mount Kalaga**, the big mountain in **Lummox County** at the top of the map. You can pick up a chunk of the rock and sell it later. Robbin Rams and Milo both found the same spot on video. It isn't the only one, either: the tables below list **more than 50 spots**, 16 of them shown by at least two sources, and a [cave in Emerald Springs](../gta-6-selkie-hole-explorers-knife/) has several more.
+**Every GTA 6 meteorite sells for $50.** The buyers are **Kenton** in Key Lento and any **pawn shop** that takes collectibles, and they all pay the same. The easiest one to find is sitting in a **wrecked campsite on the east side of Mount Kalaga**, the big mountain in **Lummox County** at the top of the map. You can pick up a chunk of the rock and sell it later. Robbin Rams and Milo both found the same spot on video. It isn't the only one, either: the tables below list **more than 50 spots**, 17 of them shown by at least two sources, and a [cave in Emerald Springs](../gta-6-selkie-hole-explorers-knife/) has several more.
 
 When you pick up your first one, the game itself tells you: doubloons and meteorites can be found across Leonida, and you can sell them to Kenton or at a pawn shop.
 
@@ -72,6 +75,7 @@ These two tables put together the routes from several videos. **At night the roc
 | Vinewood Beach | Office desk at Sands of Time | GamesRadar+, Koes part 2 39:13 |
 | South Kelly County, northeast of Capri | Next to an old upturned boat, in the brush by the water | Freaky's Game Room 0:08, Koes part 2 43:25 |
 | Emerald Springs, Kelly County | Inside the [Deserted Home](../gta-6-deserted-home-safe-code-23554/) (enter through the roof) | GosuNoob 0:31, Koes part 2 42:00 |
+| Sea south of Key Lento, near Abismo Key | Inside the [Fatal Incursion jet](../gta-6-fatal-incursion-memorial-jet/), on the sea floor | AlibiGator 4:06, Postmode 0:30, Mature Minded Gamers 1:47 |
 
 ### Shown by one channel so far
 
@@ -80,7 +84,7 @@ Treat these as tips: we saw them on video, but a second source is still missing.
 | Area | Exact spot | Who shows it |
 |---|---|---|
 | Sea by Key Lento | In the toilet of a sunken ship, below the floating flamingos | Mature Minded Gamers 3:17 |
-| Sea by Abismo Key | Crashed plane; coral under the green buoy; coral close to that same buoy | Mature Minded Gamers 1:47, 3:21 and 5:51 |
+| Sea by Abismo Key | Coral under the green buoy; coral close to that same buoy | Mature Minded Gamers 3:21 and 5:51 |
 | Permit Keys | Tiny mangrove islet in the middle of the group | KR GameTube 2:48 |
 | Riquezas Keys | Mangrove on the north tip, west of Mile Zero | Koes 18:30 |
 | Leonida Bay | Islet with an iron tower | Koes 14:39 |

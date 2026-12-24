@@ -34,9 +34,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=AnFhMcvBcFY", titulo: "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About...", minuto: "0:51", data: "2026-12-02T21:35:40-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-how-to-duck-in-a-car/", titulo: "How to Duck in a Car in GTA 6", data: "2026-12-23T02:30:21-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=g7FTZeXFn8c", titulo: "How Does The New Wanted System Work In GTA 6? All Heat Symbols Explained, Lose Cops Fast Full Guide", minuto: "6:16", data: "2026-11-29T02:50:56-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-cop-scanner-how-to-get/", titulo: "GTA 6: How to Get the Cop Scanner and Where to Find It on Your Phone", data: "2026-11-24T00:29:41-03:00" }
+  - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
+  - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el Cop Scanner, la radio de la policía en el celular (All Things How, GTA 6 Explained y How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La tabla de estrellas pasó de cinco a seis: gris llena es \"en camino\" y gris parpadeando es \"te perdieron de vista\" (pantalla de ayuda del juego, mostrada por TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo agacharse dentro de un auto estacionado y qué significan la flecha gris y la blanca (All Things How)." }
   - { data: "2026-12-22T21:07:00-03:00", nota: "Publicado en español" }
@@ -214,3 +218,12 @@ Según CKX, atropellar a alguien o pelear cerca de una tienda puede atraer a la 
 ## Subir las estrellas a propósito
 
 Después de la historia hay trucos para subir el [nivel de heat](../truco-nivel-de-heat-gta-6/) y el [nivel de búsqueda](../truco-nivel-de-busqueda-gta-6/). Para quitar estrellas no hay ninguno.
+
+## Escucha la radio de la policía
+
+El celular puede captar la radio de los policías. Es el **Cop Scanner**, y **Cal** lo instala gratis en la misión **Unwanted Attention**, del capítulo 1. Después también le sirve a Lucia.
+
+- **Dónde verlo:** en el celular, abre **Settings** y baja hasta **Third-Party Plugins**. Aparece como **cop_scanner_v3.1.9**. La página no tiene botón para activarlo ni desactivarlo.
+- **En el control:** el sonido puede salir por el altavoz del control. Pausa, abre **Settings > Audio** y activa **Controller Cop Scanner**, que viene **desactivado**, según All Things How.
+
+¿Quieres saber dónde están las patrullas? Mira [las comisarías del mapa](../comisarias-gta-6-ubicaciones-se-puede-entrar/).

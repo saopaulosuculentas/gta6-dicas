@@ -226,7 +226,7 @@
   ]
  },
  "curiosidades-pontos-turisticos-waink-gta-6": {
-  "marca": "55ee4457",
+  "marca": "4c9f112c",
   "pontos": [
    "waink-abismo-key-carcass",
    "waink-aqua-stadium",
@@ -245,7 +245,15 @@
    "waink-plunge-masters-deep-sea-chalet",
    "waink-riquezas-key-radome",
    "waink-thicc-herbie",
-   "waink-wetman-bay-carcass"
+   "waink-wetman-bay-carcass",
+   "estadio-de-tenis-courtland-park"
+  ]
+ },
+ "delegacias-gta-6-onde-ficam-da-para-entrar": {
+  "marca": "959976cb",
+  "pontos": [
+   "delegacia-de-hamlet",
+   "delegacia-de-vice-city"
   ]
  },
  "detonado-capitulo-1-gta-6": {
@@ -347,10 +355,23 @@
    "farol-assombrado"
   ]
  },
+ "fatal-incursion-memorial-jato-gta-6": {
+  "marca": "946cd682",
+  "pontos": [
+   "jato-da-fatal-incursion",
+   "memorial-da-fatal-incursion"
+  ]
+ },
  "fliperama-gta-6-trofeu-stick-fiddler": {
   "marca": "d0b6863c",
   "pontos": [
    "fliperama-bargain-world"
+  ]
+ },
+ "fonte-da-juventude-capri-gta-6": {
+  "marca": "42595ebf",
+  "pontos": [
+   "fonte-da-juventude"
   ]
  },
  "galpao-dinheiro-fuzil-inicio-gta-6": {
@@ -473,6 +494,17 @@
   "marca": "64d7ff78",
   "pontos": [
    "lanca-foguetes-do-trailer"
+  ]
+ },
+ "lava-rapido-gta-6-como-lavar-carro": {
+  "marca": "bdbea65c",
+  "pontos": [
+   "lava-rapido-park-n-glow-salton",
+   "lava-rapido-ron-balsero",
+   "lava-rapido-ron-bayside",
+   "lava-rapido-ron-salton",
+   "lava-rapido-xero-la-perle",
+   "lava-rapido-xero-southside"
   ]
  },
  "locais-de-base-jump-gta-6": {

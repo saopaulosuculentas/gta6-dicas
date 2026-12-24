@@ -142,3 +142,5 @@ Segundo o MrDalekJD, perto de **Port Gellhorn** uns caipiras têm um estande de 
 - [Lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/)
 - [Missões de estranhos](../missoes-de-estranhos-gta-6/)
 - [Como ficar musculoso no GTA 6](../como-ficar-musculoso-gta-6/), para a força
+
+- [Fonte da juventude de Capri](../fonte-da-juventude-capri-gta-6/), que enche tudo por um tempo

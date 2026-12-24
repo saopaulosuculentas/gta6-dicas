@@ -42,7 +42,7 @@ O GameSpot achou estas quatro durante as primeiras missões, perto da casa do Ja
 | Escultura | Onde fica |
 |---|---|
 | The Wonder Whale | Baleia colorida no cruzamento principal de Key Lento, perto da missão de cobrar aluguel para o Brian. Fica na Sunbelt Hwy com a Lemon St |
-| Fatal Incursion Plaque | Memorial no parque da praia, na ponta sudoeste de Key Lento, depois da barbearia e da loja de roupas |
+| [Fatal Incursion Plaque](../fatal-incursion-memorial-jato-gta-6/) | Memorial no parque da praia, na ponta sudoeste de Key Lento, depois da barbearia e da loja de roupas |
 | Triangler Sculpture | Dentro da água, no ponto de encontro da missão Go See Cal, a nordeste da casa do Jason. É um marlim |
 | Grassrivers Visitor Center Statue | Estátua de animal na frente do centro de visitantes de Grassrivers, nas Shoeless Keys |
 

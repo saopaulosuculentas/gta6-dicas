@@ -84,3 +84,5 @@ Going into someone's home **is a crime**. There can be an alarm, and the owner m
 Yes. GamesRadar+ found cash, watches, cards, rare weapons and even special cars in ordinary houses. One example near Jason's home: the party house with the [Spiderweb Coquette in the garage](../gta-6-spiderweb-coquette-garage-code-092319/).
 
 One place that still doesn't open: the [casino](../gta-6-casino-can-you-enter/).
+
+As for police stations, only two open up: see [which ones](../gta-6-police-station-locations-enter/).

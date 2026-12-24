@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-landmarks-in-gta-6/", titulo: "All WAiNK Landmarks In GTA 6", data: "2026-11-20T06:02:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-11-20T10:55:00-03:00"
+atualizado_em: "2026-12-24T16:44:00-03:00"
 historico:
+  - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Courtland Park tennis stadium in Catalan Key (All Things How, one source only)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Published as confirmed: 12 curiosities and 3 landmarks in Mariana County from GameSpot, which also gives the total of 31 landmarks; vAnother Level's guide shows the same spots and counts 35 curiosities." }
 perguntas:
   - { p: "How many WAiNK landmarks are in GTA 6?", r: "There are 31, according to both GameSpot and vAnother Level's video guide." }
@@ -70,3 +72,11 @@ vAnother Level went through all 108 scannables in the game. A few examples outsi
 - **NoFlusher tags:** 15 faint teal chalk symbols on the sidewalk, most of them in Ocean Beach. Cal texts you asking if you've ever noticed strange symbols on a manhole. Every tag counts as a scan too.
 
 One difference between the sources: the video files the **Derelict Spy Vessel** under landmarks, while GameSpot puts it with the curiosities. It's the same spot either way; only the list changes.
+
+## Where the tennis stadium is
+
+It's **Courtland Park**, on the west side of **Catalan Key** in Vice City. It sits south of the highway, across from the **Oceanarium**. On the map, look for a **blue octagon**. The court is purple and the building is light green.
+
+The easiest way in is on foot, through gates **E and F** on the highway side. It counts as a WAiNK **landmark**.
+
+Only All Things How has covered the place in detail so far. It says there are regular tennis courts at the Capri Country Club.

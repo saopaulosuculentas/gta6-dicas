@@ -2637,6 +2637,23 @@
         "en": "A UFO-shaped barn at a light-blue house on Kingston Rd.",
         "es": "Granero con forma de ovni en una casa celeste de Kingston Rd."
       }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Catalan Key",
+      "titulo": {
+        "pt": "Estádio de tênis (Courtland Park)",
+        "en": "Tennis stadium (Courtland Park)",
+        "es": "Estadio de tenis (Courtland Park)"
+      },
+      "resumo": {
+        "pt": "Ponto turístico do WAiNK, na frente do Oceanarium.",
+        "en": "A WAiNK landmark, across from the Oceanarium.",
+        "es": "Lugar emblemático de WAiNK, frente al Oceanarium."
+      },
+      "x": 1908,
+      "y": 2306,
+      "aprox": false
     }
   ],
   "pontos-de-meditacao-gta-6": [
@@ -4895,6 +4912,201 @@
       },
       "x": 1763,
       "y": 1801,
+      "aprox": false
+    }
+  ],
+  "fonte-da-juventude-capri-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Capri",
+      "titulo": {
+        "pt": "Fonte da juventude",
+        "en": "Fountain of Youth",
+        "es": "Fuente de la juventud"
+      },
+      "resumo": {
+        "pt": "Coreto num parque pequeno; enche vida, fôlego e foco por um tempo.",
+        "en": "A gazebo in a small park; boosts health, stamina and focus for a while.",
+        "es": "Quiosco en un parque pequeño; sube vida, resistencia y foco por un rato."
+      },
+      "x": 712,
+      "y": 1979,
+      "aprox": false
+    }
+  ],
+  "fatal-incursion-memorial-jato-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Memorial da Fatal Incursion",
+        "en": "Fatal Incursion memorial",
+        "es": "Monumento de Fatal Incursion"
+      },
+      "resumo": {
+        "pt": "Cabeças de palhaço de metal no parque da ponta sudoeste.",
+        "en": "Metal clown heads in the park at the southwest tip.",
+        "es": "Cabezas de payaso de metal en el parque de la punta suroeste."
+      },
+      "x": 1343,
+      "y": 3220,
+      "aprox": false
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Abismo Key",
+      "titulo": {
+        "pt": "Jato da Fatal Incursion",
+        "en": "Fatal Incursion jet",
+        "es": "Jet de Fatal Incursion"
+      },
+      "resumo": {
+        "pt": "No fundo do mar, a leste de uma ilha fina. Tem um meteorito dentro.",
+        "en": "On the sea floor, east of a thin island. There is a meteorite inside.",
+        "es": "En el fondo del mar, al este de una isla delgada. Hay un meteorito adentro."
+      },
+      "x": 1356,
+      "y": 3415,
+      "aprox": false
+    }
+  ],
+  "delegacias-gta-6-onde-ficam-da-para-entrar": [
+    {
+      "categoria": "segredo",
+      "bairro": "Tequesta",
+      "titulo": {
+        "pt": "Delegacia de Vice City",
+        "en": "Vice City police station",
+        "es": "Comisaría de Vice City"
+      },
+      "resumo": {
+        "pt": "Dá para entrar; o elevador leva aos helicópteros no terraço.",
+        "en": "You can go inside; the elevator leads to helicopters on the roof.",
+        "es": "Se puede entrar; el ascensor lleva a los helicópteros de la azotea."
+      },
+      "x": 1727,
+      "y": 2224,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Hamlet",
+      "titulo": {
+        "pt": "Delegacia de Hamlet",
+        "en": "Hamlet police station",
+        "es": "Comisaría de Hamlet"
+      },
+      "resumo": {
+        "pt": "Dá para entrar; tem sala de provas com cofre.",
+        "en": "You can go inside; there is an evidence room with a safe.",
+        "es": "Se puede entrar; tiene sala de evidencias con caja fuerte."
+      },
+      "x": 1475,
+      "y": 2609,
+      "aprox": false
+    }
+  ],
+  "lava-rapido-gta-6-como-lavar-carro": [
+    {
+      "categoria": "servico",
+      "bairro": "Bayside",
+      "titulo": {
+        "pt": "Lava-rápido RON (Bayside)",
+        "en": "RON car wash (Bayside)",
+        "es": "Lavado de autos RON (Bayside)"
+      },
+      "resumo": {
+        "pt": "Atrás do posto RON. Lavar custa US$ 10.",
+        "en": "Behind the RON station. A wash costs $10.",
+        "es": "Detrás de la gasolinera RON. Lavar cuesta $10."
+      },
+      "x": 1944,
+      "y": 1613,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "La Perle",
+      "titulo": {
+        "pt": "Lava-rápido Xero (La Perle)",
+        "en": "Xero car wash (La Perle)",
+        "es": "Lavado de autos Xero (La Perle)"
+      },
+      "resumo": {
+        "pt": "Dentro da curva da rodovia. Lavar custa US$ 10.",
+        "en": "Inside the highway loop. A wash costs $10.",
+        "es": "Dentro de la curva de la autopista. Lavar cuesta $10."
+      },
+      "x": 1846,
+      "y": 1622,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Balsero",
+      "titulo": {
+        "pt": "Lava-rápido RON (Balsero)",
+        "en": "RON car wash (Balsero)",
+        "es": "Lavado de autos RON (Balsero)"
+      },
+      "resumo": {
+        "pt": "Ao lado do posto RON. Lavar custa US$ 10.",
+        "en": "Next to the RON station. A wash costs $10.",
+        "es": "Junto a la gasolinera RON. Lavar cuesta $10."
+      },
+      "x": 1585,
+      "y": 1757,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Salton",
+      "titulo": {
+        "pt": "Lava-rápido RON (Salton)",
+        "en": "RON car wash (Salton)",
+        "es": "Lavado de autos RON (Salton)"
+      },
+      "resumo": {
+        "pt": "Ao lado do posto RON. Lavar custa US$ 10.",
+        "en": "Next to the RON station. A wash costs $10.",
+        "es": "Junto a la gasolinera RON. Lavar cuesta $10."
+      },
+      "x": 1593,
+      "y": 1930,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Salton",
+      "titulo": {
+        "pt": "Lava-rápido Park N Glow (Salton)",
+        "en": "Park N Glow car wash (Salton)",
+        "es": "Lavado de autos Park N Glow (Salton)"
+      },
+      "resumo": {
+        "pt": "A oeste do posto Xero. Lavar custa US$ 10.",
+        "en": "West of the Xero station. A wash costs $10.",
+        "es": "Al oeste de la gasolinera Xero. Lavar cuesta $10."
+      },
+      "x": 1631,
+      "y": 1981,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Southside",
+      "titulo": {
+        "pt": "Lava-rápido Xero (Southside)",
+        "en": "Xero car wash (Southside)",
+        "es": "Lavado de autos Xero (Southside)"
+      },
+      "resumo": {
+        "pt": "Ao lado do posto Xero. Lavar custa US$ 10.",
+        "en": "Next to the Xero station. A wash costs $10.",
+        "es": "Junto a la gasolinera Xero. Lavar cuesta $10."
+      },
+      "x": 1645,
+      "y": 2359,
       "aprox": false
     }
   ]
