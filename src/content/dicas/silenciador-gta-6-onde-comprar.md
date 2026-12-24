@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/", titulo: "GTA 6 La Polilla Negra VF-G1: Location, Stats & How to Get It", data: "2026-11-22T01:08:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para o novo guia de furtividade." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Publicada como confirmada: o All Things How e o Fix369 compram o silenciador pelo mesmo menu, e o Gfinity mostra como ligar e desligar. O preço do silenciador do Laird 350 foi lido nos quadros do vídeo do Fix369 (1:06 e 1:16). A lista das 12 armas é do Arekkz Gaming, e o PowerPyx confirma o nome e o local de todas." }
 perguntas:
   - { p: "Onde comprar silenciador no GTA 6?", r: "No balcão das lojas de armas, como Gellhorn Outfitters, Big Shots e Ammu-Nation. Escolha a arma, entre em Modify, depois Attachments e Muzzles & Suppressors." }
@@ -97,3 +98,5 @@ O tiro faz menos barulho, mas **quem vê ainda chama a polícia**, avisa o Fix36
 
 - [Melhores armas do GTA 6](../melhores-armas-gta-6/)
 - [Todas as armas únicas e onde achar](../armas-unicas-onde-achar-gta-6/)
+
+Quer limpar um lugar sem ser visto? Veja [como ser furtivo no GTA 6](../como-ser-furtivo-gta-6/): o que a cor da seta avisa, corpos, cães e luzes.

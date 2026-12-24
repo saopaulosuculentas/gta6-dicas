@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=UQbaPc7f1Js", titulo: "GTA 6: How to Whistle", minuto: "0:27", data: "2026-11-25T18:17:00-03:00" }
   - { tipo: youtube, canal: "Release-Fire", url: "https://www.youtube.com/watch?v=iavaoBypa30", titulo: "How to whistle GTA 6 - Grand Theft Auto VI how to whistle PS5 and Xbox", minuto: "0:16", data: "2026-11-30T16:14:04-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the new stealth guide." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Published as confirmed: Just Spawned In, How To Video Game and Release-Fire use the same buttons, and the Whistle prompt is on screen in two of the videos." }
 perguntas:
   - { p: "What is the whistle button in GTA 6?", r: "Hold L2 on PS5 or LT on Xbox to target an enemy, then press Triangle or Y. The Whistle prompt shows in the bottom right corner." }
@@ -68,3 +69,5 @@ Repeat with the next one.
 - Getting in without setting off a chase. If it goes wrong, here's [how to lose the police](../gta-6-how-to-lose-the-police/).
 
 There are more moves the game barely explains in [hidden features](../gta-6-hidden-features/) and in the [full controls list](../gta-6-controls-ps5-xbox/).
+
+Want to clear a place without being seen? Read the [GTA 6 stealth guide](../gta-6-stealth-guide/): what the arrow color means, bodies, dogs and lights.

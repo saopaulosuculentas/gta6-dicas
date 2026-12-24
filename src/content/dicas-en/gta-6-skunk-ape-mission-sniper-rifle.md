@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/", titulo: "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6", data: "2026-11-19T17:12:34-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-17T12:40:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the Swamp Witch." }
   - { data: "2026-12-17T12:40:00-03:00", nota: "Verified: PowerPyx walks through the final mission the same way JFM showed it (helicopter, shack, frog and fly, the choice at the end). Added the rifle's name, the Mister Mangrove Laird 350 tranquilizer rifle, and what each ending gives: $10,000 only if you shoot Mr. Mangrove. Kirk hands you the rifle before the final choice." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Step 3 fixed: the old text said you run from a giant ball, which was likely a caption error. Now it just says something huge chases you back to the truck." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Added PC Gamer's sighting route (Jason's boat across Gambit Bay to a dead-end road, then Focus mode), the green stink cloud that knocks you out, and the Skunk Ape flyers that point to the quest. The full quest up to the rifle is still JFM only, so the page stays unverified." }
@@ -107,3 +108,5 @@ Kirk hands you the **rifle before the final choice**, and any choice completes t
 - The exact spot of the note on the map. JFM shows it in his video from 1:38.
 
 More secrets in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).
+
+The same swamp is home to the [Swamp Witch](../gta-6-swamp-witch-location/), who isn't a mission and isn't on the map.

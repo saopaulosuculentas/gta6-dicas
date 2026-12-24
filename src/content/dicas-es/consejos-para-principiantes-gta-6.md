@@ -18,11 +18,16 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "1:14", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "23:10", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "0:48", data: "2026-11-20T02:40:14-03:00" }
+  - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
+  - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "0:41", data: "2026-11-19T21:22:02-03:00" }
+  - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=r3oAEokOT5w", titulo: "15 Early Game Mistakes NOBODY Warned Me About (GTA 6)", minuto: "7:35", data: "2026-11-20T14:27:42-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Sección nueva para quien empieza ahora: diez errores del primer día, con Griff Griffin, Holy13 y Vexies." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Qué errores evitar al empezar GTA 6?", r: "Jugar sin guardado manual, dejar pasar misiones con reloj de arena, gastar en taxi, ir a misiones con la bolsa llena y dejar autos frente a tu casa." }
   - { p: "¿Qué conviene hacer primero en GTA 6?", r: "Cambia los ajustes (correr y el mapa en el botón de vista), avanza en la historia hasta desbloquear las herramientas y guarda siempre tu dinero en casa." }
   - { p: "¿El dinero se reinicia en GTA 6?", r: "Según WiLLiSGaming, sí: tu efectivo vuelve a cero cuando empieza el capítulo 2. Solo se conserva el ahorro familiar, los $5,000 de BuckMe." }
   - { p: "¿Cómo se adelanta el tiempo en GTA 6?", r: "Ve a la cama de tu casa. Puedes adelantar horas y, según MrDalekJD, elegir a qué hora despertar, por ejemplo para esperar una misión o saltarte la noche." }
@@ -30,6 +35,23 @@ perguntas:
 ---
 
 GTA 6 cambia mucho respecto a GTA 5, y algunos de esos cambios te cuestan caro si no los conoces. Aquí están los consejos para principiantes que DPJ y WiLLiSGaming mostraron jugando, más otros de MrDalekJD, KultZ, Arekkz Gaming y más canales.
+
+## ¿Acabas de estrenar el juego? 10 errores del primer día
+
+1. **No guardar.** Una misión terminada [no se repite](../repetir-misiones-gta-6/). Haz un [guardado manual](../como-guardar-la-partida-gta-6/) al empezar y al terminar cada capítulo: tienes **15 espacios**.
+2. **Ignorar el reloj de arena.** Las misiones opcionales con ese símbolo en el mapa tienen plazo y desaparecen. En el capítulo 1, haz pronto los favores de **Shirley**, avisan Holy13 y Vexies. Mira qué más se pierde [antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/).
+3. **Gastar en taxi.** El viaje puede costar de $200 a $300. El **autobús** sale por unos **$15** y también deja saltar el trayecto. Mira el [viaje rápido](../viaje-rapido-gta-6/).
+4. **Pagar por el chaleco.** En el maletero de las patrullas hay [chaleco gratis](../donde-conseguir-chaleco-antibalas-gta-6/) y dos armas largas. Solo que no te vea un policía.
+5. **Ir a una misión con la bolsa llena.** Griff Griffin perdió $1,500 así. Guárdala antes en casa o en un auto **tuyo**.
+6. **Dejar cualquier auto frente a tu casa.** El juego avisa que no se guarda. Solo el [garaje](../garajes-ubicaciones-precios-gta-6/) conserva el auto y lo que lleva dentro.
+7. **Creer que perdiste el arma.** Las compradas y las únicas vuelven en el **contenedor verde** de la tienda de armas.
+8. **Andar en moto sin casco.** Activa el [casco automático](../casco-de-moto-gta-6-como-ponerse/) en las opciones de juego.
+9. **Matar sin necesidad.** El nivel **Irredeemable** del [perfil criminal](../perfil-criminal-gta-6-niveles/) no tiene vuelta, dicen Holy13 y Vexies. Mejor [actúa en silencio](../como-ser-sigiloso-gta-6/).
+10. **No contestar mensajes.** Si ignoras a tu pareja, pierdes un corazón en la relación.
+
+Los precios del consejo 3 y los consejos 5, 6, 7 y 10 vienen solo del video de Griff Griffin.
+
+**¿Imagen borrosa al girar la cámara?** En Display, baja la fuerza del **motion blur** a cero.
 
 ## Antes de jugar: ajustes
 

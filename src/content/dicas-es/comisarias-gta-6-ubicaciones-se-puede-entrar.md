@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "ShawnP", url: "https://www.youtube.com/watch?v=a_VdGQzGqjE", titulo: "I Robbed GTA 6's Police Department: Then Found the DIRTY Cops", minuto: "2:29", data: "2026-12-20T14:00:04-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-rob-police-stations-in-gta-6-locations-evidence-room-loot-guide", titulo: "How to Rob Police Stations in GTA 6: Locations & Evidence Room Loot Guide", data: "2026-12-21T13:58:03-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "La placa del vestíbulo lleva al hotel Shelby: entró el enlace." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: la lista de All Things How coincide con los videos de Qoolen, JumpmanGerm y Ace2k7. Los códigos 8670, 3582 y 5224 de Hamlet se leyeron en la pantalla de dos videos y muestran que cambia. Las oficinas del sheriff y las dos de Vice Beach se revisaron en el mapa del juego, en los videos de Qoolen y Ace2k7." }
 perguntas:
   - { p: "¿Dónde está la comisaría de Vice City en GTA 6?", r: "En Tequesta, frente a la estación de metro Peacock Bay. Arriba del edificio dice Vice City Police Dept." }
@@ -69,7 +70,7 @@ Las comisarías **no aparecen en la lista** de la izquierda del mapa. La señal 
 
 La puerta de adelante está abierta y puedes caminar por el vestíbulo.
 
-- **Vestíbulo:** retratos de los policías y una placa llamada **Honorable Achievements**. Habla de la unidad del año de **1986**, un guiño a Vice City.
+- **Vestíbulo:** retratos de los policías y una placa llamada **Honorable Achievements**. Habla de la unidad del año de **1986**, un guiño a Vice City, y da la pista de la caja con $1,000 en el [hotel Shelby](../hotel-shelby-vice-squad-gta-6/).
 - **Puerta de área restringida:** solo se abre a la fuerza, y entonces llega la policía.
 - **Ascensor:** sube a la azotea, donde están los **helicópteros de la policía**.
 

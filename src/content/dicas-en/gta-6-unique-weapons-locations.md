@@ -58,9 +58,15 @@ fontes:
   - { tipo: youtube, canal: "Preferred by Pete", url: "https://www.youtube.com/watch?v=kfr6fic_Ot8", titulo: "GTA 6 Billy Guide | All 5 Jobs, EJ's K17, $7,200 Stash and The Lone Rider Trophy (Spoilers)", minuto: "2:26", data: "2026-12-22T01:42:39-03:00" }
   - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=yGiMDn3MlAM", titulo: "GTA 6: You NEED to Rob This Kolt & Associates Stash House TWICE (Undetected & Non-Lethal)", minuto: "1:56", data: "2026-12-20T10:30:14-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/", titulo: "Kolt & Associates GTA 6: All 5 Robbery Locations and Codes", data: "2026-12-12T06:25:12-03:00" }
+  - { tipo: youtube, canal: "TmarTn2", url: "https://www.youtube.com/watch?v=sZpRPOe-KgI", titulo: "GTA 6 - 10 Secret Weapons You NEED to Get (Hidden Buffs)", minuto: "5:52", data: "2026-12-24T15:19:30-03:00" }
+  - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=iwoHicVCug8", titulo: "GTA 6 Hostile Super 400 Shotgun Location + Max Health Increase (Mill Station Radar Base)", minuto: "1:13", data: "2026-11-26T15:08:12-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=tl0lHF0XTjQ", titulo: "GTA 6: How to Get the GUN NUT SMS-01 SNIPER RIFLE Early Part 2 (Unique Weapon Guide)", minuto: "0:40", data: "2026-11-27T12:00:27-03:00" }
+  - { tipo: youtube, canal: "valiDNG", url: "https://www.youtube.com/watch?v=RoZhPaoCdPM", titulo: "GTA 6 Gun Nut SMS-01 Case Empty? Here's the Fix", minuto: "0:21", data: "2026-11-23T16:26:28-03:00" }
+  - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=fzJ91ZHXPPg", titulo: "GTA 6: Secret Sniper Nest: Twin's Laird 350 & The Skunk Ape Prank", minuto: "2:30", data: "2026-11-28T15:09:57-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Added the Hostile Super 400, the Twin's Laird 350 and the Gun Nut SMS-01, plus what to do when the case is empty." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "The Kolt & Associates guns now have names: 556 at the Stash House, Clunker 556 at Brooks Boatworks and Vatra at June Warehouse (GAMES.GG and Ardee Artoo)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "The weapons from PowerPyx's list now have a second source (Patch Crazy and five channels). Two spots fixed: Donnie's Knife is in the open shed by the pig pen, and Gil's mansion is in Peacock Estates." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Fixed two locations using the maps in the videos and PowerPyx: the Drug Mule KZ-59 is off Riquezas Key, northwest of Mile Zero Air Station, and the Palmer Fishing Warehouse is on the tip of Bobcat Key, next to Watson Bay. The Casa Guardia rifle now has its name and guide, plus nine rows from the PowerPyx list." }
@@ -77,6 +83,7 @@ historico:
   - { data: "2026-11-19T17:03:00-03:00", nota: "Now confirmed: WiLLiSGaming and YOUNG DIRK also show that unique weapons stay with you. Added the Black Eagle M306, the swamp cabin guns, the Cockroach Extreme, the junkyard SMG, the Manatee Motel (OutlawGarry) and the yellow map icon." }
   - { data: "2026-11-19T16:18:00-03:00", nota: "Published as unverified: each location comes from one channel (KhrazeGaming, DPJ, BennyCentral, Arekkz Gaming and Milo)." }
 perguntas:
+  - { p: "Why is the Gun Nut SMS-01 case empty in GTA 6?", r: "Because the owner is not home. Back off, do not kill him in the street and come back later, or try the other Key Lento house." }
   - { p: "What are unique weapons in GTA 6?", r: "Special weapon variants with their own wraps and attachments, hidden around the map, handed out in missions or sold in gun stores. They can't be modified. BennyCentral counts 130 of them, while WiLLiSGaming talks about hundreds." }
   - { p: "Can you get a lost unique weapon back in GTA 6?", r: "Yes. When you pick one up, the game says that if it's lost, all owned weapons can be recovered at the Ammu-Nation locker. Regular grenade and rocket launchers you find don't count: you lose those when you die." }
   - { p: "How do you get Donnie's revolver in GTA 6?", r: "At the end of Chapter 1, in the mission Don Gone, you drive Donnie's car out to destroy it. Open the trunk first: the H&L 38 revolver is inside. Destroy the car and the gun is gone." }
@@ -451,6 +458,18 @@ RaidAway doesn't name the guns. The names come from GAMES.GG, and the 556 shows 
 ## Unique weapons you can buy
 
 Every gun store sells one or two exclusive variants, marked with the golden gun icon. Chuck's Tackle & Shot in Key Lento has the **Mahi Nipper .38** for **$1,160**, and Big Shots in Hamlet has **The Silver 1922** for **$2,210**: Arekkz Gaming and BennyCentral show the same prices. The full list, with bundles, is in [GTA 6 gun store unique weapons](../gta-6-gun-store-unique-weapons/).
+
+## Super 400, Twin's Laird 350 and Gun Nut SMS-01
+
+| Weapon | Where it is |
+|---|---|
+| **Hostile Super 400** | A shotgun with a **scope**. It's in the lab at Mill Station Radar Base, north of Watson Bay, in the room next to the [shot that raises max health](../gta-6-permanent-health-stamina-focus-boosts/) |
+| **Twin's Laird 350** | Lummox County, next to **Dawson Dam**: on the ground below a hunting stand with a ladder, near the hunter's body. Climb up for a magazine and a phone with the prank video |
+| **Gun Nut SMS-01** | A sniper in a case in an armed homeowner's kitchen. There are two possible houses in **Key Lento** (next to the Rusty Anchor and on the beach to the south), one in **Watson Bay** and one in **Ambrosia** |
+
+**Is the Gun Nut case empty?** The owner isn't home. valiDNG says to back off, avoid killing him or knocking him out in the street, and come back later: in his game the owner went inside around **2 a.m.** It took TmarTn2 over two and a half hours. Only TmarTn2 showed the Watson Bay and Ambrosia houses, and he didn't find the gun in either one: he got it at the Key Lento beach house.
+
+This is the same kind of house as in **Gun nut's sniper** on this page. Now we have the weapon's name.
 
 ## Tip
 

@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=UQbaPc7f1Js", titulo: "GTA 6: How to Whistle", minuto: "0:27", data: "2026-11-25T18:17:00-03:00" }
   - { tipo: youtube, canal: "Release-Fire", url: "https://www.youtube.com/watch?v=iavaoBypa30", titulo: "How to whistle GTA 6 - Grand Theft Auto VI how to whistle PS5 and Xbox", minuto: "0:16", data: "2026-11-30T16:14:04-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la nueva guía de sigilo." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: Just Spawned In, How To Video Game y Release-Fire usan los mismos botones, y la opción Whistle sale en pantalla en dos de los videos." }
 perguntas:
   - { p: "¿Cuál es el botón para silbar en GTA 6?", r: "Mantén L2 en PS5 o LT en Xbox para apuntar a un enemigo y pulsa triángulo o Y. La opción Whistle sale abajo a la derecha." }
@@ -68,3 +69,5 @@ Repite con el siguiente.
 - Entrar sin empezar una persecución. Si sale mal, mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/).
 
 Hay más comandos que el juego casi no explica en [funciones ocultas](../funciones-ocultas-gta-6/) y en la [lista completa de controles](../controles-gta-6-botones-ps5-xbox/).
+
+¿Quieres limpiar un lugar sin que te vean? Mira la [guía de sigilo de GTA 6](../como-ser-sigiloso-gta-6/): qué avisa el color de la flecha, cuerpos, perros y luces.

@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/", titulo: "GTA 6 La Polilla Negra VF-G1: Location, Stats & How to Get It", data: "2026-11-22T01:08:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la nueva guía de sigilo." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Publicada como confirmada: All Things How y Fix369 compran el silenciador en el mismo menú, y Gfinity muestra cómo ponerlo y quitarlo. El precio del Laird 350 se leyó en los cuadros del video de Fix369 (1:06 y 1:16). La lista de las 12 armas es de Arekkz Gaming, y PowerPyx confirma el nombre y el lugar de todas." }
 perguntas:
   - { p: "¿Dónde se compra un silenciador en GTA 6?", r: "En el mostrador de las armerías, como Gellhorn Outfitters, Big Shots y Ammu-Nation. Elige el arma, entra en Modify, luego Attachments y Muzzles & Suppressors." }
@@ -98,3 +99,5 @@ El disparo suena menos, pero **quien te ve todavía puede llamar a la policía**
 
 - [Mejores armas de GTA 6](../mejores-armas-gta-6/)
 - [Todas las armas únicas y dónde están](../armas-unicas-ubicaciones-gta-6/)
+
+¿Quieres limpiar un lugar sin que te vean? Mira la [guía de sigilo de GTA 6](../como-ser-sigiloso-gta-6/): qué avisa el color de la flecha, cuerpos, perros y luces.

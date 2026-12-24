@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/", titulo: "GTA 6 La Polilla Negra VF-G1: Location, Stats & How to Get It", data: "2026-11-22T01:08:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the new stealth guide." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Published as confirmed: All Things How and Fix369 buy the silencer through the same menu, and Gfinity shows how to toggle it. The Laird 350 price was read from frames in Fix369's video (1:06 and 1:16). The list of 12 guns is from Arekkz Gaming, and PowerPyx confirms the name and location of every one." }
 perguntas:
   - { p: "Where do you buy a silencer in GTA 6?", r: "At gun store counters like Gellhorn Outfitters, Big Shots and Ammu-Nation. Pick your gun, choose Modify, then Attachments and Muzzles & Suppressors." }
@@ -98,3 +99,5 @@ Your shots are quieter, but **anyone who sees you can still call the cops**, Fix
 
 - [Best guns in GTA 6](../gta-6-best-guns/)
 - [Every unique weapon and where to find it](../gta-6-unique-weapons-locations/)
+
+Want to clear a place without being seen? Read the [GTA 6 stealth guide](../gta-6-stealth-guide/): what the arrow color means, bodies, dogs and lights.

@@ -66,3 +66,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **23/12/2026 20:39** · 318 dicas no ar · 625 vídeos lidos · Ronda 23/12 19h20: Backrooms, menu do parceiro, caverna de Stranger Things, tatuagem do Electric Fang, empinar moto, zoologico, assobio, predios abertos e Standout revistos em video
 - **24/12/2026 15:55** · 324 dicas no ar · 631 vídeos lidos · Gangue KX, Pearl House, lojas de sapato, missão da orca, adrenalina e fone de ouvido em 3 línguas; 83 ajustes, 9 pontos no mapa; 3 notícias novas e 7 atualizadas
 - **24/12/2026 17:10** · 330 dicas no ar · 631 vídeos lidos · Fonte da Juventude, delegacias, mergulho, capacete, lava-rápido e Fatal Incursion em 3 línguas; 108 ajustes, 12 pontos no mapa; 4 notícias novas e 6 atualizadas
+- **24/12/2026 20:19** · 336 dicas no ar · 631 vídeos lidos · 24/12 19h20: Hotel Shelby, bruxa do pantano, eventos aleatorios, furtividade, cenas secretas e ano do jogo; 136 ajustes; Edge, Korn e Mikami nas noticias

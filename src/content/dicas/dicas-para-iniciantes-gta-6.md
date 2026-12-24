@@ -21,14 +21,19 @@ fontes:
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6  | Dicas, truques e mais", minuto: "6:42", data: "2026-11-18T18:18:15-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "23:10", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "0:48", data: "2026-11-20T02:40:14-03:00" }
+  - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
+  - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "0:41", data: "2026-11-19T21:22:02-03:00" }
+  - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=r3oAEokOT5w", titulo: "15 Early Game Mistakes NOBODY Warned Me About (GTA 6)", minuto: "7:35", data: "2026-11-20T14:27:42-03:00" }
 descoberto_em: "2026-11-19T09:22:00-03:00"
-atualizado_em: "2026-11-20T11:08:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Seção nova para quem está começando agora: dez erros do primeiro dia, com o Griff Griffin, o Holy13 e o Vexies." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Novo: aba Exploração do mapa com favores e atividades fáceis de perder, binóculo para marcar inimigos antes de invadir (BennyCentral) e o helicóptero ao sul de Hamlet para tirar a névoa do mapa (MrRoflWaffles). Links para as páginas do colete e dos itens secretos do começo." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Novo: saquear corpos depois do tiroteio (MrDalekJD), os 5 recados opcionais da Lucia (KultZ), as 5 obras da casa (Arekkz), escolher a hora de acordar (Thalera e MrDalekJD), carro da Ultimate na oficina (Arekkz e Thalera) e o que a história libera segundo mais quatro canais. BennyCentral prefere a velocidade de trote; a página mostra as duas opções." }
   - { data: "2026-11-19T14:50:00-03:00", nota: "Thalera: consertar a casa inteira antes de buscar a Lucia dá um aumento grande no relacionamento." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Guia publicado a partir das dicas do DPJ, do WiLLiSGaming e do Ikoma Games. Guardar dinheiro em casa aparece nos três." }
 perguntas:
+  - { p: "Quais erros evitar no começo do GTA 6?", r: "Jogar sem save manual, deixar passar missão com ampulheta, gastar com táxi, sair em missão com a bolsa cheia e deixar carro solto na porta de casa." }
   - { p: "O que fazer primeiro no GTA 6?", r: "Ajuste as configurações (corrida e mapa no botão de visualização), avance a história até liberar as ferramentas e guarde sempre o dinheiro no esconderijo de casa." }
   - { p: "O dinheiro do capítulo 1 some no GTA 6?", r: "Segundo o WiLLiSGaming, sim: ao começar o capítulo 2 o dinheiro volta a zero, e só fica a poupança da família, os US$ 5.000 do app BuckMe." }
   - { p: "Como passar o tempo no GTA 6?", r: "Vá até a cama de casa e escolha dormir. Dá para escolher a hora de acordar (de manhã, ao meio-dia ou ao anoitecer), por exemplo para esperar uma missão ou fugir da noite." }
@@ -36,6 +41,23 @@ perguntas:
 ---
 
 O GTA 6 muda muita coisa em relação ao GTA 5, e algumas dessas mudanças custam caro se você não souber. Juntamos aqui as dicas de iniciante que três canais mostraram jogando: DPJ, WiLLiSGaming e Ikoma Games. Depois entraram dicas do Thalera, do MrDalekJD, do KultZ, do Arekkz Gaming e de outros canais.
+
+## Ganhou o jogo agora? 10 erros do primeiro dia
+
+1. **Não salvar.** Missão concluída [não se repete](../repetir-missao-gta-6/). Crie um [save manual](../como-salvar-o-jogo-gta-6/) no começo e no fim de cada capítulo: são **15 espaços**.
+2. **Ignorar a ampulheta.** Missão opcional com esse símbolo no mapa tem prazo e some. No capítulo 1, faça logo os favores da **Shirley**, avisam o Holy13 e o Vexies. Veja o que mais se perde [antes de terminar o capítulo 1](../antes-de-terminar-capitulo-1-gta-6/).
+3. **Gastar com táxi.** A corrida pode custar de US$ 200 a US$ 300. O **ônibus** sai por cerca de **US$ 15** e também deixa pular o trajeto. Veja a [viagem rápida](../viagem-rapida-gta-6/).
+4. **Pagar por colete.** Porta-malas de viatura tem [colete grátis](../como-pegar-colete-gta-6/) e duas armas longas. Só não deixe o policial ver.
+5. **Sair em missão com a bolsa cheia.** O Griff Griffin perdeu US$ 1.500 assim. Guarde antes em casa ou num carro **seu**.
+6. **Largar carro solto na porta de casa.** O jogo avisa que ele não fica salvo. Só a [garagem](../garagens-gta-6-locais-e-precos/) segura o carro e o que há dentro.
+7. **Achar que perdeu a arma.** Arma comprada ou única volta no **contêiner verde** da loja de armas.
+8. **Andar de moto sem capacete.** Ligue o [capacete automático](../capacete-de-moto-gta-6-como-colocar/) nas opções de jogo.
+9. **Matar sem necessidade.** No [perfil criminal](../perfil-criminal-honra-gta-6/), o nível **Irredeemable** não tem volta, dizem o Holy13 e o Vexies. Prefira [agir em silêncio](../como-ser-furtivo-gta-6/).
+10. **Não responder às mensagens.** Deixar o parceiro sem resposta tira um coração do relacionamento.
+
+Os preços da dica 3 e as dicas 5, 6, 7 e 10 vêm só do vídeo do Griff Griffin.
+
+**Imagem borrada ao virar a câmera?** Em Display, baixe a força do **motion blur** para zero.
 
 ## Antes de jogar: configurações
 

@@ -30,8 +30,9 @@ fontes:
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the random events list." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "New street encounter: Caleb, the drunk tractor driver who hands over a Stanley Engines cap (Dexerto and Sally Plays; manure controls from GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correction: Pilot Pete's strand opens early in Chapter 4, not after it, per PowerPyx and PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Added the 8 strands that count for the trophy (PowerPyx and Jojo Gaming Guides match 8 for 8). Shirley, Kenton and characters with their own trophy do not count." }
@@ -118,3 +119,5 @@ Besides Kenton, the trophy list has awards for finishing the **final mission** o
 - **Listen:** Kotaku's advice is to follow shouting and loud noises. Press **L3 + R3** (focus) to see where a sound is coming from, then go take a look.
 
 See also the [platinum trophy guide](../gta-6-platinum-trophy-guide-roadmap/).
+
+Loose encounters with no phone number or marker are something else: see the [random events list](../gta-6-random-events-list/).

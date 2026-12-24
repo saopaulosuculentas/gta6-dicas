@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "9:20", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:59", data: "2026-11-19T09:16:55-03:00" }
 descoberto_em: "2026-12-22T23:42:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the random events list." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Published as confirmed: KhrazeGaming, Arekkz Gaming, RageGamingVideos and BennyCentral all saw a plane go down in free roam. Three of them were at a bridge." }
 perguntas:
   - { p: "Where does the plane crash in GTA 6?", r: "Usually near the main bridge that runs north from the Keys toward Hamlet. KhrazeGaming's plane came down in Grassrivers, and Arekkz Gaming's fell in the swamp next to the bridge." }
@@ -62,3 +63,5 @@ KhrazeGaming and RageGamingVideos also saw **boats explode** with drugs floating
 - How often the event comes back.
 
 For steadier cash, see [how to make money in GTA 6](../gta-6-how-to-make-money/).
+
+More scenes like this, with the area and the reward, in our [random events list](../gta-6-random-events-list/).

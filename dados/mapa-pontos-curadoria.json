@@ -116,7 +116,11 @@
     "garagens-gta-6-locais-e-precos": "Lista com vários lugares; falta a posição exata de cada um para virar ponto.",
     "slim-jim-snap-gun-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "lojas-de-sapato-tenis-gta-6-onde-ficam": "Lista de 17 lojas em vários bairros.",
-    "fone-de-ouvido-radio-a-pe-capinha-gta-6": "Lista de 15 lojas de eletrônicos em vários bairros."
+    "fone-de-ouvido-radio-a-pe-capinha-gta-6": "Lista de 15 lojas de eletrônicos em vários bairros.",
+    "eventos-aleatorios-gta-6-lista": "eventos soltos, com vários pontos cada um; as fontes dão só o bairro",
+    "como-ser-furtivo-gta-6": "guia de mecânica",
+    "cenas-secretas-gta-6": "cenas de missão, sem lugar fixo",
+    "em-que-ano-se-passa-gta-6": "não é um lugar"
   },
   "apartamento-dexter-gta-6": [
     {
@@ -5107,6 +5111,44 @@
       },
       "x": 1645,
       "y": 2359,
+      "aprox": false
+    }
+  ],
+  "bruxa-do-pantano-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Cottonmouth Lake",
+      "titulo": {
+        "pt": "Bruxa do pântano",
+        "en": "Swamp Witch",
+        "es": "Bruja del pantano"
+      },
+      "resumo": {
+        "pt": "Na margem leste do lago. Ouça o uivo e vá sozinho.",
+        "en": "On the east shore of the lake. Listen for the howl and go alone.",
+        "es": "En la orilla este del lago. Escucha el aullido y ve solo."
+      },
+      "x": 1404,
+      "y": 2821,
+      "aprox": false
+    }
+  ],
+  "hotel-shelby-vice-squad-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Hotel Shelby",
+        "en": "Shelby Hotel",
+        "es": "Hotel Shelby"
+      },
+      "resumo": {
+        "pt": "No telhado, uma caixa de luz com US$ 1.000 e a foto do Reggie e do Don.",
+        "en": "On the roof, a circuit box with $1,000 and the photo of Reggie and Don.",
+        "es": "En la azotea, una caja de luz con $1,000 y la foto de Reggie y Don."
+      },
+      "x": 2302,
+      "y": 1908,
       "aprox": false
     }
   ]

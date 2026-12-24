@@ -17,13 +17,16 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-rydeme-app-how-to-book-a-ride/", titulo: "GTA 6 RydeMe App: How to Book a Ride and What It Costs", data: "2026-12-17T19:06:41-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
+  - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Added the bus fare, around $15, and how to board without waiting at the stop (Griff Griffin)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe: Shacknews says the app arrives after Buck Me, the 12th mission of Chapter 1, and Beebom agrees. GamesRadar+ and PowerPyx say Chapter 2, and the page notes it." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: the unlock chapter is now marked as unsettled, because two GamesRadar+ guides disagree (Chapter 1 and Chapter 2)." }
   - { data: "2026-11-20T10:46:00-03:00", nota: "Published as confirmed: the three methods from GamesRadar+, Kibbles Gaming's train ride, Imack Studios' cab fare and BennyCentral's $100 skip." }
 perguntas:
+  - { p: "How much is the bus in GTA 6?", r: "Around $15, skipping the trip included, according to Griff Griffin. That is far cheaper than a taxi, which can go over $200." }
   - { p: "Is there fast travel in GTA 6?", r: "Not for free. Pay for a taxi or a RydeMe car plus $100 to skip the drive, or catch a bus or train and skip the journey once you're aboard." }
   - { p: "How do you skip a taxi ride in GTA 6?", r: "Inside the car, focus on the driver with L2 (LT on Xbox) and ask to skip with Triangle (Y). It costs $100 on top of the fare." }
   - { p: "When do you unlock RydeMe in GTA 6?", r: "In Chapter 1, after the Buck Me mission, according to Shacknews and Beebom. GamesRadar+ and PowerPyx say Chapter 2. Rides are charged to your BuckMe account." }
@@ -64,12 +67,14 @@ Leonida has working buses and trains. They don't come to you, though; you wait a
 
 Kibbles Gaming skipped ahead to another stop and got dropped off there, with no way back onto the same train. He also found a side benefit: just riding the train around reveals the parts of the map it passes on the way.
 
+**The bus is the cheapest option.** Griff Griffin paid around **$15** with the trip skipped, against $200 to $300 for a taxi. You don't have to wait at the stop: find the route on the map under Bus Stops, catch up with the bus, cut it off and climb aboard.
+
 ## Which one to use
 
 | Method | Unlocks | Paid with | Skipping |
 |---|---|---|---|
 | Paradise Taxi | Chapter 1 | Pocket cash | $100 extra |
 | RydeMe | Chapter 1, after Buck Me | BuckMe account | $100 extra |
-| Bus and train | Not stated | Cash (amount not stated) | Hold Triangle (Y) |
+| Bus and train | Not stated | Cash: around $15 on the bus | Hold Triangle (Y) |
 
 The cab is the easiest because it comes to you. Buses and trains take patience but make sense when you're already near a stop. For other travel tricks like autopilot and refueling, see [GTA 6 hidden features](../gta-6-hidden-features/). To put money into BuckMe for RydeMe, see [bank and ATM deposits](../gta-6-bank-atm-deposit/), and to learn where each region is, use the [map of regions and counties](../gta-6-map-regions-counties/).

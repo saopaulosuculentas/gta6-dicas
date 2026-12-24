@@ -17,13 +17,16 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-rydeme-app-how-to-book-a-ride/", titulo: "GTA 6 RydeMe App: How to Book a Ride and What It Costs", data: "2026-12-17T19:06:41-03:00" }
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
+  - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Precio del autobús, unos $15, y cómo subir sin esperar en la parada (Griff Griffin)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe: Shacknews dice que la app llega después de la misión Buck Me, la 12 del capítulo 1, y Beebom dice lo mismo. GamesRadar+ y PowerPyx hablan del capítulo 2, y la página lo avisa." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: el capítulo en que se abre queda sin confirmar, porque dos guías de GamesRadar+ no coinciden (capítulo 1 y capítulo 2)." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Cuánto cuesta el autobús en GTA 6?", r: "Unos $15, con el trayecto saltado incluido, según Griff Griffin. Es mucho más barato que el taxi, que puede pasar de $200." }
   - { p: "¿Hay viaje rápido en GTA 6?", r: "Gratis, no. Pagas un taxi o un auto de RydeMe y otros $100 para saltarte el trayecto, o tomas el autobús o el tren y saltas el viaje desde adentro." }
   - { p: "¿Cómo se salta el viaje en taxi en GTA 6?", r: "Dentro del auto, enfoca al conductor con L2 (LT en Xbox) y pide saltar con Triángulo (Y). Cuesta $100 además de la tarifa." }
   - { p: "¿Cuándo se desbloquea RydeMe en GTA 6?", r: "En el capítulo 1, después de la misión Buck Me, según Shacknews y Beebom. GamesRadar+ y PowerPyx dicen capítulo 2. La app cobra de tu cuenta BuckMe." }
@@ -64,12 +67,14 @@ Leonida tiene autobuses y trenes que funcionan. No vienen cuando los llamas: los
 
 Kibbles Gaming saltó hasta otra parada y lo dejaron ahí, sin poder volver al mismo tren. También mostró otro uso: dar la vuelta en tren va revelando en el [mapa](../mapa-gta-6-regiones-condados/) las zonas por donde pasa.
 
+**El autobús es lo más barato.** Griff Griffin pagó unos **$15** con el trayecto saltado, contra $200 a $300 del taxi. No hace falta esperar en la parada: busca la ruta en el mapa, en Bus Stops, alcanza el autobús en la calle, ciérrale el paso y sube.
+
 ## Cuál conviene
 
 | Opción | Cuándo se abre | Se paga con | Saltar el trayecto |
 |---|---|---|---|
 | Paradise Taxi | Capítulo 1 | Efectivo | $100 más |
 | RydeMe | Capítulo 1, después de Buck Me | Cuenta BuckMe | $100 más |
-| Autobús y tren | No se sabe | Efectivo (monto no informado) | Mantener Triángulo (Y) |
+| Autobús y tren | No se sabe | Efectivo: unos $15 en el autobús | Mantener Triángulo (Y) |
 
 El taxi es lo más práctico porque va hasta ti. El autobús y el tren piden paciencia, pero sirven si ya estás cerca de una parada. Si prefieres ir por aire, mira dónde está [el primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/), cerca de la casa de Jason.

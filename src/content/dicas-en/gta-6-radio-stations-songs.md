@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T21:30:14-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-turn-off-radio/", titulo: "How to Turn Off the Radio in GTA 6", data: "2026-12-21T15:56:14-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/unique-playlist-locations/", titulo: "All Unique Playlist Locations in GTA 6", data: "2026-11-27T10:12:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Dexerto confirms the poster locations for the secret playlists." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Added how to turn the radio off (Kotaku and All Things How)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Secret playlists: how to scan, where to play each one and three more sources for the posters (Gfinity, Arekkz and Maka91)." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: how to unlock the secret playlists The Sniper of La Perle and The Vault Radio." }
@@ -176,7 +178,7 @@ The Netflix video also features a longer cut of the GTA 6 theme from the second 
 
 ## Two secret playlists (needed for 100%)
 
-PC Gamer found that two playlists start locked and open up when you **scan posters with WAiNK**.
+PC Gamer and Dexerto both found that two playlists start locked and open up when you **scan posters with WAiNK**.
 
 **The Sniper of La Perle**, hosted by Kodak Black, needs four posters around La Perle and Crosstown:
 

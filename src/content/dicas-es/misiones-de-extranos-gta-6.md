@@ -32,8 +32,9 @@ fontes:
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la lista de eventos aleatorios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Nuevo encuentro en la calle: Caleb, el borracho del tractor, que regala la gorra Stanley Engines (Dexerto y Sally Plays; botones del estiércol según GamesRadar+)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -121,3 +122,5 @@ Además de Kenton, la lista de trofeos premia terminar la **última misión** de
 - **Escucha la calle:** Kotaku aconseja seguir los gritos y los ruidos fuertes. Presiona **L3 + R3** (Focus) para ver de dónde viene un sonido y ve a mirar.
 
 Mira también la [lista completa de trofeos](../lista-de-trofeos-gta-6/).
+
+Los encuentros sueltos, sin teléfono ni marcador, son otra cosa: mira la [lista de eventos aleatorios](../eventos-aleatorios-gta-6-lista/).

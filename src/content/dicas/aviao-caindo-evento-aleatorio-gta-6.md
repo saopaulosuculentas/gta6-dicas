@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=LHDZV2JouEY", titulo: "How To Get Legendary WEAPONS & Make Money Early in GTA 6!", minuto: "5:44", data: "2026-11-18T17:35:43-03:00" }
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "7:08", data: "2026-11-19T21:00:01-03:00" }
 descoberto_em: "2026-11-18T18:17:00-03:00"
-atualizado_em: "2026-11-20T11:09:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a lista de eventos aleatórios." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "RageGaming viu o avião soltando fumaça da ponte principal que sai dos Keys para o norte: é o quarto canal que viu a queda a partir de uma ponte. No local havia cocaína; cerca de um minuto depois chegaram os Kingfishers e, em seguida, a polícia. Ele também viu um barco explodir no mar com cocaína em volta." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "BennyCentral, Arekkz Gaming e KhrazeGaming também viram o avião cair. Entrou onde ele costuma cair (ponte no caminho de Key Lento para Hamlet, depois de conhecer a Mandy, segundo o Arekkz), a fumaça como guia, a explosão do avião e o Brian pagando pouco pela carga." }
   - { data: "2026-11-19T08:30:00-03:00", nota: "Confirmado: o Ikoma Games também chegou ao local de um avião caído, com sobrevivente, carga e armas. Acrescentado o naufrágio de barco." }
@@ -96,3 +97,5 @@ O RageGaming viu outra versão: navegando, ele viu um barco **explodir** e havia
 - Se há recompensa por salvar o sobrevivente.
 
 Com BennyCentral, Arekkz Gaming, KhrazeGaming e RageGaming, já são sete canais mostrando o evento.
+
+Mais cenas assim, com lugar e prêmio, na [lista de eventos aleatórios](../eventos-aleatorios-gta-6-lista/).

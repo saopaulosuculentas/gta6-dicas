@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "9:04", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a las escenas secretas." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Se pueden repetir misiones en GTA 6?", r: "No. Una misión terminada no vuelve. La única forma es cargar un guardado manual hecho antes de ella." }
@@ -59,3 +60,5 @@ Un buen momento para guardar es [antes de terminar el capítulo 3](../antes-de-t
 Vice City Dispatch, en un video que junta fragmentos de reseñas, recuerda que muchos de los pagos más altos de GTA 6 vienen de las misiones de la historia, incluidos los grandes golpes. Como no se repiten, no puedes jugarlas otra vez solo por la recompensa.
 
 Para ingresos que sí se repiten, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/). Y para saber cuántas te faltan, la [lista de misiones](../lista-de-misiones-gta-6/).
+
+Un guardado antes de la misión también sirve para ver las [escenas secretas](../escenas-secretas-gta-6/), que solo salen si fallas o tardas.

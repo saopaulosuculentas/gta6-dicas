@@ -31,8 +31,9 @@ fontes:
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a lista de eventos aleatórios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Novo encontro na rua: Caleb, o bêbado do trator, que dá o boné Stanley Engines (Dexerto e Sally Plays; botões do esterco pelo GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correção: a linha do Pilot Pete abre no começo do capítulo 4, e não depois dele, segundo o PowerPyx e o PC Gamer." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Entrou a lista das 8 sequências que contam para o troféu (PowerPyx e Jojo Gaming Guides batem 8 de 8). Shirley, Kenton e os personagens com troféu próprio não contam." }
@@ -125,3 +126,5 @@ Além do Kenton, a lista de troféus tem troféus por terminar a **última miss�
 - **Ouça a rua:** o Kotaku recomenda prestar atenção em gritos e barulhos. Aperte **L3 + R3** (foco) para ver de onde vem o som e vá conferir.
 
 Veja também o [guia da platina](../guia-platina-gta-6/).
+
+Encontro solto, sem telefone nem marcador, é outra coisa: veja a [lista de eventos aleatórios](../eventos-aleatorios-gta-6-lista/).

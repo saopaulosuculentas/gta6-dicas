@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "ShawnP", url: "https://www.youtube.com/watch?v=a_VdGQzGqjE", titulo: "I Robbed GTA 6's Police Department: Then Found the DIRTY Cops", minuto: "2:29", data: "2026-12-20T14:00:04-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-rob-police-stations-in-gta-6-locations-evidence-room-loot-guide", titulo: "How to Rob Police Stations in GTA 6: Locations & Evidence Room Loot Guide", data: "2026-12-21T13:58:03-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "A placa do saguão leva ao hotel Shelby: entrou o link." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: a lista do All Things How bate com os vídeos do Qoolen, do JumpmanGerm e do Ace2k7. Os códigos 8670, 3582 e 5224 do cofre de Hamlet foram lidos na tela de dois vídeos e mostram que ele muda. As posições dos xerifes e das duas de Vice Beach foram conferidas no mapa do jogo, nos vídeos do Qoolen e do Ace2k7." }
 perguntas:
   - { p: "Onde fica a delegacia de Vice City no GTA 6?", r: "Em Tequesta, na frente da estação de metrô Peacock Bay. O nome Vice City Police Dept aparece no alto do prédio." }
@@ -68,7 +69,7 @@ A delegacia **não aparece na lista** do lado esquerdo do mapa. O sinal é outro
 
 A porta da frente fica aberta, e dá para andar pelo saguão.
 
-- **Saguão:** fotos dos policiais e uma placa chamada **Honorable Achievements**. Ela fala da unidade do ano de **1986**, uma piada com Vice City.
+- **Saguão:** fotos dos policiais e uma placa chamada **Honorable Achievements**. Ela fala da unidade do ano de **1986**, uma piada com Vice City, e dá a pista da caixa com US$ 1.000 no [hotel Shelby](../hotel-shelby-vice-squad-gta-6/).
 - **Porta de área restrita:** só abre arrombando, e aí a polícia vem.
 - **Elevador:** leva ao terraço, onde ficam os **helicópteros da polícia**.
 

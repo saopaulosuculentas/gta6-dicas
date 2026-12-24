@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
   - { tipo: youtube, canal: "zevicttt", url: "https://www.youtube.com/watch?v=rssIEcI7Aug", titulo: "COMO CONSEGUIR PERFIL CRIMINAL PROFISSIONAL NO GTA 6 ! DICAS ÚTEIS GTA 6", minuto: "2:26", data: "2026-11-23T16:03:30-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para o novo guia de furtividade." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "A parte do final agora diz o mesmo que o guia dos finais: três canais pedem os dois no Professional, sem confirmação da Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entraram o Trojan e o zevicttt: como subir rápido para Professional repetindo roubos limpos." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entraram o atalho do JorRaptor (segurar o direcional para a direita mostra o perfil), as cores do ícone de demônio depois de cada ação e a mira nas marcas amarelas para ferir sem matar. Pela Rockstar ao Game Informer (via GamesRadar+), o perfil muda cenas da história; se muda o final, o GameSpot diz que ainda não se sabe." }
@@ -109,3 +110,5 @@ Veja o que se sabe em [quantos finais tem o GTA 6](../quantos-finais-gta-6/) e c
 O jeito mais rápido, segundo o JorRaptor: durante o jogo, **segure o direcional para a direita**. Mais adiante o perfil também aparece no menu de Jason e Lucia.
 
 No menu, vá à parte de **Jason e Lucia**. Escolha o personagem e o perfil criminal aparece na ficha dele, como na imagem acima. Conheça melhor os dois em [personagens do GTA 6](../personagens-gta-6/).
+
+Quer limpar um lugar sem ser visto? Veja [como ser furtivo no GTA 6](../como-ser-furtivo-gta-6/): o que a cor da seta avisa, corpos, cães e luzes.

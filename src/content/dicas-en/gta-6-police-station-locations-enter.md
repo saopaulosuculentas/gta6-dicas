@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "ShawnP", url: "https://www.youtube.com/watch?v=a_VdGQzGqjE", titulo: "I Robbed GTA 6's Police Department: Then Found the DIRTY Cops", minuto: "2:29", data: "2026-12-20T14:00:04-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-rob-police-stations-in-gta-6-locations-evidence-room-loot-guide", titulo: "How to Rob Police Stations in GTA 6: Locations & Evidence Room Loot Guide", data: "2026-12-21T13:58:03-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "The plaque in the lobby leads to the Shelby Hotel: link added." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Published as confirmed: the All Things How list matches the videos by Qoolen, JumpmanGerm and Ace2k7. The Hamlet safe codes 8670, 3582 and 5224 were read on screen in two videos and show that the code changes. The sheriff offices and the two Vice Beach stations were checked on the in-game map in the Qoolen and Ace2k7 videos." }
 perguntas:
   - { p: "Where is the Vice City police station in GTA 6?", r: "In Tequesta, across from the Peacock Bay metro station. Vice City Police Dept is written along the top of the building." }
@@ -69,7 +70,7 @@ Police stations are **not in the list** on the left side of the map. Look for th
 
 The front door is open, and you can walk around the lobby.
 
-- **Lobby:** officer portraits and a plaque called **Honorable Achievements**. It mentions the unit of the year for **1986**, a nod to Vice City.
+- **Lobby:** officer portraits and a plaque called **Honorable Achievements**. It mentions the unit of the year for **1986**, a nod to Vice City, and hints at the $1,000 box at the [Shelby Hotel](../gta-6-shelby-hotel-vice-squad-easter-egg/).
 - **Restricted door:** you have to break it open, and that brings the cops.
 - **Elevator:** it goes up to the roof, where the **police helicopters** are.
 

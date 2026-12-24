@@ -213,7 +213,6 @@ Publicado (novos17 e noticias17; próximas pastas: novos18 e noticias18): lista 
 - Dar US$ 5.000 à Lorena (Mami Knows Best) sobe a relação: só o TechWiser.
 - Tatuagem igual: o nível 4 de relação é só do Dexerto.
 - Pontes: falta o lugar exato de cada hangar com o Lapwing Mallard (Kelly e Leonard) e os pontos no mapa. Vídeos longos sem transcrição: 100% Guides `CY8t7eZpnno`, HarryNinetyFour `7zMhqqJnuEE`, PowerPyx `hj31Dm1o3EM`.
-- Ainda sem página: cenas secretas do casal (Dexerto, 1 fonte).
 - Mapa: os três pontos da Furia e o trailer do Dunk podem virar ponto (falta medir).
 - O `--teste` do aplicar_lote.py não confere o limite de 160 letras da `descricao_seo` nem os 95 do título. `agente/trabalho/novos17/tmp/checa.py` confere links, datas e palavras; o tamanho está em `tmp/comum.py`.
 - Notícias: o clipe do Travis Scott estreou em 23/12 às 17h e a página já foi trocada; olhar se a Rockstar comenta. Faltam a sentença do sindicato (pode sair em janeiro) e a resposta da Rockstar aos médicos. O nome exato do último item do menu do Xbox em espanhol não foi confirmado.
@@ -240,10 +239,20 @@ Publicado (novos19 e noticias19): gangue KX (Kolt & Associates, boliche 0300), s
 
 Publicado (novos20 e noticias20; próximas pastas: novos21 e noticias21): Fonte da Juventude, delegacias, equipamento de mergulho, capacete de moto, lava-rápido e Fatal Incursion, em PT, EN e ES. 12 pontos novos no mapa.
 
-- Esconderijo do Hotel Shelby e assaltantes de biquíni: ver se rendem guia.
 - Segunda delegacia que dá para roubar, em Vice-Dale County: só o Gfinity cita, sem dizer qual.
 - Pontos de mergulho no mapa (falta medir). Fonte da Juventude: posição só do mapa do libertycity.net.
-- Armas do TmarTn2: vídeo ainda sem comparação com a lista de armas únicas.
 - Uma fonte só, dito no texto: estádio de tênis, lava-rápido de Ambrosia, roupa de banho na De'Luge, mulher do sofá em Hyde Island (sem fonte em inglês).
 - Notícias: tirar o destaque das ofertas depois de 07/01 (Xbox) e 09/01 (PS Store); BAFTA divulga os indicados em 11/03/2027. Projeto de lei 6158/2026 (documento para jogos 18+) parado desde 08/12: só vira página se andar.
 - Agentes: temporários só em agente/trabalho, nunca na raiz (uma página salva da PC Gamer foi parar no repositório em 23/12 e saiu em 24/12).
+
+## Sobrou da ronda de 24/12 (19h20)
+
+Publicado (novos21 e noticias21; próximas pastas: novos22 e noticias22): Hotel Shelby, bruxa do pântano, lista de eventos aleatórios, como ser furtivo, cenas secretas e em que ano se passa, em PT, EN e ES. 2 pontos novos no mapa.
+
+- Em que ano se passa: fica em verificação até alguém mostrar uma data dentro do jogo.
+- Uma fonte só, dito no texto: ônibus a US$ 15 (Griff Griffin; o Yhen GTA copia, não conta), cenas Discharge Time e Play Nurse (Dexerto), US$ 10 mil do Bret, ligação do Shelby com Vice City Stories (ZacCoxTV).
+- Gun Nut SMS-01 em Watson Bay e Ambrosia: o TmarTn2 não achou em nenhuma das duas casas. Procurar outro vídeo.
+- Nome da platina em português: nosso trofeus.json, Tecnoblog e Critical Hits divergem. Falta um print do jogo.
+- Página de suporte da Rockstar com os 212 GB não abriu para o conferidor.
+- Limite do esquema: no máximo 3 imagens por guia (o `--teste` não acusa, o validar sim).
+- Notícias: encerramento de um port de fã em 24/12 ficou de fora, porque toda matéria dá o nome do projeto. Newswire e suporte da Rockstar não abriram; PS Store não foi relida.

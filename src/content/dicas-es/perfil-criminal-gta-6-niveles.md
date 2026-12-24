@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
   - { tipo: youtube, canal: "zevicttt", url: "https://www.youtube.com/watch?v=rssIEcI7Aug", titulo: "COMO CONSEGUIR PERFIL CRIMINAL PROFISSIONAL NO GTA 6 ! DICAS ÚTEIS GTA 6", minuto: "2:26", data: "2026-11-23T16:03:30-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:30:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la nueva guía de sigilo." }
   - { data: "2026-12-22T21:30:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuáles son los niveles del perfil criminal en GTA 6?", r: "Son cinco: Professional, Hardened, Violent, Psycho e Irredeemable. Jason y Lucia empiezan en Hardened, según GameSpot. Mientras más matas, más bajas." }
@@ -90,3 +91,5 @@ Trojan subió a Lucia repitiendo una **casa de empeño** en el capítulo 2, con 
 - **El final, sin confirmar.** Survitt Studios, GTA6Digest y Doguinho_GTA ponen a **los dos en Professional** como condición del mejor final. Rockstar no lo ha confirmado. Lo que GameSpot da por seguro es que pesan la relación y los ahorros de la pareja.
 
 Todo lo que se sabe está en [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
+
+¿Quieres limpiar un lugar sin que te vean? Mira la [guía de sigilo de GTA 6](../como-ser-sigiloso-gta-6/): qué avisa el color de la flecha, cuerpos, perros y luces.

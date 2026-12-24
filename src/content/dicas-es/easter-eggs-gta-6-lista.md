@@ -44,9 +44,12 @@ fontes:
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-story-timeline/", titulo: "What Year Does GTA 6 Take Place? Story Timeline Explained", data: "2026-11-22T10:56:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/", titulo: "All 82 GTA 6 NPC Encounters", data: "2026-12-04T08:26:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "El pódcast sobre Wade y el oso polar pasan a confirmados. Enlaces al hotel Shelby, la bruja del pantano y las escenas secretas." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Se agregaron los Backrooms, la cueva de Stranger Things y el tatuaje secreto de Electric Fang, cada uno con su página." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la lista de referencias de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas en Bonnie y Clyde y en la misión del furry: ahora con PowerPyx y Beebom." }
@@ -98,7 +101,7 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **El bote de Michael.** El bote en el jardín de Jason es el de Michael, el que se roba en una misión famosa de GTA 5. Súbete y revisa el GPS: todavía tiene el mapa de Los Santos. Confirmado: T5G y ZacCoxTV.
 - **El tono de llamada de Michael.** En tu teléfono, ve a ajustes, tonos de llamada, y elige "Wind Chimes". Es el tono de Michael en GTA 5. Confirmado: T5G y ZacCoxTV.
 - **Fabien, el instructor de yoga.** Una revista en el patio de Jason muestra a Fabien de GTA 5, un poco más viejo. Sin verificar: ZacCoxTV.
-- **Floyd y Debra.** En un auto con radio a pedido, un pódcast de crímenes reales dice que Wade fue arrestado por la muerte de sus primos en Los Santos, un crimen que en GTA 5 fue de Trevor. Sin verificar: ZacCoxTV.
+- **Floyd y Debra.** En un auto con radio a pedido, un pódcast de crímenes reales dice que Wade fue arrestado por la muerte de sus primos en Los Santos, un crimen que en GTA 5 fue de Trevor. Lo condenaron en **2014** a 50 años. Confirmado: Beebom y ZacCoxTV. Es una de las pistas de [en qué año ocurre GTA 6](../en-que-ano-ocurre-gta-6/).
 - **Fatal Incursion.** La banda de payasos que le gustaba a Wade en GTA 5 tiene un monumento en Key Lento y un jet en el fondo del mar. Confirmado: AlibiGator, MrDalekJD y otros. Mira [dónde están](../fatal-incursion-monumento-jet-gta-6/).
 - **Fuente de la juventud.** En Capri, una fuente sube vida, resistencia y foco por un rato, y una tapa se abre de madrugada. Confirmado: GTA BOOM y SPACE4GAMES. Mira [la fuente de la juventud](../fuente-de-la-juventud-capri-gta-6/).
 - **Recuerdos de Los Santos.** Un tráiler en Grassrivers tiene postales del Grand Senora Desert y de Grapeseed y un periódico con el titular alienígena de GTA 5. Sin verificar: ZacCoxTV.
@@ -167,7 +170,7 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **La feria abandonada de Port Gellhorn.** Ninguna atracción funciona, pero usa binoculares en las calcomanías de una caja y puedes leer homenajes a personas que murieron en las atracciones. Un perro abandonado da vueltas esperando a un dueño que no va a volver (20:42). Sin verificar: T5G.
 - **La finca vigilada de Tallaloko.** En Tallaloko, una finca cerrada tiene seguridad privada armada. Entra a la fuerza y encontrarás una mansión donde no puedes entrar, un estacionamiento lleno de superautos y, en el lago, un helipuerto con un helicóptero que según T5G no se encuentra en ningún otro lugar (22:19). Sin verificar: T5G. Mira también [dónde conseguir helicópteros y aviones](../helicoptero-avion-donde-conseguir-gta-6/).
 - **El ciclista enojado.** En un encuentro aleatorio en una gasolinera, un ciclista te regaña por manejar en vez de andar en bicicleta (22:46). Sin verificar: T5G.
-- **Oso polar escapado.** En un evento aleatorio, un oso polar escapa del camión que lo lleva al zoológico. Si pasa después de que conociste a cierto cazador, él te compra el oso muerto. Sin verificar: Kotaku. Mira también la guía de pesca y caza.
+- **Oso polar escapado.** En un evento aleatorio, un oso polar escapa del camión que lo lleva al zoológico. Si pasa después de que conociste a cierto cazador, él te compra el oso muerto. Confirmado: Kotaku, Dexerto y videos. Dexerto dice que el cazador paga por la foto del oso muerto. Está en la [lista de eventos aleatorios](../eventos-aleatorios-gta-6-lista/). Mira también la guía de pesca y caza.
 - **62 tipos de aves.** Puedes registrar cada una de ellas, según Kotaku. Sin verificar: Kotaku.
 - **Inicios que cambian.** Pequeños detalles cambian según cómo juegas: una redactora de Kotaku y su esposo vieron escenas de inicio un poco distintas según dónde y cómo la policía atrapó a Lucia. Sin verificar: Kotaku.
 - **Libros que puedes leer.** Muchos de los libros que hay por ahí se pueden abrir de verdad, y bastantes son graciosos. Sin verificar: Kotaku.
@@ -186,3 +189,5 @@ Varios de estos secretos mejoran a tu personaje: mira [cómo aumentar la vida, l
 Dos secretos más con página propia: el [robot Domestobot](../robot-domestobot-ubicacion-gta-6/), que solo se abre con el dedo medio, y [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), el juego de la consola de la casa con final secreto.
 
 Los guiños a Red Dead también tienen su lista: [referencias de Red Dead en GTA 6](../referencias-red-dead-redemption-gta-6/), con el lugar de cada una.
+
+Nuevos en la lista: la caja escondida del [hotel Shelby](../hotel-shelby-vice-squad-gta-6/), con la historia de la Vice Squad, y la [bruja del pantano](../bruja-del-pantano-gta-6/), que cambia en cada visita. Para lo que solo sale si fallas una misión, mira las [escenas secretas](../escenas-secretas-gta-6/).

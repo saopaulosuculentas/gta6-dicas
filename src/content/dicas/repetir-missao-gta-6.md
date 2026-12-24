@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "9:04", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-11-19T18:09:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para as cenas secretas." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Publicada confirmada: sem replay de missão segundo o ZoneX, o GamesRadar+ e o Vice City Dispatch; reiniciar a missão do começo ou do ponto de controle segundo o GamesRadar+." }
 perguntas:
   - { p: "Dá para repetir missão no GTA 6?", r: "Não. Missão concluída não volta. O único jeito é carregar um save manual feito antes dela." }
@@ -58,3 +59,5 @@ São **15 espaços de save manual**, e o GamesRadar+ fala em perto de **100 miss
 O Vice City Dispatch, num vídeo que junta trechos de análises do jogo, lembra que muitos dos maiores pagamentos do GTA 6 vêm das missões da história, incluindo os grandes golpes. Como missão concluída não se repete, não dá para jogar de novo só para ganhar o pagamento outra vez. É dinheiro de uma vez só.
 
 Para renda que dá para repetir, veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/). E, para saber quantas missões ainda faltam, a [lista de missões](../lista-de-missoes-gta-6/).
+
+Um save antes da missão também serve para ver as [cenas secretas](../cenas-secretas-gta-6/), que só aparecem quando você falha ou demora.

@@ -58,9 +58,16 @@ fontes:
   - { tipo: youtube, canal: "Preferred by Pete", url: "https://www.youtube.com/watch?v=kfr6fic_Ot8", titulo: "GTA 6 Billy Guide | All 5 Jobs, EJ's K17, $7,200 Stash and The Lone Rider Trophy (Spoilers)", minuto: "2:26", data: "2026-12-22T01:42:39-03:00" }
   - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=yGiMDn3MlAM", titulo: "GTA 6: You NEED to Rob This Kolt & Associates Stash House TWICE (Undetected & Non-Lethal)", minuto: "1:56", data: "2026-12-20T10:30:14-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/kolt-and-associates-robbery-opportunity-walkthrough-grand-theft-auto-6/", titulo: "Kolt & Associates GTA 6: All 5 Robbery Locations and Codes", data: "2026-12-12T06:25:12-03:00" }
+  - { tipo: youtube, canal: "TmarTn2", url: "https://www.youtube.com/watch?v=sZpRPOe-KgI", titulo: "GTA 6 - 10 Secret Weapons You NEED to Get (Hidden Buffs)", minuto: "5:52", data: "2026-12-24T15:19:30-03:00" }
+  - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=iwoHicVCug8", titulo: "GTA 6 Hostile Super 400 Shotgun Location + Max Health Increase (Mill Station Radar Base)", minuto: "1:13", data: "2026-11-26T15:08:12-03:00" }
+  - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=tl0lHF0XTjQ", titulo: "GTA 6: How to Get the GUN NUT SMS-01 SNIPER RIFLE Early Part 2 (Unique Weapon Guide)", minuto: "0:40", data: "2026-11-27T12:00:27-03:00" }
+  - { tipo: youtube, canal: "valiDNG", url: "https://www.youtube.com/watch?v=RoZhPaoCdPM", titulo: "GTA 6 Gun Nut SMS-01 Case Empty? Here's the Fix", minuto: "0:21", data: "2026-11-23T16:26:28-03:00" }
+  - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=fzJ91ZHXPPg", titulo: "GTA 6: Secret Sniper Nest: Twin's Laird 350 & The Skunk Ape Prank", minuto: "2:30", data: "2026-11-28T15:09:57-03:00" }
+  - { tipo: youtube, canal: "Cartanya", url: "https://www.youtube.com/watch?v=EabyKvCqplM", titulo: "GTA 6: No pases por ALTO estas 12 UBICACIONES con BOTIN OCULTO!", minuto: "8:35", data: "2026-12-24T15:00:24-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Entraron la Hostile Super 400, la Twin's Laird 350 y la Gun Nut SMS-01, y qué hacer si el estuche está vacío." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Las armas de Kolt & Associates ya tienen nombre: 556 en Stash House, Clunker 556 en Brooks Boatworks y Vatra en June Warehouse (GAMES.GG y Ardee Artoo)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Las armas de la lista de PowerPyx ya tienen segunda fuente (Patch Crazy y cinco canales). Corregimos dos lugares: el Donnie's Knife está en el cobertizo junto al chiquero, y la mansión de Gil, en Peacock Estates." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Ajustamos dos lugares con los mapas de los videos: la Drug Mule KZ-59 está en Riquezas Key, al noroeste de Mile Zero Air Station, y el Palmer Fishing Warehouse en la punta de Bobcat Key, junto a Watson Bay. El rifle de Casa Guardia ya tiene nombre y guía, y entraron nueve filas de la lista de PowerPyx." }
@@ -77,6 +84,7 @@ historico:
   - { data: "2026-11-19T17:03:00-03:00", nota: "Ahora confirmado: WiLLiSGaming y YOUNG DIRK también muestran que las armas únicas se quedan contigo. Agregamos el Black Eagle M306, las armas de la cabaña del pantano, el Cockroach Extreme, la SMG del deshuesadero, el Manatee Motel (OutlawGarry) y el ícono amarillo del mapa." }
   - { data: "2026-11-19T16:18:00-03:00", nota: "Publicado sin verificar: cada ubicación viene de un canal (KhrazeGaming, DPJ, BennyCentral, Arekkz Gaming y Milo)." }
 perguntas:
+  - { p: "¿Por qué está vacío el estuche de la Gun Nut SMS-01 en GTA 6?", r: "Porque el dueño no está en casa. Aléjate, no lo mates en la calle y vuelve más tarde, o prueba la otra casa de Key Lento." }
   - { p: "¿Qué son las armas únicas en GTA 6?", r: "Variantes especiales de armas con diseños y accesorios propios, escondidas por el mapa, entregadas en misiones o vendidas en armerías. No se pueden modificar. BennyCentral cuenta 130, mientras que WiLLiSGaming habla de cientos." }
   - { p: "¿Puedo recuperar un arma única perdida en GTA 6?", r: "Sí. Cuando tomas una, el juego dice que si la pierdes, todas tus armas se pueden recuperar en el armario de Ammu-Nation. Los lanzagranadas y lanzacohetes normales que encuentras no cuentan: los pierdes al morir." }
   - { p: "¿Cómo consigo el revólver de Donnie en GTA 6?", r: "Al final del Capítulo 1, en la misión Don Gone, llevas el auto de Donnie lejos para destruirlo. Abre primero el maletero: el revólver H&L 38 está adentro. Si destruyes el auto, el arma se pierde." }
@@ -451,6 +459,18 @@ RaidAway no dice los nombres; vienen de GAMES.GG, y el del 556 se ve en pantalla
 ## Armas únicas que puedes comprar
 
 Cada armería vende una o dos variantes exclusivas, marcadas con el ícono de arma dorada. Chuck's Tackle & Shot en Key Lento tiene la **Mahi Nipper .38** por **$1,160**, y Big Shots en Hamlet tiene **The Silver 1922** por **$2,210**: Arekkz Gaming y BennyCentral muestran los mismos precios. La lista completa, con paquetes, está en la guía de armas únicas de las armerías de GTA 6.
+
+## Super 400, Twin's Laird 350 y Gun Nut SMS-01
+
+| Arma | Dónde está |
+|---|---|
+| **Hostile Super 400** | Escopeta con **mira telescópica**. Está en el laboratorio de Mill Station Radar Base, al norte de Watson Bay, en la sala junto a la [inyección que sube la vida máxima](../aumentar-vida-resistencia-foco-gta-6/) |
+| **Twin's Laird 350** | Condado de Lummox, junto a la presa **Dawson Dam**: en el suelo, debajo de un puesto de caza con escalera, cerca del cuerpo del cazador. Sube: hay una revista y un teléfono con el video de la broma |
+| **Gun Nut SMS-01** | Rifle de francotirador en el estuche de la cocina de un vecino armado. Las casas posibles son dos en **Key Lento** (junto al Rusty Anchor y en la playa, al sur), una en **Watson Bay** y una en **Ambrosia** |
+
+**¿El estuche de la Gun Nut está vacío?** El dueño no está en casa. valiDNG recomienda alejarse, no matarlo ni noquearlo en la calle y volver más tarde: en su partida, el dueño entró cerca de las **2 de la mañana**. TmarTn2 tardó más de dos horas y media. Las casas de Watson Bay y Ambrosia solo salieron en el video de TmarTn2, y en ninguna encontró el arma: la tomó en la casa de la playa de Key Lento.
+
+Es el mismo tipo de casa que describe **Francotirador del fanático de las armas**, en esta página. Ahora con el nombre del arma.
 
 ## Consejo
 

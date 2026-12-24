@@ -14,11 +14,16 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/en-us/support/games/gta-vi-support/", titulo: "Grand Theft Auto VI support", data: "2026-11-19T09:00:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions", titulo: "Grand Theft Auto VI Platforms, Editions, and Versions", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "Windows Central", url: "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-xbox-review", titulo: "GTA 6 review: A bittersweet symphony of absolute excellence", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/", titulo: "USB extended storage on PS5 consoles", data: "2026-11-19T09:00:00-03:00" }
+  - { tipo: oficial, canal: "Xbox Wire", url: "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/", titulo: "A Primer on the Simple and Custom Storage Options Available for Xbox Series X and Xbox Series S at Launch", data: "2020-09-24T12:00:00-03:00" }
+  - { tipo: site, canal: "NerdSnack", url: "https://nerdsnack.com/gta-6-storage-ssd/", titulo: "How Much Storage Does GTA 6 Need?", data: "2026-11-06T01:32:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-11-19T16:55:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Added external drives: a USB drive can store the game, but not run it (PlayStation Support, Xbox Wire and NerdSnack)." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: 212 GB from Rockstar Support and PlayStation's official page; no disc in the box per Rockstar." }
 perguntas:
+  - { p: "Can you play GTA 6 from an external hard drive?", r: "No. On PS5 and Xbox Series X|S a USB drive can only store the game. To play, it has to be on the internal SSD, an M.2 SSD (PS5) or an expansion card (Xbox)." }
   - { p: "How many GB is GTA 6?", r: "Rockstar says up to 212 GB of free space, depending on your console. PlayStation tells PS5 owners to clear at least 212 GB." }
   - { p: "Does GTA 6 come on a disc?", r: "No. Rockstar says the boxed version only has a download code inside, so the whole game gets downloaded either way." }
   - { p: "How big is GTA 6 on Xbox Series X|S?", r: "Rockstar's figure of up to 212 GB covers both consoles. Windows Central's Xbox reviewer described it as roughly a 200 GB package." }
@@ -33,6 +38,19 @@ GTA 6 needs **up to 212 GB** of free space. That's the figure on Rockstar's supp
 - **Xbox Series X|S:** Rockstar's "up to 212 GB" covers Xbox too. We haven't found an exact Xbox figure on an official page, but Windows Central's Series X review called the game roughly a 200 GB package.
 
 For scale, 212 GB is more than a quarter of a standard 825 GB PS5. On the Xbox Series S, which has less storage, it takes an even bigger slice.
+
+## Can you play GTA 6 from an external drive?
+
+**No, not on either console.** A **USB** drive can only **store** the game and free up space.
+
+| Console | Store on USB | Play from USB | What you can play from |
+|---|---|---|---|
+| **PS5** | Yes | No | Internal SSD or an **M.2 SSD** fitted in the console |
+| **Xbox Series X\|S** | Yes | No | Internal SSD or a **storage expansion card** |
+
+On PS5 this comes straight from PlayStation Support. On Xbox, the official Xbox Wire table says **no** to playing games optimized for Series X|S from USB: only the internal SSD or the card will do. NerdSnack confirms the rule for GTA 6.
+
+**Out of space?** Move other games to the USB drive and keep GTA 6 on the console. NerdSnack suggests setting aside about **250 GB**, since updates take up room too.
 
 ## The box has no disc
 

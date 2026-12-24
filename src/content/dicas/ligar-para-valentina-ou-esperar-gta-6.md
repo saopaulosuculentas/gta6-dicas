@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/", titulo: "Should you call Valentina or wait in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/", titulo: "GTA 6 Call Valentina Back Walkthrough", data: "2026-11-21T13:43:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-03T15:32:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para o guia do ano da história." }
   - { data: "2026-12-03T15:32:00-03:00", nota: "Publicada confirmada: o PC Gamer e a PowerPyx dizem que ligar só adianta a próxima missão e não muda mais nada." }
 perguntas:
   - { p: "Ligar para a Valentina ou esperar no GTA 6?", r: "Ligue. Segundo o PC Gamer, a escolha não muda a história nem o que você recebe pelo HD. Ligar só faz a próxima missão chegar antes." }
@@ -49,3 +50,5 @@ O PC Gamer conta que o **concierge do seu prédio** logo manda mensagem dizendo 
 Só se você quiser fazer outras coisas antes. A história espera você de qualquer jeito, então dá para [ganhar dinheiro](../como-ganhar-dinheiro-gta-6/) ou terminar atividades paralelas antes de ligar. Só saiba que esperar não rende nada a mais.
 
 A posição na história está na [lista de missões](../lista-de-missoes-gta-6/). Outras escolhas da história: [dar ou não a estátua ao Halifax](../estatua-benedict-halifax-gta-6/), [ajudar ou não o Mattia](../ajudar-mattia-vc-baby-gta-6/) e [matar ou poupar o Arnold](../matar-ou-poupar-arnold-gta-6/).
+
+A Valentina veio do GTA Online de 2025, e por isso ajuda a descobrir [em que ano se passa o GTA 6](../em-que-ano-se-passa-gta-6/).

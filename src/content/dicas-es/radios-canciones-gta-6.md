@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ZOoc6__r_Is", titulo: "GTA 6 - How to Unlock 2 Secret Radio Stations (The Sniper of La Perle: Kodak Black & The Vault)", minuto: "0:00", data: "2026-11-23T14:54:51-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100", titulo: "Here Are Some Super Useful Control Shortcuts GTA 6 Doesn't Tell You About", data: "2026-11-20T21:30:14-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-turn-off-radio/", titulo: "How to Turn Off the Radio in GTA 6", data: "2026-12-21T15:56:14-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/unique-playlist-locations/", titulo: "All Unique Playlist Locations in GTA 6", data: "2026-11-27T10:12:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Dexerto confirma los lugares de los carteles de las listas secretas." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo apagar la radio (Kotaku y All Things How)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Listas secretas: cómo escanear, dónde suena cada una y tres fuentes más para los carteles (Gfinity, Arekkz y Maka91)." }
   - { data: "2026-12-22T21:32:00-03:00", nota: "Publicado en español" }
@@ -52,7 +54,7 @@ En las radios habladas participan Jason Sudeikis, Janelle James, John Leguizamo 
 
 ## Las 2 listas secretas (cuentan para el 100%)
 
-Según PC Gamer, dos listas de reproducción empiezan bloqueadas y se abren al **escanear carteles con WAiNK**.
+Según PC Gamer y Dexerto, dos listas de reproducción empiezan bloqueadas y se abren al **escanear carteles con WAiNK**.
 
 ### The Sniper of La Perle, con Kodak Black
 

@@ -18,13 +18,18 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "1:14", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "23:10", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "0:48", data: "2026-11-20T02:40:14-03:00" }
+  - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
+  - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "0:41", data: "2026-11-19T21:22:02-03:00" }
+  - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=r3oAEokOT5w", titulo: "15 Early Game Mistakes NOBODY Warned Me About (GTA 6)", minuto: "7:35", data: "2026-11-20T14:27:42-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T11:08:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "New section for anyone starting now: ten first-day mistakes, from Griff Griffin, Holy13 and Vexies." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Added: the map's Exploration tab with neighbor favors and easy-to-miss activities, binoculars to tag enemies before going in (BennyCentral), and the helicopter just south of Hamlet for clearing map fog (MrRoflWaffles). Linked the body armor and secret early items guides." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Added: loot bodies after a shootout (MrDalekJD), Lucia's five optional errands (KultZ), the five house repairs (Arekkz), picking your wake-up time (MrDalekJD), the Ultimate Edition car upgrade (Arekkz) and what the story unlocks according to three more channels. BennyCentral prefers the jog speed; the page shows both options." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Guide published from DPJ's and WiLLiSGaming's tips. Stashing your cash shows up in both." }
 perguntas:
+  - { p: "What mistakes should you avoid early in GTA 6?", r: "Playing without manual saves, missing the hourglass missions, paying for taxis, starting missions with a full bag and leaving cars outside your house." }
   - { p: "What should you do first in GTA 6?", r: "Tweak your settings (run toggle and the map on the View button), push the story until you unlock the tools, and always stash your money at home." }
   - { p: "Does your money reset in GTA 6?", r: "According to WiLLiSGaming, yes: your cash goes back to zero when chapter 2 starts. Only the family savings, the $5,000 in BuckMe, carries over." }
   - { p: "How do you skip time in GTA 6?", r: "Go to the bed at your safehouse. You can skip hours and, according to MrDalekJD, pick the time you wake up, for example to wait for a mission or skip the night." }
@@ -32,6 +37,23 @@ perguntas:
 ---
 
 GTA 6 changes a lot compared with GTA 5, and some of those changes cost you if you don't know about them. Here are the beginner tips DPJ and WiLLiSGaming showed in gameplay, plus extra ones from MrDalekJD, KultZ, Arekkz Gaming and other channels.
+
+## Just got the game? 10 first-day mistakes
+
+1. **Not saving.** You [can't replay a finished mission](../gta-6-replay-missions/). Make a [manual save](../gta-6-how-to-save/) at the start and end of every chapter: you get **15 slots**.
+2. **Ignoring the hourglass.** Optional missions with that symbol on the map are timed, and they disappear. In chapter 1, do **Shirley's** favors early, say Holy13 and Vexies. See what else you can lose [before finishing chapter 1](../gta-6-before-finishing-chapter-1/).
+3. **Paying for taxis.** A ride can cost $200 to $300. The **bus** is around **$15** and lets you skip the trip too. More in [fast travel](../gta-6-fast-travel/).
+4. **Buying body armor.** Police car trunks have [free armor](../gta-6-how-to-get-body-armor/) and two long guns. Just don't let a cop see you.
+5. **Starting a mission with a full bag.** Griff Griffin lost $1,500 that way. Stash it at home or in a car **you own** first.
+6. **Leaving a random car outside your house.** The game warns you it won't be saved. Only a [garage](../gta-6-garage-locations-prices/) keeps the car and what's inside.
+7. **Thinking a gun is gone.** Weapons you bought and unique ones come back in the **green container** at the gun store.
+8. **Riding without a helmet.** Turn on the [automatic helmet](../gta-6-motorcycle-helmet-how-to-wear/) in the gameplay settings.
+9. **Killing when you don't have to.** The **Irredeemable** level of your [criminal profile](../gta-6-criminal-profile-explained/) is permanent, say Holy13 and Vexies. Try [playing it quiet](../gta-6-stealth-guide/).
+10. **Leaving texts unanswered.** Ignore your partner's message and you lose a heart in the relationship.
+
+The prices in tip 3, and tips 5, 6, 7 and 10, come only from the Griff Griffin video.
+
+**Blurry picture when you turn the camera?** Under Display, turn **motion blur** strength down to zero.
 
 ## Before you play: settings
 

@@ -48,9 +48,13 @@ fontes:
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-story-timeline/", titulo: "What Year Does GTA 6 Take Place? Story Timeline Explained", data: "2026-11-22T10:56:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/", titulo: "All 82 GTA 6 NPC Encounters", data: "2026-12-04T08:26:00-03:00" }
+  - { tipo: site, canal: "Rolling Stone Brasil", url: "https://rollingstone.com.br/rs-gaming/gta-6-revela-destino-de-personagem-de-gta-5/", titulo: "GTA 6 revela destino de personagem de GTA 5", data: "2026-11-19T10:35:00-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "O podcast sobre o Wade e o urso polar saíram de verificação. Links para o hotel Shelby, a bruxa do pântano e as cenas secretas." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Entraram os Backrooms, a caverna de Stranger Things e a tatuagem secreta do Electric Fang, cada um com página própria." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para a lista de referências de Red Dead." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas em Bonnie e Clyde e na missão do furry: agora com PowerPyx e Beebom." }
@@ -105,7 +109,7 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **O barco do Michael.** O barco no quintal da casa do Jason é o do Michael, roubado numa missão famosa do GTA 5. Suba nele e olhe o GPS: o mapa de Los Santos ainda está lá. Confirmado: T5G e ZacCoxTV. Veja também [o que fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
 - **O toque do Michael.** No celular, vá em configurações, toques, e escolha "Wind Chimes" (sinos de vento). É o toque do Michael no GTA 5. Confirmado: T5G e ZacCoxTV.
 - **Fabien, o professor de ioga.** Numa revista no quintal do Jason aparece o Fabien, o instrutor de ioga do GTA 5, mais velho. Em verificação: ZacCoxTV.
-- **O caso de Floyd e Debra.** Num carro com rádio sob demanda, um podcast de crimes conta que o primo Wade foi preso pela morte dos dois em Los Santos, crime que no GTA 5 foi do Trevor. Em verificação: ZacCoxTV.
+- **O caso de Floyd e Debra.** Num carro com rádio sob demanda, um podcast de crimes conta que o primo Wade foi preso pela morte dos dois em Los Santos, crime que no GTA 5 foi do Trevor. A condenação é de **2014**, a 50 anos. Confirmado: Rolling Stone Brasil, Beebom e ZacCoxTV. É uma das pistas de [em que ano se passa o GTA 6](../em-que-ano-se-passa-gta-6/).
 - **Fatal Incursion.** A banda de palhaços de quem o Wade era fã no GTA 5 tem um memorial em Key Lento e um jato no fundo do mar. Confirmado: AlibiGator, MrDalekJD e outros. Veja [onde ficam](../fatal-incursion-memorial-jato-gta-6/).
 - **Fonte da juventude.** Em Capri, uma fonte enche vida, fôlego e foco por um tempo, e uma tampa abre de madrugada. Confirmado: GTA BOOM e SPACE4GAMES. Veja [a fonte da juventude](../fonte-da-juventude-capri-gta-6/).
 - **Lembranças de Los Santos.** Num trailer de Grassrivers há cartões-postais do deserto de Grand Senora e de Grapeseed, e um jornal com a manchete de alienígenas do GTA 5. Em verificação: ZacCoxTV.
@@ -178,7 +182,7 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **A mansão vigiada de Tallaloko.** Em Tallaloko há uma propriedade com portão e seguranças armados. Passando por eles, há uma mansão (fechada), vários supercarros para roubar e, no lago, um heliponto com um helicóptero que, segundo o T5G, só existe ali (22:19). Em verificação: T5G. Veja também [onde pegar helicóptero e avião](../helicoptero-aviao-onde-pegar-gta-6/).
 - **O ciclista do posto.** Num evento aleatório no posto de gasolina, um ciclista dá bronca em você por andar de carro em vez de bicicleta (22:46). Em verificação: T5G.
 - **Avião caindo.** Aviões pequenos caem do céu como evento aleatório, com sobrevivente e carga. Veja [o avião caindo](../aviao-caindo-evento-aleatorio-gta-6/).
-- **Urso polar fugido.** Num evento aleatório, um urso polar escapa do caminhão que o levava para o zoológico. Se isso acontecer depois de você conhecer um certo caçador, ele compra o urso abatido. Em verificação: Kotaku. Veja também [pesca e caça](../pesca-e-caca-gta-6/).
+- **Urso polar fugido.** Num evento aleatório, um urso polar escapa do caminhão que o levava para o zoológico. Se isso acontecer depois de você conhecer um certo caçador, ele compra o urso abatido. Confirmado: Kotaku, Dexerto e vídeos. O Dexerto diz que o caçador paga pela foto do urso abatido. Está na [lista de eventos aleatórios](../eventos-aleatorios-gta-6-lista/). Veja também [pesca e caça](../pesca-e-caca-gta-6/).
 - **62 tipos de pássaros.** Dá para catalogar todos, segundo o Kotaku. Em verificação: Kotaku.
 - **Começos diferentes.** A abertura muda um pouco conforme o jeito de jogar: a jornalista do Kotaku e o marido viram cenas iniciais diferentes, dependendo de onde e como a Lucia foi pega pela polícia. Em verificação: Kotaku.
 - **Livros para ler.** Muitos livros espalhados pelo jogo podem ser lidos, e vários são engraçados. Em verificação: Kotaku.
@@ -198,3 +202,5 @@ Os códigos de trapaça estão em outra lista: [todos os códigos do GTA 6](../t
 Mais dois segredos com página própria: o [robô Domestobot](../robo-domestobot-relogio-gta-6/), que só abre com o dedo do meio, e o jogo [Tenebrae Lux](../tenebrae-lux-final-secreto-gta-6/), com final secreto no console de casa.
 
 As homenagens a Red Dead também têm lista: [referências de Red Dead no GTA 6](../referencias-red-dead-redemption-gta-6/), com o lugar de cada uma.
+
+Novos na lista: a caixa escondida do [hotel Shelby](../hotel-shelby-vice-squad-gta-6/), com a história da Vice Squad, e a [bruxa do pântano](../bruxa-do-pantano-gta-6/), que muda a cada visita. Para o que só aparece falhando uma missão, veja as [cenas secretas](../cenas-secretas-gta-6/).

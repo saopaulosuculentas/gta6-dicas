@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "SanInPlay", url: "https://www.youtube.com/watch?v=3Uz64TZrEEY", titulo: "EASTER EGG do PÉ GRANDE no GTA 6! EVENTO ALEATÓRIO ACIDENTE AÉREO!", minuto: "0:17", data: "2026-11-18T16:29:51-03:00" }
   - { tipo: youtube, canal: "Ikoma Games", url: "https://www.youtube.com/watch?v=fHX_Xw1NZjI", titulo: "GTA 6: Como Ganhar DINHEIRO RÁPIDO no Começo (7 Dicas)", minuto: "4:30", data: "2026-11-18T15:45:05-03:00" }
 descoberto_em: "2026-12-22T23:42:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la lista de eventos aleatorios." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Publicada como confirmada: seis canales vieron caer un avión o llegaron al accidente mientras jugaban libre. Cuatro estaban en un puente o acababan de cruzarlo." }
 perguntas:
   - { p: "¿Dónde cae el avión en GTA 6?", r: "Casi siempre cerca del puente principal que sale de los Keys hacia el norte, camino a Hamlet. A KhrazeGaming le cayó en Grassrivers y a Arekkz Gaming, en el pantano junto al puente." }
@@ -70,3 +71,5 @@ KhrazeGaming y RageGamingVideos vieron **barcos que explotan** con droga flotand
 - Cada cuánto se repite.
 
 Para ganar dinero de forma más constante, mira [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/).
+
+Más escenas así, con el lugar y el premio, en la [lista de eventos aleatorios](../eventos-aleatorios-gta-6-lista/).

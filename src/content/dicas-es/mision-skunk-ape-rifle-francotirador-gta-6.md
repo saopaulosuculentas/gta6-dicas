@@ -21,8 +21,9 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-mister-manguezal-edjogos.ghtml", titulo: "Pé Grande em GTA 6: saiba como resolver mistério do Mister Manguezal", data: "2026-11-20T00:01:00-03:00" }
   - { tipo: youtube, canal: "MKP Studios", url: "https://www.youtube.com/watch?v=PoDwQtPOl04", titulo: "GTA 6 SECRET HIDDEN LOCATIONS! (SCARY GTA 6)", minuto: "1:25", data: "2026-11-20T15:19:03-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la bruja del pantano." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo empieza la misión de Pie Grande en GTA 6?", r: "Encuentra al Skunk Ape en Grassrivers y examina la efigie. Después lee un cartel de Kirk, como el del bar Rusty Anchor en Key Lento, y llama al número." }
@@ -85,3 +86,5 @@ La última parte, **Help Kirk Find Mr. Mangrove**, llega **unos días después**
 | No disparas | Mr. Mangrove mata a Kirk | Nada |
 
 **El rifle ya es tuyo antes de elegir**, así que decide por la historia o por el dinero. Cualquier final cuenta para el trofeo **Strangers & Freaks**: mira las [misiones de extraños](../misiones-de-extranos-gta-6/).
+
+En el mismo pantano vive la [bruja del pantano](../bruja-del-pantano-gta-6/), que no es misión ni sale en el mapa.

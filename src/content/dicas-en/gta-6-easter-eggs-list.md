@@ -44,9 +44,12 @@ fontes:
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave", titulo: "GTA 6: How to Find the Stranger Things Cave", data: "2026-12-17T10:43:19-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=0mOJ6J-u1KA", titulo: "GTA 6 - Secret Tattoo Shop Entrance Easter Egg (Secret Tattoo and Shirt Reward)", minuto: "0:52", data: "2026-12-15T21:58:59-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-story-timeline/", titulo: "What Year Does GTA 6 Take Place? Story Timeline Explained", data: "2026-11-22T10:56:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/", titulo: "All 82 GTA 6 NPC Encounters", data: "2026-12-04T08:26:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "The podcast about Wade and the polar bear are now confirmed. Links to the Shelby Hotel, the Swamp Witch and the secret cutscenes." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Added the Backrooms, the Stranger Things cave and the secret Electric Fang tattoo, each with its own page." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Red Dead reference list." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed for Bonnie and Clyde and the furry mission: now PowerPyx and Beebom." }
@@ -98,7 +101,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Michael's boat.** The boat in Jason's yard is Michael's, the one stolen in a famous GTA 5 mission. Climb aboard and check the GPS: the Los Santos map is still on it. Confirmed: T5G and ZacCoxTV.
 - **Michael's ringtone.** On your phone, go to settings, ringtones, and pick "Wind Chimes". It's Michael's ringtone from GTA 5. Confirmed: T5G and ZacCoxTV.
 - **Fabien, the yoga instructor.** A magazine in Jason's backyard features Fabien from GTA 5, a little older. Unverified: ZacCoxTV.
-- **Floyd and Debra.** In a car with on-demand radio, a true crime podcast says Wade was arrested for the deaths of his cousins in Los Santos, a crime that was Trevor's in GTA 5. Unverified: ZacCoxTV.
+- **Floyd and Debra.** In a car with on-demand radio, a true crime podcast says Wade was arrested for the deaths of his cousins in Los Santos, a crime that was Trevor's in GTA 5. He got 50 years in **2014**. Confirmed: Beebom and ZacCoxTV. It's one of the clues to [what year GTA 6 is set in](../what-year-is-gta-6-set/).
 - **Fatal Incursion.** The clown band Wade loved in GTA 5 has a memorial in Key Lento and a jet on the sea floor. Confirmed: AlibiGator, MrDalekJD and others. See [where they are](../gta-6-fatal-incursion-memorial-jet/).
 - **Fountain of Youth.** In Capri, a fountain boosts health, stamina and focus for a while, and a hatch opens late at night. Confirmed: GTA BOOM and SPACE4GAMES. See [the Fountain of Youth](../gta-6-fountain-of-youth-capri/).
 - **Los Santos souvenirs.** A trailer in Grassrivers has Grand Senora Desert and Grapeseed postcards and a newspaper with GTA 5's alien headline. Unverified: ZacCoxTV.
@@ -167,7 +170,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **The abandoned Port Gellhorn funfair.** None of the rides work, but use binoculars on the stickers on a box and you can read tributes to people who died on the rides. An abandoned dog hangs around waiting for an owner who isn't coming back (20:42). Unverified: T5G.
 - **The guarded Tallaloko estate.** In Tallaloko, a gated estate has armed private security. Fight your way in and you'll find a mansion you can't enter, a lot full of supercars and, on the lake, a helipad with a helicopter T5G says you can't find anywhere else (22:19). Unverified: T5G. See also [helicopter and plane locations](../gta-6-helicopter-plane-locations/).
 - **The angry cyclist.** In a random encounter at a gas station, a cyclist chews you out for driving instead of riding a bike (22:46). Unverified: T5G.
-- **Escaped polar bear.** In one random event, a polar bear breaks out of the truck taking it to the zoo. If it happens after you've met a certain hunter, he'll buy the dead bear from you. Unverified: Kotaku. See also [fishing and hunting](../gta-6-fishing-hunting/).
+- **Escaped polar bear.** In one random event, a polar bear breaks out of the truck taking it to the zoo. If it happens after you've met a certain hunter, he'll buy the dead bear from you. Confirmed: Kotaku, Dexerto and videos. Dexerto says the hunter pays for a photo of the dead bear. It's in our [random events list](../gta-6-random-events-list/). See also [fishing and hunting](../gta-6-fishing-hunting/).
 - **62 kinds of birds.** You can log every one of them, according to Kotaku. Unverified: Kotaku.
 - **Openings that change.** Small details shift depending on how you play: a Kotaku writer and her husband got slightly different intro scenes depending on where and how Lucia was caught by the police. Unverified: Kotaku.
 - **Books you can read.** Lots of the books lying around can actually be opened, and plenty of them are funny. Unverified: Kotaku.
@@ -186,3 +189,5 @@ Cheats have their own list: [all GTA 6 cheats](../all-gta-6-cheats-list/).
 Two more secrets with their own page: the [Domestobot robot](../gta-6-domestobot-robot-location/), which only opens when you flip it off, and [Tenebrae Lux](../gta-6-tenebrae-lux-secret-ending/), the home console game with a secret ending.
 
 The Red Dead nods have a list of their own: [Red Dead Redemption Easter eggs in GTA 6](../gta-6-red-dead-redemption-easter-eggs/), with every location.
+
+New here: the hidden box at the [Shelby Hotel](../gta-6-shelby-hotel-vice-squad-easter-egg/), with its Vice Squad story, and the [Swamp Witch](../gta-6-swamp-witch-location/), who changes on every visit. For scenes you only get by failing a mission, see the [secret cutscenes](../gta-6-secret-cutscenes/).

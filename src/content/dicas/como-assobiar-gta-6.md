@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=UQbaPc7f1Js", titulo: "GTA 6: How to Whistle", minuto: "0:27", data: "2026-11-25T18:17:00-03:00" }
   - { tipo: youtube, canal: "Release-Fire", url: "https://www.youtube.com/watch?v=iavaoBypa30", titulo: "How to whistle GTA 6 - Grand Theft Auto VI how to whistle PS5 and Xbox", minuto: "0:16", data: "2026-11-30T16:14:04-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para o novo guia de furtividade." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: Just Spawned In, How To Video Game e Release-Fire usam os mesmos botões, e a opção Whistle aparece na tela em dois dos vídeos." }
 perguntas:
   - { p: "Qual é o botão de assobiar no GTA 6?", r: "Segure L2 no PS5 ou LT no Xbox para mirar no inimigo e aperte triângulo ou Y. A opção Whistle aparece no canto de baixo, à direita." }
@@ -67,3 +68,5 @@ Repita com o próximo.
 - Entrar sem começar uma perseguição. Se der errado, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/).
 
 Tem mais comandos que o jogo quase não explica em [recursos escondidos](../recursos-escondidos-gta-6/) e na [lista completa de controles](../controles-gta-6-o-que-mudou/).
+
+Quer limpar um lugar sem ser visto? Veja [como ser furtivo no GTA 6](../como-ser-furtivo-gta-6/): o que a cor da seta avisa, corpos, cães e luzes.

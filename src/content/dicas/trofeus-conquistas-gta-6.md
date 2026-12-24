@@ -18,14 +18,18 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "3:23", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "0:00", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/misterio-do-galpao-de-capri-no-gta-6-saiba-a-localizacao-e-como-resolver-edjogos.ghtml", titulo: "Mistério do Galpão de Capri no GTA 6; saiba a localização e como resolver", data: "2026-11-19T00:03:00-03:00" }
+  - { tipo: site, canal: "Tecnoblog", url: "https://tecnoblog.net/responde/trofeus-e-conquistas-de-gta-6-veja-lista-de-desafios-para-platinar-o-jogo", titulo: "Troféus e conquistas de GTA 6: veja lista de desafios", data: "2026-11-24T00:00:00-03:00" }
+  - { tipo: site, canal: "Critical Hits", url: "https://criticalhits.com.br/dicas/gta-6-guia-da-platina/", titulo: "GTA 6: guia da platina", data: "2026-11-27T10:20:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Tabela com os nomes dos troféus em português e o que fazer em cada um." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Links para o novo guia da platina e para a lista dos 100%." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Mais um lugar onde o The Truth Is Out There sai: o ritual do galpão de Capri, segundo o TechTudo (em verificação)." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Nova seção sobre o The Truth Is Out There: sai na abdução (GameSpot) e também saiu no farol dos fantasmas (Milo) e no cofre do hotel assombrado (Robbin Rams). Entraram como sai o Challenging Tank (Maka91Productions e Arekkz Gaming) e os 108 escaneáveis do You WAiNKer! (vAnother Level). Links para o sonho, o laboratório, o tanque e o WAiNK." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada como confirmada: a mesma lista de 55 troféus no PC Gamer e na GamesRadar+, que também traz o tipo e o Gamerscore de cada um." }
 perguntas:
+  - { p: "O que é o troféu Azar, eu acho no GTA 6?", r: "É o Bad Luck, I Guess. Depois da missão Credit Check, volte com a Lucia sozinha à Payday Loans de Little Cuba, roube de novo e fuja a pé." }
   - { p: "Quantos troféus tem o GTA 6?", r: "São 55 no PS5, contando a platina: 1 platina, 2 de ouro, 6 de prata e 46 de bronze." }
   - { p: "Quanto Gamerscore vale o GTA 6?", r: "1.000 G no Xbox. A conquista que vale mais é A Long Road, a dos 100% do jogo, com 100 G." }
   - { p: "Tem troféu de 100% no GTA 6?", r: "Tem. A Long Road pede 100% de conclusão e é um dos dois troféus de ouro do jogo." }
@@ -144,6 +148,29 @@ Este troféu já apareceu em quatro situações diferentes:
 - **Galpão de Capri.** Segundo o TechTudo, o troféu também sai no fim do ritual de um galpão no norte de Capri, que termina com um zumbi que só cai com fogo. Por enquanto só essa fonte, então trate como em verificação. Detalhes na [lista de easter eggs](../easter-eggs-gta-6-lista/).
 
 Ninguém explicou ainda por que o mesmo troféu sai em lugares tão diferentes. Depois da abdução, a história dos alienígenas continua no [sonho do alien](../sonho-do-alien-gta-6/) e no [laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/).
+
+## Nomes em português: qual é qual
+
+Se o seu jogo está em português, o troféu aparece com outro nome. Estes são os que mais confundem, conferidos no Tecnoblog e no Critical Hits:
+
+| No jogo em português | Em inglês | O que fazer |
+|---|---|---|
+| **Azar, eu acho** | Bad Luck, I Guess | Depois de Credit Check, roubar de novo a [Payday Loans de Little Cuba](../lojas-payday-loans-gta-6-locais/) com a Lucia sozinha e fugir a pé |
+| **Tanquinho invejável** | Challenging Tank | Entrar num [tanque](../como-pegar-tanque-gta-6/) da Mile Zero. Se o aviso demorar, dê alguns tiros |
+| **A verdade está lá fora** | The Truth Is Out There | Passar pela [abdução](../disco-voador-abducao-gta-6/) |
+| **Bora pro boliche** | Let's Go Bowling | Pegar os 3 objetos de valor do [Kingpin Bowling](../senha-cofre-boliche-gta-6/) |
+| **Recorde pessoal** | Personal Best | Levar a força ao nível 4 com os dois |
+| **Infração capital** | Capital Offense | Com o clonador de chave, roubar a Banshee azul da concessionária e sair pela vitrine |
+| **Strike** | Ten Pin | De moto, chutar 10 pedestres em 60 segundos |
+| **No início...** | In The Beginning... | Beber um Apple Martini no terraço do Ocean View |
+| **Melhor fazer do que falar** | Actions Speak Louder | Somar 500 ações do perfil criminal |
+| **Mão leve** | Sneakthief | Roubar uma joalheria [sem ser visto](../como-ser-furtivo-gta-6/) |
+| **Sacou, vazou** | Maximum Withdrawal | Roubar 5 cofres de [banco](../bancos-para-roubar-gta-6-locais/) e fugir |
+| **Banho de loja** | Retail Therapy | Roubar 3 lojas seguidas com o parceiro [sem perder as estrelas](../trofeu-retail-therapy-gta-6/) |
+| **Lavou, tá novo** | Dime on the Dollar | Lavar US$ 250 mil em notas marcadas |
+| **Fazendo a limpa** | Pest Control | Roubar uma operação de cada gangue |
+
+O passo a passo está no [guia da platina](../guia-platina-gta-6/). Os 55 nomes, para marcar o que já fez, estão no [rastreador de troféus](../../trofeus/).
 
 ## Platina
 

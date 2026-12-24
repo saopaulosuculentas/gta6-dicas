@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "MKP Studios", url: "https://www.youtube.com/watch?v=PoDwQtPOl04", titulo: "GTA 6 SECRET HIDDEN LOCATIONS! (SCARY GTA 6)", minuto: "1:25", data: "2026-11-20T15:19:03-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-22T22:25:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a bruxa do pântano." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Prêmio e finais corrigidos: são três finais, e só atirar no Mr. Mangrove paga, US$ 10 mil segundo o PowerPyx. Antes a página trazia os US$ 30 mil do TechTudo." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o guia do TechTudo descreve a missão inteira (Skunk Apeology 101) igual ao JFM, até a escolha final. Entraram onde ficam os cartazes (bar Rusty Anchor, em Key Lento), o encontro perto da Thorpe Adventures por volta das 22h, os US$ 1.000 da primeira caçada, as 3 de 9 efígies, o Noah no helicóptero e o prêmio dos dois finais: US$ 30 mil e o rifle. A bola enorme do passo 3 era um javali gigante, segundo o TechTudo: corrigido." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Entraram o PC Gamer e o RageGamingVideos: depois do avistamento, cartazes do Skunk Ape (um deles na loja de conveniência perto da casa do Jason) levam à missão. É uma versão diferente do bilhete ao lado do caixa eletrônico mostrado pelo JFM; as duas ficam na página. A missão inteira segue só com o JFM, então o selo não muda." }
@@ -104,3 +105,5 @@ A missão termina com o **rifle sniper camuflado** no seu arsenal.
 - O ponto exato do bilhete do caixa eletrônico que o JFM achou. Ele mostra no vídeo a partir de 1:38. Pelo TechTudo, há cartaz no banco Fleeca, então pode ser o mesmo aviso.
 
 O começo da missão (o recado do Kirk e a caçada à noite) também aparece no vídeo do The Easter Egg Hunter. A missão inteira, até o fim, foi mostrada pelo JFM e descrita no guia do TechTudo, por isso a página está confirmada. Mais segredos na [lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/).
+
+No mesmo pântano mora a [bruxa do pântano](../bruxa-do-pantano-gta-6/), que não é missão e não aparece no mapa.

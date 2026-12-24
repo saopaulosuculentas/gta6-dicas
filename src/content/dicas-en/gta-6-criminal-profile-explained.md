@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the new stealth guide." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "The ending section now matches the endings guide: two channels ask for both characters on Professional, not confirmed by Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Trojan: how to climb to Professional fast by repeating clean robberies." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Added JorRaptor's shortcut (hold D-pad Right to see your profile), what the demon icon's colors mean after each action, and aiming at the yellow marks to wound without killing. Rockstar told Game Informer (via GamesRadar+) the profile changes story scenes; whether it changes the ending is still unknown, per GameSpot." }
@@ -104,3 +105,5 @@ See what's known in [how many endings GTA 6 has](../gta-6-how-many-endings/), an
 The quickest way, according to JorRaptor, is to **hold D-pad Right** while you play. Later on, it also shows up in the Jason & Lucia menu.
 
 For the menu, open it and go to the **Jason & Lucia** tab, which GameSpot also points to. In the image above, the profile sits at the top of Jason's page there. For more on how the game works early on, see the [beginner tips](../gta-6-beginner-tips/).
+
+Want to clear a place without being seen? Read the [GTA 6 stealth guide](../gta-6-stealth-guide/): what the arrow color means, bodies, dogs and lights.

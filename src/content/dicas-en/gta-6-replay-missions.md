@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "9:04", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-11-19T18:09:00-03:00"
+atualizado_em: "2026-12-24T19:39:00-03:00"
 historico:
+  - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the secret cutscenes." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Published as confirmed: no mission replay according to ZoneX, GamesRadar+ and Vice City Dispatch; restarting from the start or a checkpoint according to GamesRadar+." }
 perguntas:
   - { p: "Can you replay missions in GTA 6?", r: "No. Once a mission is finished it's gone. The only way to play it again is to load a manual save from before it." }
@@ -56,3 +57,5 @@ You get **15 manual save slots**, and GamesRadar+ puts the mission count at clos
 Vice City Dispatch, in a video that pulls together points from several reviews, notes that a lot of GTA 6's biggest paydays come from story missions, heists included. Since finished missions can't be replayed, you can't run one again to collect the reward twice. Each of those payouts lands exactly once.
 
 For money you can earn over and over, see [how to make money in GTA 6](../gta-6-how-to-make-money/). To see how many missions are left, check the [GTA 6 mission list](../gta-6-mission-list/).
+
+A save before the mission also lets you see the [secret cutscenes](../gta-6-secret-cutscenes/), which only play if you fail or take too long.
