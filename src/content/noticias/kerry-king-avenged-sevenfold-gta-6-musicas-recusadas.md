@@ -11,8 +11,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band", titulo: "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold", data: "2026-12-15T12:00:46-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/how-gta-6-is-introducing-gen-z-to-heavy-metal/", titulo: "How GTA 6 Is Introducing Gen Z to Heavy Metal", data: "2026-12-07T18:05:21-03:00" }
+  - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-fans-may-have-uncovered-evidence-of-more-nu-metal-songs-coming-to-the-game/", titulo: "'GTA 6' Fans May Have Uncovered Evidence of More Nu-Metal Songs Coming to the Game", data: "2026-12-24T18:13:07-03:00" }
+  - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/", titulo: "GTA 6’s Soundtrack Falls Short in One Major Way", data: "2026-12-05T20:01:00-03:00" }
 publicado_em: "2026-12-24T16:34:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-24T19:31:00-03:00"
+historico:
+  - { data: "2026-12-24T19:31:00-03:00", nota: "Entrou onde ouvir Korn e Linkin Park no jogo: as duas bandas ficaram fora da The Chamber, mas tocam na rádio do Mud Club." }
 perguntas:
   - { p: "O Avenged Sevenfold está no GTA 6?", r: "Por enquanto, não. O vocalista M. Shadows diz que a banda recebeu pela música e pela imagem, mas que nada apareceu no jogo até agora." }
   - { p: "Quem apresenta a rádio de metal do GTA 6?", r: "Kerry King e Tom Araya, os dois do Slayer. Eles comandam a The Chamber 106.6 como DJ Kerry e DJ Tom." }
@@ -44,4 +48,6 @@ O IBTimes UK explica o limite dessa conta: um número vago **não prova que uma 
 
 A The Chamber 106.6 toca metal mais clássico. A lista publicada pela VICE tem Metallica, Black Sabbath, Iron Maiden e o próprio Slayer. Veja [as rádios, os locutores e as músicas do GTA 6](../../dica/radios-musicas-gta-6/).
 
-Se a Rockstar incluir a banda em uma atualização, a gente conta aqui. Até agora não há anúncio.
+Duas bandas que muita gente esperava ouvir na The Chamber estão em outro canto do mapa: Korn e Linkin Park tocam na rádio local do Thrillbilly Mud Club. Veja [como ouvir as duas](../korn-linkin-park-gta-6-radio-mud-club/).
+
+Se a Rockstar incluir o Avenged Sevenfold em uma atualização, a gente conta aqui. Até agora não há anúncio.

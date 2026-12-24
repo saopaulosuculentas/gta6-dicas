@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "The A.V. Club", url: "https://www.avclub.com/best-video-games-2026", titulo: "The A.V. Club's best games of 2026", data: "2026-12-16T07:00:48-03:00" }
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
   - { tipo: site, canal: "KitGuru", url: "https://www.kitguru.net/gaming/joao-silva/2027-bafta-games-awards-list-revealed-with-60-titles-across-17-categories/", titulo: "2027 BAFTA Games Awards list revealed with 60 titles across 17 categories", data: "2026-12-10T13:30:06-03:00" }
+  - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/2026-edge-awards-top-10-games-of-the-year-nintendo-wins-publisher-of-the-year-more", titulo: "2026 EDGE awards, top 10 games of the year - Nintendo wins Publisher of the Year, more", data: "2026-12-24T15:15:54-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-24T19:31:00-03:00"
 historico:
+  - { data: "2026-12-24T19:31:00-03:00", nota: "A revista britânica Edge também elegeu o GTA 6 o melhor jogo do ano e deu à Rockstar o prêmio de estúdio do ano." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o próximo prêmio grande: o GTA 6 aparece 12 vezes na lista prévia do BAFTA Games Awards 2027." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram as listas de fim de ano da imprensa: quem pôs o GTA 6 em primeiro e quem discordou." }
 perguntas:
@@ -68,7 +70,10 @@ Nas listas de fim de ano que lemos, o GTA 6 aparece quase sempre em primeiro:
 | Game Informer (10 jogos) | **1º** | Resident Evil Requiem |
 | GamesRadar+ (25 jogos) | **1º** | Resident Evil Requiem |
 | GameSpot | **Jogo do Ano** | a matéria só traz o vencedor |
+| Edge (10 jogos) | **1º** | Big Walk |
 | The A.V. Club | 5º | o primeiro foi Big Walk |
+
+A Edge ainda deu ao jogo cinco prêmios e escolheu a Rockstar como estúdio do ano. Veja [a lista completa da revista](../revista-edge-gta-6-jogo-do-ano-2026/).
 
 O VGC também escolheu o GTA 6, segundo o EGW.News. O mesmo site conta que o jogo saiu sem nenhum troféu do Grand Game Awards, vencido por Resident Evil Requiem.
 

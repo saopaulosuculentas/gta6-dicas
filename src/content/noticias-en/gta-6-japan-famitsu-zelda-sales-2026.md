@@ -10,9 +10,11 @@ fontes:
   - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/", titulo: "GTA 6 Barely Made The Top 10 Best-Selling Games Of The Year In Japan", data: "2026-12-23T10:07:19-03:00" }
   - { tipo: site, canal: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review", titulo: "GamesIndustry.biz presents... the Year In Numbers 2026", data: "2026-12-22T06:00:00-03:00" }
   - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/famitsu-industry-poll-ocarina-of-time-gta-6/", titulo: "Japan's game makers put Ocarina of Time above GTA 6 in 2026", data: "2026-12-23T15:19:07-03:00" }
+  - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/famitsu-sales-12-14-26-12-20-26-big-sales-for-nintendo-switch-2", titulo: "Famitsu sales (12/14/26 - 12/20/26) - big sales for Nintendo Switch 2", data: "2026-12-24T10:03:56-03:00" }
 publicado_em: "2026-12-23T16:30:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-24T19:31:00-03:00"
 historico:
+  - { data: "2026-12-24T19:31:00-03:00", nota: "Added Japan's latest weekly chart: GTA 6 is out of the top ten for December 14 to 20 (Nintendo Everything)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added how the poll is scored and what Famitsu's editor-in-chief said about the winner (GGRecon)." }
 perguntas:
   - { p: "Which game won Famitsu's 2026 poll?", r: "The Switch 2 remake of The Legend of Zelda: Ocarina of Time. GTA 6 came second, according to GTA BOOM." }
@@ -53,6 +55,12 @@ The ranking comes from GamesIndustry.biz, using Famitsu data from December 29, 2
 Nintendo publishes six of the seven games above it. The other, Dragon Quest VII, finished just 1,258 copies ahead and shows up again at No. 10, presumably because of separate Switch and Switch 2 versions, per TheGamer.
 
 Timing played a part, since Zelda launched on November 5, two weeks before GTA 6. Downloads might not have changed much, though. TheGamer thinks Nintendo's hold on Japan would have kept GTA 6 around the same spot.
+
+## Where it stands now
+
+GTA 6 isn't in Famitsu's latest weekly top ten, which covers boxed copies sold from **December 14 to 20**. Nintendo Everything's rundown shows all ten spots going to Switch and Switch 2 games, led by Rhythm Heaven Groove with 39,858 copies. The Zelda remake was fourth, with 25,681 that week and 760,632 in total.
+
+The chart leaves out downloads, so it doesn't show how the digital version is doing.
 
 ## Elsewhere it's a different picture
 

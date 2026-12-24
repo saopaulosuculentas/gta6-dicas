@@ -11,9 +11,13 @@ fontes:
   - { tipo: site, canal: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review", titulo: "GamesIndustry.biz presents... the Year In Numbers 2026", data: "2026-12-22T06:00:00-03:00" }
   - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/famitsu-industry-poll-ocarina-of-time-gta-6/", titulo: "Japan's game makers put Ocarina of Time above GTA 6 in 2026", data: "2026-12-23T15:19:07-03:00" }
   - { tipo: site, canal: "HobbyConsolas", url: "https://www.hobbyconsolas.com/videojuegos/los-grandes-representantes-videojuego-japon-eligen-sus-juegos-ano-con-gta-6-zelda-ocarina-of-time-remake-como-claros-favoritos_7077514_0.html", titulo: "Los grandes representantes del videojuego en Japón eligen sus juegos del año", data: "2026-12-24T14:30:00-03:00" }
+  - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/noticia/2026358020/este-gran-exito-de-nintendo-vuelve-a-coronar-la-lista-de-los-juegos-mas-vendidos-en-japon", titulo: "Ni GTA 6 ni Zelda: el juego más vendido en Japón vuelve a ser uno de los grandes éxitos de Nintendo de 2026", data: "2026-12-24T11:26:00-03:00" }
+  - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/noticia/2026351035/el-nuevo-profesor-layton-conquista-japon-en-una-semana-en-la-que-gta-6-desaparece-de-los-mas-vendidos/", titulo: "El nuevo Profesor Layton conquista Japón en una semana en la que GTA 6 desaparece de los más vendidos", data: "2026-12-17T12:13:00-03:00" }
+  - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/famitsu-sales-12-14-26-12-20-26-big-sales-for-nintendo-switch-2", titulo: "Famitsu sales (12/14/26 - 12/20/26) - big sales for Nintendo Switch 2", data: "2026-12-24T10:03:56-03:00" }
 publicado_em: "2026-12-23T16:30:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-24T19:31:00-03:00"
 historico:
+  - { data: "2026-12-24T19:31:00-03:00", nota: "Entrou o ranking semanal do Japão: o GTA 6 saiu dos dez mais vendidos e continuou fora na semana de 14 a 20 de dezembro (Vandal e Nintendo Everything)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entrou quem votou em quê, segundo a HobbyConsolas, e como a Famitsu soma os pontos, segundo o GGRecon." }
 perguntas:
   - { p: "Quem venceu a votação da Famitsu de 2026?", r: "O remake de The Legend of Zelda: Ocarina of Time, do Switch 2. O GTA 6 ficou em segundo, segundo a GTA BOOM." }
@@ -58,6 +62,16 @@ O ranking é do GamesIndustry.biz, com dados da Famitsu de 29 de dezembro de 202
 Dos sete à frente, seis são da Nintendo. O outro, Dragon Quest VII, passou por apenas 1.258 cópias e ainda aparece de novo em 10º, provavelmente pelas versões separadas de Switch e Switch 2, segundo o TheGamer.
 
 O calendário pesou: o Zelda saiu em 5 de novembro, duas semanas antes do GTA 6. Já o download talvez não mudasse muito, porque o TheGamer acha que a força da Nintendo no Japão manteria o GTA 6 perto dessa posição.
+
+## E nas últimas semanas?
+
+O GTA 6 saiu da lista semanal dos dez mais vendidos no Japão, que também é da Famitsu e só conta caixas:
+
+- **30 de novembro a 6 de dezembro:** 8º lugar.
+- **7 a 13 de dezembro:** fora dos dez.
+- **14 a 20 de dezembro:** fora de novo. As dez vagas ficaram com jogos de Switch e Switch 2, e o líder foi o Rhythm Heaven Groove, com 39.858 cópias.
+
+Antes disso, ele tinha passado duas semanas em primeiro, lembra o Vandal. A versão física de lá é uma caixa sem disco para PS5.
 
 ## No resto do mundo é outra história
 

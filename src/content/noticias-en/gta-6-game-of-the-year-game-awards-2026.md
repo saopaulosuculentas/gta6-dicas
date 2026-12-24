@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "The A.V. Club", url: "https://www.avclub.com/best-video-games-2026", titulo: "The A.V. Club's best games of 2026", data: "2026-12-16T07:00:48-03:00" }
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
   - { tipo: site, canal: "KitGuru", url: "https://www.kitguru.net/gaming/joao-silva/2027-bafta-games-awards-list-revealed-with-60-titles-across-17-categories/", titulo: "2027 BAFTA Games Awards list revealed with 60 titles across 17 categories", data: "2026-12-10T13:30:06-03:00" }
+  - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/2026-edge-awards-top-10-games-of-the-year-nintendo-wins-publisher-of-the-year-more", titulo: "2026 EDGE awards, top 10 games of the year - Nintendo wins Publisher of the Year, more", data: "2026-12-24T15:15:54-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-24T19:31:00-03:00"
 historico:
+  - { data: "2026-12-24T19:31:00-03:00", nota: "British magazine Edge also named GTA 6 its best game of the year, with Rockstar as Studio of the Year." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Added the next big show: GTA 6 appears 12 times on the 2027 BAFTA Games Awards longlist." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added the year-end lists: which outlets put GTA 6 first, and which ones did not." }
 perguntas:
@@ -69,9 +71,12 @@ GTA 6 is number one on most of the ones we read:
 | Game Informer (10 games) | **1st** | Resident Evil Requiem |
 | GamesRadar+ (25 games) | **1st** | Resident Evil Requiem |
 | GameSpot | **Game of the Year** | the article only names the winner |
+| Edge (10 games) | **1st** | Big Walk |
 | The A.V. Club | 5th | Big Walk came first |
 
-VGC picked it as well, according to EGW.News. The same site reports that GTA 6 left the Grand Game Awards empty-handed, with Resident Evil Requiem taking the top prize.
+Edge also gave the game five awards and named Rockstar its Studio of the Year. Here's [the magazine's full list](../edge-awards-2026-gta-6-best-game/).
+
+VGC picked GTA 6 as well, according to EGW.News. The same site reports that GTA 6 left the Grand Game Awards empty-handed, with Resident Evil Requiem taking the top prize.
 
 Japan went for Zelda instead. See [the Famitsu poll](../gta-6-japan-famitsu-zelda-sales-2026/).
 
