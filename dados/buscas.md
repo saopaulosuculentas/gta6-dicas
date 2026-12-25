@@ -1,6 +1,6 @@
 # Buscas reais sobre GTA 6 (Google, português do Brasil)
 
-Gerado em 25/12/2026 07:22 por `agente/buscas.py` a partir das sugestões do autocompletar do Google.
+Gerado em 25/12/2026 10:22 por `agente/buscas.py` a partir das sugestões do autocompletar do Google.
 Cada linha é algo que as pessoas digitam. `✔ nome-da-dica` = o site já tem página que responde. `✘` = falta página.
 O agente usa esta lista para escolher o que publicar primeiro e para escrever títulos com as palavras das pessoas.
 Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida fica esperando.
@@ -79,11 +79,11 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 dinheiro → `antes-de-terminar-capitulo-1-gta-6`
 - ✔ gta 6 dinheiro real → `como-ganhar-dinheiro-gta-6`
 - ✘ gta 6 dinheiro arara
+- ✘ gta 6 dinheiro facil
 - ✔ gta 6 dinheiro rapido → `como-ganhar-dinheiro-gta-6`
 - ✔ gta 6 dinheiro marcado → `onde-vender-itens-roubados-gta-6`
 - ✔ gta 6 dinheiro infinito → `como-ganhar-dinheiro-gta-6`
 - ✔ gta 6 dinheiro pendente → `dinheiro-pendente-limite-buckme-gta-6`
-- ✘ gta 6 dinheiro escondido
 - ✘ gta 6 dinheiro investido
 - ✔ como fazer dinheiro gta 6 → `casa-do-jason-o-que-fazer-gta-6`
 - ✔ gta 6 como fazer dinheiro → `casa-do-jason-o-que-fazer-gta-6`
@@ -111,6 +111,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 
 - ✔ gta 6 alien → `easter-eggs-gta-6-lista`
 - ✔ gta 6 segredos → `easter-eggs-gta-6-lista`
+- ✔ gta 6 easter egg → `aumentar-vida-folego-foco-gta-6`
 - ✔ gta 6 easter eggs → `aumentar-vida-folego-foco-gta-6`
 - ✘ mandy gta 6 segredo
 - ✘ mapa gta 6 segredos
@@ -125,7 +126,6 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 easter eggs alien → `easter-eggs-gta-6-lista`
 - ✘ gta 6 missão alienígena
 - ✘ gta 6 easter eggs reddit
-- ✔ gta 6 easter egg scarface → `scarface-tony-montana-gta-6`
 - ✔ gta 6 missão do pé grande → `missao-skunk-ape-rifle-sniper-gta-6`
 - ✔ gta 6 easter egg vice city → `portal-vice-city-ps2-easter-egg-gta-6`
 - ✘ gta 6 localização do alien
@@ -521,7 +521,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✔ gta 6 da para jogar no xbox series s → `gta-6-fps-ps5-pro-series-s`
 - ✘ gta 6 ultimate edition xbox series s
 
-## Outras (239)
+## Outras (238)
 
 - ✘ gta 6
 - ✘ gta 6 cd
@@ -545,7 +545,6 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 mods
 - ✔ gta 6 port → `salao-pearl-house-sala-secreta-cofre-gta-6`
 - ✘ gta 6 site
-- ✘ gta 6 billy
 - ✘ gta 6 casal
 - ✔ gta 6 casas → `casas-do-gta-6-por-capitulo`
 - ✔ gta 6 dicas → `dicas-de-roubo-do-dunk-gta-6`
@@ -580,7 +579,6 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 lançou
 - ✔ gta 6 musica → `recursos-escondidos-gta-6`
 - ✘ gta 6 nuuvem
-- ✘ gta 6 outfit
 - ✔ gta 6 quando → `antes-de-terminar-capitulo-2-gta-6`
 - ✔ gta 6 quanto → `ajudar-mattia-vc-baby-gta-6`
 - ✘ gta 6 recomp
@@ -653,6 +651,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 faixa etaria
 - ✘ gta 6 idade minima
 - ✘ gta 6 investimento
+- ✘ gta 6 jason altura
 - ✘ gta 6 midia fisica
 - ✘ gta 6 mobile nuvem
 - ✔ gta 6 no game pass → `gta-6-game-pass`
@@ -670,7 +669,6 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 horas de jogo
 - ✔ gta 6 hulk vermelho → `hulk-vermelho-gta-6`
 - ✔ gta 6 jason e lucia → `arvore-old-goliath-relacionamento-gta-6`
-- ✘ gta 6 jason outfits
 - ✘ gta 6 lucia actress
 - ✘ gta 6 lucia caminos
 - ✔ gta 6 lucia e jason → `arvore-old-goliath-relacionamento-gta-6`
@@ -748,6 +746,7 @@ Só vira página o que tiver fonte de confiança. Busca sem resposta conhecida f
 - ✘ gta 6 quantas horas de jogo
 - ✘ gta 6 edição de colecionador
 - ✘ gta 6 pode ser compartilhado
+- ✘ gta 6 buckingham windsor drop
 - ✘ gta 6 dá para jogar no play 4
 - ✘ gta 6 pode ser adiado de novo
 - ✔ gta 6 dá para jogar no celular → `primeira-pessoa-gta-6`

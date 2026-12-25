@@ -16,8 +16,9 @@ fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-25T07:29:00-03:00"
+atualizado_em: "2026-12-25T10:39:00-03:00"
 historico:
+  - { data: "2026-12-25T10:39:00-03:00", nota: "Added Cocaine Sell Missions and Street Dealers, both paying double (RockstarINTEL, gta.guide and GTA BOOM). Sources still disagree on the festive modes." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Added what changes in the final week, December 30 to January 6 (gta.guide). The festive modes went from 2x to 2x or 3x because the sources disagree." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Added the full Red Dead Online gift calendar, including the emote that unlocks from December 29 (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
@@ -51,13 +52,17 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 | Win five Snowball Deathmatches | GTA$200,000, and the mode itself pays 3x |
 | Pizza Deliveries | 5x GTA$ and RP |
 | Entourage (Festive Remix) and Beast vs. Slasher | 2x or 3x GTA$ and RP (sources disagree) |
+| Cocaine Sell Missions | 2x GTA$ and RP |
+| Street Dealers | 2x GTA$ |
 | Finish the Kortz Center Heist without dying | extra GTA$400,000 |
 | FIB Priority File (Project Breakaway) | double pay |
 | Hao's Special Works upgrades (PS5, Xbox Series, PC Enhanced) | 40% off |
 
 The Gooch, the Weazel Plaza Shootout and Yeti Hunt are back as well.
 
-The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant. For Entourage and Beast vs. Slasher, RockstarINTEL lists 2x, while GTA BOOM and gta.guide say 3x. Rockstar's own post doesn't give a number.
+The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant. For Entourage and Beast vs. Slasher, RockstarINTEL lists 2x, while GTA BOOM and gta.guide say 3x. The Community Series, a playlist of player-made jobs, has the same split. Rockstar's own post doesn't give a number, so check the multiplier in the in-game menu before you join.
+
+RockstarINTEL, gta.guide and GTA BOOM all list Cocaine Sell Missions and Street Dealers at the same rate. Rockstar itself said on December 3 that both would get boosted payouts between December 17 and January 6, without giving a number.
 
 The deathmatch challenge also pays 10,000 RP. The casino podium car is the **Nagasaki Shinobi**, and the LS Car Meet prize ride is the **Übermacht SC1**, per IBTimes UK.
 

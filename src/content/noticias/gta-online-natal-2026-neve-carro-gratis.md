@@ -16,8 +16,9 @@ fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-25T07:29:00-03:00"
+atualizado_em: "2026-12-25T10:39:00-03:00"
 historico:
+  - { data: "2026-12-25T10:39:00-03:00", nota: "Entraram as missões de venda de cocaína e os traficantes de rua, que pagam em dobro (RockstarINTEL, gta.guide e GTA BOOM). O pagamento dos modos festivos continua sem consenso." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Entrou o que muda na última semana do evento, de 30/12 a 6/1 (gta.guide). Os modos festivos passaram de 2x para 2x ou 3x, porque as fontes discordam." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o calendário completo de presentes do Red Dead Online, com o emote que começa em 29 de dezembro (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram o passo a passo do MonstroCiti, os itens grátis da Gun Van, os carros do cassino e da LS Car Meet e os presentes do Red Dead Online." }
@@ -50,13 +51,17 @@ perguntas:
 | Vencer 5 partidas de mata-mata com bola de neve | GTA$ 200 mil, e a partida já paga 3x |
 | Entregar pizza | GTA$ e RP 5x |
 | Modos Entourage (versão festiva) e Beast vs. Slasher | GTA$ e RP 2x ou 3x (as fontes discordam) |
+| Missões de venda de cocaína | GTA$ e RP 2x |
+| Vender para traficantes de rua (Street Dealers) | GTA$ 2x |
 | Golpe do Kortz Center sem morrer | GTA$ 400 mil a mais |
 | Arquivo prioritário do FIB (Project Breakaway) | pagamento em dobro |
 | Melhorias Hao's Special Works (PS5, Xbox Series e PC Enhanced) | 40% de desconto |
 
 O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti também voltaram.
 
-O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant. Nos modos Entourage e Beast vs. Slasher, o RockstarINTEL diz 2x, e o GTA BOOM e o gta.guide dizem 3x. O aviso oficial da Rockstar não traz esse número.
+O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant. Nos modos Entourage e Beast vs. Slasher, o RockstarINTEL diz 2x, e o GTA BOOM e o gta.guide dizem 3x. Na Community Series, a lista de partidas feitas por jogadores, acontece a mesma coisa. O aviso oficial da Rockstar não traz esse número. Na dúvida, olhe o multiplicador que aparece no menu do jogo antes de entrar na partida.
+
+As vendas de cocaína e os traficantes de rua estão nas listas do RockstarINTEL, do gta.guide e do GTA BOOM, com o mesmo valor. A própria Rockstar avisou no dia 3 que os dois pagariam mais entre 17 de dezembro e 6 de janeiro, sem dizer quanto.
 
 O desafio do mata-mata também rende 10 mil de RP. No cassino, o carro do pódio é o **Nagasaki Shinobi**, e o prêmio da LS Car Meet é o **Übermacht SC1**, segundo o IBTimes UK.
 
