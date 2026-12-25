@@ -28,9 +28,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "14:13", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=8ioFGPmXTAw", titulo: "HOW TO GET ALL SECRET RARE CARS IN GTA 6! (RARE VEHICLE LOCATIONS)", minuto: "5:15", data: "2026-11-20T04:08:03-03:00" }
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Added the three cards at the MacAlister Gold Mine in Lummox County, with names read on screen." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Two more prices from RaidAway: $150 for a backyard wrestling card and $50 for a comic card." }
   - { data: "2026-11-20T11:05:00-03:00", nota: "Added the warehouse card's name (Leroy Rook Silver) and the size of the Vice City Narcos set (24 cards), the 2 cards on the Key Lento radio tower (Millzaa, Arekkz Gaming, Rodwenn, BennyCentral), the swamp trailer card that sold for $1,350 (RageGamingVideos), the cards in a Vespucci Island garage (Imack Studios) and how to check card values from the map." }
   - { data: "2026-11-19T16:54:00-03:00", nota: "Published as confirmed: the warehouse card selling for $6,000 in Hamlet (DooDooPoo, GrandTheftIntel, Musty Sky); the UFO house card (ZacCoxTV); card challenges from PC Gamer and GamesRadar+. No full map published yet." }
@@ -66,6 +69,16 @@ According to RageGamingVideos, in the swamp west of the Keys, where the game sta
 ### Vespucci Island garage
 
 Imack Studios opened the garage of a mansion full of expensive cars on Vespucci Island (press Triangle, or Y on Xbox, and play the lock minigame). Inside, there are **collectible cards** on a table to grab and sell.
+
+### MacAlister Gold Mine
+
+The **MacAlister Gold Mine** in Lummox County, up north, holds **three cards**. Mature Minded Gamers showed them one by one:
+
+- **Chrissie (Red)**, from the NINE1NINE Dancers set: on a red blanket in the cave on the southeast side, under the mine.
+- **Sapphire (Silver):** in the trunk of the red car crushed by rocks, beside the path.
+- **Drake (Gold):** on the workbench in the wooden house with a brick chimney.
+
+Bring your [flashlight](../gta-6-all-equipment-unlocks/), because it's dark in there. The cave also has a [meteorite](../gta-6-meteorite-location-sell/) behind a rock, and there's cash in the fireplace. MrDalekJD grabs the same three cards in his video.
 
 ## Found, but no exact spot yet
 

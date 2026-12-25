@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=EY1gMBBuzOA", titulo: "GTA 6 Big House Storage Inc Location: Skydive Drink Prank Inside an Open Storage Unit (Crosstown)", minuto: "3:04", data: "2026-11-25T02:02:49-03:00" }
   - { tipo: youtube, canal: "How To GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=4PJlUtmqUD4", titulo: "Where To Find Big House Storage In GTA 6", minuto: "0:22", data: "2026-12-11T08:54:07-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Linked Christine, another Stephen King tribute." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the second prank by the same crew, at Big House Storage in Crosstown: Maxemilio Gaming, Postmode and How To GTA 6 Tutorials show the storage unit, the purple drink and the jump." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Confirmed: Robbin Rams shows the same Haymarket lobby, the broken left elevator and the balloon elevator. Added the prank show ticket found on the floor." }
   - { data: "2026-12-02T04:30:00-03:00", nota: "Published as unverified: IGN shows the full route. The building name (Haymarket) and the map marker were checked on the in-game screen." }
@@ -62,5 +63,6 @@ Land in one piece and the outfit is yours. Maxemilio Gaming did it with no time 
 
 ## See also
 
+- [Christine, Stephen King's killer car](../gta-6-christine-car-location/)
 - [Haunted hotel (Silent Hill)](../gta-6-haunted-hotel-silent-hill/)
 - [GTA 6 easter eggs list](../gta-6-easter-eggs-list/)

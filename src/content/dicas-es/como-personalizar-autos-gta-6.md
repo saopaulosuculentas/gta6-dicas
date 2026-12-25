@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Enlace a la guía de jaula antivuelco, barras y defensas reforzadas." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Precio de los kits de suspensión, leído en pantalla, y enlace para bajar el auto y usar la suspensión de aire." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Resuelta la duda de la pintura original: el taller ofrece Restore Paint Job después del Pay 'n' Spray (GamesFuze). Enlaces al neón y a la restauración de autos viejos." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
@@ -60,6 +61,8 @@ En el menú de motor del video de Bombastic, solo **Full Engine** estaba disponi
 A Bombastic le sorprendió la cantidad de opciones y se preguntó si todos los autos del juego tienen tantas. El precio de las piezas cambia con el auto: en los kits de suspensión vimos de $750 a $3,000.
 
 ¿Lo quieres bajo? Mira [cómo bajar el auto y usar la suspensión de aire](../bajar-auto-suspension-de-aire-gta-6/). ¿Quieres luces debajo? Mira [cómo desbloquear el neón](../luces-de-neon-auto-gta-6/). ¿Encontraste una chatarra? Mira [cómo restaurar autos abandonados](../restaurar-autos-abandonados-gta-6/).
+
+¿Quieres que aguante más choques? Mira [jaula antivuelco, barras y defensas reforzadas](../auto-mas-resistente-jaula-antivuelco-gta-6/), con precio y mejora de cada pieza.
 
 ## El kit de la edición Ultimate
 

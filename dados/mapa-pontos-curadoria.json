@@ -132,7 +132,9 @@
     "planejamento-do-assalto-heist-planning-travado-gta-6": "Missão de planejamento: o lugar muda conforme o assalto.",
     "barco-encalhado-ancora-afundou-gta-6": "Comandos, sem lugar.",
     "capota-farol-seta-buzina-comandos-carro-gta-6": "Comandos, sem lugar.",
-    "musicas-brasileiras-gta-6": "Rádio, sem lugar."
+    "musicas-brasileiras-gta-6": "Rádio, sem lugar.",
+    "como-dar-mortal-na-agua-gta-6": "Comando, sem lugar fixo.",
+    "brasileiros-no-gta-6-npc-brasileira": "A pedestre aparece em lugares diferentes."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -2037,6 +2039,23 @@
         "en": "The first pawn shop: buys cards, doubloons and meteorites.",
         "es": "La primera casa de empeños: compra cartas, doblones y meteoritos."
       }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "MacAlister Gold Mine",
+      "titulo": {
+        "pt": "Três cartas: mina MacAlister",
+        "en": "Three cards: MacAlister Gold Mine",
+        "es": "Tres cartas: mina MacAlister"
+      },
+      "resumo": {
+        "pt": "Chrissie na caverna, Sapphire no carro esmagado e Drake na casa de madeira.",
+        "en": "Chrissie in the cave, Sapphire in the crushed car and Drake in the wooden house.",
+        "es": "Chrissie en la cueva, Sapphire en el auto aplastado y Drake en la casa de madera."
+      },
+      "x": 1268,
+      "y": 550,
+      "aprox": true
     }
   ],
   "outdoors-peewees-enigma-gta-6": [
@@ -6317,6 +6336,82 @@
       },
       "x": 1814,
       "y": 1655,
+      "aprox": true
+    }
+  ],
+  "christine-carro-assassino-gta-6-onde-achar": [
+    {
+      "categoria": "veiculo",
+      "bairro": "North Leonard County",
+      "titulo": {
+        "pt": "Christine (Driveshaft Devanity)",
+        "en": "Christine (Driveshaft Devanity)",
+        "es": "Christine (Driveshaft Devanity)"
+      },
+      "resumo": {
+        "pt": "Garagem vermelha destrancada, em frente à casa da fazenda.",
+        "en": "Unlocked red garage across from the farmhouse.",
+        "es": "Garaje rojo sin llave, frente a la casa de la granja."
+      },
+      "x": 1505,
+      "y": 898,
+      "aprox": true
+    }
+  ],
+  "camera-dslr-fotografo-gta-6-como-pegar": [
+    {
+      "categoria": "colecionavel",
+      "bairro": "Shoeless Keys",
+      "titulo": {
+        "pt": "Câmera do fotógrafo (DSLR)",
+        "en": "Photographer's camera (DSLR)",
+        "es": "Cámara del fotógrafo (DSLR)"
+      },
+      "resumo": {
+        "pt": "Turista na beira da água, de dia. Empurre para dentro da água.",
+        "en": "Tourist at the water's edge, daytime. Knock him into the water.",
+        "es": "Turista en la orilla, de día. Empújalo al agua."
+      },
+      "x": 1485,
+      "y": 2831,
+      "aprox": true
+    }
+  ],
+  "dolos-exotic-car-rental-senha-cofre-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Crosstown",
+      "titulo": {
+        "pt": "Dolos Exotic Car Rental",
+        "en": "Dolos Exotic Car Rental",
+        "es": "Dolos Exotic Car Rental"
+      },
+      "resumo": {
+        "pt": "Cofre com senha sorteada (bilhete verde) e quatro carros de luxo.",
+        "en": "Safe with a random code (green note) and four exotic cars.",
+        "es": "Caja fuerte con código aleatorio (nota verde) y cuatro autos de lujo."
+      },
+      "x": 1820,
+      "y": 1812,
+      "aprox": true
+    }
+  ],
+  "carro-mais-resistente-gaiola-para-choque-gta-6": [
+    {
+      "categoria": "servico",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Oficina: Wasteland Off-Road",
+        "en": "Car shop: Wasteland Off-Road",
+        "es": "Taller: Wasteland Off-Road"
+      },
+      "resumo": {
+        "pt": "Picapes. Para-choque reforçado e gaiola de caçamba.",
+        "en": "Trucks. Reinforced bumpers and bed cages.",
+        "es": "Camionetas. Defensas reforzadas y jaula para la caja."
+      },
+      "x": 813,
+      "y": 1197,
       "aprox": true
     }
   ]

@@ -42,8 +42,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: a senha é sorteada (três vídeos, três números). Link para o guia." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: entrou o lado da ilha e o link para a missão do Dr. Merle. O GTA BOOM mostra a mesma senha no teclado." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Entraram a senha 1046 da Payline Loans 247 (lida no visor em três vídeos) e a 8554013 da garagem No Flusher (lida no visor). Avery Pawn: senha aleatória." }
@@ -174,6 +175,8 @@ Não é cofre, mas também pede código: o **notebook do apartamento do capítul
 As **joalherias do Yasmani**, no capítulo 3, também têm senha fixa: **Casa de Empeño 1680**, **Richardson Jewelry 6815** e **Donovan Banks & Co. 0104**. Veja [as senhas das joalherias do Yasmani](../senhas-joalherias-yasmani-gta-6/).
 
 Isso não quer dizer que todas sejam fixas. Nos roubos comuns de loja e banco, o GameSpot diz que a senha é **sorteada** e muda até se você roubar o mesmo lugar duas vezes. Se um número de vídeo não funcionar, procure a senha no seu jogo.
+
+**A da Dolos Exotic Car Rental também é sorteada.** Três jogadores receberam 7004, 7469 e 8493. A sua está num bilhete verde: veja [onde ler a senha da Dolos](../dolos-exotic-car-rental-senha-cofre-gta-6/).
 
 ## Não existe senha que sirva para todo cofre
 

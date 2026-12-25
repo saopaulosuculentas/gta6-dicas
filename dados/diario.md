@@ -74,3 +74,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **25/12/2026 14:22** · 362 dicas no ar · 650 vídeos lidos · Ronda 25/12 13h20: academias, boates, nomes das missoes em portugues, 86 ajustes e 14 pontos no mapa
 - **25/12/2026 17:27** · 368 dicas no ar · 657 vídeos lidos · Ronda 25/12 16h20: missao que nao aparece, Raul nao liga, honorarios do Abe, rebaixar carro, 9 armas brancas unicas, festa do Eddie Acosta; 147 ajustes, 10 pontos no mapa, mini mapas corrigidos
 - **25/12/2026 19:14** · 375 dicas no ar · 657 vídeos lidos · Ronda 25/12 18h20: Ocelot Jugular, Jubilee e Windsor Drop, Heist Planning travado, carro para o Moses, barco encalhado, capota e farol, musicas brasileiras; 120 ajustes, 4 pontos no mapa, grafia Belville
+- **25/12/2026 20:13** · 381 dicas no ar · 657 vídeos lidos · Ronda 25/12 19h20: Christine, camera do fotografo, mortal na agua, carro mais resistente, cofre da Dolos, brasileiros no GTA 6; 73 ajustes, 5 pontos no mapa

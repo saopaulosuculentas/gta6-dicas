@@ -31,9 +31,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "14:13", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=8ioFGPmXTAw", titulo: "HOW TO GET ALL SECRET RARE CARS IN GTA 6! (RARE VEHICLE LOCATIONS)", minuto: "5:15", data: "2026-11-20T04:08:03-03:00" }
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-12-22T21:31:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Se agregaron las tres cartas de la mina MacAlister, en Lummox County, con el nombre leído en pantalla." }
   - { data: "2026-12-22T21:31:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se venden las cartas coleccionables en GTA 6?", r: "En una casa de empeño. La primera está en Hamlet, con ícono verde en el mapa. Habla con el empleado y elige vender coleccionables." }
@@ -70,6 +73,16 @@ Está junto a una misión de la historia, de camino a las cabañas de los Kingfi
 ### Garaje de Vespucci Island
 
 Presiona **Triángulo** (Y en Xbox) en el garaje y resuelve el minijuego de la cerradura. Las cartas están en una mesa.
+
+### Mina de oro MacAlister
+
+La **MacAlister Gold Mine**, en Lummox County, al norte del mapa, guarda **tres cartas**. Mature Minded Gamers las mostró una por una:
+
+- **Chrissie (Red)**, de la colección NINE1NINE Dancers: sobre una manta roja, en la cueva del lado sureste, debajo de la mina.
+- **Sapphire (Silver):** en la cajuela del auto rojo aplastado por rocas, junto al camino.
+- **Drake (Gold):** sobre la mesa de trabajo, en la casa de madera con chimenea de ladrillo.
+
+Lleva la [linterna](../equipamiento-gta-6/), porque el lugar es oscuro. En la cueva también hay un meteorito detrás de una roca, y la chimenea de la casa tiene dinero. MrDalekJD toma las mismas tres cartas en su video.
 
 ## Vistas, pero sin lugar exacto
 

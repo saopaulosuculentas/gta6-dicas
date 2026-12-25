@@ -29,9 +29,12 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "14:13", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "Imack Studios", url: "https://www.youtube.com/watch?v=8ioFGPmXTAw", titulo: "HOW TO GET ALL SECRET RARE CARS IN GTA 6! (RARE VEHICLE LOCATIONS)", minuto: "5:15", data: "2026-11-20T04:08:03-03:00" }
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
+  - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-11-21T11:33:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Entraram as três cartas da mina MacAlister, em Lummox County, com o nome lido na tela." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Entraram mais dois preços, do RaidAway: US$ 150 por uma carta de luta livre de quintal e US$ 50 por uma de quadrinhos." }
   - { data: "2026-11-20T11:05:00-03:00", nota: "Entraram o nome da carta do galpão (Leroy Rook Silver) e o total da Vice City Narcos (24 cartas), as 2 cartas da torre de rádio de Key Lento (Millzaa, Arekkz Gaming, Rodwenn, BennyCentral), a carta do trailer do pântano vendida por US$ 1.350 (RageGamingVideos), as cartas da garagem em Vespucci Island (Imack Studios) e como ver o valor das cartas pelo mapa." }
   - { data: "2026-11-19T16:54:00-03:00", nota: "Publicada confirmada: carta do galpão vendida por US$ 6.000 em Hamlet (DooDooPoo, GrandTheftIntel, Musty Sky); carta da casa do OVNI (ZacCoxTV); desafios ligados às cartas pelo PC Gamer e pelo GamesRadar+. Mapa completo ainda não publicado." }
@@ -69,6 +72,16 @@ Segundo o RageGamingVideos, no pântano a oeste dos Keys, onde o jogo começa, h
 ### Garagem em Vespucci Island
 
 O Imack Studios abriu a garagem de uma mansão cheia de carros caros em Vespucci Island (aperte triângulo, ou Y no Xbox, e faça o minijogo da fechadura). Lá dentro, numa mesa, há **cartas colecionáveis** para pegar e vender.
+
+### Mina de ouro MacAlister
+
+A **MacAlister Gold Mine**, em Lummox County, no norte do mapa, guarda **três cartas**. O Mature Minded Gamers mostrou uma por uma:
+
+- **Chrissie (Red)**, da coleção NINE1NINE Dancers: em cima de um cobertor vermelho, na caverna do lado sudeste, embaixo da mina.
+- **Sapphire (Silver)**: no porta-malas do carro vermelho esmagado por pedras, na beira do caminho.
+- **Drake (Gold):** em cima da bancada, na casa de madeira com chaminé de tijolo.
+
+Leve a [lanterna](../equipamentos-gta-6/), porque o lugar é escuro. Na caverna há também um [meteorito](../meteorito-onde-achar-vender-gta-6/) atrás de uma pedra, e a lareira da casa tem dinheiro. O MrDalekJD pega as mesmas três cartas no vídeo dele.
 
 ## Achadas, mas ainda sem local exato
 

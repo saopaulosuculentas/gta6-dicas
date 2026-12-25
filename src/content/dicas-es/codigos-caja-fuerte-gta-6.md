@@ -41,8 +41,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: el código es aleatorio (tres videos, tres números). Enlace a la guía." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Búnker 3612: agregamos en qué lado de la isla está y el enlace a la misión del Dr. Merle. GTA BOOM muestra la misma clave en el teclado." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Se agregaron el 1046 de Payline Loans 247 (leído en la pantalla en tres videos) y el 8554013 del garaje No Flusher (leído en la pantalla). Avery Pawn: código aleatorio." }
@@ -132,7 +133,7 @@ También puedes filtrar todo esto, junto con los trucos, en [claves y códigos](
 
 **Búscalo escrito.** Suele estar en una nota, en un **tablero de la oficina trasera**, o lo lleva un **guardia** que dejaste inconsciente. Activa el **modo Focus** (**L3 y R3** a la vez): resalta las notas con códigos, los enemigos detrás de las paredes y la propia caja fuerte.
 
-**Los bancos y la tienda Avery Pawn usan códigos aleatorios.** En Avery Pawn, en Port Gellhorn, un video muestra 1488, pero el tuyo será otro. En Fleeca VCIA, a un jugador le salió 8794 y a otro 1641. Mira los [22 bancos](../bancos-para-robar-gta-6-ubicaciones/).
+**Los bancos y la tienda Avery Pawn usan códigos aleatorios.** En Avery Pawn, en Port Gellhorn, un video muestra 1488, pero el tuyo será otro. En Fleeca VCIA, a un jugador le salió 8794 y a otro 1641. Mira los [22 bancos](../bancos-para-robar-gta-6-ubicaciones/). El de Dolos Exotic Car Rental también es aleatorio: a tres jugadores les salió 7004, 7469 y 8493. Mira [dónde leer el código de Dolos](../dolos-exotic-car-rental-codigo-caja-fuerte-gta-6/).
 
 **Amenaza a un empleado.** Apúntale con el arma y elige **Safe Code**. En algunos atracos también vacía la caja registradora.
 

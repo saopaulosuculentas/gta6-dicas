@@ -54,8 +54,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Entraram a Christine, do Stephen King, e a pedestre brasileira." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Entraram o carro do Toretto e a casa da Barbie, cada um com guia próprio." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram links para The Final Flush, o iate Undaunted e o Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Depósito da torre de vigia: o código 69185 aparece igual em mais dois canais, a porta tranca depois e há link para o guia do Gliding Man." }
@@ -141,6 +142,8 @@ Veja [o sonho do alien](../sonho-do-alien-gta-6/) e [o laboratório alienígena]
 - **O carro do Brian, de Velozes e Furiosos.** O Mitsubishi Eclipse 1995 do Brian O'Conner, o personagem do Paul Walker, fica numa garagem em Vespucci Island. Segundo o GamesRadar+, ele já vem igual ao do filme, sem precisar de oficina. Veja [o carro do Paul Walker](../carro-paul-walker-eclipse-gta-6/).
 - **O carro do Toretto.** O Charger do Dom está enferrujado atrás de uma casa em Grayson, e basta pintar de preto. Veja [onde fica o carro do Toretto](../carro-do-toretto-charger-gta-6/).
 - **A casa da Barbie.** Uma mansão toda rosa em Waning Sands, com um Cadillac rosa na garagem. Veja [como entrar na casa da Barbie](../casa-da-barbie-carro-rosa-gta-6/).
+- **Christine, o carro assassino.** Vermelha, de farol vermelho e placa P05 ESD, numa garagem de North Leonard County. Confirmado: Dexerto e PowerPyx. Veja [onde achar a Christine](../christine-carro-assassino-gta-6-onde-achar/).
+- **A pedestre brasileira.** Ela responde "Valeu", e a legenda marca português. Confirmado: MulekeManero e SanInPlay. Veja [os brasileiros do GTA 6](../brasileiros-no-gta-6-npc-brasileira/).
 - **O carro de Jurassic Park.** Na beira da estrada perto de Millport fica um Vapid Montagne XL pintado de amarelo e vermelho, com bagageiro e para-choque iguais aos do Ford Explorer do filme. Em verificação: Swrve.
 - **Um Hulk em Leonida.** Uma missão secundária com morangos termina com um personagem virando um gigante tipo Hulk, com a roupa rasgada, segundo o GamesRadar+. O Kotaku cita uma missão do "Red Hulk" que o streamer IShowSpeed jogou ao vivo, que parece ser a mesma. Confirmado: GamesRadar+ e Kotaku. O gigante se chama Kyle, e no fim dá para abraçar ele ou recusar, como mostra o vídeo do Aaraz Gaming. Veja [o Hulk vermelho](../hulk-vermelho-gta-6/).
 - **Duro de Matar e Fogo contra Fogo.** Sem dar detalhes, o GamesRadar+ diz que missões mais adiante imitam esses dois filmes. Fogo contra Fogo já tinha inspirado a missão Three Leaf Clover, do GTA 4. Em verificação: GamesRadar+.

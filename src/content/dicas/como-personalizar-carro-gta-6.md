@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Link para o guia de gaiola, barras e para-choque reforçado." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entraram o preço dos kits de suspensão, lido na tela, e o link para rebaixar o carro e usar a suspensão a ar." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Resolvida a dúvida da pintura original: a oficina oferece Restore Paint Job depois da Pay 'n' Spray (GamesFuze). Links para neon e restauração de carro velho." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Oficina não aceita carro conhecido da polícia em área de busca (aviso na tela na live do Elanip). Link para o Skyline secreto (Annis Elegy 1990), que dá para tunar na Coastal." }
@@ -62,6 +63,8 @@ O Bombastic ficou impressionado com a quantidade de opções e se perguntou se t
 Um exemplo completo de carro tunado do zero está no [Skyline secreto](../skyline-secreto-gta-6/): um Annis Elegy 1990 enferrujado, sem alarme nem rastreador, que ganhou motor, pneu, aro e pintura nova na Coastal Auto Care. A página traz a ficha antes e depois da primeira fase do motor.
 
 Quer o carro baixo? Veja [como rebaixar e usar a suspensão a ar](../rebaixar-carro-suspensao-a-ar-gta-6/). Quer luz embaixo dele? Veja [como liberar o neon](../neon-no-carro-gta-6/). Achou uma lata-velha? Veja [como restaurar carros abandonados](../restaurar-carros-abandonados-gta-6/).
+
+Quer que o carro aguente mais batida? Veja [gaiola, barras e para-choque reforçado](../carro-mais-resistente-gaiola-para-choque-gta-6/), com preço e ganho de cada peça.
 
 ## O kit da edição Ultimate
 

@@ -60,8 +60,9 @@ fontes:
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-flower-powered-rancher/", titulo: "GTA 6 Declasse Flower Powered Rancher: Location and Stats", data: "2026-12-15T10:09:59-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Links para os guias da Christine e da Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Flower Powered Rancher com o lado do lago e o preço do registro (AlcastHQ). Bloodless Jugular ganhou guia próprio." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Driveshaft Marshall: pede clonador de chave e não dá para registrar, segundo o Swifterrs." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Entraram os links para os guias da casa da Barbie e do carro do Toretto." }
@@ -194,7 +195,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 |---|---|---|
 | **Driveshaft Journey** | Watson Bay (Mariana) | Ao lado de uma casa azul, a leste |
 | **Driveshaft Marshall** | Port Gellhorn (Kelly) | Casa do Benny Copperfield. Pede clonador de chave, e a oficina não registra (só o Swifterrs mostrou) |
-| **Driveshaft Devanity** | North Leonard County | Celeiro da fazenda da Butter Collins |
+| **Driveshaft Devanity** | North Leonard County | Celeiro da fazenda da Butter Collins. É a [Christine](../christine-carro-assassino-gta-6-onde-achar/) |
 | **Driveshaft Banshee** | Hamlet (Vice-Dale) | Ferro-velho a leste do Boone Speedway |
 | **Driveshaft Sovereign** | South Kelly County | Na frente de uma casa, ao norte de Capri |
 | **Driveshaft Youga** | Millport (Lummox) | Atrás de uma casa |
@@ -233,7 +234,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | **Cotton Candy Devanity** | Vinewood Beach (Leonard) | Garagem da [casa da Barbie](../casa-da-barbie-carro-rosa-gta-6/), porta lateral |
 | **Gilf Windsor** | Capri (Mariana) | Na frente de uma mansão, ao norte |
 | **Glitterbomb Apoc** | Belville (Leonard) | Garagem de uma casa |
-| **Lipgloss Vitello** | Crosstown (Vice-Dale) | Dolos Exotic Car Rental, tenda amarela |
+| **Lipgloss Vitello** | Crosstown (Vice-Dale) | [Dolos Exotic Car Rental](../dolos-exotic-car-rental-senha-cofre-gta-6/), tenda amarela |
 | **Ocean Pearl CB69** | Tequesta (Vice-Dale) | Iate rosa nas docas, a leste |
 | **Party Girl Penumbra** | Capri (Mariana) | Estacionamento de um hotel |
 | **Pink Champagne Caddy** | Waning Sands (Leonard) | Vaga na rua, ao sul |
@@ -498,7 +499,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | **Dragon Gate Furia** | Washington Beach (Vice-Dale) | Entrada do Y Hotel, no **capítulo 4** ([guia](../piccia-furia-gta-6-onde-achar/)) |
 | **Fatstaks Dubsta** | Starfish Island (Vice-Dale) | Na frente de uma mansão |
 | **Gentrifier Comet** | Salton (Vice-Dale) | Na frente de um motel, depois de dois passos (nota 1) |
-| **Honeycomb Emerus** | Crosstown (Vice-Dale) | Dolos Exotic Car Rental, ao lado da tenda |
+| **Honeycomb Emerus** | Crosstown (Vice-Dale) | [Dolos Exotic Car Rental](../dolos-exotic-car-rental-senha-cofre-gta-6/), ao lado da tenda |
 | **Mosaic Dibnah** | Dalton Island (Vice-Dale) | Iate numa doca, ao sul |
 | **Purple Drank Emerus** | Waxman Island (Vice-Dale) | Esconderijo de gangue: Chatfield Storage & Logistics |
 | **Raul's Tempesta** | História ou prêmio | Prêmio por completar todas as missões do Randy |

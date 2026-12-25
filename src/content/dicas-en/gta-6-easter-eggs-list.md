@@ -49,8 +49,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Added Stephen King's Christine." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Added Dom's Charger and the Barbie house, each with its own guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added links to The Final Flush, the Undaunted yacht and the Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Watchtower shed: two more channels show the same 69185 code, the door locks afterwards, and there's a link to the Gliding Man guide." }
@@ -133,6 +134,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Brian's car from Fast and Furious.** Brian O'Conner's 1995 Mitsubishi Eclipse, Paul Walker's car from the films, sits in a garage on Vespucci Island. According to GamesRadar+, it's already movie-accurate, no upgrades needed. See [the Paul Walker Eclipse](../gta-6-paul-walker-eclipse-car/).
 - **Dom's Charger.** Dom Toretto's car is rusting behind a house in Grayson, and all it needs is black paint. See [Dom's Charger location](../gta-6-doms-charger-location/).
 - **The Barbie house.** An all-pink mansion in Waning Sands with a pink Cadillac in the garage. See [how to get into the Barbie house](../gta-6-barbie-house-location-pink-cadillac/).
+- **Christine, the killer car.** Red, with red headlights and a P05 ESD plate, in a North Leonard County garage. Confirmed: Dexerto and PowerPyx. See [where to find Christine](../gta-6-christine-car-location/).
 - **The Jurassic Park car.** Parked by the road near Millport is a Vapid Montagne XL in yellow fading to red, with the roof rack and bumper of the movie's Ford Explorer. Unverified: Swrve.
 - **A Hulk in Leonida.** A side quest involving strawberries ends with one character turning into a Hulk-like giant, torn clothes and all, according to GamesRadar+. Kotaku mentions a "Red Hulk" side mission that streamer IShowSpeed played live, which looks like the same one. Confirmed: GamesRadar+ and Kotaku. The giant is called Kyle, and at the end you can hug him or decline, as Aaraz Gaming's clip shows. See [the Red Hulk](../gta-6-red-hulk/).
 - **Die Hard and Heat.** Without going into detail, GamesRadar+ says later missions borrow heavily from both films. Heat had already inspired GTA 4's Three Leaf Clover mission. Unverified: GamesRadar+.

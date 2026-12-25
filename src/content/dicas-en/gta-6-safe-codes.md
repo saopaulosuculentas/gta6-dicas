@@ -41,8 +41,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: the code is random (three videos, three numbers). Linked the guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: added which side of the island it's on and a link to Dr. Merle's mission. GTA BOOM shows the same code on the keypad." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "6156, the code for Nancy's garage, moved into the table: we read it on the keypad in a second video, by Gacha Chief." }
@@ -158,7 +159,7 @@ According to Arekkz Gaming, some clerks will even let you know the store has a s
 
 ## Some codes are fixed
 
-**Banks and the Avery Pawn store still use random codes.** At Avery Pawn, in Port Gellhorn, one video shows 1488, but yours will differ, so ask the clerk. At Fleeca VCIA, one player got 8794 and another got 1641. See [all 22 banks](../gta-6-bank-locations-list/).
+**Banks and the Avery Pawn store still use random codes.** At Avery Pawn, in Port Gellhorn, one video shows 1488, but yours will differ, so ask the clerk. At Fleeca VCIA, one player got 8794 and another got 1641. See [all 22 banks](../gta-6-bank-locations-list/). Dolos Exotic Car Rental is random as well: three players got 7004, 7469 and 8493. See [where to read the Dolos code](../gta-6-dolos-exotic-car-rental-safe-code/).
 
 This page used to say every robbery code was randomized. **That was wrong.** On November 21, PC Gamer reported that the bowling alley code, like many other robbery codes, **isn't randomized**.
 

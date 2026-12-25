@@ -277,11 +277,9 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
 - Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.
 
-## Sobrou da rodada de 25/12, 18h20 (próximas pastas: novos29 e noticias29)
+## Sobrou da rodada de 25/12, 18h20
 
 - (feito em 25/12, 18h20: Ocelot Jugular, Jubilee e Windsor Drop, Heist Planning travado, melhor carro para o Moses, barco encalhado e âncora, capota e farol, músicas brasileiras só em PT; Devil's Rope no lugar certo no mapa; Belville com um L só em todo o site; capota, pisca-alerta e âncora na busca de comandos.)
-- O YouTube bloqueou a coleta por parte da ronda. Reabrir quando der: Mina MacAlister, três cartas (`F64GfiO3d94` 6:56 e `TTJQAoTYA0U`); `KpKqbOFSKvg` (luvas pretas, câmera do fotógrafo, coleira, capacete).
-- Ideias de guia com fonte por conferir: mortal na água (`ytkVHEruo5w`, `I8kaZ6jpMDQ`), lanterna (`2jowk20j9wY`, `7EEF5rEZgGE`), bloqueador de tinta do dinheiro (`J2jceUvuacQ`, `ZGVMkclFs0k`), Baller ST-D (`tAJXss3a14w`), roll cage (`E8WON2vn15Q`, `aDVnqH9ijRk`), melhorias permanentes de vida e fôlego e carro Christine (All Things How, 25/12), personagem brasileiro (busca sem página).
 - MrDalekJD `F64GfiO3d94`, sem segunda fonte: casas em Little Cuba 17:37, clube de Mount Hales 28:27, cabana dos Kingfisher 30:29, mina de ouro e arsenal da Questa.
 - Só uma fonte: barco sem conserto e barco do Jason que deixa de voltar no capítulo 2 (GAMES.GG); teto de US$ 10 mil no bônus do Randy e parceiro que leva o carro (AlcastHQ). Fontes discordam: Bison 1800 com ou sem rastreador, ordem do Windsor Drop na lista do Randy.
 - Fôlego de quem foge da câmara do Dr. Merle, tatuagem Candy Fish e máscara de luchador com a Lucia, Gliding Man, barco do Donnie, Infração capital com outro carro: ninguém mostrou.
@@ -290,3 +288,13 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Notícias: Take-Two, balanço em 2/2 é estimativa do 24/7 Wall St., trocar quando a empresa marcar a data. Sideshow promete mostrar as peças "nas próximas semanas". GTA BOOM: olhar os links da matéria antes de citar, algumas levam a sites falsos ou de jogar no navegador. Rumor das três áreas no mapa e DLC só volta com fonte limpa. Kamiya, caixa vazia do Japão e Sylvie Vartan seguem sem EN. Zelnick fala na CES em 7/1 às 15h de Brasília. GTA Online: a Rockstar não diz se os modos festivos pagam 2x ou 3x. Notas do Metacritic mudam: rever de vez em quando.
 - Links: nas notícias em espanhol o caminho das dicas é `../../guia/`, não `../../dica/` (sete vieram quebrados nesta ronda).
 - Conferidor e coletor: ao soltar download travado, encerrar só o próprio processo do yt-dlp, nunca todos os da máquina.
+
+## Sobrou da rodada de 25/12, 19h20 (próximas pastas: novos30 e noticias30)
+
+- (feito em 25/12, 19h20: Christine, câmera DSLR do fotógrafo, mortal na água, carro mais resistente, cofre da Dolos com senha sorteada, brasileiros no GTA 6 só em PT; lanterna, bloqueador de tinta e três cartas da mina MacAlister viraram ajuste; Baller ST-D e melhorias permanentes já estavam cobertos.)
+- Sem segunda fonte: esconderijo no norte de Lummox County (0306, parece sorteada), depósito em Tequesta, capacete da 2ª Guerra em Ambrosia, máscara cirúrgica de Rockridge, Peewee's com um item só, poodle de Natal nos animais raros e barco Rudolph Tao.
+- Tela Continue cinza no PS5: a página da Rockstar de 17/12 não cita o GTA 6; só volta se a Rockstar citar o jogo ou aparecer caso confirmado.
+- Mortal na água com a Lucia: nenhum vídeo mostra. Ponto da oficina Wasteland Off-Road: conferir no mapa do jogo. Vídeo `crr8dvMSOrk` (Fix369): quadro não baixou.
+- Preço da barra traseira (Double Bash Bar) saiu de conta de saldo: ler na tela. Gaiola em mais carros.
+- Buscas sem guia próprio: metrô, prender o cabelo, marcar inimigos.
+- Notícias: rumor do conteúdo por data real (se alguém relatar anúncio de Natal ou Ano Novo na rádio, atualizar); Carly Rae Jepsen canta em 31/12 às 22h de Brasília em diante (atualizar em 1/1); descontos do Game Pass até 29/12 não puderam ser reabertos; patch 1.004, GamePro acha improvável antes da semana que vem.

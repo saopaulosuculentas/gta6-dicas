@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "6:08", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scuba-gear-how-to-dive/", titulo: "GTA 6 Scuba Gear in Island Dreams: Where to Get It and How to Dive Underwater", data: "2026-11-24T17:58:48-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Linked the backflip guide." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on stuck boats, the anchor and sinking boats." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the Shark Knife, which needs scuba gear." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Published as confirmed: GAMES.GG, GameRiv, Insider Gaming and four videos show the same spots in Key Lento, Vice City, Port Gellhorn and on the river. The name Moreau River was read on the in-game map; some sites write Monroe." }
@@ -83,3 +84,4 @@ Your **air** is a bar at the top left of the screen. Come up before it runs out.
 - [All 33 underwater discoveries](../gta-6-underwater-discoveries-locations/)
 - [The Fatal Incursion band jet](../gta-6-fatal-incursion-memorial-jet/)
 - [The underwater city](../gta-6-atlantis-underwater-city-location/)
+- [How to backflip into the water](../gta-6-how-to-backflip-into-water/)

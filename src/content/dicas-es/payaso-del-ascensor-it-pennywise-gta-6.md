@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=EY1gMBBuzOA", titulo: "GTA 6 Big House Storage Inc Location: Skydive Drink Prank Inside an Open Storage Unit (Crosstown)", minuto: "3:04", data: "2026-11-25T02:02:49-03:00" }
   - { tipo: youtube, canal: "How To GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=4PJlUtmqUD4", titulo: "Where To Find Big House Storage In GTA 6", minuto: "0:22", data: "2026-12-11T08:54:07-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Enlace a Christine, otro homenaje a Stephen King." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró la segunda broma del mismo grupo, en Big House Storage, en Crosstown: Maxemilio Gaming, Postmode y How To GTA 6 Tutorials muestran el depósito, la bebida morada y el salto." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -63,5 +64,7 @@ Si aterrizas entero, te quedas con la ropa. Maxemilio Gaming lo hizo sin restric
 ## La referencia
 
 Es un guiño a **It**, el libro de Stephen King y sus películas, con el payaso Pennywise y su globo rojo.
+
+Hay otro homenaje al autor: [Christine, el auto asesino](../christine-auto-asesino-gta-6-ubicacion/).
 
 ¿Quieres más sustos? Pasa por el [hotel embrujado](../hotel-embrujado-marbelle-gta-6/), busca a [La Llorona](../la-llorona-mujer-fantasma-gta-6/) o revisa la [lista de easter eggs](../easter-eggs-gta-6-lista/).

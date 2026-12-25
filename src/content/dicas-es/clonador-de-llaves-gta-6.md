@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Enlace a Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumaron los enlaces a los autos que Randy pide sin decir dónde están." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace al trofeo del Banshee." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: la misión, el botón y la forma de usarlo coinciden en GamesRadar+, PC Gamer y PowerPyx." }
@@ -74,3 +75,5 @@ Para quedarte con uno de esos autos, mira [cómo registrar autos con rastreador 
 Las demás formas de llevarte un auto están en [cómo robar autos](../como-robar-autos-gta-6/).
 
 **¿Ya tienes el clonador?** Te abre un trofeo rápido: roba el [Banshee azul de la concesionaria de Southside](../trofeo-pecado-capital-capital-offense-gta-6/).
+
+Un buen lugar para estrenarlo: [Dolos Exotic Car Rental](../dolos-exotic-car-rental-codigo-caja-fuerte-gta-6/), en Crosstown, tiene cuatro autos de lujo que piden el clonador.

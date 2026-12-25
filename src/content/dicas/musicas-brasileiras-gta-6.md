@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "Sortir à Paris", url: "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361373-gta-6-all-the-tracks-on-the-vault-radio-the-complete-playlist-for-the-secret-radio-station", titulo: "GTA 6: All the Tracks on The Vault Radio, the Complete Playlist of the Secret Radio Station", data: "2026-12-14T22:25:44-03:00" }
   - { tipo: site, canal: "DMC World", url: "https://www.dmcworld.net/features/we-are-fstvl", titulo: "Renato Cohen", data: "2016-05-31T12:00:00-03:00" }
 descoberto_em: "2026-12-25T18:52:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Link para o guia da pedestre brasileira e das referências ao Brasil." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Publicada confirmada: a lista completa da Rolling Stone Brasil traz cinco das seis músicas com a rádio. Touch & Go, da Anitta, vem do Game Overdrive e do Omelete. O fejao contou a história da faixa dele ao Diario de Pernambuco." }
 perguntas:
   - { p: "Quais músicas brasileiras tocam no GTA 6?", r: "Seis: Touch & Go (Anitta), Territory (Sepultura), Águia Não Come Mosca (Azymuth), Moral Tem Hora (Cristina Camargo, em versão do Ray Mang), Brasil da Capoeira (fejao e Samtheman) e Bismuth (Renato Cohen)." }
@@ -84,3 +85,5 @@ Alguns sites escrevem "Feijão". O nome artístico é **fejao**, em minúsculas 
 4. Para a Dra. Nita, procure o programa em **On Demand**. O Game Overdrive diz que os podcasts ficam disponíveis a qualquer hora.
 
 A pé, você precisa do [fone de ouvido](../fone-de-ouvido-radio-a-pe-capinha-gta-6/). A lista das outras estações, os locutores e as duas playlists secretas estão em [rádios e músicas do GTA 6](../radios-musicas-gta-6/).
+
+**Fora do rádio, também tem Brasil.** Uma pedestre responde "Valeu" em português. Veja [os brasileiros do GTA 6](../brasileiros-no-gta-6-npc-brasileira/).

@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Linked Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added links to the cars Randy asks for without giving a location." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Banshee trophy." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the mission, the button and how to use it match across GamesRadar+, PC Gamer and PowerPyx." }
@@ -74,3 +75,5 @@ To keep one of these cars, see [how to register cars with an advanced tracker](.
 Other ways to take a car are in [how to steal cars](../gta-6-how-to-steal-cars/).
 
 **Got the cloner?** It opens the way to a quick trophy: steal the [blue Banshee from the Southside dealership](../gta-6-capital-offense-trophy-banshee-location/).
+
+A good place to try it: [Dolos Exotic Car Rental](../gta-6-dolos-exotic-car-rental-safe-code/) in Crosstown has four exotic cars that need the cloner.

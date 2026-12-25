@@ -84,6 +84,36 @@
  ],
  "pontos": [
   {
+   "id": "camera-do-fotografo-dslr",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Câmera do fotógrafo (DSLR)",
+    "en": "Photographer's camera (DSLR)",
+    "es": "Cámara del fotógrafo (DSLR)"
+   },
+   "resumo": {
+    "pt": "Turista na beira da água, de dia. Empurre para dentro da água.",
+    "en": "Tourist at the water's edge, daytime. Knock him into the water.",
+    "es": "Turista en la orilla, de día. Empújalo al agua."
+   },
+   "bairro": "Shoeless Keys",
+   "condado": "Mariana County",
+   "x": 1485,
+   "y": 2831,
+   "aprox": true,
+   "dica": {
+    "pt": "camera-dslr-fotografo-gta-6-como-pegar",
+    "en": "gta-6-camera-how-to-get-tourist-dslr",
+    "es": "camara-dslr-fotografo-gta-6-como-conseguirla"
+   },
+   "dica_titulo": {
+    "pt": "Câmera secreta do GTA 6: como pegar a DSLR do fotógrafo e ficar com ela",
+    "en": "GTA 6 Secret Camera: How to Get the Tourist's DSLR and Keep It",
+    "es": "Cámara secreta de GTA 6: cómo quedarte con la DSLR del fotógrafo"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "escultura-arma-vermelha",
    "categoria": "colecionavel",
    "titulo": {
@@ -1130,6 +1160,36 @@
     "pt": "Revistas de estilo no GTA 6: como liberar cortes, barbas, maquiagens e tatuagens secretas",
     "en": "GTA 6 Style Magazines: How to Unlock Secret Tattoos, Hairstyles, Beards and Makeup",
     "es": "Revistas de estilo en GTA 6: cómo desbloquear tatuajes, peinados, barbas y maquillaje secretos"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "tres-cartas-mina-macalister",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Três cartas: mina MacAlister",
+    "en": "Three cards: MacAlister Gold Mine",
+    "es": "Tres cartas: mina MacAlister"
+   },
+   "resumo": {
+    "pt": "Chrissie na caverna, Sapphire no carro esmagado e Drake na casa de madeira.",
+    "en": "Chrissie in the cave, Sapphire in the crushed car and Drake in the wooden house.",
+    "es": "Chrissie en la cueva, Sapphire en el auto aplastado y Drake en la casa de madera."
+   },
+   "bairro": "MacAlister Gold Mine",
+   "condado": "Lummox County",
+   "x": 1268,
+   "y": 550,
+   "aprox": true,
+   "dica": {
+    "pt": "cartas-colecionaveis-gta-6",
+    "en": "gta-6-collectible-cards",
+    "es": "cartas-coleccionables-ubicaciones-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Cartas colecionáveis do GTA 6: onde achar e quanto valem",
+    "en": "GTA 6 Collectible Cards: Locations and How Much They Sell For",
+    "es": "Cartas coleccionables de GTA 6: dónde están y cuánto valen"
    },
    "status": "confirmado"
   },
@@ -3654,6 +3714,36 @@
    "status": "confirmado"
   },
   {
+   "id": "dolos-exotic-car-rental",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Dolos Exotic Car Rental",
+    "en": "Dolos Exotic Car Rental",
+    "es": "Dolos Exotic Car Rental"
+   },
+   "resumo": {
+    "pt": "Cofre com senha sorteada (bilhete verde) e quatro carros de luxo.",
+    "en": "Safe with a random code (green note) and four exotic cars.",
+    "es": "Caja fuerte con código aleatorio (nota verde) y cuatro autos de lujo."
+   },
+   "bairro": "Crosstown",
+   "condado": "Vice-Dale County",
+   "x": 1820,
+   "y": 1812,
+   "aprox": true,
+   "dica": {
+    "pt": "dolos-exotic-car-rental-senha-cofre-gta-6",
+    "en": "gta-6-dolos-exotic-car-rental-safe-code",
+    "es": "dolos-exotic-car-rental-codigo-caja-fuerte-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Dolos Exotic Car Rental no GTA 6: senha do cofre, carros e como entrar",
+    "en": "GTA 6 Dolos Exotic Car Rental: Safe Code, Cars and How to Get In",
+    "es": "Dolos Exotic Car Rental en GTA 6: código de la caja fuerte y autos"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "galpao-das-marcas-no-flusher-8554013",
    "categoria": "segredo",
    "titulo": {
@@ -4610,6 +4700,36 @@
     "pt": "Picapes e carros off-road raros do GTA 6: o local exato de cada um",
     "en": "GTA 6 Rare Off-Road Trucks: Exact Locations for All the Best Ones",
     "es": "Camionetas y todoterrenos raros de GTA 6: la ubicación exacta de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "christine-driveshaft-devanity",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Christine (Driveshaft Devanity)",
+    "en": "Christine (Driveshaft Devanity)",
+    "es": "Christine (Driveshaft Devanity)"
+   },
+   "resumo": {
+    "pt": "Garagem vermelha destrancada, em frente à casa da fazenda.",
+    "en": "Unlocked red garage across from the farmhouse.",
+    "es": "Garaje rojo sin llave, frente a la casa de la granja."
+   },
+   "bairro": "North Leonard County",
+   "condado": "Leonard County",
+   "x": 1505,
+   "y": 898,
+   "aprox": true,
+   "dica": {
+    "pt": "christine-carro-assassino-gta-6-onde-achar",
+    "en": "gta-6-christine-car-location",
+    "es": "christine-auto-asesino-gta-6-ubicacion"
+   },
+   "dica_titulo": {
+    "pt": "Christine no GTA 6: onde achar o carro assassino do Stephen King",
+    "en": "GTA 6 Christine Car Location: How to Find Stephen King's Killer Car",
+    "es": "Christine en GTA 6: dónde está el auto asesino de Stephen King"
    },
    "status": "confirmado"
   },
@@ -10367,6 +10487,36 @@
     "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
     "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
     "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-wasteland-off-road",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Wasteland Off-Road",
+    "en": "Car shop: Wasteland Off-Road",
+    "es": "Taller: Wasteland Off-Road"
+   },
+   "resumo": {
+    "pt": "Picapes. Para-choque reforçado e gaiola de caçamba.",
+    "en": "Trucks. Reinforced bumpers and bed cages.",
+    "es": "Camionetas. Defensas reforzadas y jaula para la caja."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 813,
+   "y": 1197,
+   "aprox": true,
+   "dica": {
+    "pt": "carro-mais-resistente-gaiola-para-choque-gta-6",
+    "en": "gta-6-roll-cage-bash-bars-car-strength",
+    "es": "auto-mas-resistente-jaula-antivuelco-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carro mais resistente no GTA 6: gaiola, barras e para-choque reforçado",
+    "en": "GTA 6 Roll Cage and Bash Bars: How to Make Your Car Stronger",
+    "es": "Auto más resistente en GTA 6: jaula antivuelco, barras y defensas"
    },
    "status": "confirmado"
   },

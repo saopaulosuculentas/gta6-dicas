@@ -48,7 +48,7 @@
   ]
  },
  "segredo": {
-  "marca": "394fbf16",
+  "marca": "f375a454",
   "mb": 0.2,
   "pontos": [
    "navio-meerwunder",
@@ -71,6 +71,7 @@
    "bunker-da-shark-tooth-island",
    "central-de-golpes-por-telefone",
    "cofre-da-uncle-jack-s-liquor-7869",
+   "dolos-exotic-car-rental",
    "tuneis-com-simbolos",
    "delegacia-de-hamlet",
    "cofre-do-nova-auto-junkyard-7777",
@@ -89,7 +90,7 @@
   ]
  },
  "veiculo": {
-  "marca": "cb801cec",
+  "marca": "2fe31e2d",
   "mb": 0.3,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -113,6 +114,7 @@
    "hung-carbon-rs-moto-na-arvore",
    "ocelot-jugular-randy",
    "jato-particular-gratis-shamal",
+   "christine-driveshaft-devanity",
    "dodo-do-pete-hangar-3",
    "pegassi-vitello-mansao",
    "casa-da-barbie-cotton-candy-devanity",
@@ -205,11 +207,12 @@
   ]
  },
  "colecionavel": {
-  "marca": "8cdc0793",
+  "marca": "9fe0de95",
   "mb": 0.3,
   "pontos": [
    "outdoor-do-peewees-lummox",
    "escultura-mother-rushwood",
+   "tres-cartas-mina-macalister",
    "escultura-junkyard-t-rex",
    "meteorito-do-mount-kalaga",
    "revista-tatuagem-do-dino-golf",
@@ -257,6 +260,7 @@
    "waink-beach-party-site",
    "waink-riquezas-key-radome",
    "waink-desert-island-piano",
+   "camera-do-fotografo-dslr",
    "escultura-grassrivers-visitor-center-statue",
    "waink-celeiro-disco-voador",
    "waink-wetman-bay-carcass",
@@ -351,11 +355,12 @@
   ]
  },
  "servico": {
-  "marca": "d5235986",
-  "mb": 1.4,
+  "marca": "d183ea76",
+  "mb": 0.2,
   "pontos": [
    "bret-compra-caca",
    "dunk-receptador",
+   "oficina-wasteland-off-road",
    "moses-watkins-auto-parts",
    "oficina-whisler-motorsport",
    "one-eyed-willie-s-ultimate",

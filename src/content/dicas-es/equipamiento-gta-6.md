@@ -13,9 +13,14 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-equipment/", titulo: "GTA 6 All Equipment", data: "2026-11-19T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-dye-pack-jammer-in-grand-theft-auto-6/", titulo: "GTA 6 Guide: How to Get the Dye Pack Jammer", data: "2026-12-08T18:04:09-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-flashlight/", titulo: "GTA 6: How to Use the Flashlight and Put a Light on Your Gun", data: "2026-12-25T12:00:00-03:00" }
+  - { tipo: youtube, canal: "AZAP", url: "https://www.youtube.com/watch?v=psmCbp4wz8c", titulo: "How To Use the Flashlight in GTA 6 (+ Gun Light)", minuto: "0:00", data: "2026-11-26T09:46:12-03:00" }
+  - { tipo: youtube, canal: "Fix369", url: "https://www.youtube.com/watch?v=crr8dvMSOrk", titulo: "GTA 6: How to Turn Weapon Flashlight ON | OFF!", minuto: "0:32", data: "2026-12-11T23:00:29-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Se agregó cómo usar la linterna y ponerle luz al arma, dónde está el Dye Pack Jammer en la misión y la cámara del fotógrafo." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se consigue la Snap Gun en GTA 6?", r: "En el capítulo 3, en la misión Yasmani's Jewelry Jobs. Entrega la primera pieza a Yasmani y te da la Snap Gun, que abre puertas sin que suene la alarma." }
@@ -44,11 +49,28 @@ La lista es de PowerPyx, y GameSpot confirma las misiones de las principales.
 | Audífonos | Se compran en tiendas de electrónica | Escuchar música en el celular |
 | Máscaras | En algunos golpes de la historia; otras en Ammu-Nation | Taparte la cara |
 
+## Cómo usar la linterna
+
+Recibes la linterna en la misión **Gone Fishing**, del Capítulo 1. Está en el mismo espacio que los binoculares.
+
+1. Mantén **L1 (LB)** para abrir la rueda de armas y ve al espacio de **equipamiento**.
+2. Pulsa **R2 (RT)** hasta que aparezca **Flashlight**.
+3. Suelta L1. Sale ya **encendida**.
+4. Mantén **L2 (LT)** para levantar el haz de luz.
+
+Para guardarla, abre la rueda y elige **Unarmed**, la mano vacía, o un arma.
+
+**¿Quieres luz en el arma?** En una tienda de armas, elige el arma, entra en **Modify** y después en **Lights**. El precio cambia según el modelo: vimos $325 y $345, precio completo. Para encenderla o apagarla, apunta con **L2 (LT)** y pulsa **arriba en la cruceta**.
+
+## Fuera de la lista: la cámara del fotógrafo
+
+Una cámara DSLR también cabe en el espacio de equipamiento, pero nadie te la da: se la quitas a un turista. Mira [cómo conseguir la cámara secreta](../camara-dslr-fotografo-gta-6-como-conseguirla/).
+
 ## Los que más cambian el juego
 
 - **Slim Jim y Snap Gun.** El primero abre autos viejos y la segunda te deja entrar **por atrás** a las tiendas. Para GameSpot es lo que faltaba para un robo limpio. Mira [cómo se usan](../slim-jim-snap-gun-gta-6/) y los [códigos de las joyerías de Yasmani](../codigos-joyerias-yasmani-gta-6/).
 - **Clonador de llaves.** Abre los autos más caros y la [lista de Randy](../autos-raros-lista-de-randy-gta-6/). Aquí está la [guía del clonador](../clonador-de-llaves-gta-6/).
-- **Dye Pack Jammer.** Sin él, el dinero de **bancos, Payday Loans y cajeros** puede explotar en tinta rosa y perder todo su valor. Después de Credit Check queda activo para siempre. Mira [cómo robar cajeros](../robar-cajeros-automaticos-gta-6/).
+- **Dye Pack Jammer.** Sin él, el dinero de **bancos, Payday Loans y cajeros** puede explotar en tinta rosa y perder todo su valor. Después de Credit Check queda activo para siempre. Mira [cómo robar cajeros](../robar-cajeros-automaticos-gta-6/). En la misión está en el **escritorio de Karim**, en el piso de arriba de la base de Raul. Funciona solo, con Jason y con Lucia, según GAMES.GG.
 - **Herramienta de corte.** Abre los [contenedores amarillos](../contenedores-amarillos-herramienta-de-corte-gta-6/) y el que guarda una pieza de [los autos de Wyman](../autos-clasicos-de-wyman-gta-6/).
 
 ¿Quieres verlo todo por capítulo? Tenemos la página de [desbloqueos por capítulo](/es/desbloqueos-por-capitulo/).

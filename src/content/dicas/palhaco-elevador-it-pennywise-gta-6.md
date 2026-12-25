@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=EY1gMBBuzOA", titulo: "GTA 6 Big House Storage Inc Location: Skydive Drink Prank Inside an Open Storage Unit (Crosstown)", minuto: "3:04", data: "2026-11-25T02:02:49-03:00" }
   - { tipo: youtube, canal: "How To GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=4PJlUtmqUD4", titulo: "Where To Find Big House Storage In GTA 6", minuto: "0:22", data: "2026-12-11T08:54:07-03:00" }
 descoberto_em: "2026-12-02T04:30:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Link para a Christine, outra homenagem ao Stephen King." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou a segunda pegadinha da mesma turma, no Big House Storage, em Crosstown: Maxemilio Gaming, Postmode e How To GTA 6 Tutorials mostram o depósito, a bebida roxa e o salto." }
   - { data: "2026-12-02T04:30:00-03:00", nota: "Publicada como confirmada: IGN, Ray Snakeyes e GAMERLLIL Games mostram o mesmo elevador. O nome do prédio (Haymarket) e o ponto no mapa foram conferidos na tela do jogo." }
 perguntas:
@@ -64,5 +65,6 @@ Quem pousa inteiro fica com a roupa. O Maxemilio Gaming fez em qualquer horário
 
 ## Veja também
 
+- [Christine, o carro assassino do Stephen King](../christine-carro-assassino-gta-6-onde-achar/)
 - [Hotel assombrado (Silent Hill)](../hotel-assombrado-silent-hill-gta-6/)
 - [Lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/)
