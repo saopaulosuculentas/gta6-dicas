@@ -1,0 +1,802 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Missões do GTA 6: nomes em português e em inglês</title><meta name="description" content="Os nomes das missões do GTA 6 em português, lado a lado com o inglês, por capítulo. Ache o guia certo de Procedência Duvidosa, da missão da piscina e mais."><link rel="canonical" href="https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#0d0916"><link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" href="/icone-192.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Macetes GTA 6"><meta property="og:title" content="Nomes das missões do GTA 6 em português e em inglês: a lista completa"><meta property="og:description" content="Os nomes das missões do GTA 6 em português, lado a lado com o inglês, por capítulo. Ache o guia certo de Procedência Duvidosa, da missão da piscina e mais."><meta property="og:url" content="https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/"><meta property="og:locale" content="pt_BR"><meta property="og:image" content="https://macetesgta6.com.br/img/nomes-das-missoes-gta-6-em-portugues/nome-da-missao-na-tela.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Nomes das missões do GTA 6 em português e em inglês: a lista completa"><meta name="twitter:description" content="Os nomes das missões do GTA 6 em português, lado a lado com o inglês, por capítulo. Ache o guia certo de Procedência Duvidosa, da missão da piscina e mais."><meta name="twitter:image" content="https://macetesgta6.com.br/img/nomes-das-missoes-gta-6-em-portugues/nome-da-missao-na-tela.webp"><link rel="alternate" hreflang="pt-BR" href="https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Macetes GTA 6" href="/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@600;700;800&family=Yellowtail&display=swap" rel="stylesheet"><script>(function(){const gaId = "G-LT5SX099HQ";
+
+  (function () {
+    var ACEITOU = 1, RECUSOU = 2, NAO_SE_APLICA = 3; // googlefc.ConsentModePurposeStatusEnum
+    var PAISES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB CH GF GP MQ RE YT MF'.split(' ');
+    // fusos da Europa que não começam com "Europe/"
+    var FUSOS = 'Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Reykjavik Atlantic/Faroe Atlantic/Faeroe Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot Indian/Reunion Indian/Mayotte'.split(' ');
+
+    var fuso = '';
+    try { fuso = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    // sem fuso confiável (vazio, UTC, Etc/...) trata como Europa: na dúvida, espera
+    var espera = !/^[A-Za-z]+\/.+/.test(fuso) || /^(Europe|Etc)\//.test(fuso) || FUSOS.indexOf(fuso) > -1;
+    var carregado = false;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    // segunda trava, pela localização que o próprio Google vê (VPN, viajante com relógio de outro país)
+    gtag('consent', 'default', { analytics_storage: 'denied', region: PAISES });
+
+    function ligar() {
+      window['ga-disable-' + gaId] = false;
+      if (carregado) return;
+      carregado = true;
+      gtag('js', new Date());
+      gtag('config', gaId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      document.head.appendChild(s);
+    }
+
+    function pausar() {
+      window['ga-disable-' + gaId] = true;
+    }
+
+    function apagarCookies() {
+      var host = location.hostname;
+      document.cookie.split(';').forEach(function (c) {
+        var nome = c.split('=')[0].trim();
+        if (nome !== '_ga' && nome.indexOf('_ga_') !== 0) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+          document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+
+    function decidir() {
+      var fc = window.googlefc;
+      var valor = fc.getGoogleConsentModeValues ? fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus : 0;
+      if (valor === ACEITOU) {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        ligar();
+      } else if (valor === RECUSOU) {
+        gtag('consent', 'update', { analytics_storage: 'denied' });
+        pausar();
+        apagarCookies();
+      } else if (valor === NAO_SE_APLICA || !espera) {
+        ligar();
+      } else {
+        pausar(); // sem resposta ou opção desligada no AdSense
+      }
+    }
+
+    var fila = ((window.googlefc = window.googlefc || {}).callbackQueue = window.googlefc.callbackQueue || []);
+    fila.push({ CONSENT_MODE_DATA_READY: decidir });
+    fila.push({
+      CONSENT_API_READY: function () {
+        if (typeof window.__tcfapi !== 'function') return;
+        window.__tcfapi('addEventListener', 2, function (dados, ok) {
+          if (!ok || !dados) return;
+          if (dados.eventStatus === 'cmpuishown') {
+            // aviso na tela (inclusive ao rever a escolha): para até vir a resposta
+            espera = true;
+            pausar();
+          } else if (dados.eventStatus === 'useractioncomplete') {
+            setTimeout(decidir, 0);
+          }
+        });
+      },
+    });
+
+    if (espera) pausar();
+    else ligar();
+  })();
+})();</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3340639341412766" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512},"sameAs":["https://x.com/macetesgta6"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual é a missão Procedência Duvidosa do GTA 6?","acceptedAnswer":{"@type":"Answer","text":"É a Dubious Provenance, a 4ª do capítulo 3, em que Jason e Lucia levam a estátua até Capri e conhecem o Halifax."}},{"@type":"Question","name":"Qual é a missão da piscina do GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Pode ser uma de duas. Em Palavra de Segurança (Safe Word), do capítulo 3, o Jason se passa por piscineiro numa mansão. Em Dia de Piscina (Pool Day), do capítulo 4, o casal passa a tarde no Y Hotel."}},{"@type":"Question","name":"Onde aparece o nome da missão no GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Em letras cor-de-rosa, no canto de baixo à direita da tela, logo que a missão começa."}},{"@type":"Question","name":"Por que os guias usam o nome em inglês?","acceptedAnswer":{"@type":"Answer","text":"Porque a maioria sai em sites de fora, que jogam em inglês. As missões são as mesmas, só o nome muda."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nomes das missões do GTA 6 em português e em inglês: a lista completa","description":"No jogo em português, quase toda missão tem outro nome: Dubious Provenance virou Procedência Duvidosa. Veja a lista completa, por capítulo, e ache o guia que você procura.","datePublished":"2026-12-25T16:56:00.000Z","dateModified":"2026-12-25T16:56:00.000Z","inLanguage":"pt-BR","mainEntityOfPage":"https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/","image":"https://macetesgta6.com.br/img/nomes-das-missoes-gta-6-em-portugues/nome-da-missao-na-tela.webp","author":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/sobre/"},"publisher":{"@type":"Organization","name":"Macetes GTA 6","url":"https://macetesgta6.com.br/sobre/","logo":{"@type":"ImageObject","url":"https://macetesgta6.com.br/logo-512.png","width":512,"height":512}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://macetesgta6.com.br/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://macetesgta6.com.br/guias/"},{"@type":"ListItem","position":3,"name":"Nomes das missões do GTA 6 em português e em inglês: a lista completa","item":"https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/"}]}</script><link rel="stylesheet" href="/_astro/Base.CDtBj4R0.css"><link rel="stylesheet" href="/_astro/Dica.ZCkDeYmG.css"><style>.mini-mapa[data-astro-cid-3km25dv2]{border:1px solid var(--linha);border-radius:var(--raio);background:var(--placa);margin:1.4rem 0;overflow:hidden}.mini-mapa[data-astro-cid-3km25dv2] img[data-astro-cid-3km25dv2]{aspect-ratio:16/9;width:100%;height:auto;display:block}.mini-mapa[data-astro-cid-3km25dv2] figcaption[data-astro-cid-3km25dv2]{padding:.8rem 1rem .9rem;font-size:.92rem}.mini-mapa__lista[data-astro-cid-3km25dv2]{gap:.3rem 1.6rem;margin:0 0 .6rem;padding-left:1.4rem;display:grid}.mini-mapa__lista--um[data-astro-cid-3km25dv2]{padding-left:0;list-style:none}.mini-mapa__lista[data-astro-cid-3km25dv2] small[data-astro-cid-3km25dv2]{opacity:.75}.mini-mapa[data-astro-cid-3km25dv2] p[data-astro-cid-3km25dv2]{opacity:.85;margin:0}.mini-mapa[data-astro-cid-3km25dv2] a[data-astro-cid-3km25dv2].mini-mapa__rota{min-height:46px;color:var(--tinta);background:var(--ambar);border-radius:10px;align-items:center;margin-top:.8rem;padding:0 18px;font-weight:700;text-decoration:none;display:inline-flex}@media (width>=640px){.mini-mapa__lista[data-astro-cid-3km25dv2]:not(.mini-mapa__lista--um){grid-template-columns:1fr 1fr}}
+</style></head><body data-contas="{&quot;url&quot;:&quot;https://yzuxiarewygymabfhupl.supabase.co&quot;,&quot;chave&quot;:&quot;sb_publishable_x-25kUPNfqWYuN6SBRlGEA_CQqxstlp&quot;,&quot;google&quot;:false,&quot;email&quot;:true,&quot;smtp&quot;:false}" data-base><header class="topo"><div class="miolo"><a class="marca" href="/" aria-label="Macetes GTA 6, página inicial"><span class="marca__letreiro">Macetes</span><span class="marca__tag">GTA 6</span></a><nav class="menu" aria-label="Seções"><button class="menu__busca" type="button" data-abrir-busca aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Buscar</button><a href="/codigos/">Códigos</a><a href="/easter-eggs/">Easter eggs</a><a href="/segredos-e-locais/">Segredos e locais</a><a href="/dinheiro/">Dinheiro</a><a href="/dicas/">Dicas</a><a href="/guias/">Guias</a><a href="/noticias-e-rumores/">Notícias e rumores</a><a href="/mapa-das-lojas/">Mapa</a><a href="/regioes/">Regiões</a><a href="/ferramentas/">Ferramentas</a><a href="/meu-jogo/">Meu jogo</a><a href="/progresso-100/">100%</a><a href="/roupas/">Roupas</a><a href="/mural/">Mural</a><a href="/novidades/">Novidades</a><a href="/enciclopedia/">Enciclopédia</a><a class="menu__salvas" href="/salvas/" data-menu-salvas hidden aria-label="Dicas salvas">★ <span data-menu-salvas-n></span></a><a class="idioma" href="/en/" hreflang="en" lang="en" aria-label="Idioma: English" title="English"><b>EN</b></a><a class="idioma idioma--junto" href="/es/" hreflang="es" lang="es" aria-label="Idioma: Español" title="Español"><b>ES</b></a></nav></div><div class="faixa"><div class="miolo"><span><i class="pisca"></i>Última checagem: <strong>25/12 às 14:22</strong></span><span><strong>362</strong> dicas no ar</span><span><strong>357</strong> confirmadas</span><span><strong>650</strong> vídeos e lives lidos</span></div></div></header><div class="miolo"><div class="anuncio anuncio--faixa"><ins class="adsbygoogle" style="display:inline-block" data-ad-client="ca-pub-3340639341412766" data-ad-slot="1065027319"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div></div><div class="miolo dica"><main><header class="dica__cabeca"><nav class="trilho" aria-label="Você está em"><a href="/">Início</a> <span>/</span> <a href="/guias/">Guias</a></nav><h1>Nomes das missões do GTA 6 em português e em inglês: a lista completa</h1><p class="dica__resumo">No jogo em português, quase toda missão tem outro nome: Dubious Provenance virou Procedência Duvidosa. Veja a lista completa, por capítulo, e ache o guia que você procura.</p><div class="dica__meta"><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado · 7 fontes</span><span>Atualizado em <time datetime="2026-12-25T16:56:00.000Z">25/12 às 13:56</time></span><span>PS5 e Xbox Series</span></div><div class="partilha partilha--compacta" data-partilha data-url="https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/" data-titulo="Nomes das missões do GTA 6 em português e em inglês: a lista completa" data-texto="Nomes das missões do GTA 6 em português e em inglês: a lista completa" data-lang="pt"><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F&amp;text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartilhar</button><button type="button" class="partilha__btn" data-copiar-link>Copiar link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Salvar dica</span></button></div></div><script type="module">var e=`favoritos`,t=()=>{try{return JSON.parse(localStorage.getItem(e)||`[]`)}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}},r=(e,t)=>{let n=window.gtag;typeof n==`function`&&n(`event`,e,t)};document.querySelectorAll(`[data-partilha]`).forEach(e=>{let i=e.dataset.url,a=e.dataset.titulo,o=e.dataset.texto,s=e.dataset.lang===`en`,c=e.dataset.lang===`es`,l=new URL(i).pathname;e.querySelectorAll(`[data-rede]`).forEach(e=>e.addEventListener(`click`,()=>r(`share`,{method:e.dataset.rede,item_id:l})));let u=e.querySelector(`[data-nativo]`);navigator.share&&(u.hidden=!1,u.addEventListener(`click`,()=>{navigator.share({title:a,text:o,url:i}).then(()=>r(`share`,{method:`nativo`,item_id:l})).catch(()=>{})}));let d=e.querySelector(`[data-copiar-link]`);d.addEventListener(`click`,()=>{navigator.clipboard?.writeText(i).then(()=>{let e=d.textContent;d.textContent=s?`Link copied!`:c?`¡Enlace copiado!`:`Link copiado!`,setTimeout(()=>d.textContent=e,1800),r(`share`,{method:`copiar`,item_id:l})})});let f=e.querySelector(`[data-salvar]`);if(!f)return;let p=f.querySelector(`[data-salvar-txt]`),m=()=>{let e=t().some(e=>e.u===l);f.setAttribute(`aria-pressed`,String(e)),p.textContent=e?s?`★ Saved`:c?`★ Guardada`:`★ Salva`:s?`☆ Save tip`:c?`☆ Guardar guía`:`☆ Salvar dica`};m(),window.addEventListener(`favoritos`,m),f.addEventListener(`click`,()=>{let e=t();e.some(e=>e.u===l)?e=e.filter(e=>e.u!==l):(e.unshift({u:l,t:a,ts:Date.now()}),r(`salvar_dica`,{item_id:l})),n(e.slice(0,200)),window.dispatchEvent(new Event(`favoritos`))})});</script></header><figure class="figura figura--capa"><img src="/img/nomes-das-missoes-gta-6-em-portugues/nome-da-missao-na-tela.webp" alt="O nome Café da Manhã pra Viagem em rosa, no canto de baixo à direita." width="1200" height="675" loading="eager" decoding="async" fetchpriority="high"><figcaption>O nome Café da Manhã pra Viagem em rosa, no canto de baixo à direita.<span>Imagem: Filipe Game · <a href="https://www.youtube.com/watch?v=C-P4LPRwLWY&amp;t=57s" target="_blank" rel="noopener nofollow">ver o vídeo (0:57)</a></span></figcaption></figure><details class="indice-pagina" data-astro-cid-bwzvchqr><summary data-astro-cid-bwzvchqr>Nesta página <small data-astro-cid-bwzvchqr>9</small></summary><ol data-astro-cid-bwzvchqr><li data-astro-cid-bwzvchqr><a href="#como-descobrir-o-nome-da-missão-que-você-está-jogando" data-astro-cid-bwzvchqr>Como descobrir o nome da missão que você está jogando</a></li><li data-astro-cid-bwzvchqr><a href="#os-dois-nomes-mais-procurados" data-astro-cid-bwzvchqr>Os dois nomes mais procurados</a></li><li data-astro-cid-bwzvchqr><a href="#capítulo-1-vivendo-no-paraíso" data-astro-cid-bwzvchqr>Capítulo 1: Vivendo no Paraíso</a></li><li data-astro-cid-bwzvchqr><a href="#capítulo-2-paraíso-perdido" data-astro-cid-bwzvchqr>Capítulo 2: Paraíso Perdido</a></li><li data-astro-cid-bwzvchqr><a href="#capítulo-3-t-r-droga-e-grana" data-astro-cid-bwzvchqr>Capítulo 3: T***, R***, Droga e Grana</a></li><li data-astro-cid-bwzvchqr><a href="#capítulo-4-vice-city-baby" data-astro-cid-bwzvchqr>Capítulo 4: Vice City, Baby</a></li><li data-astro-cid-bwzvchqr><a href="#capítulo-5-no-topo-do-mundo" data-astro-cid-bwzvchqr>Capítulo 5: No Topo do Mundo</a></li><li data-astro-cid-bwzvchqr><a href="#missões-secundárias" data-astro-cid-bwzvchqr>Missões secundárias</a></li><li data-astro-cid-bwzvchqr><a href="#aviso-de-spoiler-os-três-nomes-escondidos" data-astro-cid-bwzvchqr>Aviso de spoiler: os três nomes escondidos</a></li></ol></details><article class="texto"><p><strong>No GTA 6 em português, quase toda missão tem um nome próprio, e nem sempre é a tradução do inglês.</strong> Gone Fishing virou <strong>Tá Nervoso? Vai Pescar</strong>, e Dubious Provenance virou <strong>Procedência Duvidosa</strong>. Por isso é fácil procurar um guia e não achar.</p>
+<p>Use as tabelas abaixo para trocar um nome pelo outro. Nome com link leva ao nosso guia.</p>
+<p><strong>De onde vêm os nomes:</strong> 16 foram lidos na tela do jogo, como Procedência Duvidosa, Catering Completo e Serviço de Carro. Os outros vêm de detonados gravados no jogo em português, do Gamelovi, do MrDrizex e do ML. Nos capítulos 1 a 3, parte dos vídeos não diz o nome em inglês, e o par foi feito pela história da missão. Os números seguem a lista do PC Gamer. No seu jogo, a ordem pode mudar um pouco.</p>
+<h2 id="como-descobrir-o-nome-da-missão-que-você-está-jogando">Como descobrir o nome da missão que você está jogando</h2>
+<p>Olhe o <strong>canto de baixo, à direita</strong>, quando a missão começa. O nome aparece em <strong>cor-de-rosa</strong> por alguns segundos. Fique de olho nessa hora, porque <a href="../repetir-missao-gta-6/">não dá para repetir missão concluída</a>.</p>
+<h2 id="os-dois-nomes-mais-procurados">Os dois nomes mais procurados</h2>
+<ul>
+<li><strong>Procedência Duvidosa</strong> é a da <strong>estátua</strong>. A dúvida é entregar ou não a peça ao Halifax. A resposta está em <a href="../estatua-benedict-halifax-gta-6/">estátua do Benedict Halifax</a>.</li>
+<li><strong>A missão da piscina</strong> pode ser uma destas duas:
+<ul>
+<li><strong>Palavra de Segurança</strong> (Safe Word), no capítulo 3. O Jason entra na mansão e <strong>se passa por piscineiro</strong>. Depois, a Lucia treina abrir um cofre. É nela que muita gente trava: veja <a href="../minijogo-do-cofre-safe-word-gta-6/">como abrir o cofre</a>.</li>
+<li><strong>Dia de Piscina</strong> (Pool Day), no capítulo 4. O casal descansa na piscina do <strong>Y Hotel</strong>, e o Jason vai ao bar buscar um <strong>Tequila Sunrise</strong> para a Lucia. É curta e não está na lista de 91 missões do PC Gamer.</li>
+</ul>
+</li>
+</ul>
+<h2 id="capítulo-1-vivendo-no-paraíso">Capítulo 1: Vivendo no Paraíso</h2>
+<table>
+<thead>
+<tr>
+<th>Nº</th>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Prólogo</strong></td>
+<td>Prologue</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong><a href="../detonado-capitulo-1-gta-6/">Tá Nervoso? Vai Pescar</a></strong></td>
+<td>Gone Fishing</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Preparativos</strong></td>
+<td>Gear Up</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Só um Arranhão</strong></td>
+<td>Just A Scratch</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Pendência Química</strong></td>
+<td>Lab Fees</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Atenção Indesejada</strong></td>
+<td>Unwanted Attention</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong><a href="../mandy-gta-6-casa-aluguel/">Vê se Desencana</a></strong></td>
+<td>Pipework</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong><a href="../matar-ou-poupar-arnold-gta-6/">Ei, Arnold!</a></strong></td>
+<td>Hey Arnold!</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Island Dreams</strong></td>
+<td>Island Dreams</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Feng Shui</strong></td>
+<td>Feng Shui</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>De Volta pra Casa</strong></td>
+<td>Coming Home</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>BuckMe</strong></td>
+<td>Buck Me</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Limpando a Bagunça do Donnie</strong></td>
+<td>Clean Up After Donnie</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Caindo na Real</strong></td>
+<td>Down to Earth</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Tempo Bom</strong></td>
+<td>Clear Skies</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Curtindo a Liberdade</strong></td>
+<td>Day Release</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Foi pro Brejo</strong></td>
+<td>Swamped</td>
+</tr>
+<tr>
+<td>18</td>
+<td>(nome no fim da página)</td>
+<td>(spoiler)</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Recalibrando</strong></td>
+<td>Recalibration</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong><a href="../antes-de-terminar-capitulo-1-gta-6/">Armadilha de Turista</a></strong></td>
+<td>Tourist Trap</td>
+</tr>
+<tr>
+<td>21</td>
+<td><strong>Nossa Casa, Nossa Vida</strong></td>
+<td>Home Sweet Home</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong>Paciente Impaciente</strong></td>
+<td>Discharge Time</td>
+</tr>
+</tbody>
+</table>
+<p>Alguns canais, como o MrDrizex, chamam a missão 13 de Pacote do Donnie. Ficamos com o nome usado pelo Gamelovi e pelo ML.</p>
+<h2 id="capítulo-2-paraíso-perdido">Capítulo 2: Paraíso Perdido</h2>
+<table>
+<thead>
+<tr>
+<th>Nº</th>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>O Que Tem na Bolsa?</strong></td>
+<td>What’s in the Bag?</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Caça-Ambulância</strong></td>
+<td>Ambulance Chaser</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Recém-Chegados</strong></td>
+<td>Just Moved In</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Viagem das Garotas</strong></td>
+<td>Girls’ Trip</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Moses</strong></td>
+<td>Moses</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Carro para Uso Diário</strong></td>
+<td>Daily Driver</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>É Dunk Que Se Recebe</strong></td>
+<td>Slam Dunk</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Café da Manhã pra Viagem</strong></td>
+<td>Breakfast Run</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Pausa para o Café</strong></td>
+<td>Coffee Break</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong><a href="../missao-delights-ajudar-frankie-gta-6/">Delírios no Delights</a></strong></td>
+<td>Afternoon Delight</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong><a href="../antes-de-terminar-capitulo-2-gta-6/">Pagando a Conta</a></strong></td>
+<td>Checking Out</td>
+</tr>
+</tbody>
+</table>
+<p>Recém-Chegados e Carro para Uso Diário vêm só do detonado do MrDrizex.</p>
+<h2 id="capítulo-3-t-r-droga-e-grana">Capítulo 3: T***, R***, Droga e Grana</h2>
+<table>
+<thead>
+<tr>
+<th>Nº</th>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Boas-Vindas a Vice City</strong></td>
+<td>Welcome to Vice City</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Farinha do Mesmo Saco</strong></td>
+<td>Dealer’s Choice</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Uma Saída com os Heders</strong></td>
+<td>Meet the Heders</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong><a href="../estatua-benedict-halifax-gta-6/">Procedência Duvidosa</a></strong></td>
+<td>Dubious Provenance</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Mami Sempre Tem Razão</strong></td>
+<td>Mami Knows Best</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Imóveis do Sul de Leonida</strong></td>
+<td>South Leonida Real Estate</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Tyrone</strong></td>
+<td>Tyrone</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong><a href="../laboratorios-kitty-litter-gta-6/">Se Ficar o Gato Pega, Se Correr o Gato Come</a></strong></td>
+<td>Here, Kitty Kitty</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Serviço de Carro</strong></td>
+<td>Car Services</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Hit na Balada</strong></td>
+<td>Top Billing</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Hora do Boobie</strong></td>
+<td>Boobie Time</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Primeiras Impressões</strong></td>
+<td>First Impressions</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>No Flagra</strong></td>
+<td>Caught Slipping</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Tráfego em Transversal</strong></td>
+<td>Crosstown Traffic</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Análise de Crédito</strong></td>
+<td>Credit Check</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong><a href="../carros-raros-lista-do-randy-gta-6/">Roube o Zorrusso para o Randy</a></strong></td>
+<td>Steal the Zorrusso for Randy</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Banco Nacional Sinfrontera</strong></td>
+<td>Sinfrontera National Bank</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>Especialista em Segurança</strong></td>
+<td>Security Expert</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Vai ou Racha</strong></td>
+<td>Ride or Die</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>Propriedade Privada</strong></td>
+<td>Company Property</td>
+</tr>
+<tr>
+<td>21</td>
+<td><strong>Elo Perdido</strong></td>
+<td>The Missing Link</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong><a href="../minijogo-do-cofre-safe-word-gta-6/">Palavra de Segurança</a></strong></td>
+<td>Safe Word</td>
+</tr>
+<tr>
+<td>23</td>
+<td><strong>Viralizando</strong></td>
+<td>Cooties</td>
+</tr>
+<tr>
+<td>24</td>
+<td><strong>Tijolo por Tijolo</strong></td>
+<td>Bricked Up</td>
+</tr>
+<tr>
+<td>25</td>
+<td><strong>Cargas Ocultas</strong></td>
+<td>Hidden Charges</td>
+</tr>
+<tr>
+<td>26</td>
+<td><strong><a href="../cartel-heist-perfeito-salvar-nicole-gta-6/">Golpe do Cartel</a></strong></td>
+<td>The Cartel Heist</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capítulo-4-vice-city-baby">Capítulo 4: Vice City, Baby</h2>
+<table>
+<thead>
+<tr>
+<th>Nº</th>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Ocean Beach</strong></td>
+<td>Ocean Beach</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Em Outra Vida</strong></td>
+<td>Another Life</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Carros da Companhia</strong></td>
+<td>Company Cars</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Assistência Jurídica</strong></td>
+<td>Lawyer Up</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Duro de Festejar</strong></td>
+<td>Party Hard</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Carga Pesada</strong></td>
+<td>Heavy Lifting</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Disparos Fotográficos</strong></td>
+<td>Photo/Shoot</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong><a href="../como-ficar-musculoso-gta-6/">Ganhando Massa</a></strong></td>
+<td>Making Gainz</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Da Hora</strong></td>
+<td>Watch It</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Injeção de Grana</strong></td>
+<td>Cash Injections</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Coisa de Amador</strong></td>
+<td>Amateur Hour</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Tá de Sacanagem</strong></td>
+<td>Dirty Work</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Mala Sem Alça</strong></td>
+<td>Too Much Baggage</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Babá de Marmanjo</strong></td>
+<td>Adventures in Babysitting</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>À Prova de Frescuras</strong></td>
+<td>Fresh Evidence</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong><a href="../antes-de-terminar-capitulo-4-gta-6/">Cabo de Guerra</a></strong></td>
+<td>Power Play</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong><a href="../onde-esta-o-rafa-childs-play-gta-6/">Brincadeira de Criança</a></strong></td>
+<td>Child’s Play</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong><a href="../headliners-quem-deixar-entrar-gta-6/">Atrações Principais</a></strong></td>
+<td>Headliners</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Circuito Fechado</strong></td>
+<td>Close Surveillance</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>Opção de Entrega</strong></td>
+<td>Delivery Method</td>
+</tr>
+<tr>
+<td>21</td>
+<td><strong>Formação de Quadril</strong></td>
+<td>Team Building</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong>Catering Completo</strong></td>
+<td>Fully Catered</td>
+</tr>
+<tr>
+<td>23</td>
+<td><strong><a href="../vcia-takedown-assalto-aeroporto-gta-6/">Turbulência no Aeroporto de Vice City</a></strong></td>
+<td>VCIA Takedown</td>
+</tr>
+<tr>
+<td>24</td>
+<td><strong><a href="../ligar-para-valentina-ou-esperar-gta-6/">Tarde</a></strong></td>
+<td>Sunset</td>
+</tr>
+<tr>
+<td>25</td>
+<td>(nome no fim da página)</td>
+<td>(spoiler)</td>
+</tr>
+</tbody>
+</table>
+<p>Não confunda: <strong>Vice City, Baby</strong> é o nome do capítulo 4 e também o de uma missão do capítulo 5.</p>
+<h2 id="capítulo-5-no-topo-do-mundo">Capítulo 5: No Topo do Mundo</h2>
+<table>
+<thead>
+<tr>
+<th>Nº</th>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Mais Vale Um na Mão</strong></td>
+<td>Bird in the Hand</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>O Preço da Liberdade</strong></td>
+<td>Taking Liberties</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong><a href="../ajudar-mattia-vc-baby-gta-6/">Vice City, Baby</a></strong></td>
+<td>VC Baby</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Dogado</strong></td>
+<td>Doggie Bag</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Operação Glória Brutal</strong></td>
+<td>Operation Savage Glory</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Sob Custódia</strong></td>
+<td>Protective Custody</td>
+</tr>
+<tr>
+<td>7</td>
+<td>(nome no fim da página)</td>
+<td>(spoiler)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="missões-secundárias">Missões secundárias</h2>
+<p>Nesta tabela, os nomes vêm só dos vídeos do Gamelovi. Não é a lista completa de secundárias.</p>
+<table>
+<thead>
+<tr>
+<th>No jogo em português</th>
+<th>Em inglês</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A Última Milha</td>
+<td>The Last Mile</td>
+</tr>
+<tr>
+<td>Abe Honesto</td>
+<td>Honest Abe</td>
+</tr>
+<tr>
+<td>Acrobacias da Audacity</td>
+<td>AudaCity Stunts</td>
+</tr>
+<tr>
+<td>AudaCity</td>
+<td>The Audacity</td>
+</tr>
+<tr>
+<td>À Prova de Pneu</td>
+<td>Trial by Tire</td>
+</tr>
+<tr>
+<td>Como Fisgar uma Baleia</td>
+<td>Catching a Whale</td>
+</tr>
+<tr>
+<td><a href="../missao-dr-merle-the-final-flush-gta-6/">Descarga Derradeira</a></td>
+<td>The Final Flush</td>
+</tr>
+<tr>
+<td>Dia de Entrega</td>
+<td>Delivery Day</td>
+</tr>
+<tr>
+<td>Disputas Marítimas</td>
+<td>Maritime Dispute</td>
+</tr>
+<tr>
+<td>É Lá que Está o Dinheiro…</td>
+<td>That’s Where the Money Is…</td>
+</tr>
+<tr>
+<td>Heróis Locais</td>
+<td>Hometown Heroes</td>
+</tr>
+<tr>
+<td>Impaler</td>
+<td>The Impaler</td>
+</tr>
+<tr>
+<td>Largue Seu Emprego, Venda Sua Casa</td>
+<td>Quit Your Job, Sell Your House</td>
+</tr>
+<tr>
+<td>Leia o Rótulo</td>
+<td>Read the Label</td>
+</tr>
+<tr>
+<td>Má Conduta!</td>
+<td>Bad Driver!</td>
+</tr>
+<tr>
+<td>Participe de uma Corrida de Rua</td>
+<td>Join a Street Race</td>
+</tr>
+<tr>
+<td>Procure o Macaco-Gambá</td>
+<td>Search for the Skunk Ape</td>
+</tr>
+<tr>
+<td>Puxa, Prende, Passa</td>
+<td>Puff Puff Pass</td>
+</tr>
+<tr>
+<td>Ratos de Shopping</td>
+<td>Mall Rats</td>
+</tr>
+<tr>
+<td><a href="../missoes-da-andy-cellerica-gta-6/">Subindo na Cellerarquia</a></td>
+<td>Climbing the Cellerichain</td>
+</tr>
+<tr>
+<td>Treinar</td>
+<td>Blood Sweat and Gear</td>
+</tr>
+</tbody>
+</table>
+<h2 id="aviso-de-spoiler-os-três-nomes-escondidos">Aviso de spoiler: os três nomes escondidos</h2>
+<p>O PC Gamer escondeu três nomes porque eles entregam parte da história. <strong>Pare aqui se ainda não terminou o jogo.</strong></p>
+<ul>
+<li><strong>Capítulo 1, missão 18:</strong> Don Sumiu.</li>
+<li><strong>Capítulo 4, missão 25:</strong> Estaca Zero (Starting From Zero).</li>
+<li><strong>Capítulo 5, missão 7:</strong> Fim da Estrada (The End of the Road).</li>
+</ul>
+<p>Quer saber o que acontece em cada uma, sem estragar surpresas? Veja a <a href="../lista-de-missoes-gta-6/">lista de missões do GTA 6</a>, com um resumo curto de todas.</p>
+</article><div class="anuncio anuncio--artigo" data-meio><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="ca-pub-3340639341412766" data-ad-slot="2924903895" data-ad-format="fluid" data-ad-layout="in-article"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div><section class="termos" aria-labelledby="s-termos" data-astro-cid-x345ni3q><header class="termos__cabeca" data-astro-cid-x345ni3q><h2 id="s-termos" data-astro-cid-x345ni3q>Termos desta dica</h2><a href="/enciclopedia/" data-astro-cid-x345ni3q>Enciclopédia</a></header><ul class="termos__lista" data-astro-cid-x345ni3q><li data-astro-cid-x345ni3q><a href="/enciclopedia/vice-city/" title="Vice City: citado 6 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>📍</span><span class="termos__nome" data-astro-cid-x345ni3q>Vice City</span><small data-astro-cid-x345ni3q>Lugar</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/benedict-halifax/" title="Benedict Halifax: citado 5 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>👤</span><span class="termos__nome" data-astro-cid-x345ni3q>Benedict Halifax</span><small data-astro-cid-x345ni3q>Personagem</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/pesca/" title="Pesca: citado 4 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎳</span><span class="termos__nome" data-astro-cid-x345ni3q>Pesca</span><small data-astro-cid-x345ni3q>Atividade</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/donnie/" title="Donnie: citado 3 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>👤</span><span class="termos__nome" data-astro-cid-x345ni3q>Donnie</span><small data-astro-cid-x345ni3q>Personagem</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/the-cartel-heist/" title="The Cartel Heist: citado 3 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>🎯</span><span class="termos__nome" data-astro-cid-x345ni3q>The Cartel Heist</span><small data-astro-cid-x345ni3q>Missão</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/tyrone-russo/" title="Tyrone Russo: citado 3 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>👤</span><span class="termos__nome" data-astro-cid-x345ni3q>Tyrone Russo</span><small data-astro-cid-x345ni3q>Personagem</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/arnold/" title="Arnold: citado 2 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>👤</span><span class="termos__nome" data-astro-cid-x345ni3q>Arnold</span><small data-astro-cid-x345ni3q>Personagem</small></a></li><li data-astro-cid-x345ni3q><a href="/enciclopedia/boobie-ike/" title="Boobie Ike: citado 2 vezes nesta dica" data-astro-cid-x345ni3q><span class="termos__icone" aria-hidden="true" data-astro-cid-x345ni3q>👤</span><span class="termos__nome" data-astro-cid-x345ni3q>Boobie Ike</span><small data-astro-cid-x345ni3q>Personagem</small></a></li></ul></section><div class="partilha" data-partilha data-url="https://macetesgta6.com.br/dica/nomes-das-missoes-gta-6-em-portugues/" data-titulo="Nomes das missões do GTA 6 em português e em inglês: a lista completa" data-texto="Nomes das missões do GTA 6 em português e em inglês: a lista completa" data-lang="pt"><p class="partilha__chamada">Ajudou? Manda pra quem tá jogando:</p><div class="partilha__botoes"><a class="partilha__btn partilha__btn--whatsapp" href="https://wa.me/?text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa%0Ahttps%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="whatsapp">WhatsApp</a><a class="partilha__btn partilha__btn--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F&amp;text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa" target="_blank" rel="noopener nofollow" data-rede="telegram">Telegram</a><a class="partilha__btn partilha__btn--x" href="https://twitter.com/intent/tweet?text=Nomes%20das%20miss%C3%B5es%20do%20GTA%206%20em%20portugu%C3%AAs%20e%20em%20ingl%C3%AAs%3A%20a%20lista%20completa&amp;url=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="x">X</a><a class="partilha__btn partilha__btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmacetesgta6.com.br%2Fdica%2Fnomes-das-missoes-gta-6-em-portugues%2F" target="_blank" rel="noopener nofollow" data-rede="facebook">Facebook</a><button type="button" class="partilha__btn partilha__btn--nativo" data-nativo hidden>Compartilhar</button><button type="button" class="partilha__btn" data-copiar-link>Copiar link</button><button type="button" class="partilha__btn partilha__btn--salvar" data-salvar aria-pressed="false"><span data-salvar-txt>☆ Salvar dica</span></button></div></div><div class="barra" data-barra="d:nomes-das-missoes-gta-6-em-portugues" data-lang="pt" hidden><button type="button" data-acao="curtir" aria-pressed="false" title="Curtir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 14h5v6h6v-6h5L12 4Z"></path></svg><span class="so-leitor">Curtir</span><b data-n="curtidas">0</b></button><button type="button" data-acao="descurtir" aria-pressed="false" title="Descurtir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 10h5V4h6v6h5l-8 10Z"></path></svg><span class="so-leitor">Descurtir</span><b data-n="descurtidas">0</b></button><button type="button" data-acao="subir" aria-pressed="false" title="Subir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 13 6-6 6 6M6 19l6-6 6 6"></path></svg><span>Subir</span><b data-n="subidas">0</b></button><button type="button" data-acao="repostar" aria-pressed="false" title="Repostar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v5M7 17v-5"></path></svg><span>Repostar</span><b data-n="reposts">0</b></button><form class="barra__repost" data-form hidden><label><span class="so-leitor">Comentário (opcional, até 280 letras)</span><textarea name="c" maxlength="280" rows="2" placeholder="Comentário (opcional, até 280 letras)"></textarea></label><div><button type="submit" class="botao-conta">Repostar no meu perfil</button><button type="button" class="botao-conta botao-conta--fantasma" data-desfazer hidden>Tirar do perfil</button></div></form><p class="barra__aviso" data-aviso hidden></p></div><script type="module" src="/_astro/BarraSocial.astro_astro_type_script_index_0_lang.Pt46uaxn.js"></script><div class="anuncio anuncio--artigo"><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="ca-pub-3340639341412766" data-ad-slot="2924903895" data-ad-format="fluid" data-ad-layout="in-article"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div><figure class="video"><div class="video__moldura"><button class="video__botao" type="button" data-video="C-P4LPRwLWY" data-inicio="57" aria-label="Tocar o vídeo de Filipe Game a partir de 0:57"><span class="video__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"></path></svg></span><b>Ver no minuto 0:57</b><small>Canal Filipe Game</small></button></div><figcaption>&quot;GTA 6 #38 - CAFÉ DA MANHÃ PRA VIAGEM - PS5 - PT-BR&quot;, de Filipe Game. O vídeo pertence ao criador e toca direto do YouTube.</figcaption></figure><script>
+  document.querySelectorAll('.video__botao').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&start=' + (b.dataset.inicio || 0);
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = b.getAttribute('aria-label');
+      b.replaceWith(f);
+    });
+  });
+</script><section class="perguntas" aria-labelledby="s-perguntas"><h2 id="s-perguntas">Perguntas rápidas</h2><details><summary>Qual é a missão Procedência Duvidosa do GTA 6?</summary><p>É a Dubious Provenance, a 4ª do capítulo 3, em que Jason e Lucia levam a estátua até Capri e conhecem o Halifax.</p></details><details><summary>Qual é a missão da piscina do GTA 6?</summary><p>Pode ser uma de duas. Em Palavra de Segurança (Safe Word), do capítulo 3, o Jason se passa por piscineiro numa mansão. Em Dia de Piscina (Pool Day), do capítulo 4, o casal passa a tarde no Y Hotel.</p></details><details><summary>Onde aparece o nome da missão no GTA 6?</summary><p>Em letras cor-de-rosa, no canto de baixo à direita da tela, logo que a missão começa.</p></details><details><summary>Por que os guias usam o nome em inglês?</summary><p>Porque a maioria sai em sites de fora, que jogam em inglês. As missões são as mesmas, só o nome muda.</p></details></section><section class="secao" aria-labelledby="s-leia"><div class="secao__cabeca"><h2 id="s-leia">Leia também</h2></div><div class="grade"><a class="cartao" href="/dica/passar-por-baixo-das-pontes-knife-flights-gta-6/"><div class="cartao__img"><img src="/img/passar-por-baixo-das-pontes-knife-flights-gta-6/black-dragon-mallard.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Segredos e locais</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Passar por baixo das pontes e knife flights no GTA 6: lista completa e o avião certo</h3><p>O GTA 6 tem 202 pontes para passar por baixo e 40 voos de faca entre prédios. Veja a lista com o nome de cada um, o avião certo, onde pegar e o prêmio por completar.</p><div class="cartao__pe"><time datetime="2026-12-23T19:48:00.000Z" data-relativo>23/12 às 16:48</time><span>6 fontes</span></div></a><a class="cartao" href="/dica/casas-do-gta-6-por-capitulo/"><div class="cartao__img"><img src="/img/casa-do-jason-o-que-fazer-gta-6/deck.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guias</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Casas do GTA 6: as 5 da história, uma por capítulo, e o que cada uma tem</h3><p>O GTA 6 tem 5 casas, uma por capítulo, e nenhuma se compra. Veja onde ficam, a missão que libera e o que cada uma oferece.</p><div class="cartao__pe"><time datetime="2026-12-23T13:58:00.000Z" data-relativo>23/12 às 10:58</time><span>6 fontes</span></div></a><a class="cartao" href="/dica/lista-de-missoes-gta-6/"><div class="cartao__img"><img src="/img/lista-de-missoes-gta-6/planejamento-cartel-heist.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guias</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Lista de missões do GTA 6: todos os capítulos e quantas missões tem</h3><p>O modo história do GTA 6 tem 91 missões divididas em 5 capítulos, segundo o PC Gamer. Veja o nome de cada uma, na ordem, com um resumo curto e sem spoiler.</p><div class="cartao__pe"><time datetime="2026-12-25T16:56:00.000Z" data-relativo>25/12 às 13:56</time><span>3 fontes</span></div></a><a class="cartao" href="/dica/cenas-secretas-gta-6/"><div class="cartao__img"><img src="/img/cenas-secretas-gta-6/lucia-na-ambulancia.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Segredos e locais</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Cenas secretas do GTA 6: 6 missões dos capítulos 1 e 2 com cena alternativa</h3><p>Várias missões do GTA 6 têm uma cena que só aparece se você falhar, demorar ou ignorar alguém. Veja como liberar 6 delas, do prólogo ao capítulo 2.</p><div class="cartao__pe"><time datetime="2026-12-24T22:39:00.000Z" data-relativo>24/12 às 19:39</time><span>4 fontes</span></div></a></div></section><section class="secao" aria-labelledby="s-mais"><div class="secao__cabeca"><h2 id="s-mais">Mais em Guias</h2></div><div class="grade"><a class="cartao" href="/dica/onde-esta-o-rafa-childs-play-gta-6/"><div class="cartao__img"><img src="/img/oficial/vice-city-2.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guias</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Onde está o Rafa no GTA 6? Como achar o menino na missão Child&#39;s Play</h3><p>O Rafa está no andar de cima do prédio em frente à torre da Lucia, perto das luzes vermelhas. Veja o caminho, o resgate no carro e a escolha final.</p><div class="cartao__pe"><time datetime="2026-12-23T10:20:00.000Z" data-relativo>23/12 às 07:20</time><span>5 fontes</span></div></a><a class="cartao" href="/dica/perfil-criminal-honra-gta-6/"><div class="cartao__img"><img src="/img/perfil-criminal-honra-gta-6/perfil-criminal-jason.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guias</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Perfil criminal do GTA 6: como funciona o sistema de honra e os 5 níveis</h3><p>O perfil criminal do GTA 6 mede quanta gente você mata. São 5 níveis, de Professional a Irredeemable, cada um com um bônus. Jason e Lucia têm perfis separados, e o último nível é para sempre.</p><div class="cartao__pe"><time datetime="2026-12-24T22:39:00.000Z" data-relativo>24/12 às 19:39</time><span>7 fontes</span></div></a><a class="cartao" href="/dica/personagens-gta-6/"><div class="cartao__img"><img src="/img/oficial/lucia.webp" alt="" width="600" height="338" loading="lazy" decoding="async"></div><div class="cartao__topo"><span class="etiqueta">Guias</span><span class="selo selo--confirmado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.4 4.6 9.5 10.5 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Confirmado</span></div><h3>Personagens do GTA 6: quem é quem em Leonida</h3><p>Jason Duval e Lucia Caminos são os protagonistas do GTA 6. Veja quem são os outros personagens apresentados pela Rockstar, quem faz cada um e as regiões do estado de Leonida.</p><div class="cartao__pe"><time datetime="2026-11-20T13:23:00.000Z" data-relativo>20/11 às 10:23</time><span>3 fontes</span></div></a></div></section></main><aside class="lateral"><div class="caixa"><h2>De onde veio</h2><ul class="fontes"><li><b>Filipe Game</b><a href="https://www.youtube.com/watch?v=C-P4LPRwLWY&amp;t=57s" target="_blank" rel="noopener nofollow">GTA 6 #38 - CAFÉ DA MANHÃ PRA VIAGEM - PS5 - PT-BR (minuto 0:57)</a><small>21 de novembro de 2026</small></li><li><b>Pedro Fer</b><a href="https://www.youtube.com/watch?v=sz6fdq9VT5M&amp;t=6s" target="_blank" rel="noopener nofollow">MISSÃO: PROCEDÊNCIA DUVIDOSA GTA 6 (minuto 0:06)</a><small>24 de novembro de 2026</small></li><li><b>Gamelovi</b><a href="https://www.youtube.com/watch?v=OfqC7QyaVJU&amp;t=1s" target="_blank" rel="noopener nofollow">GTA 6 | Dia de Piscina | Legendas PT-BR (minuto 0:01)</a><small>12 de dezembro de 2026</small></li><li><b>Gamelovi</b><a href="https://www.youtube.com/watch?v=p-bzyJQP_cw&amp;t=1s" target="_blank" rel="noopener nofollow">GTA 6 | Palavra de Segurança | Legendas PT-BR (minuto 0:01)</a><small>11 de dezembro de 2026</small></li><li><b>MrDrizex</b><a href="https://www.youtube.com/watch?v=s3PVhwWV_pI&amp;t=1s" target="_blank" rel="noopener nofollow">GTA 6 Missão #25 - Recém-Chegados (Capítulo 2) [Detonado Completo - Xbox Series X 4K] (minuto 0:01)</a><small>2 de dezembro de 2026</small></li><li><b>ML</b><a href="https://www.youtube.com/watch?v=RaKlzMRmrvs&amp;t=1s" target="_blank" rel="noopener nofollow">GTA 6 - Jogo Completo Sem Comentários (PS5 Pro | 4K 60FPS) Parte 1 (minuto 0:01)</a><small>27 de novembro de 2026</small></li><li><b>PC Gamer</b><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/" target="_blank" rel="noopener nofollow">GTA 6 mission list</a><small>18 de novembro de 2026</small></li><li><b>PowerPyx</b><a href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/" target="_blank" rel="noopener nofollow">GTA 6 Full Walkthrough: All Missions</a><small>18 de novembro de 2026</small></li></ul></div><div class="caixa"><h2>Situação</h2><p><strong style="color: var(--menta)">Confirmado.</strong> A informação aparece em 7 fontes diferentes.</p><ul class="historico"><li><time datetime="2026-12-25T16:56:00.000Z">25/12 às 13:56</time>Publicada como confirmada: 16 nomes lidos na tela do jogo em português, e os demais pelos detonados em PT-BR do Gamelovi, do MrDrizex e do ML. A ordem segue a lista do PC Gamer. Onde o detonado não traz o nome em inglês, o par foi feito pela história da missão.</li></ul></div><div class="caixa mais-lidas"><h2>Mais lidas da semana</h2><ol><li><a href="/dica/sonho-do-alien-gta-6/">Sonho do alien no GTA 6: como descobrir a senha do laboratório secreto</a></li><li><a href="/dica/caranguejo-gigante-senhas-gta-6/">Caranguejo gigante do GTA 6: senha do computador, código do cofre e a recompensa</a></li><li><a href="/dica/laboratorio-alienigena-codigo-2314-gta-6/">Laboratório alienígena do GTA 6: onde fica, a senha do sonho e como libertar o alien</a></li><li><a href="/dica/skyline-secreto-gta-6/">Skyline secreto no GTA 6: onde achar o Annis Elegy 1990 e como tunar</a></li><li><a href="/dica/disco-voador-abducao-gta-6/">Disco voador no GTA 6: onde ver a abdução e ganhar o troféu &quot;A verdade está lá fora&quot;</a></li><li><a href="/dica/lista-de-missoes-gta-6/">Lista de missões do GTA 6: todos os capítulos e quantas missões tem</a></li></ol></div><div class="anuncio anuncio--arranha"><ins class="adsbygoogle" style="display:inline-block" data-ad-client="ca-pub-3340639341412766" data-ad-slot="3419727914"></ins><script>
+        (function () {
+          var c = document.currentScript.parentElement;
+          if ('meio' in c.dataset) {
+            var h = document.querySelectorAll('article.texto > h2');
+            if (h.length < 4) return c.remove();
+            h[2].before(c);
+          }
+          if (!c.offsetWidth) return c.remove();
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+          // script do Google barrado (bloqueador): tira o espaço vazio
+          addEventListener('load', function () { if (!window.adsbygoogle.loaded) c.classList.add('anuncio--sem'); });
+        })();
+      </script></div></aside></div><dialog class="janela-busca" aria-label="Buscar"><button class="janela-busca__fechar" type="button" data-fechar aria-label="Fechar a busca">×</button><div class="pesquisa pesquisa--janela" data-pesquisa="{&quot;lang&quot;:&quot;pt&quot;,&quot;indice&quot;:&quot;/busca.json&quot;,&quot;termos&quot;:[&quot;registrar carro&quot;,&quot;quantas missões tem&quot;,&quot;consertar anteparo&quot;,&quot;vender carro&quot;,&quot;casa da Mandy&quot;,&quot;galpão com dinheiro&quot;,&quot;ruídos estranhos&quot;,&quot;códigos e macetes&quot;,&quot;senha do cofre do boliche&quot;,&quot;armas únicas&quot;,&quot;carros raros&quot;,&quot;ganhar dinheiro&quot;,&quot;final bom&quot;,&quot;carro do Paul Walker&quot;,&quot;como pescar&quot;,&quot;primeira pessoa&quot;,&quot;trocar para Lucia&quot;],&quot;frases&quot;:{&quot;pergunta&quot;:&quot;Quer algo específico? Ou está perdido?&quot;,&quot;chamada&quot;:&quot;Pesquise aqui&quot;,&quot;exemplo&quot;:&quot;Arma, carro, cofre, missão...&quot;,&quot;buscar&quot;:&quot;Buscar&quot;,&quot;limpar&quot;:&quot;Apagar&quot;,&quot;mais&quot;:&quot;Mais buscados&quot;,&quot;maisNota&quot;:&quot;no Google&quot;,&quot;tambem&quot;:&quot;Também procuram&quot;,&quot;recentes&quot;:&quot;Suas últimas buscas&quot;,&quot;esquecer&quot;:&quot;Limpar&quot;,&quot;perdido&quot;:&quot;Está perdido? Comece por uma seção&quot;,&quot;sugestoes&quot;:&quot;Sugestões&quot;,&quot;tudo&quot;:&quot;Tudo&quot;,&quot;confirmadas&quot;:&quot;Só confirmadas&quot;,&quot;carregando&quot;:&quot;Procurando...&quot;,&quot;um&quot;:&quot;1 resultado&quot;,&quot;varios&quot;:&quot;{n} resultados&quot;,&quot;parcial&quot;:&quot;Nada com todas as palavras. Estes são os mais parecidos:&quot;,&quot;correcao&quot;:&quot;Mostrando resultados para \&quot;{q}\&quot;.&quot;,&quot;nada&quot;:&quot;Não achei nada com isso. Tente outra palavra ou escolha uma das opções abaixo.&quot;,&quot;erro&quot;:&quot;A busca não carregou. Confira a conexão e tente de novo.&quot;,&quot;resposta&quot;:&quot;Resposta rápida&quot;,&quot;completo&quot;:&quot;Ver o guia completo&quot;,&quot;melhor&quot;:&quot;Melhor resultado&quot;,&quot;confirmado&quot;:&quot;Confirmado&quot;,&quot;verificacao&quot;:&quot;Em verificação&quot;,&quot;verMais&quot;:&quot;Ver mais resultados&quot;}}" data-modo="janela"><h2 class="pesquisa__titulo" id="pesquisa-janela-titulo">Quer algo específico? Ou está perdido? <span class="sol">Pesquise aqui</span></h2><form class="pesquisa__forma" role="search" aria-labelledby="pesquisa-janela-titulo"><svg class="pesquisa__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input class="pesquisa__campo" type="search" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Arma, carro, cofre, missão..." aria-label="Quer algo específico? Ou está perdido? Pesquise aqui" aria-controls="pesquisa-janela-painel"><button class="pesquisa__limpar" type="button" data-limpar aria-label="Apagar" hidden>×</button><button class="pesquisa__botao" type="submit">Buscar</button></form><div class="pesquisa__painel" id="pesquisa-janela-painel" data-painel><p class="pesquisa__status" role="status" data-status></p><div data-inicio><div class="pesquisa__bloco" data-recentes hidden><p class="pesquisa__rotulo">Suas últimas buscas <button type="button" data-esquecer>Limpar</button></p><div class="pesquisa__chips" data-recentes-lista></div></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Mais buscados <small>no Google</small></p><ol class="pesquisa__ranking"><li><button type="button" data-termo="registrar carro" data-nav><i aria-hidden="true">1</i>registrar carro</button></li><li><button type="button" data-termo="quantas missões tem" data-nav><i aria-hidden="true">2</i>quantas missões tem</button></li><li><button type="button" data-termo="consertar anteparo" data-nav><i aria-hidden="true">3</i>consertar anteparo</button></li><li><button type="button" data-termo="vender carro" data-nav><i aria-hidden="true">4</i>vender carro</button></li><li><button type="button" data-termo="casa da Mandy" data-nav><i aria-hidden="true">5</i>casa da Mandy</button></li><li><button type="button" data-termo="galpão com dinheiro" data-nav><i aria-hidden="true">6</i>galpão com dinheiro</button></li><li><button type="button" data-termo="ruídos estranhos" data-nav><i aria-hidden="true">7</i>ruídos estranhos</button></li><li><button type="button" data-termo="códigos e macetes" data-nav><i aria-hidden="true">8</i>códigos e macetes</button></li></ol></div><div class="pesquisa__bloco"><p class="pesquisa__rotulo">Também procuram</p><div class="pesquisa__chips"><button type="button" data-termo="senha do cofre do boliche" data-nav>senha do cofre do boliche</button><button type="button" data-termo="armas únicas" data-nav>armas únicas</button><button type="button" data-termo="carros raros" data-nav>carros raros</button><button type="button" data-termo="ganhar dinheiro" data-nav>ganhar dinheiro</button><button type="button" data-termo="final bom" data-nav>final bom</button><button type="button" data-termo="carro do Paul Walker" data-nav>carro do Paul Walker</button><button type="button" data-termo="como pescar" data-nav>como pescar</button><button type="button" data-termo="primeira pessoa" data-nav>primeira pessoa</button><button type="button" data-termo="trocar para Lucia" data-nav>trocar para Lucia</button></div></div><nav class="pesquisa__bloco" aria-label="Está perdido? Comece por uma seção"><p class="pesquisa__rotulo">Está perdido? Comece por uma seção</p><div class="pesquisa__chips pesquisa__chips--secao"><a href="/codigos/" data-nav>Códigos</a><a href="/easter-eggs/" data-nav>Easter eggs</a><a href="/segredos-e-locais/" data-nav>Segredos e locais</a><a href="/dinheiro/" data-nav>Dinheiro</a><a href="/dicas/" data-nav>Dicas</a><a href="/guias/" data-nav>Guias</a><a href="/novidades/" data-nav>Novidades</a></div></nav></div><div data-achados hidden><a class="resposta-rapida" data-resposta data-nav hidden></a><div class="pesquisa__chips pesquisa__sugestoes" data-sugestoes role="group" aria-label="Sugestões"></div><div class="pesquisa__chips pesquisa__filtros" data-filtros role="group"></div><ul class="pesquisa__lista" data-lista></ul><button class="pesquisa__mais" type="button" data-mais data-nav hidden>Ver mais resultados</button></div></div></div><script type="module" src="/_astro/Pesquisa.astro_astro_type_script_index_0_lang.DoGiyO1q.js"></script></dialog><footer class="rodape"><div class="miolo"><div><h2>Macetes GTA 6</h2><p>Site independente de fãs, em português. Cada dica mostra de onde veio e se já foi confirmada por mais de uma fonte.</p><p>Sem vínculo com a Rockstar Games ou a Take-Two Interactive. Grand Theft Auto e GTA são marcas de seus donos.</p></div><div><h2>Seções</h2><ul><li><a href="/codigos/">Códigos</a></li><li><a href="/easter-eggs/">Easter eggs</a></li><li><a href="/segredos-e-locais/">Segredos e locais</a></li><li><a href="/dinheiro/">Dinheiro</a></li><li><a href="/dicas/">Dicas</a></li><li><a href="/guias/">Guias</a></li><li><a href="/noticias-e-rumores/">Notícias e rumores</a></li><li><a href="/novidades/">Novidades</a></li><li><a href="/roupas/">Roupas do GTA 6</a></li><li><a href="/lojas/">Lojas</a></li><li><a href="/mapa-das-lojas/">Mapa do GTA 6</a></li><li><a href="/ferramentas/">Todas as ferramentas</a></li><li><a href="/meu-jogo/">Meu jogo</a></li><li><a href="/desafio-do-mapa/">Desafio do mapa</a></li><li><a href="/trofeus/">Troféus</a></li><li><a href="/missoes/">Missões da história</a></li><li><a href="/meteoritos/">Meteoritos</a></li><li><a href="/planejador-de-dinheiro/">Planejador de dinheiro</a></li><li><a href="/qual-gta-6-comprar/">Qual GTA 6 comprar</a></li><li><a href="/regioes/">Regiões de Leonida</a></li><li><a href="/progresso-100/">Progresso 100%</a></li><li><a href="/senhas-e-codigos/">Senhas e códigos</a></li><li><a href="/onde-fica/">Onde fica? Lugares de A a Z</a></li><li><a href="/desbloqueios-por-capitulo/">O que desbloqueia por capítulo</a></li><li><a href="/escolhas-e-finais/">Escolhas e finais</a></li><li><a href="/veiculos-unicos/">Veículos únicos</a></li><li><a href="/arsenal/">Arsenal: armas únicas</a></li><li><a href="/segredos-e-easter-eggs/">Segredos e easter eggs</a></li><li><a href="/melhorias-do-personagem/">Melhorias do personagem</a></li><li><a href="/enciclopedia/">Enciclopédia do GTA 6</a></li><li><a href="https://www.youtube.com/@vice_cortes_gtavi_clips" target="_blank" rel="noopener">Nosso canal de cortes</a></li><li><a href="https://x.com/macetesgta6" target="_blank" rel="noopener me">Siga no X</a></li></ul></div><div><h2>O site</h2><ul><li><a href="/como-verificamos/">Como verificamos</a></li><li><a href="/em-verificacao/">Em verificação</a></li><li><a href="/sobre/">Sobre</a></li><li><a href="/contato/">Contato</a></li><li><a href="/politica-de-privacidade/">Política de privacidade</a></li><li><a href="/termos/">Termos de uso</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li></ul></div></div><div class="rodape__fim"><div class="miolo">© 2026 Macetes GTA 6. Texto próprio; vídeos incorporados pertencem aos seus criadores.</div></div></footer><script>(function(){const lingua = "pt";
+
+      // "há 2 h" / "2 h ago" nos horários marcados com data-relativo
+      (function () {
+        var agora = Date.now();
+        document.querySelectorAll('time[data-relativo]').forEach(function (t) {
+          var min = Math.round((agora - new Date(t.dateTime).getTime()) / 60000);
+          if (isNaN(min) || min < 0) return;
+          var txt = lingua === 'es'
+            ? (min < 1 ? 'ahora' : min < 60 ? 'hace ' + min + ' min' : min < 1440 ? 'hace ' + Math.round(min / 60) + ' h' : min < 10080 ? 'hace ' + Math.round(min / 1440) + ' d' : null)
+            : lingua === 'en'
+            ? (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 1440 ? Math.round(min / 60) + ' h ago' : min < 10080 ? Math.round(min / 1440) + ' d ago' : null)
+            : (min < 1 ? 'agora' : min < 60 ? 'há ' + min + ' min' : min < 1440 ? 'há ' + Math.round(min / 60) + ' h' : min < 10080 ? 'há ' + Math.round(min / 1440) + ' d' : null);
+          if (txt) { t.title = t.textContent; t.textContent = txt; }
+        });
+      })();
+    })();</script><script type="module">var e=()=>{let e=0;try{e=JSON.parse(localStorage.getItem(`favoritos`)||`[]`).length}catch{}document.querySelectorAll(`[data-menu-salvas]`).forEach(t=>{t.hidden=e===0}),document.querySelectorAll(`[data-menu-salvas-n]`).forEach(t=>t.textContent=String(e))};e(),window.addEventListener(`favoritos`,e);</script></body></html><script type="module">document.querySelectorAll(`[data-copiar-codigo]`).forEach(e=>e.addEventListener(`click`,()=>{navigator.clipboard?.writeText(e.dataset.copiarCodigo).then(()=>{let t=e.textContent;e.textContent={en:`Copied!`,es:`¡Copiado!`}[document.documentElement.lang]??`Copiado!`,setTimeout(()=>e.textContent=t,1800)})}));var e=document.querySelector(`[data-checklist]`);if(e){let t=`check:`+e.dataset.checklist,n=document.documentElement.lang===`en`,r=document.documentElement.lang===`es`,i=[];try{i=JSON.parse(localStorage.getItem(t)||`[]`)}catch{}let a=[...e.querySelectorAll(`table`)],o=a.filter(e=>/^(#|N\.?\s?º|No\.)$/i.test(e.querySelector(`th`)?.textContent?.trim()??``)),s=(o.length?o:a).flatMap(e=>[...e.querySelectorAll(`tbody tr`)]),c=e=>(e.textContent||``).replace(/\s+/g,` `).trim().slice(0,80),l=e=>e.replace(/^\d+\s*/,``),u=e=>{let t=[...e.querySelectorAll(`td`)].map(e=>(e.textContent||``).replace(/\s+/g,` `).trim());return(/^\d+$/.test(t[0]??``)?t[1]:t[0])||``},d=new Set(s.map(c)),f=i.filter(e=>!d.has(e));if(f.length){let e=s.map(e=>({id:c(e),nome:u(e)})).filter((e,t,n)=>e.nome.length>3&&n.filter(t=>t.nome===e.nome).length===1).sort((e,t)=>t.nome.length-e.nome.length);f.forEach(t=>{let n=e.find(e=>l(t).startsWith(e.nome));n&&i.push(n.id)})}let p=document.createElement(`div`);p.className=`checklist`,p.innerHTML=`<div class="checklist__txt"></div><div class="checklist__trilho"><i></i></div><button type="button" class="checklist__limpar">${n?`Clear`:r?`Borrar`:`Limpar`}</button>`;let m=p.querySelector(`.checklist__txt`),h=p.querySelector(`i`),g=()=>{let e=s.filter(e=>e.classList.contains(`feito`)).length;m.textContent=n?`Your progress: ${e} of ${s.length} (saved on this device)`:r?`Tu progreso: ${e} de ${s.length} (se guarda en este dispositivo)`:`Seu progresso: ${e} de ${s.length} (fica salvo neste aparelho)`,h.style.width=`${s.length?e/s.length*100:0}%`},_=()=>{i=s.filter(e=>e.classList.contains(`feito`)).map(c);try{localStorage.setItem(t,JSON.stringify(i))}catch{}g()};s.forEach(e=>{let t=e.querySelector(`td`);if(!t)return;let a=document.createElement(`input`);a.type=`checkbox`,a.className=`checklist__cb`,a.setAttribute(`aria-label`,n?`Mark as done`:r?`Marcar como hecho`:`Marcar como feito`),i.includes(c(e))&&(a.checked=!0,e.classList.add(`feito`)),a.addEventListener(`change`,()=>{e.classList.toggle(`feito`,a.checked),_()}),t.prepend(a)}),s.length&&(e.prepend(p),p.querySelector(`button`).addEventListener(`click`,()=>{e.querySelectorAll(`.checklist__cb`).forEach(e=>e.checked=!1),s.forEach(e=>e.classList.remove(`feito`)),_()}),g())}</script>
