@@ -34,9 +34,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "Quantum GTA", url: "https://www.youtube.com/watch?v=a4lkDhvMXr8", titulo: "How To Find Donnie's SECRET Stash In GTA 6! (EASY MONEY)", minuto: "1:03", data: "2026-11-19T07:43:37-03:00" }
   - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "12:06", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram a serraria de Stone Hills e o iate Undaunted." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar SBW." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Links para o guia do que comprar primeiro." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Acrescentados: corridas no Gellhorn Raceway, até US$ 4.000 (MrRoflWaffles); trap house de Southside, a ficha do mapa com segurança e valor do roubo, o aviso sobre tinta explosiva nos bancos e o Donnie pagando US$ 800 a mais que o Brian (BennyCentral); operações ilegais que voltam com menos carga (JorRaptor). Link para os itens secretos do começo." }
@@ -221,6 +225,8 @@ O instrutor de mergulho **Kenton** manda locais de naufrágio pelo celular. Voc�
 O Donnie perde pacotes que aparecem marcados no mapa. Pegue e leve ao **trailer do Donnie**: segundo o WiLLiSGaming, ele paga mais que o Brian. Use o **modo foco**: os pacotes têm um rastreador que faz barulho, e o foco mostra o som. Um deles estava preso numa árvore e precisou de um tiro para cair.
 
 Ele também deixou uma bolsa cheia num hangar de Southwind, sem missão nem marca no mapa. Ela vale de **US$ 2.590** no capítulo 1 a **US$ 12.790** ou mais do capítulo 3 em diante: veja o [esconderijo do Donnie](../esconderijo-do-donnie-hangar-sbw-gta-6/).
+
+**Dois lugares sem marca no mapa que pagam bem:** a [serraria de Stone Hills](../serraria-stone-hills-cofre-gta-6/), com perto de US$ 9.000 entre notas marcadas e um cofre sem senha, e o [iate Undaunted](../iate-undaunted-aviao-caido-pelican-valley-gta-6/), a oeste de Bobcat Key, com uma bolsa que vale mais no fim do jogo.
 
 ### Depósito do Brian
 

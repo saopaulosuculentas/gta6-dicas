@@ -20,9 +20,13 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
+  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "The Final Flush: a estação de esgoto fica em Gloriana Key (NoobFeed e Beebom), e entrou o link para o guia da missão." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "O contêiner do cogumelo é laranja, com portas brancas, visto no quadro do vídeo. O texto dizia amarelo. Entrou o link para o guia dos Backrooms." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "A aposta das iguanas ganhou segunda fonte: o Shacknews. O Dexerto e o Shacknews também batem com os bônus dos outros segredos." }
   - { data: "2026-12-03T11:16:00-03:00", nota: "Acrescentados o laboratório da Mill Station Radar Base, que dá vida máxima, o lança-granadas Boomer e a escopeta Super 400 (Arekkz Gaming e MrDalekJD), e a aposta das iguanas que dá foco (relato do MrDalekJD)." }
@@ -101,10 +105,12 @@ Na **Rushwood Logging**, uma madeireira a leste do **Lake Tallaloko**, ao norte 
 1. Vá ao **banheiro público de Corsair Key**, a ilhazinha com um prédio só, perto do começo do jogo. O Arekkz e o Hayashii usaram o **masculino** com o Jason; o Projeto S usou o **feminino** com a Lucia.
 2. **Escaneie o código QR** do panfleto com o celular.
 3. Responda **"verdade"** à mensagem e vá ao **Frank's Waffles**.
-4. Dirija a **van** do homem seguindo as **direções faladas** até a **estação de tratamento de esgoto**, ao sul de Vice-Dale. Estacione embaixo da ponte e vá a pé.
+4. Dirija a **van** do homem seguindo as **direções faladas** até a **estação de tratamento de esgoto**, em Gloriana Key, a leste de Tequesta. Estacione embaixo da ponte e vá a pé.
 5. Evite a entrada principal: contorne pela direita até a **entrada lateral iluminada**.
 6. Suba a escada. No painel, deixe **os três botões verdes** e acione o botão grande. Abre uma passagem embaixo da bomba.
 7. **Dê a descarga nele** e entre no casulo. Você acorda em casa com **fôlego máximo**.
+
+O passo a passo completo, com a rota da van e o bunker de senha 3612 que vem depois, está em [The Final Flush](../missao-dr-merle-the-final-flush-gta-6/).
 
 ## 6. Project Rumba: foco
 

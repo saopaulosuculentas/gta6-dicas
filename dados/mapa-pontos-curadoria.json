@@ -1329,7 +1329,10 @@
         "pt": "Contêiner amarelo no porto, o mais vigiado; abre com a ferramenta de corte do capítulo 3.",
         "en": "A yellow container at the port, the most guarded one; opens with the chapter 3 cutting tool.",
         "es": "Contenedor amarillo en el puerto, el más vigilado; se abre con la herramienta de corte del cap. 3."
-      }
+      },
+      "x": 2182,
+      "y": 2047,
+      "aprox": false
     },
     {
       "categoria": "veiculo",
@@ -5448,6 +5451,188 @@
       },
       "x": 2322,
       "y": 1843,
+      "aprox": false
+    }
+  ],
+  "missao-dr-merle-the-final-flush-gta-6": [
+    {
+      "categoria": "missao",
+      "bairro": "Tequesta",
+      "titulo": {
+        "pt": "Frank's Waffles (Dr. Merle)",
+        "en": "Frank's Waffles (Dr. Merle)",
+        "es": "Frank's Waffles (Dr. Merle)"
+      },
+      "resumo": {
+        "pt": "Encontro da missão The Final Flush. Código 00-00-02.",
+        "en": "Where The Final Flush starts. Code 00-00-02.",
+        "es": "Aquí empieza The Final Flush. Código 00-00-02."
+      },
+      "x": 1743,
+      "y": 2198,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Frampton Islands",
+      "titulo": {
+        "pt": "Bunker 3612 dos No Flushers",
+        "en": "No Flushers bunker (3612)",
+        "es": "Búnker 3612 de los No Flushers"
+      },
+      "resumo": {
+        "pt": "Porta cinza no lado noroeste da ilha. Leve lanterna.",
+        "en": "Gray door on the northwest side of the island. Bring a light.",
+        "es": "Puerta gris en el lado noroeste de la isla. Lleva linterna."
+      },
+      "x": 1633,
+      "y": 404,
+      "aprox": false
+    }
+  ],
+  "iate-undaunted-aviao-caido-pelican-valley-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Pelican Valley",
+      "titulo": {
+        "pt": "Avião caído com o bloco de notas",
+        "en": "Crashed plane with the notepad",
+        "es": "Avión estrellado con la libreta"
+      },
+      "resumo": {
+        "pt": "A pista do iate Undaunted e alguns pacotes de cocaína.",
+        "en": "The clue to the Undaunted yacht and some cocaine.",
+        "es": "La pista del yate Undaunted y algo de cocaína."
+      },
+      "x": 1215,
+      "y": 2693,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Bobcat Key",
+      "titulo": {
+        "pt": "Iate Undaunted e Double Cross Vatra",
+        "en": "Undaunted yacht and Double Cross Vatra",
+        "es": "Yate Undaunted y Double Cross Vatra"
+      },
+      "resumo": {
+        "pt": "Saque a bordo e uma arma única no fundo do mar.",
+        "en": "Loot on board and a unique SMG on the seabed.",
+        "es": "Botín a bordo y un arma única en el fondo del mar."
+      },
+      "x": 594,
+      "y": 2411,
+      "aprox": false
+    }
+  ],
+  "candy-fish-isca-candy-cane-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Isca candy cane (Anti Sugar Residence)",
+        "en": "Candy Cane Lure (Anti Sugar Residence)",
+        "es": "Señuelo candy cane (Anti Sugar Residence)"
+      },
+      "resumo": {
+        "pt": "Na bancada da garagem branca. É a isca do Candy Fish.",
+        "en": "On the workbench in the white garage. It's the Candy Fish bait.",
+        "es": "En la mesa del garaje blanco. Es el señuelo del Candy Fish."
+      },
+      "x": 1373,
+      "y": 1284,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Lake Leonida",
+      "titulo": {
+        "pt": "Ponto de pesca do Candy Fish",
+        "en": "Candy Fish fishing spot",
+        "es": "Punto de pesca del Candy Fish"
+      },
+      "resumo": {
+        "pt": "Lugar aproximado: água funda, perto do centro do lago. Leve a isca candy cane.",
+        "en": "Approximate spot: deep water near the middle of the lake. Bring the Candy Cane Lure.",
+        "es": "Lugar aproximado: agua profunda, cerca del centro del lago. Lleva el señuelo candy cane."
+      },
+      "x": 1608,
+      "y": 1102,
+      "aprox": true
+    }
+  ],
+  "trem-descarrilado-redneck-w-22-gta-6": [
+    {
+      "categoria": "arma",
+      "bairro": "Moreau",
+      "titulo": {
+        "pt": "Trem descarrilado (Redneck W-22)",
+        "en": "Derailed train (Redneck W-22)",
+        "es": "Tren descarrilado (Redneck W-22)"
+      },
+      "resumo": {
+        "pt": "Rifle único no vagão amarelo e carta no vermelho.",
+        "en": "Unique rifle in the yellow boxcar, card in the red one.",
+        "es": "Rifle único en el vagón amarillo y carta en el rojo."
+      },
+      "x": 1261,
+      "y": 602,
+      "aprox": false
+    }
+  ],
+  "serraria-stone-hills-cofre-gta-6": [
+    {
+      "categoria": "dinheiro",
+      "bairro": "Lummox County",
+      "titulo": {
+        "pt": "Serraria de Stone Hills",
+        "en": "Stone Hills Sawmill",
+        "es": "Aserradero de Stone Hills"
+      },
+      "resumo": {
+        "pt": "Notas marcadas e cofre sem senha no escritório.",
+        "en": "Marked bills and a no-code safe in the office.",
+        "es": "Billetes marcados y caja sin clave en la oficina."
+      },
+      "x": 1236,
+      "y": 710,
+      "aprox": false
+    }
+  ],
+  "porto-de-vice-city-conteineres-black-widow-emerus-gta-6": [
+    {
+      "categoria": "arma",
+      "bairro": "Port Vice City",
+      "titulo": {
+        "pt": "Mercenary LMG 6 (contêiner)",
+        "en": "Mercenary LMG 6 (container)",
+        "es": "Mercenary LMG 6 (contenedor)"
+      },
+      "resumo": {
+        "pt": "No alto da pilha, no canto noroeste do pátio leste.",
+        "en": "Up on the stack, northwest corner of the east yard.",
+        "es": "En lo alto de la pila, esquina noroeste del patio este."
+      },
+      "x": 2125,
+      "y": 2008,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Port Vice City",
+      "titulo": {
+        "pt": "Cargo H&L .38 (contêiner)",
+        "en": "Cargo H&L .38 (container)",
+        "es": "Cargo H&L .38 (contenedor)"
+      },
+      "resumo": {
+        "pt": "Revólver único e cocaína, nas pilhas ao sul.",
+        "en": "Unique revolver and cocaine, in the southern stacks.",
+        "es": "Revólver único y cocaína, en las pilas del sur."
+      },
+      "x": 2126,
+      "y": 2040,
       "aprox": false
     }
   ]

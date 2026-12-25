@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T04:22:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Checked again on the morning of December 25: still no Christmas event announced for GTA 6. Added a link to the Candy Fish guide." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Checked on December 25: still no Christmas event announced for GTA 6. Added what to do at the Christmas House (the dog and the Rudolph Tao boat) and two more holiday secrets: the candy cane lure and the Dubsta paint." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Checked on December 24: Rockstar still has not announced a Christmas event for GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Published as confirmed: we checked the official Rockstar Newswire on Dec 22. The holiday event is for GTA Online and no Christmas event has been announced for GTA 6. The Christmas House is listed by PowerPyx and Push Square." }
@@ -58,7 +59,7 @@ At the house itself:
 
 Elsewhere:
 
-- **Candy cane lure.** It's in the garage of the **Anti Sugar Residence**, the house with protest signs southwest of **Ambrosia**. There's a collectible card in the same garage. Mon Facts used this lure to hook the Candy Fish. See [how to fish](../gta-6-fishing-hunting/).
+- **Candy cane lure.** It's in the garage of the **Anti Sugar Residence**, the house with protest signs southwest of **Ambrosia**. There's a collectible card in the same garage. Mon Facts used this lure to hook the Candy Fish. See [where to catch the Candy Fish](../gta-6-candy-fish-candy-cane-lure-location/).
 - **Christmas paint for the Dubsta.** **Ultimate Edition** only: take a registered Dubsta to One-Eyed Willie's, open **Willie's Creations** and buy the mystery paint. Registering one costs about **$20,000**, so save first. DogManX, Robbin Rams and Jay Dunna all show the result.
 
 None of this is part of an event. O1G says the house has looked like this since launch.

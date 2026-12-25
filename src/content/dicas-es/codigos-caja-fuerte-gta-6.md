@@ -39,9 +39,11 @@ fontes:
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0&t=316s", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "5:16", data: "2026-11-29T19:40:32-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Búnker 3612: agregamos en qué lado de la isla está y el enlace a la misión del Dr. Merle. GTA BOOM muestra la misma clave en el teclado." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Se agregaron el 1046 de Payline Loans 247 (leído en la pantalla en tres videos) y el 8554013 del garaje No Flusher (leído en la pantalla). Avery Pawn: código aleatorio." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregaron ocho códigos, revisados en los videos: 62412 (lavandería de Belville), 1426 (puerta de Palmis Liquor), 2532 (ICEGEM, solo en el trabajo del collar), 6156 (garaje de Nancy), 3612 (búnker de Frampton Island), 4207 (misión Mall Rats), 0521 (barco de Leonida Bay) y 2404 (misión First Impressions)." }
@@ -124,7 +126,7 @@ También puedes filtrar todo esto, junto con los trucos, en [claves y códigos](
 
 - **Mall Rats: 4207.** En esta misión del capítulo 3, espera a que Billy le saque el código al dueño de la joyería en vez de volar la caja. Lo dice en voz alta y el juego lo anota. Paga $12,000, según PowerPyx. Si después vuelves a robar la tienda por tu cuenta, el código es aleatorio.
 - **First Impressions: 2404.** No es una caja fuerte: es el panel en la pared del depósito de Waxman Island donde empieza la misión. Abre el garaje con el auto que se usa para recoger a Raul.
-- **Búnker de Frampton Island: 3612.** Busca en la isla una puerta de metal cubierta de plantas, con el teclado al lado. Lleva a una instalación llamada Water Analysis and Testing, que los videos conectan con el misterio de los No Flushers. Está oscuro, así que lleva una linterna. El ambiente adentro es pesado.
+- **Búnker de Frampton Island: 3612.** Busca en la isla una puerta de metal cubierta de plantas, con el teclado al lado. Lleva a una instalación llamada Water Analysis and Testing, que los videos conectan con el misterio de los No Flushers. Está oscuro, así que lleva una linterna. El ambiente adentro es pesado. Está en el lado noroeste de la isla más grande. Lo que cambia adentro después de la misión del Dr. Merle está en [The Final Flush](../mision-dr-merle-the-final-flush-gta-6/).
 
 ## Cómo encontrar un código que no está en la lista
 

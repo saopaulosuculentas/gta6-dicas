@@ -11,9 +11,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-magazine-tattoos/", titulo: "GTA 6 All Magazine Tattoos Locations", data: "2026-11-30T01:32:28-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-tattoo-magazine-locations/", titulo: "All GTA 6 Tattoo Magazine Locations for Jason and Lucia", data: "2026-12-02T05:00:50-03:00" }
   - { tipo: youtube, canal: "Lankins21", url: "https://www.youtube.com/watch?v=63YZQris9n4", titulo: "GTA VI: All 17 Secret Tattoo Magazine Locations (Full Unlock Guide)", minuto: "0:01", data: "2026-11-27T21:52:49-03:00" }
+  - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
+  - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-16T08:47:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el tatuaje del Candy Fish, con el precio visto en pantalla en dos videos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Las 17 revistas de tatuajes ya tienen ubicación: coinciden Beebom, PowerPyx y el video de Lankins21. Corregimos dos nombres según la pantalla del juego. Los 28 peinados, barbas y maquillajes tienen guía propia." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Publicado como confirmado: Arekkz Gaming muestra el sistema de revistas y el lugar de cada tatuaje, y PowerPyx lista las mismas 17 revistas de tatuajes con los mismos nombres y condados." }
 perguntas:
@@ -72,3 +75,5 @@ La calavera de la revista es un diseño distinto del tatuaje que ganas al vencer
 ## Para qué sirven
 
 Además de los estilos nuevos, las revistas cuentan para completar el juego. PowerPyx dice que [el 100%](../checklist-100-por-ciento-gta-6/) pide **70 de los 79** estilos descubribles de cuatro categorías, así que puedes saltarte algunas. Más easter eggs en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
+
+**No todos los tatuajes escondidos salen de revistas.** El del [Candy Fish](../candy-fish-senuelo-candy-cane-gta-6/) aparece en la pestaña **Award** de cualquier estudio después de pescar el pez rosa y mandarle la foto a Cal. En los videos de JasonWithoutLucia y FP Good Game costó **$855**.

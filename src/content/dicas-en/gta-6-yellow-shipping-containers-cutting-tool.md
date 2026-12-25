@@ -15,9 +15,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "13:09", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Added the two Stone Hills Sawmill containers and a link to the port guide." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Dexerto counts 186 containers on the map and lists five more finds: the Cargo H&L .38 revolver, Monster Futo, Annis Pixel Elegy, Lagoon Schafter and Oubliette Coquette." }
   - { data: "2026-12-17T05:37:00-03:00", nota: "Karpo Gaming shows the same high container just outside Millport, golf clubs included, and also calls the rifle the Copperhead W14. Added the truck step." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Added cargo ships and freight trains with containers, plus three more rare cars (Black Widow, Burning Cipher and Penumbra), per Unknown Player." }
@@ -96,3 +99,5 @@ The game warns you when you're carrying a lot of cash, so deposit it at an ATM. 
 
 - [All equipment unlocks](../gta-6-all-equipment-unlocks/)
 - [Unique weapon locations](../gta-6-unique-weapons-locations/)
+
+**Heading to the port?** See [which Port Vice City containers are worth opening](../gta-6-port-vice-city-containers-black-widow-emerus/), including the Black Widow Emerus supercar and two unique guns. The [Stone Hills Sawmill](../gta-6-stone-hills-sawmill-loot/) has two in its yard as well: one with $1,200 in cannabis oil, one with nothing but beer.

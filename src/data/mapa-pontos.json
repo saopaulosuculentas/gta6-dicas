@@ -2964,6 +2964,36 @@
    "status": "confirmado"
   },
   {
+   "id": "aviao-caido-com-o-bloco-de-notas",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Avião caído com o bloco de notas",
+    "en": "Crashed plane with the notepad",
+    "es": "Avión estrellado con la libreta"
+   },
+   "resumo": {
+    "pt": "A pista do iate Undaunted e alguns pacotes de cocaína.",
+    "en": "The clue to the Undaunted yacht and some cocaine.",
+    "es": "La pista del yate Undaunted y algo de cocaína."
+   },
+   "bairro": "Pelican Valley",
+   "condado": "Mariana County",
+   "x": 1215,
+   "y": 2693,
+   "aprox": false,
+   "dica": {
+    "pt": "iate-undaunted-aviao-caido-pelican-valley-gta-6",
+    "en": "gta-6-undaunted-yacht-crashed-plane-note",
+    "es": "yate-undaunted-avion-estrellado-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Iate Undaunted no GTA 6: a pista do avião caído, o saque e a Double Cross Vatra",
+    "en": "GTA 6 Undaunted Yacht: Crashed Plane Note, Loot and the Double Cross Vatra",
+    "es": "Yate Undaunted en GTA 6: la pista del avión estrellado, el botín y la Double Cross Vatra"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "burg-facility-1-cofre-80085",
    "categoria": "segredo",
    "titulo": {
@@ -3050,6 +3080,36 @@
     "pt": "Bases submarinas BURG no GTA 6: senha do cofre (80085) e onde ficam",
     "en": "GTA 6 BURG Underwater Facilities: Safe Code and All 5 Locations",
     "es": "Bases submarinas BURG en GTA 6: código de la caja fuerte (80085) y las 5 ubicaciones"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "bunker-3612-dos-no-flushers",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Bunker 3612 dos No Flushers",
+    "en": "No Flushers bunker (3612)",
+    "es": "Búnker 3612 de los No Flushers"
+   },
+   "resumo": {
+    "pt": "Porta cinza no lado noroeste da ilha. Leve lanterna.",
+    "en": "Gray door on the northwest side of the island. Bring a light.",
+    "es": "Puerta gris en el lado noroeste de la isla. Lleva linterna."
+   },
+   "bairro": "Frampton Islands",
+   "condado": "Lummox County",
+   "x": 1633,
+   "y": 404,
+   "aprox": false,
+   "dica": {
+    "pt": "missao-dr-merle-the-final-flush-gta-6",
+    "en": "gta-6-the-final-flush-dr-merle-walkthrough",
+    "es": "mision-dr-merle-the-final-flush-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "The Final Flush no GTA 6: missão do Dr. Merle, painel do esgoto e o bunker 3612",
+    "en": "GTA 6 The Final Flush: Dr. Merle Walkthrough, Control Panel and Bunker Code 3612",
+    "es": "The Final Flush en GTA 6: misión del Dr. Merle, panel y búnker 3612"
    },
    "status": "confirmado"
   },
@@ -3620,6 +3680,36 @@
     "pt": "Senha da garagem do Red Apple Orchard no GTA 6: 360782 (Applesauce Bobcat)",
     "en": "GTA 6 Red Apple Orchard Garage Code: 360782 (Applesauce Bobcat)",
     "es": "Código del garaje del Red Apple Orchard en GTA 6: 360782 (Applesauce Bobcat)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "isca-candy-cane-anti-sugar-residence",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Isca candy cane (Anti Sugar Residence)",
+    "en": "Candy Cane Lure (Anti Sugar Residence)",
+    "es": "Señuelo candy cane (Anti Sugar Residence)"
+   },
+   "resumo": {
+    "pt": "Na bancada da garagem branca. É a isca do Candy Fish.",
+    "en": "On the workbench in the white garage. It's the Candy Fish bait.",
+    "es": "En la mesa del garaje blanco. Es el señuelo del Candy Fish."
+   },
+   "bairro": "Ambrosia",
+   "condado": "Kelly County",
+   "x": 1373,
+   "y": 1284,
+   "aprox": false,
+   "dica": {
+    "pt": "candy-fish-isca-candy-cane-gta-6",
+    "en": "gta-6-candy-fish-candy-cane-lure-location",
+    "es": "candy-fish-senuelo-candy-cane-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Candy Fish no GTA 6: onde pegar a isca candy cane, onde pescar e a tatuagem secreta",
+    "en": "GTA 6 Candy Fish: Candy Cane Lure Location, Fishing Spot and Secret Tattoo",
+    "es": "Candy Fish en GTA 6: dónde está el señuelo candy cane, dónde pescar y el tatuaje secreto"
    },
    "status": "confirmado"
   },
@@ -5197,9 +5287,9 @@
    },
    "bairro": "Port Vice City",
    "condado": "Vice-Dale County",
-   "x": 2162,
-   "y": 2038,
-   "aprox": true,
+   "x": 2182,
+   "y": 2047,
+   "aprox": false,
    "dica": {
     "pt": "conteineres-amarelos-ferramenta-de-corte-gta-6",
     "en": "gta-6-yellow-shipping-containers-cutting-tool",
@@ -5663,6 +5753,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cargo-h-l-38-conteiner",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Cargo H&L .38 (contêiner)",
+    "en": "Cargo H&L .38 (container)",
+    "es": "Cargo H&L .38 (contenedor)"
+   },
+   "resumo": {
+    "pt": "Revólver único e cocaína, nas pilhas ao sul.",
+    "en": "Unique revolver and cocaine, in the southern stacks.",
+    "es": "Revólver único y cocaína, en las pilas del sur."
+   },
+   "bairro": "Port Vice City",
+   "condado": "Vice-Dale County",
+   "x": 2126,
+   "y": 2040,
+   "aprox": false,
+   "dica": {
+    "pt": "porto-de-vice-city-conteineres-black-widow-emerus-gta-6",
+    "en": "gta-6-port-vice-city-containers-black-widow-emerus",
+    "es": "puerto-de-vice-city-contenedores-black-widow-emerus-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Porto de Vice City no GTA 6: contêineres com Black Widow Emerus e duas armas únicas",
+    "en": "GTA 6 Port Vice City Containers: Black Widow Emerus and Two Unique Guns",
+    "es": "Puerto de Vice City en GTA 6: contenedores con el Black Widow Emerus y dos armas únicas"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "deposito-acima-de-tequesta",
    "categoria": "arma",
    "titulo": {
@@ -5839,6 +5959,36 @@
     "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
     "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
     "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "iate-undaunted-e-double-cross-vatra",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Iate Undaunted e Double Cross Vatra",
+    "en": "Undaunted yacht and Double Cross Vatra",
+    "es": "Yate Undaunted y Double Cross Vatra"
+   },
+   "resumo": {
+    "pt": "Saque a bordo e uma arma única no fundo do mar.",
+    "en": "Loot on board and a unique SMG on the seabed.",
+    "es": "Botín a bordo y un arma única en el fondo del mar."
+   },
+   "bairro": "Bobcat Key",
+   "condado": "Mariana County",
+   "x": 594,
+   "y": 2411,
+   "aprox": false,
+   "dica": {
+    "pt": "iate-undaunted-aviao-caido-pelican-valley-gta-6",
+    "en": "gta-6-undaunted-yacht-crashed-plane-note",
+    "es": "yate-undaunted-avion-estrellado-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Iate Undaunted no GTA 6: a pista do avião caído, o saque e a Double Cross Vatra",
+    "en": "GTA 6 Undaunted Yacht: Crashed Plane Note, Loot and the Double Cross Vatra",
+    "es": "Yate Undaunted en GTA 6: la pista del avión estrellado, el botín y la Double Cross Vatra"
    },
    "status": "confirmado"
   },
@@ -6049,6 +6199,36 @@
     "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
     "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
     "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "mercenary-lmg-6-conteiner",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Mercenary LMG 6 (contêiner)",
+    "en": "Mercenary LMG 6 (container)",
+    "es": "Mercenary LMG 6 (contenedor)"
+   },
+   "resumo": {
+    "pt": "No alto da pilha, no canto noroeste do pátio leste.",
+    "en": "Up on the stack, northwest corner of the east yard.",
+    "es": "En lo alto de la pila, esquina noroeste del patio este."
+   },
+   "bairro": "Port Vice City",
+   "condado": "Vice-Dale County",
+   "x": 2125,
+   "y": 2008,
+   "aprox": false,
+   "dica": {
+    "pt": "porto-de-vice-city-conteineres-black-widow-emerus-gta-6",
+    "en": "gta-6-port-vice-city-containers-black-widow-emerus",
+    "es": "puerto-de-vice-city-contenedores-black-widow-emerus-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Porto de Vice City no GTA 6: contêineres com Black Widow Emerus e duas armas únicas",
+    "en": "GTA 6 Port Vice City Containers: Black Widow Emerus and Two Unique Guns",
+    "es": "Puerto de Vice City en GTA 6: contenedores con el Black Widow Emerus y dos armas únicas"
    },
    "status": "confirmado"
   },
@@ -6289,6 +6469,36 @@
     "pt": "Itens secretos do começo do GTA 6: armas, dinheiro e carro de graça",
     "en": "GTA 6 Secret Early Items: Free Guns, Cash and a Car Near the Start",
     "es": "Objetos secretos al inicio de GTA 6: armas, dinero y auto gratis"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "trem-descarrilado-redneck-w-22",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Trem descarrilado (Redneck W-22)",
+    "en": "Derailed train (Redneck W-22)",
+    "es": "Tren descarrilado (Redneck W-22)"
+   },
+   "resumo": {
+    "pt": "Rifle único no vagão amarelo e carta no vermelho.",
+    "en": "Unique rifle in the yellow boxcar, card in the red one.",
+    "es": "Rifle único en el vagón amarillo y carta en el rojo."
+   },
+   "bairro": "Moreau",
+   "condado": "Lummox County",
+   "x": 1261,
+   "y": 602,
+   "aprox": false,
+   "dica": {
+    "pt": "trem-descarrilado-redneck-w-22-gta-6",
+    "en": "gta-6-train-wreck-redneck-w-22-location",
+    "es": "tren-descarrilado-redneck-w-22-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Trem descarrilado no GTA 6: onde fica e como pegar a Redneck W-22, a carta e o saque",
+    "en": "GTA 6 Derailed Train: Location, Redneck W-22 Rifle, Card and Hidden Loot",
+    "es": "Tren descarrilado en GTA 6: ubicación, rifle Redneck W-22, carta y botín"
    },
    "status": "confirmado"
   },
@@ -6559,6 +6769,36 @@
     "pt": "Salão Pearl House no GTA 6: como roubar a sala dos fundos em Port Gellhorn",
     "en": "GTA 6 Pearl House Salon: How to Rob the Backroom Weed Front",
     "es": "Salón Pearl House en GTA 6: cómo robar el cuarto secreto de Port Gellhorn"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "serraria-de-stone-hills",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "Serraria de Stone Hills",
+    "en": "Stone Hills Sawmill",
+    "es": "Aserradero de Stone Hills"
+   },
+   "resumo": {
+    "pt": "Notas marcadas e cofre sem senha no escritório.",
+    "en": "Marked bills and a no-code safe in the office.",
+    "es": "Billetes marcados y caja sin clave en la oficina."
+   },
+   "bairro": "Lummox County",
+   "condado": "Lummox County",
+   "x": 1236,
+   "y": 710,
+   "aprox": false,
+   "dica": {
+    "pt": "serraria-stone-hills-cofre-gta-6",
+    "en": "gta-6-stone-hills-sawmill-loot",
+    "es": "aserradero-stone-hills-caja-fuerte-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Serraria de Stone Hills no GTA 6: cofre sem senha e perto de US$ 9 mil em saque",
+    "en": "GTA 6 Stone Hills Sawmill: No-Code Safe and Around $9,000 in Loot",
+    "es": "Aserradero de Stone Hills en GTA 6: caja fuerte sin clave y casi $9,000 en botín"
    },
    "status": "confirmado"
   },
@@ -7639,6 +7879,36 @@
     "pt": "Paraquedas no GTA 6: onde comprar, onde achar de graça e como usar",
     "en": "GTA 6 Parachute Location: Where to Buy One, Free Spots and How to Use It",
     "es": "Paracaídas en GTA 6: dónde comprarlo, dónde hay gratis y cómo usarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "ponto-de-pesca-do-candy-fish",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Ponto de pesca do Candy Fish",
+    "en": "Candy Fish fishing spot",
+    "es": "Punto de pesca del Candy Fish"
+   },
+   "resumo": {
+    "pt": "Lugar aproximado: água funda, perto do centro do lago. Leve a isca candy cane.",
+    "en": "Approximate spot: deep water near the middle of the lake. Bring the Candy Cane Lure.",
+    "es": "Lugar aproximado: agua profunda, cerca del centro del lago. Lleva el señuelo candy cane."
+   },
+   "bairro": "Lake Leonida",
+   "condado": "Leonard County",
+   "x": 1608,
+   "y": 1102,
+   "aprox": true,
+   "dica": {
+    "pt": "candy-fish-isca-candy-cane-gta-6",
+    "en": "gta-6-candy-fish-candy-cane-lure-location",
+    "es": "candy-fish-senuelo-candy-cane-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Candy Fish no GTA 6: onde pegar a isca candy cane, onde pescar e a tatuagem secreta",
+    "en": "GTA 6 Candy Fish: Candy Cane Lure Location, Fishing Spot and Secret Tattoo",
+    "es": "Candy Fish en GTA 6: dónde está el señuelo candy cane, dónde pescar y el tatuaje secreto"
    },
    "status": "confirmado"
   },
@@ -9792,6 +10062,36 @@
     "pt": "Missão do Skunk Ape (Mr. Mangrove) no GTA 6: como começar e ganhar o rifle sniper camuflado",
     "en": "GTA 6 Bigfoot (Skunk Ape) Mission: How to Start It and Get the Camo Sniper Rifle",
     "es": "Misión del Skunk Ape en GTA 6: cómo empezarla, los 3 finales y el rifle camuflado"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "frank-s-waffles-dr-merle",
+   "categoria": "missao",
+   "titulo": {
+    "pt": "Frank's Waffles (Dr. Merle)",
+    "en": "Frank's Waffles (Dr. Merle)",
+    "es": "Frank's Waffles (Dr. Merle)"
+   },
+   "resumo": {
+    "pt": "Encontro da missão The Final Flush. Código 00-00-02.",
+    "en": "Where The Final Flush starts. Code 00-00-02.",
+    "es": "Aquí empieza The Final Flush. Código 00-00-02."
+   },
+   "bairro": "Tequesta",
+   "condado": "Vice-Dale County",
+   "x": 1743,
+   "y": 2198,
+   "aprox": false,
+   "dica": {
+    "pt": "missao-dr-merle-the-final-flush-gta-6",
+    "en": "gta-6-the-final-flush-dr-merle-walkthrough",
+    "es": "mision-dr-merle-the-final-flush-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "The Final Flush no GTA 6: missão do Dr. Merle, painel do esgoto e o bunker 3612",
+    "en": "GTA 6 The Final Flush: Dr. Merle Walkthrough, Control Panel and Bunker Code 3612",
+    "es": "The Final Flush en GTA 6: misión del Dr. Merle, panel y búnker 3612"
    },
    "status": "confirmado"
   },

@@ -31,9 +31,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el enlace a la guía de la misión del Dr. Merle." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la lista de eventos aleatorios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Nuevo encuentro en la calle: Caleb, el borracho del tractor, que regala la gorra Stanley Engines (Dexerto y Sally Plays; botones del estiércol según GamesRadar+)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
@@ -76,7 +78,7 @@ PowerPyx y Jojo Gaming Guides llegaron a la **misma lista de 8**. No todo favor 
 - **Kyle:** es el del Hulk rojo, y empieza con el panfleto de piloto en el motel.
 - **Alvan:** es el caso de los turistas desaparecidos.
 - **Yago:** únete a una carrera callejera; después te pide que seas su mentor. La carrera contra él tiene límite de tiempo.
-- **Dr. Merle:** escanea el código QR del baño público de Corsair Key.
+- **Dr. Merle:** escanea el código QR del baño público de Corsair Key. Paso a paso: [The Final Flush](../mision-dr-merle-the-final-flush-gta-6/).
 - **Freddie:** métete en [su búnker](../bunker-de-freddie-huracanes-gta-6/).
 - **Papa Audacity:** haz sus acrobacias; cada una desbloquea la siguiente. Jojo dice que pocos jugadores saben que esta línea cuenta.
 

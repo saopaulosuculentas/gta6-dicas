@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "LaazrGaming", url: "https://www.youtube.com/watch?v=3iR9aEQVHxY", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Withdraw, Deposit Money, Black Card!", minuto: "0:52", data: "2026-11-26T16:59:40-03:00" }
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-deposit-money-use-buckme-app-tips/", titulo: "GTA 6: How to Deposit Money/Use BuckMe App + Tips", data: "2026-11-22T11:08:14-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi", titulo: "Cannot put any more money in my BuckMe account in Grand Theft Auto VI", data: "2026-11-19T12:00:00-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Leímos el artículo oficial del soporte de Rockstar: confirma que el límite sube con la historia y que los pagos detenidos entran cuando la cuenta sube de nivel." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Ejemplo de pago pendiente: el Burned Man." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Publicada como confirmada: kevinsmak y All Things How traen la misma respuesta del soporte de Rockstar (la página no nos abrió), y Vitorini muestra un pago pendiente y cómo se libera. LaazrGaming y Mr Lawrence dan los mismos cuatro límites; All Things How confirma los tres mayores." }
 perguntas:
@@ -37,7 +39,7 @@ La cuenta corriente de BuckMe tiene un tope. Si llega un pago más grande que el
 
 En el video de **Vitorini** se ve tal cual: tenía $49,063 en una cuenta con tope de $100,000 y Tyrone le mandó **$96,000**. No cabía, y la pantalla mostró "$96,000 Pending".
 
-El soporte de **Rockstar** tiene un artículo sobre esto. La página no nos abrió, pero kevinsmak lo lee en su video y All Things How cita la misma respuesta: los límites aumentan con la historia, y los pagos detenidos se procesan cuando tu cuenta sube de nivel.
+El **soporte de Rockstar** lo confirma en un artículo del 19 de noviembre: los límites de las cuentas de BuckMe aumentan a medida que avanza la historia. Y los pagos que quedaron detenidos porque la cuenta corriente estaba llena se procesan cuando sube de nivel.
 
 ## Cómo cobrar el pago ahora
 
@@ -67,7 +69,7 @@ LaazrGaming y Mr Lawrence dan los mismos cuatro números, y All Things How confi
 
 ## ¿Los ahorros suben el límite?
 
-Todo indica que no. La respuesta de Rockstar, leída por kevinsmak, solo habla de la **historia**. Es fácil confundirse, porque las dos cosas pasan casi juntas. Vitorini llegó a su meta de ahorro y enseguida recibió la cuenta Silver.
+Todo indica que no. La respuesta de Rockstar solo habla de la **historia**. Es fácil confundirse, porque las dos cosas pasan casi juntas. Vitorini llegó a su meta de ahorro y enseguida recibió la cuenta Silver.
 
 Family Savings tiene sus propias metas, y cumplir una paga intereses: Vitorini recibió **$2,000** por la primera y más adelante vio un aviso de **$20,000**. También cuenta para el final, como explicamos en [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
 

@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "13:09", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram os dois contêineres da serraria de Stone Hills e o link para o guia do porto." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "O Dexerto conta 186 contêineres no mapa e lista mais cinco achados: revólver Cargo H&L .38, Monster Futo, Annis Pixel Elegy, Lagoon Schafter e Oubliette Coquette." }
   - { data: "2026-12-17T05:37:00-03:00", nota: "O Karpo Gaming mostra o mesmo contêiner alto perto de Millport, com os tacos de golfe, e também chama o rifle de Copperhead W14: entrou o passo do caminhão." }
   - { data: "2026-12-03T11:17:00-03:00", nota: "Acrescentados os navios de carga e os trens de carga com contêineres e mais três carros raros (Black Widow, Burning Cipher e Penumbra), segundo o Unknown Player." }
@@ -95,3 +98,5 @@ Jogue o saque de valor no carro ou guarde o dinheiro no caixa eletrônico: o jog
 
 - [Equipamentos do GTA 6](../equipamentos-gta-6/)
 - [Armas únicas e onde achar](../armas-unicas-onde-achar-gta-6/)
+
+**Vai ao porto?** Veja [quais contêineres de Port Vice City valem a pena](../porto-de-vice-city-conteineres-black-widow-emerus-gta-6/), com o supercarro Black Widow Emerus e duas armas únicas. A [serraria de Stone Hills](../serraria-stone-hills-cofre-gta-6/) também tem dois no pátio: um com óleo de cannabis de US$ 1.200 e outro só com cerveja.

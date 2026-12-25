@@ -62,7 +62,7 @@ LUGARES = {
     # Lummox County
     'Lummox County': (1300, 670), 'Mount Kalaga': (1297, 770), 'Grayson': (968, 737), 'Moreau': (1348, 538),
     'Bonanza': (1252, 447), 'MacAlister Gold Mine': (1220, 551), 'Lake Tallaloko': (1640, 680),
-    'Hyde Island': (1520, 350),
+    'Hyde Island': (1520, 350), 'Frampton Islands': (1680, 463),
 }
 
 # Ilhas e faixas compridas (Key Lento e a praia de Vice Beach): os pinos vão espalhados ao longo da terra,
@@ -91,7 +91,7 @@ CONDADO = {
     'Leonard County': ['Belville', 'Waning Sands', 'North Leonard County', 'Little Hardin Island',
                        'Lake Leonida', 'Vinewood Beach'],
     'Lummox County': ['Lummox County', 'Mount Kalaga', 'Grayson', 'Moreau', 'Bonanza', 'MacAlister Gold Mine',
-                      'Lake Tallaloko', 'Hyde Island'],
+                      'Lake Tallaloko', 'Hyde Island', 'Frampton Islands'],
 }
 CONDADO_DE = {b: c for c, bs in CONDADO.items() for b in bs}
 

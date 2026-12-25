@@ -48,9 +48,10 @@
   ]
  },
  "segredo": {
-  "marca": "65973659",
+  "marca": "718a10e4",
   "mb": 1.4,
   "pontos": [
+   "bunker-3612-dos-no-flushers",
    "cabana-do-lago-tallaloko-7304",
    "torre-queimada-de-moreau",
    "torre-kalaga",
@@ -58,6 +59,7 @@
    "deposito-da-torre-de-vigia-69185",
    "torre-switchback",
    "cofre-do-biker-hideout-1982",
+   "isca-candy-cane-anti-sugar-residence",
    "burg-facility-3-base-submarina",
    "garagem-do-red-apple-orchard-360782",
    "cofre-do-brooks-boatworks-6823",
@@ -80,11 +82,12 @@
    "cofre-do-sunrise-rv-park-6769",
    "cofre-do-trailer-do-cottonmouth-lake-44017",
    "burg-facility-1-cofre-80085",
+   "aviao-caido-com-o-bloco-de-notas",
    "mill-station-radar-base"
   ]
  },
  "veiculo": {
-  "marca": "cfda3e0f",
+  "marca": "aebdd868",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -148,10 +151,11 @@
   ]
  },
  "arma": {
-  "marca": "8664fd52",
+  "marca": "24c0707a",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
+   "trem-descarrilado-redneck-w-22",
    "stoner-k17-motel",
    "revolver-ride-free-h-l-38-biker-hideout",
    "selkie-hole-explorer-s-knife",
@@ -162,9 +166,12 @@
    "marabunta-grand-hobo",
    "pistola-da-lucia-payday-loans",
    "guardian-es-18-estaleiro",
+   "mercenary-lmg-6-conteiner",
+   "cargo-h-l-38-conteiner",
    "deposito-acima-de-tequesta",
    "fuzil-do-esconderijo-watson-bay",
    "pistola-do-planador-turnt-nipper-38",
+   "iate-undaunted-e-double-cross-vatra",
    "kz59-dourado-palmer-fishing",
    "revolver-kingfishers-akulus-sunrise-rv-park",
    "torre-badger-r-d-sniper-cartas-e-paraquedas",
@@ -238,7 +245,7 @@
   ]
  },
  "atividade": {
-  "marca": "49214db0",
+  "marca": "0ce8a81e",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -272,6 +279,7 @@
    "animal-lendario-javali",
    "animal-lendario-coiote",
    "sinuca-the-thirsty-wolf",
+   "ponto-de-pesca-do-candy-fish",
    "salto-acrobatico-lake-leonida-lock",
    "meditacao-seaside",
    "salto-acrobatico-thundergolf-lake-bonner",

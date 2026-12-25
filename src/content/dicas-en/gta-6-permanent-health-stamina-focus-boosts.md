@@ -19,9 +19,13 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
+  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "The Final Flush: the sewage plant is on Gloriana Key (NoobFeed and Beebom), and we linked the mission guide." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "The mushroom container is orange with white doors, as seen on video. The text said yellow. Added a link to the Backrooms guide." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Now confirmed: Shacknews and Dexerto list the same five boosts, including the strawberry and the sewer, and Shacknews also has the iguana bet. Those used to rest on one channel each. The table now includes Project Rumba and the shooting ranges." }
   - { data: "2026-12-19T06:38:00-03:00", nota: "Still unverified as a whole: the mushroom, Project Rumba and Mill Station boosts have two sources, but the strawberry, sewer and iguana bet boosts each come from a single channel." }
@@ -102,10 +106,12 @@ This is the **The Final Flush** mission, which also counts for the **Strangers &
 1. Go to the **public restroom on Corsair Key**, the small island with a single building, close to where the game starts. Arekkz used the **men's** restroom with Jason.
 2. **Scan the QR code** on the flyer with your phone.
 3. Answer **"truth"** to the message and go to **Frank's Waffles**.
-4. Drive the man's **van**, following the **spoken directions**, to the **sewage treatment plant** south of Vice-Dale. Park under the bridge and go on foot.
+4. Drive the man's **van**, following the **spoken directions**, to the **sewage treatment plant** on Gloriana Key, east of Tequesta. Park under the bridge and go on foot.
 5. Skip the main entrance: go around to the right to the **lit side entrance**.
 6. Climb the stairs. On the panel, set **all three buttons to green** and press the big button. A passage opens under the pump.
 7. **Flush him** and climb into the pod. You wake up at home with **max stamina**.
+
+The full walkthrough, with the van route and the 3612 bunker that comes after, is in [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/).
 
 ## Project Rumba: focus
 

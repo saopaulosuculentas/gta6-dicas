@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-tattoo-magazine-locations/", titulo: "All GTA 6 Tattoo Magazine Locations for Jason and Lucia", data: "2026-12-02T05:00:50-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/", titulo: "GTA 6 All Magazine Tattoos Locations", data: "2026-11-30T01:32:28-03:00" }
   - { tipo: youtube, canal: "Lankins21", url: "https://www.youtube.com/watch?v=63YZQris9n4", titulo: "GTA VI: All 17 Secret Tattoo Magazine Locations (Full Unlock Guide)", minuto: "0:01", data: "2026-11-27T21:52:49-03:00" }
+  - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
+  - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-15T05:38:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou a tatuagem do Candy Fish, com o preço visto na tela em dois vídeos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "As 17 revistas de tatuagem agora têm local: Beebom, PowerPyx e o vídeo do Lankins21 batem. Os 28 cortes, barbas e maquiagens ganharam guia próprio." }
   - { data: "2026-12-15T05:38:00-03:00", nota: "Publicada como confirmada: o SNIR (45 revistas de estilo) e o Ikoma Games (17 tatuagens de revista) mostram o mesmo sistema e quatro locais iguais: a escultura do monstro em Vice Beach, o Dino Golf abandonado, o acampamento de trailers e a casa do Satanás em Port Gellhorn." }
 perguntas:
@@ -76,3 +79,5 @@ A caveira da revista é diferente da tatuagem que você ganha vencendo o Sataná
 Além de mudar o visual, as revistas contam para a conclusão do jogo. O SNIR fez as 45 para os **100%**, e o Ikoma Games lembra que as tatuagens entram no troféu **Longa Estrada**. Veja o que mais falta em [checklist dos 100%](../checklist-100-por-cento-gta-6/) e em [troféus e conquistas](../trofeus-conquistas-gta-6/).
 
 Os outros colecionáveis de leitura (livros e quadrinhos) estão em [revistas, livros e quadrinhos](../revistas-livros-quadrinhos-gta-6/). Salões e estúdios estão em [onde comprar máscara, roupa e tatuagem](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).
+
+**Nem toda tatuagem escondida vem de revista.** A do [Candy Fish](../candy-fish-isca-candy-cane-gta-6/) aparece na aba **Award** de qualquer estúdio depois que você pesca o peixe rosa e manda a foto para o Cal. Nos vídeos do JasonWithoutLucia e do FP Good Game, ela custou **US$ 855**.

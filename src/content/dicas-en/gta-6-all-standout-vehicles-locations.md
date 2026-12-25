@@ -57,9 +57,11 @@ fontes:
   - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=qwB_HXARLiE", titulo: "GTA 6 - Seashell Boomazoom - Standout Vehicle Location (Girlypop 14/16)", minuto: "0:09", data: "2026-12-04T07:01:33-03:00" }
   - { tipo: youtube, canal: "Gamer Guru", url: "https://www.youtube.com/watch?v=3s4hOsaPFhw", titulo: "GTA 6 - How To Get The Maibatsu Memorial Sanchez (HOA Killer Bike)", minuto: "2:29", data: "2026-12-02T08:51:31-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=0J1LcHfeyr4", titulo: "GTA 6 Dundreary Beast Chino Location, Evergreen Cabin Mystery Code, Tallaloko Knife & Standout Car", minuto: "0:04", data: "2026-12-01T09:05:56-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: a second source shows the car in the port container. The Black Widow Emerus now links to a guide for the spot." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Checked the flagged vehicles on video: 16 of them were seen in place on screen. The Murica Dominator moved to Ambrosia Raceway, the Donk Verus name was fixed, and we added steps for the Gentrifier Comet and a heads-up on the Crushed Velvet Double-T." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Published as confirmed: the list cross-checks PowerPyx's 25 collection pages against AlcastHQ's list and Dexerto's map. The last two both repeat the in-game description, so they do not count as two sources. Entries that only one list places, or where they disagree, carry note 1 or 2." }
 checklist: true
@@ -423,7 +425,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Bareback Cypher** | Crosstown (Vice-Dale) | By a white garage |
-| **Black Widow Emerus** | Port Vice City (Vice-Dale) | Yellow container |
+| **Black Widow Emerus** | Port Vice City (Vice-Dale) | [Yellow container](../gta-6-port-vice-city-containers-black-widow-emerus/) on the ground, near the ships |
 | **Bloodless Jugular** | Belville (Leonard) | Garage |
 | **Chameleon Elegy** | Ocean Beach (Vice-Dale) | Lot at the big park |
 | **Drifter Elegy** | Gellhorn Raceway (Kelly) | Garage, to the northwest |
@@ -507,7 +509,7 @@ For four vehicles, the in-game description names another area: **Anarchist Domin
 Read these five before you go:
 
 - **Venomous Marshall:** there are two. One sits outside **Boone Speedway**, and LethalLeslie couldn't get into it, though it still counted for the collection. The other is in a **barn at Mount Kalaga**, in Lummox: that's the one Trophy Tom shows. If you want to drive it, try the barn.
-- **Murica Dominator:** Trophy Tom and Abseedy both found it at **Ambrosia Raceway**. PowerPyx shows it in a yellow container at Port Vice City. Try the track first.
+- **Murica Dominator:** Trophy Tom and Abseedy both found it at **Ambrosia Raceway**. PowerPyx and TheProfessional both show one in a yellow container at [Port Vice City](../gta-6-port-vice-city-containers-black-widow-emerus/), and TheProfessional's already had nitrous. Try the track first.
 - **Gentrifier Comet:** it only shows up after a short story, from **Chapter 3** on.
   1. Climb the tallest **radio tower** and throw the Easter egg you find at the top ([tower guide](../gta-6-radio-tower-easter-egg/)). It hits a realtor's car.
   2. Destroy the **Kitty Litter lab** at the Salton motel.

@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/", titulo: "GTA 6 All No Flusher Tag (Utility Markings) Locations", data: "2026-11-26T12:00:00-03:00" }
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "1:05", data: "2026-11-29T19:40:32-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:39", data: "2026-11-29T21:32:11-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Linked Dr. Merle's mission." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the 10-tag route follows GamesRadar+'s Dec 18 map. The total of 15 and the 10 you need match PowerPyx, Its Shatter and TheGamingRevolution. The numbers are just our route order." }
 perguntas:
   - { p: "How many No Flusher Tags are there in GTA 6?", r: "There are 15, all in Vice-Dale County. You only need to scan 10 to move the No Flusher story along." }
@@ -67,3 +69,5 @@ How to get in and what it costs to keep the car is in [Truffade Thrax location](
 ## Do they count toward 100%?
 
 Yes. The tags are one of five WAiNK scan types, and you need **100 scans in total**. GamesRadar+ says the leftover tags can't be scanned after your tenth, while PowerPyx lists all 15. It won't hold you back, because there are plenty more in [WAiNK curiosities and landmarks](../gta-6-waink-curiosities-landmarks/).
+
+**The other half of the story** is Dr. Merle's mission, with the secret sewage plant and the 3612 bunker. See [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/).

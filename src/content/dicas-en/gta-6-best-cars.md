@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-cars/", titulo: "Top fastest cars in GTA 6 and how to get them", data: "2026-11-27T13:14:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/gta-6-cars/", titulo: "All the best GTA 6 cars and how to get them", data: "2026-11-26T12:53:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-03T15:21:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: linked the guide with the right container at the port." }
   - { data: "2026-12-03T15:21:00-03:00", nota: "Published as confirmed: GamesRadar+ and PC Gamer agree that Andrew Node's Truffade Thrax is the fastest car and that it costs $70,000 to register; stats from PC Gamer, picks by use from GamesRadar+." }
 perguntas:
   - { p: "What is the fastest car in GTA 6?", r: "Andrew Node's Truffade Thrax, a tuned version of the regular Thrax kept in a garage on Starfish Island. PC Gamer rates its speed 9.2. It costs $70,000 to register." }
@@ -45,7 +47,7 @@ This is GamesRadar+'s ranking. The speed ratings are from PC Gamer's stat tables
 | --- | --- | --- | --- |
 | 1 | Andrew Node's Truffade Thrax | 9.2 | Garage on Starfish Island; see [how to get it](../gta-6-truffade-thrax-location/) |
 | 2 | Progen Honeycomb Emerus | - | Lot outside a dealership and car rental across from the hospital in Vice City; needs the Key Cloner, has advanced security and a tracker |
-| 3 | Progen Black Widow Emerus | 8.9 | Yellow container in the northeast corner of Port Vice City; needs the [cutting tool](../gta-6-yellow-shipping-containers-cutting-tool/) from Chapter 3 |
+| 3 | Progen Black Widow Emerus | 8.9 | [Yellow container on the east side of Port Vice City](../gta-6-port-vice-city-containers-black-widow-emerus/); needs the [cutting tool](../gta-6-yellow-shipping-containers-cutting-tool/) from Chapter 3 |
 | 4 | Progen Seaspray Emerus | - | Garage in northwest Capri, opened with the Snap Gun; full security |
 | 5 | Truffade Thrax (regular) | - | On a trailer at the entrance of Boone Raceway, southwest Hamlet; full security |
 

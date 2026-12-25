@@ -49,8 +49,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos enlaces a The Final Flush, el yate Undaunted y el Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Cobertizo de la torre: otros dos canales muestran el mismo código 69185, la puerta se cierra después y hay enlace a la guía del Gliding Man." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "El pódcast sobre Wade y el oso polar pasan a confirmados. Enlaces al hotel Shelby, la bruja del pantano y las escenas secretas." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Se agregaron los Backrooms, la cueva de Stranger Things y el tatuaje secreto de Electric Fang, cada uno con su página." }
@@ -194,3 +195,5 @@ Dos secretos más con página propia: el [robot Domestobot](../robot-domestobot-
 Los guiños a Red Dead también tienen su lista: [referencias de Red Dead en GTA 6](../referencias-red-dead-redemption-gta-6/), con el lugar de cada una.
 
 Nuevos en la lista: la caja escondida del [hotel Shelby](../hotel-shelby-vice-squad-gta-6/), con la historia de la Vice Squad, y la [bruja del pantano](../bruja-del-pantano-gta-6/), que cambia en cada visita. Para lo que solo sale si fallas una misión, mira las [escenas secretas](../escenas-secretas-gta-6/).
+
+Tres más con guía propia: la misión [The Final Flush](../mision-dr-merle-the-final-flush-gta-6/), del Dr. Merle, con el búnker 3612; el [yate Undaunted](../yate-undaunted-avion-estrellado-gta-6/), que revela la nota de un avión estrellado; y el [Candy Fish](../candy-fish-senuelo-candy-cane-gta-6/), el pez rosa que solo muerde un bastón de caramelo.

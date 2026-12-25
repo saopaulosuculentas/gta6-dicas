@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "7:08", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=zzJrBYsV39Y", titulo: "GTA 6 - 23 HUGE Tips You NEED to Know on Day 1", minuto: "9:20", data: "2026-11-19T00:06:06-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:59", data: "2026-11-19T09:16:55-03:00" }
+  - { tipo: youtube, canal: "Blockedinsight", url: "https://www.youtube.com/watch?v=R7wkwQkl0u0", titulo: "How to Find the UNDAUNTED Boat Using the Plane Crash Photo in GTA 6! + Rare SMG Variant", minuto: "0:05", data: "2026-11-20T14:22:39-03:00" }
 descoberto_em: "2026-12-22T23:42:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Explained how this event differs from the permanent wreck in Pelican Valley." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the random events list." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Published as confirmed: KhrazeGaming, Arekkz Gaming, RageGamingVideos and BennyCentral all saw a plane go down in free roam. Three of them were at a bridge." }
 perguntas:
@@ -65,3 +67,5 @@ KhrazeGaming and RageGamingVideos also saw **boats explode** with drugs floating
 For steadier cash, see [how to make money in GTA 6](../gta-6-how-to-make-money/).
 
 More scenes like this, with the area and the reward, in our [random events list](../gta-6-random-events-list/).
+
+**Found an orange and white plane already wrecked in Pelican Valley?** That's a different one. It isn't an event: it's always there, and the notepad in the cockpit leads to the [Undaunted yacht](../gta-6-undaunted-yacht-crashed-plane-note/).

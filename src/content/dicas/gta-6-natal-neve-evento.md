@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T04:22:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Conferido de novo na manhã de 25/12: nenhum evento de Natal anunciado para o GTA 6. Entrou o link para o guia do Candy Fish." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Conferido em 25/12: segue sem evento de Natal anunciado para o GTA 6. Entrou o que fazer na casa de Natal (cachorro e barco Rudolph Tao) e mais dois segredos natalinos: a isca de bengala doce e a pintura do Dubsta." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Conferido em 24/12: a Rockstar segue sem anunciar evento de Natal para o GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: conferimos em 22/12 a lista de notícias oficiais da Rockstar. O evento de fim de ano é do GTA Online; não há anúncio de evento de Natal para o GTA 6. A casa de Natal aparece no PowerPyx e no Push Square." }
@@ -57,7 +58,7 @@ Na própria casa:
 
 Longe dali:
 
-- **Isca de bengala doce (candy cane lure).** Está na garagem da **Anti Sugar Residence**, a casa com cartazes de protesto a sudoeste de **Ambrosia**. Na mesma garagem há uma carta colecionável. Com essa isca, o Mon Facts fisgou o Candy Fish. Veja [como pescar](../pesca-e-caca-gta-6/).
+- **Isca de bengala doce (candy cane lure).** Está na garagem da **Anti Sugar Residence**, a casa com cartazes de protesto a sudoeste de **Ambrosia**. Na mesma garagem há uma carta colecionável. Com essa isca, o Mon Facts fisgou o Candy Fish. Veja [onde pescar o Candy Fish](../candy-fish-isca-candy-cane-gta-6/).
 - **Pintura de Natal para o Dubsta.** Só na **edição Ultimate**: leve um Dubsta registrado à One-Eyed Willie's, abra **Willie's Creations** e compre a pintura misteriosa. Registrar custa uns **US$ 20.000**, então salve antes. O DogManX, o Robbin Rams e o Jay Dunna mostram o resultado.
 
 Nada disso faz parte de um evento. Segundo o O1G, a casa está assim desde o lançamento.

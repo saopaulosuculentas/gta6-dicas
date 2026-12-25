@@ -23,8 +23,9 @@ fontes:
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "A isca candy cane agora leva ao guia do Candy Fish, com o ponto de pesca." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou a isca secreta de Ambrosia, mostrada por dois canais." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Link para o guia da nútria e das raposas do Bret." }
   - { data: "2026-12-17T12:36:00-03:00", nota: "Entrou o guia das 15 encomendas de caça do Bret: como começam, as armas, a foto dos bichos grandes, as roupas de camuflagem da 4ª encomenda e a picape Bret's Rebel no fim. Fontes: PowerPyx e GCROCK XTRA." }
@@ -137,4 +138,4 @@ O comprador é o **Bret**:
 
 Por isso, leve a caça no porta-malas do seu carro próprio. O GamesRadar+ confirma que ele guarda o que você traz das caçadas. Ninguém publicou ainda uma tabela de preço por animal. Outros jeitos de fazer dinheiro estão em [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/).
 
-**Isca secreta:** a candy cane lure fica na garagem da Anti Sugar Residence, a sudoeste de Ambrosia, ao lado de uma carta colecionável. O Ape Knight Gaming e o Mon Facts mostram o lugar. Outros achados do tipo estão em [Natal no GTA 6](../gta-6-natal-neve-evento/).
+**Isca secreta:** a candy cane lure fica na garagem da Anti Sugar Residence, a sudoeste de Ambrosia, ao lado de uma carta colecionável. A isca serve para o [Candy Fish](../candy-fish-isca-candy-cane-gta-6/), o peixe rosa do Lake Leonida. Outros achados do tipo estão em [Natal no GTA 6](../gta-6-natal-neve-evento/).

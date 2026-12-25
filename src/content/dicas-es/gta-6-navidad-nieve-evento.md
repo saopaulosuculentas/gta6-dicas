@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T04:22:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Revisado otra vez en la mañana del 25 de diciembre: ningún evento navideño anunciado para GTA 6. Agregamos el enlace a la guía del Candy Fish." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Revisado el 25 de diciembre: sigue sin evento de Navidad anunciado para GTA 6. Agregamos qué hacer en la casa navideña (el perro y la lancha Rudolph Tao) y otros dos secretos: el señuelo de bastón de caramelo y la pintura del Dubsta." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Revisado el 24 de diciembre: Rockstar sigue sin anunciar un evento de Navidad para GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: revisamos el 22/12 las noticias oficiales de Rockstar. El evento de fin de año es de GTA Online y no hay evento de Navidad anunciado para GTA 6. La casa navideña aparece en PowerPyx y Push Square." }
@@ -58,7 +59,7 @@ En la propia casa:
 
 Lejos de ahí:
 
-- **Señuelo de bastón de caramelo (candy cane lure).** Está en el garaje de la **Anti Sugar Residence**, la casa con carteles de protesta al suroeste de **Ambrosia**. En el mismo garaje hay una carta coleccionable. Con este señuelo, Mon Facts sacó el Candy Fish. Mira [cómo pescar](../pesca-y-caza-gta-6/).
+- **Señuelo de bastón de caramelo (candy cane lure).** Está en el garaje de la **Anti Sugar Residence**, la casa con carteles de protesta al suroeste de **Ambrosia**. En el mismo garaje hay una carta coleccionable. Con este señuelo, Mon Facts sacó el Candy Fish. Mira [dónde pescar el Candy Fish](../candy-fish-senuelo-candy-cane-gta-6/).
 - **Pintura navideña para el Dubsta.** Solo en la **edición Ultimate**: lleva un Dubsta registrado a One-Eyed Willie's, abre **Willie's Creations** y compra la pintura misteriosa. Registrarlo cuesta unos **$20,000**, así que guarda antes. DogManX, Robbin Rams y Jay Dunna muestran el resultado.
 
 Nada de esto es parte de un evento. Según O1G, la casa está así desde el lanzamiento.

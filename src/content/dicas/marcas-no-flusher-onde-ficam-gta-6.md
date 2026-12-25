@@ -12,9 +12,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/", titulo: "GTA 6 All No Flusher Tag (Utility Markings) Locations", data: "2026-11-26T12:00:00-03:00" }
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "1:05", data: "2026-11-29T19:40:32-03:00" }
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=N4ANJfwxRgM", titulo: "GTA 6 - How to Get The Free Secret Bugatti (No Flushers Easter Egg Guide All WAINK Locations)", minuto: "1:39", data: "2026-11-29T21:32:11-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou o link para a missão do Dr. Merle." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: a rota com 10 marcas segue o mapa do GamesRadar+ de 18/12; o total de 15 e a exigência de 10 batem no PowerPyx, no Its Shatter e no TheGamingRevolution. O número de cada marca é só a ordem da rota." }
 perguntas:
   - { p: "Quantas marcas No Flusher existem no GTA 6?", r: "São 15 no mapa, todas no condado de Vice-Dale. Você só precisa escanear 10 para seguir a história do grupo." }
@@ -66,3 +68,5 @@ Como entrar na mansão e quanto custa ficar com o carro está em [onde achar o T
 ## Contam para os 100%?
 
 Contam. As marcas são um dos cinco tipos de escaneamento do WAiNK, e o jogo pede **100 no total**. O GamesRadar+ diz que, depois de 10, as que sobraram não podem mais ser escaneadas; o PowerPyx lista as 15. Não faz falta: há outras de sobra em [curiosidades e pontos turísticos do WAiNK](../curiosidades-pontos-turisticos-waink-gta-6/) e nas [esculturas](../esculturas-waink-gta-6/).
+
+**A outra metade da história** é a missão do Dr. Merle, com a estação de esgoto secreta e o bunker de senha 3612. Veja [The Final Flush](../missao-dr-merle-the-final-flush-gta-6/).

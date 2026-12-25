@@ -29,9 +29,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Linked the Dr. Merle mission guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the random events list." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "New street encounter: Caleb, the drunk tractor driver who hands over a Stanley Engines cap (Dexerto and Sally Plays; manure controls from GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correction: Pilot Pete's strand opens early in Chapter 4, not after it, per PowerPyx and PC Gamer." }
@@ -73,7 +75,7 @@ PowerPyx and Jojo Gaming Guides landed on the **same list of 8**. Not every favo
 
 - **Kirk:** scan a branch effigy in the swamp and call the number it saves. See the [Skunk Ape mission guide](../gta-6-skunk-ape-mission-sniper-rifle/).
 - **Yago:** join a street race; afterward he asks you to mentor him. The race against him has a time limit.
-- **Dr. Merle:** scan the QR code in the public restroom on Corsair Key.
+- **Dr. Merle:** scan the QR code in the public restroom on Corsair Key. Full walkthrough: [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/).
 - **Freddie:** break into his bunker. See [how to unlock hurricanes](../gta-6-hurricane-freddie-bunker/).
 - **Papa Audacity:** do his stunts; each one unlocks the next. Jojo says few players know this strand counts.
 

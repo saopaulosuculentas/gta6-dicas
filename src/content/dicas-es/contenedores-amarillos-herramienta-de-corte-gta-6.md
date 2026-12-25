@@ -15,9 +15,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=2Pjat7lPwps", titulo: "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations", minuto: "1:12", data: "2026-12-03T06:12:29-03:00" }
   - { tipo: youtube, canal: "Karpo Gaming", url: "https://www.youtube.com/watch?v=Cm7EHDTVKIs&t=22s", titulo: "GTA 6 - \"Copperheads\" Legendary Weapon Guide! How To Get This HIDDEN Weapon TODAY (Location Guide)", minuto: "0:22", data: "2026-12-16T10:52:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/", titulo: "Best SCOOP Containers in GTA 6: Free Cars & Unique Loot (Map)", data: "2026-12-17T15:06:17-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "13:09", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos los dos contenedores del aserradero de Stone Hills y el enlace a la guía del puerto." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Dexerto cuenta 186 contenedores en el mapa y suma cinco hallazgos: el revólver Cargo H&L .38, Monster Futo, Annis Pixel Elegy, Lagoon Schafter y Oubliette Coquette." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -81,3 +84,5 @@ Unknown Player muestra otros dos lugares. Aquí los que se abren son **naranjas,
 ## Qué hacer con el botín
 
 Deposita el efectivo en un [cajero automático](../banco-cajero-automatico-depositar-dinero-gta-6/), porque el juego avisa cuando llevas demasiado. Las joyas y los relojes se los vendes a un [perista](../donde-vender-objetos-robados-gta-6/).
+
+**¿Vas al puerto?** Mira [qué contenedores de Port Vice City convienen](../puerto-de-vice-city-contenedores-black-widow-emerus-gta-6/), con el superauto Black Widow Emerus y dos armas únicas. El [aserradero de Stone Hills](../aserradero-stone-hills-caja-fuerte-gta-6/) también tiene dos en el patio: uno con aceite de cannabis por $1,200 y otro solo con cerveza.

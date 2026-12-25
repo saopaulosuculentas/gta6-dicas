@@ -30,9 +30,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/caleb-s-manure-revenge/", titulo: "Caleb's Manure Revenge", data: "2026-12-04T08:26:15-03:00" }
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou o link para o guia da missão do Dr. Merle." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a lista de eventos aleatórios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Novo encontro na rua: Caleb, o bêbado do trator, que dá o boné Stanley Engines (Dexerto e Sally Plays; botões do esterco pelo GamesRadar+)." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Correção: a linha do Pilot Pete abre no começo do capítulo 4, e não depois dele, segundo o PowerPyx e o PC Gamer." }
@@ -78,7 +80,7 @@ O PowerPyx e o Jojo Gaming Guides chegaram à **mesma lista de 8**. Nem todo ped
 - **Kyle:** é o do [Hulk vermelho](../hulk-vermelho-gta-6/), que começa pelo panfleto de piloto no motel.
 - **Alvan:** os [turistas desaparecidos](../turistas-desaparecidos-assassino-gta-6/).
 - **Yago:** entre numa corrida de rua; depois ele pede que você seja o mentor dele. A corrida contra ele tem prazo.
-- **Dr. Merle:** escaneie o código QR do banheiro público de Corsair Key. Veja o passo a passo em [como aumentar o fôlego](../aumentar-vida-folego-foco-gta-6/).
+- **Dr. Merle:** escaneie o código QR do banheiro público de Corsair Key. Veja o passo a passo em [como aumentar o fôlego](../aumentar-vida-folego-foco-gta-6/). A missão inteira está em [The Final Flush](../missao-dr-merle-the-final-flush-gta-6/).
 - **Freddie:** invada o bunker dele. Veja [como liberar os furacões](../bunker-freddie-furacao-gta-6/).
 - **Papa Audacity:** faça as manobras dele; cada uma libera a próxima. O Jojo diz que pouca gente sabe que essa conta.
 

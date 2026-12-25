@@ -39,9 +39,11 @@ fontes:
   - { tipo: youtube, canal: "Its Shatter", url: "https://www.youtube.com/watch?v=VVRcTAMoLS0&t=316s", titulo: "GTA 6: Free Thrax, Tallaloko Knife, & $70,000 Cash Easter Egg Guide", minuto: "5:16", data: "2026-11-29T19:40:32-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: added which side of the island it's on and a link to Dr. Merle's mission. GTA BOOM shows the same code on the keypad." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "6156, the code for Nancy's garage, moved into the table: we read it on the keypad in a second video, by Gacha Chief." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Added the 1046 code for Payline Loans 247 (read on the keypad in three videos) and 8554013 for the No Flusher garage (read on the keypad). Avery Pawn: random code." }
@@ -137,7 +139,7 @@ The rest of this page explains how to find a code that isn't on the list.
 
 - **Mall Rats: 4207.** In this Chapter 3 mission, let Billy get the code out of the jewelry store owner instead of blowing up the safe. He says it out loud and the game writes it down. The job pays $12,000, according to PowerPyx. If you come back later to rob the store on your own, the code is random.
 - **First Impressions: 2404.** This one isn't a safe. It's the panel on the wall of the storage unit in Waxman Island where the mission starts, and it opens the garage with the car you use to pick up Raul.
-- **Frampton Island bunker: 3612.** Look for a metal door covered in plants with a keypad next to it. It leads to a facility called Water Analysis and Testing, which the videos tie to the No Flushers mystery. It's dark, so bring a light, and be ready for a grim mood inside.
+- **Frampton Island bunker: 3612.** Look for a metal door covered in plants with a keypad next to it. It leads to a facility called Water Analysis and Testing, which the videos tie to the No Flushers mystery. It's dark, so bring a light, and be ready for a grim mood inside. It's on the northwest side of the largest island. What changes in there after Dr. Merle's mission is covered in [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/).
 
 ## Option 1: find it written down
 

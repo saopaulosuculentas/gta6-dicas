@@ -11,9 +11,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-magazine-tattoos/", titulo: "GTA 6 All Magazine Tattoos Locations", data: "2026-11-30T01:32:28-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-tattoo-magazine-locations/", titulo: "All GTA 6 Tattoo Magazine Locations for Jason and Lucia", data: "2026-12-02T05:00:50-03:00" }
   - { tipo: youtube, canal: "Lankins21", url: "https://www.youtube.com/watch?v=63YZQris9n4", titulo: "GTA VI: All 17 Secret Tattoo Magazine Locations (Full Unlock Guide)", minuto: "0:01", data: "2026-11-27T21:52:49-03:00" }
+  - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
+  - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-16T08:47:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Candy Fish tattoo, with the price seen on screen in two videos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "All 17 tattoo magazines now have a location: Beebom, PowerPyx and Lankins21's video agree. Two names fixed to match the game screen. The 28 hair, beard and makeup magazines have their own guide." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Published as confirmed: Arekkz Gaming shows the magazine system and each tattoo spot, and PowerPyx lists the same 17 tattoo magazines with the same names and counties." }
 perguntas:
@@ -74,3 +77,5 @@ The skull from the magazine is a different design from the tattoo you get for be
 Besides the new looks, the magazines count toward completion. PowerPyx says 100% needs **any 70 of the 79** discoverable styles across four categories, so you can skip a few. See what else is left in the [100% checklist](../gta-6-100-percent-completion-checklist/) and the [trophies list](../gta-6-trophies-achievements-list/).
 
 Books and comics are a separate collectible: see [magazines, books and comics](../gta-6-magazines-books-comics/).
+
+**Not every hidden tattoo comes from a magazine.** The [Candy Fish](../gta-6-candy-fish-candy-cane-lure-location/) one shows up in the **Award** tab at any parlor after you catch the pink fish and send Cal the photo. It cost **$855** in both JasonWithoutLucia's and FP Good Game's videos.

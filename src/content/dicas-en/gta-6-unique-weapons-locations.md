@@ -63,9 +63,14 @@ fontes:
   - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=tl0lHF0XTjQ", titulo: "GTA 6: How to Get the GUN NUT SMS-01 SNIPER RIFLE Early Part 2 (Unique Weapon Guide)", minuto: "0:40", data: "2026-11-27T12:00:27-03:00" }
   - { tipo: youtube, canal: "valiDNG", url: "https://www.youtube.com/watch?v=RoZhPaoCdPM", titulo: "GTA 6 Gun Nut SMS-01 Case Empty? Here's the Fix", minuto: "0:21", data: "2026-11-23T16:26:28-03:00" }
   - { tipo: youtube, canal: "Games & More", url: "https://www.youtube.com/watch?v=fzJ91ZHXPPg", titulo: "GTA 6: Secret Sniper Nest: Twin's Laird 350 & The Skunk Ape Prank", minuto: "2:30", data: "2026-11-28T15:09:57-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-redneck-w-22-small-game-rifle-location-cf1d", titulo: "Where to Find the Redneck W-22 Small Game Rifle in GTA 6", data: "2026-12-21T22:08:57-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Redneck W-22 from the derailed train and the exact spots for both port weapons. The Double Cross Vatra now has its own guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Added the Hostile Super 400, the Twin's Laird 350 and the Gun Nut SMS-01, plus what to do when the case is empty." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "The Kolt & Associates guns now have names: 556 at the Stash House, Clunker 556 at Brooks Boatworks and Vatra at June Warehouse (GAMES.GG and Ardee Artoo)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "The weapons from PowerPyx's list now have a second source (Patch Crazy and five channels). Two spots fixed: Donnie's Knife is in the open shed by the pig pen, and Gil's mansion is in Peacock Estates." }
@@ -483,10 +488,11 @@ These are on **PowerPyx's** weapon variant list and have now been checked agains
 |---|---|
 | Couch Potato Mustang .357 | Port Gellhorn, across from Dunk's trailer: shoot the ropes holding the couch in the tree, then sit on it |
 | Unpacked Comshot 12 | Key Lento, house northwest of the Mini Mart: upstairs bathroom, behind the door |
-| Double Cross Vatra | Seabed west of Bobcat Key, under a yacht. Floating bodies mark the spot |
+| Double Cross Vatra | Seabed west of Bobcat Key, under the [Undaunted yacht](../gta-6-undaunted-yacht-crashed-plane-note/). Floating bodies mark the spot |
 | Donnie's Knife | Big Pine, Grassrivers: on the table in the open shed next to the pig pen, after the Swamped mission. Expect hostile locals |
 | EJ's K17 | Southeast of Manifest Canyon, south of the bend in the railroad, near EJ's bike. Only after Twist Wrist, Smash, Grab |
 | Buntosaurus Bat | Frogswater: batting cage at the abandoned Dino Golf |
 | Martha's 1922 | Moreau, at Outlaw's Cabin: drop into the hole beside the house and check the fireplace |
-| Cargo H&L .38 and Mercenary LMG 6 | Port Vice City, northeast side: SCOOP containers, opened with the Cut-off Tool |
+| Cargo H&L .38 and Mercenary LMG 6 | [Port Vice City](../gta-6-port-vice-city-containers-black-widow-emerus/), in two SCOOP containers up on the stacks: the LMG in the northwest corner of the east yard, the revolver farther south. Needs the Cut-off Tool |
+| Redneck W-22 | [Derailed train](../gta-6-train-wreck-redneck-w-22-location/) south of the MacAlister Gold Mine, Lummox County: inside the yellow boxcar |
 | Candy Suxxx Bat | Gil's mansion garage in Peacock Estates: against the wall by the white bench. PowerPyx says it's after Safe Word |

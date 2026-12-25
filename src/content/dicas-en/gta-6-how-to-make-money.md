@@ -27,9 +27,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "Quantum GTA", url: "https://www.youtube.com/watch?v=a4lkDhvMXr8", titulo: "How To Find Donnie's SECRET Stash In GTA 6! (EASY MONEY)", minuto: "1:03", data: "2026-11-19T07:43:37-03:00" }
   - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "12:06", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Stone Hills Sawmill and the Undaunted yacht." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Added Donnie's stash in the SBW hangar." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the guides on what to buy and pending payments." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Added Gellhorn Raceway races paying up to $4,000 (MrRoflWaffles); the Southside trap house, map cards showing security and take value, the dye pack warning for banks and Donnie paying $800 more than Brian (BennyCentral); illegal operations coming back with less loot (JorRaptor). Linked the secret early items guide." }
@@ -84,6 +88,8 @@ Swim with no boat in the middle of Gambit Bay until a dog on a jet ski rescues y
 Donnie loses packages that show up on your map. Pick them up and bring them to **Donnie's trailer**: according to WiLLiSGaming he pays more than Brian. Use **Focus mode**, because the packages have a tracker that makes a sound Focus can show you. Anything else illegal you find can be sold at **Brian's lockup** (enter the code on the keypad and drop it in his strongbox).
 
 He also left a full bag in a Southwind hangar, with no mission and no map marker. It's worth from **$2,590** in Chapter 1 to **$12,790** or more from Chapter 3 on: see [Donnie's stash](../gta-6-donnies-stash-sbw-hangar-location/).
+
+**Two unmarked spots that pay well:** the [Stone Hills Sawmill](../gta-6-stone-hills-sawmill-loot/), with about $9,000 between marked bills and a no-code safe, and the [Undaunted yacht](../gta-6-undaunted-yacht-crashed-plane-note/) west of Bobcat Key, whose stash bag is worth more later in the game.
 
 ### Mailbox
 Check the mailbox at Jason's house after main missions. There's often cash waiting, usually with a text from Donnie letting you know. ImBones points out that rewards from main missions and side quests both land there, so if you never check it, the money just sits.

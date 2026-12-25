@@ -49,8 +49,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Added links to The Final Flush, the Undaunted yacht and the Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Watchtower shed: two more channels show the same 69185 code, the door locks afterwards, and there's a link to the Gliding Man guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "The podcast about Wade and the polar bear are now confirmed. Links to the Shelby Hotel, the Swamp Witch and the secret cutscenes." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Added the Backrooms, the Stranger Things cave and the secret Electric Fang tattoo, each with its own page." }
@@ -194,3 +195,5 @@ Two more secrets with their own page: the [Domestobot robot](../gta-6-domestobot
 The Red Dead nods have a list of their own: [Red Dead Redemption Easter eggs in GTA 6](../gta-6-red-dead-redemption-easter-eggs/), with every location.
 
 New here: the hidden box at the [Shelby Hotel](../gta-6-shelby-hotel-vice-squad-easter-egg/), with its Vice Squad story, and the [Swamp Witch](../gta-6-swamp-witch-location/), who changes on every visit. For scenes you only get by failing a mission, see the [secret cutscenes](../gta-6-secret-cutscenes/).
+
+Three more with their own guides: Dr. Merle's mission, [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/), and its 3612 bunker; the [Undaunted yacht](../gta-6-undaunted-yacht-crashed-plane-note/), which a note in a crashed plane points to; and the [Candy Fish](../gta-6-candy-fish-candy-cane-lure-location/), a pink fish that only bites a candy cane.

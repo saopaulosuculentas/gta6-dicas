@@ -22,9 +22,13 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
+  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "The Final Flush: la planta está en Gloriana Key (NoobFeed y Beebom), y agregamos el enlace a la guía de la misión." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "El contenedor del hongo es naranja con puertas blancas, como se ve en el video. El texto decía amarillo. Se agregó el enlace a la guía de los Backrooms." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La apuesta de las iguanas ya tiene segunda fuente: Shacknews. Dexerto y Shacknews coinciden con los demás aumentos." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }
@@ -100,10 +104,12 @@ Es la misión **The Final Flush**, que además cuenta para el trofeo [Strangers 
 1. Ve al **baño público de Corsair Key**, una isla pequeña con un solo edificio. Arekkz y Hayashii usaron el de hombres con Jason, y Projeto S, el de mujeres con Lucia.
 2. **Escanea el código QR** del folleto con el celular.
 3. Responde **"verdad"** (truth) al mensaje y ve a **Frank's Waffles**.
-4. Maneja la **van** siguiendo las **indicaciones habladas** hasta la planta, al sur de Vice-Dale. Estaciona debajo del puente.
+4. Maneja la **van** siguiendo las **indicaciones habladas** hasta la planta, en Gloriana Key, al este de Tequesta. Estaciona debajo del puente.
 5. Rodea por la derecha hasta la **entrada lateral iluminada**.
 6. Sube la escalera, pon **los tres botones en verde** y presiona el grande.
 7. **Tira de la cadena** con el hombre de la van adentro y métete en la cápsula. Despiertas en casa con el bono.
+
+El paso a paso completo, con la ruta de la van y el búnker 3612 que viene después, está en [The Final Flush](../mision-dr-merle-the-final-flush-gta-6/).
 
 ## 6. Mill Station Radar Base: vida máxima
 

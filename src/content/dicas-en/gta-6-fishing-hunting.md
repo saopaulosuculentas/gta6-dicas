@@ -24,8 +24,9 @@ fontes:
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "The candy cane lure now links to our Candy Fish guide, fishing spot included." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Added the secret lure in Ambrosia, shown by two channels." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Link to the nutria and fox guide." }
   - { data: "2026-12-17T12:36:00-03:00", nota: "Added Bret's 15 hunting Target Decks: how they start, which rifles to use, photos for big animals, the camo outfit from deck 4 and the Bret's Rebel truck at the end. Sources: PowerPyx and GCROCK XTRA." }
@@ -134,4 +135,4 @@ Your buyer is **Bret**:
 
 So haul your kills in your personal vehicle. GamesRadar+ confirms its trunk stores the spoils from hunting trips. Nobody has published a full price list per animal yet. For other ways to earn, see [how to make money in GTA 6](../gta-6-how-to-make-money/).
 
-**A secret lure:** the candy cane lure is in the garage of the Anti Sugar Residence, southwest of Ambrosia, next to a collectible card. Ape Knight Gaming and Mon Facts both show the spot. More finds like it in [Christmas in GTA 6](../gta-6-christmas-event-snow-christmas-house/).
+**A secret lure:** the candy cane lure is in the garage of the Anti Sugar Residence, southwest of Ambrosia, next to a collectible card. It's for the [Candy Fish](../gta-6-candy-fish-candy-cane-lure-location/), the pink one in Lake Leonida. More finds like it in [Christmas in GTA 6](../gta-6-christmas-event-snow-christmas-house/).

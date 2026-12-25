@@ -54,8 +54,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram links para The Final Flush, o iate Undaunted e o Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Depósito da torre de vigia: o código 69185 aparece igual em mais dois canais, a porta tranca depois e há link para o guia do Gliding Man." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "O podcast sobre o Wade e o urso polar saíram de verificação. Links para o hotel Shelby, a bruxa do pântano e as cenas secretas." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Entraram os Backrooms, a caverna de Stranger Things e a tatuagem secreta do Electric Fang, cada um com página própria." }
@@ -207,3 +208,5 @@ Mais dois segredos com página própria: o [robô Domestobot](../robo-domestobot
 As homenagens a Red Dead também têm lista: [referências de Red Dead no GTA 6](../referencias-red-dead-redemption-gta-6/), com o lugar de cada uma.
 
 Novos na lista: a caixa escondida do [hotel Shelby](../hotel-shelby-vice-squad-gta-6/), com a história da Vice Squad, e a [bruxa do pântano](../bruxa-do-pantano-gta-6/), que muda a cada visita. Para o que só aparece falhando uma missão, veja as [cenas secretas](../cenas-secretas-gta-6/).
+
+Mais três com guia próprio: a missão [The Final Flush](../missao-dr-merle-the-final-flush-gta-6/), do Dr. Merle, com o bunker 3612; o [iate Undaunted](../iate-undaunted-aviao-caido-pelican-valley-gta-6/), que a nota de um avião caído revela; e o [Candy Fish](../candy-fish-isca-candy-cane-gta-6/), o peixe rosa que só morde uma isca de Natal.

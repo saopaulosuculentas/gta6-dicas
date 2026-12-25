@@ -25,8 +25,9 @@ fontes:
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "El señuelo candy cane ahora lleva a la guía del Candy Fish, con el punto de pesca." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el señuelo secreto de Ambrosia, mostrado por dos canales." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -111,4 +112,4 @@ Los tres últimos pagan más: entre $15,000 y $18,000 cada uno, según PowerPyx.
 
 Lleva la caza en tu vehículo personal. Más formas de ganar, en [cómo ganar dinero](../como-ganar-dinero-gta-6/).
 
-**Señuelo secreto:** el candy cane lure está en el garaje de la Anti Sugar Residence, al suroeste de Ambrosia, junto a una carta coleccionable. Ape Knight Gaming y Mon Facts muestran el lugar. Más hallazgos así en [Navidad en GTA 6](../gta-6-navidad-nieve-evento/).
+**Señuelo secreto:** el candy cane lure está en el garaje de la Anti Sugar Residence, al suroeste de Ambrosia, junto a una carta coleccionable. Sirve para el [Candy Fish](../candy-fish-senuelo-candy-cane-gta-6/), el pez rosa de Lake Leonida. Más hallazgos así en [Navidad en GTA 6](../gta-6-navidad-nieve-evento/).

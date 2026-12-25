@@ -56,9 +56,11 @@ fontes:
   - { tipo: youtube, canal: "Trophy Tom", url: "https://www.youtube.com/watch?v=qwB_HXARLiE", titulo: "GTA 6 - Seashell Boomazoom - Standout Vehicle Location (Girlypop 14/16)", minuto: "0:09", data: "2026-12-04T07:01:33-03:00" }
   - { tipo: youtube, canal: "Gamer Guru", url: "https://www.youtube.com/watch?v=3s4hOsaPFhw", titulo: "GTA 6 - How To Get The Maibatsu Memorial Sanchez (HOA Killer Bike)", minuto: "2:29", data: "2026-12-02T08:51:31-03:00" }
   - { tipo: youtube, canal: "TheGamerAmine", url: "https://www.youtube.com/watch?v=jvA4cM0PwOY", titulo: "Où trouver la CHINO BEAST (RÉTRO 2/20 - Véhicule Remarquable) GTA 6", minuto: "1:50", data: "2026-12-10T20:03:30-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: um segundo canal mostra o carro no contêiner do porto. O Black Widow Emerus ganhou link para o guia do lugar." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Conferência em vídeo dos veículos com nota: o lugar de 16 deles foi visto na tela. O Murica Dominator mudou para a Ambrosia Raceway, o Donk Verus teve o nome corrigido, entraram os passos do Gentrifier Comet e um aviso na Crushed Velvet Double-T." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Publicada como confirmada: a lista cruza as 25 páginas do PowerPyx com a lista do AlcastHQ e o mapa do Dexerto. A descrição do próprio jogo, que as duas últimas repetem, não conta como duas fontes. Onde só uma lista mostra o lugar, ou onde elas discordam, a linha leva a nota 1 ou 2." }
 checklist: true
@@ -422,7 +424,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | Veículo | Região | Onde fica |
 |---|---|---|
 | **Bareback Cypher** | Crosstown (Vice-Dale) | Junto de uma garagem branca |
-| **Black Widow Emerus** | Port Vice City (Vice-Dale) | Contêiner amarelo |
+| **Black Widow Emerus** | Port Vice City (Vice-Dale) | [Contêiner amarelo](../porto-de-vice-city-conteineres-black-widow-emerus-gta-6/), no chão, perto dos navios |
 | **Bloodless Jugular** | Belville (Leonard) | Garagem |
 | **Chameleon Elegy** | Ocean Beach (Vice-Dale) | Estacionamento do parque grande |
 | **Drifter Elegy** | Gellhorn Raceway (Kelly) | Garagem, a noroeste |
@@ -506,7 +508,7 @@ Em quatro veículos, a descrição do jogo cita outro bairro: **Anarchist Domina
 Nestes cinco, vale ler antes de ir:
 
 - **Venomous Marshall:** há dois. Um fica do lado de fora do **Boone Speedway**, e o LethalLeslie não conseguiu entrar nele, mas ele contou na coleção mesmo assim. O outro fica num **celeiro no Mount Kalaga**, em Lummox: é o que o Trophy Tom mostra. Se quiser dirigir, tente o celeiro.
-- **Murica Dominator:** o Trophy Tom e o Abseedy acharam na **Ambrosia Raceway**. O PowerPyx mostra num contêiner amarelo no porto de Vice City. Tente a pista primeiro.
+- **Murica Dominator:** o Trophy Tom e o Abseedy acharam na **Ambrosia Raceway**. O PowerPyx e o TheProfessional mostram um num contêiner amarelo no [porto de Vice City](../porto-de-vice-city-conteineres-black-widow-emerus-gta-6/), e o do TheProfessional já vinha com nitro. Tente a pista primeiro.
 - **Gentrifier Comet:** só aparece depois de uma historinha, a partir do **capítulo 3**.
   1. Suba na **torre de rádio** mais alta e jogue lá de cima o ovo de Páscoa ([guia da torre](../ovo-de-pascoa-torre-de-radio-gta-6/)). Ele acerta o carro de um corretor.
   2. Destrua o **laboratório da Kitty Litter** que fica no motel de Salton.

@@ -270,10 +270,19 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 
 ## Sobrou da rodada de 25/12, 1h20
 
-- Candy Fish e a tatuagem (`KIGWASy3xs4` e `J01_hfk3nR0`, este sem legenda): pode virar guia. Falta o ponto da Anti Sugar Residence no mapa.
-- MrDalekJD `F64GfiO3d94`: serraria de Stone Hills, contêineres de Port Vice City, trem descarrilado e central de golpes por telefone.
+- (feito em 25/12, 7h20: Candy Fish, serraria de Stone Hills, porto e trem descarrilado viraram guias.)
 - WantedGator `IALyzV5W96Y` (mistério dos clones) e RUSH PLAY `A2RFdN7rQW8` (ilha da TV do Jason): só os títulos foram vistos.
 - Barco afundado do Donnie depois do capítulo 1: só o GRAVE GAMING mostra que continua lá; GCROCK XTRA e MetaForge apontam o contrário. Falta quem mostre.
 - Troféu Infração capital com outro carro de loja, sem ser a Banshee azul: GamesRadar+ diz que serve, PowerPyx só cita a Banshee.
 - Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
 - Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.
+
+## Sobrou da rodada de 25/12, 7h20 (próximas pastas: novos25 e noticias25)
+
+- Câmara do Dr. Merle: só o NoobFeed diz que quem foge também ganha o fôlego. Falta quem mostre.
+- Tatuagem Candy Fish: falta ver se aparece para a Lucia.
+- MrDalekJD `F64GfiO3d94`, ainda sem guia: clube de Mount Hales (28:27, cerca de US$ 23 mil), navio encalhado das Featherstone Islands (13:50), casa rosa e central de golpes de Waning Sands (20:18 a 22:17), casa com buraco no teto ao sul de Emerald Springs (22:00), hotel submarino (perto de 11:46).
+- Lavanderia 62412: o Karpo (`_rk9Y9O6PI0`) pode ser a segunda fonte. Gliding Man: o Capone A Gamer (`q-5bgPCZdJ8`) mostra uma TV no motel de Port Gellhorn ligada a Ocean Beach.
+- Vídeos não lidos (o YouTube bloqueou por uns 20 minutos): 50dYuTHHSLI, lQ_dNKzohl4, gAx3R2ViG64, lR31AjwdlAQ, y3I0wox-AhY, hrweAAoNdSM, FYXzslRFjs0, KETa4d-_u0Q, 6yx8n60KCnw, lCEM2vS1rXk.
+- Notícias: a mensagem da The Vault está sem EN, mas já há fontes em inglês (Detonated e CNET): dá para escrever. A do Kamiya segue sem fonte EN.
+- Notícias: Zelnick fala na CES em 7/1 às 15h de Brasília: atualizar a página depois. GTA Online: falta a Rockstar dizer se os modos festivos pagam 2x ou 3x.

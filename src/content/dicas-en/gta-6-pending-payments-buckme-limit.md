@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "LaazrGaming", url: "https://www.youtube.com/watch?v=3iR9aEQVHxY", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Withdraw, Deposit Money, Black Card!", minuto: "0:52", data: "2026-11-26T16:59:40-03:00" }
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=tBiV-0CDXgw", titulo: "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Tier Rewards, Deposit Money, Black Card!", minuto: "0:12", data: "2026-12-04T16:14:24-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-deposit-money-use-buckme-app-tips/", titulo: "GTA 6: How to Deposit Money/Use BuckMe App + Tips", data: "2026-11-22T11:08:14-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi", titulo: "Cannot put any more money in my BuckMe account in Grand Theft Auto VI", data: "2026-11-19T12:00:00-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
+  - { data: "2026-12-25T07:48:00-03:00", nota: "We read the official Rockstar Support article: it confirms that limits rise with the story and that stuck payments go through when the account is upgraded." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Example of a pending payment: the Burned Man." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Published as confirmed: kevinsmak and All Things How both relay the same Rockstar Support answer (the page would not load for us), and Vitorini shows a payment going pending and then clearing. LaazrGaming and Mr Lawrence give the same four limits; All Things How backs up the top three." }
 perguntas:
@@ -37,7 +39,7 @@ Your BuckMe checking account has a cap. When a payment is bigger than the room y
 
 You can watch it happen in **Vitorini's** video. He had $49,063 in an account capped at $100,000 when Tyrone sent him **$96,000**. It didn't fit, and the screen read "$96,000 Pending".
 
-**Rockstar Support** has an article on this. The page wouldn't load for us, but kevinsmak reads it out in his video and All Things How quotes the same answer: limits increase as the story progresses, and stuck payments go through when your account is upgraded.
+**Rockstar Support** confirms it in an article dated November 19: BuckMe account limits go up as the story progresses. Payments that got stuck because your Checking account was full are processed once that account is upgraded.
 
 ## How to clear a pending payment now
 
@@ -67,7 +69,7 @@ Not sure how far along you are? Check the [mission list](../gta-6-mission-list/)
 
 ## Does Family Savings raise your limit?
 
-It doesn't look like it. Rockstar's answer, as read by kevinsmak, only mentions the **story**. It's easy to mix them up because the two happen close together. Vitorini hit his savings goal and got Silver Checking right after.
+It doesn't look like it. Rockstar's answer only mentions the **story**. It's easy to mix them up because the two happen close together. Vitorini hit his savings goal and got Silver Checking right after.
 
 Family Savings has goals of its own, and hitting one pays interest: Vitorini got **$2,000** for the first and saw a **$20,000** notice later on. It also counts toward the ending, as covered in [how many endings GTA 6 has](../gta-6-how-many-endings/).
 
