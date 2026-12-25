@@ -8,21 +8,22 @@ assunto: gta-6
 fontes:
   - { tipo: site, canal: "Univers Simu", url: "https://www.univers-simu.com/news/gta-6-faux-patch-1004-fausse-neige-noel-237268/", titulo: "GTA 6 : le faux patch 1.004 et la fausse neige de Noël", data: "2026-12-24T07:16:13-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
-  - { tipo: site, canal: "GamePro", url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html", titulo: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker", data: "2026-12-24T04:29:00-03:00" }
+  - { tipo: site, canal: "GamePro", url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html", titulo: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker", data: "2026-12-25T12:52:00-03:00" }
   - { tipo: site, canal: "PSINFO", url: "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/", titulo: "GTA 6 Update 1.004: Wann erscheint der nächste große Patch?", data: "2026-12-17T10:09:35-03:00" }
   - { tipo: site, canal: "PlayFront", url: "https://playfront.de/en/gta-6-patch-1-004-mehr-als-nur-bugfixes-spieler-fordern-mehr-freiheiten/", titulo: "GTA 6: Patch 1.004, more than just bug fixes, players demand more freedom", data: "2026-12-14T05:41:36-03:00" }
 publicado_em: "2026-12-24T22:35:00-03:00"
-atualizado_em: "2026-12-25T07:29:00-03:00"
+atualizado_em: "2026-12-25T19:39:00-03:00"
 historico:
+  - { data: "2026-12-25T19:39:00-03:00", nota: "Volvimos a abrir la página de Rockstar la noche del 25 de diciembre: nada nuevo. GamePro ahora ve improbable que el parche salga antes de la próxima semana." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Volvimos a abrir la página de notas de Rockstar la mañana del 25 de diciembre: nada nuevo, el último cambio sigue siendo el del 8 de diciembre." }
 perguntas:
-  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Hasta la mañana del 25 de diciembre, no. El último cambio en la página de notas de Rockstar sigue siendo el del 8 de diciembre, que es la versión 1.003.001." }
+  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Hasta la noche del 25 de diciembre, no. El último cambio en la página de notas de Rockstar sigue siendo el del 8 de diciembre, que es la versión 1.003.001." }
   - { p: "¿Cuál es la versión más nueva de GTA 6?", r: "En PS5 es la 01.003.001 y en Xbox Series X y S es la 1.0.3.1. Las dos son el mismo parche, del 8 de diciembre." }
   - { p: "¿Existe un parche 1.004 de GTA 6 para PC?", r: "No. Rockstar no lanzó el juego en PC. Univers Simu avisa que un archivo con ese nombre es una estafa o un programa malicioso." }
 pt: "gta-6-patch-1-004-nao-saiu"
 ---
 
-**El parche 1.004 de GTA 6 todavía no salió.** El sitio francés Univers Simu contó el jueves 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Volvimos a abrir la página de notas de Rockstar la mañana del 25 y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
+**El parche 1.004 de GTA 6 todavía no salió.** El sitio francés Univers Simu contó el jueves 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Volvimos a abrir la página de notas de Rockstar la noche del 25 y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
 
 ## Cuál es la versión correcta
 
@@ -41,7 +42,7 @@ El número es una suposición de la prensa, no de Rockstar. PlayFront ya hablaba
 
 ## ¿Viene un parche nuevo?
 
-Es probable, pero no hay fecha. El sitio alemán GamePro lo sigue en vivo desde el día 17. La mañana del 24 decía que el lanzamiento **debería estar cerca**, aunque no hay día oficial ni lista de cambios, y que 1.004 es solo el número probable.
+Es probable, pero no hay fecha. El sitio alemán GamePro lo sigue en vivo desde el día 17. El 24 decía que el lanzamiento debería estar cerca. En Navidad se enfrió: ve cada vez más improbable que el parche salga **antes de la próxima semana**. No hay día oficial ni lista de cambios, y 1.004 es solo el número probable.
 
 La apuesta sale del ritmo: hasta el 8 de diciembre llegaba más o menos una actualización por semana. El propio GamePro ya esperó el parche otros días y no llegó.
 
