@@ -1,0 +1,60 @@
+---
+titulo: "Patch 1.004 do GTA 6 ainda não saiu: a versão atual é a 1.003.001, de 8 de dezembro"
+titulo_seo: "Patch 1.004 do GTA 6 não saiu: qual é a versão atual"
+descricao_seo: "Circulam notas de um patch 1.004 do GTA 6, mas a página oficial da Rockstar para no dia 8 de dezembro, na versão 1.003.001. Veja como conferir a sua."
+resumo: "Correm nas redes listas de um patch 1.004 do GTA 6, mas ele não saiu até 24 de dezembro. A página oficial da Rockstar para na versão 1.003.001."
+tipo: noticia
+assunto: gta-6
+fontes:
+  - { tipo: site, canal: "Univers Simu", url: "https://www.univers-simu.com/news/gta-6-faux-patch-1004-fausse-neige-noel-237268/", titulo: "GTA 6 : le faux patch 1.004 et la fausse neige de Noël", data: "2026-12-24T07:16:13-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
+  - { tipo: site, canal: "GamePro", url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html", titulo: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker", data: "2026-12-24T04:29:00-03:00" }
+  - { tipo: site, canal: "PSINFO", url: "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/", titulo: "GTA 6 Update 1.004: Wann erscheint der nächste große Patch?", data: "2026-12-17T10:09:35-03:00" }
+  - { tipo: site, canal: "PlayFront", url: "https://playfront.de/en/gta-6-patch-1-004-mehr-als-nur-bugfixes-spieler-fordern-mehr-freiheiten/", titulo: "GTA 6: Patch 1.004, more than just bug fixes, players demand more freedom", data: "2026-12-14T05:41:36-03:00" }
+publicado_em: "2026-12-24T22:35:00-03:00"
+atualizado_em: "2026-12-24T22:35:00-03:00"
+perguntas:
+  - { p: "O patch 1.004 do GTA 6 já saiu?", r: "Até 24 de dezembro, não. Naquela noite, a página de notas da Rockstar ainda parava na mudança de 8 de dezembro, que é a versão 1.003.001." }
+  - { p: "Qual é a versão mais nova do GTA 6?", r: "No PS5 é a 01.003.001 e no Xbox Series X e S é a 1.0.3.1. As duas são o mesmo patch, de 8 de dezembro." }
+  - { p: "Existe patch 1.004 do GTA 6 para PC?", r: "Não. A Rockstar não lançou o jogo no PC. O Univers Simu avisa que arquivo oferecido com esse nome é golpe ou programa malicioso." }
+---
+
+**O patch 1.004 do GTA 6 não saiu até agora.** O site francês Univers Simu contou nesta quinta, 24 de dezembro, que listas enormes de correções com esse número correm nas redes desde o dia 20, e que elas são falsas. A gente abriu a página de notas da Rockstar na noite do dia 24: a última mudança ali é a de **8 de dezembro**, e o número 1.004 não aparece.
+
+## Qual é a versão certa
+
+| Console | Versão atual | Data |
+|---|---|---|
+| PS5 | **01.003.001** | 8 de dezembro |
+| Xbox Series X e S | **1.0.3.1** | 8 de dezembro |
+
+O que esse patch mudou está em [atualização 1.003.001](../../dica/atualizacao-1-003-001-gta-6/).
+
+## De onde saiu a história
+
+As listas **reaproveitam as notas de 8 de dezembro**, segundo o Univers Simu. Aparecem até as mesmas três missões consertadas naquele dia: Fully Catered, Power Play e The Cartel Heist.
+
+O número é uma suposição da imprensa, não da Rockstar. O PlayFront já falava em "patch 1.004" no dia 14 e esperava a atualização para os dias seguintes. No dia 17, o PSINFO avisou que a versão não tinha sido confirmada. Nas redes, a suposição virou fato, conta o Univers Simu.
+
+## Vem um patch novo por aí?
+
+É provável, mas sem data. O alemão GamePro faz um acompanhamento ao vivo desde o dia 17. Na manhã do dia 24, dizia que o lançamento **deve estar próximo**, só que não há dia oficial nem lista de mudanças, e que 1.004 é apenas o número provável.
+
+A aposta vem do ritmo: até 8 de dezembro, saía mais ou menos uma atualização por semana. O próprio GamePro já esperou o patch em outros dias e ele não veio.
+
+## Como conferir no seu console
+
+1. **PS5:** passe o cursor no jogo, aperte **Options** e procure por atualização.
+2. **Xbox:** abra **Meus jogos e aplicativos**, depois **Gerenciar** e **Atualizações**.
+
+Se não aparecer nada, você já está em dia. Não precisa reinstalar o jogo nem apagar o save.
+
+## Cuidado com arquivo "para PC"
+
+O GTA 6 não tem versão oficial de PC. O Univers Simu é direto: arquivo chamado "patch 1.004 para PC" é **golpe ou programa malicioso**. No console, a atualização só chega pelo próprio sistema.
+
+## E a neve?
+
+É parecido. Os vídeos de Leonida nevada vêm de um jogo modificado, e a Rockstar não anunciou neve no GTA 6. Quem quer neve neste fim de ano encontra no [GTA Online, até 6 de janeiro](../gta-online-natal-2026-neve-carro-gratis/). Sobre a aposta para o mês que vem, veja [neve em 19 de janeiro?](../gta-6-neve-19-de-janeiro-rumor/).
+
+Se a Rockstar lançar um patch com esse número, a gente atualiza esta página.

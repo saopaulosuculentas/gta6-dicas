@@ -15,16 +15,18 @@ fontes:
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/", titulo: "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez", data: "2026-12-23T17:38:55-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video", titulo: "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video", data: "2026-12-23T17:40:43-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/24/every-gta-6-reference-in-travis-scotts-new-music-video-with-side-by-side-pictures", titulo: "Every GTA 6 reference in Travis Scott's new music video, with side-by-side pictures", data: "2026-12-24T07:38:29-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://x.com/RockstarGames/status/2136153565055832318", titulo: "Rockstar reposts Travis Scott's music video announcement", data: "2026-12-24T14:34:32-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-24T22:35:00-03:00"
 historico:
+  - { data: "2026-12-24T22:35:00-03:00", nota: "Rockstar's official X account reposted the video announcement on December 24. We also updated the view count." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added two more nods to the game spotted by The Tab, plus the view count from the first day." }
   - { data: "2026-12-23T19:33:00-03:00", nota: "Correction: we had said the game never appears. It does for about two seconds, on a TV, according to RockstarINTEL. We also added the GTA 6 references, the director and the filming location (RockstarINTEL and IGN)." }
   - { data: "2026-12-23T17:12:00-03:00", nota: "The video premiered at 3 p.m. ET on Travis Scott's official channel. We updated the story with what it shows." }
   - { data: "2026-12-23T16:46:00-03:00", nota: "The premiere showed up on Scott's official YouTube channel, set for 3 p.m. ET today." }
 perguntas:
   - { p: "Where can I watch Travis Scott's GTA 6 music video?", r: "On Travis Scott's official YouTube channel. It premiered on December 23, 2026 at 3 p.m. ET and runs 5 minutes 22 seconds." }
-  - { p: "Is it an official Rockstar video?", r: "It's an official Travis Scott video. The title names the GTA 6 album, but the description doesn't mention Rockstar, and we found no comment from the company." }
+  - { p: "Is it an official Rockstar video?", r: "It's an official Travis Scott video. The title names the GTA 6 album and Rockstar reposted the announcement on X, but the description doesn't mention the company." }
 pt: "travis-scott-clipe-gta-6-atriz-lucia"
 ---
 
@@ -53,7 +55,7 @@ The Tab put the video and the game side by side and found two more: the room whe
 
 RockstarINTEL adds that everything was shot in Miami, with Gabriel Moses directing.
 
-In less than a day the video passed **3.8 million views** on YouTube (we checked at 1 p.m. ET on December 24). The teaser, about 70 seconds long, had already passed 1.5 million likes, according to the BBC, and in it Scott calls Perez "Lu".
+Just over a day after the premiere, the video had passed **5.1 million views** on YouTube (we checked at 8:26 p.m. ET on December 24). The teaser, about 70 seconds long, had already passed 1.5 million likes, according to the BBC, and in it Scott calls Perez "Lu".
 
 ## Is he playing Jason?
 
@@ -63,7 +65,9 @@ There's less doubt about her. Both IGN and RockstarINTEL describe the character 
 
 ## Was Rockstar involved?
 
-We can't say. The video's title credits the song to the GTA 6 album, but the description doesn't mention the company, and we found no comment from it.
+It helped spread the word. On December 24, Rockstar's official X account [reposted Scott's announcement](https://x.com/trvisXX/status/2135831349554769977) without adding a comment.
+
+Whether it had a hand in making the video, we can't say. The title credits the song to the GTA 6 album, but the description doesn't mention the company.
 
 Watch out for uploads from other accounts with "official" in the title. YouTube had several before the premiere, and the ones that run **1:11** match the teaser's length. The full video is the one on Scott's channel.
 

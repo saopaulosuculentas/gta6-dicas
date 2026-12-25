@@ -1,0 +1,54 @@
+---
+titulo: "GTA 6 update 1.004 isn't out yet: the latest patch is still 1.003.001, from December 8"
+titulo_seo: "GTA 6 update 1.004 isn't out yet: the current version"
+descricao_seo: "Is GTA 6 update 1.004 out? Not as of December 24. Rockstar's official patch notes stop at December 8 and version 1.003.001. Here's where the number came from."
+resumo: "People keep asking about GTA 6 update 1.004. Rockstar's official notes stop at December 8, with version 1.003.001, and no date has been given for the next one."
+tipo: noticia
+assunto: gta-6
+fontes:
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
+  - { tipo: site, canal: "PlayFront", url: "https://playfront.de/en/gta-6-patch-1-004-mehr-als-nur-bugfixes-spieler-fordern-mehr-freiheiten/", titulo: "GTA 6: Patch 1.004, more than just bug fixes, players demand more freedom", data: "2026-12-14T05:41:36-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-1-rollout-details/", titulo: "New GTA VI Update Released, 1.0.3.1 Rollout Details", data: "2026-12-08T07:31:32-03:00" }
+  - { tipo: site, canal: "The FINANCIAL", url: "https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/", titulo: "Rockstar Has Not Announced a GTA VI Snow Update as Holiday Clips Spread", data: "2026-12-22T19:34:07-03:00" }
+publicado_em: "2026-12-24T22:35:00-03:00"
+atualizado_em: "2026-12-24T22:35:00-03:00"
+perguntas:
+  - { p: "Is GTA 6 update 1.004 out?", r: "Not as of December 24. That evening, the newest entry on Rockstar's official notes page was still the one from December 8, which is version 1.003.001." }
+  - { p: "What is the latest version of GTA 6?", r: "It's 01.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S. Both are the same December 8 patch." }
+  - { p: "Is there a GTA 6 1.004 patch for PC?", r: "No. Rockstar hasn't released GTA 6 on PC, so there is nothing to patch. Don't download a file that claims otherwise." }
+pt: "gta-6-patch-1-004-nao-saiu"
+---
+
+**GTA 6 update 1.004 isn't out yet.** We opened Rockstar's official patch notes on the evening of Thursday, December 24, and the newest entry is still dated **December 8**. The number 1.004 doesn't appear anywhere on that page, so a list of "1.004 fixes" isn't from Rockstar's notes.
+
+## The version you should have
+
+| Console | Current version | Released |
+|---|---|---|
+| PS5 | **01.003.001** | December 8 |
+| Xbox Series X\|S | **1.0.3.1** | December 8 |
+
+RockstarINTEL reported both version numbers on the day the patch went out. For everything that changed, see [the 1.003.001 patch notes](../../tip/gta-6-update-1-003-001-patch-notes/).
+
+## Where the number came from
+
+It's a guess, not a Rockstar number. On December 14, the site PlayFront wrote about what players want from "patch 1.004" and said it could arrive within days if Rockstar kept up its pace. Ten days later it still hadn't, and we found no date from Rockstar.
+
+The expectation made some sense. Rockstar's page lists fixes for November 30 and December 8, about a week apart, and nothing since. Another patch is likely at some point, but its number and contents are unknown.
+
+## How to check your console
+
+1. **PS5:** highlight the game, press **Options** and choose the update check.
+2. **Xbox:** open **My games & apps**, then **Manage** and **Updates**.
+
+If nothing shows up, you're current. There's no reason to reinstall the game or delete a save.
+
+## Ignore any "PC patch"
+
+GTA 6 has no official PC version, so a file called "1.004 for PC" can't be real. On consoles, updates only arrive through the system itself.
+
+## What about snow?
+
+Same story. The FINANCIAL checked Rockstar's notices through December 22 and found no winter event, Christmas update or snow switch for GTA 6. The snowy Vice City clips come from modified copies. The real snow is [in GTA Online until January 6](../gta-online-christmas-2026-snow-free-car/). For the theory about next month, read [snow on January 19?](../gta-6-snow-january-19-rumor/)
+
+If Rockstar ships a patch with this number, we'll update this page.
