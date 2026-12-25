@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the guide for when no missions show up." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Buildings you can enter: Dexerto and GamesRadar+ confirm the darker blue. Added the trespassing warning." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "Added which buildings you can enter (BennyCentral), the map fog (MrDalekJD and KhrazeGaming) and neighbor favors in the Exploration tab. BennyCentral, GamingBolt and NorZZa back up Quick Navigation." }
   - { data: "2026-11-19T14:38:00-03:00", nota: "Published as confirmed: index tabs from GamesRadar+; the hold-Down Quick Navigation shortcut is also described by Kotaku." }
@@ -56,6 +57,8 @@ GTA 6's map fills up with icons fast, and the easiest way to find what you want 
 Anything you just discovered shows up in the index with an **orange diamond**.
 
 Take a proper look at the **Exploration** tab. MrDalekJD points out that it lists favors your neighbors want, like a liquor run for Shirley next door, plus mini games and side jobs that hand out bonuses you might not know about.
+
+**List empty, or story stuck?** See [what to do when no missions show up](../gta-6-no-missions-on-map-fix/).
 
 ## How to set a destination
 

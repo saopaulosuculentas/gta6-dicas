@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace a la guía para cuando no aparece ninguna misión." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Edificios con entrada: Dexerto y GamesRadar+ confirman el azul más oscuro. Se agregó el aviso de allanamiento." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -52,6 +53,8 @@ Para encontrar misiones en GTA 6, abre el mapa y presiona la **cruceta a la dere
 | Food | Tenedor y cuchillo | Bares, cafés, comida rápida, tiendas y licorerías |
 
 Lo recién descubierto lleva un **rombo naranja**. Mira con calma la pestaña **Exploration**: MrDalekJD dice que ahí están los favores de los vecinos, los minijuegos y los trabajos que dan bonos.
+
+**¿La lista está vacía o la historia se detuvo?** Mira [qué hacer cuando no aparecen misiones](../no-aparecen-misiones-gta-6/).
 
 ## Cómo marcar un destino
 

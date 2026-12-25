@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entraram o preço dos kits de suspensão, lido na tela, e o link para rebaixar o carro e usar a suspensão a ar." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Resolvida a dúvida da pintura original: a oficina oferece Restore Paint Job depois da Pay 'n' Spray (GamesFuze). Links para neon e restauração de carro velho." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Oficina não aceita carro conhecido da polícia em área de busca (aviso na tela na live do Elanip). Link para o Skyline secreto (Annis Elegy 1990), que dá para tunar na Coastal." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Publicada confirmada: oficina e peças mostradas por StevieWunderKid, Bombastic, Camodo Gaming e Android Gamer; vantagens do registro segundo o GameSpot. O aviso da oficina sobre carro que não é seu foi conferido no quadro do vídeo do Android Gamer." }
@@ -56,11 +57,11 @@ Não adianta fugir da polícia direto para a oficina. Na live do Elanip, com a p
 
 No menu de motor que aparece no vídeo do Bombastic, só a opção **Full Engine** estava liberada. **Intakes**, **Transmission** e **Boost** apareciam com cadeado. O vídeo não diz o que libera essas peças.
 
-O Bombastic ficou impressionado com a quantidade de opções e se perguntou se todo carro do jogo tem tanta coisa assim. Nenhum dos vídeos mostra o preço das peças.
+O Bombastic ficou impressionado com a quantidade de opções e se perguntou se todo carro do jogo tem tanta coisa assim. O preço das peças muda com o carro: nos kits de suspensão, vimos de US$ 750 a US$ 3.000.
 
 Um exemplo completo de carro tunado do zero está no [Skyline secreto](../skyline-secreto-gta-6/): um Annis Elegy 1990 enferrujado, sem alarme nem rastreador, que ganhou motor, pneu, aro e pintura nova na Coastal Auto Care. A página traz a ficha antes e depois da primeira fase do motor.
 
-Quer luz embaixo do carro? Veja [como liberar o neon](../neon-no-carro-gta-6/). Achou uma lata-velha? Veja [como restaurar carros abandonados](../restaurar-carros-abandonados-gta-6/).
+Quer o carro baixo? Veja [como rebaixar e usar a suspensão a ar](../rebaixar-carro-suspensao-a-ar-gta-6/). Quer luz embaixo dele? Veja [como liberar o neon](../neon-no-carro-gta-6/). Achou uma lata-velha? Veja [como restaurar carros abandonados](../restaurar-carros-abandonados-gta-6/).
 
 ## O kit da edição Ultimate
 

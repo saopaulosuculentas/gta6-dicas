@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "0:41", data: "2026-11-19T21:22:02-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=r3oAEokOT5w", titulo: "15 Early Game Mistakes NOBODY Warned Me About (GTA 6)", minuto: "7:35", data: "2026-11-20T14:27:42-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Added what to do when the story looks stuck, right after the 10 mistakes." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "New section for anyone starting now: ten first-day mistakes, from Griff Griffin, Holy13 and Vexies." }
   - { data: "2026-11-20T11:08:00-03:00", nota: "Added: the map's Exploration tab with neighbor favors and easy-to-miss activities, binoculars to tag enemies before going in (BennyCentral), and the helicopter just south of Hamlet for clearing map fog (MrRoflWaffles). Linked the body armor and secret early items guides." }
   - { data: "2026-11-19T16:16:00-03:00", nota: "Added: loot bodies after a shootout (MrDalekJD), Lucia's five optional errands (KultZ), the five house repairs (Arekkz), picking your wake-up time (MrDalekJD), the Ultimate Edition car upgrade (Arekkz) and what the story unlocks according to three more channels. BennyCentral prefers the jog speed; the page shows both options." }
@@ -52,6 +53,8 @@ GTA 6 changes a lot compared with GTA 5, and some of those changes cost you if y
 10. **Leaving texts unanswered.** Ignore your partner's message and you lose a heart in the relationship.
 
 The prices in tip 3, and tips 5, 6, 7 and 10, come only from the Griff Griffin video.
+
+**Story stopped and no missions show up?** It's rarely a bug. Here's [what to do, in order](../gta-6-no-missions-on-map-fix/).
 
 **Blurry picture when you turn the camera?** Under Display, turn **motion blur** strength down to zero.
 

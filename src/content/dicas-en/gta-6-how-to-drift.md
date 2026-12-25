@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "StevieWunderKid", url: "https://www.youtube.com/watch?v=kYKzZ3UlHqY&t=192s", titulo: "HOW TO DRIFT IN GTA 6 - Full Starter Guide with Controller Camera!", minuto: "3:12", data: "2026-11-24T18:13:57-03:00" }
   - { tipo: youtube, canal: "CrayG", url: "https://www.youtube.com/watch?v=BebPis4fEHc", titulo: "You Have Been Drifting WRONG in GTA 6", minuto: "0:00", data: "2026-12-18T00:57:22-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the suspension kits guide." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: All Things How, StevieWunderKid and CrayG agree on the handbrake to start and the throttle to hold the slide. The Drift Setup menu was read on a video frame; the rest of the videos, through automatic captions." }
 perguntas:
   - { p: "How do you drift in GTA 6?", r: "Turn in, tap the handbrake (Cross on PS5, A on Xbox), steer toward the slide and feather the gas." }
@@ -68,4 +69,4 @@ After that, spend on the **transmission**. StevieWunderKid maxes it out for abou
 
 Use the empty lot at **Gellhorn International Raceway**, south of Port Gellhorn. Go in this order: circles, figure eights, then linked corners. Hold several laps in both directions before you try a street.
 
-Drifting also pays off in the [race challenges](../gta-6-race-challenges-gold-medals/): the Waning Sands stunt run scores every slide. To dress up the car, see [underglow neon lights](../gta-6-underglow-neon-lights/).
+Drifting also pays off in the [race challenges](../gta-6-race-challenges-gold-medals/): the Waning Sands stunt run scores every slide. To dress up the car, see [underglow neon lights](../gta-6-underglow-neon-lights/) and [how to lower it](../gta-6-lower-car-air-suspension/).

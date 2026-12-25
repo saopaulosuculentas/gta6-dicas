@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=783s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "13:03", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: o GamesRadar+ e o PowerPyx batem no pagamento de US$ 250 mil, na Francisco's LMG 6, no preparo Delivery Method e na liberação dos cofres de banco. O que só um deles diz está marcado no texto." }
 perguntas:
   - { p: "Quanto paga o VCIA Takedown no GTA 6?", r: "US$ 250 mil, sempre. O GamesRadar+ e o PowerPyx dão o mesmo valor, e o GamesRadar+ diz que nada que você faça na missão muda o pagamento." }
@@ -28,7 +29,7 @@ cortes: []
 
 **Aviso de spoiler:** esta página conta o que acontece no grande golpe do capítulo 4.
 
-**O VCIA Takedown paga US$ 250 mil fixos, e a única coisa que dá para perder é uma arma: a Francisco's LMG 6.** Diferente do [assalto do cartel](../cartel-heist-perfeito-salvar-nicole-gta-6/), aqui não existe um final melhor e outro pior. O GamesRadar+ e o PowerPyx dão o mesmo valor.
+**O VCIA Takedown paga US$ 250 mil fixos, e a única coisa que dá para perder é uma arma: a Francisco's LMG 6.** No jogo em português, a missão se chama **Turbulência no Aeroporto de Vice City**. Diferente do [assalto do cartel](../cartel-heist-perfeito-salvar-nicole-gta-6/), aqui não existe um final melhor e outro pior. O GamesRadar+ e o PowerPyx dão o mesmo valor.
 
 ## O que muda e o que não muda
 

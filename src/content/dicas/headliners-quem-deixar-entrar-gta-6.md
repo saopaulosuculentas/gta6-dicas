@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/", titulo: "GTA 6 Headliners (Help With The Launch Party) Walkthrough", data: "2026-11-21T11:50:40-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=868s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "14:28", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: o GamesRadar+ e o PowerPyx indicam os mesmos três convidados e o mesmo nome para tirar da mesa. A tabela de ofertas é do GamesRadar+." }
 perguntas:
   - { p: "Quem deixar entrar na boate em Headliners?", r: "Donatello Lambrini, KD e Game Developer. É a lista do GamesRadar+ e também a do PowerPyx: um traz os seguidores, outro traz a festa e o terceiro paga mais na porta." }
@@ -25,7 +26,7 @@ cortes: []
 
 **Aviso de spoiler:** esta página conta o que acontece na missão Headliners, do capítulo 4.
 
-**Deixe entrar o Donatello Lambrini, o KD e o Game Developer.** É a combinação que o GamesRadar+ e o PowerPyx recomendam para a missão **Headliners**, do capítulo 4, em que o Jason cuida da porta do clube **VYB**. A escolha **só muda o dinheiro** que você recebe no fim.
+**Deixe entrar o Donatello Lambrini, o KD e o Game Developer.** É a combinação que o GamesRadar+ e o PowerPyx recomendam para a missão **Headliners** (**Atrações Principais** no jogo em português), do capítulo 4, em que o Jason cuida da porta do clube **VYB**. A escolha **só muda o dinheiro** que você recebe no fim.
 
 ## Os cinco convidados
 

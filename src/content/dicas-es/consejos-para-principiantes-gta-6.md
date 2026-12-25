@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "0:41", data: "2026-11-19T21:22:02-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=r3oAEokOT5w", titulo: "15 Early Game Mistakes NOBODY Warned Me About (GTA 6)", minuto: "7:35", data: "2026-11-20T14:27:42-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entró, justo después de los 10 errores, qué hacer si la historia parece trabada." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Sección nueva para quien empieza ahora: diez errores del primer día, con Griff Griffin, Holy13 y Vexies." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -48,6 +49,8 @@ GTA 6 cambia mucho respecto a GTA 5, y algunos de esos cambios te cuestan caro s
 8. **Andar en moto sin casco.** Activa el [casco automático](../casco-de-moto-gta-6-como-ponerse/) en las opciones de juego.
 9. **Matar sin necesidad.** El nivel **Irredeemable** del [perfil criminal](../perfil-criminal-gta-6-niveles/) no tiene vuelta, dicen Holy13 y Vexies. Mejor [actúa en silencio](../como-ser-sigiloso-gta-6/).
 10. **No contestar mensajes.** Si ignoras a tu pareja, pierdes un corazón en la relación.
+
+**¿La historia se detuvo y no aparecen misiones?** Casi nunca es una falla. Mira [qué hacer, en orden](../no-aparecen-misiones-gta-6/).
 
 Los precios del consejo 3 y los consejos 5, 6, 7 y 10 vienen solo del video de Griff Griffin.
 

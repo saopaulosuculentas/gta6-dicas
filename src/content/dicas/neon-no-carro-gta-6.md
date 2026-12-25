@@ -16,8 +16,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-red-headlights/", titulo: "How to Get Red Headlights in GTA 6 (Headlight Tint Prices)", data: "2026-12-21T06:41:07-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-exhaust-flames/", titulo: "How to Get Exhaust Flames in GTA 6 (11 Flame Colors)", data: "2026-12-21T06:41:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para rebaixar o carro." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: GamesFuze, All Things How e Harry17P pedem as nove corridas para ter tudo. Eles divergem sobre as laterais, e a página mostra os dois lados. Farol colorido e fogo no escapamento têm uma fonte só, e a página avisa." }
 perguntas:
   - { p: "Como colocar neon no carro no GTA 6?", r: "Fique entre os 3 primeiros nas 9 corridas Hit 'n' Run VC para liberar todas as posições. Depois, vá à Vice Auto Customs ou à Vice Vinyl e abra Cosmetics, depois Underglow." }
@@ -87,6 +88,6 @@ Estas duas opções vêm só do All Things How, então trate como **em verifica�
 
 Os preços são os que o site viu num carro só. No seu, podem mudar.
 
-Antes de gastar, veja [o que mais dá para mudar no carro](../como-personalizar-carro-gta-6/).
+Antes de gastar, veja [o que mais dá para mudar no carro](../como-personalizar-carro-gta-6/) e [como rebaixar](../rebaixar-carro-suspensao-a-ar-gta-6/).
 
 **O que ainda não se sabe:** quais carros não aceitam neon. Ninguém publicou a lista.

@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/", titulo: "Should you call Valentina or wait in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/", titulo: "GTA 6 Call Valentina Back Walkthrough", data: "2026-11-21T13:43:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the fix for the missing Raul call." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the guide on the year of the story." }
   - { data: "2026-12-03T15:32:00-03:00", nota: "Published as confirmed: PC Gamer and PowerPyx both say calling only speeds up the next mission and changes nothing else." }
 perguntas:
@@ -49,5 +50,7 @@ PC Gamer says the **concierge at your building** soon texts you about a message 
 Only if you want to do other things first. The story waits for you either way, so you can [make some money](../gta-6-how-to-make-money/) or finish side activities before you call. Just know that waiting doesn't earn anything extra.
 
 Where this sits in the story is in the [mission list](../gta-6-mission-list/). Other story choices: [give the statue to Halifax or not](../gta-6-benedict-halifax-statue/), [help Mattia or not](../gta-6-help-mattia-vc-baby/) and [kill or spare Arnold](../gta-6-kill-or-spare-arnold/).
+
+Stuck earlier, around 72% of the story, waiting on Raul? See [Raul not calling](../gta-6-raul-not-calling-fix/).
 
 Valentina comes from 2025's GTA Online, which makes her a clue to [what year GTA 6 is set in](../what-year-is-gta-6-set/).

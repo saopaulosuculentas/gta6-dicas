@@ -19,9 +19,12 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=FGT8wNrw6Pw", titulo: "How To Rob ANY Store in GTA 6! (Easy Money Guide)", minuto: "1:11", data: "2026-11-18T15:36:34-03:00" }
   - { tipo: youtube, canal: "TheSpazo", url: "https://www.youtube.com/watch?v=Mh0YC3aAJmE", titulo: "GTA 6  FAST MONEY FARM is SUPER EASY! (Story Mode)", minuto: "2:13", data: "2026-11-18T19:41:43-03:00" }
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
+  - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-12-22T21:08:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Cómo saber, con el modo Focus, si la puerta trasera está conectada a la alarma (How to Everything)." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuánto dinero da robar una tienda en GTA 6?", r: "Varía mucho. Al principio del juego, la caja le dio unos $1,000 a KhrazeGaming; Mr Lawrence dice que la mayoría tiene solo unos cientos. TheSpazo sacó de $600 a $900 en tiendas de ropa." }
@@ -60,6 +63,8 @@ Cuidado con la segunda. GamingBolt avisa que caminar con un arma larga a la vist
 6. **Destruye la grabación de la cámara.** JoblessGarrett lo hizo dentro de la tienda. GamingBolt recuerda que se puede hacer ahí mismo, pero la alarma termina sonando.
 
 Vice City Dispatch, que resume las reseñas del juego, da el orden ideal: apaga la alarma y las cámaras **antes** del robo y nadie llama a la policía. Si una cámara ya te grabó, borra las cintas en el cuarto de seguridad y se quedan sin tu descripción.
+
+**¿Entras por atrás?** No patees la puerta: forzar una cerrada puede activar la alarma silenciosa, dicen How to Everything y SimDEX. Primero usa el modo Focus (**L3+R3**). Según How to Everything, el contorno **blanco** indica puerta libre y el **rojo**, puerta conectada a la alarma. La [snap gun](../slim-jim-snap-gun-gta-6/), del capítulo 3, la abre sin que suene.
 
 ## La caja fuerte del fondo
 

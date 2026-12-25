@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Elanip", url: "https://www.youtube.com/watch?v=KiMhnybuev0", titulo: "GTA 6 - Finding Secrets & Completing Story Missions", minuto: "2:41:42", data: "2026-11-19T16:59:39-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/", titulo: "GTA 6 Car Registration Guide: Unique Cars, Plates & Original Paint", data: "2026-12-04T14:15:03-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Added suspension kit prices, read on screen, and a link to lowering the car and using air suspension." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Settled the original paint question: shops offer Restore Paint Job after a Pay 'n' Spray visit (GamesFuze). Linked the underglow and old car restoration guides." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added that tuning shops turn you away in a heat area while you're in a car the police know (on-screen message in Elanip's stream)." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Published as confirmed: the tuning shop and its parts shown by StevieWunderKid, Bombastic and Camodo Gaming; registration perks from GameSpot." }
@@ -54,7 +55,7 @@ In the engine menu from Bombastic's video, only **Full Engine** was available. *
 
 Stevie says the jump between engine levels is easy to hear. Bombastic was amazed by how much you can change and wondered whether every car in the game gets this many options. None of the videos show what the parts cost.
 
-Want lights under the car? See [how to unlock underglow](../gta-6-underglow-neon-lights/). Found a rusty wreck? See [how to restore old cars](../gta-6-restore-old-abandoned-cars/).
+Want it low? See [how to lower a car and use air suspension](../gta-6-lower-car-air-suspension/), with kits from $750 to $3,000. Want lights under it? See [how to unlock underglow](../gta-6-underglow-neon-lights/). Found a rusty wreck? See [how to restore old cars](../gta-6-restore-old-abandoned-cars/).
 
 ## The Ultimate Edition kit
 

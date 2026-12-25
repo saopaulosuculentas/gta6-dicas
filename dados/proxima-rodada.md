@@ -277,14 +277,18 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
 - Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.
 
-## Sobrou da rodada de 25/12, 13h20 (próximas pastas: novos27 e noticias27)
+## Sobrou da rodada de 25/12, 16h20 (próximas pastas: novos28 e noticias28)
 
-- (feito em 25/12, 13h20: academias, boates, nomes das missões em português; guincho não registra; "onde fica Balsero"; Hung Carbon RS e SFB 1000 no guia de motos; grafia Zorrusso padronizada pela IGN.)
-- Tatuagem Candy Fish e máscara de luchador com a Lucia: ninguém mostrou na tela.
-- Fôlego de quem foge da câmara do Dr. Merle: ninguém mostrou (Screen Rant e DualShockers contra NoobFeed).
-- Barco do Donnie, Infração capital com outro carro e Gliding Man (`q-5bgPCZdJ8`): nada novo.
-- Unknown Player `KpKqbOFSKvg`: luvas pretas na 3ª missão do Billy, Mall Rats (0:21 a 2:00), câmera do fotógrafo e capacete. Uma fonte só.
-- MrDalekJD `F64GfiO3d94`: sem segunda fonte para as casas em Little Cuba 17:37, pistolas em East Lummox 23:41, faca de tubarão 26:27, clube de Mount Hales 28:27, cabana dos Kingfisher 30:29, Flower Power Rancher 33:13, mina de ouro e arsenal da Questa.
-- Nomes das missões: ver na tela Palavra de Segurança, Dia de Piscina, Recém-Chegados, Carro para Uso Diário, Pacote do Donnie, No Flagra, Roube o Zorrusso, Recalibrando e Tyrone; achar o par em inglês das secundárias que faltam. `agente/trabalho/novos26/nomes-pt.json` pode alimentar o rastreador de missões e os títulos dos guias mais buscados.
+- (feito em 25/12, 16h20: nenhuma missão no mapa, Raul não liga, honorários do Abe, rebaixar o carro, 9 armas brancas únicas, festa do Eddie Acosta; nomes em português em 14 guias de missão; Watson Bay, Grassrivers e Big Pine em Mariana County no mapa.)
+- MrDalekJD `F64GfiO3d94`, sem segunda fonte: casas em Little Cuba 17:37, clube de Mount Hales 28:27, cabana dos Kingfisher 30:29, mina de ouro e arsenal da Questa. (Shark Knife e as pistolas de East Lummox já estão no site.)
+- Flower Powered Rancher tem mais fontes (Karpo Gaming `MbeEkOTxZO0` 0:42, The Ginger Empire `qFgSg0WiqQo`). Falta decidir se vale guia.
+- Missão opcional Mina MacAlister, três cartas (MrDalekJD 6:56 e Mature Minded Gamers `TTJQAoTYA0U`): não entrou, dá para fazer.
+- Unknown Player `KpKqbOFSKvg` (luvas pretas, câmera do fotógrafo, coleira, capacete): uma fonte só.
+- Fôlego de quem foge da câmara do Dr. Merle, tatuagem Candy Fish e máscara de luchador com a Lucia, Gliding Man, barco do Donnie, Infração capital com outro carro: ninguém mostrou.
+- Nomes em português ainda não vistos na tela: Dia de Piscina, Recém-Chegados, Carro para Uso Diário (o Diego T Hunter escreve Para Uso Diário), Roube o Zorrusso, Tyrone e Pacote do Donnie. `agente/trabalho/novos26/nomes-pt.json` pode alimentar o rastreador de missões.
+- Oficinas: descobrir de onde vêm os 10% de desconto; hidráulica que pula só tem o teste da Leonida Daily.
+- Eddie Acosta: a tela mostra US$ 20.000, o PowerPyx escreve US$ 50.000. O Heathcliff Heights está sem ponto no mapa por falta de coordenada.
+- Raul que não liga: reconferir quando sair patch novo (1.004 ainda não saiu em 25/12).
 - SFB 1000 em Ocean Beach: só o Crash.net viu. Taxa de entrada nas boates: só o TechWiser cita.
-- Notícias: rumor das três áreas no mapa e DLC (canal Saukko505) cortado, porque as fontes levam a conteúdo vazado; só volta com fonte limpa. Kamiya e caixa vazia do Japão seguem sem EN. Zelnick fala na CES em 7/1 às 15h de Brasília. GTA Online: a Rockstar não diz se os modos festivos pagam 2x ou 3x. Notas do Metacritic mudam: rever de vez em quando.
+- Notícias: Take-Two, balanço em 2/2 é estimativa do 24/7 Wall St., trocar quando a empresa marcar a data. Sideshow promete mostrar as peças "nas próximas semanas". GTA BOOM: algumas matérias citam ou linkam sites falsos ou jogo de navegador (a dos golpes e a das cartas da Panini), não linkar essas. Rumor das três áreas no mapa e DLC só volta com fonte limpa. Kamiya e caixa vazia do Japão seguem sem EN. Zelnick fala na CES em 7/1 às 15h de Brasília. GTA Online: a Rockstar não diz se os modos festivos pagam 2x ou 3x. Notas do Metacritic mudam: rever de vez em quando.
+- Conferidor e coletor: ao soltar download travado, encerrar só o próprio processo do yt-dlp, nunca todos os da máquina.

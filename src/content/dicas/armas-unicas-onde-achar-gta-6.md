@@ -70,8 +70,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmados o nome e o lugar da Soldier's Combat Knife (AlcastHQ e All Things How). Link para as 9 armas brancas únicas." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou a Redneck W-22, do trem descarrilado, e o lugar exato das duas armas do porto. A Double Cross Vatra ganhou guia próprio." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Entraram a Hostile Super 400, a Twin's Laird 350 e a Gun Nut SMS-01, com o que fazer quando o estojo está vazio." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "As armas da gangue Kolt & Associates ganharam nome: 556 na Stash House, Clunker 556 no Brooks Boatworks e Vatra no June Warehouse (GAMES.GG e Ardee Artoo)." }
@@ -407,7 +408,7 @@ A carga em volta varia: o ShabbyGamer fala em cerca de US$ 1.600, e o Vexies tir
 
 ## Faca de combate (ilha do planador)
 
-Na **mesma ilha da Turnt Nipper .38**, o Vexies segue em frente até a outra ponta e, à esquerda de uma pequena divisão de terra, gira uma tampa. Dentro está uma **faca de combate única**, que também dá para arremessar. Na narração, o nome soa como *Soldier's Combat Knife*.
+Na **mesma ilha da Turnt Nipper .38**, o Vexies segue em frente até a outra ponta e, à esquerda de uma pequena divisão de terra, gira uma tampa. Dentro está uma **faca de combate única**, que também dá para arremessar. É a **Soldier's Combat Knife**: o AlcastHQ e o All Things How dão o mesmo nome. A tampa é a escotilha de um **tanque enferrujado**, na praia oeste. Facas e tacos estão todos em [armas brancas únicas](../armas-brancas-unicas-gta-6/).
 
 ## Revólver Ride Free H&L .38 (Biker Hideout, perto de Ambrosia)
 

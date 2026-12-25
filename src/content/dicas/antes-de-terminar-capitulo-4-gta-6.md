@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "Daylight Heist", url: "https://www.youtube.com/watch?v=endIEH-Io64", titulo: "GTA 6 Free Supercar (Chapter 4): Don't Pick the Wrong One", minuto: "0:11", data: "2026-11-23T09:12:23-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/", titulo: "All Missable Missions In GTA 6 And How To Start Them", data: "2026-11-25T16:40:00-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Corrigido o preço da festa do Eddie Acosta: o botão mostra US$ 20.000, em português e em inglês. Entraram os links para pagar o Abe e para o Raul que não liga, e os nomes das missões em português." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Publicada como confirmada com o que aparece em dois canais ou mais (GTA6Digest, Pixden, SpookyFairy e GameSpot). A ficha dos carros grátis é só do Daylight Heist e está marcada." }
 perguntas:
   - { p: "Vale a pena pagar o Eddie Acosta no GTA 6?", r: "Não. Pagar só dá uma imagem (NFT) no celular, sem carro, missão nem dinheiro depois. Recusar não custa nada." }
@@ -36,7 +37,7 @@ Esta lista só tem o que aparece em **dois canais ou mais**, como o GTA6Digest, 
 O **Eddie Acosta** aparece no capítulo 4 num bar e te chama para uma festa no **Heathcliff Heights**. Lá, ele te leva ao **terraço**, tranca a porta e diz que você só sai se **investir**.
 
 - **Pagar** só dá uma **imagem (NFT)** no celular. Não vem carro, missão nem dinheiro depois. O GTA6Digest, o Pixden e o SpookyFairy chegaram ao mesmo resultado.
-- O **valor** muda entre as fontes: nos vídeos de gameplay, o botão pedia **US$ 20 mil**; guias escritos falam em US$ 50 mil.
+- O **valor** é **US$ 20 mil**: é o que aparece no botão, em português e em inglês. Alguns guias escritos falam em US$ 50 mil. Veja [como sair do terraço sem pagar](../festa-eddie-acosta-pagar-ou-recusar-gta-6/).
 - **Intimidar** não adianta: a porta continua trancada, segundo o SpookyFairy.
 - **Recusar** não custa nada.
 
@@ -50,7 +51,7 @@ Os trabalhos com **ampulheta** no mapa correm com o tempo: se o prazo acabar, el
 
 ## 4. A história parece travada? Olhe o celular
 
-Em certo ponto do capítulo, nenhuma missão principal aparece no mapa. É porque chegou uma **cobrança no app BuckMe** que precisa ser paga para a história seguir. Dá para **pagar em partes**, com o que tiver na conta. Depois do último pagamento, espere ou durma. O GTA6Digest e o Pixden mostram.
+Em certo ponto do capítulo, nenhuma missão principal aparece no mapa. É porque chegou uma **cobrança no app BuckMe** que precisa ser paga para a história seguir. Dá para **pagar em partes**, com o que tiver na conta. Depois do último pagamento, espere ou durma. O GTA6Digest e o Pixden mostram. O passo a passo está em [como pagar os honorários do Abe](../pagar-honorarios-do-abe-gta-6/). Já pagou e parou perto de 72%? Veja [o Raul não liga](../raul-nao-liga-gta-6/) ou [nenhuma missão aparece no mapa](../nenhuma-missao-aparece-no-mapa-gta-6/).
 
 ## 5. Guarde o dinheiro antes da recepção do Y Hotel
 

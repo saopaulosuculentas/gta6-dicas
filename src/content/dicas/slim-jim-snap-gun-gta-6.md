@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "GameSpot", url: "https://www.youtube.com/watch?v=dOm2fmIqBYk", titulo: "GTA 6 - How To Become A Carjacking Pro (Everything You Need To Know)", minuto: "1:14", data: "2026-11-19T14:00:35-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/", titulo: "GTA 6 Snap Gun: How to get the locking device", data: "2026-11-21T13:20:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-17T12:40:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-17T12:40:00-03:00", nota: "Confirmada: o GamesRadar+ também diz que a snap gun vem do Yasmani no capítulo 3, para os roubos de joalheria, e descreve o mesmo uso (analógico esquerdo e gatilho direito). Agora são duas fontes para cada ferramenta." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Entrou o vídeo do GameSpot: o Moses entrega o slim jim no capítulo 2, e ele é o único jeito de abrir carro velho estacionado sem alarme. A snap gun segue só com o PC Gamer, por isso a página continua em verificação." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada em verificação: dois guias do PC Gamer (contam como uma fonte). A opção do slim jim aparece no quadro do vídeo do The Useful Stranger." }
@@ -25,7 +26,7 @@ perguntas:
   - { p: "A snap gun desliga o alarme da loja?", r: "Não. Ela abre a porta sem disparar o alarme, mas ele continua ligado. Para desligar de vez, entre pelos fundos e vá até o escritório." }
 ---
 
-O **slim jim** abre carro trancado sem quebrar o vidro e chega no **capítulo 2, na missão Moses**. A **snap gun** abre porta trancada sem fazer barulho e chega no **capítulo 3, depois da missão Dubious Provenance**. As duas só aparecem conforme a história avança, então não dá para usar nas primeiras missões.
+O **slim jim** abre carro trancado sem quebrar o vidro e chega no **capítulo 2, na missão Moses**. A **snap gun** abre porta trancada sem fazer barulho e chega no **capítulo 3, depois da missão Dubious Provenance** (Procedência Duvidosa no jogo em português). As duas só aparecem conforme a história avança, então não dá para usar nas primeiras missões.
 
 Os nomes das missões e das ferramentas estão em inglês, como saíram no site em inglês. No jogo em português eles podem aparecer traduzidos.
 

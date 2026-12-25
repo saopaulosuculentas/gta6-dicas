@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/", titulo: "Should you call Valentina or wait in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/", titulo: "GTA 6 Call Valentina Back Walkthrough", data: "2026-11-21T13:43:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace para quien espera la llamada de Raul." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la guía del año de la historia." }
   - { data: "2026-12-22T21:34:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -59,5 +60,7 @@ El orden completo está en la [lista de misiones](../lista-de-misiones-gta-6/).
 - [Darle o no la estatua a Halifax](../estatua-benedict-halifax-gta-6/)
 - [Ayudar o no a Mattia](../ayudar-a-mattia-vc-baby-gta-6/)
 - [Matar o perdonar a Arnold](../matar-o-perdonar-a-arnold-gta-6/)
+
+¿Vas más atrás, cerca del 72% de la historia, y el que no llama es Raul? Mira [Raul no llama](../raul-no-llama-gta-6/).
 
 Valentina viene del GTA Online de 2025, y por eso es una pista de [en qué año ocurre GTA 6](../en-que-ano-ocurre-gta-6/).

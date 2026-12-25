@@ -22,9 +22,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=utGOKTQocwI", titulo: "GTA 6: How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)", minuto: "0:00", data: "2026-12-09T11:00:06-03:00" }
   - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=GDEV3iAVY_I", titulo: "GTA 6 - Earn $250,000 laundering Marked Bills through your Contacts |Dime on the Dollar trophy guide", minuto: "0:00", data: "2026-11-28T09:00:15-03:00" }
+  - { tipo: youtube, canal: "Mathias Does Tech", url: "https://www.youtube.com/watch?v=Gb3QJGyvs3E", titulo: "Can You Sell Weapons in GTA 6?", minuto: "0:01", data: "2026-11-30T23:26:29-03:00" }
+  - { tipo: youtube, canal: "All you need to know about tech", url: "https://www.youtube.com/watch?v=INMpSgCwxk8", titulo: "Can You Sell Weapons in GTA 6? (Ammu-Nation Answer)", minuto: "0:01", data: "2026-11-25T03:23:15-03:00" }
 descoberto_em: "2026-11-19T11:49:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou a pergunta sobre vender armas: não dá (Mathias Does Tech e All you need to know about tech)." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entraram o preço máximo do Yasmani (SubscribeForTacos), o troféu Lavou, tá novo (GuidingLight) e o esconderijo do Donnie." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou a tabela de quem paga mais por droga, joia e dinheiro marcado (PowerPyx), até quando o Brian e o Donnie compram e o aumento do Tyrone depois do presente (guia de 22/12)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige o erro do parceiro que não entregava as bolsas para vender ao receptador (Kotaku e TechTudo). Link para a página da atualização." }
@@ -33,6 +36,7 @@ historico:
   - { data: "2026-11-19T16:03:00-03:00", nota: "Confirmada com o guia do GamesRadar+: o que cada tipo de roubo rende, aba Drop-offs no índice e pagamento pela caixa de correio." }
   - { data: "2026-11-19T11:49:00-03:00", nota: "Publicada em verificação: lista de receptadores do PC Gamer; o aviso de dinheiro marcado aparece no vídeo do DPJ." }
 perguntas:
+  - { p: "Dá para vender armas no GTA 6?", r: "Não. As lojas de armas só vendem, e nenhum receptador compra. Nem adianta encher o porta-malas de arma dos inimigos: venda joias, drogas e dinheiro marcado." }
   - { p: "Onde vender droga e joia no GTA 6?", r: "Num receptador. O primeiro é o Brian, em Key Lento, liberado na missão Lab Fees do capítulo 1. Depois vêm Donnie, Dunk, Tyrone e Yasmani." }
   - { p: "O que fazer com dinheiro marcado no GTA 6?", r: "Levar a um receptador ou ponto de entrega. Dinheiro marcado não serve para comprar nada até ser trocado por dinheiro limpo." }
   - { p: "Onde vender carro roubado no GTA 6?", r: "Para o Moses, em Port Gellhorn, a partir do capítulo 2. Carros de luxo vão para o Randy, em Balsero, Vice City, no capítulo 3." }

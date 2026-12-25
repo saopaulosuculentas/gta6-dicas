@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-magazines-books-comics-locations-guide/", titulo: "All Magazines, Books, And Comics In GTA 6", data: "2026-11-20T05:54:00-03:00" }
   - { tipo: youtube, canal: "Christian Konopatzki", url: "https://www.youtube.com/watch?v=lZ_xgoJGC5Y", titulo: "GTA 6 ASHES OF GLORY LOCATION MAGAZINES BOOKS COMICS COLLECTIBLES", minuto: "0:22", data: "2026-11-18T10:50:06-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Revistas e livros da casa do Jason: o GameSpot lista 5 (com Body Copy e Reel Talk) e a GamesRadar+ lista 4 (com Off the Hook). As duas listas aparecem lado a lado, porque não batem no depósito de baixo. Imagem do Ashes of Glory no quarto (Christian Konopatzki)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Confirmada pela Lab Fees: o Bombastic jogou a cobrança na boutique, recebeu o ácido e abriu a porta do laboratório com 0420; o Musty Sky abre o depósito do Brian com 7700." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada em verificação: detonado da GamesRadar+ das missões 1 a 7 do capítulo 1. O guia deles ainda está em andamento." }
@@ -43,7 +44,7 @@ Os nomes de missões, carros e armas estão em inglês, como saíram no site. No
 
 **Para não se preocupar:** com 2 estrelas não tem como escapar. A Lucia sempre é presa no fim, faz parte da história.
 
-## 2. Gone Fishing
+## 2. Gone Fishing (Tá Nervoso? Vai Pescar)
 
 **Objetivo:** pegar os pacotes que caem do avião no mar e depois resgatar o Donnie no acampamento dos Kingfishers.
 
@@ -80,7 +81,7 @@ Para o depósito de baixo, a página dizia **Off the Hook**, como na GamesRadar+
 
 Tem mais coisa para fazer lá, como malhar e trocar de roupa. Veja tudo em [o que fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
 
-## 3. Gear Up
+## 3. Gear Up (Preparativos)
 
 **Objetivo:** comprar uma arma longa na Ammu-Nation (Chuck's Gun Shop).
 
@@ -100,7 +101,7 @@ Tem mais coisa para fazer lá, como malhar e trocar de roupa. Veja tudo em [o qu
 - Quem tem a **Ultimate Edition** acha em **Pro Builds > Full Kits** o **Retro Build**, de graça, que pinta o carro e melhora velocidade e aceleração.
 - Consertar o carro também agrada a Lucia. Depois, dá para ligar para o Joey pelos contatos e pedir conserto ou entrega do Ganado.
 
-## 5. Lab Fees
+## 5. Lab Fees (Pendência Química)
 
 **Objetivo:** cobrar o aluguel atrasado na Moonstone Boutique, no mercado de arte de Key Lento.
 
@@ -124,7 +125,7 @@ Mais senhas estão na página da [senha do cofre](../senha-do-cofre-gta-6/).
 - O desentupidor está ao lado do vaso, no banheiro. Pegue com **triângulo / Y** e vá até a pia da cozinha.
 - Aperte **R3** várias vezes para desentupir. Depois o Jason entra embaixo da pia: segure **R2** para girar a chave inglesa, cinco vezes. O que sai de lá é nojento. Depois disso, é só ir embora.
 
-## 7. Unwanted Attention
+## 7. Unwanted Attention (Atenção Indesejada)
 
 **Objetivo:** tirar um carro Phoenix do pátio da polícia em Hamlet e entregar para o Brian.
 

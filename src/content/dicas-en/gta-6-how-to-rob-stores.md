@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=FGT8wNrw6Pw", titulo: "How To Rob ANY Store in GTA 6! (Easy Money Guide)", minuto: "1:11", data: "2026-11-18T15:36:34-03:00" }
   - { tipo: youtube, canal: "TheSpazo", url: "https://www.youtube.com/watch?v=Mh0YC3aAJmE", titulo: "GTA 6  FAST MONEY FARM is SUPER EASY! (Story Mode)", minuto: "2:13", data: "2026-11-18T19:41:43-03:00" }
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
+  - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-11-19T18:04:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Added how to tell, in Focus mode, whether a back door is wired to the alarm (How to Everything)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Added Mr Lawrence's tips (1 or 2 stars, robbing as a couple, stores close after a robbery, explosives damage the safe cash, $200 respray), TheSpazo's clothing store runs ($600 to $900) and Vice City Dispatch (wipe the tapes, plus Forbes saying clothing stores probably aren't worth it)." }
   - { data: "2026-11-19T16:17:00-03:00", nota: "Published as confirmed: store robberies shown by KhrazeGaming, Arekkz Gaming, KultZ, GamingBolt and JoblessGarrett." }
 perguntas:
@@ -58,6 +61,8 @@ Be careful with the second one. GamingBolt warns that walking around with machin
 5. **Wipe the camera footage.** JoblessGarrett destroyed it inside the shop. GamingBolt points out you can do this at the scene, but the alarm will go off eventually.
 
 Vice City Dispatch, which rounds up what the reviews say, puts it in the best order: kill the alarm and the cameras **before** the robbery and nobody calls it in. If a camera already caught you, wipe the tapes in the security room and the police are left without a description.
+
+**Going in through the back?** Don't kick the door: breaking a locked one can trip the silent alarm, say How to Everything and SimDEX. Use Focus first (**L3+R3**). According to How to Everything, a **white** outline means the door is clear, and a **red** one means it's wired to the alarm. The [snap gun](../gta-6-slim-jim-snap-gun/) from Chapter 3 opens it without setting the alarm off.
 
 ## Safes in the back
 

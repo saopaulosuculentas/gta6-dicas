@@ -20,8 +20,9 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace para quien tiene la historia detenida, no el juego cerrándose." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos los pasos del soporte de Xbox para jugar la historia sin conexión cuando el servicio se cae." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -39,6 +40,7 @@ Estos pasos salen de las páginas de soporte de PlayStation, Xbox y Rockstar. Lo
 
 | Qué pasa | Qué hacer |
 |---|---|
+| La historia no avanza | Mira [no aparecen misiones](../no-aparecen-misiones-gta-6/) |
 | Se cierra solo | Actualiza el juego y reinícialo |
 | No abre en PS5 | Revisa la cuenta y restaura las licencias |
 | La descarga no avanza | Pausa y reanuda; si no, bórrala y empieza otra vez |

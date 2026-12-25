@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "Daylight Heist", url: "https://www.youtube.com/watch?v=endIEH-Io64", titulo: "GTA 6 Free Supercar (Chapter 4): Don't Pick the Wrong One", minuto: "0:11", data: "2026-11-23T09:12:23-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/", titulo: "All Missable Missions In GTA 6 And How To Start Them", data: "2026-11-25T16:40:00-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-11-26T04:09:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Settled the price of Eddie Acosta's party: the button reads $20,000. Added links to paying Abe's fee and to the Raul call fix." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Published as confirmed with what two or more channels show (GTA6Digest, Pixden, SpookyFairy and GameSpot). The free car stats come only from Daylight Heist and are flagged." }
 perguntas:
   - { p: "Should you pay Eddie Acosta in GTA 6?", r: "No. Paying only gets you an image (NFT) on your phone, with no car, mission or money afterward. Refusing costs nothing." }
@@ -37,7 +38,7 @@ This list only includes what **two or more channels** show, like GTA6Digest, Pix
 **Eddie Acosta** shows up in Chapter 4 at a bar and invites you to a party at **Heathcliff Heights**. There he takes you to the **rooftop**, locks the door and says you can only leave if you **invest**.
 
 - **Paying** only gets you an **image (NFT)** on your phone. No car, mission or money follows. GTA6Digest, Pixden and SpookyFairy all got the same result.
-- **The price** varies: in gameplay videos the button asked for **$20,000**; written guides say $50,000.
+- **The price** is **$20,000**: that's what the button says. Some written guides say $50,000. See [how to leave the roof without paying](../gta-6-eddie-acosta-party-pay-or-refuse/).
 - **Intimidating** him does nothing: the door stays locked, according to SpookyFairy.
 - **Refusing** costs nothing.
 
@@ -51,7 +52,7 @@ Jobs with an **hourglass** on the map run on a timer: miss the deadline and they
 
 ## 4. Story seems stuck? Check your phone
 
-At one point in the chapter, no main mission shows up on the map. That's because a **BuckMe payment** has come in that you need to cover for the story to continue. You can **pay in parts** with whatever's in your account. After the last payment, wait or sleep. GTA6Digest and Pixden both show it.
+At one point in the chapter, no main mission shows up on the map. That's because a **BuckMe payment** has come in that you need to cover for the story to continue. You can **pay in parts** with whatever's in your account. After the last payment, wait or sleep. GTA6Digest and Pixden both show it. Here's [how to pay Abe's fee](../gta-6-pay-abes-fee/) step by step. Already paid and stuck around 72%? See [Raul not calling](../gta-6-raul-not-calling-fix/) or [no missions on the map](../gta-6-no-missions-on-map-fix/).
 
 ## 5. Move your money before the Y Hotel reception
 

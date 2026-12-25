@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "StevieWunderKid", url: "https://www.youtube.com/watch?v=kYKzZ3UlHqY&t=192s", titulo: "HOW TO DRIFT IN GTA 6 - Full Starter Guide with Controller Camera!", minuto: "3:12", data: "2026-11-24T18:13:57-03:00" }
   - { tipo: youtube, canal: "CrayG", url: "https://www.youtube.com/watch?v=BebPis4fEHc", titulo: "You Have Been Drifting WRONG in GTA 6", minuto: "0:00", data: "2026-12-18T00:57:22-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace a los kits de suspensión." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: All Things How, StevieWunderKid y CrayG coinciden en el freno de mano para empezar y el acelerador para mantener el derrape. El menú del Drift Setup se leyó en un cuadro del video; el resto de los videos, con subtítulos automáticos." }
 perguntas:
   - { p: "¿Cómo se derrapa en GTA 6?", r: "Entra en la curva, toca el freno de mano (Cruz en PS5, A en Xbox), gira hacia el lado en que resbala la cola y dosifica el acelerador." }
@@ -68,4 +69,4 @@ Después invierte en la **transmisión**. StevieWunderKid la pone al máximo por
 
 Usa el estacionamiento vacío del **Gellhorn International Raceway**, al sur de Port Gellhorn. Sigue este orden: círculos, ochos y luego curvas enlazadas. Da varias vueltas seguidas en los dos sentidos antes de salir a la calle.
 
-El derrape también sirve en los [retos de carrera](../retos-de-carrera-medallas-de-oro-gta-6/): la prueba de acrobacias de Waning Sands da puntos por derrape. Para lucir el auto, mira las [luces de neón](../luces-de-neon-auto-gta-6/).
+El derrape también sirve en los [retos de carrera](../retos-de-carrera-medallas-de-oro-gta-6/): la prueba de acrobacias de Waning Sands da puntos por derrape. Para lucir el auto, mira las [luces de neón](../luces-de-neon-auto-gta-6/) y [cómo bajarlo](../bajar-auto-suspension-de-aire-gta-6/).

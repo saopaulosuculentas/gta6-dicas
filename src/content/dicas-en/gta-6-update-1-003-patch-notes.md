@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=TYL__krGVvc", titulo: "GTA 6 NEW UPDATE Is Finally Here! Here's Everything That Changed...", minuto: "2:47", data: "2026-11-30T09:33:18-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the Raul call fix." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Added the December 8 patch (1.003.001), which fixes the Fully Catered crash." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed: GameSpot carries Rockstar's notes, and IGN and MrDalekJD show the same fixes. No source has given the download size yet." }
 perguntas:
@@ -62,7 +63,7 @@ The full list is in the GameSpot article and on Rockstar Support.
 
 ## What's still broken
 
-MrDalekJD points to bugs that survive the patch, like the phone call that never comes after Photo Shoot and Heavy Lifting. The Fully Catered delivery crash he also listed was fixed on December 8. If your story is stuck, save to a new slot, fully close the game (not rest mode) and start it again.
+MrDalekJD points to bugs that survive the patch, like the [Raul call that never comes](../gta-6-raul-not-calling-fix/) after Photo Shoot and Heavy Lifting. The Fully Catered delivery crash he also listed was fixed on December 8. If your story is stuck, save to a new slot, fully close the game (not rest mode) and start it again.
 
 ## See also
 

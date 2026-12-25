@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=TYL__krGVvc", titulo: "GTA 6 NEW UPDATE Is Finally Here! Here's Everything That Changed...", minuto: "2:47", data: "2026-11-30T09:33:18-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/12/gta-6-recebe-nova-atualizacao-veja-patch-notes-e-tamanho-do-update-edjogos.ghtml", titulo: "GTA 6 recebe nova atualização; veja patch notes e tamanho do update", data: "2026-12-08T11:20:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-19T06:34:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para o guia do Raul que não liga." }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Aviso do patch de 08/12 (1.003.001), que corrige o travamento de Fully Catered." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada: o GameSpot traz as notas da Rockstar, e a IGN e o MrDalekJD mostram as mesmas correções. O tamanho do download ainda não apareceu em nenhuma fonte." }
 perguntas:
@@ -61,7 +62,7 @@ A lista completa, em inglês, está no artigo do GameSpot e no site de suporte d
 
 ## O que ainda não foi corrigido
 
-O MrDalekJD aponta bugs que continuam depois do patch, como a ligação que não chega depois de Photo Shoot e de Heavy Lifting. O travamento na entrega de Fully Catered, que ele também citava, foi corrigido em 8 de dezembro. Se a sua história travou, salve num espaço novo, feche o jogo por completo (sem o modo de repouso) e abra de novo.
+O MrDalekJD aponta bugs que continuam depois do patch, como a [ligação do Raul que não chega](../raul-nao-liga-gta-6/) depois de Photo Shoot e de Heavy Lifting. O travamento na entrega de Fully Catered, que ele também citava, foi corrigido em 8 de dezembro. Se a sua história travou, salve num espaço novo, feche o jogo por completo (sem o modo de repouso) e abra de novo.
 
 ## Veja também
 

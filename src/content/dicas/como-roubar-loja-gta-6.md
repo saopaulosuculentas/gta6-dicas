@@ -18,9 +18,12 @@ fontes:
   - { tipo: youtube, canal: "Mr Lawrence", url: "https://www.youtube.com/watch?v=FGT8wNrw6Pw", titulo: "How To Rob ANY Store in GTA 6! (Easy Money Guide)", minuto: "1:11", data: "2026-11-18T15:36:34-03:00" }
   - { tipo: youtube, canal: "TheSpazo", url: "https://www.youtube.com/watch?v=Mh0YC3aAJmE", titulo: "GTA 6  FAST MONEY FARM is SUPER EASY! (Story Mode)", minuto: "2:13", data: "2026-11-18T19:41:43-03:00" }
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
+  - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
+  - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-11-19T18:04:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou como saber, pelo modo foco, se a porta dos fundos está ligada ao alarme (How to Everything)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Entraram as dicas do Mr Lawrence (1 ou 2 estrelas, roubo em casal, loja fechada depois do roubo, explosivo estraga o dinheiro do cofre, pintura de US$ 200), as lojas de roupa do TheSpazo (US$ 600 a 900) e o Vice City Dispatch (apagar as fitas e a Forbes dizendo que loja de roupa não compensa)." }
   - { data: "2026-11-19T16:17:00-03:00", nota: "Publicada como confirmada: o roubo de loja aparece nos vídeos de KhrazeGaming, Arekkz Gaming, KultZ, GamingBolt, JoblessGarrett e Thalera; o valor no mapa vem da live do Combo Infinito." }
 perguntas:
@@ -62,6 +65,8 @@ Cuidado com o segundo jeito. O GamingBolt avisa que andar com arma longa à vist
 6. **Destrua a gravação da câmera.** O JoblessGarrett fez isso dentro da loja. O GamingBolt lembra que dá para destruir as imagens no local, mas o alarme acaba tocando.
 
 O Vice City Dispatch, que resume reviews do jogo, dá a ordem ideal: desligue o alarme e as câmeras **antes** do roubo e ninguém chama a polícia. Se a câmera já pegou você, apague as fitas na sala de segurança, e a polícia fica sem a sua descrição.
+
+**Vai pela porta dos fundos?** Não chute: arrombar porta trancada pode disparar o alarme silencioso, dizem o How to Everything e o SimDEX. Antes, ligue o modo foco (**L3+R3**). Segundo o How to Everything, porta com contorno **branco** está livre, e com contorno **vermelho** está ligada ao alarme. A [snap gun](../slim-jim-snap-gun-gta-6/), do capítulo 3, abre sem fazer o alarme tocar.
 
 ## Cofre nos fundos
 

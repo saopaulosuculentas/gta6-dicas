@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/", titulo: "Everything you need for a GTA 6 perfect Cartel Heist run", data: "2026-12-09T21:41:20-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/", titulo: "GTA 6 The Cartel Heist Walkthrough", data: "2026-11-18T06:44:59-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia do minijogo do cofre." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: o GamesRadar+ e o PC Gamer testaram o assalto perfeito e listam os mesmos três preparos (o PC Gamer sem certeza sobre o terceiro) e os mesmos US$ 10 milhões; o PowerPyx confirma que o cofre sem erro encerra a missão antes da fuga. Onde os números não batem, a página diz." }
 perguntas:
@@ -28,7 +29,7 @@ cortes: []
 
 **Aviso de spoiler:** esta página conta os dois desfechos da última missão do capítulo 3.
 
-**Para salvar a Nicole no GTA 6, você precisa tirar pelo menos US$ 10 milhões do cofre no Cartel Heist.** Isso só cabe no tempo se três missões de preparo saíram sem falha e se você abrir o cofre sem erro. Se a grana não chegar lá, a fuga dá errado e ela morre.
+**Para salvar a Nicole no GTA 6, você precisa tirar pelo menos US$ 10 milhões do cofre no Cartel Heist.** No jogo em português, a missão é o **Golpe do Cartel**. Isso só cabe no tempo se três missões de preparo saíram sem falha e se você abrir o cofre sem erro. Se a grana não chegar lá, a fuga dá errado e ela morre.
 
 O GamesRadar+ e o PC Gamer repetiram o assalto várias vezes para descobrir o que conta. Os dois chegaram à mesma lista, com uma ressalva: o PC Gamer só tem certeza de Company Property e The Missing Link. Ele não sabe se a falta de torres em Hidden Charges estraga a tentativa.
 
@@ -38,9 +39,9 @@ Se um deles falhou, o assalto perfeito já não é possível. Só um save antigo
 
 | Missão | O que fazer | Como saber que deu certo |
 |---|---|---|
-| **Company Property** | Na fuga com o Brian, não perder **nenhuma caixa** da carroceria | Nenhuma caixa caiu. Se cair uma, volte ao checkpoint na hora |
-| **The Missing Link** | Interrogar o **Monty até o fim**, antes de decidir o que fazer com ele | O Raul diz que acabou, e o perfil criminal mostra "Fully Interrogated" |
-| **Hidden Charges** | Pôr explosivo nas **três torres** de celular | As três torres ficam marcadas |
+| **Company Property** (Propriedade Privada) | Na fuga com o Brian, não perder **nenhuma caixa** da carroceria | Nenhuma caixa caiu. Se cair uma, volte ao checkpoint na hora |
+| **The Missing Link** (Elo Perdido) | Interrogar o **Monty até o fim**, antes de decidir o que fazer com ele | O Raul diz que acabou, e o perfil criminal mostra "Fully Interrogated" |
+| **Hidden Charges** (Cargas Ocultas) | Pôr explosivo nas **três torres** de celular | As três torres ficam marcadas |
 
 - **Caixas:** o GamesRadar+ fala em seis e o PC Gamer em três. Não importa a conta: proteja todas. A dica do GamesRadar+ é mirar nos pneus e nos motores dos carros que chegam mais perto do caminhão.
 - **Monty:** depois do interrogatório completo, o que você faz com ele não muda o assalto, segundo o PC Gamer.

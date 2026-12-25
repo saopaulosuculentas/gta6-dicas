@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-red-headlights/", titulo: "How to Get Red Headlights in GTA 6 (Headlight Tint Prices)", data: "2026-12-21T06:41:07-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-exhaust-flames/", titulo: "How to Get Exhaust Flames in GTA 6 (11 Flame Colors)", data: "2026-12-21T06:41:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace para bajar el auto." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: GamesFuze, All Things How y Harry17P piden las nueve carreras para tener todo. No coinciden en los laterales, y la página muestra las dos versiones. Los faros de colores y el fuego en el escape tienen una sola fuente, y la página lo avisa." }
 perguntas:
   - { p: "¿Cómo pongo neón al auto en GTA 6?", r: "Queda entre los 3 primeros en las 9 carreras Hit 'n' Run VC para desbloquear todas las posiciones. Después ve a Vice Auto Customs o a Vice Vinyl y abre Cosmetics, luego Underglow." }
@@ -88,6 +89,6 @@ Estas dos opciones vienen solo de All Things How, así que tómalas como **en ve
 
 Son los precios que el sitio vio en un solo auto. En el tuyo pueden cambiar.
 
-Antes de gastar, mira [qué más puedes cambiarle al auto](../como-personalizar-autos-gta-6/).
+Antes de gastar, mira [qué más puedes cambiarle al auto](../como-personalizar-autos-gta-6/) y [cómo bajarlo](../bajar-auto-suspension-de-aire-gta-6/).
 
 **Lo que todavía no se sabe:** qué autos no aceptan neón. Nadie publicó la lista.

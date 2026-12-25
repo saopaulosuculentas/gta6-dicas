@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "StevieWunderKid", url: "https://www.youtube.com/watch?v=kYKzZ3UlHqY&t=192s", titulo: "HOW TO DRIFT IN GTA 6 - Full Starter Guide with Controller Camera!", minuto: "3:12", data: "2026-11-24T18:13:57-03:00" }
   - { tipo: youtube, canal: "CrayG", url: "https://www.youtube.com/watch?v=BebPis4fEHc", titulo: "You Have Been Drifting WRONG in GTA 6", minuto: "0:00", data: "2026-12-18T00:57:22-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para os kits de suspensão." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: All Things How, StevieWunderKid e CrayG concordam no freio de mão para começar e no acelerador para segurar. O menu do Drift Setup foi lido num quadro do vídeo; o resto dos vídeos, por legenda automática." }
 perguntas:
   - { p: "Como fazer drift no GTA 6?", r: "Entre na curva, dê um toque no freio de mão (Cruz no PS5, A no Xbox), vire para o lado em que a traseira escorrega e dose o acelerador." }
@@ -67,4 +68,4 @@ Depois, invista na **transmissão**. O StevieWunderKid põe no máximo, por uns 
 
 Use o pátio vazio do **Gellhorn International Raceway**, ao sul de Port Gellhorn. Siga esta ordem: círculos, oitos e só depois curvas emendadas. Dê várias voltas seguidas nos dois sentidos antes de ir para a rua.
 
-O drift também rende nos [desafios de corrida](../desafios-de-corrida-medalha-de-ouro-gta-6/): a prova de manobras de Waning Sands dá ponto por derrapagem. Para deixar o carro bonito, veja o [neon](../neon-no-carro-gta-6/).
+O drift também rende nos [desafios de corrida](../desafios-de-corrida-medalha-de-ouro-gta-6/): a prova de manobras de Waning Sands dá ponto por derrapagem. Para deixar o carro bonito, veja o [neon](../neon-no-carro-gta-6/) e [como rebaixar](../rebaixar-carro-suspensao-a-ar-gta-6/).

@@ -68,8 +68,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmed the name and spot of the Soldier's Combat Knife (AlcastHQ and All Things How). Linked all 9 unique melee weapons." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Redneck W-22 from the derailed train and the exact spots for both port weapons. The Double Cross Vatra now has its own guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Added the Hostile Super 400, the Twin's Laird 350 and the Gun Nut SMS-01, plus what to do when the case is empty." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "The Kolt & Associates guns now have names: 556 at the Stash House, Clunker 556 at Brooks Boatworks and Vatra at June Warehouse (GAMES.GG and Ardee Artoo)." }
@@ -401,7 +402,7 @@ The loot around it varies: ShabbyGamer says about $1,600, and Vexies got $3,600.
 
 ## Combat knife (glider island)
 
-On the **same island as the Turnt Nipper .38**, Vexies keeps going to the far end and, left of a small split in the land, twists open a cover. Inside is a **unique combat knife** that can also be thrown. The name sounds like *Soldier's Combat Knife* in the voiceover.
+On the **same island as the Turnt Nipper .38**, Vexies keeps going to the far end and, left of a small split in the land, twists open a cover. Inside is a **unique combat knife** that can also be thrown. It's the **Soldier's Combat Knife**: AlcastHQ and All Things How use the same name. The cover is the hatch of a **rusted tank** on the west beach. Every knife and bat is in [unique melee weapons](../gta-6-unique-melee-weapons/).
 
 ## Ride Free H&L .38 revolver (Biker Hideout, near Ambrosia)
 

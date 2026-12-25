@@ -937,9 +937,9 @@
     "es": "En la mediana de la US-82, junto a Grassrivers."
    },
    "bairro": "Big Pine",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 986,
-   "y": 2310,
+   "y": 2312,
    "aprox": true,
    "dica": {
     "pt": "outdoors-peewees-enigma-gta-6",
@@ -1267,7 +1267,7 @@
     "es": "Granero con forma de ovni en una casa celeste de Kingston Rd."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1140,
    "y": 2639,
    "aprox": true,
@@ -2107,7 +2107,7 @@
     "es": "Figura de troncos y lianas en el manglar; al examinarla, el personaje se desmaya."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1168,
    "y": 2411,
    "aprox": true,
@@ -2167,7 +2167,7 @@
     "es": "En el fondo del mar abierto al oeste de Watson Bay y Tola Bay. El punto exacto está en la imagen de la guía."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1062,
    "y": 2594,
    "aprox": true,
@@ -3487,7 +3487,7 @@
     "es": "Escondite de pandilla con la caja en la cocina. Código fijo 1819."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1081,
    "y": 2542,
    "aprox": true,
@@ -3757,7 +3757,7 @@
     "es": "Laboratorio armado en el pantano al norte de Watson Bay: droga que sube la vida y el lanzagranadas Boomer."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1146,
    "y": 2466,
    "aprox": true,
@@ -4117,7 +4117,7 @@
     "es": "En los pantanos al sur de Watson Bay. Chaleco y pistola en la proa; sin rastreador."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1192,
    "y": 2484,
    "aprox": true,
@@ -4237,7 +4237,7 @@
     "es": "Garaje debajo de la casa, en el escondite La Polilla Negra."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1162,
    "y": 2572,
    "aprox": true,
@@ -4417,9 +4417,9 @@
     "es": "Escotilla en el bosque al oeste de Big Pine; al final, un tanque que siempre vuelve."
    },
    "bairro": "Big Pine",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1008,
-   "y": 2255,
+   "y": 2257,
    "aprox": true,
    "dica": {
     "pt": "tanque-gratis-bunker-secreto-gta-6",
@@ -5406,7 +5406,7 @@
     "es": "Bajo el techo para autos de una casa, al este del pueblo."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1096,
    "y": 2665,
    "aprox": true,
@@ -6023,6 +6023,36 @@
    "status": "confirmado"
   },
   {
+   "id": "buntosaurus-bat",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Buntosaurus Bat",
+    "en": "Buntosaurus Bat",
+    "es": "Buntosaurus Bat"
+   },
+   "resumo": {
+    "pt": "Na gaiola de rebatidas do Dino Golf abandonado.",
+    "en": "In the batting cages at the abandoned Dino Golf.",
+    "es": "En las jaulas de bateo del Dino Golf abandonado."
+   },
+   "bairro": "Frogswater",
+   "condado": "Kelly County",
+   "x": 1134,
+   "y": 1268,
+   "aprox": false,
+   "dica": {
+    "pt": "armas-brancas-unicas-gta-6",
+    "en": "gta-6-unique-melee-weapons",
+    "es": "armas-cuerpo-a-cuerpo-unicas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "As 9 armas brancas únicas do GTA 6: onde achar cada faca e cada taco",
+    "en": "All 9 unique melee weapons in GTA 6: where to find every knife and bat",
+    "es": "Las 9 armas cuerpo a cuerpo únicas de GTA 6: dónde está cada cuchillo y bate"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cabana-do-pantano-swamp-bait-e-cruel-huntsman",
    "categoria": "arma",
    "titulo": {
@@ -6049,6 +6079,36 @@
     "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
     "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
     "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "candy-suxxx-bat",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Candy Suxxx Bat",
+    "en": "Candy Suxxx Bat",
+    "es": "Candy Suxxx Bat"
+   },
+   "resumo": {
+    "pt": "Na garagem da mansão do Gil Reynolds. Só no capítulo 3.",
+    "en": "In the garage of Gil Reynolds' mansion. Chapter 3 only.",
+    "es": "En el garaje de la mansión de Gil Reynolds. Solo en el capítulo 3."
+   },
+   "bairro": "Peacock Estates",
+   "condado": "Vice-Dale County",
+   "x": 1764,
+   "y": 2453,
+   "aprox": false,
+   "dica": {
+    "pt": "armas-brancas-unicas-gta-6",
+    "en": "gta-6-unique-melee-weapons",
+    "es": "armas-cuerpo-a-cuerpo-unicas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "As 9 armas brancas únicas do GTA 6: onde achar cada faca e cada taco",
+    "en": "All 9 unique melee weapons in GTA 6: where to find every knife and bat",
+    "es": "Las 9 armas cuerpo a cuerpo únicas de GTA 6: dónde está cada cuchillo y bate"
    },
    "status": "confirmado"
   },
@@ -6139,6 +6199,36 @@
     "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
     "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
     "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "donnie-s-knife",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Donnie's Knife",
+    "en": "Donnie's Knife",
+    "es": "Donnie's Knife"
+   },
+   "resumo": {
+    "pt": "Em Big Pine, na mesa ao lado do chiqueiro dos Kingfishers. Vá abaixado.",
+    "en": "At Big Pine, on the table by the Kingfishers' pig pen. Stay low.",
+    "es": "En Big Pine, en la mesa junto al chiquero de los Kingfishers. Ve agachado."
+   },
+   "bairro": "Big Pine",
+   "condado": "Mariana County",
+   "x": 1021,
+   "y": 2297,
+   "aprox": false,
+   "dica": {
+    "pt": "armas-brancas-unicas-gta-6",
+    "en": "gta-6-unique-melee-weapons",
+    "es": "armas-cuerpo-a-cuerpo-unicas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "As 9 armas brancas únicas do GTA 6: onde achar cada faca e cada taco",
+    "en": "All 9 unique melee weapons in GTA 6: where to find every knife and bat",
+    "es": "Las 9 armas cuerpo a cuerpo únicas de GTA 6: dónde está cada cuchillo y bate"
    },
    "status": "confirmado"
   },
@@ -6246,7 +6336,7 @@
     "es": "Evento al oeste de la autopista a Hamlet: lleva a los cazadores al hospital y gana el rifle."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1165,
    "y": 2448,
    "aprox": true,
@@ -6366,7 +6456,7 @@
     "es": "Fusil negro y dorado con silenciador, arriba en la operación ilegal Watson Bay, de seguridad alta."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1094,
    "y": 2621,
    "aprox": true,
@@ -6683,6 +6773,36 @@
    "status": "confirmado"
   },
   {
+   "id": "shark-knife",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Shark Knife",
+    "en": "Shark Knife",
+    "es": "Shark Knife"
+   },
+   "resumo": {
+    "pt": "No fundo do mar, ao lado da gaiola do tubarão. Leve equipamento de mergulho.",
+    "en": "On the seabed, next to the shark cage. Bring scuba gear.",
+    "es": "En el fondo del mar, junto a la jaula del tiburón. Lleva equipo de buceo."
+   },
+   "bairro": "Hyde Island",
+   "condado": "Lummox County",
+   "x": 1349,
+   "y": 299,
+   "aprox": false,
+   "dica": {
+    "pt": "armas-brancas-unicas-gta-6",
+    "en": "gta-6-unique-melee-weapons",
+    "es": "armas-cuerpo-a-cuerpo-unicas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "As 9 armas brancas únicas do GTA 6: onde achar cada faca e cada taco",
+    "en": "All 9 unique melee weapons in GTA 6: where to find every knife and bat",
+    "es": "Las 9 armas cuerpo a cuerpo únicas de GTA 6: dónde está cada cuchillo y bate"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "sniper-do-colecionador",
    "categoria": "arma",
    "titulo": {
@@ -6709,6 +6829,36 @@
     "pt": "Armas lendárias e únicas do GTA 6: localização e como pegar",
     "en": "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far",
     "es": "Armas legendarias y únicas de GTA 6: todas las ubicaciones encontradas hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "soldier-s-combat-knife",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Soldier's Combat Knife",
+    "en": "Soldier's Combat Knife",
+    "es": "Soldier's Combat Knife"
+   },
+   "resumo": {
+    "pt": "Na escotilha do tanque enferrujado, na praia oeste de Bobcat Bight.",
+    "en": "In the hatch of the rusted tank, on the west beach at Bobcat Bight.",
+    "es": "En la escotilla del tanque oxidado, en la playa oeste de Bobcat Bight."
+   },
+   "bairro": "Bobcat Key",
+   "condado": "Mariana County",
+   "x": 750,
+   "y": 2281,
+   "aprox": false,
+   "dica": {
+    "pt": "armas-brancas-unicas-gta-6",
+    "en": "gta-6-unique-melee-weapons",
+    "es": "armas-cuerpo-a-cuerpo-unicas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "As 9 armas brancas únicas do GTA 6: onde achar cada faca e cada taco",
+    "en": "All 9 unique melee weapons in GTA 6: where to find every knife and bat",
+    "es": "Las 9 armas cuerpo a cuerpo únicas de GTA 6: dónde está cada cuchillo y bate"
    },
    "status": "confirmado"
   },
@@ -8466,7 +8616,7 @@
     "es": "Tres paquetes: dos casas quemadas y la piscinita azul."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1270,
    "y": 2865,
    "aprox": false,
@@ -8526,7 +8676,7 @@
     "es": "Uno en un árbol y otro en el agua al final del muelle."
    },
    "bairro": "Grassrivers",
-   "condado": null,
+   "condado": "Mariana County",
    "x": 1362,
    "y": 2941,
    "aprox": false,
@@ -9036,7 +9186,7 @@
     "es": "Salto en el puerto de Millport, uno de los 16 de Lummox County."
    },
    "bairro": "Millport",
-   "condado": null,
+   "condado": "Leonard County",
    "x": 1731,
    "y": 803,
    "aprox": true,
@@ -9186,7 +9336,7 @@
     "es": "Dos saltos en el paso elevado, uno en el lado sur y otro en el norte."
    },
    "bairro": "Richard Barebone State Park",
-   "condado": null,
+   "condado": "Leonard County",
    "x": 1908,
    "y": 920,
    "aprox": true,
@@ -9981,6 +10131,156 @@
    "status": "confirmado"
   },
   {
+   "id": "oficina-capri-classic",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Capri Classic",
+    "en": "Car shop: Capri Classic",
+    "es": "Taller: Capri Classic"
+   },
+   "resumo": {
+    "pt": "Muscle cars. Suspensão muscle e de arrancada.",
+    "en": "Muscle cars. Muscle and drag suspension.",
+    "es": "Muscle cars. Suspensión muscle y de arrancones."
+   },
+   "bairro": "Capri",
+   "condado": "Mariana County",
+   "x": 750,
+   "y": 1989,
+   "aprox": false,
+   "dica": {
+    "pt": "rebaixar-carro-suspensao-a-ar-gta-6",
+    "en": "gta-6-lower-car-air-suspension",
+    "es": "bajar-auto-suspension-de-aire-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
+    "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
+    "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-euroform-automotive",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Euroform Automotive",
+    "en": "Car shop: Euroform Automotive",
+    "es": "Taller: Euroform Automotive"
+   },
+   "resumo": {
+    "pt": "Carros de luxo. Rebaixado, cambagem e pista.",
+    "en": "Luxury cars. Dropped, cambered and track kits.",
+    "es": "Autos de lujo. Kits dropped, cambered y track."
+   },
+   "bairro": "Little Cuba",
+   "condado": "Vice-Dale County",
+   "x": 1744,
+   "y": 1990,
+   "aprox": false,
+   "dica": {
+    "pt": "rebaixar-carro-suspensao-a-ar-gta-6",
+    "en": "gta-6-lower-car-air-suspension",
+    "es": "bajar-auto-suspension-de-aire-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
+    "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
+    "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-lowballers-customs",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Lowballers Customs",
+    "en": "Car shop: Lowballers Customs",
+    "es": "Taller: Lowballers Customs"
+   },
+   "resumo": {
+    "pt": "Lowriders. Tem o kit que traz a suspensão a ar.",
+    "en": "Lowriders. Sells the kit that adds air bag suspension.",
+    "es": "Lowriders. Vende el kit que trae la suspensión de aire."
+   },
+   "bairro": "Salton",
+   "condado": "Vice-Dale County",
+   "x": 1546,
+   "y": 1912,
+   "aprox": false,
+   "dica": {
+    "pt": "rebaixar-carro-suspensao-a-ar-gta-6",
+    "en": "gta-6-lower-car-air-suspension",
+    "es": "bajar-auto-suspension-de-aire-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
+    "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
+    "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-vice-auto-customs",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Vice Auto Customs",
+    "en": "Car shop: Vice Auto Customs",
+    "es": "Taller: Vice Auto Customs"
+   },
+   "resumo": {
+    "pt": "Carros tuner. Rebaixado, cambagem e drift.",
+    "en": "Tuner cars. Dropped, cambered and drift kits.",
+    "es": "Autos tuner. Kits dropped, cambered y drift."
+   },
+   "bairro": "Balsero",
+   "condado": "Vice-Dale County",
+   "x": 1662,
+   "y": 1896,
+   "aprox": false,
+   "dica": {
+    "pt": "rebaixar-carro-suspensao-a-ar-gta-6",
+    "en": "gta-6-lower-car-air-suspension",
+    "es": "bajar-auto-suspension-de-aire-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
+    "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
+    "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-whisler-motorsport",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Whisler Motorsport",
+    "en": "Car shop: Whisler Motorsport",
+    "es": "Taller: Whisler Motorsport"
+   },
+   "resumo": {
+    "pt": "Carros de corrida. Suspensão de pista.",
+    "en": "Race cars. Track suspension.",
+    "es": "Autos de carreras. Suspensión de pista."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 786,
+   "y": 1492,
+   "aprox": false,
+   "dica": {
+    "pt": "rebaixar-carro-suspensao-a-ar-gta-6",
+    "en": "gta-6-lower-car-air-suspension",
+    "es": "bajar-auto-suspension-de-aire-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
+    "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
+    "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "one-eyed-willie-s-ultimate",
    "categoria": "servico",
    "titulo": {
@@ -10501,7 +10801,7 @@
     "es": "Garaje con armero que viene con el Dominator Buggy de la edición Ultimate."
    },
    "bairro": "Watson Bay",
-   "condado": "Vice-Dale County",
+   "condado": "Mariana County",
    "x": 1116,
    "y": 2566,
    "aprox": true,
@@ -10649,7 +10949,7 @@
     "es": "Trabajo en Millport que desaparece si empiezas Power Play."
    },
    "bairro": "Millport",
-   "condado": null,
+   "condado": "Leonard County",
    "x": 1750,
    "y": 785,
    "aprox": true,

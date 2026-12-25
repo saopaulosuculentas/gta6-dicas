@@ -20,8 +20,9 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para quem está com a história parada, e não com o jogo fechando." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou o caminho do suporte do Xbox para jogar a história sem conexão quando o serviço cai." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Novo: a primeira atualização do GTA 6, de 23/11, corrige vários travamentos (Kotaku e TechTudo). As notas não citam o erro CE-108255-1. Link para a página da atualização." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Novo: o erro CE-108255-1 do PS5, que derruba o jogo depois de cenas do começo da história e não sai com os passos comuns, segundo o GamesRadar+. Link para a página do erro." }
@@ -36,6 +37,8 @@ perguntas:
 Quando o GTA 6 trava, fecha sozinho ou não sai do carregamento, comece pelo básico: veja se a rede da PlayStation ou do Xbox está fora do ar e reinicie o jogo. Se não resolver, no **PS5** o passo oficial é **restaurar as licenças**, e no **Xbox** é **desligar o console por completo**, segurando o botão por 10 segundos.
 
 A Rockstar não publicou uma lista própria de erros do GTA 6. A página de suporte dela manda quem tem erro no console para as páginas da Sony e da Microsoft. Os passos abaixo são os dessas páginas oficiais. Os nomes dos menus estão em inglês, como aparecem nelas; no console em português eles vêm traduzidos.
+
+**O jogo abre, mas a história não anda?** Isso é outro caso: veja [nenhuma missão aparece no mapa](../nenhuma-missao-aparece-no-mapa-gta-6/).
 
 ## Antes de tudo: atualize o jogo
 

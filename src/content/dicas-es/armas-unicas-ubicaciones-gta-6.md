@@ -69,8 +69,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmados el nombre y el lugar del Soldier's Combat Knife (AlcastHQ y All Things How). Enlace a las 9 armas cuerpo a cuerpo únicas." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos la Redneck W-22, del tren descarrilado, y el lugar exacto de las dos armas del puerto. La Double Cross Vatra ya tiene guía propia." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Entraron la Hostile Super 400, la Twin's Laird 350 y la Gun Nut SMS-01, y qué hacer si el estuche está vacío." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Las armas de Kolt & Associates ya tienen nombre: 556 en Stash House, Clunker 556 en Brooks Boatworks y Vatra en June Warehouse (GAMES.GG y Ardee Artoo)." }
@@ -402,7 +403,7 @@ La carga de alrededor varía: ShabbyGamer habla de unos $1,600 y Vexies sacó $3
 
 ## Cuchillo de combate (isla del planeador)
 
-En la **misma isla de la Turnt Nipper .38**, Vexies sigue hasta el otro extremo y, a la izquierda de una pequeña división en la tierra, gira y abre una tapa. Adentro hay un **cuchillo de combate único** que también se puede lanzar. En la narración el nombre suena como *Soldier's Combat Knife*.
+En la **misma isla de la Turnt Nipper .38**, Vexies sigue hasta el otro extremo y, a la izquierda de una pequeña división en la tierra, gira y abre una tapa. Adentro hay un **cuchillo de combate único** que también se puede lanzar. Es el **Soldier's Combat Knife**: AlcastHQ y All Things How usan el mismo nombre. La tapa es la escotilla de un **tanque oxidado**, en la playa oeste. Todos los cuchillos y bates están en [armas cuerpo a cuerpo únicas](../armas-cuerpo-a-cuerpo-unicas-gta-6/).
 
 ## Revólver Ride Free H&L .38 (Biker Hideout, cerca de Ambrosia)
 

@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para o passo a passo de pagar os US$ 150 mil do Abe." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: a escolha Proceed ou Postpone agora vem do PC Gamer e do PowerPyx. A recomendação não mudou." }
   - { data: "2026-12-03T15:32:00-03:00", nota: "Entrou a escolha Proceed ou Postpone na porta do Abe, pelo PC Gamer, e o link para a página completa do Mattia." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada com o que aparece em dois canais ou mais (Survitt Studios, GTA6Digest e Doguinho_GTA). O que acontece com a conta corrente divide as fontes, e a página mostra os dois lados." }
@@ -82,7 +83,7 @@ Jason e Lucia têm **cada um o seu** [perfil criminal](../perfil-criminal-honra-
 
 Entrar em **Meet with Abe** e assinar é o **ponto sem volta**: as duas últimas missões vêm em seguida até os créditos. Antes, confira:
 
-1. **Pague o advogado**: **US$ 150 mil**, pelo app **BuckMe**.
+1. **Pague o advogado**: **US$ 150 mil**, pelo app **BuckMe**. Veja [como pagar o Abe](../pagar-honorarios-do-abe-gta-6/).
 2. Faça um **salvamento manual**.
 3. Veja o **relacionamento** (4 de 4).
 4. Veja os **dois perfis** criminais.

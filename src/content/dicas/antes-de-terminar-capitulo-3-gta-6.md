@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=BWUjs-FxGIU", titulo: "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!", minuto: "2:22", data: "2026-11-25T13:00:03-03:00" }
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=mkImmzgoEr0", titulo: "NÃO termine o capítulo 3 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "4:22", data: "2026-11-25T17:15:04-03:00" }
 descoberto_em: "2026-11-25T09:05:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Link para o guia do Cartel Heist perfeito." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Link para o capítulo 4." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entraram o ABTW e o Modo Secreto: o Modo Secreto confirma a Monty's 1922, o cofre do Safe Word e a metralhadora do contêiner, que saíram da lista de um canal só; o ABTW confirma o hot rod do Halifax e a meta de US$ 100 mil da poupança." }
@@ -46,7 +47,7 @@ O Caspahz, o RageGamingVideos e o Modo Secreto mostram a mesma arma. O Caspahz c
 
 ## 2. Não recuse o Halifax de vez
 
-Na missão **Dubious Provenance**, a 4ª da história do capítulo 3, o **Halifax** quer sua estátua num antiquário em **Capri** e oferece um relógio em troca.
+Na missão **Dubious Provenance** (**Procedência Duvidosa** no jogo em português), a 4ª da história do capítulo 3, o **Halifax** quer sua estátua num antiquário em **Capri** e oferece um relógio em troca.
 
 - **Se recusar,** a missão some. Mas dá para **ligar de volta** para ele enquanto o capítulo 3 não acabar, segundo o KhrazeGaming. O Caspahz diz que é só continuar ligando até o Jason e a Lucia decidirem ir atrás dele.
 - **Se fechar o capítulo sem ligar,** perde a missão de vez, com o que ela dá.
@@ -66,7 +67,7 @@ No apartamento do capítulo 3, o notebook abre com **Muffins, Queen, 15** e reve
 
 ## 5. O cofre do Safe Word e a metralhadora do contêiner
 
-- **Cofre do Safe Word:** numa missão de preparação do golpe, você abre um **cofre de treino**. Se desistir dele, dá para **voltar depois** e abrir: o prêmio continua lá, com dinheiro e uma **pistola calibre 50**. O Caspahz e o Modo Secreto mostram.
+- **Cofre do Safe Word:** na missão Palavra de Segurança (Safe Word), um preparo do golpe, você abre um **cofre de treino**. Se desistir dele, dá para **voltar depois** e abrir: o prêmio continua lá, com dinheiro e uma **pistola calibre 50**. O Caspahz e o Modo Secreto mostram.
 - **Mercenary LMG 6:** no começo do capítulo você ganha a **ferramenta de corte**. No porto de Vice City, no alto de uma pilha, tem um **contêiner amarelo** com uma **metralhadora pesada única**, e perto dele outro contêiner com um **revólver único**. O Caspahz e o Modo Secreto pegam durante a missão do cadeado. O RageGamingVideos pegou a metralhadora depois, no mundo aberto, então ela talvez não seja perdível.
 
 ## 6. Bata US$ 100 mil na poupança

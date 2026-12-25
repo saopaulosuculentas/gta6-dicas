@@ -28,8 +28,9 @@ fontes:
   - { tipo: youtube, canal: "Luh Haiti", url: "https://www.youtube.com/watch?v=82o8TYPtpTc", titulo: "GTA 6 - Should You KILL or SPARE GUSTAVO? (EVERY OUTCOME + WHAT HAPPENS)", minuto: "0:20", data: "2026-11-28T10:57:48-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=Ad6M80lotys", titulo: "GTA 6 - Tell Lucia the Truth about Brian or Keep It a Secret (All Outcomes)", minuto: "0:20", data: "2026-12-06T12:14:31-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Added Eddie Acosta's Chapter 4 choice." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Published as confirmed: the rows in the tables are backed by at least two sources among GAMES.GG, TechWiser, Beebom, Dexerto, GamesRadar+ and VeyronGTA. Single-source claims and disagreements are flagged in the text." }
 perguntas:
   - { p: "Do choices matter in GTA 6?", r: "Rarely for the story. Most change a scene, the Criminal Profile or the couple's relationship. The ending depends on the relationship, the Criminal Profile, the savings account and the final choices." }
@@ -96,6 +97,7 @@ Our [Criminal Profile guide](../gta-6-criminal-profile-explained/) explains what
 - **Raul** (Sunset): you only decide who pulls the trigger, according to GAMES.GG. See [who you can save in GTA 6](../gta-6-who-can-you-save/).
 - **[Frankie](../gta-6-delights-help-frankie/)** (Afternoon Delight): the robbery happens regardless. Beebom says refusing gets you a wanted level, so helping is the calmer route.
 - **Lucia's steroids** (Making Gainz): accepting makes the workout easier. Dexerto and GamesRadar+ say she reaches strength 5 either way, while GAMES.GG says only if you accept. See [how to build muscle](../gta-6-how-to-build-muscle-gyms/).
+- **Eddie Acosta** (Chapter 4): paying $20,000 only gets you a picture on your phone. [Refuse](../gta-6-eddie-acosta-party-pay-or-refuse/).
 - **Andy's package:** declining skips a chase and the delivery ends the same. It's part of [Andy's missions](../gta-6-andy-cellerica-missions/).
 
 ## Two worth getting right

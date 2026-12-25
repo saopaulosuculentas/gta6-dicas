@@ -17,6 +17,8 @@ INDICE = RAIZ / 'src/data/mini-mapas.json'
 DX, DY, W, H = 743, 225, 2609, 3645   # miolo do pôster dentro do quadrado de 4096
 LARG, ALT = 960, 540
 PERTO = 760      # largura mínima do recorte: mais perto que isso o mapa perde os nomes em volta
+TOPO = 62        # altura do alfinete no mini mapa, em pixels, com folga
+BORDA = 1800     # mar em volta do quadrado, para o recorte que passa da borda
 MAX_NUM = 12     # até aqui os alfinetes levam número
 VERSAO = '1'
 # Guia que reúne lugares de outros guias: slug -> guias cujos pontos entram antes dos dele.
@@ -32,7 +34,9 @@ def base() -> Image.Image:
     for x in range(16):
         for y in range(16):
             im.paste(Image.open(LADRILHOS / str(x) / f'{y}.webp').convert('RGB'), (x * 256, y * 256))
-    return im
+    fora = Image.new('RGB', (4096 + 2 * BORDA,) * 2, im.getpixel((5, 5)))
+    fora.paste(im, (BORDA, BORDA))
+    return fora
 
 
 def recorte(pts):
@@ -43,13 +47,20 @@ def recorte(pts):
     cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
     x0 = min(max(cx - larg / 2, 0), 4096 - larg)
     y0 = min(max(cy - alt / 2, 0), 4096 - alt)
+    # O alfinete tem uns 60 px acima do ponto: se o de cima sairia cortado, sobe o recorte ou abre o mapa.
+    if min(ys) - TOPO / ALT * alt < y0:
+        alt = max(alt, (max(ys) - min(ys)) / (1 - (TOPO + 12) / ALT))
+        larg = alt * LARG / ALT
+        x0 = min(max(cx - larg / 2, 0), 4096 - larg) if larg <= 4096 else 2048 - larg / 2
+        y0 = min(ys) - TOPO / ALT * alt
     return x0, y0, larg, alt
 
 
 def desenha(mapa, pts):
     x0, y0, larg, alt = recorte(pts)
     e = 2  # desenha no dobro e reduz, para o alfinete sair liso
-    im = mapa.resize((LARG * e, ALT * e), Image.LANCZOS, box=(x0, y0, x0 + larg, y0 + alt))
+    im = mapa.resize((LARG * e, ALT * e), Image.LANCZOS, 
+                     box=(x0 + BORDA, y0 + BORDA, x0 + BORDA + larg, y0 + BORDA + alt))
     d = ImageDraw.Draw(im)
     fonte = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', 21 * e)
     numera = 1 < len(pts) <= MAX_NUM

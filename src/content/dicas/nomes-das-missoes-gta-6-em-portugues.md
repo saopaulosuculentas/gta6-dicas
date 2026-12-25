@@ -17,9 +17,14 @@ fontes:
   - { tipo: youtube, canal: "ML", url: "https://www.youtube.com/watch?v=RaKlzMRmrvs", titulo: "GTA 6 - Jogo Completo Sem Comentários (PS5 Pro | 4K 60FPS) Parte 1", minuto: "0:01", data: "2026-11-27T10:40:12-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", titulo: "GTA 6 mission list", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Rodrigo Gameplay", url: "https://www.youtube.com/watch?v=vSPX1FtDyHs", titulo: "GTA 6 - MISSÃO: RECALIBRANDO", minuto: "0:08", data: "2026-11-29T21:00:11-03:00" }
+  - { tipo: youtube, canal: "Cine Player TV", url: "https://www.youtube.com/watch?v=L1XgDjdbY2k", titulo: "GTA 6 | Palavras de Segurança e Cargas Ocultas: Missões Completas (Cap. 3 · Ep. 21)", minuto: "0:21", data: "2026-12-03T18:20:54-03:00" }
+  - { tipo: youtube, canal: "RPG Games PS5", url: "https://www.youtube.com/watch?v=OzN8Fl_3vAA", titulo: "Grand Theft Auto VI - No Flagra", minuto: "0:17", data: "2026-11-27T03:53:13-03:00" }
+  - { tipo: youtube, canal: "SalesPlayer01 | GTA VI", url: "https://www.youtube.com/watch?v=wU28pRG8Kjg", titulo: "GTA VI - Missão principal | Recém-Chegados - Just Moved In", minuto: "0:01", data: "2026-12-04T18:00:38-03:00" }
 descoberto_em: "2026-12-25T13:56:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Mais três nomes lidos na tela do jogo: Recalibrando, Palavra de Segurança e No Flagra. Agora são 19. Recém-Chegados ganhou um segundo vídeo com o par em inglês." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Publicada como confirmada: 16 nomes lidos na tela do jogo em português, e os demais pelos detonados em PT-BR do Gamelovi, do MrDrizex e do ML. A ordem segue a lista do PC Gamer. Onde o detonado não traz o nome em inglês, o par foi feito pela história da missão." }
 perguntas:
   - { p: "Qual é a missão Procedência Duvidosa do GTA 6?", r: "É a Dubious Provenance, a 4ª do capítulo 3, em que Jason e Lucia levam a estátua até Capri e conhecem o Halifax." }
@@ -33,7 +38,7 @@ cortes: []
 
 Use as tabelas abaixo para trocar um nome pelo outro. Nome com link leva ao nosso guia.
 
-**De onde vêm os nomes:** 16 foram lidos na tela do jogo, como Procedência Duvidosa, Catering Completo e Serviço de Carro. Os outros vêm de detonados gravados no jogo em português, do Gamelovi, do MrDrizex e do ML. Nos capítulos 1 a 3, parte dos vídeos não diz o nome em inglês, e o par foi feito pela história da missão. Os números seguem a lista do PC Gamer. No seu jogo, a ordem pode mudar um pouco.
+**De onde vêm os nomes:** 19 foram lidos na tela do jogo, como Procedência Duvidosa, Palavra de Segurança, Recalibrando e No Flagra. Os outros vêm de detonados gravados no jogo em português, do Gamelovi, do MrDrizex e do ML. Nos capítulos 1 a 3, parte dos vídeos não diz o nome em inglês, e o par foi feito pela história da missão. Os números seguem a lista do PC Gamer. No seu jogo, a ordem pode mudar um pouco.
 
 ## Como descobrir o nome da missão que você está jogando
 
@@ -91,7 +96,7 @@ Alguns canais, como o MrDrizex, chamam a missão 13 de Pacote do Donnie. Ficamos
 | 10 | **[Delírios no Delights](../missao-delights-ajudar-frankie-gta-6/)** | Afternoon Delight |
 | 11 | **[Pagando a Conta](../antes-de-terminar-capitulo-2-gta-6/)** | Checking Out |
 
-Recém-Chegados e Carro para Uso Diário vêm só do detonado do MrDrizex.
+Recém-Chegados e Carro para Uso Diário ainda não foram vistos na tela. Os dois vêm do MrDrizex, e o SalesPlayer01 também liga Recém-Chegados a Just Moved In.
 
 ## Capítulo 3: T***, R***, Droga e Grana
 
@@ -132,9 +137,9 @@ Recém-Chegados e Carro para Uso Diário vêm só do detonado do MrDrizex.
 | 2 | **Em Outra Vida** | Another Life |
 | 3 | **Carros da Companhia** | Company Cars |
 | 4 | **Assistência Jurídica** | Lawyer Up |
-| 5 | **Duro de Festejar** | Party Hard |
+| 5 | **[Duro de Festejar](../pagar-honorarios-do-abe-gta-6/)** | Party Hard |
 | 6 | **Carga Pesada** | Heavy Lifting |
-| 7 | **Disparos Fotográficos** | Photo/Shoot |
+| 7 | **[Disparos Fotográficos](../raul-nao-liga-gta-6/)** | Photo/Shoot |
 | 8 | **[Ganhando Massa](../como-ficar-musculoso-gta-6/)** | Making Gainz |
 | 9 | **Da Hora** | Watch It |
 | 10 | **Injeção de Grana** | Cash Injections |

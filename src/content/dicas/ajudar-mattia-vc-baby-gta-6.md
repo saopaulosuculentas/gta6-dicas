@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/", titulo: "Should you help Mattia or not in GTA 6?", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/", titulo: "GTA 6 VC Baby (Talk to Mattia) Walkthrough", data: "2026-11-21T12:00:00-03:00" }
 descoberto_em: "2026-12-03T15:32:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fontes revistas: o passo a passo, o tempo até o hospital e o que acontece ao recusar agora vêm do PowerPyx, junto do PC Gamer. Entrou a cena dos créditos e saiu o número da missão na história." }
   - { data: "2026-12-03T15:32:00-03:00", nota: "Publicada confirmada: o que cada escolha faz pelo PC Gamer, conferido com o passo a passo da VC Baby." }
 perguntas:
@@ -26,7 +27,7 @@ perguntas:
 
 **Aviso de spoiler:** esta página cita personagens e acontecimentos do capítulo 5. O [checklist do capítulo 5](../antes-de-terminar-capitulo-5-gta-6/) fala da mesma escolha sem spoilers.
 
-**Ajude o Mattia.** Na missão **VC Baby**, do capítulo 5, a Kat entra em trabalho de parto enquanto todos estão presos na cobertura do Giorgio, e o Dardan não deixa o Mattia ir com ela. No elevador, o Mattia pede ajuda ao Jason e à Lucia. Ajudar leva a uma corrida contra o relógio até o hospital e, segundo o PC Gamer, ao **final mais feliz para o Mattia, a Kat e o bebê**. Recusar encerra a missão ali. **Nenhuma das escolhas dá dinheiro.**
+**Ajude o Mattia.** Na missão **VC Baby** (**Vice City, Baby** no jogo em português), do capítulo 5, a Kat entra em trabalho de parto enquanto todos estão presos na cobertura do Giorgio, e o Dardan não deixa o Mattia ir com ela. No elevador, o Mattia pede ajuda ao Jason e à Lucia. Ajudar leva a uma corrida contra o relógio até o hospital e, segundo o PC Gamer, ao **final mais feliz para o Mattia, a Kat e o bebê**. Recusar encerra a missão ali. **Nenhuma das escolhas dá dinheiro.**
 
 Os nomes de missões estão em inglês, como saíram nos sites. No jogo em português podem aparecer traduzidos.
 

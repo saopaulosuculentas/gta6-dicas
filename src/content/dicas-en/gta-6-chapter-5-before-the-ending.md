@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the step-by-step for paying Abe's $150,000 fee." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Sources reviewed: the Proceed or Postpone choice now comes from PC Gamer and PowerPyx. The advice is the same." }
   - { data: "2026-12-03T15:32:00-03:00", nota: "Added the Proceed or Postpone choice at Abe's office from PC Gamer, and a link to the full Mattia page." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Published as confirmed with what both Survitt Studios and GTA6Digest show. What happens to your checking account splits the sources, and the page gives both sides." }
@@ -80,7 +81,7 @@ Jason and Lucia **each have their own** [criminal profile](../gta-6-criminal-pro
 
 Starting **Meet with Abe** and signing is the **point of no return**: the last two missions follow straight through to the credits. Before that, check:
 
-1. **Pay the lawyer**: **$150,000**, through the **BuckMe** app.
+1. **Pay the lawyer**: **$150,000**, through the **BuckMe** app. Here's [how to pay Abe](../gta-6-pay-abes-fee/).
 2. Make a **manual save**.
 3. Check the **relationship** (4 of 4).
 4. Check **both** criminal profiles.

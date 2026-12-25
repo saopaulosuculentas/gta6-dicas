@@ -26,8 +26,9 @@ fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
   - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Câmara: Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem o fôlego. O NoobFeed diz o contrário, e ninguém mostrou na tela." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, NoobFeed, Dexerto e Incredilags fazem a mesma missão, e lemos o código 00-00-02, a senha 3612 e o aviso de fôlego nas telas do GTA BOOM." }
 perguntas:
@@ -38,7 +39,7 @@ perguntas:
 cortes: []
 ---
 
-**The Final Flush é a missão do Dr. Merle, o homem que acha que o esgoto serve para clonar gente.** Ela começa com um cartaz num banheiro, leva a uma estação de esgoto secreta e termina com **fôlego máximo maior para sempre**. Dá para fazer desde o capítulo 1, com o Jason ou com a Lucia, e conta para o troféu das [missões de estranhos](../missoes-de-estranhos-gta-6/).
+**The Final Flush é a missão do Dr. Merle, o homem que acha que o esgoto serve para clonar gente.** No jogo em português, o nome é **Descarga Derradeira**. Ela começa com um cartaz num banheiro, leva a uma estação de esgoto secreta e termina com **fôlego máximo maior para sempre**. Dá para fazer desde o capítulo 1, com o Jason ou com a Lucia, e conta para o troféu das [missões de estranhos](../missoes-de-estranhos-gta-6/).
 
 **Escolha bem o personagem:** o fôlego vai só para quem fizer a missão.
 

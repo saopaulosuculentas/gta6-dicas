@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "6:08", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scuba-gear-how-to-dive/", titulo: "GTA 6 Scuba Gear in Island Dreams: Where to Get It and How to Dive Underwater", data: "2026-11-24T17:58:48-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para a Shark Knife, que pede mergulho." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: GAMES.GG, GameRiv, Insider Gaming e quatro vídeos mostram os mesmos pontos em Key Lento, Vice City, Port Gellhorn e no rio. O nome Moreau River foi lido no mapa do jogo; alguns sites escrevem Monroe." }
 perguntas:
   - { p: "Onde achar equipamento de mergulho no GTA 6?", r: "No barco do Kenton, o Sea Enchantress, em Key Lento, na doca perto da loja de pesca. Também há em Vice City, Port Gellhorn e no Moreau River." }
@@ -74,6 +75,7 @@ O **ar** aparece numa barra no alto da tela, à esquerda. Suba antes de acabar.
 
 ## Aonde ir depois
 
+- [Shark Knife e outras facas únicas](../armas-brancas-unicas-gta-6/)
 - [As 33 descobertas subaquáticas](../descobertas-subaquaticas-gta-6-locais/)
 - [O jato da banda Fatal Incursion](../fatal-incursion-memorial-jato-gta-6/)
 - [A cidade submersa](../cidade-submersa-atlantida-gta-6/)

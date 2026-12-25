@@ -20,8 +20,9 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the fix for a stuck story, as opposed to a crashing game." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added Xbox Support's steps for playing the story offline when the service is down." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Added the first GTA 6 patch (November 23), which fixes several crashes according to Kotaku. The notes don't mention CE-108255-1. Linked to the patch notes page." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Added the PS5 error CE-108255-1, which crashes the game after early story scenes and survives the usual fixes, per GamesRadar+. Linked to the error page." }
@@ -36,6 +37,8 @@ perguntas:
 If GTA 6 is crashing, freezing or stuck on a loading screen, start simple: check whether PlayStation Network or Xbox services are down, then restart the game. If that doesn't do it, the official fix on **PS5** is to **restore your licenses**, and on **Xbox** it's a **full power cycle**, holding the console's power button for 10 seconds.
 
 Rockstar hasn't published its own list of GTA 6 errors. Its support page points console errors to Sony's and Microsoft's help pages, so every step below comes from those official pages.
+
+**Game runs but the story won't move on?** That's a different problem: see [no missions on the map](../gta-6-no-missions-on-map-fix/).
 
 ## First, make sure the game is updated
 

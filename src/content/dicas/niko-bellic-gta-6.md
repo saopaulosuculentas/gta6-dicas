@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=4vmo-GOEuq8", titulo: "NIKO BELLIC RETURNS IN GTA 6... DADDY'S BACK! (SECRET CAMEO)", minuto: "1:44", data: "2026-11-19T23:17:02-03:00" }
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story", titulo: "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story", data: "2026-12-22T18:04:15-03:00" }
 descoberto_em: "2026-11-20T10:39:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Entrou a explicação da Rockstar para a volta do Niko (Rob Nelson, em entrevista citada pelo IGN)." }
   - { data: "2026-11-20T10:39:00-03:00", nota: "Publicada confirmada: capítulo e missão pelo PC Gamer; Kotaku e GamesRadar+ confirmam a participação e o dublador; as cenas aparecem no vídeo do ZacCoxTV." }
 perguntas:
@@ -26,7 +27,7 @@ perguntas:
 
 **Aviso de spoiler:** esta página diz em que ponto da história o Niko aparece. Não contamos o que acontece na cena.
 
-Sim, o **Niko Bellic**, protagonista do GTA 4, está no GTA 6. Ele faz uma participação especial **no capítulo 5, Top of the World, Ma**, durante a missão **Taking Liberties**, segundo o PC Gamer. É o último capítulo do jogo, então a cena só chega bem perto do fim da história.
+Sim, o **Niko Bellic**, protagonista do GTA 4, está no GTA 6. Ele faz uma participação especial **no capítulo 5, Top of the World, Ma**, durante a missão **Taking Liberties** (**O Preço da Liberdade** no jogo em português), segundo o PC Gamer. É o último capítulo do jogo, então a cena só chega bem perto do fim da história.
 
 Os nomes de capítulos e missões estão em inglês, como saíram nos sites. No jogo em português podem aparecer traduzidos.
 

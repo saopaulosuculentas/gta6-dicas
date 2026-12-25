@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=TYL__krGVvc", titulo: "GTA 6 NEW UPDATE Is Finally Here! Here's Everything That Changed...", minuto: "2:47", data: "2026-11-30T09:33:18-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155", titulo: "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That", data: "2026-12-08T09:01:19-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace a la guía de Raul que no llama." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿La 1.003 es la última actualización de GTA 6?", r: "No. El 8 de diciembre salió la 1.003.001, más pequeña, que desbloquea otras tres misiones. La 1.003 fue el segundo parche, del 30 de noviembre." }
@@ -60,7 +61,7 @@ La lista completa está en inglés en GameSpot y en el soporte de Rockstar.
 
 ## Qué sigue fallando
 
-MrDalekJD señala que hay errores que sobrevivieron al parche, como la llamada que no llega después de Photo Shoot y de Heavy Lifting. Si tu historia se trabó:
+MrDalekJD señala que hay errores que sobrevivieron al parche, como la [llamada de Raul que no llega](../raul-no-llama-gta-6/) después de Photo Shoot y de Heavy Lifting. Si tu historia se trabó:
 
 1. Guarda en un **espacio nuevo**.
 2. **Cierra el juego por completo**, sin usar el modo de reposo.

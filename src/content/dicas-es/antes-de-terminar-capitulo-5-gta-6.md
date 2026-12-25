@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/", titulo: "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?", data: "2026-11-21T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/", titulo: "GTA 6 Protective Custody Walkthrough", data: "2026-11-22T12:00:00-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-22T22:15:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace al paso a paso para pagar los $150,000 de Abe." }
   - { data: "2026-12-22T22:15:00-03:00", nota: "Fuentes revisadas: la elección Proceed o Postpone ahora viene de PC Gamer y PowerPyx. La recomendación no cambió." }
   - { data: "2026-12-22T21:34:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -37,7 +38,7 @@ La lista junta lo que muestran Survitt Studios, GTA6Digest y Doguinho_GTA, **sin
 
 Entrar y firmar es el **punto sin retorno**. Antes:
 
-1. **Paga al abogado:** **$150,000**, en la app **BuckMe**.
+1. **Paga al abogado:** **$150,000**, en la app **BuckMe**. Mira [cómo pagarle a Abe](../pagar-honorarios-de-abe-gta-6/).
 2. Haz un **guardado manual** en un espacio nuevo.
 3. Revisa la **relación**: 4 de 4.
 4. Revisa los **dos perfiles** criminales.

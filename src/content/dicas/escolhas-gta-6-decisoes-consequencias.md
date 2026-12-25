@@ -27,8 +27,9 @@ fontes:
   - { tipo: youtube, canal: "Luh Haiti", url: "https://www.youtube.com/watch?v=82o8TYPtpTc", titulo: "GTA 6 - Should You KILL or SPARE GUSTAVO? (EVERY OUTCOME + WHAT HAPPENS)", minuto: "0:20", data: "2026-11-28T10:57:48-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=Ad6M80lotys", titulo: "GTA 6 - Tell Lucia the Truth about Brian or Keep It a Secret (All Outcomes)", minuto: "0:20", data: "2026-12-06T12:14:31-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou a escolha do Eddie Acosta, no capítulo 4." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Publicada como confirmada: as linhas das tabelas aparecem em pelo menos duas fontes, entre GAMES.GG, TechWiser, Beebom, Dexerto, GamesRadar+ e VeyronGTA. O que só uma fonte conta, ou onde elas discordam, está escrito no texto." }
 perguntas:
   - { p: "As escolhas do GTA 6 mudam a história?", r: "Quase nunca. A maioria muda a cena, o perfil criminal ou a relação do casal. O final depende da relação, do perfil criminal, da poupança e das últimas escolhas." }
@@ -95,6 +96,7 @@ O que cada termo quer dizer está em [perfil criminal](../perfil-criminal-honra-
 - **Raul** (Sunset): segundo o GAMES.GG, a escolha só decide quem puxa o gatilho. Veja [quem dá para salvar no GTA 6](../quem-da-para-salvar-gta-6/).
 - **[Frankie](../missao-delights-ajudar-frankie-gta-6/)** (Afternoon Delight): o roubo acontece igual. Beebom diz que recusar dá procurado; ajudar é o caminho mais calmo.
 - **Esteroides da Lucia** (Making Gainz): aceitar deixa o treino mais fácil. O Dexerto e o GamesRadar+ dizem que ela chega à força 5 tomando ou não; o GAMES.GG diz que só quem aceita. Veja [como ficar musculoso](../como-ficar-musculoso-gta-6/).
+- **Eddie Acosta** (capítulo 4): pagar os US$ 20.000 só rende uma imagem no celular. [Recuse](../festa-eddie-acosta-pagar-ou-recusar-gta-6/).
 - **Pacote da Andy:** recusar evita uma perseguição, e a entrega termina igual. É uma das [missões da Andy](../missoes-da-andy-cellerica-gta-6/).
 
 ## Duas que valem a atenção

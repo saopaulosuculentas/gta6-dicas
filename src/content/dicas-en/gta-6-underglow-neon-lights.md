@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-red-headlights/", titulo: "How to Get Red Headlights in GTA 6 (Headlight Tint Prices)", data: "2026-12-21T06:41:07-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-exhaust-flames/", titulo: "How to Get Exhaust Flames in GTA 6 (11 Flame Colors)", data: "2026-12-21T06:41:09-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the guide on lowering a car." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Published as confirmed: GamesFuze, All Things How and Harry17P all ask for nine races to get everything. They split on side lights, and the page shows both. Colored headlights and exhaust flames rest on one source, and the page says so." }
 perguntas:
   - { p: "How do you get underglow in GTA 6?", r: "Finish in the top three in all nine Hit 'n' Run VC races to unlock every position. Then go to Vice Auto Customs or Vice Vinyl and open Cosmetics, then Underglow." }
@@ -88,6 +89,6 @@ Only All Things How covers these two, so treat them as **unconfirmed**. Both are
 
 Those are the prices the site saw on a single car, so yours may differ.
 
-Before you spend, see [everything else you can change on a car](../gta-6-car-customization/).
+Before you spend, see [everything else you can change on a car](../gta-6-car-customization/) and [how to lower it](../gta-6-lower-car-air-suspension/).
 
 **Still unknown:** which cars don't support underglow. Nobody has published a list.

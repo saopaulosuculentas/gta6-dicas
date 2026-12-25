@@ -23,9 +23,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=utGOKTQocwI", titulo: "GTA 6: How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)", minuto: "0:00", data: "2026-12-09T11:00:06-03:00" }
   - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=GDEV3iAVY_I", titulo: "GTA 6 - Earn $250,000 laundering Marked Bills through your Contacts |Dime on the Dollar trophy guide", minuto: "0:00", data: "2026-11-28T09:00:15-03:00" }
+  - { tipo: youtube, canal: "Mathias Does Tech", url: "https://www.youtube.com/watch?v=Gb3QJGyvs3E", titulo: "Can You Sell Weapons in GTA 6?", minuto: "0:01", data: "2026-11-30T23:26:29-03:00" }
+  - { tipo: youtube, canal: "All you need to know about tech", url: "https://www.youtube.com/watch?v=INMpSgCwxk8", titulo: "Can You Sell Weapons in GTA 6? (Ammu-Nation Answer)", minuto: "0:01", data: "2026-11-25T03:23:15-03:00" }
 descoberto_em: "2026-11-19T11:49:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Added the question about selling weapons: you cannot (Mathias Does Tech and All you need to know about tech)." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Added Yasmani's top price (SubscribeForTacos), the Dime on the Dollar trophy (GuidingLight) and Donnie's stash." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Added the payout table for drugs, jewelry and marked bills (PowerPyx), how long Brian and Donnie keep buying, and Tyrone's better rate after his gift (Dec 22 guide)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes partners not handing over bags so you could sell them to a fence (Kotaku). Linked to the patch notes page." }
@@ -34,6 +37,7 @@ historico:
   - { data: "2026-11-19T16:03:00-03:00", nota: "Confirmed with GamesRadar+: loot by robbery type, the Drop-offs tab in the index and mailbox payouts." }
   - { data: "2026-11-19T11:49:00-03:00", nota: "Published as unverified: fence list from PC Gamer; the marked bills prompt shows up in DPJ's video." }
 perguntas:
+  - { p: "Can you sell weapons in GTA 6?", r: "No. Gun stores only sell, and no fence buys them. Don't fill your trunk with looted guns: sell jewelry, narcotics and marked bills instead." }
   - { p: "Where do you sell drugs and jewelry in GTA 6?", r: "At a fence. The first one is Brian in Key Lento, unlocked in the Chapter 1 mission Lab Fees. Donnie, Dunk, Tyrone and Yasmani come later." }
   - { p: "What do you do with marked bills in GTA 6?", r: "Take them to a fence or drop-off. Marked bills can't be spent until they're swapped for clean cash." }
   - { p: "Where do you sell stolen cars in GTA 6?", r: "To Moses in Port Gellhorn, from Chapter 2. High-end cars go to Randy in Balsero, Vice City, in Chapter 3." }

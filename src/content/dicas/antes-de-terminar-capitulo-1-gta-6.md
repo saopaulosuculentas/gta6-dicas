@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
   - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar, que não some no fim do capítulo." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corrigido: o limite da conta sobe com a história, não com a meta da poupança." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx e Game Rant viraram fonte do ponto sem volta e do dinheiro. Novo: os US$ 5.000 e as fotos na casa queimada." }
@@ -81,7 +82,7 @@ Quando a Lucia chamar, **medite com ela**. O CJ RINDO fala do píer; o Killão, 
 
 ## 7. Salve antes da reta final
 
-O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa para **salvar antes do trabalho em Key Lento**, porque dali são três missões seguidas. O Killão cita a missão **Tourist Trap** como o ponto sem retorno. O Beebom e o GameRiv confirmam: começou a **Tourist Trap**, acabou o mundo aberto até o fim do capítulo. Faça um **save manual separado** antes: assim, se esqueceu algo, dá para voltar.
+O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa para **salvar antes do trabalho em Key Lento**, porque dali são três missões seguidas. O Killão cita a missão **Tourist Trap** (**Armadilha de Turista** no jogo em português) como o ponto sem retorno. O Beebom e o GameRiv confirmam: começou a **Tourist Trap**, acabou o mundo aberto até o fim do capítulo. Faça um **save manual separado** antes: assim, se esqueceu algo, dá para voltar.
 
 Veja também a [lista de missões do GTA 6](../lista-de-missoes-gta-6/) e as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).
 

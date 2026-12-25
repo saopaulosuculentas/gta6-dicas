@@ -28,8 +28,9 @@ fontes:
   - { tipo: youtube, canal: "Luh Haiti", url: "https://www.youtube.com/watch?v=82o8TYPtpTc", titulo: "GTA 6 - Should You KILL or SPARE GUSTAVO? (EVERY OUTCOME + WHAT HAPPENS)", minuto: "0:20", data: "2026-11-28T10:57:48-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=Ad6M80lotys", titulo: "GTA 6 - Tell Lucia the Truth about Brian or Keep It a Secret (All Outcomes)", minuto: "0:20", data: "2026-12-06T12:14:31-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entró la decisión de Eddie Acosta, en el capítulo 4." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Publicada como confirmada: las filas de las tablas aparecen en al menos dos fuentes entre GAMES.GG, TechWiser, Beebom, Dexerto, GamesRadar+ y VeyronGTA. Lo que solo cuenta una fuente, o donde no coinciden, está señalado en el texto." }
 perguntas:
   - { p: "¿Las decisiones de GTA 6 cambian la historia?", r: "Casi nunca. La mayoría cambia una escena, el perfil criminal o la relación de la pareja. El final depende de la relación, del perfil criminal, del ahorro y de las últimas decisiones." }
@@ -96,6 +97,7 @@ Qué significa cada término está en [perfil criminal](../perfil-criminal-gta-6
 - **Raul** (Sunset): solo decides quién aprieta el gatillo, según GAMES.GG. Mira [a quién puedes salvar en GTA 6](../a-quien-puedes-salvar-gta-6/).
 - **[Frankie](../mision-delights-codigo-caja-fuerte-2008-gta-6/)** (Afternoon Delight): el robo ocurre igual. Beebom dice que negarte te da nivel de búsqueda, así que ayudar es lo más tranquilo.
 - **Los esteroides de Lucia** (Making Gainz): aceptar hace más fácil el entrenamiento. Dexerto y GamesRadar+ dicen que llega a fuerza 5 con o sin ellos; GAMES.GG dice que solo si aceptas. Mira [cómo ponerse musculoso](../como-ponerse-musculoso-gta-6/).
+- **Eddie Acosta** (capítulo 4): pagar los $20,000 solo te da una imagen en el celular. [Niégate](../fiesta-eddie-acosta-pagar-o-negarse-gta-6/).
 - **El paquete de Andy:** rechazar al desconocido evita una persecución, y la entrega termina igual. Es una de las [misiones de Andy](../misiones-de-andy-cellerica-gta-6/).
 
 ## Dos que conviene hacer bien

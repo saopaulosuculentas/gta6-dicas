@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-childs-play-walkthrough/", titulo: "GTA 6 Child's Play Walkthrough (Rescue Rafa from Kidnappers)", data: "2026-12-02T15:34:58-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=IlqynRGmIzk", titulo: "How to Rescue Rafa from the Kidnappers in \"Child's Play\" Mission GTA 6", minuto: "0:46", data: "2026-11-27T17:00:27-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Publicada como confirmada: Beebom, PowerPyx, GamesFuze e o vídeo do ConCon colocam o Rafa no mesmo prédio." }
 perguntas:
   - { p: "Onde está o Rafa no GTA 6?", r: "No andar de cima do prédio da fábrica de cimento que fica em frente à torre da Lucia, perto de uma fileira de luzes vermelhas. A fábrica fica ao sul do aeroporto de Vice City." }
@@ -31,7 +32,7 @@ perguntas:
 
 ## Como começar a missão
 
-- **Quando:** capítulo 4, depois de **Fresh Evidence**.
+- **Quando:** capítulo 4, depois de **Fresh Evidence** (À Prova de Frescuras). No jogo em português, esta missão se chama **Brincadeira de Criança**.
 - **Onde:** no saguão da **sede da Megamundo**, em Downtown, Vice City.
 - **Com quem:** Jason ou Lucia.
 - **Quanto paga:** **US$ 30.000** do Andrés pelo BuckMe, mais o troféu **Family Matters**.

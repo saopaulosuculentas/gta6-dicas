@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "07c4a0c0",
+  "marca": "8330c978",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -31,11 +31,11 @@
    "palhaco-do-elevador-it",
    "atirador-e-ovni-3-rifles-unicos",
    "predio-do-dexter",
-   "esqueleto-de-leviata-no-mar",
    "jato-da-fatal-incursion",
    "misterio-de-belpoint-max-manhours-bro",
    "fonte-da-juventude",
    "bruxa-do-pantano",
+   "efigie-do-pe-grande",
    "torre-do-portal-da-vice-city-do-ps2",
    "helicoptero-afundado-e-esqueleto-na-maca",
    "o-homem-da-torre",
@@ -44,11 +44,11 @@
    "memorial-da-fatal-incursion",
    "laboratorio-do-caranguejo-gigante",
    "laboratorio-alienigena",
-   "efigie-do-pe-grande"
+   "esqueleto-de-leviata-no-mar"
   ]
  },
  "segredo": {
-  "marca": "0a80892e",
+  "marca": "f3486e4a",
   "mb": 1.4,
   "pontos": [
    "navio-meerwunder",
@@ -78,18 +78,18 @@
    "mascara-do-senador",
    "galpao-das-marcas-no-flusher-8554013",
    "delegacia-de-vice-city",
-   "cofre-do-watson-bay-safehouse-1819",
    "cofre-do-iate-de-belpoint-731997",
    "cofre-do-palmer-fishing-warehouse-1886",
    "cofre-do-sunrise-rv-park-6769",
    "cofre-do-trailer-do-cottonmouth-lake-44017",
+   "mill-station-radar-base",
    "burg-facility-1-cofre-80085",
    "aviao-caido-com-o-bloco-de-notas",
-   "mill-station-radar-base"
+   "cofre-do-watson-bay-safehouse-1819"
   ]
  },
  "veiculo": {
-  "marca": "51f0d2f6",
+  "marca": "6dea796b",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -144,31 +144,33 @@
    "heliponto-de-vice-beach",
    "lancha-shitzu-squalo-ultimate",
    "valiant-tempesta-evento-da-policia",
-   "black-moth-kamacho",
-   "mountain-yosemite",
    "emerus-roxo-chatfield-storage",
    "carro-do-tony-montana",
    "flamingo-bobcat",
+   "bunker-do-tanque-085355",
    "enforcer-coquette-delegacia-de-capri",
    "bravado-banshee-sweet-bay-inn",
+   "barco-de-policia-cold-case-l35p",
    "guincho-da-chips-bodyshop",
    "guincho-do-patio-de-key-lento",
    "tanque-rhino",
    "base-militar-mile-zero",
    "hidroavioes-e-helicoptero-livres",
-   "bunker-do-tanque-085355",
-   "barco-de-policia-cold-case-l35p"
+   "black-moth-kamacho",
+   "mountain-yosemite"
   ]
  },
  "arma": {
-  "marca": "24c0707a",
+  "marca": "9a9a7cd2",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
+   "shark-knife",
    "trem-descarrilado-redneck-w-22",
    "stoner-k17-motel",
    "revolver-ride-free-h-l-38-biker-hideout",
    "selkie-hole-explorer-s-knife",
+   "buntosaurus-bat",
    "tunel-da-prisao-convict-kalinga-50",
    "lanca-foguetes-do-trailer",
    "black-eagle-import-m306",
@@ -176,14 +178,17 @@
    "marabunta-grand-hobo",
    "pistola-da-lucia-payday-loans",
    "guardian-es-18-estaleiro",
+   "candy-suxxx-bat",
    "mercenary-lmg-6-conteiner",
    "cargo-h-l-38-conteiner",
    "deposito-acima-de-tequesta",
-   "fuzil-do-esconderijo-watson-bay",
+   "donnie-s-knife",
    "pistola-do-planador-turnt-nipper-38",
+   "soldier-s-combat-knife",
    "iate-undaunted-e-double-cross-vatra",
    "kz59-dourado-palmer-fishing",
    "revolver-kingfishers-akulus-sunrise-rv-park",
+   "hunter-s-laird-350-evento-do-todd",
    "torre-badger-r-d-sniper-cartas-e-paraquedas",
    "escopeta-da-casa-do-leao-marinho",
    "sniper-do-colecionador",
@@ -191,12 +196,12 @@
    "cabana-do-pantano-swamp-bait-e-cruel-huntsman",
    "drug-mule-kz-59-naufragio",
    "assassin-nipper-e-smuggler-gorse",
-   "kingfishers-w-22",
-   "hunter-s-laird-350-evento-do-todd"
+   "fuzil-do-esconderijo-watson-bay",
+   "kingfishers-w-22"
   ]
  },
  "colecionavel": {
-  "marca": "78655947",
+  "marca": "32d3755e",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -229,9 +234,9 @@
    "escultura-neptune-rises",
    "escultura-princess-robot-bubblegum",
    "escultura-vice-museum-of-art",
-   "waink-celeiro-disco-voador",
    "waink-letreiro-de-vice-city",
    "waink-abismo-key-carcass",
+   "outdoor-do-peewees-mariana",
    "waink-halloween-house",
    "escultura-the-grand-turkey-of-capri",
    "waink-goose-key-carcass",
@@ -249,13 +254,13 @@
    "waink-riquezas-key-radome",
    "waink-desert-island-piano",
    "escultura-grassrivers-visitor-center-statue",
+   "waink-celeiro-disco-voador",
    "waink-wetman-bay-carcass",
-   "waink-dead-sharks",
-   "outdoor-do-peewees-mariana"
+   "waink-dead-sharks"
   ]
  },
  "atividade": {
-  "marca": "a70a67a5",
+  "marca": "5967d660",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -291,6 +296,8 @@
    "sinuca-the-thirsty-wolf",
    "ponto-de-pesca-do-candy-fish",
    "salto-acrobatico-lake-leonida-lock",
+   "salto-acrobatico-millport-harbor",
+   "salto-acrobatico-richard-barebone-overpass",
    "meditacao-seaside",
    "salto-acrobatico-thundergolf-lake-bonner",
    "sinuca-zotico-s",
@@ -328,29 +335,29 @@
    "meditacao-smooth-sand",
    "barco-afundado-do-donnie",
    "animal-lendario-jacare",
+   "pacotes-do-donnie-burned-houses",
+   "pacotes-do-donnie-recreation-area",
    "sinuca-the-rusty-anchor",
    "loja-de-mergulho-do-kenton",
    "salto-acrobatico-key-lento-bridge",
    "meditacao-jason-s-house",
    "pacotes-do-donnie-pelican-valley",
    "animal-lendario-urso-negro",
-   "salto-acrobatico-southpoint-airfield",
-   "pacotes-do-donnie-burned-houses",
-   "pacotes-do-donnie-recreation-area",
-   "salto-acrobatico-millport-harbor",
-   "salto-acrobatico-richard-barebone-overpass"
+   "salto-acrobatico-southpoint-airfield"
   ]
  },
  "servico": {
-  "marca": "7c326956",
+  "marca": "d5235986",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
    "dunk-receptador",
    "moses-watkins-auto-parts",
+   "oficina-whisler-motorsport",
    "one-eyed-willie-s-ultimate",
    "lava-rapido-ron-balsero",
    "randy-leonida-auto-world",
+   "oficina-vice-auto-customs",
    "lava-rapido-ron-bayside",
    "pay-n-spray-de-hamlet",
    "rideout-customs-ultimate",
@@ -359,19 +366,22 @@
    "lava-rapido-xero-la-perle",
    "pay-n-spray-de-la-perle",
    "tyrone-receptador",
+   "oficina-euroform-automotive",
    "yasmani-receptador",
    "adrenalina-no-hospital-de-vice-city",
+   "oficina-lowballers-customs",
    "lava-rapido-ron-salton",
    "lava-rapido-park-n-glow-salton",
    "lava-rapido-xero-southside",
    "balsa-para-dalton-island",
+   "oficina-capri-classic",
    "deposito-do-brian-7700",
    "trailer-do-donnie",
    "coastal-auto-care-oficina-do-joey"
   ]
  },
  "propriedade": {
-  "marca": "bc85458e",
+  "marca": "d81dfcf0",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",
@@ -384,9 +394,9 @@
    "garagem-do-1010-senha-1010",
    "y-hotel-capitulo-4",
    "bonita-court-garage-ultimate",
-   "paradise-garage-ultimate",
    "vela-rota-drive-garage",
-   "casa-do-jason"
+   "casa-do-jason",
+   "paradise-garage-ultimate"
   ]
  }
 }

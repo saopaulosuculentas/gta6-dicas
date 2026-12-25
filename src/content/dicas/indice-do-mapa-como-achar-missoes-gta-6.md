@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-know-which-buildings-you-can-enter/", titulo: "How to find buildings you can enter in GTA 6", data: "2026-11-23T09:06:27-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/", titulo: "How to tell which GTA 6 buildings you can enter", data: "2026-12-04T14:43:16-03:00" }
 descoberto_em: "2026-11-19T14:38:00-03:00"
-atualizado_em: "2026-12-22T23:42:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Link para o guia de quando nenhuma missão aparece." }
   - { data: "2026-12-22T23:42:00-03:00", nota: "Prédios com entrada: o Dexerto e o GamesRadar+ confirmam o azul mais escuro. Entrou o aviso de invasão." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "Entraram as cores das missões no índice (Thalera), os prédios azul-escuros que dão para entrar (BennyCentral e Combo Infinito), a névoa do mapa (MrDalekJD e KhrazeGaming) e os favores dos vizinhos na aba Exploração. BennyCentral, GamingBolt e NorZZa confirmam a navegação rápida." }
   - { data: "2026-11-19T14:38:00-03:00", nota: "Publicada como confirmada: abas do índice pelo GamesRadar+; navegação rápida segurando o direcional para baixo também descrita pelo Kotaku." }
@@ -66,6 +67,8 @@ No índice, as missões aparecem em duas cores, segundo o Thalera:
 - **Roxo:** missão opcional, como pescar, vender mercadoria roubada, vasculhar um lugar ou fazer um favor para um vizinho.
 
 As roxas valem a pena no começo porque **aumentam o foco** do personagem. O Thalera levou o rum para a vizinha e o foco padrão dele subiu na hora.
+
+**A lista está vazia ou a história parou?** Veja [o que fazer quando nenhuma missão aparece](../nenhuma-missao-aparece-no-mapa-gta-6/).
 
 ## Como marcar destino
 

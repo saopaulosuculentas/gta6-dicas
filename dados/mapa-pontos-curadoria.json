@@ -124,7 +124,11 @@
     "quem-da-para-salvar-gta-6": "personagens da história, com spoiler",
     "trocar-dono-do-carro-jason-lucia-gta-6": "serve em qualquer garagem",
     "guia-platina-gta-6": "lista geral; o bar do Ocean View tem ponto em trofeu-no-inicio-in-the-beginning-gta-6",
-    "nomes-das-missoes-gta-6-em-portugues": "Lista de nomes, sem lugar no mapa."
+    "nomes-das-missoes-gta-6-em-portugues": "Lista de nomes, sem lugar no mapa.",
+    "nenhuma-missao-aparece-no-mapa-gta-6": "Guia de solução de problema, sem lugar no mapa.",
+    "raul-nao-liga-gta-6": "Guia de solução de problema. O Y Hotel e o Yasmani já têm ponto.",
+    "pagar-honorarios-do-abe-gta-6": "O pagamento é pelo celular, de qualquer lugar, e o jogo não põe marcador.",
+    "festa-eddie-acosta-pagar-ou-recusar-gta-6": "O Heathcliff Heights não está no LibertyCity nem no pôster. Sem coordenada conferida, melhor não chutar."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -6058,6 +6062,180 @@
       },
       "x": 1616,
       "y": 1276,
+      "aprox": false
+    }
+  ],
+  "armas-brancas-unicas-gta-6": [
+    {
+      "categoria": "arma",
+      "bairro": "Hyde Island",
+      "titulo": {
+        "pt": "Shark Knife",
+        "en": "Shark Knife",
+        "es": "Shark Knife"
+      },
+      "resumo": {
+        "pt": "No fundo do mar, ao lado da gaiola do tubarão. Leve equipamento de mergulho.",
+        "en": "On the seabed, next to the shark cage. Bring scuba gear.",
+        "es": "En el fondo del mar, junto a la jaula del tiburón. Lleva equipo de buceo."
+      },
+      "x": 1349,
+      "y": 299,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Bobcat Key",
+      "titulo": {
+        "pt": "Soldier's Combat Knife",
+        "en": "Soldier's Combat Knife",
+        "es": "Soldier's Combat Knife"
+      },
+      "resumo": {
+        "pt": "Na escotilha do tanque enferrujado, na praia oeste de Bobcat Bight.",
+        "en": "In the hatch of the rusted tank, on the west beach at Bobcat Bight.",
+        "es": "En la escotilla del tanque oxidado, en la playa oeste de Bobcat Bight."
+      },
+      "x": 750,
+      "y": 2281,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Big Pine",
+      "titulo": {
+        "pt": "Donnie's Knife",
+        "en": "Donnie's Knife",
+        "es": "Donnie's Knife"
+      },
+      "resumo": {
+        "pt": "Em Big Pine, na mesa ao lado do chiqueiro dos Kingfishers. Vá abaixado.",
+        "en": "At Big Pine, on the table by the Kingfishers' pig pen. Stay low.",
+        "es": "En Big Pine, en la mesa junto al chiquero de los Kingfishers. Ve agachado."
+      },
+      "x": 1021,
+      "y": 2297,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Frogswater",
+      "titulo": {
+        "pt": "Buntosaurus Bat",
+        "en": "Buntosaurus Bat",
+        "es": "Buntosaurus Bat"
+      },
+      "resumo": {
+        "pt": "Na gaiola de rebatidas do Dino Golf abandonado.",
+        "en": "In the batting cages at the abandoned Dino Golf.",
+        "es": "En las jaulas de bateo del Dino Golf abandonado."
+      },
+      "x": 1134,
+      "y": 1268,
+      "aprox": false
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Peacock Estates",
+      "titulo": {
+        "pt": "Candy Suxxx Bat",
+        "en": "Candy Suxxx Bat",
+        "es": "Candy Suxxx Bat"
+      },
+      "resumo": {
+        "pt": "Na garagem da mansão do Gil Reynolds. Só no capítulo 3.",
+        "en": "In the garage of Gil Reynolds' mansion. Chapter 3 only.",
+        "es": "En el garaje de la mansión de Gil Reynolds. Solo en el capítulo 3."
+      },
+      "x": 1764,
+      "y": 2453,
+      "aprox": false
+    }
+  ],
+  "rebaixar-carro-suspensao-a-ar-gta-6": [
+    {
+      "categoria": "servico",
+      "bairro": "Salton",
+      "titulo": {
+        "pt": "Oficina: Lowballers Customs",
+        "en": "Car shop: Lowballers Customs",
+        "es": "Taller: Lowballers Customs"
+      },
+      "resumo": {
+        "pt": "Lowriders. Tem o kit que traz a suspensão a ar.",
+        "en": "Lowriders. Sells the kit that adds air bag suspension.",
+        "es": "Lowriders. Vende el kit que trae la suspensión de aire."
+      },
+      "x": 1546,
+      "y": 1912,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Balsero",
+      "titulo": {
+        "pt": "Oficina: Vice Auto Customs",
+        "en": "Car shop: Vice Auto Customs",
+        "es": "Taller: Vice Auto Customs"
+      },
+      "resumo": {
+        "pt": "Carros tuner. Rebaixado, cambagem e drift.",
+        "en": "Tuner cars. Dropped, cambered and drift kits.",
+        "es": "Autos tuner. Kits dropped, cambered y drift."
+      },
+      "x": 1662,
+      "y": 1896,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Little Cuba",
+      "titulo": {
+        "pt": "Oficina: Euroform Automotive",
+        "en": "Car shop: Euroform Automotive",
+        "es": "Taller: Euroform Automotive"
+      },
+      "resumo": {
+        "pt": "Carros de luxo. Rebaixado, cambagem e pista.",
+        "en": "Luxury cars. Dropped, cambered and track kits.",
+        "es": "Autos de lujo. Kits dropped, cambered y track."
+      },
+      "x": 1744,
+      "y": 1990,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Capri",
+      "titulo": {
+        "pt": "Oficina: Capri Classic",
+        "en": "Car shop: Capri Classic",
+        "es": "Taller: Capri Classic"
+      },
+      "resumo": {
+        "pt": "Muscle cars. Suspensão muscle e de arrancada.",
+        "en": "Muscle cars. Muscle and drag suspension.",
+        "es": "Muscle cars. Suspensión muscle y de arrancones."
+      },
+      "x": 750,
+      "y": 1989,
+      "aprox": false
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Oficina: Whisler Motorsport",
+        "en": "Car shop: Whisler Motorsport",
+        "es": "Taller: Whisler Motorsport"
+      },
+      "resumo": {
+        "pt": "Carros de corrida. Suspensão de pista.",
+        "en": "Race cars. Track suspension.",
+        "es": "Autos de carreras. Suspensión de pista."
+      },
+      "x": 786,
+      "y": 1492,
       "aprox": false
     }
   ]

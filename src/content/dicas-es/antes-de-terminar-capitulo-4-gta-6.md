@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "Daylight Heist", url: "https://www.youtube.com/watch?v=endIEH-Io64", titulo: "GTA 6 Free Supercar (Chapter 4): Don't Pick the Wrong One", minuto: "0:11", data: "2026-11-23T09:12:23-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/", titulo: "All Missable Missions In GTA 6 And How To Start Them", data: "2026-11-25T16:40:00-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-12-22T21:34:00-03:00"
+atualizado_em: "2026-12-25T16:56:00-03:00"
 historico:
+  - { data: "2026-12-25T16:56:00-03:00", nota: "Aclarado el precio de la fiesta de Eddie Acosta: el botón dice $20,000. Enlaces para pagar a Abe y para cuando Raul no llama." }
   - { data: "2026-12-22T21:34:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Conviene pagarle a Eddie Acosta en GTA 6?", r: "No. Solo te da una imagen (NFT) en el celular, sin auto, misión ni dinero después. Negarte no cuesta nada." }
@@ -47,7 +48,7 @@ La lista reúne lo que muestran **dos o más canales**, como GTA6Digest, Pixden 
 - **Si lo intimidas,** la puerta sigue cerrada, según SpookyFairy.
 - **Si te niegas,** no pierdes nada. Es la opción correcta.
 
-En los videos el botón pedía **$20,000**; algunas guías escritas hablan de $50,000.
+El botón pide **$20,000**, aunque algunas guías escritas hablan de $50,000. Mira [cómo salir de la azotea sin pagar](../fiesta-eddie-acosta-pagar-o-negarse-gta-6/).
 
 ## 2. Haz Bad Driver antes de Power Play
 
@@ -64,6 +65,8 @@ En un punto del capítulo no aparece ninguna misión principal. Es porque llegó
 1. Abre la app y paga. Puedes hacerlo **por partes**.
 2. Después del último pago, espera o duerme.
 3. La historia continúa.
+
+El paso a paso está en [cómo pagar los honorarios de Abe](../pagar-honorarios-de-abe-gta-6/). ¿Ya pagaste y sigues cerca del 72%? Mira [Raul no llama](../raul-no-llama-gta-6/) o [no aparecen misiones en el mapa](../no-aparecen-misiones-gta-6/).
 
 ## 5. Mueve tu dinero antes del mensaje del Y Hotel
 
