@@ -19,9 +19,15 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
   - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=dckQ56Ro5_0", titulo: "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "0:52", data: "2026-11-23T01:31:24-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/rods-racing-cap-grand-theft-auto-vi/", titulo: "Get Rod's Racing Cap at DISCHARGE TIME's Start in GTA 6", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=qNmO2KwFe9A", titulo: "GTA 6 - Secret Masks & Outfit Locations (Senators Mask Mission Guide)", minuto: "0:00", data: "2026-12-17T00:45:29-03:00" }
+  - { tipo: youtube, canal: "Red Dead Quartermaster", url: "https://www.youtube.com/watch?v=kQwzzQhsnoY", titulo: "GTA 6 Missable Free Senator Mask #gta6 #gta6mask #gta6guide", minuto: "0:22", data: "2026-12-06T10:13:15-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=RpjKt66qS2o", titulo: "GTA 6 Senator Mask Location: Missable Rare Mask from Rococo Rich Robbery Random Event", minuto: "0:02", data: "2026-12-08T05:21:00-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Se agregaron la máscara del senador, el medio respirador y la mascarilla quirúrgica, con dos o más canales cada una. Pregunta sobre guantes." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos la Rod's Racing Cap y los Double Bridge Aviators, que Lucia recibe en Discharge Time. Enlace a la guía de prendas de NPC." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la chaqueta Don't Trip, que se puede perder al inicio del capítulo 2 (Grand Theft Guides y Beebom), y el enlace a los conjuntos con prendas exclusivas." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco prendas salieron de la verificación con un segundo canal: el overol rojo (Maxemilio Gaming y Grand Theft Guides), los lentes de Donnie, los lentes del yate y la camiseta y gorra del Rusty Anchor (Grand Theft Guides) y los lentes con la bandera de EE. UU. (BiiG gta6). Solo la máscara de Lucia sigue en verificación." }
@@ -29,6 +35,8 @@ historico:
 perguntas:
   - { p: "¿Cómo conseguir la máscara de luchador en GTA 6?", r: "Ve a Grissett Avenue, en West Hamlet, y toca el tráiler detrás de la casa verde y blanca. Tira latas y botellas a la puerta, vuelve a tocar y vence al luchador Gentrifier en el ring. La máscara está en la mesa de la cocina del tráiler." }
   - { p: "¿Dónde está la máscara de luchador en el armario?", r: "En Accesorios, en la sección de máscaras. Aparece como Luchador Mask, en azul marino, rojo y plateado." }
+  - { p: "¿Cómo conseguir la máscara del senador en GTA 6?", r: "En el robo aleatorio a la joyería Rococo Rich, en Ocean Beach. Sigue a los ladrones hasta el callejón, espera a que abran la van y toma la máscara del lado izquierdo." }
+  - { p: "¿Se pueden comprar guantes en GTA 6?", r: "No. Unknown Player dice que ninguna tienda vende guantes. Vienen con el vestuario de algunas misiones, como la segunda de Billy." }
 cortes: []
 ---
 
@@ -69,6 +77,25 @@ Cada una de estas prendas la mostraron dos canales. Ojo con las que se pueden **
 
 El overol queda en el armario. Lo mostraron: Hakiii, Maxemilio Gaming y Grand Theft Guides. Maxemilio da un extra: antes de beber, sube a la **azotea** y abre la caja del **teléfono de emergencia**. Puede tener dinero, una tarjeta coleccionable o medicinas.
 
+### Máscara del senador (robo a la joyería)
+
+Sale de un **evento aleatorio** en **Ocean Beach**, y se puede perder:
+
+1. Pasa **de día**, al inicio de la tarde, frente a la joyería **Rococo Rich**. Las **motos en la acera** y la **alarma sonando** avisan que hay robo.
+2. **No te metas.** Quédate en el auto y espera a que salgan los ladrones.
+3. Síguelos de cerca, sin chocarlos, hasta un **callejón con una van**.
+4. Espera a que **abran la parte de atrás de la van**. Si atacas antes, no la abren.
+5. Enfréntalos y toma la máscara del **lado izquierdo** de la van.
+
+Sirve para **Jason y Lucia**. Llévate también las **cuatro bolsas** de la joyería, de unos **$4,500** cada una, según Red Dead Quartermaster. ¿No hay robo? Vuelve otro día. Lo mostraron: Incredilags, Red Dead Quartermaster y Postmode.
+
+### Medio respirador y mascarilla quirúrgica (Capri)
+
+- **Medio respirador (solo para Lucia):** sobre una mesa en el **patio de la casa toda pintada**, en Capri. Jason lo puede recoger, pero solo ella lo usa.
+- **Mascarilla quirúrgica:** en un **hangar** de Capri, sobre un mueble.
+
+Lo mostraron: Hakiii (el respirador), DPJ y Unknown Player.
+
 ### Lentes del yate (Lucia, misión Day Release)
 
 En la misión **Day Release** del capítulo 1, en el yate, ve a la **cubierta del medio** y habla con la **pareja junto a la escalera**. Te dan los lentes. Si dejas el yate sin hablarles, los pierdes. Lo mostraron: TJRH y Grand Theft Guides.
@@ -104,9 +131,5 @@ Lo mostraron: Grand Theft Guides y Beebom.
 Los recibes sin buscar nada. En la misión **Discharge Time**, del capítulo 1, Lucia entra al hospital y el juego muestra **+ Rod's Racing Cap** y **+ Double Bridge Aviators**. Lo mostraron: GTA Series Videos y NerdsChalk.
 
 ¿Quieres prendas que no se venden? Puedes [quitarle el sombrero y los lentes a un NPC](../robar-sombreros-lentes-npc-gta-6/) y guardarlos.
-
-## En verificación (un solo canal)
-
-- **Máscara exclusiva de Lucia:** sobre una mesa en el fondo de una casa de Capri. En verificación: Hakiii.
 
 Algunas prendas solo vienen con el conjunto del maniquí: mira los [conjuntos que desbloquean ropa exclusiva](../conjuntos-ropa-prendas-exclusivas-gta-6/).

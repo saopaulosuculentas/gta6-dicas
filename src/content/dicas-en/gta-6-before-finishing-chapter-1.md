@@ -77,7 +77,7 @@ These come from one source each:
 - **Shirley's two favors**, right next to [Jason's house](../gta-6-jasons-house-things-to-do/).
 - **The five errands before Coming Home.** GameRiv says they give you a better start with Lucia. They include groceries, flowers and Lucia's clothes. The early missions are in the [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/).
 - **Clock Out**, when Jason picks Lucia up from work.
-- **Find the Lost Drugs**, after Down to Earth: four packages around Mariana County that you can sell.
+- **[Find the Lost Drugs](../gta-6-donnies-lost-drugs-locations/)**, after Down to Earth: packages in four areas of Mariana County. Sell them to Donnie before Swamped, while he's still buying.
 - **Ring the Bell!** Cal texts you about drinks after Day Release.
 
 PowerPyx adds that missions with an **hourglass** on the map are on a timer. When you see one, do it first.

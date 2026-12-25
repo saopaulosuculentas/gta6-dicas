@@ -91,3 +91,4 @@ Pelo dinheiro, pouco: a diferença é de no máximo US$ 50 mil, e o capítulo 4 
 - [Capítulo 4: erros e o que se perde](../antes-de-terminar-capitulo-4-gta-6/)
 - [VCIA Takedown: o assalto do aeroporto](../vcia-takedown-assalto-aeroporto-gta-6/)
 - [Escolhas e finais do GTA 6](../../escolhas-e-finais/)
+- [Quem dá para salvar no GTA 6](../quem-da-para-salvar-gta-6/) (spoilers)

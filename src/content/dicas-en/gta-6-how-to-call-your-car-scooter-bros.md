@@ -92,3 +92,5 @@ PowerPyx pairs it with [fast travel](../gta-6-fast-travel/): take a cab to where
 ## Where the name comes from
 
 "Scooter Brothers" is a 2008 meme about a streamer chasing another scooter rider in GTA IV. GTA V had already made the same joke with Trevor.
+
+Does the car only show up for the other character? See [how to change who owns it](../gta-6-change-car-ownership-jason-lucia/).

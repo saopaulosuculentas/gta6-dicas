@@ -105,3 +105,5 @@ A garage is only as good as what's inside it. One of the rare finds is the **Gro
 ## Can you buy a house?
 
 **No.** The real estate app only sells **garages**, Beebom and Dexerto confirm. There are five safehouses, one per chapter, and the story gives you all of them. See [each one and what's inside](../gta-6-safehouse-locations/).
+
+**Want to hand a car from Jason to Lucia?** A garage does it for free. See [how to change the owner and how many cars you can keep](../gta-6-change-car-ownership-jason-lucia/).

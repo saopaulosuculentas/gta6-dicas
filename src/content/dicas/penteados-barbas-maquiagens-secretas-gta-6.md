@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=BN0JH7M3BmU", titulo: "GTA 6 - All 28 Jason & Lucia Magazine Locations Guide", minuto: "0:01", data: "2026-12-03T13:11:18-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=ZMV-VnEkDxs", titulo: "GTA 6 All 79 Discovered Styles Locations | All Hairstyles, Tattoos & Watches For 100%", minuto: "0:01", data: "2026-12-15T19:51:51-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Corrigido: o cabelo não cresce sozinho no GTA 6, como já dizia o guia de cabelo e peso." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: o Beebom e o PowerPyx trazem os mesmos 28 visuais, e o vídeo do Dan Allen Gaming mostra cada revista no mapa e no local." }
 perguntas:
   - { p: "Como liberar os penteados secretos do GTA 6?", r: "Ache a revista e escaneie com o app WAiNK do celular. O corte passa a ser vendido nos salões de cabelo e beleza." }
@@ -93,4 +94,4 @@ O Pixie Cut é o mais chato de alcançar. O Dan Allen Gaming foi de helicóptero
 
 ## O que mais sai de revista
 
-As **17 tatuagens** estão em [revistas de estilo](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/). Os relógios têm guia próprio em [relógios de luxo](../relogios-de-luxo-onde-achar-gta-6/). E o cabelo cresce sozinho com o tempo, como explicamos em [cabelo e peso](../cabelo-cresce-peso-corpo-gta-6/).
+As **17 tatuagens** estão em [revistas de estilo](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/). Os relógios têm guia próprio em [relógios de luxo](../relogios-de-luxo-onde-achar-gta-6/). E lembre: o cabelo não cresce sozinho, então raspar tem preço. Explicamos em [cabelo e peso](../cabelo-cresce-peso-corpo-gta-6/).

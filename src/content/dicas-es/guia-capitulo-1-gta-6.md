@@ -146,3 +146,5 @@ Quítate la gorra y los lentes o compra ropa en la Ammu-Nation cercana ($59 a $9
 ## Qué sigue
 
 El capítulo tiene más misiones: están en orden en la [lista de misiones](../lista-de-misiones-gta-6/). Antes de llegar a la última, revisa [qué hacer antes de terminar el capítulo 1](../antes-de-terminar-capitulo-1-gta-6/), porque hay dinero y un arma que se pierden.
+
+A mitad del capítulo, Donnie llama por unos paquetes perdidos. Mira [dónde están las drogas perdidas de Donnie](../drogas-perdidas-de-donnie-gta-6/).

@@ -19,9 +19,15 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
   - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=dckQ56Ro5_0", titulo: "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "0:52", data: "2026-11-23T01:31:24-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/rods-racing-cap-grand-theft-auto-vi/", titulo: "Get Rod's Racing Cap at DISCHARGE TIME's Start in GTA 6", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=qNmO2KwFe9A", titulo: "GTA 6 - Secret Masks & Outfit Locations (Senators Mask Mission Guide)", minuto: "0:00", data: "2026-12-17T00:45:29-03:00" }
+  - { tipo: youtube, canal: "Red Dead Quartermaster", url: "https://www.youtube.com/watch?v=kQwzzQhsnoY", titulo: "GTA 6 Missable Free Senator Mask #gta6 #gta6mask #gta6guide", minuto: "0:22", data: "2026-12-06T10:13:15-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=RpjKt66qS2o", titulo: "GTA 6 Senator Mask Location: Missable Rare Mask from Rococo Rich Robbery Random Event", minuto: "0:02", data: "2026-12-08T05:21:00-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Added the Senator Mask, the half respirator and the surgical mask, each shown by two or more channels. New question about gloves." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Added Rod's Racing Cap and the Double Bridge Aviators, which Lucia gets in Discharge Time. Link to the guide on taking items from NPCs." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added the missable Don't Trip jacket (Grand Theft Guides and Beebom) and a link to outfits with exclusive pieces." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Five items left the unverified list with a second channel: the red coveralls (Maxemilio Gaming and Grand Theft Guides), Donnie's aviators, the yacht sunglasses and the Rusty Anchor shirt and cap (Grand Theft Guides), and the US flag aviators (BiiG gta6). Only Lucia's mask is still unverified." }
@@ -31,6 +37,8 @@ perguntas:
   - { p: "What clothes can't you buy in GTA 6?", r: "Confirmed ones include the Luchador Mask, Arthur Morgan's cowboy hat, Tommy Vercetti's shirt, Tony Montana's shirt, the Circles of Hell tee and the Mario caps." }
   - { p: "How do you get the red jumpsuit in GTA 6?", r: "From chapter 3, go alone to Big House Storage in Crosstown (Vice City), head up to the units and open the one with a red sticker. Drink the purple cup: you wake up skydiving in the red coveralls, which stay in your wardrobe." }
   - { p: "Where is the Luchador Mask in the wardrobe?", r: "Under Accessories, in the masks section. It's listed as Luchador Mask in navy, red and silver." }
+  - { p: "How do you get the Senator Mask in GTA 6?", r: "From the random robbery at the Rococo Rich jewelry store in Ocean Beach. Follow the robbers to the alley, let them open the van and take the mask from the left side." }
+  - { p: "Can you buy gloves in GTA 6?", r: "No. Unknown Player says no store sells them. They come with the outfit in some missions, such as Billy's second one." }
 cortes: []
 ---
 
@@ -78,6 +86,25 @@ Two channels have shown each of these. Watch out for the **missable** ones: once
 
 The coveralls stay in your wardrobe. Shown by: Hakiii, Maxemilio Gaming and Grand Theft Guides. Maxemilio adds a bonus: before you drink, go up to the **roof** and open the **emergency phone box**. It can hold cash, a collectible card or some meds.
 
+### Senator Mask (jewelry store robbery)
+
+This one comes from a **random event** in **Ocean Beach**, and you can miss it:
+
+1. Drive past the **Rococo Rich** jewelry store **in the early afternoon**. **Bikes on the sidewalk** and a **ringing alarm** mean the robbery is on.
+2. **Stay out of it.** Wait in your car until the robbers leave.
+3. Follow them, close but not on top of them, to an **alley with a van**.
+4. Wait until they **open the back of the van**. Attack earlier and it stays shut.
+5. Take them down and grab the mask from the **left side** of the van.
+
+It unlocks for **both Jason and Lucia**. Take the **four bags** of loot too, worth about **$4,500** each according to Red Dead Quartermaster. No robbery today? Come back another day. Shown by: Incredilags, Red Dead Quartermaster and Postmode.
+
+### Half respirator and surgical mask (Capri)
+
+- **Half respirator (Lucia only):** on a table in the **backyard of the paint-covered house** in Capri. Jason can pick it up, but only she can wear it.
+- **Surgical mask:** in a **hangar** in Capri, sitting on a side table.
+
+Shown by: Hakiii (the respirator), DPJ and Unknown Player.
+
 ### Yacht sunglasses (Lucia, Day Release)
 
 During the chapter 1 mission **Day Release**, on the yacht, go to the **middle deck** and talk to the **couple by the stairs**. They hand you the sunglasses. Leave the yacht without talking to them and they're gone. Shown by: TJRH and Grand Theft Guides.
@@ -113,9 +140,5 @@ Shown by: Grand Theft Guides and Beebom.
 You get both without looking for anything. In the Chapter 1 mission **Discharge Time**, Lucia walks into the hospital and the game shows **+ Rod's Racing Cap** and **+ Double Bridge Aviators**. Shown by: GTA Series Videos and NerdsChalk.
 
 Want items no store sells? You can [take the hat and glasses off an NPC](../gta-6-steal-npc-hats-glasses/) and keep them.
-
-## Unverified (one channel so far)
-
-- **Lucia-only mask:** on a table at the back of a house in Capri. Unverified: Hakiii.
 
 Some pieces only come with a full mannequin outfit: see [outfits that unlock exclusive clothing](../gta-6-outfits-exclusive-clothing-pieces/). Regular clothing, mask and tattoo shops are in [where to buy masks, clothes and tattoos](../gta-6-mask-clothes-tattoo-barber-shops/).

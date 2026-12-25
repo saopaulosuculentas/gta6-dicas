@@ -18,15 +18,17 @@ fontes:
   - { tipo: youtube, canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", titulo: "TUDO QUE DÁ PRA FAZER DENTRO DE CASA NO GTA 6! GUARDAR DINHEIRO, REFORMAR E MOTO SECRETA!", minuto: "0:34", data: "2026-11-18T16:56:29-03:00" }
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=I4t3oYrytWQ", titulo: "GTA 6 - EXPLORANDO a casa do JASON", minuto: "13:34", data: "2026-11-18T11:40:38-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-best-lucia-hairstyle-missing/", titulo: "GTA 6 Players Can Permanently Lose One of Lucia's Best Hairstyles", data: "2026-12-24T20:30:13-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-22T23:09:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Ressalva do Game Rant: o cabelo da Lucia no capítulo 2 não é vendido em salão." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "O músculo cai se você perder várias janelas de treino (Dexerto e All Things How)." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Entrou o Kotaku: o peso mexe mais no corpo do Jason do que no da Lucia." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Publicada como confirmada: o review do GamesRadar+ diz que cabelo e barba não crescem sozinhos, e o Kotaku explica que o espelho de casa só raspa ou encurta. O método para engordar é de um jogador, citado pelo GamesRadar+." }
 perguntas:
   - { p: "O cabelo cresce no GTA 6?", r: "Não. O cabelo e a barba do Jason e da Lucia não crescem com o tempo. Para mudar, use o espelho de casa ou vá a um salão." }
-  - { p: "Como deixar o cabelo comprido de novo no GTA 6?", r: "Só num salão. O espelho de casa apenas raspa ou encurta, então quem raspou precisa pagar um corte para ter o cabelo longo de volta." }
+  - { p: "Como deixar o cabelo comprido de novo no GTA 6?", r: "Só num salão. O espelho de casa apenas raspa ou encurta, então quem raspou precisa pagar um corte para ter o cabelo longo de volta. A exceção, segundo o Game Rant, é o cabelo da Lucia no capítulo 2: esse nenhum salão vende." }
   - { p: "Como engordar no GTA 6?", r: "Coma bastante fast food, durma e não treine. Esse é o método de um jogador citado pelo GamesRadar+, e mesmo no peso máximo o personagem fica só um pouco mais gordo." }
   - { p: "Onde ver o peso do personagem no GTA 6?", r: "No app de fitness do celular. Ele mostra massa muscular, gordura corporal e equilíbrio de calorias." }
 ---
@@ -49,7 +51,9 @@ O MrBossFTW resume: no espelho, o Jason troca alguns cortes e a barba, e a Lucia
 
 **2. O salão.** É o único lugar que devolve cabelo comprido. O Kotaku brinca que só os cabeleireiros de Vice City têm o poder de fazer o cabelo voltar na hora. E os salões, como todas as lojas do jogo, ficam abertos 24 horas. Veja onde ficam em [onde comprar roupa, tatuagem e corte de cabelo](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).
 
-Ou seja: **pense antes de raspar**. Voltar ao cabelo de antes custa uma ida ao salão.
+Ou seja: **pense antes de raspar**. Voltar a ter cabelo comprido custa uma ida ao salão.
+
+**Uma exceção:** segundo o Game Rant, o cabelo comprido que a Lucia usa no capítulo 2 **não é vendido em salão nenhum**. Se você cortar, não há jeito garantido de recuperar. Veja [o penteado da Lucia que dá para perder](../../noticias-e-rumores/gta-6-penteado-lucia-capitulo-2-perdido/).
 
 ## Peso: o corpo muda, mas pouco
 

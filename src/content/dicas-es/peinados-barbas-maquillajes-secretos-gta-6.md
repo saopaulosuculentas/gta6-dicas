@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=BN0JH7M3BmU", titulo: "GTA 6 - All 28 Jason & Lucia Magazine Locations Guide", minuto: "0:01", data: "2026-12-03T13:11:18-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=ZMV-VnEkDxs", titulo: "GTA 6 All 79 Discovered Styles Locations | All Hairstyles, Tattoos & Watches For 100%", minuto: "0:01", data: "2026-12-15T19:51:51-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Corregido: el pelo no crece solo en GTA 6, como ya decía la guía de pelo y peso." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: Beebom y PowerPyx traen los mismos 28 estilos, y el video de Dan Allen Gaming muestra cada revista en el mapa y en su lugar." }
 perguntas:
   - { p: "¿Cómo se desbloquean los peinados secretos de GTA 6?", r: "Encuentra la revista y escanéala con la app WAiNK del celular. El estilo pasa a venderse en los salones de belleza." }
@@ -94,4 +95,4 @@ Pixie Cut es el más difícil de alcanzar. Dan Allen Gaming fue en helicóptero 
 
 ## Qué más sale de revistas
 
-Los **17 tatuajes** están en [revistas de estilo](../revistas-de-estilo-tatuajes-peinados-gta-6/). Los relojes tienen su guía en [relojes de lujo](../relojes-de-lujo-ubicaciones-gta-6/). Además, el pelo crece solo con el tiempo, como contamos en [pelo y peso](../crece-el-pelo-peso-musculos-gta-6/).
+Los **17 tatuajes** están en [revistas de estilo](../revistas-de-estilo-tatuajes-peinados-gta-6/). Los relojes tienen su guía en [relojes de lujo](../relojes-de-lujo-ubicaciones-gta-6/). Y recuerda que el pelo no crece solo, como contamos en [pelo y peso](../crece-el-pelo-peso-musculos-gta-6/).

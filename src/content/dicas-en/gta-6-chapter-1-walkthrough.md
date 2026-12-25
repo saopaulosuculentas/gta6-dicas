@@ -145,3 +145,5 @@ For more on stars, heat and recognition, see [how to lose the police in GTA 6](.
 ## What comes next
 
 Chapter 1 keeps going after Unwanted Attention. Names and order for the rest are in our [GTA 6 mission list](../gta-6-mission-list/). GamesRadar+'s guide is still in progress and should cover the next missions soon. Before you start Tourist Trap, check [what to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/).
+
+Partway through the chapter, Donnie calls about some missing packages. See [where Donnie's lost drugs are](../gta-6-donnies-lost-drugs-locations/).

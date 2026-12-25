@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:53", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=APhhOVif-3o", titulo: "GTA 6 - The Abandoned Research Safe Code & Door Code (Unique Jetski)", minuto: "0:14", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "VICECITYWIRE", url: "https://www.youtube.com/watch?v=kXlDlpgqMrU", titulo: "GTA 6 Crab Lab Guide All 3 Codes and the Crabshack VF5", minuto: "0:57", data: "2026-12-14T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/", titulo: "GTA 6 Pelican Valley Outpost Walkthrough", data: "2026-12-24T04:58:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-22T20:25:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "O PowerPyx confirma as três senhas e dá o nome da missão, Pelican Valley Outpost; o valor do prêmio diverge." }
   - { data: "2026-12-22T20:25:00-03:00", nota: "Corrigido: a senha do cofre é 0072 (quatro números), lida no visor do jogo em dois vídeos. Antes a página trazia um zero a mais." }
   - { data: "2026-11-20T11:02:00-03:00", nota: "Mais quatro canais com as mesmas senhas (Arekkz Gaming, Millzaa, RageGamingVideos e BennyCentral). Entraram o jet ski da casa de barcos para ir embora, o caminho de barco desde a casa do Jason, os acessórios da Crabshack VF5 e os valores novos: US$ 1.093 no cofre e bolsa de US$ 10.000 em dinheiro marcado." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Entrou a senha 0212 da casa de barcos: o bilhete aparece na tela no vídeo do YOUNG DIRK e o Nobreza Games leu o mesmo número. Também entraram a ordem do YOUNG DIRK e os valores dele (US$ 8.000 na bolsa, US$ 1.000 no cofre)." }
@@ -87,3 +89,5 @@ Perto do cais há também uma caixa trancada. Segundo o Arekkz, ela só abre com
 O Gator Keys aponta a semelhança com **Island Claws**, um filme de terror dos anos 80. Nele, um biólogo marinho usa hormônio para criar caranguejos maiores para comer, e um caranguejo gigante escapa nas Florida Keys. É exatamente a região que o GTA 6 recria.
 
 Mais armas raras como a Crabshack em [armas únicas do GTA 6](../armas-unicas-onde-achar-gta-6/). Mais mistérios na [lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/).
+
+**Atualização de 24/12:** o PowerPyx publicou o passo a passo dessa missão, que no jogo se chama **Pelican Valley Outpost**. As senhas são as mesmas: **CLEAVES**, **0072** e **0212**. Dá para fazer em **qualquer capítulo**, com o Jason ou a Lucia. A diferença está no prêmio: ele lista cerca de **US$ 22 mil** em notas marcadas, mais que os US$ 8 a 10 mil dos vídeos. No cais fica ainda o **aerobarco do Dr. Sheehan**, um dos veículos de destaque.

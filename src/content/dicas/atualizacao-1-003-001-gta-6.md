@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "TGG", url: "https://www.youtube.com/watch?v=-rd-8HRwuCU", titulo: "GTA 6 Just Got a New Update - Full Patch Notes", minuto: "0:02", data: "2026-12-08T11:00:04-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-19T06:29:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Conferido em 24/12: a 1.003.001 segue como a última; link para a notícia do patch 1.004." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Conferido em 22/12 na página oficial de notas da Rockstar: a última mudança continua sendo a de 8 de dezembro. Não achamos patch mais novo." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correção: 930.087.001 é a página de notas do patch de 30 de novembro, onde a Rockstar acrescentou as correções de 8 de dezembro." }
   - { data: "2026-12-19T06:29:00-03:00", nota: "Publicada como confirmada: as notas da Rockstar aparecem na tela do vídeo do TGG, e o TechTudo e o Kotaku trazem a mesma lista. Até 19/12 não achamos patch mais novo." }
@@ -64,3 +65,5 @@ Feche o jogo por completo, sem usar o modo de repouso, e abra de novo. Se não r
 - [O que mudou no patch 1.003, de 30 de novembro](../atualizacao-1-003-gta-6/)
 - [O primeiro patch, de 23 de novembro](../atualizacao-gta-6-patch-notas/)
 - [Quando o GTA 6 salva sozinho](../salvamento-automatico-gta-6/)
+
+**O patch 1.004 já saiu?** Até 24 de dezembro, não. Veja [o que se sabe do patch 1.004](../../noticias-e-rumores/gta-6-patch-1-004-nao-saiu/).

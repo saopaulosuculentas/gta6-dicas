@@ -129,3 +129,5 @@ KultZ suggests keeping enough cash on you for these errands and stashing the res
 If you bought the Ultimate Edition, the extras are in the pause menu under Store. Many unlock in chapter 1: car skins show up at any customization shop, and weapon skins in the locker at Ammu-Nation.
 
 **Don't forget the car.** Arekkz Gaming reminds Ultimate owners about the free upgrade for Jason's car. It unlocks after the car repair mission early in the story: that opens customization, and there you can pick the Ultimate Edition version, which he says comes with better stats and its own paint job. The full list of extras is in [how to claim the Ultimate Edition bonuses](../gta-6-ultimate-edition-bonuses/).
+
+**Got the game as a gift and haven't installed it?** Start with [how to redeem the code on PS5 and Xbox](../gta-6-redeem-code-ps5-xbox/).

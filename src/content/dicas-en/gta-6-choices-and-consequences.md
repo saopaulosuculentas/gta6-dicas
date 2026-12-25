@@ -93,7 +93,7 @@ Our [Criminal Profile guide](../gta-6-criminal-profile-explained/) explains what
 - **Monty** (The Missing Link): he dies either way. What matters is **finishing the interrogation first**, or you lose intel for the [Cartel Heist](../gta-6-perfect-cartel-heist-save-nicole/).
 - **Yago** (Brother to Brother): he can't be saved, and you keep his Elegy in both versions. **Try to help anyway**: walking away earns a Ruthless mark.
 - **Gustavo** ([Child's Play](../gta-6-where-is-rafa-childs-play/)): if you don't shoot, someone else does.
-- **Raul** (Sunset): you only decide who pulls the trigger, according to GAMES.GG.
+- **Raul** (Sunset): you only decide who pulls the trigger, according to GAMES.GG. See [who you can save in GTA 6](../gta-6-who-can-you-save/).
 - **[Frankie](../gta-6-delights-help-frankie/)** (Afternoon Delight): the robbery happens regardless. Beebom says refusing gets you a wanted level, so helping is the calmer route.
 - **Lucia's steroids** (Making Gainz): accepting makes the workout easier. Dexerto and GamesRadar+ say she reaches strength 5 either way, while GAMES.GG says only if you accept. See [how to build muscle](../gta-6-how-to-build-muscle-gyms/).
 - **Andy's package:** declining skips a chase and the delivery ends the same. It's part of [Andy's missions](../gta-6-andy-cellerica-missions/).

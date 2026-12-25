@@ -17,9 +17,15 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-lucia-outfits/", titulo: "5 Best Outfits for Lucia in GTA 6", data: "2026-11-27T08:08:00-03:00" }
   - { tipo: youtube, canal: "GTA Series Videos", url: "https://www.youtube.com/watch?v=dckQ56Ro5_0", titulo: "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]", minuto: "0:52", data: "2026-11-23T01:31:24-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/rods-racing-cap-grand-theft-auto-vi/", titulo: "Get Rod's Racing Cap at DISCHARGE TIME's Start in GTA 6", data: "2026-11-23T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=qNmO2KwFe9A", titulo: "GTA 6 - Secret Masks & Outfit Locations (Senators Mask Mission Guide)", minuto: "0:00", data: "2026-12-17T00:45:29-03:00" }
+  - { tipo: youtube, canal: "Red Dead Quartermaster", url: "https://www.youtube.com/watch?v=kQwzzQhsnoY", titulo: "GTA 6 Missable Free Senator Mask #gta6 #gta6mask #gta6guide", minuto: "0:22", data: "2026-12-06T10:13:15-03:00" }
+  - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=RpjKt66qS2o", titulo: "GTA 6 Senator Mask Location: Missable Rare Mask from Rococo Rich Robbery Random Event", minuto: "0:02", data: "2026-12-08T05:21:00-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Entraram a máscara do senador, o meio respirador e a máscara cirúrgica, com dois ou mais canais cada. Pergunta sobre luvas." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entraram o Rod's Racing Cap e os Double Bridge Aviators, que a Lucia ganha em Discharge Time. Link para o guia de peças tiradas de NPC." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou a jaqueta Don't Trip, que dá para perder no começo do capítulo 2 (Grand Theft Guides e Beebom), e o link para as roupas prontas com peças exclusivas." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco peças saíram da verificação com um segundo canal: o macacão vermelho (Maxemilio Gaming e Grand Theft Guides), os óculos do Donnie, os óculos do iate e o kit do Rusty Anchor (Grand Theft Guides) e os óculos com a bandeira dos EUA (BiiG gta6). Só a máscara da Lucia segue em verificação." }
@@ -29,6 +35,8 @@ perguntas:
   - { p: "Quais roupas não dá para comprar no GTA 6?", r: "Entre as confirmadas: a máscara de luchador, o chapéu do Arthur Morgan, a camisa do Tommy Vercetti, a camisa do Tony Montana, a camiseta Circles of Hell, os bonés do Mario e o boné e a camiseta do Peewees." }
   - { p: "Como pegar o macacão vermelho no GTA 6?", r: "A partir do capítulo 3, vá sozinho ao Big House Storage, em Crosstown (Vice City), suba aos boxes e entre no que tem um adesivo vermelho. Beba o copo roxo: você acorda caindo de paraquedas com o macacão, que fica no guarda-roupa." }
   - { p: "Onde fica a máscara de luchador no guarda-roupa?", r: "Em Acessórios, na seção de máscaras. No jogo ela aparece como Luchador Mask, nas cores azul-marinho, vermelha e prata." }
+  - { p: "Como pegar a máscara do senador no GTA 6?", r: "No evento aleatório do roubo à joalheria Rococo Rich, em Ocean Beach. Siga os ladrões até o beco, espere abrirem a van e pegue a máscara no lado esquerdo." }
+  - { p: "Dá para comprar luvas no GTA 6?", r: "Não. O Unknown Player diz que nenhuma loja vende luvas. Elas vêm no figurino de algumas missões, como a segunda do Billy." }
 cortes: []
 ---
 
@@ -77,6 +85,25 @@ Estas peças foram mostradas por dois canais. Atenção às que dá para **perde
 
 O macacão fica no guarda-roupa. Mostraram: Hakiii, Maxemilio Gaming e Grand Theft Guides. O Maxemilio dá uma dica extra: antes de beber, suba ao **telhado** e abra a caixa do **telefone de emergência**. Pode ter dinheiro, uma carta colecionável ou remédios.
 
+### Máscara do senador (roubo na joalheria)
+
+Sai de um **evento aleatório** em **Ocean Beach**, e dá para perder:
+
+1. Passe **de dia**, no começo da tarde, em frente à joalheria **Rococo Rich**. **Motos na calçada** e **alarme tocando** são o sinal do roubo.
+2. **Não interfira.** Fique no carro e espere os ladrões saírem.
+3. Siga de perto, sem encostar, até eles pararem num **beco com uma van**.
+4. Espere **abrirem a porta de trás da van**. Se você atacar antes, a van não abre.
+5. Enfrente o grupo e pegue a máscara no **lado esquerdo** da traseira.
+
+A máscara vale para o **Jason e a Lucia**. Leve também as **quatro bolsas** da joalheria, de uns **US$ 4.500** cada, segundo o Red Dead Quartermaster. Se o roubo não estiver acontecendo, volte outro dia. Mostraram: Incredilags, Red Dead Quartermaster e Postmode.
+
+### Meio respirador e máscara cirúrgica (Capri)
+
+- **Meio respirador (só para a Lucia):** numa mesa no **quintal da casa toda pintada**, em Capri. O Jason pode pegar, mas quem usa é ela.
+- **Máscara cirúrgica:** num **hangar** em Capri, em cima de um móvel.
+
+Mostraram: Hakiii (o respirador), DPJ e Unknown Player.
+
 ### Óculos do iate (Lucia, missão Day Release)
 
 Na missão **Day Release**, do capítulo 1, no iate, vá ao **deck do meio** e fale com o **casal perto da escada**. Eles dão os óculos. Se sair do iate sem falar com eles, perdeu. Mostraram: TJRH e Grand Theft Guides.
@@ -112,9 +139,5 @@ Mostraram: Grand Theft Guides e Beebom.
 Você ganha os dois sem procurar nada. Na missão **Discharge Time**, do capítulo 1, a Lucia entra no hospital e o jogo mostra **+ Rod's Racing Cap** e **+ Double Bridge Aviators**. Mostraram: GTA Series Videos e NerdsChalk.
 
 Quer peças que as lojas não vendem? Dá para [tirar o chapéu e os óculos de um NPC](../roubar-chapeu-oculos-npc-guardar-gta-6/) e guardar.
-
-## Em verificação (um canal só)
-
-- **Máscara exclusiva da Lucia:** numa casa de Capri, em cima de uma mesa nos fundos. Em verificação: Hakiii.
 
 Algumas peças só vêm no conjunto do manequim: veja as [roupas prontas que liberam peças exclusivas](../roupas-prontas-pecas-exclusivas-gta-6/). Lojas comuns de roupa, máscara e tatuagem estão em [onde comprar máscara, roupa e tatuagem](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).

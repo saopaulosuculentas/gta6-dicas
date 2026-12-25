@@ -102,3 +102,5 @@ Un garaje vale por lo que hay dentro. Uno de los raros es el **Grotti Itali RSX*
 ## ¿Se puede comprar una casa?
 
 **No.** La app de inmuebles solo vende **garajes**, confirman Beebom y Dexerto. Hay cinco casas, una por capítulo, y todas te las da la historia. Mira [cuáles son y qué tiene cada una](../casas-de-gta-6-por-capitulo/).
+
+**¿Quieres pasar un auto de Jason a Lucia?** Un garaje lo hace gratis. Mira [cómo cambiar el dueño y cuántos autos puedes tener](../cambiar-dueno-auto-jason-lucia-gta-6/).

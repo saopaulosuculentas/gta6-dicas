@@ -105,3 +105,5 @@ Southwind, la primera parada de la lista, está cerca de la casa de Jason. La ru
 ## Trucos de aeronaves
 
 Después de terminar la historia, puedes llamar un Sea Sparrow, un Mallard o hasta el jet Lazer con un truco. Mira los [trucos de jet, avión y helicóptero](../truco-avion-jet-helicoptero-gta-6/).
+
+**¿Quieres uno que siempre sea tuyo?** El Dodo de Pete y el Maverick de Giorgio vuelven al mismo lugar. Mira [qué aeronaves y barcos se quedan contigo](../tener-helicoptero-avion-barco-propio-gta-6/).

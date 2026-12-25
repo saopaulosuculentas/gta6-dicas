@@ -131,3 +131,5 @@ Quem comprou a Ultimate vê os itens extras no menu de pausa, em Loja. Muitos li
 2. Na oficina, vá em Kit profissional, depois Kit completo, e escolha **Composição Retro Ultimate Edition**.
 
 As armas também têm personalização. Veja a lista de bônus em [como pegar os bônus da edição Ultimate](../bonus-edicao-ultimate-como-pegar-gta-6/) e os preços em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).
+
+**Ganhou o jogo e ainda não instalou?** Comece por [como resgatar o código no PS5 e no Xbox](../como-resgatar-codigo-gta-6-ps5-xbox/).

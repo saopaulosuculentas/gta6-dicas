@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:53", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=APhhOVif-3o", titulo: "GTA 6 - The Abandoned Research Safe Code & Door Code (Unique Jetski)", minuto: "0:14", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "VICECITYWIRE", url: "https://www.youtube.com/watch?v=kXlDlpgqMrU", titulo: "GTA 6 Crab Lab Guide All 3 Codes and the Crabshack VF5", minuto: "0:57", data: "2026-12-14T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/", titulo: "GTA 6 Pelican Valley Outpost Walkthrough", data: "2026-12-24T04:58:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-22T20:25:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "PowerPyx confirma los tres códigos y el nombre de la misión, Pelican Valley Outpost; el premio no coincide." }
   - { data: "2026-12-22T20:25:00-03:00", nota: "Corregido: el código de la caja fuerte es 0072 (cuatro cifras), leído en la pantalla del juego en dos videos. Antes la página tenía un cero de más." }
   - { data: "2026-11-20T11:02:00-03:00", nota: "Cuatro canales más usaron los mismos códigos (Arekkz Gaming, Millzaa, RageGamingVideos y BennyCentral). Agregamos la huida en moto de agua desde el cobertizo, la ruta en bote desde la casa de Jason, los accesorios de la Crabshack VF5 y los pagos más nuevos: $1,093 en la caja fuerte y un bolso de $10,000 en billetes marcados." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Ahora confirmado: YOUNG DIRK usó la misma contraseña y el mismo código de la caja fuerte. Agregamos el código del cobertizo 0212, que aparece en pantalla en su video, y su pago ($8,000 por el bolso, $1,000 de la caja fuerte)." }
@@ -89,3 +91,5 @@ Gator Keys apunta a **Island Claws**, una película de terror de los años 80 do
 Más armas raras como la Crabshack en [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/). Más secretos en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
 
 Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).
+
+**Actualización del 24 de diciembre:** PowerPyx publicó la guía de esta misión, que en el juego se llama **Pelican Valley Outpost**. Los códigos son los mismos: **CLEAVES**, **0072** y **0212**. Se puede hacer en **cualquier capítulo**, con Jason o Lucia. Lo que cambia es el premio: lista unos **$22,000** en billetes marcados, más que los $8,000 a $10,000 de los videos. En el muelle está también el **aerobote del Dr. Sheehan**, uno de los vehículos destacados.

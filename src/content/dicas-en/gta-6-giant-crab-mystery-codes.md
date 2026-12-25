@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "1:53", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=APhhOVif-3o", titulo: "GTA 6 - The Abandoned Research Safe Code & Door Code (Unique Jetski)", minuto: "0:14", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "VICECITYWIRE", url: "https://www.youtube.com/watch?v=kXlDlpgqMrU", titulo: "GTA 6 Crab Lab Guide All 3 Codes and the Crabshack VF5", minuto: "0:57", data: "2026-12-14T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/", titulo: "GTA 6 Pelican Valley Outpost Walkthrough", data: "2026-12-24T04:58:00-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-22T20:25:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "PowerPyx confirms all three codes and the mission name, Pelican Valley Outpost; the payout differs." }
   - { data: "2026-12-22T20:25:00-03:00", nota: "Corrected: the safe code is 0072 (four digits), read on the in-game keypad in two videos. The page used to have an extra zero." }
   - { data: "2026-11-20T11:02:00-03:00", nota: "Four more channels used the same codes (Arekkz Gaming, Millzaa, RageGamingVideos and BennyCentral). Added the boathouse jet ski getaway, the boat route from Jason's house, the Crabshack VF5's attachments and the newer payouts: $1,093 in the safe and a $10,000 bag of marked bills." }
   - { data: "2026-11-19T17:01:00-03:00", nota: "Now confirmed: YOUNG DIRK used the same password and safe code. Added the boathouse code 0212, which is on screen in his video, plus his payout ($8,000 for the bag, $1,000 from the safe)." }
@@ -87,3 +89,5 @@ There's also a locked storage crate near the dock. According to Arekkz, it only 
 Gator Keys points to **Island Claws**, a 1980s horror movie where a marine biologist uses growth hormones to breed bigger crabs for food and a giant one breaks loose in the Florida Keys. That's the exact region GTA 6 recreates.
 
 More rare guns like the Crabshack in [GTA 6 unique weapons](../gta-6-unique-weapons-locations/). More secrets in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).
+
+**December 24 update:** PowerPyx published a walkthrough for this mission, which the game calls **Pelican Valley Outpost**. The codes are the same: **CLEAVES**, **0072** and **0212**. You can start it in **any chapter**, as Jason or Lucia. The payout is where it differs: it lists around **$22,000** in marked bills, more than the $8,000 to $10,000 in the videos. **Dr Sheehan's Airboat**, one of the standout vehicles, is parked at the dock.

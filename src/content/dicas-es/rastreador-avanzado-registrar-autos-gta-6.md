@@ -64,3 +64,5 @@ Paga unos **$12,100**. Poco después, Randy llama para avisar que los Pay 'n' Sp
 - **Si está en la lista de Randy, entrégalo.** Cuenta para desbloquear la misión.
 
 ¿Solo quieres el dinero? Compara compradores en [cómo vender autos](../como-vender-autos-gta-6/).
+
+¿Quedó a nombre del otro personaje? Mira [cómo pasar un auto de Jason a Lucia](../cambiar-dueno-auto-jason-lucia-gta-6/).

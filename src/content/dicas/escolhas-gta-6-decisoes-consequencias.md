@@ -92,7 +92,7 @@ O que cada termo quer dizer está em [perfil criminal](../perfil-criminal-honra-
 - **Monty** (The Missing Link): morre dos dois jeitos. O que importa é **terminar o interrogatório antes**, senão você perde informação para o [Cartel Heist](../cartel-heist-perfeito-salvar-nicole-gta-6/).
 - **Yago** (Brother to Brother): não dá para salvar, e nos dois casos você fica com o Elegy dele. Mesmo assim, **tente ajudar**: ir embora rende a marca Ruthless.
 - **Gustavo** ([Child's Play](../onde-esta-o-rafa-childs-play-gta-6/)): se você não atirar, outro atira.
-- **Raul** (Sunset): segundo o GAMES.GG, a escolha só decide quem puxa o gatilho.
+- **Raul** (Sunset): segundo o GAMES.GG, a escolha só decide quem puxa o gatilho. Veja [quem dá para salvar no GTA 6](../quem-da-para-salvar-gta-6/).
 - **[Frankie](../missao-delights-ajudar-frankie-gta-6/)** (Afternoon Delight): o roubo acontece igual. Beebom diz que recusar dá procurado; ajudar é o caminho mais calmo.
 - **Esteroides da Lucia** (Making Gainz): aceitar deixa o treino mais fácil. O Dexerto e o GamesRadar+ dizem que ela chega à força 5 tomando ou não; o GAMES.GG diz que só quem aceita. Veja [como ficar musculoso](../como-ficar-musculoso-gta-6/).
 - **Pacote da Andy:** recusar evita uma perseguição, e a entrega termina igual. É uma das [missões da Andy](../missoes-da-andy-cellerica-gta-6/).

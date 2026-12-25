@@ -57,7 +57,7 @@ Transcrições em `agente/trechos/feitos/`.
 - Pneus do Bourbon Windsor seguem em dúvida (Caspahz diz que aguentam; o CONE 11 cita relatos diferentes; a nota antiga do GamesRadar+ diz que furam). O JFM `oD9Bz4qCjwc` é outro Windsor (dourado, em Vice-Dale, com pistola dourada) e não testa os pneus.
 - Gold Rush Tempesta em Crimson Palms (Washington Beach): só o Boozineh. O KingAlexHD `vCR10hpF1fc` mostra uma Tempesta dourada, mas não diz o lugar.
 - Van Bravado Sojourn com pintura de easter eggs (Robbin Rams `sEoxN367Fao`): o Dan The Delight `6cbhAUeQBs8` mostra uma Sojourn comum em Key Lento, não a pintada.
-- Roupas secretas: só falta a máscara da Lucia em Capri (Hakiii). A jaqueta "Don't Trip" do Andy (missão Home Sweet Home) só o Grand Theft Guides cita, como relato de jogadores. Com a máscara em verificação, a página continua sem ponto no mapa.
+- Roupas secretas: a máscara de Capri fechou em 24/12 (é o meio respirador). A jaqueta "Don't Trip" do Andy (missão Home Sweet Home) só o Grand Theft Guides cita, como relato de jogadores.
 - Bases BURG: só a Facility 1 tem cofre conferido (80085). Em 17/12 a busca na web não achou código para a 4ª e a 5ª em site da lista de imprensa (os guias que aparecem só dão a 1ª, e um deles diz que só a 1ª tem cofre). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
 - Selkie Hole: o número de meteoritos diverge (ShaunStatic 5, The Meg and Mo Show 8). Postmode `dYEn8IYW320` não gerou texto.
 - MrDalekJD `hzoLNz2vBis` (1 canal): jato do Fatal Incursion e memorial dos palhaços em Key Lento, cidade submersa "Atlantis" em Leonida Bay, faca na gaiola do tubarão.
@@ -72,8 +72,8 @@ Transcrições em `agente/trechos/feitos/`.
 - Room 115 4242 e Slum house 9790: só GTABase. Procurar 2ª fonte para a página `senhas-cofres-operacoes-ilegais-gta-6`.
 - Biker Hideout: o Perfect Score `2bnlCZlkQWk` cita o revólver único Ride Free H&L .38 e a moto LCC Monarch Avarus. Só 1 fonte; os quadros do vídeo não baixaram.
 - Gold Rush Tempesta: o 2º ponto (Crimson Palms / garagem de Vice Beach) só aparece em sites fora da lista (Insider Gaming, Timesaver). Continua fora.
-- Pista de 1 canal: máscara do senador (Ray Snakeyes `Z_2QOARknCA` 6:53, ladrões da joalheria de Vice Beach às 17h, van no beco); arcade do Electric Fang Tattoo libera tatuagem de costas (bySankah `r-d-yi3aZec`); Randy paga US$ 10 mil a mais por carro consertado no posto (Griff Griffin `MoC1a_2p9lY` 8:20).
-- Seguem sem 2ª fonte: pneus do Windsor, van Sojourn pintada (nenhuma matéria fala dela), máscara da Lucia, jaqueta do Andy, cofres das BURG 4 e 5 (os guias dizem que só a Facility 1 tem cofre).
+- Pista de 1 canal: arcade do Electric Fang Tattoo libera tatuagem de costas (bySankah `r-d-yi3aZec`); Randy paga US$ 10 mil a mais por carro consertado no posto (Griff Griffin `MoC1a_2p9lY` 8:20).
+- Seguem sem 2ª fonte: pneus do Windsor, van Sojourn pintada (nenhuma matéria fala dela), jaqueta do Andy, cofres das BURG 4 e 5 (os guias dizem que só a Facility 1 tem cofre).
 
 ## Sobrou da rodada de 17/12 (2ª, 08:34 a 09:15)
 
@@ -256,3 +256,14 @@ Publicado (novos21 e noticias21; próximas pastas: novos22 e noticias22): Hotel 
 - Página de suporte da Rockstar com os 212 GB não abriu para o conferidor.
 - Limite do esquema: no máximo 3 imagens por guia (o `--teste` não acusa, o validar sim).
 - Notícias: encerramento de um port de fã em 24/12 ficou de fora, porque toda matéria dá o nome do projeto. Newswire e suporte da Rockstar não abriram; PS Store não foi relida.
+
+## Sobrou da ronda de 24/12 (22h20)
+
+Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgatar código no PS5 e Xbox, quem dá para salvar, drogas perdidas do Donnie, trocar o dono do carro, ter helicóptero, avião e barco, e carro-forte, em PT, EN e ES. 9 pontos novos no mapa.
+
+- O suporte e o Newswire da Rockstar abrem pelo navegador embutido, sem login (curl e WebFetch falham). Em 24/12 à noite a postagem mais nova do Newswire era de 11/12.
+- Patch 1.004: até 24/12 não saiu. Se sair, atualizar a notícia `gta-6-patch-1-004-nao-saiu` e criar o guia do patch.
+- Uma fonte só, dito no texto: tarefas do Donnie sumirem no fim do capítulo 1 (GCROCK XTRA). Barco do Jason depois do capítulo 1: as fontes discordam.
+- Limite de carros: 18, cerca de 24 (conta nossa em cima do KultZ) e 27. Procurar quem encheu tudo em vídeo.
+- Nome da opção de presente do Xbox em PT e ES: a página de suporte não abriu.
+- Cabelo comprido da Lucia no capítulo 2: só o GameRant. Com um vídeo de teste, a notícia vira guia.

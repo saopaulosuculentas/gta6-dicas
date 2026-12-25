@@ -99,7 +99,7 @@ Para **Cunning Stunts**, mira [los 130 saltos acrobáticos](../saltos-acrobatico
 | Gunslinger | Derriba a 5 enemigos en un solo uso de Combat Focus | Bronce | 10 |
 | Sneakthief | Roba una joyería sin que te vean | Bronce | 10 |
 | Maximum Withdrawal | Roba 5 bóvedas de banco y escapa | Plata | 40 |
-| A Classic Blitz Play | Roba un camión blindado y escapa | Bronce | 10 |
+| [A Classic Blitz Play](../camion-blindado-donde-encontrar-trofeo-gta-6/) | Roba un camión blindado y escapa | Bronce | 10 |
 | Pest Control | Roba una operación ilegal de cada pandilla (son 9) | Bronce | 20 |
 | Catch Me If You Can | Haz una "salida no programada" en VCIA | Bronce | 10 |
 | Challenging Tank | La descripción solo bromea con el calor dentro de los Rhino | Bronce | 10 |

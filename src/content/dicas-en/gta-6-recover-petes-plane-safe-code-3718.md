@@ -61,3 +61,5 @@ PowerPyx says **$12,000** lands through BuckMe the moment you leave the plane. T
 PowerPyx lists the Pete's KZ-59 among the weapons you can lose for good. If you flew off without it, load a save from before the mission. The other weapons like that are in [missable legendary weapons](../gta-6-missable-legendary-weapons/).
 
 For other safes, see [all GTA 6 safe codes](../gta-6-safe-codes/).
+
+After Pete's five deliveries in Chapter 4, he leaves you a plane. See [how to get your own plane](../gta-6-own-helicopter-plane-boat/).

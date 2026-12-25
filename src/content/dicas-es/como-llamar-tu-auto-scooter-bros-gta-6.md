@@ -92,3 +92,5 @@ PowerPyx lo combina con el [viaje rápido](../viaje-rapido-gta-6/): llega en tax
 ## De dónde viene el nombre
 
 "Scooter Brothers" es un meme de 2008: un streamer que perseguía a otro conductor de scooter en GTA IV. GTA V ya había hecho la misma broma con Trevor.
+
+¿El auto solo le aparece al otro personaje? Mira [cómo cambiar el dueño del auto](../cambiar-dueno-auto-jason-lucia-gta-6/).

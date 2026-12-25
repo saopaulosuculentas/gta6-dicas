@@ -92,3 +92,4 @@ Por el dinero, poco: la diferencia es de $50,000 como máximo, y el capítulo 4 
 - [VCIA Takedown: el golpe del aeropuerto](../vcia-takedown-golpe-del-aeropuerto-gta-6/)
 - [Lista de misiones de GTA 6](../lista-de-misiones-gta-6/)
 - [Decisiones y finales de GTA 6](../../decisiones-y-finales/)
+- [A quién puedes salvar en GTA 6](../a-quien-puedes-salvar-gta-6/) (spoilers)

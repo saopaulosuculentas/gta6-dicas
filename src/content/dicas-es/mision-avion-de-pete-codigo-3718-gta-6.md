@@ -59,3 +59,5 @@ PowerPyx dice que te llegan **$12,000** por BuckMe apenas te bajas del avión. D
 PowerPyx pone el Pete's KZ-59 entre las armas que se pueden perder para siempre. Si te fuiste sin él, carga una partida guardada de antes de la misión. Las demás están en [armas legendarias que se pierden](../armas-legendarias-que-se-pierden-gta-6/).
 
 Mira también [todos los códigos de caja fuerte de GTA 6](../codigos-caja-fuerte-gta-6/).
+
+Después de las cinco entregas de Pete, en el capítulo 4, te deja un avión. Mira [cómo tener tu propio avión](../tener-helicoptero-avion-barco-propio-gta-6/).

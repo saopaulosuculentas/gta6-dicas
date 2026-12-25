@@ -25,9 +25,12 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/", titulo: "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask", data: "2026-11-20T13:22:00-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-where-to-buy-bikini/", titulo: "Where to Buy a Bikini in GTA 6 (De'Luge Swimwear in Ocean Beach)", data: "2026-11-26T10:21:32-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
+  - { tipo: youtube, canal: "1UPTips", url: "https://www.youtube.com/watch?v=S-_6Og4Wa0o", titulo: "GTA 6 - How To Remove A Tattoo | How To Change Or Remove Ink Easily", minuto: "0:41", data: "2026-11-19T22:00:11-03:00" }
+  - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=AVhfT6YZYvI", titulo: "How to Remove Tattoos in GTA 6: Tattoo Shop Location and $250 Removal Cost", minuto: "0:23", data: "2026-11-23T12:31:09-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Nova pergunta: como remover tatuagem e quanto custa." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou onde comprar roupa de banho: De'Luge Swimwear, em Ocean Beach (All Things How, uma fonte só), e uma loja vizinha da Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Nome da loja de eletrônicos corrigido: na tela é Zekes Gadgets. Entraram os links das lojas de sapato e do fone." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: onde fica a máscara no Chuck's Tackle & Shot e como subir no rosto." }
@@ -37,6 +40,7 @@ perguntas:
   - { p: "Onde cortar o cabelo no GTA 6?", r: "Num salão marcado na aba Estilo do índice do mapa. No espelho do banheiro de casa só dá para raspar ou encurtar o cabelo e a barba." }
   - { p: "Onde fazer tatuagem no GTA 6?", r: "Nos estúdios de tatuagem da aba Estilo do índice. O Electric Fang, em Stockyard, é um estúdio exclusivo da edição Ultimate." }
   - { p: "As lojas do GTA 6 fecham à noite?", r: "Não. Segundo a Rockstar, as mais de 700 lojas do jogo ficam abertas 24 horas, todos os dias." }
+  - { p: "Como remover tatuagem no GTA 6?", r: "Vá a um estúdio de tatuagem, escolha na lista a tatuagem que você já tem e segure o botão Remove Tattoo. Custa US$ 250, mostram o 1UPTips e o EfiRun." }
 ---
 
 No GTA 6, roupa, tatuagem, corte de cabelo e maquiagem se compram nas lojas que aparecem na aba **Estilo** do índice do mapa. Para cobrir o rosto, a opção confirmada é a **bandana**, vendida nas lojas de armas **Ammu-Nation**. Uma loja só de máscaras ainda não apareceu em nenhuma fonte.
@@ -115,3 +119,5 @@ Fora delas, há as lojas comuns da mesma aba. Segundo o Kotaku, roupas e cortes 
 ## Outra loja útil: eletrônicos
 
 O NorZZa achou a **Zekes Gadgets** em Hamlet, ao norte das Keys. Lá dá para comprar **capinha de celular** e **fone de ouvido**, que deixa ouvir música e podcast andando pelo mapa. Veja [preços e como ligar](../fone-de-ouvido-radio-a-pe-capinha-gta-6/). Para tênis, veja as [17 lojas de sapato](../lojas-de-sapato-tenis-gta-6-onde-ficam/).
+
+**Quer uma máscara diferente?** Nenhuma destas lojas vende a do senador nem a de luchador. Veja como achar em [roupas e máscaras secretas](../roupas-secretas-gta-6/).

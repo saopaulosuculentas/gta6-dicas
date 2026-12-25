@@ -54,3 +54,4 @@ First time flying? Here's [how to take off, turn and land](../gta-6-how-to-fly-h
 - A commercial jet: [the GTA 6 airport](../gta-6-airport-steal-plane/).
 - A fighter jet or a tank: [the military base](../gta-6-military-base-location/).
 - Before you fly, grab a [parachute](../gta-6-parachute-location/).
+- Want one for good? See [the ones you get to keep](../gta-6-own-helicopter-plane-boat/).

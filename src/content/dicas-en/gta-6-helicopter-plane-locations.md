@@ -114,3 +114,5 @@ Planning a robbery? Land a helicopter nearby before you start and use it to get 
 ## Cheats for aircraft
 
 Once you beat the story, cheats can spawn a Sea Sparrow, a Mallard or even a Lazer jet. See [plane, jet and helicopter cheats](../gta-6-plane-jet-helicopter-cheats/).
+
+**Want one that's always yours?** Pete's Dodo and Giorgio's Maverick come back to the same spot. See [which aircraft and boats you can keep](../gta-6-own-helicopter-plane-boat/).

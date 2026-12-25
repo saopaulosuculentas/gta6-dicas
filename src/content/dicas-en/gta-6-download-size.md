@@ -71,3 +71,5 @@ Pre-loading opened on November 10 for anyone who pre-ordered digitally, so if yo
 ## Related guides
 
 Not sure your console can run it at all? See [where you can play GTA 6](../gta-6-pc-ps4-xbox-one-game-pass/). If the download stalls, our [crash and loading screen fixes](../gta-6-crashing-loading-screen-fix/) cover it. Once it's installed, check the [Ultimate Edition bonuses](../gta-6-ultimate-edition-bonuses/) and our [beginner tips](../gta-6-beginner-tips/).
+
+**Got the boxed copy as a gift?** See [how to redeem the GTA 6 code](../gta-6-redeem-code-ps5-xbox/) before you download.

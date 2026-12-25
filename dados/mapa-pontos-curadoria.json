@@ -98,7 +98,6 @@
     "trair-lucia-namorar-mandy-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "trofeus-conquistas-gta-6": "Lista de troféus; os que têm lugar já têm ponto pelas dicas próprias.",
     "viagem-rapida-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
-    "roupas-secretas-gta-6": "Lista de roupas com itens ainda em verificação; a máscara de luchador entra no mapa quando a lista toda estiver confirmada.",
     "como-trocar-de-personagem-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "lista-de-missoes-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "mapa-gta-6-regioes-condados": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
@@ -120,7 +119,10 @@
     "eventos-aleatorios-gta-6-lista": "eventos soltos, com vários pontos cada um; as fontes dão só o bairro",
     "como-ser-furtivo-gta-6": "guia de mecânica",
     "cenas-secretas-gta-6": "cenas de missão, sem lugar fixo",
-    "em-que-ano-se-passa-gta-6": "não é um lugar"
+    "em-que-ano-se-passa-gta-6": "não é um lugar",
+    "como-resgatar-codigo-gta-6-ps5-xbox": "guia de console, sem lugar no mapa",
+    "quem-da-para-salvar-gta-6": "personagens da história, com spoiler",
+    "trocar-dono-do-carro-jason-lucia-gta-6": "serve em qualquer garagem"
   },
   "apartamento-dexter-gta-6": [
     {
@@ -5150,6 +5152,167 @@
       "x": 2302,
       "y": 1908,
       "aprox": false
+    }
+  ],
+  "drogas-perdidas-do-donnie-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Corsair Key",
+      "titulo": {
+        "pt": "Barco afundado do Donnie",
+        "en": "Donnie's sunken boat",
+        "es": "Barco hundido de Donnie"
+      },
+      "resumo": {
+        "pt": "Mergulhe embaixo da boia laranja, no lado sudeste da área.",
+        "en": "Dive under the orange life ring on the southeast side of the zone.",
+        "es": "Bucea debajo del salvavidas naranja, al sureste de la zona."
+      },
+      "x": 1941,
+      "y": 2605,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Grassrivers",
+      "titulo": {
+        "pt": "Pacotes do Donnie: Recreation Area",
+        "en": "Donnie's packages: Recreation Area",
+        "es": "Paquetes de Donnie: Recreation Area"
+      },
+      "resumo": {
+        "pt": "Um na árvore, outro na água no fim do píer.",
+        "en": "One in a tree, one in the water at the end of the dock.",
+        "es": "Uno en un árbol y otro en el agua al final del muelle."
+      },
+      "x": 1362,
+      "y": 2941,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Grassrivers",
+      "titulo": {
+        "pt": "Pacotes do Donnie: Burned Houses",
+        "en": "Donnie's packages: Burned Houses",
+        "es": "Paquetes de Donnie: Burned Houses"
+      },
+      "resumo": {
+        "pt": "Três pacotes: duas casas queimadas e a piscininha azul.",
+        "en": "Three packages: two burned houses and the blue kiddie pool.",
+        "es": "Tres paquetes: dos casas quemadas y la piscinita azul."
+      },
+      "x": 1270,
+      "y": 2865,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Pelican Valley",
+      "titulo": {
+        "pt": "Pacotes do Donnie: Pelican Valley",
+        "en": "Donnie's packages: Pelican Valley",
+        "es": "Paquetes de Donnie: Pelican Valley"
+      },
+      "resumo": {
+        "pt": "Dois pacotes juntos, no meio dos jacarés.",
+        "en": "Two packages side by side among the gators.",
+        "es": "Dos paquetes juntos entre los caimanes."
+      },
+      "x": 1358,
+      "y": 2689,
+      "aprox": false
+    }
+  ],
+  "ter-helicoptero-aviao-barco-proprio-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Dodo do Pete (hangar 3)",
+        "en": "Pete's Dodo (hangar 3)",
+        "es": "Dodo de Pete (hangar 3)"
+      },
+      "resumo": {
+        "pt": "Hidroavião seu depois das cinco entregas do Pete.",
+        "en": "A seaplane that's yours after Pete's five deliveries.",
+        "es": "Un hidroavión tuyo después de las cinco entregas de Pete."
+      },
+      "x": 1820,
+      "y": 1165,
+      "aprox": false
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Tequesta Retreat",
+      "titulo": {
+        "pt": "Giorgio's Maverick",
+        "en": "Giorgio's Maverick",
+        "es": "Giorgio's Maverick"
+      },
+      "resumo": {
+        "pt": "Helicóptero no heliponto, depois de Operation Savage Glory.",
+        "en": "Helicopter on the rooftop pad after Operation Savage Glory.",
+        "es": "Helicóptero en el helipuerto, después de Operation Savage Glory."
+      },
+      "x": 1957,
+      "y": 2146,
+      "aprox": true
+    }
+  ],
+  "carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Rota do carro-forte: centro",
+        "en": "Armored truck route: downtown",
+        "es": "Ruta del camión blindado: centro"
+      },
+      "resumo": {
+        "pt": "Rode em volta dos bancos Fleeca, sem pegar a autoestrada.",
+        "en": "Loop around the Fleeca banks and stay off the freeway.",
+        "es": "Da vueltas por los bancos Fleeca, sin tomar la autopista."
+      },
+      "x": 1860,
+      "y": 1995,
+      "aprox": true
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Rota do carro-forte: Ocean Beach",
+        "en": "Armored truck route: Ocean Beach",
+        "es": "Ruta del camión blindado: Ocean Beach"
+      },
+      "resumo": {
+        "pt": "Circuito de norte a sul, passando pelas agências.",
+        "en": "North to south loop past the bank branches.",
+        "es": "Circuito de norte a sur por las sucursales."
+      },
+      "x": 2265,
+      "y": 1870,
+      "aprox": true
+    }
+  ],
+  "roupas-secretas-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Máscara do senador",
+        "en": "Senator Mask",
+        "es": "Máscara del senador"
+      },
+      "resumo": {
+        "pt": "Roubo aleatório à joalheria Rococo Rich. Siga os ladrões até a van.",
+        "en": "Random robbery at Rococo Rich. Follow the robbers to the van.",
+        "es": "Robo aleatorio a la joyería Rococo Rich. Sigue a los ladrones hasta la van."
+      },
+      "x": 2276,
+      "y": 1884,
+      "aprox": true
     }
   ]
 }

@@ -93,7 +93,7 @@ Qué significa cada término está en [perfil criminal](../perfil-criminal-gta-6
 - **Monty** (The Missing Link): muere de las dos formas. Lo importante es **terminar antes el interrogatorio**, o pierdes información para el [Cartel Heist](../cartel-heist-perfecto-salvar-a-nicole-gta-6/).
 - **Yago** (Brother to Brother): no se puede salvar, y en los dos casos te quedas con su Elegy. Aun así, **intenta ayudarlo**: irte te deja la marca Ruthless.
 - **Gustavo** ([Child's Play](../donde-esta-rafa-childs-play-gta-6/)): si tú no disparas, dispara otro.
-- **Raul** (Sunset): solo decides quién aprieta el gatillo, según GAMES.GG.
+- **Raul** (Sunset): solo decides quién aprieta el gatillo, según GAMES.GG. Mira [a quién puedes salvar en GTA 6](../a-quien-puedes-salvar-gta-6/).
 - **[Frankie](../mision-delights-codigo-caja-fuerte-2008-gta-6/)** (Afternoon Delight): el robo ocurre igual. Beebom dice que negarte te da nivel de búsqueda, así que ayudar es lo más tranquilo.
 - **Los esteroides de Lucia** (Making Gainz): aceptar hace más fácil el entrenamiento. Dexerto y GamesRadar+ dicen que llega a fuerza 5 con o sin ellos; GAMES.GG dice que solo si aceptas. Mira [cómo ponerse musculoso](../como-ponerse-musculoso-gta-6/).
 - **El paquete de Andy:** rechazar al desconocido evita una persecución, y la entrega termina igual. Es una de las [misiones de Andy](../misiones-de-andy-cellerica-gta-6/).

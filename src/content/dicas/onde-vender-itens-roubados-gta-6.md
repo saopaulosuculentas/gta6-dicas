@@ -123,3 +123,5 @@ Era um erro do jogo. Na versão de lançamento, o parceiro podia ficar com as bo
 ## Por que isso importa
 
 Roubar e vender é um dos jeitos mais rápidos de ganhar dinheiro no começo do jogo. Veja os outros em [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/) e, para os roubos com cofre, a [senha do cofre](../senha-do-cofre-gta-6/).
+
+Mercadoria boa para o Donnie: [as drogas perdidas dele](../drogas-perdidas-do-donnie-gta-6/), no capítulo 1. Ele para de comprar depois de Swamped.

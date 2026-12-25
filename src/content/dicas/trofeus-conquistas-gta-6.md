@@ -102,7 +102,7 @@ Repare que o troféu de cada capítulo leva o nome do capítulo seguinte. Para s
 | Gunslinger | Derrubar 5 inimigos num único uso do Combat Focus | Bronze | 10 |
 | Sneakthief | Roubar uma joalheria sem ser visto | Bronze | 10 |
 | Maximum Withdrawal | Roubar 5 cofres de banco e fugir | Prata | 40 |
-| A Classic Blitz Play | Roubar um carro-forte e fugir | Bronze | 10 |
+| [A Classic Blitz Play](../carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6/) | Roubar um carro-forte e fugir | Bronze | 10 |
 | Pest Control | Roubar uma operação ilegal de cada gangue (são 9) | Bronze | 20 |
 | Catch Me If You Can | Fazer uma "partida fora do horário" no VCIA | Bronze | 10 |
 | Challenging Tank | A descrição só diz que faz calor dentro dos Rhinos | Bronze | 10 |

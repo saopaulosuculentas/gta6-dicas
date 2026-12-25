@@ -64,3 +64,5 @@ Quem compra em loja física leva uma caixa com um código de download e um pôst
 4. **Deixe o console em modo de repouso** com o download ativo, para ele continuar baixando com a TV desligada.
 
 Veja também [que horas o GTA 6 libera no Brasil](../gta-6-horario-de-lancamento-brasil/).
+
+**Ganhou a caixa de presente?** Veja [como resgatar o código do GTA 6](../como-resgatar-codigo-gta-6-ps5-xbox/) antes de baixar.

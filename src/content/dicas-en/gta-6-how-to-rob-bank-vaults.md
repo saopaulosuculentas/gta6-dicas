@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Linked the two armored truck routes, which save you Yasmani's fee." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Added exactly when the vault mission shows up: after VCIA Takedown (PowerPyx)." }
   - { data: "2026-11-26T04:05:00-03:00", nota: "Published as confirmed: GameSpot and PowerPyx describe the same method (tail the armored truck, Yasmani's $10,000 tip, go in when the vault opens) and when it unlocks." }
 perguntas:
@@ -36,7 +37,7 @@ GameSpot and PowerPyx describe the same method.
 
 ## Step by step
 
-1. **Buy a tip from Yasmani.** It costs **$10,000** and marks an **armored truck** with a purple icon. It's repeatable: go back to him after each job. You can also stumble on armored trucks around town.
+1. **Buy a tip from Yasmani.** It costs **$10,000** and marks an **armored truck** with a purple icon. It's repeatable: go back to him after each job. You can also find one for free: see [the two armored truck routes](../gta-6-armored-truck-locations-classic-blitz-play/).
 2. **Tail the truck quietly.** Don't commit crimes near it, or the driver spots you and speeds off.
 3. **Wait for it to stop at a bank.** A guard gets out with a **briefcase** and walks in the front.
 4. **Follow him in**, ideally **without a visible gun** on your back, and give him a few seconds to open the vault.
@@ -63,7 +64,7 @@ At **high-security** spots, a camera icon with a **cloud** means the footage goe
 ## Trophies and 100%
 
 - **Maximum Withdrawal:** rob **5 vaults** and escape.
-- **A Classic Blitz Play:** rob an armored truck and escape. It pops with your first vault.
+- **A Classic Blitz Play:** rob an armored truck and escape. It pops with your first vault, or by [robbing just the truck](../gta-6-armored-truck-locations-classic-blitz-play/).
 - **100%:** all **8 large bank vaults** count. See the [100% checklist](../gta-6-100-percent-completion-checklist/).
 
 ## See also

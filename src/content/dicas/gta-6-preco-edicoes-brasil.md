@@ -74,3 +74,5 @@ O bônus vale para quem comprar antes do lançamento. A própria página oficial
 A diferença é só de itens: carros, armas, roupas e personalização. A história e o mapa são os mesmos nas duas. Se a ideia é só jogar, a Standard entrega tudo. E a melhoria pode ser comprada depois.
 
 Veja também [onde o GTA 6 roda](../gta-6-roda-no-ps4-xbox-one-pc/) e [que horas ele libera](../gta-6-horario-de-lancamento-brasil/).
+
+Comprou a caixa ou ganhou de presente? Veja [como resgatar o código no PS5 e no Xbox](../como-resgatar-codigo-gta-6-ps5-xbox/).

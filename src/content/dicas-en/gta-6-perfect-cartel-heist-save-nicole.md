@@ -92,3 +92,4 @@ For the money, not really: the gap is $50,000 at most, and Chapter 4 pays far be
 - [Chapter 4 mistakes and missables](../gta-6-chapter-4-mistakes-missables/)
 - [VCIA Takedown: the airport heist](../gta-6-vcia-takedown-airport-heist-guide/)
 - [GTA 6 choices and endings](../../choices-and-endings/)
+- [Who can you save in GTA 6](../gta-6-who-can-you-save/) (spoilers)

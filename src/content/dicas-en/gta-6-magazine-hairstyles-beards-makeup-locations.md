@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=BN0JH7M3BmU", titulo: "GTA 6 - All 28 Jason & Lucia Magazine Locations Guide", minuto: "0:01", data: "2026-12-03T13:11:18-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=ZMV-VnEkDxs", titulo: "GTA 6 All 79 Discovered Styles Locations | All Hairstyles, Tattoos & Watches For 100%", minuto: "0:01", data: "2026-12-15T19:51:51-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Corrected: hair does not grow back by itself in GTA 6, as our hair and weight guide already said." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: Beebom and PowerPyx list the same 28 styles, and Dan Allen Gaming's video shows each magazine on the map and in place." }
 perguntas:
   - { p: "How do you unlock secret hairstyles in GTA 6?", r: "Find the magazine and scan it with the WAiNK app on your phone. The style then goes on sale at hair and beauty salons." }
@@ -94,4 +95,4 @@ Pixie Cut is the hardest to reach. Dan Allen Gaming flew there and landed a heli
 
 ## What else comes from magazines
 
-The **17 tattoos** are in our [style magazines guide](../gta-6-style-magazines-tattoos-hairstyles/). Watches have their own [luxury watch locations](../gta-6-luxury-watch-locations/) page. Hair also grows by itself over time, as covered in [hair and weight](../gta-6-hair-growth-weight-system/).
+The **17 tattoos** are in our [style magazines guide](../gta-6-style-magazines-tattoos-hairstyles/). Watches have their own [luxury watch locations](../gta-6-luxury-watch-locations/) page. Keep in mind that hair doesn't grow back by itself, as covered in [hair and weight](../gta-6-hair-growth-weight-system/).

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "categorias": [
   {
    "id": "colecionavel",
@@ -3654,6 +3654,36 @@
    "status": "confirmado"
   },
   {
+   "id": "mascara-do-senador",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Máscara do senador",
+    "en": "Senator Mask",
+    "es": "Máscara del senador"
+   },
+   "resumo": {
+    "pt": "Roubo aleatório à joalheria Rococo Rich. Siga os ladrões até a van.",
+    "en": "Random robbery at Rococo Rich. Follow the robbers to the van.",
+    "es": "Robo aleatorio a la joyería Rococo Rich. Sigue a los ladrones hasta la van."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2276,
+   "y": 1884,
+   "aprox": true,
+   "dica": {
+    "pt": "roupas-secretas-gta-6",
+    "en": "gta-6-secret-outfits-hidden-clothing",
+    "es": "ropa-secreta-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Roupas secretas do GTA 6: máscara de luchador e outras peças que não estão à venda",
+    "en": "GTA 6 Secret Outfits: the Luchador Mask and Other Hidden Clothing You Can't Buy",
+    "es": "Ropa secreta de GTA 6: la máscara de luchador y otras prendas que no se venden"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "painel-para-esvaziar-o-lago-da-dawson-dam",
    "categoria": "segredo",
    "titulo": {
@@ -4284,6 +4314,36 @@
    "status": "confirmado"
   },
   {
+   "id": "dodo-do-pete-hangar-3",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Dodo do Pete (hangar 3)",
+    "en": "Pete's Dodo (hangar 3)",
+    "es": "Dodo de Pete (hangar 3)"
+   },
+   "resumo": {
+    "pt": "Hidroavião seu depois das cinco entregas do Pete.",
+    "en": "A seaplane that's yours after Pete's five deliveries.",
+    "es": "Un hidroavión tuyo después de las cinco entregas de Pete."
+   },
+   "bairro": "Waning Sands",
+   "condado": "Leonard County",
+   "x": 1820,
+   "y": 1165,
+   "aprox": false,
+   "dica": {
+    "pt": "ter-helicoptero-aviao-barco-proprio-gta-6",
+    "en": "gta-6-own-helicopter-plane-boat",
+    "es": "tener-helicoptero-avion-barco-propio-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Dá para ter helicóptero, avião ou barco no GTA 6? Veja os que ficam com você",
+    "en": "Can You Own a Helicopter, Plane or Boat in GTA 6? The Ones You Get to Keep",
+    "es": "¿Se puede tener helicóptero, avión o barco propio en GTA 6? Los que se quedan contigo"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "emerus-roxo-chatfield-storage",
    "categoria": "veiculo",
    "titulo": {
@@ -4400,6 +4460,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "giorgio-s-maverick",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Giorgio's Maverick",
+    "en": "Giorgio's Maverick",
+    "es": "Giorgio's Maverick"
+   },
+   "resumo": {
+    "pt": "Helicóptero no heliponto, depois de Operation Savage Glory.",
+    "en": "Helicopter on the rooftop pad after Operation Savage Glory.",
+    "es": "Helicóptero en el helipuerto, después de Operation Savage Glory."
+   },
+   "bairro": "Tequesta Retreat",
+   "condado": "Vice-Dale County",
+   "x": 1957,
+   "y": 2146,
+   "aprox": true,
+   "dica": {
+    "pt": "ter-helicoptero-aviao-barco-proprio-gta-6",
+    "en": "gta-6-own-helicopter-plane-boat",
+    "es": "tener-helicoptero-avion-barco-propio-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Dá para ter helicóptero, avião ou barco no GTA 6? Veja os que ficam com você",
+    "en": "Can You Own a Helicopter, Plane or Boat in GTA 6? The Ones You Get to Keep",
+    "es": "¿Se puede tener helicóptero, avión o barco propio en GTA 6? Los que se quedan contigo"
    },
    "status": "confirmado"
   },
@@ -6653,6 +6743,36 @@
    "status": "confirmado"
   },
   {
+   "id": "barco-afundado-do-donnie",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Barco afundado do Donnie",
+    "en": "Donnie's sunken boat",
+    "es": "Barco hundido de Donnie"
+   },
+   "resumo": {
+    "pt": "Mergulhe embaixo da boia laranja, no lado sudeste da área.",
+    "en": "Dive under the orange life ring on the southeast side of the zone.",
+    "es": "Bucea debajo del salvavidas naranja, al sureste de la zona."
+   },
+   "bairro": "Corsair Key",
+   "condado": "Mariana County",
+   "x": 1941,
+   "y": 2605,
+   "aprox": false,
+   "dica": {
+    "pt": "drogas-perdidas-do-donnie-gta-6",
+    "en": "gta-6-donnies-lost-drugs-locations",
+    "es": "drogas-perdidas-de-donnie-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Drogas perdidas do Donnie no GTA 6: onde está cada pacote e o barco afundado",
+    "en": "GTA 6 Donnie's Lost Drugs: Every Package Location and the Sunken Boat",
+    "es": "Drogas perdidas de Donnie en GTA 6: dónde está cada paquete y el barco hundido"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "base-jump-crimson-palms-condominiums",
    "categoria": "atividade",
    "titulo": {
@@ -7223,6 +7343,96 @@
    "status": "confirmado"
   },
   {
+   "id": "pacotes-do-donnie-burned-houses",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Pacotes do Donnie: Burned Houses",
+    "en": "Donnie's packages: Burned Houses",
+    "es": "Paquetes de Donnie: Burned Houses"
+   },
+   "resumo": {
+    "pt": "Três pacotes: duas casas queimadas e a piscininha azul.",
+    "en": "Three packages: two burned houses and the blue kiddie pool.",
+    "es": "Tres paquetes: dos casas quemadas y la piscinita azul."
+   },
+   "bairro": "Grassrivers",
+   "condado": null,
+   "x": 1270,
+   "y": 2865,
+   "aprox": false,
+   "dica": {
+    "pt": "drogas-perdidas-do-donnie-gta-6",
+    "en": "gta-6-donnies-lost-drugs-locations",
+    "es": "drogas-perdidas-de-donnie-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Drogas perdidas do Donnie no GTA 6: onde está cada pacote e o barco afundado",
+    "en": "GTA 6 Donnie's Lost Drugs: Every Package Location and the Sunken Boat",
+    "es": "Drogas perdidas de Donnie en GTA 6: dónde está cada paquete y el barco hundido"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "pacotes-do-donnie-pelican-valley",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Pacotes do Donnie: Pelican Valley",
+    "en": "Donnie's packages: Pelican Valley",
+    "es": "Paquetes de Donnie: Pelican Valley"
+   },
+   "resumo": {
+    "pt": "Dois pacotes juntos, no meio dos jacarés.",
+    "en": "Two packages side by side among the gators.",
+    "es": "Dos paquetes juntos entre los caimanes."
+   },
+   "bairro": "Pelican Valley",
+   "condado": "Mariana County",
+   "x": 1358,
+   "y": 2689,
+   "aprox": false,
+   "dica": {
+    "pt": "drogas-perdidas-do-donnie-gta-6",
+    "en": "gta-6-donnies-lost-drugs-locations",
+    "es": "drogas-perdidas-de-donnie-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Drogas perdidas do Donnie no GTA 6: onde está cada pacote e o barco afundado",
+    "en": "GTA 6 Donnie's Lost Drugs: Every Package Location and the Sunken Boat",
+    "es": "Drogas perdidas de Donnie en GTA 6: dónde está cada paquete y el barco hundido"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "pacotes-do-donnie-recreation-area",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Pacotes do Donnie: Recreation Area",
+    "en": "Donnie's packages: Recreation Area",
+    "es": "Paquetes de Donnie: Recreation Area"
+   },
+   "resumo": {
+    "pt": "Um na árvore, outro na água no fim do píer.",
+    "en": "One in a tree, one in the water at the end of the dock.",
+    "es": "Uno en un árbol y otro en el agua al final del muelle."
+   },
+   "bairro": "Grassrivers",
+   "condado": null,
+   "x": 1362,
+   "y": 2941,
+   "aprox": false,
+   "dica": {
+    "pt": "drogas-perdidas-do-donnie-gta-6",
+    "en": "gta-6-donnies-lost-drugs-locations",
+    "es": "drogas-perdidas-de-donnie-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Drogas perdidas do Donnie no GTA 6: onde está cada pacote e o barco afundado",
+    "en": "GTA 6 Donnie's Lost Drugs: Every Package Location and the Sunken Boat",
+    "es": "Drogas perdidas de Donnie en GTA 6: dónde está cada paquete y el barco hundido"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "paraquedas-do-pico-do-kalaga",
    "categoria": "atividade",
    "titulo": {
@@ -7279,6 +7489,66 @@
     "pt": "Como aumentar vida, fôlego e foco para sempre no GTA 6: os 5 easter eggs que dão bônus",
     "en": "GTA 6 Permanent Health, Stamina and Focus Boosts: The 5 Easter Eggs That Give Them",
     "es": "Cómo aumentar la vida, la resistencia y el foco para siempre en GTA 6"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "rota-do-carro-forte-ocean-beach",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Rota do carro-forte: Ocean Beach",
+    "en": "Armored truck route: Ocean Beach",
+    "es": "Ruta del camión blindado: Ocean Beach"
+   },
+   "resumo": {
+    "pt": "Circuito de norte a sul, passando pelas agências.",
+    "en": "North to south loop past the bank branches.",
+    "es": "Circuito de norte a sur por las sucursales."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2265,
+   "y": 1870,
+   "aprox": true,
+   "dica": {
+    "pt": "carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6",
+    "en": "gta-6-armored-truck-locations-classic-blitz-play",
+    "es": "camion-blindado-donde-encontrar-trofeo-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carro-forte no GTA 6: as duas rotas e o troféu A Classic Blitz Play",
+    "en": "GTA 6 Armored Truck Locations: Both Routes and the A Classic Blitz Play Trophy",
+    "es": "Camión blindado en GTA 6: las dos rutas y el trofeo A Classic Blitz Play"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "rota-do-carro-forte-centro",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Rota do carro-forte: centro",
+    "en": "Armored truck route: downtown",
+    "es": "Ruta del camión blindado: centro"
+   },
+   "resumo": {
+    "pt": "Rode em volta dos bancos Fleeca, sem pegar a autoestrada.",
+    "en": "Loop around the Fleeca banks and stay off the freeway.",
+    "es": "Da vueltas por los bancos Fleeca, sin tomar la autopista."
+   },
+   "bairro": "Downtown",
+   "condado": "Vice-Dale County",
+   "x": 1860,
+   "y": 1995,
+   "aprox": true,
+   "dica": {
+    "pt": "carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6",
+    "en": "gta-6-armored-truck-locations-classic-blitz-play",
+    "es": "camion-blindado-donde-encontrar-trofeo-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carro-forte no GTA 6: as duas rotas e o troféu A Classic Blitz Play",
+    "en": "GTA 6 Armored Truck Locations: Both Routes and the A Classic Blitz Play Trophy",
+    "es": "Camión blindado en GTA 6: las dos rutas y el trofeo A Classic Blitz Play"
    },
    "status": "confirmado"
   },

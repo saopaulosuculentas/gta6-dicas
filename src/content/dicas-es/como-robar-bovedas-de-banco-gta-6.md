@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-12-22T21:09:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Enlace a las dos rutas del camión blindado, que ahorran el pago a Yasmani." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se abre la bóveda del banco en GTA 6?", r: "En un robo común no se abre con código ni con explosivos, según GameSpot. Espera a que un camión blindado pare en el banco: el guardia entra con el maletín y abre la bóveda unos segundos. Ahí entras tú." }
@@ -36,7 +37,7 @@ GameSpot y PowerPyx describen el mismo método.
 
 ## Paso a paso
 
-1. **Cómprale el dato a Yasmani.** Cuesta **$10,000** y marca un **camión blindado** con un ícono morado en el mapa. Se puede repetir: vuelve con él después de cada trabajo. También puedes cruzarte con uno por la calle.
+1. **Cómprale el dato a Yasmani.** Cuesta **$10,000** y marca un **camión blindado** con un ícono morado en el mapa. Se puede repetir: vuelve con él después de cada trabajo. También puedes encontrar uno gratis: mira [las dos rutas del camión blindado](../camion-blindado-donde-encontrar-trofeo-gta-6/).
 2. **Sigue al camión sin llamar la atención.** No cometas crímenes cerca: el conductor se da cuenta y acelera.
 3. **Espera a que pare en un banco.** El guardia baja con un **maletín** y entra por el frente.
 4. **Entra detrás de él**, si es posible **sin un arma a la vista** en la espalda, y dale unos segundos para que abra la bóveda.
@@ -63,7 +64,7 @@ En los lugares de **seguridad alta**, el ícono de cámara con una **nube** quie
 ## Trofeos y 100%
 
 - **Maximum Withdrawal:** roba **5 bóvedas** y escapa.
-- **A Classic Blitz Play:** roba un camión blindado y escapa. Sale junto con la primera bóveda.
+- **A Classic Blitz Play:** roba un camión blindado y escapa. Sale junto con la primera bóveda o solo con el [robo del camión](../camion-blindado-donde-encontrar-trofeo-gta-6/).
 - **100%:** cuentan las **8 bóvedas** de los bancos grandes. Mira la [checklist del 100%](../checklist-100-por-ciento-gta-6/).
 
 ## Mira también

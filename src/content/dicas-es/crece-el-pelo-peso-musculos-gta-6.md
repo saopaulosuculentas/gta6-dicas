@@ -20,14 +20,16 @@ fontes:
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=I4t3oYrytWQ", titulo: "GTA 6 - EXPLORANDO a casa do JASON", minuto: "13:34", data: "2026-11-18T11:40:38-03:00" }
   - { tipo: youtube, canal: "BelotoPlays", url: "https://www.youtube.com/watch?v=c-15fTE2IHw", titulo: "TUDO QUE DÁ PRA FAZER DENTRO DE CASA NO GTA 6! GUARDAR DINHEIRO, REFORMAR E MOTO SECRETA!", minuto: "0:34", data: "2026-11-18T16:56:29-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-best-lucia-hairstyle-missing/", titulo: "GTA 6 Players Can Permanently Lose One of Lucia's Best Hairstyles", data: "2026-12-24T20:30:13-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-22T23:09:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Se agregó una aclaración de Game Rant: el peinado de Lucia en el capítulo 2 no se vende en peluquerías." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "El músculo baja si pierdes varias ventanas de entrenamiento (Dexerto y All Things How)." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Crece el pelo en GTA 6?", r: "No. El pelo y la barba de Jason y Lucia se quedan igual hasta que los cambias en el espejo de casa o en una peluquería." }
-  - { p: "¿Cómo volver a tener el pelo largo en GTA 6?", r: "Solo en una peluquería. El espejo de casa únicamente rapa o acorta, así que tendrás que pagar un corte nuevo." }
+  - { p: "¿Cómo volver a tener el pelo largo en GTA 6?", r: "Solo en una peluquería. El espejo de casa únicamente rapa o acorta, así que tendrás que pagar un corte nuevo. La excepción, según Game Rant, es el peinado de Lucia en el capítulo 2, que ninguna peluquería vende." }
   - { p: "¿Cómo engordar en GTA 6?", r: "Come mucha comida rápida, duerme y no entrenes. Es el método de un jugador citado por GamesRadar+, y ni con el peso máximo cambia demasiado." }
   - { p: "¿Dónde se ve el peso del personaje en GTA 6?", r: "En la app de fitness del celular. Muestra masa muscular, grasa corporal y balance de calorías, además de fuerza, cardio y foco." }
 ---
@@ -43,7 +45,9 @@ perguntas:
 
 En el espejo hay muy poco para elegir. En el video de MrBossFTW, el menú **Hairstyle** tenía un solo corte, el **Buzz Cut**, y **Body Hair** permitía afeitar el pecho. Gameplayrj solo pudo raparse y cambiar la barba, y BelotoPlays vio barbas bloqueadas.
 
-La peluquería es el **único lugar que devuelve el pelo largo**, y abre las 24 horas, como todas las tiendas. **Piénsalo antes de raparte:** volver atrás te cuesta un viaje y un pago.
+La peluquería es el **único lugar que devuelve el pelo largo**, y abre las 24 horas, como todas las tiendas. **Piénsalo antes de raparte:** volver a tener el pelo largo te cuesta un viaje y un pago.
+
+**Una excepción:** según Game Rant, el pelo largo que Lucia lleva en el capítulo 2 **no se vende en ninguna peluquería**. Si lo cortas, no hay forma segura de recuperarlo. Mira [el peinado de Lucia que se puede perder](../../noticias-y-rumores/gta-6-peinado-lucia-capitulo-2-perdido/).
 
 Los estilos secretos se desbloquean con [revistas de estilo](../revistas-de-estilo-tatuajes-peinados-gta-6/). Dónde está cada local lo ves en [tiendas](/es/tiendas/).
 

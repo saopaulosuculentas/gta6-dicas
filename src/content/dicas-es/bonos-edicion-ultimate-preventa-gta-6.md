@@ -113,3 +113,5 @@ El **Vintage Vice City Pack** es para quien compró antes del lanzamiento, y sol
 El **'95 Grotti Cheetah**, un deportivo rojo y blanco de los 90, espera en el garaje debajo del edificio **Pegassi Residences**. Una tarea de Exploration te lleva hasta él.
 
 ¿Todavía no compraste el juego? Compara las versiones en [qué edición de GTA 6 comprar](/es/que-edicion-comprar/). Para guardar los autos, mira los [garajes y sus precios](../garajes-ubicaciones-precios-gta-6/).
+
+La Squalo no se registra, pero te espera en el muelle. Mira [qué barcos y aeronaves puedes tener](../tener-helicoptero-avion-barco-propio-gta-6/).

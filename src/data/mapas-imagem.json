@@ -48,7 +48,7 @@
   ]
  },
  "segredo": {
-  "marca": "04da0ae3",
+  "marca": "cd4541de",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-tallaloko-7304",
@@ -68,6 +68,7 @@
    "delegacia-de-hamlet",
    "cofre-do-nova-auto-junkyard-7777",
    "apartamento-da-bandeira-de-cuba",
+   "mascara-do-senador",
    "galpao-das-marcas-no-flusher-8554013",
    "delegacia-de-vice-city",
    "cofre-do-watson-bay-safehouse-1819",
@@ -80,7 +81,7 @@
   ]
  },
  "veiculo": {
-  "marca": "f371c575",
+  "marca": "f781584f",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -99,6 +100,7 @@
    "sludge-wraith-injection",
    "beer-buggy-bandito",
    "jato-particular-gratis-shamal",
+   "dodo-do-pete-hangar-3",
    "pegassi-vitello-mansao",
    "gunrunner-kamacho-armazem-leonida-carrier",
    "thrax-do-autodromo",
@@ -117,6 +119,7 @@
    "progen-black-widow-conteiner",
    "truffade-thrax-do-andrew-node",
    "bourbon-windsor-a-prova-de-bala-sound4sound",
+   "giorgio-s-maverick",
    "pegassi-toros-pegassi-residence",
    "mojito-tempesta-hotel",
    "van-e-jato-da-love-fist",
@@ -231,7 +234,7 @@
   ]
  },
  "atividade": {
-  "marca": "5e2f20b6",
+  "marca": "6933730f",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -272,9 +275,11 @@
    "griffin-shooting-range",
    "estadio-de-tenis-courtland-park",
    "salto-acrobatico-dalton-island-sculpture-park",
+   "rota-do-carro-forte-centro",
    "base-jump-maven-residences-building",
    "sinuca-skeeter-s",
    "animal-lendario-jacare-do-golfe",
+   "rota-do-carro-forte-ocean-beach",
    "bar-do-terraco-do-ocean-view",
    "salto-acrobatico-ocean-beach",
    "base-jump-rico-huxley-hotel",
@@ -284,13 +289,17 @@
    "zoologico-wildland-zoo",
    "animal-lendario-pantera",
    "meditacao-smooth-sand",
+   "barco-afundado-do-donnie",
    "animal-lendario-jacare",
    "sinuca-the-rusty-anchor",
    "loja-de-mergulho-do-kenton",
    "salto-acrobatico-key-lento-bridge",
    "meditacao-jason-s-house",
+   "pacotes-do-donnie-pelican-valley",
    "animal-lendario-urso-negro",
    "salto-acrobatico-southpoint-airfield",
+   "pacotes-do-donnie-burned-houses",
+   "pacotes-do-donnie-recreation-area",
    "salto-acrobatico-millport-harbor",
    "salto-acrobatico-richard-barebone-overpass"
   ]

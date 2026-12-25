@@ -80,3 +80,5 @@ Los menús van en inglés, como en la página oficial. En tu consola saldrán en
 ## Si algo falla
 
 Si la descarga se detiene o el juego no abre, mira [cómo solucionarlo](../gta-6-se-cierra-no-abre-solucion/). Para saber cómo se ve en tu consola, revisa [a cuántos FPS corre GTA 6](../gta-6-fps-ps5-pro-xbox-series-s/). ¿Ya lo tienes instalado? Empieza por los [consejos para principiantes](../consejos-para-principiantes-gta-6/).
+
+**¿Te regalaron la caja?** Mira [cómo canjear el código de GTA 6](../canjear-codigo-gta-6-ps5-xbox/) antes de descargar.

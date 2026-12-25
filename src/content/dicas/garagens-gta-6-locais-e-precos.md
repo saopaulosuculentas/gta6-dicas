@@ -105,3 +105,5 @@ Garagem faz mais sentido com carro bom dentro. Um dos raros é o **Grotti Itali 
 ## E casa, dá para comprar?
 
 **Não.** O app de imóveis só vende **garagens**, confirmam o Beebom e o Dexerto. São cinco casas, uma por capítulo, e a história entrega todas. Veja [quais são e o que cada uma tem](../casas-do-gta-6-por-capitulo/).
+
+**Quer passar um carro do Jason para a Lucia?** A garagem faz isso de graça. Veja [como trocar o dono e quantos carros dá para ter](../trocar-dono-do-carro-jason-lucia-gta-6/).

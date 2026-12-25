@@ -95,7 +95,7 @@ Each chapter trophy is named after the chapter that comes next. To see where eac
 | Gunslinger | Drop 5 enemies in one use of Combat Focus | Bronze | 10 |
 | Sneakthief | Rob a jewelry store without getting spotted | Bronze | 10 |
 | Maximum Withdrawal | Rob 5 Bank Vaults and get away | Silver | 40 |
-| A Classic Blitz Play | Rob an Armored Truck and get away | Bronze | 10 |
+| [A Classic Blitz Play](../gta-6-armored-truck-locations-classic-blitz-play/) | Rob an Armored Truck and get away | Bronze | 10 |
 | Pest Control | Rob one Illegal Operation from each gang (9 in all) | Bronze | 20 |
 | Catch Me If You Can | Make an "unscheduled departure" at VCIA | Bronze | 10 |
 | Challenging Tank | The description only jokes about the heat inside the Rhinos | Bronze | 10 |

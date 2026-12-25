@@ -18,15 +18,17 @@ fontes:
   - { tipo: youtube, canal: "GamingBolt", url: "https://www.youtube.com/watch?v=_YF0U8_g7AY", titulo: "GTA 6 - 15 BEST Tips and Tricks You'll Wish You Knew Sooner", minuto: "4:21", data: "2026-11-19T08:00:31-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=T1vPOG71oHk", titulo: "GTA 6 ULTIMATE BEGINNERS GUIDE! 32 Tips You NEED to Know (Don't Make These Mistakes)", minuto: "4:43", data: "2026-11-19T07:27:23-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/workout-guide/", titulo: "GTA 6 workout guide: How to get maximum health, stamina & focus", data: "2026-11-20T09:14:56-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-best-lucia-hairstyle-missing/", titulo: "GTA 6 Players Can Permanently Lose One of Lucia's Best Hairstyles", data: "2026-12-24T20:30:13-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-22T23:09:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Added a caveat from Game Rant: Lucia's Chapter 2 hairstyle is not sold at any salon." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Muscle does fade if you keep missing Workout Windows (Dexerto and All Things How). Link to the new muscle and gym guide." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Added Kotaku: weight changes show up more on Jason than on Lucia." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Published as confirmed: the GamesRadar+ review says hair and beards don't grow naturally, and Kotaku explains the home mirror can only shave or trim. The weight gain method comes from a player, reported by GamesRadar+." }
 perguntas:
   - { p: "Does hair grow in GTA 6?", r: "No. Jason's and Lucia's hair and beards stay the same until you change them at the bathroom mirror or a salon." }
-  - { p: "How do you get long hair back in GTA 6?", r: "Only at a salon. The mirror at home can shave or trim, so if you buzz it off you'll have to pay for a new cut." }
+  - { p: "How do you get long hair back in GTA 6?", r: "Only at a salon. The mirror at home can shave or trim, so if you buzz it off you'll have to pay for a new cut. The exception, says Game Rant, is Lucia's Chapter 2 hairstyle, which no salon sells." }
   - { p: "How do you gain weight in GTA 6?", r: "Eat a lot of fast food, sleep and skip workouts. That method comes from a player cited by GamesRadar+, and even at max weight the characters only get a little heavier." }
   - { p: "Where can you check your fitness in GTA 6?", r: "Open the fitness app on your phone. It shows your strength, cardio and focus levels." }
 ---
@@ -40,6 +42,8 @@ Since nothing grows back by itself, you have two ways to adjust your look.
 **1. The bathroom mirror at home.** Kotaku says you can shave your beard and your head there, but you can't choose a new style. MrBossFTW's footage backs that up: the mirror's Hairstyle menu offered a single option, **Buzz Cut**, and a separate Body Hair menu let him shave Jason's chest.
 
 MrBossFTW sums it up this way: at the mirror, Jason can switch between a few cuts and his facial hair, and Lucia can change her makeup and hair. For a style that's different from your current one, you need a salon.
+
+**One exception:** Game Rant says the long hairstyle Lucia wears in Chapter 2 **isn't sold at any salon**. Cut it and there's no reliable way to get it back. See [the Lucia hairstyle you can lose](../../news-and-rumors/gta-6-lucia-chapter-2-hairstyle-missable/).
 
 **2. A salon.** It's the only way to get long hair back. Kotaku jokes that only Vice City's barbers have the power to make hair regrow instantly. Like every store in the game, salons are open 24 hours a day. Our guide to [mask, clothing, tattoo and barber shops](../gta-6-mask-clothes-tattoo-barber-shops/) shows where to find them.
 

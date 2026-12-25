@@ -63,3 +63,5 @@ Paga cerca de **US$ 12.100**. Pouco depois o Randy liga e avisa que as Pay 'n' S
 - **Se estiver na lista do Randy, entregue.** Conta para liberar a missão.
 
 Quer só dinheiro? Compare os compradores em [como vender carro](../como-vender-carro-gta-6/).
+
+Registrou no nome errado? Veja [como passar o carro do Jason para a Lucia](../trocar-dono-do-carro-jason-lucia-gta-6/).

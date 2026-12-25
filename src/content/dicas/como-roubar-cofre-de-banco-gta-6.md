@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Link para as duas rotas do carro-forte, que dispensam pagar o Yasmani." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Entrou o ponto exato em que a missão dos cofres aparece: depois do VCIA Takedown (PowerPyx)." }
   - { data: "2026-11-26T04:05:00-03:00", nota: "Publicada como confirmada: o GameSpot e o PowerPyx descrevem o mesmo método (seguir o carro-forte, dica do Yasmani por US$ 10 mil, entrar quando o cofre abre) e o capítulo em que libera." }
 perguntas:
@@ -36,7 +37,7 @@ O GameSpot e o PowerPyx descrevem o mesmo método.
 
 ## Passo a passo
 
-1. **Compre a dica com o Yasmani.** Ela custa **US$ 10 mil** e marca um **carro-forte** com ícone roxo no mapa. Dá para repetir: volte a ele depois de cada trabalho. Também dá para achar carro-forte por acaso na rua.
+1. **Compre a dica com o Yasmani.** Ela custa **US$ 10 mil** e marca um **carro-forte** com ícone roxo no mapa. Dá para repetir: volte a ele depois de cada trabalho. Também dá para achar de graça: veja [as duas rotas do carro-forte](../carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6/).
 2. **Siga o carro-forte sem chamar atenção.** Não cometa crime perto dele: o motorista percebe e acelera.
 3. **Espere ele parar num banco.** O segurança desce com uma **maleta** e entra pela frente.
 4. **Entre atrás dele**, de preferência **sem arma à vista** nas costas, e dê alguns segundos para ele abrir o cofre.
@@ -63,7 +64,7 @@ Nos lugares de **segurança alta**, o ícone de câmera com uma **nuvem** quer d
 ## Troféus e 100%
 
 - **Maximum Withdrawal:** roubar **5 cofres** e fugir.
-- **A Classic Blitz Play:** roubar um carro-forte e fugir. Sai junto com o primeiro cofre.
+- **A Classic Blitz Play:** roubar um carro-forte e fugir. Sai junto com o primeiro cofre ou só com o [roubo do caminhão](../carro-forte-onde-achar-trofeu-classic-blitz-play-gta-6/).
 - **100%:** os **8 cofres** dos bancos grandes contam. Veja a [lista dos 100%](../checklist-100-por-cento-gta-6/).
 
 ## Veja também

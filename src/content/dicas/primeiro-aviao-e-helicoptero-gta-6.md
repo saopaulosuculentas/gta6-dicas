@@ -53,3 +53,4 @@ Nunca voou no jogo? Veja [como decolar, virar e pousar](../como-pilotar-helicopt
 - Jato comercial: [como roubar avião no aeroporto](../como-invadir-aeroporto-roubar-aviao-gta-6/) (dá 3 estrelas).
 - Jato de combate e tanque: [base militar do GTA 6](../base-militar-gta-6-como-entrar/).
 - Antes de voar, pegue um [paraquedas](../paraquedas-gta-6-onde-pegar/).
+- Quer um para sempre? Veja [os que ficam com você](../ter-helicoptero-aviao-barco-proprio-gta-6/).

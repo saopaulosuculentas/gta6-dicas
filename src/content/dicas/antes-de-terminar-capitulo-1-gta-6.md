@@ -84,3 +84,5 @@ O capítulo fecha com uma sequência de missões sem volta. O CJ RINDO avisa par
 Veja também a [lista de missões do GTA 6](../lista-de-missoes-gta-6/) e as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).
 
 Quer ver o que abre e o que some em todos os capítulos, sem spoiler do que vem depois? Use a [linha do tempo de desbloqueios por capítulo](../../desbloqueios-por-capitulo/).
+
+**Mais um dinheiro que pode sumir:** os pacotes de Find the Lost Drugs. Venda ao Donnie antes de Swamped. Veja [onde está cada um](../drogas-perdidas-do-donnie-gta-6/).

@@ -146,3 +146,5 @@ Para entender estrelas, heat e reconhecimento, veja [como fugir da polícia no G
 ## Próximas missões
 
 O capítulo 1 continua depois da Unwanted Attention. Os nomes e a ordem das próximas missões estão na [lista de missões do GTA 6](../lista-de-missoes-gta-6/). O guia da GamesRadar+ ainda está em andamento e deve ganhar as próximas missões.
+
+No meio do capítulo, o Donnie liga pedindo ajuda com uns pacotes. Veja [onde estão as drogas perdidas do Donnie](../drogas-perdidas-do-donnie-gta-6/).

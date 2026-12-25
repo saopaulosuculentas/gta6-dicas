@@ -129,3 +129,5 @@ O **Vintage Vice City Pack** é de todo mundo que comprou o jogo antes do lança
 | **'95 Grotti Cheetah** | Esportivo vermelho e branco dos anos 90, com pintura retrofuturista | Garagem embaixo do prédio Pegassi Residences. Há uma tarefa na seção Exploration do índice |
 
 Quer saber o preço de cada edição e se a Ultimate vale a pena? Veja [quanto custa o GTA 6 no Brasil](../gta-6-preco-edicoes-brasil/). Para guardar os carros novos, veja as [garagens e os preços](../garagens-gta-6-locais-e-precos/).
+
+A lancha Squalo não se registra, mas espera por você no cais. Veja [que barcos e aeronaves dá para ter](../ter-helicoptero-aviao-barco-proprio-gta-6/).

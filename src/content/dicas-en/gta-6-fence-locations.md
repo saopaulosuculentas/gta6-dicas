@@ -122,3 +122,5 @@ That was a bug. At launch, your partner could hang on to the bags instead of pas
 ## Why it matters
 
 Robbing and fencing is one of the fastest ways to make money early on. See the rest in [how to make money in GTA 6](../gta-6-how-to-make-money/), and for robberies with a safe, the [safe codes guide](../gta-6-safe-codes/).
+
+Something to sell Donnie: [his own lost drugs](../gta-6-donnies-lost-drugs-locations/), in Chapter 1. He stops buying after Swamped.

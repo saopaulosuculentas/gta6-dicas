@@ -24,7 +24,7 @@ perguntas:
   - { p: "Qual o tamanho da atualização do GTA 6?", r: "Segundo o TechTudo, 603,8 MB no PS5. No Xbox Series X|S o download chega a 1,6 GB." }
 ---
 
-**Atualização de 30/11:** já saiu o segundo patch, a versão 01.003.000, bem maior. Veja [o que mudou na atualização 1.003](../atualizacao-1-003-gta-6/). A mais nova é a [1.003.001, de 8 de dezembro](../atualizacao-1-003-001-gta-6/).
+**Atualização de 30/11:** já saiu o segundo patch, a versão 01.003.000, bem maior. Veja [o que mudou na atualização 1.003](../atualizacao-1-003-gta-6/). A mais nova é a [1.003.001, de 8 de dezembro](../atualizacao-1-003-001-gta-6/). O [patch 1.004 ainda não saiu](../../noticias-e-rumores/gta-6-patch-1-004-nao-saiu/).
 
 **O GTA 6 recebeu a primeira atualização em 23 de novembro**, quatro dias depois do lançamento. Ela saiu para PS5 e Xbox Series X|S e traz **sete correções**: travamentos, salvamento automático, clima que não mudava, ligações que não chegavam, nível de procurado que não sumia, a barra do levantamento terra da academia e o parceiro que não entregava as bolsas. A lista é a das notas da Rockstar, publicadas no site de suporte dela, e o Kotaku e o TechTudo trazem as mesmas sete.
 

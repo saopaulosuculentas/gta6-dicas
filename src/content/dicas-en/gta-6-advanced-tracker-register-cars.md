@@ -64,3 +64,5 @@ It pays around **$12,100**. Shortly afterwards Randy calls to say Pay 'n' Spray 
 - **If it's on Randy's list, hand it over.** It counts toward unlocking the mission.
 
 Just want the money? Compare buyers in [how to sell cars](../gta-6-how-to-sell-cars/).
+
+Registered to the wrong character? See [how to move a car between Jason and Lucia](../gta-6-change-car-ownership-jason-lucia/).

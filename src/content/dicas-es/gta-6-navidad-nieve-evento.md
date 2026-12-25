@@ -14,17 +14,18 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/", titulo: "GTA 6 All Curiosities Scan Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "Push Square", url: "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations", titulo: "GTA 6: All WAiNK Curiosities Locations", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-24T22:57:00-03:00"
 historico:
+  - { data: "2026-12-24T22:57:00-03:00", nota: "Revisado el 24 de diciembre: Rockstar sigue sin anunciar un evento de Navidad para GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: revisamos el 22/12 las noticias oficiales de Rockstar. El evento de fin de año es de GTA Online y no hay evento de Navidad anunciado para GTA 6. La casa navideña aparece en PowerPyx y Push Square." }
 perguntas:
-  - { p: "¿GTA 6 tiene evento de Navidad?", r: "Al 22 de diciembre de 2026 no hay ninguno anunciado. El evento de fin de año de Rockstar es de GTA Online, el modo en línea de GTA V." }
+  - { p: "¿GTA 6 tiene evento de Navidad?", r: "Al 24 de diciembre de 2026 no hay ninguno anunciado. El evento de fin de año de Rockstar es de GTA Online, el modo en línea de GTA V." }
   - { p: "¿Va a nevar en GTA 6?", r: "Rockstar no anunció nieve en GTA 6. La nieve de fin de diciembre es para Los Santos y Blaine County, en GTA Online." }
   - { p: "¿Dónde está la casa navideña de GTA 6?", r: "En Sunset Drive, en Key Lento, condado de Mariana. Es una de las curiosidades que escaneas con WAiNK." }
   - { p: "¿Los regalos de GTA Online sirven en GTA 6?", r: "No. El auto gratis, la ropa y los bonos son para GTA Online, y el anuncio no menciona GTA 6." }
 ---
 
-**No. Al 22 de diciembre de 2026, Rockstar no anunció ningún evento de Navidad ni nieve en GTA 6.** El evento de fin de año que está activo es de **GTA Online**, el modo en línea de GTA V. Lo que GTA 6 sí tiene, desde su lanzamiento, es una **casa decorada de Navidad** que puedes visitar en cualquier época del año.
+**No. Al 24 de diciembre de 2026, Rockstar no anunció ningún evento de Navidad ni nieve en GTA 6.** El evento de fin de año que está activo es de **GTA Online**, el modo en línea de GTA V. Lo que GTA 6 sí tiene, desde su lanzamiento, es una **casa decorada de Navidad** que puedes visitar en cualquier época del año.
 
 Revisamos la página oficial de noticias de Rockstar el 22/12. Las últimas noticias de GTA 6 son de la banda sonora (11/12) y de productos de la tienda (3/12). Ninguna habla de un evento dentro del juego.
 
@@ -56,3 +57,5 @@ El anuncio de diciembre de **GTA+**, del 10/12, es casi todo de GTA Online. Menc
 ## ¿Y los videos con nieve en Vice City?
 
 Desconfía. Rockstar no anunció nieve en GTA 6, y las [notas de la última actualización](../actualizacion-1-003-001-gta-6/) no hablan de nieve ni de una fiesta. Si eso cambia, actualizaremos esta página.
+
+**¿Te regalaron GTA 6 en Navidad?** Mira [cómo canjear el código](../canjear-codigo-gta-6-ps5-xbox/) y los [consejos para principiantes](../consejos-para-principiantes-gta-6/).

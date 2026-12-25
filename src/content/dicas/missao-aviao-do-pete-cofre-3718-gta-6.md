@@ -60,3 +60,5 @@ O PowerPyx diz que caem **US$ 12.000** pelo BuckMe assim que você sai do avião
 O PowerPyx lista o Pete's KZ-59 entre as armas que dá para perder para sempre. Se você saiu sem ele, volte para um save anterior à missão. As outras armas nessa situação estão em [armas lendárias que somem](../armas-lendarias-que-somem-gta-6/).
 
 Para outros cofres, veja [todas as senhas de cofre do GTA 6](../senha-do-cofre-gta-6/).
+
+Depois das cinco entregas do Pete, no capítulo 4, ele deixa um avião para você. Veja [como ter seu próprio avião](../ter-helicoptero-aviao-barco-proprio-gta-6/).

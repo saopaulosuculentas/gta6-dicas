@@ -128,3 +128,5 @@ The **Vintage Vice City Pack** goes to everyone who pre-ordered, on Standard or 
 | **'95 Grotti Cheetah** | Red and white 90s sports car with a retro-futuristic livery | Garage under the Pegassi Residences building. An Exploration task in the index helps you find it |
 
 To store the new rides, see the [garage locations and prices](../gta-6-garage-locations-prices/). And since the Paradise Garage can hold stolen goods, the [fence locations](../gta-6-fence-locations/) guide covers where to sell them.
+
+You can't register the Squalo, but it waits for you at the dock. See [which boats and aircraft you can keep](../gta-6-own-helicopter-plane-boat/).

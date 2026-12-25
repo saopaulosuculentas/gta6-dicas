@@ -98,3 +98,5 @@ El capítulo cierra con misiones seguidas. CJ RINDO pide guardar **antes del tra
 - [Guía del capítulo 1, misión por misión](../guia-capitulo-1-gta-6/)
 - [Qué hacer antes de terminar el capítulo 2](../antes-de-terminar-capitulo-2-gta-6/)
 - [Qué se desbloquea en cada capítulo](/es/desbloqueos-por-capitulo/), sin spoilers
+
+- [Las drogas perdidas de Donnie](../drogas-perdidas-de-donnie-gta-6/): véndeselas antes de Swamped, porque después ya no te las compra

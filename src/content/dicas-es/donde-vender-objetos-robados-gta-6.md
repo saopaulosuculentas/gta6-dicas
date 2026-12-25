@@ -118,3 +118,5 @@ Era un error del juego. En el lanzamiento, tu pareja podía quedarse con las bol
 ## Por qué importa
 
 Robar y vender es una de las formas más rápidas de ganar dinero al principio. Mira las demás en [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/) y, para los robos con caja fuerte, [todos los códigos de caja fuerte](../codigos-caja-fuerte-gta-6/).
+
+Algo para venderle a Donnie: [sus drogas perdidas](../drogas-perdidas-de-donnie-gta-6/), en el capítulo 1. Deja de comprar después de Swamped.

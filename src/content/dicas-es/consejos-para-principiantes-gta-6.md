@@ -127,3 +127,5 @@ KultZ sugiere llevar encima lo suficiente para estos encargos y guardar el resto
 Si compraste la Ultimate Edition, los extras están en el menú de pausa, en Store (tienda). Muchos se desbloquean en el capítulo 1: los diseños para autos aparecen en cualquier taller de personalización, y los de armas, en el casillero de Ammu-Nation.
 
 **No te olvides del auto.** Arekkz Gaming les recuerda a los dueños de la Ultimate la mejora gratis para el auto de Jason. Se desbloquea después de la misión de reparar el auto, al principio de la historia: ahí se abre la personalización y puedes elegir la versión Ultimate Edition, que según él tiene mejores estadísticas y su propia pintura. Si todavía dudas entre ediciones, mira [qué edición comprar](/es/que-edicion-comprar/).
+
+**¿Te lo regalaron y todavía no lo instalas?** Empieza por [cómo canjear el código en PS5 y Xbox](../canjear-codigo-gta-6-ps5-xbox/).

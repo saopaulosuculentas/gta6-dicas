@@ -105,3 +105,5 @@ Vai fazer um roubo? Deixe o helicóptero pousado perto antes de começar e use n
 ## Códigos de aeronave
 
 Depois de zerar a história, dá para chamar um Sea Sparrow, um Mallard ou até o jato Lazer por código. Veja os [códigos de jato, avião e helicóptero](../codigo-aviao-jato-helicoptero-gta-6/).
+
+**Quer um que seja sempre seu?** O Dodo do Pete e o Maverick do Giorgio voltam para o mesmo lugar. Veja [quais aeronaves e barcos ficam com você](../ter-helicoptero-aviao-barco-proprio-gta-6/).
