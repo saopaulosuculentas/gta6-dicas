@@ -28,7 +28,7 @@ atualizado_em: "2026-12-22T21:08:00-03:00"
 historico:
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Cómo se roba un auto sin llave en GTA 6?", r: "Con el clonador de llaves, que consigues en el capítulo 3, en la misión 16, Steal the Zorruso for Randy. Antes de eso, un auto sin llave no arranca haciéndole un puente." }
+  - { p: "¿Cómo se roba un auto sin llave en GTA 6?", r: "Con el clonador de llaves, que consigues en el capítulo 3, en la misión 16, Steal the Zorrusso for Randy. Antes de eso, un auto sin llave no arranca haciéndole un puente." }
   - { p: "¿Cómo se consigue el slim jim en GTA 6?", r: "Llega en el capítulo 2, en la quinta misión, llamada Moses. El mecánico Moses te da la herramienta y te enseña a usarla." }
   - { p: "¿Cómo se quita el rastreador de un auto en GTA 6?", r: "Según GameSpot, solo más adelante en la historia, cuando conoces a quien los quita; desde ahí, cualquier Pay 'n' Spray lo hace. Hasta entonces, con un rastreador avanzado maneja rápido: si frenas, pita y tienes pocos segundos para acelerar." }
   - { p: "¿Cómo me quedo con un auto robado en GTA 6?", r: "Regístralo en un Pay 'n' Spray. Eso se abre en el capítulo 2, después de la misión Moses; en el capítulo 1 te quedas con el auto inicial. La app WAiNK It muestra cuánto cuesta." }
@@ -86,7 +86,7 @@ Todavía puedes sacar a alguien de su auto, pero mucha gente se defiende. Tienes
 |---|---|---|
 | App **WAiNK It** | Escanea el auto: modelo, cerradura, alarma, sin llave, rastreador, estado, valor de venta y costo de registro | Capítulo 1, 6.ª misión (Unwanted Attention), con Cal |
 | **Slim jim** | Abre la cerradura sin romper el vidrio ni activar la alarma. Tarda un poco más | Capítulo 2, 5.ª misión (Moses) |
-| **Clonador de llaves** | Clona la llave con el celular: abre y arranca los autos sin llave | Capítulo 3, 16.ª misión (Steal the Zorruso for Randy) |
+| **Clonador de llaves** | Clona la llave con el celular: abre y arranca los autos sin llave | Capítulo 3, 16.ª misión (Steal the Zorrusso for Randy) |
 
 El slim jim no funciona si hay alguien sentado en el auto. En ese caso, solo queda romper el vidrio.
 

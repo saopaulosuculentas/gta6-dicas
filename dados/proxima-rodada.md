@@ -277,16 +277,14 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
 - Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.
 
-## Sobrou da rodada de 25/12, 10h20 (próximas pastas: novos26 e noticias26)
+## Sobrou da rodada de 25/12, 13h20 (próximas pastas: novos27 e noticias27)
 
-- (feito em 25/12, 10h20: guincho, carro do Toretto, casa da Barbie e central de golpes, navio Meerwunder, luta do Gentrifier; The Vault em EN; dos 10 vídeos que o YouTube tinha bloqueado, 7 aparecem no relatório.)
-- Vídeos sem anotação no relatório, ver se vale ler: lQ_dNKzohl4, y3I0wox-AhY, KETa4d-_u0Q.
-- Câmara do Dr. Merle: Screen Rant e DualShockers (mesmo grupo) dizem que quem foge fica sem o fôlego, o NoobFeed diz o contrário. Falta quem mostre a tela.
-- Tatuagem Candy Fish: a Lucia pesca o peixe, mas todo vídeo aplica o desenho no Jason. Falta ver na tela.
-- Máscara de luchador na Lucia e registro do guincho: as fontes discordam. Falta alguém mostrar.
-- Barco do Donnie: nenhuma fonte sobre ficar com ele. Infração capital com outro carro: ninguém mostrou o troféu.
-- Gliding Man: Capone A Gamer `q-5bgPCZdJ8` mostra uma terceira imagem de TV em Ocean Beach; segue sem solução.
-- Unknown Player `KpKqbOFSKvg`: câmera do fotógrafo no Grass Rivers Visitor Center e capacete de motoqueiro no bar a leste de Ambrosia. Uma fonte só.
-- MrDalekJD `F64GfiO3d94` ainda sem página: três casas em Little Cuba 17:37 (carta lendária do Charlie Spears), duas pistolas lendárias num trailer em East Lummox 23:41, faca de tubarão 26:27, clube de Mount Hales 28:27, cabana de pesca dos Kingfisher 30:29, fazenda e Flower Power Rancher 33:13, mina de ouro e arsenal do prédio Questa.
-- Buscas sem página: "onde fica academia", "onde fica boate", "onde fica balsero", "missão procedência duvidosa", "missão da piscina".
-- Notícias: a do Kamiya segue sem fonte EN; a da caixa vazia no Japão está sem EN (só há fonte em japonês). Zelnick fala na CES em 7/1 às 15h de Brasília: atualizar a página depois. GTA Online: falta a Rockstar dizer se os modos festivos pagam 2x ou 3x. As notas do Metacritic (98, conferidas em 25/12) mudam: rever de vez em quando.
+- (feito em 25/12, 13h20: academias, boates, nomes das missões em português; guincho não registra; "onde fica Balsero"; Hung Carbon RS e SFB 1000 no guia de motos; grafia Zorrusso padronizada pela IGN.)
+- Tatuagem Candy Fish e máscara de luchador com a Lucia: ninguém mostrou na tela.
+- Fôlego de quem foge da câmara do Dr. Merle: ninguém mostrou (Screen Rant e DualShockers contra NoobFeed).
+- Barco do Donnie, Infração capital com outro carro e Gliding Man (`q-5bgPCZdJ8`): nada novo.
+- Unknown Player `KpKqbOFSKvg`: luvas pretas na 3ª missão do Billy, Mall Rats (0:21 a 2:00), câmera do fotógrafo e capacete. Uma fonte só.
+- MrDalekJD `F64GfiO3d94`: sem segunda fonte para as casas em Little Cuba 17:37, pistolas em East Lummox 23:41, faca de tubarão 26:27, clube de Mount Hales 28:27, cabana dos Kingfisher 30:29, Flower Power Rancher 33:13, mina de ouro e arsenal da Questa.
+- Nomes das missões: ver na tela Palavra de Segurança, Dia de Piscina, Recém-Chegados, Carro para Uso Diário, Pacote do Donnie, No Flagra, Roube o Zorrusso, Recalibrando e Tyrone; achar o par em inglês das secundárias que faltam. `agente/trabalho/novos26/nomes-pt.json` pode alimentar o rastreador de missões e os títulos dos guias mais buscados.
+- SFB 1000 em Ocean Beach: só o Crash.net viu. Taxa de entrada nas boates: só o TechWiser cita.
+- Notícias: rumor das três áreas no mapa e DLC (canal Saukko505) cortado, porque as fontes levam a conteúdo vazado; só volta com fonte limpa. Kamiya e caixa vazia do Japão seguem sem EN. Zelnick fala na CES em 7/1 às 15h de Brasília. GTA Online: a Rockstar não diz se os modos festivos pagam 2x ou 3x. Notas do Metacritic mudam: rever de vez em quando.

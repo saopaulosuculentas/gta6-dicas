@@ -123,7 +123,8 @@
     "como-resgatar-codigo-gta-6-ps5-xbox": "guia de console, sem lugar no mapa",
     "quem-da-para-salvar-gta-6": "personagens da história, com spoiler",
     "trocar-dono-do-carro-jason-lucia-gta-6": "serve em qualquer garagem",
-    "guia-platina-gta-6": "lista geral; o bar do Ocean View tem ponto em trofeu-no-inicio-in-the-beginning-gta-6"
+    "guia-platina-gta-6": "lista geral; o bar do Ocean View tem ponto em trofeu-no-inicio-in-the-beginning-gta-6",
+    "nomes-das-missoes-gta-6-em-portugues": "Lista de nomes, sem lugar no mapa."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -5814,6 +5815,250 @@
       "x": 981,
       "y": 693,
       "aprox": true
+    }
+  ],
+  "academias-gta-6-onde-ficam-precos": [
+    {
+      "categoria": "atividade",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Academia: Muscle Sands",
+        "en": "Gym: Muscle Sands",
+        "es": "Gimnasio: Muscle Sands"
+      },
+      "resumo": {
+        "pt": "Grátis, na areia da praia.",
+        "en": "Free, right on the sand.",
+        "es": "Gratis, en la arena."
+      },
+      "x": 2321,
+      "y": 1892,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Tequesta",
+      "titulo": {
+        "pt": "Academia: Grand Majestic",
+        "en": "Gym: Grand Majestic",
+        "es": "Gimnasio: Grand Majestic"
+      },
+      "resumo": {
+        "pt": "US$ 250. Suba de elevador, pelo hotel ou pelo estacionamento.",
+        "en": "$250. Take the elevator from the hotel or the parking garage.",
+        "es": "$250. Sube en elevador desde el hotel o el estacionamiento."
+      },
+      "x": 1765,
+      "y": 2195,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Tequesta",
+      "titulo": {
+        "pt": "Academia: Vice Seven Condominiums",
+        "en": "Gym: Vice Seven Condominiums",
+        "es": "Gimnasio: Vice Seven Condominiums"
+      },
+      "resumo": {
+        "pt": "US$ 450. No elevador, escolha Bar e siga pelo terraço.",
+        "en": "$450. Pick Bar in the elevator, then follow the terrace.",
+        "es": "$450. En el elevador elige Bar y sigue la terraza."
+      },
+      "x": 1769,
+      "y": 2147,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Bayside",
+      "titulo": {
+        "pt": "Academia: Dynamix Fitness",
+        "en": "Gym: Dynamix Fitness",
+        "es": "Gimnasio: Dynamix Fitness"
+      },
+      "resumo": {
+        "pt": "US$ 600. Entrada no térreo.",
+        "en": "$600. Ground-floor entrance.",
+        "es": "$600. Entrada en planta baja."
+      },
+      "x": 1887,
+      "y": 1691,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Academia: Venus Fitness",
+        "en": "Gym: Venus Fitness",
+        "es": "Gimnasio: Venus Fitness"
+      },
+      "resumo": {
+        "pt": "US$ 600. Ao lado da delegacia.",
+        "en": "$600. Next to the police station.",
+        "es": "$600. Junto a la comisaría."
+      },
+      "x": 2245,
+      "y": 1899,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Academia: Zenith",
+        "en": "Gym: Zenith",
+        "es": "Gimnasio: Zenith"
+      },
+      "resumo": {
+        "pt": "US$ 750. Entrada no térreo.",
+        "en": "$750. Ground-floor entrance.",
+        "es": "$750. Entrada en planta baja."
+      },
+      "x": 1806,
+      "y": 2069,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Washington Beach",
+      "titulo": {
+        "pt": "Academia: Aichi Condominiums",
+        "en": "Gym: Aichi Condominiums",
+        "es": "Gimnasio: Aichi Condominiums"
+      },
+      "resumo": {
+        "pt": "US$ 950. Ao ar livre: elevador até o Terraço.",
+        "en": "$950. Outdoors: take the elevator to the Terrace.",
+        "es": "$950. Al aire libre: elevador hasta la terraza."
+      },
+      "x": 2223,
+      "y": 1485,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Washington Beach",
+      "titulo": {
+        "pt": "Academia: Y Hotel Fitness Club",
+        "en": "Gym: Y Hotel Fitness Club",
+        "es": "Gimnasio: Y Hotel Fitness Club"
+      },
+      "resumo": {
+        "pt": "US$ 1.200. Um andar acima da entrada do hotel.",
+        "en": "$1,200. One floor above the hotel entrance.",
+        "es": "$1,200. Un piso arriba de la entrada del hotel."
+      },
+      "x": 2298,
+      "y": 1675,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Oldby Island",
+      "titulo": {
+        "pt": "Academia: Ajax Gym",
+        "en": "Gym: Ajax Gym",
+        "es": "Gimnasio: Ajax Gym"
+      },
+      "resumo": {
+        "pt": "US$ 1.800, no Lawton Theater, em Oldby Island.",
+        "en": "$1,800, at the Lawton Theater on Oldby Island.",
+        "es": "$1,800, en el Lawton Theater, en Oldby Island."
+      },
+      "x": 2222,
+      "y": 1650,
+      "aprox": true
+    }
+  ],
+  "boates-gta-6-onde-ficam": [
+    {
+      "categoria": "atividade",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Boate: NINE1NINE",
+        "en": "Nightclub: NINE1NINE",
+        "es": "Discoteca: NINE1NINE"
+      },
+      "resumo": {
+        "pt": "Ao sul do viaduto. Abre no capítulo 1.",
+        "en": "South of the elevated highway. Open in Chapter 1.",
+        "es": "Al sur del viaducto. Abre en el capítulo 1."
+      },
+      "x": 1832,
+      "y": 1881,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Boate: The Vault",
+        "en": "Nightclub: The Vault",
+        "es": "Discoteca: The Vault"
+      },
+      "resumo": {
+        "pt": "Pista, DJ e bar. Tem o cartaz da rádio secreta.",
+        "en": "Dance floor, DJ and bar. Has the secret radio poster.",
+        "es": "Pista, DJ y bar. Tiene el cartel de la radio secreta."
+      },
+      "x": 1813,
+      "y": 1882,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Crosstown",
+      "titulo": {
+        "pt": "Boate: Jack of Hearts",
+        "en": "Nightclub: Jack of Hearts",
+        "es": "Discoteca: Jack of Hearts"
+      },
+      "resumo": {
+        "pt": "Abre depois de Boas-Vindas a Vice City, no capítulo 3.",
+        "en": "Opens after Welcome to Vice City in Chapter 3.",
+        "es": "Abre después de Welcome to Vice City, capítulo 3."
+      },
+      "x": 1829,
+      "y": 1743,
+      "aprox": false
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Vice Beach",
+      "titulo": {
+        "pt": "Boate: VYB",
+        "en": "Nightclub: VYB",
+        "es": "Discoteca: VYB"
+      },
+      "resumo": {
+        "pt": "Só entra na missão Atrações Principais (Headliners), do capítulo 4.",
+        "en": "Only open during the Headliners mission in Chapter 4.",
+        "es": "Solo se entra en la misión Headliners, capítulo 4."
+      },
+      "x": 2318,
+      "y": 1755,
+      "aprox": false
+    }
+  ],
+  "motos-mais-rapidas-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Belville",
+      "titulo": {
+        "pt": "Hung Carbon RS: moto na árvore",
+        "en": "Hung Carbon RS: bike in a tree",
+        "es": "Hung Carbon RS: moto en el árbol"
+      },
+      "resumo": {
+        "pt": "Ao norte de Belville. Atire nas duas correntes e conserte antes de pintar.",
+        "en": "North of Belville. Shoot both chains, then repair it before painting.",
+        "es": "Al norte de Belville. Dispara a las dos cadenas y repárala antes de pintar."
+      },
+      "x": 1616,
+      "y": 1276,
+      "aprox": false
     }
   ]
 }

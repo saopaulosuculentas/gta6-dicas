@@ -18,23 +18,25 @@ fontes:
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
+  - { tipo: youtube, canal: "Unspoken OUCH!", url: "https://www.youtube.com/watch?v=_BMG9hGgszc", titulo: "I Found Everything Christmas in GTA 6!", minuto: "0:01", data: "2026-12-25T11:00:08-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Conferido na tarde de 25/12: nenhum evento de Natal no GTA 6. Entrou a neve de mentira do minigolfe (Unspoken OUCH!, fonte única)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Conferido de novo na manhã de 25/12: nenhum evento de Natal anunciado para o GTA 6. Entrou o link para o guia do Candy Fish." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Conferido em 25/12: segue sem evento de Natal anunciado para o GTA 6. Entrou o que fazer na casa de Natal (cachorro e barco Rudolph Tao) e mais dois segredos natalinos: a isca de bengala doce e a pintura do Dubsta." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Conferido em 24/12: a Rockstar segue sem anunciar evento de Natal para o GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: conferimos em 22/12 a lista de notícias oficiais da Rockstar. O evento de fim de ano é do GTA Online; não há anúncio de evento de Natal para o GTA 6. A casa de Natal aparece no PowerPyx e no Push Square." }
 perguntas:
   - { p: "GTA 6 tem evento de Natal?", r: "Até 25/12/2026, não há nenhum anunciado. O evento de fim de ano que a Rockstar divulgou é do GTA Online, o modo online do GTA V." }
-  - { p: "Vai nevar no GTA 6?", r: "A Rockstar não anunciou neve no GTA 6. A neve do fim de dezembro foi anunciada para Los Santos e Blaine County, que são do GTA Online." }
+  - { p: "Vai nevar no GTA 6?", r: "A Rockstar não anunciou neve no GTA 6. O que existe é neve falsa, na decoração do minigolfe de faroeste. A neve do fim de dezembro foi anunciada para Los Santos e Blaine County, que são do GTA Online." }
   - { p: "Onde fica a casa de Natal do GTA 6?", r: "Em Key Lento, no condado de Mariana, na Sunset Drive. Ela conta como uma das curiosidades que você escaneia com o WAiNK." }
   - { p: "Os presentes de Natal do GTA Online valem no GTA 6?", r: "Não. O carro grátis, as roupas e os bônus do anúncio são para o GTA Online, e o texto não cita o GTA 6." }
 ---
 
 **Não. Até 25/12/2026, a Rockstar não anunciou evento de Natal nem neve no GTA 6.** A festa de fim de ano que está no ar é do **GTA Online**, o modo online do GTA V. O que o GTA 6 tem, desde o lançamento, é uma **casa enfeitada de Natal** no mapa, e dá para visitar em qualquer época do ano.
 
-Conferimos de novo a página de notícias oficial da Rockstar na madrugada de 25/12, dia de Natal, e nada mudou. As últimas notícias do GTA 6 são da trilha sonora (11/12) e de produtos da loja (3/12). Nenhuma fala de evento dentro do jogo.
+Conferimos de novo a página de notícias oficial da Rockstar na tarde de 25/12, dia de Natal, e nada mudou. As últimas notícias do GTA 6 são da trilha sonora (11/12) e de produtos da loja (3/12). Nenhuma fala de evento dentro do jogo.
 
 ## Onde fica a casa de Natal do GTA 6
 
@@ -78,6 +80,6 @@ O anúncio de dezembro do **GTA+**, de 10/12, é quase todo do GTA Online. Ele c
 
 ## E os vídeos com neve em Vice City?
 
-Desconfie. A Rockstar não anunciou neve no GTA 6, e as [notas da última atualização](../atualizacao-1-003-001-gta-6/) não falam de neve nem de festa. Se a Rockstar anunciar alguma coisa, atualizamos esta página.
+Desconfie. A única neve que o canal Unspoken OUCH! achou no mapa, no dia de Natal, é **de mentira**: a decoração de um trecho do [minigolfe de faroeste](../chapeu-arthur-morgan-gta-6/). Ela não cai do céu e não faz parte de evento. A Rockstar não anunciou neve no GTA 6, e as [notas da última atualização](../atualizacao-1-003-001-gta-6/) não falam de neve nem de festa. Se a Rockstar anunciar alguma coisa, atualizamos esta página.
 
 **Ganhou o GTA 6 de Natal?** Veja [como resgatar o código](../como-resgatar-codigo-gta-6-ps5-xbox/) e as [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).

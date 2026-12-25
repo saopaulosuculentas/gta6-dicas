@@ -30,7 +30,7 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmada: MrDalekJD, KhrazeGaming e Thalera mostram o Waink It, o alarme, a ligação direta e as ferramentas que a história libera. Novos: registro só a partir do capítulo 2, depois da missão Moses (MrDalekJD); monster truck que não coube na Pay 'n' Spray (GamingBolt); alarme sem testemunha que não chamou a polícia e o Waink It como catálogo (Thalera)." }
   - { data: "2026-11-19T08:51:00-03:00", nota: "Publicada em verificação. Fonte: dois guias do PC Gamer (contam como uma fonte)." }
 perguntas:
-  - { p: "Como roubar carro sem chave no GTA 6?", r: "Com o clonador de chave, que você ganha no capítulo 3, na missão 16, Steal the Zorruso for Randy. Antes disso, carro sem chave não pega na ligação direta." }
+  - { p: "Como roubar carro sem chave no GTA 6?", r: "Com o clonador de chave, que você ganha no capítulo 3, na missão 16, Steal the Zorrusso for Randy. Antes disso, carro sem chave não pega na ligação direta." }
   - { p: "Como pegar o slim jim no GTA 6?", r: "Ele vem no capítulo 2, na quinta missão, chamada Moses. O mecânico Moses dá a ferramenta e ensina a usar." }
   - { p: "Como tirar o rastreador do carro no GTA 6?", r: "Segundo o GameSpot, só mais adiante na história, quando você conhece quem tira rastreador; a partir daí qualquer Pay 'n' Spray tira. Até lá, com rastreador avançado, dirija rápido: se diminuir, ele apita e você tem poucos segundos para acelerar." }
   - { p: "Como ficar com um carro roubado no GTA 6?", r: "Registrando o carro numa Pay 'n' Spray. Isso só libera no capítulo 2, depois da missão Moses; no capítulo 1 você fica com o carro inicial. O app Waink It mostra quanto custa o registro." }
@@ -88,7 +88,7 @@ Ainda dá para puxar alguém do carro, mas muita gente reage. Você precisa aper
 |---|---|---|
 | App **Waink It** | Escaneia o carro: modelo, tranca, alarme, sem chave, rastreador, estado, valor de venda e custo de registro | Capítulo 1, 6ª missão (Unwanted Attention), com o Cal |
 | **Slim jim** | Abre a tranca sem quebrar o vidro e sem disparar o alarme. Demora um pouco mais | Capítulo 2, 5ª missão (Moses) |
-| **Clonador de chave** | Clona a chave pelo celular: destrava e já liga carros sem chave | Capítulo 3, 16ª missão (Steal the Zorruso for Randy) |
+| **Clonador de chave** | Clona a chave pelo celular: destrava e já liga carros sem chave | Capítulo 3, 16ª missão (Steal the Zorrusso for Randy) |
 
 O slim jim não funciona se tem alguém sentado no carro. Nesse caso, só quebrando o vidro.
 

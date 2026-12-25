@@ -20,15 +20,17 @@ fontes:
   - { tipo: youtube, canal: "James M Biondi Quality Assurance", url: "https://www.youtube.com/watch?v=0LFCZvYM2Bc", titulo: "GTA VI : Story Mode - Tow Truck Locations", minuto: "2:24", data: "2026-11-24T19:26:31-03:00" }
   - { tipo: youtube, canal: "GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=Qg-uGYnBm1Y", titulo: "Where to Find a Tow Truck in GTA 6 [Quick Guide]", minuto: "0:21", data: "2026-11-20T17:58:50-03:00" }
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
+  - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Registro: agora são duas fontes dizendo que as oficinas não aceitam o guincho (All Things How e KhrazeGaming). Entrou o uso com carro que pede clonador, fonte única." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Publicada como confirmada: o AlcastHQ lista os pátios da polícia e o James M Biondi entra num deles. Ele e o GTA 6 Tutorials mostram o guincho da Chips Bodyshop, em Key Lento. Os comandos foram lidos na tela do Stoic GTA e do JT11 Games." }
 perguntas:
   - { p: "Onde tem guincho no GTA 6 no começo do jogo?", r: "No pátio da polícia de Key Lento, ao sul da loja Nifty Threads Island Wear. Dá para ir já no capítulo 1." }
   - { p: "Como soltar o carro do guincho no GTA 6?", r: "De dentro da cabine, aperte direcional para a direita. A pé, vá à traseira pelo lado do motorista e use Release Tow Hook, no triângulo (Y no Xbox)." }
   - { p: "O guincho não está no lugar. E agora?", r: "Afaste-se e volte, ou recarregue o save. Os carros parados mudam a cada visita." }
-  - { p: "Dá para registrar o guincho no GTA 6?", r: "Provavelmente não. O All Things How leu no Pay 'n' Spray o aviso de que ele não atende esse veículo. O JT11 Games diz que dá, mas não mostra." }
+  - { p: "Dá para registrar o guincho no GTA 6?", r: "Não pelo caminho normal. O Pay 'n' Spray avisa que não atende esse veículo (All Things How), e o KhrazeGaming diz que as oficinas também recusam." }
 cortes: []
 ---
 
@@ -71,6 +73,12 @@ Não pegou? Vá um pouco para a frente, alinhe e tente de novo.
 - **A pé:** vá à traseira, do lado do motorista, e use **Release Tow Hook** no **triângulo** (Y no Xbox). É assim que você rouba o carro que outro guincho está levando.
 
 Pare antes de soltar, senão o carro sai rolando.
+
+## Dá para registrar o guincho?
+
+**Não do jeito normal.** O Pay 'n' Spray e as oficinas não aceitam o guincho. O JT11 Games diz que dá, mas não mostra. Use enquanto estiver com ele e deixe num lugar seguro.
+
+Uma utilidade pouco conhecida: segundo o KhrazeGaming, um carro que pede **clonador de chave** deixa você entrar e ligar o motor depois de ser engatado no guincho. Só ele mostrou isso até agora, e com monster truck não funciona.
 
 ## E o caminhão prancha?
 

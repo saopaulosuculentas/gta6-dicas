@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "TGG", url: "https://www.youtube.com/watch?v=-rd-8HRwuCU", titulo: "GTA 6 Just Got a New Update - Full Patch Notes", minuto: "0:02", data: "2026-12-08T11:00:04-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-19T06:29:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Conferido de novo na tarde de 25/12: a última mudança continua sendo a de 8 de dezembro. O nome em português da Fully Catered agora é o que aparece no jogo, Catering Completo." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Conferido em 25/12 na página de notas da Rockstar: a última mudança continua sendo a de 8 de dezembro." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Conferido em 24/12: a 1.003.001 segue como a última; link para a notícia do patch 1.004." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Conferido em 22/12 na página oficial de notas da Rockstar: a última mudança continua sendo a de 8 de dezembro. Não achamos patch mais novo." }
@@ -23,7 +24,7 @@ historico:
 perguntas:
   - { p: "Qual é a última atualização do GTA 6?", r: "A de 8 de dezembro de 2026, versão 1.003.001 no PS5. A Rockstar pôs as notas dela na mesma página do patch de 30 de novembro, a 930.087.001. Conferimos essa página em 25 de dezembro: a última mudança nela é essa, e não achamos patch mais novo." }
   - { p: "Qual é o tamanho da atualização de 8 de dezembro?", r: "Cerca de 612 MB no PS5 e 1,77 GB no Xbox Series X e S, segundo o TechTudo." }
-  - { p: "A missão Fully Catered foi corrigida?", r: "Sim. Ela não aparece mais duas vezes na lista e não fecha mais o jogo ao terminar. No TechTudo, em português, a missão se chama Serviço Completo." }
+  - { p: "A missão Fully Catered foi corrigida?", r: "Sim. Ela não aparece mais duas vezes na lista e não fecha mais o jogo ao terminar. No jogo em português, a missão se chama Catering Completo; o TechTudo traduziu como Serviço Completo." }
   - { p: "A atualização conserta o salvamento automático?", r: "A Rockstar diz que melhorou os casos em que ele não funcionava direito. Continue salvando à mão antes de desligar." }
 cortes: []
 ---
@@ -34,9 +35,9 @@ cortes: []
 
 | Missão | O que acontecia | Agora |
 |---|---|---|
-| Fully Catered (Serviço Completo) | Aparecia duas vezes na lista e fechava o jogo ao terminar | Corrigido |
-| Power Play | Não dava para fotografar os itens nem virar o quadro branco | Corrigido |
-| The Cartel Heist (O Golpe do Cartel) | As bolsas de explosivo sumiam da van se você morresse | Corrigido |
+| Catering Completo (Fully Catered) | Aparecia duas vezes na lista e fechava o jogo ao terminar | Corrigido |
+| Cabo de Guerra (Power Play) | Não dava para fotografar os itens nem virar o quadro branco | Corrigido |
+| Golpe do Cartel (The Cartel Heist) | As bolsas de explosivo sumiam da van se você morresse | Corrigido |
 
 A Fully Catered já tinha recebido um remendo no [patch de 30 de novembro](../atualizacao-1-003-gta-6/), mas era preciso reiniciar o jogo. Se você estava parado numa dessas três, atualize e tente de novo a partir do seu último save.
 

@@ -1,4 +1,18 @@
 {
+ "academias-gta-6-onde-ficam-precos": {
+  "marca": "434effcf",
+  "pontos": [
+   "academia-aichi-condominiums",
+   "academia-ajax-gym",
+   "academia-dynamix-fitness",
+   "academia-grand-majestic",
+   "academia-muscle-sands",
+   "academia-venus-fitness",
+   "academia-vice-seven-condominiums",
+   "academia-y-hotel-fitness-club",
+   "academia-zenith"
+  ]
+ },
  "animais-lendarios-gta-6": {
   "marca": "2fa8b773",
   "pontos": [
@@ -90,6 +104,15 @@
    "burg-facility-1-cofre-80085",
    "burg-facility-2-base-submarina",
    "burg-facility-3-base-submarina"
+  ]
+ },
+ "boates-gta-6-onde-ficam": {
+  "marca": "535dc955",
+  "pontos": [
+   "boate-jack-of-hearts",
+   "boate-nine1nine",
+   "boate-the-vault",
+   "boate-vyb"
   ]
  },
  "bonus-edicao-ultimate-como-pegar-gta-6": {
@@ -663,6 +686,12 @@
    "monumento-dos-quatro-cavalos",
    "cabana-do-lago-tallaloko-7304",
    "tuneis-com-simbolos"
+  ]
+ },
+ "motos-mais-rapidas-gta-6": {
+  "marca": "3a8b3aee",
+  "pontos": [
+   "hung-carbon-rs-moto-na-arvore"
   ]
  },
  "mulher-fantasma-la-llorona-gta-6": {

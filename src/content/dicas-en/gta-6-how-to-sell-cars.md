@@ -49,7 +49,7 @@ You can sell a stolen car in three places in GTA 6: a **Pay 'n' Spray**, which t
 |---|---|---|
 | Pay 'n' Spray | Any stolen car, 3 per day | PC Gamer doesn't say |
 | Moses | Older, low-end models | Chapter 2, mission 5 (Moses), Port Gellhorn, Kelly County |
-| Randy | Only certain flashy, expensive cars | Chapter 3, mission 16 (Steal the Zorruso for Randy), Balsero, Vice City |
+| Randy | Only certain flashy, expensive cars | Chapter 3, mission 16 (Steal the Zorrusso for Randy), Balsero, Vice City |
 
 All of that comes from PC Gamer. The cars on Randy's list, and where to find them, are in our [Randy rare car guide](../gta-6-rare-car-locations-randy/).
 

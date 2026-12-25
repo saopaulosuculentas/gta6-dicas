@@ -19,14 +19,18 @@ fontes:
   - { tipo: youtube, canal: "Tony StrongStyle", url: "https://www.youtube.com/watch?v=ZesjBeGIklw", titulo: "GTA 6 - BEST BIKE In The Game Location Guide! SFB 1000 Motorcycle Guaranteed Spawn + Best Upgrades!", minuto: "0:33", data: "2026-11-26T17:00:35-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-drequans-gift/", titulo: "GTA 6: Dre'Quan's Gift Location and How to Register KD's SFB 1000", data: "2026-12-03T02:10:58-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/games/gta-6/best-motorcycles/", titulo: "Best Motorcycles in GTA 6, From Superbikes to Dirt Bikes", data: "2026-12-17T12:00:00-03:00" }
+  - { tipo: site, canal: "Crash.net", url: "https://www.crash.net/motogp/news/1112452/1/how-get-marc-marquezs-motogp-bike-gta-6", titulo: "How to get Marc Marquez's MotoGP bike in GTA 6", data: "2026-12-25T07:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/vehicles/standout/fine-art/hung-carbon-rs/", titulo: "Hung Carbon RS", data: "2026-11-24T09:08:15-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/where-to-find-nagasaki-hung-carbon-rs-in-gta-6/", titulo: "Where to Find Nagasaki Hung Carbon RS in GTA 6", data: "2026-11-30T12:00:00-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "SFB 1000: segundo punto, en Ocean Beach (solo Crash.net). Hung Carbon RS: ubicación precisada al norte de Belville (Dexerto y GAMES.GG; Crash.net confirma el condado de Leonard). Enlace a la noticia de la moto de Marc Márquez." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Publicada como confirmada: los números de fábrica coinciden entre All Things How, Dexerto y la pantalla del taller en el video de TheGigaDad. Los números con todas las mejoras se leyeron en pantalla, en 5:46 y 8:34." }
 perguntas:
   - { p: "¿Cuál es la moto más rápida de GTA 6?", r: "Tal como la encuentras, la Burnished Alvino, con 7.6 de velocidad. Con todas las mejoras la supera la Nagasaki SFB 1000: 8.3 contra 7.9." }
   - { p: "¿Dónde está la Burnished Alvino en GTA 6?", r: "En el garaje a la izquierda de la entrada de una mansión en Starfish Island. Si no está, guarda y carga la partida." }
-  - { p: "¿Dónde encuentro la SFB 1000 en GTA 6?", r: "Busca en un garaje de mansión en Starfish Island, o recibe la KD's SFB 1000 de regalo de Dre'Quan en el capítulo 4." }
+  - { p: "¿Dónde encuentro la SFB 1000 en GTA 6?", r: "Busca en un garaje de mansión en Starfish Island. Crash.net también vio una en la calle, en Ocean Beach. O recibe la KD's SFB 1000 de regalo de Dre'Quan en el capítulo 4." }
   - { p: "¿Cuál es la mejor moto de tierra de GTA 6?", r: "Entre los modelos comunes, la Western Cliffhanger 1972, con 726 de calificación fuera del asfalto. La Sunset Sanchez, una versión especial, la supera: 8.1 en tierra y 728 en el video de TheGigaDad." }
 ---
 
@@ -57,10 +61,10 @@ Para verlo en tu juego, pausa, ve a **Progreso > Vehículos > Motos** (Progress 
 Las motos no siempre aparecen. Si el lugar está vacío, **guarda y carga la partida**.
 
 - **Burnished Alvino:** Starfish Island, en el garaje a la izquierda de la entrada de una mansión. Arekkz encontró dos guardias en la puerta principal.
-- **SFB 1000:** en el garaje de otra mansión de Starfish Island, ahí cerca. Arekkz encontró dos adentro.
+- **SFB 1000:** en el garaje de otra mansión de Starfish Island, ahí cerca. Arekkz encontró dos adentro. Hay un segundo punto, visto solo por Crash.net: estacionada en la calle, en **Ocean Beach**.
 - **Emilio's Lectro:** en el garaje de la gasolinera de Emilio (Emilio's Auto Center), en **Rockridge**. Entra por la tienda o abre el portón rojo.
 - **Smokescreen Carbon RS:** en un contenedor amarillo de la obra cerca de **Port Gellhorn**. Quita los tubos con el bulldozer y corta el candado. Mira [cómo abrir los contenedores amarillos](../contenedores-amarillos-herramienta-de-corte-gta-6/).
-- **Hung Carbon RS:** colgada con cadenas de un árbol. Arekkz la marca al este de **Ambrosia**, y Dexerto dice que está cerca de un bar de motociclistas en **Belville**. Dispara a las cadenas.
+- **Hung Carbon RS:** colgada con cadenas de un árbol, al norte de **Belville**, en el condado de **Leonard**, cerca de un bar de motociclistas y de la vía elevada. Si vienes de Ambrosia, ve al este. Dispara a las dos cadenas. Cae dañada, así que repárala antes de pintarla.
 
 Las motos de esos videos **no tenían rastreador**. Puedes registrarlas en cualquier Pay 'n' Spray apenas eso se desbloquea, en el capítulo 2. TheGigaDad pagó poco más de **$9,000** por la Burnished Alvino.
 
@@ -92,3 +96,5 @@ Esos números son de las motos de TheGigaDad, que también cambió las llantas.
 Una moto pasa entre el tráfico, pero lleva menos cosas que un auto. Si necesitas espacio para los bolsos, mira los [mejores autos de GTA 6](../mejores-autos-gta-6/).
 
 Antes de acelerar, mira [cómo ponerte el casco](../casco-de-moto-gta-6-como-ponerse/).
+
+¿Quieres una moto de carreras? Mira [cómo armar la de Marc Márquez](../../noticias-y-rumores/moto-marc-marquez-motogp-gta-6/), de MotoGP.

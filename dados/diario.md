@@ -71,3 +71,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **25/12/2026 04:29** · 348 dicas no ar · 635 vídeos lidos · Guias 25/12 1h20: Gliding Man, troféus Azar eu acho, Strike, Infração capital e No início, esconderijo do Donnie; 181 ajustes, 7 pontos no mapa
 - **25/12/2026 08:17** · 354 dicas no ar · 635 vídeos lidos · 25/12 7h20: 6 guias novos (The Final Flush, iate Undaunted, Candy Fish, trem descarrilado, serraria de Stone Hills, porto de Vice City), 138 ajustes, 10 pontos no mapa; noticias: Jacqueline, oculos da cabeleireira, Zelnick na CES, mensagem da The Vault
 - **25/12/2026 11:03** · 359 dicas no ar · 650 vídeos lidos · Ronda 25/12 10h20: guincho, carro do Toretto, casa da Barbie, navio Meerwunder, luta do Gentrifier; 148 ajustes, 10 pontos no mapa; 6 noticias novas e 1 atualizada
+- **25/12/2026 14:22** · 362 dicas no ar · 650 vídeos lidos · Ronda 25/12 13h20: academias, boates, nomes das missoes em portugues, 86 ajustes e 14 pontos no mapa

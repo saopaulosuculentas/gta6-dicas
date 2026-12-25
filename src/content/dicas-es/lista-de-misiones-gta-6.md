@@ -114,7 +114,7 @@ Paso a paso en la [guía del capítulo 1](../guia-capitulo-1-gta-6/).
 | 13 | Caught Slipping | Jason y Lucia detienen un robo. |
 | 14 | Crosstown Traffic | Lucia sigue a un pandillero. |
 | 15 | Credit Check | Raul lleva a Jason y Lucia a su base. |
-| 16 | Steal the Zorruso for Randy | Jason y Lucia se llevan un auto de lujo. |
+| 16 | Steal the Zorrusso for Randy | Jason y Lucia se llevan un auto de lujo. |
 | 17 | Sinfrontera National Bank | Jason y Lucia preparan un golpe. |
 | 18 | Security Expert | Jason y Lucia conocen a Nicole. |
 | 19 | Ride or Die | Jason respalda a Dre'Quan. |

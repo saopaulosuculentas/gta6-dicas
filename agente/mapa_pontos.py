@@ -63,6 +63,7 @@ LUGARES = {
     'Lummox County': (1300, 670), 'Mount Kalaga': (1297, 770), 'Grayson': (968, 737), 'Moreau': (1348, 538),
     'Bonanza': (1252, 447), 'MacAlister Gold Mine': (1220, 551), 'Lake Tallaloko': (1640, 680),
     'Hyde Island': (1520, 350), 'Frampton Islands': (1680, 463), 'Featherstone Islands': (971, 503),
+    'Oldby Island': (2248, 1660),
 }
 
 # Ilhas e faixas compridas (Key Lento e a praia de Vice Beach): os pinos vão espalhados ao longo da terra,
@@ -81,7 +82,7 @@ CONDADO = {
                          'Washington Island', 'Penmarch Isle', 'Rialto Islands', 'Catalan Island', 'Vespucci Island',
                          'Salton Memorial Island', 'Starfish Island', 'Waxman Island', 'Port Vice City', 'Dalton Island',
                          'Tequesta Retreat', 'Catalan Key', 'Gloriana Key', 'Peacock Estates', 'Fleeca Field', 'VCIA',
-                         'West Vice-Dale County', 'South Vice-Dale', 'Boone Speedway'],
+                         'West Vice-Dale County', 'South Vice-Dale', 'Boone Speedway', 'Oldby Island'],
     'Mariana County': ['Key Lento', 'Bobcat Key', 'Pelican Valley', 'South Point Airfield', 'Shoeless Keys', 'Corsair Key',
                        'Cottonmouth Lake', 'Gambit Bay', 'Wetman Bay', 'Goose Key', 'Mile Zero Air Station', 'Southwind',
                        'Permit Keys', 'Maroon Key', 'Abismo Key', 'Riquezas Keys', 'Belpoint', 'Capri'],

@@ -28,7 +28,7 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmed: MrDalekJD and KhrazeGaming show Waink It, alarms, trackers and the story-locked tools. Added when registration unlocks (chapter 2, after the mission Moses, per MrDalekJD) and GamingBolt's monster truck that wouldn't fit in the Pay 'n' Spray." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: two PC Gamer guides (count as one source)." }
 perguntas:
-  - { p: "How do you steal a keyless car in GTA 6?", r: "With the key cloner, which you get in chapter 3, mission 16, Steal the Zorruso for Randy. Before that, keyless cars can't be hotwired." }
+  - { p: "How do you steal a keyless car in GTA 6?", r: "With the key cloner, which you get in chapter 3, mission 16, Steal the Zorrusso for Randy. Before that, keyless cars can't be hotwired." }
   - { p: "How do you get the slim jim in GTA 6?", r: "It comes in chapter 2, in the fifth mission, Moses. The mechanic Moses gives you the tool and shows you how to use it." }
   - { p: "How do you beat a car tracker in GTA 6?", r: "According to GameSpot, you'll meet people later in the story who remove trackers, and after that any Pay 'n' Spray can pull one. Until then, drive fast with an advanced tracker: slow down and it beeps, giving you a few seconds to speed up." }
   - { p: "How do you keep a stolen car in GTA 6?", r: "Register it at a Pay 'n' Spray. That unlocks in chapter 2, after the story mission Moses; in chapter 1 you're stuck with the starter car. The Waink It app shows how much registration costs." }
@@ -66,7 +66,7 @@ You can still pull people out of their cars, but many fight back. You have to ma
 |---|---|---|
 | **Waink It** app | Scans a car: make, lock, alarm, keyless, tracker, condition, sale price and registration cost | Chapter 1, mission 6 (Unwanted Attention), with Cal |
 | **Slim jim** | Pops the lock without breaking the window or setting off the alarm. Slower than your elbow | Chapter 2, mission 5 (Moses) |
-| **Key cloner** | Clones the key with your phone: unlocks and starts keyless cars | Chapter 3, mission 16 (Steal the Zorruso for Randy) |
+| **Key cloner** | Clones the key with your phone: unlocks and starts keyless cars | Chapter 3, mission 16 (Steal the Zorrusso for Randy) |
 
 The slim jim doesn't work if someone is sitting in the car. Then you have to break the window.
 

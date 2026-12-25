@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/dance-on-stage-gta-6/", titulo: "How to Dance on Stage in GTA 6 During Afternoon Delight", data: "2026-11-26T19:38:16-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/dance-with-crowd-gta-6/", titulo: "How to Dance With the Crowd in GTA 6 During Afternoon Delight", data: "2026-11-26T19:43:12-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Link para o guia das boates." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: o All Things How mostra os botões na tela e o NerdsChalk confirma o R2 em três momentos do jogo." }
 perguntas:
   - { p: "Como dançar no GTA 6?", r: "Vá até a pista de dança e segure R2 (RT no Xbox) quando aparecer DANCE no canto da tela. Aperte quadrado (X no Xbox) para fazer passos extras." }
@@ -44,6 +45,8 @@ perguntas:
 | **Thrillbilly Mud Club**, em Frogswater | No terreiro principal, perto da festa |
 | **NINE1NINE**, em Vice City | Na missão **Day Release** |
 | **The Rusty Anchor**, em Key Lento | Na missão **Coming Home** |
+
+Não sabe chegar? Veja [onde fica cada boate](../boates-gta-6-onde-ficam/) e por que a porta pode estar fechada.
 
 ## Como dançar com a Lucia
 

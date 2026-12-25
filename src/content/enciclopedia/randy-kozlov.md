@@ -8,7 +8,7 @@ apelidos: ["Randy", "Kozlov"]
 ficha:
   - { k: "Papel", v: "Comprador de carros de luxo" }
   - { k: "Onde fica", v: "Leonida Auto World, Balsero, Vice City" }
-  - { k: "Aparece em", v: "Steal the Zorruso for Randy, capítulo 3" }
+  - { k: "Aparece em", v: "Steal the Zorrusso for Randy, capítulo 3" }
   - { k: "Dá", v: "Clonador de chave" }
   - { k: "Troféu", v: "Supply & Demand" }
   - { k: "Quem faz", v: "Serge Didenko" }
@@ -34,7 +34,7 @@ historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quem é o Randy no GTA 6?", r: "É o Randy Kozlov, comprador de carros de luxo da Leonida Auto World, em Balsero, Vice City. Ele paga mais que o Moses, mas só quer carros caros e chamativos." }
-  - { p: "Quando libera o Randy no GTA 6?", r: "No capítulo 3, na missão 16, Steal the Zorruso for Randy. É nela que você ganha o clonador de chave." }
+  - { p: "Quando libera o Randy no GTA 6?", r: "No capítulo 3, na missão 16, Steal the Zorrusso for Randy. É nela que você ganha o clonador de chave." }
   - { p: "Quanto o Randy paga por carro no GTA 6?", r: "Segundo o TechTudo, US$ 30 mil ou mais por carro da lista entregue sem dano. Amassado diminui o valor, segundo o Nerpah." }
   - { p: "Quem faz o Randy no GTA 6?", r: "O ator Serge Didenko, segundo os créditos oficiais da Rockstar." }
 ---
@@ -44,7 +44,7 @@ perguntas:
 ## Quem é
 
 - **Comprador exigente:** segundo o PC Gamer, o Randy paga mais que o [Moses](../moses-watkins/), mas só quer carros caros. Veja [como vender carro](../../dica/como-vender-carro-gta-6/).
-- **Aparece no capítulo 3:** na missão 16, **Steal the Zorruso for Randy**, Jason e Lucia roubam um carro de luxo para ele. É nessa missão que chega o **clonador de chave**. Veja [como roubar carro](../../dica/como-roubar-carro-gta-6/).
+- **Aparece no capítulo 3:** na missão 16, **Steal the Zorrusso for Randy**, Jason e Lucia roubam um carro de luxo para ele. É nessa missão que chega o **clonador de chave**. Veja [como roubar carro](../../dica/como-roubar-carro-gta-6/).
 
 ## No jogo
 

@@ -18,14 +18,17 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/should-you-give-the-statue-to-benedict-halifax/", titulo: "Should you give the statue to Benedict Halifax in GTA 6?", data: "2026-11-26T07:34:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-halifax-mission-choices/", titulo: "All GTA 6 Halifax Mission Choices: Which Option to Pick", data: "2026-12-15T08:12:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-benedict-halifax-character/", titulo: "GTA 6 Benedict Halifax (Character)", data: "2026-11-20T23:02:00-03:00" }
+  - { tipo: youtube, canal: "Pedro Fer", url: "https://www.youtube.com/watch?v=sz6fdq9VT5M", titulo: "MISSÃO: PROCEDÊNCIA DUVIDOSA GTA 6", minuto: "0:06", data: "2026-11-24T21:00:23-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Entrou o nome da missão no jogo em português, Procedência Duvidosa, lido na tela." }
   - { data: "2026-12-22T22:27:00-03:00", nota: "Conferência das fontes: ficou claro quem recomenda confiar (Beebom, e o PowerPyx liga isso à parte 3) e quem recomenda não confiar (GamesRadar+ e Dexerto)." }
   - { data: "2026-12-22T22:16:00-03:00", nota: "Fontes revistas: o passo a passo agora vem do PowerPyx, e confiar, matar ou poupar vêm de GamesRadar+, Dexerto e Beebom. A página passou a recomendar poupar, mostra que as fontes discordam sobre não confiar e não diz mais que o relógio só aparece na primeira oferta." }
   - { data: "2026-12-03T15:27:00-03:00", nota: "Acrescentado o que acontece depois da escolha, conferido com a PowerPyx: o relógio, as partes 2 e 3, confiar ou não, a perseguição, matar ou poupar e as recompensas." }
   - { data: "2026-11-20T10:47:00-03:00", nota: "Publicada confirmada: o que acontece em cada escolha pelo PC Gamer; o vídeo do Vice City Standard mostra a cena, o relógio dado como garantia e o aviso Give/Reject; o GameSpot levanta a dúvida sobre o final." }
 perguntas:
+  - { p: "O que fazer na missão Procedência Duvidosa do GTA 6?", r: "Dê a estátua para o Halifax quando ele pedir. É a missão Dubious Provenance, e a peça volta para você no fim." }
   - { p: "Devo dar a estátua para o Halifax no GTA 6?", r: "Sim. Ele deixa o relógio Crowex com você como garantia, a missão segue para a parte 2 e a estátua volta para você no fim." }
   - { p: "O que acontece se der a estátua para o Benedict?", r: "Ele deixa o relógio com você, tenta ficar com a estátua e some. Vocês acham o Halifax num motel de Capri, perseguem ele de jet ski e pegam a estátua de volta no fim da parte 3." }
   - { p: "O que acontece se recusar a estátua?", r: "Ela fica com você e aparece um objetivo opcional de ligar para o Halifax. Se ligar, a missão segue igual. Se nunca ligar, as partes 2 e 3 somem no fim do capítulo 3, com o saque e o carro do final." }
@@ -37,7 +40,7 @@ cortes: [{ url: "https://www.youtube.com/watch?v=0Rkm0RLcqPE", titulo: "Dar ou n
 
 **Sim, dê a estátua para o Benedict Halifax.** Você ganha o **relógio Crowex** dele na hora, a missão anda e a estátua volta para você no fim. Se recusar e nunca ligar de volta, **as partes 2 e 3 da missão somem no fim do capítulo 3**, segundo o PowerPyx. PC Gamer, GamesRadar+, Dexerto e Beebom também recomendam dar.
 
-A escolha aparece na missão **Dubious Provenance**, a 4ª do capítulo 3. Os nomes de missões e itens estão em inglês, como saíram nos sites. No jogo em português podem aparecer traduzidos.
+A escolha aparece na missão **Procedência Duvidosa** (em inglês, **Dubious Provenance**), a 4ª do capítulo 3. Veja os [nomes de todas as missões em português](../nomes-das-missoes-gta-6-em-portugues/).
 
 ## Como a missão começa
 

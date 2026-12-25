@@ -47,7 +47,7 @@ En GTA 6 puedes vender un auto robado en tres lugares: en **Pay 'n' Spray**, que
 |---|---|---|
 | Pay 'n' Spray | Autos robados, hasta 3 por día | PC Gamer no lo dice |
 | Moses | Autos viejos y sencillos | Capítulo 2, 5.ª misión (Moses), en Port Gellhorn, Kelly County |
-| Randy | Solo algunos autos caros y llamativos | Capítulo 3, 16.ª misión (Steal the Zorruso for Randy), en Balsero, Vice City |
+| Randy | Solo algunos autos caros y llamativos | Capítulo 3, 16.ª misión (Steal the Zorrusso for Randy), en Balsero, Vice City |
 
 Los datos son de PC Gamer. Los autos que quiere Randy, y dónde está cada uno, están en [autos raros de la lista de Randy](../autos-raros-lista-de-randy-gta-6/). Los **7 autos que pide Moses** en el capítulo 2 están en [entregas de Moses](../entregas-de-moses-gta-6/).
 

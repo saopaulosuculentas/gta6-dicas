@@ -23,10 +23,12 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-garage-locations-and-prices-in-gta-6/", titulo: "All Garage Locations And Prices In GTA 6", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "GTA6 Drops", url: "https://www.youtube.com/watch?v=fWgDi82l4w8", titulo: "GTA 6 TROPHY GUIDE: 9 trophies you should unlock first (UFO, tank, cocktail + more)", minuto: "1:13", data: "2026-11-23T10:18:42-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Added where Balsero is." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
+  - { p: "Where is Balsero in GTA 6?", r: "On the west side of Vice City, in Vice-Dale County. US-10 has an on-ramp on the west end of the neighborhood." }
   - { p: "Where is Randy in GTA 6?", r: "In Balsero, Vice City. He buys high-end cars and unlocks in Chapter 3." }
   - { p: "Where is the rocket launcher in Balsero?", r: "In a cellar under a rundown trailer across the street from the Griffin Shooting Range. The unique Conspiracist Type 9 is in the same cellar." }
 ---

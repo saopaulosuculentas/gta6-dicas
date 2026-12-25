@@ -9,7 +9,7 @@ apelidos: ["Randy", "Kozlov"]
 ficha:
   - { k: "Role", v: "High-end car buyer" }
   - { k: "Where", v: "Balsero, Vice City" }
-  - { k: "Shows up in", v: "Steal the Zorruso for Randy, Chapter 3" }
+  - { k: "Shows up in", v: "Steal the Zorrusso for Randy, Chapter 3" }
   - { k: "Gives you", v: "Key cloner" }
   - { k: "Trophy", v: "Supply & Demand" }
   - { k: "Played by", v: "Serge Didenko" }
@@ -35,7 +35,7 @@ historico:
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Who is Randy in GTA 6?", r: "Randy Kozlov, the high-end car buyer in Balsero, Vice City. He pays more than Moses but only wants flashy, expensive cars." }
-  - { p: "When do you unlock Randy in GTA 6?", r: "In Chapter 3, with mission 16, Steal the Zorruso for Randy. That's also where you get the key cloner." }
+  - { p: "When do you unlock Randy in GTA 6?", r: "In Chapter 3, with mission 16, Steal the Zorrusso for Randy. That's also where you get the key cloner." }
   - { p: "Can you keep the cars on Randy's list?", r: "Yes. Delivering to Randy is optional. To keep one for good, register it with Moses in Port Gellhorn." }
   - { p: "Who plays Randy in GTA 6?", r: "Serge Didenko, according to Rockstar's official credits." }
 ---
@@ -45,7 +45,7 @@ perguntas:
 ## Who he is
 
 - **Picky buyer:** according to PC Gamer, Randy pays more than [Moses](../moses-watkins/), but he only wants expensive cars. See [how to sell cars](../../tip/gta-6-how-to-sell-cars/).
-- **Chapter 3:** in mission 16, **Steal the Zorruso for Randy**, Jason and Lucia steal a high-end car for him. That mission also hands you the **key cloner**. See [how to steal cars](../../tip/gta-6-how-to-steal-cars/).
+- **Chapter 3:** in mission 16, **Steal the Zorrusso for Randy**, Jason and Lucia steal a high-end car for him. That mission also hands you the **key cloner**. See [how to steal cars](../../tip/gta-6-how-to-steal-cars/).
 
 ## In the game
 

@@ -15,11 +15,15 @@ fontes:
   - { tipo: youtube, canal: "Jay Dunna", url: "https://www.youtube.com/watch?v=nzqHry-jks8", titulo: "How to PERFECTLY Open the Vault in GTA 6 Cartel Heist (55 Seconds & $10M)", minuto: "0:56", data: "2026-11-27T02:11:27-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cartel-heist-perfect-run/", titulo: "How to do a perfect run of the GTA 6 Cartel Heist", data: "2026-12-15T14:14:05-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/", titulo: "Everything you need for a GTA 6 perfect Cartel Heist run", data: "2026-12-09T21:41:20-03:00" }
+  - { tipo: youtube, canal: "Gamelovi", url: "https://www.youtube.com/watch?v=p-bzyJQP_cw", titulo: "GTA 6 | Palavra de Segurança | Legendas PT-BR", minuto: "0:01", data: "2026-12-11T14:39:00-03:00" }
+  - { tipo: youtube, canal: "Gamelovi", url: "https://www.youtube.com/watch?v=OfqC7QyaVJU", titulo: "GTA 6 | Dia de Piscina | Legendas PT-BR", minuto: "0:01", data: "2026-12-12T13:18:46-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Entraram os nomes das missões no jogo em português, Palavra de Segurança e Golpe do Cartel, e a explicação da missão da piscina." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Publicada como confirmada: o GamesFuze, o All Things How e o vídeo do How To Video Game mostram as mesmas etapas. Avisos da tela, botões e cronômetros foram lidos nos quadros do vídeo (0:16 e 0:48). O efeito dos minijogos simplificados diverge entre as fontes, e o texto diz isso." }
 perguntas:
+  - { p: "Qual é a missão da piscina no GTA 6?", r: "Se tem cofre, é a Palavra de Segurança (Safe Word), do capítulo 3. Se é a tarde no Y Hotel, com o Jason buscando um Tequila Sunrise, é a Dia de Piscina (Pool Day), do capítulo 4." }
   - { p: "Como abrir o cofre na missão Safe Word do GTA 6?", r: "Fure com os gatilhos apertados de leve, siga o cabo listrado vermelho e branco com a câmera até onde ele está preso, enganche com R2 (RT) e aperte X (A) várias vezes sem soltar os gatilhos." }
   - { p: "Como deixar o minijogo do cofre mais fácil no GTA 6?", r: "Ligue Simplified Mini Games nas configurações de jogabilidade. Segundo o GamesFuze, encostar nas paredes deixa de disparar o alarme e basta apertar X (A) uma vez no fim." }
   - { p: "Dá para treinar o cofre do Cartel Heist?", r: "Dá. Depois da Safe Word, volte com a Lucia à sala de planejamento do Raul e escolha treinar no cofre." }
@@ -29,7 +33,7 @@ cortes: []
 
 **O segredo do cofre é a mão leve.** Aperte os gatilhos só até a faixa marcada, leve a câmera pelo **cabo listrado vermelho e branco** e enganche a ponta onde ele está preso. Se quiser ajuda, ligue **Simplified Mini Games** antes de começar.
 
-O minijogo aparece em duas missões do capítulo 3: **Safe Word**, que é o treino, e **The Cartel Heist**, que é para valer. Quem abre é a **Lucia**.
+O minijogo aparece em duas missões do capítulo 3: **Palavra de Segurança** (Safe Word), que é o treino, e **Golpe do Cartel** (The Cartel Heist), que é para valer. A primeira é a **missão da piscina**, em que o Jason se passa por piscineiro numa mansão. Quem abre é a **Lucia**.
 
 ## Etapa 1: furar a porta
 
@@ -89,3 +93,5 @@ Os preparos e os números do assalto estão em [Cartel Heist perfeito](../cartel
 - [O que fazer antes de terminar o capítulo 3](../antes-de-terminar-capitulo-3-gta-6/)
 - [Como deixar o GTA 6 mais fácil](../dificuldade-modo-facil-gta-6/)
 - [Senhas de cofre](../senha-do-cofre-gta-6/), para os cofres que abrem com número
+
+Procurando outra missão pelo nome em português? Veja a [lista de nomes das missões](../nomes-das-missoes-gta-6-em-portugues/).

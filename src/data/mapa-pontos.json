@@ -5183,6 +5183,36 @@
    "status": "confirmado"
   },
   {
+   "id": "hung-carbon-rs-moto-na-arvore",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Hung Carbon RS: moto na árvore",
+    "en": "Hung Carbon RS: bike in a tree",
+    "es": "Hung Carbon RS: moto en el árbol"
+   },
+   "resumo": {
+    "pt": "Ao norte de Belville. Atire nas duas correntes e conserte antes de pintar.",
+    "en": "North of Belville. Shoot both chains, then repair it before painting.",
+    "es": "Al norte de Belville. Dispara a las dos cadenas y repárala antes de pintar."
+   },
+   "bairro": "Belville",
+   "condado": "Leonard County",
+   "x": 1616,
+   "y": 1276,
+   "aprox": false,
+   "dica": {
+    "pt": "motos-mais-rapidas-gta-6",
+    "en": "gta-6-fastest-motorcycles-locations",
+    "es": "motos-mas-rapidas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Motos mais rápidas do GTA 6: velocidade e onde achar cada uma",
+    "en": "Fastest Motorcycles in GTA 6: Stats and Where to Find Each One",
+    "es": "Las motos más rápidas de GTA 6: velocidad y dónde encontrar cada una"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "jato-particular-gratis-shamal",
    "categoria": "veiculo",
    "titulo": {
@@ -7133,6 +7163,276 @@
    "status": "confirmado"
   },
   {
+   "id": "academia-aichi-condominiums",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Aichi Condominiums",
+    "en": "Gym: Aichi Condominiums",
+    "es": "Gimnasio: Aichi Condominiums"
+   },
+   "resumo": {
+    "pt": "US$ 950. Ao ar livre: elevador até o Terraço.",
+    "en": "$950. Outdoors: take the elevator to the Terrace.",
+    "es": "$950. Al aire libre: elevador hasta la terraza."
+   },
+   "bairro": "Washington Beach",
+   "condado": "Vice-Dale County",
+   "x": 2223,
+   "y": 1485,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-ajax-gym",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Ajax Gym",
+    "en": "Gym: Ajax Gym",
+    "es": "Gimnasio: Ajax Gym"
+   },
+   "resumo": {
+    "pt": "US$ 1.800, no Lawton Theater, em Oldby Island.",
+    "en": "$1,800, at the Lawton Theater on Oldby Island.",
+    "es": "$1,800, en el Lawton Theater, en Oldby Island."
+   },
+   "bairro": "Oldby Island",
+   "condado": "Vice-Dale County",
+   "x": 2222,
+   "y": 1650,
+   "aprox": true,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-dynamix-fitness",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Dynamix Fitness",
+    "en": "Gym: Dynamix Fitness",
+    "es": "Gimnasio: Dynamix Fitness"
+   },
+   "resumo": {
+    "pt": "US$ 600. Entrada no térreo.",
+    "en": "$600. Ground-floor entrance.",
+    "es": "$600. Entrada en planta baja."
+   },
+   "bairro": "Bayside",
+   "condado": "Vice-Dale County",
+   "x": 1887,
+   "y": 1691,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-grand-majestic",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Grand Majestic",
+    "en": "Gym: Grand Majestic",
+    "es": "Gimnasio: Grand Majestic"
+   },
+   "resumo": {
+    "pt": "US$ 250. Suba de elevador, pelo hotel ou pelo estacionamento.",
+    "en": "$250. Take the elevator from the hotel or the parking garage.",
+    "es": "$250. Sube en elevador desde el hotel o el estacionamiento."
+   },
+   "bairro": "Tequesta",
+   "condado": "Vice-Dale County",
+   "x": 1765,
+   "y": 2195,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-muscle-sands",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Muscle Sands",
+    "en": "Gym: Muscle Sands",
+    "es": "Gimnasio: Muscle Sands"
+   },
+   "resumo": {
+    "pt": "Grátis, na areia da praia.",
+    "en": "Free, right on the sand.",
+    "es": "Gratis, en la arena."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2321,
+   "y": 1892,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-venus-fitness",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Venus Fitness",
+    "en": "Gym: Venus Fitness",
+    "es": "Gimnasio: Venus Fitness"
+   },
+   "resumo": {
+    "pt": "US$ 600. Ao lado da delegacia.",
+    "en": "$600. Next to the police station.",
+    "es": "$600. Junto a la comisaría."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2245,
+   "y": 1899,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-vice-seven-condominiums",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Vice Seven Condominiums",
+    "en": "Gym: Vice Seven Condominiums",
+    "es": "Gimnasio: Vice Seven Condominiums"
+   },
+   "resumo": {
+    "pt": "US$ 450. No elevador, escolha Bar e siga pelo terraço.",
+    "en": "$450. Pick Bar in the elevator, then follow the terrace.",
+    "es": "$450. En el elevador elige Bar y sigue la terraza."
+   },
+   "bairro": "Tequesta",
+   "condado": "Vice-Dale County",
+   "x": 1769,
+   "y": 2147,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-y-hotel-fitness-club",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Y Hotel Fitness Club",
+    "en": "Gym: Y Hotel Fitness Club",
+    "es": "Gimnasio: Y Hotel Fitness Club"
+   },
+   "resumo": {
+    "pt": "US$ 1.200. Um andar acima da entrada do hotel.",
+    "en": "$1,200. One floor above the hotel entrance.",
+    "es": "$1,200. Un piso arriba de la entrada del hotel."
+   },
+   "bairro": "Washington Beach",
+   "condado": "Vice-Dale County",
+   "x": 2298,
+   "y": 1675,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "academia-zenith",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Academia: Zenith",
+    "en": "Gym: Zenith",
+    "es": "Gimnasio: Zenith"
+   },
+   "resumo": {
+    "pt": "US$ 750. Entrada no térreo.",
+    "en": "$750. Ground-floor entrance.",
+    "es": "$750. Entrada en planta baja."
+   },
+   "bairro": "Downtown",
+   "condado": "Vice-Dale County",
+   "x": 1806,
+   "y": 2069,
+   "aprox": false,
+   "dica": {
+    "pt": "academias-gta-6-onde-ficam-precos",
+    "en": "gta-6-gym-locations-membership-prices",
+    "es": "gimnasios-gta-6-donde-estan-precios"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a academia no GTA 6: as 9 academias, preços e como entrar em cada uma",
+    "en": "GTA 6 Gym Locations: Where All 9 Gyms Are, Membership Prices and How to Get In",
+    "es": "Dónde hay gimnasios en GTA 6: los 9, sus precios y cómo entrar en cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "animal-lendario-cervo",
    "categoria": "atividade",
    "titulo": {
@@ -7549,6 +7849,126 @@
     "pt": "Locais de base jump no GTA 6: onde ficam e como completar o desafio",
     "en": "All GTA 6 Base Jump Locations and How to Complete Them",
     "es": "Base jumps de GTA 6: ubicaciones y cómo completar cada reto"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "boate-jack-of-hearts",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Boate: Jack of Hearts",
+    "en": "Nightclub: Jack of Hearts",
+    "es": "Discoteca: Jack of Hearts"
+   },
+   "resumo": {
+    "pt": "Abre depois de Boas-Vindas a Vice City, no capítulo 3.",
+    "en": "Opens after Welcome to Vice City in Chapter 3.",
+    "es": "Abre después de Welcome to Vice City, capítulo 3."
+   },
+   "bairro": "Crosstown",
+   "condado": "Vice-Dale County",
+   "x": 1829,
+   "y": 1743,
+   "aprox": false,
+   "dica": {
+    "pt": "boates-gta-6-onde-ficam",
+    "en": "gta-6-nightclub-locations",
+    "es": "discotecas-gta-6-donde-estan"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a boate no GTA 6: The Vault, NINE1NINE e as outras do mapa",
+    "en": "GTA 6 Nightclub Locations: The Vault, NINE1NINE and Every Club on the Map",
+    "es": "Dónde están las discotecas de GTA 6: The Vault, NINE1NINE y las demás del mapa"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "boate-nine1nine",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Boate: NINE1NINE",
+    "en": "Nightclub: NINE1NINE",
+    "es": "Discoteca: NINE1NINE"
+   },
+   "resumo": {
+    "pt": "Ao sul do viaduto. Abre no capítulo 1.",
+    "en": "South of the elevated highway. Open in Chapter 1.",
+    "es": "Al sur del viaducto. Abre en el capítulo 1."
+   },
+   "bairro": "Downtown",
+   "condado": "Vice-Dale County",
+   "x": 1832,
+   "y": 1881,
+   "aprox": false,
+   "dica": {
+    "pt": "boates-gta-6-onde-ficam",
+    "en": "gta-6-nightclub-locations",
+    "es": "discotecas-gta-6-donde-estan"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a boate no GTA 6: The Vault, NINE1NINE e as outras do mapa",
+    "en": "GTA 6 Nightclub Locations: The Vault, NINE1NINE and Every Club on the Map",
+    "es": "Dónde están las discotecas de GTA 6: The Vault, NINE1NINE y las demás del mapa"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "boate-the-vault",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Boate: The Vault",
+    "en": "Nightclub: The Vault",
+    "es": "Discoteca: The Vault"
+   },
+   "resumo": {
+    "pt": "Pista, DJ e bar. Tem o cartaz da rádio secreta.",
+    "en": "Dance floor, DJ and bar. Has the secret radio poster.",
+    "es": "Pista, DJ y bar. Tiene el cartel de la radio secreta."
+   },
+   "bairro": "Downtown",
+   "condado": "Vice-Dale County",
+   "x": 1813,
+   "y": 1882,
+   "aprox": false,
+   "dica": {
+    "pt": "boates-gta-6-onde-ficam",
+    "en": "gta-6-nightclub-locations",
+    "es": "discotecas-gta-6-donde-estan"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a boate no GTA 6: The Vault, NINE1NINE e as outras do mapa",
+    "en": "GTA 6 Nightclub Locations: The Vault, NINE1NINE and Every Club on the Map",
+    "es": "Dónde están las discotecas de GTA 6: The Vault, NINE1NINE y las demás del mapa"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "boate-vyb",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Boate: VYB",
+    "en": "Nightclub: VYB",
+    "es": "Discoteca: VYB"
+   },
+   "resumo": {
+    "pt": "Só entra na missão Atrações Principais (Headliners), do capítulo 4.",
+    "en": "Only open during the Headliners mission in Chapter 4.",
+    "es": "Solo se entra en la misión Headliners, capítulo 4."
+   },
+   "bairro": "Vice Beach",
+   "condado": "Vice-Dale County",
+   "x": 2318,
+   "y": 1755,
+   "aprox": false,
+   "dica": {
+    "pt": "boates-gta-6-onde-ficam",
+    "en": "gta-6-nightclub-locations",
+    "es": "discotecas-gta-6-donde-estan"
+   },
+   "dica_titulo": {
+    "pt": "Onde fica a boate no GTA 6: The Vault, NINE1NINE e as outras do mapa",
+    "en": "GTA 6 Nightclub Locations: The Vault, NINE1NINE and Every Club on the Map",
+    "es": "Dónde están las discotecas de GTA 6: The Vault, NINE1NINE y las demás del mapa"
    },
    "status": "confirmado"
   },

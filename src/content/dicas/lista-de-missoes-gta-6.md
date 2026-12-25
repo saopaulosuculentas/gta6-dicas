@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Link para a lista com os nomes das missões no jogo em português." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Child's Play agora leva ao guia novo de onde está o Rafa." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmada: o detonado do PowerPyx tem os mesmos capítulos e missões do PC Gamer. Diferenças de nome e de ordem explicadas na página; o total de 91 é a conta do PC Gamer." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Nova nota com aviso de spoiler: o Niko Bellic aparece na Taking Liberties, 2ª missão do capítulo 5, segundo o PC Gamer. Link para a página do Niko." }
@@ -35,7 +36,7 @@ O modo história do GTA 6 tem **91 missões** divididas em **5 capítulos**, seg
 
 O PC Gamer escondeu o nome de **3 missões** para não estragar a história: uma no capítulo 1, uma no fim do capítulo 4 e a missão final. Os resumos abaixo também foram escritos para não contar nada importante.
 
-Os nomes estão em inglês, como saíram no site. No jogo em português eles podem aparecer traduzidos.
+Os nomes estão em inglês, como saíram no site. **No jogo em português eles mudam:** Dubious Provenance, por exemplo, é Procedência Duvidosa. Veja os [nomes das missões em português](../nomes-das-missoes-gta-6-em-portugues/), lado a lado.
 
 ## Quantas missões tem cada capítulo
 
@@ -116,7 +117,7 @@ As 7 primeiras estão explicadas passo a passo no [detonado do capítulo 1](../d
 | 13 | Caught Slipping | Jason e Lucia impedem um arrombamento. |
 | 14 | Crosstown Traffic | A Lucia segue um membro de gangue. |
 | 15 | Credit Check | O Raul leva Jason e Lucia para a base dele. |
-| 16 | Steal the Zorruso for Randy | Jason e Lucia roubam um carro de luxo. |
+| 16 | Steal the Zorrusso for Randy | Jason e Lucia roubam um carro de luxo. |
 | 17 | Sinfrontera National Bank | Jason e Lucia preparam um assalto. |
 | 18 | Security Expert | Jason e Lucia conhecem a Nicole. |
 | 19 | Ride or Die | Jason dá uma força ao Dre'Quan. |

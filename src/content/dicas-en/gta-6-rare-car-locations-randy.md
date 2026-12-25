@@ -100,7 +100,7 @@ You also get the **Domestic Timbers** garage, an extra place to store cars. Casp
 
 ## Delivering to Randy
 
-If you're selling, bring the car back **clean**: Nerpah says damage cuts what Randy pays. You get the red **Zorrusso** in a Chapter 3 mission for Randy (Steal the Zorruso for Randy): according to Nerpah it sits in a Hathaway Apartments garage, and that's the mission where you get the [key cloner](../gta-6-how-to-steal-cars/).
+If you're selling, bring the car back **clean**: Nerpah says damage cuts what Randy pays. You get the red **Zorrusso** in a Chapter 3 mission for Randy (Steal the Zorrusso for Randy): according to Nerpah it sits in a Hathaway Apartments garage, and that's the mission where you get the [key cloner](../gta-6-how-to-steal-cars/).
 
 ## Keeping the car
 

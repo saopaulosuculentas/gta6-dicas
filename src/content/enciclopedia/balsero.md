@@ -23,10 +23,12 @@ fontes:
   - { tipo: youtube, canal: "GTA6 Drops", url: "https://www.youtube.com/watch?v=fWgDi82l4w8", titulo: "GTA 6 TROPHY GUIDE: 9 trophies you should unlock first (UFO, tank, cocktail + more)", minuto: "1:13", data: "2026-11-23T10:18:42-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-or-outdoors-do-peewees-saiba-localizacao-e-como-resolver-enigma-edjogos.ghtml", titulo: "GTA 6 | Outdoors do Peewees: saiba localização e como resolver enigma", data: "2026-11-22T00:03:00-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Entrou a pergunta sobre onde fica Balsero." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
+  - { p: "Onde fica Balsero no GTA 6?", r: "No lado oeste de Vice City, no condado de Vice-Dale (Distrito Vice-Dale no jogo em português). A rodovia US-10 tem uma rampa de acesso no oeste do bairro." }
   - { p: "Onde fica o Randy no GTA 6?", r: "Em Balsero, Vice City. Ele é o comprador de carros de luxo da Leonida Auto World e libera no capítulo 3." }
   - { p: "Onde fica o lança-foguetes em Balsero?", r: "No porão de um trailer velho em frente ao Griffin Shooting Range. No mesmo porão está a submetralhadora única Conspiracist Type 9." }
 ---

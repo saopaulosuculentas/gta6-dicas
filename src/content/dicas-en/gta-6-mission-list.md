@@ -114,7 +114,7 @@ The first 7 are covered step by step in our [Chapter 1 walkthrough](../gta-6-cha
 | 13 | Caught Slipping | Jason and Lucia stop a break-in. |
 | 14 | Crosstown Traffic | Lucia follows a gang member. |
 | 15 | Credit Check | Raul brings Jason and Lucia to his base. |
-| 16 | Steal the Zorruso for Randy | Jason and Lucia take a high-end car. |
+| 16 | Steal the Zorrusso for Randy | Jason and Lucia take a high-end car. |
 | 17 | Sinfrontera National Bank | Jason and Lucia set up a heist. |
 | 18 | Security Expert | Jason and Lucia meet Nicole. |
 | 19 | Ride or Die | Jason backs up Dre'Quan. |

@@ -51,7 +51,7 @@ Os nomes de missões, lojas e apps estão em inglês, como saíram nos sites. No
 |---|---|---|
 | Pay 'n' Spray | Carro roubado, até 3 por dia | O PC Gamer não diz |
 | Moses | Carros mais velhos e simples | Capítulo 2, 5ª missão (Moses), em Port Gellhorn, Kelly County |
-| Randy | Só alguns carros caros e chamativos | Capítulo 3, 16ª missão (Steal the Zorruso for Randy), em Balsero, Vice City |
+| Randy | Só alguns carros caros e chamativos | Capítulo 3, 16ª missão (Steal the Zorrusso for Randy), em Balsero, Vice City |
 
 Os dados são do PC Gamer. Os carros que o Randy quer, e onde achar cada um, estão em [carros raros da lista do Randy](../carros-raros-lista-do-randy-gta-6/).
 

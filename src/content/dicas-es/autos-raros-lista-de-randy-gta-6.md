@@ -100,7 +100,7 @@ También ganas el garaje **Domestic Timbers**, un lugar más para guardar autos.
 
 ## Entregarle los autos a Randy
 
-Si vas a vender, devuelve el auto **limpio**: Nerpah dice que los daños bajan lo que paga Randy. Consigues el **Zorrusso** rojo en una misión del Capítulo 3 para Randy (Steal the Zorruso for Randy): según Nerpah está en un garaje de Hathaway Apartments, y es la misión donde consigues el clonador de llaves.
+Si vas a vender, devuelve el auto **limpio**: Nerpah dice que los daños bajan lo que paga Randy. Consigues el **Zorrusso** rojo en una misión del Capítulo 3 para Randy (Steal the Zorrusso for Randy): según Nerpah está en un garaje de Hathaway Apartments, y es la misión donde consigues el clonador de llaves.
 
 ## Quedarte con el auto
 

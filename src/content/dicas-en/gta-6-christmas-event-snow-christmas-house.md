@@ -19,16 +19,18 @@ fontes:
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
+  - { tipo: youtube, canal: "Unspoken OUCH!", url: "https://www.youtube.com/watch?v=_BMG9hGgszc", titulo: "I Found Everything Christmas in GTA 6!", minuto: "0:01", data: "2026-12-25T11:00:08-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Checked on the afternoon of December 25: still no Christmas event in GTA 6. Added the fake snow at the mini golf course (Unspoken OUCH!, single source)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Checked again on the morning of December 25: still no Christmas event announced for GTA 6. Added a link to the Candy Fish guide." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Checked on December 25: still no Christmas event announced for GTA 6. Added what to do at the Christmas House (the dog and the Rudolph Tao boat) and two more holiday secrets: the candy cane lure and the Dubsta paint." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Checked on December 24: Rockstar still has not announced a Christmas event for GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Published as confirmed: we checked the official Rockstar Newswire on Dec 22. The holiday event is for GTA Online and no Christmas event has been announced for GTA 6. The Christmas House is listed by PowerPyx and Push Square." }
 perguntas:
   - { p: "Does GTA 6 have a Christmas event?", r: "None has been announced as of December 25, 2026. The holiday event on the Rockstar Newswire is for GTA Online, the online mode of GTA V." }
-  - { p: "Will it snow in GTA 6?", r: "Rockstar has not announced snow for GTA 6. The late December snow is for Los Santos and Blaine County in GTA Online." }
+  - { p: "Will it snow in GTA 6?", r: "Rockstar has not announced snow for GTA 6. There is some fake snow decorating the Western-themed mini golf course. The late December snow is for Los Santos and Blaine County in GTA Online." }
   - { p: "Where is the Christmas House in GTA 6?", r: "On Sunset Drive in Key Lento, Mariana County. It is one of the curiosities you scan with WAiNK." }
   - { p: "Do GTA Online holiday gifts carry over to GTA 6?", r: "No. The free car, outfits and bonuses are for GTA Online, and the announcement never mentions GTA 6." }
 ---
@@ -79,6 +81,6 @@ The December **GTA+** post, dated December 10, is mostly about GTA Online. It me
 
 ## What about clips of snow in Vice City?
 
-Be skeptical. Rockstar hasn't announced snow for GTA 6, and the [latest patch notes](../gta-6-update-1-003-001-patch-notes/) don't mention snow or a holiday event. If that changes, we'll update this page.
+Be skeptical. The only snow Unspoken OUCH! could find on the map on Christmas Day is **fake**: it's decoration on one stretch of the Western-themed mini golf course. It doesn't fall from the sky and isn't part of any event. Rockstar hasn't announced snow for GTA 6, and the [latest patch notes](../gta-6-update-1-003-001-patch-notes/) don't mention snow or a holiday event. If that changes, we'll update this page.
 
 **Got GTA 6 for Christmas?** See [how to redeem the code](../gta-6-redeem-code-ps5-xbox/) and the [beginner tips](../gta-6-beginner-tips/).

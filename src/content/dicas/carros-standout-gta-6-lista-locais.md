@@ -57,9 +57,11 @@ fontes:
   - { tipo: youtube, canal: "Gamer Guru", url: "https://www.youtube.com/watch?v=3s4hOsaPFhw", titulo: "GTA 6 - How To Get The Maibatsu Memorial Sanchez (HOA Killer Bike)", minuto: "2:29", data: "2026-12-02T08:51:31-03:00" }
   - { tipo: youtube, canal: "TheGamerAmine", url: "https://www.youtube.com/watch?v=jvA4cM0PwOY", titulo: "Où trouver la CHINO BEAST (RÉTRO 2/20 - Véhicule Remarquable) GTA 6", minuto: "1:50", data: "2026-12-10T20:03:30-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Driveshaft Marshall: pede clonador de chave e não dá para registrar, segundo o Swifterrs." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Entraram os links para os guias da casa da Barbie e do carro do Toretto." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: um segundo canal mostra o carro no contêiner do porto. O Black Widow Emerus ganhou link para o guia do lugar." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Conferência em vídeo dos veículos com nota: o lugar de 16 deles foi visto na tela. O Murica Dominator mudou para a Ambrosia Raceway, o Donk Verus teve o nome corrigido, entraram os passos do Gentrifier Comet e um aviso na Crushed Velvet Double-T." }
@@ -189,7 +191,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | Veículo | Região | Onde fica |
 |---|---|---|
 | **Driveshaft Journey** | Watson Bay (Mariana) | Ao lado de uma casa azul, a leste |
-| **Driveshaft Marshall** | Port Gellhorn (Kelly) | Casa do Benny Copperfield |
+| **Driveshaft Marshall** | Port Gellhorn (Kelly) | Casa do Benny Copperfield. Pede clonador de chave, e a oficina não registra (só o Swifterrs mostrou) |
 | **Driveshaft Devanity** | North Leonard County | Celeiro da fazenda da Butter Collins |
 | **Driveshaft Banshee** | Hamlet (Vice-Dale) | Ferro-velho a leste do Boone Speedway |
 | **Driveshaft Sovereign** | South Kelly County | Na frente de uma casa, ao norte de Capri |

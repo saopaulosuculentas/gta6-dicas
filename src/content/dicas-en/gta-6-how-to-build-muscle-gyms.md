@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn't Know About", data: "2026-12-16T15:00:26-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Linked the guide to every gym location." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the Balanced Workout guide." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added the steroid choice in the Making Gainz mission and how Lucia reaches Strength Level 5 (GamesRadar+)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Dexerto, PowerPyx, All Things How and Shacknews agree on how workouts and windows work. Gym count matches between PowerPyx and Dexerto; prices come from PowerPyx." }
@@ -56,7 +57,7 @@ Strength and cardio have separate windows, so you can do both in one visit.
 
 Focus has no window, so train it whenever you like. PowerPyx says the shooting range is the most reliable way, covered in our [gold medal guide](../gta-6-gold-weapons-shooting-range/).
 
-## All 9 gym locations and prices
+## The 9 gyms and what they cost
 
 Every gym is in Vice City, and you pay **once**, not every month. Jason and Lucia share the membership, according to Shacknews.
 
@@ -72,7 +73,7 @@ Every gym is in Vice City, and you pay **once**, not every month. Jason and Luci
 | Y Hotel Fitness Club | $1,200 |
 | Ajax Gym (Lawton Theater) | $1,800 |
 
-To find them, open the map and go to **Activities > Fitness > Gyms**. The icon is a blue dumbbell.
+To find them, open the map and go to **Activities > Fitness > Gyms**. The icon is a blue dumbbell. For the exact spot and entrance of each one, see [all gym locations](../gta-6-gym-locations-membership-prices/).
 
 Short on cash? Start with **Muscle Sands**, since it doesn't cost a thing.
 

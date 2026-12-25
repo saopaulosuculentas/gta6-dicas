@@ -125,7 +125,7 @@ Junto com o carro você ganha a garagem **Domestic Timbers**, mais uma vaga para
 
 ## Entregar ao Randy
 
-Se for vender, entregue o carro **sem amassado**: segundo o Nerpah, o dano diminui o que o Randy paga. O **Zorrusso** vermelho você pega numa missão do capítulo 3 para o Randy (Steal the Zorruso for Randy): segundo o Nerpah, ele fica numa garagem dos Hathaway Apartments, e é nessa missão que chega o [clonador de chave](../como-roubar-carro-gta-6/). O TechTudo lembra que revender **US$ 200 mil** em carros roubados é uma das exigências para os 100% do jogo.
+Se for vender, entregue o carro **sem amassado**: segundo o Nerpah, o dano diminui o que o Randy paga. O **Zorrusso** vermelho você pega numa missão do capítulo 3 para o Randy (Steal the Zorrusso for Randy): segundo o Nerpah, ele fica numa garagem dos Hathaway Apartments, e é nessa missão que chega o [clonador de chave](../como-roubar-carro-gta-6/). O TechTudo lembra que revender **US$ 200 mil** em carros roubados é uma das exigências para os 100% do jogo.
 
 ## Ficar com o carro
 

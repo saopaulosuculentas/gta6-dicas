@@ -21,15 +21,17 @@ fontes:
   - { tipo: youtube, canal: "James M Biondi Quality Assurance", url: "https://www.youtube.com/watch?v=0LFCZvYM2Bc", titulo: "GTA VI : Story Mode - Tow Truck Locations", minuto: "2:24", data: "2026-11-24T19:26:31-03:00" }
   - { tipo: youtube, canal: "GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=Qg-uGYnBm1Y", titulo: "Where to Find a Tow Truck in GTA 6 [Quick Guide]", minuto: "0:21", data: "2026-11-20T17:58:50-03:00" }
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
+  - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Registro: ya son dos fuentes que dicen que los talleres no aceptan la grúa (All Things How y KhrazeGaming). Se sumó el uso con autos que piden clonador, de una sola fuente." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Publicada como confirmada: AlcastHQ lista los depósitos de la policía y James M Biondi entra a uno. Él y GTA 6 Tutorials muestran la grúa de Chips Bodyshop, en Key Lento. Los controles los leímos en la pantalla de Stoic GTA y JT11 Games." }
 perguntas:
   - { p: "¿Dónde hay una grúa al principio de GTA 6?", r: "En el depósito de la policía de Key Lento, al sur de la tienda Nifty Threads Island Wear. Puedes ir desde el capítulo 1." }
   - { p: "¿Cómo suelto el auto de la grúa?", r: "Desde la cabina, cruceta a la derecha. A pie, ve a la parte de atrás por el lado del conductor y usa Release Tow Hook con triángulo (Y en Xbox)." }
   - { p: "La grúa no está en su lugar. ¿Qué hago?", r: "Aléjate y vuelve, o recarga la partida. Los vehículos estacionados cambian en cada visita." }
-  - { p: "¿Se puede registrar una grúa en GTA 6?", r: "Probablemente no. All Things How leyó en Pay 'n' Spray el aviso de que no atiende ese vehículo. JT11 Games dice que sí, pero no lo muestra." }
+  - { p: "¿Se puede registrar una grúa en GTA 6?", r: "No de la forma normal. Pay 'n' Spray avisa que no atiende ese vehículo (All Things How), y KhrazeGaming dice que los talleres tampoco lo aceptan." }
 cortes: []
 ---
 
@@ -72,6 +74,12 @@ En los depósitos, **salta la cerca** en vez de romper el portón. Prueba la pue
 - **A pie:** ve a la parte de atrás, del lado del conductor, y usa **Release Tow Hook** con **triángulo** (Y en Xbox). Así también robas el auto que lleva otra grúa.
 
 Frena antes de soltarlo o el auto saldrá rodando.
+
+## ¿Se puede registrar la grúa?
+
+**No de la forma normal.** Pay 'n' Spray y los talleres no aceptan la grúa. JT11 Games dice que sí se puede, pero no lo muestra. Úsala mientras la tengas y déjala en un lugar seguro.
+
+Tiene un uso poco conocido: según KhrazeGaming, un auto que pide **clonador de llaves** te deja entrar y encender el motor después de engancharlo. Por ahora solo él lo mostró, y con monster trucks no funciona.
 
 ## ¿Y el camión de plataforma?
 

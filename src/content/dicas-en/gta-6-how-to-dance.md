@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/dance-on-stage-gta-6/", titulo: "How to Dance on Stage in GTA 6 During Afternoon Delight", data: "2026-11-26T19:38:16-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/dance-with-crowd-gta-6/", titulo: "How to Dance With the Crowd in GTA 6 During Afternoon Delight", data: "2026-11-26T19:43:12-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Linked the nightclub guide." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Published as confirmed: All Things How shows the on-screen buttons, and NerdsChalk confirms R2 in three different moments." }
 perguntas:
   - { p: "How do you dance in GTA 6?", r: "Walk onto a dance floor and hold R2 (RT on Xbox) when DANCE appears in the corner. Press Square (X on Xbox) for extra moves." }
@@ -45,6 +46,8 @@ perguntas:
 | **Thrillbilly Mud Club**, Frogswater | Main lot, near the party |
 | **NINE1NINE**, Vice City | During the **Day Release** mission |
 | **The Rusty Anchor**, Key Lento | During the **Coming Home** mission |
+
+Need directions? See [every nightclub location](../gta-6-nightclub-locations/) and why the door might be closed.
 
 ## How to dance with Lucia
 

@@ -30,8 +30,9 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/", titulo: "Should you take GTA 6 steroids in Making Gainz?", data: "2026-12-07T14:40:28-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942", titulo: "24 Advanced GTA 6 Tips You Probably Didn’t Know About", data: "2026-12-16T15:00:26-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Enlace a la guía de dónde está cada gimnasio." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "La pregunta sobre dónde hay gimnasio ahora incluye los nueve y el ícono del mapa (PowerPyx)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Enlace a la guía de Balanced Workout." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entró la elección de los esteroides en la misión Making Gainz (GamesRadar+) y se corrigió el entrenamiento en pareja: quien te acompaña al gimnasio también entrena (Kotaku)." }
@@ -52,7 +53,7 @@ Para ponerte musculoso en GTA 6, haz **tres ejercicios distintos por sesión** y
 | **Casa de Jason**, terraza y planta baja | Gratis | Mancuernas, press de banca, peso muerto, sentadilla, barra fija y saco de boxeo |
 | **Grand Majestic Aparthotel** | Membresía (Canal do Nego pagó $250) | Pesas, cintas, bicicletas y barras de proteína a la venta |
 
-PowerPyx encontró **nueve gimnasios**, todos en Vice City y con **pago único**: Muscle Sands (gratis), Grand Majestic ($250), Vice Seven Condominiums ($450), Dynamix Fitness ($600), Venus Fitness ($600), Zenith ($750), Aichi Condominiums ($950), Y Hotel ($1,200) y Ajax Gym ($1,800). En el mapa tienen un ícono de mancuerna azul.
+PowerPyx encontró **nueve gimnasios**, todos en Vice City y con **pago único**: Muscle Sands (gratis), Grand Majestic ($250), Vice Seven Condominiums ($450), Dynamix Fitness ($600), Venus Fitness ($600), Zenith ($750), Aichi Condominiums ($950), Y Hotel ($1,200) y Ajax Gym ($1,800). En el mapa tienen un ícono de mancuerna azul. Mira [dónde está cada gimnasio y cómo entrar](../gimnasios-gta-6-donde-estan-precios/).
 
 ## La rutina
 

@@ -21,15 +21,17 @@ fontes:
   - { tipo: youtube, canal: "James M Biondi Quality Assurance", url: "https://www.youtube.com/watch?v=0LFCZvYM2Bc", titulo: "GTA VI : Story Mode - Tow Truck Locations", minuto: "2:24", data: "2026-11-24T19:26:31-03:00" }
   - { tipo: youtube, canal: "GTA 6 Tutorials", url: "https://www.youtube.com/watch?v=Qg-uGYnBm1Y", titulo: "Where to Find a Tow Truck in GTA 6 [Quick Guide]", minuto: "0:21", data: "2026-11-20T17:58:50-03:00" }
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
+  - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "Registration: two sources now say garages won't take a tow truck (All Things How and KhrazeGaming). Added the key cloner use, from a single source." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Published as confirmed: AlcastHQ lists the police impounds and James M Biondi walks into one. He and GTA 6 Tutorials both show the tow truck at Chips Bodyshop in Key Lento. We read the controls on screen in the Stoic GTA and JT11 Games videos." }
 perguntas:
   - { p: "Where can I find a tow truck early in GTA 6?", r: "At the Key Lento police impound, south of Nifty Threads Island Wear. You can go there in Chapter 1." }
   - { p: "How do you release a car from the tow truck?", r: "Press right on the D-pad from the cab. On foot, go to the rear on the driver's side and use Release Tow Hook with Triangle (Y on Xbox)." }
   - { p: "The tow truck isn't there. What now?", r: "Leave the area and come back, or reload your save. Parked vehicles change between visits." }
-  - { p: "Can you register a tow truck in GTA 6?", r: "Probably not. All Things How got a Pay 'n' Spray notice saying it doesn't service this vehicle. JT11 Games says you can but doesn't show it." }
+  - { p: "Can you register a tow truck in GTA 6?", r: "Not the normal way. Pay 'n' Spray says it doesn't service this vehicle (All Things How), and KhrazeGaming says other garages turn it away too." }
 cortes: []
 ---
 
@@ -72,6 +74,12 @@ Didn't catch? Pull forward, straighten up and back in again.
 - **On foot:** go to the rear on the driver's side and use **Release Tow Hook** with **Triangle** (Y on Xbox). That's also how you steal a car off someone else's truck.
 
 Come to a stop first, or the car will roll away.
+
+## Can you register a tow truck?
+
+**Not the normal way.** Pay 'n' Spray and other garages won't take it. JT11 Games says you can but doesn't show it. Use it while you have it, and park it somewhere safe.
+
+It does have one lesser-known use. According to KhrazeGaming, a car that needs a **key cloner** will let you in and start up once it's on the hook. He's the only one we've seen show this, and it doesn't work on monster trucks.
 
 ## What about the flatbed?
 

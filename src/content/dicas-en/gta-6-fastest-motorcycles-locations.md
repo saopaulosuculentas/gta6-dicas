@@ -19,14 +19,18 @@ fontes:
   - { tipo: youtube, canal: "Tony StrongStyle", url: "https://www.youtube.com/watch?v=ZesjBeGIklw", titulo: "GTA 6 - BEST BIKE In The Game Location Guide! SFB 1000 Motorcycle Guaranteed Spawn + Best Upgrades!", minuto: "0:33", data: "2026-11-26T17:00:35-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-drequans-gift/", titulo: "GTA 6: Dre'Quan's Gift Location and How to Register KD's SFB 1000", data: "2026-12-03T02:10:58-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/games/gta-6/best-motorcycles/", titulo: "Best Motorcycles in GTA 6, From Superbikes to Dirt Bikes", data: "2026-12-17T12:00:00-03:00" }
+  - { tipo: site, canal: "Crash.net", url: "https://www.crash.net/motogp/news/1112452/1/how-get-marc-marquezs-motogp-bike-gta-6", titulo: "How to get Marc Marquez's MotoGP bike in GTA 6", data: "2026-12-25T07:00:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/vehicles/standout/fine-art/hung-carbon-rs/", titulo: "Hung Carbon RS", data: "2026-11-24T09:08:15-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/where-to-find-nagasaki-hung-carbon-rs-in-gta-6/", titulo: "Where to Find Nagasaki Hung Carbon RS in GTA 6", data: "2026-11-30T12:00:00-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-25T13:56:00-03:00"
 historico:
+  - { data: "2026-12-25T13:56:00-03:00", nota: "SFB 1000: added a second spot in Ocean Beach (Crash.net only). Hung Carbon RS: location narrowed down to north of Belville (Dexerto and GAMES.GG; Crash.net confirms Leonard County). Linked the Marc Marquez bike story." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Published as confirmed: the base stats match between All Things How, Dexerto and the shop screens in TheGigaDad's video. We read the fully upgraded numbers on screen at 5:46 and 8:34." }
 perguntas:
   - { p: "What is the fastest motorcycle in GTA 6?", r: "As found, the Burnished Alvino, with 7.6 speed. Fully upgraded, the Nagasaki SFB 1000 goes past it: 8.3 against 7.9." }
   - { p: "Where is the Burnished Alvino in GTA 6?", r: "In the garage to the left of a mansion entrance on Starfish Island. If it isn't there, save and reload." }
-  - { p: "Where is the SFB 1000 in GTA 6?", r: "Look in a mansion garage on Starfish Island, or get KD's SFB 1000 as a gift from Dre'Quan in Chapter 4." }
+  - { p: "Where is the SFB 1000 in GTA 6?", r: "Look in a mansion garage on Starfish Island. Crash.net also saw one on the street around Ocean Beach. Or get KD's SFB 1000 as a gift from Dre'Quan in Chapter 4." }
   - { p: "What is the best off-road bike in GTA 6?", r: "Among regular models, the '72 Western Cliffhanger, with a 726 off-road rating. The Sunset Sanchez, a special version, beats it: 8.1 off-road and a 728 rating in TheGigaDad's video." }
 ---
 
@@ -57,10 +61,10 @@ To see these numbers yourself, pause and go to **Progress > Vehicles > Bikes**, 
 Bikes don't always spawn. If the spot is empty, **save and reload**.
 
 - **Burnished Alvino:** Starfish Island, in the garage to the left of a mansion entrance. Arekkz found two guards by the front door.
-- **SFB 1000:** another mansion garage on Starfish Island, close by. Arekkz found two of them inside.
+- **SFB 1000:** another mansion garage on Starfish Island, close by. Arekkz found two of them inside. There may be a second spot, reported only by Crash.net: parked on the street around **Ocean Beach**.
 - **Emilio's Lectro:** in the garage at Emilio's gas station (Emilio's Auto Center) in **Rockridge**. Go in through the store or open the red door.
 - **Smokescreen Carbon RS:** in a yellow container at the construction site near **Port Gellhorn**. Move the pipes with the bulldozer, then cut the lock. See [how to open yellow containers](../gta-6-yellow-shipping-containers-cutting-tool/).
-- **Hung Carbon RS:** chained up in a tree. Arekkz marks it east of **Ambrosia**, and Dexerto says it's near a biker bar in **Belville**. Shoot the chains.
+- **Hung Carbon RS:** chained up in a tree north of **Belville**, in **Leonard County**, close to a biker bar and the elevated railway. Coming from Ambrosia, head east. Shoot both chains. It lands beat up, so repair it before you paint it.
 
 The bikes in these videos had **no tracker**, so you can register them at any Pay 'n' Spray once that opens in Chapter 2. TheGigaDad paid a little over **$9,000** for the Burnished Alvino.
 
@@ -92,3 +96,5 @@ Those numbers come from TheGigaDad's builds, which also swapped the tires.
 A bike squeezes through traffic, but it carries less than a car. If you need room for bags, see the [best cars in GTA 6](../gta-6-best-cars/).
 
 Before you hit the gas, see [how to put on a helmet](../gta-6-motorcycle-helmet-how-to-wear/).
+
+Want a race bike look? Here's [how to build Marc Marquez's MotoGP bike](../../news-and-rumors/marc-marquez-motogp-bike-gta-6/).
