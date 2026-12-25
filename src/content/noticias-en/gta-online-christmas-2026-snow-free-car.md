@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
   - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
 historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Added what changes in the final week, December 30 to January 6 (gta.guide). The festive modes went from 2x to 2x or 3x because the sources disagree." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Added the full Red Dead Online gift calendar, including the emote that unlocks from December 29 (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Added the Vapid Clique with the rare Liberty City plate, 5x pizza deliveries, 3x Snowball Deathmatch and 40% off Hao's upgrades." }
@@ -47,14 +50,14 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 |---|---|
 | Win five Snowball Deathmatches | GTA$200,000, and the mode itself pays 3x |
 | Pizza Deliveries | 5x GTA$ and RP |
-| Entourage (Festive Remix) and Beast vs. Slasher | 2x GTA$ and RP |
+| Entourage (Festive Remix) and Beast vs. Slasher | 2x or 3x GTA$ and RP (sources disagree) |
 | Finish the Kortz Center Heist without dying | extra GTA$400,000 |
 | FIB Priority File (Project Breakaway) | double pay |
 | Hao's Special Works upgrades (PS5, Xbox Series, PC Enhanced) | 40% off |
 
 The Gooch, the Weazel Plaza Shootout and Yeti Hunt are back as well.
 
-The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant.
+The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant. For Entourage and Beast vs. Slasher, RockstarINTEL lists 2x, while GTA BOOM and gta.guide say 3x. Rockstar's own post doesn't give a number.
 
 The deathmatch challenge also pays 10,000 RP. The casino podium car is the **Nagasaki Shinobi**, and the LS Car Meet prize ride is the **Übermacht SC1**, per IBTimes UK.
 
@@ -66,7 +69,13 @@ Screen Rant and gta.guide's event calendar both name the Clique. RockstarINTEL l
 
 ## December 30 to January 6
 
-The weekly challenge changes. Complete **10 Pizza Deliveries** and you get another GTA$200,000.
+gta.guide's calendar already lists the final week:
+
+- **Challenge:** complete **10 Pizza Deliveries** for another GTA$200,000.
+- **Salvage Yard vehicle you can keep:** the **Pfister Comet Safari**, from The Gangbanger Robbery.
+- **FIB Priority File:** The Black Box File.
+
+Pizza Deliveries keep paying 5x, so you can learn the routes now.
 
 ## Playing Red Dead Online?
 

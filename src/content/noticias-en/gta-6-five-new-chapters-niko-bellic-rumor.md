@@ -10,9 +10,11 @@ fontes:
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/16/is-gta-6-really-getting-more-chapters-everything-rockstar-has-confirmed", titulo: "Is GTA 6 really getting more chapters? Everything Rockstar has confirmed", data: "2026-12-16T07:21:24-03:00" }
   - { tipo: site, canal: "Around Prague", url: "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know", titulo: "GTA 6 Rumor: 5 More Chapters in January and Niko Bellic's Return? What We Know", data: "2026-12-12T18:56:30-03:00" }
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-story-expansion-leaks-rumors/", titulo: "GTA 6 Leaked Story Expansion Sounds Too Good To Be True", data: "2026-12-23T08:00:20-03:00" }
+  - { tipo: site, canal: "CNET", url: "https://www.cnet.com/tech/gaming/gta-6-story-expansion/", titulo: "A Grand Theft Auto 6 Expansion? Here's What We Know", data: "2026-12-21T17:25:29-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
 historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Added CNET's report: Take-Two didn't immediately respond, and the writer doesn't expect a major story update before 2028." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Screen Rant also covered the rumor on December 23 and says it all remains speculation." }
 perguntas:
   - { p: "Is GTA 6 getting five new chapters in January 2027?", r: "Nothing is official. The claim comes from fan accounts, with no footage, document or named source behind it." }
@@ -41,5 +43,6 @@ There is a real thread here. Bloomberg's Jason Schreier says Rockstar talks abou
 - Neither GTA 5 nor Red Dead Redemption 2 got story DLC.
 - The Tab, which looked into the claim as well, calls the five-chapter version unlikely.
 - Screen Rant wrote on December 23 that the story sounds too good to be true, and that Rockstar has neither confirmed nor hinted at it.
+- CNET asked Take-Two, which did not immediately respond. The writer doesn't expect a major story update **before 2028**. That's the writer's opinion, not company information.
 
 For the official side, see [will GTA 6 get story DLC?](../../tip/gta-6-story-dlc-expansion/) For the character, read [Niko Bellic in GTA 6](../../tip/gta-6-niko-bellic/) (spoilers).

@@ -9,11 +9,12 @@ fontes:
   - { tipo: site, canal: "PlayStation LifeStyle", url: "https://www.playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar", titulo: "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content", data: "2026-12-22T19:47:54-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/16/is-gta-6-really-getting-more-chapters-everything-rockstar-has-confirmed", titulo: "Is GTA 6 really getting more chapters? Everything Rockstar has confirmed", data: "2026-12-16T07:21:24-03:00" }
   - { tipo: site, canal: "Around Prague", url: "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know", titulo: "GTA 6 Rumor: 5 More Chapters in January and Niko Bellic's Return? What We Know", data: "2026-12-12T18:56:30-03:00" }
-  - { tipo: site, canal: "Central Xbox", url: "https://centralxbox.com.br/2026/12/23/gta-6-pode-receber-cinco-novos-capitulos-e-o-retorno-de-niko-bellic-em-janeiro/", titulo: "GTA 6 pode receber cinco novos capítulos e o retorno de Niko Bellic em janeiro", data: "2026-12-23T10:24:18-03:00" }
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-story-expansion-leaks-rumors/", titulo: "GTA 6 Leaked Story Expansion Sounds Too Good To Be True", data: "2026-12-23T08:00:20-03:00" }
+  - { tipo: site, canal: "CNET", url: "https://www.cnet.com/tech/gaming/gta-6-story-expansion/", titulo: "A Grand Theft Auto 6 Expansion? Here's What We Know", data: "2026-12-21T17:25:29-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
 historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Entrou a matéria original do CNET: a Take-Two não respondeu de imediato, e o autor não espera história nova antes de 2028." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "O Screen Rant também tratou o boato, em 23/12, e diz que tudo segue sendo especulação." }
 perguntas:
   - { p: "O GTA 6 vai ganhar cinco capítulos em janeiro de 2027?", r: "Não há nada oficial. O boato vem de contas de fãs, sem vídeo, documento ou fonte com nome." }
@@ -41,6 +42,6 @@ Existe uma parte real na conversa. O jornalista Jason Schreier, da Bloomberg, co
 - GTA 5 e Red Dead Redemption 2 não tiveram DLC de história.
 - O The Tab, que também checou o boato, considera a versão dos cinco capítulos improvável.
 - O Screen Rant, em 23 de dezembro, diz que a história parece boa demais para ser verdade e que a Rockstar não confirmou nem deu pista dela.
-- Segundo a Central Xbox, o CNET procurou a Take-Two e não teve resposta.
+- O CNET procurou a Take-Two, que não respondeu de imediato. O autor da matéria não espera nenhuma atualização grande de história **antes de 2028**. É opinião dele, não informação da empresa.
 
 Para o que é oficial, veja [GTA 6 vai ter DLC de história?](../../dica/gta-6-vai-ter-dlc-historia/). Sobre o personagem, leia [Niko Bellic no GTA 6](../../dica/niko-bellic-gta-6/) (tem spoiler).

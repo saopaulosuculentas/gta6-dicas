@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
   - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
 historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Sumamos lo que cambia en la última semana, del 30/12 al 6/1 (gta.guide). Los modos festivos pasaron de x2 a x2 o x3, porque las fuentes no coinciden." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó el calendario completo de regalos de Red Dead Online, con el gesto que empieza el 29 de diciembre (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Sumamos los pasos para reclamar el MonstroCiti, lo gratis de la Gun Van, los autos del casino y del LS Car Meet y los regalos de Red Dead Online." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Sumamos el Vapid Clique con la placa rara de Liberty City, las pizzas con pago x5, el duelo con pago x3 y el 40% de descuento en las mejoras de Hao." }
@@ -47,14 +50,14 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 |---|---|
 | Ganar 5 duelos a muerte con bolas de nieve | GTA$ 200.000, y el modo ya paga x3 |
 | Entregar pizzas | GTA$ y RP x5 |
-| Modos Entourage (versión festiva) y Beast vs. Slasher | GTA$ y RP dobles |
+| Modos Entourage (versión festiva) y Beast vs. Slasher | GTA$ y RP x2 o x3 (las fuentes no coinciden) |
 | Golpe del Kortz Center sin morir | GTA$ 400.000 extra |
 | Archivo prioritario del FIB (Project Breakaway) | pago doble |
 | Mejoras Hao's Special Works (PS5, Xbox Series y PC Enhanced) | 40% de descuento |
 
 También volvieron el Gooch, el tiroteo en Weazel Plaza y la caza del Yeti.
 
-El pago x5 de las pizzas, el x3 del duelo y el descuento de Hao los informa Screen Rant.
+El pago x5 de las pizzas, el x3 del duelo y el descuento de Hao los informa Screen Rant. En los modos Entourage y Beast vs. Slasher, RockstarINTEL dice x2, y GTA BOOM y gta.guide dicen x3. El anuncio oficial de Rockstar no da ese número.
 
 El desafío del duelo también da 10.000 de RP. El auto del podio del casino es el **Nagasaki Shinobi** y el premio del LS Car Meet es el **Übermacht SC1**, según IBTimes UK.
 
@@ -66,7 +69,13 @@ El modelo sale de Screen Rant y del calendario de gta.guide. RockstarINTEL puso 
 
 ## Del 30 de diciembre al 6 de enero
 
-Cambia el desafío: completa **10 entregas de pizza** y gana otros GTA$ 200.000.
+El calendario de gta.guide ya muestra la última semana:
+
+- **Desafío:** completa **10 entregas de pizza** y gana otros GTA$ 200.000.
+- **Auto para quedarte en el desguace:** el **Pfister Comet Safari**, en el robo The Gangbanger Robbery.
+- **Archivo prioritario del FIB:** The Black Box File.
+
+Las pizzas siguen pagando x5, así que puedes ir aprendiendo las rutas.
 
 ## ¿Juegas Red Dead Online?
 

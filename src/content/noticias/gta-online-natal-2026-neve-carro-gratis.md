@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/article/holiday-event-2026", titulo: "GTA Online: Holiday Bonuses 2026", data: "2026-12-22T04:50:50-03:00" }
   - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-online-christmas-update-free-car-snow-rewards-1840757", titulo: "Rockstar Gives GTA Online Players a Free GTA$1.49 Million Car for Christmas", data: "2026-12-24T10:15:28-03:00" }
   - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
+  - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
 historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Entrou o que muda na última semana do evento, de 30/12 a 6/1 (gta.guide). Os modos festivos passaram de 2x para 2x ou 3x, porque as fontes discordam." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o calendário completo de presentes do Red Dead Online, com o emote que começa em 29 de dezembro (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram o passo a passo do MonstroCiti, os itens grátis da Gun Van, os carros do cassino e da LS Car Meet e os presentes do Red Dead Online." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Entraram o Vapid Clique com a placa rara de Liberty City, a pizza com pagamento 5x, o mata-mata com 3x e o desconto de 40% nas melhorias do Hao." }
@@ -46,14 +49,14 @@ perguntas:
 |---|---|
 | Vencer 5 partidas de mata-mata com bola de neve | GTA$ 200 mil, e a partida já paga 3x |
 | Entregar pizza | GTA$ e RP 5x |
-| Modos Entourage (versão festiva) e Beast vs. Slasher | GTA$ e RP em dobro |
+| Modos Entourage (versão festiva) e Beast vs. Slasher | GTA$ e RP 2x ou 3x (as fontes discordam) |
 | Golpe do Kortz Center sem morrer | GTA$ 400 mil a mais |
 | Arquivo prioritário do FIB (Project Breakaway) | pagamento em dobro |
 | Melhorias Hao's Special Works (PS5, Xbox Series e PC Enhanced) | 40% de desconto |
 
 O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti também voltaram.
 
-O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant.
+O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant. Nos modos Entourage e Beast vs. Slasher, o RockstarINTEL diz 2x, e o GTA BOOM e o gta.guide dizem 3x. O aviso oficial da Rockstar não traz esse número.
 
 O desafio do mata-mata também rende 10 mil de RP. No cassino, o carro do pódio é o **Nagasaki Shinobi**, e o prêmio da LS Car Meet é o **Übermacht SC1**, segundo o IBTimes UK.
 
@@ -65,7 +68,13 @@ O modelo vem do Screen Rant e do calendário do gta.guide. O RockstarINTEL chego
 
 ## De 30 de dezembro a 6 de janeiro
 
-O desafio muda: complete **10 entregas de pizza** e ganhe mais GTA$ 200 mil.
+O calendário do gta.guide já mostra a última semana:
+
+- **Desafio:** complete **10 entregas de pizza** e ganhe mais GTA$ 200 mil.
+- **Carro para guardar no ferro-velho:** o **Pfister Comet Safari**, no roubo The Gangbanger Robbery.
+- **Arquivo prioritário do FIB:** The Black Box File.
+
+A pizza continua pagando 5x, então dá para treinar o caminho desde já.
 
 ## Joga Red Dead Online?
 

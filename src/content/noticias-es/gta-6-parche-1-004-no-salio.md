@@ -2,7 +2,7 @@
 titulo: "El parche 1.004 de GTA 6 todavía no salió: la versión actual es la 1.003.001"
 titulo_seo: "Parche 1.004 de GTA 6: no salió. Cuál es la versión actual"
 descricao_seo: "Circulan notas de un parche 1.004 de GTA 6, pero la página oficial de Rockstar se queda en el 8 de diciembre, con la versión 1.003.001. Así la revisas."
-resumo: "En redes circulan listas de un parche 1.004 de GTA 6, pero no había salido al 24 de diciembre. La página oficial de Rockstar se queda en la versión 1.003.001."
+resumo: "En redes circulan listas de un parche 1.004 de GTA 6, pero no había salido al 25 de diciembre. La página oficial de Rockstar se queda en la versión 1.003.001."
 tipo: noticia
 assunto: gta-6
 fontes:
@@ -12,15 +12,17 @@ fontes:
   - { tipo: site, canal: "PSINFO", url: "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/", titulo: "GTA 6 Update 1.004: Wann erscheint der nächste große Patch?", data: "2026-12-17T10:09:35-03:00" }
   - { tipo: site, canal: "PlayFront", url: "https://playfront.de/en/gta-6-patch-1-004-mehr-als-nur-bugfixes-spieler-fordern-mehr-freiheiten/", titulo: "GTA 6: Patch 1.004, more than just bug fixes, players demand more freedom", data: "2026-12-14T05:41:36-03:00" }
 publicado_em: "2026-12-24T22:35:00-03:00"
-atualizado_em: "2026-12-24T22:35:00-03:00"
+atualizado_em: "2026-12-25T07:29:00-03:00"
+historico:
+  - { data: "2026-12-25T07:29:00-03:00", nota: "Volvimos a abrir la página de notas de Rockstar la mañana del 25 de diciembre: nada nuevo, el último cambio sigue siendo el del 8 de diciembre." }
 perguntas:
-  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Al 24 de diciembre, no. Esa noche, el último cambio en la página de notas de Rockstar seguía siendo el del 8 de diciembre, que es la versión 1.003.001." }
+  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Hasta la mañana del 25 de diciembre, no. El último cambio en la página de notas de Rockstar sigue siendo el del 8 de diciembre, que es la versión 1.003.001." }
   - { p: "¿Cuál es la versión más nueva de GTA 6?", r: "En PS5 es la 01.003.001 y en Xbox Series X y S es la 1.0.3.1. Las dos son el mismo parche, del 8 de diciembre." }
   - { p: "¿Existe un parche 1.004 de GTA 6 para PC?", r: "No. Rockstar no lanzó el juego en PC. Univers Simu avisa que un archivo con ese nombre es una estafa o un programa malicioso." }
 pt: "gta-6-patch-1-004-nao-saiu"
 ---
 
-**El parche 1.004 de GTA 6 todavía no salió.** El sitio francés Univers Simu contó este jueves 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Abrimos la página de notas de Rockstar la noche del 24 y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
+**El parche 1.004 de GTA 6 todavía no salió.** El sitio francés Univers Simu contó el jueves 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Volvimos a abrir la página de notas de Rockstar la mañana del 25 y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
 
 ## Cuál es la versión correcta
 
