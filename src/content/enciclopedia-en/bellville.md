@@ -1,7 +1,7 @@
 ---
-nome: "Bellville"
-titulo_seo: "Where Is Bellville in GTA 6? Map and What to Do There"
-resumo: "Bellville is a small town in Leonard County, just north of Vice City, in GTA 6. It's home to the San Andreas UFO house, with a meteorite and a trading card inside, plus a cheap garage."
+nome: "Belville"
+titulo_seo: "Where Is Belville in GTA 6? Map and What to Do There"
+resumo: "Belville is a small town in Leonard County, just north of Vice City, in GTA 6. It's home to the San Andreas UFO house, with a meteorite and a trading card inside, plus a cheap garage."
 tipo: lugar
 status: confirmado
 pt: "bellville"
@@ -26,15 +26,15 @@ historico:
   - { data: "2026-12-22T21:14:00-03:00", nota: "Added the map and the official spelling." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where is Bellville in GTA 6?", r: "In southern Leonard County, just north of Vice City and Vice-Dale County." }
-  - { p: "Where is the UFO house in GTA 6?", r: "In Bellville. It's a yellow house with a double garage and a for-sale sign. The front door won't open, but you can get in through the garage." }
+  - { p: "Where is Belville in GTA 6?", r: "In southern Leonard County, just north of Vice City and Vice-Dale County." }
+  - { p: "Where is the UFO house in GTA 6?", r: "In Belville. It's a yellow house with a double garage and a for-sale sign. The front door won't open, but you can get in through the garage." }
 ---
 
-**Bellville** is a small town in **Leonard County**, north of [Vice City](../vice-city/). It's a little neighborhood of houses with white picket fences. Rockstar's official map spells the name **Belville**, with one L in the middle.
+**Belville** is a small town in **Leonard County**, north of [Vice City](../vice-city/). It's a little neighborhood of houses with white picket fences. Rockstar's official map spells the name **Belville**, with one L in the middle.
 
 ## In the game
 
 - **UFO house:** the house Rockstar hid in an image from the remastered GTA San Andreas back in 2021 is here. It's yellow, with a double garage and a for-sale sign. Go in through the garage. See [the San Andreas UFO house](../../tip/gta-6-ufo-house-easter-egg/).
 - **Meteorite:** under the owner's bed in the UFO house. See [meteorite location](../../tip/gta-6-meteorite-location-sell/).
 - **Trading card:** The Legends of Ratface is in a hiding spot in the same house's garage. See [collectible cards](../../tip/gta-6-collectible-cards/).
-- **Garage:** Persistence Road Garage, $9,500, is west of Bellville. The list is still being checked: [garages](../../tip/gta-6-garage-locations-prices/).
+- **Garage:** Persistence Road Garage, $9,500, is west of Belville. The list is still being checked: [garages](../../tip/gta-6-garage-locations-prices/).

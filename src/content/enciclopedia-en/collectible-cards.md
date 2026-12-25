@@ -48,7 +48,7 @@ perguntas:
 
 - **Abandoned warehouse:** the **Leroy Rook (Silver)** card, from the **Vice City Narcos** set, is in the office safe of a warehouse south of Vice-Dale County, near Jason's house. The safe has no code. See the [early money warehouse](../../tip/gta-6-early-money-warehouse/).
 - **Key Lento radio tower:** two cards, one in the room near the top and one inside the phone box on the balcony.
-- **UFO house in Bellville:** the **The Legends of Ratface** card, in a hidden stash in the garage, according to ZacCoxTV.
+- **UFO house in Belville:** the **The Legends of Ratface** card, in a hidden stash in the garage, according to ZacCoxTV.
 - **Swamp trailer:** RageGamingVideos found a trailer safe west of the Keys, with the code on the photos inside. Its card sold for **$1,350**.
 
 Every known spot is in [collectible cards: locations and value](../../tip/gta-6-collectible-cards/).

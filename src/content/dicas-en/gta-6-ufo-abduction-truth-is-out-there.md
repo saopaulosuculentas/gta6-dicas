@@ -76,6 +76,6 @@ Nobody has worked out the rule yet. The trophy may cover more than one of the ga
 
 - The [alien dream](../gta-6-alien-dream-sequence-code/), which follows the abduction and gives you the lab code.
 - The [secret alien lab](../gta-6-alien-lab-code-2314/), with an alien locked inside.
-- The [San Andreas UFO house](../gta-6-ufo-house-easter-egg/) in Bellville.
+- The [San Andreas UFO house](../gta-6-ufo-house-easter-egg/) in Belville.
 - More in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).
 - The [Gliding Man mystery](../gta-6-gliding-man-mystery/) in the Mount Kalaga fire towers. WhizL shows that the abduction spot is visible from one of them.

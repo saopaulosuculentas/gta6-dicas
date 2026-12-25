@@ -1,14 +1,14 @@
 ---
 titulo: "Easter egg de la casa OVNI en GTA 6: dónde está la casa de San Andreas y cómo entrar"
 titulo_seo: "Casa OVNI en GTA 6: ubicación (easter egg de San Andreas)"
-descricao_seo: "Dónde está la casa OVNI de San Andreas en Bellville, por qué la puerta principal es falsa, cómo entrar por el garaje y qué te espera adentro."
-resumo: "La casa OVNI que Rockstar adelantó en el remaster de San Andreas está en GTA 6, en Bellville, Leonard County. La puerta principal es falsa, pero puedes entrar a la fuerza por el garaje."
+descricao_seo: "Dónde está la casa OVNI de San Andreas en Belville, por qué la puerta principal es falsa, cómo entrar por el garaje y qué te espera adentro."
+resumo: "La casa OVNI que Rockstar adelantó en el remaster de San Andreas está en GTA 6, en Belville, Leonard County. La puerta principal es falsa, pero puedes entrar a la fuerza por el garaje."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "casa-do-ovni-san-andreas-gta-6"
 imagens:
-  - { arquivo: "casa-do-ovni-gta-6/casa-bellville.webp", legenda: "La casa amarilla con garaje doble y cartel de venta, en Bellville.", canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", minuto: "1:12" }
+  - { arquivo: "casa-do-ovni-gta-6/casa-bellville.webp", legenda: "La casa amarilla con garaje doble y cartel de venta, en Belville.", canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", minuto: "1:12" }
   - { arquivo: "casa-do-ovni-gta-6/porta-malas-revolver.webp", legenda: "InkTV encontró un revólver H&L .38 en el maletero del auto estacionado frente a la casa.", canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", minuto: "3:30" }
 fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", titulo: "This GTA 6 Easter Egg Took FIVE YEARS to Find!", minuto: "0:28", data: "2026-11-18T15:09:56-03:00" }
@@ -24,25 +24,25 @@ historico:
   - { data: "2026-11-19T16:28:00-03:00", nota: "Confirmado: Milo mostró la misma casa, el aviso para entrar a la fuerza, el periódico sobre la mujer que atraviesa paredes y la revista de Bigfoot. También encontró una serpiente en el maletero del auto estacionado enfrente." }
   - { data: "2026-11-19T11:47:00-03:00", nota: "Publicado sin verificar: casa mostrada por ZacCoxTV." }
 perguntas:
-  - { p: "¿Dónde está la casa OVNI en GTA 6?", r: "En Bellville, un pueblo pequeño de Leonard County al norte de Vice City. Es una casa amarilla con garaje doble y un cartel de venta." }
+  - { p: "¿Dónde está la casa OVNI en GTA 6?", r: "En Belville, un pueblo pequeño de Leonard County al norte de Vice City. Es una casa amarilla con garaje doble y un cartel de venta." }
   - { p: "¿Se puede entrar a la casa OVNI de GTA 6?", r: "No por la puerta principal. ZacCoxTV entró forzando el garaje, donde el dueño tiene un escondite de conspiraciones." }
   - { p: "¿Qué hay dentro de la casa OVNI?", r: "Una guarida de conspiraciones: tableros de corcho llenos de recortes, una revista del Skunk Ape, una radio, bocadillos y una carta coleccionable." }
   - { p: "¿Qué hay en el maletero del auto de la casa OVNI?", r: "Depende. A Milo le salió una serpiente enorme, mientras que InkTV encontró un revólver H&L .38. Ábrelo con cuidado y prepárate para alejarte." }
 ---
 
-La casa OVNI está en GTA 6. En 2021, Rockstar metió en el remaster de GTA San Andreas una imagen de una casa con un platillo volador encima, y los fans apostaron a que era una pista del siguiente juego. ZacCoxTV encontró esa misma casa en **Bellville, Leonard County**, y Milo también entró, comparándola con la imagen de 2021. InkTV es el tercer canal que muestra el lugar por dentro y por fuera. La puerta principal es falsa, pero el **garaje se abre**, y quien vive ahí está muy metido en teorías de conspiración.
+La casa OVNI está en GTA 6. En 2021, Rockstar metió en el remaster de GTA San Andreas una imagen de una casa con un platillo volador encima, y los fans apostaron a que era una pista del siguiente juego. ZacCoxTV encontró esa misma casa en **Belville, Leonard County**, y Milo también entró, comparándola con la imagen de 2021. InkTV es el tercer canal que muestra el lugar por dentro y por fuera. La puerta principal es falsa, pero el **garaje se abre**, y quien vive ahí está muy metido en teorías de conspiración.
 
 ## Dónde está
 
 - **Región:** Leonard County, al norte de Vice City. InkTV la ubica en la parte sur de Leonard County, justo arriba de Vice-Dale County.
-- **Pueblo:** Bellville, un barrio pequeño de casas con cercas blancas.
+- **Pueblo:** Belville, un barrio pequeño de casas con cercas blancas.
 - **La casa:** amarilla, con **garaje doble** y un **cartel de venta** en el jardín. Normalmente hay un auto estacionado enfrente.
 
 El mapa es enorme, así que ZacCoxTV recomienda llegar en helicóptero. Desde el aire también puedes ver un chiste grosero que un vecino cortó en su césped.
 
 ## Cómo entrar
 
-1. Ve a la casa en Bellville.
+1. Ve a la casa en Belville.
 2. La puerta principal y las ventanas no se abren. Ve al **garaje**.
 3. Al acercarte, el juego muestra un aviso para **entrar a la fuerza**. Fuerza el garaje y entra.
 

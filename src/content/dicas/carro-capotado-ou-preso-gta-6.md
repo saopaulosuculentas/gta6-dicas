@@ -1,6 +1,6 @@
 ---
 titulo: "Carro capotado ou preso no GTA 6? Como desvirar, resetar ou chamar o reboque"
-titulo_seo: "Carro capotado ou preso no GTA 6: o que fazer"
+titulo_seo: "Carro capotado ou preso no GTA 6: como desvirar"
 descricao_seo: "Carro capotado ou preso no GTA 6? Como desvirar com Quadrado ou X, quando aparece o reset grátis no touchpad e quanto custa o reboque."
 resumo: "Empurre a lateral e aperte Quadrado (X) para desvirar. Se não mexer, segure o touchpad para o reset grátis ou chame o reboque."
 categoria: dicas
@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-car-repair-how-to-fix-get-car-back/", titulo: "GTA 6 Car Repair: How to Fix It and Get Your Car Back", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835", titulo: "Two Cool, Hidden Features GTA 6 Doesn't Explain: Flipping And Sitting", data: "2026-11-19T13:00:38-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Título mais claro. Nenhum fato mudou." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: Shacknews, Beebom, Gfinity e Kotaku descrevem o mesmo empurrão. O reset grátis está no Beebom e no All Things How, e o reboque no Shacknews e no All Things How." }
 perguntas:
   - { p: "Como desvirar o carro no GTA 6?", r: "Encoste na lateral do carro virado e continue andando contra ele até o personagem pôr as mãos no carro. Aí aparece a opção de empurrar com quadrado (X no Xbox). O Kotaku aperta o analógico esquerdo (L3) antes e segura quadrado. Não funciona se o carro for pesado demais ou se faltar fôlego." }

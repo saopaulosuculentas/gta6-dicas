@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=783s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "13:03", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia da missão de planejamento que trava antes dos assaltos." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicada como confirmada: o GamesRadar+ e o PowerPyx batem no pagamento de US$ 250 mil, na Francisco's LMG 6, no preparo Delivery Method e na liberação dos cofres de banco. O que só um deles diz está marcado no texto." }
 perguntas:
@@ -44,7 +45,7 @@ cortes: []
 
 ## Antes de começar
 
-O golpe só aparece depois de todos os preparos do VCIA Takedown e da missão [Headliners](../headliners-quem-deixar-entrar-gta-6/), do Dre'Quan, segundo o PowerPyx.
+O golpe só aparece depois de todos os preparos do VCIA Takedown e da missão [Headliners](../headliners-quem-deixar-entrar-gta-6/), do Dre'Quan, segundo o PowerPyx. Não sabe o que falta? Veja [como achar o preparo pendente](../planejamento-do-assalto-heist-planning-travado-gta-6/).
 
 O preparo que tem efeito na missão é o **Delivery Method**, com o Jason:
 

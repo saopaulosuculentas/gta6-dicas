@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumaron los enlaces a los autos que Randy pide sin decir dónde están." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace al trofeo del Banshee." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: la misión, el botón y la forma de usarlo coinciden en GamesRadar+, PC Gamer y PowerPyx." }
 perguntas:
@@ -41,7 +42,7 @@ Aparece después de **Crosstown Traffic**. En el juego, el objetivo es **Steal t
 5. Clona la llave, súbete y **maneja rápido** hasta el showroom de Randy. El auto lleva rastreador avanzado.
 6. Entrégalo en el garaje. Paga **$21,250**, más **$10,000** si llega en buen estado, según PowerPyx.
 
-Al final, Randy te muestra su lista de autos. Mira [dónde están los autos de la lista de Randy](../autos-raros-lista-de-randy-gta-6/).
+Al final, Randy te muestra su lista de autos. Mira [dónde están los autos de la lista de Randy](../autos-raros-lista-de-randy-gta-6/). Dos que cuestan encontrar: el [Ocelot Jugular](../ocelot-jugular-ubicacion-gta-6/) y los [Jubilee y Windsor Drop](../buckingham-jubilee-windsor-drop-ubicacion-gta-6/).
 
 ## Cómo usar el clonador
 

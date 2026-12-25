@@ -86,6 +86,6 @@ Ninguém explicou ainda a regra. Pode ser que o troféu valha para mais de um mi
 
 - O [sonho do alien](../sonho-do-alien-gta-6/), que vem depois da abdução e mostra a senha.
 - O [laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/), com um alien preso.
-- A [casa do OVNI de San Andreas](../casa-do-ovni-san-andreas-gta-6/), em Bellville.
+- A [casa do OVNI de San Andreas](../casa-do-ovni-san-andreas-gta-6/), em Belville.
 - O depósito da torre do Mount Kalaga e outros na [lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/).
 - O [mistério do Gliding Man](../gliding-man-misterio-gta-6/), nas torres de vigia do Mount Kalaga. O WhizL mostra que o ponto da abdução é visível de uma delas.

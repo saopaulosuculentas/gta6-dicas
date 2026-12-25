@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Mays", url: "https://www.youtube.com/watch?v=ai9G2pZSk1E", titulo: "Why Everyone Gets Stuck in Chapter 4 of GTA 6", minuto: "5:35", data: "2026-12-23T16:00:03-03:00" }
   - { tipo: youtube, canal: "PikaStu", url: "https://www.youtube.com/watch?v=Mabnuzcyn7M", titulo: "GTA 6 - How to Complete Unfinished Business & Unlock Abe's Offer (Skip the Call/Message Wait)", minuto: "0:20", data: "2026-11-26T21:51:29-03:00" }
 descoberto_em: "2026-12-25T16:52:00-03:00"
-atualizado_em: "2026-12-25T16:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia da missão de planejamento que trava antes dos assaltos." }
   - { data: "2026-12-25T16:52:00-03:00", nota: "Publicada confirmada: o passo a passo aparece em vários canais e sites (GuidingLight, GosuNoob, DTG Reviews, Mays), e os bugs corrigidos vêm das notas oficiais da Rockstar." }
 perguntas:
   - { p: "Por que não aparece nenhuma missão no GTA 6?", r: "Quase sempre o jogo está esperando algo: uma ligação, uma mensagem não lida, a hora certa do dia ou uma missão do outro personagem. Abra a aba História do mapa e olhe o celular dos dois." }
@@ -39,6 +40,7 @@ cortes: []
 2. **Troque de personagem** e abra a lista de novo. Tem missão que só aparece para o Jason ou só para a Lucia. Veja [como trocar](../como-trocar-de-personagem-gta-6/).
 3. **Leia o celular dos dois:** lembretes, mensagens e chamadas perdidas.
 4. **Durma em casa.** Algumas missões só começam de dia, e outras, só de noite.
+5. **Parou no planejamento de um assalto?** Falta um preparo. Veja [Heist Planning travado](../planejamento-do-assalto-heist-planning-travado-gta-6/).
 5. **Pegue um carro e vá para longe.** Certas ligações só chegam quando você sai da região. Você também pode ligar para os contatos.
 6. **Salve num espaço novo, feche o jogo por completo e abra de novo.** Modo repouso e Quick Resume não contam.
 

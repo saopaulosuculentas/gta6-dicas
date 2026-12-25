@@ -40,7 +40,7 @@ perguntas:
 
 - **Galpão abandonado:** a carta **Leroy Rook (Silver)**, da coleção **Vice City Narcos**, fica no cofre do escritório de um galpão ao sul de Vice-Dale County, perto da casa do Jason. O cofre não tem senha. Veja [o galpão com dinheiro e fuzil](../../dica/galpao-dinheiro-fuzil-inicio-gta-6/).
 - **Torre de rádio de Key Lento:** duas cartas, uma na sala do alto e outra dentro da caixa do telefone.
-- **Casa do OVNI, em Bellville:** a carta **The Legends of Ratface**, num esconderijo da garagem.
+- **Casa do OVNI, em Belville:** a carta **The Legends of Ratface**, num esconderijo da garagem.
 - **Trailers no mato:** alguns trailers têm cofre com a senha nas fotos ou na parede.
 
 A lista completa dos locais está em [cartas colecionáveis: onde achar e quanto valem](../../dica/cartas-colecionaveis-gta-6/).

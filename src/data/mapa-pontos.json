@@ -1088,8 +1088,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1441,
-   "y": 1335,
+   "x": 1507,
+   "y": 1242,
    "aprox": true,
    "dica": {
     "pt": "revistas-de-estilo-cabelo-barba-tatuagem-gta-6",
@@ -1922,9 +1922,9 @@
     "es": "Cañaveral de la voz infantil"
    },
    "resumo": {
-    "pt": "De noite, nos canaviais ao norte de Bellville, uma voz chama você para dentro da plantação.",
-    "en": "At night, in the cane fields north of Bellville, a child's voice calls you into the crop.",
-    "es": "De noche, en los cañaverales al norte de Bellville, una voz te llama a la plantación."
+    "pt": "De noite, nos canaviais ao norte de Belville, uma voz chama você para dentro da plantação.",
+    "en": "At night, in the cane fields north of Belville, a child's voice calls you into the crop.",
+    "es": "De noche, en los cañaverales al norte de Belville, una voz te llama a la plantación."
    },
    "bairro": "Belville",
    "condado": "Leonard County",
@@ -3278,8 +3278,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1426,
-   "y": 1212,
+   "x": 1441,
+   "y": 1335,
    "aprox": true,
    "dica": {
     "pt": "senhas-cofres-operacoes-ilegais-gta-6",
@@ -4554,6 +4554,36 @@
    "status": "confirmado"
   },
   {
+   "id": "charred-toros",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Charred Toros",
+    "en": "Charred Toros",
+    "es": "Charred Toros"
+   },
+   "resumo": {
+    "pt": "Pegassi Toros modificado, numa casa de La Perle.",
+    "en": "Customized Pegassi Toros at a house in La Perle.",
+    "es": "Pegassi Toros modificado, en una casa de La Perle."
+   },
+   "bairro": "La Perle",
+   "condado": "Vice-Dale County",
+   "x": 1814,
+   "y": 1655,
+   "aprox": true,
+   "dica": {
+    "pt": "melhor-carro-registrar-moses-gta-6",
+    "en": "gta-6-best-first-car-to-register-moses",
+    "es": "mejor-auto-registrar-moses-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Melhor carro para registrar com o Moses no GTA 6 (o primeiro é grátis)",
+    "en": "Best First Car to Register With Moses in GTA 6 (It's Free)",
+    "es": "El mejor auto para registrar con Moses en GTA 6 (el primero es gratis)"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cheshire-rebel",
    "categoria": "veiculo",
    "titulo": {
@@ -4628,9 +4658,9 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1407,
-   "y": 1264,
-   "aprox": true,
+   "x": 1450,
+   "y": 1228,
+   "aprox": false,
    "dica": {
     "pt": "carros-a-prova-de-bala-gta-6",
     "en": "gta-6-bulletproof-cars-locations",
@@ -5243,6 +5273,36 @@
    "status": "confirmado"
   },
   {
+   "id": "jubilee-e-windsor-drop-status-auto-imports",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Jubilee e Windsor Drop (Status Auto Imports)",
+    "en": "Jubilee and Windsor Drop (Status Auto Imports)",
+    "es": "Jubilee y Windsor Drop (Status Auto Imports)"
+   },
+   "resumo": {
+    "pt": "Loja de carros de luxo com os dois Buckingham que o Randy pede.",
+    "en": "Luxury car dealer with both Buckinghams Randy asks for.",
+    "es": "Concesionaria de lujo con los dos Buckingham que pide Randy."
+   },
+   "bairro": "Bayside",
+   "condado": "Vice-Dale County",
+   "x": 1856,
+   "y": 1701,
+   "aprox": true,
+   "dica": {
+    "pt": "buckingham-jubilee-windsor-drop-onde-achar-gta-6",
+    "en": "gta-6-buckingham-jubilee-windsor-drop-location",
+    "es": "buckingham-jubilee-windsor-drop-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Buckingham Jubilee e Windsor Drop no GTA 6: onde achar os dois para o Randy",
+    "en": "GTA 6 Buckingham Jubilee and Windsor Drop Locations for Randy",
+    "es": "Buckingham Jubilee y Windsor Drop en GTA 6: dónde encontrarlos para Randy"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "lacewing-maverick-telhado-da-delegacia",
    "categoria": "veiculo",
    "titulo": {
@@ -5453,6 +5513,36 @@
    "status": "confirmado"
   },
   {
+   "id": "ocelot-jugular-randy",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Ocelot Jugular (Randy)",
+    "en": "Ocelot Jugular (Randy)",
+    "es": "Ocelot Jugular (Randy)"
+   },
+   "resumo": {
+    "pt": "Garagem de uma casa no norte de Belville. Precisa do clonador de chave.",
+    "en": "House garage at the north end of Belville. You need the key cloner.",
+    "es": "Garaje de una casa al norte de Belville. Necesitas el clonador de llaves."
+   },
+   "bairro": "Belville",
+   "condado": "Leonard County",
+   "x": 1706,
+   "y": 1403,
+   "aprox": true,
+   "dica": {
+    "pt": "ocelot-jugular-onde-achar-gta-6",
+    "en": "gta-6-ocelot-jugular-location",
+    "es": "ocelot-jugular-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Ocelot Jugular no GTA 6: onde achar o carro para o Randy",
+    "en": "GTA 6 Ocelot Jugular Location: Where to Find It for Randy",
+    "es": "Ocelot Jugular en GTA 6: dónde encontrar el auto para Randy"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "pegassi-infernus-delegacia",
    "categoria": "veiculo",
    "titulo": {
@@ -5521,9 +5611,9 @@
     "es": "Pegassi Vitello (mansión)"
    },
    "resumo": {
-    "pt": "Mansão na Flamingo Parkway, a leste de Bellville.",
-    "en": "A mansion on Flamingo Parkway, east of Bellville.",
-    "es": "Mansión en Flamingo Parkway, al este de Bellville."
+    "pt": "Mansão na Flamingo Parkway, a leste de Belville.",
+    "en": "A mansion on Flamingo Parkway, east of Belville.",
+    "es": "Mansión en Flamingo Parkway, al este de Belville."
    },
    "bairro": "Waning Sands",
    "condado": "Leonard County",
@@ -5559,6 +5649,36 @@
    "condado": "Vice-Dale County",
    "x": 2265,
    "y": 1879,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-raros-lista-do-randy-gta-6",
+    "en": "gta-6-rare-car-locations-randy",
+    "es": "autos-raros-lista-de-randy-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
+    "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
+    "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "pfister-growler-concessionaria",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Pfister Growler (concessionária)",
+    "en": "Pfister Growler (dealership)",
+    "es": "Pfister Growler (concesionaria)"
+   },
+   "resumo": {
+    "pt": "Concessionária no norte de Southside. Outro ponto além da Fig Street.",
+    "en": "Car dealer in north Southside. A second spot besides Fig Street.",
+    "es": "Concesionaria al norte de Southside. Otro punto además de Fig Street."
+   },
+   "bairro": "Southside",
+   "condado": "Vice-Dale County",
+   "x": 1655,
+   "y": 2286,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -5797,8 +5917,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1507,
-   "y": 1242,
+   "x": 1407,
+   "y": 1264,
    "aprox": true,
    "dica": {
     "pt": "picapes-off-road-raras-onde-achar-gta-6",
@@ -10684,8 +10804,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1527,
-   "y": 1298,
+   "x": 1426,
+   "y": 1212,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -10713,8 +10833,8 @@
    },
    "bairro": "Ambrosia",
    "condado": "Kelly County",
-   "x": 1386,
-   "y": 1303,
+   "x": 1527,
+   "y": 1298,
    "aprox": true,
    "dica": {
     "pt": null,
@@ -10826,9 +10946,9 @@
     "es": "Persistence Road Garage"
    },
    "resumo": {
-    "pt": "Garagem de Bellville por US$ 9.500.",
-    "en": "Bellville garage for $9,500.",
-    "es": "Garaje de Bellville por US$ 9.500."
+    "pt": "Garagem de Belville por US$ 9.500.",
+    "en": "Belville garage for $9,500.",
+    "es": "Garaje de Belville por US$ 9.500."
    },
    "bairro": "Belville",
    "condado": "Leonard County",

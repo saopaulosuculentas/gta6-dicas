@@ -3236,9 +3236,9 @@
    }
   ],
   "nota": {
-   "pt": "Alterna entre apagado, baixo e alto. A Kotaku fala em 2 toques.",
-   "en": "Cycles off, on and high beams. Kotaku says to double-tap.",
-   "es": "Alterna apagadas, bajas y altas. Kotaku habla de 2 toques."
+   "pt": "Alterna entre baixo, alto, automático e apagado. A Kotaku fala em 2 toques.",
+   "en": "Cycles low beam, high beam, automatic and off. Kotaku says to double-tap.",
+   "es": "Alterna bajas, altas, automático y apagadas. Kotaku habla de 2 toques."
   },
   "busca": {
    "pt": [
@@ -3268,7 +3268,71 @@
    "https://beebom.com/gta-6-controls/",
    "https://outsidergaming.com/gta-6-controls/",
    "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox",
-   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know"
+   "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
+   "https://www.youtube.com/watch?v=WowLEH7VCi0"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "capota",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Abrir ou fechar a capota",
+   "en": "Convertible roof",
+   "es": "Abrir o cerrar la capota"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "esquerda"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "ld"
+    ],
+    "direcao": "cima"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Analógico direito para cima, L1/R1 até CONVERTIBLE ROOF. Só conversível, com o motor ligado.",
+   "en": "Right stick up, L1/R1 to CONVERTIBLE ROOF. Convertibles only, engine on.",
+   "es": "Stick derecho arriba, L1/R1 hasta CONVERTIBLE ROOF. Solo convertibles, con el motor encendido."
+  },
+  "busca": {
+   "pt": [
+    "capota",
+    "conversível",
+    "abaixar capota",
+    "teto"
+   ],
+   "en": [
+    "convertible",
+    "roof",
+    "top down",
+    "soft top"
+   ],
+   "es": [
+    "capota",
+    "convertible",
+    "bajar capota",
+    "techo"
+   ]
+  },
+  "guia": "capota-farol-seta-buzina-comandos-carro-gta-6",
+  "fontes": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/",
+   "https://allthings.how/gta-6-convertible-roof/",
+   "https://www.youtube.com/watch?v=4g60i7H4SFY"
   ],
   "status": "confirmado"
  },
@@ -3558,6 +3622,65 @@
    "https://outsidergaming.com/gta-6-controls/",
    "https://www.gfinityesports.com/article/hidden-secret-gta-6-controls-you-need-to-know",
    "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "pisca-alerta",
+  "grupo": "carro",
+  "acao": {
+   "pt": "Ligar o pisca-alerta",
+   "en": "Hazard lights",
+   "es": "Encender las intermitentes"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "esquerda"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "ld"
+    ],
+    "direcao": "cima"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Analógico direito para cima, L1/R1 até HAZARDS. Repita para desligar.",
+   "en": "Right stick up, L1/R1 to HAZARDS. Do it again to turn them off.",
+   "es": "Stick derecho arriba, L1/R1 hasta HAZARDS. Repite para apagarlas."
+  },
+  "busca": {
+   "pt": [
+    "pisca-alerta",
+    "pisca alerta",
+    "alerta"
+   ],
+   "en": [
+    "hazards",
+    "hazard lights",
+    "flashers"
+   ],
+   "es": [
+    "intermitentes",
+    "luces de emergencia",
+    "balizas"
+   ]
+  },
+  "guia": "capota-farol-seta-buzina-comandos-carro-gta-6",
+  "fontes": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-car-controls-headlights-horn-indicators/",
+   "https://www.youtube.com/watch?v=X6jqWvih-gM"
   ],
   "status": "confirmado"
  },
@@ -4892,6 +5015,64 @@
    "https://beebom.com/gta-6-secret-controls/",
    "https://kotaku.com/here-are-some-super-useful-control-shortcuts-gta-6-doesnt-tell-you-about-2000759100",
    "https://www.youtube.com/watch?v=xy9_bIGlG8Q"
+  ],
+  "status": "confirmado"
+ },
+ {
+  "id": "ancora",
+  "grupo": "agua",
+  "acao": {
+   "pt": "Soltar ou subir a âncora",
+   "en": "Drop or raise the anchor",
+   "es": "Soltar o subir el ancla"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "esquerda"
+    ]
+   },
+   {
+    "modo": "mover",
+    "botoes": [
+     "ld"
+    ],
+    "direcao": "cima"
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "cruz"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "No leme, analógico direito para cima, L1/R1 até ANCHOR. O ícone fica verde.",
+   "en": "At the wheel, right stick up, L1/R1 to ANCHOR. The icon turns green.",
+   "es": "En el timón, stick derecho arriba, L1/R1 hasta ANCHOR. El ícono se pone verde."
+  },
+  "busca": {
+   "pt": [
+    "âncora",
+    "ancora",
+    "ancorar barco"
+   ],
+   "en": [
+    "anchor",
+    "drop anchor"
+   ],
+   "es": [
+    "ancla",
+    "anclar barco"
+   ]
+  },
+  "guia": "barco-encalhado-ancora-afundou-gta-6",
+  "fontes": [
+   "https://allthings.how/gta-6-how-to-anchor-boat/",
+   "https://gamertweak.com/how-to-drive-boat-gta-6/",
+   "https://www.youtube.com/watch?v=cf6ItLUmgGE"
   ],
   "status": "confirmado"
  },

@@ -73,3 +73,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **25/12/2026 11:03** · 359 dicas no ar · 650 vídeos lidos · Ronda 25/12 10h20: guincho, carro do Toretto, casa da Barbie, navio Meerwunder, luta do Gentrifier; 148 ajustes, 10 pontos no mapa; 6 noticias novas e 1 atualizada
 - **25/12/2026 14:22** · 362 dicas no ar · 650 vídeos lidos · Ronda 25/12 13h20: academias, boates, nomes das missoes em portugues, 86 ajustes e 14 pontos no mapa
 - **25/12/2026 17:27** · 368 dicas no ar · 657 vídeos lidos · Ronda 25/12 16h20: missao que nao aparece, Raul nao liga, honorarios do Abe, rebaixar carro, 9 armas brancas unicas, festa do Eddie Acosta; 147 ajustes, 10 pontos no mapa, mini mapas corrigidos
+- **25/12/2026 19:14** · 375 dicas no ar · 657 vídeos lidos · Ronda 25/12 18h20: Ocelot Jugular, Jubilee e Windsor Drop, Heist Planning travado, carro para o Moses, barco encalhado, capota e farol, musicas brasileiras; 120 ajustes, 4 pontos no mapa, grafia Belville

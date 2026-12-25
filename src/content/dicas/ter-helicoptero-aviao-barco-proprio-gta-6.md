@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "SixGuides", url: "https://www.youtube.com/watch?v=cE5Mwrekwto", titulo: "How to Get a Boat in GTA 6 (4 Ways + Where to Keep It)", minuto: "0:42", data: "2026-11-24T10:34:54-03:00" }
   - { tipo: youtube, canal: "AlphaZin", url: "https://www.youtube.com/watch?v=RHzDm5EyvoA", titulo: "How & where to refuel boats & jet skis & can you register stolen boats in GTA 6", minuto: "0:00", data: "2026-11-21T11:19:05-03:00" }
 descoberto_em: "2026-12-24T22:57:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia de barco encalhado, âncora e barco que afundou." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Publicada como confirmada: o Beebom e os vídeos concordam que aeronave e barco não se registram; o Dodo do Pete e o helicóptero de Tequesta Retreat aparecem em jogo." }
 perguntas:
   - { p: "Dá para comprar helicóptero no GTA 6?", r: "Não. Nenhuma loja vende helicóptero ou avião no modo história, e os roubados não podem ser registrados." }
@@ -58,7 +59,7 @@ Ainda não chegou lá? Ninguém precisa ser dono para voar: quase sempre há alg
 
 ## E barco?
 
-- **Capítulo 1:** o Jason tem um barco atrás da casa. O Games & Apps Tutorials diz que ele **some depois desse capítulo**. O KaiZo conta que os jogadores ainda discutem isso, então use enquanto tem.
+- **Capítulo 1:** o Jason tem um barco atrás da casa. O Games & Apps Tutorials diz que ele **some depois desse capítulo**. O KaiZo conta que os jogadores ainda discutem isso, então use enquanto tem. Afundou nesse capítulo? Ele volta de graça ao cais: veja [barco encalhado, âncora e barco afundado](../barco-encalhado-ancora-afundou-gta-6/).
 - **Edição Ultimate:** a **Squalo** aparece no cais de Washington Beach a partir do capítulo 4. Veja [todos os bônus da Ultimate e onde pegar](../bonus-edicao-ultimate-como-pegar-gta-6/).
 - **Quem não tem a Ultimate:** dá para pegar um na água. O SixGuides mostra barcos parados perto dos píeres e cita as marinas de **Washington Beach** e **Key Lento**. Se tiver dono, conte com a polícia.
 

@@ -39,11 +39,11 @@ historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Three more meteorites, one beside each strange creature carcass in Mariana County (Abismo Key, Goose Key and Wetman Bay), from GameSpot." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Published as confirmed: Robbin Rams and Milo both show the meteorite campsite; selling on the Lifeinvader marketplace and at a pawn shop comes from ZacCoxTV." }
 perguntas:
-  - { p: "Where is the meteorite in GTA 6?", r: "In a wrecked campsite on the east side of Mount Kalaga, in Lummox County at the top of the map. There's another one under the bed in the UFO house in Bellville." }
+  - { p: "Where is the meteorite in GTA 6?", r: "In a wrecked campsite on the east side of Mount Kalaga, in Lummox County at the top of the map. There's another one under the bed in the UFO house in Belville." }
   - { p: "How much is a meteorite worth in GTA 6?", r: "$50 each. GamesRadar+ says Kenton and every pawn shop pay the same, and Koes sold the 19 meteorites from his route to Kenton for $950." }
   - { p: "Where do you sell meteorites in GTA 6?", r: "To Kenton at his dive shop in Key Lento (after the Island Dreams mission), or at a pawn shop that buys collectibles, on the collectible items tab." }
   - { p: "Is Mount Chiliad in GTA 6?", r: "No. Robbin Rams uses the GTA 5 name in his video, but the mountain he's on is Mount Kalaga, in Lummox County." }
-  - { p: "Where are the other meteorites in GTA 6?", r: "All over Leonida: three on the island south of Key Lento, one under a boat in Permit Keys, one next to each strange carcass in Mariana County, one in the UFO house in Bellville and dozens more. The tables on this page list over 50." }
+  - { p: "Where are the other meteorites in GTA 6?", r: "All over Leonida: three on the island south of Key Lento, one under a boat in Permit Keys, one next to each strange carcass in Mariana County, one in the UFO house in Belville and dozens more. The tables on this page list over 50." }
   - { p: "When is the best time to look for meteorites in GTA 6?", r: "At night. The rocks glow pink and red in the dark, so you can spot them from far away, even underwater." }
 ---
 
@@ -70,7 +70,7 @@ These two tables put together the routes from several videos. **At night the roc
 | Sandbars, southernmost island | Southeast tip | Koes 9:24, KR GameTube 5:24 |
 | Goose Key, Mile Zero Air Station | Northeast coast (restricted area) | Koes 13:30, GameSpot |
 | Mount Kalaga, Lummox County | Crater in the wrecked campsite | Robbin Rams, Milo, Koes 29:55 |
-| Bellville, Leonard County | UFO house, reached through the locked garage | ZacCoxTV, Koes part 2 40:02 |
+| Belville, Leonard County | UFO house, reached through the locked garage | ZacCoxTV, Koes part 2 40:02 |
 | Vinewood Beach | Pond at Sands of Time, by the steaming rock | GamesRadar+, Koes part 2 38:05 |
 | Vinewood Beach | Office desk at Sands of Time | GamesRadar+, Koes part 2 39:13 |
 | South Kelly County, northeast of Capri | Next to an old upturned boat, in the brush by the water | Freaky's Game Room 0:08, Koes part 2 43:25 |
@@ -145,7 +145,7 @@ The "collectibles to sell" figure on a shop's map card adds up everything you're
 
 ## The other meteorites
 
-- **UFO house in Bellville:** there's a meteorite under the owner's bed. To get inside, you have to break in through the garage.
+- **UFO house in Belville:** there's a meteorite under the owner's bed. To get inside, you have to break in through the garage.
 - **Crater at the top of Mount Kalaga:** ZacCoxTV showed a crater with a freshly fallen meteorite, still smoking, at the summit, next to a ring of stones nobody has figured out yet. He doesn't mention the campsite, so it may be the same spot as the one Robbin Rams and Milo found, or a second one close by.
 
 Both Robbin Rams and ZacCoxTV say it reminds them of the meteorites in Red Dead Redemption 2.

@@ -51,7 +51,7 @@ Os nomes das coleções, menus e troféus estão em inglês, como saíram nos gu
 | Carta | Onde fica | Quem mostrou |
 |---|---|---|
 | **Leroy Rook (Silver)**, da coleção **Vice City Narcos** | Cofre do escritório do [galpão abandonado](../galpao-dinheiro-fuzil-inicio-gta-6/) no sul de Vice-Dale County, perto da casa do Jason | DooDooPoo, GrandTheftIntel, Musty Sky, RWGC, Arekkz Gaming, FuriousFade, Rodwenn e BennyCentral |
-| **The Legends of Ratface** | Esconderijo na garagem da [casa do OVNI](../casa-do-ovni-san-andreas-gta-6/), em Bellville, Leonard County | ZacCoxTV |
+| **The Legends of Ratface** | Esconderijo na garagem da [casa do OVNI](../casa-do-ovni-san-andreas-gta-6/), em Belville, Leonard County | ZacCoxTV |
 | Duas cartas | Torre de rádio de **Key Lento**, a uns 600 m da casa do Jason: uma na sala do alto, outra dentro da caixa do telefone | Millzaa, Arekkz Gaming, Rodwenn e BennyCentral |
 | Carta do cofre do trailer | Trailer do lado oeste de um pequeno parque de trailers no pântano a oeste dos Keys | RageGamingVideos |
 | Cartas na mesa da garagem | Garagem de uma mansão em **Vespucci Island**, Vice City, na mesma ilha do [carro do Paul Walker](../carro-paul-walker-eclipse-gta-6/) | Imack Studios |

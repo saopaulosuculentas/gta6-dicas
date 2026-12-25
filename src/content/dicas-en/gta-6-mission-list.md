@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the heist planning mission that holds up the heists." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the guide for when no missions show up." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked Child's Play to the new guide on where Rafa is." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmed: PowerPyx's walkthrough has the same chapters and missions as PC Gamer. The page explains the differences in names and order; the total of 91 is PC Gamer's count." }
@@ -190,3 +191,5 @@ If the next mission doesn't pop up right away, open the in-game index and check 
 Nothing on the list? See [no missions on the map](../gta-6-no-missions-on-map-fix/).
 
 Several of these missions also pop a trophy when you finish them, including Gone Fishing, Breakfast Run and The Cartel Heist. The full rundown is in our [GTA 6 trophy and achievement list](../gta-6-trophies-achievements-list/).
+
+Is a heist planning mission not moving? See [Heist Planning: what's left to do](../gta-6-heist-planning-complete-prep-work/).

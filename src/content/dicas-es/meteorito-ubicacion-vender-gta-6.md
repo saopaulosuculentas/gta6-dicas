@@ -39,11 +39,11 @@ historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Tres meteoritos más, uno junto a cada cadáver de criatura extraña en Mariana County (Abismo Key, Goose Key y Wetman Bay), según GameSpot." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Publicado como confirmado: Robbin Rams y Milo muestran el campamento del meteorito; la venta en el marketplace de Lifeinvader y en una casa de empeño viene de ZacCoxTV." }
 perguntas:
-  - { p: "¿Dónde está el meteorito en GTA 6?", r: "En un campamento destruido del lado este de Mount Kalaga, en Lummox County, en la parte de arriba del mapa. Hay otro debajo de la cama de la casa ovni en Bellville." }
+  - { p: "¿Dónde está el meteorito en GTA 6?", r: "En un campamento destruido del lado este de Mount Kalaga, en Lummox County, en la parte de arriba del mapa. Hay otro debajo de la cama de la casa ovni en Belville." }
   - { p: "¿Cuánto vale un meteorito en GTA 6?", r: "50 $ cada uno. GamesRadar+ dice que Kenton y todas las casas de empeño pagan lo mismo, y Koes vendió a Kenton los 19 meteoritos de su ruta por 950 $." }
   - { p: "¿Dónde se venden los meteoritos en GTA 6?", r: "A Kenton, en su tienda de buceo de Key Lento (después de la misión Island Dreams), o en una casa de empeño que compre coleccionables, en la pestaña de objetos coleccionables." }
   - { p: "¿Mount Chiliad está en GTA 6?", r: "No. Robbin Rams usa el nombre de GTA 5 en su video, pero la montaña donde está es Mount Kalaga, en Lummox County." }
-  - { p: "¿Dónde están los otros meteoritos en GTA 6?", r: "Por todo el mapa: tres en la isla al sur de Key Lento, uno debajo de un bote en Permit Keys, uno junto a cada cadáver extraño de Mariana County, uno en la casa ovni de Bellville y decenas más. Las tablas de esta página listan más de 50." }
+  - { p: "¿Dónde están los otros meteoritos en GTA 6?", r: "Por todo el mapa: tres en la isla al sur de Key Lento, uno debajo de un bote en Permit Keys, uno junto a cada cadáver extraño de Mariana County, uno en la casa ovni de Belville y decenas más. Las tablas de esta página listan más de 50." }
   - { p: "¿Cuál es la mejor hora para buscar meteoritos en GTA 6?", r: "De noche. Las rocas brillan en rosa y rojo en la oscuridad, así que se ven desde lejos, incluso bajo el agua." }
 ---
 
@@ -70,7 +70,7 @@ Las dos tablas juntan las rutas de varios videos. **De noche las rocas brillan e
 | Sandbars, isla más al sur | Punta sureste | Koes 9:24, KR GameTube 5:24 |
 | Goose Key, Mile Zero Air Station | Costa noreste (zona restringida) | Koes 13:30, GameSpot |
 | Mount Kalaga, Lummox County | Cráter del campamento destruido | Robbin Rams, Milo, Koes 29:55 |
-| Bellville, Leonard County | Casa ovni, entrando por el garaje cerrado | ZacCoxTV, Koes parte 2 40:02 |
+| Belville, Leonard County | Casa ovni, entrando por el garaje cerrado | ZacCoxTV, Koes parte 2 40:02 |
 | Vinewood Beach | Estanque del Sands of Time, en la roca que echa humo | GamesRadar+, Koes parte 2 38:05 |
 | Vinewood Beach | Escritorio de la oficina del Sands of Time | GamesRadar+, Koes parte 2 39:13 |
 | South Kelly County, al noreste de Capri | Al lado de un bote viejo volcado, entre la maleza cerca del agua | Freaky's Game Room 0:08, Koes parte 2 43:25 |
@@ -145,7 +145,7 @@ La cifra de "coleccionables para vender" en la tarjeta de la tienda suma todo lo
 
 ## Los otros meteoritos
 
-- **Casa ovni en Bellville:** hay un meteorito debajo de la cama del dueño. Para entrar, tienes que meterte a la fuerza por el garaje.
+- **Casa ovni en Belville:** hay un meteorito debajo de la cama del dueño. Para entrar, tienes que meterte a la fuerza por el garaje.
 - **Cráter en la cima de Mount Kalaga:** ZacCoxTV mostró un cráter con un meteorito recién caído, todavía humeando, en la cumbre, junto a un círculo de piedras que nadie ha descifrado todavía. No menciona el campamento, así que puede ser el mismo lugar que encontraron Robbin Rams y Milo, o un segundo cerca.
 
 Robbin Rams y ZacCoxTV dicen que les recuerda a los meteoritos de Red Dead Redemption 2.

@@ -1,6 +1,7 @@
 ---
 titulo: "Código de dinheiro do GTA 6: US$ 250 mil na hora"
-titulo_seo: "Código de dinheiro do GTA 6 (US$ 250 mil)"
+titulo_seo: "Código de dinheiro do GTA 6: macete para PS5 e Xbox"
+descricao_seo: "O macete de dinheiro do GTA 6 dá US$ 250 mil no PS5 e no Xbox. Veja a sequência no direcional, como digitar e o que precisa para liberar."
 resumo: "O código de dinheiro do GTA 6 dá US$ 250.000 de uma vez. A sequência é só no direcional, mas ele só libera depois de zerar a história."
 categoria: codigos
 status: confirmado
@@ -19,12 +20,14 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", titulo: "All GTA 6 cheats and how to unlock them", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: youtube, canal: "Bubs", url: "https://www.youtube.com/watch?v=ORAc8ODl3mY", titulo: "*NEW* GTA 6 UNLIMITED MONEY/HEALTH! INFINITE VEHICLES! ALL CHEAT CODES", minuto: "1:38", data: "2026-11-18T16:35:15-03:00" }
 descoberto_em: "2026-11-18T16:18:00-03:00"
-atualizado_em: "2026-11-25T09:39:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Título mais claro e pergunta nova. Nenhum fato mudou." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Confirmado: a mesma sequência aparece no TechTudo, GamesRadar+ e PC Gamer, que jogaram até liberar os códigos." }
   - { data: "2026-11-18T16:18:00-03:00", nota: "Código publicado, em verificação. Fonte: TechTudo." }
 perguntas:
+  - { p: "O macete de dinheiro do GTA 6 é igual no PS5 e no Xbox?", r: "É. A sequência usa só o direcional. O que muda é o que você segura: L1 e R1 no PS5, LB e RB no Xbox." }
   - { p: "Qual é o código de dinheiro do GTA 6?", r: "Segundo o TechTudo: cima, direita, baixo, esquerda, cima, esquerda, baixo, direita, digitado no celular do jogo com L1 e R1 seguros. Dá US$ 250.000." }
   - { p: "O código de dinheiro funciona no começo do jogo?", r: "Não. De acordo com a mesma fonte, ele só é liberado depois de concluir a história principal." }
   - { p: "Usar o código de dinheiro tira os troféus?", r: "Sim. Ativar qualquer código desliga os troféus e o salvamento até você sair do jogo, segundo o GamesRadar+ e o PC Gamer." }

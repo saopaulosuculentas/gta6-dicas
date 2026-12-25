@@ -48,8 +48,8 @@
   ]
  },
  "segredo": {
-  "marca": "f3486e4a",
-  "mb": 1.4,
+  "marca": "394fbf16",
+  "mb": 0.2,
   "pontos": [
    "navio-meerwunder",
    "bunker-3612-dos-no-flushers",
@@ -59,8 +59,8 @@
    "painel-para-esvaziar-o-lago-da-dawson-dam",
    "deposito-da-torre-de-vigia-69185",
    "torre-switchback",
-   "cofre-do-biker-hideout-1982",
    "isca-candy-cane-anti-sugar-residence",
+   "cofre-do-biker-hideout-1982",
    "burg-facility-3-base-submarina",
    "garagem-do-red-apple-orchard-360782",
    "cofre-do-brooks-boatworks-6823",
@@ -89,16 +89,16 @@
   ]
  },
  "veiculo": {
-  "marca": "6dea796b",
-  "mb": 1.4,
+  "marca": "cb801cec",
+  "mb": 0.3,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
    "carro-do-toretto-driveshaft-gauntlet",
    "gravekeeper-walton",
    "tactical-caddy",
    "alpha-bison-da-policia",
-   "trash-rebel",
    "devil-s-rope-gauntlet-hog-stars-garage",
+   "trash-rebel",
    "cuban-hermes-conteiner",
    "guincho-da-pista-de-frogswater",
    "mud-crasher-rancher",
@@ -111,11 +111,13 @@
    "sludge-wraith-injection",
    "beer-buggy-bandito",
    "hung-carbon-rs-moto-na-arvore",
+   "ocelot-jugular-randy",
    "jato-particular-gratis-shamal",
    "dodo-do-pete-hangar-3",
    "pegassi-vitello-mansao",
    "casa-da-barbie-cotton-candy-devanity",
    "gunrunner-kamacho-armazem-leonida-carrier",
+   "jubilee-e-windsor-drop-status-auto-imports",
    "thrax-do-autodromo",
    "blood-moon-bandito",
    "pegassi-infernus-delegacia",
@@ -124,6 +126,7 @@
    "bravado-gauntlet-hellfire-m7",
    "guincho-do-terreno-do-peyton",
    "growler-rosa-da-vanessa-92665",
+   "charred-toros",
    "mamba-gt-mansao-de-leaf-links",
    "ascot-paragon-banana-hole",
    "pfister-growler-fig-street",
@@ -131,6 +134,7 @@
    "tsunami-zorrusso-paladia-lane",
    "furia-palomino-lane",
    "progen-black-widow-conteiner",
+   "pfister-growler-concessionaria",
    "banshee-azul-sunrise-premium-autos",
    "truffade-thrax-do-andrew-node",
    "bourbon-windsor-a-prova-de-bala-sound4sound",
@@ -201,8 +205,8 @@
   ]
  },
  "colecionavel": {
-  "marca": "32d3755e",
-  "mb": 1.4,
+  "marca": "8cdc0793",
+  "mb": 0.3,
   "pontos": [
    "outdoor-do-peewees-lummox",
    "escultura-mother-rushwood",
@@ -381,8 +385,8 @@
   ]
  },
  "propriedade": {
-  "marca": "d81dfcf0",
-  "mb": 1.4,
+  "marca": "9b185de5",
+  "mb": 0.2,
   "pontos": [
    "garagem-store-n-bolt",
    "garagem-wyatt-motors",

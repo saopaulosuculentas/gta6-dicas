@@ -27,8 +27,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia do melhor carro para o primeiro registro grátis." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou quando cada tipo de carro pode ser registrado (PowerPyx e GamesRadar+): sem rastreador no capítulo 2, comum no começo do 3 e avançado só depois da missão do Mamba GT, no 4." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Entraram o primeiro registro grátis no Moses (ConCon e Max Vianna), a entrega pelo Scooter Bros e o rastreador avançado (LunarGaming); link para as entregas do Moses." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Pay 'n' Spray de La Perle pelo Typical Gamer: o menu tem registro e venda; um Progen Royal Ruby Emerus valia US$ 30.000 e custava US$ 29.900 para registrar. Com GTA+, carro próprio vendido na Pay 'n' Spray rende 10% a mais; carros da edição Ultimate não podem ser vendidos (GamesRadar+ e PC Gamer)." }
@@ -98,7 +99,7 @@ Segundo o GamesRadar+ e o PC Gamer, quem assina o **GTA+** recebe **10% a mais**
 
 ## Ficar com o carro: o registro
 
-**O primeiro registro no Moses é de graça.** O ConCon e o Max Vianna mostram que o primeiro carro que você registra na oficina do Moses não custa nada; os seguintes pagam o preço cheio. Escolha bem: leve um carro que você quer de verdade, ou pelo menos um caro de registrar. A pintura (respray) na oficina dele também sai de graça, segundo o ConCon. O WAiNK mostra, além do valor de venda, **quanto custa registrar** cada carro.
+**O primeiro registro no Moses é de graça.** O ConCon e o Max Vianna mostram que o primeiro carro que você registra na oficina do Moses não custa nada; os seguintes pagam o preço cheio. Escolha bem: leve um carro que você quer de verdade, ou pelo menos um caro de registrar. A pintura (respray) na oficina dele também sai de graça, segundo o ConCon. O WAiNK mostra, além do valor de venda, **quanto custa registrar** cada carro. Veja [qual carro levar no primeiro registro](../melhor-carro-registrar-moses-gta-6/).
 
 **Carro registrado vem até você.** No app **Scooter Bros**, escolha o carro e pague a entrega: para o ConCon saiu US$ 110.
 

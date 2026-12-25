@@ -28,8 +28,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía del mejor auto para el primer registro gratis." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos cuándo se puede registrar cada tipo de auto (PowerPyx y GamesRadar+): sin rastreador en el capítulo 2, común al principio del 3 y avanzado solo después de la misión del Mamba GT, en el 4." }
   - { data: "2026-12-22T21:07:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -92,7 +93,7 @@ Según GamesRadar+ y PC Gamer, quien tiene **GTA+** recibe **10% más** al vende
 
 ## Quedarte con el auto: el registro
 
-**El primer registro con Moses es gratis.** ConCon y Max Vianna muestran que el primer auto que registras en su taller no cuesta nada; los siguientes se pagan completos. Elige bien: lleva uno que de verdad quieras, o al menos uno caro de registrar. Pintarlo en su taller también es gratis, según ConCon. WAiNK It muestra **cuánto cuesta registrar** cada auto, además de su valor de venta.
+**El primer registro con Moses es gratis.** ConCon y Max Vianna muestran que el primer auto que registras en su taller no cuesta nada; los siguientes se pagan completos. Elige bien: lleva uno que de verdad quieras, o al menos uno caro de registrar. Pintarlo en su taller también es gratis, según ConCon. WAiNK It muestra **cuánto cuesta registrar** cada auto, además de su valor de venta. Mira [qué auto llevar en el primer registro](../mejor-auto-registrar-moses-gta-6/).
 
 **El auto registrado va hasta ti.** En la app **Scooter Bros**, elige el auto y paga la entrega: a ConCon le costó $110.
 

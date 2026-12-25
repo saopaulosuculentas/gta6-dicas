@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de la misión de planificación que frena los golpes." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace a la guía para cuando no aparece ninguna misión." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Child's Play ahora lleva a la guía nueva de dónde está Rafa." }
   - { data: "2026-12-19T06:28:00-03:00", nota: "Confirmado: la guía de PowerPyx tiene los mismos capítulos y misiones que PC Gamer. La página explica las diferencias de nombre y orden; el total de 91 es la cuenta de PC Gamer." }
@@ -190,3 +191,5 @@ Si la siguiente misión no aparece enseguida, abre el índice del juego y revisa
 ¿No hay nada en la lista? Mira [no aparecen misiones en el mapa](../no-aparecen-misiones-gta-6/).
 
 Varias de estas misiones también dan un trofeo al terminarlas, como Gone Fishing, Breakfast Run y The Cartel Heist.
+
+¿La misión de planificación no avanza? Mira [Heist Planning: qué falta hacer](../planificacion-del-golpe-heist-planning-gta-6/).

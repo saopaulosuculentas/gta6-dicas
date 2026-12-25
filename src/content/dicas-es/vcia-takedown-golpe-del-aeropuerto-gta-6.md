@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=783s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "13:03", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de la misión de planificación que frena los golpes." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Publicado como confirmado: GamesRadar+ y PowerPyx coinciden en el pago de $250,000, la Francisco's LMG 6, la preparación Delivery Method y el desbloqueo de las bóvedas de banco. Lo que dice solo uno está marcado en el texto." }
 perguntas:
   - { p: "¿Cuánto paga VCIA Takedown en GTA 6?", r: "$250,000, siempre. GamesRadar+ y PowerPyx dan la misma cifra, y GamesRadar+ dice que nada de lo que hagas en la misión cambia el pago." }
@@ -44,7 +45,7 @@ cortes: []
 
 ## Antes de empezar
 
-El golpe solo aparece después de todos los preparativos de VCIA Takedown y de la misión [Headliners](../headliners-a-quien-dejar-entrar-gta-6/), la de Dre'Quan, según PowerPyx.
+El golpe solo aparece después de todos los preparativos de VCIA Takedown y de la misión [Headliners](../headliners-a-quien-dejar-entrar-gta-6/), la de Dre'Quan, según PowerPyx. ¿No sabes qué falta? Mira [cómo encontrar el preparativo pendiente](../planificacion-del-golpe-heist-planning-gta-6/).
 
 El preparativo que se nota en la misión es **Delivery Method**, con Jason:
 

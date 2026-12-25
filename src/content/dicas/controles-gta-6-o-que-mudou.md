@@ -34,8 +34,9 @@ fontes:
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia de capota, farol, seta e buzina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entrou o botão de recarregar: quadrado no PS5 e X no Xbox (Ash's Tutorials e EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Link para o guia novo de como pilotar." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "Cura explicada pelo botão certo: L1 e quadrado (LB e X no Xbox) tomam um Zombix. Comer e dormir são os outros jeitos. Link para a página de cura." }
@@ -137,6 +138,7 @@ No meio de um tiroteio, a cura sai pela roda de armas:
 ## Seta, buzina e empurrar o carro
 
 - **Seta:** pela primeira vez num GTA, o carro tem seta. Dirigindo, aperte o direcional para a esquerda ou para a direita. Mostrado pelo ZacCoxTV.
+- **Capota, farol e pisca-alerta:** estão em [comandos do carro](../capota-farol-seta-buzina-comandos-carro-gta-6/).
 - **Buzina:** dirigindo, clique o **analógico esquerdo** (L3). Segundo o MrBossFTW, insistir na buzina pode fazer o carro da frente sair, ou deixar o motorista bravo a ponto de descer para brigar.
 - **Empurrar:** se o carro atolar ou ficar sem gasolina, desça, vá para trás dele e ande na direção do carro. O personagem começa a empurrar.
 

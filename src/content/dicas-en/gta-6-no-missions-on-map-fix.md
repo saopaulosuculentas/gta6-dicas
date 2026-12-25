@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "Mays", url: "https://www.youtube.com/watch?v=ai9G2pZSk1E", titulo: "Why Everyone Gets Stuck in Chapter 4 of GTA 6", minuto: "5:35", data: "2026-12-23T16:00:03-03:00" }
   - { tipo: youtube, canal: "PikaStu", url: "https://www.youtube.com/watch?v=Mabnuzcyn7M", titulo: "GTA 6 - How to Complete Unfinished Business & Unlock Abe's Offer (Skip the Call/Message Wait)", minuto: "0:20", data: "2026-11-26T21:51:29-03:00" }
 descoberto_em: "2026-12-25T16:52:00-03:00"
-atualizado_em: "2026-12-25T16:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the heist planning mission that holds up the heists." }
   - { data: "2026-12-25T16:52:00-03:00", nota: "Published as confirmed: the steps show up across several channels and sites (GuidingLight, GosuNoob, DTG Reviews, Mays), and the fixed bugs come from the official Rockstar notes." }
 perguntas:
   - { p: "Why are there no missions in GTA 6?", r: "Most of the time the game is waiting for something: a call, an unread text, the right time of day or a mission that belongs to the other character. Open the Story list and check both phones." }
@@ -40,6 +41,7 @@ cortes: []
 2. **Switch characters** and open the list again. Some missions only show up for Jason or only for Lucia. Here's [how to switch](../gta-6-how-to-switch-characters/).
 3. **Read both phones:** reminders, texts and missed calls.
 4. **Sleep at home.** Some missions only start by day, others only at night.
+5. **Stuck on Heist Planning?** A prep job is still open. See [how to finish the prep work](../gta-6-heist-planning-complete-prep-work/).
 5. **Take a car and drive far away.** Some calls only come in once you leave the area. You can also ring your contacts yourself.
 6. **Save to a new slot, fully close the game and open it again.** Rest mode and Quick Resume don't count.
 

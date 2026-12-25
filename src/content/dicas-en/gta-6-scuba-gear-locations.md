@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "6:08", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scuba-gear-how-to-dive/", titulo: "GTA 6 Scuba Gear in Island Dreams: Where to Get It and How to Dive Underwater", data: "2026-11-24T17:58:48-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on stuck boats, the anchor and sinking boats." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the Shark Knife, which needs scuba gear." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Published as confirmed: GAMES.GG, GameRiv, Insider Gaming and four videos show the same spots in Key Lento, Vice City, Port Gellhorn and on the river. The name Moreau River was read on the in-game map; some sites write Monroe." }
 perguntas:
@@ -36,6 +37,8 @@ cortes: []
 **Scuba gear in GTA 6 is free, and the easiest spot is Kenton's boat, the Sea Enchantress, in Key Lento.** Walk up to the tank and press **Triangle** on PS5 or **Y** on Xbox.
 
 It unlocks after the mission **Island Dreams**, in chapter 1. If Jason's boat is gone, it's **not a bug**: the story takes it away after chapter 1.
+
+Drop the anchor before you jump in, or the boat will drift: here's [how to use the anchor](../gta-6-push-boat-anchor-sinking/).
 
 ## Where to get it
 

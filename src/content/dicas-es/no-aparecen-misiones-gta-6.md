@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "Mays", url: "https://www.youtube.com/watch?v=ai9G2pZSk1E", titulo: "Why Everyone Gets Stuck in Chapter 4 of GTA 6", minuto: "5:35", data: "2026-12-23T16:00:03-03:00" }
   - { tipo: youtube, canal: "PikaStu", url: "https://www.youtube.com/watch?v=Mabnuzcyn7M", titulo: "GTA 6 - How to Complete Unfinished Business & Unlock Abe's Offer (Skip the Call/Message Wait)", minuto: "0:20", data: "2026-11-26T21:51:29-03:00" }
 descoberto_em: "2026-12-25T16:52:00-03:00"
-atualizado_em: "2026-12-25T16:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de la misión de planificación que frena los golpes." }
   - { data: "2026-12-25T16:52:00-03:00", nota: "Publicada como confirmada: los pasos aparecen en varios canales y sitios (GuidingLight, GosuNoob, DTG Reviews, Mays), y los errores corregidos salen de las notas oficiales de Rockstar." }
 perguntas:
   - { p: "¿Por qué no aparecen misiones en GTA 6?", r: "Casi siempre el juego espera algo: una llamada, un mensaje sin leer, la hora correcta o una misión del otro personaje. Abre la lista Story del mapa y revisa el celular de los dos." }
@@ -40,6 +41,7 @@ cortes: []
 2. **Cambia de personaje** y abre la lista otra vez. Hay misiones que solo le salen a Jason o a Lucia. Mira [cómo cambiar](../como-cambiar-de-personaje-gta-6/).
 3. **Revisa el celular de los dos:** recordatorios, mensajes y llamadas perdidas.
 4. **Duerme en casa.** Algunas misiones solo empiezan de día, y otras, solo de noche.
+5. **¿Te frenaste en Heist Planning?** Falta un preparativo. Mira [cómo completarlo](../planificacion-del-golpe-heist-planning-gta-6/).
 5. **Toma un auto y vete lejos.** Ciertas llamadas solo llegan cuando sales de la zona. También puedes llamar tú a los contactos.
 6. **Guarda en un espacio nuevo, cierra el juego por completo y ábrelo de nuevo.** El modo reposo y Quick Resume no cuentan.
 

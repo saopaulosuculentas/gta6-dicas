@@ -51,7 +51,7 @@ Buying all 8 unlocks the **Little Boxes** trophy.
 | Garage | Full price | With BuckMe Gold | Where |
 |---|---|---|---|
 | Mitchell Auto Center | $5,000 | $4,000 | Central Kelly County, east of Port Gellhorn |
-| Persistence Road Garage | $9,500 | $7,600 | Western Bellville, north of Vice City in South Leonard County |
+| Persistence Road Garage | $9,500 | $7,600 | Western Belville, north of Vice City in South Leonard County |
 | 7th Avenue Garage | $15,000 | $12,000 | Just east of the airport in south Vice-Dale County, northwest of Tequesta |
 | Store 'N' Bolt | $21,000 | $16,800 | Northern Ambrosia, near the big monument |
 | Wyatt Motors | $27,000 | $21,600 | Central Ambrosia, right by the Pay 'n' Spray |

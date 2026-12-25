@@ -124,7 +124,7 @@ Depois da missão **Veteran Hunted**, no capítulo 2, o Bret passa a mandar **en
 | 1ª (cervos) | Rifle Wortham W-22 |
 | 4ª (cascavel, tatu e raposa dourada) | Conjunto de roupas de caça da Killtelligence, que camufla e faz os animais demorarem mais para te ver |
 | 9ª (tartaruga, iguana azul e lince preto) | Rifle Shrewsberry SMS-01 e uma camisa |
-| 13ª, 14ª e 15ª | Animais únicos: pantera de Belpoint Island, coiote ao norte de Bellville e raposa branca perto do parque Emerald Springs |
+| 13ª, 14ª e 15ª | Animais únicos: pantera de Belpoint Island, coiote ao norte de Belville e raposa branca perto do parque Emerald Springs |
 | 15ª | A picape **Bret's Rebel**, que fica sempre na loja dele se você não registrar |
 
 As três últimas são as que mais pagam (cerca de US$ 15 mil a 18 mil cada, pelo PowerPyx). Travou na nútria ou nas raposas? Veja [onde achar a nútria, a raposa dourada e a raposa negra](../nutria-raposa-dourada-raposa-negra-bret-gta-6/). As armas usadas são três: o SM-69 para bicho grande, o W-22 para bicho pequeno e o fuzil Hawk & Little Mediator para coiote, raposa e lince.

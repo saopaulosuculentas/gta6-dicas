@@ -19,12 +19,12 @@ atualizado_em: "2026-12-22T21:56:00-03:00"
 historico:
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Dónde está el maizal embrujado de GTA 6?", r: "No es un maizal: es un cañaveral, en Leonard County, al norte de Bellville. Deja el auto en el camino de tierra que rodea la plantación y entra a pie." }
+  - { p: "¿Dónde está el maizal embrujado de GTA 6?", r: "No es un maizal: es un cañaveral, en Leonard County, al norte de Belville. Deja el auto en el camino de tierra que rodea la plantación y entra a pie." }
   - { p: "¿A qué hora se escucha la voz del niño en GTA 6?", r: "De noche. Dynasty fue cerca de la medianoche y Robbin Rams, a las 3 a. m." }
   - { p: "¿Se puede encontrar al niño del cañaveral?", r: "Hasta ahora no. La voz cambia de dirección, termina diciendo que es demasiado tarde y desaparece. Nadie encontró un paso siguiente." }
 ---
 
-**La voz de niño se escucha de noche en los cañaverales de Leonard County, al norte de Bellville.** Cae una niebla, la voz te llama desde adentro de la plantación, cambia de lado a cada paso y termina diciendo que **es demasiado tarde**. Recuerda a *Los chicos del maíz* y, más todavía, a *En la hierba alta*, de Stephen King y Joe Hill.
+**La voz de niño se escucha de noche en los cañaverales de Leonard County, al norte de Belville.** Cae una niebla, la voz te llama desde adentro de la plantación, cambia de lado a cada paso y termina diciendo que **es demasiado tarde**. Recuerda a *Los chicos del maíz* y, más todavía, a *En la hierba alta*, de Stephen King y Joe Hill.
 
 Muchos lo llaman el easter egg del maizal, pero la planta es **caña de azúcar**, como aclara Dynasty. Lo muestran Dynasty, Robbin Rams, Ray Snakeyes y GAMERLLIL Games.
 
@@ -32,7 +32,7 @@ Muchos lo llaman el easter egg del maizal, pero la planta es **caña de azúcar*
 
 | Qué | Detalle |
 |---|---|
-| **Lugar** | Cañaverales de Leonard County, al norte de Bellville |
+| **Lugar** | Cañaverales de Leonard County, al norte de Belville |
 | **Dónde estacionar** | En el camino de tierra que rodea la plantación |
 | **Hora** | De noche. Los canales fueron entre la medianoche y las 3 a. m. |
 | **Qué llevar** | Una linterna, porque adentro no se ve casi nada |

@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the best car for the free first registration." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: linked the guide with the right container at the port." }
   - { data: "2026-12-03T15:21:00-03:00", nota: "Published as confirmed: GamesRadar+ and PC Gamer agree that Andrew Node's Truffade Thrax is the fastest car and that it costs $70,000 to register; stats from PC Gamer, picks by use from GamesRadar+." }
 perguntas:
@@ -27,6 +28,8 @@ perguntas:
 ---
 
 **The fastest car in GTA 6 is Andrew Node's Truffade Thrax**, a tuned one-off that sits in a garage on Starfish Island. GamesRadar+ and PC Gamer agree on that, and both put it at **$70,000 to register**. The best car overall depends on what you need, so here are the picks by use.
+
+Your first registration with Moses is free. See [which car is worth using it on](../gta-6-best-first-car-to-register-moses/).
 
 ## Quick picks
 

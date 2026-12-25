@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía del mejor auto para el primer registro gratis." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: enlace a la guía con el contenedor correcto del puerto." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -27,6 +28,8 @@ perguntas:
 ---
 
 **El auto más rápido de GTA 6 es el Truffade Thrax de Andrew Node**, una versión única y preparada que está en un garaje de Starfish Island. GamesRadar+ y PC Gamer coinciden, y los dos dicen que **registrarlo cuesta $70,000**. El mejor en general depende de lo que necesites, así que aquí van las opciones por uso.
+
+El primer registro con Moses es gratis. Mira [en qué auto conviene usarlo](../mejor-auto-registrar-moses-gta-6/).
 
 ## Elección rápida
 

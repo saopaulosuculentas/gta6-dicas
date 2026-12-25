@@ -18,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
   - { tipo: youtube, canal: "zevicttt", url: "https://www.youtube.com/watch?v=rssIEcI7Aug", titulo: "COMO CONSEGUIR PERFIL CRIMINAL PROFISSIONAL NO GTA 6 ! DICAS ÚTEIS GTA 6", minuto: "2:26", data: "2026-11-23T16:03:30-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou a pergunta de quem quer sair de Hostil para Profissional, com o que já estava no guia." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link para o novo guia de furtividade." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "A parte do final agora diz o mesmo que o guia dos finais: três canais pedem os dois no Professional, sem confirmação da Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Entraram o Trojan e o zevicttt: como subir rápido para Professional repetindo roubos limpos." }
@@ -27,6 +28,7 @@ historico:
   - { data: "2026-11-20T10:22:00-03:00", nota: "Entrou o GameSpot: Jason e Lucia começam no Hardened, atropelamento conta como morte, ações que dão foco (salvar civil, fazer carinho em bicho, jogar lixo no lixo) e a rachadura no ícone do Psycho que avisa que o Irredeemable está perto." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada como confirmada: níveis e regras do PC Gamer; o Thalera mostra o perfil no menu e confirma que abate não letal e furtividade levam ao Profissional." }
 perguntas:
+  - { p: "Como sair de Hostil para Profissional no GTA 6?", r: "Repita roubos limpos: desligue o alarme, destrua a gravação, use máscara e saia sem matar ninguém. Acalmar pessoas e fazer carinho em cachorro também ajudam. Só não dá para voltar do último nível, o Irredeemable." }
   - { p: "Quais são os níveis do perfil criminal no GTA 6?", r: "São cinco: Professional, Hardened, Violent, Psycho e Irredeemable. Jason e Lucia começam no Hardened, segundo o GameSpot. Quanto mais você mata, mais o perfil desce." }
   - { p: "O perfil Irredeemable é permanente no GTA 6?", r: "Sim. Você chega nele ficando tempo demais no Psycho, e depois não sai mais. Quando aparece uma rachadura no ícone do Psycho, falta pouco. Os outros quatro níveis sobem e descem." }
   - { p: "Como manter o perfil Professional no GTA 6?", r: "Use só a violência necessária, derrube inimigos sem matar, com tiro na perna ou no soco, e evite ser visto. Não mate policiais nem civis à toa." }

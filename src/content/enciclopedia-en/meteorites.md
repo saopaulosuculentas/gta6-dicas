@@ -28,7 +28,7 @@ historico:
   - { data: "2026-12-22T11:05:00-03:00", nota: "Added the price ($50), Kenton as a buyer and the guide's table with more than 50 spots." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "Where is the meteorite in GTA 6?", r: "In a wrecked campsite on the east side of Mount Kalaga, in Lummox County. There are more in the UFO house in Bellville and next to the three strange carcasses in Mariana County." }
+  - { p: "Where is the meteorite in GTA 6?", r: "In a wrecked campsite on the east side of Mount Kalaga, in Lummox County. There are more in the UFO house in Belville and next to the three strange carcasses in Mariana County." }
   - { p: "Where do you sell meteorites in GTA 6?", r: "To Kenton in Key Lento, or at a pawn shop that buys collectibles. Both pay $50 per rock, according to GamesRadar+." }
   - { p: "How many meteorites are in GTA 6?", r: "The total hasn't been published. Our guide lists more than 50 spots seen on video, including Mount Kalaga, the UFO house and the three carcasses." }
 ---
@@ -38,7 +38,7 @@ perguntas:
 ## Where they are
 
 - **Mount Kalaga:** in a wrecked campsite on the **east side** of the mountain, in **Lummox County**, with a crater glowing purple in the middle. Robbin Rams and Milo both found it.
-- **UFO house in Bellville:** under the owner's bed. See [the UFO house](../../tip/gta-6-ufo-house-easter-egg/).
+- **UFO house in Belville:** under the owner's bed. See [the UFO house](../../tip/gta-6-ufo-house-easter-egg/).
 - **Mariana County carcasses:** GameSpot found one next to each of the three strange creature carcasses, on **Abismo Key**, **Goose Key** and in **Wetman Bay**. The carcasses are also [WAiNK curiosities](../waink-curiosities-landmarks/).
 
 The full guide is in [meteorite locations and selling](../../tip/gta-6-meteorite-location-sell/).

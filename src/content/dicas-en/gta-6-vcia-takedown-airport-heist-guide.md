@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=mNzQU79PXNc&t=783s", titulo: "10 SECRET Legendary Weapons in GTA 6 You'll Lose FOREVER If You Miss Them", minuto: "13:03", data: "2026-12-06T20:59:50-03:00" }
 descoberto_em: "2026-12-22T20:35:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the heist planning mission that holds up the heists." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Published as confirmed: GamesRadar+ and PowerPyx agree on the $250,000 payout, Francisco's LMG 6, the Delivery Method prep and the bank vault unlock. Anything only one of them says is flagged." }
 perguntas:
   - { p: "How much does VCIA Takedown pay in GTA 6?", r: "$250,000, every time. GamesRadar+ and PowerPyx give the same figure, and GamesRadar+ says nothing you do during the mission changes it." }
@@ -44,7 +45,7 @@ cortes: []
 
 ## Before you start
 
-The heist only appears after every VCIA Takedown prep mission plus [Headliners](../gta-6-headliners-who-to-let-in-club/), Dre'Quan's club night, according to PowerPyx.
+The heist only appears after every VCIA Takedown prep mission plus [Headliners](../gta-6-headliners-who-to-let-in-club/), Dre'Quan's club night, according to PowerPyx. Not sure what's missing? See [how to find the prep you still owe](../gta-6-heist-planning-complete-prep-work/).
 
 The prep mission that carries over is **Delivery Method**, as Jason:
 

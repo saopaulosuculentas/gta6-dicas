@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia da missão de planejamento que trava antes dos assaltos." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Link para o guia de quando nenhuma missão aparece." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Link para a lista com os nomes das missões no jogo em português." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Child's Play agora leva ao guia novo de onde está o Rafa." }
@@ -193,3 +194,5 @@ Quando a missão seguinte não aparece na hora, abra o índice do jogo e veja a 
 Nada na lista? Veja [nenhuma missão aparece no mapa](../nenhuma-missao-aparece-no-mapa-gta-6/).
 
 Várias dessas missões dão troféu ao terminar, como Gone Fishing, Breakfast Run e The Cartel Heist. A relação completa está na [lista de troféus e conquistas](../trofeus-conquistas-gta-6/).
+
+A missão de planejamento de um assalto não sai do lugar? Veja [Heist Planning: o que falta fazer](../planejamento-do-assalto-heist-planning-travado-gta-6/).

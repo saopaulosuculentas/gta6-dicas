@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added links to the cars Randy asks for without giving a location." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Banshee trophy." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the mission, the button and how to use it match across GamesRadar+, PC Gamer and PowerPyx." }
 perguntas:
@@ -41,7 +42,7 @@ It opens up after **Crosstown Traffic**. The in-game objective reads **Steal the
 5. Clone the key, get in and **drive fast** to Randy's showroom. The car has an advanced tracker.
 6. Park it in the garage. It pays **$21,250**, plus **$10,000** if the car arrives in good shape, according to PowerPyx.
 
-Randy then shows you his wish list. See [Randy's rare car locations](../gta-6-rare-car-locations-randy/).
+Randy then shows you his wish list. See [Randy's rare car locations](../gta-6-rare-car-locations-randy/). Two that are easy to miss: the [Ocelot Jugular](../gta-6-ocelot-jugular-location/) and the [Jubilee and Windsor Drop](../gta-6-buckingham-jubilee-windsor-drop-location/).
 
 ## How to use the Key Cloner
 

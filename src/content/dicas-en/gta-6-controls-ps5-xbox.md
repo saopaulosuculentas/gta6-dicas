@@ -28,8 +28,9 @@ fontes:
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-12-22T23:25:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the roof, headlights, turn signals and horn." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Added the reload button: Square on PS5 and X on Xbox (Ash's Tutorials and EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guide on how to fly." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Published as confirmed: the button lists from Shacknews, Beebom and Outsider Gaming were compared row by row, and the places where they disagree are explained on the page." }
@@ -187,6 +188,6 @@ Some control lists online don't match. This is how we settled it:
 - **Switching shoulders while aiming:** Shacknews lists a hold, while Beebom and Outsider Gaming list a tap. Go with the tap.
 - **Turning in the air:** Beebom leaves it out of its Default table. Shacknews and Outsider Gaming both have it on Square and Circle, and AllThingsHow shows the game's own tip for it.
 - **Aiming melee on Classic:** Beebom lists Square on PS5 but B on Xbox. Outsider Gaming has Circle, which matches B, so that's the one to trust.
-- **Headlights:** one tap cycles through off, on and high beams, according to GameLeap. Kotaku's version is a double-tap.
+- **Headlights:** one tap cycles through off, on and high beams, according to GameLeap. Kotaku's version is a double-tap. The convertible roof and hazard lights are in our [car controls guide](../gta-6-car-controls-headlights-roof-horn/).
 
 Tired of clicking the stick to run? Set **Movement Speed** to **Run** in the Gameplay tab. That option and the rest of the menu are covered in [the best GTA 6 settings](../gta-6-best-settings/), and the tricks the game never explains are in [GTA 6 hidden features](../gta-6-hidden-features/).

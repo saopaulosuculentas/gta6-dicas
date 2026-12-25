@@ -1,6 +1,7 @@
 ---
 titulo: "Todos os códigos do GTA 6: lista completa dos 61 e como liberar cada um"
-titulo_seo: "Todos os códigos do GTA 6: lista dos 61 cheats"
+titulo_seo: "Macetes do GTA 6: os 61 códigos para PS5 e Xbox"
+descricao_seo: "Lista dos macetes do GTA 6 para PS5 e Xbox: dinheiro, armas, colete, polícia, helicóptero e carros. Os 61 códigos, com a sequência e como liberar cada um."
 resumo: "O GTA 6 tem 61 códigos (cheats) para PS5 e Xbox: dinheiro, munição, colete, procurado, clima, veículos e filtros. Veja a sequência de cada um e o desafio que libera."
 categoria: guias
 status: confirmado
@@ -17,13 +18,15 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=ZKRZRDgY6-4", titulo: "GTA 6 - All 61 Cheat Codes Unlocked (How To Use Every Cheat Code)", minuto: "2:17", data: "2026-12-14T13:00:17-03:00" }
   - { tipo: youtube, canal: "Sernando", url: "https://www.youtube.com/watch?v=_kBKOUa7pYE", titulo: "GTA 6 - All 61 Cheat Codes (Infinite Money, Max Ammo, Spawn Rare Cars & More)", minuto: "1:18", data: "2026-12-09T17:34:53-03:00" }
 descoberto_em: "2026-11-19T08:14:00-03:00"
-atualizado_em: "2026-12-22T19:55:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Título mais claro e pergunta nova. Nenhum fato mudou." }
   - { data: "2026-12-22T19:55:00-03:00", nota: "Entraram as 43 sequências que faltavam: agora são 61 de 61, 59 delas conferidas no menu do jogo (Incredilags), no uso em jogo (Sernando) e nos sites. Corrigidos o nome do táxi (Stanier) e o pedido da munição máxima (25 medalhas)." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Entrou o PowerPyx, com a mesma lista de 61 e as mesmas sequências. Saíram as marcas de fonte única de aumentar procurado e força de veículo (o Kotaku confirmou em 24/11) e de MTL Pumper, Cataclysm e Faded Glory (o PowerPyx confirma)." }
   - { data: "2026-11-19T08:14:00-03:00", nota: "Lista completa publicada a partir do GamesRadar+, do PC Gamer e do TechTudo. 18 sequências conhecidas, 43 ainda não publicadas." }
 perguntas:
+  - { p: "O GTA 6 tem macetes?", r: "Tem. São 61 códigos no PS5 e no Xbox Series X|S, digitados no celular do jogo. Eles só liberam depois de zerar a história, e cada um pede um desafio." }
   - { p: "Quantos códigos tem o GTA 6?", r: "São 61 códigos: 10 de jogador, 11 de combate, 3 de ambiente, 21 de veículos e 16 filtros de tela, segundo o GamesRadar+ e o PC Gamer." }
   - { p: "Como liberar os códigos do GTA 6?", r: "Primeiro é preciso zerar a história principal. Depois cada código libera com um desafio próprio, como ganhar medalhas nos campos de tiro ou achar colecionáveis." }
   - { p: "Tem código de dinheiro no GTA 6?", r: "Tem um só: cima, direita, baixo, esquerda, cima, esquerda, baixo, direita. Dá US$ 250 mil e libera ao zerar a história." }
@@ -32,7 +35,7 @@ perguntas:
   - { p: "Dá para salvar o jogo depois de usar código no GTA 6?", r: "Não. Segundo o GamesRadar+ e o PC Gamer, ativar um código desliga o salvamento e os troféus até você sair do jogo." }
 ---
 
-O GTA 6 tem **61 códigos** para PS5 e Xbox Series X|S. Mas eles não funcionam desde o começo: primeiro é preciso **zerar a história principal**, e depois cada código libera com um desafio próprio. Abaixo está a lista completa, com a sequência de cada um e o que fazer para liberar.
+O GTA 6 tem macetes, sim: são **61 códigos** para PS5 e Xbox Series X|S. Mas eles não funcionam desde o começo: primeiro é preciso **zerar a história principal**, e depois cada código libera com um desafio próprio. Abaixo está a lista completa, com a sequência de cada um e o que fazer para liberar.
 
 **As 61 sequências estão aqui e todas foram confirmadas** em mais de uma fonte: GamesRadar+, PowerPyx e PC Gamer, o vídeo do Sernando, que usa os 61 no jogo, e o do Incredilags, que mostra a tela de códigos do próprio GTA 6 (conferimos nela 59; Bêbado e Foco ilimitado batem nas outras fontes).
 

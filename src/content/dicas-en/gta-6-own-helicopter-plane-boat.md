@@ -23,8 +23,9 @@ fontes:
   - { tipo: youtube, canal: "SixGuides", url: "https://www.youtube.com/watch?v=cE5Mwrekwto", titulo: "How to Get a Boat in GTA 6 (4 Ways + Where to Keep It)", minuto: "0:42", data: "2026-11-24T10:34:54-03:00" }
   - { tipo: youtube, canal: "AlphaZin", url: "https://www.youtube.com/watch?v=RHzDm5EyvoA", titulo: "How & where to refuel boats & jet skis & can you register stolen boats in GTA 6", minuto: "0:00", data: "2026-11-21T11:19:05-03:00" }
 descoberto_em: "2026-12-24T22:57:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on stuck boats, the anchor and sinking boats." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Published as confirmed: Beebom and the videos agree that aircraft and boats cannot be registered; Pete's Dodo and the Tequesta Retreat helicopter are shown in gameplay." }
 perguntas:
   - { p: "Can you buy a helicopter in GTA 6?", r: "No. No shop sells helicopters or planes in story mode, and you cannot register the ones you steal." }
@@ -59,7 +60,7 @@ Haven't got that far? You don't need to own one to fly: airfields and helipads a
 
 ## What about a boat?
 
-- **Chapter 1:** Jason has a boat behind his house. Games & Apps Tutorials says it's **gone after that chapter**. KaiZo notes players still argue about it, so use it while you have it.
+- **Chapter 1:** Jason has a boat behind his house. Games & Apps Tutorials says it's **gone after that chapter**. KaiZo notes players still argue about it, so use it while you have it. Sank it during that chapter? It comes back to the dock for free: see [stuck boats, anchors and sinking](../gta-6-push-boat-anchor-sinking/).
 - **Ultimate Edition:** the **Squalo** shows up at the Washington Beach dock from Chapter 4. See [every Ultimate bonus and where to pick it up](../gta-6-ultimate-edition-bonuses/).
 - **Everyone else:** you can take one from the water. SixGuides shows boats anchored near docks and mentions the **Washington Beach** and **Key Lento** marinas. If it has an owner, expect a wanted level.
 

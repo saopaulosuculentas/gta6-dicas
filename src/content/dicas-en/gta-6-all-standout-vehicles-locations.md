@@ -59,9 +59,11 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=0J1LcHfeyr4", titulo: "GTA 6 Dundreary Beast Chino Location, Evergreen Cabin Mystery Code, Tallaloko Knife & Standout Car", minuto: "0:04", data: "2026-12-01T09:05:56-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-flower-powered-rancher/", titulo: "GTA 6 Declasse Flower Powered Rancher: Location and Stats", data: "2026-12-15T10:09:59-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Flower Powered Rancher now says which side of the lake and the registration fee (AlcastHQ). The Bloodless Jugular has its own guide." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Driveshaft Marshall: needs a key cloner and can't be registered, according to Swifterrs." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Added links to the Barbie house and Dom's Charger guides." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: a second source shows the car in the port container. The Black Widow Emerus now links to a guide for the spot." }
@@ -210,7 +212,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Elven Queen Youga** | South Kelly County | Wall with a rainbow and UFO, near the raceway |
 | **Acid Youga** | South Kelly County | Outside a house, by the river |
 | **Flower Child Woodland** | Key Lento (Mariana) | "Boutique & Garden" roadside sign |
-| **Flower Powered Rancher** | Mount Kalaga (Lummox) | Barn near Kalaga Reservoir |
+| **Flower Powered Rancher** | Mount Kalaga (Lummox) | Barn southeast of Kalaga Reservoir. Unlocked, no tracker, $1,400 to register |
 | **Hung Carbon RS** | Belville (Leonard) | Hanging from a tree: shoot the ropes |
 | **Interdimensional Youga** | Mount Kalaga (Lummox) | Cliffside, to the southwest |
 | **King of Swing Youga** | Watson Bay (Mariana) | RV park to the east |
@@ -429,7 +431,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 |---|---|---|
 | **Bareback Cypher** | Crosstown (Vice-Dale) | By a white garage |
 | **Black Widow Emerus** | Port Vice City (Vice-Dale) | [Yellow container](../gta-6-port-vice-city-containers-black-widow-emerus/) on the ground, near the ships |
-| **Bloodless Jugular** | Belville (Leonard) | Garage |
+| **[Bloodless Jugular](../gta-6-ocelot-jugular-location/)** | Belville (Leonard) | Locked garage at the north end of town. Needs the key cloner |
 | **Chameleon Elegy** | Ocean Beach (Vice-Dale) | Lot at the big park |
 | **Drifter Elegy** | Gellhorn Raceway (Kelly) | Garage, to the northwest |
 | **Hornet Growler** | Ocean Beach (Vice-Dale) | Multi-level parking garage, Level 2 |

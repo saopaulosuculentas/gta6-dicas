@@ -1,14 +1,14 @@
 ---
 titulo: "GTA 6 UFO House Easter Egg: Where the San Andreas House Is and How to Get In"
-titulo_seo: "Bellville in GTA 6: UFO House Location and How to Get In"
-descricao_seo: "Where Bellville is in GTA 6, which house is the San Andreas UFO house, why the front door is fake and how to get in through the garage."
-resumo: "The UFO house Rockstar teased in the San Andreas remaster is in GTA 6, in Bellville, Leonard County. The front door is fake, but you can break in through the garage."
+titulo_seo: "Belville in GTA 6: UFO House Location and How to Get In"
+descricao_seo: "Where Belville is in GTA 6, which house is the San Andreas UFO house, why the front door is fake and how to get in through the garage."
+resumo: "The UFO house Rockstar teased in the San Andreas remaster is in GTA 6, in Belville, Leonard County. The front door is fake, but you can break in through the garage."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
 pt: "casa-do-ovni-san-andreas-gta-6"
 imagens:
-  - { arquivo: "casa-do-ovni-gta-6/casa-bellville.webp", legenda: "The yellow house with the double garage and for-sale sign, in Bellville.", canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", minuto: "1:12" }
+  - { arquivo: "casa-do-ovni-gta-6/casa-bellville.webp", legenda: "The yellow house with the double garage and for-sale sign, in Belville.", canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", minuto: "1:12" }
   - { arquivo: "casa-do-ovni-gta-6/porta-malas-revolver.webp", legenda: "InkTV found an H&L .38 revolver in the trunk of the car parked outside the house.", canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", minuto: "3:30" }
 fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", titulo: "This GTA 6 Easter Egg Took FIVE YEARS to Find!", minuto: "0:28", data: "2026-11-18T15:09:56-03:00" }
@@ -25,26 +25,26 @@ historico:
   - { data: "2026-11-19T16:28:00-03:00", nota: "Confirmed: Milo showed the same house, the break-in prompt, the newspaper about the woman who walks through walls and the Bigfoot magazine. He also found a snake in the trunk of the car parked out front." }
   - { data: "2026-11-19T11:47:00-03:00", nota: "Published as unverified: house shown by ZacCoxTV." }
 perguntas:
-  - { p: "Where is Bellville in GTA 6?", r: "In southern Leonard County, just north of Vice City and Vice-Dale County. Rockstar's official map writes it as Belville." }
-  - { p: "Where is the UFO house in GTA 6?", r: "In Bellville, a small town in Leonard County north of Vice City. It's a yellow house with a double garage and a for-sale sign." }
+  - { p: "Where is Belville in GTA 6?", r: "In southern Leonard County, just north of Vice City and Vice-Dale County. Rockstar's official map writes it as Belville." }
+  - { p: "Where is the UFO house in GTA 6?", r: "In Belville, a small town in Leonard County north of Vice City. It's a yellow house with a double garage and a for-sale sign." }
   - { p: "Can you go inside the GTA 6 UFO house?", r: "Not through the front door. ZacCoxTV got in by breaking into the garage, where the owner keeps a conspiracy hideout." }
   - { p: "What's inside the UFO house?", r: "A conspiracy den: corkboards full of clippings, a Skunk Ape magazine, a radio, snacks and a collectible card." }
   - { p: "What's in the trunk of the car at the UFO house?", r: "It varies. Milo got a huge snake, while InkTV found an H&L .38 revolver. Open it carefully and be ready to back off." }
 ---
 
-The UFO house is in GTA 6. Back in 2021, Rockstar slipped an image of a house with a flying saucer over it into the GTA San Andreas remaster, and fans bet it was a hint at the next game. ZacCoxTV found that same house in **Bellville, Leonard County**, and Milo got inside too, holding it up against the 2021 image. InkTV is the third channel to show the place inside and out. The front door is fake, but the **garage opens**, and whoever lives there is deep into conspiracy theories.
+The UFO house is in GTA 6. Back in 2021, Rockstar slipped an image of a house with a flying saucer over it into the GTA San Andreas remaster, and fans bet it was a hint at the next game. ZacCoxTV found that same house in **Belville, Leonard County**, and Milo got inside too, holding it up against the 2021 image. InkTV is the third channel to show the place inside and out. The front door is fake, but the **garage opens**, and whoever lives there is deep into conspiracy theories.
 
 ## Where it is
 
 - **Region:** Leonard County, north of Vice City. InkTV puts it in the southern part of Leonard County, just above Vice-Dale County.
-- **Town:** Bellville, a small neighborhood of houses with white picket fences. Rockstar's official map spells it **Belville**, with one L in the middle, just below the big Leonard County label.
+- **Town:** Belville, a small neighborhood of houses with white picket fences. Rockstar's official map spells it **Belville**, with one L in the middle, just below the big Leonard County label.
 - **The house:** yellow, with a **double garage** and a **for-sale sign** in the yard. There's usually a car parked out front.
 
 The map is huge, so ZacCoxTV recommends flying in by helicopter. From the air you can also spot a rude joke a neighbor mowed into his lawn.
 
 ## How to get in
 
-1. Head to the house in Bellville.
+1. Head to the house in Belville.
 2. The front door and windows don't open. Go to the **garage**.
 3. Get close and the game shows a **break in** prompt. Break into the garage and walk in.
 

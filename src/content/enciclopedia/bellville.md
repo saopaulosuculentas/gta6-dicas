@@ -1,7 +1,7 @@
 ---
-nome: "Bellville"
-titulo_seo: "Onde fica Bellville no GTA 6: mapa e o que tem lá"
-resumo: "Bellville é uma cidadezinha do condado de Leonard, logo ao norte de Vice City, no GTA 6. É onde fica a casa do OVNI de San Andreas, com meteorito e carta colecionável, e uma garagem barata."
+nome: "Belville"
+titulo_seo: "Onde fica Belville no GTA 6: mapa e o que tem lá"
+resumo: "Belville é uma cidadezinha do condado de Leonard, logo ao norte de Vice City, no GTA 6. É onde fica a casa do OVNI de San Andreas, com meteorito e carta colecionável, e uma garagem barata."
 tipo: lugar
 status: confirmado
 apelidos: ["Belville"]
@@ -27,19 +27,19 @@ historico:
   - { data: "2026-12-22T21:14:00-03:00", nota: "Entrou o mapa do lugar." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde fica Bellville no GTA 6?", r: "No sul do condado de Leonard, logo ao norte de Vice City e do condado de Vice-Dale." }
-  - { p: "Onde fica a casa do OVNI no GTA 6?", r: "Em Bellville. É uma casa amarela com garagem dupla e placa de venda. A porta não abre, mas dá para entrar pela garagem." }
+  - { p: "Onde fica Belville no GTA 6?", r: "No sul do condado de Leonard, logo ao norte de Vice City e do condado de Vice-Dale." }
+  - { p: "Onde fica a casa do OVNI no GTA 6?", r: "Em Belville. É uma casa amarela com garagem dupla e placa de venda. A porta não abre, mas dá para entrar pela garagem." }
 ---
 
-**Bellville** é uma cidadezinha do condado de **Leonard**, ao norte de [Vice City](../vice-city/). O InkTV situa o lugar na parte sul de Leonard County, logo acima do condado de Vice-Dale. É um bairro pequeno de casas com cerca branca.
+**Belville** é uma cidadezinha do condado de **Leonard**, ao norte de [Vice City](../vice-city/). O InkTV situa o lugar na parte sul de Leonard County, logo acima do condado de Vice-Dale. É um bairro pequeno de casas com cerca branca.
 
 ## No jogo
 
 - **Casa do OVNI:** a casa que a Rockstar escondeu numa imagem do GTA San Andreas remasterizado, em 2021, está aqui. É amarela, com garagem dupla e placa de venda. Entre pela garagem. Veja [casa do OVNI de San Andreas](../../dica/casa-do-ovni-san-andreas-gta-6/).
 - **Meteorito:** embaixo da cama do morador da casa do OVNI. Veja [meteorito](../../dica/meteorito-onde-achar-vender-gta-6/) e o verbete [meteoritos](../meteoritos/).
 - **Carta colecionável:** a The Legends of Ratface fica num esconderijo na garagem da mesma casa. Veja [cartas colecionáveis](../../dica/cartas-colecionaveis-gta-6/).
-- **Garagem:** a Persistence Road Garage, por US$ 9.500, fica no oeste de Bellville. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
-- **Carros raros:** segundo o TechTudo, um Ascot Paragon fica numa mansão sem muro no norte de Bellville, e um Pegassi Vitello numa mansão a leste, em Waning Sands. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
+- **Garagem:** a Persistence Road Garage, por US$ 9.500, fica no oeste de Belville. Lista completa: [garagens](../../dica/garagens-gta-6-locais-e-precos/).
+- **Carros raros:** segundo o TechTudo, um Ascot Paragon fica numa mansão sem muro no norte de Belville, e um Pegassi Vitello numa mansão a leste, em Waning Sands. Veja [carros raros do Randy](../../dica/carros-raros-lista-do-randy-gta-6/).
 
 ## Curiosidades
 

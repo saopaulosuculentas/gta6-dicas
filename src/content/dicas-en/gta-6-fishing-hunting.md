@@ -121,7 +121,7 @@ After **Veteran Hunted** in Chapter 2, Bret starts **texting you hunting orders*
 | 1st (deer) | Wortham W-22 rifle |
 | 4th (rattlesnake, armadillo, golden fox) | Killtelligence hunting outfit, which camouflages you so animals take longer to spot you |
 | 9th (box turtle, blue iguana and black bobcat) | Shrewsberry SMS-01 rifle and a shirt |
-| 13th, 14th and 15th | Unique animals: a panther on Belpoint Island, a coyote north of Bellville and a white fox near Emerald Springs park |
+| 13th, 14th and 15th | Unique animals: a panther on Belpoint Island, a coyote north of Belville and a white fox near Emerald Springs park |
 | 15th | The **Bret's Rebel** truck, which always waits at his shop if you don't register it |
 
 The last three pay the most (roughly $15,000 to $18,000 each, per PowerPyx). Stuck on the nutria or the foxes? See [nutria, golden fox and black fox locations](../gta-6-nutria-golden-fox-black-fox-locations/). You only need three guns: the SM-69 for big game, the W-22 for small animals and the Hawk & Little Mediator rifle for coyotes, foxes and bobcats.

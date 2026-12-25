@@ -40,11 +40,11 @@ historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Mais 3 meteoritos, um ao lado de cada carcaça de criatura estranha de Mariana County (Abismo Key, Goose Key e Wetman Bay), pelo GameSpot." }
   - { data: "2026-11-19T17:04:00-03:00", nota: "Publicada confirmada: o acampamento do meteorito aparece nos vídeos do Robbin Rams e do Milo; a venda no marketplace e na loja de penhores vem do ZacCoxTV." }
 perguntas:
-  - { p: "Onde fica o meteorito no GTA 6?", r: "Num acampamento destruído na encosta leste do Mount Kalaga, em Lummox County, no alto do mapa. Também há um embaixo da cama da casa do OVNI, em Bellville." }
+  - { p: "Onde fica o meteorito no GTA 6?", r: "Num acampamento destruído na encosta leste do Mount Kalaga, em Lummox County, no alto do mapa. Também há um embaixo da cama da casa do OVNI, em Belville." }
   - { p: "Quanto vale o meteorito no GTA 6?", r: "US$ 50 cada. O GamesRadar+ diz que o Kenton e as lojas de penhores pagam o mesmo valor, e o cartão do Kenton mostra 50 dólares para um meteorito no vídeo do TueurDeBikette." }
   - { p: "Onde vender o meteorito no GTA 6?", r: "Para o Kenton, na loja de mergulho de Key Lento (depois da missão Island Dreams), ou numa loja de penhores que compra colecionáveis, na aba de itens colecionáveis." }
   - { p: "O Mount Chiliad do vídeo é o Mount Kalaga?", r: "É. O Robbin Rams usou o nome da montanha do GTA 5, mas o lugar que ele mostra fica em Lummox County, o condado do Mount Kalaga." }
-  - { p: "Onde tem mais meteoritos no GTA 6?", r: "Pelo mapa todo: três na ilha ao sul de Key Lento, um embaixo de um barco em Permit Keys, um ao lado de cada carcaça estranha de Mariana County, um na casa do OVNI em Bellville e dezenas de outros. As tabelas desta página listam mais de 50." }
+  - { p: "Onde tem mais meteoritos no GTA 6?", r: "Pelo mapa todo: três na ilha ao sul de Key Lento, um embaixo de um barco em Permit Keys, um ao lado de cada carcaça estranha de Mariana County, um na casa do OVNI em Belville e dezenas de outros. As tabelas desta página listam mais de 50." }
   - { p: "Qual a melhor hora para procurar meteorito no GTA 6?", r: "De noite. As pedras brilham em rosa e vermelho no escuro, então dá para ver de longe, até embaixo da água." }
 ---
 
@@ -73,7 +73,7 @@ As duas tabelas juntam as rotas de vários vídeos. **De noite as pedras brilham
 | Sandbars, ilha mais ao sul | Ponta sudeste | Koes 9:24, KR GameTube 5:24 |
 | Goose Key, Mile Zero Air Station | Costa nordeste (área restrita) | Koes 13:30, GameSpot |
 | Mount Kalaga, Lummox County | Cratera do acampamento destruído | Robbin Rams, Milo, Koes 29:55 |
-| Bellville, Leonard County | Casa do OVNI, entrando pela garagem trancada | ZacCoxTV, Koes parte 2 40:02 |
+| Belville, Leonard County | Casa do OVNI, entrando pela garagem trancada | ZacCoxTV, Koes parte 2 40:02 |
 | Vinewood Beach | Laguinho do Sands of Time, na pedra que solta fumaça | GamesRadar+, Koes parte 2 38:05 |
 | Vinewood Beach | Mesa do escritório do Sands of Time | GamesRadar+, Koes parte 2 39:13 |
 | South Kelly County, a nordeste de Capri | Do lado de um barco velho virado, no mato perto da água | Freaky's Game Room 0:08, Koes parte 2 43:25 |
@@ -148,7 +148,7 @@ O valor no cartão da loja ao lado de "colecionáveis para vender" soma tudo o q
 
 ## Os outros meteoritos
 
-- **Casa do OVNI, em Bellville:** há um meteorito embaixo da cama do morador. Para entrar, é preciso arrombar a garagem.
+- **Casa do OVNI, em Belville:** há um meteorito embaixo da cama do morador. Para entrar, é preciso arrombar a garagem.
 - **Cratera no alto do Mount Kalaga:** o ZacCoxTV mostrou uma cratera com um meteorito que caiu há pouco e ainda solta fumaça, no topo da montanha. Ele não fala do acampamento, então pode ser o mesmo ponto do Robbin Rams e do Milo ou outro bem perto.
 
 ## O meteorito da senhora do Sands of Time

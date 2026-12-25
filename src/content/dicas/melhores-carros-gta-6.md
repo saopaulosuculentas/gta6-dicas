@@ -1,6 +1,6 @@
 ---
 titulo: "Melhores carros do GTA 6: o mais rápido, o melhor para tudo, o melhor na terra e onde achar"
-titulo_seo: "Melhores carros do GTA 6: o mais rápido e o melhor de cada uso"
+titulo_seo: "Melhores carros do GTA 6: o mais rápido e o de cada uso"
 descricao_seo: "Os melhores carros do GTA 6 por uso: os mais rápidos em ranking, o melhor para o dia a dia, o melhor na terra e o de melhor custo-benefício."
 resumo: "Os melhores carros do GTA 6 para cada uso: os cinco mais rápidos em ranking, o melhor para o dia a dia, o melhor na terra e o superesportivo de melhor custo-benefício, com onde achar e quanto custa registrar."
 categoria: dicas
@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia do melhor carro para o primeiro registro grátis." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: link para o guia com o contêiner certo no porto." }
   - { data: "2026-12-03T15:21:00-03:00", nota: "Publicada como confirmada: GamesRadar+ e PC Gamer concordam que o Truffade Thrax do Andrew Node é o carro mais rápido e que custa 70.000 dólares para registrar; notas do PC Gamer, escolhas por uso da GamesRadar+." }
 perguntas:
@@ -26,6 +27,8 @@ perguntas:
 ---
 
 **O carro mais rápido do GTA 6 é o Truffade Thrax do Andrew Node**, uma versão única e preparada que fica numa garagem em Starfish Island. A GamesRadar+ e o PC Gamer concordam nisso, e os dois dizem que **registrar custa 70.000 dólares**. O melhor carro no geral depende do que você precisa, então aqui vão as escolhas por uso.
+
+O primeiro registro com o Moses é grátis. Veja [qual carro vale a pena levar](../melhor-carro-registrar-moses-gta-6/).
 
 ## Escolhas rápidas
 

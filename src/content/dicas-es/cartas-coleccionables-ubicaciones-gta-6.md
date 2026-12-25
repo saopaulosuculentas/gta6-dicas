@@ -49,7 +49,7 @@ Las cartas coleccionables de GTA 6 están en **cajas fuertes y escondites** del 
 | Carta | Dónde está | Quién la mostró |
 |---|---|---|
 | **Leroy Rook (Silver)**, de **Vice City Narcos** | Caja fuerte de la oficina del [almacén abandonado](../almacen-dinero-rifle-inicio-gta-6/), en el sur de Vice-Dale County | DooDooPoo, GrandTheftIntel, Musty Sky, Arekkz Gaming, FuriousFade, Rodwenn y BennyCentral |
-| **The Legends of Ratface** | Escondite en el garaje de la [casa ovni](../casa-ovni-gta-6/), en Bellville, Leonard County | ZacCoxTV |
+| **The Legends of Ratface** | Escondite en el garaje de la [casa ovni](../casa-ovni-gta-6/), en Belville, Leonard County | ZacCoxTV |
 | Carta de la sala alta | Torre de radio de **Key Lento**, a unos 600 m de la casa de Jason, sobre una mesa | Millzaa, Arekkz Gaming, Rodwenn y BennyCentral |
 | Carta de la caja del teléfono | La misma torre, en el balcón | Millzaa, Arekkz Gaming, Rodwenn y BennyCentral |
 | Carta del remolque | Remolque del lado oeste de un parque pequeño, en el pantano al oeste de los Keys | RageGamingVideos |

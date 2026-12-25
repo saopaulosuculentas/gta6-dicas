@@ -21,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "6:08", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scuba-gear-how-to-dive/", titulo: "GTA 6 Scuba Gear in Island Dreams: Where to Get It and How to Dive Underwater", data: "2026-11-24T17:58:48-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de barco varado, ancla y barco hundido." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace al Shark Knife, que pide equipo de buceo." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: GAMES.GG, GameRiv, Insider Gaming y cuatro videos muestran los mismos puntos en Key Lento, Vice City, Port Gellhorn y el río. El nombre Moreau River se leyó en el mapa del juego; algunos sitios escriben Monroe." }
 perguntas:
@@ -36,6 +37,8 @@ cortes: []
 **El equipo de buceo de GTA 6 es gratis, y el punto más fácil es el barco de Kenton, el Sea Enchantress, en Key Lento.** Acércate al tanque y presiona **triángulo** en PS5 o **Y** en Xbox.
 
 Se desbloquea después de la misión **Island Dreams**, en el capítulo 1. Si el barco de Jason desapareció, **no es un error**: la historia se lo lleva después del capítulo 1.
+
+Antes de saltar al agua, suelta el ancla, o el barco se va: mira [cómo usar el ancla](../barco-varado-ancla-hundido-gta-6/).
 
 ## Dónde conseguirlo
 

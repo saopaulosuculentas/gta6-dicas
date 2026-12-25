@@ -1,7 +1,7 @@
 ---
 titulo: "O canavial com voz de criança no GTA 6: onde fica e o que acontece"
 titulo_seo: "GTA 6: canavial com voz de criança, onde e que horas"
-resumo: "De noite, nos canaviais ao norte de Bellville, cai uma névoa e uma voz de criança chama você para dentro da plantação. Veja onde fica, que horas ir e o que ela diz."
+resumo: "De noite, nos canaviais ao norte de Belville, cai uma névoa e uma voz de criança chama você para dentro da plantação. Veja onde fica, que horas ir e o que ela diz."
 categoria: easter-eggs
 status: confirmado
 plataformas: [ps5, xbox]
@@ -18,18 +18,18 @@ atualizado_em: "2026-12-03T11:05:00-03:00"
 historico:
   - { data: "2026-12-03T11:05:00-03:00", nota: "Publicada como confirmada: Ray Snakeyes e GAMERLLIL Games mostram a voz de criança dentro da plantação, de noite. O GAMERLLIL fala em milharal, mas nos quadros dos dois canais a plantação é de cana-de-açúcar, como diz o Ray e o Dynasty." }
 perguntas:
-  - { p: "Onde fica o milharal assombrado do GTA 6?", r: "Não é milharal: é um canavial, em Leonard County, ao norte de Bellville. Deixe o carro na estrada de terra que contorna a plantação e entre a pé." }
+  - { p: "Onde fica o milharal assombrado do GTA 6?", r: "Não é milharal: é um canavial, em Leonard County, ao norte de Belville. Deixe o carro na estrada de terra que contorna a plantação e entre a pé." }
   - { p: "Que horas acontece a voz de criança no canavial?", r: "De noite. O Dynasty foi por volta da meia-noite, o GAMERLLIL de madrugada e o Robbin Rams às 3h." }
   - { p: "Dá para achar a criança do canavial?", r: "Até agora, não. A voz muda de direção, termina dizendo que é tarde demais e some. Ninguém achou um passo seguinte." }
 ---
 
-**De noite, nos canaviais de Leonard County, ao norte de Bellville, uma voz de criança chama você para dentro da plantação.** Uma névoa cai, a voz muda de lado a cada passo e termina dizendo que **é tarde demais**. Lembra o filme *Colheita Maldita* e, mais ainda, *Na Grama Alta*, de Stephen King e Joe Hill.
+**De noite, nos canaviais de Leonard County, ao norte de Belville, uma voz de criança chama você para dentro da plantação.** Uma névoa cai, a voz muda de lado a cada passo e termina dizendo que **é tarde demais**. Lembra o filme *Colheita Maldita* e, mais ainda, *Na Grama Alta*, de Stephen King e Joe Hill.
 
 Ray Snakeyes, GAMERLLIL Games e Dynasty mostram o encontro. O GAMERLLIL chama de milharal, mas nos quadros dos vídeos a plantação é de **cana-de-açúcar**.
 
 ## Onde e quando
 
-- **Lugar:** os canaviais de **Leonard County, ao norte de Bellville**. Deixe o carro na **estrada de terra** que contorna a plantação.
+- **Lugar:** os canaviais de **Leonard County, ao norte de Belville**. Deixe o carro na **estrada de terra** que contorna a plantação.
 - **Horário:** **de noite**. Os canais foram entre a meia-noite e as 3h.
 - **Leve uma lanterna:** lá dentro não se vê quase nada.
 

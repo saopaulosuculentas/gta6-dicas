@@ -51,7 +51,7 @@ Comprar as 8 libera o troféu **Little Boxes**.
 | Garagem | Preço cheio | Com BuckMe Gold | Onde fica |
 |---|---|---|---|
 | Mitchell Auto Center | US$ 5.000 | US$ 4.000 | Centro do condado de Kelly, a leste de Port Gellhorn |
-| Persistence Road Garage | US$ 9.500 | US$ 7.600 | Oeste de Bellville, ao norte de Vice City, no sul do condado de Leonard |
+| Persistence Road Garage | US$ 9.500 | US$ 7.600 | Oeste de Belville, ao norte de Vice City, no sul do condado de Leonard |
 | 7th Avenue Garage | US$ 15.000 | US$ 12.000 | A leste do aeroporto, no sul de Vice-Dale County, a noroeste de Tequesta |
 | Store 'N' Bolt | US$ 21.000 | US$ 16.800 | Norte de Ambrosia, perto do monumento grande da cidade |
 | Wyatt Motors | US$ 27.000 | US$ 21.600 | Centro de Ambrosia, do lado da Pay 'n' Spray |

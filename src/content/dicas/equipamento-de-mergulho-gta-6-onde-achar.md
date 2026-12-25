@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "6:08", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-scuba-gear-how-to-dive/", titulo: "GTA 6 Scuba Gear in Island Dreams: Where to Get It and How to Dive Underwater", data: "2026-11-24T17:58:48-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia de barco encalhado, âncora e barco que afundou." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Link para a Shark Knife, que pede mergulho." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: GAMES.GG, GameRiv, Insider Gaming e quatro vídeos mostram os mesmos pontos em Key Lento, Vice City, Port Gellhorn e no rio. O nome Moreau River foi lido no mapa do jogo; alguns sites escrevem Monroe." }
 perguntas:
@@ -35,6 +36,8 @@ cortes: []
 **O equipamento de mergulho do GTA 6 é grátis, e o ponto mais fácil é o barco do Kenton, o Sea Enchantress, em Key Lento.** Chegue perto do cilindro e aperte **triângulo** no PS5 ou **Y** no Xbox.
 
 Ele libera depois da missão **Island Dreams**, no capítulo 1. Se o barco do Jason sumiu, **não é defeito**: a história tira ele depois do capítulo 1.
+
+Antes de pular na água, solte a âncora, senão o barco sai do lugar: veja [como usar a âncora](../barco-encalhado-ancora-afundou-gta-6/).
 
 ## Onde pegar
 

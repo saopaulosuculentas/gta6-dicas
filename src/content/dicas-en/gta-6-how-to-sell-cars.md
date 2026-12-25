@@ -27,8 +27,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/", titulo: "How to remove advanced trackers in GTA 6", data: "2026-12-11T08:53:00-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the best car for the free first registration." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Added when each type of car can be registered (PowerPyx and GamesRadar+): no tracker in Chapter 2, standard tracker early in Chapter 3, advanced tracker only after the Mamba GT mission in Chapter 4." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Added the free first registration at Moses (ConCon), Scooter Bros delivery and advanced trackers (LunarGaming), plus a link to the Moses drop-offs." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Added the La Perle Pay 'n' Spray from Typical Gamer: its menu both registers and buys cars; a Progen Royal Ruby Emerus was worth $30,000 and cost $29,900 to register. With GTA+, owned cars sold at a Pay 'n' Spray fetch 10% more, and Ultimate Edition cars can't be sold (GamesRadar+ and PC Gamer)." }
@@ -96,7 +97,7 @@ According to GamesRadar+ and PC Gamer, **GTA+** members get **10% more** when th
 
 ## Keeping a car: registration
 
-**Your first registration at Moses is free.** ConCon shows that the first car you register at Moses' garage costs nothing; after that you pay full price. Choose well: bring a car you actually want, or at least one that's pricey to register. His respray is free too, according to ConCon. WAiNK shows the **registration cost** of each car along with its sell value.
+**Your first registration at Moses is free.** ConCon shows that the first car you register at Moses' garage costs nothing; after that you pay full price. Choose well: bring a car you actually want, or at least one that's pricey to register. His respray is free too, according to ConCon. WAiNK shows the **registration cost** of each car along with its sell value. Here's [which car to register first](../gta-6-best-first-car-to-register-moses/).
 
 **Registered cars come to you.** In the **Scooter Bros** app, pick the car and pay the delivery fee: it was $110 for ConCon.
 

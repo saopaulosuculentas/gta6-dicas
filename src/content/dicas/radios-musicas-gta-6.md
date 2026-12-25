@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-turn-off-radio/", titulo: "How to Turn Off the Radio in GTA 6", data: "2026-12-21T15:56:14-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/unique-playlist-locations/", titulo: "All Unique Playlist Locations in GTA 6", data: "2026-11-27T10:12:00-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou a resposta sobre música brasileira, com link para a página própria." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "O Dexerto confirma os lugares dos cartazes das playlists secretas." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Entrou como desligar o rádio (Kotaku e All Things How)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Playlists secretas: como escanear, onde tocar cada uma e mais três fontes para os cartazes (Gfinity, Arekkz e Maka91)." }
@@ -38,6 +39,8 @@ perguntas:
 O GTA 6 saiu com muito mais rádio do que a Rockstar mostrou antes do lançamento. Na época eram **6 rádios**: The Chamber 106.6, Flash FM, Afro Bank FM, Back Country Radio, Cocoteo FM e Dirty South Classics. Com o jogo nas lojas, os **créditos oficiais** revelaram outras estações e locutores, como o **"Weird Al" Yankovic na Vice City FM**, e o Kotaku contou **150 músicas só na Flash FM e na V-Rock**.
 
 Os nomes das rádios e das músicas estão em inglês, como saíram no PC Gamer e no Kotaku. No jogo em português podem aparecer traduzidos.
+
+**Tem música brasileira no GTA 6?** Tem: Anitta, Sepultura, Azymuth, Cristina Camargo, fejao e Renato Cohen tocam nas rádios. Veja [as músicas brasileiras e em que rádio cada uma toca](../musicas-brasileiras-gta-6/).
 
 ## As 6 rádios mostradas antes do lançamento
 

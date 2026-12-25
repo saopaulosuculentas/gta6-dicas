@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me/", titulo: "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'", data: "2026-11-20T09:26:52-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/yes-youre-hearing-weird-al-yankovic-hosting-a-radio-station-in-gta-6/", titulo: "Yes, you're hearing 'Weird Al' Yankovic hosting a radio station in GTA 6", data: "2026-11-19T14:07:18-03:00" }
 descoberto_em: "2026-11-19T16:58:00-03:00"
-atualizado_em: "2026-11-20T10:56:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou a Anitta, que apresenta a The Wipe como Dra. Nita, com link para as músicas brasileiras." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Na parte da Mandy, entrou o link para a página que explica se dá para namorar a personagem." }
   - { data: "2026-11-20T10:23:00-03:00", nota: "Entraram a atriz da Mandy (Lexie Shoaibi, segundo o PC Gamer), mais nomes da lista ampliada do GamesRadar+ depois que os créditos voltaram ao site da Rockstar, e o Weird Al como locutor da Vice City FM." }
   - { data: "2026-11-19T16:58:00-03:00", nota: "Publicada como confirmada: elenco tirado da seção Main Cast dos créditos oficiais no site da Rockstar, conferido com a lista do GamesRadar+. Nomes que só aparecem em boato ficaram de fora." }
@@ -135,7 +136,7 @@ Os créditos trazem alguns nomes conhecidos fora dos games:
 - **Kodak Black** e **Sexyy Red** aparecem como eles mesmos.
 - **"Weird Al" Yankovic** ajudou a escrever a programação de TV e rádio e é o DJ Al da **Vice City FM**, a rádio de anos 80, ao lado da atriz Brigitte Nielsen. Segundo o PC Gamer, ele também é a voz das propagandas do Burger Shot.
 
-Nas rádios ainda aparecem Lana Del Rey, Jeremy Irons, Jason Sudeikis e Gucci Mane, entre outros. A lista completa está em [rádios e músicas do GTA 6](../radios-musicas-gta-6/).
+Nas rádios ainda aparecem Lana Del Rey, Jeremy Irons, Jason Sudeikis e Gucci Mane, entre outros. A lista completa está em [rádios e músicas do GTA 6](../radios-musicas-gta-6/). A Anitta também está lá, como a Dra. Nita, da rádio The Wipe: veja [as músicas brasileiras do GTA 6](../musicas-brasileiras-gta-6/).
 
 ## Como ver os créditos completos
 

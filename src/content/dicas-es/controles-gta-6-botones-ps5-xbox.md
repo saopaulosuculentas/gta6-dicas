@@ -35,8 +35,9 @@ fontes:
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de capota, luces, direccionales y bocina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos el botón de recargar: Cuadrado en PS5 y X en Xbox (Ash's Tutorials y EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la guía nueva de cómo pilotar." }
   - { data: "2026-12-22T23:25:00-03:00", nota: "Corregido: el helicóptero gira con Cuadrado y Círculo, no con el stick (Shacknews y Outsider Gaming). El esquema clásico también cambia botones en el auto." }
@@ -101,6 +102,7 @@ Fuera del combate, comer y dormir en casa también recuperan vida.
 ## Direccionales, bocina y empujar el auto
 
 - **Direccionales:** cruceta hacia la izquierda o la derecha mientras manejas (ZacCoxTV).
+- **Capota, luces altas y luces de emergencia:** están en [comandos del auto](../capota-luces-bocina-comandos-auto-gta-6/).
 - **Bocina:** clic en el **stick izquierdo**. MrBossFTW cuenta que insistir puede hacer que el auto de adelante se quite, o que el conductor se baje a pelear.
 - **Empujar:** si te quedas atascado o [sin gasolina](../como-cargar-gasolina-reparar-auto-gta-6/), bájate, ponte detrás del auto y camina hacia él.
 

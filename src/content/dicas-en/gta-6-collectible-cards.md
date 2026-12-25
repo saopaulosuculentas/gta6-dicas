@@ -48,7 +48,7 @@ GTA 6 collectible cards are tucked away in **safes and stashes** around the map,
 | Card | Where | Shown by |
 |---|---|---|
 | **Leroy Rook (Silver)**, from the **Vice City Narcos** set | Office safe in the [abandoned warehouse](../gta-6-early-money-warehouse/) in southern Vice-Dale County, near Jason's house | DooDooPoo, GrandTheftIntel, Musty Sky, Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral |
-| **The Legends of Ratface** | Hidden stash in the garage of the [UFO house](../gta-6-ufo-house-easter-egg/) in Bellville, Leonard County | ZacCoxTV |
+| **The Legends of Ratface** | Hidden stash in the garage of the [UFO house](../gta-6-ufo-house-easter-egg/) in Belville, Leonard County | ZacCoxTV |
 | Two cards | The **Key Lento** radio tower, about 0.36 miles from Jason's house: one in the room near the top, one inside the phone box | Millzaa, Arekkz Gaming, Rodwenn and BennyCentral |
 | Trailer safe card | A trailer on the west side of a small trailer park in the swamp west of the Keys | RageGamingVideos |
 | Cards on a garage table | The garage of a mansion on **Vespucci Island**, Vice City, the same island as [Paul Walker's car](../gta-6-paul-walker-eclipse-car/) | Imack Studios |

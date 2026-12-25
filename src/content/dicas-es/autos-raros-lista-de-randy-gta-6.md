@@ -1,7 +1,7 @@
 ---
 titulo: "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
 titulo_seo: "Autos raros y secretos en GTA 6 (lista de Randy)"
-resumo: "Dónde encontrar los 10 autos raros de la lista de Randy en GTA 6: Banshee, Tempesta, Infernus, Vacca, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros y Growler, con horarios y cómo robar cada uno."
+resumo: "Dónde encontrar los autos de la lista de Randy en GTA 6: Jugular, Jubilee, Windsor Drop, Baller ST-D, Itali RSX, Banshee, Infernus, Furia y más, con horarios, pagos y cómo robar cada uno."
 categoria: segredos-e-locais
 status: confirmado
 plataformas: [ps5, xbox]
@@ -20,9 +20,18 @@ fontes:
   - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=bDPegna3oT4", titulo: "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate", minuto: "0:14", data: "2026-11-23T20:00:35-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/", titulo: "Where to get a GTA 6 Bravado Banshee for Randy", data: "2026-12-04T09:15:12-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-randys-wish-list/", titulo: "GTA 6 Randy's Wish List: All 22 Car Locations and Rewards", data: "2026-12-18T08:50:03-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/", titulo: "All of Randy's cars in GTA 6 and where to find them", data: "2026-12-02T11:36:29-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/", titulo: "How to steal the Ocelot Bloodless Jugular in GTA 6", data: "2026-11-24T16:50:49-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/", titulo: "How to get the Buckingham Jubilee in GTA 6", data: "2026-11-30T21:43:30-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/", titulo: "How to get the Buckingham Windsor Drop in GTA 6", data: "2026-12-07T20:37:10-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/", titulo: "How to get the Gallivanter Baller ST-D in GTA 6", data: "2026-12-04T02:24:23-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/", titulo: "How to steal the Grotti Itali RSX in GTA 6", data: "2026-12-01T12:19:04-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gallivanter-baller-st-d-location/", titulo: "Gallivanter Baller ST-D Location in GTA 6", data: "2026-12-22T01:52:25-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Los autos que faltaban ya tienen lugar: Jugular, Jubilee, Windsor Drop, Itali RSX, Dubsta y Baller ST-D, con PowerPyx, PC Gamer, All Things How y AlcastHQ. Entraron los pagos, el atajo del Ocean View Poolside Bar y la regla correcta para quedarte con el auto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el Banshee de Sunrise Premium Autos, el trofeo que da y un tercer punto en Kelly County (GamesRadar+)." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "La Furia es de la marca Piccia, no Pegassi, según la ficha del juego. Se sumaron Vespucci Island (PowerPyx), NINE1NINE (PC Gamer) y el enlace a su propia guía." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Entró la recompensa final de Randy: el Tempesta de Raul en un garaje de Balsero y el garaje Domestic Timbers, mostrados por Caspahz y Boozineh. Los dos muestran también el Mojito Tempesta frente al hotel de Tequesta Retreat." }
@@ -34,27 +43,51 @@ perguntas:
   - { p: "¿Dónde está el Banshee en GTA 6?", r: "Estacionado afuera del Sweet Bay Inn en East Buckley Drive, en Capri, cerca de las 3 a. m. También hay uno dentro de Sunrise Premium Autos, al norte de Southside. Ábrelos con el clonador de llaves." }
   - { p: "¿Cuáles son los autos secretos de GTA 6?", r: "Los más buscados están en la lista de deseos de Randy: Banshee, Tempesta, Infernus, Vacca, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros y Growler. Cada uno está en un lugar fijo, y algunos solo aparecen a ciertas horas." }
   - { p: "¿Dónde está el Infernus en GTA 6?", r: "En el piso 7 del estacionamiento de la estación de policía de Crosstown, en NW 9th Street, Vice City. Entra cuando un policía abra el portón, usa el clonador de llaves y escapa por el salto acrobático del último piso." }
-  - { p: "¿Puedo quedarme con los autos de Randy?", r: "Sí. Entregárselos a Randy es opcional. Para quedarte con uno, regístralo con Moses en Port Gellhorn." }
+  - { p: "¿Puedo quedarme con los autos de Randy?", r: "Sí. Entregárselos a Randy es opcional. Casi todos tienen rastreador avanzado, así que el registro se abre en el capítulo 4, después de la misión ¡Dale Mamba!, en cualquier Pay 'n' Spray." }
 ---
 
 **Randy**, el comprador de autos de alta gama en Balsero (se desbloquea en el Capítulo 3), tiene una **lista de deseos** de autos raros. Cada uno está en un lugar fijo, a veces solo a cierta hora. How to Everything y Nerpah cubren los mismos autos, con los mismos lugares y horarios. La mayoría se abre con el **clonador de llaves**; mira la guía de [cómo robar autos](../como-robar-autos-gta-6/) para saber cuándo lo consigues. Cuando se desbloquea la lista, Nerpah la sigue desde el mapa en **Robberies > Randy's Wish List**.
 
+El tamaño de la lista cambia según la guía: 16 autos en PowerPyx, 22 en AlcastHQ.
+
+**Atajo:** ve al **Ocean View Poolside Bar**, en Ocean Beach. AlcastHQ encontró **10 autos de la lista** estacionados ahí. Si no está el que buscas, guarda, vuelve a cargar y mira otra vez.
+
 No tienes que entregarlos: puedes quedarte con el auto. Para saber dónde está Randy, mira la guía de puntos de venta de objetos robados.
 
-## Los 10 autos y dónde encontrarlos
+## Autos con ubicación conocida
 
 | Auto | Dónde | Cuándo |
 |---|---|---|
 | Bravado Banshee | Dentro de Sunrise Premium Autos, al norte de Southside. También afuera del Sweet Bay Inn, East Buckley Drive, Capri | A cualquier hora en la concesionaria (si no está, prueba otro día); 3 a 4 a. m. en el Sweet Bay Inn |
 | Pegassi Tempesta | NE 3rd Street, Vice City (Vice-Dale County), durante un evento de grúa | Cerca de la 1 p. m. |
 | Pegassi Infernus | Piso 7 del estacionamiento de la estación de policía de Crosstown (NW 9th Street) | A cualquier hora |
-| Pegassi Vacca | Villa en Flamingo Parkway, Waning Sands, al este de Bellville (Leonard County) | A cualquier hora |
+| Pegassi Vitello (los videos lo llaman Vacca) | Villa en Flamingo Parkway, Waning Sands, al este de Belville (Leonard County) | A cualquier hora |
 | Bravado Gauntlet Hellfire | Deshuesadero de los M7 al este de Boone Speedway, saliendo de Galerina St, Hamlet | A cualquier hora |
 | Mamba GT | Mansión en Leaf Links, Vice Beach | Se agrega a la lista en la misión Dale Mamba |
 | Ascot Paragon | Afuera del bar Banana Hole, Shore Drive, Ocean Beach | Cerca de las 6 p. m. |
 | [Piccia Furia](../piccia-furia-ubicacion-gta-6/) | Mansión en Palomino Lane, Peacock Estates, Peacock Bay. También en Vespucci Island (PowerPyx) y frente a NINE1NINE (PC Gamer) | A cualquier hora |
 | Pegassi Toros | Afuera de la Pegassi Residence, Bayside Drive, Tequesta Retreat (al oeste de Gloriana Key) | 6:30 a 7:30 p. m. |
 | Pfister Growler | Último nivel del estacionamiento de varios pisos en Fig Street, Ocean Beach | Cerca de las 5 p. m. |
+
+## Los autos que Randy no dice dónde están
+
+Su ficha solo dice que la ubicación es desconocida. PowerPyx, PC Gamer, All Things How y AlcastHQ encontraron dónde siempre hay uno:
+
+| Auto | Dónde | Randy paga |
+|---|---|---|
+| **[Ocelot Jugular](../ocelot-jugular-ubicacion-gta-6/)** | Garaje de una casa al norte de Belville | $9,650 |
+| **[Buckingham Jubilee](../buckingham-jubilee-windsor-drop-ubicacion-gta-6/)** | Detrás del mostrador de Status Auto Imports, en Bayside | $15,650 |
+| **[Buckingham Windsor Drop](../buckingham-jubilee-windsor-drop-ubicacion-gta-6/)** | Salón de Status Auto Imports | $7,100 a $16,610 |
+| **Grotti Itali RSX** | Fila de autos frente a NINE1NINE, en el centro, o esquina sur de Status Auto Imports | $16,600 |
+| **Benefactor Dubsta** | Afuera de Status Auto Imports, a la izquierda de la entrada | $5,650 |
+| **Gallivanter Baller ST-D** | Concesionaria Gallivanter, frente al Peewee's, al sureste de Southside | $7,755 |
+| **[Truffade Thrax](../truffade-thrax-ubicacion-gta-6/)** | Dalton Island. Es el último pedido | mira la guía |
+
+En el **Baller**, revisa que la ficha diga **ST-D**: el Baller común no sirve. Su rastreador es el común. PC Gamer vio al menos dos en la concesionaria en cada visita, y All Things How contó tres juntos en la cerca.
+
+El **Pfister Growler** y el **Pegassi Toros** también aparecen en concesionarias de Southside, según PowerPyx, y AlcastHQ confirma la del Growler.
+
+AlcastHQ incluye además el **Pfister Neon** y el **Grotti Carbonizzare**, los dos en Ocean Beach. PowerPyx no menciona ninguno.
 
 ## Cómo conseguir cada uno
 
@@ -68,7 +101,7 @@ Es un **evento aleatorio**: un embargador se está llevando el auto del dueño c
 
 ### Infernus: dentro de la estación de policía
 1. Ve a la **estación de policía de Crosstown** en NW 9th Street, Vice City, y espera a que un policía abra el **portón**.
-2. Entra sin llamar la atención y sube al **piso 7**.
+2. Entra sin llamar la atención y sube al **piso 7**. Otra entrada, según PowerPyx: la puerta de la escalera del lado sur, con el código **5270**.
 3. Abre el Infernus con el clonador de llaves y sube manejando hasta el **último piso**.
 4. Ahí arriba hay un **salto acrobático**: úsalo para escapar.
 5. El auto tiene **rastreador**, así que ve rápido.
@@ -100,10 +133,10 @@ También ganas el garaje **Domestic Timbers**, un lugar más para guardar autos.
 
 ## Entregarle los autos a Randy
 
-Si vas a vender, devuelve el auto **limpio**: Nerpah dice que los daños bajan lo que paga Randy. Consigues el **Zorrusso** rojo en una misión del Capítulo 3 para Randy (Steal the Zorrusso for Randy): según Nerpah está en un garaje de Hathaway Apartments, y es la misión donde consigues el clonador de llaves.
+Si vas a vender, entrega el auto **limpio** (hay una gasolinera que repara justo al norte de la tienda): Nerpah dice que los daños bajan lo que paga Randy. Consigues el **Zorrusso** rojo en una misión del Capítulo 3 para Randy (Steal the Zorrusso for Randy): según Nerpah está en un garaje de Hathaway Apartments, y es la misión donde consigues el clonador de llaves.
 
 ## Quedarte con el auto
 
-DPJ explica que para quedarte con un auto raro para siempre tienes que **registrarlo** con **Moses** en Port Gellhorn (Capítulo 2). Registrarlo cambia las placas y no es barato: él pagó unos **$6,750** por un auto raro. Si tomas uno antes de tener a Moses, puede desaparecer cuando vuelvas a cargar la partida. Mira también [el auto de Paul Walker](../auto-paul-walker-eclipse-gta-6/), el [Skyline secreto](../skyline-secreto-gta-6/) y la [lista de autos de GTA 6](../lista-de-autos-gta-6/).
+DPJ explica que para quedarte con un auto raro para siempre tienes que **registrarlo** con **Moses** en Port Gellhorn (Capítulo 2). Registrarlo cambia las placas y no es barato: él pagó unos **$6,750** por un auto raro. Eso vale para autos **sin rastreador**. Casi todos los de la lista tienen el avanzado, y el registro espera hasta el capítulo 4: mira [cómo desbloquearlo](../rastreador-avanzado-registrar-autos-gta-6/). Mientras tanto, guárdalo en un garaje tuyo. Mira también [el auto de Paul Walker](../auto-paul-walker-eclipse-gta-6/), el [Skyline secreto](../skyline-secreto-gta-6/) y la [lista de autos de GTA 6](../lista-de-autos-gta-6/).
 
 How to Everything y Nerpah mostraron los mismos lugares y horarios, así que esta página está verificada.

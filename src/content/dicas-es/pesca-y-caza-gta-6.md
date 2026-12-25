@@ -100,7 +100,7 @@ Los más valiosos son los [animales legendarios](../animales-legendarios-gta-6/)
 | 1 (ciervos) | Rifle Wortham W-22 |
 | 4 (cascabel, armadillo y zorro dorado) | Ropa de caza Killtelligence: los animales tardan más en verte |
 | 9 (tortuga, iguana azul y lince negro) | Rifle Shrewsberry SMS-01 y una camisa |
-| 13, 14 y 15 | Son animales únicos: pantera en Belpoint Island, coyote al norte de Bellville y zorro blanco cerca del parque Emerald Springs |
+| 13, 14 y 15 | Son animales únicos: pantera en Belpoint Island, coyote al norte de Belville y zorro blanco cerca del parque Emerald Springs |
 | 15 | La pickup **Bret's Rebel** |
 
 Los tres últimos pagan más: entre $15,000 y $18,000 cada uno, según PowerPyx. ¿Te trabaste con la nutria o los zorros? Mira [dónde encontrarlos](../nutria-zorro-dorado-zorro-negro-donde-encontrar-gta-6/).

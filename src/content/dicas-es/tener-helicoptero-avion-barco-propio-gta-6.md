@@ -23,8 +23,9 @@ fontes:
   - { tipo: youtube, canal: "SixGuides", url: "https://www.youtube.com/watch?v=cE5Mwrekwto", titulo: "How to Get a Boat in GTA 6 (4 Ways + Where to Keep It)", minuto: "0:42", data: "2026-11-24T10:34:54-03:00" }
   - { tipo: youtube, canal: "AlphaZin", url: "https://www.youtube.com/watch?v=RHzDm5EyvoA", titulo: "How & where to refuel boats & jet skis & can you register stolen boats in GTA 6", minuto: "0:00", data: "2026-11-21T11:19:05-03:00" }
 descoberto_em: "2026-12-24T22:57:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T18:52:00-03:00"
 historico:
+  - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de barco varado, ancla y barco hundido." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Publicada como confirmada: Beebom y los videos coinciden en que aeronaves y barcos no se registran; el Dodo de Pete y el helicóptero de Tequesta Retreat se ven en el juego." }
 perguntas:
   - { p: "¿Se puede comprar un helicóptero en GTA 6?", r: "No. Ninguna tienda vende helicópteros ni aviones en el modo historia, y los robados no se pueden registrar." }
@@ -59,7 +60,7 @@ Después de **Operation Savage Glory**, en el capítulo 5, ve al edificio **Pega
 
 ## ¿Y un barco?
 
-- **Capítulo 1:** Jason tiene un barco detrás de su casa. Games & Apps Tutorials dice que **desaparece después de ese capítulo**. KaiZo cuenta que los jugadores todavía lo discuten, así que úsalo mientras lo tengas.
+- **Capítulo 1:** Jason tiene un barco detrás de su casa. Games & Apps Tutorials dice que **desaparece después de ese capítulo**. KaiZo cuenta que los jugadores todavía lo discuten, así que úsalo mientras lo tengas. ¿Se hundió en ese capítulo? Vuelve gratis al muelle: mira [barco varado, ancla y barco hundido](../barco-varado-ancla-hundido-gta-6/).
 - **Edición Ultimate:** la **Squalo** aparece en el muelle de Washington Beach desde el capítulo 4. Mira [todos los bonos de la Ultimate y dónde recogerlos](../bonos-edicion-ultimate-preventa-gta-6/).
 - **Si no tienes la Ultimate:** puedes tomar uno del agua. SixGuides muestra barcos anclados cerca de los muelles y menciona las marinas de **Washington Beach** y **Key Lento**. Si tiene dueño, cuenta con la policía.
 
