@@ -19,14 +19,17 @@ fontes:
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=ypxAia0aDJA", titulo: "GTA 6 - Donnie's Packages FULL Guide (Find the Lost Drugs & All Locations)", minuto: "0:00", data: "2026-12-15T10:00:13-03:00" }
   - { tipo: youtube, canal: "PowerPyx", url: "https://www.youtube.com/watch?v=Q2EfMT6Py_U", titulo: "GTA 6 - Find the Lost Drugs Locations Guide (Recreation Area, Burned Houses, Pelican Valley, Thorpe)", minuto: "0:02", data: "2026-11-22T18:50:00-03:00" }
   - { tipo: youtube, canal: "PowerPyx", url: "https://www.youtube.com/watch?v=9zRzaXBsDqI", titulo: "GTA 6 - Donnie's Lost Drugs Location & Mission Walkthrough", minuto: "0:02", data: "2026-11-22T18:58:00-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=PJuBUja67_Q", titulo: "Donnie Left TWO Hidden Paydays in GTA 6", minuto: "0:41", data: "2026-12-12T10:36:03-03:00" }
+  - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-donnies-lost-drugs", titulo: "GTA 6 Donnie's Lost Drugs: Where to Find Donnie's Sunken Boat", data: "2026-11-20T12:00:00-03:00" }
 descoberto_em: "2026-12-24T22:57:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Added a report from GRAVE GAMING, who says he took the bag from the boat in Chapter 5. It is a single source, so the advice stands: do it in Chapter 1. Added a link to the hangar stash." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Published as confirmed: PowerPyx, ConCon and TroubleChute Basics show the same spots in gameplay." }
 perguntas:
   - { p: "Where is Donnie's sunken boat in GTA 6?", r: "Off the coast of Corsair Key, northeast of Key Lento. Go to the southeast side of the pink search area and dive under the orange life ring." }
   - { p: "How much do you get for Donnie's Lost Drugs?", r: "$1,200 when you hand the drugs to Brian." }
-  - { p: "Do Donnie's lost drugs missions expire?", r: "Probably. GCROCK XTRA believes they disappear at the end of Chapter 1, though that's one channel's word. To be safe, do them before then and sell the packages to Donnie before the mission Swamped." }
+  - { p: "Do Donnie's lost drugs missions expire?", r: "Channels disagree. GCROCK XTRA believes they disappear at the end of Chapter 1. GRAVE GAMING says he took the bag from the boat in Chapter 5, with the map zone already gone, but he is the only one. To be safe, do them early and sell the packages to Donnie before Swamped." }
   - { p: "Can Lucia do Find the Lost Drugs?", r: "No. Both jobs belong to Jason, in Chapter 1." }
 cortes: []
 ---
@@ -78,6 +81,10 @@ TroubleChute Basics finds it in under a minute that way. The dive is short enoug
 
 ## Don't leave it for later
 
-Treat both as **missable**. GCROCK XTRA believes they disappear when Chapter 1 ends. That's one channel's word, but it isn't worth the risk. See the full list in [what to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/) and the main missions in the [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/).
+It's best to do both in **Chapter 1**. GCROCK XTRA believes they disappear when it ends. MetaForge also says to finish them before **Tourist Trap**. For the **boat**, one channel shows otherwise: GRAVE GAMING says he forgot the mission and took the bag in **Chapter 5**. The map zone and the floating debris were gone, so he had to find the spot on his own. That's a single report, so don't count on it. For the **wetland packages**, nobody has shown the same.
+
+Donnie also has [another stash, in a hangar](../gta-6-donnies-stash-sbw-hangar-location/), and that one pays more in Chapter 3.
+
+ See the full list in [what to do before finishing Chapter 1](../gta-6-before-finishing-chapter-1/) and the main missions in the [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/).
 
 Want to know if Donnie can be helped? The answer has spoilers: [who can you save in GTA 6](../gta-6-who-can-you-save/).

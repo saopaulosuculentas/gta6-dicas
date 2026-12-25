@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/noticias/2026/11/gta-6-recebe-primeira-atualizacao-hoje-23-saiba-tamanho-e-o-que-vem-edjogos.ghtml", titulo: "GTA 6 recebe primeira atualização hoje (23); saiba tamanho e patch notes", data: "2026-11-23T12:53:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=utGOKTQocwI", titulo: "GTA 6: How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)", minuto: "0:00", data: "2026-12-09T11:00:06-03:00" }
+  - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=GDEV3iAVY_I", titulo: "GTA 6 - Earn $250,000 laundering Marked Bills through your Contacts |Dime on the Dollar trophy guide", minuto: "0:00", data: "2026-11-28T09:00:15-03:00" }
 descoberto_em: "2026-11-19T11:49:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Entraram o preço máximo do Yasmani (SubscribeForTacos), o troféu Lavou, tá novo (GuidingLight) e o esconderijo do Donnie." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou a tabela de quem paga mais por droga, joia e dinheiro marcado (PowerPyx), até quando o Brian e o Donnie compram e o aumento do Tyrone depois do presente (guia de 22/12)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "A atualização de 23/11 corrige o erro do parceiro que não entregava as bolsas para vender ao receptador (Kotaku e TechTudo). Link para a página da atualização." }
   - { data: "2026-11-20T11:04:00-03:00", nota: "Entrou como vender no Donnie: as bolsas vão na caixa de ferramentas ao lado do trailer, o aviso mostra o total antes (US$ 11.600 no vídeo do FuriousFade) e o dinheiro chega na caixa de correio. O BennyCentral viu o Donnie pagar US$ 800 a mais que o Brian pela mesma bolsa." }
@@ -68,6 +71,12 @@ O nível de pagamento aparece quando você passa o cursor no receptador. Estes s
 **Resumindo:** droga vai para o **Tyrone**; joia e dinheiro marcado vão para o **Yasmani**. Se der para segurar a mercadoria até o capítulo 3, ela rende mais.
 
 **O Tyrone pode pagar ainda melhor.** Depois de destruir os [laboratórios da Kitty Litter](../laboratorios-kitty-litter-gta-6/) e buscar o presente dele, o preço da droga sobe e vira o maior do jogo, segundo o PowerPyx e a PC Gamer.
+
+**O Yasmani também.** Peça trabalho a ele e vá cumprindo as indicações: duas Payday Loans, depois joalherias e bancos. Só dá para fazer **uma por dia** do jogo. No fim da série, ele passa a pagar o máximo por joia e nota marcada, mostra o SubscribeForTacos.
+
+### Troféu Lavou, tá novo (Dime on the Dollar)
+
+Ele pede **US$ 250.000 em notas marcadas** trocadas com seus contatos, somando todas as vendas. Pegar a nota não basta: só conta quando você vende. O GuidingLight aconselha deixar para o fim da história, quando um roubo só passa de US$ 100 mil. No começo são muitas idas a uma [Payday Loans](../lojas-payday-loans-gta-6-locais/).
 
 ## O que cada roubo rende
 
@@ -125,3 +134,5 @@ Era um erro do jogo. Na versão de lançamento, o parceiro podia ficar com as bo
 Roubar e vender é um dos jeitos mais rápidos de ganhar dinheiro no começo do jogo. Veja os outros em [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/) e, para os roubos com cofre, a [senha do cofre](../senha-do-cofre-gta-6/).
 
 Mercadoria boa para o Donnie: [as drogas perdidas dele](../drogas-perdidas-do-donnie-gta-6/), no capítulo 1. Ele para de comprar depois de Swamped.
+
+Outra bolsa boa, sem missão nenhuma: o [esconderijo do Donnie no hangar SBW](../esconderijo-do-donnie-hangar-sbw-gta-6/).

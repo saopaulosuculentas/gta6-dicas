@@ -20,9 +20,11 @@ fontes:
   - { tipo: youtube, canal: "FoekSZN", url: "https://www.youtube.com/watch?v=xs54LXTdRHE&t=68s", titulo: "FASTEST & EASIEST Quick Buck Robbery Guide in GTA 6! (Hamlet Location, $15K Payout)", minuto: "1:08", data: "2026-12-02T09:05:33-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=DgSTvlHdzPM", titulo: "How To Rob SOUTHSIDE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:30:36-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=LFkchJZ0B2Q", titulo: "How To Rob ROCKRIDGE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:00:35-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=vwbBAdI2suc", titulo: "How To Get The Bad Luck I Guess Secret Trophy In GTA 6- Full Stealth Guide", minuto: "5:59", data: "2026-12-18T08:11:26-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Bad Luck, I Guess guide. On foot is the safe way out, though two videos show the trophy popping in a car." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: the 7 stores are in PowerPyx and All Things How. The 1046 code was read on the safe keypad in three videos by different players (Gacha Chief, GPSOLVED and WoW Quests)." }
 perguntas:
   - { p: "What is the Payline Loans 247 safe code in GTA 6?", r: "1046. It is fixed: three different players opened the Hamlet safe with it." }
@@ -76,4 +78,4 @@ Yasmani also sells payday loan tips for **$1,000**. After two of his jobs he mov
 
 ## The trophy
 
-For **Bad Luck, I Guess**, go to the **Little Cuba** store with **Lucia alone** after Credit Check, rob it and get away on foot. The [platinum guide](../gta-6-platinum-trophy-guide-roadmap/) has the rest.
+For **Bad Luck, I Guess**, go to the **Little Cuba** store with **Lucia alone** after Credit Check, rob it and get away, ideally on foot. The full walkthrough, with the rooftop route, is in the [Bad Luck, I Guess guide](../gta-6-bad-luck-i-guess-trophy/). The [platinum guide](../gta-6-platinum-trophy-guide-roadmap/) has the rest.

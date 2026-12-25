@@ -17,9 +17,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/", titulo: "GTA 6 Tourist Trap (Take Up Mattia's Offer) Walkthrough", data: "2026-11-18T07:45:31-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
+  - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-23T12:40:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar, que não some no fim do capítulo." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corrigido: o limite da conta sobe com a história, não com a meta da poupança." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx e Game Rant viraram fonte do ponto sem volta e do dinheiro. Novo: os US$ 5.000 e as fotos na casa queimada." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom e GameRiv viraram fontes: confirmam a Tourist Trap como ponto sem volta. Corrigido o nome da missão Ring the Bell!." }
@@ -85,4 +87,6 @@ Veja também a [lista de missões do GTA 6](../lista-de-missoes-gta-6/) e as [di
 
 Quer ver o que abre e o que some em todos os capítulos, sem spoiler do que vem depois? Use a [linha do tempo de desbloqueios por capítulo](../../desbloqueios-por-capitulo/).
 
-**Mais um dinheiro que pode sumir:** os pacotes de Find the Lost Drugs. Venda ao Donnie antes de Swamped. Veja [onde está cada um](../drogas-perdidas-do-donnie-gta-6/).
+**Mais um dinheiro que pode ficar para trás:** os pacotes de Find the Lost Drugs. Venda ao Donnie antes de Swamped. Veja [onde está cada um](../drogas-perdidas-do-donnie-gta-6/).
+
+**E um que pode esperar:** a bolsa do [esconderijo do Donnie no hangar SBW](../esconderijo-do-donnie-hangar-sbw-gta-6/) continua lá nos capítulos seguintes e vale mais no capítulo 3.

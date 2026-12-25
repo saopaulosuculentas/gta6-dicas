@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "3:23", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "0:00", data: "2026-11-20T01:36:31-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Enlaces a las guías nuevas de Al principio..., Pecado Capital, Pleno y Mala suerte, supongo." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántos trofeos tiene GTA 6?", r: "55 en PS5 contando el platino: 1 de platino, 2 de oro, 6 de plata y 46 de bronce." }
@@ -126,13 +127,13 @@ Estos traen descripciones cortas o enigmáticas. Los dejamos como los da el jueg
 
 | Trofeo | Pista oficial | Tipo | G |
 |---|---|---|---|
-| In The Beginning… | Tómate un coctel con vista en Ocean Beach | Bronce | 5 |
-| Capital Offense | Sal rompiendo todo de una concesionaria, al estilo clásico | Bronce | 5 |
+| [In The Beginning…](../trofeo-al-principio-in-the-beginning-gta-6/) | Tómate un coctel con vista en Ocean Beach | Bronce | 5 |
+| [Capital Offense](../trofeo-pecado-capital-capital-offense-gta-6/) | Sal rompiendo todo de una concesionaria, al estilo clásico | Bronce | 5 |
 | Let's Go Bowling | Algo en el boliche de Kolt & Associates | Bronce | 5 |
-| Ten Pin | En moto, derriba a 10 peatones a patadas en 60 segundos | Bronce | 5 |
+| [Ten Pin](../trofeo-pleno-ten-pin-gta-6/) | En moto, derriba a 10 peatones a patadas en 60 segundos | Bronce | 5 |
 | Personal Best | Una alianza con atractivo de masas | Bronce | 5 |
 | Actions Speak Louder | Decisiones tomadas, para bien o para mal (GamesRadar+ anota 500 en total) | Bronce | 5 |
-| Bad Luck, I Guess | La segunda es la vencida | Bronce | 5 |
+| [Bad Luck, I Guess](../trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6/) | La segunda es la vencida | Bronce | 5 |
 | The Truth Is Out There | "¿Qué demonios acaba de pasar?" | Bronce | 5 |
 
 ### The Truth Is Out There: dónde ha salido hasta ahora

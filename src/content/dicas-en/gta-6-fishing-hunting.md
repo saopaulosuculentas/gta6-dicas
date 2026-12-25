@@ -21,9 +21,12 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=h3mdnYnFEjY", titulo: "GTA 6 - How to FISH! (Complete Fishing Guide & Tips)", minuto: "1:16", data: "2026-11-19T00:21:48-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
+  - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
+  - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-22T20:35:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Added the secret lure in Ambrosia, shown by two channels." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Link to the nutria and fox guide." }
   - { data: "2026-12-17T12:36:00-03:00", nota: "Added Bret's 15 hunting Target Decks: how they start, which rifles to use, photos for big animals, the camo outfit from deck 4 and the Bret's Rebel truck at the end. Sources: PowerPyx and GCROCK XTRA." }
   - { data: "2026-11-19T18:16:00-03:00", nota: "Added from DPJ: the 3 reel modes (Settings > Gameplay > Fishing), why channels use different buttons to lure fish, the rumble when a fish bites, reading the bubbles during the fight, and the keep or release choice." }
@@ -130,3 +133,5 @@ Your buyer is **Bret**:
 - **Big animals:** PC Gamer's writer spotted a large boar in the woods and shot it with the rifle from his truck. Bret paid **$2,500** and **came to collect the carcass himself**.
 
 So haul your kills in your personal vehicle. GamesRadar+ confirms its trunk stores the spoils from hunting trips. Nobody has published a full price list per animal yet. For other ways to earn, see [how to make money in GTA 6](../gta-6-how-to-make-money/).
+
+**A secret lure:** the candy cane lure is in the garage of the Anti Sugar Residence, southwest of Ambrosia, next to a collectible card. Ape Knight Gaming and Mon Facts both show the spot. More finds like it in [Christmas in GTA 6](../gta-6-christmas-event-snow-christmas-house/).

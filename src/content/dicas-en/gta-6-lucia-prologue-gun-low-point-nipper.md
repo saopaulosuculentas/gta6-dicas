@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game", minuto: "11:24", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "19:33", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=ucDAx-Yltg0", titulo: "32 MINDBLOWING GTA 6 Tips & Secrets I Wish I Knew Sooner", minuto: "20:13", data: "2026-12-01T16:54:08-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=nxyVLNyxdNU", titulo: "GTA 6: Find Lucia's Lost Pistol + Secret Trophy", minuto: "0:00", data: "2026-12-01T20:00:10-03:00" }
 descoberto_em: "2026-12-04T10:10:00-03:00"
-atualizado_em: "2026-12-04T10:10:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the trophy you can get at the store next door." }
   - { data: "2026-12-04T10:10:00-03:00", nota: "Published as confirmed: four channels go to the same roof (Captain Eggcellent, RageGamingVideos, MrDalekJD and Millzaa). The name Low Point Nipper .38 is on screen in Captain Eggcellent's prompt and in RageGamingVideos' weapon locker." }
 perguntas:
   - { p: "Where is Lucia's gun from the prologue in GTA 6?", r: "Still on the roof where she threw it: the Payday Loans store in Little Cuba, across from Rosita's Cuban Cafe. It's in a round metal vent next to the AC units, on the canal side." }
@@ -43,3 +45,5 @@ Captain Eggcellent went to the same roof as **Jason** and the pickup option didn
 The **Low Point Nipper .38** is a **compact pistol** that goes into the weapon locker as a unique variant. It's mostly a collector's piece: a nice detail that ties back to the opening of the game.
 
 For the other legendary and unique guns, see [all unique weapon locations](../gta-6-unique-weapons-locations/) and [secret early items](../gta-6-secret-early-items/).
+
+**While you're there:** the store next door is the one for [Bad Luck, I Guess](../gta-6-bad-luck-i-guess-trophy/). After Credit Check, you can get the pistol and the trophy in one trip.

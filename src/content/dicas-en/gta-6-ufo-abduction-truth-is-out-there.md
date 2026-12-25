@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:38", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "0:56", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=_EnkF4qSd_w", titulo: "GTA 6 Has a Secret Haunted Hotel (Silent Hill Easter Egg)", minuto: "6:11", data: "2026-11-20T01:30:34-03:00" }
+  - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=7EAEQrvA7g4", titulo: "GTA 6: The Gliding Man Mystery: SOLVED?! (UFO Abduction, Secret Payphones & More!)", minuto: "4:11", data: "2026-12-13T10:00:39-03:00" }
 descoberto_em: "2026-11-19T16:52:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Gliding Man guide." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Added GameSpot (after Chapter 1, northwest of the Starlet Motel, trail into the woods), InkTV (abduction around 11:30 p.m., three days missing), the trophy also popping at a lighthouse (Milo) and the haunted hotel (Robbin Rams), and links to the dream and the lab." }
   - { data: "2026-11-19T16:52:00-03:00", nota: "Own page for the UFO abduction, confirmed by PowerPyx (location and the blinking car rule), ZacCoxTV and Milo." }
 perguntas:
@@ -76,3 +78,4 @@ Nobody has worked out the rule yet. The trophy may cover more than one of the ga
 - The [secret alien lab](../gta-6-alien-lab-code-2314/), with an alien locked inside.
 - The [San Andreas UFO house](../gta-6-ufo-house-easter-egg/) in Bellville.
 - More in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).
+- The [Gliding Man mystery](../gta-6-gliding-man-mystery/) in the Mount Kalaga fire towers. WhizL shows that the abduction spot is visible from one of them.

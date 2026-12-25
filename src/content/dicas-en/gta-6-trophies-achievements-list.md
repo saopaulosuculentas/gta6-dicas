@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "3:23", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "0:00", data: "2026-11-20T01:36:31-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Added links to the new guides for In The Beginning, Capital Offense, Ten Pin and Bad Luck, I Guess." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Links to the new platinum guide and the 100% checklist." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "New section on The Truth Is Out There: it pops during the UFO abduction (GameSpot) and has also popped at a lighthouse with ghosts (Milo) and at the haunted hotel safe (Robbin Rams). Added how Challenging Tank unlocks (Maka91Productions and Arekkz Gaming) and the 108 scannables behind You WAiNKer! (vAnother Level). Links to the dream, lab, tank and WAiNK pages." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as confirmed: PC Gamer and GamesRadar+ list the same 55 trophies, and GamesRadar+ adds the grade and Gamerscore of each." }
@@ -122,13 +123,13 @@ These come with short or cryptic descriptions. We're listing them the way the ga
 
 | Trophy | Official hint | Grade | G |
 |---|---|---|---|
-| In The Beginning… | Have a cocktail with a view on Ocean Beach | Bronze | 5 |
-| Capital Offense | Smash out of a vehicle showroom, classic style | Bronze | 5 |
+| [In The Beginning…](../gta-6-in-the-beginning-trophy/) | Have a cocktail with a view on Ocean Beach | Bronze | 5 |
+| [Capital Offense](../gta-6-capital-offense-trophy-banshee-location/) | Smash out of a vehicle showroom, classic style | Bronze | 5 |
 | Let's Go Bowling | Something at the Kolt & Associates bowling alley | Bronze | 5 |
-| Ten Pin | On a motorcycle, knock down 10 pedestrians with kicks within 60 seconds | Bronze | 5 |
+| [Ten Pin](../gta-6-ten-pin-trophy/) | On a motorcycle, knock down 10 pedestrians with kicks within 60 seconds | Bronze | 5 |
 | Personal Best | A partnership with mass appeal | Bronze | 5 |
 | Actions Speak Louder | Choices made, good or bad (GamesRadar+ notes 500 in total) | Bronze | 5 |
-| Bad Luck, I Guess | Second time's the charm | Bronze | 5 |
+| [Bad Luck, I Guess](../gta-6-bad-luck-i-guess-trophy/) | Second time's the charm | Bronze | 5 |
 | The Truth Is Out There | "What the hell just happened?" | Bronze | 5 |
 
 ### The Truth Is Out There: where it has popped so far

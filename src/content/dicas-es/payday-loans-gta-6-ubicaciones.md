@@ -20,9 +20,11 @@ fontes:
   - { tipo: youtube, canal: "FoekSZN", url: "https://www.youtube.com/watch?v=xs54LXTdRHE&t=68s", titulo: "FASTEST & EASIEST Quick Buck Robbery Guide in GTA 6! (Hamlet Location, $15K Payout)", minuto: "1:08", data: "2026-12-02T09:05:33-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=DgSTvlHdzPM", titulo: "How To Rob SOUTHSIDE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:30:36-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=LFkchJZ0B2Q", titulo: "How To Rob ROCKRIDGE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:00:35-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=vwbBAdI2suc", titulo: "How To Get The Bad Luck I Guess Secret Trophy In GTA 6- Full Stealth Guide", minuto: "5:59", data: "2026-12-18T08:11:26-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace a la guía de Mala suerte, supongo. A pie es lo más seguro, aunque dos videos muestran el trofeo en auto." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: las 7 tiendas están en PowerPyx y All Things How. El código 1046 se leyó en la pantalla de la caja en tres videos de jugadores distintos (Gacha Chief, GPSOLVED y WoW Quests)." }
 perguntas:
   - { p: "¿Cuál es el código de la caja fuerte de Payline Loans 247?", r: "1046. Es fijo: tres jugadores distintos abrieron la caja de Hamlet con ese número." }
@@ -76,4 +78,4 @@ Yasmani también vende datos de estas tiendas por **$1,000**. Después de dos tr
 
 ## El trofeo
 
-Para **Bad Luck, I Guess**, ve a la tienda de **Little Cuba** con **Lucia sola** después de Credit Check, róbala y escapa a pie. El resto está en la [guía de platino](../guia-platino-gta-6/).
+Para **Bad Luck, I Guess**, ve a la tienda de **Little Cuba** con **Lucia sola** después de Credit Check, róbala y escapa, de preferencia a pie. El paso a paso, con la ruta por los techos, está en [el trofeo Mala suerte, supongo](../trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6/). El resto está en la [guía de platino](../guia-platino-gta-6/).

@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", titulo: "GTA 6 Randy's Wish List Car Locations Walkthrough", data: "2026-11-25T17:55:07-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/", titulo: "How to steal the Piccia Furia in GTA 6", data: "2026-12-03T07:37:03-03:00" }
   - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=bDPegna3oT4", titulo: "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate", minuto: "0:14", data: "2026-11-23T20:00:35-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/", titulo: "Where to get a GTA 6 Bravado Banshee for Randy", data: "2026-12-04T09:15:12-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Banshee da Sunrise Premium Autos confirmada por mais canais, com link para o troféu e um terceiro ponto em Kelly County (GamesRadar+)." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "A Furia ganhou guia próprio e o nome certo da marca, Piccia, lido na ficha do carro. A NINE1NINE tem agora a confirmação do PC Gamer, e entrou o ponto de Vespucci Island (PowerPyx)." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Entrou a recompensa final do Randy: o Tempesta do Raul numa garagem de Balsero e a garagem Domestic Timbers, mostrados pelo Caspahz e pelo Boozineh. Os dois também mostram o Mojito Tempesta parado na frente do hotel de Tequesta Retreat." }
   - { data: "2026-12-02T04:34:00-03:00", nota: "O Typical Gamer mostrou que o Dubsta da lista é o do Freddie, entregue por US$ 14.500 mais US$ 5.000 de bônus." }
@@ -31,7 +34,7 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Publicada em verificação: locais dos carros da lista do Randy pelo How to Everything; registro de carro raro pelo DPJ." }
 perguntas:
   - { p: "O que é a lista de desejos do Randy no GTA 6?", r: "É a lista de carros de luxo que o Randy, comprador de carros da Leonida Auto World, em Balsero, paga para você roubar. Ela abre no capítulo 3 e fica no menu, em Roubos > Lista de Desejos do Randy." }
-  - { p: "Onde achar o Banshee no GTA 6?", r: "Parado na frente do Sweet Bay Inn, na East Buckley Drive, em Capri, entre 3h e 4h da manhã. Segundo o TechTudo, também fica exposto dentro da concessionária Sunrise Premium Autos, no norte de Southside." }
+  - { p: "Onde achar o Banshee no GTA 6?", r: "Parado na frente do Sweet Bay Inn, na East Buckley Drive, em Capri, entre 3h e 4h da manhã. Também fica exposto dentro da concessionária Sunrise Premium Autos, no norte de Southside, a qualquer hora. Se não estiver, volte em outro dia do jogo." }
   - { p: "Quais são os carros secretos do GTA 6?", r: "Os mais procurados são os da lista de desejos do Randy: Banshee, Tempesta, Infernus, Vitello, Coquette D10, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros e Growler. Cada um fica num lugar fixo, e alguns só aparecem em certo horário." }
   - { p: "Dá para ficar com os carros do Randy?", r: "Dá. Entregar ao Randy é opcional. Para guardar, registre o carro com o Moses, em Port Gellhorn." }
 ---
@@ -46,7 +49,7 @@ Entregar ao Randy é opcional: dá para ficar com o carro. Veja onde fica o Rand
 
 | Carro | Onde | Quando |
 |---|---|---|
-| Bravado Banshee | Na frente do Sweet Bay Inn, East Buckley Drive, Capri. Outro ponto (TechTudo): dentro da concessionária Sunrise Premium Autos, no norte de Southside | Entre 3h e 4h (no Sweet Bay Inn) |
+| Bravado Banshee | Na frente do Sweet Bay Inn, East Buckley Drive, Capri. Outro ponto: dentro da concessionária Sunrise Premium Autos, no norte de Southside | Entre 3h e 4h (no Sweet Bay Inn) |
 | Pegassi Tempesta | NE 3rd Street, Vice City (Vice-Dale County), num evento de guincho. Outro ponto (TechTudo): oeste do Lago Tallaloko, na entrada da garagem de uma cabana de madeira | Por volta das 13h (no guincho) |
 | Pegassi Infernus | 7º andar do estacionamento da delegacia de Crosstown (NW 9th Street) | Qualquer hora |
 | Pegassi Vitello (os vídeos chamam de Vacca) | Mansão na Flamingo Parkway, Waning Sands, a leste de Bellville (Leonard County). Também na NINE1NINE (TechTudo) | Qualquer hora; na NINE1NINE, à noite |
@@ -69,7 +72,7 @@ Chegue no horário, abra com o **clonador de chave** e saia. O **Paragon tem ras
 
 Os outros pontos, segundo o TechTudo:
 - **Paragon na mansão de Bellville:** suba até a garagem, que fica fechada, e entre pela **janela aberta**.
-- **Banshee na Sunrise Premium Autos:** ele fica exposto dentro da loja.
+- **Banshee na Sunrise Premium Autos:** ele fica exposto dentro da loja. Sair com ele pela vitrine dá o troféu [Infração capital](../trofeu-infracao-capital-capital-offense-gta-6/). O GamesRadar+ achou outro na frente de um clube de campo no norte de Kelly County.
 
 ### Tempesta: o guincho ou a cabana
 No guincho é um **evento aleatório**: um guincho está levando o carro do dono. Ameace o dono para ele sair de cena, solte o Tempesta do guincho e vá embora. O app Waink It mostra o valor de venda. Se o evento não aparecer, o TechTudo indica o outro ponto: o lado oeste do Lago Tallaloko, perto de uma cabaninha de madeira.

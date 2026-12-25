@@ -1,7 +1,7 @@
 ---
 titulo: "¿GTA 6 tiene evento de Navidad o nieve? Lo que anunció Rockstar y la casa navideña"
 titulo_seo: "GTA 6: ¿hay evento de Navidad y nieve? Lo que se sabe"
-resumo: "Al 22/12, Rockstar no anunció nieve ni evento de Navidad en GTA 6: la fiesta es en GTA Online. Pero el mapa tiene una casa navideña en Key Lento."
+resumo: "Al 25/12, Rockstar no anunció nieve ni evento de Navidad en GTA 6: la fiesta es en GTA Online. Pero el mapa tiene una casa navideña en Key Lento."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -13,21 +13,28 @@ fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/517818k95a4k58/gta-members-can-claim-a-supercar-and-more-in-gta-online", titulo: "GTA+ Members Can Claim a Supercar and More in GTA Online", data: "2026-12-10T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/", titulo: "GTA 6 All Curiosities Scan Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "Push Square", url: "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations", titulo: "GTA 6: All WAiNK Curiosities Locations", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Jay Dunna", url: "https://www.youtube.com/watch?v=I13EBo9roYY", titulo: "GTA 6 - How to Get ALL CHRISTMAS ITEMS", minuto: "0:00", data: "2026-12-22T03:52:45-03:00" }
+  - { tipo: youtube, canal: "O1G", url: "https://www.youtube.com/watch?v=JQo2Hk5wIPs", titulo: "What Happens In GTA 6 On Christmas?", minuto: "0:20", data: "2026-12-17T20:00:37-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=McJaaoPPxL4", titulo: "I Found Rockstar’s SECRET Christmas Easter Egg CAR in GTA 6!", minuto: "1:23", data: "2026-12-14T16:07:48-03:00" }
+  - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
+  - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
+  - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T04:22:00-03:00"
 historico:
+  - { data: "2026-12-25T04:22:00-03:00", nota: "Revisado el 25 de diciembre: sigue sin evento de Navidad anunciado para GTA 6. Agregamos qué hacer en la casa navideña (el perro y la lancha Rudolph Tao) y otros dos secretos: el señuelo de bastón de caramelo y la pintura del Dubsta." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Revisado el 24 de diciembre: Rockstar sigue sin anunciar un evento de Navidad para GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: revisamos el 22/12 las noticias oficiales de Rockstar. El evento de fin de año es de GTA Online y no hay evento de Navidad anunciado para GTA 6. La casa navideña aparece en PowerPyx y Push Square." }
 perguntas:
-  - { p: "¿GTA 6 tiene evento de Navidad?", r: "Al 24 de diciembre de 2026 no hay ninguno anunciado. El evento de fin de año de Rockstar es de GTA Online, el modo en línea de GTA V." }
+  - { p: "¿GTA 6 tiene evento de Navidad?", r: "Al 25 de diciembre de 2026 no hay ninguno anunciado. El evento de fin de año de Rockstar es de GTA Online, el modo en línea de GTA V." }
   - { p: "¿Va a nevar en GTA 6?", r: "Rockstar no anunció nieve en GTA 6. La nieve de fin de diciembre es para Los Santos y Blaine County, en GTA Online." }
   - { p: "¿Dónde está la casa navideña de GTA 6?", r: "En Sunset Drive, en Key Lento, condado de Mariana. Es una de las curiosidades que escaneas con WAiNK." }
   - { p: "¿Los regalos de GTA Online sirven en GTA 6?", r: "No. El auto gratis, la ropa y los bonos son para GTA Online, y el anuncio no menciona GTA 6." }
 ---
 
-**No. Al 24 de diciembre de 2026, Rockstar no anunció ningún evento de Navidad ni nieve en GTA 6.** El evento de fin de año que está activo es de **GTA Online**, el modo en línea de GTA V. Lo que GTA 6 sí tiene, desde su lanzamiento, es una **casa decorada de Navidad** que puedes visitar en cualquier época del año.
+**No. Al 25 de diciembre de 2026, Rockstar no anunció ningún evento de Navidad ni nieve en GTA 6.** El evento de fin de año que está activo es de **GTA Online**, el modo en línea de GTA V. Lo que GTA 6 sí tiene, desde su lanzamiento, es una **casa decorada de Navidad** que puedes visitar en cualquier época del año.
 
-Revisamos la página oficial de noticias de Rockstar el 22/12. Las últimas noticias de GTA 6 son de la banda sonora (11/12) y de productos de la tienda (3/12). Ninguna habla de un evento dentro del juego.
+Revisamos otra vez la página oficial de noticias de Rockstar en la madrugada del 25/12, día de Navidad, y nada cambió. Las últimas noticias de GTA 6 son de la banda sonora (11/12) y de productos de la tienda (3/12). Ninguna habla de un evento dentro del juego.
 
 ## Dónde está la casa navideña
 
@@ -40,6 +47,21 @@ Se llama **Christmas House** y está en **Key Lento**, condado de **Mariana**, l
 **Vale la pena:** es la curiosidad número 14 de la lista de PowerPyx y cuenta para los 100 escaneos de WAiNK. La lista completa está en [curiosidades y lugares emblemáticos de WAiNK](../curiosidades-lugares-emblematicos-waink-gta-6/).
 
 También hay una **Halloween House** en **Capri**, en el mismo condado. Es la número 13.
+
+## Qué hacer en la casa, y otros dos secretos navideños
+
+En la propia casa:
+
+- **Acaricia al perro.** En el patio hay un poodle vestido para la fiesta, que el juego llama festive poodle.
+- **Llévate la lancha.** Al frente está la **Rudolph Tao**, con "Happy Holidays" escrito a un lado. Va en un remolque, así que ven con un auto que tenga **enganche**. Suena la alarma, pero no tiene rastreador, dice O1G.
+- **Sube al techo** para ver a Santa, el trineo y los renos.
+
+Lejos de ahí:
+
+- **Señuelo de bastón de caramelo (candy cane lure).** Está en el garaje de la **Anti Sugar Residence**, la casa con carteles de protesta al suroeste de **Ambrosia**. En el mismo garaje hay una carta coleccionable. Con este señuelo, Mon Facts sacó el Candy Fish. Mira [cómo pescar](../pesca-y-caza-gta-6/).
+- **Pintura navideña para el Dubsta.** Solo en la **edición Ultimate**: lleva un Dubsta registrado a One-Eyed Willie's, abre **Willie's Creations** y compra la pintura misteriosa. Registrarlo cuesta unos **$20,000**, así que guarda antes. DogManX, Robbin Rams y Jay Dunna muestran el resultado.
+
+Nada de esto es parte de un evento. Según O1G, la casa está así desde el lanzamiento.
 
 ## Qué regala Rockstar a fin de año (solo en GTA Online)
 

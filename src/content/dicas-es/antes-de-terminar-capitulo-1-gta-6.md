@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/", titulo: "GTA 6 Tourist Trap (Take Up Mattia's Offer) Walkthrough", data: "2026-11-18T07:45:31-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
+  - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-23T12:40:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el escondite de Donnie en el hangar, que no desaparece al final del capítulo." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corregido: el límite de la cuenta sube con la historia, no con la meta de ahorro." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx y Game Rant ahora son fuente del punto sin retorno y del dinero. Nuevo: los $5,000 y las fotos en la casa quemada." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "Beebom y GameRiv ahora son fuentes: confirman que Tourist Trap es el punto sin retorno, además del dinero, el revólver y los favores de Shirley. Corregido el nombre de la misión Ring the Bell!." }
@@ -100,3 +102,5 @@ El capítulo cierra con misiones seguidas. CJ RINDO pide guardar **antes del tra
 - [Qué se desbloquea en cada capítulo](/es/desbloqueos-por-capitulo/), sin spoilers
 
 - [Las drogas perdidas de Donnie](../drogas-perdidas-de-donnie-gta-6/): véndeselas antes de Swamped, porque después ya no te las compra
+
+**Y uno que puede esperar:** la bolsa del [escondite de Donnie en el hangar SBW](../escondite-de-donnie-hangar-sbw-gta-6/) sigue ahí en los capítulos siguientes y vale más en el capítulo 3.

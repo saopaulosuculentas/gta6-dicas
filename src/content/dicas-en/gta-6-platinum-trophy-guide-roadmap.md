@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
+  - { tipo: youtube, canal: "PS5Trophies", url: "https://www.youtube.com/watch?v=rqZHH3efH2k", titulo: "GTA 6 In The Beginning… Trophy Guide - Enjoy a cocktail with a view on Ocean Beach", minuto: "0:30", data: "2026-11-18T18:24:51-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=vwbBAdI2suc", titulo: "How To Get The Bad Luck I Guess Secret Trophy In GTA 6- Full Stealth Guide", minuto: "5:59", data: "2026-12-18T08:11:26-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Four quick trophies now have their own guides. Fixed: any drink works for In The Beginning, and two videos show Bad Luck, I Guess popping after a getaway by car." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Bowling alley shotgun name corrected: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Fixed the Rodgers Ranch location: it sits northeast of Port Gellhorn, outside town." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Added Fair Game (Jojo Gaming Guides) and Master of None (Gaming With Josie), checked against PowerPyx." }
@@ -65,17 +68,17 @@ These are quick and don't depend on finishing the story:
 
 | Trophy | How to get it |
 |---|---|
-| **In The Beginning...** | At the rooftop bar of the **Ocean View** in Ocean Beach, order an **Apple Martini** and drink it. GTA6 Drops says to take the drink to the **railing** and look out at the view |
+| **[In The Beginning...](../gta-6-in-the-beginning-trophy/)** | At the rooftop bar of the **Ocean View** in Ocean Beach, order a drink (the **Apple Martini** or any other) and sip it. GTA6 Drops says to take the drink to the **railing** and look out at the view |
 | **Challenging Tank** | Steal a **tank** at **Mile Zero Air Station**, the island in the southwest of the map. The tanks are in the south of the base |
 | **Catch Me If You Can** | At Vice City airport, get in the big plane parked at **terminal E3/E4**, reverse onto the runway, take off and fly about **1 km** away |
 | **The Goodtime State** | Clear the fog from the **whole map**. A plane is the fastest way |
 | **The Truth Is Out There** | Late at night, find the car with flashing lights and follow the trail to the UFO. See the [abduction](../gta-6-ufo-abduction-truth-is-out-there/) |
-| **Capital Offense** | With the **Key Cloner** (Chapter 3), steal the **blue Banshee** from the dealership in south Vice City and drive out **through the showroom window** |
+| **[Capital Offense](../gta-6-capital-offense-trophy-banshee-location/)** | With the **Key Cloner** (Chapter 3), steal the **blue Banshee** from the dealership in south Vice City and drive out **through the showroom window** |
 | **Sneakthief** | After [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/), rob a jewelry store through the back with the Snap Gun without being seen. Do it before Retail Therapy |
 | **Retail Therapy** | Rob 3 stores in a row with your partner without losing your wanted level. See the [Retail Therapy guide](../gta-6-retail-therapy-trophy/) |
 | **Let's Go Bowling** | At **Kingpin Bowling**, grab the 3 valuables: the watch, the **Gutterball Moreland 850** shotgun and the safe (code **0300**). See the [bowling alley safe code](../gta-6-bowling-alley-safe-code/) |
-| **Ten Pin** | On a motorcycle, knock down **10 pedestrians with kicks** within 60 seconds. Do it somewhere busy, like Ocean Beach |
-| **Bad Luck, I Guess** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the [Payday Loans in Little Cuba](../gta-6-payday-loans-locations/), rob it again and escape **on foot** |
+| **[Ten Pin](../gta-6-ten-pin-trophy/)** | On a motorcycle, knock down **10 pedestrians with kicks** within 60 seconds. Do it somewhere busy, like Ocean Beach |
+| **[Bad Luck, I Guess](../gta-6-bad-luck-i-guess-trophy/)** | After the **Credit Check** mission (Chapter 3), go back with **Lucia alone** to the [Payday Loans in Little Cuba](../gta-6-payday-loans-locations/), rob it again and escape, ideally **on foot** |
 
 ## Trophies that take longer
 

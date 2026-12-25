@@ -21,15 +21,16 @@ fontes:
   - { tipo: site, canal: "Tecnoblog", url: "https://tecnoblog.net/responde/trofeus-e-conquistas-de-gta-6-veja-lista-de-desafios-para-platinar-o-jogo", titulo: "Troféus e conquistas de GTA 6: veja lista de desafios", data: "2026-11-24T00:00:00-03:00" }
   - { tipo: site, canal: "Critical Hits", url: "https://criticalhits.com.br/dicas/gta-6-guia-da-platina/", titulo: "GTA 6: guia da platina", data: "2026-11-27T10:20:00-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Links para os guias novos de Azar, eu acho, Infração capital, Strike e No início.... Corrigido: qualquer drinque serve no No início...." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Tabela com os nomes dos troféus em português e o que fazer em cada um." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Links para o novo guia da platina e para a lista dos 100%." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Mais um lugar onde o The Truth Is Out There sai: o ritual do galpão de Capri, segundo o TechTudo (em verificação)." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Nova seção sobre o The Truth Is Out There: sai na abdução (GameSpot) e também saiu no farol dos fantasmas (Milo) e no cofre do hotel assombrado (Robbin Rams). Entraram como sai o Challenging Tank (Maka91Productions e Arekkz Gaming) e os 108 escaneáveis do You WAiNKer! (vAnother Level). Links para o sonho, o laboratório, o tanque e o WAiNK." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Publicada como confirmada: a mesma lista de 55 troféus no PC Gamer e na GamesRadar+, que também traz o tipo e o Gamerscore de cada um." }
 perguntas:
-  - { p: "O que é o troféu Azar, eu acho no GTA 6?", r: "É o Bad Luck, I Guess. Depois da missão Credit Check, volte com a Lucia sozinha à Payday Loans de Little Cuba, roube de novo e fuja a pé." }
+  - { p: "O que é o troféu Azar, eu acho no GTA 6?", r: "É o Bad Luck, I Guess. Depois da missão Credit Check, volte com a Lucia sozinha à Payday Loans de Little Cuba, roube de novo e fuja, de preferência a pé." }
   - { p: "Quantos troféus tem o GTA 6?", r: "São 55 no PS5, contando a platina: 1 platina, 2 de ouro, 6 de prata e 46 de bronze." }
   - { p: "Quanto Gamerscore vale o GTA 6?", r: "1.000 G no Xbox. A conquista que vale mais é A Long Road, a dos 100% do jogo, com 100 G." }
   - { p: "Tem troféu de 100% no GTA 6?", r: "Tem. A Long Road pede 100% de conclusão e é um dos dois troféus de ouro do jogo." }
@@ -155,14 +156,14 @@ Se o seu jogo está em português, o troféu aparece com outro nome. Estes são 
 
 | No jogo em português | Em inglês | O que fazer |
 |---|---|---|
-| **Azar, eu acho** | Bad Luck, I Guess | Depois de Credit Check, roubar de novo a [Payday Loans de Little Cuba](../lojas-payday-loans-gta-6-locais/) com a Lucia sozinha e fugir a pé |
+| **[Azar, eu acho](../trofeu-azar-eu-acho-bad-luck-i-guess-gta-6/)** | Bad Luck, I Guess | Depois de Credit Check, roubar de novo a [Payday Loans de Little Cuba](../lojas-payday-loans-gta-6-locais/) com a Lucia sozinha e fugir, de preferência a pé |
 | **Tanquinho invejável** | Challenging Tank | Entrar num [tanque](../como-pegar-tanque-gta-6/) da Mile Zero. Se o aviso demorar, dê alguns tiros |
 | **A verdade está lá fora** | The Truth Is Out There | Passar pela [abdução](../disco-voador-abducao-gta-6/) |
 | **Bora pro boliche** | Let's Go Bowling | Pegar os 3 objetos de valor do [Kingpin Bowling](../senha-cofre-boliche-gta-6/) |
 | **Recorde pessoal** | Personal Best | Levar a força ao nível 4 com os dois |
-| **Infração capital** | Capital Offense | Com o clonador de chave, roubar a Banshee azul da concessionária e sair pela vitrine |
-| **Strike** | Ten Pin | De moto, chutar 10 pedestres em 60 segundos |
-| **No início...** | In The Beginning... | Beber um Apple Martini no terraço do Ocean View |
+| **[Infração capital](../trofeu-infracao-capital-capital-offense-gta-6/)** | Capital Offense | Com o clonador de chave, roubar a Banshee azul da concessionária e sair pela vitrine |
+| **[Strike](../trofeu-strike-ten-pin-gta-6/)** | Ten Pin | De moto, chutar 10 pedestres em 60 segundos |
+| **[No início...](../trofeu-no-inicio-in-the-beginning-gta-6/)** | In The Beginning... | Beber um drinque no terraço do Ocean View |
 | **Melhor fazer do que falar** | Actions Speak Louder | Somar 500 ações do perfil criminal |
 | **Mão leve** | Sneakthief | Roubar uma joalheria [sem ser visto](../como-ser-furtivo-gta-6/) |
 | **Sacou, vazou** | Maximum Withdrawal | Roubar 5 cofres de [banco](../bancos-para-roubar-gta-6-locais/) e fugir |

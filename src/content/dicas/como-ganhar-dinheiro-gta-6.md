@@ -32,9 +32,12 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=cZVMq2dc9Ag", titulo: "GTA 6 Wish I Knew Sooner: ESSENTIAL Tips Tricks Secrets (EASY MONEY, Steal Tanks, Jets & More!)", minuto: "9:00", data: "2026-11-20T02:40:14-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "13:22", data: "2026-11-19T20:45:16-03:00" }
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "6:31", data: "2026-11-19T19:17:00-03:00" }
+  - { tipo: youtube, canal: "Quantum GTA", url: "https://www.youtube.com/watch?v=a4lkDhvMXr8", titulo: "How To Find Donnie's SECRET Stash In GTA 6! (EASY MONEY)", minuto: "1:03", data: "2026-11-19T07:43:37-03:00" }
+  - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar SBW." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Links para o guia do que comprar primeiro." }
   - { data: "2026-11-20T11:09:00-03:00", nota: "Acrescentados: corridas no Gellhorn Raceway, até US$ 4.000 (MrRoflWaffles); trap house de Southside, a ficha do mapa com segurança e valor do roubo, o aviso sobre tinta explosiva nos bancos e o Donnie pagando US$ 800 a mais que o Brian (BennyCentral); operações ilegais que voltam com menos carga (JorRaptor). Link para os itens secretos do começo." }
   - { data: "2026-11-19T16:25:00-03:00", nota: "Acrescentados: assalto a loja de conveniência e operações ilegais no mapa (Thalera), passo a passo do BuckMe, cobrança Lab Fees do Brian e base dos King Fishers na ilha (KultZ), barco atacado por tubarão (Milo), banco na hora do carro-forte (CKX e Combo Infinito) e a opinião do CKX sobre porta-malas. Link para o roubo do papagaio." }
@@ -216,6 +219,8 @@ O instrutor de mergulho **Kenton** manda locais de naufrágio pelo celular. Voc�
 ### Pacotes perdidos do Donnie
 
 O Donnie perde pacotes que aparecem marcados no mapa. Pegue e leve ao **trailer do Donnie**: segundo o WiLLiSGaming, ele paga mais que o Brian. Use o **modo foco**: os pacotes têm um rastreador que faz barulho, e o foco mostra o som. Um deles estava preso numa árvore e precisou de um tiro para cair.
+
+Ele também deixou uma bolsa cheia num hangar de Southwind, sem missão nem marca no mapa. Ela vale de **US$ 2.590** no capítulo 1 a **US$ 12.790** ou mais do capítulo 3 em diante: veja o [esconderijo do Donnie](../esconderijo-do-donnie-hangar-sbw-gta-6/).
 
 ### Depósito do Brian
 

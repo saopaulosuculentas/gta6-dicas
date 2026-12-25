@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game", minuto: "11:24", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "19:33", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=ucDAx-Yltg0", titulo: "32 MINDBLOWING GTA 6 Tips & Secrets I Wish I Knew Sooner", minuto: "20:13", data: "2026-12-01T16:54:08-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=nxyVLNyxdNU", titulo: "GTA 6: Find Lucia's Lost Pistol + Secret Trophy", minuto: "0:00", data: "2026-12-01T20:00:10-03:00" }
 descoberto_em: "2026-12-04T10:10:00-03:00"
-atualizado_em: "2026-12-04T10:10:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Link para o troféu da loja ao lado." }
   - { data: "2026-12-04T10:10:00-03:00", nota: "Publicada como confirmada: quatro canais vão ao mesmo telhado (Captain Eggcellent, RageGamingVideos, MrDalekJD e Millzaa). O nome Low Point Nipper .38 aparece na tela no aviso do Captain Eggcellent e no armário de armas do RageGamingVideos." }
 perguntas:
   - { p: "Onde fica a arma da Lucia do prólogo do GTA 6?", r: "Continua no telhado onde ela jogou: a Payday Loans de Little Cuba, em frente ao Rosita's Cuban Cafe. Fica dentro de uma saída de ar redonda de metal, ao lado dos aparelhos de ar-condicionado, do lado do canal." }
@@ -42,3 +44,5 @@ O Captain Eggcellent foi ao mesmo telhado com o **Jason**, e a opção de pegar 
 A **Low Point Nipper .38** é uma **pistola compacta** que entra no armário de armas como variante única. É mais uma peça de coleção: um detalhe legal que liga ao começo do jogo.
 
 Para as outras armas lendárias e únicas, veja [onde achar as armas únicas](../armas-unicas-onde-achar-gta-6/) e [itens secretos do começo](../itens-secretos-inicio-gta-6/).
+
+**Aproveite a viagem:** a loja ao lado é a do troféu [Azar, eu acho](../trofeu-azar-eu-acho-bad-luck-i-guess-gta-6/). Depois de Credit Check, dá para pegar a pistola e o troféu na mesma visita.

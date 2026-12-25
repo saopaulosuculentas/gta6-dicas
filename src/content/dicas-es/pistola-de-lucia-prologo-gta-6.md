@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=L7HEPLM2eMI", titulo: "GTA 6 - Everyone Missed THIS - 16 Rarest Secret Unlocks in Game", minuto: "11:24", data: "2026-12-01T19:00:25-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "19:33", data: "2026-12-02T19:08:35-03:00" }
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=ucDAx-Yltg0", titulo: "32 MINDBLOWING GTA 6 Tips & Secrets I Wish I Knew Sooner", minuto: "20:13", data: "2026-12-01T16:54:08-03:00" }
+  - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=nxyVLNyxdNU", titulo: "GTA 6: Find Lucia's Lost Pistol + Secret Trophy", minuto: "0:00", data: "2026-12-01T20:00:10-03:00" }
 descoberto_em: "2026-12-04T10:10:00-03:00"
-atualizado_em: "2026-12-04T10:10:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace al trofeo de la tienda de al lado." }
   - { data: "2026-12-04T10:10:00-03:00", nota: "Publicado como confirmado: cuatro canales van al mismo techo (Captain Eggcellent, RageGamingVideos, MrDalekJD y Millzaa). El nombre Low Point Nipper .38 aparece en pantalla en el aviso de Captain Eggcellent y en el armario de armas de RageGamingVideos." }
 perguntas:
   - { p: "¿Dónde está la pistola de Lucia del prólogo en GTA 6?", r: "Sigue en el techo donde la tiró: la tienda Payday Loans de Little Cuba, frente a Rosita's Cuban Cafe. Está en una ventilación metálica redonda al lado de los equipos de aire acondicionado, del lado del canal." }
@@ -43,3 +45,5 @@ Captain Eggcellent fue al mismo techo con **Jason** y no apareció la opción pa
 La **Low Point Nipper .38** es una **pistola compacta** que va al armario de armas como variante única. Es más que nada una pieza de colección: un buen detalle que se conecta con el inicio del juego.
 
 Para las demás armas legendarias y únicas, mira [todas las ubicaciones de armas únicas](../armas-unicas-ubicaciones-gta-6/) y la guía de objetos secretos del inicio.
+
+**Aprovecha el viaje:** la tienda de al lado es la del trofeo [Mala suerte, supongo](../trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6/). Después de Credit Check puedes sacar la pistola y el trofeo en la misma visita.

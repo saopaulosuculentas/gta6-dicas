@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=utGOKTQocwI", titulo: "GTA 6: How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)", minuto: "0:00", data: "2026-12-09T11:00:06-03:00" }
+  - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=GDEV3iAVY_I", titulo: "GTA 6 - Earn $250,000 laundering Marked Bills through your Contacts |Dime on the Dollar trophy guide", minuto: "0:00", data: "2026-11-28T09:00:15-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el precio máximo de Yasmani (SubscribeForTacos), el trofeo Dinero nuevecito (GuidingLight) y el escondite de Donnie." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos la tabla de quién paga más por droga, joyas y billetes marcados (PowerPyx), hasta cuándo compran Brian y Donnie y el aumento de Tyrone después de su regalo (guía del 22/12)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -63,6 +66,12 @@ El nivel de pago aparece cuando pasas el cursor sobre el perista. Estos son los 
 **En resumen:** la droga va con **Tyrone**; las joyas y los billetes marcados, con **Yasmani**. Si puedes guardar la mercancía hasta el capítulo 3, vale más.
 
 **Tyrone puede pagar todavía mejor.** Después de destruir los [laboratorios de Kitty Litter](../laboratorios-kitty-litter-gta-6/) y recoger su regalo, te da el mejor precio del juego por la droga, según PowerPyx y PC Gamer.
+
+**Yasmani también.** Pídele trabajo y ve cumpliendo lo que te indica: dos Payday Loans, luego joyerías y bancos. Solo se puede hacer **uno por día** del juego. Al terminar la serie paga el máximo por joyas y billetes marcados, como muestra SubscribeForTacos.
+
+### El trofeo Dinero nuevecito (Dime on the Dollar)
+
+Pide **$250,000 en billetes marcados** cambiados con tus contactos, sumando todas las ventas. Tomar los billetes no alcanza: solo cuentan cuando los vendes. GuidingLight aconseja dejarlo para el final de la historia, cuando un solo robo pasa de $100,000. Al principio son muchas idas a una [Payday Loans](../payday-loans-gta-6-ubicaciones/).
 
 ## Qué te da cada tipo de robo
 
@@ -120,3 +129,5 @@ Era un error del juego. En el lanzamiento, tu pareja podía quedarse con las bol
 Robar y vender es una de las formas más rápidas de ganar dinero al principio. Mira las demás en [cómo ganar dinero en GTA 6](../como-ganar-dinero-gta-6/) y, para los robos con caja fuerte, [todos los códigos de caja fuerte](../codigos-caja-fuerte-gta-6/).
 
 Algo para venderle a Donnie: [sus drogas perdidas](../drogas-perdidas-de-donnie-gta-6/), en el capítulo 1. Deja de comprar después de Swamped.
+
+Otra bolsa buena, sin ninguna misión: el [escondite de Donnie en el hangar SBW](../escondite-de-donnie-hangar-sbw-gta-6/).

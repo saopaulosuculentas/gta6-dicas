@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:38", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "0:56", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=_EnkF4qSd_w", titulo: "GTA 6 Has a Secret Haunted Hotel (Silent Hill Easter Egg)", minuto: "6:11", data: "2026-11-20T01:30:34-03:00" }
+  - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=7EAEQrvA7g4", titulo: "GTA 6: The Gliding Man Mystery: SOLVED?! (UFO Abduction, Secret Payphones & More!)", minuto: "4:11", data: "2026-12-13T10:00:39-03:00" }
 descoberto_em: "2026-11-19T16:52:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Link para o guia do Gliding Man." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Entraram o GameSpot (depois do capítulo 1, noroeste do Starlet Motel, trilha na mata), o InkTV (abdução por volta das 23h30 e 3 dias sumido), o troféu saindo também no farol (Milo) e no hotel (Robbin Rams), e os links para o sonho e o laboratório." }
   - { data: "2026-11-19T16:52:00-03:00", nota: "Página própria da abdução, confirmada por 5 canais: PowerPyx (local e regra do carro), Cross, Davy Jones, Gameplayrj e ZacCoxTV." }
 perguntas:
@@ -86,3 +88,4 @@ Ninguém explicou ainda a regra. Pode ser que o troféu valha para mais de um mi
 - O [laboratório alienígena](../laboratorio-alienigena-codigo-2314-gta-6/), com um alien preso.
 - A [casa do OVNI de San Andreas](../casa-do-ovni-san-andreas-gta-6/), em Bellville.
 - O depósito da torre do Mount Kalaga e outros na [lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/).
+- O [mistério do Gliding Man](../gliding-man-misterio-gta-6/), nas torres de vigia do Mount Kalaga. O WhizL mostra que o ponto da abdução é visível de uma delas.

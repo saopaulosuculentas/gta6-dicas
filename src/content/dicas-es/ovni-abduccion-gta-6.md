@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:38", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "0:56", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=_EnkF4qSd_w", titulo: "GTA 6 Has a Secret Haunted Hotel (Silent Hill Easter Egg)", minuto: "6:11", data: "2026-11-20T01:30:34-03:00" }
+  - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=7EAEQrvA7g4", titulo: "GTA 6: The Gliding Man Mystery: SOLVED?! (UFO Abduction, Secret Payphones & More!)", minuto: "4:11", data: "2026-12-13T10:00:39-03:00" }
 descoberto_em: "2026-11-19T16:52:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace a la guía del Gliding Man." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Agregamos GameSpot (tras el Capítulo 1, al noroeste del Starlet Motel, sendero hacia el bosque), InkTV (abducción cerca de las 11:30 p. m., tres días desaparecido), el trofeo también saliendo en un faro (Milo) y en el hotel embrujado (Robbin Rams), y enlaces al sueño y al laboratorio." }
   - { data: "2026-11-19T16:52:00-03:00", nota: "Página propia para la abducción OVNI, confirmada por PowerPyx (ubicación y la regla del auto con intermitentes), ZacCoxTV y Milo." }
 perguntas:
@@ -77,3 +79,4 @@ Nadie descubrió la regla todavía. Puede que el trofeo abarque más de uno de l
 - La [casa OVNI de San Andreas](../casa-ovni-gta-6/) en Bellville.
 - El [francotirador abducido de Washington Beach](../rifles-francotirador-legendarios-ovni-gta-6/), con tres rifles únicos.
 - Más en la [lista de easter eggs de GTA 6](../easter-eggs-gta-6-lista/).
+- El [misterio del Gliding Man](../gliding-man-misterio-gta-6/), en las torres de Mount Kalaga. WhizL muestra que el lugar de la abducción se ve desde una de ellas.

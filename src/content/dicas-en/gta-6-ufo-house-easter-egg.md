@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "3:30", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/", titulo: "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much", data: "2026-11-20T12:09:00-03:00" }
 descoberto_em: "2026-11-19T11:47:00-03:00"
-atualizado_em: "2026-12-22T21:14:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Gliding Man guide." }
   - { data: "2026-12-22T21:14:00-03:00", nota: "Added the spelling on the official Rockstar map (Belville) and a map of the spot." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: the garage board where the owner suspects life is a simulation." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Third channel: InkTV found an H&L .38 revolver in the trunk of the car out front (Milo had found a snake). Also added his location note, the UFO drawing on the boards and the magazine cover." }
@@ -66,7 +67,7 @@ The garage is a paranoid neighbor's hideout:
 - **A piece of meteorite:** you can grab it and sell it. In the game, a buyer on the Lifeinvader marketplace says they'll pay for what you find.
 - **A collectible card:** a card from **The Legends of Ratface** set, which counts toward the game's card collection.
 
-ZacCoxTV didn't find anything else on his first visit. The clippings could be hinting at other secrets, but so far nobody has shown an actual UFO connection. Another UFO hunter's hideout sits in the watchtower shed on Mount Kalaga, behind a keypad; see the [easter eggs list](../gta-6-easter-eggs-list/). For an actual flying saucer, see the [UFO abduction in Kelly County](../gta-6-ufo-abduction-truth-is-out-there/).
+ZacCoxTV didn't find anything else on his first visit. The clippings could be hinting at other secrets, but so far nobody has shown an actual UFO connection. Another UFO hunter's hideout sits in the watchtower shed on Mount Kalaga, behind a keypad, and it's part of the [Gliding Man mystery](../gta-6-gliding-man-mystery/). For an actual flying saucer, see the [UFO abduction in Kelly County](../gta-6-ufo-abduction-truth-is-out-there/).
 
 ## The owner worked out they're in a game
 

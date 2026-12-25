@@ -68,3 +68,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **24/12/2026 17:10** · 330 dicas no ar · 631 vídeos lidos · Fonte da Juventude, delegacias, mergulho, capacete, lava-rápido e Fatal Incursion em 3 línguas; 108 ajustes, 12 pontos no mapa; 4 notícias novas e 6 atualizadas
 - **24/12/2026 20:19** · 336 dicas no ar · 631 vídeos lidos · 24/12 19h20: Hotel Shelby, bruxa do pantano, eventos aleatorios, furtividade, cenas secretas e ano do jogo; 136 ajustes; Edge, Korn e Mikami nas noticias
 - **24/12/2026 23:14** · 342 dicas no ar · 635 vídeos lidos · 24/12 22h20: resgatar codigo, quem da para salvar, drogas do Donnie, dono do carro, helicoptero e barco proprios, carro-forte; 134 ajustes; patch 1.004, penteado da Lucia e 2026 em numeros nas noticias
+- **25/12/2026 04:29** · 348 dicas no ar · 635 vídeos lidos · Guias 25/12 1h20: Gliding Man, troféus Azar eu acho, Strike, Infração capital e No início, esconderijo do Donnie; 181 ajustes, 7 pontos no mapa

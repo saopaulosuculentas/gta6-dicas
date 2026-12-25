@@ -308,8 +308,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1300,
-   "y": 733,
+   "x": 1278,
+   "y": 788,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -338,8 +338,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2287,
-   "y": 1888,
+   "x": 2288,
+   "y": 1893,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -728,8 +728,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2293,
-   "y": 1920,
+   "x": 2272,
+   "y": 1914,
    "aprox": true,
    "dica": {
     "pt": "marcas-no-flusher-onde-ficam-gta-6",
@@ -758,8 +758,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1246,
-   "y": 761,
+   "x": 1324,
+   "y": 806,
    "aprox": true,
    "dica": {
     "pt": "meteorito-onde-achar-vender-gta-6",
@@ -2048,8 +2048,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2299,
-   "y": 1952,
+   "x": 2279,
+   "y": 1950,
    "aprox": true,
    "dica": {
     "pt": "scarface-tony-montana-gta-6",
@@ -3548,18 +3548,18 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1278,
-   "y": 788,
-   "aprox": true,
+   "x": 1187,
+   "y": 775,
+   "aprox": false,
    "dica": {
-    "pt": "easter-eggs-gta-6-lista",
-    "en": "gta-6-easter-eggs-list",
-    "es": "easter-eggs-gta-6-lista"
+    "pt": "gliding-man-misterio-gta-6",
+    "en": "gta-6-gliding-man-mystery",
+    "es": "gliding-man-misterio-gta-6"
    },
    "dica_titulo": {
-    "pt": "Easter eggs do GTA 6: lista com todos os segredos já encontrados",
-    "en": "GTA 6 Easter Eggs: Every Secret Found So Far",
-    "es": "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
+    "pt": "Gliding Man no GTA 6: as torres de vigia, a senha do depósito e todas as pistas",
+    "en": "GTA 6 Gliding Man Mystery: Watchtowers, Shed Code and Every Clue So Far",
+    "es": "Gliding Man en GTA 6: las torres de vigilancia, el código del cobertizo y todas las pistas"
    },
    "status": "confirmado"
   },
@@ -3578,8 +3578,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2305,
-   "y": 1984,
+   "x": 2285,
+   "y": 1985,
    "aprox": true,
    "dica": {
     "pt": "truffade-thrax-onde-achar-gta-6",
@@ -3698,8 +3698,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1324,
-   "y": 806,
+   "x": 1300,
+   "y": 733,
    "aprox": true,
    "dica": {
     "pt": "esvaziar-lago-represa-dawson-dam-gta-6",
@@ -3710,6 +3710,96 @@
     "pt": "Como esvaziar o lago da represa Dawson Dam no GTA 6 (e achar a pistola no fundo)",
     "en": "How to Drain the Lake at Dawson Dam in GTA 6 (and Find the Pistol on the Bottom)",
     "es": "Cómo vaciar el lago de la presa Dawson Dam en GTA 6 (y encontrar la pistola del fondo)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "torre-kalaga",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Torre Kalaga",
+    "en": "Kalaga tower",
+    "es": "Torre Kalaga"
+   },
+   "resumo": {
+    "pt": "Um dos três diários do mistério do Gliding Man.",
+    "en": "One of the three logbooks in the Gliding Man mystery.",
+    "es": "Una de las tres bitácoras del misterio del Gliding Man."
+   },
+   "bairro": "Mount Kalaga",
+   "condado": "Lummox County",
+   "x": 1406,
+   "y": 676,
+   "aprox": false,
+   "dica": {
+    "pt": "gliding-man-misterio-gta-6",
+    "en": "gta-6-gliding-man-mystery",
+    "es": "gliding-man-misterio-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gliding Man no GTA 6: as torres de vigia, a senha do depósito e todas as pistas",
+    "en": "GTA 6 Gliding Man Mystery: Watchtowers, Shed Code and Every Clue So Far",
+    "es": "Gliding Man en GTA 6: las torres de vigilancia, el código del cobertizo y todas las pistas"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "torre-switchback",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Torre Switchback",
+    "en": "Switchback tower",
+    "es": "Torre Switchback"
+   },
+   "resumo": {
+    "pt": "Um dos três diários do mistério do Gliding Man.",
+    "en": "One of the three logbooks in the Gliding Man mystery.",
+    "es": "Una de las tres bitácoras del misterio del Gliding Man."
+   },
+   "bairro": "Mount Kalaga",
+   "condado": "Lummox County",
+   "x": 1492,
+   "y": 819,
+   "aprox": false,
+   "dica": {
+    "pt": "gliding-man-misterio-gta-6",
+    "en": "gta-6-gliding-man-mystery",
+    "es": "gliding-man-misterio-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gliding Man no GTA 6: as torres de vigia, a senha do depósito e todas as pistas",
+    "en": "GTA 6 Gliding Man Mystery: Watchtowers, Shed Code and Every Clue So Far",
+    "es": "Gliding Man en GTA 6: las torres de vigilancia, el código del cobertizo y todas las pistas"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "torre-queimada-de-moreau",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Torre queimada de Moreau",
+    "en": "Burned Moreau tower",
+    "es": "Torre quemada de Moreau"
+   },
+   "resumo": {
+    "pt": "Leia os três diários e volte de noite para ouvir o rádio.",
+    "en": "Read the three logbooks, then come back at night to hear the radio.",
+    "es": "Lee las tres bitácoras y vuelve de noche para oír la radio."
+   },
+   "bairro": "Mount Kalaga",
+   "condado": "Lummox County",
+   "x": 1262,
+   "y": 566,
+   "aprox": false,
+   "dica": {
+    "pt": "gliding-man-misterio-gta-6",
+    "en": "gta-6-gliding-man-mystery",
+    "es": "gliding-man-misterio-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Gliding Man no GTA 6: as torres de vigia, a senha do depósito e todas as pistas",
+    "en": "GTA 6 Gliding Man Mystery: Watchtowers, Shed Code and Every Clue So Far",
+    "es": "Gliding Man en GTA 6: las torres de vigilancia, el código del cobertizo y todas las pistas"
    },
    "status": "confirmado"
   },
@@ -3819,7 +3909,7 @@
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
    "x": 2281,
-   "y": 1856,
+   "y": 1857,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -3830,6 +3920,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "banshee-azul-sunrise-premium-autos",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Banshee azul (Sunrise Premium Autos)",
+    "en": "Blue Banshee (Sunrise Premium Autos)",
+    "es": "Banshee azul (Sunrise Premium Autos)"
+   },
+   "resumo": {
+    "pt": "Clone a chave e saia pela vitrine: troféu Infração capital.",
+    "en": "Clone the key and drive out through the window: Capital Offense trophy.",
+    "es": "Clona la llave y sal por la vitrina: trofeo Pecado Capital."
+   },
+   "bairro": "Southside",
+   "condado": "Vice-Dale County",
+   "x": 1665,
+   "y": 2296,
+   "aprox": false,
+   "dica": {
+    "pt": "trofeu-infracao-capital-capital-offense-gta-6",
+    "en": "gta-6-capital-offense-trophy-banshee-location",
+    "es": "trofeo-pecado-capital-capital-offense-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Troféu Infração capital no GTA 6 (Capital Offense): onde está a Banshee azul",
+    "en": "Capital Offense in GTA 6: Blue Banshee Location and How to Get the Trophy",
+    "es": "Trofeo Pecado Capital en GTA 6 (Capital Offense): dónde está el Banshee azul"
    },
    "status": "confirmado"
   },
@@ -4508,8 +4628,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2283,
-   "y": 1972,
+   "x": 2301,
+   "y": 1964,
    "aprox": true,
    "dica": {
     "pt": "tempesta-lamborghini-gta-6-onde-achar",
@@ -5048,7 +5168,7 @@
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
    "x": 2265,
-   "y": 1876,
+   "y": 1879,
    "aprox": true,
    "dica": {
     "pt": "carros-raros-lista-do-randy-gta-6",
@@ -6233,6 +6353,36 @@
    "status": "confirmado"
   },
   {
+   "id": "esconderijo-do-donnie-hangar-sbw",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "Esconderijo do Donnie (hangar SBW)",
+    "en": "Donnie's stash (SBW hangar)",
+    "es": "Escondite de Donnie (hangar SBW)"
+   },
+   "resumo": {
+    "pt": "No alto do hangar, ao lado do colchão velho. Vale mais no capítulo 3.",
+    "en": "Up in the hangar loft, next to the old mattress. Worth more in Chapter 3.",
+    "es": "En lo alto del hangar, junto al colchón viejo. Vale más en el capítulo 3."
+   },
+   "bairro": "Southwind",
+   "condado": "Mariana County",
+   "x": 796,
+   "y": 3190,
+   "aprox": false,
+   "dica": {
+    "pt": "esconderijo-do-donnie-hangar-sbw-gta-6",
+    "en": "gta-6-donnies-stash-sbw-hangar-location",
+    "es": "escondite-de-donnie-hangar-sbw-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Esconderijo do Donnie no GTA 6: onde fica o hangar SBW e quando vender",
+    "en": "Donnie's Stash in GTA 6: SBW Hangar Location and When to Sell It",
+    "es": "Escondite de Donnie en GTA 6: dónde está el hangar SBW y cuándo venderlo"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "galpao-abandonado-com-dinheiro",
    "categoria": "dinheiro",
    "titulo": {
@@ -6349,6 +6499,36 @@
     "pt": "Dinheiro do papagaio no GTA 6: o roubo \"Strange Noises\" da loja de bebidas",
     "en": "GTA 6 Parrot Money: How to Rob the \"Strange Noises\" Liquor Store",
     "es": "Dinero del loro en GTA 6: cómo robar la licorería Three Sheets (\"Strange Noises\")"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "payday-loans-de-little-cuba",
+   "categoria": "dinheiro",
+   "titulo": {
+    "pt": "Payday Loans de Little Cuba",
+    "en": "Payday Loans, Little Cuba",
+    "es": "Payday Loans de Little Cuba"
+   },
+   "resumo": {
+    "pt": "Roube com a Lucia, sozinha, depois de Credit Check: troféu Azar, eu acho.",
+    "en": "Rob it with Lucia, alone, after Credit Check: Bad Luck, I Guess trophy.",
+    "es": "Róbala con Lucia, sola, después de Credit Check: trofeo Mala suerte, supongo."
+   },
+   "bairro": "Little Cuba",
+   "condado": "Vice-Dale County",
+   "x": 1727,
+   "y": 1882,
+   "aprox": false,
+   "dica": {
+    "pt": "trofeu-azar-eu-acho-bad-luck-i-guess-gta-6",
+    "en": "gta-6-bad-luck-i-guess-trophy",
+    "es": "trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Troféu Azar, eu acho no GTA 6 (Bad Luck, I Guess): qual loja roubar e como fugir",
+    "en": "Bad Luck, I Guess in GTA 6: Which Store to Rob and How to Get the Trophy",
+    "es": "Trofeo Mala suerte, supongo en GTA 6 (Bad Luck, I Guess): qué tienda robar y cómo huir"
    },
    "status": "confirmado"
   },
@@ -6721,24 +6901,24 @@
     "es": "Bar de la azotea del Ocean View"
    },
    "resumo": {
-    "pt": "Peça um Apple Martini e beba olhando a vista: troféu In The Beginning.",
-    "en": "Order an Apple Martini and drink it by the view: In The Beginning trophy.",
-    "es": "Pide un Apple Martini y bébelo mirando la vista: trofeo In The Beginning."
+    "pt": "Peça qualquer drinque e beba perto do parapeito: troféu No início.",
+    "en": "Order any drink and have it by the railing: In The Beginning trophy.",
+    "es": "Pide cualquier trago y bébelo junto a la baranda: trofeo Al principio."
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2271,
-   "y": 1908,
-   "aprox": true,
+   "x": 2322,
+   "y": 1843,
+   "aprox": false,
    "dica": {
-    "pt": "guia-platina-gta-6",
-    "en": "gta-6-platinum-trophy-guide-roadmap",
-    "es": "guia-platino-gta-6"
+    "pt": "trofeu-no-inicio-in-the-beginning-gta-6",
+    "en": "gta-6-in-the-beginning-trophy",
+    "es": "trofeo-al-principio-in-the-beginning-gta-6"
    },
    "dica_titulo": {
-    "pt": "Guia da platina do GTA 6: roteiro, tempo, dificuldade e os troféus que dá para pegar já",
-    "en": "GTA 6 Platinum Trophy Guide: Roadmap, Time, Difficulty and the Trophies You Can Get Now",
-    "es": "Guía del platino de GTA 6: ruta, horas, dificultad y trofeos rápidos"
+    "pt": "Troféu No início... no GTA 6 (In The Beginning): qual bar e qual drinque pedir",
+    "en": "In The Beginning in GTA 6: Which Rooftop Bar and Which Drink to Order",
+    "es": "Trofeo Al principio... en GTA 6 (In The Beginning): qué bar y qué trago pedir"
    },
    "status": "confirmado"
   },
@@ -7057,8 +7237,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1366,
-   "y": 795,
+   "x": 1265,
+   "y": 709,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -7117,8 +7297,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1265,
-   "y": 709,
+   "x": 1280,
+   "y": 832,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -7447,8 +7627,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1346,
-   "y": 739,
+   "x": 1246,
+   "y": 761,
    "aprox": true,
    "dica": {
     "pt": "paraquedas-gta-6-onde-pegar",
@@ -7459,6 +7639,36 @@
     "pt": "Paraquedas no GTA 6: onde comprar, onde achar de graça e como usar",
     "en": "GTA 6 Parachute Location: Where to Buy One, Free Spots and How to Use It",
     "es": "Paracaídas en GTA 6: dónde comprarlo, dónde hay gratis y cómo usarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "praia-cheia-para-o-trofeu-strike",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Praia cheia para o troféu Strike",
+    "en": "Crowded beach for the Ten Pin trophy",
+    "es": "Playa llena para el trofeo Pleno"
+   },
+   "resumo": {
+    "pt": "Chute 10 pessoas de moto em 60 segundos.",
+    "en": "Kick 10 people from a motorcycle in 60 seconds.",
+    "es": "Patea a 10 personas en moto en 60 segundos."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2354,
+   "y": 1845,
+   "aprox": true,
+   "dica": {
+    "pt": "trofeu-strike-ten-pin-gta-6",
+    "en": "gta-6-ten-pin-trophy",
+    "es": "trofeo-pleno-ten-pin-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Troféu Strike no GTA 6 (Ten Pin): como chutar 10 pessoas de moto em 60 segundos",
+    "en": "Ten Pin in GTA 6: Kick 10 People off a Bike in 60 Seconds",
+    "es": "Trofeo Pleno en GTA 6 (Ten Pin): cómo patear a 10 personas en moto en 60 segundos"
    },
    "status": "confirmado"
   },
@@ -7897,8 +8107,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1225,
-   "y": 800,
+   "x": 1366,
+   "y": 795,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -7957,8 +8167,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2277,
-   "y": 1940,
+   "x": 2295,
+   "y": 1928,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -8435,8 +8645,8 @@
    },
    "bairro": "Mount Kalaga",
    "condado": "Lummox County",
-   "x": 1280,
-   "y": 832,
+   "x": 1346,
+   "y": 739,
    "aprox": true,
    "dica": {
     "pt": "pesca-e-caca-gta-6",
@@ -9095,8 +9305,8 @@
    },
    "bairro": "Ocean Beach",
    "condado": "Vice-Dale County",
-   "x": 2289,
-   "y": 2004,
+   "x": 2308,
+   "y": 1999,
    "aprox": true,
    "dica": {
     "pt": null,

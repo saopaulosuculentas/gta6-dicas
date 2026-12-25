@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/", titulo: "How to clone keys in GTA 6", data: "2026-11-18T15:21:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/", titulo: "GTA 6 Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Banshee trophy." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the mission, the button and how to use it match across GamesRadar+, PC Gamer and PowerPyx." }
 perguntas:
   - { p: "How do you get the Key Cloner in GTA 6?", r: "Play the Chapter 3 story mission Clonin' Keys, Makin' Gs for Randy. The app is installed on your phone during the mission, free of charge." }
@@ -69,3 +71,5 @@ To keep one of these cars, see [how to register cars with an advanced tracker](.
 | A few unique cars | The physical key, hidden somewhere nearby |
 
 Other ways to take a car are in [how to steal cars](../gta-6-how-to-steal-cars/).
+
+**Got the cloner?** It opens the way to a quick trophy: steal the [blue Banshee from the Southside dealership](../gta-6-capital-offense-trophy-banshee-location/).

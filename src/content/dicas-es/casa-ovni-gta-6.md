@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "3:30", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/", titulo: "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much", data: "2026-11-20T12:09:00-03:00" }
 descoberto_em: "2026-11-19T11:47:00-03:00"
-atualizado_em: "2026-11-22T10:40:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace a la guía del Gliding Man." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: el tablero del garaje donde el dueño sospecha que la vida es una simulación." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Tercer canal: InkTV encontró un revólver H&L .38 en el maletero del auto de enfrente (Milo había encontrado una serpiente). También agregamos su nota de ubicación, el dibujo del OVNI en los tableros y la portada de la revista." }
   - { data: "2026-11-19T16:28:00-03:00", nota: "Confirmado: Milo mostró la misma casa, el aviso para entrar a la fuerza, el periódico sobre la mujer que atraviesa paredes y la revista de Bigfoot. También encontró una serpiente en el maletero del auto estacionado enfrente." }
@@ -64,7 +65,7 @@ El garaje es el escondite de un vecino paranoico:
 - **Un pedazo de meteorito:** puedes tomarlo y venderlo. En el juego, un comprador del mercado de Lifeinvader dice que paga por lo que encuentres.
 - **Una carta coleccionable:** una carta de la colección **The Legends of Ratface**, que cuenta para la colección de cartas del juego.
 
-ZacCoxTV no encontró nada más en su primera visita. Los recortes podrían apuntar a otros secretos, pero hasta ahora nadie mostró una conexión real con un OVNI. Otro escondite de cazador de OVNIs está en el cobertizo de la torre de vigilancia del Mount Kalaga, detrás de un teclado; mira la [lista de easter eggs](../easter-eggs-gta-6-lista/). Para ver un platillo volador de verdad, mira la [abducción OVNI en Kelly County](../ovni-abduccion-gta-6/).
+ZacCoxTV no encontró nada más en su primera visita. Los recortes podrían apuntar a otros secretos, pero hasta ahora nadie mostró una conexión real con un OVNI. Otro escondite de cazador de OVNIs está en el cobertizo de la torre de vigilancia del Mount Kalaga, detrás de un teclado, y es parte del [misterio del Gliding Man](../gliding-man-misterio-gta-6/). Para ver un platillo volador de verdad, mira la [abducción OVNI en Kelly County](../ovni-abduccion-gta-6/).
 
 ## El dueño descubrió que vive en un juego
 

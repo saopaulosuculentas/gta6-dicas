@@ -122,7 +122,8 @@
     "em-que-ano-se-passa-gta-6": "não é um lugar",
     "como-resgatar-codigo-gta-6-ps5-xbox": "guia de console, sem lugar no mapa",
     "quem-da-para-salvar-gta-6": "personagens da história, com spoiler",
-    "trocar-dono-do-carro-jason-lucia-gta-6": "serve em qualquer garagem"
+    "trocar-dono-do-carro-jason-lucia-gta-6": "serve em qualquer garagem",
+    "guia-platina-gta-6": "lista geral; o bar do Ocean View tem ponto em trofeu-no-inicio-in-the-beginning-gta-6"
   },
   "apartamento-dexter-gta-6": [
     {
@@ -529,20 +530,6 @@
         "pt": "O barco no quintal da casa do Jason é o do GTA 5, com o mapa de Los Santos no GPS.",
         "en": "The boat in Jason's yard is the GTA 5 one, with the Los Santos map still on its GPS.",
         "es": "El barco del patio de Jason es el de GTA 5, con el mapa de Los Santos en el GPS."
-      }
-    },
-    {
-      "categoria": "segredo",
-      "bairro": "Mount Kalaga",
-      "titulo": {
-        "pt": "Depósito da torre de vigia (69185)",
-        "en": "Lookout tower shed (69185)",
-        "es": "Depósito de la torre de vigilancia (69185)"
-      },
-      "resumo": {
-        "pt": "O bilhete no topo da torre dá o código do depósito, cheio de coisas de caçador de OVNI.",
-        "en": "The note atop the tower gives the shed code; inside is a UFO hunter's stash.",
-        "es": "La nota de lo alto de la torre da el código del depósito, lleno de cosas de cazador de ovnis."
       }
     }
   ],
@@ -3276,22 +3263,6 @@
       }
     }
   ],
-  "guia-platina-gta-6": [
-    {
-      "categoria": "atividade",
-      "bairro": "Ocean Beach",
-      "titulo": {
-        "pt": "Bar do terraço do Ocean View",
-        "en": "Ocean View rooftop bar",
-        "es": "Bar de la azotea del Ocean View"
-      },
-      "resumo": {
-        "pt": "Peça um Apple Martini e beba olhando a vista: troféu In The Beginning.",
-        "en": "Order an Apple Martini and drink it by the view: In The Beginning trophy.",
-        "es": "Pide un Apple Martini y bébelo mirando la vista: trofeo In The Beginning."
-      }
-    }
-  ],
   "casa-do-jason-o-que-fazer-gta-6": [
     {
       "categoria": "propriedade",
@@ -5313,6 +5284,171 @@
       "x": 2276,
       "y": 1884,
       "aprox": true
+    }
+  ],
+  "gliding-man-misterio-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Torre Switchback",
+        "en": "Switchback tower",
+        "es": "Torre Switchback"
+      },
+      "resumo": {
+        "pt": "Um dos três diários do mistério do Gliding Man.",
+        "en": "One of the three logbooks in the Gliding Man mystery.",
+        "es": "Una de las tres bitácoras del misterio del Gliding Man."
+      },
+      "x": 1492,
+      "y": 819,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Torre Kalaga",
+        "en": "Kalaga tower",
+        "es": "Torre Kalaga"
+      },
+      "resumo": {
+        "pt": "Um dos três diários do mistério do Gliding Man.",
+        "en": "One of the three logbooks in the Gliding Man mystery.",
+        "es": "Una de las tres bitácoras del misterio del Gliding Man."
+      },
+      "x": 1406,
+      "y": 676,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Torre queimada de Moreau",
+        "en": "Burned Moreau tower",
+        "es": "Torre quemada de Moreau"
+      },
+      "resumo": {
+        "pt": "Leia os três diários e volte de noite para ouvir o rádio.",
+        "en": "Read the three logbooks, then come back at night to hear the radio.",
+        "es": "Lee las tres bitácoras y vuelve de noche para oír la radio."
+      },
+      "x": 1262,
+      "y": 566,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Depósito da torre de vigia (69185)",
+        "en": "Lookout tower shed (69185)",
+        "es": "Depósito de la torre de vigilancia (69185)"
+      },
+      "resumo": {
+        "pt": "O bilhete no topo da torre dá o código do depósito, cheio de coisas de caçador de OVNI.",
+        "en": "The note atop the tower gives the shed code; inside is a UFO hunter's stash.",
+        "es": "La nota de lo alto de la torre da el código del depósito, lleno de cosas de cazador de ovnis."
+      },
+      "x": 1187,
+      "y": 775,
+      "aprox": false
+    }
+  ],
+  "trofeu-azar-eu-acho-bad-luck-i-guess-gta-6": [
+    {
+      "categoria": "dinheiro",
+      "bairro": "Little Cuba",
+      "titulo": {
+        "pt": "Payday Loans de Little Cuba",
+        "en": "Payday Loans, Little Cuba",
+        "es": "Payday Loans de Little Cuba"
+      },
+      "resumo": {
+        "pt": "Roube com a Lucia, sozinha, depois de Credit Check: troféu Azar, eu acho.",
+        "en": "Rob it with Lucia, alone, after Credit Check: Bad Luck, I Guess trophy.",
+        "es": "Róbala con Lucia, sola, después de Credit Check: trofeo Mala suerte, supongo."
+      },
+      "x": 1727,
+      "y": 1882,
+      "aprox": false
+    }
+  ],
+  "trofeu-strike-ten-pin-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Praia cheia para o troféu Strike",
+        "en": "Crowded beach for the Ten Pin trophy",
+        "es": "Playa llena para el trofeo Pleno"
+      },
+      "resumo": {
+        "pt": "Chute 10 pessoas de moto em 60 segundos.",
+        "en": "Kick 10 people from a motorcycle in 60 seconds.",
+        "es": "Patea a 10 personas en moto en 60 segundos."
+      },
+      "x": 2354,
+      "y": 1845,
+      "aprox": true
+    }
+  ],
+  "trofeu-infracao-capital-capital-offense-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Southside",
+      "titulo": {
+        "pt": "Banshee azul (Sunrise Premium Autos)",
+        "en": "Blue Banshee (Sunrise Premium Autos)",
+        "es": "Banshee azul (Sunrise Premium Autos)"
+      },
+      "resumo": {
+        "pt": "Clone a chave e saia pela vitrine: troféu Infração capital.",
+        "en": "Clone the key and drive out through the window: Capital Offense trophy.",
+        "es": "Clona la llave y sal por la vitrina: trofeo Pecado Capital."
+      },
+      "x": 1665,
+      "y": 2296,
+      "aprox": false
+    }
+  ],
+  "esconderijo-do-donnie-hangar-sbw-gta-6": [
+    {
+      "categoria": "dinheiro",
+      "bairro": "Southwind",
+      "titulo": {
+        "pt": "Esconderijo do Donnie (hangar SBW)",
+        "en": "Donnie's stash (SBW hangar)",
+        "es": "Escondite de Donnie (hangar SBW)"
+      },
+      "resumo": {
+        "pt": "No alto do hangar, ao lado do colchão velho. Vale mais no capítulo 3.",
+        "en": "Up in the hangar loft, next to the old mattress. Worth more in Chapter 3.",
+        "es": "En lo alto del hangar, junto al colchón viejo. Vale más en el capítulo 3."
+      },
+      "x": 796,
+      "y": 3190,
+      "aprox": false
+    }
+  ],
+  "trofeu-no-inicio-in-the-beginning-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Bar do terraço do Ocean View",
+        "en": "Ocean View rooftop bar",
+        "es": "Bar de la azotea del Ocean View"
+      },
+      "resumo": {
+        "pt": "Peça qualquer drinque e beba perto do parapeito: troféu No início.",
+        "en": "Order any drink and have it by the railing: In The Beginning trophy.",
+        "es": "Pide cualquier trago y bébelo junto a la baranda: trofeo Al principio."
+      },
+      "x": 2322,
+      "y": 1843,
+      "aprox": false
     }
   ]
 }

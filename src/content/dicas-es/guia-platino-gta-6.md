@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=3rtiCJKLl2A", titulo: "GTA 6 Master of None Trophy Guide | All 9 Activities Locations", minuto: "0:00", data: "2026-11-25T17:30:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/", titulo: "GTA 6 Gutterball Moreland 850: Location, Stats & How to Get It", data: "2026-11-22T01:09:38-03:00" }
+  - { tipo: youtube, canal: "PS5Trophies", url: "https://www.youtube.com/watch?v=rqZHH3efH2k", titulo: "GTA 6 In The Beginning… Trophy Guide - Enjoy a cocktail with a view on Ocean Beach", minuto: "0:30", data: "2026-11-18T18:24:51-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=vwbBAdI2suc", titulo: "How To Get The Bad Luck I Guess Secret Trophy In GTA 6- Full Stealth Guide", minuto: "5:59", data: "2026-12-18T08:11:26-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Cuatro trofeos rápidos ya tienen guía propia. Corregido: cualquier trago sirve en Al principio..., y dos videos muestran Mala suerte, supongo con escape en auto." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Nombre de la escopeta del boliche corregido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Ubicación de Rodgers Ranch corregida: está al noreste de Port Gellhorn, fuera del pueblo." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
@@ -63,17 +66,17 @@ Estos salen rápido y no dependen del final de la historia:
 
 | Trofeo | Cómo sacarlo |
 |---|---|
-| **In The Beginning...** | En el bar de la terraza del **Ocean View**, en Ocean Beach, pide un **Apple Martini** y bébelo. GTA6 Drops dice que lo lleves hasta la **baranda**, mirando la vista |
+| **[In The Beginning...](../trofeo-al-principio-in-the-beginning-gta-6/)** | En el bar de la terraza del **Ocean View**, en Ocean Beach, pide un trago (el **Apple Martini** u otro) y bébelo. GTA6 Drops dice que lo lleves hasta la **baranda**, mirando la vista |
 | **Challenging Tank** | Roba un [tanque](../como-conseguir-un-tanque-gta-6/) en **Mile Zero Air Station**, la isla del suroeste del mapa. Están en el sur de la base |
 | **Catch Me If You Can** | En el aeropuerto de Vice City, súbete al avión grande de la **terminal E3/E4**, retrocede hasta la pista, despega y aléjate **1 km** más o menos |
 | **The Goodtime State** | Quita la niebla de **todo el mapa**. Lo más rápido es en avión |
 | **The Truth Is Out There** | De madrugada, encuentra el auto con luces que parpadean y sigue el rastro hasta el ovni. Mira la [abducción](../ovni-abduccion-gta-6/) |
-| **Capital Offense** | Con el **clonador de llaves** (capítulo 3), roba el **Banshee azul** de la concesionaria del sur de Vice City y sal **atravesando la vitrina** |
+| **[Capital Offense](../trofeo-pecado-capital-capital-offense-gta-6/)** | Con el **clonador de llaves** (capítulo 3), roba el **Banshee azul** de la concesionaria del sur de Vice City y sal **atravesando la vitrina** |
 | **Sneakthief** | Después de las [joyerías de Yasmani](../codigos-joyerias-yasmani-gta-6/), roba una joyería por atrás con la Snap Gun sin que te vean. Hazlo antes de Retail Therapy |
 | **[Retail Therapy](../trofeo-retail-therapy-gta-6/)** | Roba 3 tiendas seguidas con tu pareja sin perder el nivel de búsqueda |
 | **Let's Go Bowling** | En **Kingpin Bowling**, llévate los 3 objetos de valor: el reloj, la escopeta **Gutterball Moreland 850** y lo de la caja fuerte (código **0300**). Mira el [código del boliche](../codigo-caja-fuerte-boliche-gta-6/) |
-| **Ten Pin** | En moto, derriba a **10 peatones a patadas** en 60 segundos. Hazlo en un lugar lleno, como Ocean Beach |
-| **Bad Luck, I Guess** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la [Payday Loans de Little Cuba](../payday-loans-gta-6-ubicaciones/), róbala otra vez y escapa **a pie** |
+| **[Ten Pin](../trofeo-pleno-ten-pin-gta-6/)** | En moto, derriba a **10 peatones a patadas** en 60 segundos. Hazlo en un lugar lleno, como Ocean Beach |
+| **[Bad Luck, I Guess](../trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6/)** | Después de la misión **Credit Check** (capítulo 3), vuelve con **Lucia sola** a la [Payday Loans de Little Cuba](../payday-loans-gta-6-ubicaciones/), róbala otra vez y escapa, de preferencia **a pie** |
 
 ## Trofeos que piden más tiempo
 

@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480", titulo: "GTA 6's First Post-Launch Update Fixes 7 Bugs", data: "2026-11-23T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/", titulo: "GTA 6 Collect Tyrone's Gift Walkthrough", data: "2026-12-22T12:00:00-03:00" }
+  - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=utGOKTQocwI", titulo: "GTA 6: How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)", minuto: "0:00", data: "2026-12-09T11:00:06-03:00" }
+  - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=GDEV3iAVY_I", titulo: "GTA 6 - Earn $250,000 laundering Marked Bills through your Contacts |Dime on the Dollar trophy guide", minuto: "0:00", data: "2026-11-28T09:00:15-03:00" }
 descoberto_em: "2026-11-19T11:49:00-03:00"
-atualizado_em: "2026-12-22T21:44:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Added Yasmani's top price (SubscribeForTacos), the Dime on the Dollar trophy (GuidingLight) and Donnie's stash." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Added the payout table for drugs, jewelry and marked bills (PowerPyx), how long Brian and Donnie keep buying, and Tyrone's better rate after his gift (Dec 22 guide)." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "The November 23 patch fixes partners not handing over bags so you could sell them to a fence (Kotaku). Linked to the patch notes page." }
   - { data: "2026-11-20T11:04:00-03:00", nota: "Added how to sell at Donnie's: bags go in the toolbox next to his trailer, the prompt shows your total up front ($11,600 in FuriousFade's video) and the cash lands in your mailbox. BennyCentral saw Donnie pay $800 more than Brian for the same bag." }
@@ -67,6 +70,12 @@ The game shows each fence's payout level when you hover over the icon. PowerPyx 
 **In short:** take drugs to **Tyrone**, and jewelry and marked bills to **Yasmani**. If you can hold on to your haul until Chapter 3, it's worth more.
 
 **Tyrone's rate can go up.** Destroy the [Kitty Litter labs](../gta-6-kitty-litter-lab-locations/) and pick up his gift, and he pays the best drug price in the game, according to PowerPyx and PC Gamer.
+
+**So can Yasmani's.** Ask him for work and keep doing the jobs he gives you: two Payday Loans stores, then jewelry stores and banks. You can only do **one per in-game day**. When the series is over, he pays top price for jewelry and marked bills, as SubscribeForTacos shows.
+
+### The Dime on the Dollar trophy
+
+It asks for **$250,000 in marked bills** laundered through your contacts, adding up every sale. Grabbing the bills isn't enough: they only count once you sell them. GuidingLight's advice is to leave it for the end of the story, when a single robbery can bring in over $100,000. Early on, it takes a lot of trips to a [Payday Loans](../gta-6-payday-loans-locations/).
 
 ## What each robbery gives you
 
@@ -124,3 +133,5 @@ That was a bug. At launch, your partner could hang on to the bags instead of pas
 Robbing and fencing is one of the fastest ways to make money early on. See the rest in [how to make money in GTA 6](../gta-6-how-to-make-money/), and for robberies with a safe, the [safe codes guide](../gta-6-safe-codes/).
 
 Something to sell Donnie: [his own lost drugs](../gta-6-donnies-lost-drugs-locations/), in Chapter 1. He stops buying after Swamped.
+
+Another good bag, with no mission attached: [Donnie's stash in the SBW hangar](../gta-6-donnies-stash-sbw-hangar-location/).

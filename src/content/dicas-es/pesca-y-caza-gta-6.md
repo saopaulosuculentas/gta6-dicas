@@ -22,9 +22,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/", titulo: "GTA 6 All Bret's Target Decks Locations (Bret's Hunts)", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "10:58", data: "2026-11-18T22:26:16-03:00" }
+  - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
+  - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el señuelo secreto de Ambrosia, mostrado por dos canales." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se pesca en GTA 6?", r: "Toma una caña detrás de la casa de Jason, activa el foco (L3 + R3, o LS + RS en Xbox) para ver los peces, lanza, atrae uno despacio y presiona R2 (RT) cuando pique. Déjalo cansarse antes de recoger." }
@@ -107,3 +110,5 @@ Los tres últimos pagan más: entre $15,000 y $18,000 cada uno, según PowerPyx.
 - **Grandes:** al redactor de PC Gamer le pagó **$2,500** por un jabalí y **fue a buscarlo él mismo**.
 
 Lleva la caza en tu vehículo personal. Más formas de ganar, en [cómo ganar dinero](../como-ganar-dinero-gta-6/).
+
+**Señuelo secreto:** el candy cane lure está en el garaje de la Anti Sugar Residence, al suroeste de Ambrosia, junto a una carta coleccionable. Ape Knight Gaming y Mon Facts muestran el lugar. Más hallazgos así en [Navidad en GTA 6](../gta-6-navidad-nieve-evento/).

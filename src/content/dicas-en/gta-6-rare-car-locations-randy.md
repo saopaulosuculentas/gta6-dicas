@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/", titulo: "GTA 6 Randy's Wish List Car Locations Walkthrough", data: "2026-11-25T17:55:07-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/", titulo: "How to steal the Piccia Furia in GTA 6", data: "2026-12-03T07:37:03-03:00" }
   - { tipo: youtube, canal: "GuidingLight", url: "https://www.youtube.com/watch?v=bDPegna3oT4", titulo: "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate", minuto: "0:14", data: "2026-11-23T20:00:35-03:00" }
+  - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/", titulo: "Where to get a GTA 6 Bravado Banshee for Randy", data: "2026-12-04T09:15:12-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Added the Banshee inside Sunrise Premium Autos, the trophy it gives, and a third spot in Kelly County (GamesRadar+)." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "The Furia is made by Piccia, not Pegassi, going by its in-game card. Added the Vespucci Island spot (PowerPyx), the NINE1NINE spot (PC Gamer) and a link to its own guide." }
   - { data: "2026-12-12T11:51:00-03:00", nota: "Added Randy's final reward: Raul's Tempesta in a Balsero garage plus the Domestic Timbers garage, shown by Caspahz and Boozineh. Both also show the Mojito Tempesta parked outside the Tequesta Retreat hotel." }
   - { data: "2026-11-23T20:20:00-03:00", nota: "Street names fixed from Nerpah's narration: Flamingo Parkway, Tequesta Retreat and Galerina St. Added where to track the list and that the Growler sits on the top level." }
@@ -28,7 +31,7 @@ historico:
   - { data: "2026-11-19T16:20:00-03:00", nota: "Published as unverified: wish list locations from How to Everything; registering rare cars from DPJ." }
 perguntas:
   - { p: "What is Randy's wish list in GTA 6?", r: "It's the list of high-end cars that Randy, the Balsero car buyer unlocked in Chapter 3, pays you to steal. Each car has a set location and sometimes a set time." }
-  - { p: "Where is the Banshee in GTA 6?", r: "Parked outside the Sweet Bay Inn on East Buckley Drive in Capri, around 3 a.m. Open it with the key cloner." }
+  - { p: "Where is the Banshee in GTA 6?", r: "Parked outside the Sweet Bay Inn on East Buckley Drive in Capri, around 3 a.m. There is also one inside Sunrise Premium Autos, in the north of Southside. Open either with the key cloner." }
   - { p: "What are the secret cars in GTA 6?", r: "The most wanted ones are on Randy's wish list: Banshee, Tempesta, Infernus, Vacca, Gauntlet Hellfire, Mamba GT, Paragon, Furia, Toros and Growler. Each sits in a fixed spot, and some only show up at certain times." }
   - { p: "Where is the Infernus in GTA 6?", r: "On the 7th floor of the Crosstown police station parking garage, on NW 9th Street in Vice City. Slip in when a cop opens the gate, use the key cloner and escape via the stunt jump on the top floor." }
   - { p: "Can you keep Randy's cars?", r: "Yes. Delivering to Randy is optional. To keep one, register it with Moses in Port Gellhorn." }
@@ -42,7 +45,7 @@ You don't have to hand them over: you can keep the car instead. For where Randy 
 
 | Car | Where | When |
 |---|---|---|
-| Bravado Banshee | Outside the Sweet Bay Inn, East Buckley Drive, Capri | 3 to 4 a.m. |
+| Bravado Banshee | Inside Sunrise Premium Autos, north of Southside. Also outside the Sweet Bay Inn, East Buckley Drive, Capri | Any time at the dealership (if it is missing, try another day); 3 to 4 a.m. at the Sweet Bay Inn |
 | Pegassi Tempesta | NE 3rd Street, Vice City (Vice-Dale County), during a tow truck event | Around 1 p.m. |
 | Pegassi Infernus | 7th floor of the Crosstown police station garage (NW 9th Street) | Any time |
 | Pegassi Vacca | Villa on Flamingo Parkway, Waning Sands, east of Bellville (Leonard County) | Any time |
@@ -57,6 +60,8 @@ You don't have to hand them over: you can keep the car instead. For where Randy 
 
 ### Banshee, Paragon, Toros and Growler: parked
 Show up at the right time, open the car with the **key cloner** and drive off. The **Paragon has a tracker**, so keep your speed up so the cops can't trace you. The Toros has some security around, so be quick and quiet. Nerpah warns that outside their time window these cars just aren't there.
+
+The easiest **Banshee** is the one on display at Sunrise Premium Autos, and driving it out through the window earns the [Capital Offense trophy](../gta-6-capital-offense-trophy-banshee-location/). GamesRadar+ found another outside a country club in north Kelly County.
 
 ### Tempesta: the tow truck
 It's a **random event**: a repo man is towing the owner's car. Threaten the owner to get him out of the picture, release the Tempesta from the tow truck and leave. The Waink app shows its sale value.

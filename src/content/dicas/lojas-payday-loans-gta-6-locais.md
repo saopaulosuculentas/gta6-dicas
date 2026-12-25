@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "FoekSZN", url: "https://www.youtube.com/watch?v=xs54LXTdRHE&t=68s", titulo: "FASTEST & EASIEST Quick Buck Robbery Guide in GTA 6! (Hamlet Location, $15K Payout)", minuto: "1:08", data: "2026-12-02T09:05:33-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=DgSTvlHdzPM", titulo: "How To Rob SOUTHSIDE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:30:36-03:00" }
   - { tipo: youtube, canal: "NoobBlox", url: "https://www.youtube.com/watch?v=LFkchJZ0B2Q", titulo: "How To Rob ROCKRIDGE Payday Loans 100% STEALTH In GTA 6!", minuto: "0:00", data: "2026-12-09T21:00:35-03:00" }
+  - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=vwbBAdI2suc", titulo: "How To Get The Bad Luck I Guess Secret Trophy In GTA 6- Full Stealth Guide", minuto: "5:59", data: "2026-12-18T08:11:26-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T01:47:00-03:00"
 historico:
+  - { data: "2026-12-25T01:47:00-03:00", nota: "Link para o guia do troféu Azar, eu acho. A fuga a pé é a mais segura, mas dois vídeos mostram o troféu saindo de carro." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: as 7 lojas estão no PowerPyx e no All Things How. A senha 1046 foi lida no visor do cofre em três vídeos de jogadores diferentes (Gacha Chief, GPSOLVED e WoW Quests)." }
 perguntas:
   - { p: "Qual a senha do cofre da Payline Loans 247 no GTA 6?", r: "1046. Ela é fixa: três jogadores diferentes abriram o cofre de Hamlet com esse número." }
@@ -75,4 +77,4 @@ O Yasmani também vende dicas dessas lojas por **US$ 1.000**. Depois de dois tra
 
 ## O troféu
 
-Para o **Bad Luck, I Guess**, vá à loja de **Little Cuba** com a **Lucia sozinha** depois de Credit Check, roube e fuja a pé. O resto está no [guia de platina](../guia-platina-gta-6/).
+Para o **Bad Luck, I Guess**, vá à loja de **Little Cuba** com a **Lucia sozinha** depois de Credit Check, roube e fuja, de preferência a pé. O passo a passo, com a rota pelos telhados, está em [troféu Azar, eu acho](../trofeu-azar-eu-acho-bad-luck-i-guess-gta-6/). O resto está no [guia de platina](../guia-platina-gta-6/).

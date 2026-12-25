@@ -61,7 +61,7 @@ Transcrições em `agente/trechos/feitos/`.
 - Bases BURG: só a Facility 1 tem cofre conferido (80085). Em 17/12 a busca na web não achou código para a 4ª e a 5ª em site da lista de imprensa (os guias que aparecem só dão a 1ª, e um deles diz que só a 1ª tem cofre). O GameSpot fala de cofres na 4ª e 5ª, mas a leitura dá 403. A missão "localizar o meteorito submarino" ficou aberta no jogo do Robbin Rams depois de pegar o meteorito: ver se alguém mostra o fim.
 - Selkie Hole: o número de meteoritos diverge (ShaunStatic 5, The Meg and Mo Show 8). Postmode `dYEn8IYW320` não gerou texto.
 - MrDalekJD `hzoLNz2vBis` (1 canal): jato do Fatal Incursion e memorial dos palhaços em Key Lento, cidade submersa "Atlantis" em Leonida Bay, faca na gaiola do tubarão.
-- Laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios); "gliding man" das torres de vigia de Lummox com código num bilhete (Jaac, sem número).
+- Laboratório Kitty Litter em Salton (Leonida Daily, resumo de outro canal); robô Domesticbot em Vice City e caverna com cânticos atrás da cachoeira do Mount Kalaga (MKP Studios).
 - HarryNinetyFour `pvjbP5wPoDs` (sem legenda) não terminou de transcrever.
 
 ## Sobrou da rodada de 17/12
@@ -267,3 +267,13 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Limite de carros: 18, cerca de 24 (conta nossa em cima do KultZ) e 27. Procurar quem encheu tudo em vídeo.
 - Nome da opção de presente do Xbox em PT e ES: a página de suporte não abriu.
 - Cabelo comprido da Lucia no capítulo 2: só o GameRant. Com um vídeo de teste, a notícia vira guia.
+
+## Sobrou da rodada de 25/12, 1h20
+
+- Candy Fish e a tatuagem (`KIGWASy3xs4` e `J01_hfk3nR0`, este sem legenda): pode virar guia. Falta o ponto da Anti Sugar Residence no mapa.
+- MrDalekJD `F64GfiO3d94`: serraria de Stone Hills, contêineres de Port Vice City, trem descarrilado e central de golpes por telefone.
+- WantedGator `IALyzV5W96Y` (mistério dos clones) e RUSH PLAY `A2RFdN7rQW8` (ilha da TV do Jason): só os títulos foram vistos.
+- Barco afundado do Donnie depois do capítulo 1: só o GRAVE GAMING mostra que continua lá; GCROCK XTRA e MetaForge apontam o contrário. Falta quem mostre.
+- Troféu Infração capital com outro carro de loja, sem ser a Banshee azul: GamesRadar+ diz que serve, PowerPyx só cita a Banshee.
+- Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
+- Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.

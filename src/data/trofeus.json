@@ -1263,17 +1263,17 @@
         "es": "Tómate un trago con vista en Ocean Beach."
       },
       "ajuda": {
-        "pt": "No bar do terraço do Ocean View, peça um Apple Martini e beba perto do parapeito.",
-        "en": "At the Ocean View rooftop bar, order an Apple Martini and drink it by the railing.",
-        "es": "En el bar de la azotea del Ocean View, pide un Apple Martini y bébelo junto a la baranda."
+        "pt": "No bar do terraço do Ocean View, peça qualquer drinque e beba perto do parapeito.",
+        "en": "At the Ocean View rooftop bar, order any drink and have it by the railing.",
+        "es": "En el bar de la azotea del Ocean View, pide cualquier trago y bébelo junto a la baranda."
       },
       "alvo": null,
       "perdivel": false,
       "nota_perdivel": null,
       "dica": {
-        "pt": "guia-platina-gta-6",
-        "en": "gta-6-platinum-trophy-guide-roadmap",
-        "es": null
+        "pt": "trofeu-no-inicio-in-the-beginning-gta-6",
+        "en": "gta-6-in-the-beginning-trophy",
+        "es": "trofeo-al-principio-in-the-beginning-gta-6"
       }
     },
     {
@@ -1298,9 +1298,9 @@
       "perdivel": false,
       "nota_perdivel": null,
       "dica": {
-        "pt": "guia-platina-gta-6",
-        "en": "gta-6-platinum-trophy-guide-roadmap",
-        "es": null
+        "pt": "trofeu-infracao-capital-capital-offense-gta-6",
+        "en": "gta-6-capital-offense-trophy-banshee-location",
+        "es": "trofeo-pecado-capital-capital-offense-gta-6"
       }
     },
     {
@@ -1352,9 +1352,9 @@
       "perdivel": false,
       "nota_perdivel": null,
       "dica": {
-        "pt": "guia-platina-gta-6",
-        "en": "gta-6-platinum-trophy-guide-roadmap",
-        "es": null
+        "pt": "trofeu-strike-ten-pin-gta-6",
+        "en": "gta-6-ten-pin-trophy",
+        "es": "trofeo-pleno-ten-pin-gta-6"
       }
     },
     {
@@ -1429,9 +1429,9 @@
       "perdivel": false,
       "nota_perdivel": null,
       "dica": {
-        "pt": "guia-platina-gta-6",
-        "en": "gta-6-platinum-trophy-guide-roadmap",
-        "es": null
+        "pt": "trofeu-azar-eu-acho-bad-luck-i-guess-gta-6",
+        "en": "gta-6-bad-luck-i-guess-trophy",
+        "es": "trofeo-mala-suerte-supongo-bad-luck-i-guess-gta-6"
       }
     },
     {

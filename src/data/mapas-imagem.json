@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "c35a7d4a",
+  "marca": "07c4a0c0",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -48,12 +48,15 @@
   ]
  },
  "segredo": {
-  "marca": "cd4541de",
+  "marca": "65973659",
   "mb": 1.4,
   "pontos": [
    "cabana-do-lago-tallaloko-7304",
-   "deposito-da-torre-de-vigia-69185",
+   "torre-queimada-de-moreau",
+   "torre-kalaga",
    "painel-para-esvaziar-o-lago-da-dawson-dam",
+   "deposito-da-torre-de-vigia-69185",
+   "torre-switchback",
    "cofre-do-biker-hideout-1982",
    "burg-facility-3-base-submarina",
    "garagem-do-red-apple-orchard-360782",
@@ -81,7 +84,7 @@
   ]
  },
  "veiculo": {
-  "marca": "f781584f",
+  "marca": "cfda3e0f",
   "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -117,6 +120,7 @@
    "tsunami-zorrusso-paladia-lane",
    "furia-palomino-lane",
    "progen-black-widow-conteiner",
+   "banshee-azul-sunrise-premium-autos",
    "truffade-thrax-do-andrew-node",
    "bourbon-windsor-a-prova-de-bala-sound4sound",
    "giorgio-s-maverick",
@@ -175,7 +179,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "9c8c94dc",
+  "marca": "78655947",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -234,7 +238,7 @@
   ]
  },
  "atividade": {
-  "marca": "6933730f",
+  "marca": "49214db0",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -243,10 +247,10 @@
    "salto-acrobatico-macalister-gold-mine",
    "salto-acrobatico-moreau-broken-bridge",
    "meditacao-water-wheel",
-   "meditacao-jutting-cliff",
-   "paraquedas-do-pico-do-kalaga",
    "meditacao-ascent",
+   "paraquedas-do-pico-do-kalaga",
    "salto-acrobatico-mount-kalaga-visitor-center",
+   "meditacao-jutting-cliff",
    "derby-do-ambrosia-raceway",
    "meditacao-swamp",
    "animal-lendario-jacare-do-pantano",
@@ -279,8 +283,9 @@
    "base-jump-maven-residences-building",
    "sinuca-skeeter-s",
    "animal-lendario-jacare-do-golfe",
-   "rota-do-carro-forte-ocean-beach",
    "bar-do-terraco-do-ocean-view",
+   "praia-cheia-para-o-trofeu-strike",
+   "rota-do-carro-forte-ocean-beach",
    "salto-acrobatico-ocean-beach",
    "base-jump-rico-huxley-hotel",
    "salto-acrobatico-vcia",
@@ -305,7 +310,7 @@
   ]
  },
  "servico": {
-  "marca": "d137ea3e",
+  "marca": "7c326956",
   "mb": 1.4,
   "pontos": [
    "bret-compra-caca",
@@ -334,7 +339,7 @@
   ]
  },
  "propriedade": {
-  "marca": "33015437",
+  "marca": "bc85458e",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",
