@@ -65,6 +65,7 @@ export const avisoNoticia = (n: Noticia): string => {
   if (n.data.desfecho === 'confirmado') return tr(lang, { pt: 'Começou como rumor e depois foi confirmado.', en: 'This started as a rumor and was later confirmed.', es: 'Empezó como rumor y después se confirmó.' });
   if (n.data.tipo === 'rumor') return tr(lang, { pt: `Isto é um rumor: a Rockstar não confirmou. Quem publicou: ${quem}.`, en: `This is a rumor: Rockstar has not confirmed it. Reported by: ${quem}.`, es: `Esto es un rumor: Rockstar no lo confirmó. Quién lo publicó: ${quem}.` });
   if (n.data.tipo === 'oficial') return tr(lang, { pt: `Informação oficial. De onde veio: ${quem}.`, en: `Official information. Where it came from: ${quem}.`, es: `Información oficial. De dónde salió: ${quem}.` });
+  if (n.data.fontes.every((f) => f.tipo === 'youtube')) return tr(lang, { pt: `Notícia tirada de vídeo. Quem publicou: ${quem}.`, en: `Report based on video. Published by: ${quem}.`, es: `Noticia sacada de video. Quién lo publicó: ${quem}.` });
   return tr(lang, { pt: `Notícia de imprensa. Quem publicou: ${quem}.`, en: `Press report. Reported by: ${quem}.`, es: `Noticia de prensa. Quién la publicó: ${quem}.` });
 };
 
