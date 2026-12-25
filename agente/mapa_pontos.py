@@ -55,14 +55,14 @@ LUGARES = {
     'Draper Island': (592, 1052), 'Wild Hog Point': (592, 1397), 'Gellhorn Raceway': (743, 1573),
     'Gellhorn': (890, 1620), 'East Port Gellhorn': (900, 1300), 'Emerald Springs': (1190, 1517),
     'Howe Dairy': (1105, 1347), 'Buckskin Swamp': (1248, 1720), 'Manifest Canyon': (994, 1033),
-    'Thrillbilly Mud Club': (1250, 1107), 'Leonida State Prison': (1035, 1673), 'Ambrosia Raceway': (1415, 1077),
+    'Thrillbilly Mud Club': (1250, 1107), 'Leonida State Prison': (1035, 1673), 'Ambrosia Raceway': (1415, 1077), 'Frogswater': (1145, 1220),
     # Leonard County
     'North Leonard County': (1580, 870), 'Little Hardin Island': (2050, 900), 'Lake Leonida': (1606, 1105),
     'Vinewood Beach': (2118, 1187), 'Richard Barebone State Park': (1908, 920), 'Millport': (1750, 785),
     # Lummox County
     'Lummox County': (1300, 670), 'Mount Kalaga': (1297, 770), 'Grayson': (968, 737), 'Moreau': (1348, 538),
     'Bonanza': (1252, 447), 'MacAlister Gold Mine': (1220, 551), 'Lake Tallaloko': (1640, 680),
-    'Hyde Island': (1520, 350), 'Frampton Islands': (1680, 463),
+    'Hyde Island': (1520, 350), 'Frampton Islands': (1680, 463), 'Featherstone Islands': (971, 503),
 }
 
 # Ilhas e faixas compridas (Key Lento e a praia de Vice Beach): os pinos vão espalhados ao longo da terra,
@@ -87,11 +87,12 @@ CONDADO = {
                        'Permit Keys', 'Maroon Key', 'Abismo Key', 'Riquezas Keys', 'Belpoint', 'Capri'],
     'Kelly County': ['Port Gellhorn', 'Ambrosia', 'Draper Island', 'Wild Hog Point', 'Gellhorn Raceway', 'Gellhorn',
                      'East Port Gellhorn', 'Emerald Springs', 'Howe Dairy', 'Buckskin Swamp', 'Manifest Canyon',
-                     'Thrillbilly Mud Club', 'Ambrosia Raceway', 'Leonida State Prison'],
+                     'Thrillbilly Mud Club', 'Ambrosia Raceway', 'Leonida State Prison', 'Frogswater'],
     'Leonard County': ['Belville', 'Waning Sands', 'North Leonard County', 'Little Hardin Island',
                        'Lake Leonida', 'Vinewood Beach'],
     'Lummox County': ['Lummox County', 'Mount Kalaga', 'Grayson', 'Moreau', 'Bonanza', 'MacAlister Gold Mine',
-                      'Lake Tallaloko', 'Hyde Island', 'Frampton Islands'],
+                      'Lake Tallaloko', 'Hyde Island', 'Frampton Islands',
+                      'Featherstone Islands'],
 }
 CONDADO_DE = {b: c for c, bs in CONDADO.items() for b in bs}
 

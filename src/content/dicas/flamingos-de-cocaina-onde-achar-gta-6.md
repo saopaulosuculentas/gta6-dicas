@@ -12,8 +12,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", titulo: "GTA 6 All Cocaine Flamingo Locations", data: "2026-12-01T12:00:00-03:00" }
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=U_kV5Umybzo&t=22s", titulo: "GTA 6 All 125 Cocaine Flamingo Locations", minuto: "0:22", data: "2026-11-27T11:03:28-03:00" }
 descoberto_em: "2026-12-22T09:15:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou onde ficam os 8 flamingos das Featherstone Islands (PowerPyx)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Publicada como confirmada: o contador \"Cocaine Flamingos 1 / 125\" aparece na tela no vídeo do Game Guides Channel, e o PowerPyx traz o mesmo total, com os locais por condado." }
 perguntas:
   - { p: "Quantos flamingos de cocaína tem no GTA 6?", r: "125. O contador aparece na tela quando você quebra o primeiro, como mostra o Game Guides Channel. Para o 100% bastam 100." }
@@ -60,7 +61,7 @@ Esta página não traz o ponto exato de cada um dos 125, só onde eles se concen
 
 - **Belpoint (10):** a ilha abandonada perto de Capri. Há flamingos no cais do sudeste, na frente das casas, no alto do **farol**, na praia oeste perto da pilha em chamas e dos contêineres (um deles em cima de um contêiner amarelo meio dentro da água) e no cais do norte. Combina com o [mistério de Belpoint](../misterio-ilha-belpoint-max-manhours-gta-6/) e o [cofre do iate](../senha-cofre-iate-belpoint-gta-6/).
 - **Port Gellhorn (10):** espalhados pela cidade, na frente de casas coloridas, numa piscina de quintal, perto do Motel La Cascara e no telhado de uma casa amarela ao lado de um sofá.
-- **Featherstone Islands (8):** no norte, muitos em volta do naufrágio Meerwunder.
+- **Featherstone Islands (8):** no norte. Cinco ficam em volta do [navio Meerwunder](../navio-meerwunder-featherstone-islands-gta-6/), dois na ilha a noroeste e um na ponta nordeste da ilha grande.
 - **Ambrosia, Capri, Watson Bay e Waning Sands (6 cada).**
 
 ## Dicas para não perder tempo

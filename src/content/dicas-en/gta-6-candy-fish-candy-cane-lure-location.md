@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-catch-candy-fish-in-gta-6/", titulo: "GTA 6 Guide: How to Catch the Candy Fish", data: "2026-12-19T08:36:14-03:00" }
   - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
   - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "0:00", data: "2026-12-08T08:00:24-03:00" }
+  - { tipo: youtube, canal: "GriMzvX", url: "https://www.youtube.com/watch?v=50dYuTHHSLI", titulo: "GTA 6 SECRET CHRISTMAS EASTER EGG! Unlock a CLASSIC CAR + EXCLUSIVE TATTOO!", minuto: "0:38", data: "2026-12-24T18:10:14-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Correction: the Sungrazer in the garage has a standard tracker, as the card in GriMzvX's video shows. Added that Lucia can catch the fish too." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Published as confirmed: Ape Knight Gaming, Mon Facts, Insider Gaming and Gfinity show the same garage and the same lake. We saw the house and the lure in Ape Knight's footage, and the $855 tattoo on screen in both JasonWithoutLucia's and FP Good Game's videos." }
 perguntas:
   - { p: "Where is the Candy Cane Lure in GTA 6?", r: "In the detached white garage at the Anti Sugar Residence, southwest of Ambrosia. It's on the workbench." }
@@ -41,7 +43,7 @@ The house is **southwest of Ambrosia**, next to two long ponds. The yard is cove
 2. Go around to the **white garage** that stands apart from the house. Break the garage door or use the back entrance.
 3. Take the **Candy Cane Lure** off the workbench.
 
-Don't rush out. There's a **gold Georgie Macklerath card** in there too, along with a red **'61 Sungrazer** that has no alarm or tracker, according to Gfinity.
+Don't rush out. There's a **gold Georgie Macklerath card** in there too, along with a red **'61 Sungrazer** that's the **Holdout Sungrazer** from the Standout list. Gfinity says it has no tracker, but the card in GriMzvX's video shows a **standard tracker**, a $4,200 sell value and $15,500 to register.
 
 ## 2. Head for the middle of Lake Leonida
 
@@ -78,6 +80,6 @@ After the photo, the game says you've unlocked a **new tattoo design at any parl
 2. Open **Tattoos**, then **Right Arm**.
 3. Switch to the **Award** tab and pick **Candy Fish**. It cost **$855** in both videos.
 
-We've only seen it on Jason. For other tattoos you unlock around the map, see [style magazines](../gta-6-style-magazines-tattoos-hairstyles/).
+Lucia can land the fish too, as GriMzvX shows, but we've only seen the tattoo on Jason. For other tattoos you unlock around the map, see [style magazines](../gta-6-style-magazines-tattoos-hairstyles/).
 
 After other species? The basics are in our [fishing and hunting guide](../gta-6-fishing-hunting/).

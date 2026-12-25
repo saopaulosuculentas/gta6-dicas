@@ -277,12 +277,16 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Gliding Man: o mistério segue sem solução. Três orelhões perto das torres (WhizL `7EAEQrvA7g4` 2:07) em posições aproximadas no pôster: 1368,752; 1284,793; 1396,849.
 - Notícia do Kamiya jogando GTA 6 está sem versão EN: falta uma fonte em inglês que dê para linkar.
 
-## Sobrou da rodada de 25/12, 7h20 (próximas pastas: novos25 e noticias25)
+## Sobrou da rodada de 25/12, 10h20 (próximas pastas: novos26 e noticias26)
 
-- Câmara do Dr. Merle: só o NoobFeed diz que quem foge também ganha o fôlego. Falta quem mostre.
-- Tatuagem Candy Fish: falta ver se aparece para a Lucia.
-- MrDalekJD `F64GfiO3d94`, ainda sem guia: clube de Mount Hales (28:27, cerca de US$ 23 mil), navio encalhado das Featherstone Islands (13:50), casa rosa e central de golpes de Waning Sands (20:18 a 22:17), casa com buraco no teto ao sul de Emerald Springs (22:00), hotel submarino (perto de 11:46).
-- Lavanderia 62412: o Karpo (`_rk9Y9O6PI0`) pode ser a segunda fonte. Gliding Man: o Capone A Gamer (`q-5bgPCZdJ8`) mostra uma TV no motel de Port Gellhorn ligada a Ocean Beach.
-- Vídeos não lidos (o YouTube bloqueou por uns 20 minutos): 50dYuTHHSLI, lQ_dNKzohl4, gAx3R2ViG64, lR31AjwdlAQ, y3I0wox-AhY, hrweAAoNdSM, FYXzslRFjs0, KETa4d-_u0Q, 6yx8n60KCnw, lCEM2vS1rXk.
-- Notícias: a mensagem da The Vault está sem EN, mas já há fontes em inglês (Detonated e CNET): dá para escrever. A do Kamiya segue sem fonte EN.
-- Notícias: Zelnick fala na CES em 7/1 às 15h de Brasília: atualizar a página depois. GTA Online: falta a Rockstar dizer se os modos festivos pagam 2x ou 3x.
+- (feito em 25/12, 10h20: guincho, carro do Toretto, casa da Barbie e central de golpes, navio Meerwunder, luta do Gentrifier; The Vault em EN; dos 10 vídeos que o YouTube tinha bloqueado, 7 aparecem no relatório.)
+- Vídeos sem anotação no relatório, ver se vale ler: lQ_dNKzohl4, y3I0wox-AhY, KETa4d-_u0Q.
+- Câmara do Dr. Merle: Screen Rant e DualShockers (mesmo grupo) dizem que quem foge fica sem o fôlego, o NoobFeed diz o contrário. Falta quem mostre a tela.
+- Tatuagem Candy Fish: a Lucia pesca o peixe, mas todo vídeo aplica o desenho no Jason. Falta ver na tela.
+- Máscara de luchador na Lucia e registro do guincho: as fontes discordam. Falta alguém mostrar.
+- Barco do Donnie: nenhuma fonte sobre ficar com ele. Infração capital com outro carro: ninguém mostrou o troféu.
+- Gliding Man: Capone A Gamer `q-5bgPCZdJ8` mostra uma terceira imagem de TV em Ocean Beach; segue sem solução.
+- Unknown Player `KpKqbOFSKvg`: câmera do fotógrafo no Grass Rivers Visitor Center e capacete de motoqueiro no bar a leste de Ambrosia. Uma fonte só.
+- MrDalekJD `F64GfiO3d94` ainda sem página: três casas em Little Cuba 17:37 (carta lendária do Charlie Spears), duas pistolas lendárias num trailer em East Lummox 23:41, faca de tubarão 26:27, clube de Mount Hales 28:27, cabana de pesca dos Kingfisher 30:29, fazenda e Flower Power Rancher 33:13, mina de ouro e arsenal do prédio Questa.
+- Buscas sem página: "onde fica academia", "onde fica boate", "onde fica balsero", "missão procedência duvidosa", "missão da piscina".
+- Notícias: a do Kamiya segue sem fonte EN; a da caixa vazia no Japão está sem EN (só há fonte em japonês). Zelnick fala na CES em 7/1 às 15h de Brasília: atualizar a página depois. GTA Online: falta a Rockstar dizer se os modos festivos pagam 2x ou 3x. As notas do Metacritic (98, conferidas em 25/12) mudam: rever de vez em quando.

@@ -24,16 +24,18 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=RpjKt66qS2o", titulo: "GTA 6 Senator Mask Location: Missable Rare Mask from Rococo Rich Robbery Random Event", minuto: "0:02", data: "2026-12-08T05:21:00-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
+  - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Correction: the street is Grisette Ave, as shown on the in-game map in IGN's video. Added the conflicting reports about retrying the fight and a link to the full guide." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Added the Senator Mask, the half respirator and the surgical mask, each shown by two or more channels. New question about gloves." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Added Rod's Racing Cap and the Double Bridge Aviators, which Lucia gets in Discharge Time. Link to the guide on taking items from NPCs." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added the missable Don't Trip jacket (Grand Theft Guides and Beebom) and a link to outfits with exclusive pieces." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Five items left the unverified list with a second channel: the red coveralls (Maxemilio Gaming and Grand Theft Guides), Donnie's aviators, the yacht sunglasses and the Rusty Anchor shirt and cap (Grand Theft Guides), and the US flag aviators (BiiG gta6). Only Lucia's mask is still unverified." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Published as confirmed for the Luchador Mask, shown by MrDalekJD, TJRH and Hakiii. The other items either come from pages that are already confirmed or are marked as unverified, with a single channel." }
 perguntas:
-  - { p: "How do you get the Luchador Mask in GTA 6?", r: "Go to Grissett Avenue in West Hamlet and knock on the trailer behind the green and white house. Throw cans and bottles at the door, knock again and beat the wrestler called the Gentrifier in the ring. The mask is on the kitchen table in his trailer." }
+  - { p: "How do you get the Luchador Mask in GTA 6?", r: "Go to Grisette Ave in west Hamlet and knock on the trailer behind the green and white house. Throw cans and bottles at the door, knock again and beat the wrestler called the Gentrifier in the ring. The mask is on the kitchen table in his trailer." }
   - { p: "What clothes can't you buy in GTA 6?", r: "Confirmed ones include the Luchador Mask, Arthur Morgan's cowboy hat, Tommy Vercetti's shirt, Tony Montana's shirt, the Circles of Hell tee and the Mario caps." }
   - { p: "How do you get the red jumpsuit in GTA 6?", r: "From chapter 3, go alone to Big House Storage in Crosstown (Vice City), head up to the units and open the one with a red sticker. Drink the purple cup: you wake up skydiving in the red coveralls, which stay in your wardrobe." }
   - { p: "Where is the Luchador Mask in the wardrobe?", r: "Under Accessories, in the masks section. It's listed as Luchador Mask in navy, red and silver." }
@@ -48,7 +50,7 @@ cortes: []
 
 MrDalekJD, TJRH and Hakiii all show the same steps:
 
-1. Go to **Grissett Avenue** in **West Hamlet**, a few streets east of the racetrack (Boone Speedway).
+1. Go to **Grisette Ave** in west **Hamlet**, a few streets east of the racetrack (Boone Speedway).
 2. Walk around the back of a **green and white house**. There's a **homemade wrestling ring** in the yard and a **trailer** behind it.
 3. Knock on the trailer door. The owner tells you to get lost.
 4. Grab the **cans and bottles** lying around the yard and throw them at the door. Each one annoys him more.
@@ -58,7 +60,7 @@ MrDalekJD, TJRH and Hakiii all show the same steps:
 
 The mask is yours for good and shows up under **Accessories > Masks**. MrDalekJD says it's one of 12 rare masks in the game.
 
-**Tips so you don't lose the fight:** Hakiii warns you only get one shot. Before you knock, top up your stamina (a protein bar helps), and in **Gameplay > Accessibility** raise the tap assist from 1 to 3 or 4. That makes the button mashing much easier.
+**Tips so you don't lose the fight:** save first. Hakiii warns you only get one shot, though Unknown Player says you can retry a few days later. Before you knock, top up your stamina (a protein bar helps), and in **Gameplay > Accessibility** raise the tap assist from 1 to 3 or 4. That makes the button mashing much easier. For the full walkthrough, including what to do when he won't come out, see [backyard wrestling](../gta-6-backyard-wrestling-location-luchador-mask/).
 
 ## Other confirmed secret clothing
 

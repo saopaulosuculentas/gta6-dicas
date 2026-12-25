@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó el enlace a cómo entrar al hotel submarino de Plunge Masters." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el estadio de tenis Courtland Park, en Catalan Key (All Things How, una sola fuente)." }
   - { data: "2026-12-22T21:31:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -38,7 +39,7 @@ La ruta de GameSpot sale de la casa de Jason, baja hacia el sur y el oeste y ter
 | Curiosidad | Dónde está |
 |---|---|
 | Christmas House | Casa con adornos de Navidad en la calle más al oeste de Key Lento |
-| Plunge Masters Deep Sea Chalet | La misma calle, en el letrero de Plunge Masters. Escanea el mural detrás del cobertizo |
+| Plunge Masters Deep Sea Chalet | La misma calle, en el letrero de Plunge Masters. Escanea el mural detrás del cobertizo. También puedes [entrar al hotel submarino](../descubrimientos-submarinos-gta-6-ubicaciones/) |
 | Abismo Key Carcass | Toma la carretera al sur hasta Abismo Key y cruza el manglar hasta la playa. Es un esqueleto que parece extraterrestre |
 | Derelict Spy Vessel | Barco encallado en la punta de la isla más al sureste de los Permit Keys. Ve en bote |
 | Beach Party Site | Fiesta de playa abandonada, en el borde norte de la isla central de los Permit Keys |

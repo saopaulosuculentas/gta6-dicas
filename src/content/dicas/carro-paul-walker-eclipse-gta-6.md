@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "1:28", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=F8QqCqhDw8w", titulo: "GTA 6 - Dom's Charger (Fast & Furious Secret Car) Location Guide", minuto: "0:12", data: "2026-11-22T22:17:02-03:00" }
   - { tipo: youtube, canal: "Hydra BR", url: "https://www.youtube.com/watch?v=UtkHt_hC744", titulo: "GTA 6: Como Pegar o Carro Lendário do Brian de Velozes e Furiosos e Registrar Como Seu!", minuto: "2:43", data: "2026-11-21T19:15:04-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-doms-charger/", titulo: "GTA 6 Dom's Charger: Where to Find the DriveShaft Gauntlet", data: "2026-12-01T06:46:09-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-25T08:59:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "O Charger do Dom saiu de em verificação: AlcastHQ e outros três sites mostram o mesmo carro. Ganhou guia próprio." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Entrou o Hydra BR: no registro com o Moses é preciso pintar o carro, e a pintura original volta na Vice Auto Customs por US$ 185." }
   - { data: "2026-11-24T07:40:00-03:00", nota: "Entrou o Charger do Dom em Grayson, Lummox County (Maka91Productions), em verificação." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Entrou o Nerpah, que mostra o mesmo carro em Vespucci Island: desligar o painel do alarme na parede antes de abrir a garagem e dar a partida na ligação direta, sem clonador. Nova pergunta para quem procura o carro do Brian." }
@@ -100,16 +102,16 @@ O próprio jogo avisa, nos vídeos do Android Gamer e do CH4P4X: **veículos que
 
 O carro tem **neon verde** embaixo, como no filme.
 
-## O Charger do Dom (em verificação)
+## O Charger do Dom
 
-O Eclipse não é o único carro de *Velozes e Furiosos* no jogo. O **Maka91Productions** achou o **Charger do Dom**, que no jogo é um **Bravado**:
+O Eclipse não é o único carro de *Velozes e Furiosos* no jogo. O **Maka91Productions** achou o **Charger do Dom**, que no jogo é o **Bravado DriveShaft Gauntlet**:
 
 - Fica na **garagem de uma casa abandonada em Grayson**, no meio da cidade, em **Lummox County**, perto do canto de cima à esquerda do mapa.
 - Está **trancado**, mas **sem alarme e sem rastreador**: dá para pegar já no capítulo 2, registrar e guardar.
 - Vem enferrujado, como no filme. Para deixá-lo igual ao do Dom, pinte de **preto** numa Pay 'n' Spray.
 - A placa da frente diz **DAY TWO**, referência a carro que sai da fábrica e no dia seguinte já está modificado.
 
-Até agora só esse canal mostrou, por isso este trecho está em verificação.
+O AlcastHQ mostra o mesmo carro no mesmo lugar. O passo a passo está em [carro do Toretto](../carro-do-toretto-charger-gta-6/).
 
 ## Vale a pena?
 

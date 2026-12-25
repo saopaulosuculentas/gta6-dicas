@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
   - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-16T08:47:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó el enlace a la guía del barco Meerwunder." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el tatuaje del Candy Fish, con el precio visto en pantalla en dos videos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Las 17 revistas de tatuajes ya tienen ubicación: coinciden Beebom, PowerPyx y el video de Lankins21. Corregimos dos nombres según la pantalla del juego. Los 28 peinados, barbas y maquillajes tienen guía propia." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Publicado como confirmado: Arekkz Gaming muestra el sistema de revistas y el lugar de cada tatuaje, y PowerPyx lista las mismas 17 revistas de tatuajes con los mismos nombres y condados." }
@@ -60,7 +61,7 @@ Cuando hay dos nombres, el primero es de Jason y el segundo de Lucia. Las ubicac
 | Glide or Die Hovercraft | Sandbars | Isla más al sur: junto a las dos sillas de playa |
 | Men Are From Mars & Women Are From Venus | Oeste de Ambrosia | Casa con una nave espacial en el techo: en el jardín |
 | Graffiti Point | Mount Kalaga | En **lo alto de una torre**, en la esquina junto a una nevera portátil |
-| Beached Cargo | Featherstone Islands | Contenedor azul abierto del carguero encallado |
+| Beached Cargo | Featherstone Islands | Contenedor azul abierto del [barco Meerwunder](../barco-meerwunder-featherstone-islands-gta-6/) |
 | Fairyland Forest Gnome | Suroeste de Lummox | Tráiler abandonado cerca de las vías: encima, junto a la silla azul |
 | Even Death Can't Part Us & One Life, One Love | Mount Kalaga | Carpa roja, en Forest Mill Road |
 | Wandering Cowboy & Wandering Cowgirl | Bonanza | Iglesia abandonada: abre la entrada con una **bomba adhesiva**, en el banco rojo |

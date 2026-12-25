@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", titulo: "GTA 6 All Cocaine Flamingo Locations", data: "2026-12-01T12:00:00-03:00" }
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=U_kV5Umybzo&t=22s", titulo: "GTA 6 All 125 Cocaine Flamingo Locations", minuto: "0:22", data: "2026-11-27T11:03:28-03:00" }
 descoberto_em: "2026-12-22T09:15:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó dónde están los 8 flamencos de las Featherstone Islands (PowerPyx)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Publicado como confirmado: el contador \"Cocaine Flamingos 1 / 125\" aparece en pantalla en el video de Game Guides Channel, y PowerPyx da el mismo total con las ubicaciones por condado." }
 perguntas:
   - { p: "¿Cuántos flamencos de cocaína hay en GTA 6?", r: "125. El contador aparece cuando rompes el primero, como muestra Game Guides Channel. Para el 100% bastan 100." }
@@ -61,7 +62,7 @@ Esta página no da el punto exacto de cada uno de los 125, solo dónde se concen
 
 - **Belpoint (10):** la isla abandonada cerca de Capri. Hay flamencos en el muelle del sureste, frente a las casas, en lo alto del **faro**, en la playa oeste cerca de la pila en llamas y de los contenedores (uno está sobre un contenedor amarillo medio metido en el agua) y en el muelle del norte. Combínalo con el [misterio de Belpoint](../misterio-isla-belpoint-max-manhours-gta-6/) y la [caja fuerte del yate](../codigo-caja-fuerte-yate-belpoint-gta-6/).
 - **Port Gellhorn (10):** repartidos por el pueblo, frente a casas de colores, en una piscina de patio, cerca del [Motel La Cascara](../codigo-caja-fuerte-motel-la-cascara-gta-6/) y en el techo de una casa amarilla junto a un sofá.
-- **Featherstone Islands (8):** en el norte, muchos alrededor del naufragio Meerwunder.
+- **Featherstone Islands (8):** en el norte. Cinco están alrededor del [barco Meerwunder](../barco-meerwunder-featherstone-islands-gta-6/), dos en la isla del noroeste y uno en la punta noreste de la isla grande.
 - **Ambrosia, Capri, Watson Bay y Waning Sands (6 cada uno).**
 
 ## Consejos para no perder tiempo

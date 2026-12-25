@@ -14,14 +14,16 @@ fontes:
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=YLAze0YG_yk", titulo: "HOW TO UNLOCK BOOBIE'S LAPTOP in GTA 6 (PASSWORD & CLUES)", minuto: "0:52", data: "2026-11-21T16:15:19-03:00" }
   - { tipo: youtube, canal: "Japeta", url: "https://www.youtube.com/watch?v=5wBhC9zP_DY", titulo: "CONTEÚDO PERDÍVEL! Senha do Notebook + Garagem e Porsche Rosa - GTA 6", minuto: "0:27", data: "2026-11-21T18:21:20-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó la pregunta sobre dónde está el Porsche rosa." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuál es la contraseña de la laptop del capítulo 3 en GTA 6?", r: "Es Muffins, Queen, 15. Eliges las tres partes en ese orden con la cruceta, en lugar de escribirlas." }
   - { p: "¿Dónde están las pistas de la contraseña de la laptop?", r: "Todas en el apartamento: la foto enmarcada del perro Muffins en el pasillo, el dibujo del perro con corona en el bloc de la recámara y el reverso de ese bloc, que habla de la Class of '15." }
   - { p: "¿Qué abre el código 92665 en GTA 6?", r: "Un garaje en La Perle, justo al lado de Auntie's Place. Adentro está el Growler rosa de Vanessa, que pasa a ser tuyo." }
   - { p: "¿Se puede perder el auto rosa de la laptop?", r: "Sí, según ConCon y Japeta. Tómalo mientras sigas en el capítulo 3." }
+  - { p: "¿Dónde está el Porsche rosa de GTA 6?", r: "En un garaje de La Perle, al lado de Auntie's Place. El código es 92665. En el juego se llama Pfister Growler y era de Vanessa." }
 ---
 
 **La contraseña de la laptop del capítulo 3 en GTA 6 es Muffins, Queen, 15.** No se escribe: eliges cada parte, en ese orden, entre las opciones que aparecen en la cruceta. ConCon, SimDEX y Japeta entran así. Una vez adentro, un mensaje te da el código **92665**, que abre un garaje en **La Perle** con un auto rosa gratis, el **Growler de Vanessa**.

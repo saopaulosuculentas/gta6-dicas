@@ -24,14 +24,17 @@ fontes:
   - { tipo: youtube, canal: "ScereBro PSNU", url: "https://www.youtube.com/watch?v=hlq-rh9Snck", titulo: "GTA 6 - Enter vs Don't Enter the Cloning Chamber (ALL CHOICES/CONSEQUENCES)", minuto: "1:46", data: "2026-12-02T22:21:28-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=0yV2R4TJtJA", titulo: "GTA 6 SECRET BUNKER FOUND ON FRAMPTON ISLAND", minuto: "0:46", data: "2026-11-23T09:25:17-03:00" }
   - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-del-dr-merle", titulo: "GTA 6: Todas las misiones del Dr. Merle", data: "2026-11-25T14:36:11-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
+  - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Cámara: Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin la resistencia. NoobFeed dice lo contrario, y nadie lo mostró en pantalla." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, NoobFeed, Dexerto e Incredilags hacen la misma misión, y leímos el código 00-00-02, la clave 3612 y el aviso de resistencia en las pantallas de GTA BOOM." }
 perguntas:
   - { p: "¿Cómo empezar The Final Flush en GTA 6?", r: "Escanea con WAiNK un cartel Stop! Don't Flush, como el del baño público de Corsair Key. Responde que quieres la verdad y ve a Frank's Waffles, en Tequesta." }
   - { p: "¿Cuál es el código del Dr. Merle?", r: "00-00-02. Llega por mensaje y también aparece en la marca de la misión en el mapa." }
-  - { p: "¿Hay que entrar en la cámara después del Dr. Merle?", r: "Entra, para ir a lo seguro. Así consiguen la resistencia GTA BOOM, Dexerto e Incredilags. NoobFeed dice que huir también sirve, pero es el único." }
+  - { p: "¿Hay que entrar en la cámara después del Dr. Merle?", r: "Sí. Es la única opción en la que el aumento de resistencia se ve en pantalla. Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin él. NoobFeed dice lo contrario." }
   - { p: "¿Qué hay en el búnker 3612?", r: "Los cuerpos del Dr. Merle, del personaje que entró en la cámara y de un hombre calvo sin nombre. No hay premio." }
 cortes: []
 ---
@@ -82,7 +85,7 @@ Merle se mete en el cilindro y te pide que lo mandes por el drenaje. **Presiona 
 
 Después suena una alarma y una voz te dice que no entres. **Entra de todos modos.** Despiertas en tu refugio, o muy cerca, con el aviso **Max stamina increased**.
 
-NoobFeed dice que puedes huir, perder la estrella de búsqueda y ganar la resistencia igual. ScereBro probó las dos: con quien entró, el aviso de resistencia sale en pantalla; con quien huyó, el video corta antes de mostrar algún premio.
+**Huir no vale el riesgo.** Screen Rant y DualShockers, sitios del mismo grupo, avisan que te persigue la policía y **te quedas sin el aumento de resistencia**. NoobFeed dice que el premio llega igual. Ninguno muestra la pantalla de quien huyó. ScereBro probó las dos: con quien entró, el aviso de resistencia sale en pantalla; con quien huyó, el video corta antes de mostrar algún premio.
 
 ## 6. El búnker 3612
 

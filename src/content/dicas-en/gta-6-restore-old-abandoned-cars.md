@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tow-truck-location/", titulo: "GTA 6: Where to Find a Tow Truck at Peyton's Yard in Hamlet and Anthony's Auto Repair", data: "2026-12-11T05:15:27-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/tow-truck-location-gta-6/", titulo: "How to Find the Tow Truck Location in GTA 6", data: "2026-12-02T09:27:02-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added a link to the Dom's Charger guide." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Published as confirmed: Dexerto and GamesFuze both explain how restoring works. Tow truck and trailer spots come from All Things How and NerdsChalk." }
 perguntas:
   - { p: "Can you restore old cars in GTA 6?", r: "Yes, but not every wreck. The car needs an engine, all four wheels and a door you can open. Register it, then restore the engine at a shop." }
@@ -74,7 +75,7 @@ To drop a trailer, hold **left on the d-pad**, push the right stick up to **Vehi
 |---|---|
 | **1969 Revenant Gauntlet** | Red barn near Frogswater Airstrip, across from the "Pilot Wanted" sign. The way in is a tight gap beside a blue container |
 | **1974 Martha's Vamos** | Wooden shed at the end of the dirt track off Rockledge Road, Bonanza |
-| **DriveShaft Gauntlet** | Under a shelter behind Sid Thompson's wooden house in Grayson, near the railroad. It's faded blue |
+| **DriveShaft Gauntlet** | Under a shelter behind Sid Thompson's wooden house in Grayson, near the railroad. It's faded blue, and fans call it [Dom's Charger](../gta-6-doms-charger-location/) |
 
 The Vamos has the **Lyle's H&L .38** revolver in the trunk. Its story is in our [Martha and Lyle guide](../gta-6-bonnie-and-clyde-martha-lyle-easter-egg/).
 

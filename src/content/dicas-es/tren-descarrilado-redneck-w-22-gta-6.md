@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-redneck-w-22-small-game-rifle-location-cf1d", titulo: "Where to Find the Redneck W-22 Small Game Rifle in GTA 6", data: "2026-12-21T22:08:57-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: site, canal: "Gamingdeputy", url: "https://www.gamingdeputy.com/france/gta-6-epave-train-emplacement-recompenses/", titulo: "Épave du train GTA 6 : emplacement et récompenses cachées", data: "2026-12-22T19:15:31-03:00" }
+  - { tipo: youtube, canal: "GTA_Stuff", url: "https://www.youtube.com/watch?v=FYXzslRFjs0", titulo: "GTA 6 Hidden Train Wreck", minuto: "1:01", data: "2026-12-19T02:59:07-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó cómo entrar al vagón rojo sin explosiones (GTA_Stuff)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM y MrDalekJD toman el mismo rifle en el mismo vagón. Leímos el aviso Redneck W-22 en la pantalla de GTA BOOM." }
 perguntas:
   - { p: "¿Dónde está el tren descarrilado en GTA 6?", r: "En Lummox County, junto a un arroyo al sur de la MacAlister Gold Mine y del nombre Moreau en el mapa, justo al este del punto de meditación." }
@@ -52,7 +54,7 @@ Si solo quieres el rifle, puedes saltarte este. Si no:
 2. Cruza el **azul** hasta el techo del **rojo**.
 3. Rompe las tablas del hueco de un disparo y baja.
 
-Adentro hay una **carta morada** de Lavinia en la repisa y más marihuana al fondo. MrDalekJD lo abrió con el tanque de gas que está en la esquina, pero no hace falta: Gamingdeputy avisa que el fuego puede quemar el botín.
+Adentro hay una **carta morada** de Lavinia en la repisa y más marihuana al fondo. MrDalekJD lo abrió con el tanque de gas que está en la esquina, pero no hace falta: Gamingdeputy avisa que el fuego puede quemar el botín. GTA_Stuff entró sin explosiones, solo empujando los barriles que tapaban la abertura.
 
 ## ¿Sirve la Redneck W-22?
 

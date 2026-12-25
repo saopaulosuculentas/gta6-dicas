@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tow-truck-location/", titulo: "GTA 6: Where to Find a Tow Truck at Peyton's Yard in Hamlet and Anthony's Auto Repair", data: "2026-12-11T05:15:27-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/tow-truck-location-gta-6/", titulo: "How to Find the Tow Truck Location in GTA 6", data: "2026-12-02T09:27:02-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o link para o guia do carro do Toretto." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: Dexerto e GamesFuze explicam a restauração. Os guinchos e reboques vêm do All Things How e do NerdsChalk." }
 perguntas:
   - { p: "Dá para restaurar carro velho no GTA 6?", r: "Dá, mas nem toda sucata serve. O carro precisa ter motor, as quatro rodas e deixar você entrar. Registre no seu nome e conserte o motor numa oficina." }
@@ -73,7 +74,7 @@ Para soltar o reboque, segure o **direcional para a esquerda**, suba o analógic
 |---|---|
 | **Revenant Gauntlet 1969** | Celeiro vermelho perto do Frogswater Airstrip, em frente à placa "Pilot Wanted". A entrada é estreita, ao lado de um contêiner azul |
 | **Martha's Vamos 1974** | Galpão de madeira no fim da estrada de terra da Rockledge Road, em Bonanza |
-| **DriveShaft Gauntlet** | Sob um abrigo atrás da casa de madeira do Sid Thompson, em Grayson, perto da ferrovia. É azul desbotado |
+| **DriveShaft Gauntlet** | Sob um abrigo atrás da casa de madeira do Sid Thompson, em Grayson, perto da ferrovia. É azul desbotado, e os fãs chamam de [carro do Toretto](../carro-do-toretto-charger-gta-6/) |
 
 O Vamos guarda o revólver **Lyle's H&L .38** no porta-malas. A história dele está em [Martha e Lyle](../martha-lyle-bonnie-clyde-gta-6/).
 

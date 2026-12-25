@@ -11,8 +11,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=ildd0aaWpcQ", titulo: "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide", minuto: "1:03", data: "2026-11-24T03:54:09-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-11-25T05:00:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o link para o guia de onde achar guincho." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o GameSpot e o Unknown Player mostram o mesmo método (picape com guincho, arrancar o caixa e abrir com explosivo) e o bloqueador de tinta da missão Credit Check." }
 perguntas:
   - { p: "Como roubar caixa eletrônico no GTA 6?", r: "Instale um guincho numa picape, dê ré até o caixa eletrônico, engate e puxe até ele sair da parede. Depois abra com uma bomba adesiva e pegue o dinheiro dos cofrinhos." }
@@ -25,7 +26,7 @@ perguntas:
 
 ## O que você precisa
 
-- **Um veículo com guincho.** O guincho de reboque que anda pela cidade funciona, mas é lento na fuga. O melhor é uma **picape com guincho** (winch), como a Bravado Bison 1800 ou a Vapid Montagne.
+- **Um veículo com guincho.** O [guincho de reboque](../guincho-onde-achar-como-usar-gta-6/) que anda pela cidade funciona, mas é lento na fuga. O melhor é uma **picape com guincho** (winch), como a Bravado Bison 1800 ou a Vapid Montagne.
 - **O bloqueador de tinta** (Dye Pack Jammer). Sem ele, as notas podem vir com **pacote de tinta rosa**, que explode, estraga o dinheiro e te pinta para a polícia. Ele libera no **capítulo 3**, ao terminar a missão **Credit Check**. Depois disso, fica ativo para sempre, nos dois personagens.
 - **Bombas adesivas** (sticky bombs). Vendem na Ammu-Nation. Segundo o Unknown Player, na oficina do **Yasmani**, na sala atrás dele, tem uma mesa com bombas **de graça**.
 

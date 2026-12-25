@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-catch-candy-fish-in-gta-6/", titulo: "GTA 6 Guide: How to Catch the Candy Fish", data: "2026-12-19T08:36:14-03:00" }
   - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
   - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "0:00", data: "2026-12-08T08:00:24-03:00" }
+  - { tipo: youtube, canal: "GriMzvX", url: "https://www.youtube.com/watch?v=50dYuTHHSLI", titulo: "GTA 6 SECRET CHRISTMAS EASTER EGG! Unlock a CLASSIC CAR + EXCLUSIVE TATTOO!", minuto: "0:38", data: "2026-12-24T18:10:14-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Correção: o Sungrazer da garagem tem rastreador comum, como mostra a ficha no vídeo do GriMzvX. Entrou que a Lucia também pesca o peixe." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: Ape Knight Gaming, Mon Facts, Insider Gaming e Gfinity mostram a mesma garagem e o mesmo lago. Vimos a casa e a isca nos quadros do Ape Knight, e a tatuagem por US$ 855 na tela do JasonWithoutLucia e do FP Good Game." }
 perguntas:
   - { p: "Onde fica a isca candy cane no GTA 6?", r: "Na garagem branca separada da Anti Sugar Residence, a sudoeste de Ambrosia. Ela está na bancada." }
@@ -40,7 +42,7 @@ A casa fica a **sudoeste de Ambrosia**, ao lado de dois lagos compridos. O quint
 2. Dê a volta até a **garagem branca**, separada da casa. Arrombe o portão ou entre pela porta dos fundos.
 3. Pegue a **candy cane lure** na bancada.
 
-Aproveite que está ali: a garagem também tem uma **carta dourada** da Georgie Macklerath e um **Sungrazer '61** vermelho, sem alarme nem rastreador, segundo a Gfinity.
+Aproveite que está ali: a garagem também tem uma **carta dourada** da Georgie Macklerath e um **Sungrazer '61** vermelho, que é o **Holdout Sungrazer** da lista Standout. A Gfinity diz que ele não tem rastreador, mas a ficha no vídeo do GriMzvX mostra **rastreador comum**, venda por US$ 4.200 e registro por US$ 15.500.
 
 ## 2. Vá ao meio do Lake Leonida
 
@@ -77,6 +79,6 @@ Depois da foto, o jogo avisa que liberou uma **tatuagem nova, disponível em qua
 2. Abra **Tattoos**, depois **Right Arm** (braço direito).
 3. Passe para a aba **Award** e escolha **Candy Fish**. Nos dois vídeos, ela custou **US$ 855**.
 
-Só vimos com o Jason. Outras tatuagens que você libera pelo mapa estão em [revistas de estilo](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/).
+A Lucia também pode pescar o peixe, como mostra o GriMzvX, mas a tatuagem só vimos no Jason. Outras tatuagens que você libera pelo mapa estão em [revistas de estilo](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/).
 
 Quer pescar outras espécies? O básico está em [pesca e caça no GTA 6](../pesca-e-caca-gta-6/).

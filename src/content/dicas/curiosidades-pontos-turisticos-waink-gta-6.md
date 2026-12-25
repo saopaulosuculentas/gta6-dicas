@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o link para como entrar no hotel submerso da Plunge Masters." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o estádio de tênis Courtland Park, em Catalan Key (All Things How, uma fonte só)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Publicada como confirmada: 12 curiosidades e 3 pontos turísticos de Mariana County pelo GameSpot, que também dá o total de 31 pontos turísticos; o guia do vAnother Level mostra os mesmos locais e conta 35 curiosidades." }
 perguntas:
@@ -38,7 +39,7 @@ O GameSpot fez a rota começando perto da casa do Jason, depois foi para o sul e
 | Curiosidade | Onde fica |
 |---|---|
 | Christmas House | Casa enfeitada de Natal na rua mais a oeste de Key Lento |
-| Plunge Masters Deep Sea Chalet | Mesma rua, na placa da Plunge Masters. Escaneie o mural atrás do galpão |
+| Plunge Masters Deep Sea Chalet | Mesma rua, na placa da Plunge Masters. Escaneie o mural atrás do galpão. Dá para [entrar no hotel submerso](../descobertas-subaquaticas-gta-6-locais/) |
 | Abismo Key Carcass | Pegue a estrada para o sul até Abismo Key e atravesse o mangue até a praia. É o esqueleto de uma criatura que parece alienígena |
 | Derelict Spy Vessel | Navio encalhado na ponta da ilha mais a sudeste das Permit Keys. Vá de barco |
 | Beach Party Site | Festa de praia abandonada na borda norte da ilha central das Permit Keys |

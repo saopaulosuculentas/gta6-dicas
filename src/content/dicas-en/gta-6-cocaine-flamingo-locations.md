@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", titulo: "GTA 6 All Cocaine Flamingo Locations", data: "2026-12-01T12:00:00-03:00" }
   - { tipo: youtube, canal: "Game Guides Channel", url: "https://www.youtube.com/watch?v=U_kV5Umybzo&t=22s", titulo: "GTA 6 All 125 Cocaine Flamingo Locations", minuto: "0:22", data: "2026-11-27T11:03:28-03:00" }
 descoberto_em: "2026-12-22T09:15:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added where the 8 Featherstone Islands flamingos are (PowerPyx)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Published as confirmed: the \"Cocaine Flamingos 1 / 125\" counter shows up on screen in the Game Guides Channel video, and PowerPyx gives the same total with locations by county." }
 perguntas:
   - { p: "How many cocaine flamingos are in GTA 6?", r: "125. The counter pops up when you break the first one, as Game Guides Channel shows. You only need 100 for 100%." }
@@ -61,7 +62,7 @@ This page doesn't pinpoint each of the 125, only where they cluster. Spots with 
 
 - **Belpoint (10):** the abandoned island near Capri. There are flamingos on the southeast dock, in front of the houses, at the top of the **lighthouse**, on the west beach near the burning pile and the containers (one sits on a yellow container half in the water) and by the north dock. Pair it with the [Belpoint mystery](../gta-6-belpoint-island-mystery-max-manhours/) and the [yacht safe](../gta-6-belpoint-yacht-safe-code/).
 - **Port Gellhorn (10):** spread around town, in front of colorful houses, in a backyard pool, near the La Cascara Motel and on the roof of a yellow house next to a couch.
-- **Featherstone Islands (8):** up north, many around the Meerwunder wreck.
+- **Featherstone Islands (8):** up north. Five are around the [Meerwunder wreck](../gta-6-meerwunder-wreck-loot/), two on the island to the northwest and one at the northeast tip of the big island.
 - **Ambrosia, Capri, Watson Bay and Waning Sands (6 each).**
 
 ## Tips to save time

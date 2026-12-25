@@ -58,8 +58,9 @@ fontes:
   - { tipo: youtube, canal: "TheGamerAmine", url: "https://www.youtube.com/watch?v=jvA4cM0PwOY", titulo: "Où trouver la CHINO BEAST (RÉTRO 2/20 - Véhicule Remarquable) GTA 6", minuto: "1:50", data: "2026-12-10T20:03:30-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entraram os links para os guias da casa da Barbie e do carro do Toretto." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: um segundo canal mostra o carro no contêiner do porto. O Black Widow Emerus ganhou link para o guia do lugar." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Conferência em vídeo dos veículos com nota: o lugar de 16 deles foi visto na tela. O Murica Dominator mudou para a Ambrosia Raceway, o Donk Verus teve o nome corrigido, entraram os passos do Gentrifier Comet e um aviso na Crushed Velvet Double-T." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Publicada como confirmada: a lista cruza as 25 páginas do PowerPyx com a lista do AlcastHQ e o mapa do Dexerto. A descrição do próprio jogo, que as duas últimas repetem, não conta como duas fontes. Onde só uma lista mostra o lugar, ou onde elas discordam, a linha leva a nota 1 ou 2." }
@@ -193,7 +194,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | **Driveshaft Banshee** | Hamlet (Vice-Dale) | Ferro-velho a leste do Boone Speedway |
 | **Driveshaft Sovereign** | South Kelly County | Na frente de uma casa, ao norte de Capri |
 | **Driveshaft Youga** | Millport (Lummox) | Atrás de uma casa |
-| **Driveshaft Gauntlet** | Grayson (Lummox) | Garagem coberta da casa do Sid Thompson |
+| **Driveshaft Gauntlet** | Grayson (Lummox) | Garagem coberta da casa do Sid Thompson: é o [carro do Toretto](../carro-do-toretto-charger-gta-6/) |
 | **Driveshaft Hustler** | Key Lento (Mariana) | Casa do Tommy O'Callahan, a leste |
 
 ### Fine Art (17)
@@ -225,7 +226,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | **Azalea Street Blazer** | Watson Bay (Mariana) | Atrás de uma casa rosa, a leste |
 | **Beach Candy Bobcat** | Bobcat Key (Mariana) | Estacionamento, ao norte |
 | **Bubblegum Growler** | Vespucci Island (Vice-Dale) | Garagem de uma mansão, porta branca |
-| **Cotton Candy Devanity** | Vinewood Beach (Leonard) | Garagem de uma mansão rosa, porta lateral |
+| **Cotton Candy Devanity** | Vinewood Beach (Leonard) | Garagem da [casa da Barbie](../casa-da-barbie-carro-rosa-gta-6/), porta lateral |
 | **Gilf Windsor** | Capri (Mariana) | Na frente de uma mansão, ao norte |
 | **Glitterbomb Apoc** | Belville (Leonard) | Garagem de uma casa |
 | **Lipgloss Vitello** | Crosstown (Vice-Dale) | Dolos Exotic Car Rental, tenda amarela |

@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-underwater-discoveries-locations/", titulo: "GTA 6 Underwater Discoveries Locations", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=G6c_6uRzW-8", titulo: "GTA 6 All 33 Underwater Discoveries (Every Location Guide)", minuto: "0:00", data: "2026-12-11T17:44:36-03:00" }
   - { tipo: youtube, canal: "Badinfos", url: "https://www.youtube.com/watch?v=4pK0VpKGyMU", titulo: "GTA VI: ALL 33 Hidden UNDERWATER DISCOVERIES (100% Walkthrough)", minuto: "0:00", data: "2026-12-01T10:26:30-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "11:03", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: site, canal: "GTA Wiki", url: "https://gta.wiki/w/Plunge_Masters_Deep_Sea_Chalet", titulo: "Plunge Masters Deep Sea Chalet", data: "2026-12-25T10:25:00-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou como entrar no hotel submerso (MrDalekJD e GTA Wiki)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Publicada como confirmada: os 33 nomes estão no PowerPyx e no Gfinity; o All Things How traz 21 deles, com a profundidade. As posições são do Gfinity, menos a do Kraken, que segue o All Things How e a Josie (o Gfinity aponta Gloriana Key)." }
 perguntas:
   - { p: "Quantas descobertas subaquáticas tem o GTA 6?", r: "São 33, e todas são obrigatórias no 100%." }
@@ -91,6 +94,18 @@ Pause e abra o mapa para ver o contador e os nomes que você já achou.
 | **Selfie Circle** | Kelly na lista: em alto-mar, a leste de Vice Beach | sem dado |
 | **Kraken Sculpture** | Vice-Dale: a leste da Dalton Island | 20 m |
 | **BURG Facility 2** | Leonard: junto da Little Hardin Island | sem dado |
+
+## Como entrar no hotel submerso
+
+O **Underwater Hotel** é o antigo **Plunge Masters Deep Sea Chalet**, e dá para nadar lá dentro.
+
+1. Na margem noroeste de **Key Lento**, ache o prédio verde fechado com tábuas. O **mural de golfinhos** fica atrás dele.
+2. Ponha o equipamento de mergulho, entre no mar por ali mesmo e nade um pouco para fora da costa.
+3. Desça até o **teto** e entre pela **escotilha redonda** aberta. Leve lanterna, porque é um breu.
+4. Procure o **meteorito** no vaso do banheiro, segundo a GTA Wiki.
+5. Saia pela **escotilha quadrada** no chão.
+
+O MrDalekJD mostra o caminho e também cita um meteorito. Dinheiro, ele não achou.
 
 ## Uma rota boa
 

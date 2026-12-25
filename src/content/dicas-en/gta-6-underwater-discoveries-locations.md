@@ -15,9 +15,12 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-underwater-discoveries-locations/", titulo: "GTA 6 Underwater Discoveries Locations", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: youtube, canal: "Gaming With Josie", url: "https://www.youtube.com/watch?v=G6c_6uRzW-8", titulo: "GTA 6 All 33 Underwater Discoveries (Every Location Guide)", minuto: "0:00", data: "2026-12-11T17:44:36-03:00" }
   - { tipo: youtube, canal: "Badinfos", url: "https://www.youtube.com/watch?v=4pK0VpKGyMU", titulo: "GTA VI: ALL 33 Hidden UNDERWATER DISCOVERIES (100% Walkthrough)", minuto: "0:00", data: "2026-12-01T10:26:30-03:00" }
+  - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "11:03", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: site, canal: "GTA Wiki", url: "https://gta.wiki/w/Plunge_Masters_Deep_Sea_Chalet", titulo: "Plunge Masters Deep Sea Chalet", data: "2026-12-25T10:25:00-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-23T04:56:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added how to get inside the underwater hotel (MrDalekJD and GTA Wiki)." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Published as confirmed: the 33 names are in PowerPyx and Gfinity; All Things How covers 21 of them, with depths. Positions are from Gfinity, except the Kraken, which follows All Things How and Josie (Gfinity points to Gloriana Key)." }
 perguntas:
   - { p: "How many underwater discoveries are in GTA 6?", r: "33, and all of them are required for 100% completion." }
@@ -92,6 +95,18 @@ Pause and open the map to see the counter and the names you've already found.
 | **Selfie Circle** | Kelly on the list: offshore, east of Vice Beach | not given |
 | **Kraken Sculpture** | Vice-Dale: east of Dalton Island | 20 m |
 | **BURG Facility 2** | Leonard: by Little Hardin Island | not given |
+
+## How to get inside the underwater hotel
+
+The **Underwater Hotel** is the old **Plunge Masters Deep Sea Chalet**, and you can swim through its rooms.
+
+1. On the northwest shore of **Key Lento**, find the boarded-up green building. The **dolphin mural** is on the back.
+2. Put on scuba gear and swim out a short way from the shore behind it.
+3. Dive to the **roof** and drop in through the open **round hatch**. Bring a light, because it's pitch black.
+4. Check the bathroom toilet for a **meteorite**, according to GTA Wiki.
+5. Leave through the **square hatch** in the floor.
+
+MrDalekJD shows the way in and mentions a meteorite too. He didn't find any cash.
 
 ## A good route
 

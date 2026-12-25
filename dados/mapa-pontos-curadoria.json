@@ -5635,5 +5635,185 @@
       "y": 2040,
       "aprox": false
     }
+  ],
+  "luta-gentrifier-mascara-luchador-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Hamlet",
+      "titulo": {
+        "pt": "Ringue do Gentrifier",
+        "en": "Gentrifier wrestling ring",
+        "es": "Ring del Gentrifier"
+      },
+      "resumo": {
+        "pt": "Luta livre de quintal na Grisette Ave. O prêmio é a máscara de luchador.",
+        "en": "Backyard wrestling on Grisette Ave. The prize is the Luchador Mask.",
+        "es": "Lucha libre de patio en Grisette Ave. El premio es la máscara de luchador."
+      },
+      "x": 1446,
+      "y": 2583,
+      "aprox": false
+    }
+  ],
+  "guincho-onde-achar-como-usar-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Hamlet",
+      "titulo": {
+        "pt": "Guincho do terreno do Peyton",
+        "en": "Tow truck at Peyton's yard",
+        "es": "Grúa del patio de Peyton"
+      },
+      "resumo": {
+        "pt": "Guincho azul e prancha branca, ao lado do Pay 'n' Spray. Lugar aproximado.",
+        "en": "Blue wrecker and white flatbed next to Pay 'n' Spray. Approximate spot.",
+        "es": "Grúa azul y plataforma blanca, junto al Pay 'n' Spray. Lugar aproximado."
+      },
+      "x": 1423,
+      "y": 2597,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Guincho do pátio de Key Lento",
+        "en": "Tow truck at the Key Lento impound",
+        "es": "Grúa del depósito de Key Lento"
+      },
+      "resumo": {
+        "pt": "Pátio da polícia ao sul da Nifty Threads. Dá para ir no capítulo 1. Lugar aproximado.",
+        "en": "Police impound south of Nifty Threads. Reachable in Chapter 1. Approximate spot.",
+        "es": "Depósito de la policía al sur de Nifty Threads. Se puede ir en el capítulo 1. Lugar aproximado."
+      },
+      "x": 1473,
+      "y": 3092,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Guincho da Chips Bodyshop",
+        "en": "Tow truck at Chips Bodyshop",
+        "es": "Grúa de Chips Bodyshop"
+      },
+      "resumo": {
+        "pt": "Guincho branco grande na rua principal, ao lado do Pay 'n' Spray. Lugar aproximado.",
+        "en": "Big white wrecker on the main road, next to Pay 'n' Spray. Approximate spot.",
+        "es": "Grúa blanca grande en la calle principal, junto al Pay 'n' Spray. Lugar aproximado."
+      },
+      "x": 1503,
+      "y": 3060,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Guincho do pátio de Port Gellhorn",
+        "en": "Tow truck at the Port Gellhorn impound",
+        "es": "Grúa del depósito de Port Gellhorn"
+      },
+      "resumo": {
+        "pt": "Pátio da polícia perto da saída para o Starlet Motel. Lugar aproximado.",
+        "en": "Police impound near the exit toward the Starlet Motel. Approximate spot.",
+        "es": "Depósito de la policía cerca de la salida al Starlet Motel. Lugar aproximado."
+      },
+      "x": 828,
+      "y": 1410,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Frogswater",
+      "titulo": {
+        "pt": "Guincho da pista de Frogswater",
+        "en": "Tow truck at the Frogswater airstrip",
+        "es": "Grúa de la pista de Frogswater"
+      },
+      "resumo": {
+        "pt": "Vapid '70 Reclaimer branco parado perto da entrada da pista.",
+        "en": "White Vapid '70 Reclaimer parked near the airstrip entrance.",
+        "es": "Vapid '70 Reclaimer blanca cerca de la entrada de la pista."
+      },
+      "x": 1149,
+      "y": 1225,
+      "aprox": false
+    }
+  ],
+  "casa-da-barbie-carro-rosa-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Casa da Barbie: Cotton Candy Devanity",
+        "en": "Barbie house: Cotton Candy Devanity",
+        "es": "Casa de Barbie: Cotton Candy Devanity"
+      },
+      "resumo": {
+        "pt": "Cadillac rosa na garagem da mansão, com a carta do Harold Toye.",
+        "en": "Pink Cadillac in the mansion garage, with the Harold Toye card.",
+        "es": "Cadillac rosa en el garaje de la mansión, con la carta de Harold Toye."
+      },
+      "x": 2113,
+      "y": 1328,
+      "aprox": false
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Central de golpes por telefone",
+        "en": "Scam call center",
+        "es": "Central de estafas por teléfono"
+      },
+      "resumo": {
+        "pt": "Escritório escondido numa garagem dupla. O cofre tem pouco dinheiro.",
+        "en": "Office hidden in a double garage. The safe holds little cash.",
+        "es": "Oficina escondida en un garaje doble. La caja fuerte tiene poco dinero."
+      },
+      "x": 2120,
+      "y": 1344,
+      "aprox": false
+    }
+  ],
+  "navio-meerwunder-featherstone-islands-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Featherstone Islands",
+      "titulo": {
+        "pt": "Navio Meerwunder",
+        "en": "Wreck of the Meerwunder",
+        "es": "Barco Meerwunder"
+      },
+      "resumo": {
+        "pt": "Cargueiro encalhado com carta, meteorito, revista e flamingos.",
+        "en": "Stranded cargo ship with a card, meteorite, magazine and flamingos.",
+        "es": "Carguero encallado con carta, meteorito, revista y flamencos."
+      },
+      "x": 1001,
+      "y": 480,
+      "aprox": false
+    }
+  ],
+  "carro-do-toretto-charger-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Grayson",
+      "titulo": {
+        "pt": "Carro do Toretto (DriveShaft Gauntlet)",
+        "en": "Dom's Charger (DriveShaft Gauntlet)",
+        "es": "Auto de Toretto (DriveShaft Gauntlet)"
+      },
+      "resumo": {
+        "pt": "Atrás da casa do Sid Thompson, sem alarme nem rastreador. Lugar aproximado.",
+        "en": "Behind Sid Thompson's house, no alarm or tracker. Approximate spot.",
+        "es": "Detrás de la casa de Sid Thompson, sin alarma ni rastreador. Lugar aproximado."
+      },
+      "x": 981,
+      "y": 693,
+      "aprox": true
+    }
   ]
 }

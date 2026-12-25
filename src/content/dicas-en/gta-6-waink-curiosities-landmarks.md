@@ -15,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=mM8RsaIBo1k", titulo: "GTA 6 Every WAiNK Location: All 108 Scans for the You WAiNKer Trophy (Full Guide)", minuto: "12:44", data: "2026-11-20T01:36:31-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tennis-stadium-location/", titulo: "Where Is the Tennis Stadium in GTA 6", data: "2026-12-24T03:16:15-03:00" }
 descoberto_em: "2026-11-20T10:55:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added a link to getting inside the Plunge Masters underwater hotel." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Courtland Park tennis stadium in Catalan Key (All Things How, one source only)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "Published as confirmed: 12 curiosities and 3 landmarks in Mariana County from GameSpot, which also gives the total of 31 landmarks; vAnother Level's guide shows the same spots and counts 35 curiosities." }
 perguntas:
@@ -37,7 +38,7 @@ GameSpot's route starts near Jason's house, heads south and west, then finishes 
 | Curiosity | Where it is |
 |---|---|
 | Christmas House | A house fully decked out for Christmas on the westernmost street in Key Lento |
-| Plunge Masters Deep Sea Chalet | Same street, at the Plunge Masters sign. Scan the mural behind the shed |
+| Plunge Masters Deep Sea Chalet | Same street, at the Plunge Masters sign. Scan the mural behind the shed. You can also [get inside the underwater hotel](../gta-6-underwater-discoveries-locations/) |
 | Abismo Key Carcass | Take the highway south to Abismo Key and walk through the mangroves to the beach. It's the skeleton of something that looks alien |
 | Derelict Spy Vessel | A ship run aground at the tip of the southeastern Permit Keys island. Bring a boat |
 | Beach Party Site | An abandoned beach party on the northern edge of the central Permit Keys island |

@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tow-truck-location/", titulo: "GTA 6: Where to Find a Tow Truck at Peyton's Yard in Hamlet and Anthony's Auto Repair", data: "2026-12-11T05:15:27-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/tow-truck-location-gta-6/", titulo: "How to Find the Tow Truck Location in GTA 6", data: "2026-12-02T09:27:02-03:00" }
 descoberto_em: "2026-12-23T01:38:00-03:00"
-atualizado_em: "2026-12-23T01:38:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó el enlace a la guía del auto de Toretto." }
   - { data: "2026-12-23T01:38:00-03:00", nota: "Publicada como confirmada: Dexerto y GamesFuze explican la restauración. Las grúas y los remolques vienen de All Things How y NerdsChalk." }
 perguntas:
   - { p: "¿Se pueden restaurar autos viejos en GTA 6?", r: "Sí, pero no todos. El auto debe tener motor, las cuatro ruedas y dejarte entrar. Regístralo y restaura el motor en un taller." }
@@ -74,7 +75,7 @@ Para soltar el remolque, mantén la **cruceta a la izquierda**, sube el stick de
 |---|---|
 | **Revenant Gauntlet 1969** | Granero rojo cerca de Frogswater Airstrip, frente al letrero "Pilot Wanted". Se entra por un hueco estrecho junto a un contenedor azul |
 | **Martha's Vamos 1974** | Cobertizo de madera al final del camino de tierra de Rockledge Road, en Bonanza |
-| **DriveShaft Gauntlet** | Bajo un cobertizo detrás de la casa de madera de Sid Thompson, en Grayson, cerca de las vías. Es azul desteñido |
+| **DriveShaft Gauntlet** | Bajo un cobertizo detrás de la casa de madera de Sid Thompson, en Grayson, cerca de las vías. Es azul desteñido, y los fans lo llaman [auto de Toretto](../auto-de-toretto-charger-gta-6/) |
 
 El Vamos guarda el revólver **Lyle's H&L .38** en la cajuela. Su historia está en [Martha y Lyle](../easter-egg-bonnie-y-clyde-martha-lyle-gta-6/).
 

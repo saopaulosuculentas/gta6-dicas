@@ -14,9 +14,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-redneck-w-22-small-game-rifle-location-cf1d", titulo: "Where to Find the Redneck W-22 Small Game Rifle in GTA 6", data: "2026-12-21T22:08:57-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "GTA_Stuff", url: "https://www.youtube.com/watch?v=FYXzslRFjs0", titulo: "GTA 6 Hidden Train Wreck", minuto: "1:01", data: "2026-12-19T02:59:07-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added a way into the red boxcar without explosives (GTA_Stuff)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Published as confirmed: GTA BOOM and MrDalekJD pick up the same rifle in the same boxcar. We read the Redneck W-22 message on GTA BOOM's screen." }
 perguntas:
   - { p: "Where is the derailed train in GTA 6?", r: "In Lummox County, by a creek south of the MacAlister Gold Mine and the Moreau label, just east of the meditation spot." }
@@ -51,7 +53,7 @@ Skip this one if you just want the rifle. Otherwise:
 2. Cross the **blue** one to the roof of the **red** one.
 3. Shoot the planks over the hole and drop in.
 
-There's a **purple Lavinia card** on the shelf and more weed at the back. MrDalekJD blew it open with the propane tank sitting on the corner. A bullet does the job too, with less mess.
+There's a **purple Lavinia card** on the shelf and more weed at the back. MrDalekJD blew it open with the propane tank sitting on the corner. A bullet does the job too, with less mess. GTA_Stuff got in without blowing anything up, just by pushing the barrels off the hatch.
 
 ## Is the Redneck W-22 any good?
 

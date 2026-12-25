@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=0YPw7INbstM", titulo: "How to Log in to the Laptop in Chapter 3 House for Free Pink Growler Car for Lucia ► GTA 6", minuto: "1:12", data: "2026-11-22T18:15:05-03:00" }
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=YLAze0YG_yk", titulo: "HOW TO UNLOCK BOOBIE'S LAPTOP in GTA 6 (PASSWORD & CLUES)", minuto: "0:52", data: "2026-11-21T16:15:19-03:00" }
 descoberto_em: "2026-11-23T20:37:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added a question on where to find the pink Porsche." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Published as confirmed: ConCon and SimDEX both log in with Muffins, Queen and 15. ConCon opens the La Perle garage with 92665." }
 perguntas:
@@ -22,6 +23,7 @@ perguntas:
   - { p: "Where are the laptop password clues?", r: "All in the apartment: the framed photo of Muffins the dog in the hallway, the notepad sketch of the dog wearing a crown in the bedroom, and the back of that notepad, which mentions the Class of '15." }
   - { p: "What does the 92665 code open in GTA 6?", r: "A lock-up garage in La Perle, right next to Auntie's Place. Inside is Vanessa's pink Growler, which becomes yours." }
   - { p: "Is the laptop car missable?", r: "ConCon says it's reportedly missable, so grab it while you're still in Chapter 3." }
+  - { p: "Where is the pink Porsche in GTA 6?", r: "In a lock-up garage in La Perle, next to Auntie's Place. The code is 92665. The game calls it the Pfister Growler, and it used to be Vanessa's." }
 ---
 
 **The Chapter 3 laptop password in GTA 6 is Muffins, Queen, 15.** You don't type it in: you pick each part, in that order, from options mapped to the D-pad. Both ConCon and SimDEX log in this way. Once you're in, a message hands you the code **92665**, which opens a lock-up in **La Perle** holding a free pink car, **Vanessa's Growler**.

@@ -59,8 +59,9 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=0J1LcHfeyr4", titulo: "GTA 6 Dundreary Beast Chino Location, Evergreen Cabin Mystery Code, Tallaloko Knife & Standout Car", minuto: "0:04", data: "2026-12-01T09:05:56-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added links to the Barbie house and Dom's Charger guides." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Murica Dominator: a second source shows the car in the port container. The Black Widow Emerus now links to a guide for the spot." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Checked the flagged vehicles on video: 16 of them were seen in place on screen. The Murica Dominator moved to Ambrosia Raceway, the Donk Verus name was fixed, and we added steps for the Gentrifier Comet and a heads-up on the Crushed Velvet Double-T." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Published as confirmed: the list cross-checks PowerPyx's 25 collection pages against AlcastHQ's list and Dexerto's map. The last two both repeat the in-game description, so they do not count as two sources. Entries that only one list places, or where they disagree, carry note 1 or 2." }
@@ -194,7 +195,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Driveshaft Banshee** | Hamlet (Vice-Dale) | Junkyard east of Boone Speedway |
 | **Driveshaft Sovereign** | South Kelly County | Outside a house, north of Capri |
 | **Driveshaft Youga** | Millport (Lummox) | Behind a house |
-| **Driveshaft Gauntlet** | Grayson (Lummox) | Carport at Sid Thompson's house |
+| **Driveshaft Gauntlet** | Grayson (Lummox) | Carport at Sid Thompson's house. This is [Dom's Charger](../gta-6-doms-charger-location/) |
 | **Driveshaft Hustler** | Key Lento (Mariana) | Tommy O'Callahan's house, to the east |
 
 ### Fine Art (17)
@@ -226,7 +227,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Azalea Street Blazer** | Watson Bay (Mariana) | Behind a pink house, to the east |
 | **Beach Candy Bobcat** | Bobcat Key (Mariana) | Parking lot, up north |
 | **Bubblegum Growler** | Vespucci Island (Vice-Dale) | Mansion garage, white door |
-| **Cotton Candy Devanity** | Vinewood Beach (Leonard) | Pink mansion garage, side door |
+| **Cotton Candy Devanity** | Vinewood Beach (Leonard) | Garage of the [Barbie house](../gta-6-barbie-house-location-pink-cadillac/), side door |
 | **Gilf Windsor** | Capri (Mariana) | Outside a mansion, up north |
 | **Glitterbomb Apoc** | Belville (Leonard) | Garage at a house |
 | **Lipgloss Vitello** | Crosstown (Vice-Dale) | Dolos Exotic Car Rental, yellow tent |

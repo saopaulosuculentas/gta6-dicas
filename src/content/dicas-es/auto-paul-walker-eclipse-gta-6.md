@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "Android Gamer", url: "https://www.youtube.com/watch?v=ExBgK-R5IMA", titulo: "GTA 6 - COMO PEGAR O CARRO DO BRIAN *Mitsubishi Eclipse* de VELOZES E FURIOSOS [Easter egg]", minuto: "0:23", data: "2026-11-19T13:12:33-03:00" }
   - { tipo: youtube, canal: "tonyboy", url: "https://www.youtube.com/watch?v=qkqTV7Qu_fI", titulo: "DESCOBRINDO LUGARES SECRETOS RSRSRS - GTA 6", minuto: "2:27:48", data: "2026-11-19T22:38:04-03:00" }
   - { tipo: youtube, canal: "Hydra BR", url: "https://www.youtube.com/watch?v=UtkHt_hC744", titulo: "GTA 6: Como Pegar o Carro Lendário do Brian de Velozes e Furiosos e Registrar Como Seu!", minuto: "2:43", data: "2026-11-21T19:15:04-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-doms-charger/", titulo: "GTA 6 Dom's Charger: Where to Find the DriveShaft Gauntlet", data: "2026-12-01T06:46:09-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-22T21:56:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "El Charger de Dom ya está confirmado: AlcastHQ y otros tres sitios muestran el mismo auto. Tiene guía propia." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el auto de Brian O'Conner en GTA 6?", r: "En el garaje doble de una casa de Vespucci Island, en las Rialto Islands, cerca de Vice Beach. No necesitas clonador: arranca haciéndole el puente." }
@@ -77,14 +79,16 @@ A KingAlexHD le saltó apenas abrió, y a Millzaa le pasó las dos veces que lo 
 
 Ninguna es obligatoria. Todas se explican en [cómo robar autos](../como-robar-autos-gta-6/).
 
-## El Charger de Dom (en verificación)
+## El Charger de Dom
 
-**Maka91Productions** encontró también el **Charger de Dom**, que aquí es un **Bravado**. Por ahora lo mostró solo ese canal:
+**Maka91Productions** encontró también el **Charger de Dom**, que aquí es el **Bravado DriveShaft Gauntlet**. AlcastHQ muestra el mismo auto en el mismo lugar:
 
 - Está en el **garaje de una casa abandonada en Grayson**, en **Lummox County**, cerca de la esquina superior izquierda del mapa.
 - Está **cerrado**, pero **sin alarma ni rastreador**. Puedes llevártelo desde el capítulo 2.
 - Viene oxidado. Píntalo de **negro** en un Pay 'n' Spray para que quede como el de Dom.
 - La placa de adelante dice **DAY TWO**.
+
+El paso a paso está en [auto de Toretto](../auto-de-toretto-charger-gta-6/).
 
 ## ¿Vale la pena?
 

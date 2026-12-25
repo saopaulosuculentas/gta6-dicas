@@ -22,16 +22,18 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=RpjKt66qS2o", titulo: "GTA 6 Senator Mask Location: Missable Rare Mask from Rococo Rich Robbery Random Event", minuto: "0:02", data: "2026-12-08T05:21:00-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
+  - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Correção: a rua se chama Grisette Ave, como aparece no mapa do jogo no vídeo da IGN. Entrou a dúvida sobre repetir a luta e o link para o guia próprio." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Entraram a máscara do senador, o meio respirador e a máscara cirúrgica, com dois ou mais canais cada. Pergunta sobre luvas." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entraram o Rod's Racing Cap e os Double Bridge Aviators, que a Lucia ganha em Discharge Time. Link para o guia de peças tiradas de NPC." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou a jaqueta Don't Trip, que dá para perder no começo do capítulo 2 (Grand Theft Guides e Beebom), e o link para as roupas prontas com peças exclusivas." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Cinco peças saíram da verificação com um segundo canal: o macacão vermelho (Maxemilio Gaming e Grand Theft Guides), os óculos do Donnie, os óculos do iate e o kit do Rusty Anchor (Grand Theft Guides) e os óculos com a bandeira dos EUA (BiiG gta6). Só a máscara da Lucia segue em verificação." }
   - { data: "2026-12-15T05:35:00-03:00", nota: "Publicada como confirmada pela máscara de luchador, mostrada pelo MrDalekJD, pelo TJRH e pelo Hakiii. As outras peças vêm de páginas já confirmadas ou estão marcadas como em verificação, com um canal só." }
 perguntas:
-  - { p: "Como pegar a máscara de luchador no GTA 6?", r: "Vá à Grissett Avenue, em West Hamlet, e bata no trailer atrás da casa verde e branca. Jogue latas e garrafas na porta, bata de novo e vença o lutador Gentrifier no ringue. A máscara fica na mesa da cozinha do trailer." }
+  - { p: "Como pegar a máscara de luchador no GTA 6?", r: "Vá à Grisette Ave, no oeste de Hamlet, e bata no trailer atrás da casa verde e branca. Jogue latas e garrafas na porta, bata de novo e vença o lutador Gentrifier no ringue. A máscara fica na mesa da cozinha do trailer." }
   - { p: "Quais roupas não dá para comprar no GTA 6?", r: "Entre as confirmadas: a máscara de luchador, o chapéu do Arthur Morgan, a camisa do Tommy Vercetti, a camisa do Tony Montana, a camiseta Circles of Hell, os bonés do Mario e o boné e a camiseta do Peewees." }
   - { p: "Como pegar o macacão vermelho no GTA 6?", r: "A partir do capítulo 3, vá sozinho ao Big House Storage, em Crosstown (Vice City), suba aos boxes e entre no que tem um adesivo vermelho. Beba o copo roxo: você acorda caindo de paraquedas com o macacão, que fica no guarda-roupa." }
   - { p: "Onde fica a máscara de luchador no guarda-roupa?", r: "Em Acessórios, na seção de máscaras. No jogo ela aparece como Luchador Mask, nas cores azul-marinho, vermelha e prata." }
@@ -46,7 +48,7 @@ cortes: []
 
 O MrDalekJD, o TJRH e o Hakiii mostram o mesmo caminho:
 
-1. Vá à **Grissett Avenue**, em **West Hamlet**, algumas ruas a leste do autódromo (Boone Speedway).
+1. Vá à **Grisette Ave**, no oeste de **Hamlet**, algumas ruas a leste do autódromo (Boone Speedway).
 2. Dê a volta numa **casa verde e branca**. No quintal há um **ringue de luta caseiro** e um **trailer** atrás.
 3. Bata na porta do trailer. O dono manda você embora.
 4. Pegue as **latas e garrafas** espalhadas pelo quintal e jogue na porta. Cada uma irrita mais o homem.
@@ -56,7 +58,7 @@ O MrDalekJD, o TJRH e o Hakiii mostram o mesmo caminho:
 
 A máscara fica sua para sempre e aparece em **Acessórios > Máscaras**. O MrDalekJD diz que ela é uma das 12 máscaras raras do jogo.
 
-**Dicas para não perder a luta:** o Hakiii avisa que só tem uma chance. Antes, encha o fôlego (uma barra de proteína ajuda) e, no menu, em **Gameplay > Acessibilidade**, suba a ajuda de toque repetido de 1 para 3 ou 4. Isso deixa o aperta-aperta mais fácil.
+**Dicas para não perder a luta:** salve antes. O Hakiii avisa que só tem uma chance, mas o Unknown Player diz que dá para tentar de novo dias depois. Também encha o fôlego (uma barra de proteína ajuda) e, no menu, em **Gameplay > Acessibilidade**, suba a ajuda de toque repetido de 1 para 3 ou 4. Isso deixa o aperta-aperta mais fácil. O passo a passo completo, com o que fazer se ele não sair do trailer, está em [luta livre de quintal](../luta-gentrifier-mascara-luchador-gta-6/).
 
 ## Outras roupas secretas confirmadas
 

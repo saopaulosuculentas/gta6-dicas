@@ -49,8 +49,9 @@ fontes:
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumaron el auto de Toretto y la casa de Barbie, cada uno con guía propia." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos enlaces a The Final Flush, el yate Undaunted y el Candy Fish." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Cobertizo de la torre: otros dos canales muestran el mismo código 69185, la puerta se cierra después y hay enlace a la guía del Gliding Man." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "El pódcast sobre Wade y el oso polar pasan a confirmados. Enlaces al hotel Shelby, la bruja del pantano y las escenas secretas." }
@@ -130,6 +131,8 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **La casa de Bob Esponja.** Una parada de autobús con forma de piña. Sin verificar: T5G.
 - **X-Men de imitación.** Cómics y cartas coleccionables con parodias de Magneto, Cíclope y otros. GamesRadar+ destaca un número de "RX Men" protagonizado por Dr. Placebo, un villano muy parecido a Magneto. GameSpot dice que RX-Men está en el exhibidor de revistas de la tienda 24/7 justo al este de la calle principal de Key Lento. Confirmado: T5G y GamesRadar+. Mira las revistas, libros y cómics.
 - **El auto de Brian de Rápidos y Furiosos.** El Mitsubishi Eclipse 1995 de Brian O'Conner, el auto de Paul Walker en las películas, está en un garaje de Vespucci Island. Según GamesRadar+, ya viene igual que en la película, sin necesidad de mejoras. Mira el Eclipse de Paul Walker.
+- **El auto de Toretto.** El Charger de Dom está oxidado detrás de una casa en Grayson y solo le falta la pintura negra. Mira [dónde está el auto de Toretto](../auto-de-toretto-charger-gta-6/).
+- **La casa de Barbie.** Una mansión toda rosa en Waning Sands con un Cadillac rosa en el garaje. Mira [cómo entrar a la casa de Barbie](../casa-de-barbie-auto-rosa-gta-6/).
 - **El auto de Jurassic Park.** Junto a la carretera cerca de Millport hay un Vapid Montagne XL amarillo que se degrada a rojo, con el portaequipajes y el parachoques de la Ford Explorer de la película. Sin verificar: Swrve.
 - **Un Hulk en Leonida.** Una misión secundaria con fresas termina con un personaje convertido en un gigante tipo Hulk, con la ropa rota y todo, según GamesRadar+. Kotaku menciona una misión secundaria "Red Hulk" que el streamer IShowSpeed jugó en directo, que parece ser la misma. Confirmado: GamesRadar+ y Kotaku. El gigante se llama Kyle, y al final puedes abrazarlo o rechazarlo, como muestra el clip de Aaraz Gaming. Mira el Red Hulk.
 - **Die Hard y Heat.** Sin dar detalles, GamesRadar+ dice que misiones posteriores toman mucho de ambas películas. Heat ya había inspirado la misión Three Leaf Clover de GTA 4. Sin verificar: GamesRadar+.

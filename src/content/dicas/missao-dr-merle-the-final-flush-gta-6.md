@@ -23,14 +23,17 @@ fontes:
   - { tipo: youtube, canal: "ScereBro PSNU", url: "https://www.youtube.com/watch?v=hlq-rh9Snck", titulo: "GTA 6 - Enter vs Don't Enter the Cloning Chamber (ALL CHOICES/CONSEQUENCES)", minuto: "1:46", data: "2026-12-02T22:21:28-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=0yV2R4TJtJA", titulo: "GTA 6 SECRET BUNKER FOUND ON FRAMPTON ISLAND", minuto: "0:46", data: "2026-11-23T09:25:17-03:00" }
   - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-del-dr-merle", titulo: "GTA 6: Todas las misiones del Dr. Merle", data: "2026-11-25T14:36:11-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
+  - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Câmara: Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem o fôlego. O NoobFeed diz o contrário, e ninguém mostrou na tela." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, NoobFeed, Dexerto e Incredilags fazem a mesma missão, e lemos o código 00-00-02, a senha 3612 e o aviso de fôlego nas telas do GTA BOOM." }
 perguntas:
   - { p: "Como começar The Final Flush no GTA 6?", r: "Escaneie com o WAiNK um cartaz Stop! Don't Flush, como o do banheiro público de Corsair Key. Responda que quer a verdade e vá ao Frank's Waffles, em Tequesta." }
   - { p: "Qual é o código do Dr. Merle?", r: "00-00-02. Ele chega por mensagem e também aparece na marca da missão no mapa." }
-  - { p: "Preciso entrar na câmara depois do Dr. Merle?", r: "Entre, por garantia. É o caminho que GTA BOOM, Dexerto e Incredilags mostram com o prêmio de fôlego. O NoobFeed diz que fugir também vale, mas só ele afirma isso." }
+  - { p: "Preciso entrar na câmara depois do Dr. Merle?", r: "Entre. É o único caminho em que o prêmio de fôlego aparece na tela. Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem ele. O NoobFeed diz o contrário." }
   - { p: "O que tem no bunker 3612?", r: "Os corpos do Dr. Merle, do personagem que entrou na câmara e de um homem careca sem nome. Não há prêmio." }
 cortes: []
 ---
@@ -81,7 +84,7 @@ O Merle entra no cilindro e pede a descarga. **Aperte o botão.** O GTA BOOM avi
 
 Depois toca um alarme e uma voz manda não entrar. **Entre mesmo assim.** Você acorda no seu esconderijo, ou bem perto dele, com o aviso **Max stamina increased**.
 
-O NoobFeed diz que dá para fugir, perder a estrela de procurado e ganhar o fôlego do mesmo jeito. O ScereBro testou as duas opções: com quem entrou, o aviso do fôlego aparece na tela; com quem fugiu, o vídeo corta antes de mostrar qualquer prêmio.
+**Fugir não vale o risco.** O Screen Rant e o DualShockers, sites do mesmo grupo, avisam que quem corre enfrenta a polícia e **fica sem o aumento de fôlego**. O NoobFeed diz que o prêmio vem do mesmo jeito. Nenhum deles mostra a tela de quem fugiu. O ScereBro testou as duas opções: com quem entrou, o aviso do fôlego aparece na tela; com quem fugiu, o vídeo corta antes de mostrar qualquer prêmio.
 
 ## 6. O bunker 3612
 

@@ -16,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
   - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-15T05:38:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o link para o guia do navio Meerwunder." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou a tatuagem do Candy Fish, com o preço visto na tela em dois vídeos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "As 17 revistas de tatuagem agora têm local: Beebom, PowerPyx e o vídeo do Lankins21 batem. Os 28 cortes, barbas e maquiagens ganharam guia próprio." }
   - { data: "2026-12-15T05:38:00-03:00", nota: "Publicada como confirmada: o SNIR (45 revistas de estilo) e o Ikoma Games (17 tatuagens de revista) mostram o mesmo sistema e quatro locais iguais: a escultura do monstro em Vice Beach, o Dino Golf abandonado, o acampamento de trailers e a casa do Satanás em Port Gellhorn." }
@@ -62,7 +63,7 @@ Os nomes são os do jogo, em inglês. Quando há dois, o primeiro é do Jason e 
 | Glide or Die Hovercraft | Sandbars | Ilha mais ao sul: junto das duas cadeiras de praia |
 | Men Are From Mars & Women Are From Venus | Oeste de Ambrosia | Casa com uma nave espacial no telhado: no jardim |
 | Graffiti Point | Mount Kalaga | No **alto de uma torre**, no canto, ao lado do cooler |
-| Beached Cargo | Featherstone Islands | Contêiner azul aberto do navio encalhado |
+| Beached Cargo | Featherstone Islands | Contêiner azul aberto do [navio Meerwunder](../navio-meerwunder-featherstone-islands-gta-6/) |
 | Fairyland Forest Gnome | Sudoeste de Lummox | Trailer abandonado perto dos trilhos: em cima dele, junto da cadeira azul |
 | Even Death Can't Part Us & One Life, One Love | Mount Kalaga | Barraca vermelha, na Forest Mill Road |
 | Wandering Cowboy & Wandering Cowgirl | Bonanza | Igreja abandonada: abra a entrada com **bomba adesiva**, no banco vermelho |

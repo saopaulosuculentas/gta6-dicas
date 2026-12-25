@@ -13,8 +13,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=ildd0aaWpcQ", titulo: "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide", minuto: "1:03", data: "2026-11-24T03:54:09-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T21:37:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó el enlace a la guía de dónde encontrar una grúa." }
   - { data: "2026-12-22T21:37:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se roba un cajero automático en GTA 6?", r: "Instala un cabrestante en una camioneta, acércate en reversa al cajero, engánchalo y jala hasta arrancarlo. Después ábrelo con una bomba adhesiva y toma el dinero." }
@@ -29,7 +30,7 @@ perguntas:
 
 | Qué | Dónde conseguirlo |
 |---|---|
-| **Camioneta con cabrestante** (winch) | Bravado Bison 1800 o Vapid Montagne, por ejemplo. Una grúa de la ciudad también sirve, pero es lenta para huir |
+| **Camioneta con cabrestante** (winch) | Bravado Bison 1800 o Vapid Montagne, por ejemplo. Una [grúa](../grua-ubicacion-como-usar-gta-6/) de la ciudad también sirve, pero es lenta para huir |
 | **Bloqueador de tinta** (Dye Pack Jammer) | Capítulo 3, al terminar **Credit Check**. Queda activo para siempre en los dos personajes |
 | **Bombas adhesivas** | Ammu-Nation. Unknown Player encontró unas **gratis** en el cuarto detrás de Yasmani |
 

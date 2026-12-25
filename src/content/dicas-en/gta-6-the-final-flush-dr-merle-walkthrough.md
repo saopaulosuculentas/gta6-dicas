@@ -24,14 +24,17 @@ fontes:
   - { tipo: youtube, canal: "ScereBro PSNU", url: "https://www.youtube.com/watch?v=hlq-rh9Snck", titulo: "GTA 6 - Enter vs Don't Enter the Cloning Chamber (ALL CHOICES/CONSEQUENCES)", minuto: "1:46", data: "2026-12-02T22:21:28-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=0yV2R4TJtJA", titulo: "GTA 6 SECRET BUNKER FOUND ON FRAMPTON ISLAND", minuto: "0:46", data: "2026-11-23T09:25:17-03:00" }
   - { tipo: youtube, canal: "WantedGator", url: "https://www.youtube.com/watch?v=IALyzV5W96Y", titulo: "GTA 6's Clone Mystery Just Got Way Weirder", minuto: "0:20", data: "2026-12-23T18:35:25-03:00" }
+  - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
+  - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Chamber choice: Screen Rant and DualShockers, which share an owner, say you miss the stamina boost if you run. NoobFeed disagrees, and nobody has shown it on screen." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Published as confirmed: GTA BOOM, NoobFeed, Dexerto and Incredilags all run the same mission, and we read the 00-00-02 code, the 3612 keypad and the stamina message on GTA BOOM's screens." }
 perguntas:
   - { p: "How do you start The Final Flush in GTA 6?", r: "Scan a Stop! Don't Flush poster with WAiNK, like the one in the Corsair Key public restroom. Reply TRUTH, then head to Frank's Waffles in Tequesta." }
   - { p: "What is Dr. Merle's code?", r: "00-00-02. It comes by text, and the mission marker on your map shows it too." }
-  - { p: "Do you have to enter the chamber after Dr. Merle?", r: "Go in, to be safe. That's how GTA BOOM, Dexerto and Incredilags got the stamina boost. NoobFeed says escaping works too, but it's the only source that does." }
+  - { p: "Do you have to enter the chamber after Dr. Merle?", r: "Yes. It's the only choice where the stamina boost shows up on screen. Screen Rant and DualShockers, which share an owner, say you miss it if you run. NoobFeed says you still get it." }
   - { p: "What is inside bunker 3612?", r: "The bodies of Dr. Merle, the character you sent into the chamber and an unnamed bald man. There's no reward." }
 cortes: []
 ---
@@ -82,7 +85,7 @@ Merle climbs into the cylinder and asks you to flush him. **Push the button.** G
 
 An alarm goes off and a voice tells you to stay out. **Get in anyway.** You wake up at your safehouse, or right by it, and the screen reads **Max stamina increased**.
 
-NoobFeed says you can run instead, lose the one-star wanted level and still get the boost. ScereBro tried both. The stamina message pops up for the one who went in, but his video cuts away before showing any reward for the one who ran.
+**Running isn't worth the risk.** Screen Rant and DualShockers, two sites with the same owner, warn that you'll have the cops on you and **miss out on the stamina boost**. NoobFeed says you still get it. None of them shows the screen after running. ScereBro tried both. The stamina message pops up for the one who went in, but his video cuts away before showing any reward for the one who ran.
 
 ## 6. Bunker 3612
 

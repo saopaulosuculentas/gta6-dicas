@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=YLAze0YG_yk", titulo: "HOW TO UNLOCK BOOBIE'S LAPTOP in GTA 6 (PASSWORD & CLUES)", minuto: "0:52", data: "2026-11-21T16:15:19-03:00" }
   - { tipo: youtube, canal: "Japeta", url: "https://www.youtube.com/watch?v=5wBhC9zP_DY", titulo: "CONTEÚDO PERDÍVEL! Senha do Notebook + Garagem e Porsche Rosa - GTA 6", minuto: "0:27", data: "2026-11-21T18:21:20-03:00" }
 descoberto_em: "2026-11-23T20:37:00-03:00"
-atualizado_em: "2026-11-25T09:27:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou a pergunta sobre onde fica o Porsche rosa." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
   - { data: "2026-11-23T20:37:00-03:00", nota: "Publicada como confirmada: ConCon, SimDEX e Japeta entram no notebook com Muffins, Queen e 15. ConCon e Japeta abrem a garagem de La Perle com 92665." }
 perguntas:
@@ -22,6 +23,7 @@ perguntas:
   - { p: "Onde estão as pistas da senha do notebook?", r: "No próprio apartamento: o porta-retrato do cachorro Muffins no corredor, o desenho do cachorro de coroa no bloco do quarto e o verso do bloco, que fala da turma de 15." }
   - { p: "Para que serve o código 92665 no GTA 6?", r: "Abre uma garagem em La Perle, do lado do Auntie's Place. Dentro está o Growler rosa da Vanessa, que vira seu." }
   - { p: "Dá para perder o carro rosa do notebook?", r: "Dá. ConCon e Japeta avisam que é conteúdo perdível: faça tudo antes de sair do capítulo 3." }
+  - { p: "Onde fica o Porsche rosa do GTA 6?", r: "Numa garagem de La Perle, ao lado do Auntie's Place. O código é 92665. O carro se chama Pfister Growler e era da Vanessa." }
 ---
 
 **A senha do notebook do capítulo 3 no GTA 6 é Muffins, Queen, 15.** Você não digita: escolhe as três partes, nessa ordem, nas opções que aparecem no direcional. O ConCon, o SimDEX e o Japeta entram no notebook assim. Lá dentro, uma mensagem dá o código **92665**, que abre uma garagem em **La Perle** com um carro rosa de graça, o **Growler da Vanessa**.

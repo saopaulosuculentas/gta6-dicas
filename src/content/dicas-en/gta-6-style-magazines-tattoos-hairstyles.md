@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "JasonWithoutLucia", url: "https://www.youtube.com/watch?v=J01_hfk3nR0", titulo: "GTA 6 | How to Unlock The Secret CANDY FISH Tattoo (Full Easter Egg Guide)", minuto: "2:35", data: "2026-12-13T14:30:39-03:00" }
   - { tipo: youtube, canal: "FP Good Game", url: "https://www.youtube.com/watch?v=tHD-k0DiCHE", titulo: "GTA 6: How to Catch the Candy Fish and Unlock the Tattoo", minuto: "3:15", data: "2026-12-08T08:00:24-03:00" }
 descoberto_em: "2026-12-16T08:47:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Added a link to the Meerwunder wreck guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Candy Fish tattoo, with the price seen on screen in two videos." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "All 17 tattoo magazines now have a location: Beebom, PowerPyx and Lankins21's video agree. Two names fixed to match the game screen. The 28 hair, beard and makeup magazines have their own guide." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Published as confirmed: Arekkz Gaming shows the magazine system and each tattoo spot, and PowerPyx lists the same 17 tattoo magazines with the same names and counties." }
@@ -60,7 +61,7 @@ When there are two names, the first is Jason's and the second is Lucia's. Locati
 | Glide or Die Hovercraft | Sandbars | Southernmost island: by the two beach chairs |
 | Men Are From Mars & Women Are From Venus | West of Ambrosia | House with a spaceship on the roof: in the yard |
 | Graffiti Point | Mount Kalaga | At the **top of a tower**, in the corner next to a cooler |
-| Beached Cargo | Featherstone Islands | Open blue container from the wrecked cargo ship |
+| Beached Cargo | Featherstone Islands | Open blue container from the [Meerwunder wreck](../gta-6-meerwunder-wreck-loot/) |
 | Fairyland Forest Gnome | Southwest Lummox | Abandoned trailer near the train tracks: on top of it, by the blue chair |
 | Even Death Can't Part Us & One Life, One Love | Mount Kalaga | Red tent on Forest Mill Road |
 | Wandering Cowboy & Wandering Cowgirl | Bonanza | Abandoned church: blow the entrance with a **sticky bomb**, on the red bench |

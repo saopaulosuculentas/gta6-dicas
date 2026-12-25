@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-redneck-w-22-small-game-rifle-location-cf1d", titulo: "Where to Find the Redneck W-22 Small Game Rifle in GTA 6", data: "2026-12-21T22:08:57-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: site, canal: "Gamingdeputy", url: "https://www.gamingdeputy.com/france/gta-6-epave-train-emplacement-recompenses/", titulo: "Épave du train GTA 6 : emplacement et récompenses cachées", data: "2026-12-22T19:15:31-03:00" }
+  - { tipo: youtube, canal: "GTA_Stuff", url: "https://www.youtube.com/watch?v=FYXzslRFjs0", titulo: "GTA 6 Hidden Train Wreck", minuto: "1:01", data: "2026-12-19T02:59:07-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o jeito de abrir o vagão vermelho sem explosão (GTA_Stuff)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM e MrDalekJD pegam o mesmo rifle no mesmo vagão. Lemos o aviso Redneck W-22 na tela do GTA BOOM." }
 perguntas:
   - { p: "Onde fica o trem descarrilado no GTA 6?", r: "Em Lummox County, num riacho ao sul da MacAlister Gold Mine e do nome Moreau no mapa, logo a leste do ponto de meditação." }
@@ -51,7 +53,7 @@ Se você só quer o rifle, pode pular este. Senão:
 2. Passe pelo **azul** até o teto do **vermelho**.
 3. Quebre as tábuas do buraco com um tiro e desça.
 
-Dentro há uma **carta roxa** da Lavinia na prateleira e mais maconha no fundo. O MrDalekJD abriu com o botijão de gás que está no canto, mas não precisa: o Gamingdeputy avisa que o fogo pode queimar o saque.
+Dentro há uma **carta roxa** da Lavinia na prateleira e mais maconha no fundo. O MrDalekJD abriu com o botijão de gás que está no canto, mas não precisa: o Gamingdeputy avisa que o fogo pode queimar o saque. O GTA_Stuff entrou sem explosão nenhuma, só empurrando os barris de cima da abertura.
 
 ## Vale a pena usar a Redneck W-22?
 

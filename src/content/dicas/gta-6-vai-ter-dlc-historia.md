@@ -2,7 +2,7 @@
 titulo: "GTA 6 vai ter DLC de história? O que a Rockstar disse até agora"
 titulo_seo: "GTA 6 vai ter DLC de história? O que é oficial"
 descricao_seo: "Até 23/12/2026 a Rockstar não anunciou DLC de história para o GTA 6. Veja o que o estúdio falou sobre o mapa e sobre conteúdo novo, com datas."
-resumo: "Até 23 de dezembro de 2026, a Rockstar não anunciou nenhuma DLC de história para o GTA 6. Veja o que o estúdio já disse sobre o mapa e o futuro do jogo."
+resumo: "Até 25 de dezembro de 2026, a Rockstar não anunciou nenhuma DLC de história para o GTA 6. Veja o que o estúdio já disse sobre o mapa e o futuro do jogo."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -14,16 +14,17 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/", titulo: "GTA 6 actor adresses potential story DLC amid fan theories", data: "2026-12-22T08:36:59-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-story-expansion-rumors/", titulo: "GTA 6 Story Expansion Rumors and What Rockstar Said", data: "2026-12-23T00:53:32-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-23T07:20:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Conferido em 25/12 no Newswire da Rockstar: segue sem anúncio de DLC de história." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Publicada como confirmada: o All Things How diz que nada foi anunciado, e o Dexerto, em 22/12, diz que ainda não se sabe se vai ter. As falas da Rockstar vêm do Kotaku." }
 perguntas:
-  - { p: "O GTA 6 vai ter DLC de história?", r: "Nada foi anunciado até 23 de dezembro de 2026. A Rockstar só disse que o mapa tem áreas que deixam espaço para conteúdo futuro." }
+  - { p: "O GTA 6 vai ter DLC de história?", r: "Nada foi anunciado até 25 de dezembro de 2026. A Rockstar só disse que o mapa tem áreas que deixam espaço para conteúdo futuro." }
   - { p: "Quando sai a DLC do GTA 6?", r: "Não existe data, porque nenhuma DLC foi anunciada." }
   - { p: "O GTA 5 teve DLC de história?", r: "Não. O Kotaku cita relatos de que ela estava nos planos e foi deixada de lado conforme o GTA Online crescia. O Red Dead Redemption 2 também não teve." }
 ---
 
-**A Rockstar não anunciou nenhuma DLC de história para o GTA 6 até 23 de dezembro de 2026.** Também não disse que não vai ter. Não existe nome, data nem preço. O All Things How procurou no Newswire da Rockstar e nos comunicados da Take-Two e não achou nada sobre expansão.
+**A Rockstar não anunciou nenhuma DLC de história para o GTA 6 até 25 de dezembro de 2026.** Também não disse que não vai ter. Não existe nome, data nem preço. O All Things How procurou no Newswire da Rockstar e nos comunicados da Take-Two e não achou nada sobre expansão.
 
 Quando sair algo oficial, a gente atualiza esta página. Vazamento não entra aqui.
 

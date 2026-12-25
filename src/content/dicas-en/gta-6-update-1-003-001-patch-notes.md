@@ -13,14 +13,15 @@ fontes:
   - { tipo: youtube, canal: "TGG", url: "https://www.youtube.com/watch?v=-rd-8HRwuCU", titulo: "GTA 6 Just Got a New Update - Full Patch Notes", minuto: "0:02", data: "2026-12-08T11:00:04-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-19T06:29:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-25T10:50:00-03:00"
 historico:
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Checked on December 25 against Rockstar's notes page: the latest change is still December 8." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Checked on December 24: 1.003.001 is still the latest; linked the 1.004 story." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Checked on December 22 against Rockstar's official notes page: the latest change is still December 8. We found no newer patch." }
   - { data: "2026-12-19T06:52:00-03:00", nota: "Correction: 930.087.001 is the notes page for the November 30 patch, where Rockstar added the December 8 fixes. Download size now follows Kotaku." }
   - { data: "2026-12-19T06:29:00-03:00", nota: "Published as confirmed: Rockstar's notes are on screen in TGG's video, and Kotaku carries the same list. We found no newer patch as of December 19." }
 perguntas:
-  - { p: "What is the latest GTA 6 update?", r: "The December 8, 2026 patch, version 1.003.001 on PS5. Rockstar added its notes to the same page as the November 30 patch, 930.087.001. We checked that page on December 22: this is still its latest change, and we found no newer patch." }
+  - { p: "What is the latest GTA 6 update?", r: "The December 8, 2026 patch, version 1.003.001 on PS5. Rockstar added its notes to the same page as the November 30 patch, 930.087.001. We checked that page on December 25: this is still its latest change, and we found no newer patch." }
   - { p: "Is Fully Catered fixed in GTA 6?", r: "Yes. The mission no longer shows up twice in the list, and it no longer crashes the game when you finish it." }
   - { p: "Does the December 8 update fix autosave?", r: "Rockstar says it improved cases where autosave was not working as expected. Keep saving by hand before you quit." }
   - { p: "How big is GTA 6 update 1.003.001?", r: "About a gigabyte, according to Kotaku. The exact size depends on your console." }
@@ -65,4 +66,4 @@ Close the game completely, not just rest mode, and open it again. If that doesn'
 - [The first patch, November 23](../gta-6-patch-notes-update/)
 - [When GTA 6 autosaves](../gta-6-autosave-explained/)
 
-**Is update 1.004 out?** Not as of December 24. See [what we know about 1.004](../../news-and-rumors/gta-6-update-1-004-not-released/).
+**Is update 1.004 out?** Not as of December 25. See [what we know about 1.004](../../news-and-rumors/gta-6-update-1-004-not-released/).

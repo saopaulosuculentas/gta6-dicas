@@ -3204,6 +3204,36 @@
    "status": "confirmado"
   },
   {
+   "id": "central-de-golpes-por-telefone",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Central de golpes por telefone",
+    "en": "Scam call center",
+    "es": "Central de estafas por teléfono"
+   },
+   "resumo": {
+    "pt": "Escritório escondido numa garagem dupla. O cofre tem pouco dinheiro.",
+    "en": "Office hidden in a double garage. The safe holds little cash.",
+    "es": "Oficina escondida en un garaje doble. La caja fuerte tiene poco dinero."
+   },
+   "bairro": "Waning Sands",
+   "condado": "Leonard County",
+   "x": 2120,
+   "y": 1344,
+   "aprox": false,
+   "dica": {
+    "pt": "casa-da-barbie-carro-rosa-gta-6",
+    "en": "gta-6-barbie-house-location-pink-cadillac",
+    "es": "casa-de-barbie-auto-rosa-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Casa da Barbie no GTA 6: onde fica a mansão rosa e como pegar o Cadillac rosa",
+    "en": "GTA 6 Barbie House Location: How to Get the Pink Cadillac and All the Loot",
+    "es": "Casa de Barbie en GTA 6: dónde está la mansión rosa y cómo llevarte el Cadillac rosa"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-da-uncle-jack-s-liquor-7869",
    "categoria": "segredo",
    "titulo": {
@@ -3770,6 +3800,36 @@
     "pt": "Roupas secretas do GTA 6: máscara de luchador e outras peças que não estão à venda",
     "en": "GTA 6 Secret Outfits: the Luchador Mask and Other Hidden Clothing You Can't Buy",
     "es": "Ropa secreta de GTA 6: la máscara de luchador y otras prendas que no se venden"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "navio-meerwunder",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Navio Meerwunder",
+    "en": "Wreck of the Meerwunder",
+    "es": "Barco Meerwunder"
+   },
+   "resumo": {
+    "pt": "Cargueiro encalhado com carta, meteorito, revista e flamingos.",
+    "en": "Stranded cargo ship with a card, meteorite, magazine and flamingos.",
+    "es": "Carguero encallado con carta, meteorito, revista y flamencos."
+   },
+   "bairro": "Featherstone Islands",
+   "condado": "Lummox County",
+   "x": 1001,
+   "y": 480,
+   "aprox": false,
+   "dica": {
+    "pt": "navio-meerwunder-featherstone-islands-gta-6",
+    "en": "gta-6-meerwunder-wreck-loot",
+    "es": "barco-meerwunder-featherstone-islands-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Navio encalhado Meerwunder no GTA 6: onde fica e tudo que dá para pegar",
+    "en": "GTA 6 Wreck of the Meerwunder: Location and Everything You Can Loot",
+    "es": "Barco encallado Meerwunder en GTA 6: dónde está y todo lo que puedes llevarte"
    },
    "status": "confirmado"
   },
@@ -4434,6 +4494,66 @@
    "status": "confirmado"
   },
   {
+   "id": "carro-do-toretto-driveshaft-gauntlet",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Carro do Toretto (DriveShaft Gauntlet)",
+    "en": "Dom's Charger (DriveShaft Gauntlet)",
+    "es": "Auto de Toretto (DriveShaft Gauntlet)"
+   },
+   "resumo": {
+    "pt": "Atrás da casa do Sid Thompson, sem alarme nem rastreador. Lugar aproximado.",
+    "en": "Behind Sid Thompson's house, no alarm or tracker. Approximate spot.",
+    "es": "Detrás de la casa de Sid Thompson, sin alarma ni rastreador. Lugar aproximado."
+   },
+   "bairro": "Grayson",
+   "condado": "Lummox County",
+   "x": 981,
+   "y": 693,
+   "aprox": true,
+   "dica": {
+    "pt": "carro-do-toretto-charger-gta-6",
+    "en": "gta-6-doms-charger-location",
+    "es": "auto-de-toretto-charger-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carro do Toretto no GTA 6: onde achar o Charger do Dom de Velozes e Furiosos",
+    "en": "GTA 6 Dom's Charger Location: How to Get the Fast & Furious DriveShaft Gauntlet",
+    "es": "Auto de Toretto en GTA 6: dónde está el Charger de Dom de Rápidos y Furiosos"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "casa-da-barbie-cotton-candy-devanity",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Casa da Barbie: Cotton Candy Devanity",
+    "en": "Barbie house: Cotton Candy Devanity",
+    "es": "Casa de Barbie: Cotton Candy Devanity"
+   },
+   "resumo": {
+    "pt": "Cadillac rosa na garagem da mansão, com a carta do Harold Toye.",
+    "en": "Pink Cadillac in the mansion garage, with the Harold Toye card.",
+    "es": "Cadillac rosa en el garaje de la mansión, con la carta de Harold Toye."
+   },
+   "bairro": "Waning Sands",
+   "condado": "Leonard County",
+   "x": 2113,
+   "y": 1328,
+   "aprox": false,
+   "dica": {
+    "pt": "casa-da-barbie-carro-rosa-gta-6",
+    "en": "gta-6-barbie-house-location-pink-cadillac",
+    "es": "casa-de-barbie-auto-rosa-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Casa da Barbie no GTA 6: onde fica a mansão rosa e como pegar o Cadillac rosa",
+    "en": "GTA 6 Barbie House Location: How to Get the Pink Cadillac and All the Loot",
+    "es": "Casa de Barbie en GTA 6: dónde está la mansión rosa y cómo llevarte el Cadillac rosa"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cheshire-rebel",
    "categoria": "veiculo",
    "titulo": {
@@ -4820,6 +4940,156 @@
     "pt": "Senha do notebook do capítulo 3 no GTA 6: Muffins, Queen, 15 (garagem e carro rosa)",
     "en": "GTA 6 Chapter 3 Laptop Password: Muffins, Queen, 15 (Free Garage and Pink Growler)",
     "es": "Contraseña de la laptop del capítulo 3 en GTA 6: Muffins, Queen, 15 (garaje y auto rosa)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "guincho-da-chips-bodyshop",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Guincho da Chips Bodyshop",
+    "en": "Tow truck at Chips Bodyshop",
+    "es": "Grúa de Chips Bodyshop"
+   },
+   "resumo": {
+    "pt": "Guincho branco grande na rua principal, ao lado do Pay 'n' Spray. Lugar aproximado.",
+    "en": "Big white wrecker on the main road, next to Pay 'n' Spray. Approximate spot.",
+    "es": "Grúa blanca grande en la calle principal, junto al Pay 'n' Spray. Lugar aproximado."
+   },
+   "bairro": "Key Lento",
+   "condado": "Mariana County",
+   "x": 1503,
+   "y": 3060,
+   "aprox": true,
+   "dica": {
+    "pt": "guincho-onde-achar-como-usar-gta-6",
+    "en": "gta-6-tow-truck-location-how-to-use",
+    "es": "grua-ubicacion-como-usar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como achar um guincho no GTA 6: onde fica, como rebocar um carro e como soltar",
+    "en": "GTA 6 Tow Truck Locations: Where to Find One, How to Tow a Car and How to Release It",
+    "es": "Dónde encontrar una grúa en GTA 6: ubicaciones, cómo remolcar un auto y cómo soltarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "guincho-da-pista-de-frogswater",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Guincho da pista de Frogswater",
+    "en": "Tow truck at the Frogswater airstrip",
+    "es": "Grúa de la pista de Frogswater"
+   },
+   "resumo": {
+    "pt": "Vapid '70 Reclaimer branco parado perto da entrada da pista.",
+    "en": "White Vapid '70 Reclaimer parked near the airstrip entrance.",
+    "es": "Vapid '70 Reclaimer blanca cerca de la entrada de la pista."
+   },
+   "bairro": "Frogswater",
+   "condado": "Kelly County",
+   "x": 1149,
+   "y": 1225,
+   "aprox": false,
+   "dica": {
+    "pt": "guincho-onde-achar-como-usar-gta-6",
+    "en": "gta-6-tow-truck-location-how-to-use",
+    "es": "grua-ubicacion-como-usar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como achar um guincho no GTA 6: onde fica, como rebocar um carro e como soltar",
+    "en": "GTA 6 Tow Truck Locations: Where to Find One, How to Tow a Car and How to Release It",
+    "es": "Dónde encontrar una grúa en GTA 6: ubicaciones, cómo remolcar un auto y cómo soltarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "guincho-do-patio-de-key-lento",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Guincho do pátio de Key Lento",
+    "en": "Tow truck at the Key Lento impound",
+    "es": "Grúa del depósito de Key Lento"
+   },
+   "resumo": {
+    "pt": "Pátio da polícia ao sul da Nifty Threads. Dá para ir no capítulo 1. Lugar aproximado.",
+    "en": "Police impound south of Nifty Threads. Reachable in Chapter 1. Approximate spot.",
+    "es": "Depósito de la policía al sur de Nifty Threads. Se puede ir en el capítulo 1. Lugar aproximado."
+   },
+   "bairro": "Key Lento",
+   "condado": "Mariana County",
+   "x": 1473,
+   "y": 3092,
+   "aprox": true,
+   "dica": {
+    "pt": "guincho-onde-achar-como-usar-gta-6",
+    "en": "gta-6-tow-truck-location-how-to-use",
+    "es": "grua-ubicacion-como-usar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como achar um guincho no GTA 6: onde fica, como rebocar um carro e como soltar",
+    "en": "GTA 6 Tow Truck Locations: Where to Find One, How to Tow a Car and How to Release It",
+    "es": "Dónde encontrar una grúa en GTA 6: ubicaciones, cómo remolcar un auto y cómo soltarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "guincho-do-patio-de-port-gellhorn",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Guincho do pátio de Port Gellhorn",
+    "en": "Tow truck at the Port Gellhorn impound",
+    "es": "Grúa del depósito de Port Gellhorn"
+   },
+   "resumo": {
+    "pt": "Pátio da polícia perto da saída para o Starlet Motel. Lugar aproximado.",
+    "en": "Police impound near the exit toward the Starlet Motel. Approximate spot.",
+    "es": "Depósito de la policía cerca de la salida al Starlet Motel. Lugar aproximado."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 828,
+   "y": 1410,
+   "aprox": true,
+   "dica": {
+    "pt": "guincho-onde-achar-como-usar-gta-6",
+    "en": "gta-6-tow-truck-location-how-to-use",
+    "es": "grua-ubicacion-como-usar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como achar um guincho no GTA 6: onde fica, como rebocar um carro e como soltar",
+    "en": "GTA 6 Tow Truck Locations: Where to Find One, How to Tow a Car and How to Release It",
+    "es": "Dónde encontrar una grúa en GTA 6: ubicaciones, cómo remolcar un auto y cómo soltarlo"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "guincho-do-terreno-do-peyton",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Guincho do terreno do Peyton",
+    "en": "Tow truck at Peyton's yard",
+    "es": "Grúa del patio de Peyton"
+   },
+   "resumo": {
+    "pt": "Guincho azul e prancha branca, ao lado do Pay 'n' Spray. Lugar aproximado.",
+    "en": "Blue wrecker and white flatbed next to Pay 'n' Spray. Approximate spot.",
+    "es": "Grúa azul y plataforma blanca, junto al Pay 'n' Spray. Lugar aproximado."
+   },
+   "bairro": "Hamlet",
+   "condado": "Vice-Dale County",
+   "x": 1423,
+   "y": 2597,
+   "aprox": true,
+   "dica": {
+    "pt": "guincho-onde-achar-como-usar-gta-6",
+    "en": "gta-6-tow-truck-location-how-to-use",
+    "es": "grua-ubicacion-como-usar-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Como achar um guincho no GTA 6: onde fica, como rebocar um carro e como soltar",
+    "en": "GTA 6 Tow Truck Locations: Where to Find One, How to Tow a Car and How to Release It",
+    "es": "Dónde encontrar una grúa en GTA 6: ubicaciones, cómo remolcar un auto y cómo soltarlo"
    },
    "status": "confirmado"
   },
@@ -7939,6 +8209,36 @@
     "pt": "Troféu Strike no GTA 6 (Ten Pin): como chutar 10 pessoas de moto em 60 segundos",
     "en": "Ten Pin in GTA 6: Kick 10 People off a Bike in 60 Seconds",
     "es": "Trofeo Pleno en GTA 6 (Ten Pin): cómo patear a 10 personas en moto en 60 segundos"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "ringue-do-gentrifier",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "Ringue do Gentrifier",
+    "en": "Gentrifier wrestling ring",
+    "es": "Ring del Gentrifier"
+   },
+   "resumo": {
+    "pt": "Luta livre de quintal na Grisette Ave. O prêmio é a máscara de luchador.",
+    "en": "Backyard wrestling on Grisette Ave. The prize is the Luchador Mask.",
+    "es": "Lucha libre de patio en Grisette Ave. El premio es la máscara de luchador."
+   },
+   "bairro": "Hamlet",
+   "condado": "Vice-Dale County",
+   "x": 1446,
+   "y": 2583,
+   "aprox": false,
+   "dica": {
+    "pt": "luta-gentrifier-mascara-luchador-gta-6",
+    "en": "gta-6-backyard-wrestling-location-luchador-mask",
+    "es": "lucha-gentrifier-mascara-luchador-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Luta livre de quintal no GTA 6: onde fica o Gentrifier e como ganhar a máscara de luchador",
+    "en": "GTA 6 Backyard Wrestling: Location, How to Start the Fight and Get the Luchador Mask",
+    "es": "Lucha libre de patio en GTA 6: dónde está el Gentrifier y cómo ganar la máscara de luchador"
    },
    "status": "confirmado"
   },
