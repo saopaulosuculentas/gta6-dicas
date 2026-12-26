@@ -1,6 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-opcao-escondida-reduzir-vinheta-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Rumor: GTA 6 já teria a opção de suavizar a borda escura da tela, mas ela está escondida</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/trilha-gta-6-1-bilhao-spotify/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Trilha do GTA 6 passou de 1 bilhão de execuções no Spotify, diz o Chart Data</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-onibus-adesivo-real-trimet-portland/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Ônibus do GTA 6 tem adesivo de uma empresa real, que brincou com a Rockstar no Instagram</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-hidden-reduce-vignetting-setting-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Rumor: GTA 6 already has a setting to soften the dark screen edges, but it&apos;s hidden</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-soundtrack-1-billion-spotify-streams/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>GTA 6 soundtrack has passed 1 billion Spotify streams, Chart Data says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-bus-real-trimet-sticker-portland/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>A GTA 6 bus has a real Portland transit sticker, and TriMet is joking with Rockstar about it</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-opcion-oculta-reducir-vineta-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Rumor: GTA 6 ya tendría la opción de suavizar el borde oscuro, pero está escondida</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/banda-sonora-gta-6-mil-millones-spotify/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>La banda sonora de GTA 6 pasó los 1.000 millones en Spotify, según Chart Data</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-autobus-calcomania-real-trimet-portland/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
+      <news:title>Un autobús de GTA 6 lleva la calcomanía de una empresa real, que bromeó con Rockstar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://macetesgta6.com.br/dica/advogado-da-lixeira-pistola-automatica-gta-6/</loc>
     <news:news>
       <news:publication>
@@ -3301,6 +3400,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-update-1-004-not-released/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:35:00Z</news:publication_date>
+      <news:title>GTA 6 update 1.004 isn&apos;t out yet: the latest patch is still 1.003.001, from December 8</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-lucia-chapter-2-hairstyle-missable/</loc>
     <news:news>
       <news:publication>
@@ -3320,17 +3430,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T01:35:00Z</news:publication_date>
       <news:title>GTA 6 by the numbers: $4.84 billion through November and 27.6M daily PlayStation players</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-update-1-004-not-released/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:35:00Z</news:publication_date>
-      <news:title>GTA 6 update 1.004 isn&apos;t out yet: the latest patch is still 1.003.001, from December 8</news:title>
     </news:news>
   </url>
   <url>
@@ -3364,930 +3463,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T01:35:00Z</news:publication_date>
       <news:title>GTA 6 en números: 4.840 millones de dólares y 27,6 millones de jugadores al día en PlayStation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/eventos-aleatorios-gta-6-lista/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Eventos aleatórios do GTA 6: 28 encontros, onde acontecem e o que cada um paga</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/bruxa-do-pantano-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Bruxa do pântano no GTA 6: onde encontrar e o que acontece nas 3 visitas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/cenas-secretas-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Cenas secretas do GTA 6: 6 missões dos capítulos 1 e 2 com cena alternativa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-ser-furtivo-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Como ser furtivo no GTA 6: agachar, derrubar guardas e saber se foi visto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/em-que-ano-se-passa-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Em que ano se passa o GTA 6? As pistas que apontam para 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/hotel-shelby-vice-squad-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Hotel Shelby no GTA 6: onde está a caixa com US$ 1.000 e quem são Reggie e Don</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-random-events-list/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>GTA 6 Random Events: 28 Encounters, Where They Happen and What They Pay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-secret-cutscenes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>GTA 6 Secret Cutscenes: 6 Chapter 1 and 2 Missions With an Alternate Scene</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-shelby-hotel-vice-squad-easter-egg/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>GTA 6 Shelby Hotel: Where to Find the $1,000 Circuit Box and Who Reggie and Don Are</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-stealth-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>GTA 6 Stealth Guide: How to Crouch, Take Down Guards and Tell If You Have Been Seen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-swamp-witch-location/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>GTA 6 Swamp Witch: Location and What Happens on All 3 Visits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/what-year-is-gta-6-set/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>What Year Is GTA 6 Set In? The In-Game Clues That Point to 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/eventos-aleatorios-gta-6-lista/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Eventos aleatorios de GTA 6: 28 encuentros, dónde ocurren y cuánto pagan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/bruja-del-pantano-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Bruja del pantano en GTA 6: dónde está y qué pasa en las 3 visitas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-ser-sigiloso-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Sigilo en GTA 6: cómo agacharte, derribar guardias y saber si te vieron</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/en-que-ano-ocurre-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>¿En qué año ocurre GTA 6? Las pistas del juego que apuntan a 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/escenas-secretas-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Escenas secretas de GTA 6: 6 misiones de los capítulos 1 y 2 con escena alternativa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/hotel-shelby-vice-squad-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:39:00Z</news:publication_date>
-      <news:title>Hotel Shelby en GTA 6: dónde está la caja con $1,000 y quiénes son Reggie y Don</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/shinji-mikami-gta-3-japao-capcom-fita-vhs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Criador de Resident Evil gravou GTA 3 em VHS para implorar que a Capcom o lançasse no Japão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/korn-linkin-park-gta-6-radio-mud-club/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Korn e Linkin Park tocam no GTA 6, mas só na rádio escondida do Thrillbilly Mud Club</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/revista-edge-gta-6-jogo-do-ano-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Revista Edge elege o GTA 6 o melhor jogo de 2026 e dá à Rockstar o prêmio de estúdio do ano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/shinji-mikami-gta-3-japan-capcom-vhs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Resident Evil creator taped himself playing GTA 3 to beg Capcom to release it in Japan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/korn-linkin-park-gta-6-mud-club-radio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Korn and Linkin Park are in GTA 6, but only on the Thrillbilly Mud Club&apos;s own station</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/edge-awards-2026-gta-6-best-game/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Edge magazine names GTA 6 the best game of 2026 and Rockstar its Studio of the Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/shinji-mikami-gta-3-japon-capcom-vhs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>El creador de Resident Evil grabó GTA 3 en VHS para rogarle a Capcom que lo lanzara en Japón</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/korn-linkin-park-gta-6-radio-mud-club/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>Korn y Linkin Park suenan en GTA 6, pero solo en la radio oculta del Thrillbilly Mud Club</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/revista-edge-gta-6-juego-del-ano-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T22:31:00Z</news:publication_date>
-      <news:title>La revista Edge elige a GTA 6 como el mejor juego de 2026 y a Rockstar como estudio del año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/capacete-de-moto-gta-6-como-colocar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Capacete de moto no GTA 6: como colocar, mudar o estilo e deixar automático</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/equipamento-de-mergulho-gta-6-onde-achar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Equipamento de mergulho no GTA 6: onde achar de graça depois do capítulo 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/delegacias-gta-6-onde-ficam-da-para-entrar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Delegacias do GTA 6: onde ficam todas e em quais dá para entrar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/fatal-incursion-memorial-jato-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Fatal Incursion no GTA 6: onde ficam o memorial da banda e o jato no fundo do mar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/fonte-da-juventude-capri-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Fonte da juventude no GTA 6: onde fica em Capri e o que ela faz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/lava-rapido-gta-6-como-lavar-carro/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Lava-rápido no GTA 6: onde ficam todos e como lavar o carro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-motorcycle-helmet-how-to-wear/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 motorcycle helmets: how to put one on, change the style and auto equip</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-scuba-gear-locations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 scuba gear locations: where to get it for free after chapter 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-police-station-locations-enter/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 police stations: every location and which ones you can enter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-car-wash-locations-how-to-wash-car/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 car wash locations and how to wash your car</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-fatal-incursion-memorial-jet/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 Fatal Incursion easter egg: memorial and sunken jet locations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-fountain-of-youth-capri/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>GTA 6 Fountain of Youth: Capri location and what it does</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/casco-de-moto-gta-6-como-ponerse/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Casco de moto en GTA 6: cómo ponérselo, cambiar el estilo y dejarlo automático</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/equipo-de-buceo-gta-6-donde-encontrar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Equipo de buceo en GTA 6: dónde encontrarlo gratis después del capítulo 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/comisarias-gta-6-ubicaciones-se-puede-entrar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Comisarías de GTA 6: dónde están todas y en cuáles se puede entrar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/fatal-incursion-monumento-jet-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Fatal Incursion en GTA 6: dónde están el monumento y el jet hundido de la banda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/fuente-de-la-juventud-capri-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Fuente de la juventud en GTA 6: dónde está en Capri y qué hace</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/lavado-de-autos-gta-6-ubicaciones-como-lavar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:44:00Z</news:publication_date>
-      <news:title>Lavado de autos en GTA 6: dónde están todos y cómo lavar el auto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/kerry-king-avenged-sevenfold-gta-6-musicas-recusadas/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Guitarrista do Slayer recusou músicas na rádio do GTA 6. O Avenged Sevenfold ficou de fora?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/jogos-rockstar-ps-store-xbox-promocao-natal-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Rockstar em promoção na PS Store e no Xbox: RDR2 por R$ 74,97 e GTA 5 a partir de R$ 99,45</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/detalhe-favorito-rob-nelson-gta-6-south-park/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Jogar cocô de cachorro é um dos detalhes do GTA 6 favoritos do chefe da Rockstar North</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/farol-key-biscayne-nao-encontrado-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Jornal de Key Biscayne procurou o farol da ilha no GTA 6 e não achou. Veja o que tem lá</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/kerry-king-avenged-sevenfold-gta-6-rejected-songs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Slayer&apos;s Kerry King turned down songs for GTA 6 radio. Was Avenged Sevenfold one of them?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/rockstar-games-ps-store-xbox-holiday-sale-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Rockstar games on sale at the PS Store and Xbox: RDR2 for $14.99, GTA 5 from $19.99</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/rob-nelson-favorite-gta-6-detail-south-park/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Throwing dog poop at people is one of Rockstar boss Rob Nelson&apos;s favorite GTA 6 details</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/key-biscayne-lighthouse-not-found-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Key Biscayne&apos;s paper looked for the island&apos;s lighthouse in GTA 6 and couldn&apos;t find it</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/kerry-king-avenged-sevenfold-gta-6-canciones-rechazadas/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Kerry King, de Slayer, rechazó canciones para la radio de GTA 6. ¿Una era de Avenged Sevenfold?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/juegos-rockstar-ps-store-xbox-ofertas-navidad-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Ofertas de Rockstar en PS Store y Xbox: RDR2 a 14.99 dólares y GTA 5 desde 19.99</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/detalle-favorito-rob-nelson-gta-6-south-park/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Lanzar caca de perro es uno de los detalles de GTA 6 favoritos del jefe de Rockstar North</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/faro-key-biscayne-no-encontrado-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:00Z</news:publication_date>
-      <news:title>Un diario de Key Biscayne buscó el faro de la isla en GTA 6 y no lo encontró</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/fone-de-ouvido-radio-a-pe-capinha-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Fone de ouvido no GTA 6: onde comprar, rádio a pé e capinha de celular</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/gangue-kx-kolt-associates-esconderijos-senhas-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Gangue KX no GTA 6: os 5 esconderijos da Kolt &amp; Associates e as senhas dos cofres</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/lojas-de-sapato-tenis-gta-6-onde-ficam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Lojas de sapato no GTA 6: onde ficam as 17, preços e o tênis mais barato</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/missao-orca-sisters-of-the-sea-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Missão da orca no GTA 6: como começar e fazer Sisters of the Sea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/onde-achar-adrenalina-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Onde achar adrenalina no GTA 6: ambulância, hospital e posto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/salao-pearl-house-sala-secreta-cofre-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Salão Pearl House no GTA 6: como roubar a sala dos fundos em Port Gellhorn</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-free-the-orca-sisters-of-the-sea/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>GTA 6 Sisters of the Sea: How to Start and Free the Orca</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-headphones-radio-on-foot-phone-cases/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>GTA 6 Headphones: Where to Buy Them, Radio on Foot and Phone Cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-kolt-and-associates-kx-hideouts-safe-codes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>GTA 6 KX Gang: All 5 Kolt &amp; Associates Hideouts and Safe Codes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-pearl-house-salon-backroom-weed-front/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>GTA 6 Pearl House Salon: How to Rob the Backroom Weed Front</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-shoe-stores-locations-prices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>GTA 6 Shoe Stores: All 17 Locations, Prices and the Cheapest Sneakers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-where-to-find-adrenaline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Where to Find Adrenaline in GTA 6: Ambulances, Hospitals and Gas Stations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/auriculares-radio-a-pie-fundas-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Auriculares en GTA 6: dónde comprarlos, radio a pie y fundas de celular</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/donde-encontrar-adrenalina-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Dónde encontrar adrenalina en GTA 6: ambulancia, hospital y gasolinera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/mision-orca-sisters-of-the-sea-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Misión de la orca en GTA 6: cómo empezar y completar Sisters of the Sea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/pandilla-kx-kolt-associates-guaridas-codigos-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Pandilla KX en GTA 6: las 5 guaridas de Kolt &amp; Associates y sus códigos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/salon-pearl-house-cuarto-secreto-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Salón Pearl House en GTA 6: cómo robar el cuarto secreto de Port Gellhorn</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/zapaterias-gta-6-ubicaciones-precios/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:22:00Z</news:publication_date>
-      <news:title>Zapaterías en GTA 6: dónde están las 17, precios y tenis más baratos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-carros-cortados-arquivo-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>Rumor: arquivo do GTA 6 lista centenas de veículos que não estão no jogo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/criadores-fable-bioshock-witcher-elogiam-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>O que os criadores de Fable e BioShock e a equipe de The Witcher 4 acharam do GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gripe-do-gta-6-faltas-no-trabalho/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>&quot;Gripe do GTA 6&quot;: o dia do lançamento lotou de faltas? O que mostram os números</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-cut-vehicles-file-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>Rumor: a GTA 6 file lists hundreds of vehicles that aren&apos;t in the game</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/fable-bioshock-witcher-developers-praise-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>What the creators of Fable and BioShock and The Witcher 4 team think of GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-launch-day-sick-leave-data/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>Did GTA 6 cause a wave of sick days? What UK and US launch day data shows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-autos-cortados-archivo-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>Rumor: un archivo de GTA 6 nombra cientos de vehículos que no están en el juego</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/creadores-fable-bioshock-witcher-opinan-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>Qué opinan de GTA 6 los creadores de Fable y BioShock y el equipo de The Witcher 4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gripe-gta-6-bajas-laborales-lanzamiento/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:10:00Z</news:publication_date>
-      <news:title>&quot;Gripe GTA&quot;: ¿hubo más bajas laborales el día que salió GTA 6? Esto dicen los datos</news:title>
     </news:news>
   </url>
 </urlset>
