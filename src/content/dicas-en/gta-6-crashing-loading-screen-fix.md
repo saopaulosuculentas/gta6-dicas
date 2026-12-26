@@ -20,7 +20,7 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the fix for a stuck story, as opposed to a crashing game." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added Xbox Support's steps for playing the story offline when the service is down." }
@@ -31,7 +31,7 @@ perguntas:
   - { p: "What do I do if GTA 6 won't launch on PS5?", r: "Make sure you're on the account that bought it, then go to Settings > Users and Accounts > Other > Restore Licenses. If the download failed, delete it and download again from your Game Library." }
   - { p: "How do I fix GTA 6 freezing on Xbox?", r: "Quit the game from the guide and restart it. If that doesn't work, hold the Xbox button on the console for 10 seconds to fully power cycle it." }
   - { p: "Why won't my GTA 6 code work?", r: "PS5 codes are tied to the region of your PlayStation account, according to Rockstar. Xbox codes aren't region-locked. If it says the code was already used, check your order history." }
-  - { p: "Does GTA 6 need the internet to play?", r: "No. PlayStation lists offline play as enabled, and Xbox Support has a guide for playing single-player games offline." }
+  - { p: "Does GTA 6 need the internet to play?", r: "Not to play the story. PlayStation lists offline play as enabled, and Xbox Support has a guide for playing single-player games offline. On PS5, the console has to confirm your license online once." }
 ---
 
 If GTA 6 is crashing, freezing or stuck on a loading screen, start simple: check whether PlayStation Network or Xbox services are down, then restart the game. If that doesn't do it, the official fix on **PS5** is to **restore your licenses**, and on **Xbox** it's a **full power cycle**, holding the console's power button for 10 seconds.

@@ -17,7 +17,7 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the page on story DLC." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added what GTA+ costs once the free month ends ($7.99 / €7.99 / £6.99 a month), where to redeem the month, and a link to what the membership unlocks in story mode (GamesRadar+ and PC Gamer)." }
@@ -25,7 +25,7 @@ historico:
 perguntas:
   - { p: "Does GTA 6 have online?", r: "Not at launch. PlayStation and Xbox both describe GTA 6 as a single-player experience, and Rockstar hasn't announced an online mode or a date for one." }
   - { p: "Is GTA 6 2 player?", r: "No. The PlayStation Store lists it as 1 player, so there's no split screen or local co-op." }
-  - { p: "Can you play GTA 6 offline?", r: "Yes. PlayStation lists offline play as enabled. You only need the internet to download the game." }
+  - { p: "Can you play GTA 6 offline?", r: "Yes. PlayStation lists offline play as enabled. You need the internet to download the game and, on PS5, to confirm your license once." }
   - { p: "When does GTA 6 Online come out?", r: "There's no official date. On launch day, Kotaku noted that GTA Online fans were still waiting to hear Rockstar's multiplayer plans." }
 ---
 
@@ -34,7 +34,7 @@ No, GTA 6 doesn't have an online mode or a 2 player mode. It launched on Novembe
 ## What's confirmed
 
 - **Single player only.** The PlayStation Store lists the game as **1 player**, so there's no split screen, no local co-op and no online co-op.
-- **Offline play works.** PlayStation lists offline play as enabled. You need the internet to download the game, not to play it.
+- **Offline play works.** PlayStation lists offline play as enabled. You need the internet to download the game and, on PS5, to [confirm your license](../../news-and-rumors/gta-6-ps5-license-expires-30-days-offline/).
 - **No online date.** Rockstar hasn't announced a multiplayer mode for GTA 6, or when one might arrive.
 
 ## What about GTA Online?

@@ -2,27 +2,29 @@
 titulo: "Patch 1.004 do GTA 6 ainda não saiu: a versão atual é a 1.003.001, de 8 de dezembro"
 titulo_seo: "Patch 1.004 do GTA 6 não saiu: qual é a versão atual"
 descricao_seo: "Circulam notas de um patch 1.004 do GTA 6, mas a página oficial da Rockstar para no dia 8 de dezembro, na versão 1.003.001. Veja como conferir a sua."
-resumo: "Correm nas redes listas de um patch 1.004 do GTA 6, mas ele não saiu até 25 de dezembro. A página oficial da Rockstar para na versão 1.003.001."
+resumo: "Correm nas redes listas de um patch 1.004 do GTA 6, mas ele não saiu até 26 de dezembro. A página oficial da Rockstar para na versão 1.003.001."
 tipo: noticia
 assunto: gta-6
 fontes:
   - { tipo: site, canal: "Univers Simu", url: "https://www.univers-simu.com/news/gta-6-faux-patch-1004-fausse-neige-noel-237268/", titulo: "GTA 6 : le faux patch 1.004 et la fausse neige de Noël", data: "2026-12-24T07:16:13-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", data: "2026-12-08T12:00:00-03:00" }
-  - { tipo: site, canal: "GamePro", url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html", titulo: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker", data: "2026-12-25T12:52:00-03:00" }
+  - { tipo: site, canal: "GamePro", url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html", titulo: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker", data: "2026-12-26T05:25:00-03:00" }
   - { tipo: site, canal: "PSINFO", url: "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/", titulo: "GTA 6 Update 1.004: Wann erscheint der nächste große Patch?", data: "2026-12-17T10:09:35-03:00" }
   - { tipo: site, canal: "PlayFront", url: "https://playfront.de/en/gta-6-patch-1-004-mehr-als-nur-bugfixes-spieler-fordern-mehr-freiheiten/", titulo: "GTA 6: Patch 1.004, more than just bug fixes, players demand more freedom", data: "2026-12-14T05:41:36-03:00" }
 publicado_em: "2026-12-24T22:35:00-03:00"
-atualizado_em: "2026-12-25T19:39:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
+  - { data: "2026-12-26T07:15:00-03:00", nota: "Página da Rockstar reaberta na manhã de 26 de dezembro: nada novo. O GamePro acha improvável no fim de semana e aposta na segunda, 28 de dezembro." }
   - { data: "2026-12-25T19:39:00-03:00", nota: "Página da Rockstar reaberta na noite de 25 de dezembro: nada novo. O GamePro agora acha improvável o patch sair antes da próxima semana." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Página de notas da Rockstar reaberta na manhã de 25 de dezembro: nada novo, a última mudança segue sendo a de 8 de dezembro." }
 perguntas:
-  - { p: "O patch 1.004 do GTA 6 já saiu?", r: "Até a noite de 25 de dezembro, não. A página de notas da Rockstar ainda parava na mudança de 8 de dezembro, que é a versão 1.003.001." }
+  - { p: "O patch 1.004 do GTA 6 já saiu?", r: "Até a manhã de 26 de dezembro, não. A página de notas da Rockstar ainda parava na mudança de 8 de dezembro, que é a versão 1.003.001." }
+  - { p: "Quando sai o patch 1.004 do GTA 6?", r: "Não há data oficial. O site alemão GamePro aposta na segunda-feira, 28 de dezembro, porque os patches anteriores saíram em dias úteis. É palpite do site, não da Rockstar." }
   - { p: "Qual é a versão mais nova do GTA 6?", r: "No PS5 é a 01.003.001 e no Xbox Series X e S é a 1.0.3.1. As duas são o mesmo patch, de 8 de dezembro." }
   - { p: "Existe patch 1.004 do GTA 6 para PC?", r: "Não. A Rockstar não lançou o jogo no PC. O Univers Simu avisa que arquivo oferecido com esse nome é golpe ou programa malicioso." }
 ---
 
-**O patch 1.004 do GTA 6 não saiu até a noite de Natal.** O site francês Univers Simu contou na quinta, 24 de dezembro, que listas enormes de correções com esse número correm nas redes desde o dia 20, e que elas são falsas. A gente reabriu a página de notas da Rockstar na noite do dia 25: a última mudança ali é a de **8 de dezembro**, e o número 1.004 não aparece.
+**O patch 1.004 do GTA 6 não saiu até a manhã deste sábado, 26 de dezembro.** O site francês Univers Simu contou na quinta, 24 de dezembro, que listas enormes de correções com esse número correm nas redes desde o dia 20, e que elas são falsas. A gente reabriu a página de notas da Rockstar na manhã do dia 26: a última mudança ali é a de **8 de dezembro**, e o número 1.004 não aparece.
 
 ## Qual é a versão certa
 
@@ -41,9 +43,11 @@ O número é uma suposição da imprensa, não da Rockstar. O PlayFront já fala
 
 ## Vem um patch novo por aí?
 
-É provável, mas sem data. O alemão GamePro faz um acompanhamento ao vivo desde o dia 17. No dia 24, dizia que o lançamento devia estar próximo. Na tarde de Natal esfriou: acha cada vez mais improvável que o patch saia **antes da próxima semana**. Não há dia oficial nem lista de mudanças, e 1.004 é apenas o número provável.
+É provável, mas sem data. O alemão GamePro faz um acompanhamento ao vivo desde o dia 17. Na atualização deste sábado, acha improvável que o patch saia no fim de semana, já que os anteriores vieram em dias úteis. O próximo dia mais provável, para o site, é **segunda-feira, 28 de dezembro**. É palpite: a Rockstar não deu dia nem lista de mudanças, e 1.004 é apenas o número provável.
 
-A aposta vem do ritmo: até 8 de dezembro, saía mais ou menos uma atualização por semana. O próprio GamePro já esperou o patch em outros dias e ele não veio.
+Se vier, fique de olho cedo. O GamePro conta que as três últimas atualizações começaram a chegar por volta das 11h da Alemanha, **7h de Brasília**, e foram liberadas em ondas ao longo do dia.
+
+A aposta vem do ritmo: até 8 de dezembro, saía mais ou menos uma atualização por semana. O próprio GamePro já tinha apostado na segunda anterior, 21 de dezembro, e o patch não veio.
 
 ## Como conferir no seu console
 

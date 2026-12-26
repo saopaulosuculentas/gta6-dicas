@@ -19,7 +19,7 @@ fontes:
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/GTAVIfeatures/", titulo: "Página oficial do GTA VI no PS5", data: "2026-11-18T16:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-quando-e-o-lancamento-horario-no-brasil-e-o-que-voce-precisa-saber-edjogos.ghtml", titulo: "GTA 6: lançamento e horário no Brasil", data: "2026-11-16T12:39:00-03:00" }
 descoberto_em: "2026-11-18T16:08:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la página del DLC de historia." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
@@ -27,7 +27,7 @@ perguntas:
   - { p: "¿GTA 6 tiene modo online?", r: "En el lanzamiento, no. PlayStation y Xbox lo describen como una experiencia para un jugador, y Rockstar no anunció un modo online ni una fecha." }
   - { p: "¿GTA 6 se puede jugar de a dos?", r: "No. La tienda de PlayStation lo lista para 1 jugador, así que no hay pantalla dividida ni cooperativo local." }
   - { p: "¿Cuándo sale GTA 6 Online?", r: "No hay fecha oficial. Mientras Rockstar no lo anuncie, cualquier fecha es una suposición." }
-  - { p: "¿Se puede jugar GTA 6 sin internet?", r: "Sí. PlayStation indica que el juego sin conexión está habilitado. Solo necesitas internet para descargarlo." }
+  - { p: "¿Se puede jugar GTA 6 sin internet?", r: "Sí. PlayStation indica que el juego sin conexión está habilitado. Necesitas internet para descargarlo y, en PS5, para confirmar la licencia una vez." }
 ---
 
 No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre como un **juego para un jugador**, y aun así [batió récords de ventas](../cuantas-copias-vendio-gta-6/). Las preguntas frecuentes de PlayStation y la página oficial de Xbox lo describen igual: una experiencia individual.
@@ -35,7 +35,7 @@ No, GTA 6 no tiene modo online ni para dos jugadores. Salió el 19 de noviembre 
 ## Qué está confirmado
 
 - **Un solo jugador.** La tienda de PlayStation lo lista para **1 jugador**: no hay pantalla dividida ni cooperativo, ni local ni en línea.
-- **Se juega sin conexión.** PlayStation indica que el juego offline está habilitado. Necesitas internet para descargarlo, no para jugarlo.
+- **Se juega sin conexión.** PlayStation indica que el juego offline está habilitado. Necesitas internet para descargarlo y, en PS5, para [confirmar la licencia](../../noticias-y-rumores/gta-6-ps5-licencia-vence-30-dias-sin-conexion/).
 - **No hay fecha para el online.** Rockstar no anunció un modo multijugador para GTA 6. Lo que cuenta la prensa, todavía como rumor, está en [cuándo sale GTA 6 Online](../../noticias-y-rumores/gta-6-online-cuando-sale-rumor-2027/).
 
 ## Qué se sabe de la fecha

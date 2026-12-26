@@ -20,7 +20,7 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
   - { data: "2026-12-25T16:56:00-03:00", nota: "Enlace para quien tiene la historia detenida, no el juego cerrándose." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos los pasos del soporte de Xbox para jugar la historia sin conexión cuando el servicio se cae." }
@@ -29,7 +29,7 @@ perguntas:
   - { p: "¿Qué hago si GTA 6 no abre en PS5?", r: "Confirma que estás en la cuenta que lo compró y restaura las licencias en Settings > Users and Accounts > Other > Restore Licenses. Si la descarga falló, bórrala y empieza otra vez." }
   - { p: "¿Cómo soluciono GTA 6 congelado en Xbox?", r: "Cierra el juego desde la guía y ábrelo de nuevo. Si sigue igual, mantén el botón Xbox de la consola 10 segundos para apagarla por completo." }
   - { p: "¿Por qué no funciona mi código de GTA 6?", r: "En PS5, el código tiene que ser de la misma región que tu cuenta. En Xbox no hay ese bloqueo. Si dice que ya se usó, revisa tu historial de pedidos." }
-  - { p: "¿GTA 6 necesita internet para jugar?", r: "No. PlayStation indica que se puede jugar sin conexión, y Xbox tiene una guía para hacerlo. Solo la necesitas para descargarlo." }
+  - { p: "¿GTA 6 necesita internet para jugar?", r: "No. PlayStation indica que se puede jugar sin conexión, y Xbox tiene una guía para hacerlo. La necesitas para descargarlo y, en PS5, para confirmar la licencia una vez." }
 ---
 
 Si GTA 6 se cierra, se congela o no pasa de la pantalla de carga, haz tres cosas: **actualiza el juego**, revisa si **PlayStation Network o Xbox están caídos** y **reinicia el juego**. Si sigue igual, el paso oficial en **PS5** es **restaurar las licencias**, y en **Xbox**, **apagar la consola por completo** manteniendo el botón 10 segundos.

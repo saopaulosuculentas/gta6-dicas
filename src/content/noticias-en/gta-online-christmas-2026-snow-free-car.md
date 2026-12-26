@@ -15,15 +15,18 @@ fontes:
   - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
+  - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-25T10:39:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
+  - { data: "2026-12-26T07:15:00-03:00", nota: "Added the Happy Holidays Hauler gift truck. Only gta.guide confirms it's back this year." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Added Cocaine Sell Missions and Street Dealers, both paying double (RockstarINTEL, gta.guide and GTA BOOM). Sources still disagree on the festive modes." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Added what changes in the final week, December 30 to January 6 (gta.guide). The festive modes went from 2x to 2x or 3x because the sources disagree." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Added the full Red Dead Online gift calendar, including the emote that unlocks from December 29 (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Added the Vapid Clique with the rare Liberty City plate, 5x pizza deliveries, 3x Snowball Deathmatch and 40% off Hao's upgrades." }
 perguntas:
+  - { p: "How do you find the Christmas truck in GTA Online?", r: "Stay outdoors in Freemode with at least one other player in the session. Once the session is an hour old, the truck can appear near Legion Square with its own map icon. That's per gta.guide; Rockstar's post this year doesn't mention the truck." }
   - { p: "How long is the free MonstroCiti available?", r: "Through January 6, 2027, from the Southern San Andreas Super Autos site inside GTA Online." }
   - { p: "Does GTA 6 have a Christmas event too?", r: "No. The event is only in GTA Online, the online mode of GTA 5. Rockstar hasn't announced a holiday event for GTA 6." }
 pt: "gta-online-natal-2026-neve-carro-gratis"
@@ -65,6 +68,22 @@ The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant
 RockstarINTEL, gta.guide and GTA BOOM all list Cocaine Sell Missions and Street Dealers at the same rate. Rockstar itself said on December 3 that both would get boosted payouts between December 17 and January 6, without giving a number.
 
 The deathmatch challenge also pays 10,000 RP. The casino podium car is the **Nagasaki Shinobi**, and the LS Car Meet prize ride is the **Übermacht SC1**, per IBTimes UK.
+
+## The truck that drops presents
+
+The **Happy Holidays Hauler**, an eCola truck covered in lights, is back too, according to gta.guide. **That's the only source we found for this year:** Rockstar's December 3 post mentions holiday gifts but not the truck. The rules and rewards below are the ones the site lists.
+
+You can't call the truck in. It shows up on its own once three things are true:
+
+1. There are at least **two players** in the session. Any session type works.
+2. The session was created at least **an hour** ago.
+3. You're in Freemode and **not inside a building**.
+
+A notification appears in the top left corner, and the truck gets its own map icon. It starts at **Legion Square**, follows the highways around the state and returns there.
+
+Get behind it and wait for the trailer doors to open. A present falls out roughly every minute and a half. Be quick, since each box goes to **one player** and disappears if nobody takes it. Boxes can hold GTA$9,000 to 11,000, 1,000 RP, ammo and snacks. About one in four has an eCola or Sprunk **festive sweater**, with a limit of one per run.
+
+Each run lasts up to 30 minutes, and the next one starts no sooner than an hour after the last one began. Don't bother shooting: the truck can't be destroyed.
 
 ## The rare Liberty City plate
 

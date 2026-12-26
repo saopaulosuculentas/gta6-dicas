@@ -15,15 +15,18 @@ fontes:
   - { tipo: site, canal: "Worthplaying", url: "https://worthplaying.com/article/2026/12/1/news/151547-red-dead-online-celebrates-holiday-season-with-triple-rewards-on-a-merry-call-to-arms-triple-rewards-on-bounties-and-more/", titulo: "Red Dead Online Celebrates Holiday Season With Triple Rewards on A Merry Call To Arms, Triple Rewards on Bounties, and More", data: "2026-12-01T15:43:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
+  - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-25T10:39:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
+  - { data: "2026-12-26T07:15:00-03:00", nota: "Sumamos el camión de regalos Happy Holidays Hauler. Solo gta.guide confirma que volvió este año." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Sumamos las misiones de venta de cocaína y los traficantes callejeros, que pagan el doble (RockstarINTEL, gta.guide y GTA BOOM). En los modos festivos las fuentes siguen sin coincidir." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Sumamos lo que cambia en la última semana, del 30/12 al 6/1 (gta.guide). Los modos festivos pasaron de x2 a x2 o x3, porque las fuentes no coinciden." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó el calendario completo de regalos de Red Dead Online, con el gesto que empieza el 29 de diciembre (Worthplaying)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Sumamos los pasos para reclamar el MonstroCiti, lo gratis de la Gun Van, los autos del casino y del LS Car Meet y los regalos de Red Dead Online." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Sumamos el Vapid Clique con la placa rara de Liberty City, las pizzas con pago x5, el duelo con pago x3 y el 40% de descuento en las mejoras de Hao." }
 perguntas:
+  - { p: "¿Cómo encontrar el camión de Navidad de GTA Online?", r: "Quédate en el modo libre, en la calle, con al menos otro jugador en la sesión. Tras una hora de sesión puede aparecer cerca de Legion Square, con ícono en el mapa. Lo dice gta.guide; Rockstar no menciona el camión en su aviso de este año." }
   - { p: "¿Hasta cuándo está gratis el MonstroCiti?", r: "Hasta el 6 de enero de 2027, en el sitio Southern San Andreas Super Autos, dentro de GTA Online." }
   - { p: "¿GTA 6 también tiene evento de Navidad?", r: "No. La fiesta es solo de GTA Online, el modo online de GTA 5. Rockstar no anunció un evento navideño para GTA 6." }
 pt: "gta-online-natal-2026-neve-carro-gratis"
@@ -65,6 +68,22 @@ El pago x5 de las pizzas, el x3 del duelo y el descuento de Hao los informa Scre
 Las ventas de cocaína y los traficantes callejeros están en las listas de RockstarINTEL, gta.guide y GTA BOOM, con el mismo pago. La propia Rockstar avisó el día 3 que ambos pagarían más entre el 17 de diciembre y el 6 de enero, sin decir cuánto.
 
 El desafío del duelo también da 10.000 de RP. El auto del podio del casino es el **Nagasaki Shinobi** y el premio del LS Car Meet es el **Übermacht SC1**, según IBTimes UK.
+
+## El camión que suelta regalos
+
+El **Happy Holidays Hauler**, un camión de eCola cubierto de luces, también volvió, según gta.guide. **Es la única fuente que encontramos para este año:** el aviso de Rockstar del 3 de diciembre habla de regalos de fin de año, pero no menciona el camión. Las reglas y los premios de abajo son los que publicó el sitio.
+
+No se puede llamar al camión. Aparece solo cuando se cumplen tres cosas:
+
+1. Hay al menos **dos jugadores** en la sesión. Sirve cualquier tipo de sesión.
+2. La sesión se creó hace al menos **una hora**.
+3. Estás en el modo libre, **fuera de cualquier interior**.
+
+Sale un aviso en la esquina superior izquierda de la pantalla y el camión recibe un ícono en el mapa. Parte de **Legion Square**, recorre las autopistas y vuelve al mismo lugar.
+
+Síguelo y espera a que se abra la puerta del remolque: cae un regalo más o menos cada minuto y medio. Tómalo rápido, porque cada caja es para **un solo jugador** y desaparece si nadie la agarra. Adentro puede haber entre GTA$ 9.000 y 11.000, 1.000 de RP, munición y comida. Cerca de una de cada cuatro trae un **suéter festivo** de eCola o Sprunk, máximo uno por recorrido.
+
+El paseo dura hasta 30 minutos, y el siguiente empieza como mínimo una hora después del inicio del anterior. Dispararle no sirve: el camión es indestructible.
 
 ## La placa rara de Liberty City
 

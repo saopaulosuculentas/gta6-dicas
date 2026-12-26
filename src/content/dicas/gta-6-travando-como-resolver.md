@@ -20,7 +20,7 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T07:15:00-03:00"
 historico:
   - { data: "2026-12-25T16:56:00-03:00", nota: "Link para quem está com a história parada, e não com o jogo fechando." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou o caminho do suporte do Xbox para jogar a história sem conexão quando o serviço cai." }
@@ -31,7 +31,7 @@ perguntas:
   - { p: "O que fazer quando o GTA 6 não abre no PS5?", r: "Confira se está na conta que comprou o jogo e restaure as licenças em Settings > Users and Accounts > Other > Restore Licenses. Se o download falhou, apague e baixe de novo pela biblioteca." }
   - { p: "Como resolver o GTA 6 travando no Xbox?", r: "Saia do jogo pelo botão Xbox e abra de novo. Se não resolver, segure o botão Xbox do console por 10 segundos para desligar tudo e ligue outra vez." }
   - { p: "O código da caixa do GTA 6 não funciona. O que fazer?", r: "Veja se a sua conta é da mesma região do código. A Rockstar diz que código de PS5 comprado no Brasil só vale em conta brasileira; no Xbox o código não tem trava de região." }
-  - { p: "GTA 6 precisa de internet para jogar?", r: "Não para jogar. A página do PlayStation lista o jogo offline habilitado, e o suporte do Xbox tem um guia para jogar offline." }
+  - { p: "GTA 6 precisa de internet para jogar?", r: "Não para jogar. A página do PlayStation lista o jogo offline habilitado, e o suporte do Xbox tem um guia para jogar offline. No PS5, o console precisa confirmar a licença pela internet uma vez." }
 ---
 
 Quando o GTA 6 trava, fecha sozinho ou não sai do carregamento, comece pelo básico: veja se a rede da PlayStation ou do Xbox está fora do ar e reinicie o jogo. Se não resolver, no **PS5** o passo oficial é **restaurar as licenças**, e no **Xbox** é **desligar o console por completo**, segurando o botão por 10 segundos.
