@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
   - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=B002nXUp0Qc", titulo: "GTA 6 - Illegal Sneaker Trade Location | ALL Valuables - HIDDEN NOTE, SECOND SAFE CODE 4124", minuto: "1:42", data: "2026-11-22T21:33:33-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Detalhado onde usar o 4124: no quarto 12, do outro lado do beco. O cofre da Drip Drops não tem senha." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: o Jaac diz que a senha muda de save para save. Continua sorteada: leia o bilhete." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: três vídeos mostram senhas diferentes (9842, 1028 e 1552), o que confirma o sorteio." }
@@ -50,7 +52,7 @@ cortes: []
 | --- | --- | --- |
 | Nova Auto Junkyard | **7777** | Ferro-velho em Hamlet, base de metanfetamina da M7. O mapa estima o roubo entre US$ 10.500 e US$ 13.700 |
 | Janjak's Garage | **4444** | Garagem em Vice City que a San4San usa como fachada para uma plantação de maconha |
-| Illegal Sneaker Trade | **4124** | Loja da San4San que revende tênis roubados. O próprio jogo fala que o cofre está no quarto 12 e diz a senha |
+| Illegal Sneaker Trade | **4124** | Loja Drip Drops, da San4San. O cofre da loja não tem senha. O 4124 abre o do quarto 12, no prédio amarelo do outro lado do beco. [Passo a passo](../gangue-san4san-esconderijos-senhas-gta-6/) |
 | Leonida Carrier Warehouse | **9256** | Depósito em Vice-Dale County, com o cofre numa salinha cheia de cartazes de armas |
 | [Casa Guardia](../casa-guardia-gta-6-cofre-1965/) | **1965** | Vice-Dale County. O cofre fica numa sala bagunçada, ao lado da janela |
 | Saber Shipping Facility | **1122** | Escritório com vaso de planta ao lado do cofre |

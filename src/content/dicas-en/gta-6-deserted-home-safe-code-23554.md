@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=Fxqygzp3b4I&t=44s", titulo: "Emerald Springs Abandoned House Safe Code Puzzle GTA 6", minuto: "0:44", data: "2026-12-08T18:00:03-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=ydNq8b23W1Y", titulo: "GTA 6 Deserted Home Location: Hidden Safe Inside an Abandoned House (Emerald Springs)", data: "2026-11-20T00:24:32-03:00" }
 descoberto_em: "2026-12-22T10:35:00-03:00"
-atualizado_em: "2026-12-22T10:35:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Fixed: selling the card doesn't remove it from your collection." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Published as confirmed: 23554 is typed on the safe in the GosuNoob and WoW Quests videos, and GosuNoob shows the number painted on the roof." }
 perguntas:
   - { p: "What is the Deserted Home safe code in GTA 6?", r: "23554. It is painted on the roof of the outhouse next to the abandoned house in Emerald Springs." }
@@ -49,7 +50,7 @@ The safe also takes an explosive, but there's no reason to spend one.
 - **In the safe:** cash ($552 in GosuNoob's video) and the **gold Quinton Allen card** from the Los Santos Panic set. The cash changes a little from one video to the next. The other cards are in [collectible cards](../gta-6-collectible-cards/).
 - **On the floor of the house:** a **meteorite**, worth $50. There are more than 50 spots in [meteorite prices and locations](../gta-6-meteorite-location-sell/).
 
-Sell the card or keep it for the set, that's up to you: the game itself tells you pawn shops buy cards.
+Go ahead and sell the card: it still counts toward your set, and the game itself tells you pawn shops buy cards.
 
 ## Nearby
 

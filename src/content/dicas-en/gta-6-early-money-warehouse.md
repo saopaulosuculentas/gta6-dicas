@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "3:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "0:47", data: "2026-11-19T20:45:16-03:00" }
 descoberto_em: "2026-11-19T14:36:00-03:00"
-atualizado_em: "2026-11-20T11:03:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Fixed: selling the card doesn't remove it from your collection." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Four more channels at the same warehouse (Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral). Added the card's name (Leroy Rook Silver, from the 24-card Vice City Narcos set), $400 per drug brick, FuriousFade's $11,600 sale at Donnie's and the tip to compare Donnie and Brian before selling." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Two more channels at the same warehouse (DooDooPoo and YTLukeyy); Brian's lockup code 7700 and the drug bag selling for $10,000." }
   - { data: "2026-11-19T14:36:00-03:00", nota: "Published as confirmed: the same warehouse shows up in videos by GrandTheftIntel, DPJ and LoDj1c." }
@@ -58,7 +59,7 @@ The map is faded around there at the start. Zoom in and drop a marker, or head s
 
 The card is **Leroy Rook (Silver)**, from the **Vice City Narcos** set. FuriousFade read the name out as soon as he opened the safe, and Arekkz and BennyCentral pulled the same one. Arekkz's screen shows a "Vice City Narcos 1/24" counter, so the set has **24 cards**.
 
-In Rodwenn's video, the map card for the **Hamlet** pawn shop already lists $6,000 in collectibles to sell. That's what the card fetches on the spot. If you'd rather keep it for the set, see [collectible cards](../gta-6-collectible-cards/).
+In Rodwenn's video, the map card for the **Hamlet** pawn shop already lists $6,000 in collectibles to sell. That's what the card fetches on the spot. Sell it without worrying: it still counts toward the set. More in [collectible cards](../gta-6-collectible-cards/).
 
 ## When your bag fills up
 

@@ -71,7 +71,7 @@ Procurando um botão só? Use o [localizador de botões](../../comandos-gta-6/):
 | Ver lugares por perto | Segurar direcional para baixo | Segurar direcional para baixo | Marca destino sem abrir o mapa. |
 | Abrir o inventário | LB | L1 | |
 | Se curar | Segurar LB + X | Segurar L1 + quadrado | Toma um Zombix, se você tiver um guardado. |
-| Se proteger (cobertura) | RB | R1 | |
+| Se proteger (cobertura) | RB | R1 | [Atirar sem mirar e usar a porta do carro](../como-usar-cobertura-atirar-sem-mirar-gta-6/) |
 | Recarregar a arma | X | Quadrado | Com a arma na mão. Sem arma, o mesmo botão bate. |
 
 A coluna do Xbox é a que apareceu na tela da live do Gameplayrj. A do PS5 é a troca direta de botões (LB = L1, B = círculo, X = quadrado) e ainda não vimos todas na tela de um PS5. O SanInPlay, que joga no PS5, mostrou quadrado para guardar traje no porta-malas e R2 para arremessar, o que bate com essa troca.

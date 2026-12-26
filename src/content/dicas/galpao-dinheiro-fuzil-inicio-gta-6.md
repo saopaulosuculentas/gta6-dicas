@@ -20,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "3:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "0:47", data: "2026-11-19T20:45:16-03:00" }
 descoberto_em: "2026-11-19T14:36:00-03:00"
-atualizado_em: "2026-11-20T11:03:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Corrigido: vender a carta não tira ela da coleção." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Mais 4 canais no mesmo galpão (Arekkz Gaming, FuriousFade, Rodwenn e BennyCentral). Entraram o nome da carta (Leroy Rook Silver, coleção Vice City Narcos de 24 cartas), US$ 400 por tijolo de droga, a venda das bolsas no Donnie por US$ 11.600 e a dica de comparar Donnie e Brian antes de vender." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Mais 2 canais no mesmo galpão (DooDooPoo e YTLukeyy); senha 7700 do Brian e bolsa de droga vendida por US$ 10.000." }
   - { data: "2026-11-19T14:36:00-03:00", nota: "Publicada como confirmada: o mesmo galpão aparece nos vídeos de GrandTheftIntel, RWGC Gameplays, DPJ e LoDj1c." }
@@ -59,7 +60,7 @@ O mapa nessa área começa apagado. Dê zoom e marque o ponto, ou siga para o su
 
 A carta é a **Leroy Rook (Silver)**, da coleção **Vice City Narcos**. O FuriousFade leu o nome assim que abriu o cofre, e o Arekkz e o BennyCentral tiraram a mesma. Na tela do Arekkz aparece o contador "Vice City Narcos 1/24": a coleção tem **24 cartas**.
 
-No mapa, a ficha da loja de penhores de **Hamlet** já mostra "US$ 6.000" em colecionáveis para vender, no vídeo do Rodwenn. É o valor que a carta rende na hora. Se preferir guardar para completar a coleção, veja [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
+No mapa, a ficha da loja de penhores de **Hamlet** já mostra "US$ 6.000" em colecionáveis para vender, no vídeo do Rodwenn. É o valor que a carta rende na hora. Pode vender: ela continua contando para a coleção. Veja mais em [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
 
 ## Quando a bolsa enche
 

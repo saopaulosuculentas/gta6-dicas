@@ -24,14 +24,17 @@ fontes:
   - { tipo: youtube, canal: "GrandTheftIntel", url: "https://www.youtube.com/watch?v=SQPu9zX4JW8", titulo: "$20,000 Before Your First Mission! (GTA 6 Early Money Guide)", minuto: "2:54", data: "2026-11-19T05:21:18-03:00" }
   - { tipo: youtube, canal: "Musty Sky", url: "https://www.youtube.com/watch?v=UzFtMo_ZDAo", titulo: "How to Make $20,000+ in 3 Minutes Early in GTA 6! *Easy* (2 Insane Methods/Guides)", minuto: "3:43", data: "2026-11-19T04:20:15-03:00" }
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=ylFd8bwNO9U", titulo: "This GTA 6 Easter Egg Took FIVE YEARS to Find!", minuto: "3:12", data: "2026-11-18T15:09:56-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets/", titulo: "GTA 6 All Collectible Card Sets Locations", data: "2026-11-18T09:51:04-03:00" }
+  - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Corrigido: vender não tira a carta da coleção." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quantas coleções de cartas tem o GTA 6?", r: "O checklist do 100% do PowerPyx fala em 18 coleções e pede 15 delas. A Vice City Narcos e a Vice City Flamingos têm 24 cartas cada." }
   - { p: "Onde vender cartas colecionáveis no GTA 6?", r: "Numa loja de penhores. A de Hamlet, perto da casa do Jason, pagou US$ 6.000 pela carta do galpão em vários vídeos." }
-  - { p: "Vale a pena vender as cartas no GTA 6?", r: "Dá dinheiro rápido, mas o troféu Don't Touch My Deck pede 3 coleções completas. Ninguém testou ainda se a carta vendida continua contando." }
+  - { p: "Vale a pena vender as cartas no GTA 6?", r: "Vale. A carta vendida continua na coleção e conta para o troféu Don't Touch My Deck e para os 100%." }
 ---
 
 **As cartas colecionáveis** são um dos colecionáveis do GTA 6. Ficam em **cofres, esconderijos e trailers** pelo mapa e podem ser vendidas numa **loja de penhores**. Algumas valem pouco; outras rendem milhares de dólares logo no começo do jogo.

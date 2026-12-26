@@ -70,9 +70,12 @@ fontes:
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=agU198vSuGg", titulo: "Ocean Beach Lab All Key Valuables GTA 6 (Vice Beach)", minuto: "0:18", data: "2026-11-21T13:32:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-ocean-beach-lab-robbery-guide-ba6f", titulo: "GTA 6 Ocean Beach Lab Robbery Guide to the Zodiac Nipper.38 and Safe Loot", data: "2026-11-26T22:55:17-03:00" }
+  - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=TcCrTOJZ574", titulo: "GTA 6: How to Get the 'Dumpster Lawyer' Automatic Pistol", minuto: "5:11", data: "2026-11-27T15:50:05-03:00" }
+  - { tipo: youtube, canal: "ViceRush", url: "https://www.youtube.com/watch?v=GYUH-uuiB_g", titulo: "GTA 6 La Perle Safe Code 4124: All 5 SAN4SAN Gang Hideouts - Gang Weapons & $20K Car", minuto: "0:19", data: "2026-11-21T19:31:40-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Se agregaron a la tabla la Dumpster K17 MCD y tres armas de la San4San." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregó la pistola Zodiac Nipper .38, de Ocean Beach Lab." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmados el nombre y el lugar del Soldier's Combat Knife (AlcastHQ y All Things How). Enlace a las 9 armas cuerpo a cuerpo únicas." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos la Redneck W-22, del tren descarrilado, y el lugar exacto de las dos armas del puerto. La Double Cross Vatra ya tiene guía propia." }
@@ -142,6 +145,8 @@ No todas las armas únicas están escondidas: algunas se **venden en armerías**
 | Port Gellhorn | Gutterball Moreland 850 | Mesa de billar del [Kingpin Bowling](../codigo-caja-fuerte-boliche-gta-6/) |
 | Port Gellhorn | Arma dorada | Brooks Boatworks |
 | Cerca de Ambrosia | Stoner K17 | Mesita de noche de un motel |
+| Vice City | Dumpster K17 MCD | Regalo del [abogado del contenedor](../abogado-del-contenedor-pistola-automatica-gta-6/) |
+| La Perle, Stockyard y Rockridge | San4San K17, KZ-59 y Gorse 425 | [Guaridas de la San4San](../pandilla-san4san-guaridas-codigos-gta-6/) |
 | Este de Lummox County | Deadringer y Money Bag | Casa rodante en la orilla sur del río Moreau |
 | Extremo norte | Dirty Drifter | Maletero de un auto debajo del mirador de Bonanza |
 

@@ -24,9 +24,11 @@ fontes:
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
   - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=B002nXUp0Qc", titulo: "GTA 6 - Illegal Sneaker Trade Location | ALL Valuables - HIDDEN NOTE, SECOND SAFE CODE 4124", minuto: "1:42", data: "2026-11-22T21:33:33-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Detallado dónde se usa el 4124: en la habitación 12, al otro lado del callejón. La caja de Drip Drops no lleva código." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: Jaac dice que el código cambia en cada partida. Sigue siendo al azar: lee la nota." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: tres videos muestran códigos distintos (9842, 1028 y 1552), lo que confirma que es al azar." }
@@ -51,7 +53,7 @@ cortes: []
 | --- | --- | --- |
 | Nova Auto Junkyard | **7777** | Deshuesadero en Hamlet, base de metanfetamina de la M7. El mapa estima el botín entre 10.500 y 13.700 dólares |
 | Janjak's Garage | **4444** | Taller en Vice City que la San4San usa como tapadera de una plantación de marihuana |
-| Illegal Sneaker Trade | **4124** | Tienda de la San4San que vende tenis robados. El propio juego menciona la caja de la habitación 12 y dice el código |
+| Illegal Sneaker Trade | **4124** | Tienda Drip Drops, de la San4San. La caja de la tienda no lleva código. El 4124 abre la de la habitación 12, en el edificio amarillo al otro lado del callejón. [Paso a paso](../pandilla-san4san-guaridas-codigos-gta-6/) |
 | Leonida Carrier Warehouse | **9256** | Almacén en Vice-Dale County, con la caja en un cuarto lleno de carteles de armas |
 | [Casa Guardia](../casa-guardia-gta-6-codigo-caja-fuerte-1965/) | **1965** | Vice-Dale County. La caja está en un cuarto desordenado, junto a la ventana |
 | Saber Shipping Facility | **1122** | Oficina con una planta junto a la caja |

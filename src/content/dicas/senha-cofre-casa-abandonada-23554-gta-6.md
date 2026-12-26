@@ -13,8 +13,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=Fxqygzp3b4I&t=44s", titulo: "Emerald Springs Abandoned House Safe Code Puzzle GTA 6", minuto: "0:44", data: "2026-12-08T18:00:03-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=ydNq8b23W1Y", titulo: "GTA 6 Deserted Home Location: Hidden Safe Inside an Abandoned House (Emerald Springs)", data: "2026-11-20T00:24:32-03:00" }
 descoberto_em: "2026-12-22T10:35:00-03:00"
-atualizado_em: "2026-12-22T10:35:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Corrigido: vender a carta não tira ela da coleção." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Publicada como confirmada: o 23554 é digitado no cofre nos vídeos do GosuNoob e do WoW Quests, e o GosuNoob mostra o número pintado no telhado." }
 perguntas:
   - { p: "Qual a senha do cofre da casa abandonada no GTA 6?", r: "23554. O número está pintado no telhado da casinha de banheiro, ao lado da Deserted Home, em Emerald Springs." }
@@ -48,7 +49,7 @@ O cofre também aceita explosivo, mas aí você gasta um à toa.
 - **No cofre:** dinheiro (US$ 552 no vídeo do GosuNoob) e a **carta dourada do Quinton Allen**, da coleção Los Santos Panic. O valor muda um pouco de um vídeo para outro. As outras estão em [cartas colecionáveis](../cartas-colecionaveis-gta-6/).
 - **No chão da casa:** um **meteorito**, que vale US$ 50. Há mais de 50 pontos em [onde achar e vender meteorito](../meteorito-onde-achar-vender-gta-6/).
 
-Vender a carta ou guardar para a coleção é escolha sua: o próprio jogo avisa que lojas de penhores compram cartas.
+Pode vender a carta: ela continua contando para a coleção, e o próprio jogo avisa que lojas de penhores compram cartas.
 
 ## Perto dali
 

@@ -78,3 +78,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **25/12/2026 23:24** · 387 dicas no ar · 660 vídeos lidos · Ronda de 25/12 22h20: metro e trem, marcar inimigos, gangues, carro-bomba, abastecer helicoptero e barco, prender o cabelo; 80 ajustes, 12 pontos no mapa
 - **26/12/2026 02:16** · 393 dicas no ar · 660 vídeos lidos · Ronda 26/12 1h20: Tesla do jogo (Coil Raiden), desativar alarme, QR code, mudar a camera, clima que nao muda, rodas cromadas; 98 ajustes
 - **26/12/2026 05:19** · 399 dicas no ar · 660 vídeos lidos · Ronda 26/12 4h20: em qual capitulo ficar, esconder HUD e minimapa, Sandking, cofres de Ocean Beach e Royal Bay, Zodiac Nipper, policia contra gangue
+- **26/12/2026 07:57** · 403 dicas no ar · 660 vídeos lidos · 26/12, 7h: advogado da lixeira, gangue San4San, cartas mais caras, cobertura e tiro sem mirar; cartas corrigidas para 480 em 18 colecoes; noticias da licenca no PS5 e do jogo de Dan Houser

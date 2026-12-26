@@ -1,7 +1,7 @@
 ---
 titulo: "Cartas coleccionables de GTA 6: dónde están y cuánto valen"
 titulo_seo: "Cartas coleccionables de GTA 6: dónde están y su valor"
-descricao_seo: "Dónde encontrar cartas coleccionables en GTA 6, cuánto paga la casa de empeño por cada una y por qué quizá te conviene guardarlas."
+descricao_seo: "Dónde encontrar cartas coleccionables en GTA 6, cuánto paga la casa de empeño por cada una y por qué venderlas no borra tu progreso."
 resumo: "Las cartas coleccionables de GTA 6 están en cajas fuertes y escondites. La del almacén se vende por $6,000 en Hamlet. Mira las ubicaciones."
 categoria: segredos-e-locais
 status: confirmado
@@ -33,19 +33,24 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets/", titulo: "GTA 6 All Collectible Card Sets Locations", data: "2026-11-18T09:51:04-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/game-tips/gta-6-collectible-card-guide-and-tips-on-getting-them-all/", titulo: "GTA 6: Collectible Card Guide And Tips On Getting Them All", data: "2026-11-25T02:00:04-03:00" }
+  - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
+  - { tipo: youtube, canal: "Neon & Palms", url: "https://www.youtube.com/watch?v=IH3nrKKDf8Y", titulo: "GTA 6: Where to Find the MOST EXPENSIVE Cards (Real Shop Price)", minuto: "5:58", data: "2026-12-10T20:00:29-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Total confirmado: 480 cartas en 18 colecciones. Vender no quita la carta de la colección. Se agregaron el precio de Leroy Rook Oro ($8,500) y la guía de las más caras." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Se agregaron las tres cartas de la mina MacAlister, en Lummox County, con el nombre leído en pantalla." }
   - { data: "2026-12-22T21:31:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde se venden las cartas coleccionables en GTA 6?", r: "En una casa de empeño. La primera está en Hamlet, con ícono verde en el mapa. Habla con el empleado y elige vender coleccionables." }
-  - { p: "¿Cuántas cartas coleccionables hay en GTA 6?", r: "Nadie ha publicado el total. Vice City Flamingos y Vice City Narcos tienen 24 cada una. Según Millzaa, la de bailarinas de Delights tiene 18 y la de lucha libre de patio, 12." }
-  - { p: "¿Conviene vender las cartas de GTA 6?", r: "Da dinero rápido, pero hay un trofeo por completar 3 colecciones. Todavía nadie probó si una carta vendida sigue contando." }
+  - { p: "¿Cuántas cartas coleccionables hay en GTA 6?", r: "Son 480 cartas en 18 colecciones, según PowerPyx y GamesFuze. Cada color cuenta como una carta. El 100% pide 15 colecciones y el trofeo, 3." }
+  - { p: "¿Conviene vender las cartas de GTA 6?", r: "Sí. Vender una carta no la quita de la colección: sigue contando para el trofeo y para el 100%." }
   - { p: "¿Dónde está la carta de $6,000 del principio de GTA 6?", r: "En la caja fuerte de la oficina de un almacén abandonado en el sur de Vice-Dale County, cerca de la casa de Jason. Se abre girando el stick derecho." }
 ---
 
-Las cartas coleccionables de GTA 6 están en **cajas fuertes y escondites** del mapa, y se venden en las **casas de empeño**. La más fácil está en la caja fuerte de un almacén cerca de la casa de Jason y vale **unos $6,000** en **Hamlet**. Todavía no hay un mapa completo, así que aquí van las ubicaciones que ya se mostraron en video.
+Las cartas coleccionables de GTA 6 están en **cajas fuertes y escondites** del mapa, y se venden en las **casas de empeño**. La más fácil está en la caja fuerte de un almacén cerca de la casa de Jason y vale **unos $6,000** en **Hamlet**. Son **480 cartas en 18 colecciones**, y venderlas no afecta tu progreso. Las que más pagan están en [las cartas más caras de GTA 6](../cartas-mas-caras-gta-6-ubicaciones/); aquí van las más fáciles del comienzo.
 
 ## Ubicaciones confirmadas
 
@@ -94,6 +99,7 @@ Lleva la [linterna](../equipamiento-gta-6/), porque el lugar es oscuro. En la cu
 
 | Carta | Precio visto |
 |---|---|
+| Leroy Rook (Gold), casa de Belville | $8,500 |
 | Leroy Rook (Silver), almacén | $6,000 |
 | La del remolque del pantano | $1,350 |
 | Una de lucha libre de patio | $150 |
@@ -109,16 +115,19 @@ Lleva la [linterna](../equipamiento-gta-6/), porque el lugar es oscuro. En la cu
 3. Abre la pestaña **Collectible Cards**.
 4. Elige una colección y usa **Sell All** para vender todas las cartas que tengas de ella.
 
-## ¿Venderlas o guardarlas?
+## ¿Conviene venderlas?
 
 - **Vender:** $6,000 al principio ayudan mucho, y el truco **Pixel Art** pide **$250,000 en ventas de coleccionables**.
-- **Guardar:** el trofeo **Don't Touch My Deck** pide **3 colecciones completas**, el 100% pide **15 de 18 colecciones** y el truco **Bubblegum** pide las **24 cartas de Vice City Flamingos**.
+- **Completar:** el trofeo **Don't Touch My Deck** pide **3 colecciones completas**, el 100% pide **15 de 18 colecciones** y el truco **Bubblegum** pide las **24 cartas de Vice City Flamingos**.
 
-Nadie ha probado si una carta vendida sigue contando para la colección. Si buscas el [trofeo](../lista-de-trofeos-gta-6/), guárdalas por ahora. Según T5G, se quedan en una **caja en la casa de Jason**. Los trucos solo funcionan después de la historia: mira la [lista de trucos](../trucos-gta-6-lista-completa/).
+**Puedes venderlas.** Según PowerPyx, GamesFuze y FlubbyDubzz, una carta vendida sigue marcada en el menú y cuenta para el [trofeo](../lista-de-trofeos-gta-6/) y para el 100%. Los trucos solo funcionan después de la historia: mira la [lista de trucos](../trucos-gta-6-lista-completa/).
 
 ## Cuántas cartas tiene cada colección
 
 - **Vice City Flamingos:** 24 (PC Gamer y GamesRadar+).
 - **Vice City Narcos:** 24. El contador "1/24" sale en la pantalla de Arekkz Gaming.
-- **Bailarinas de Delights:** 18, según Millzaa.
-- **Lucha libre de patio:** 12, según Millzaa.
+- **Bailarinas de Delights:** 18.
+- **Lucha libre de patio:** 12, la más pequeña.
+- **The Legends of Ratface:** 36, una de las más grandes.
+
+En total son 480. Bronce, plata y oro cuentan como cartas distintas. Para las 15 colecciones del 100% necesitas al menos **372 cartas**: deja fuera tres de las de 36.

@@ -217,7 +217,7 @@ export const SENHAS: LinhaSenha[] = [
   {
     id: 'illegal-sneaker-trade', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '4124',
     oQue: { pt: 'Cofre da Illegal Sneaker Trade (San4San)', en: 'Illegal Sneaker Trade safe (San4San)', es: 'Caja fuerte de la Illegal Sneaker Trade (San4San)' },
-    onde: { pt: 'Quarto 12; o próprio jogo diz a senha', en: 'Room 12; the game itself says the code', es: 'Habitación 12; el propio juego dice el código' },
+    onde: { pt: 'La Perle, quarto 12 do prédio amarelo atrás da loja Drip Drops', en: 'La Perle, room 12 in the yellow building behind the Drip Drops store', es: 'La Perle, habitación 12 del edificio amarillo detrás de la tienda Drip Drops' },
   },
   {
     id: 'leonida-carrier', tipo: 'cofre', dica: 'senhas-cofres-operacoes-ilegais-gta-6', valor: '9256',

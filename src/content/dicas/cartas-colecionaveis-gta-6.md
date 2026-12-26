@@ -31,21 +31,26 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets/", titulo: "GTA 6 All Collectible Card Sets Locations", data: "2026-11-18T09:51:04-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/game-tips/gta-6-collectible-card-guide-and-tips-on-getting-them-all/", titulo: "GTA 6: Collectible Card Guide And Tips On Getting Them All", data: "2026-11-25T02:00:04-03:00" }
+  - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
+  - { tipo: youtube, canal: "Neon & Palms", url: "https://www.youtube.com/watch?v=IH3nrKKDf8Y", titulo: "GTA 6: Where to Find the MOST EXPENSIVE Cards (Real Shop Price)", minuto: "5:58", data: "2026-12-10T20:00:29-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Total confirmado: 480 cartas em 18 coleções. Vender não tira a carta da coleção. Entraram o preço da Leroy Rook Ouro (US$ 8.500) e o guia das mais caras." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Entraram as três cartas da mina MacAlister, em Lummox County, com o nome lido na tela." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Entraram mais dois preços, do RaidAway: US$ 150 por uma carta de luta livre de quintal e US$ 50 por uma de quadrinhos." }
   - { data: "2026-11-20T11:05:00-03:00", nota: "Entraram o nome da carta do galpão (Leroy Rook Silver) e o total da Vice City Narcos (24 cartas), as 2 cartas da torre de rádio de Key Lento (Millzaa, Arekkz Gaming, Rodwenn, BennyCentral), a carta do trailer do pântano vendida por US$ 1.350 (RageGamingVideos), as cartas da garagem em Vespucci Island (Imack Studios) e como ver o valor das cartas pelo mapa." }
   - { data: "2026-11-19T16:54:00-03:00", nota: "Publicada confirmada: carta do galpão vendida por US$ 6.000 em Hamlet (DooDooPoo, GrandTheftIntel, Musty Sky); carta da casa do OVNI (ZacCoxTV); desafios ligados às cartas pelo PC Gamer e pelo GamesRadar+. Mapa completo ainda não publicado." }
 perguntas:
   - { p: "Onde vender cartas colecionáveis no GTA 6?", r: "Numa loja de penhores. A de Hamlet, perto da casa do Jason, comprou a carta do galpão por US$ 6.000 nos vídeos do DooDooPoo, do GrandTheftIntel e do Musty Sky." }
-  - { p: "Quantas cartas colecionáveis tem o GTA 6?", r: "Ninguém publicou o total. A Vice City Flamingos e a Vice City Narcos têm 24 cartas cada. Segundo o Millzaa, as dançarinas do Delights são 18 e a luta livre de quintal, 12." }
-  - { p: "Vale a pena vender as cartas colecionáveis?", r: "Dá dinheiro rápido, mas há um troféu por completar 3 coleções. Ninguém testou ainda se vender tira a carta da coleção." }
+  - { p: "Quantas cartas colecionáveis tem o GTA 6?", r: "São 480 cartas em 18 coleções, segundo o PowerPyx e o GamesFuze. Cada cor conta como uma carta. Os 100% pedem 15 coleções, e o troféu, 3." }
+  - { p: "Vale a pena vender as cartas colecionáveis?", r: "Vale. Vender não tira a carta da coleção: ela continua contando para o troféu e para os 100%." }
   - { p: "Onde fica a carta do começo do jogo?", r: "No cofre do escritório de um galpão abandonado no sul de Vice-Dale County, perto da casa do Jason. O cofre abre girando o analógico direito." }
 ---
 
-As cartas colecionáveis do GTA 6 ficam escondidas em **cofres e esconderijos** pelo mapa e podem ser vendidas numa **loja de penhores**. A mais fácil de pegar está no cofre de um galpão perto da casa do Jason e rende **cerca de US$ 6.000** na loja de **Hamlet**. O mapa completo das cartas **ainda não foi publicado**.
+As cartas colecionáveis do GTA 6 ficam escondidas em **cofres e esconderijos** pelo mapa e podem ser vendidas numa **loja de penhores**. A mais fácil de pegar está no cofre de um galpão perto da casa do Jason e rende **cerca de US$ 6.000** na loja de **Hamlet**. São **480 cartas em 18 coleções**, e vender não atrapalha a coleção. As que pagam mais, com o caminho, estão em [cartas mais caras do GTA 6](../cartas-mais-caras-gta-6-onde-achar/).
 
 Os nomes das coleções, menus e troféus estão em inglês, como saíram nos guias. No jogo em português podem aparecer traduzidos.
 
@@ -89,7 +94,7 @@ Leve a [lanterna](../equipamentos-gta-6/), porque o lugar é escuro. Na caverna 
 - **Carta esportiva no trailer:** o WiLLiSGaming conta que alguns **trailers (RVs) no meio do mato** têm um cofre com a senha quase sempre escrita na parede. Num deles saiu uma carta esportiva. O local só aparece no mapa do vídeo. O trailer do pântano mostrado pelo RageGamingVideos, acima, segue a mesma ideia.
 - **Outras coleções:** o T5G achou cartas de uma paródia dos X-Men, de dançarinas do **919 Club** e de lutadores americanos. Ele não deu os locais.
 
-Todo o resto **ainda não foi mapeado**. Vamos atualizar esta página conforme os locais forem confirmados.
+Esta página mostra as cartas mais fáceis de pegar no começo, e não as 480.
 
 ## Onde vender e quanto vale
 
@@ -98,7 +103,7 @@ Todo o resto **ainda não foi mapeado**. Vamos atualizar esta página conforme o
 3. O menu tem duas abas: **Collectible Cards** (cartas) e **Collectible Items** (outros itens).
 4. Escolha a coleção e use **Sell All** para vender todas as cartas dela.
 
-A carta do galpão saiu por **US$ 6.000** nos vídeos do DooDooPoo, do GrandTheftIntel e do Musty Sky. A página dizia que ninguém tinha publicado o preço das outras. Agora há dois: a carta do trailer do pântano saiu por **US$ 1.350** (RageGamingVideos), e a da mesa da torre de rádio vale só **US$ 20** (Millzaa). O RaidAway levou duas cartas a uma loja de penhores: a de **luta livre de quintal** valia **US$ 150**, e a de **quadrinhos**, **US$ 50**. Os preços variam muito.
+A carta do galpão saiu por **US$ 6.000** nos vídeos do DooDooPoo, do GrandTheftIntel e do Musty Sky. A mais cara que vimos é a **Leroy Rook Ouro**, de Belville: **US$ 8.500**. A do trailer do pântano saiu por **US$ 1.350** (RageGamingVideos), e a da mesa da torre de rádio vale só **US$ 20** (Millzaa). O RaidAway levou duas cartas a uma loja de penhores: a de **luta livre de quintal** valia **US$ 150**, e a de **quadrinhos**, **US$ 50**. Os preços variam muito.
 
 **Veja o valor antes de ir.** O Millzaa mostra que dá para conferir quanto as cartas valem direto no mapa: passe o cursor sobre a loja de penhores de Hamlet. No vídeo do Rodwenn, a ficha da loja mostra "US$ 6.000" em colecionáveis para vender, com a carta do galpão no bolso. A mesma ficha diz que a loja compra cartas, dobrões e meteoritos.
 
@@ -106,19 +111,18 @@ No vídeo do DooDooPoo, a lista da aba Collectible Cards tem **18 linhas**, e s�
 
 ## Vender ou guardar?
 
-Há motivos para os dois lados:
+**Pode vender.** A carta vendida continua marcada no menu de coleções e vale para o troféu e para os 100%, segundo o PowerPyx, o GamesFuze e o FlubbyDubzz. Só confira estas metas:
 
 - **Para vender:** o código **Pixel Art** pede **US$ 250.000 em vendas de colecionáveis**. E US$ 6.000 no começo do jogo fazem diferença, como lembra o Musty Sky.
-- **Para guardar:** o troféu **Don't Touch My Deck** pede **3 coleções de cartas completas**. O código **Bubblegum** pede achar as **24 cartas da coleção Vice City Flamingos**.
+- **Para completar:** o troféu **Don't Touch My Deck** pede **3 coleções de cartas completas**. O código **Bubblegum** pede achar as **24 cartas da coleção Vice City Flamingos**.
 
-Nenhuma fonte testou ainda se uma carta vendida continua contando para a coleção. Se o troféu importa para você, segure as cartas até isso ser esclarecido. Os códigos só funcionam depois de terminar a história; veja a [lista completa de códigos](../todos-os-codigos-gta-6-lista-completa/).
+Os códigos só funcionam depois de terminar a história; veja a [lista completa de códigos](../todos-os-codigos-gta-6-lista-completa/).
 
 ## Quantas cartas existem
 
-O total **não foi divulgado**. O que se sabe:
+São **480 cartas em 18 coleções**, segundo o PowerPyx e o GamesFuze. A mesma carta em bronze, prata e ouro conta como três.
 
 - A coleção **Vice City Flamingos** tem **24 cartas**, pelo PC Gamer e pelo GamesRadar+. O RWGC também fala em 24 cartas especiais.
 - A coleção **Vice City Narcos**, da carta do galpão, também tem **24**: o contador "1/24" aparece na tela do Arekkz Gaming.
-- Segundo o Millzaa, a coleção das **dançarinas do Delights** tem 18 cartas e a de **luta livre de quintal**, 12.
-- O troféu pede **3 coleções completas**. Para os 100%, o checklist do jogo pede **15 de 18 coleções**.
-- A lista da loja tem 18 linhas no vídeo do DooDooPoo, mas ninguém confirmou se cada linha é uma coleção.
+- As menores são a de **luta livre de quintal**, com 12, e a das **dançarinas do Delights**, com 18. As maiores têm 36, como a **The Legends of Ratface**.
+- O troféu pede **3 coleções completas**. Para os 100%, o checklist do jogo pede **15 de 18 coleções**, o que dá pelo menos **372 cartas**. Deixe de fora três das coleções de 36.

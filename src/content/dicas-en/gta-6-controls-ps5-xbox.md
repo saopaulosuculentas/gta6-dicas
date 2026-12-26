@@ -73,7 +73,7 @@ Sitting and leaning depends on where you stand: grass and sand get a sit, walls 
 | Aim | Hold L2 (LT) | Same |
 | Shoot | R2 (RT) | Same |
 | Reload | Square (X) | Not checked yet |
-| Take or leave cover | R1 (RB) | Same |
+| [Take or leave cover](../gta-6-take-cover-blind-fire/) | R1 (RB) | Same |
 | Holster or draw | L1 (LB) | Same |
 | Weapon wheel | Hold L1 (LB) | Same |
 | Swap guns while aiming | Triangle (Y) | Same |

@@ -67,7 +67,7 @@ En GTA 6 **corres haciendo clic en el stick izquierdo** (L3 en PS5, LS en Xbox),
 | Ver lugares cercanos | Mantener la cruceta hacia abajo | Mantener la cruceta hacia abajo | Marca un destino sin abrir el mapa |
 | Inventario y rueda de armas | L1 | LB | |
 | Curarte | Mantener L1 + Cuadrado | Mantener LB + X | Usa comida y objetos de curación |
-| Cubrirte | R1 | RB | |
+| Cubrirte | R1 | RB | [Disparar sin apuntar y usar la puerta del auto](../como-cubrirse-disparar-sin-apuntar-gta-6/) |
 | Recargar el arma | Cuadrado | X | Con el arma en la mano. Sin arma, ese botón golpea |
 
 En PS5, según la pantalla de botones que mostró kevinsmak, además: L1 guarda el arma, Triángulo interactúa, Cuadrado pelea, X salta y escala, y R3 mira hacia atrás.

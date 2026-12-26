@@ -24,9 +24,11 @@ fontes:
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
   - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
+  - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=B002nXUp0Qc", titulo: "GTA 6 - Illegal Sneaker Trade Location | ALL Valuables - HIDDEN NOTE, SECOND SAFE CODE 4124", minuto: "1:42", data: "2026-11-22T21:33:33-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Clarified where 4124 goes: room 12 across the alley. The safe inside Drip Drops has no code." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: Jaac says the code differs from save to save. Still random, so read the note." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: three videos show different codes (9842, 1028 and 1552), which confirms it is random." }
@@ -51,7 +53,7 @@ cortes: []
 | --- | --- | --- |
 | Nova Auto Junkyard | **7777** | Junkyard in Hamlet, the M7 meth base. The map puts the take at $10,500 to $13,700 |
 | Janjak's Garage | **4444** | Vice City garage San4San uses as a cover for a weed operation |
-| Illegal Sneaker Trade | **4124** | San4San store moving stolen sneakers. The game itself mentions the safe in room 12 and says the code |
+| Illegal Sneaker Trade | **4124** | San4San's Drip Drops store. The store safe has no code. 4124 opens the one in room 12, in the yellow building across the alley. [Step by step](../gta-6-san4san-hideouts-safe-codes/) |
 | Leonida Carrier Warehouse | **9256** | Vice-Dale County warehouse, safe in a small room covered in gun posters |
 | [Casa Guardia](../gta-6-casa-guardia-safe-code/) | **1965** | Vice-Dale County. The safe sits in a messy room next to a window |
 | Saber Shipping Facility | **1122** | Office with a potted plant next to the safe |

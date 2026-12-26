@@ -32,14 +32,17 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/", titulo: "All GTA 6 cheats for PS5 and Xbox", data: "2026-11-18T12:08:21-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "The complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets/", titulo: "GTA 6 All Collectible Card Sets Locations", data: "2026-11-18T09:51:04-03:00" }
+  - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Fixed: selling a card doesn't remove it from your collection." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "How many collectible card sets are in GTA 6?", r: "PowerPyx's 100% checklist lists 18 sets and asks for 15. Vice City Narcos and Vice City Flamingos have 24 cards each." }
   - { p: "Where do you sell collectible cards in GTA 6?", r: "At a pawn shop. Hamlet Pawn, near Jason's house, paid $6,000 for the warehouse card in videos from DooDooPoo, GrandTheftIntel and Musty Sky." }
-  - { p: "Should you sell your cards in GTA 6?", r: "It's quick cash, but the Don't Touch My Deck trophy wants 3 complete sets. No source has tested yet whether a sold card still counts toward its set." }
+  - { p: "Should you sell your cards in GTA 6?", r: "Yes. A sold card stays in your collection and still counts for the Don't Touch My Deck trophy and for 100%." }
 ---
 
 **Collectible cards** are one of GTA 6's collectibles. They sit in **safes, stashes and trailers** around the map, and you can sell them at a **pawn shop**. Some are worth pocket change; others pay thousands right at the start of the game.

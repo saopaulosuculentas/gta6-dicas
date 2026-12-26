@@ -14,8 +14,9 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=Fxqygzp3b4I&t=44s", titulo: "Emerald Springs Abandoned House Safe Code Puzzle GTA 6", minuto: "0:44", data: "2026-12-08T18:00:03-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=ydNq8b23W1Y", titulo: "GTA 6 Deserted Home Location: Hidden Safe Inside an Abandoned House (Emerald Springs)", data: "2026-11-20T00:24:32-03:00" }
 descoberto_em: "2026-12-22T10:35:00-03:00"
-atualizado_em: "2026-12-22T10:35:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Corregido: vender la carta no la quita de la colección." }
   - { data: "2026-12-22T10:35:00-03:00", nota: "Publicado como confirmado: el 23554 se escribe en la caja en los videos de GosuNoob y WoW Quests, y GosuNoob muestra el número pintado en el techo." }
 perguntas:
   - { p: "¿Cuál es el código de la caja fuerte de la casa abandonada en GTA 6?", r: "23554. Está pintado en el techo de la letrina, al lado de la Deserted Home, en Emerald Springs." }
@@ -49,7 +50,7 @@ La caja también acepta un explosivo, pero no hace falta gastarlo.
 - **En la caja:** dinero ($552 en el video de GosuNoob) y la **carta dorada de Quinton Allen**, de la colección Los Santos Panic. La cantidad cambia un poco de un video a otro.
 - **En el piso de la casa:** un **meteorito**, que vale $50. Hay más de 50 puntos en [ubicaciones y precio de los meteoritos](../meteorito-ubicacion-vender-gta-6/).
 
-Vender la carta o guardarla para la colección es decisión tuya: el propio juego avisa que las casas de empeño compran cartas.
+Puedes vender la carta: sigue contando para la colección, y el propio juego avisa que las casas de empeño compran cartas.
 
 ## Cerca de ahí
 

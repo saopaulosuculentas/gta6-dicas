@@ -331,3 +331,15 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Jaac GyR5b4udT-8 cita lugares para checar: Drip Drops, Red Apollo Aggregates, Harmony Drive, Sound for Sound, contêiner no arranha-céu em obras, bunker do Freddy, Stonehill Sawmill. TJRH: boné rosa da academia, cartola de Ocean Beach, chapéus em porta-malas.
 - Vídeos não lidos: HUFwXE0NYdU, vaTCYN6gEYE, 3LEKYy18mJY, 1l_oUjFlTOk, -tsgWcK-NbU.
 - Notícias: a origem do rumor de L.A. Noire 2 é um texto com spoilers do GTA 6; não citar o fórum nem linkar matéria que linke o tópico (IGN EUA de 28/9, Dexerto, KitGuru, Vandal, Canaltech de 29/9, Beebom e outras fazem isso). A página cita a promoção da Steam até 4/1: rever depois. Newswire: último post de GTA 6 segue de 11/12; notas de patch param em 8/12.
+
+## Sobrou da rodada de 26/12, 7h (próximas pastas: novos34 e noticias34)
+
+- (feito em 26/12, 7h: advogado da lixeira e pistola Dumpster K17 MCD, gangue San4San com 4444 e 4124, cartas mais caras, cobertura e tiro sem mirar; cartas corrigidas para 480 em 18 coleções, e vender não tira da coleção. Notícias: licença do GTA 6 no PS5 sem internet, novo jogo de Dan Houser; atualizadas patch 1.004 e Natal no GTA Online.)
+- Se o patch 1.004 sair (o GamePro aposta em 28/12, por volta das 7h de Brasília), atualizar a página na hora.
+- Ver na tela da loja o preço de Maleek Rivers, Dominic Brizzolato e Quinton Allen Ouro (só o GTA6Resell).
+- Royal Bay Marina: ler o telefone da placa num quadro; o FlubbyDubzz diz que a senha muda por jogo, os outros mostram sempre 0135.
+- Advogado da lixeira: ele oferece a arma de novo depois de uma recusa? O nome "Bonita Court Garage" não foi lido em quadro.
+- Fonte única procurando a segunda: contêiner no arranha-céu em Tequesta (Jaac 10:33), roupas da Vice Vinyl (DogManX), moletom WRATH da Endzone, parceiro vende a bolsa por até 15% a menos (T5G 8:20), dormir zera limites (Hazard 12:48).
+- Ler inteiros: fvcoec_7srQ (BennyCentral, 50 dicas) e EjRSdJfJ9UM (Pasty GTA). Não lidos: v2HiDAWFThQ, _PFGPUs6lQM, 9Bkb7Ha-P2g, FuhyYdtU_iE, 8uUzvFBIpIY, zowGeMR4z20, WR-rBYLCyes, ilt8suERmw8, 57d_0mPgDTI, 1UmCmSp-Qwo, -tsgWcK-NbU (sem download).
+- Preço de registro da Sandking XT e da Cultivator; nomes das seções do HUD em espanhol.
+- quadros.py pode falhar ao baixar só um trecho (erro do ffmpeg): baixar o vídeo inteiro e usar agente/trabalho/novos33/tmp/fr.py.

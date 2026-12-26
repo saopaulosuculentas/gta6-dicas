@@ -55,9 +55,12 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=vARRBpFuKtE", titulo: "GTA 6 Piano Easter Egg - GTA 4 Theme, Vice City Theme & Mr. Whoopee Jingle at Simply Sound, Downtown", minuto: "0:10", data: "2026-11-23T02:29:50-03:00" }
   - { tipo: youtube, canal: "xGarbett", url: "https://www.youtube.com/watch?v=kvvpiAA5gq0", titulo: "Jason Plays Old GTA Music on the Piano! (Easter Egg)", minuto: "0:00", data: "2026-11-24T08:45:27-03:00" }
   - { tipo: youtube, canal: "Dynasty", url: "https://www.youtube.com/watch?v=SV2y9pYBxRE", titulo: "GTA 6 Easter Eggs - SECRET Keyboard Plays Classic GTA Songs! (GTA 3, Vice City & GTA 4)", minuto: "0:50", data: "2026-11-29T03:48:20-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dumpster-man-dumpster-lawyer-character/", titulo: "GTA 6 Dumpster Man (Dumpster Lawyer) Character", data: "2026-11-20T23:35:25-03:00" }
+  - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=TcCrTOJZ574", titulo: "GTA 6: How to Get the 'Dumpster Lawyer' Automatic Pistol", minuto: "5:11", data: "2026-11-27T15:50:05-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "El abogado del contenedor está confirmado (PowerPyx y SpookyFairy) y ya tiene guía propia." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Se agregaron la carretera musical de la I-297 (el bíper de GTA 3) y los teclados que tocan temas de los GTA antiguos, con dos o más canales cada uno." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el pozo de los deseos de Lovers Lookout." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Se agregó Christine, de Stephen King, y el enlace al payaso del ascensor." }
@@ -152,7 +155,7 @@ Mira [el sueño alienígena](../sueno-alienigena-gta-6/) y [el laboratorio alien
 - **Bimyou, la panadería "japonesa".** Vice City tiene un restaurante japonés llamado Bimyou cuyo letrero promete sushi y ramen. Adentro es una cafetería, y "sushi" y "ramen" son los nombres de sus panes. En japonés, "bimyou" significa algo como "más o menos". Uno de los panes es el coppepan, un pan japonés parecido al de hot dog. Kotaku cuenta que a los jugadores de Japón les encanta la burla a los restaurantes que usan palabras japonesas solo para sonar elegantes. Sin verificar: Kotaku.
 - **El sombrero de Arthur Morgan.** El sombrero del protagonista de Red Dead Redemption 2 está a la venta en una venta de garaje en Port Gellhorn, según PC Gamer. En el juego se llama Genuine Cowboy Hat. Mira el sombrero de Arthur Morgan. T5G encontró otro guiño a Arthur (5:18): en el minigolf de Leonard County hay un chihuahua en la terraza del saloon del Viejo Oeste, y al acariciarlo verás a un Arthur Morgan diminuto montado en él. Sin verificar: T5G.
 - **El bloque de Mario.** En unas ruinas de ladrillo en el bosque de Moreau, Lummox County, un bloque medio invisible flota cerca de lo alto de los muros. Salta contra él o dispárale y caen dos gorras: una J para Jason y una L para Lucia. Confirmado: Kotaku y TheGamingRevolution. Mira el easter egg de Mario.
-- **Better Call Saul en un contenedor de basura.** Pasa junto al contenedor correcto y sale un tipo a charlar. Es abogado, y quiere analgésicos. T5G lo lee como una referencia a Better Call Saul (17:06). Sin verificar: T5G.
+- **Better Call Saul en un contenedor de basura.** Pasa junto al contenedor correcto y sale un tipo a charlar. Es abogado, y quiere analgésicos. T5G lo lee como una referencia a Better Call Saul (17:06). El encuentro está confirmado, y puede darte una pistola automática: [cómo conseguirla](../abogado-del-contenedor-pistola-automatica-gta-6/).
 - **El camión de Kill Bill.** Mientras robas autos para Kenton, puedes encontrar un camión amarillo pintado y decorado como el de Kill Bill, y te lo puedes llevar (15:35). Sin verificar: T5G.
 - **El chocolate de MrBeast.** Por el mapa puedes recoger una barra de chocolate muy parecida a Feastables, la marca de MrBeast (23:12). Sin verificar: T5G.
 - **Bonnie y Clyde (Martha y Lyle).** En un granero cerca de Bonanza, en Lummox, el Martha's Vamos guarda en la cajuela el revólver Lyle's H&L .38, y la chimenea de una cabaña en Moreau suelta la Martha's 1922 Pistol. Confirmado: MrDalekJD, PowerPyx y Beebom. Mira [Bonnie y Clyde en GTA 6](../easter-egg-bonnie-y-clyde-martha-lyle-gta-6/).

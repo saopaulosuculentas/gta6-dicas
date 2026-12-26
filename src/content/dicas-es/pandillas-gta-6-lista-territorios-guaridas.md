@@ -54,7 +54,7 @@ Algunos lugares quedan fuera del barrio principal. **Parlor Apartments**, de San
 - **M7:** maneja la zona de Hamlet desde un deshuesadero. Vive de la droga y la extorsión, y sus miembros llevan tatuajes en la cara.
 - **La Polilla Negra:** cartel que usa Leonida como puerta de entrada de la droga. Sus siglas son **LPN**, su símbolo es una polilla negra y su guarida de Watson Bay tiene seguridad alta.
 - **Final Chapter:** club de motociclistas de Ambrosia, siglas **FCMC**. Su bar es el Thirsty Wolf.
-- **San4San:** llevan décadas en Vice City, con base en La Perle, y están metidos en la escena musical. Visten de rojo y usan un estudio de música como fachada.
+- **San4San:** llevan décadas en Vice City, con base en La Perle, y están metidos en la escena musical. Visten de rojo y usan un estudio de música como fachada. Códigos, armas y autos de los cinco lugares: [guía de la San4San](../pandilla-san4san-guaridas-codigos-gta-6/).
 - **PTT Youngin$:** los más jóvenes, de rosa, siempre grabando videos para internet.
 - **Guardia Brothers:** familia de mafiosos de Little Cuba, metida en robos, secuestros y política. Se esconde detrás de la empresa de envíos Saber.
 

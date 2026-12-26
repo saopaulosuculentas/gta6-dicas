@@ -53,7 +53,7 @@ A few sites sit outside the main neighborhood. San4San's **Parlor Apartments** a
 - **M7:** they run Hamlet out of a junkyard and live off drugs and extortion. Look for the face tattoos.
 - **La Polilla Negra:** the cartel that uses Leonida as its way in, **LPN** for short, with a black moth as its symbol. Expect high security at the Watson Bay safehouse.
 - **Final Chapter:** Ambrosia's motorcycle club, or **FCMC**. Their bar is the Thirsty Wolf.
-- **San4San:** they've worked Vice City for decades from La Perle, with close ties to the music scene. They wear red and use a recording studio as a front.
+- **San4San:** they've worked Vice City for decades from La Perle, with close ties to the music scene. They wear red and use a recording studio as a front. Codes, guns and cars for all five spots: [San4San guide](../gta-6-san4san-hideouts-safe-codes/).
 - **PTT Youngin$:** the kids in pink who film everything for the internet.
 - **Guardia Brothers:** the mob family of Little Cuba, with a hand in robberies, kidnapping and local politics. Saber, the shipping company, is their front.
 

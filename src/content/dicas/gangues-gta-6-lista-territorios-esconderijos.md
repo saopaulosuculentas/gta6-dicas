@@ -53,7 +53,7 @@ Alguns pontos ficam fora do bairro principal. O **Parlor Apartments**, da San4Sa
 - **M7:** controla a região de Hamlet a partir de um ferro-velho. Vive de droga e extorsão, e os membros têm tatuagens no rosto.
 - **La Polilla Negra:** cartel que usa Leonida como porta de entrada da droga. A sigla é **LPN**, o símbolo é uma mariposa preta, e o esconderijo de Watson Bay tem segurança alta.
 - **Final Chapter:** motoclube de Ambrosia, sigla **FCMC**. O bar deles é o Thirsty Wolf.
-- **San4San:** atua em Vice City há décadas, com base em La Perle, e tem um pé na cena musical da cidade. A cor é vermelha, e o estúdio de música é fachada.
+- **San4San:** atua em Vice City há décadas, com base em La Perle, e tem um pé na cena musical da cidade. A cor é vermelha, e o estúdio de música é fachada. Senhas, armas e carros dos cinco pontos: [guia da San4San](../gangue-san4san-esconderijos-senhas-gta-6/).
 - **PTT Youngin$:** os mais novos, de rosa, que vivem gravando vídeo para a internet.
 - **Guardia Brothers:** família de mafiosos de Little Cuba, metida em roubo, sequestro e política. Usa a transportadora Saber de fachada.
 

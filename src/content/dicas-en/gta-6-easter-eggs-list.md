@@ -55,9 +55,12 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=vARRBpFuKtE", titulo: "GTA 6 Piano Easter Egg - GTA 4 Theme, Vice City Theme & Mr. Whoopee Jingle at Simply Sound, Downtown", minuto: "0:10", data: "2026-11-23T02:29:50-03:00" }
   - { tipo: youtube, canal: "xGarbett", url: "https://www.youtube.com/watch?v=kvvpiAA5gq0", titulo: "Jason Plays Old GTA Music on the Piano! (Easter Egg)", minuto: "0:00", data: "2026-11-24T08:45:27-03:00" }
   - { tipo: youtube, canal: "Dynasty", url: "https://www.youtube.com/watch?v=SV2y9pYBxRE", titulo: "GTA 6 Easter Eggs - SECRET Keyboard Plays Classic GTA Songs! (GTA 3, Vice City & GTA 4)", minuto: "0:50", data: "2026-11-29T03:48:20-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dumpster-man-dumpster-lawyer-character/", titulo: "GTA 6 Dumpster Man (Dumpster Lawyer) Character", data: "2026-11-20T23:35:25-03:00" }
+  - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=TcCrTOJZ574", titulo: "GTA 6: How to Get the 'Dumpster Lawyer' Automatic Pistol", minuto: "5:11", data: "2026-11-27T15:50:05-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "The dumpster lawyer is confirmed (PowerPyx and SpookyFairy) and has its own guide." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Added the musical road on I-297 (the GTA 3 pager) and the keyboards that play old GTA themes, each shown by two or more channels." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Added the Lovers Lookout wishing well." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Added Stephen King's Christine." }
@@ -152,7 +155,7 @@ See [the alien dream](../gta-6-alien-dream-sequence-code/) and [the alien lab](.
 - **Bimyou, the "Japanese" bakery.** Vice City has a Japanese restaurant called Bimyou whose sign promises sushi and ramen. Inside, it's a coffee shop, and "sushi" and "ramen" are the names of its breads. In Japanese, "bimyou" means something like "so-so". One of the breads is coppepan, a Japanese roll similar to a hot dog bun. Kotaku reports that players in Japan love the jab at restaurants that use Japanese words just to sound fancy. Unverified: Kotaku.
 - **Arthur Morgan's hat.** The Red Dead Redemption 2 hero's hat is for sale at a yard sale in Port Gellhorn, according to PC Gamer. In game it's called the Genuine Cowboy Hat. See [Arthur Morgan's hat](../gta-6-arthur-morgan-hat/). T5G found one more Arthur nod (5:18): at the Leonard County mini golf course, there's a chihuahua on the deck of the Wild West saloon, and when you pet it you'll spot a tiny Arthur Morgan riding it. Unverified: T5G.
 - **The Mario block.** In brick ruins in the woods of Moreau, Lummox County, a half-invisible block floats near the top of the walls. Jump into it or shoot it and two caps drop: a J for Jason and an L for Lucia. Confirmed: Kotaku and TheGamingRevolution. See [the Mario easter egg](../gta-6-mario-easter-egg-hats/).
-- **Better Call Saul in a dumpster.** Walk past the right dumpster and a guy pops out to chat. He's a lawyer, and he wants painkillers. T5G reads it as a Better Call Saul reference (17:06). Unverified: T5G.
+- **Better Call Saul in a dumpster.** Walk past the right dumpster and a guy pops out to chat. He's a lawyer, and he wants painkillers. T5G reads it as a Better Call Saul reference (17:06). The encounter is confirmed, and he can give you an automatic pistol: [how to get it](../gta-6-dumpster-lawyer-k17-mcd-pistol/).
 - **The Kill Bill truck.** While stealing cars for Kenton, you may come across a yellow truck painted and decorated like the one in Kill Bill, and you can take it (15:35). Unverified: T5G.
 - **MrBeast's chocolate.** Around the map you can pick up a chocolate bar that looks a lot like Feastables, MrBeast's brand (23:12). Unverified: T5G.
 - **Bonnie and Clyde (Martha and Lyle).** In a barn near Bonanza, Lummox, the Martha's Vamos hides Lyle's H&L .38 revolver in its trunk, and a cabin fireplace in Moreau drops Martha's 1922 Pistol. Confirmed: MrDalekJD, PowerPyx and Beebom. See [GTA 6 Bonnie and Clyde easter egg](../gta-6-bonnie-and-clyde-martha-lyle-easter-egg/).

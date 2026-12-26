@@ -30,21 +30,26 @@ fontes:
   - { tipo: youtube, canal: "RaidAway", url: "https://www.youtube.com/watch?v=e2FT03MGNxI", titulo: "GTA 6 Easy Money Guide - Hidden Cash & Loot Locations", minuto: "5:05", data: "2026-11-20T17:42:19-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=TTJQAoTYA0U", titulo: "Don't Miss These Secret Collectibles at Macalisters Gold Mine in GTA 6", minuto: "0:23", data: "2026-12-01T16:36:49-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "6:42", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-collectible-card-sets/", titulo: "GTA 6 All Collectible Card Sets Locations", data: "2026-11-18T09:51:04-03:00" }
+  - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/game-tips/gta-6-collectible-card-guide-and-tips-on-getting-them-all/", titulo: "GTA 6: Collectible Card Guide And Tips On Getting Them All", data: "2026-11-25T02:00:04-03:00" }
+  - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
+  - { tipo: youtube, canal: "Neon & Palms", url: "https://www.youtube.com/watch?v=IH3nrKKDf8Y", titulo: "GTA 6: Where to Find the MOST EXPENSIVE Cards (Real Shop Price)", minuto: "5:58", data: "2026-12-10T20:00:29-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Total confirmed: 480 cards in 18 sets. Selling doesn't remove a card from your collection. Added the gold Leroy Rook price ($8,500) and the most expensive cards guide." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Added the three cards at the MacAlister Gold Mine in Lummox County, with names read on screen." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Two more prices from RaidAway: $150 for a backyard wrestling card and $50 for a comic card." }
   - { data: "2026-11-20T11:05:00-03:00", nota: "Added the warehouse card's name (Leroy Rook Silver) and the size of the Vice City Narcos set (24 cards), the 2 cards on the Key Lento radio tower (Millzaa, Arekkz Gaming, Rodwenn, BennyCentral), the swamp trailer card that sold for $1,350 (RageGamingVideos), the cards in a Vespucci Island garage (Imack Studios) and how to check card values from the map." }
   - { data: "2026-11-19T16:54:00-03:00", nota: "Published as confirmed: the warehouse card selling for $6,000 in Hamlet (DooDooPoo, GrandTheftIntel, Musty Sky); the UFO house card (ZacCoxTV); card challenges from PC Gamer and GamesRadar+. No full map published yet." }
 perguntas:
   - { p: "Where do you sell collectible cards in GTA 6?", r: "At a pawn shop. Hamlet Pawn, near Jason's house, paid $6,000 for the warehouse card in videos from DooDooPoo, GrandTheftIntel and Musty Sky." }
-  - { p: "How many collectible cards are in GTA 6?", r: "Nobody has published the total. Vice City Flamingos and Vice City Narcos have 24 cards each. According to Millzaa, the Delights dancers set has 18 and the backyard wrestling set has 12." }
-  - { p: "Should I sell collectible cards in GTA 6?", r: "Selling gets you quick cash, but there's a trophy for completing 3 sets. Nobody has tested yet whether a sold card still counts toward its set." }
+  - { p: "How many collectible cards are in GTA 6?", r: "There are 480 cards across 18 sets, according to PowerPyx and GamesFuze. Each color counts as its own card. You need 15 sets for 100% and 3 for the trophy." }
+  - { p: "Should I sell collectible cards in GTA 6?", r: "Yes. Selling a card doesn't remove it from your collection. It still counts for the trophy and for 100%." }
   - { p: "Where is the early game collectible card?", r: "In the office safe of an abandoned warehouse in southern Vice-Dale County, a short drive from Jason's house. Spin the right stick to open it." }
 ---
 
-GTA 6 collectible cards are tucked away in **safes and stashes** around the map, and you can sell them at a **pawn shop**. The easiest one sits in a warehouse safe near Jason's house and goes for **about $6,000** at **Hamlet Pawn**. A full card map **hasn't been published yet**.
+GTA 6 collectible cards are tucked away in **safes and stashes** around the map, and you can sell them at a **pawn shop**. The easiest one sits in a warehouse safe near Jason's house and goes for **about $6,000** at **Hamlet Pawn**. There are **480 cards in 18 sets**, and selling them doesn't hurt your progress. For the ones that pay the most, see [the most expensive GTA 6 cards](../gta-6-most-expensive-cards-locations/).
 
 ## Confirmed locations
 
@@ -85,7 +90,7 @@ Bring your [flashlight](../gta-6-all-equipment-unlocks/), because it's dark in t
 - **Sports card in an RV:** WiLLiSGaming says some **RVs out in the wilderness** have a lockbox, and the code is usually written on the wall. One of them held a collectible sports card. The spot is only shown on the map in his video. The swamp trailer RageGamingVideos showed above works the same way.
 - **Other sets:** T5G found cards from an X-Men parody, dancers from the **919 Club** and American wrestlers. He didn't give locations.
 
-Everything else is **not mapped yet**. We'll add locations here as they get confirmed.
+This page covers cards that are easy to grab early on, not all 480.
 
 ## Where to sell and what they're worth
 
@@ -94,7 +99,7 @@ Everything else is **not mapped yet**. We'll add locations here as they get conf
 3. The menu has two tabs: **Collectible Cards** and **Collectible Items**.
 4. Pick a set and use **Sell All** to sell every card you have from it.
 
-The warehouse card went for **$6,000** in videos from DooDooPoo, GrandTheftIntel and Musty Sky. This page used to say no one had posted prices for the others. Now there are two: the swamp trailer card sold for **$1,350** (RageGamingVideos), and the table card on the radio tower is worth just **$20** (Millzaa). RaidAway took two cards to a pawn shop: a **backyard wrestling** card was worth **$150**, and a **comic** card **$50**. Prices vary a lot.
+The warehouse card went for **$6,000** in videos from DooDooPoo, GrandTheftIntel and Musty Sky. The priciest one we've seen is the gold **Leroy Rook** in Belville, at **$8,500**. The swamp trailer card sold for **$1,350** (RageGamingVideos), and the table card on the radio tower is worth just **$20** (Millzaa). RaidAway took two cards to a pawn shop: a **backyard wrestling** card was worth **$150**, and a **comic** card **$50**. Prices vary a lot.
 
 **Check the value before you go.** Millzaa shows you can see what your cards are worth straight from the map: hover over the Hamlet pawn shop. In Rodwenn's video, the shop's map card lists $6,000 in collectibles to sell while he's carrying the warehouse card. The same card says the shop buys cards, doubloons and meteorites.
 
@@ -102,19 +107,18 @@ In DooDooPoo's video, the Collectible Cards list has **18 rows**, and only Vice 
 
 ## Sell or keep?
 
-There's a case for both:
+**Go ahead and sell.** A sold card stays ticked in your collections menu and counts for the trophy and 100%, according to PowerPyx, GamesFuze and FlubbyDubzz. Just keep these goals in mind:
 
 - **Sell:** the **Pixel Art** cheat asks you to make **$250,000 selling collectibles**. And $6,000 early in the game goes a long way, as Musty Sky points out.
-- **Keep:** the **Don't Touch My Deck** trophy wants **3 complete card sets**. The **Bubblegum** cheat asks you to find all **24 cards in the Vice City Flamingos set**.
+- **Complete:** the **Don't Touch My Deck** trophy wants **3 complete card sets**. The **Bubblegum** cheat asks you to find all **24 cards in the Vice City Flamingos set**.
 
-No source has tested whether a sold card still counts toward its set. If the trophy matters to you, hold on to your cards until that's cleared up. Cheats only work after you finish the story; see the [full cheat list](../all-gta-6-cheats-list/).
+Cheats only work after you finish the story; see the [full cheat list](../all-gta-6-cheats-list/).
 
 ## How many cards are there
 
-The total **hasn't been revealed**. Here's what is known:
+There are **480 cards in 18 sets**, according to PowerPyx and GamesFuze. Bronze, silver and gold versions of a card count as three.
 
 - The **Vice City Flamingos** set has **24 cards**, per PC Gamer and GamesRadar+.
 - The **Vice City Narcos** set, home of the warehouse card, also has **24**: the "1/24" counter shows on Arekkz Gaming's screen.
-- According to Millzaa, the **Delights dancers** set has 18 cards and the **backyard wrestling** set has 12.
-- The trophy asks for **3 complete sets**, so there are at least three.
-- The pawn shop list shows 18 rows in DooDooPoo's video, but nobody has confirmed that each row is a set.
+- The smallest sets are **backyard wrestling** with 12 and the **Delights dancers** with 18. The biggest have 36, such as **The Legends of Ratface**.
+- The trophy asks for **3 complete sets**. For 100% you need **15 of 18**, which means at least **372 cards**. Skip three of the 36-card sets.

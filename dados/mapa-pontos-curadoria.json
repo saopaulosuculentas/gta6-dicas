@@ -146,7 +146,9 @@
     "como-escanear-qr-code-gta-6": "O cartaz do banheiro já é tratado na página da missão The Final Flush.",
     "em-qual-capitulo-ficar-gta-6": "Trata da história, sem lugar único.",
     "esconder-hud-minimapa-bussola-gta-6": "Menu do jogo, sem lugar.",
-    "usar-policia-limpar-esconderijo-gangue-gta-6": "Vale para qualquer esconderijo de gangue; boliche e bar já têm ponto nas páginas deles."
+    "usar-policia-limpar-esconderijo-gangue-gta-6": "Vale para qualquer esconderijo de gangue; boliche e bar já têm ponto nas páginas deles.",
+    "advogado-da-lixeira-pistola-automatica-gta-6": "Encontro aleatório, sem lugar fixo.",
+    "como-usar-cobertura-atirar-sem-mirar-gta-6": "Guia de controles, sem lugar."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -6844,6 +6846,78 @@
       },
       "x": 2309,
       "y": 1860,
+      "aprox": true
+    }
+  ],
+  "gangue-san4san-esconderijos-senhas-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "La Perle",
+      "titulo": {
+        "pt": "Janjak's Garage: 4444",
+        "en": "Janjak's Garage: 4444",
+        "es": "Janjak's Garage: 4444"
+      },
+      "resumo": {
+        "pt": "Cofre no escritório, KZ-59 e carro rosa.",
+        "en": "Office safe, KZ-59 and the pink car.",
+        "es": "Caja en la oficina, KZ-59 y el auto rosa."
+      },
+      "x": 1728,
+      "y": 1744,
+      "aprox": true
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "La Perle",
+      "titulo": {
+        "pt": "Drip Drops: cofre 4124 no quarto 12",
+        "en": "Drip Drops: 4124 safe in room 12",
+        "es": "Drip Drops: caja 4124 en la habitación 12"
+      },
+      "resumo": {
+        "pt": "No prédio amarelo, do outro lado do beco da loja.",
+        "en": "In the yellow building across the alley from the store.",
+        "es": "En el edificio amarillo, al otro lado del callejón."
+      },
+      "x": 1779,
+      "y": 1692,
+      "aprox": true
+    },
+    {
+      "categoria": "arma",
+      "bairro": "Rockridge",
+      "titulo": {
+        "pt": "San4San Gorse 425",
+        "en": "San4San Gorse 425",
+        "es": "San4San Gorse 425"
+      },
+      "resumo": {
+        "pt": "Parlor Apartments, apartamento 102, na cozinha.",
+        "en": "Parlor Apartments, apartment 102, in the kitchen.",
+        "es": "Parlor Apartments, apartamento 102, en la cocina."
+      },
+      "x": 1712,
+      "y": 1844,
+      "aprox": true
+    }
+  ],
+  "cartas-mais-caras-gta-6-onde-achar": [
+    {
+      "categoria": "segredo",
+      "bairro": "Belville",
+      "titulo": {
+        "pt": "Carta de US$ 8.500: Leroy Rook Ouro",
+        "en": "$8,500 card: Leroy Rook (Gold)",
+        "es": "Carta de $8,500: Leroy Rook Oro"
+      },
+      "resumo": {
+        "pt": "Casa creme na Harmony Drive, closet do quarto.",
+        "en": "Cream house on Harmony Drive, bedroom closet.",
+        "es": "Casa crema en Harmony Drive, clóset del dormitorio."
+      },
+      "x": 1751,
+      "y": 1486,
       "aprox": true
     }
   ]
