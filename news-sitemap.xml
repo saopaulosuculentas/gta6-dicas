@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/red-dead-redemption-2-ps5-xbox-60-fps-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Rumor antigo volta: Red Dead Redemption 2 no PS5 a 60 FPS era esperado em 2026 e não saiu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/top-gear-testa-carros-gta-6-volta-pelos-trilhos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Top Gear testa carros do GTA 6 como se fossem reais e elege a melhor volta: pelos trilhos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/top-gear-reviews-gta-6-cars-train-track-drive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Top Gear reviews GTA 6 cars like real ones and says the best drive is on the train tracks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/red-dead-redemption-2-ps5-xbox-60-fps-upgrade-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Red Dead Redemption 2 PS5 upgrade rumor: tipped for 2026, still not announced</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/top-gear-prueba-autos-gta-6-vias-del-tren/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Top Gear prueba autos de GTA 6 como si fueran reales y elige el mejor paseo: por las vías</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/red-dead-redemption-2-ps5-xbox-60-fps-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:36:00Z</news:publication_date>
+      <news:title>Vuelve un rumor viejo: Red Dead Redemption 2 a 60 FPS en PS5 se esperaba en 2026 y no salió</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://macetesgta6.com.br/dica/abastecer-helicoptero-aviao-barco-gta-6/</loc>
     <news:news>
       <news:publication>
