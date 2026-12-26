@@ -12,7 +12,7 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336", titulo: "GTA 6's Vignette Explained: What Is It And Can You Turn It Off", data: "2026-12-15T14:30:28-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-turn-off-vignette-gta-6/", titulo: "What Is Vignette in GTA 6 (And How to Turn It Off)?", data: "2026-12-16T05:34:06-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T20:33:00-03:00"
 historico:
   - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia de nitidez, HDR e brilho." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicada confirmada: Kotaku e Beebom dizem que não há opção no menu para desligar a vinheta. Os dois discordam sobre o sono, e a página mostra as duas versões." }
@@ -67,6 +67,6 @@ Circulam várias teorias na internet. O Kotaku cita testes que descartam estas:
 
 ## A Rockstar vai colocar essa opção?
 
-Ninguém sabe. O Kotaku perguntou à Rockstar e não teve resposta. Muita gente pede o botão, e se ele chegar em uma atualização, esta página muda.
+Não há anúncio. O Kotaku perguntou à Rockstar e não teve resposta. O que se comenta por aí, ainda sem confirmação, está na [página de rumor sobre a vinheta](../../noticias-e-rumores/gta-6-opcao-escondida-reduzir-vinheta-rumor/). Se a opção chegar ao menu, esta página muda.
 
 Enquanto isso, vale acertar o resto da imagem: veja [como ajustar nitidez, HDR e brilho](../imagem-borrada-gta-6-hdr-brilho/), as [melhores configurações do GTA 6](../melhores-configuracoes-gta-6/) e a página de [FPS no PS5, PS5 Pro e Series S](../gta-6-fps-ps5-pro-series-s/). Para mudar o visual do jogo todo, existem os [códigos de filtro de tela](../codigos-filtros-de-tela-gta-6/).

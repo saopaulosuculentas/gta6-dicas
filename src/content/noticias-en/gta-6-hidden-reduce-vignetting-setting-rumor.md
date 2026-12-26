@@ -1,0 +1,51 @@
+---
+titulo: "Rumor: GTA 6 already has a setting to soften the dark screen edges, but it's hidden"
+titulo_seo: "GTA 6 Reduce Vignetting: the hidden setting explained"
+descricao_seo: "Dataminer Tex2 says a recent GTA 6 patch added a Reduce Vignetting option that softens the dark screen edges. It isn't in the menu yet. What we know so far."
+resumo: "Dataminer Tex2 says a recent patch added a Reduce Vignetting option to GTA 6. It doesn't show up in the settings menu yet, and Rockstar hasn't said a word."
+tipo: rumor
+assunto: gta-6
+pt: "gta-6-opcao-escondida-reduzir-vinheta-rumor"
+fontes:
+  - { tipo: site, canal: "Tex2 on X", url: "https://x.com/TexFunz2/status/2136763217397354645", titulo: "R* added a Reduce Vignetting option in one of #GTAVI latest patches", data: "2026-12-26T06:57:04-03:00" }
+  - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/", titulo: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch", data: "2026-12-26T09:56:05-03:00" }
+  - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
+publicado_em: "2026-12-26T20:33:00-03:00"
+atualizado_em: "2026-12-26T20:33:00-03:00"
+perguntas:
+  - { p: "Can you reduce the vignette in GTA 6 now?", r: "Not yet. According to Tex2, a patch already added the option to the game, but it's hidden and doesn't appear in the settings menu." }
+  - { p: "Will Reduce Vignetting remove the dark edges completely?", r: "Going by its description, no. It says it softens the effect, and both VICE and GameRant take that to mean weaker, not gone." }
+  - { p: "When will the GTA 6 Reduce Vignetting option be available?", r: "There's no date. Tex2 says Rockstar can switch it on from its servers, but the company hasn't announced anything." }
+---
+
+**A setting that softens the dark edges of the screen may already be in GTA 6, just hidden from players.** That's according to Tex2, a dataminer known for digging through Rockstar's game files, who posted the find on X on December 26. Rockstar **hasn't confirmed it**.
+
+## What was found
+
+- **The name:** Reduce Vignetting.
+- **What it does:** the description, as quoted by Tex2, reads "Softens camera vignetting effects applied to the screen."
+- **Where it came from:** one of the latest patches. Tex2 doesn't say which, and Rockstar's official patch notes don't mention it.
+- **Where it is now:** in the game, but hidden. It **doesn't show up** in the settings menu.
+
+Vignetting is the shadow that darkens the outer edges of the picture. GameRant calls it one of the more common complaints about how the game looks.
+
+## Will it remove the shadow?
+
+Probably not. The description says **softens**, and VICE and GameRant both read it the same way: the effect would get weaker, not disappear. How much weaker is anyone's guess until the option goes live.
+
+## When is it coming?
+
+Nobody knows. Tex2 says Rockstar can turn the setting on **server-side**. If that's right, it could pop up in your menu without a new download. That's what the setup would allow, not an announced plan. GameRant expects updates to pick up again in January, after the holidays, but that's the site's guess.
+
+Keep in mind that **a hidden option isn't a promise**. It could change, take a while or never be switched on.
+
+## What Rockstar has said about the vignette
+
+That it's there on purpose. Michael Kane, Rockstar's vice president of dynamic art, called it "an artistic choice" in an interview with Wccftech, quoted by Dexerto. He also said the team had already fixed an issue that made the effect stronger than intended in some situations. Red Dead Redemption 2 had a similar look.
+
+## What you can do today
+
+There's no off switch for the vignette, but you can turn down other effects that stack on top of it. The steps are in [how to reduce the dark edges](../../tip/gta-6-turn-off-vignette-dark-edges/). If the picture looks washed out or soft, try [the sharpness, HDR and brightness guide](../../tip/gta-6-blurry-graphics-hdr-brightness-settings/).
+
+Waiting on the next patch? We're tracking it in [is update 1.004 out?](../gta-6-update-1-004-not-released/)

@@ -13,7 +13,7 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336", titulo: "GTA 6's Vignette Explained: What Is It And Can You Turn It Off", data: "2026-12-15T14:30:28-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-turn-off-vignette-gta-6/", titulo: "What Is Vignette in GTA 6 (And How to Turn It Off)?", data: "2026-12-16T05:34:06-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T20:33:00-03:00"
 historico:
   - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the guide to sharpness, HDR and brightness." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Kotaku and Beebom both say the settings have no way to turn the vignette off. They disagree about sleeping, so the page shows both." }
@@ -66,6 +66,6 @@ There are plenty of theories online. Kotaku points to tests that rule these out:
 
 ## Will Rockstar add a toggle?
 
-Nobody knows yet. Kotaku asked Rockstar about the vignette and hadn't heard back. If an update adds the option, we'll change this page.
+Nothing has been announced. Kotaku asked Rockstar about the vignette and hadn't heard back. What people are saying, still unconfirmed, is on our [vignette rumor page](../../news-and-rumors/gta-6-hidden-reduce-vignetting-setting-rumor/). If the option reaches the menu, we'll change this page.
 
 In the meantime, get the rest of the picture right with our [HDR and sharpness guide](../gta-6-blurry-graphics-hdr-brightness-settings/) and [best settings](../gta-6-best-settings/) and see how the game runs in [FPS and performance on each console](../gta-6-fps-performance-ps5-pro-xbox/). To change the look of the whole game, there are [screen filter cheats](../gta-6-screen-filter-cheats/).
