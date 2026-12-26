@@ -6,12 +6,14 @@ resumo: "Un insider habla de GTA 6 en Switch 2 para 2027 y Digital Foundry dice 
 tipo: rumor
 assunto: ports
 fontes:
-  - { tipo: site, canal: "Wccftech", url: "https://wccftech.com/grand-theft-auto-vi-impossible-switch-2-port-cutbacks-hit-30-fps/", titulo: "Grand Theft Auto VI Could Be The Next Impossible Switch 2 Port, As Digital Foundry Believes It Can Be Done With Cutbacks To Hit 30 FPS", data: "2026-11-25T08:46:50-03:00" }
+  - { tipo: youtube, canal: "DF Clips (Digital Foundry)", url: "https://www.youtube.com/watch?v=M_HjFfiad3g", titulo: "Is A Switch 2 Port of Grand Theft Auto 6 Even Possible?", minuto: "2:22", data: "2026-11-23T15:00:37-03:00" }
   - { tipo: site, canal: "GoNintendo", url: "https://gonintendo.com/contents/67419-digital-foundry-ponders-whether-switch-2-could-handle-gta-vi", titulo: "Digital Foundry ponders whether Switch 2 could handle GTA VI", data: "2026-11-19T16:13:00-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-switch-2-news/", titulo: "Nintendo Issues New Official Statement on GTA 6", data: "2026-10-09T21:00:13-03:00" }
   - { tipo: site, canal: "My Nintendo News", url: "https://mynintendonews.com/2026/06/29/nash-weedle-claims-grand-theft-auto-vi-is-coming-to-switch-2/", titulo: "Nash Weedle claims Grand Theft Auto VI is coming to Switch 2", data: "2026-06-29T07:27:49-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T11:49:00-03:00"
+atualizado_em: "2026-12-26T01:43:00-03:00"
+historico:
+  - { data: "2026-12-26T01:43:00-03:00", nota: "Cambiamos la fuente de lo que dijo John Linneman por el video original de Digital Foundry, del 23 de noviembre." }
 perguntas:
   - { p: "¿GTA 6 saldrá en Nintendo Switch 2?", r: "No hay ningún anuncio. Nintendo dice que la decisión es de Take-Two y Rockstar, y el juego solo está en PS5 y Xbox Series." }
   - { p: "¿La Switch 2 podría correr GTA 6?", r: "Digital Foundry cree que sí, pero con grandes recortes en la simulación de la ciudad, la física y la iluminación. Es una opinión técnica, no una prueba." }
@@ -26,10 +28,10 @@ En junio, Weedle escribió en X que habían contratado a especialistas en ports 
 
 ## Qué dicen los técnicos
 
-Digital Foundry, conocida por medir el rendimiento de los juegos, cambió de tono en una semana:
+Digital Foundry, conocida por medir el rendimiento de los juegos, cambió de tono en pocos días:
 
 - **19 de noviembre:** vio el port "extremadamente improbable", según GoNintendo. El problema es el procesador, porque el juego se queda en 30 cuadros incluso en PS5 Pro.
-- **25 de noviembre:** John Linneman dijo que se podría hacer, según Wccftech, si Rockstar acepta quitar el pelo hebra por hebra y reducir la simulación a distancia, la física y el trazado de rayos.
+- **23 de noviembre:** en un video de su propio canal, John Linneman dijo que se podría hacer si Rockstar acepta quitar el pelo hebra por hebra y reducir la simulación a distancia, la física y el trazado de rayos.
 
 Su colega Richard Leadbetter sumó otra duda: una versión tan recortada quizás no serviría para GTA Online, que da dinero durante años.
 

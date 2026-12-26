@@ -24,11 +24,12 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far", titulo: "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far", data: "2026-12-01T17:51:58-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Checked on December 26: the newest videos still treat the case as open." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Published as confirmed: the code, the logbooks and the radio appear in independent videos. The theories are labeled as theories." }
 perguntas:
-  - { p: "Has the Gliding Man been solved in GTA 6?", r: "No. As of December 25, 2026, nobody has shown an ending, a reward or a trophy, even in videos with SOLVED in the title." }
+  - { p: "Has the Gliding Man been solved in GTA 6?", r: "No. As of December 26, 2026, nobody has shown an ending, a reward or a trophy, even in videos with SOLVED in the title." }
   - { p: "What is the shed code at the Stone Hills tower?", r: "69185. It is on a purple sticky note inside the tower, and we read the same digits in three different videos." }
   - { p: "Why does the shed door say KEEP OUT?", r: "It locks after you read the logbook and leave. Several players report the keypad stops working, so take photos of the pages first." }
   - { p: "How do you trigger the Moreau tower radio?", r: "Read the logbooks of Switchback, Stone Hills and Kalaga until you hear a chime, then go to the burned tower at night." }

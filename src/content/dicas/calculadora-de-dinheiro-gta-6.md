@@ -27,7 +27,7 @@ perguntas:
   - { p: "O que dá mais dinheiro no GTA 6?", r: "O cofre de banco, a partir do capítulo 4. Segundo a GameSpot, só o cofre rende de 80.000 a 100.000 dólares em notas marcadas, e as gavetas e o cofre pequeno dão mais 25.000 a 50.000. A dica do Yasmani para o roubo custa 10.000." }
   - { p: "Quanto paga o derby de demolição no GTA 6?", r: "De 3.800 a 6.300 dólares por vitória no Ambrosia Raceway, segundo o PC Gamer. A pista oval paga menos e o oito paga mais, e dá para repetir." }
   - { p: "Quanto ganha vendendo carro roubado no GTA 6?", r: "Um carro comum vendido ao Moses no capítulo 2 costuma render de mil a poucos milhares de dólares. Carro raro vale muito mais: um Progen Emerus foi avaliado em 30.000." }
-  - { p: "Quanto custa uma garagem no GTA 6?", r: "De 5.000 dólares (Mitchell Auto Center) a 50.000 (Atlantic Court Garage, em Ocean Beach). Com o BuckMe Gold, todas ficam 20% mais baratas. A calculadora mostra quantas atividades faltam para chegar lá." }
+  - { p: "Quanto custa uma garagem no GTA 6?", r: "De 5.000 dólares (Mitchel Auto Center) a 50.000 (Atlantic Court Garage, em Ocean Beach). Com o BuckMe Gold, todas ficam 20% mais baratas. A calculadora mostra quantas atividades faltam para chegar lá." }
   - { p: "A calculadora sabe exatamente quanto vou ganhar?", r: "Não. No GTA 6 o pagamento muda com o serviço, o carro e o capítulo, então a calculadora mostra o menor e o maior valor que as nossas fontes viram, e calcula o que falta pelo menor." }
 ---
 
@@ -57,7 +57,7 @@ Mais jeitos de ganhar, com passo a passo, estão em [como ganhar dinheiro no GTA
 
 | Objetivo | Preço |
 | --- | --- |
-| Mitchell Auto Center | US$ 5.000 |
+| Mitchel Auto Center | US$ 5.000 |
 | Persistence Road Garage | US$ 9.500 |
 | Scooter Bros Premium (app do pátio) | US$ 12.500 |
 | 7th Avenue Garage | US$ 15.000 |

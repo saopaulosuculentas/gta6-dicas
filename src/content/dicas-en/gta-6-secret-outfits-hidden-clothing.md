@@ -25,9 +25,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
+  - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Second spot for the surgical mask: the hospital in Rockridge, from JumpmanGerm and Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correction: the street is Grisette Ave, as shown on the in-game map in IGN's video. Added the conflicting reports about retrying the fight and a link to the full guide." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Added the Senator Mask, the half respirator and the surgical mask, each shown by two or more channels. New question about gloves." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Added Rod's Racing Cap and the Double Bridge Aviators, which Lucia gets in Discharge Time. Link to the guide on taking items from NPCs." }
@@ -103,7 +105,7 @@ It unlocks for **both Jason and Lucia**. Take the **four bags** of loot too, wor
 ### Half respirator and surgical mask (Capri)
 
 - **Half respirator (Lucia only):** on a table in the **backyard of the paint-covered house** in Capri. Jason can pick it up, but only she can wear it.
-- **Surgical mask:** in a **hangar** in Capri, sitting on a side table.
+- **Surgical mask:** in a **hangar** in Capri, sitting on a side table. Or, closer to downtown, in the **Rockridge hospital**: use the side door on the left, go past the cafeteria and loop around to the **back of the pharmacy**. Don't break its front door, which brings the cops. Both characters can wear it, under Accessories > Masks > Unique. The hospital route comes from JumpmanGerm and Unknown Player.
 
 Shown by: Hakiii (the respirator), DPJ and Unknown Player.
 

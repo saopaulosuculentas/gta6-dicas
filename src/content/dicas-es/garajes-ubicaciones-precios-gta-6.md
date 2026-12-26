@@ -19,13 +19,14 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-12-17T12:51:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Nombre corregido como sale en el sitio de inmuebles del juego: Mitchel Auto Center, con una sola L." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Respuesta cerrada: en GTA 6 no se compran casas (Beebom y Dexerto). Se agregó el enlace a la guía de las 5 casas." }
   - { data: "2026-12-17T12:51:00-03:00", nota: "Publicada en español, traducida de la versión en inglés: precios completos y con BuckMe Gold (AlibiGator, PowerPyx y GameSpot) y los garajes gratis." }
 perguntas:
   - { p: "¿Cuántos garajes hay en GTA 6?", r: "Son 20, según el conteo de PowerPyx: 8 a la venta en la app Vice City Real Estate y 12 que consigues gratis con la historia y los secretos." }
-  - { p: "¿Cuál es el garaje más barato de GTA 6?", r: "Mitchell Auto Center, en el condado de Kelly: 5.000 $, o 4.000 $ con BuckMe Gold. Varios otros son gratis con la historia y con secretos." }
+  - { p: "¿Cuál es el garaje más barato de GTA 6?", r: "Mitchel Auto Center, en el condado de Kelly: 5.000 $, o 4.000 $ con BuckMe Gold. Varios otros son gratis con la historia y con secretos." }
   - { p: "¿Cuánto cuestan todos los garajes de GTA 6?", r: "Los 8 garajes a la venta suman 200.000 $. Con el 20% de descuento de BuckMe Gold, el total baja a 160.000 $." }
   - { p: "¿Cuántos autos caben en un garaje de GTA 6?", r: "Los 8 garajes a la venta tienen un espacio cada uno. Algunos de la historia tienen más: Thompson Court y NE 15th Street tienen dos, y Pegassi Residences tiene tres." }
 cortes: []
@@ -47,7 +48,7 @@ Comprar los 8 desbloquea el trofeo **Little Boxes**.
 
 | Garaje | Precio completo | Con BuckMe Gold | Dónde está |
 |---|---|---|---|
-| Mitchell Auto Center | 5.000 $ | 4.000 $ | Centro del condado de Kelly, al este de Port Gellhorn |
+| Mitchel Auto Center | 5.000 $ | 4.000 $ | Centro del condado de Kelly, al este de Port Gellhorn |
 | Persistence Road Garage | 9.500 $ | 7.600 $ | Oeste de Belville, al norte de Vice City, en el sur del condado de Leonard |
 | 7th Avenue Garage | 15.000 $ | 12.000 $ | Al este del aeropuerto, en el sur de Vice-Dale County, al noroeste de Tequesta |
 | Store 'N' Bolt | 21.000 $ | 16.800 $ | Norte de Ambrosia, cerca del gran monumento |
@@ -63,7 +64,7 @@ AlibiGator muestra las dos columnas en pantalla. PowerPyx da los mismos precios 
 
 Si no tienes prisa, sí. El descuento ahorra **40.000 $** en los 8. Según AlibiGator, BuckMe Gold sigue bloqueado **hasta después de la misión Credit Check, del capítulo 3**. También avisa que el dinero que pasas a los ahorros familiares en la app BuckMe **no se puede sacar**, así que no vacíes tu dinero para gastar solo para llegar a Gold.
 
-Si quieres un espacio en el capítulo 2, su consejo es comprar solo Mitchell Auto Center (el más barato) y conseguir primero los garajes gratis.
+Si quieres un espacio en el capítulo 2, su consejo es comprar solo Mitchel Auto Center (el más barato) y conseguir primero los garajes gratis.
 
 ## Garajes gratis
 

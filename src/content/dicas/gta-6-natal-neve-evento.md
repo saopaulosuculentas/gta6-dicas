@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 tem evento de Natal ou neve? O que a Rockstar anunciou e onde fica a casa de Natal"
 titulo_seo: "GTA 6 tem evento de Natal e neve? O que já se sabe"
-resumo: "Até 25/12, a Rockstar não anunciou neve nem evento de Natal no GTA 6: a festa é no GTA Online. Mas o mapa tem uma casa de Natal em Key Lento."
+resumo: "Até 26/12, a Rockstar não anunciou neve nem evento de Natal no GTA 6: a festa é no GTA Online. Mas o mapa tem uma casa de Natal em Key Lento."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -23,8 +23,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-christmas-house/", titulo: "GTA 6 Christmas House Locations and Collectibles", data: "2026-12-25T06:51:31-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=yGVKvKvzQ-c", titulo: "GTA 6 Christmas Update - Christmas G-Wagon, Rudolph Boat, and Holiday House Rewards Location", minuto: "4:32", data: "2026-12-25T11:00:33-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T22:55:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Conferido na madrugada de 26/12: nenhum anúncio de evento nem de neve do GTA 6 no Newswire e no suporte." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Conferido na noite de 25/12: sem evento. Rudolph Tao confirmado por GamesRadar+ e Beebom, com o horário da lancha." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Conferido na tarde de 25/12: nenhum evento de Natal no GTA 6. Entrou a neve de mentira do minigolfe (Unspoken OUCH!, fonte única)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Conferido de novo na manhã de 25/12: nenhum evento de Natal anunciado para o GTA 6. Entrou o link para o guia do Candy Fish." }
@@ -32,15 +33,15 @@ historico:
   - { data: "2026-12-24T22:57:00-03:00", nota: "Conferido em 24/12: a Rockstar segue sem anunciar evento de Natal para o GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Publicada como confirmada: conferimos em 22/12 a lista de notícias oficiais da Rockstar. O evento de fim de ano é do GTA Online; não há anúncio de evento de Natal para o GTA 6. A casa de Natal aparece no PowerPyx e no Push Square." }
 perguntas:
-  - { p: "GTA 6 tem evento de Natal?", r: "Até 25/12/2026, não há nenhum anunciado. O evento de fim de ano que a Rockstar divulgou é do GTA Online, o modo online do GTA V." }
+  - { p: "GTA 6 tem evento de Natal?", r: "Até 26/12/2026, não há nenhum anunciado. O evento de fim de ano que a Rockstar divulgou é do GTA Online, o modo online do GTA V." }
   - { p: "Vai nevar no GTA 6?", r: "A Rockstar não anunciou neve no GTA 6. O que existe é neve falsa, na decoração do minigolfe de faroeste. A neve do fim de dezembro foi anunciada para Los Santos e Blaine County, que são do GTA Online." }
   - { p: "Onde fica a casa de Natal do GTA 6?", r: "Em Key Lento, no condado de Mariana, na Sunset Drive. Ela conta como uma das curiosidades que você escaneia com o WAiNK." }
   - { p: "Os presentes de Natal do GTA Online valem no GTA 6?", r: "Não. O carro grátis, as roupas e os bônus do anúncio são para o GTA Online, e o texto não cita o GTA 6." }
 ---
 
-**Não. Até 25/12/2026, a Rockstar não anunciou evento de Natal nem neve no GTA 6.** A festa de fim de ano que está no ar é do **GTA Online**, o modo online do GTA V. O que o GTA 6 tem, desde o lançamento, é uma **casa enfeitada de Natal** no mapa, e dá para visitar em qualquer época do ano.
+**Não. Até 26/12/2026, a Rockstar não anunciou evento de Natal nem neve no GTA 6.** A festa de fim de ano que está no ar é do **GTA Online**, o modo online do GTA V. O que o GTA 6 tem, desde o lançamento, é uma **casa enfeitada de Natal** no mapa, e dá para visitar em qualquer época do ano.
 
-Conferimos de novo a página de notícias oficial e o suporte da Rockstar na noite de 25/12, e nada mudou. As últimas notícias do GTA 6 são da trilha sonora (11/12) e de produtos da loja (3/12). Nenhuma fala de evento dentro do jogo.
+Conferimos de novo a página de notícias oficial e o suporte da Rockstar na madrugada de 26/12, e nada mudou. As últimas notícias do GTA 6 são da trilha sonora (11/12) e de produtos da loja (3/12). Nenhuma fala de evento dentro do jogo.
 
 ## Onde fica a casa de Natal do GTA 6
 

@@ -138,7 +138,12 @@
     "gangues-gta-6-lista-territorios-esconderijos": "Os esconderijos já têm ponto nas páginas de senha e de armas únicas.",
     "carro-bomba-gta-6-mensagem-nice-car": "Evento aleatório, sem lugar fixo.",
     "abastecer-helicoptero-aviao-barco-gta-6": "Resposta de combustível, sem lugar.",
-    "prender-cabelo-lucia-rabo-de-cavalo-coque-gta-6": "Os salões já têm ponto em lojas-mascara-roupa-tatuagem-cabelo."
+    "prender-cabelo-lucia-rabo-de-cavalo-coque-gta-6": "Os salões já têm ponto em lojas-mascara-roupa-tatuagem-cabelo.",
+    "como-desativar-alarme-gta-6-loja-carro": "Vale para todas as lojas, sem lugar único.",
+    "como-fazer-chover-gta-6-clima-nao-muda": "Vale para o mapa inteiro, sem lugar único.",
+    "como-mudar-a-camera-gta-6": "Comando, sem lugar.",
+    "aros-cromados-gta-6-como-colocar": "Oficinas espalhadas: os vídeos lidos não mostram posição que dê para passar ao pôster com segurança.",
+    "como-escanear-qr-code-gta-6": "O cartaz do banheiro já é tratado na página da missão The Final Flush."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -546,6 +551,57 @@
         "en": "The boat in Jason's yard is the GTA 5 one, with the Los Santos map still on its GPS.",
         "es": "El barco del patio de Jason es el de GTA 5, con el mapa de Los Santos en el GPS."
       }
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Millport",
+      "titulo": {
+        "pt": "Estrada musical (bipe do GTA 3)",
+        "en": "Musical road (GTA 3 pager)",
+        "es": "Carretera musical (bíper de GTA 3)"
+      },
+      "resumo": {
+        "pt": "Ranhuras na faixa de dentro da I-297, perto da saída 1.",
+        "en": "Grooves in the inside lane of I-297, near Exit 1.",
+        "es": "Ranuras en el carril de adentro de la I-297, cerca de la salida 1."
+      },
+      "x": 1776,
+      "y": 845,
+      "aprox": true
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Vespucci Island",
+      "titulo": {
+        "pt": "Teclado com músicas dos GTA",
+        "en": "Keyboard that plays GTA themes",
+        "es": "Teclado con temas de GTA"
+      },
+      "resumo": {
+        "pt": "Estúdio de garagem no norte da ilha. Pule o portão.",
+        "en": "Garage studio at the north end of the island. Hop the gate.",
+        "es": "Estudio de garaje al norte de la isla. Salta el portón."
+      },
+      "x": 2062,
+      "y": 1718,
+      "aprox": true
+    },
+    {
+      "categoria": "easter-egg",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Teclado da loja Simply Sound",
+        "en": "Simply Sound store keyboard",
+        "es": "Teclado de la tienda Simply Sound"
+      },
+      "resumo": {
+        "pt": "Aperte triângulo (Y) em Demo e ouça os temas dos GTA antigos.",
+        "en": "Press Triangle (Y) to demo it and hear old GTA themes.",
+        "es": "Presiona triángulo (Y) en Demo y escucha temas de los GTA antiguos."
+      },
+      "x": 1805,
+      "y": 1949,
+      "aprox": true
     }
   ],
   "tanque-gratis-bunker-secreto-gta-6": [
@@ -6624,6 +6680,25 @@
       },
       "x": 1043,
       "y": 875,
+      "aprox": true
+    }
+  ],
+  "tesla-gta-6-coil-raiden-como-roubar": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Tesla: Coil Raiden",
+        "en": "Tesla: Coil Raiden",
+        "es": "Tesla: Coil Raiden"
+      },
+      "resumo": {
+        "pt": "Um dos lugares em que ele aparece estacionado. Se não estiver, volte depois.",
+        "en": "One of the places it turns up parked. If it isn't there, come back later.",
+        "es": "Uno de los lugares donde aparece estacionado. Si no está, vuelve después."
+      },
+      "x": 2097,
+      "y": 1307,
       "aprox": true
     }
   ]

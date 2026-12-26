@@ -169,7 +169,7 @@ To change the scheme, pause, open **Settings** and pick one under **Control Sche
 - **Classic:** closest to GTA 5. On foot, only sprint, jump, melee and crouch move, but the change carries over to headlights, ducking in the car and swimming. The step-by-step is in [how to get GTA 5 controls back](../gta-6-classic-gta-5-controls/).
 - **Left-Handed:** Default in a mirror.
 
-Those three presets are your only choices. **You can't remap single buttons in GTA 6**, according to Beebom. The one exception is the PS5 touchpad, which you can switch from Map to Camera in the Controller tab.
+Those three presets are your only choices. **You can't remap single buttons in GTA 6**, according to Beebom. The one exception is the PS5 touchpad, which you can switch from Map to Camera in the Controller tab. See [how to change the camera view](../gta-6-how-to-change-camera-view/).
 
 ### Left-Handed: one rule to remember
 

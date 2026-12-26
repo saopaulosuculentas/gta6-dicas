@@ -33,9 +33,12 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-controller-settings/", titulo: "GTA 6 Best Controller Settings", data: "2026-11-19T17:53:28-03:00" }
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
+  - { tipo: youtube, canal: "HowToDevices", url: "https://www.youtube.com/watch?v=C2yf6zWUgI8", titulo: "GTA 6: How to Change Camera View", minuto: "0:24", data: "2026-11-18T22:13:50-03:00" }
+  - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=PeslozkIu2M", titulo: "How to Change Car Camera View in GTA 6 - All Angles", minuto: "0:28", data: "2026-11-22T08:00:33-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "O touchpad do PS5 pode trocar a câmera: a opção se chama Touch Pad Button." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia de capota, farol, seta e buzina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entrou o botão de recarregar: quadrado no PS5 e X no Xbox (Ash's Tutorials e EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Link para o guia novo de como pilotar." }
@@ -49,7 +52,7 @@ historico:
 perguntas:
   - { p: "Como dar seta no carro no GTA 6?", r: "Dirigindo, aperte o direcional para a esquerda ou para a direita. Segundo o ZacCoxTV, é a primeira vez que um GTA tem seta." }
   - { p: "Como correr no GTA 6?", r: "No controle padrão, clicando o analógico esquerdo (L3 no PS5, LS no Xbox). O próprio jogo avisa isso na primeira tela e deixa trocar nas configurações." }
-  - { p: "Como abrir o mapa no GTA 6?", r: "No Xbox, pelo botão de visualização (o botão pequeno da esquerda). No PS5, pelo touchpad. Ele não troca mais a câmera, como no GTA 5." }
+  - { p: "Como abrir o mapa no GTA 6?", r: "No Xbox, pelo botão de visualização (o botão pequeno da esquerda). No PS5, pelo touchpad. De fábrica ele não troca mais a câmera, como no GTA 5, mas dá para mudar isso nas configurações." }
   - { p: "Como se curar no GTA 6?", r: "No PS5, segure L1 e aperte quadrado. No Xbox, segure LB e aperte X. O personagem toma um Zombix, então você precisa ter um guardado. Comer e dormir em casa também recuperam vida." }
   - { p: "Dá para tirar o sangue e o desmembramento do GTA 6?", r: "Sim. Segundo o SanInPlay, há uma opção para ligar ou desligar o desmembramento e escolher um nível de violência mais leve." }
 ---
@@ -64,7 +67,7 @@ Procurando um botão só? Use o [localizador de botões](../../comandos-gta-6/):
 |---|---|---|---|
 | Correr e correr rápido | Clicar o analógico esquerdo (LS) | Clicar o analógico esquerdo (L3) | O jogo avisa isso na primeira tela. Dá para trocar. |
 | Andar em silêncio e ficar escondido | B | Círculo | Dica que aparece em missão furtiva. |
-| Abrir o mapa | Botão de visualização | Touchpad | Não troca mais a câmera. |
+| Abrir o mapa | Botão de visualização | Touchpad | Só troca a câmera se você mudar a opção. |
 | Ver lugares por perto | Segurar direcional para baixo | Segurar direcional para baixo | Marca destino sem abrir o mapa. |
 | Abrir o inventário | LB | L1 | |
 | Se curar | Segurar LB + X | Segurar L1 + quadrado | Toma um Zombix, se você tiver um guardado. |
@@ -79,6 +82,7 @@ Outros canais de PS5 já conferiram mais botões da tabela:
 - **Agachar no círculo e cobertura no R1:** o Thalera aperta a bolinha para se abaixar (B no Xbox) e R1 para se encostar numa parede. Na live da Combo Infinito, num PS5, o R1 também serviu para procurar cobertura, e alguém do chat lembrou que no Xbox é o RB.
 - **Inventário no L1:** o Thalera segura L1 para abrir os itens e colocar boné e óculos.
 - **Mapa no touchpad:** a tabela dizia "ainda não confirmado" para o PS5. Na tela de botões a pé do PS5, mostrada pelo kevinsmak, o **MAP** aparece ligado ao **touchpad**. Na mesma tela, L1 guarda a arma, triângulo interage, quadrado é a briga, X pula e escala e R3 olha para trás.
+- **Quer a câmera no touchpad?** Em Configurações > Controle, mude a opção do touchpad (**Touch Pad Button**, em inglês) de mapa para câmera. Veja [como mudar a câmera](../como-mudar-a-camera-gta-6/).
 
 ## Primeira tela: vale configurar antes
 

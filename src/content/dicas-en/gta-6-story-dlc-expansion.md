@@ -1,8 +1,8 @@
 ---
 titulo: "Will GTA 6 Get Story DLC? What Rockstar Has Said and What It Hasn't"
 titulo_seo: "GTA 6 Story DLC: Is It Confirmed?"
-descricao_seo: "No GTA 6 story DLC has been announced as of December 25, 2026. What Rockstar's own people said about the map and adding content, with dates."
-resumo: "As of December 25, 2026, Rockstar hasn't announced any story DLC for GTA 6. Here is what the studio did say about the map and future content."
+descricao_seo: "No GTA 6 story DLC has been announced as of December 26, 2026. What Rockstar's own people said about the map and adding content, with dates."
+resumo: "As of December 26, 2026, Rockstar hasn't announced any story DLC for GTA 6. Here is what the studio did say about the map and future content."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -15,17 +15,18 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/", titulo: "GTA 6 actor adresses potential story DLC amid fan theories", data: "2026-12-22T08:36:59-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-story-expansion-rumors/", titulo: "GTA 6 Story Expansion Rumors and What Rockstar Said", data: "2026-12-23T00:53:32-03:00" }
 descoberto_em: "2026-12-23T07:20:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Newswire checked early on December 26: no story DLC announced." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Checked on December 25 on Rockstar's Newswire: still no story DLC announcement." }
   - { data: "2026-12-23T07:20:00-03:00", nota: "Published as confirmed: All Things How says nothing has been announced, and Dexerto said on December 22 that it remains to be seen. Rockstar's quotes come from Kotaku." }
 perguntas:
-  - { p: "Is GTA 6 getting story DLC?", r: "Nothing has been announced as of December 25, 2026. Rockstar has only said that parts of the map leave room for future gameplay or story." }
+  - { p: "Is GTA 6 getting story DLC?", r: "Nothing has been announced as of December 26, 2026. Rockstar has only said that parts of the map leave room for future gameplay or story." }
   - { p: "When does the GTA 6 DLC come out?", r: "There's no date, because there's no announced DLC." }
   - { p: "Did GTA 5 get story DLC?", r: "No. Kotaku says single-player DLC was reportedly planned, then dropped as GTA Online grew. Red Dead Redemption 2 didn't get any either." }
 ---
 
-**Rockstar hasn't announced any story DLC for GTA 6 as of December 25, 2026.** It hasn't ruled it out either. There's no name, no date and no price. All Things How went through Rockstar's Newswire and Take-Two's press releases and found nothing about an expansion.
+**Rockstar hasn't announced any story DLC for GTA 6 as of December 26, 2026.** It hasn't ruled it out either. There's no name, no date and no price. All Things How went through Rockstar's Newswire and Take-Two's press releases and found nothing about an expansion.
 
 We'll update this page when Rockstar says something official. We don't cover leaks here.
 

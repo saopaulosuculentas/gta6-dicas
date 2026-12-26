@@ -2244,6 +2244,36 @@
    "status": "confirmado"
   },
   {
+   "id": "estrada-musical-bipe-do-gta-3",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Estrada musical (bipe do GTA 3)",
+    "en": "Musical road (GTA 3 pager)",
+    "es": "Carretera musical (bíper de GTA 3)"
+   },
+   "resumo": {
+    "pt": "Ranhuras na faixa de dentro da I-297, perto da saída 1.",
+    "en": "Grooves in the inside lane of I-297, near Exit 1.",
+    "es": "Ranuras en el carril de adentro de la I-297, cerca de la salida 1."
+   },
+   "bairro": "Millport",
+   "condado": "Leonard County",
+   "x": 1776,
+   "y": 845,
+   "aprox": true,
+   "dica": {
+    "pt": "easter-eggs-gta-6-lista",
+    "en": "gta-6-easter-eggs-list",
+    "es": "easter-eggs-gta-6-lista"
+   },
+   "dica_titulo": {
+    "pt": "Easter eggs do GTA 6: lista com todos os segredos já encontrados",
+    "en": "GTA 6 Easter Eggs: Every Secret Found So Far",
+    "es": "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "farol-assombrado",
    "categoria": "easter-egg",
    "titulo": {
@@ -2990,6 +3020,66 @@
     "pt": "Apartamento do Dexter no GTA 6: onde fica a casa do Dexter Morgan em Vice City",
     "en": "GTA 6 Dexter's Apartment: Where to Find Dexter Morgan's Building in Vice City",
     "es": "Apartamento de Dexter en GTA 6: dónde está el edificio de Dexter Morgan en Vice City"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "teclado-com-musicas-dos-gta",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Teclado com músicas dos GTA",
+    "en": "Keyboard that plays GTA themes",
+    "es": "Teclado con temas de GTA"
+   },
+   "resumo": {
+    "pt": "Estúdio de garagem no norte da ilha. Pule o portão.",
+    "en": "Garage studio at the north end of the island. Hop the gate.",
+    "es": "Estudio de garaje al norte de la isla. Salta el portón."
+   },
+   "bairro": "Vespucci Island",
+   "condado": "Vice-Dale County",
+   "x": 2062,
+   "y": 1718,
+   "aprox": true,
+   "dica": {
+    "pt": "easter-eggs-gta-6-lista",
+    "en": "gta-6-easter-eggs-list",
+    "es": "easter-eggs-gta-6-lista"
+   },
+   "dica_titulo": {
+    "pt": "Easter eggs do GTA 6: lista com todos os segredos já encontrados",
+    "en": "GTA 6 Easter Eggs: Every Secret Found So Far",
+    "es": "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "teclado-da-loja-simply-sound",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Teclado da loja Simply Sound",
+    "en": "Simply Sound store keyboard",
+    "es": "Teclado de la tienda Simply Sound"
+   },
+   "resumo": {
+    "pt": "Aperte triângulo (Y) em Demo e ouça os temas dos GTA antigos.",
+    "en": "Press Triangle (Y) to demo it and hear old GTA themes.",
+    "es": "Presiona triángulo (Y) en Demo y escucha temas de los GTA antiguos."
+   },
+   "bairro": "Downtown",
+   "condado": "Vice-Dale County",
+   "x": 1805,
+   "y": 1949,
+   "aprox": true,
+   "dica": {
+    "pt": "easter-eggs-gta-6-lista",
+    "en": "gta-6-easter-eggs-list",
+    "es": "easter-eggs-gta-6-lista"
+   },
+   "dica_titulo": {
+    "pt": "Easter eggs do GTA 6: lista com todos os segredos já encontrados",
+    "en": "GTA 6 Easter Eggs: Every Secret Found So Far",
+    "es": "Easter eggs de GTA 6: todos los secretos encontrados hasta ahora"
    },
    "status": "confirmado"
   },
@@ -5989,6 +6079,36 @@
     "pt": "Como pegar um tanque no GTA 6: onde fica o Rhino e o troféu Challenging Tank",
     "en": "How to Get a Tank in GTA 6: Rhino Location and the Challenging Tank Trophy",
     "es": "Cómo conseguir un tanque en GTA 6: dónde está el Rhino y el trofeo Challenging Tank"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "tesla-coil-raiden",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Tesla: Coil Raiden",
+    "en": "Tesla: Coil Raiden",
+    "es": "Tesla: Coil Raiden"
+   },
+   "resumo": {
+    "pt": "Um dos lugares em que ele aparece estacionado. Se não estiver, volte depois.",
+    "en": "One of the places it turns up parked. If it isn't there, come back later.",
+    "es": "Uno de los lugares donde aparece estacionado. Si no está, vuelve después."
+   },
+   "bairro": "Waning Sands",
+   "condado": "Leonard County",
+   "x": 2097,
+   "y": 1307,
+   "aprox": true,
+   "dica": {
+    "pt": "tesla-gta-6-coil-raiden-como-roubar",
+    "en": "gta-6-tesla-coil-raiden-how-to-steal",
+    "es": "tesla-gta-6-coil-raiden-como-robar"
+   },
+   "dica_titulo": {
+    "pt": "Tesla do GTA 6: como roubar o Coil Raiden sem ir parar na delegacia",
+    "en": "GTA 6 Tesla: How to Steal the Coil Raiden Without Going to Jail",
+    "es": "Tesla de GTA 6: cómo robar el Coil Raiden sin acabar en la comisaría"
    },
    "status": "confirmado"
   },

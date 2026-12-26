@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
+  - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar da máscara cirúrgica: o hospital de Rockridge, por JumpmanGerm e Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correção: a rua se chama Grisette Ave, como aparece no mapa do jogo no vídeo da IGN. Entrou a dúvida sobre repetir a luta e o link para o guia próprio." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Entraram a máscara do senador, o meio respirador e a máscara cirúrgica, com dois ou mais canais cada. Pergunta sobre luvas." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entraram o Rod's Racing Cap e os Double Bridge Aviators, que a Lucia ganha em Discharge Time. Link para o guia de peças tiradas de NPC." }
@@ -102,7 +104,7 @@ A máscara vale para o **Jason e a Lucia**. Leve também as **quatro bolsas** da
 ### Meio respirador e máscara cirúrgica (Capri)
 
 - **Meio respirador (só para a Lucia):** numa mesa no **quintal da casa toda pintada**, em Capri. O Jason pode pegar, mas quem usa é ela.
-- **Máscara cirúrgica:** num **hangar** em Capri, em cima de um móvel.
+- **Máscara cirúrgica:** num **hangar** em Capri, em cima de um móvel. Ou, mais perto do centro, no **hospital de Rockridge**: entre pela porta lateral da esquerda, passe pela cafeteria e dê a volta até o **fundo da farmácia**. Não arrombe a porta da frente dela, que chama a polícia. Serve aos dois e fica em Acessórios > Máscaras > Únicos. Mostraram o hospital: JumpmanGerm e Unknown Player.
 
 Mostraram: Hakiii (o respirador), DPJ e Unknown Player.
 

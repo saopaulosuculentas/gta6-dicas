@@ -10,9 +10,11 @@ fontes:
   - { tipo: site, canal: "GameGPU", url: "https://en.gamegpu.com/news/igry/glavnye-proekty-rockstar-games-na-2027-god-vklyuchayut-gta-6-online-i-dva-remejka-max-payne", titulo: "Rockstar Games' top projects for 2027 include GTA 6 Online and two Max Payne remakes", data: "2026-12-14T00:15:58-03:00" }
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/39135/players-think-max-payne-1-2-remake-was-delayed-to--6Lk3Dl3c6", titulo: "Max Payne 1 & 2 Remake Could Be Postponed to 2028 Because of GTA 6", data: "2026-12-13T10:10:31-03:00" }
   - { tipo: site, canal: "Power Up Gaming", url: "https://powerupgaming.co.uk/2026/11/03/the-max-payne-1-2-remakes-are-still-in-full-production-no-release-date-yet/", titulo: "The Max Payne 1 & 2 Remakes Are Still In Full Production, No Release Date Yet", data: "2026-11-03T12:57:13-03:00" }
-  - { tipo: site, canal: "Wccftech", url: "https://wccftech.com/remedy-silence-on-max-payne-1-and-2-remake-rockstar-control/", titulo: "Remedy Keeps Its Silence On Max Payne 1 and 2 Remake, As Rockstar Seizes Control Of Its Promotion", data: "2026-08-11T11:54:21-03:00" }
+  - { tipo: site, canal: "TheGamer (OpenCritic)", url: "https://opencritic.com/news/15669/dont-expect-to-see-the-max-payne-remakes-any-time-soon-as-remedy-confirms-its-not-in-charge-of-marketing", titulo: "Don't Expect To See The Max Payne Remakes Any Time Soon, As Remedy Confirms It's Not In Charge Of Marketing", data: "2025-05-02T12:00:00-03:00" }
 publicado_em: "2026-12-23T12:11:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-26T01:43:00-03:00"
+historico:
+  - { data: "2026-12-26T01:43:00-03:00", nota: "We replaced the source on who handles marketing with TheGamer and removed a release window guess." }
 perguntas:
   - { p: "When does the Max Payne remake come out?", r: "There is no official date. Guesses range from 2027 to 2028, and Rockstar, as publisher, decides when to announce it." }
   - { p: "What platforms is the Max Payne remake coming to?", r: "PC, PS5 and Xbox Series X|S. The first two games are being rebuilt as a single title." }
@@ -27,11 +29,11 @@ pt: "max-payne-remake-data-2027-2028"
 - The game is real. It was announced in April 2022 and rebuilds the first two Max Payne games as **a single title** for PC, PS5 and Xbox Series X|S.
 - Finnish studio Remedy is making it, with Rockstar paying for development.
 - Remedy's November 3 report lists it in **full production** with no release window, according to Power Up Gaming.
-- Rockstar handles publishing. Remedy told investors so in August, according to Wccftech.
+- Marketing is up to Rockstar. Remedy's CEO said so on an investor call in 2025, according to TheGamer.
 
 ## Where 2027 comes from
 
-On December 14, GameGPU passed along a list from TCMFGames of Rockstar's plans for 2027, naming GTA 6 Online and the remake. The site calls the projects official but **shows no announcement with that year attached**. Wccftech had also floated 2027, based on how long the game has been in production.
+On December 14, GameGPU passed along a list from TCMFGames of Rockstar's plans for 2027, naming GTA 6 Online and the remake. The site calls the projects official but **shows no announcement with that year attached**.
 
 ## Where 2028 comes from
 

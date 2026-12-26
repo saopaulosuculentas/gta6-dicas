@@ -17,12 +17,16 @@ fontes:
   - { tipo: youtube, canal: "Greywitch Gaming", url: "https://www.youtube.com/watch?v=OSVfJcAOl_c", titulo: "GTA6  How to find and wear motorcycle helmets", minuto: "0:05", data: "2026-12-01T16:31:23-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=lTymkUTZUeM", titulo: "GTA 6: How to Wear a Helmet", minuto: "0:20", data: "2026-11-19T16:35:04-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=wtERN4OaX0c", titulo: "Where to Buy Motorcycle Gear GTA 6: Helmets and Riding Outfits", minuto: "0:42", data: "2026-12-14T16:13:14-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "14:54", data: "2026-12-24T19:51:55-03:00" }
+  - { tipo: youtube, canal: "JFM", url: "https://www.youtube.com/watch?v=JPJvy5RbKrQ", titulo: "GTA 6 - Missable Unique Biker Helmet Location (Final Chapter MC)", minuto: "2:06", data: "2026-12-02T11:58:26-03:00" }
+  - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=PPvL8iKT_-w", titulo: "GTA 6 - UNIQUE BIKER HELMET LOCATION", minuto: "2:08", data: "2026-12-17T13:23:06-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Entrou o capacete único do Final Chapter MC, perto de Ambrosia, mostrado por três canais." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Publicada como confirmada: a tela de ajuda do jogo, mostrada pelo All Things How, e quatro vídeos dão os mesmos botões. O Games & Apps Tutorials e o EfiRun dizem que não há loja de capacete." }
 perguntas:
-  - { p: "Onde comprar capacete de moto no GTA 6?", r: "Em lugar nenhum, até agora. O capacete já vem com a moto, a scooter e a bicicleta." }
+  - { p: "Onde comprar capacete de moto no GTA 6?", r: "Em lugar nenhum, até agora. O capacete já vem com a moto, a scooter e a bicicleta. Há só um para pegar de graça, no bar da Final Chapter, perto de Ambrosia." }
   - { p: "Como tirar o capacete no GTA 6?", r: "Em cima da moto, segure L1, aperte R1, escolha o capacete e aperte X de novo. No Xbox é LB, RB e A." }
   - { p: "Por que não aparece capacete no menu?", r: "Porque você está a pé. O capacete só aparece quando você está em cima da moto, da scooter ou da bicicleta." }
 cortes: []
@@ -64,6 +68,16 @@ O personagem passa a colocar o capacete ao subir e a tirar ao descer. Outras op�
 Não. O Games & Apps Tutorials procurou e só achou os estilos que já vêm na roda. O EfiRun diz o mesmo de **luvas e botas** de motoqueiro.
 
 O que dá para comprar é a **jaqueta**. O EfiRun achou modelos de motoqueiro no brechó Didier Sachs, em Stockyard, e em lojas como Slinger, Suburban e Stock 305.
+
+## O capacete único da gangue de motoqueiros
+
+Um capacete, porém, dá para **pegar de graça**: o **Final Chapter Biker Helmet**, aberto, no estilo dos da Segunda Guerra. O JFM descreve o desenho como caveira e chamas.
+
+1. Vá ao **bar da Final Chapter**, logo a leste de **Ambrosia**. Salve antes e leve arma boa, porque tem muito motoqueiro.
+2. Limpe o lugar e vá ao **pátio dos fundos**.
+3. O capacete está **em cima da mesa**, ao lado da moto única da gangue.
+
+Ele fica com você. O Unknown Player mostra que vira uma opção a mais na roda quando você sobe numa **moto estilo chopper**. A pé, ele some quando você tira. Mostraram: Unknown Player, JFM e GPSOLVED.
 
 ## O capacete protege?
 

@@ -28,7 +28,7 @@ perguntas:
   - { p: "What pays the most money in GTA 6?", r: "Bank vaults, from Chapter 4. GameSpot puts the vault alone at $80,000 to $100,000 in marked bills, plus $25,000 to $50,000 from the drawers and small safe. Yasmani's tip for the job costs $10,000." }
   - { p: "How much does the demolition derby pay in GTA 6?", r: "$3,800 to $6,300 per win at Ambrosia Raceway, according to PC Gamer. The oval pays less and the figure-eight more, and you can repeat it." }
   - { p: "How much do you get for a stolen car in GTA 6?", r: "An everyday car sold to Moses in Chapter 2 usually brings in one to a few thousand dollars. Rare cars are worth much more: a Progen Emerus was valued at $30,000." }
-  - { p: "How much money do I need for a garage in GTA 6?", r: "Garages cost from $5,000 (Mitchell Auto Center) to $50,000 (Atlantic Court Garage in Ocean Beach). BuckMe Gold takes 20% off all of them. The calculator shows how many jobs it takes to get there." }
+  - { p: "How much money do I need for a garage in GTA 6?", r: "Garages cost from $5,000 (Mitchel Auto Center) to $50,000 (Atlantic Court Garage in Ocean Beach). BuckMe Gold takes 20% off all of them. The calculator shows how many jobs it takes to get there." }
   - { p: "Does the calculator know exactly what I'll get?", r: "No. Payouts in GTA 6 change with the job, the car and the chapter, so the calculator always shows the lowest and highest amounts our sources reported, and counts what's missing using the lowest." }
 ---
 
@@ -58,7 +58,7 @@ More ways to earn, step by step, are in [how to make money in GTA 6](../gta-6-ho
 
 | Goal | Price |
 | --- | --- |
-| Mitchell Auto Center | $5,000 |
+| Mitchel Auto Center | $5,000 |
 | Persistence Road Garage | $9,500 |
 | Scooter Bros Premium (impound app) | $12,500 |
 | 7th Avenue Garage | $15,000 |

@@ -400,9 +400,12 @@
   ]
  },
  "easter-eggs-gta-6-lista": {
-  "marca": "afc59ad2",
+  "marca": "25e6fa91",
   "pontos": [
-   "barco-do-michael"
+   "barco-do-michael",
+   "estrada-musical-bipe-do-gta-3",
+   "teclado-com-musicas-dos-gta",
+   "teclado-da-loja-simply-sound"
   ]
  },
  "emerus-roxo-gratis-chatfield-gta-6": {
@@ -1107,6 +1110,12 @@
   "pontos": [
    "dodo-do-pete-hangar-3",
    "giorgio-s-maverick"
+  ]
+ },
+ "tesla-gta-6-coil-raiden-como-roubar": {
+  "marca": "25f40fce",
+  "pontos": [
+   "tesla-coil-raiden"
   ]
  },
  "tesouro-fundo-do-mar-gta-6": {

@@ -34,9 +34,12 @@ fontes:
   - { tipo: site, canal: "Outsider Gaming", url: "https://outsidergaming.com/gta-6-controls/", titulo: "GTA 6 Controls for PS5 & Xbox: Every Button, All 3 Schemes", data: "2026-12-05T19:16:06-03:00" }
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
+  - { tipo: youtube, canal: "HowToDevices", url: "https://www.youtube.com/watch?v=C2yf6zWUgI8", titulo: "GTA 6: How to Change Camera View", minuto: "0:24", data: "2026-11-18T22:13:50-03:00" }
+  - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=PeslozkIu2M", titulo: "How to Change Car Camera View in GTA 6 - All Angles", minuto: "0:28", data: "2026-11-22T08:00:33-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "El panel táctil de PS5 puede cambiar la cámara: la opción se llama Touch Pad Button." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de capota, luces, direccionales y bocina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos el botón de recargar: Cuadrado en PS5 y X en Xbox (Ash's Tutorials y EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la guía nueva de cómo pilotar." }
@@ -60,7 +63,7 @@ En GTA 6 **corres haciendo clic en el stick izquierdo** (L3 en PS5, LS en Xbox),
 |---|---|---|---|
 | Correr | Clic en el stick izquierdo (L3) | Clic en el stick izquierdo (LS) | El juego lo avisa en la primera pantalla |
 | Agacharte y andar en silencio | Círculo | B | Sale como consejo en misiones de sigilo |
-| Abrir el mapa | Panel táctil | Botón de vista | Ya no cambia la cámara |
+| Abrir el mapa | Panel táctil | Botón de vista | En PS5 puedes ponerle la cámara: [cómo hacerlo](../como-cambiar-la-camara-gta-6/) |
 | Ver lugares cercanos | Mantener la cruceta hacia abajo | Mantener la cruceta hacia abajo | Marca un destino sin abrir el mapa |
 | Inventario y rueda de armas | L1 | LB | |
 | Curarte | Mantener L1 + Cuadrado | Mantener LB + X | Usa comida y objetos de curación |

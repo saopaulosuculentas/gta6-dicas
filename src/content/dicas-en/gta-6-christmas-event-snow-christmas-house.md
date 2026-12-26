@@ -1,7 +1,7 @@
 ---
 titulo: "Is There a Christmas Event or Snow in GTA 6? What Rockstar Announced and the Christmas House"
 titulo_seo: "GTA 6 Christmas Event & Snow: What Rockstar Has Announced"
-resumo: "Rockstar has not announced a Christmas event or snow for GTA 6 as of Dec 25. The festivities are in GTA Online, but there is a Christmas House to visit."
+resumo: "Rockstar has not announced a Christmas event or snow for GTA 6 as of Dec 26. The festivities are in GTA Online, but there is a Christmas House to visit."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -24,8 +24,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-christmas-house/", titulo: "GTA 6 Christmas House Locations and Collectibles", data: "2026-12-25T06:51:31-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=yGVKvKvzQ-c", titulo: "GTA 6 Christmas Update - Christmas G-Wagon, Rudolph Boat, and Holiday House Rewards Location", minuto: "4:32", data: "2026-12-25T11:00:33-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T22:55:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Checked early on December 26: no GTA 6 event or snow announced on the Newswire or on Rockstar Support." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Checked late on December 25: still no event. Rudolph Tao backed up by GamesRadar+ and Beebom, plus what to do if the boat is missing." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Checked on the afternoon of December 25: still no Christmas event in GTA 6. Added the fake snow at the mini golf course (Unspoken OUCH!, single source)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Checked again on the morning of December 25: still no Christmas event announced for GTA 6. Added a link to the Candy Fish guide." }
@@ -33,15 +34,15 @@ historico:
   - { data: "2026-12-24T22:57:00-03:00", nota: "Checked on December 24: Rockstar still has not announced a Christmas event for GTA 6." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Published as confirmed: we checked the official Rockstar Newswire on Dec 22. The holiday event is for GTA Online and no Christmas event has been announced for GTA 6. The Christmas House is listed by PowerPyx and Push Square." }
 perguntas:
-  - { p: "Does GTA 6 have a Christmas event?", r: "None has been announced as of December 25, 2026. The holiday event on the Rockstar Newswire is for GTA Online, the online mode of GTA V." }
+  - { p: "Does GTA 6 have a Christmas event?", r: "None has been announced as of December 26, 2026. The holiday event on the Rockstar Newswire is for GTA Online, the online mode of GTA V." }
   - { p: "Will it snow in GTA 6?", r: "Rockstar has not announced snow for GTA 6. There is some fake snow decorating the Western-themed mini golf course. The late December snow is for Los Santos and Blaine County in GTA Online." }
   - { p: "Where is the Christmas House in GTA 6?", r: "On Sunset Drive in Key Lento, Mariana County. It is one of the curiosities you scan with WAiNK." }
   - { p: "Do GTA Online holiday gifts carry over to GTA 6?", r: "No. The free car, outfits and bonuses are for GTA Online, and the announcement never mentions GTA 6." }
 ---
 
-**No. As of December 25, 2026, Rockstar has not announced a Christmas event or snow for GTA 6.** The holiday event running right now belongs to **GTA Online**, the online mode of GTA V. What GTA 6 does have, and has had since launch, is a **house decked out for Christmas** that you can visit any day of the year.
+**No. As of December 26, 2026, Rockstar has not announced a Christmas event or snow for GTA 6.** The holiday event running right now belongs to **GTA Online**, the online mode of GTA V. What GTA 6 does have, and has had since launch, is a **house decked out for Christmas** that you can visit any day of the year.
 
-We checked the Rockstar Newswire and Rockstar Support again late on Christmas Day, and nothing has changed. The latest GTA 6 posts are about the original score (December 11) and new items in the Rockstar Store (December 3). None of them mentions an in-game event.
+We checked the Rockstar Newswire and Rockstar Support again early on December 26, and nothing has changed. The latest GTA 6 posts are about the original score (December 11) and new items in the Rockstar Store (December 3). None of them mentions an in-game event.
 
 ## Where to find the Christmas House
 

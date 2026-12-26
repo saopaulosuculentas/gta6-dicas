@@ -25,9 +25,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "0:41", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
+  - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar de la mascarilla quirúrgica: el hospital de Rockridge, por JumpmanGerm y Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Corrección: la calle se llama Grisette Ave, como sale en el mapa del juego en el video de IGN. Se sumó la duda sobre repetir la pelea y el enlace a la guía propia." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Se agregaron la máscara del senador, el medio respirador y la mascarilla quirúrgica, con dos o más canales cada una. Pregunta sobre guantes." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos la Rod's Racing Cap y los Double Bridge Aviators, que Lucia recibe en Discharge Time. Enlace a la guía de prendas de NPC." }
@@ -94,7 +96,7 @@ Sirve para **Jason y Lucia**. Llévate también las **cuatro bolsas** de la joye
 ### Medio respirador y mascarilla quirúrgica (Capri)
 
 - **Medio respirador (solo para Lucia):** sobre una mesa en el **patio de la casa toda pintada**, en Capri. Jason lo puede recoger, pero solo ella lo usa.
-- **Mascarilla quirúrgica:** en un **hangar** de Capri, sobre un mueble.
+- **Mascarilla quirúrgica:** en un **hangar** de Capri, sobre un mueble. O, más cerca del centro, en el **hospital de Rockridge**: entra por la puerta lateral de la izquierda, pasa la cafetería y da la vuelta hasta el **fondo de la farmacia**. No rompas su puerta delantera, porque llega la policía. Les sirve a los dos y está en Accesorios > Máscaras > Únicos. Mostraron el hospital: JumpmanGerm y Unknown Player.
 
 Lo mostraron: Hakiii (el respirador), DPJ y Unknown Player.
 

@@ -18,12 +18,16 @@ fontes:
   - { tipo: youtube, canal: "Greywitch Gaming", url: "https://www.youtube.com/watch?v=OSVfJcAOl_c", titulo: "GTA6  How to find and wear motorcycle helmets", minuto: "0:05", data: "2026-12-01T16:31:23-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=lTymkUTZUeM", titulo: "GTA 6: How to Wear a Helmet", minuto: "0:20", data: "2026-11-19T16:35:04-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=wtERN4OaX0c", titulo: "Where to Buy Motorcycle Gear GTA 6: Helmets and Riding Outfits", minuto: "0:42", data: "2026-12-14T16:13:14-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "14:54", data: "2026-12-24T19:51:55-03:00" }
+  - { tipo: youtube, canal: "JFM", url: "https://www.youtube.com/watch?v=JPJvy5RbKrQ", titulo: "GTA 6 - Missable Unique Biker Helmet Location (Final Chapter MC)", minuto: "2:06", data: "2026-12-02T11:58:26-03:00" }
+  - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=PPvL8iKT_-w", titulo: "GTA 6 - UNIQUE BIKER HELMET LOCATION", minuto: "2:08", data: "2026-12-17T13:23:06-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Added the unique Final Chapter MC helmet near Ambrosia, shown by three channels." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Published as confirmed: the game's own help page, shown by All Things How, and four videos give the same buttons. Games & Apps Tutorials and EfiRun say there is no helmet shop." }
 perguntas:
-  - { p: "Where can I buy a motorcycle helmet in GTA 6?", r: "Nowhere so far. The helmet already comes with the motorcycle, scooter or bicycle." }
+  - { p: "Where can I buy a motorcycle helmet in GTA 6?", r: "Nowhere so far. The helmet already comes with the motorcycle, scooter or bicycle. There is just one to pick up for free, at the Final Chapter bar near Ambrosia." }
   - { p: "How do I take off the helmet in GTA 6?", r: "On the bike, hold L1, press R1, pick the helmet and press X again. On Xbox it is LB, RB and A." }
   - { p: "Why doesn't the helmet show up in my menu?", r: "Because you are on foot. It only shows up while you are on a motorcycle, scooter or bicycle." }
 cortes: []
@@ -65,6 +69,16 @@ Your character will now put the helmet on when getting on and take it off when g
 No. Games & Apps Tutorials looked and only found the styles already in the wheel. EfiRun says the same about riding **gloves and boots**.
 
 What you can buy is the **jacket**. EfiRun found biker jackets at the Didier Sachs thrift store in Stockyard, and at stores such as Slinger, Suburban and Stock 305.
+
+## The biker gang's unique helmet
+
+There is one helmet you can **pick up for free**: the **Final Chapter Biker Helmet**, an open World War II style lid. JFM describes the design as a skull with flames.
+
+1. Go to the **Final Chapter bar**, just east of **Ambrosia**. Save first and bring a good gun, because the place is full of bikers.
+2. Clear it out and head to the **back patio**.
+3. The helmet is **on the table**, next to the gang's unique bike.
+
+It's yours for good. Unknown Player shows it turning up as an extra choice in the wheel when you get on a **chopper-style bike**. On foot, it's gone once you take it off. Shown by Unknown Player, JFM and GPSOLVED.
 
 ## Does the helmet protect you?
 

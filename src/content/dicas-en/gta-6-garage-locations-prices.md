@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Name fixed to match the in-game listing: Mitchel Auto Center, with one L." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Settled: you can't buy a house in GTA 6 (Beebom and Dexerto). Linked the new guide to the 5 safehouses." }
   - { data: "2026-12-17T12:33:00-03:00", nota: "Verified. The table mixed full prices and discounted prices; it now has both columns. AlibiGator shows each full price and the 20% BuckMe Gold price on screen ($200,000 vs $160,000 in total); PowerPyx lists the same discounted prices and the same $160,000 total, and GameSpot gives the full price for Persistence Road ($9,500) and Vela Rota ($30,000). Added the free garages and parking spot counts." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added the GTA+ members-only single-car garage in Crosstown, which comes with the '90s Annis Venturas Blvd Elegy (GamesRadar+ and PC Gamer). Linked the Grotti Itali RSX, a rare car on Vespucci Island." }
@@ -28,7 +29,7 @@ historico:
 perguntas:
   - { p: "How many garages are there in GTA 6?", r: "20, by PowerPyx's count: 8 for sale in the Vice City Real Estate app and 12 you get for free from the story and secrets." }
   - { p: "How do you buy a garage in GTA 6?", r: "Through the Vice City Real Estate app on your phone, or by going to the garage in person. Some come free with the story." }
-  - { p: "What is the cheapest garage in GTA 6?", r: "Mitchell Auto Center in Kelly County: $5,000, or $4,000 with BuckMe Gold. Several others are free through the story and secrets." }
+  - { p: "What is the cheapest garage in GTA 6?", r: "Mitchel Auto Center in Kelly County: $5,000, or $4,000 with BuckMe Gold. Several others are free through the story and secrets." }
   - { p: "How much do all garages cost in GTA 6?", r: "The 8 garages for sale add up to $200,000. With BuckMe Gold's 20% discount the total drops to $160,000." }
   - { p: "How many cars fit in a GTA 6 garage?", r: "The 8 garages for sale hold one car each. Some story garages hold more: Thompson Court and NE 15th Street have two spots, Pegassi Residences has three." }
   - { p: "Can you buy a house in GTA 6?", r: "No. GTA 6 has 5 safehouses that unlock with the story, one per chapter. What you can buy in the real estate app is garages." }
@@ -50,7 +51,7 @@ Buying all 8 unlocks the **Little Boxes** trophy.
 
 | Garage | Full price | With BuckMe Gold | Where |
 |---|---|---|---|
-| Mitchell Auto Center | $5,000 | $4,000 | Central Kelly County, east of Port Gellhorn |
+| Mitchel Auto Center | $5,000 | $4,000 | Central Kelly County, east of Port Gellhorn |
 | Persistence Road Garage | $9,500 | $7,600 | Western Belville, north of Vice City in South Leonard County |
 | 7th Avenue Garage | $15,000 | $12,000 | Just east of the airport in south Vice-Dale County, northwest of Tequesta |
 | Store 'N' Bolt | $21,000 | $16,800 | Northern Ambrosia, near the big monument |
@@ -66,7 +67,7 @@ AlibiGator puts both columns on screen. PowerPyx lists the same discounted price
 
 If you're not in a hurry, yes. The 20% discount saves **$40,000** across all 8. According to AlibiGator, BuckMe Gold stays locked **until after the Chapter 3 mission Credit Check**. He also warns that cash you move into the family savings through the BuckMe app **can't be taken back out**, so don't drain your spending money just to reach Gold.
 
-If you want a spot in Chapter 2, his advice is to buy only Mitchell Auto Center (the cheapest) and grab the free garages first.
+If you want a spot in Chapter 2, his advice is to buy only Mitchel Auto Center (the cheapest) and grab the free garages first.
 
 ## Free garages
 

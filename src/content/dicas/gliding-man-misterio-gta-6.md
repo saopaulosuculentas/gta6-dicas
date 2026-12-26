@@ -24,11 +24,12 @@ fontes:
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
   - { tipo: youtube, canal: "SALA DOS GAMES", url: "https://www.youtube.com/watch?v=VcXt_IHpA_Y", titulo: "O MAIOR SEGREDO de GTA 6 (GLIDING MAN EXPLICADO)", minuto: "0:00", data: "2026-12-09T09:30:28-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Conferido em 26/12: os vídeos mais novos ainda tratam o caso como aberto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Publicada como confirmada: a senha, os diários e o rádio aparecem em vídeos independentes. As teorias estão marcadas como teoria." }
 perguntas:
-  - { p: "Já resolveram o mistério do Gliding Man no GTA 6?", r: "Não. Até 25/12/2026, ninguém mostrou final, prêmio ou troféu, nem os vídeos com SOLVED (resolvido) no título." }
+  - { p: "Já resolveram o mistério do Gliding Man no GTA 6?", r: "Não. Até 26/12/2026, ninguém mostrou final, prêmio ou troféu, nem os vídeos com SOLVED (resolvido) no título." }
   - { p: "Qual é a senha do depósito da torre Stone Hills?", r: "69185. Está num bilhete roxo dentro da torre, e lemos os mesmos dígitos em três vídeos diferentes." }
   - { p: "Por que a porta do depósito mostra KEEP OUT?", r: "Ela tranca depois que você lê o diário e sai. Vários jogadores contam que o teclado para de funcionar, então fotografe as páginas antes." }
   - { p: "Como ativar o rádio da torre Moreau?", r: "Leia os diários de Switchback, Stone Hills e Kalaga até ouvir um toque. Depois vá à torre queimada, de noite." }

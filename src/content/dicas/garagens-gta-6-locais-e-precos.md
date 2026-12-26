@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
 descoberto_em: "2026-11-19T09:22:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Nome corrigido como está no site de imóveis do jogo: Mitchel Auto Center, com um L." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Resposta fechada: casa não se compra no GTA 6 (Beebom e Dexerto). Entrou o link para o guia das 5 casas." }
   - { data: "2026-12-17T12:33:00-03:00", nota: "Confirmada. A tabela misturava preço cheio e preço com desconto: agora tem as duas colunas. O AlibiGator mostra na tela o preço cheio de cada garagem e o preço com os 20% do BuckMe Gold (200 mil contra 160 mil no total); o PowerPyx dá os mesmos preços com desconto e os mesmos 160 mil, e o GameSpot dá o preço cheio de Persistence Road (9.500) e Vela Rota (30.000). Entraram as garagens de graça (história, murais 1010, Randy, notebook, Ahol) e o número de vagas." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Entrou a garagem exclusiva do GTA+, de uma vaga, em Crosstown, que vem com o Annis Venturas Blvd Elegy dos anos 90 (GamesRadar+ e PC Gamer). Link para o Grotti Itali RSX, carro raro de Vespucci Island." }
@@ -28,7 +29,7 @@ historico:
 perguntas:
   - { p: "Quantas garagens tem no GTA 6?", r: "São 20, pela contagem do PowerPyx: 8 à venda no app Vice City Real Estate e 12 que vêm de graça pela história e por segredos." }
   - { p: "Como comprar garagem no GTA 6?", r: "Pelo app Vice City Real Estate do celular ou indo até a garagem. Algumas vêm de graça pela história." }
-  - { p: "Qual a garagem mais barata do GTA 6?", r: "A Mitchell Auto Center, no condado de Kelly: US$ 5.000, ou US$ 4.000 com o BuckMe Gold. Várias outras vêm de graça pela história e por segredos." }
+  - { p: "Qual a garagem mais barata do GTA 6?", r: "A Mitchel Auto Center, no condado de Kelly: US$ 5.000, ou US$ 4.000 com o BuckMe Gold. Várias outras vêm de graça pela história e por segredos." }
   - { p: "Quanto custam todas as garagens do GTA 6?", r: "As 8 garagens à venda somam US$ 200 mil. Com o BuckMe Gold, que dá 20% de desconto, o total cai para US$ 160 mil." }
   - { p: "Quantos carros cabem na garagem do GTA 6?", r: "As 8 garagens à venda têm uma vaga cada. Algumas da história têm mais: Thompson Court e NE 15th Street têm duas, e a Pegassi Residences tem três." }
   - { p: "Dá para comprar casa no GTA 6?", r: "Não. As 5 casas do GTA 6 liberam com a história, uma por capítulo. O que você compra no app de imóveis são garagens." }
@@ -50,7 +51,7 @@ Comprar as 8 libera o troféu **Little Boxes**.
 
 | Garagem | Preço cheio | Com BuckMe Gold | Onde fica |
 |---|---|---|---|
-| Mitchell Auto Center | US$ 5.000 | US$ 4.000 | Centro do condado de Kelly, a leste de Port Gellhorn |
+| Mitchel Auto Center | US$ 5.000 | US$ 4.000 | Centro do condado de Kelly, a leste de Port Gellhorn |
 | Persistence Road Garage | US$ 9.500 | US$ 7.600 | Oeste de Belville, ao norte de Vice City, no sul do condado de Leonard |
 | 7th Avenue Garage | US$ 15.000 | US$ 12.000 | A leste do aeroporto, no sul de Vice-Dale County, a noroeste de Tequesta |
 | Store 'N' Bolt | US$ 21.000 | US$ 16.800 | Norte de Ambrosia, perto do monumento grande da cidade |
@@ -66,7 +67,7 @@ O AlibiGator mostra as duas colunas na tela. O PowerPyx lista os mesmos preços 
 
 Para quem não tem pressa, vale. O desconto de 20% economiza **US$ 40 mil** nas 8 garagens. Segundo o AlibiGator, o BuckMe Gold só abre **depois da missão Credit Check, do capítulo 3**. Ele também avisa: o dinheiro que você põe na poupança da família pelo app BuckMe **não volta** para a conta corrente. Não esvazie o seu dinheiro de gastar só para chegar ao Gold.
 
-Se quiser uma vaga já no capítulo 2, a dica dele é comprar só a Mitchell Auto Center (a mais barata) e pegar primeiro as garagens de graça.
+Se quiser uma vaga já no capítulo 2, a dica dele é comprar só a Mitchel Auto Center (a mais barata) e pegar primeiro as garagens de graça.
 
 ## Garagens de graça
 

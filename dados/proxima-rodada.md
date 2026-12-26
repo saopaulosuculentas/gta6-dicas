@@ -309,3 +309,14 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Imagem do mapa do metrô em inglês tem reflexo: trocar se aparecer melhor. Quadros do Incredilags (`yGVKvKvzQ-c`, Natal) não baixaram.
 - Notícias: atriz da Mandy que não sabia que gravava GTA 6 (21 e 22/12) ficou de reserva; vídeo `j_rn23f4d9Y` cita anúncio de rádio no título e não foi visto; ouvir as entrevistas do Trucco e do Smith.
 - Corrigido em 25/12, 22h20: os mapas por assunto em imagem (public/img/mapas) saíram com o pôster cortado no lugar errado desde a mudança da borda dos mini mapas; o script agora para com erro se isso acontecer. Olhar sempre esses mapas na folha de conferência.
+
+## Sobrou da rodada de 26/12, 1h20 (próximas pastas: novos32 e noticias32)
+
+- (feito em 26/12, 1h20: Tesla do jogo (Coil Raiden), desativar alarme, QR code, mudar a câmera, clima que não muda, rodas cromadas; capacete da Final Chapter, máscara de Rockridge, estrada musical da I-297 e teclados com temas dos GTA viraram ajuste; "Mitchel Auto Center" tem um L só; datas "até 25/12" passaram para 26/12.)
+- **Wccftech deixou de valer como fonte** (as matérias agora linkam texto que dá nome a port de fã): trocado em todas as páginas em 26/12. Analytics Insight também não (linka vazamento).
+- Truque do Marbelle Hotel para o clima foi cortado: só relato de canal pequeno. Não volta sem fonte forte.
+- Pista de guia mais forte: **luvas** (Mr Lawrence O0UPYq2Ppo4, TJRH, GameSpot, The Tab de 23/12).
+- Ainda fonte única: Peewee's com um item só (Unknown Player 9:26), coleira explosiva mantida (6:08), casa de Little Cuba com senha sorteada (WoW Quests BafVQqGilAE), garagem do Moreau (Gacha Chief kU9FPudOnUU).
+- Conferir se já está no site: armazém de South Vice-Dale com uns US$ 17 mil (cZLAIDMi4ak); cabana do Lake Tallaloko, navio fantasma, Presidente Russo e By Invitation Only (PowerPyx, 21 a 25/12); meditação no pântano (GTA BOOM 24/12); Ghosts Exposed (7OIEALr2CbI); bondes perto de Key Lento; W-10 dourada do Tyrone; por que o Scooter Bros não aparece (Tpose, 24/12); atirar com uma mão (GTA BOOM 23/12, GA95S2fwB1c).
+- Ler no quadro: nomes dos menus de câmera em espanhol e o da opção do touchpad em português. Rever `SV2y9pYBxRE` (estúdio de Vespucci Island), que não baixou.
+- Notícias: a pista do vídeo `j_rn23f4d9Y` está fechada (é de 5/12 e não mostra anúncio de Natal). Atriz da Mandy segue de reserva. Reembolso do PS5 (CE-108255-1) é caso de novembro. Newswire: último post de GTA 6 é de 11/12; notas de patch param em 8/12.

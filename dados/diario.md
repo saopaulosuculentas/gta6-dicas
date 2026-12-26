@@ -76,3 +76,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **25/12/2026 19:14** · 375 dicas no ar · 657 vídeos lidos · Ronda 25/12 18h20: Ocelot Jugular, Jubilee e Windsor Drop, Heist Planning travado, carro para o Moses, barco encalhado, capota e farol, musicas brasileiras; 120 ajustes, 4 pontos no mapa, grafia Belville
 - **25/12/2026 20:13** · 381 dicas no ar · 657 vídeos lidos · Ronda 25/12 19h20: Christine, camera do fotografo, mortal na agua, carro mais resistente, cofre da Dolos, brasileiros no GTA 6; 73 ajustes, 5 pontos no mapa
 - **25/12/2026 23:24** · 387 dicas no ar · 660 vídeos lidos · Ronda de 25/12 22h20: metro e trem, marcar inimigos, gangues, carro-bomba, abastecer helicoptero e barco, prender o cabelo; 80 ajustes, 12 pontos no mapa
+- **26/12/2026 02:16** · 393 dicas no ar · 660 vídeos lidos · Ronda 26/12 1h20: Tesla do jogo (Coil Raiden), desativar alarme, QR code, mudar a camera, clima que nao muda, rodas cromadas; 98 ajustes

@@ -25,11 +25,12 @@ fontes:
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
   - { tipo: youtube, canal: "RosaNostraGTA", url: "https://www.youtube.com/watch?v=6QupW3iJQFg", titulo: "El MISTERIO de GTA 6 que nadie ha resuelto (el Gliding Man)", minuto: "0:00", data: "2026-12-15T14:00:23-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-26T02:00:00-03:00"
 historico:
+  - { data: "2026-12-26T02:00:00-03:00", nota: "Revisado el 26/12: los videos más nuevos todavía tratan el caso como abierto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Publicada como confirmada: el código, las bitácoras y la radio aparecen en videos independientes. Las teorías están marcadas como teorías." }
 perguntas:
-  - { p: "¿Ya se resolvió el Gliding Man en GTA 6?", r: "No. Al 25/12/2026 nadie ha mostrado un final, un premio o un trofeo, ni siquiera los videos que dicen SOLVED (resuelto) en el título." }
+  - { p: "¿Ya se resolvió el Gliding Man en GTA 6?", r: "No. Al 26/12/2026 nadie ha mostrado un final, un premio o un trofeo, ni siquiera los videos que dicen SOLVED (resuelto) en el título." }
   - { p: "¿Cuál es el código del cobertizo de Stone Hills?", r: "69185. Está en una nota morada dentro de la torre, y leímos los mismos dígitos en tres videos distintos." }
   - { p: "¿Por qué la puerta del cobertizo dice KEEP OUT?", r: "Se cierra después de leer la bitácora y salir. Varios jugadores cuentan que el teclado deja de funcionar, así que fotografía las páginas antes." }
   - { p: "¿Cómo se activa la radio de la torre Moreau?", r: "Lee las bitácoras de Switchback, Stone Hills y Kalaga hasta oír un tono. Luego ve a la torre quemada, de noche." }
