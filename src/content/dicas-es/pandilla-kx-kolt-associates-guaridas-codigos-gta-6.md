@@ -106,3 +106,5 @@ Cambia de una partida a otra. Ardee Artoo sacó $1,087 de la caja de Stash House
 - Limpiar una guarida de cada pandilla da el trofeo **Pest Control**, según PowerPyx.
 
 Para las demás pandillas, mira los [códigos de las operaciones ilegales](../codigos-caja-fuerte-operaciones-ilegales-gta-6/) y la lista de [armas únicas](../armas-unicas-ubicaciones-gta-6/).
+
+Quién manda en cada zona y cuáles son las 39 operaciones del 100%: [pandillas de GTA 6](../pandillas-gta-6-lista-territorios-guaridas/).

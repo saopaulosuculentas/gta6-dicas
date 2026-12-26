@@ -48,9 +48,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/", titulo: "All 82 GTA 6 NPC Encounters", data: "2026-12-04T08:26:00-03:00" }
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el pozo de los deseos de Lovers Lookout." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Se agregó Christine, de Stephen King, y el enlace al payaso del ascensor." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumaron el auto de Toretto y la casa de Barbie, cada uno con guía propia." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos enlaces a The Final Flush, el yate Undaunted y el Candy Fish." }
@@ -202,3 +204,5 @@ Los guiños a Red Dead también tienen su lista: [referencias de Red Dead en GTA
 Nuevos en la lista: la caja escondida del [hotel Shelby](../hotel-shelby-vice-squad-gta-6/), con la historia de la Vice Squad, y la [bruja del pantano](../bruja-del-pantano-gta-6/), que cambia en cada visita. Para lo que solo sale si fallas una misión, mira las [escenas secretas](../escenas-secretas-gta-6/).
 
 Tres más con guía propia: la misión [The Final Flush](../mision-dr-merle-the-final-flush-gta-6/), del Dr. Merle, con el búnker 3612; el [yate Undaunted](../yate-undaunted-avion-estrellado-gta-6/), que revela la nota de un avión estrellado; y el [Candy Fish](../candy-fish-senuelo-candy-cane-gta-6/), el pez rosa que solo muerde un bastón de caramelo.
+
+Y uno romántico: el **pozo de los deseos** de Lovers Lookout, en el Mount Kalaga, donde la pareja lanza una moneda y días después recibe una sorpresa. Está en [la relación de Jason y Lucia](../relacion-jason-y-lucia-gta-6/).

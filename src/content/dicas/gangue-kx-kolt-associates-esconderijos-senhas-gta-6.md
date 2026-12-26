@@ -105,3 +105,5 @@ Varia de jogo para jogo. No cofre da Stash House, o Ardee Artoo tirou US$ 1.087,
 - Limpar um esconderijo de cada gangue dá o troféu **Pest Control**, segundo o PowerPyx.
 
 Quer as outras gangues? Veja as [senhas dos cofres das operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) e a lista de [armas únicas](../armas-unicas-onde-achar-gta-6/).
+
+Quem manda em cada região e quais são as 39 operações do 100%: [gangues do GTA 6](../gangues-gta-6-lista-territorios-esconderijos/).

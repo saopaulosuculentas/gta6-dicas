@@ -289,12 +289,23 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Links: nas notícias em espanhol o caminho das dicas é `../../guia/`, não `../../dica/` (sete vieram quebrados nesta ronda).
 - Conferidor e coletor: ao soltar download travado, encerrar só o próprio processo do yt-dlp, nunca todos os da máquina.
 
-## Sobrou da rodada de 25/12, 19h20 (próximas pastas: novos30 e noticias30)
+## Sobrou da rodada de 25/12, 19h20
 
 - (feito em 25/12, 19h20: Christine, câmera DSLR do fotógrafo, mortal na água, carro mais resistente, cofre da Dolos com senha sorteada, brasileiros no GTA 6 só em PT; lanterna, bloqueador de tinta e três cartas da mina MacAlister viraram ajuste; Baller ST-D e melhorias permanentes já estavam cobertos.)
-- Sem segunda fonte: esconderijo no norte de Lummox County (0306, parece sorteada), depósito em Tequesta, capacete da 2ª Guerra em Ambrosia, máscara cirúrgica de Rockridge, Peewee's com um item só, poodle de Natal nos animais raros e barco Rudolph Tao.
+- Sem segunda fonte: esconderijo no norte de Lummox County (0306, parece sorteada), depósito em Tequesta, capacete da 2ª Guerra em Ambrosia, máscara cirúrgica de Rockridge, Peewee's com um item só e poodle de Natal nos animais raros.
 - Tela Continue cinza no PS5: a página da Rockstar de 17/12 não cita o GTA 6; só volta se a Rockstar citar o jogo ou aparecer caso confirmado.
 - Mortal na água com a Lucia: nenhum vídeo mostra. Ponto da oficina Wasteland Off-Road: conferir no mapa do jogo. Vídeo `crr8dvMSOrk` (Fix369): quadro não baixou.
 - Preço da barra traseira (Double Bash Bar) saiu de conta de saldo: ler na tela. Gaiola em mais carros.
-- Buscas sem guia próprio: metrô, prender o cabelo, marcar inimigos.
 - Notícias: rumor do conteúdo por data real (se alguém relatar anúncio de Natal ou Ano Novo na rádio, atualizar); Carly Rae Jepsen canta em 31/12 às 22h de Brasília em diante (atualizar em 1/1); descontos do Game Pass até 29/12 não puderam ser reabertos; patch 1.004, GamePro acha improvável antes da semana que vem.
+
+## Sobrou da rodada de 25/12, 22h20 (próximas pastas: novos31 e noticias31)
+
+- (feito em 25/12, 22h20: metrô e trem, marcar inimigos e tiro sincronizado, gangues, carro-bomba, abastecer helicóptero, avião e barco, prender o cabelo da Lucia; poço dos desejos, escada da The Vault e venda de relógios viraram ajuste; marcar inimigo entrou na busca de comandos.)
+- Instruções dos agentes agora ficam em agente/trabalho/briefs/ (guias.md, noticias.md e os dois modelos de conferidor): trocar horário, números das pastas, contagens e pistas.
+- Coordenada de mapa nunca se converte de mapa interativo de outro site (o coletor fez isso com o LibertyCity e foi refeito): só do mapa do jogo no quadro ou do pôster oficial. Tabela de outro site também não se copia linha a linha.
+- Uma fonte só: venda dos relógios (Critical Hits), coque grátis no espelho (The Games Wiki), nível de relação do poço dos desejos (TechWiser).
+- Pistas de guia: aros cromados (DPJ, Coastal Auto Care, Pro Builds > Full Kits); W-10 dourada do Tyrone em armas únicas (PowerPyx); quatro fragmentos do meteorito Sands of Time (TechWiser, 24/12); Ghosts Exposed que não aparece (GuideRealm 0:30); óculos da bandeira e tinta na Phil's (DogManX); vídeo `MIxOVKbCaVA`: bondes afundados perto de Key Lento 9:42, Tahiti Dream 10:41, piano em Rialto Islands 13:09, estrada musical na I-297 16:33.
+- Buscas que ainda valem: desativar alarme, QR code, mudar a câmera. Clube de Mount Hales não foi procurado.
+- Imagem do mapa do metrô em inglês tem reflexo: trocar se aparecer melhor. Quadros do Incredilags (`yGVKvKvzQ-c`, Natal) não baixaram.
+- Notícias: atriz da Mandy que não sabia que gravava GTA 6 (21 e 22/12) ficou de reserva; vídeo `j_rn23f4d9Y` cita anúncio de rádio no título e não foi visto; ouvir as entrevistas do Trucco e do Smith.
+- Corrigido em 25/12, 22h20: os mapas por assunto em imagem (public/img/mapas) saíram com o pôster cortado no lugar errado desde a mudança da borda dos mini mapas; o script agora para com erro se isso acontecer. Olhar sempre esses mapas na folha de conferência.

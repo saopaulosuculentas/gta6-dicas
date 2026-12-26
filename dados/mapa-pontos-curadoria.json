@@ -87,7 +87,6 @@
     "quantos-finais-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "radios-musicas-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "recuperar-carro-patio-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
-    "relacionamento-jason-lucia-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "repetir-missao-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
     "roubar-caixa-eletronico-guincho-gta-6": "Vale para qualquer caixa eletrônico; a picape com guincho é relato de um canal só.",
     "seis-estrelas-procurado-gta-6": "Código, guia geral ou dúvida sem lugar fixo no mapa.",
@@ -134,7 +133,12 @@
     "capota-farol-seta-buzina-comandos-carro-gta-6": "Comandos, sem lugar.",
     "musicas-brasileiras-gta-6": "Rádio, sem lugar.",
     "como-dar-mortal-na-agua-gta-6": "Comando, sem lugar fixo.",
-    "brasileiros-no-gta-6-npc-brasileira": "A pedestre aparece em lugares diferentes."
+    "brasileiros-no-gta-6-npc-brasileira": "A pedestre aparece em lugares diferentes.",
+    "como-marcar-inimigos-gta-6-tiro-sincronizado": "Comando, sem lugar fixo.",
+    "gangues-gta-6-lista-territorios-esconderijos": "Os esconderijos já têm ponto nas páginas de senha e de armas únicas.",
+    "carro-bomba-gta-6-mensagem-nice-car": "Evento aleatório, sem lugar fixo.",
+    "abastecer-helicoptero-aviao-barco-gta-6": "Resposta de combustível, sem lugar.",
+    "prender-cabelo-lucia-rabo-de-cavalo-coque-gta-6": "Os salões já têm ponto em lojas-mascara-roupa-tatuagem-cabelo."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -6412,6 +6416,214 @@
       },
       "x": 813,
       "y": 1197,
+      "aprox": true
+    }
+  ],
+  "metro-trem-gta-6-como-usar-estacoes": [
+    {
+      "categoria": "servico",
+      "bairro": "Salton",
+      "titulo": {
+        "pt": "Trem: Vice City Central",
+        "en": "Train: Vice City Central",
+        "es": "Tren: Vice City Central"
+      },
+      "resumo": {
+        "pt": "Trem Amloco. Ponto de partida para sair da cidade.",
+        "en": "Amloco train. The place to start a trip out of the city.",
+        "es": "Tren Amloco. Punto de partida para salir de la ciudad."
+      },
+      "x": 1686,
+      "y": 2000,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Big Pine",
+      "titulo": {
+        "pt": "Trem: SND Data Center",
+        "en": "Train: SND Data Center",
+        "es": "Tren: SND Data Center"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 1162,
+      "y": 2318,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Capri",
+      "titulo": {
+        "pt": "Trem: Capri",
+        "en": "Train: Capri",
+        "es": "Tren: Capri"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 762,
+      "y": 1872,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Trem: Port Gellhorn",
+        "en": "Train: Port Gellhorn",
+        "es": "Tren: Port Gellhorn"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 762,
+      "y": 1318,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Draper Island",
+      "titulo": {
+        "pt": "Trem: Draper Island",
+        "en": "Train: Draper Island",
+        "es": "Tren: Draper Island"
+      },
+      "resumo": {
+        "pt": "Estação do Amloco para funcionários da refinaria.",
+        "en": "Amloco stop for refinery staff.",
+        "es": "Parada de Amloco para empleados de la refinería."
+      },
+      "x": 616,
+      "y": 1096,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Grayson",
+      "titulo": {
+        "pt": "Trem: Grayson",
+        "en": "Train: Grayson",
+        "es": "Tren: Grayson"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 962,
+      "y": 734,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Millport",
+      "titulo": {
+        "pt": "Trem: Millport",
+        "en": "Train: Millport",
+        "es": "Tren: Millport"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 1826,
+      "y": 815,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Ambrosia",
+      "titulo": {
+        "pt": "Trem: Ambrosia",
+        "en": "Train: Ambrosia",
+        "es": "Tren: Ambrosia"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 1548,
+      "y": 1284,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Trem: Waning Sands",
+        "en": "Train: Waning Sands",
+        "es": "Tren: Waning Sands"
+      },
+      "resumo": {
+        "pt": "Estação do trem Amloco.",
+        "en": "Amloco train station.",
+        "es": "Estación del tren Amloco."
+      },
+      "x": 1958,
+      "y": 1246,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Downtown",
+      "titulo": {
+        "pt": "Metrô: Vice Civic Center",
+        "en": "Metro: Vice Civic Center",
+        "es": "Metro: Vice Civic Center"
+      },
+      "resumo": {
+        "pt": "Troca entre a linha laranja (Mule City) e a rosa (Central).",
+        "en": "Change between the orange (Mule City) and pink (Central) lines.",
+        "es": "Cambio entre la línea naranja (Mule City) y la rosa (Central)."
+      },
+      "x": 1811,
+      "y": 1955,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "VCIA",
+      "titulo": {
+        "pt": "Metrô: Vice City Airport Central",
+        "en": "Metro: Vice City Airport Central",
+        "es": "Metro: Vice City Airport Central"
+      },
+      "resumo": {
+        "pt": "Troca entre a linha rosa (Central) e a verde (Mule Airport).",
+        "en": "Change between the pink (Central) and green (Mule Airport) lines.",
+        "es": "Cambio entre la línea rosa (Central) y la verde (Mule Airport)."
+      },
+      "x": 1678,
+      "y": 2017,
+      "aprox": true
+    }
+  ],
+  "relacionamento-jason-lucia-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Mount Kalaga",
+      "titulo": {
+        "pt": "Poço dos desejos: Lovers Lookout",
+        "en": "Wishing well: Lovers Lookout",
+        "es": "Pozo de los deseos: Lovers Lookout"
+      },
+      "resumo": {
+        "pt": "Leve Jason e Lucia. Cada um joga uma moeda, e a surpresa vem dias depois.",
+        "en": "Bring Jason and Lucia. Each tosses a coin, and the surprise comes days later.",
+        "es": "Ve con Jason y Lucia. Cada uno lanza una moneda, y la sorpresa llega días después."
+      },
+      "x": 1043,
+      "y": 875,
       "aprox": true
     }
   ]

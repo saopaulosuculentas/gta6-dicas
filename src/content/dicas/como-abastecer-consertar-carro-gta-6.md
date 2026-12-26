@@ -105,3 +105,5 @@ Segundo o Hazard, no começo do capítulo 1, antes de abrir a conta **BuckMe**, 
 Outros jeitos de cuidar do carro, como empurrar um carro sem gasolina, estão em [recursos escondidos do GTA 6](../recursos-escondidos-gta-6/). Para ficar com um carro roubado, veja [como roubar carro](../como-roubar-carro-gta-6/), e para guardar o seu, as [garagens e os preços](../garagens-gta-6-locais-e-precos/).
 
 O carro só está sujo? Veja os [lava-rápidos e o preço](../lava-rapido-gta-6-como-lavar-carro/).
+
+Para helicóptero, avião e barco, ninguém achou até agora uma bomba que funcione. Veja [o que fazer quando o combustível acaba](../abastecer-helicoptero-aviao-barco-gta-6/).

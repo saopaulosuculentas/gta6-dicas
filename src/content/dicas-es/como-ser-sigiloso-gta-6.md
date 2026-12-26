@@ -71,7 +71,7 @@ Con una **pistola en la mano**, por la espalda del guardia, suele bastar un toqu
 - **Ve de noche y dispara a las luces.** A oscuras cuesta más verte.
 - **Silenciador.** Se compra en la tienda de armas: mira [precio y cómo ponerlo](../silenciador-gta-6-donde-comprar/).
 - **Perros.** Un ladrido alerta a todos. Apúntale con L2 y **mantén triángulo** para darle un premio, y se queda callado. Lleva siempre premios, recuerda Griff Griffin.
-- **Disparo sincronizado.** Con tu pareja cerca, marca a dos guardias y espera a que **su arma suba** antes de disparar, enseña GigaFiga.
+- **Disparo sincronizado.** Con tu pareja cerca, marca a dos guardias y espera a que **su arma suba** antes de disparar, enseña GigaFiga. Paso a paso en [cómo marcar enemigos](../como-marcar-enemigos-gta-6-disparo-sincronizado/).
 - **Tu pareja no te delata.** Según GigaFiga, los guardias no la notan mientras no te vean a ti.
 - **Puerta trasera.** La [Snap Gun](../slim-jim-snap-gun-gta-6/) la abre sin ruido. Tirarla de una patada se oye.
 

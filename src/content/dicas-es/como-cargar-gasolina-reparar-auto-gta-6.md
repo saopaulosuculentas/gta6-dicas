@@ -91,3 +91,5 @@ Hazard cuenta que, antes de abrir la cuenta **BuckMe** en el capítulo 1, ni la 
 Lleva siempre algo de efectivo para la gasolina, pero no todo: [si mueres, lo pierdes](../pierdes-dinero-al-morir-gta-6/).
 
 ¿El auto solo está sucio? Mira los [lavados de autos y el precio](../lavado-de-autos-gta-6-ubicaciones-como-lavar/).
+
+Para helicópteros, aviones y barcos, nadie ha encontrado hasta ahora un surtidor que funcione. Mira [qué hacer si se acaba el combustible](../cargar-combustible-helicoptero-avion-barco-gta-6/).

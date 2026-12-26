@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "GAMER GURU 777", url: "https://www.youtube.com/watch?v=gMP-vlruGFE", titulo: "GTA 6 NPC interaction: Jason rescues bikini burglars & Lucia isn't buying it  #GTA6 #gamerguru777", minuto: "0:05", data: "2026-12-18T06:52:19-03:00" }
   - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "4:11", data: "2026-11-19T21:22:02-03:00" }
 descoberto_em: "2026-12-24T19:39:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Linked the car bomb guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Published as confirmed: every event in the first table has at least two sources (the Dexerto list plus a video, or two videos for the streamer). The second table rests on Dexerto alone and says so." }
 perguntas:
   - { p: "How many random events are in GTA 6?", r: "We found no official number. SVG says there are over 500 possible events, and the Zancudo channel says more than a thousand. Dexerto has entries for 82 encounters." }
@@ -96,5 +97,6 @@ No second source yet, so your reward may differ.
 - [The ghost woman, La Llorona](../gta-6-la-llorona-ghost-woman-haunted-car/)
 - [The UFO abduction](../gta-6-ufo-abduction-truth-is-out-there/) and the [UFO snipers](../gta-6-legendary-sniper-rifles-ufo-assassin/)
 - [No Paws Clause, the furry rescue](../gta-6-no-paws-clause-furry-rescue-mission/)
+- [The car bomb, a gang's revenge](../gta-6-car-bomb-nice-car-text-message/)
 
 Characters with a name, a phone number and several jobs are something else: see [Strangers and Freaks](../gta-6-strangers-and-freaks/).

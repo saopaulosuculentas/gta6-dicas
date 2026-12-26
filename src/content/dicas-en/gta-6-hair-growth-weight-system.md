@@ -49,6 +49,8 @@ MrBossFTW sums it up this way: at the mirror, Jason can switch between a few cut
 
 The practical takeaway: **think twice before you shave it all off**. Going back costs you a salon visit.
 
+Just want it up? Here are [Lucia's ponytails and buns, with prices](../gta-6-lucia-ponytail-bun-hair-up/).
+
 ## Weight changes, but only a little
 
 In its review, GamesRadar+ says eating and exercising affect how defined Jason's and Lucia's bodies look, and resting helps offset the wear and tear of a criminal lifestyle. But weight and health swings are **milder** than in Red Dead Redemption 2, and you're never at the mercy of the system.

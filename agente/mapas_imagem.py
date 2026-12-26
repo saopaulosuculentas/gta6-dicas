@@ -8,15 +8,24 @@ Só entra ponto confirmado. Mapa: Rockstar Games.
 import hashlib, json
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-from mini_mapas import base, DX, DY, W, H
+from mini_mapas import base, BORDA, DX, DY, W, H
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / 'public/img/mapas'
 INDICE = RAIZ / 'src/data/mapas-imagem.json'
-VERSAO = '5'
+VERSAO = '6'
 CONDADOS = ['Lummox County', 'Kelly County', 'Leonard County', 'Vice-Dale County', 'Mariana County']
 CORES = {'easter-egg': (255, 62, 150), 'segredo': (150, 84, 255), 'veiculo': (0, 150, 190), 'arma': (214, 48, 49),
          'colecionavel': (214, 110, 0), 'atividade': (0, 140, 90), 'servico': (40, 90, 220), 'propriedade': (120, 90, 40)}
+
+
+def poster():
+    """O pôster sem a margem: base() traz BORDA pixels de mar em volta do quadrado de 4096."""
+    x, y = DX + BORDA, DY + BORDA
+    im = base().crop((x, y, x + W, y + H))
+    r, g, b = im.getpixel((W // 2, H // 3))   # meio de Leonida: se for mar, o corte saiu do lugar
+    assert not (b > 180 and r < 60), 'o recorte do pôster saiu do lugar'
+    return im
 
 
 def afasta(ps, dist=37, voltas=220):
@@ -61,7 +70,7 @@ def main():
         marca = hashlib.md5((VERSAO + repr([(p['id'], p['x'], p['y']) for p in ps])).encode()).hexdigest()[:8]
         arq = SAIDA / f'{cat}.jpg'
         if not arq.exists() or antes.get(cat, {}).get('marca') != marca:
-            mapa = mapa or base().crop((DX, DY, DX + W, DY + H))
+            mapa = mapa or poster()
             im = numera(mapa.resize((W * 2, H * 2), Image.LANCZOS), afasta(ps), 2, 34, cor)
             im = im.resize((W, H), Image.LANCZOS)
             d = ImageDraw.Draw(im)
@@ -77,7 +86,7 @@ def main():
         saida[cat] = {'marca': marca, 'mb': round(arq.stat().st_size / 1048576, 1), 'pontos': [p['id'] for p in ps]}
     fundo = SAIDA / 'fundo.webp'   # mapa limpo, sem números: usado pelo planejador de rota (src/views/Rota.astro)
     if not fundo.exists():
-        mapa = mapa or base().crop((DX, DY, DX + W, DY + H))
+        mapa = mapa or poster()
         mapa.resize((1600, round(1600 * H / W)), Image.LANCZOS).save(fundo, 'WEBP', quality=72, method=6)
     INDICE.write_text(json.dumps(saida, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
     print({c: (len(v['pontos']), v['mb']) for c, v in saida.items()}, feitos, 'refeitos')

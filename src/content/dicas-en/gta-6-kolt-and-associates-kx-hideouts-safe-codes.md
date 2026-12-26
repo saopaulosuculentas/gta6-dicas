@@ -106,3 +106,5 @@ It varies between saves. Ardee Artoo got $1,087 from the Stash House safe, while
 - Clearing one hideout from every gang unlocks the **Pest Control** trophy, according to PowerPyx.
 
 For the other gangs, see the [illegal operations safe codes](../gta-6-illegal-operations-safe-codes/) and our [unique weapons list](../gta-6-unique-weapons-locations/).
+
+Who runs each area, and all 39 operations for 100%: [GTA 6 gangs](../gta-6-gangs-list-territories-hideouts/).

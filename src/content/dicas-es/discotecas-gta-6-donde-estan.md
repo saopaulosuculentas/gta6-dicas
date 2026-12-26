@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-nightclub-locations-in-gta-6/", titulo: "All Nightclub Locations in GTA 6", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "MS Tech Tutorials", url: "https://www.youtube.com/watch?v=unPP7XVpzAA", titulo: "Where to Find Nightclubs in GTA 6! (Nightclub Locations)", minuto: "0:53", data: "2026-11-23T10:28:58-03:00" }
   - { tipo: youtube, canal: "Jotace", url: "https://www.youtube.com/watch?v=Eyw9rwPHS_I", titulo: "GTA 6 | Inside THE VAULT Nightclub (Club Space) Full Tour", minuto: "0:18", data: "2026-11-19T03:02:57-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=cDC34hkwEOU", titulo: "GTA 6: The Vault Club Secret Easter Egg Found! (GTA 6 The Vault Mystery)", minuto: "1:18", data: "2026-12-21T22:01:07-03:00" }
+  - { tipo: youtube, canal: "xGarbett", url: "https://www.youtube.com/watch?v=c3nZ1YqmZbg", titulo: "The Vault Nightclub's Secret Staircase Message in GTA 6!", minuto: "0:00", data: "2026-12-21T22:56:26-03:00" }
 descoberto_em: "2026-12-25T13:56:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el mensaje escondido en la escalera de The Vault." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Publicada como confirmada: All Things How, Beebom, TechWiser y GAMES.GG dan las mismas ubicaciones, y leímos la lista de cinco lugares en el mapa del juego, en el video de MS Tech Tutorials (0:37 a 0:57)." }
 perguntas:
   - { p: "¿Dónde está la discoteca The Vault en GTA 6?", r: "En el centro de Vice City, justo al sur del viaducto que cruza la ciudad de este a oeste, una cuadra al oeste de NINE1NINE." }
@@ -64,6 +67,7 @@ La lista solo muestra los que **ya descubriste**. Si no aparece, usa la tabla de
 - **Bailar.** En la pista, mantén **R2** (RT en Xbox). Los demás pasos están en [cómo bailar en GTA 6](../como-bailar-en-gta-6/).
 - **Pedir un trago** en la barra.
 - **Desbloquear una radio secreta.** Escanea el cartel de la pared del fondo, después del pasillo de entrada, y **The Vault Radio** empieza a sonar en el auto. Está en [radios de GTA 6](../radios-canciones-gta-6/).
+- **Leer el mensaje de la escalera.** Las frases de los escalones esconden otra. Junta la **primera** letra de cada línea, a la izquierda, y sale "This is the end of everything" (este es el fin de todo). Con la **última**, a la derecha, sale "There is no more turning back" (ya no hay vuelta atrás). Robbin Rams y xGarbett lo descifraron. Nadie sabe qué significa.
 
 ¿Prefieres jugar? The Rusty Anchor y Delights tienen mesa. Mira [dónde jugar billar](../billar-gta-6-donde-jugar/).
 

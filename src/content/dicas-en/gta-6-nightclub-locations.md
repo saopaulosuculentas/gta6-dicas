@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-nightclub-locations-in-gta-6/", titulo: "All Nightclub Locations in GTA 6", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "MS Tech Tutorials", url: "https://www.youtube.com/watch?v=unPP7XVpzAA", titulo: "Where to Find Nightclubs in GTA 6! (Nightclub Locations)", minuto: "0:53", data: "2026-11-23T10:28:58-03:00" }
   - { tipo: youtube, canal: "Jotace", url: "https://www.youtube.com/watch?v=Eyw9rwPHS_I", titulo: "GTA 6 | Inside THE VAULT Nightclub (Club Space) Full Tour", minuto: "0:18", data: "2026-11-19T03:02:57-03:00" }
+  - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=cDC34hkwEOU", titulo: "GTA 6: The Vault Club Secret Easter Egg Found! (GTA 6 The Vault Mystery)", minuto: "1:18", data: "2026-12-21T22:01:07-03:00" }
+  - { tipo: youtube, canal: "xGarbett", url: "https://www.youtube.com/watch?v=c3nZ1YqmZbg", titulo: "The Vault Nightclub's Secret Staircase Message in GTA 6!", minuto: "0:00", data: "2026-12-21T22:56:26-03:00" }
 descoberto_em: "2026-12-25T13:56:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Added the message hidden in The Vault's staircase." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Published as confirmed: All Things How, Beebom, TechWiser and GAMES.GG give the same locations, and we read the list of five clubs off the in-game map in the MS Tech Tutorials video (0:37 to 0:57)." }
 perguntas:
   - { p: "Where is The Vault in GTA 6?", r: "In Downtown Vice City, just south of the elevated highway that runs east to west, one block west of NINE1NINE." }
@@ -64,6 +67,7 @@ The list only shows places you've **already discovered**. If yours is missing, u
 - **Dance.** Hold **R2** (RT on Xbox) on the floor. The rest of the moves are in [how to dance in GTA 6](../gta-6-how-to-dance/).
 - **Get a drink** at the bar.
 - **Unlock a secret radio station.** Scan the poster on the back wall, past the entrance corridor, and **The Vault Radio** starts playing in your car. See [GTA 6 radio stations](../gta-6-radio-stations-songs/).
+- **Read the staircase.** The lines on the steps hide another message. Take the **first** letter of each one, on the left, and you get "This is the end of everything". Take the **last** letter, on the right, and it's "There is no more turning back". Robbin Rams and xGarbett both worked it out. Nobody knows what it means yet.
 
 Rather shoot some pool? The Rusty Anchor and Delights both have tables. Here's [where to play](../gta-6-pool-locations-opponents/).
 

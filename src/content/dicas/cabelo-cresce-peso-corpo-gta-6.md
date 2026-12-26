@@ -55,6 +55,8 @@ Ou seja: **pense antes de raspar**. Voltar a ter cabelo comprido custa uma ida a
 
 **Uma exceção:** segundo o Game Rant, o cabelo comprido que a Lucia usa no capítulo 2 **não é vendido em salão nenhum**. Se você cortar, não há jeito garantido de recuperar. Veja [o penteado da Lucia que dá para perder](../../noticias-e-rumores/gta-6-penteado-lucia-capitulo-2-perdido/).
 
+Quer só prender? Veja os [rabos de cavalo e coques da Lucia, com preço](../prender-cabelo-lucia-rabo-de-cavalo-coque-gta-6/).
+
 ## Peso: o corpo muda, mas pouco
 
 O GamesRadar+ explica no review que comer e treinar muda a definição do corpo do Jason e da Lucia, e que descansar ajuda a aliviar o desgaste da vida de crime. Mas as variações de peso e de saúde são **mais leves** do que em Red Dead Redemption 2. Você nunca fica refém desse sistema.

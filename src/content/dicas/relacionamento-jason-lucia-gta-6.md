@@ -14,9 +14,13 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/", titulo: "Rockstar prepared \"several variations\" for GTA 6 story moments based on how you treat Lucia and Jason's relationship", data: "2026-11-19T21:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/", titulo: "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivations' of Jason and Lucia's story", data: "2026-11-19T10:44:00-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
+  - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Vídeo do canal Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-20T10:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Entrou o poço dos desejos de Lovers Lookout, no Mount Kalaga, e a pintura que aparece dias depois." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Respondida a dúvida do nível 4 contra o nível 1: o relacionamento pesa no final, segundo o GameSpot, e muda cenas da história, segundo a Rockstar ao Game Informer (via GamesRadar+). Entrou também que não há romance com outra pessoa (PC Gamer), com links para os finais e para a Mandy." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada confirmada: níveis, ganhos e perdas de corações segundo o PC Gamer; beijo e abraço com L2, consertos na casa, flores e chocolate antes de buscar a Lucia e nível no menu segundo dois vídeos do Thalera." }
 perguntas:
@@ -99,6 +103,17 @@ Esta página dizia que a diferença ainda não era conhecida, porque o PC Gamer 
 - **Com a relação fraca, a história não perde nada.** Se o romance esfriar, Jason e Lucia continuam parceiros no crime e você joga a história inteira. As versões mais românticas das cenas entram por cima disso.
 
 Quantos finais existem e o que cada um pede está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/). Para encher a poupança, veja [como depositar no banco](../banco-caixa-eletronico-gta-6/).
+
+## Poço dos desejos: o passeio secreto do casal
+
+Em **Lovers Lookout**, um mirante no **Mount Kalaga**, há um poço em que Jason e Lucia fazem um pedido juntos.
+
+1. **Onde fica:** no sudoeste do Mount Kalaga, no sul de Lummox County, perto da rodovia e de Grayson. Entre pelo portão branco. A trilha é cheia de fitas, corações e iniciais. No alto há um arco de madeira com um coração.
+2. **Vá com os dois.** Pare ao lado do poço e aperte **triângulo (Y)** em Interagir.
+3. Jogue a moeda com um, **troque de personagem** e jogue com o outro.
+4. **Escaneie o arco** com o WAiNK. Segundo o TechWiser, ele conta para o 100%, como as outras [curiosidades](../curiosidades-pontos-turisticos-waink-gta-6/).
+
+**O pedido dá resultado.** Alguns dias depois, no relógio do jogo, uma pintura feita com as mãos aparece no esconderijo. Quem mandou tem a ver com a história da Lucia, então não vamos contar aqui. O vídeo do Xcel Blaze mostra o pedido e a pintura. O TechWiser diz que ela também sobe o nível da relação, mas só ele conta isso.
 
 ## Dá para namorar outra pessoa?
 

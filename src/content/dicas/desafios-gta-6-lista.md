@@ -94,7 +94,7 @@ Um esconderijo de gangue resolve quase tudo. O IAMLEGEND091 usa o [motel La Casc
 | **Helipad Flyovers** | Voar a 30 m ou menos sobre 41 helipontos de Vice City e Vice Beach em menos de 10 minutos |
 
 - **Road Trip:** a ordem do Gtamen é Southwind, Key Lento, Hamlet, Vice City, Vice Beach, Waning Sands, Belville, Ambrosia, Millport, Grayson, Port Gellhorn, Capri e Watson Bay. Levou uns 30 minutos reais. O PowerPyx põe **Bonanza** na lista também, então passe por lá.
-- **Rail Tour:** o trem da Amloco dá a volta no mapa, então dá para ficar sentado. O PowerPyx fala em 30 a 40 minutos reais, e o Gtamen, em cerca de 1 hora.
+- **Rail Tour:** o trem da Amloco dá a volta no mapa, então dá para ficar sentado. O PowerPyx fala em 30 a 40 minutos reais, e o Gtamen, em cerca de 1 hora. As estações e linhas estão em [metrô e trem](../metro-trem-gta-6-como-usar-estacoes/).
 - **Underwater Discoveries:** as 33 já são obrigatórias no 100%. Veja [todos os locais](../descobertas-subaquaticas-gta-6-locais/).
 
 ## Exercício (Fitness)

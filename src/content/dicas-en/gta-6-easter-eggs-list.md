@@ -48,9 +48,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/", titulo: "All 82 GTA 6 NPC Encounters", data: "2026-12-04T08:26:00-03:00" }
   - { tipo: youtube, canal: "Jetro", url: "https://www.youtube.com/watch?v=8KEDkjGP8vo", titulo: "The Gliding Man - Investigating GTA6's Biggest Mystery", minuto: "11:12", data: "2026-11-29T11:00:02-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=GzER0DBLa78", titulo: "GTA 6 Gliding Man Mystery: All Firewatch Tower Logbooks + the Burned Watchtower (Mount Kalaga)", minuto: "1:22", data: "2026-11-25T15:32:40-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Added the Lovers Lookout wishing well." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Added Stephen King's Christine." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Added Dom's Charger and the Barbie house, each with its own guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added links to The Final Flush, the Undaunted yacht and the Candy Fish." }
@@ -202,3 +204,5 @@ The Red Dead nods have a list of their own: [Red Dead Redemption Easter eggs in 
 New here: the hidden box at the [Shelby Hotel](../gta-6-shelby-hotel-vice-squad-easter-egg/), with its Vice Squad story, and the [Swamp Witch](../gta-6-swamp-witch-location/), who changes on every visit. For scenes you only get by failing a mission, see the [secret cutscenes](../gta-6-secret-cutscenes/).
 
 Three more with their own guides: Dr. Merle's mission, [The Final Flush](../gta-6-the-final-flush-dr-merle-walkthrough/), and its 3612 bunker; the [Undaunted yacht](../gta-6-undaunted-yacht-crashed-plane-note/), which a note in a crashed plane points to; and the [Candy Fish](../gta-6-candy-fish-candy-cane-lure-location/), a pink fish that only bites a candy cane.
+
+And a romantic one: the **wishing well** at Lovers Lookout on Mount Kalaga, where the couple tosses a coin and gets a surprise days later. See [Jason and Lucia's relationship](../gta-6-romance-jason-lucia/).

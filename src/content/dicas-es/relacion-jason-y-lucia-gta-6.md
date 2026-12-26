@@ -15,9 +15,13 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/", titulo: "Rockstar prepared \"several variations\" for GTA 6 story moments based on how you treat Lucia and Jason's relationship", data: "2026-11-19T21:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/", titulo: "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivations' of Jason and Lucia's story", data: "2026-11-19T10:44:00-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
+  - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Video del canal Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-22T21:13:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el pozo de los deseos de Lovers Lookout, en el Mount Kalaga, y la pintura que aparece días después." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cuántos niveles tiene la relación en GTA 6?", r: "Cuatro: Running on empty (1/4), Partners in Crime (2/4), Crazy in Love (3/4) y Hot Together (4/4)." }
@@ -98,6 +102,17 @@ Los dos tienen misiones y actividades propias, así que puedes jugar bastante co
 - **Con una relación fría no pierdes historia.** Si el romance se apaga, siguen siendo socios y juegas la historia completa.
 
 Cuántos finales existen y qué pide cada uno está en [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
+
+## El pozo de los deseos: el paseo secreto de la pareja
+
+En **Lovers Lookout**, un mirador del **Mount Kalaga**, hay un pozo donde Jason y Lucia piden un deseo juntos.
+
+1. **Dónde está:** al suroeste del Mount Kalaga, en el sur de Lummox County, cerca de la autopista y de Grayson. Entra por el portón blanco. El sendero está lleno de cintas, corazones e iniciales. Arriba hay un arco de madera con un corazón.
+2. **Ve con los dos.** Párate junto al pozo y presiona **Triángulo (Y)** para interactuar.
+3. Lanza la moneda con uno, **cambia de personaje** y lánzala con el otro.
+4. **Escanea el arco** con WAiNK. Según TechWiser, cuenta para el 100%, como las otras [curiosidades](../curiosidades-lugares-emblematicos-waink-gta-6/).
+
+**El deseo tiene resultado.** Unos días después, en el reloj del juego, aparece en tu casa una pintura hecha con las manos. Quién la mandó tiene que ver con la historia de Lucia, así que no lo contamos aquí. El video de Xcel Blaze muestra el deseo y la pintura. TechWiser dice que también sube el nivel de la relación, pero es la única fuente.
 
 ## ¿Se puede tener romance con otra persona?
 

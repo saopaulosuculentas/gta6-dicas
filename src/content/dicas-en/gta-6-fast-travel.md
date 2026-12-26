@@ -1,7 +1,7 @@
 ---
 titulo: "How to Fast Travel in GTA 6: Taxis, RydeMe, Buses and Trains"
 titulo_seo: "GTA 6 Fast Travel: Taxis, RydeMe, Buses and Trains"
-resumo: "GTA 6 has no free map-click fast travel. You pay to skip the trip instead: a Paradise Taxi, a RydeMe car, or a bus or train where you hold Triangle to jump ahead."
+resumo: "GTA 6 has no free map-click fast travel. You pay to skip the trip instead: a Paradise Taxi, a RydeMe car, or a bus or train where a few dollars more lets you jump ahead."
 categoria: dicas
 status: confirmado
 plataformas: [ps5, xbox]
@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151418/how-to-fast-travel-in-gta-6", titulo: "How to fast travel in GTA 6", data: "2026-11-19T10:32:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/all-gta-6-phone-apps/", titulo: "GTA 6 Phone Apps: Every App and What They Do", data: "2026-11-21T16:26:44-03:00" }
   - { tipo: youtube, canal: "Gaming with Griff Griffin", url: "https://www.youtube.com/watch?v=uMcLKm3_GZ0", titulo: "12 BIG Mistakes to Avoid in GTA 6", minuto: "0:42", data: "2026-11-21T15:09:58-03:00" }
+  - { tipo: site, canal: "TechEBlog", url: "https://www.techeblog.com/gta-6-public-transit-system-tested/", titulo: "GTA 6 Players Successfully Cross Leonida Using Only Buses and Trains", data: "2026-12-06T05:42:35-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-ride-train/", titulo: "How to Ride the Train and Metro in GTA 6 - TechWiser", data: "2026-11-24T14:54:00-03:00" }
 descoberto_em: "2026-11-20T10:46:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Added the train fare and skip price, the button prompt and a link to the metro guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Added the bus fare, around $15, and how to board without waiting at the stop (Griff Griffin)." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "RydeMe: Shacknews says the app arrives after Buck Me, the 12th mission of Chapter 1, and Beebom agrees. GamesRadar+ and PowerPyx say Chapter 2, and the page notes it." }
   - { data: "2026-12-23T00:02:00-03:00", nota: "RydeMe: the unlock chapter is now marked as unsettled, because two GamesRadar+ guides disagree (Chapter 1 and Chapter 2)." }
@@ -63,7 +66,9 @@ Leonida has working buses and trains. They don't come to you, though; you wait a
 1. Hold **Down on the D-pad** to see whether there's a stop nearby.
 2. Walk up to the stop to see when the next service is due.
 3. Board and take a seat. On the train, Kibbles Gaming **held Triangle** (Y) to sit down at the Port Gellhorn station.
-4. Pick a stop on the line and **hold Triangle** (Y) to skip the journey.
+4. Press the button shown next to **Skip Journey**, in the corner of the screen, and pick a stop on the line from the map. The button isn't the same in every recording, so go by the prompt.
+
+**What it costs:** $3 to board, on trains and buses alike. Skipping runs from $3 to $15 depending on distance, according to TechEBlog, and it's free for GTA+ members. For the lines, all 25 stations and the timetable, see [metro and trains in GTA 6](../gta-6-metro-train-stations-lines-map/).
 
 Kibbles Gaming skipped ahead to another stop and got dropped off there, with no way back onto the same train. He also found a side benefit: just riding the train around reveals the parts of the map it passes on the way.
 
@@ -75,6 +80,6 @@ Kibbles Gaming skipped ahead to another stop and got dropped off there, with no 
 |---|---|---|---|
 | Paradise Taxi | Chapter 1 | Pocket cash | $100 extra |
 | RydeMe | Chapter 1, after Buck Me | BuckMe account | $100 extra |
-| Bus and train | Not stated | Cash: around $15 on the bus | Hold Triangle (Y) |
+| Bus and train | Not stated | Cash: $3 to board | $3 to $15, by distance |
 
 The cab is the easiest because it comes to you. Buses and trains take patience but make sense when you're already near a stop. For other travel tricks like autopilot and refueling, see [GTA 6 hidden features](../gta-6-hidden-features/). To put money into BuckMe for RydeMe, see [bank and ATM deposits](../gta-6-bank-atm-deposit/), and to learn where each region is, use the [map of regions and counties](../gta-6-map-regions-counties/).

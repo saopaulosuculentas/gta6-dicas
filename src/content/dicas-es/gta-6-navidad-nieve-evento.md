@@ -20,9 +20,13 @@ fontes:
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
   - { tipo: youtube, canal: "DogManX", url: "https://www.youtube.com/watch?v=diSeKZ8TaJE", titulo: "GTA 6: How to Get the SECRET Christmas G-Wagon!", minuto: "0:00", data: "2026-12-06T15:09:52-03:00" }
   - { tipo: youtube, canal: "Unspoken OUCH!", url: "https://www.youtube.com/watch?v=_BMG9hGgszc", titulo: "I Found Everything Christmas in GTA 6!", minuto: "0:01", data: "2026-12-25T11:00:08-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "All the GTA 6 Christmas easter eggs to enjoy this holiday", data: "2026-12-24T09:05:38-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-christmas-house/", titulo: "GTA 6 Christmas House Locations and Collectibles", data: "2026-12-25T06:51:31-03:00" }
+  - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=yGVKvKvzQ-c", titulo: "GTA 6 Christmas Update - Christmas G-Wagon, Rudolph Boat, and Holiday House Rewards Location", minuto: "4:32", data: "2026-12-25T11:00:33-03:00" }
 descoberto_em: "2026-12-22T21:44:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Revisado en la noche del 25/12: sin evento. Rudolph Tao confirmada por GamesRadar+ y Beebom, con el horario de la lancha." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Revisado en la tarde del 25 de diciembre: sin evento de Navidad en GTA 6. Se sumó la nieve falsa del minigolf (Unspoken OUCH!, una sola fuente)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Revisado otra vez en la mañana del 25 de diciembre: ningún evento navideño anunciado para GTA 6. Agregamos el enlace a la guía del Candy Fish." }
   - { data: "2026-12-25T04:22:00-03:00", nota: "Revisado el 25 de diciembre: sigue sin evento de Navidad anunciado para GTA 6. Agregamos qué hacer en la casa navideña (el perro y la lancha Rudolph Tao) y otros dos secretos: el señuelo de bastón de caramelo y la pintura del Dubsta." }
@@ -37,7 +41,7 @@ perguntas:
 
 **No. Al 25 de diciembre de 2026, Rockstar no anunció ningún evento de Navidad ni nieve en GTA 6.** El evento de fin de año que está activo es de **GTA Online**, el modo en línea de GTA V. Lo que GTA 6 sí tiene, desde su lanzamiento, es una **casa decorada de Navidad** que puedes visitar en cualquier época del año.
 
-Revisamos otra vez la página oficial de noticias de Rockstar en la tarde del 25/12, día de Navidad, y nada cambió. Las últimas noticias de GTA 6 son de la banda sonora (11/12) y de productos de la tienda (3/12). Ninguna habla de un evento dentro del juego.
+Revisamos otra vez la página oficial de noticias y el soporte de Rockstar en la noche del 25/12, y nada cambió. Las últimas noticias de GTA 6 son de la banda sonora (11/12) y de productos de la tienda (3/12). Ninguna habla de un evento dentro del juego.
 
 ## Dónde está la casa navideña
 
@@ -58,6 +62,8 @@ En la propia casa:
 - **Acaricia al perro.** En el patio hay un poodle vestido para la fiesta, que el juego llama festive poodle.
 - **Llévate la lancha.** Al frente está la **Rudolph Tao**, con "Happy Holidays" escrito a un lado. Va en un remolque, así que ven con un auto que tenga **enganche**. Suena la alarma, pero no tiene rastreador, dice O1G.
 - **Sube al techo** para ver a Santa, el trineo y los renos.
+- **Escanea dos veces.** Beebom cuenta un escaneo para la casa y otro para la lancha. Las puertas están cerradas, así que no pierdas tiempo intentando entrar.
+- **¿No estaba la lancha?** Vuelve cerca de las 22:00 del juego o más tarde. Beebom no la encontró en la primera visita. Funciona bien en el agua, como muestra Incredilags.
 
 Lejos de ahí:
 

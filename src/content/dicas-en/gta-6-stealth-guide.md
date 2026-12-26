@@ -71,7 +71,7 @@ With a **pistol in your hand**, one tap of Square from behind usually does the j
 - **Go at night and shoot out the lights.** You're much harder to see in the dark.
 - **Get a suppressor.** Gun stores sell them: see [price and how to fit it](../gta-6-silencer-how-to-get/).
 - **Dogs.** One bark alerts everyone. Aim at the dog with L2 and **hold Triangle** to give it a treat, and it stays quiet. Always carry dog treats, says Griff Griffin.
-- **Sync shot.** With your partner nearby, tag two guards and wait for **their gun to come up** before you fire, says GigaFiga.
+- **Sync shot.** With your partner nearby, tag two guards and wait for **their gun to come up** before you fire, says GigaFiga. Step by step in [how to tag enemies](../gta-6-how-to-tag-enemies-sync-shot/).
 - **Your partner won't blow your cover.** According to GigaFiga, guards don't notice your partner until they've spotted you.
 - **Use the back door.** The [Snap Gun](../gta-6-slim-jim-snap-gun/) opens it quietly. Kicking it in makes noise.
 

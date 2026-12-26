@@ -95,7 +95,7 @@ One gang hideout covers most of these. IAMLEGEND091 goes to [La Cascara Motel](.
 | **Helipad Flyovers** | Fly 100 ft or lower over 41 helipads in Vice City and Vice Beach in under 10 minutes |
 
 - **Road Trip:** Gtamen's order is Southwind, Key Lento, Hamlet, Vice City, Vice Beach, Waning Sands, Belville, Ambrosia, Millport, Grayson, Port Gellhorn, Capri and Watson Bay. It took about 30 real minutes. PowerPyx also lists **Bonanza**, so drive through it too.
-- **Rail Tour:** the Amloco train loops around the map, so you can stay seated. PowerPyx says 30 to 40 real minutes, and Gtamen says about an hour.
+- **Rail Tour:** the Amloco train loops around the map, so you can stay seated. PowerPyx says 30 to 40 real minutes, and Gtamen says about an hour. Stations and lines are in [metro and trains](../gta-6-metro-train-stations-lines-map/).
 - **Underwater Discoveries:** you need all 33 for 100% anyway. See [every location](../gta-6-underwater-discoveries-locations/).
 
 ## Fitness

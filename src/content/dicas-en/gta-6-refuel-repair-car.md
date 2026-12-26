@@ -100,3 +100,5 @@ That's one channel's account. The other channels on this page paid for repairs a
 For other car tricks, like shoving a car that ran dry, see [GTA 6 hidden features](../gta-6-hidden-features/). To keep a car you stole, read [how to steal cars](../gta-6-how-to-steal-cars/), and to park your own, check the [garage locations and prices](../gta-6-garage-locations-prices/).
 
 Is the car just dirty? See the [car wash locations and price](../gta-6-car-wash-locations-how-to-wash-car/).
+
+Nobody has found a pump that works for helicopters, planes or boats so far. Here's [what to do when they run dry](../gta-6-refuel-helicopter-plane-boat/).

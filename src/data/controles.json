@@ -1968,6 +1968,66 @@
   "status": "confirmado"
  },
  {
+  "id": "marcar-inimigo",
+  "grupo": "combate",
+  "acao": {
+   "pt": "Marcar inimigo",
+   "en": "Tag an enemy",
+   "es": "Marcar enemigo"
+  },
+  "passos": [
+   {
+    "modo": "segurar",
+    "botoes": [
+     "l2"
+    ]
+   },
+   {
+    "modo": "toque",
+    "botoes": [
+     "direita"
+    ]
+   }
+  ],
+  "classico": null,
+  "nota": {
+   "pt": "Com o alvo na mira e o aviso Tag na tela. O mesmo comando tira a marca. Sem alvo, a direita detona explosivos.",
+   "en": "With the target in your sights and the Tag prompt showing. Repeat to untag. With no target, Right detonates explosives.",
+   "es": "Con el objetivo en la mira y el aviso Tag en pantalla. Repite para quitar la marca. Sin objetivo, la derecha detona explosivos."
+  },
+  "busca": {
+   "pt": [
+    "marcar",
+    "marcar inimigo",
+    "tag",
+    "tiro sincronizado",
+    "furtivo"
+   ],
+   "en": [
+    "tag",
+    "tag enemy",
+    "mark enemy",
+    "sync shot",
+    "stealth"
+   ],
+   "es": [
+    "marcar",
+    "marcar enemigo",
+    "tag",
+    "disparo sincronizado",
+    "sigilo"
+   ]
+  },
+  "guia": "como-marcar-inimigos-gta-6-tiro-sincronizado",
+  "fontes": [
+   "https://criticalhits.com.br/dicas/gta-6-como-marcar-npcs-e-assobiar-em-furtividade/",
+   "https://gamesfuze.com/guides/gta-6-combat-fighting-guide/",
+   "https://www.youtube.com/watch?v=q6M4eELTs2U",
+   "https://www.youtube.com/watch?v=ycphR7kiG3M"
+  ],
+  "status": "confirmado"
+ },
+ {
   "id": "detonar",
   "grupo": "combate",
   "acao": {

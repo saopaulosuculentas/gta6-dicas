@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "8330c978",
+  "marca": "9deb7517",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -11,6 +11,7 @@
    "bloco-do-mario",
    "bonnie-e-clyde-cabana-de-martha-e-lyle",
    "bandeira-no-topo-do-mount-kalaga",
+   "poco-dos-desejos-lovers-lookout",
    "abducao-do-disco-voador",
    "caverna-de-stranger-things",
    "monumento-dos-quatro-cavalos",
@@ -48,8 +49,8 @@
   ]
  },
  "segredo": {
-  "marca": "f375a454",
-  "mb": 0.2,
+  "marca": "f4ac8f2b",
+  "mb": 1.4,
   "pontos": [
    "navio-meerwunder",
    "bunker-3612-dos-no-flushers",
@@ -90,8 +91,8 @@
   ]
  },
  "veiculo": {
-  "marca": "2fe31e2d",
-  "mb": 0.3,
+  "marca": "cc8dafe9",
+  "mb": 1.4,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
    "carro-do-toretto-driveshaft-gauntlet",
@@ -167,7 +168,7 @@
   ]
  },
  "arma": {
-  "marca": "9a9a7cd2",
+  "marca": "38c61d31",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -207,8 +208,8 @@
   ]
  },
  "colecionavel": {
-  "marca": "9fe0de95",
-  "mb": 0.3,
+  "marca": "6a254f18",
+  "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
    "escultura-mother-rushwood",
@@ -268,7 +269,7 @@
   ]
  },
  "atividade": {
-  "marca": "5967d660",
+  "marca": "c3fc37b9",
   "mb": 1.4,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
@@ -355,21 +356,28 @@
   ]
  },
  "servico": {
-  "marca": "d183ea76",
-  "mb": 0.2,
+  "marca": "0446b318",
+  "mb": 1.4,
   "pontos": [
+   "trem-grayson",
    "bret-compra-caca",
+   "trem-ambrosia",
+   "trem-draper-island",
    "dunk-receptador",
    "oficina-wasteland-off-road",
+   "trem-port-gellhorn",
    "moses-watkins-auto-parts",
    "oficina-whisler-motorsport",
+   "trem-millport",
    "one-eyed-willie-s-ultimate",
+   "trem-waning-sands",
    "lava-rapido-ron-balsero",
    "randy-leonida-auto-world",
    "oficina-vice-auto-customs",
    "lava-rapido-ron-bayside",
    "pay-n-spray-de-hamlet",
    "rideout-customs-ultimate",
+   "metro-vice-civic-center",
    "zeke-s-gadgets",
    "hamlet-pawn-compra-cartas",
    "lava-rapido-xero-la-perle",
@@ -381,8 +389,12 @@
    "oficina-lowballers-customs",
    "lava-rapido-ron-salton",
    "lava-rapido-park-n-glow-salton",
+   "trem-vice-city-central",
    "lava-rapido-xero-southside",
+   "metro-vice-city-airport-central",
    "balsa-para-dalton-island",
+   "trem-snd-data-center",
+   "trem-capri",
    "oficina-capri-classic",
    "deposito-do-brian-7700",
    "trailer-do-donnie",
@@ -390,8 +402,8 @@
   ]
  },
  "propriedade": {
-  "marca": "9b185de5",
-  "mb": 0.2,
+  "marca": "f0bc681b",
+  "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",
    "garagem-wyatt-motors",

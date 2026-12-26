@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "GAMER GURU 777", url: "https://www.youtube.com/watch?v=gMP-vlruGFE", titulo: "GTA 6 NPC interaction: Jason rescues bikini burglars & Lucia isn't buying it  #GTA6 #gamerguru777", minuto: "0:05", data: "2026-12-18T06:52:19-03:00" }
   - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "4:11", data: "2026-11-19T21:22:02-03:00" }
 descoberto_em: "2026-12-24T19:39:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Enlace a la guía del auto bomba." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Publicada como confirmada: cada evento de la primera tabla tiene al menos dos fuentes (la lista de Dexerto y un video, o dos videos en el caso del streamer). Los de la segunda tabla solo tienen a Dexerto y así se indica." }
 perguntas:
   - { p: "¿Cuántos eventos aleatorios tiene GTA 6?", r: "No encontramos una cifra oficial. SVG habla de más de 500 eventos posibles, y el canal Zancudo, de más de mil. Dexerto tiene ficha de 82 encuentros." }
@@ -96,5 +97,6 @@ Todavía sin segunda fuente, así que tu premio puede ser otro.
 - [La mujer fantasma, La Llorona](../la-llorona-mujer-fantasma-gta-6/)
 - [El ovni y la abducción](../ovni-abduccion-gta-6/) y los [francotiradores del ovni](../rifles-francotirador-legendarios-ovni-gta-6/)
 - [No Paws Clause, el rescate de los furries](../mision-secreta-furry-no-paws-clause-gta-6/)
+- [El auto bomba, la venganza de la pandilla](../auto-bomba-gta-6-mensaje-nice-car/)
 
 Los personajes con nombre, teléfono y varias misiones son otra cosa: mira las [misiones de extraños](../misiones-de-extranos-gta-6/).

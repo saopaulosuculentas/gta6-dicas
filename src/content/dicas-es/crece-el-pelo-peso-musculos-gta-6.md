@@ -51,6 +51,8 @@ La peluquería es el **único lugar que devuelve el pelo largo**, y abre las 24 
 
 Los estilos secretos se desbloquean con [revistas de estilo](../revistas-de-estilo-tatuajes-peinados-gta-6/). Dónde está cada local lo ves en [tiendas](/es/tiendas/).
 
+¿Solo quieres recogerlo? Mira las [colas y moños de Lucia, con precio](../recoger-cabello-lucia-cola-de-caballo-mono-gta-6/).
+
 ## Peso: cambia, pero poco
 
 Según GamesRadar+, comer y entrenar cambian la definición del cuerpo, y descansar alivia el desgaste. Pero todo es **más suave** que en Red Dead Redemption 2, y nunca dependes de ese sistema.

@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/", titulo: "GTA 6 All Luxury Watches Locations", data: "2026-11-30T12:00:00-03:00" }
   - { tipo: youtube, canal: "Wizzite", url: "https://www.youtube.com/watch?v=zlxka08Irh8", titulo: "How to find All 34 Luxury Watch Locations in GTA 6 guide (Crowex, B&G, Novak Laurent watch)", minuto: "0:00", data: "2026-12-04T20:43:43-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/", titulo: "Where to find Domestobot in GTA 6 and get his hidden loot", data: "2026-12-16T12:00:00-03:00" }
+  - { tipo: site, canal: "Critical Hits", url: "https://criticalhits.com.br/dicas/gta-6-o-que-fazer-com-relogios-roubados/", titulo: "GTA 6 - O que fazer com relógios roubados", data: "2026-12-18T14:47:52-03:00" }
 descoberto_em: "2026-12-22T09:15:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó la respuesta sobre vender los relojes, con Critical Hits (fuente única)." }
   - { data: "2026-12-22T09:15:00-03:00", nota: "Publicado como confirmado: los relojes de la lista están en el mismo lugar en la guía de PowerPyx y en el video de Wizzite, que toma cada uno en pantalla. PowerPyx todavía no encontró el número 34; Wizzite muestra uno que no está en su lista, por ahora con una sola fuente." }
 perguntas:
   - { p: "¿Cuántos relojes de lujo hay en GTA 6?", r: "34. PowerPyx ya ubicó 33, y el contador del propio juego, que aparece en el video de Wizzite, también llega hasta 34." }
@@ -66,6 +68,12 @@ Wizzite toma un **B&G Ark Royal Quantum "Titanium & Grey"** que PowerPyx no incl
 - **Contenedor en lo alto de la pila:** PowerPyx sube en helicóptero. Wizzite no logró aterrizar y subió con dos montacargas: uno levanta una pila de tarimas y el otro, al lado, sirve de escalón. Arriba, el candado solo se abre con la herramienta de corte, que llega en el capítulo 3.
 - **Azotea de Ocean Beach:** PowerPyx aterriza un helicóptero en el techo. Wizzite encontró otra forma: una puerta de servicio a la derecha de la entrada lleva a un elevador que sube directo.
 - **Domestobot:** el reloj está en un compartimento escondido del robot que solo se abre con un gesto. Los pasos están en la página del [robot Domestobot](../robot-domestobot-ubicacion-gta-6/).
+
+## ¿Se pueden vender los relojes?
+
+**Los 34 de esta colección, no.** Son ropa: se quedan en el guardarropa. Lo explica Critical Hits, por ahora la única fuente que trató el tema.
+
+Hay dos excepciones, ligadas a los trabajos de **Yasmani**, que se abre en Little Cuba en el capítulo 3: el **Novak** de Rococo Rich y el **Crowex** de una de las joyerías del Decor District. Esos dos se los entregas y te paga en efectivo.
 
 ## ¿Vale la pena?
 

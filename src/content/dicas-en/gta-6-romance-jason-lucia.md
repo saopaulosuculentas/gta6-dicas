@@ -13,9 +13,13 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/", titulo: "Rockstar prepared \"several variations\" for GTA 6 story moments based on how you treat Lucia and Jason's relationship", data: "2026-11-19T21:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/", titulo: "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivations' of Jason and Lucia's story", data: "2026-11-19T10:44:00-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
+  - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Video by Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-11-20T10:56:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Added the wishing well at Lovers Lookout on Mount Kalaga, and the painting that shows up days later." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Now confirmed: GameSpot and GamesRadar+ back up that the relationship rises and falls with how you treat your partner and can be maxed out. Answered what 4/4 versus 1/4 changes (the ending, per GameSpot, and story scenes, per Rockstar via GamesRadar+) and added that no one else is romanceable (PC Gamer). The level names and the list of actions still come from PC Gamer." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: PC Gamer's romance guide." }
 perguntas:
@@ -84,6 +88,17 @@ This page used to say nobody knew yet, because PC Gamer had played the story onc
 - **A cold relationship doesn't cost you any story.** If the romance fades, Jason and Lucia stay partners in crime and you still play the whole thing. The more romantic versions of scenes are layered on top.
 
 For how many endings there are and what each one needs, see [how many endings GTA 6 has](../gta-6-how-many-endings/). To fill the savings account, see [how to deposit at the bank](../gta-6-bank-atm-deposit/).
+
+## The wishing well: a secret stop for two
+
+At **Lovers Lookout**, a viewpoint on **Mount Kalaga**, there's a well where Jason and Lucia can make a wish together.
+
+1. **Where it is:** southwest Mount Kalaga, in southern Lummox County, close to the highway and Grayson. Go in through the white gate. The trail is lined with ribbons, hearts and carved initials, and there's a wooden arch with a heart at the top.
+2. **Bring both of them.** Stand by the well and press **Triangle (Y)** to interact.
+3. Toss a coin with one, **switch characters** and do it with the other.
+4. **Scan the arch** with WAiNK. TechWiser says it counts toward 100%, like the other [curiosities](../gta-6-waink-curiosities-landmarks/).
+
+**The wish does something.** A few in-game days later, a finger painting turns up at your safehouse. Who sent it ties into Lucia's story, so we won't spoil it. Xcel Blaze's video shows both the wish and the painting. TechWiser adds that it raises your relationship level, but it's the only source for that.
 
 ## Can you romance anyone else?
 

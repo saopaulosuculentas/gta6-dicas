@@ -19,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "Holy13", url: "https://www.youtube.com/watch?v=FvbVccBoVds", titulo: "GTA 6: DON'T Make These Mistakes in Chapter 1 (Spoiler-Free)", minuto: "4:11", data: "2026-11-19T21:22:02-03:00" }
   - { tipo: youtube, canal: "WyzeWolf BR", url: "https://www.youtube.com/watch?v=26efig-_FC8", titulo: "18 EVENTOS ABSURDOS no MUNDO ABERTO do GTA 6! (sem spoilers)", minuto: "8:37", data: "2026-11-21T11:10:15-03:00" }
 descoberto_em: "2026-12-24T19:39:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Link para o guia do carro-bomba." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Publicada como confirmada: cada evento da primeira tabela aparece em pelo menos duas fontes (a lista do Dexerto e um vídeo, ou dois vídeos no caso do streamer). Os da segunda tabela só têm o Dexerto e estão marcados assim." }
 perguntas:
   - { p: "Quantos eventos aleatórios tem o GTA 6?", r: "Não achamos um número oficial. O site SVG fala em mais de 500 eventos possíveis, e o canal Zancudo, em mais de mil. O Dexerto tem ficha de 82 encontros." }
@@ -96,5 +97,6 @@ Ainda sem segunda fonte. Se você achar um deles, o prêmio pode ser diferente.
 - [Mulher fantasma, a La Llorona](../mulher-fantasma-la-llorona-gta-6/)
 - [Disco voador e abdução](../disco-voador-abducao-gta-6/) e os [atiradores do OVNI](../rifles-lendarios-atirador-ovni-gta-6/)
 - [No Paws Clause, o resgate dos furries](../resgate-furry-no-paws-clause-gta-6/)
+- [Carro-bomba, a vingança da gangue](../carro-bomba-gta-6-mensagem-nice-car/)
 
 Personagem com nome, telefone e várias missões é outra coisa: veja as [missões de estranhos](../missoes-de-estranhos-gta-6/).
