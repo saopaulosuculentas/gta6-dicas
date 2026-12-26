@@ -93,7 +93,7 @@ Más abajo está la parte de accesibilidad:
 ## Interfaz: subtítulos, minimapa y avisos
 
 - **Subtítulos para todos.** Si los dejas solo en misiones, no ves lo que dice la gente de la calle, y muchos personajes conversan. Activa también los **nombres** para saber quién habla y el **fondo** si te cuesta leer.
-- **Minimapa dinámico:** solo aparece cuando hace falta, cuando hay una ruta en el GPS o cuando presionas la cruceta hacia abajo. NorZZa también lo recomienda para tener la pantalla limpia.
+- **Minimapa dinámico:** solo aparece cuando hace falta, cuando hay una ruta en el GPS o cuando presionas la cruceta hacia abajo. NorZZa también lo recomienda para tener la pantalla limpia. Para quitar lo demás, mira [cómo ocultar el HUD](../ocultar-hud-minimapa-brujula-gta-6/).
 - **Avisos de progreso:** te dicen cuándo descubres algo sobre un arma, un vehículo o un animal. Ayudan mucho si vas por el [100%](../checklist-100-por-ciento-gta-6/). BennyCentral activa además los **avisos de descubrimiento**, para enterarse de lo que hay cerca.
 - **Brújula:** JorRaptor la deja activada. Ayuda a encontrar el auto estacionado y a ver actividades alrededor.
 - **Íconos del mapa:** puedes cambiar el tamaño y el color.

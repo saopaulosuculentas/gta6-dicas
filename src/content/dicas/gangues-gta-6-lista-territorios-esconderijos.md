@@ -71,7 +71,7 @@ Alguns pontos ficam fora do bairro principal. O **Parlor Apartments**, da San4Sa
 - **Carter Mining Boathouse:** Bonanza
 - **Walker Farm:** Frogswater
 - **Cigar Import Front:** La Perle
-- **Ocean Beach Lab:** Ocean Beach
+- **[Ocean Beach Lab](../zodiac-nipper-38-ocean-beach-lab-gta-6/):** Ocean Beach
 
 ## Como achar e o que o cartão mostra
 
@@ -93,6 +93,6 @@ O seu total aparece em **Progresso > Gangs**.
 ## Antes de atacar
 
 - **Vá em silêncio.** [Marque os guardas](../como-marcar-inimigos-gta-6-tiro-sincronizado/) de longe e leve [silenciador](../silenciador-gta-6-onde-comprar/).
-- **Deixe a polícia trabalhar.** O GTA Explainer mostra que dá para atrair as viaturas e esperar elas brigarem com a gangue.
+- **Deixe a polícia trabalhar.** O GTA Explainer mostra que dá para atrair as viaturas e esperar elas brigarem com a gangue. Veja o [passo a passo](../usar-policia-limpar-esconderijo-gangue-gta-6/).
 - **Leve porta-malas vazio.** Droga e joia você troca por dinheiro com os [receptadores](../onde-vender-itens-roubados-gta-6/).
 - **Cuidado na volta.** A gangue pode revidar com um [carro-bomba](../carro-bomba-gta-6-mensagem-nice-car/).

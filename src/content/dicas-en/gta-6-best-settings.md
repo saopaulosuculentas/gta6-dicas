@@ -91,6 +91,8 @@ Another Gameplay option puts a helmet on every time you get on a bike and takes 
 
 The UI tab lets you show the minimap, the compass, both or neither, and choose whether they stay on screen all the time or show up only when needed. NorZZa recommends the **dynamic** option at first: the screen stays clean while you explore, and pressing **down on the D-pad** brings them back along with your stats. NorZZa has both on for now but plans to drop the minimap later and keep only the compass, to watch the world instead of the GPS. JorRaptor also keeps the **compass** on, because it makes it easier to find a car you parked nearby and to spot activities and icons around you.
 
+To clear the rest of the screen, see [how to hide the HUD](../gta-6-hide-hud-minimap-compass/).
+
 ## Units of measurement
 
 Near the end of the UI tab, under **Units of Measurement**, you can set **Distance** to Metric, **Weight** to Kilograms and **Temperature** to Celsius. There's a **Clock Format** option there too. NorZZa recommends the switch for anyone outside the US.

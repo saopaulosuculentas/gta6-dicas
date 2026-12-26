@@ -52,7 +52,7 @@
   ]
  },
  "segredo": {
-  "marca": "f4ac8f2b",
+  "marca": "3290834d",
   "mb": 1.4,
   "pontos": [
    "navio-meerwunder",
@@ -81,7 +81,9 @@
    "cofre-do-nova-auto-junkyard-7777",
    "apartamento-da-bandeira-de-cuba",
    "mascara-do-senador",
+   "cofre-do-24-7-1739",
    "galpao-das-marcas-no-flusher-8554013",
+   "cofre-da-garagem-02605",
    "delegacia-de-vice-city",
    "cofre-do-iate-de-belpoint-731997",
    "cofre-do-palmer-fishing-warehouse-1886",
@@ -90,12 +92,13 @@
    "mill-station-radar-base",
    "burg-facility-1-cofre-80085",
    "aviao-caido-com-o-bloco-de-notas",
-   "cofre-do-watson-bay-safehouse-1819"
+   "cofre-do-watson-bay-safehouse-1819",
+   "cofre-da-royal-bay-marina-0135"
   ]
  },
  "veiculo": {
-  "marca": "04caf4bf",
-  "mb": 1.4,
+  "marca": "f3f1e422",
+  "mb": 1.5,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
    "carro-do-toretto-driveshaft-gauntlet",
@@ -107,8 +110,10 @@
    "cuban-hermes-conteiner",
    "guincho-da-pista-de-frogswater",
    "mud-crasher-rancher",
+   "sandking-xl",
    "love-buggy-outlaw",
    "smuggler-caracara",
+   "sandking-xt",
    "cheshire-rebel",
    "beer-nuts-yosemite",
    "truth-justice-caracara",
@@ -158,9 +163,11 @@
    "emerus-roxo-chatfield-storage",
    "carro-do-tony-montana",
    "flamingo-bobcat",
+   "cultivator-sandking",
    "bunker-do-tanque-085355",
    "enforcer-coquette-delegacia-de-capri",
    "bravado-banshee-sweet-bay-inn",
+   "sandking-xl-equipada",
    "barco-de-policia-cold-case-l35p",
    "guincho-da-chips-bodyshop",
    "guincho-do-patio-de-key-lento",
@@ -172,7 +179,7 @@
   ]
  },
  "arma": {
-  "marca": "38c61d31",
+  "marca": "44d95749",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -189,6 +196,7 @@
    "marabunta-grand-hobo",
    "pistola-da-lucia-payday-loans",
    "guardian-es-18-estaleiro",
+   "zodiac-nipper-38",
    "candy-suxxx-bat",
    "mercenary-lmg-6-conteiner",
    "cargo-h-l-38-conteiner",

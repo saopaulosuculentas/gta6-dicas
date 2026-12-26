@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "EPICTREASURE", url: "https://www.youtube.com/watch?v=unUL_XltIVg", titulo: "GTA 6 How to Steal NPCs Glasses, Hats and Sunglasses and KEEP THEM!", minuto: "1:52", data: "2026-11-30T02:15:12-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/save-found-headwear-wardrobe-gta-6/", titulo: "GTA 6 Found Headwear Saving: Location, Wardrobe Access, and Save Prompt", data: "2026-11-24T12:00:00-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories", titulo: "These are the exact locations to find GTA 6's rare NPC-only hats, glasses and accessories", data: "2026-12-21T13:17:59-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=qZjrSXmFvl0", titulo: "10 Hidden Clothing Items You Can Steal in GTA 6!", minuto: "0:14", data: "2026-12-25T14:16:49-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Added four new items and the switch-character tip from TJRH, who also confirms three of The Tab's items." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: EPICTREASURE shows the theft and the save prompt, and NerdsChalk shows the same prompt at the wardrobe. The save prompt and the limit of 11 glasses were read on the game screen." }
 perguntas:
   - { p: "Can you steal an NPC's hat in GTA 6?", r: "Yes. Hit them until it falls off, pick it up, then save it at your wardrobe or in a clothing store fitting room." }
@@ -55,7 +57,7 @@ Jason and Lucia have **separate** collections.
 
 ## Where to find rare ones
 
-These tips come from **The Tab** only. We haven't seen them in a second source yet:
+The first five come from **The Tab** and the last four from **TJRH**. The spider hat, the Clip N Fade glasses and the pink cowboy hat in Ocean Beach show up in both:
 
 | Item | Where to look |
 |---|---|
@@ -64,6 +66,12 @@ These tips come from **The Tab** only. We haven't seen them in a second source y
 | Black Yellow Brim Spider Hat | Wild Hog Point bowling alley |
 | Fuchsia and Lavender Genuine Cowboy Hat | Women sitting on the grass in Ocean Beach and Dalton Island |
 | Campaign Hat with Police Badge | Police officers, during a chase |
+| Dark olive Security cap | Guards at the power station, just east of Hamlet |
+| Yellow star sunglasses | Women out partying in Crosstown |
+| Green visor | The yoga guy in the park on Thompson Avenue, Ocean Beach (as Jason) |
+| Captain's hat with a pink band | Dancers by the beachfront bars in Ocean Beach |
+
+**It fell off but you can't pick it up?** Switch characters. In general, Jason picks up men's items and Lucia picks up women's.
 
 Who's around depends on the time of day. If the person isn't there, come back later.
 

@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
+  - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: Jaac dice que el código cambia en cada partida. Sigue siendo al azar: lee la nota." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: tres videos muestran códigos distintos (9842, 1028 y 1552), lo que confirma que es al azar." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Se agregó el código 1426 de la puerta Staff Only de Palmis Liquor (Cigar Import Front), leído en las Notas del juego en los videos de ZHUBA y BearReaper. Es una puerta, así que las cajas fuertes siguen siendo 13." }
@@ -86,7 +88,7 @@ También puedes forzar la puerta de atrás y no pasar por el mostrador. El núme
 - **Tiendas y bancos son otra cosa.** Las cajas de tiendas, bancos y casas de empeño suelen tener un código al azar que hay que buscar en el lugar.
 - **¿Sin código? Vuélala.** Todas las cajas tienen la opción de explosivo, pero hace ruido.
 - **También puedes encontrar el código en el lugar.** En la Illegal Sneaker Trade, un personaje dice el número en voz alta. El modo enfoque (L3 y R3) resalta las notas.
-- GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio. Los videos confirman que es al azar: a WoW Quests le salió 9842, a ZaFrostPet 1028 y a Tutorialy 1552. Busca la **nota verde** en el borde de la mesa y activa el **foco** (L3 y R3) para verla más rápido.
+- GamesRadar+ dice que el **Carter Mining Boathouse** es la única operación con código al azar: cambia en cada visita y está en una nota sobre el escritorio. Según Jaac, cambia en cada partida. En los dos casos, vale la nota de tu juego. Los videos confirman que es al azar: a WoW Quests le salió 9842, a ZaFrostPet 1028 y a Tutorialy 1552. Busca la **nota verde** en el borde de la mesa y activa el **foco** (L3 y R3) para verla más rápido.
 
 La pandilla **KX** (Kolt & Associates) tiene [cinco guaridas, y solo tres llevan código](../pandilla-kx-kolt-associates-guaridas-codigos-gta-6/).
 

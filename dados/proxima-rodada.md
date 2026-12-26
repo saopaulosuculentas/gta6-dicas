@@ -320,3 +320,14 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Conferir se já está no site: armazém de South Vice-Dale com uns US$ 17 mil (cZLAIDMi4ak); cabana do Lake Tallaloko, navio fantasma, Presidente Russo e By Invitation Only (PowerPyx, 21 a 25/12); meditação no pântano (GTA BOOM 24/12); Ghosts Exposed (7OIEALr2CbI); bondes perto de Key Lento; W-10 dourada do Tyrone; por que o Scooter Bros não aparece (Tpose, 24/12); atirar com uma mão (GTA BOOM 23/12, GA95S2fwB1c).
 - Ler no quadro: nomes dos menus de câmera em espanhol e o da opção do touchpad em português. Rever `SV2y9pYBxRE` (estúdio de Vespucci Island), que não baixou.
 - Notícias: a pista do vídeo `j_rn23f4d9Y` está fechada (é de 5/12 e não mostra anúncio de Natal). Atriz da Mandy segue de reserva. Reembolso do PS5 (CE-108255-1) é caso de novembro. Newswire: último post de GTA 6 é de 11/12; notas de patch param em 8/12.
+
+## Sobrou da rodada de 26/12, 4h20 (próximas pastas: novos33 e noticias33)
+
+- (feito em 26/12, 4h20: em qual capítulo ficar, esconder HUD e minimapa, Sandking XT, XL e Cultivator, cofres 1739, 02605 e 0135, Zodiac Nipper .38, polícia contra gangue; luvas viraram ajuste em roupas secretas; Carter Mining agora explica que a senha muda por jogo. Notícias: filme de GTA e rumor de L.A. Noire 2.)
+- Página de senha de cofre usa a categoria `segredos-e-locais`; `codigos` é só para macete de botão ou telefone (o --teste não acusa).
+- **Luvas não viram guia:** ficar com elas depende de falha do jogo.
+- Ler no quadro: telefone da placa da Royal Bay Marina (0135); preço de registro da Sandking XT (US$ 21.000) e da Cultivator (US$ 6.300, só rom7); em espanhol, os nomes das seções de combate, notificações e estado do HUD.
+- Fonte única procurando a segunda: Sandking XL do Qwick-Fix (rom7) e do Sunrise RV Park (CODY-SEVEN2); Zach dos turistas desaparecidos; cofre de Prairie Court (5710); bomba adesiva como isca no assalto a banco.
+- Jaac GyR5b4udT-8 cita lugares para checar: Drip Drops, Red Apollo Aggregates, Harmony Drive, Sound for Sound, contêiner no arranha-céu em obras, bunker do Freddy, Stonehill Sawmill. TJRH: boné rosa da academia, cartola de Ocean Beach, chapéus em porta-malas.
+- Vídeos não lidos: HUFwXE0NYdU, vaTCYN6gEYE, 3LEKYy18mJY, 1l_oUjFlTOk, -tsgWcK-NbU.
+- Notícias: a origem do rumor de L.A. Noire 2 é um texto com spoilers do GTA 6; não citar o fórum nem linkar matéria que linke o tópico (IGN EUA de 28/9, Dexerto, KitGuru, Vandal, Canaltech de 29/9, Beebom e outras fazem isso). A página cita a promoção da Steam até 4/1: rever depois. Newswire: último post de GTA 6 segue de 11/12; notas de patch param em 8/12.

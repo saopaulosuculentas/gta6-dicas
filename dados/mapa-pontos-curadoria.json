@@ -143,7 +143,10 @@
     "como-fazer-chover-gta-6-clima-nao-muda": "Vale para o mapa inteiro, sem lugar único.",
     "como-mudar-a-camera-gta-6": "Comando, sem lugar.",
     "aros-cromados-gta-6-como-colocar": "Oficinas espalhadas: os vídeos lidos não mostram posição que dê para passar ao pôster com segurança.",
-    "como-escanear-qr-code-gta-6": "O cartaz do banheiro já é tratado na página da missão The Final Flush."
+    "como-escanear-qr-code-gta-6": "O cartaz do banheiro já é tratado na página da missão The Final Flush.",
+    "em-qual-capitulo-ficar-gta-6": "Trata da história, sem lugar único.",
+    "esconder-hud-minimapa-bussola-gta-6": "Menu do jogo, sem lugar.",
+    "usar-policia-limpar-esconderijo-gangue-gta-6": "Vale para qualquer esconderijo de gangue; boliche e bar já têm ponto nas páginas deles."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -6699,6 +6702,148 @@
       },
       "x": 2097,
       "y": 1307,
+      "aprox": true
+    }
+  ],
+  "sandking-xt-xl-cultivator-onde-achar-gta-6": [
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Sandking XT",
+        "en": "Sandking XT",
+        "es": "Sandking XT"
+      },
+      "resumo": {
+        "pt": "Embaixo da casa sobre estacas, na Pennywort Street.",
+        "en": "Under the stilt house on Pennywort Street.",
+        "es": "Debajo de la casa sobre pilotes, en Pennywort Street."
+      },
+      "x": 686,
+      "y": 1286,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Sandking XL",
+        "en": "Sandking XL",
+        "es": "Sandking XL"
+      },
+      "resumo": {
+        "pt": "Em frente ao Qwick-Fix Autocare.",
+        "en": "Outside Qwick-Fix Autocare.",
+        "es": "Frente a Qwick-Fix Autocare."
+      },
+      "x": 808,
+      "y": 1214,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Big Pine",
+      "titulo": {
+        "pt": "Cultivator Sandking",
+        "en": "Cultivator Sandking",
+        "es": "Cultivator Sandking"
+      },
+      "resumo": {
+        "pt": "Na garagem da estufa de uma gangue. Entre pela porta norte.",
+        "en": "In the garage of a gang's grow house. Use the north door.",
+        "es": "En el garaje del cultivo de una pandilla. Entra por la puerta norte."
+      },
+      "x": 985,
+      "y": 2174,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Cottonmouth Lake",
+      "titulo": {
+        "pt": "Sandking XL equipada",
+        "en": "Kitted-out Sandking XL",
+        "es": "Sandking XL equipada"
+      },
+      "resumo": {
+        "pt": "No esconderijo Sunrise RV Park. Segurança alta.",
+        "en": "Inside the Sunrise RV Park hideout. High security.",
+        "es": "En la guarida Sunrise RV Park. Seguridad alta."
+      },
+      "x": 1328,
+      "y": 2787,
+      "aprox": true
+    }
+  ],
+  "senhas-cofres-ocean-beach-royal-bay-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Cofre do 24/7: 1739",
+        "en": "24/7 safe: 1739",
+        "es": "Caja fuerte del 24/7: 1739"
+      },
+      "resumo": {
+        "pt": "Segundo cofre, na sala de luz roxa.",
+        "en": "Second safe, in the purple-lit room.",
+        "es": "Segunda caja, en la sala de luz morada."
+      },
+      "x": 2293,
+      "y": 1913,
+      "aprox": true
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Cofre da garagem: 02605",
+        "en": "Garage safe: 02605",
+        "es": "Caja fuerte del garaje: 02605"
+      },
+      "resumo": {
+        "pt": "Última garagem da fila, travada por paletes.",
+        "en": "Last garage in the row, blocked by pallets.",
+        "es": "Último garaje de la fila, bloqueado por tarimas."
+      },
+      "x": 2333,
+      "y": 2063,
+      "aprox": true
+    },
+    {
+      "categoria": "segredo",
+      "bairro": "Watson Bay",
+      "titulo": {
+        "pt": "Cofre da Royal Bay Marina: 0135",
+        "en": "Royal Bay Marina safe: 0135",
+        "es": "Caja fuerte de Royal Bay Marina: 0135"
+      },
+      "resumo": {
+        "pt": "Escritório do segundo andar do galpão.",
+        "en": "Second-floor office in the warehouse.",
+        "es": "Oficina del segundo piso del almacén."
+      },
+      "x": 1127,
+      "y": 2564,
+      "aprox": true
+    }
+  ],
+  "zodiac-nipper-38-ocean-beach-lab-gta-6": [
+    {
+      "categoria": "arma",
+      "bairro": "Ocean Beach",
+      "titulo": {
+        "pt": "Zodiac Nipper .38",
+        "en": "Zodiac Nipper .38",
+        "es": "Zodiac Nipper .38"
+      },
+      "resumo": {
+        "pt": "Garagem atrás do salão Gabriel Wexler, na bancada do térreo.",
+        "en": "Garage behind the Gabriel Wexler salon, on the ground-floor workbench.",
+        "es": "Garaje detrás del salón Gabriel Wexler, en la mesa de la planta baja."
+      },
+      "x": 2309,
+      "y": 1860,
       "aprox": true
     }
   ]

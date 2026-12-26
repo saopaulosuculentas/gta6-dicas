@@ -24,9 +24,11 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far", titulo: "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far", data: "2026-12-01T17:51:58-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
   - { tipo: youtube, canal: "RosaNostraGTA", url: "https://www.youtube.com/watch?v=6QupW3iJQFg", titulo: "El MISTERIO de GTA 6 que nadie ha resuelto (el Gliding Man)", minuto: "0:00", data: "2026-12-15T14:00:23-03:00" }
+  - { tipo: youtube, canal: "WantedGator", url: "https://www.youtube.com/watch?v=Jv7aSmlxHKg", titulo: "The Truth About GTA 6's Gliding Man Mystery (DEBUNKED)", minuto: "9:08", data: "2026-12-25T14:37:28-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "La frecuencia 52.542 puede ser solo el diseño normal de la radio, según WantedGator." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Revisado el 26/12: los videos más nuevos todavía tratan el caso como abierto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Publicada como confirmada: el código, las bitácoras y la radio aparecen en videos independientes. Las teorías están marcadas como teorías." }
 perguntas:
@@ -68,7 +70,7 @@ Si juegas con Lucia, hasta comenta el ruido. De ahí en adelante, el rastro se c
 
 ## Otras pistas que han encontrado los jugadores
 
-- **La misma frecuencia.** Las radios de las torres marcan **52.542**. El mismo número está en la radio de una casa sobre pilotes cerca de **Corsair Key** y en un contenedor cerrado entre Stone Hills y Kalaga, según Flamingo Sleuth y GAMINGwithTZ.
+- **La misma frecuencia.** Las radios de las torres marcan **52.542**. El mismo número está en la radio de una casa sobre pilotes cerca de **Corsair Key** y en un contenedor cerrado entre Stone Hills y Kalaga, según Flamingo Sleuth y GAMINGwithTZ. Pero puede no ser una pista: WantedGator encontró el mismo número en la radio de un apartamento de Vice City que no tiene nada que ver con el caso. Cree que es solo el diseño normal de la radio. La voz que dice "Moreau" en la casa sobre pilotes sigue sin explicación.
 - **Tres teléfonos públicos** cerca de las tres torres en pie suenan de noche y se callan cuando te acercas (WhizL).
 - **Televisores que reaccionan a los disparos.** Dispara a ciertos televisores y aparece la imagen de una torre. Robbin Rams lo hizo en las cabañas de **Lake Tallaloko** y Capone A Gamer en otros lugares.
 - **Una pistola de bengalas** con tres tiros está en lo alto de un silo, cerca de Moreau. Ya le dispararon a todo con ella, sin resultado.

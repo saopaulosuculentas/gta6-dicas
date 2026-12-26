@@ -72,7 +72,7 @@ Algunos lugares quedan fuera del barrio principal. **Parlor Apartments**, de San
 - **Carter Mining Boathouse:** Bonanza
 - **Walker Farm:** Frogswater
 - **Cigar Import Front:** La Perle
-- **Ocean Beach Lab:** Ocean Beach
+- **[Ocean Beach Lab](../zodiac-nipper-38-ocean-beach-lab-ubicacion-gta-6/):** Ocean Beach
 
 ## Cómo encontrarlas y qué dice la ficha
 
@@ -94,6 +94,6 @@ Tu total aparece en el menú de progreso, en **Gangs**.
 ## Antes de atacar
 
 - **Ve en silencio.** [Marca a los guardias](../como-marcar-enemigos-gta-6-disparo-sincronizado/) desde lejos y lleva [silenciador](../silenciador-gta-6-donde-comprar/).
-- **Deja que trabaje la policía.** GTA Explainer muestra que puedes atraer a las patrullas y esperar a que peleen con la pandilla.
+- **Deja que trabaje la policía.** GTA Explainer muestra que puedes atraer a las patrullas y esperar a que peleen con la pandilla. Mira el [paso a paso](../usar-policia-limpiar-guaridas-pandillas-gta-6/).
 - **Lleva el maletero vacío.** La droga y las joyas se cambian por dinero con los [compradores de objetos robados](../donde-vender-objetos-robados-gta-6/).
 - **Cuidado al volver.** La pandilla puede responder con un [auto bomba](../auto-bomba-gta-6-mensaje-nice-car/).

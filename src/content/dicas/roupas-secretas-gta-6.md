@@ -24,9 +24,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
+  - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Guia de luvas do Stealthy Gaming", data: "2026-12-24T08:21:38-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Resposta sobre luvas refeita com o The Tab e o Stealthy Gaming: a missão é a Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar da máscara cirúrgica: o hospital de Rockridge, por JumpmanGerm e Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correção: a rua se chama Grisette Ave, como aparece no mapa do jogo no vídeo da IGN. Entrou a dúvida sobre repetir a luta e o link para o guia próprio." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Entraram a máscara do senador, o meio respirador e a máscara cirúrgica, com dois ou mais canais cada. Pergunta sobre luvas." }
@@ -40,7 +43,7 @@ perguntas:
   - { p: "Como pegar o macacão vermelho no GTA 6?", r: "A partir do capítulo 3, vá sozinho ao Big House Storage, em Crosstown (Vice City), suba aos boxes e entre no que tem um adesivo vermelho. Beba o copo roxo: você acorda caindo de paraquedas com o macacão, que fica no guarda-roupa." }
   - { p: "Onde fica a máscara de luchador no guarda-roupa?", r: "Em Acessórios, na seção de máscaras. No jogo ela aparece como Luchador Mask, nas cores azul-marinho, vermelha e prata." }
   - { p: "Como pegar a máscara do senador no GTA 6?", r: "No evento aleatório do roubo à joalheria Rococo Rich, em Ocean Beach. Siga os ladrões até o beco, espere abrirem a van e pegue a máscara no lado esquerdo." }
-  - { p: "Dá para comprar luvas no GTA 6?", r: "Não. O Unknown Player diz que nenhuma loja vende luvas. Elas vêm no figurino de algumas missões, como a segunda do Billy." }
+  - { p: "Dá para comprar luvas no GTA 6?", r: "Não. Nenhuma loja vende luvas. Elas só aparecem no figurino de algumas missões, como a Mall Rats, do Billy, no capítulo 3, e o jogo tira quando a missão acaba." }
 cortes: []
 ---
 

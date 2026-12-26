@@ -71,7 +71,7 @@ A few sites sit outside the main neighborhood. San4San's **Parlor Apartments** a
 - **Carter Mining Boathouse:** Bonanza
 - **Walker Farm:** Frogswater
 - **Cigar Import Front:** La Perle
-- **Ocean Beach Lab:** Ocean Beach
+- **[Ocean Beach Lab](../gta-6-zodiac-nipper-ocean-beach-lab/):** Ocean Beach
 
 ## Finding them and reading the card
 
@@ -93,6 +93,6 @@ Your running total is under **Progress > Gangs**.
 ## Before you go in
 
 - **Go quietly.** [Tag the guards](../gta-6-how-to-tag-enemies-sync-shot/) from a distance and bring a [silencer](../gta-6-silencer-how-to-get/).
-- **Let the police do it.** GTA Explainer shows you can draw the cops in and wait while they fight the gang.
+- **Let the police do it.** GTA Explainer shows you can draw the cops in and wait while they fight the gang. Here are the [full steps](../gta-6-use-police-to-clear-gang-hideouts/).
 - **Bring an empty trunk.** Drugs and jewelry turn into cash at a [fence](../gta-6-fence-locations/).
 - **Watch your car afterwards.** Gangs can hit back with a [car bomb](../gta-6-car-bomb-nice-car-text-message/).

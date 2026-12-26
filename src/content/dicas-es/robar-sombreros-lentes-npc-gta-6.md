@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "EPICTREASURE", url: "https://www.youtube.com/watch?v=unUL_XltIVg", titulo: "GTA 6 How to Steal NPCs Glasses, Hats and Sunglasses and KEEP THEM!", minuto: "1:52", data: "2026-11-30T02:15:12-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/save-found-headwear-wardrobe-gta-6/", titulo: "GTA 6 Found Headwear Saving: Location, Wardrobe Access, and Save Prompt", data: "2026-11-24T12:00:00-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories", titulo: "These are the exact locations to find GTA 6's rare NPC-only hats, glasses and accessories", data: "2026-12-21T13:17:59-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=qZjrSXmFvl0", titulo: "10 Hidden Clothing Items You Can Steal in GTA 6!", minuto: "0:14", data: "2026-12-25T14:16:49-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregaron cuatro prendas nuevas y el consejo de cambiar de personaje, de TJRH, que también confirma tres prendas de The Tab." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: EPICTREASURE muestra el robo y el aviso para guardar, y NerdsChalk muestra el mismo aviso en el armario. El aviso para guardar y el límite de 11 lentes se leyeron en la pantalla del juego." }
 perguntas:
   - { p: "¿Se puede robar el sombrero de un NPC en GTA 6?", r: "Sí. Golpéalo hasta que se le caiga, recógelo y guárdalo en tu armario o en el probador de una tienda de ropa." }
@@ -55,7 +57,7 @@ Jason y Lucia tienen colecciones **separadas**.
 
 ## Dónde encontrar prendas raras
 
-Estos datos son solo de **The Tab**. Todavía no los vimos en otra fuente:
+Las cinco primeras prendas son de **The Tab** y las cuatro últimas, de **TJRH**. La gorra de la araña, los lentes de Clip N Fade y el sombrero rosa de Ocean Beach salen en los dos:
 
 | Prenda | Dónde buscar |
 |---|---|
@@ -64,6 +66,12 @@ Estos datos son solo de **The Tab**. Todavía no los vimos en otra fuente:
 | Black Yellow Brim Spider Hat | Boliche de Wild Hog Point |
 | Fuchsia and Lavender Genuine Cowboy Hat | Mujeres sentadas en el pasto, en Ocean Beach y Dalton Island |
 | Campaign Hat with Police Badge | Policías, durante una persecución |
+| Gorra verde oliva que dice Security | Guardias de la central eléctrica, al este de Hamlet |
+| Lentes amarillos de estrella | Mujeres de fiesta en Crosstown |
+| Visera verde | El hombre del yoga, en el parque de Thompson Avenue, en Ocean Beach (con Jason) |
+| Gorra de capitán con franja rosa | Bailarinas de los bares de la playa, en Ocean Beach |
+
+**¿Se cayó y no te deja recogerla?** Cambia de personaje. Por lo general, Jason recoge lo de los hombres y Lucia lo de las mujeres.
 
 La gente cambia según la hora. Si la persona no está, vuelve más tarde.
 

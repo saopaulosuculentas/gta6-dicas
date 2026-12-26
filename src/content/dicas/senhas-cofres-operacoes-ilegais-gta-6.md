@@ -22,9 +22,11 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
+  - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: o Jaac diz que a senha muda de save para save. Continua sorteada: leia o bilhete." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: três vídeos mostram senhas diferentes (9842, 1028 e 1552), o que confirma o sorteio." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou a senha 1426 da porta Staff Only da Palmis Liquor (Cigar Import Front), lida nas Notas do jogo nos vídeos do ZHUBA e do BearReaper. É uma porta, então a conta de cofres continua em 13." }
@@ -89,4 +91,4 @@ A gangue **KX** (Kolt & Associates) tem [cinco esconderijos, e só três usam se
 - **Loja e banco são diferentes.** Cofre de loja, banco e casa de penhores costuma ter número sorteado. Para esses, veja como achar a senha no local em [todas as senhas de cofre](../senha-do-cofre-gta-6/).
 - **Sem a senha, dá para explodir.** O cofre também oferece a opção de explosivo, mas faz barulho.
 - **Achar a senha no local também funciona.** Na Illegal Sneaker Trade, por exemplo, um personagem fala o número em voz alta. Use o modo foco (L3 e R3) para destacar bilhetes.
-- O GamesRadar+ diz que o **Carter Mining Boathouse** é a única operação com senha sorteada: o número muda a cada visita e fica num bilhete na mesa ao lado. Os vídeos confirmam que ele é sorteado: saiu 9842 para o WoW Quests, 1028 para o ZaFrostPet e 1552 para o Tutorialy. Procure o **adesivo verde** na beirada da mesa e ligue o **foco** (L3 e R3) para achar mais rápido.
+- O GamesRadar+ diz que o **Carter Mining Boathouse** é a única operação com senha sorteada: o número muda a cada visita e fica num bilhete na mesa ao lado. Para o Jaac, ele muda de save para save. Nos dois casos, vale o bilhete do seu jogo. Os vídeos confirmam que ele é sorteado: saiu 9842 para o WoW Quests, 1028 para o ZaFrostPet e 1552 para o Tutorialy. Procure o **adesivo verde** na beirada da mesa e ligue o **foco** (L3 e R3) para achar mais rápido.

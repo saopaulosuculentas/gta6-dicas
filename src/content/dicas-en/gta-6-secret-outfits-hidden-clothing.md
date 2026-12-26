@@ -26,9 +26,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
+  - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Stealthy Gaming gloves guide", data: "2026-12-24T08:21:38-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Gloves answer rewritten with The Tab and Stealthy Gaming: the mission is Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Second spot for the surgical mask: the hospital in Rockridge, from JumpmanGerm and Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correction: the street is Grisette Ave, as shown on the in-game map in IGN's video. Added the conflicting reports about retrying the fight and a link to the full guide." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Added the Senator Mask, the half respirator and the surgical mask, each shown by two or more channels. New question about gloves." }
@@ -42,7 +45,7 @@ perguntas:
   - { p: "How do you get the red jumpsuit in GTA 6?", r: "From chapter 3, go alone to Big House Storage in Crosstown (Vice City), head up to the units and open the one with a red sticker. Drink the purple cup: you wake up skydiving in the red coveralls, which stay in your wardrobe." }
   - { p: "Where is the Luchador Mask in the wardrobe?", r: "Under Accessories, in the masks section. It's listed as Luchador Mask in navy, red and silver." }
   - { p: "How do you get the Senator Mask in GTA 6?", r: "From the random robbery at the Rococo Rich jewelry store in Ocean Beach. Follow the robbers to the alley, let them open the van and take the mask from the left side." }
-  - { p: "Can you buy gloves in GTA 6?", r: "No. Unknown Player says no store sells them. They come with the outfit in some missions, such as Billy's second one." }
+  - { p: "Can you buy gloves in GTA 6?", r: "No. No store sells them. They only show up in some mission outfits, such as Billy's Mall Rats in Chapter 3, and the game takes them back when the mission ends." }
 cortes: []
 ---
 

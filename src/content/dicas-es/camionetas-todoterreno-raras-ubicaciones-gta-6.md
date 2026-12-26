@@ -68,7 +68,7 @@ La Mud Crasher está a una cuadra de la casa de los metaleros del [easter egg de
 |---|---|---|
 | **Black Moth Kamacho** | Garaje debajo de la casa, en el escondite La Polilla Negra, al norte de Watson Bay. Trepa por la lona azul de la cerca oeste | 8.3 |
 | **Mountain Yosemite** | Bajo el techo para autos de una casa al este de Watson Bay | 7.3 |
-| **Cultivator Sandking** | Dentro del galpón de marihuana de una pandilla, en North Mariana County. Entra por la puerta norte | 7.2 |
+| **[Cultivator Sandking](../sandking-xt-xl-ubicacion-gta-6/)** | Dentro del galpón de marihuana de una pandilla, en North Mariana County. Entra por la puerta norte | 7.2 |
 | **Gator Shack Bison** | Lado norte del estacionamiento del restaurante Gator Shack, en Big Pine | 6.7 |
 | **Flamingo Bobcat** | Playa del sur de la isla Belpoint, con flamencos en la caja. Dexerto menciona el puesto de guardabosques de la isla | 4.9 |
 

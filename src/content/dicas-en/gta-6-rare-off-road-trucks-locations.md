@@ -68,7 +68,7 @@ Zancudo notes the Mud Crasher is one block from the metalheads' house in the [Sa
 |---|---|---|
 | **Black Moth Kamacho** | Garage under the house at the La Polilla Negra hideout, north Watson Bay. Climb the blue tarp on the west fence | 8.3 |
 | **Mountain Yosemite** | Under the carport of a house east of Watson Bay | 7.3 |
-| **Cultivator Sandking** | Inside a gang's grow house in North Mariana County. Use the north door | 7.2 |
+| **[Cultivator Sandking](../gta-6-sandking-xt-xl-location/)** | Inside a gang's grow house in North Mariana County. Use the north door | 7.2 |
 | **Gator Shack Bison** | North side of the Gator Shack restaurant's parking lot, Big Pine | 6.7 |
 | **Flamingo Bobcat** | On the beach at the south end of Belpoint, flamingos in the bed. Dexerto mentions the island's ranger station | 4.9 |
 

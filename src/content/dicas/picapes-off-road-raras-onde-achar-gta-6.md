@@ -67,7 +67,7 @@ A Mud Crasher fica a um quarteirão da casa dos metaleiros do [easter egg do Sat
 |---|---|---|
 | **Black Moth Kamacho** | Garagem embaixo da casa, no esconderijo La Polilla Negra, ao norte de Watson Bay. Suba pela lona azul da cerca oeste | 8,3 |
 | **Mountain Yosemite** | Vaga coberta ao lado de uma casa, a leste de Watson Bay | 7,3 |
-| **Cultivator Sandking** | Dentro do galpão de maconha de uma gangue, em North Mariana County. Entre pela porta norte | 7,2 |
+| **[Cultivator Sandking](../sandking-xt-xl-cultivator-onde-achar-gta-6/)** | Dentro do galpão de maconha de uma gangue, em North Mariana County. Entre pela porta norte | 7,2 |
 | **Gator Shack Bison** | Lado norte do estacionamento do restaurante Gator Shack, em Big Pine | 6,7 |
 | **Flamingo Bobcat** | Praia no sul da ilha de Belpoint, com flamingos na caçamba. O Dexerto cita o posto dos guardas-florestais da ilha | 4,9 |
 

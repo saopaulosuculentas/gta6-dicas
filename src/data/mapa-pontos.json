@@ -3414,6 +3414,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cofre-da-royal-bay-marina-0135",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre da Royal Bay Marina: 0135",
+    "en": "Royal Bay Marina safe: 0135",
+    "es": "Caja fuerte de Royal Bay Marina: 0135"
+   },
+   "resumo": {
+    "pt": "Escritório do segundo andar do galpão.",
+    "en": "Second-floor office in the warehouse.",
+    "es": "Oficina del segundo piso del almacén."
+   },
+   "bairro": "Watson Bay",
+   "condado": "Mariana County",
+   "x": 1127,
+   "y": 2564,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-ocean-beach-royal-bay-gta-6",
+    "en": "gta-6-ocean-beach-royal-bay-marina-safe-codes",
+    "es": "codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Cofres do GTA 6: 24/7 de Ocean Beach (1739), garagem (02605) e Royal Bay Marina (0135)",
+    "en": "GTA 6 Safe Codes: Ocean Beach 24/7 (1739), Beach Garage (02605) and Royal Bay Marina (0135)",
+    "es": "Códigos de GTA 6: 24/7 de Ocean Beach (1739), garaje (02605) y Royal Bay Marina (0135)"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cofre-da-uncle-jack-s-liquor-7869",
    "categoria": "segredo",
    "titulo": {
@@ -3440,6 +3470,66 @@
     "pt": "Todas as senhas de cofre do GTA 6: lista completa e como descobrir as outras",
     "en": "All GTA 6 Safe Codes and Keypad Codes: Full List and How to Find the Rest",
     "es": "Todos los códigos de caja fuerte de GTA 6: lista completa y cómo encontrar los demás"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "cofre-da-garagem-02605",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre da garagem: 02605",
+    "en": "Garage safe: 02605",
+    "es": "Caja fuerte del garaje: 02605"
+   },
+   "resumo": {
+    "pt": "Última garagem da fila, travada por paletes.",
+    "en": "Last garage in the row, blocked by pallets.",
+    "es": "Último garaje de la fila, bloqueado por tarimas."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2333,
+   "y": 2063,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-ocean-beach-royal-bay-gta-6",
+    "en": "gta-6-ocean-beach-royal-bay-marina-safe-codes",
+    "es": "codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Cofres do GTA 6: 24/7 de Ocean Beach (1739), garagem (02605) e Royal Bay Marina (0135)",
+    "en": "GTA 6 Safe Codes: Ocean Beach 24/7 (1739), Beach Garage (02605) and Royal Bay Marina (0135)",
+    "es": "Códigos de GTA 6: 24/7 de Ocean Beach (1739), garaje (02605) y Royal Bay Marina (0135)"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "cofre-do-24-7-1739",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Cofre do 24/7: 1739",
+    "en": "24/7 safe: 1739",
+    "es": "Caja fuerte del 24/7: 1739"
+   },
+   "resumo": {
+    "pt": "Segundo cofre, na sala de luz roxa.",
+    "en": "Second safe, in the purple-lit room.",
+    "es": "Segunda caja, en la sala de luz morada."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2293,
+   "y": 1913,
+   "aprox": true,
+   "dica": {
+    "pt": "senhas-cofres-ocean-beach-royal-bay-gta-6",
+    "en": "gta-6-ocean-beach-royal-bay-marina-safe-codes",
+    "es": "codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Cofres do GTA 6: 24/7 de Ocean Beach (1739), garagem (02605) e Royal Bay Marina (0135)",
+    "en": "GTA 6 Safe Codes: Ocean Beach 24/7 (1739), Beach Garage (02605) and Royal Bay Marina (0135)",
+    "es": "Códigos de GTA 6: 24/7 de Ocean Beach (1739), garaje (02605) y Royal Bay Marina (0135)"
    },
    "status": "confirmado"
   },
@@ -4884,6 +4974,36 @@
    "status": "confirmado"
   },
   {
+   "id": "cultivator-sandking",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Cultivator Sandking",
+    "en": "Cultivator Sandking",
+    "es": "Cultivator Sandking"
+   },
+   "resumo": {
+    "pt": "Na garagem da estufa de uma gangue. Entre pela porta norte.",
+    "en": "In the garage of a gang's grow house. Use the north door.",
+    "es": "En el garaje del cultivo de una pandilla. Entra por la puerta norte."
+   },
+   "bairro": "Big Pine",
+   "condado": "Mariana County",
+   "x": 985,
+   "y": 2174,
+   "aprox": true,
+   "dica": {
+    "pt": "sandking-xt-xl-cultivator-onde-achar-gta-6",
+    "en": "gta-6-sandking-xt-xl-location",
+    "es": "sandking-xt-xl-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Sandking no GTA 6: onde achar a XT, a XL e a Cultivator (e qual é a melhor)",
+    "en": "GTA 6 Sandking Locations: Where to Find the XT, the XL and the Rare Cultivator",
+    "es": "Sandking en GTA 6: dónde encontrar la XT, la XL y la rara Cultivator"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "devil-s-rope-gauntlet-hog-stars-garage",
    "categoria": "veiculo",
    "titulo": {
@@ -5959,6 +6079,96 @@
     "pt": "Contêineres amarelos no GTA 6: o que tem dentro e onde abrir com a ferramenta de corte",
     "en": "GTA 6 Yellow Shipping Containers: What's Inside and Where to Use the Cutting Tool",
     "es": "Contenedores amarillos en GTA 6: qué tienen adentro y cómo abrirlos"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "sandking-xl",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Sandking XL",
+    "en": "Sandking XL",
+    "es": "Sandking XL"
+   },
+   "resumo": {
+    "pt": "Em frente ao Qwick-Fix Autocare.",
+    "en": "Outside Qwick-Fix Autocare.",
+    "es": "Frente a Qwick-Fix Autocare."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 808,
+   "y": 1214,
+   "aprox": true,
+   "dica": {
+    "pt": "sandking-xt-xl-cultivator-onde-achar-gta-6",
+    "en": "gta-6-sandking-xt-xl-location",
+    "es": "sandking-xt-xl-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Sandking no GTA 6: onde achar a XT, a XL e a Cultivator (e qual é a melhor)",
+    "en": "GTA 6 Sandking Locations: Where to Find the XT, the XL and the Rare Cultivator",
+    "es": "Sandking en GTA 6: dónde encontrar la XT, la XL y la rara Cultivator"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "sandking-xl-equipada",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Sandking XL equipada",
+    "en": "Kitted-out Sandking XL",
+    "es": "Sandking XL equipada"
+   },
+   "resumo": {
+    "pt": "No esconderijo Sunrise RV Park. Segurança alta.",
+    "en": "Inside the Sunrise RV Park hideout. High security.",
+    "es": "En la guarida Sunrise RV Park. Seguridad alta."
+   },
+   "bairro": "Cottonmouth Lake",
+   "condado": "Mariana County",
+   "x": 1328,
+   "y": 2787,
+   "aprox": true,
+   "dica": {
+    "pt": "sandking-xt-xl-cultivator-onde-achar-gta-6",
+    "en": "gta-6-sandking-xt-xl-location",
+    "es": "sandking-xt-xl-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Sandking no GTA 6: onde achar a XT, a XL e a Cultivator (e qual é a melhor)",
+    "en": "GTA 6 Sandking Locations: Where to Find the XT, the XL and the Rare Cultivator",
+    "es": "Sandking en GTA 6: dónde encontrar la XT, la XL y la rara Cultivator"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "sandking-xt",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Sandking XT",
+    "en": "Sandking XT",
+    "es": "Sandking XT"
+   },
+   "resumo": {
+    "pt": "Embaixo da casa sobre estacas, na Pennywort Street.",
+    "en": "Under the stilt house on Pennywort Street.",
+    "es": "Debajo de la casa sobre pilotes, en Pennywort Street."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 686,
+   "y": 1286,
+   "aprox": true,
+   "dica": {
+    "pt": "sandking-xt-xl-cultivator-onde-achar-gta-6",
+    "en": "gta-6-sandking-xt-xl-location",
+    "es": "sandking-xt-xl-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Sandking no GTA 6: onde achar a XT, a XL e a Cultivator (e qual é a melhor)",
+    "en": "GTA 6 Sandking Locations: Where to Find the XT, the XL and the Rare Cultivator",
+    "es": "Sandking en GTA 6: dónde encontrar la XT, la XL y la rara Cultivator"
    },
    "status": "confirmado"
   },
@@ -7369,6 +7579,36 @@
     "pt": "Túnel secreto da prisão no GTA 6: pistola Convict Kalinga .50 e o código da garagem do Stallion",
     "en": "GTA 6 Secret Prison Tunnel: Convict Kalinga .50 Pistol and the Garage Code for a Free Stallion",
     "es": "Túnel secreto de la prisión en GTA 6: pistola Convict Kalinga .50 y código del garaje"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "zodiac-nipper-38",
+   "categoria": "arma",
+   "titulo": {
+    "pt": "Zodiac Nipper .38",
+    "en": "Zodiac Nipper .38",
+    "es": "Zodiac Nipper .38"
+   },
+   "resumo": {
+    "pt": "Garagem atrás do salão Gabriel Wexler, na bancada do térreo.",
+    "en": "Garage behind the Gabriel Wexler salon, on the ground-floor workbench.",
+    "es": "Garaje detrás del salón Gabriel Wexler, en la mesa de la planta baja."
+   },
+   "bairro": "Ocean Beach",
+   "condado": "Vice-Dale County",
+   "x": 2309,
+   "y": 1860,
+   "aprox": true,
+   "dica": {
+    "pt": "zodiac-nipper-38-ocean-beach-lab-gta-6",
+    "en": "gta-6-zodiac-nipper-ocean-beach-lab",
+    "es": "zodiac-nipper-38-ocean-beach-lab-ubicacion-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Zodiac Nipper .38 no GTA 6: onde achar a pistola e o cofre do Ocean Beach Lab",
+    "en": "GTA 6 Zodiac Nipper .38 Location: The Free Pistol in the Ocean Beach Lab",
+    "es": "Zodiac Nipper .38 en GTA 6: dónde está la pistola gratis de Ocean Beach Lab"
    },
    "status": "confirmado"
   },

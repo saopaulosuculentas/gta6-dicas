@@ -103,5 +103,6 @@ Jason y Lucia reciben **un auto gratis cada uno** en una concesionaria, y **Luci
 
 ## Sigue con
 
+- [En qué capítulo quedarse](../en-que-capitulo-quedarse-gta-6/)
 - [Qué hacer antes de terminar el capítulo 5](../antes-de-terminar-capitulo-5-gta-6/)
 - [Qué hacer antes de terminar el capítulo 3](../antes-de-terminar-capitulo-3-gta-6/)

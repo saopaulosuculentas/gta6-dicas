@@ -41,9 +41,13 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=3Muz8yHKEFA", titulo: "247 Ocean Beach All Safe Codes GTA 6", minuto: "1:12", data: "2026-11-30T16:58:23-03:00" }
+  - { tipo: youtube, canal: "Mr ZEUS OK", url: "https://www.youtube.com/watch?v=RoXvpPJpT80", titulo: "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!", minuto: "5:23", data: "2026-12-25T10:00:20-03:00" }
+  - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Entraram três senhas: 24/7 de Ocean Beach (1739), garagem de Ocean Beach (02605) e Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: a senha é sorteada (três vídeos, três números). Link para o guia." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: entrou o lado da ilha e o link para a missão do Dr. Merle. O GTA BOOM mostra a mesma senha no teclado." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Link para o guia da Casa Guardia." }
@@ -107,6 +111,9 @@ Cada senha abaixo vem de um dos nossos guias, que trazem as fontes e o passo a p
 | Palmis Liquor, La Perle, Vice City | **1426** | Porta Staff Only do Cigar Import Front (não é o cofre) | [Operações ilegais](../senhas-cofres-operacoes-ilegais-gta-6/) |
 | Garagem do Red Apple Orchard, Kelly County | **360782** | Garagem com a picape Applesauce Bobcat | [Red Apple Orchard](../senha-garagem-red-apple-orchard-gta-6/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Cofre da sala dos fundos (senha no e-mail do notebook) | Nesta página |
+| 24/7 de Ocean Beach, Vice Beach | **1739** | Segundo cofre, na sala de luz roxa | [Guia](../senhas-cofres-ocean-beach-royal-bay-gta-6/) |
+| Garagem no sul de Ocean Beach | **02605** | Cofre no fundo (o zero da frente conta) | [Guia](../senhas-cofres-ocean-beach-royal-bay-gta-6/) |
+| Royal Bay Marina, Watson Bay | **0135** | Escritório do segundo andar | [Guia](../senhas-cofres-ocean-beach-royal-bay-gta-6/) |
 | Delights, Port Gellhorn (missão Afternoon Delight) | **2008** | Cofre do escritório dos fundos | [Missão do Delights](../missao-delights-ajudar-frankie-gta-6/) |
 | Galpão do Declasse Vamos, Grayson | **2727** | Porta lateral do galpão com o carro do Moses | [Garagem do Vamos](../senha-garagem-declasse-vamos-2727-gta-6/) |
 | Casa de festas na Dolphin Drive, Key Lento | **092319** | Garagem com a Spiderweb Coquette | [Spiderweb Coquette](../spiderweb-coquette-senha-garagem-092319-gta-6/) |

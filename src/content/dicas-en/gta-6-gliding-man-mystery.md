@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "Capone A Gamer", url: "https://www.youtube.com/watch?v=q-5bgPCZdJ8", titulo: "GTA 6 - The Gliding Man Mystery Continued - Secret Images", minuto: "2:45", data: "2026-12-24T18:39:29-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far", titulo: "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far", data: "2026-12-01T17:51:58-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
+  - { tipo: youtube, canal: "WantedGator", url: "https://www.youtube.com/watch?v=Jv7aSmlxHKg", titulo: "The Truth About GTA 6's Gliding Man Mystery (DEBUNKED)", minuto: "9:08", data: "2026-12-25T14:37:28-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "The 52.542 frequency may just be the default radio display, according to WantedGator." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Checked on December 26: the newest videos still treat the case as open." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Published as confirmed: the code, the logbooks and the radio appear in independent videos. The theories are labeled as theories." }
 perguntas:
@@ -67,7 +69,7 @@ If you play as Lucia, she reacts to the noise out loud. After that, the trail go
 
 ## Other clues people have found
 
-- **The same frequency.** The tower radios show **52.542**. So does the radio in a stilt house off **Corsair Key**, and one in a locked container between Stone Hills and Kalaga, according to Flamingo Sleuth and GAMINGwithTZ.
+- **The same frequency.** The tower radios show **52.542**. So does the radio in a stilt house off **Corsair Key**, and one in a locked container between Stone Hills and Kalaga, according to Flamingo Sleuth and GAMINGwithTZ. It may not be a clue, though: WantedGator found the same number on a radio in a Vice City apartment that has nothing to do with the case. He thinks it's just how radios look in the game. The voice saying "Moreau" in the stilt house is still unexplained.
 - **Three payphones** near the three standing towers ring at night, but stop when you get close (WhizL).
 - **TVs that react to gunfire.** Shoot certain TVs and a picture of a tower shows up. Robbin Rams did it in the cabins at **Lake Tallaloko**, and Capone A Gamer in other places.
 - **A flare gun** with three rounds sits on top of a silo near Moreau. Players have fired it at all sorts of things, with no result.

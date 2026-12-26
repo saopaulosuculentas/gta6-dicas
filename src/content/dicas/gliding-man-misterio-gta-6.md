@@ -23,9 +23,11 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far", titulo: "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far", data: "2026-12-01T17:51:58-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
   - { tipo: youtube, canal: "SALA DOS GAMES", url: "https://www.youtube.com/watch?v=VcXt_IHpA_Y", titulo: "O MAIOR SEGREDO de GTA 6 (GLIDING MAN EXPLICADO)", minuto: "0:00", data: "2026-12-09T09:30:28-03:00" }
+  - { tipo: youtube, canal: "WantedGator", url: "https://www.youtube.com/watch?v=Jv7aSmlxHKg", titulo: "The Truth About GTA 6's Gliding Man Mystery (DEBUNKED)", minuto: "9:08", data: "2026-12-25T14:37:28-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "A frequência 52.542 pode ser só o visual padrão do rádio, segundo o WantedGator." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Conferido em 26/12: os vídeos mais novos ainda tratam o caso como aberto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Publicada como confirmada: a senha, os diários e o rádio aparecem em vídeos independentes. As teorias estão marcadas como teoria." }
 perguntas:
@@ -67,7 +69,7 @@ Com a Lucia, ela até comenta o barulho. Dali em diante, a trilha para.
 
 ## Outras pistas que os jogadores acharam
 
-- **A mesma frequência.** Os rádios das torres marcam **52.542**. O mesmo número está no rádio de uma casa sobre palafitas perto de **Corsair Key** e num contêiner trancado entre Stone Hills e Kalaga, segundo o Flamingo Sleuth e o GAMINGwithTZ.
+- **A mesma frequência.** Os rádios das torres marcam **52.542**. O mesmo número está no rádio de uma casa sobre palafitas perto de **Corsair Key** e num contêiner trancado entre Stone Hills e Kalaga, segundo o Flamingo Sleuth e o GAMINGwithTZ. Mas pode não ser pista: o WantedGator achou o mesmo número no rádio de um apartamento de Vice City que não tem nada a ver com o caso. Para ele, é só o visual padrão do rádio. A voz que diz "Moreau" na casa sobre palafitas continua sem explicação.
 - **Três orelhões** perto das três torres inteiras tocam de noite e param quando você chega perto (WhizL).
 - **TVs que reagem a tiro.** Atire em certas TVs e aparece a imagem de uma torre. O Robbin Rams fez isso nas cabanas do **Lake Tallaloko**, e o Capone A Gamer, em outros lugares.
 - **Uma pistola sinalizadora** com três tiros fica no alto de um silo, perto de Moreau. Já atiraram com ela em tudo, sem resultado.

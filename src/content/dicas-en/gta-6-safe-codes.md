@@ -40,9 +40,13 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=3Muz8yHKEFA", titulo: "247 Ocean Beach All Safe Codes GTA 6", minuto: "1:12", data: "2026-11-30T16:58:23-03:00" }
+  - { tipo: youtube, canal: "Mr ZEUS OK", url: "https://www.youtube.com/watch?v=RoXvpPJpT80", titulo: "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!", minuto: "5:23", data: "2026-12-25T10:00:20-03:00" }
+  - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Added three codes: Ocean Beach 24/7 (1739), Ocean Beach garage (02605) and Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: the code is random (three videos, three numbers). Linked the guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: added which side of the island it's on and a link to Dr. Merle's mission. GTA BOOM shows the same code on the keypad." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
@@ -113,6 +117,9 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Deserted Home, Emerald Springs | **23554** | Safe with the gold Quinton Allen card | [Deserted Home](../gta-6-deserted-home-safe-code-23554/) |
 | Pete's hangar, Sundown Private Airfield (Recover Pete's Plane mission) | **3718** | Safe with the goods | [Pete's plane](../gta-6-recover-petes-plane-safe-code-3718/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Back office safe (code in an email on the laptop) | This page |
+| Ocean Beach 24/7, Vice Beach | **1739** | Second safe, in the purple-lit room | [Guide](../gta-6-ocean-beach-royal-bay-marina-safe-codes/) |
+| Garage at the south end of Ocean Beach | **02605** | Safe at the back (the zero in front counts) | [Guide](../gta-6-ocean-beach-royal-bay-marina-safe-codes/) |
+| Royal Bay Marina, Watson Bay | **0135** | Second-floor office | [Guide](../gta-6-ocean-beach-royal-bay-marina-safe-codes/) |
 | Abandoned laundromat (Wash House), Belville | **62412** | Wall safe, in the building with the trapped dog | [Belville laundromat](../gta-6-belville-laundromat-dog-safe-code-62412/) |
 | Shipwreck, Leonida Bay | **0521** | Safe on the ship's bridge | [Leonida Bay shipwreck](../gta-6-leonida-bay-shipwreck-safe-code-0521/) |
 | Savannah Storage, Waxman Island (First Impressions mission) | **2404** | Garage with the mission car | This page |

@@ -67,9 +67,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-redneck-w-22-small-game-rifle-location-cf1d", titulo: "Where to Find the Redneck W-22 Small Game Rifle in GTA 6", data: "2026-12-21T22:08:57-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "27:07", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=agU198vSuGg", titulo: "Ocean Beach Lab All Key Valuables GTA 6 (Vice Beach)", minuto: "0:18", data: "2026-11-21T13:32:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-ocean-beach-lab-robbery-guide-ba6f", titulo: "GTA 6 Ocean Beach Lab Robbery Guide to the Zodiac Nipper.38 and Safe Loot", data: "2026-11-26T22:55:17-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Added the Zodiac Nipper .38 from the Ocean Beach Lab." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmed the name and spot of the Soldier's Combat Knife (AlcastHQ and All Things How). Linked all 9 unique melee weapons." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Redneck W-22 from the derailed train and the exact spots for both port weapons. The Double Cross Vatra now has its own guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Added the Hostile Super 400, the Twin's Laird 350 and the Gun Nut SMS-01, plus what to do when the case is empty." }
@@ -132,6 +135,7 @@ Not every unique gun is hidden: some are **sold in gun stores** (see the section
 | Little Cuba | Guardian ES 18 | Port shipping yard |
 | Little Cuba | [Guardia Brothers FRA](../gta-6-casa-guardia-safe-code/) | Casa Guardia, ground floor storage room |
 | Vespucci Island | [Kingpin Heathen](../gta-6-legendary-weapon-loot-locations/) | Vespucci Mansion office |
+| Ocean Beach | [Zodiac Nipper .38](../gta-6-zodiac-nipper-ocean-beach-lab/) | Ocean Beach Lab, ground-floor workbench |
 | Port Gellhorn | Clunker 556 | Brooks Boatworks: office at the top of the small building's outside stairs |
 | Port Gellhorn | [Scrapper VF5C](../gta-6-la-cascara-motel-safe-code/) | Rooftop hut at the La Cascara Motel |
 | Port Gellhorn | [Gutterball Moreland 850](../gta-6-bowling-alley-safe-code/) | Kingpin Bowling pool table |

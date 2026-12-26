@@ -85,5 +85,6 @@ Take the **Comet S2** first, with Lucia. For the second car, the **Carbonizzare*
 
 ## See also
 
+- [The best chapter to stay in](../gta-6-best-chapter-to-stay-in/)
 - [What to do before finishing Chapter 3](../gta-6-before-finishing-chapter-3/)
 - [Can you keep playing after the ending?](../gta-6-keep-playing-after-ending/)

@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/", titulo: "GTA 6 Missing Person (Return to the Trophy Room) Walkthrough", data: "2026-11-23T13:02:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/port-gellhorn-s-missing-tourists/", titulo: "GTA 6 Port Gellhorn's Missing Tourists: Location and How It Happens", data: "2026-12-04T07:47:14-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=ZLG6TsGYrjU", titulo: "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!", minuto: "1:26", data: "2026-12-01T16:11:03-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=FZL0ETIyEgM", titulo: "GTA 6 - Zach’s Secret Death Scene", minuto: "0:00", data: "2026-12-25T11:44:45-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-22T23:08:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Added what happens to Zach if you leave the case open until Chapter 4 (single source)." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: PowerPyx, Dexerto and MrBossFTW cover the same three bodies, the hideout and the mine." }
 perguntas:
   - { p: "How do you start the missing tourists mission in GTA 6?", r: "From Chapter 2, inspect any missing person poster in Port Gellhorn. There's one in the Starlet Motel office and another on the wall of the 24/7 south of Delights." }
@@ -75,6 +77,10 @@ If you want the whole story, go alone.
 ## What you get
 
 There's no cash or weapon. Finishing the case improves **Jason and Lucia's relationship** and counts toward the **Strangers & Freaks** trophy.
+
+## What if you leave the case open?
+
+**Spoiler.** Dan Allen Gaming found the three bodies in Chapter 2 and never went back to the lair. In Chapter 4 the Kelly County tip line called, texted a photo of a new victim, and **Zach**, someone the character knows, **turned up dead**. Another call then asked him to come to the warehouse in Port Gellhorn. This is the only video we've seen it in so far. By his account, that's the price of leaving the case open.
 
 ## Don't go back to the mine
 

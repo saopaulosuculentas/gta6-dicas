@@ -84,5 +84,6 @@ Pegue o **Comet S2** primeiro, com a Lucia. Para o segundo carro, o **Carbonizza
 
 ## Veja também
 
+- [Em qual capítulo ficar para aproveitar o mapa](../em-qual-capitulo-ficar-gta-6/)
 - [O que fazer antes de terminar o capítulo 3](../antes-de-terminar-capitulo-3-gta-6/)
 - [Dá para continuar jogando depois do final?](../gta-6-continuar-jogando-depois-do-final/)

@@ -23,9 +23,11 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=FerYxdrLG0M", titulo: "Carter Mining Boathouse Safe Code GTA 6", minuto: "0:00", data: "2026-11-23T08:43:35-03:00" }
   - { tipo: youtube, canal: "ZaFrostPet", url: "https://www.youtube.com/watch?v=kpcy6qoUv_U", titulo: "All Bonanza Robbery Opportunity Safe Code Key Valuables GTA 6", minuto: "0:00", data: "2026-11-26T00:25:23-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=GoyeZ1O-Sg4", titulo: "How to Open Safe in Carter Mining Boathouse in GTA 6 (SAFE CODE)", minuto: "0:00", data: "2026-11-24T23:26:48-03:00" }
+  - { tipo: youtube, canal: "Jaac", url: "https://www.youtube.com/watch?v=GyR5b4udT-8", titulo: "You KEEP Walking Past The BEST HIDDEN Loot Spots in GTA 6!", minuto: "13:05", data: "2026-12-25T22:41:08-03:00" }
 descoberto_em: "2026-12-17T05:33:00-03:00"
-atualizado_em: "2026-12-23T12:20:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Carter Mining Boathouse: Jaac says the code differs from save to save. Still random, so read the note." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the Casa Guardia guide." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Carter Mining Boathouse: three videos show different codes (9842, 1028 and 1552), which confirms it is random." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added 1426, the Staff Only door code at Palmis Liquor (Cigar Import Front), read in the in-game Notes in the ZHUBA and BearReaper videos. It's a door, so the safe count stays at 13." }
@@ -90,4 +92,4 @@ The **KX** gang (Kolt & Associates) has [five hideouts, and only three need a co
 - **Shops and banks are different.** Shop, bank and pawn shop safes usually roll a random code. For those, see how to find a code on site in [all GTA 6 safe codes](../gta-6-safe-codes/).
 - **No code? Blow it.** Every safe also offers the explosive option, but it's loud.
 - **You can still find codes on site.** At the Illegal Sneaker Trade, a character says the number out loud. Focus mode (L3 and R3) highlights notes too.
-- GamesRadar+ says **Carter Mining Boathouse** is the one operation with a random code: it changes every visit and sits on a note on the desk nearby. Videos back up that it's random: WoW Quests got 9842, ZaFrostPet got 1028 and Tutorialy got 1552. Look for the **green sticky note** on the edge of the table, and turn on **Focus** (L3 and R3) to spot it faster.
+- GamesRadar+ says **Carter Mining Boathouse** is the one operation with a random code: it changes every visit and sits on a note on the desk nearby. Jaac says it differs from save to save. Either way, go by the note in your game. Videos back up that it's random: WoW Quests got 9842, ZaFrostPet got 1028 and Tutorialy got 1552. Look for the **green sticky note** on the edge of the table, and turn on **Focus** (L3 and R3) to spot it faster.

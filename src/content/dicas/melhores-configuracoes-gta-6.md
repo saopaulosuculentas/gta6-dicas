@@ -97,7 +97,7 @@ A aba Interface tem 70 opções. O idioma já deve vir em português do Brasil. 
 - **Legendas em Sim.** Em Apenas missões, só as falas das missões ganham legenda. Em Sim, aparece a fala de todo mundo em volta, e muitos personagens da rua conversam.
 - **Nomes dos personagens:** ligado, mostra quem está falando.
 - **Fundo:** põe um fundo atrás da legenda, se ficar difícil de ler.
-- **Minimapa em Dinâmico:** ele só aparece quando o jogo precisa, quando há rota no GPS ou quando você aperta o direcional para baixo. Em Sim, fica o tempo todo na tela.
+- **Minimapa em Dinâmico:** ele só aparece quando o jogo precisa, quando há rota no GPS ou quando você aperta o direcional para baixo. Em Sim, fica o tempo todo na tela. Para limpar o resto, veja [como esconder o HUD](../esconder-hud-minimapa-bussola-gta-6/).
 - **Notificações de progresso:** ligadas, avisam sempre que você descobre algo sobre uma arma, um veículo ou um animal. O BennyCentral também liga os **alertas de descoberta**, para o jogo avisar quando tem algo novo por perto, em vez de você passar direto.
 - **Bússola:** o JorRaptor liga a bússola na interface. Ela ajuda a achar o carro estacionado perto e a ver atividades e ícones em volta.
 - **Ícones do mapa:** dá para mudar o tamanho e a cor.

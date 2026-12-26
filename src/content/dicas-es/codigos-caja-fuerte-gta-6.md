@@ -40,9 +40,13 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=o2xJZoN7Nu8", titulo: "Avery Pawn Safe Code GTA 6", minuto: "0:00", data: "2026-11-22T06:03:38-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-robbery-safe-codes/", titulo: "GTA 6 Robbery Safe Codes", data: "2026-12-21T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
+  - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=3Muz8yHKEFA", titulo: "247 Ocean Beach All Safe Codes GTA 6", minuto: "1:12", data: "2026-11-30T16:58:23-03:00" }
+  - { tipo: youtube, canal: "Mr ZEUS OK", url: "https://www.youtube.com/watch?v=RoXvpPJpT80", titulo: "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!", minuto: "5:23", data: "2026-12-25T10:00:20-03:00" }
+  - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregaron tres códigos: 24/7 de Ocean Beach (1739), garaje de Ocean Beach (02605) y Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: el código es aleatorio (tres videos, tres números). Enlace a la guía." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Búnker 3612: agregamos en qué lado de la isla está y el enlace a la misión del Dr. Merle. GTA BOOM muestra la misma clave en el teclado." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlace a la guía de Casa Guardia." }
@@ -100,6 +104,9 @@ Si un código fijo no funciona en tu partida, busca la nota en el lugar.
 | Casa abandonada (Deserted Home), Emerald Springs | **23554** | Caja fuerte con la carta dorada de Quinton Allen | [Casa abandonada](../codigo-caja-fuerte-casa-abandonada-23554-gta-6/) |
 | Hangar de Pete, Sundown Private Airfield (misión Recover Pete's Plane) | **3718** | Caja fuerte con la mercancía | [Avión de Pete](../mision-avion-de-pete-codigo-3718-gta-6/) |
 | Uncle Jack's Liquor, Bayside, Vice City | **7869** | Caja fuerte de la oficina trasera (el código está en un correo de la laptop) | Esta página |
+| 24/7 de Ocean Beach, Vice Beach | **1739** | Segunda caja, en la sala de luz morada | [Guía](../codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6/) |
+| Garaje al sur de Ocean Beach | **02605** | Caja del fondo (el cero de adelante cuenta) | [Guía](../codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6/) |
+| Royal Bay Marina, Watson Bay | **0135** | Oficina del segundo piso | [Guía](../codigos-cajas-fuertes-ocean-beach-royal-bay-gta-6/) |
 | Lavandería abandonada (Wash House), Belville | **62412** | Caja fuerte de la pared, en el edificio del perro encerrado | [Lavandería de Belville](../lavanderia-belville-perro-encerrado-codigo-62412-gta-6/) |
 | Garaje de Nancy, en la casa de los Moreau, Lummox County | **6156** | Garaje con el Canis Crawler | [Garaje de Nancy](../garaje-de-nancy-canis-crawler-codigo-6156-gta-6/) |
 | Barco hundido, Leonida Bay | **0521** | Caja fuerte del puente de mando | [Barco hundido](../barco-hundido-leonida-bay-codigo-0521-gta-6/) |

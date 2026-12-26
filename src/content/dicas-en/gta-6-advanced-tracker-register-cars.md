@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/", titulo: "GTA 6 Dale Mamba (Steal the Declasse Mamba GT) Walkthrough", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "13:00", data: "2026-11-23T15:53:45-03:00" }
+  - { tipo: youtube, canal: "Wanted Soul", url: "https://www.youtube.com/watch?v=gcLefnhxkxA", titulo: "GTA 6: Stop Hunting for Randy’s Cars! Do This Instead", minuto: "0:44", data: "2026-12-25T12:30:16-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Added the Status Auto Imports shortcut for Randy's deliveries (Wanted Soul)." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Published as confirmed: the Mamba GT mission that unlocks registration appears in both GamesRadar+ and PowerPyx." }
 perguntas:
   - { p: "How do you remove an advanced tracker in GTA 6?", r: "Finish Randy's mission ¡Dale Mamba! in Chapter 4. After that, any Pay 'n' Spray can register cars with an advanced tracker, which removes it." }
@@ -54,6 +56,8 @@ The target is a **Declasse Mamba GT**, and the cloner doesn't work on it. You ne
 5. Take it to **Leonida Auto World**, Randy's place. If you crash, repair it on the way, since condition affects the payout.
 
 It pays around **$12,100**. Shortly afterwards Randy calls to say Pay 'n' Spray shops now handle advanced trackers.
+
+**Shortcut for the deliveries:** Wanted Soul found five cars from the list in one place, the **Status Auto Imports** showroom: Windsor Drop, Paragon, Itali RSX, Dubsta and Jubilee. It's empty until the mission **Company Cars**, early in Chapter 4. Bring your partner and deliver two at a time. After each theft, give it a couple of in-game days.
 
 **Don't mix them up:** Wyman's Mamba GT, from the Ultimate Edition, is a different car.
 

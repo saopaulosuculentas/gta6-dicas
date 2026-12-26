@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/", titulo: "GTA 6 Dale Mamba (Steal the Declasse Mamba GT) Walkthrough", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "13:00", data: "2026-11-23T15:53:45-03:00" }
+  - { tipo: youtube, canal: "Wanted Soul", url: "https://www.youtube.com/watch?v=gcLefnhxkxA", titulo: "GTA 6: Stop Hunting for Randy’s Cars! Do This Instead", minuto: "0:44", data: "2026-12-25T12:30:16-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-22T21:42:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregó el atajo de Status Auto Imports para las entregas de Randy (Wanted Soul)." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "Publicada como confirmada: la misión del Mamba GT que desbloquea el registro aparece en GamesRadar+ y PowerPyx." }
 perguntas:
   - { p: "¿Cómo quitar el rastreador avanzado en GTA 6?", r: "Termina la misión ¡Dale Mamba!, de Randy, en el capítulo 4. Después, cualquier Pay 'n' Spray registra esos autos y el registro quita el rastreador." }
@@ -54,6 +56,8 @@ El auto es un **Declasse Mamba GT**, y el clonador no funciona con él. Necesita
 5. Llévalo a **Leonida Auto World**, el negocio de Randy. Si chocas, repáralo en el camino: el estado del auto cambia el pago.
 
 Paga unos **$12,100**. Poco después, Randy llama para avisar que los Pay 'n' Spray ya aceptan rastreadores avanzados.
+
+**Atajo para las entregas:** Wanted Soul encontró cinco autos de la lista en un solo lugar, el local **Status Auto Imports**: Windsor Drop, Paragon, Itali RSX, Dubsta y Jubilee. Está vacío hasta la misión **Company Cars**, al comienzo del capítulo 4. Lleva a tu pareja y entrega dos por viaje. Después de cada robo, espera un par de días del juego.
 
 **No los confundas:** el [Mamba GT de Wyman](../autos-clasicos-de-wyman-gta-6/), de la edición Ultimate, es otro auto.
 

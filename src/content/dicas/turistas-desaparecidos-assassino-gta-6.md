@@ -12,9 +12,11 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-turistas-desaparecidos-edjogos.ghtml", titulo: "GTA 6 | Turistas desaparecidos de Port Gellhorn: como resolver o mistério", data: "2026-11-23T00:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/", titulo: "GTA 6 Gellhorn's Missing Tourists Walkthrough", data: "2026-11-23T13:01:57-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=ZLG6TsGYrjU", titulo: "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!", minuto: "1:26", data: "2026-12-01T16:11:03-03:00" }
+  - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=FZL0ETIyEgM", titulo: "GTA 6 - Zach’s Secret Death Scene", minuto: "0:00", data: "2026-12-25T11:44:45-03:00" }
 descoberto_em: "2026-11-23T20:05:00-03:00"
-atualizado_em: "2026-12-22T23:09:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Entrou o que acontece com o Zach quando o caso fica parado até o capítulo 4 (fonte única)." }
   - { data: "2026-12-22T23:09:00-03:00", nota: "PowerPyx virou fonte: local da mina, recompensa, outros cartazes e o ponto exato de cada corpo." }
   - { data: "2026-12-02T04:27:00-03:00", nota: "O MrBossFTW mostrou o mesmo caso e virou a 2ª fonte. Entraram o final com o casal, o perigo de voltar à caverna e o relato da quarta foto." }
   - { data: "2026-11-25T09:39:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
@@ -84,6 +86,10 @@ Segundo o PowerPyx, a mina fica no **Kalaga Reservoir, em Lummox County**. Não 
 ## Final com o casal
 
 O MrBossFTW voltou à sala de troféus com **Jason e Lucia juntos**. Um deles entra, o Alvan West ataca e dopa, e o outro, que ficou de fora, **entra e mata o assassino** ali mesmo. Não tem sequestro nem ida à caverna: o caso termina no galpão, com os dois conversando sobre o que aconteceu.
+
+## E se você deixar o caso parado?
+
+**Spoiler.** O Dan Allen Gaming achou os três corpos no capítulo 2 e não voltou ao esconderijo. No capítulo 4, a linha de desaparecidos do Condado de Kelly ligou, mandou a foto de uma nova vítima, e o **Zach**, um conhecido do personagem, **apareceu morto**. Depois veio outra ligação, chamando para o galpão de Port Gellhorn. Por enquanto só vimos isso nesse vídeo. Pelo que ele conta, é o preço de deixar o caso aberto.
 
 ## Não volte à caverna
 

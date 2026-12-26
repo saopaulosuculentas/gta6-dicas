@@ -26,9 +26,12 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "3:49", data: "2026-12-24T19:51:00-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=fIWUHYFBmrI", titulo: "GTA 6 - How to Become a Backyard Wrestler", minuto: "0:20", data: "2026-11-19T08:01:46-03:00" }
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
+  - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Guía de guantes de Stealthy Gaming", data: "2026-12-24T08:21:38-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T05:10:00-03:00"
 historico:
+  - { data: "2026-12-26T05:10:00-03:00", nota: "Respuesta sobre guantes rehecha con The Tab y Stealthy Gaming: la misión es Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar de la mascarilla quirúrgica: el hospital de Rockridge, por JumpmanGerm y Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Corrección: la calle se llama Grisette Ave, como sale en el mapa del juego en el video de IGN. Se sumó la duda sobre repetir la pelea y el enlace a la guía propia." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Se agregaron la máscara del senador, el medio respirador y la mascarilla quirúrgica, con dos o más canales cada una. Pregunta sobre guantes." }
@@ -40,7 +43,7 @@ perguntas:
   - { p: "¿Cómo conseguir la máscara de luchador en GTA 6?", r: "Ve a Grisette Ave, al oeste de Hamlet, y toca el tráiler detrás de la casa verde y blanca. Tira latas y botellas a la puerta, vuelve a tocar y vence al luchador Gentrifier en el ring. La máscara está en la mesa de la cocina del tráiler." }
   - { p: "¿Dónde está la máscara de luchador en el armario?", r: "En Accesorios, en la sección de máscaras. Aparece como Luchador Mask, en azul marino, rojo y plateado." }
   - { p: "¿Cómo conseguir la máscara del senador en GTA 6?", r: "En el robo aleatorio a la joyería Rococo Rich, en Ocean Beach. Sigue a los ladrones hasta el callejón, espera a que abran la van y toma la máscara del lado izquierdo." }
-  - { p: "¿Se pueden comprar guantes en GTA 6?", r: "No. Unknown Player dice que ninguna tienda vende guantes. Vienen con el vestuario de algunas misiones, como la segunda de Billy." }
+  - { p: "¿Se pueden comprar guantes en GTA 6?", r: "No. Ninguna tienda vende guantes. Solo aparecen en el vestuario de algunas misiones, como Mall Rats, de Billy, en el capítulo 3, y el juego los quita al terminar." }
 cortes: []
 ---
 
