@@ -11,9 +11,11 @@ fontes:
   - { tipo: site, canal: "Around Prague", url: "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know", titulo: "GTA 6 Rumor: 5 More Chapters in January and Niko Bellic's Return? What We Know", data: "2026-12-12T18:56:30-03:00" }
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-story-expansion-leaks-rumors/", titulo: "GTA 6 Leaked Story Expansion Sounds Too Good To Be True", data: "2026-12-23T08:00:20-03:00" }
   - { tipo: site, canal: "CNET", url: "https://www.cnet.com/tech/gaming/gta-6-story-expansion/", titulo: "A Grand Theft Auto 6 Expansion? Here's What We Know", data: "2026-12-21T17:25:29-03:00" }
+  - { tipo: site, canal: "Le Revenu", url: "https://www.lerevenu.com/actualite-economique/monde/gta-6-cinq-nouveaux-chapitres-gratuits-en-janvier-2027-la-verite-derriere-cette-rumeur/", titulo: "GTA 6 : la vérité sur les 5 nouveaux chapitres", data: "2026-12-25T11:05:09-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-25T07:29:00-03:00"
+atualizado_em: "2026-12-25T22:36:00-03:00"
 historico:
+  - { data: "2026-12-25T22:36:00-03:00", nota: "O francês Le Revenu, citando o Jeuxvideo.com, diz que nada foi confirmado até 25/12. Entraram a postagem de 5/12 que juntou as duas histórias e o alerta de golpe." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Entrou a matéria original do CNET: a Take-Two não respondeu de imediato, e o autor não espera história nova antes de 2028." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "O Screen Rant também tratou o boato, em 23/12, e diz que tudo segue sendo especulação." }
 perguntas:
@@ -30,6 +32,8 @@ O site Around Prague, com base no taiwanês BlockTempo, conta que são dois boat
 - **Os cinco capítulos** apareceram em 1º de dezembro num site de fãs, que admite não ter confirmação.
 - **A volta do Niko** foi postada por volta de 22 de novembro pela conta Just a Nerd, já marcada como rumor. Depois, ainda segundo o Around Prague, a conta disse que a base era especulação do Reddit.
 
+O francês Le Revenu publicou em 25 de dezembro uma matéria baseada em apuração do Jeuxvideo.com. Ela aponta uma postagem de **5 de dezembro**, da conta STARGAMES_blog, que somou as duas histórias. Segundo o site, o boato ganhou força nos dias 21 e 22 e depois se espalhou por TikTok, Instagram e X.
+
 Não há vídeo, arquivo nem fonte com nome por trás da data de janeiro.
 
 ## O que a Rockstar já falou
@@ -43,5 +47,10 @@ Existe uma parte real na conversa. O jornalista Jason Schreier, da Bloomberg, co
 - O The Tab, que também checou o boato, considera a versão dos cinco capítulos improvável.
 - O Screen Rant, em 23 de dezembro, diz que a história parece boa demais para ser verdade e que a Rockstar não confirmou nem deu pista dela.
 - O CNET procurou a Take-Two, que não respondeu de imediato. O autor da matéria não espera nenhuma atualização grande de história **antes de 2028**. É opinião dele, não informação da empresa.
+- O Le Revenu diz que nada foi confirmado até 25 de dezembro e que a parte de ser grátis também não tem base oficial.
 
-Para o que é oficial, veja [GTA 6 vai ter DLC de história?](../../dica/gta-6-vai-ter-dlc-historia/). Sobre o personagem, leia [Niko Bellic no GTA 6](../../dica/niko-bellic-gta-6/) (tem spoiler).
+## Cuidado com "acesso antecipado"
+
+Não existe DLC de história para baixar. O Le Revenu alerta que golpistas podem usar a ansiedade dos fãs para roubar login e dados bancários, com link falso ou pedido de acesso à conta. Desconfie de qualquer página que prometa os capítulos novos antes da hora.
+
+Alguns atores do jogo também tocaram no assunto, sem confirmar nada: veja [o que eles disseram](../atores-gta-6-falam-dlc-ernesto-raymond-rumor/). Para o que é oficial, veja [GTA 6 vai ter DLC de história?](../../dica/gta-6-vai-ter-dlc-historia/). Sobre o personagem, leia [Niko Bellic no GTA 6](../../dica/niko-bellic-gta-6/) (tem spoiler).
