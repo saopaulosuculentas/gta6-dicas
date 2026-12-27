@@ -129,7 +129,7 @@ Os créditos trazem alguns nomes conhecidos fora dos games:
 
 - **Bad Bunny** faz o personagem Mitico Mario e é o apresentador **El Martillo** na rádio Cocoteo FM.
 - **Denzel Curry** faz o DWNPLY.
-- **Michael Jai White** faz o Kordell Grant.
+- **Michael Jai White** faz o Kordell Grant. Ele contou que [não jogou o GTA 6](../../noticias-e-rumores/ator-kordell-michael-jai-white-nao-joga-gta-6/).
 - **Bobby Lee** faz o Andre Ye.
 - **Roselyn Sanchez** faz a Mia Caminos.
 - **Sergio Castellitto** faz o Giorgio Gallo.

@@ -16,9 +16,11 @@ fontes:
   - { tipo: site, canal: "Windows Central", url: "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-xbox-review", titulo: "GTA 6 review: A bittersweet symphony of absolute excellence", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: oficial, canal: "Rockstar Support", url: "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order", titulo: "Redeeming the One-Month GTA+ Membership Included with Your Grand Theft Auto VI Pre-Order", data: "2026-06-24T12:00:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-27T01:37:00-03:00"
 historico:
+  - { data: "2026-12-27T01:37:00-03:00", nota: "Added the deadline to redeem the GTA+ month on each console (Rockstar Support)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the page on story DLC." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Added what GTA+ costs once the free month ends ($7.99 / €7.99 / £6.99 a month), where to redeem the month, and a link to what the membership unlocks in story mode (GamesRadar+ and PC Gamer)." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: PlayStation and Xbox both call GTA 6 a single-player experience; PlayStation lists 1 player and offline play." }
@@ -51,6 +53,7 @@ Digital purchases of either edition made before November 20, 2026 include **one 
 
 - **What it costs afterward:** GamesRadar+ puts GTA+ at **$7.99 / €7.99 / £6.99 a month** on PS5 and Xbox Series X. PC Gamer quotes the same $7.99.
 - **Where to claim it:** GamesRadar+ says to open the pause menu and go to the **Store** tab. PC Gamer found it on the "store" page of the main menu.
+- **Deadline:** March 31, 2027 on PlayStation, or 180 days after your purchase on Xbox, according to Rockstar Support.
 - **What it does in GTA 6:** even without a multiplayer mode, the membership adds a few story-mode perks, including an exclusive car with its own garage, free or cheaper rides, 10% more for cars you sell and some shop discounts. PC Gamer isn't impressed, calling it thin for a monthly bill. The full list is in [every GTA+ reward in GTA 6](../gta-6-gta-plus-rewards/).
 
 ## What this means for cheats

@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
   - { tipo: oficial, canal: "PlayStation", url: "https://www.playstation.com/GTAVIfeatures/", titulo: "Página oficial do GTA VI no PS5", data: "2026-11-18T16:00:00-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-quando-e-o-lancamento-horario-no-brasil-e-o-que-voce-precisa-saber-edjogos.ghtml", titulo: "GTA 6: lançamento e horário no Brasil", data: "2026-11-16T12:39:00-03:00" }
+  - { tipo: oficial, canal: "Soporte de Rockstar", url: "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order", titulo: "Redeeming the One-Month GTA+ Membership Included with Your Grand Theft Auto VI Pre-Order", data: "2026-06-24T12:00:00-03:00" }
 descoberto_em: "2026-11-18T16:08:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-27T01:37:00-03:00"
 historico:
+  - { data: "2026-12-27T01:37:00-03:00", nota: "Se agregó el plazo para reclamar el mes de GTA+ en cada consola (soporte de Rockstar)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlace a la página del DLC de historia." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -54,6 +56,7 @@ Las compras digitales de cualquiera de las dos ediciones hechas antes del 20 de 
 
 - **Cuánto cuesta después:** GamesRadar+ da **$7.99 / €7.99 / £6.99 al mes** en PS5 y Xbox Series X. PC Gamer cita los mismos $7.99.
 - **Dónde se reclama:** GamesRadar+ dice que en el menú de pausa, pestaña **Store**. PC Gamer lo encontró en la página de la tienda del menú principal.
+- **Plazo:** hasta el 31 de marzo de 2027 en PlayStation, o 180 días después de tu compra en Xbox, según el soporte de Rockstar.
 - **Qué da en GTA 6:** aunque no hay multijugador, suma algunas ventajas en la historia: un auto exclusivo con su garaje, viajes gratis o más baratos, 10% más por los [autos que vendes](../como-vender-autos-gta-6/) y descuentos en tiendas. A PC Gamer le parece poco para un pago mensual.
 
 ## Qué cambia para los trucos

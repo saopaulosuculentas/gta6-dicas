@@ -126,7 +126,7 @@ You meet Mandy early in the story, and she has quickly become one of the most ta
 
 - **Bad Bunny** plays Mitico Mario and hosts Cocoteo FM as **El Martillo**.
 - **Denzel Curry** plays DWNPLY.
-- **Michael Jai White** plays Kordell Grant.
+- **Michael Jai White** plays Kordell Grant. He says he [hasn't played GTA 6](../../news-and-rumors/kordell-actor-michael-jai-white-has-not-played-gta-6/).
 - **Bobby Lee** plays Andre Ye.
 - **Roselyn Sanchez** plays Mia Caminos.
 - **Sergio Castellitto** plays Giorgio Gallo.

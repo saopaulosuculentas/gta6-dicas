@@ -11,9 +11,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: oficial, canal: "Soporte de Rockstar", url: "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order", titulo: "Redeeming the One-Month GTA+ Membership Included with Your Grand Theft Auto VI Pre-Order", data: "2026-06-24T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-27T01:37:00-03:00"
 historico:
+  - { data: "2026-12-27T01:37:00-03:00", nota: "Se agregaron el plazo para reclamar el mes gratis en cada consola (soporte de Rockstar) y el enlace a la oferta de NBA 2K27." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Qué da GTA+ en GTA 6?", r: "Un Annis Venturas Blvd Elegy exclusivo, un garaje en Crosstown, transporte y alquileres gratis, viajes más baratos en RydeMe, 10% más al vender tus autos y 10% de descuento en las tiendas participantes." }
@@ -47,7 +49,7 @@ GTA+ te da en el modo historia de GTA 6 un **auto exclusivo** (un Annis Venturas
 
 GTA+ cuesta **$7.99**, **7,99 euros** o **6,99 libras** al mes en PS5 y Xbox Series X|S. El precio en tu moneda aparece en PlayStation Store, Microsoft Store o en el menú de GTA 6.
 
-¿Compraste en preventa? Tienes **un mes gratis**:
+¿Compraste la versión digital antes del 20 de noviembre? Te dieron **un mes gratis**. El plazo para reclamarlo es el **31 de marzo de 2027 en PlayStation** y **180 días después de tu compra en Xbox**, según el soporte de Rockstar. Para usarlo:
 
 1. Abre el menú de GTA 6.
 2. Entra en la pestaña **Store** y reclámalo.
@@ -55,7 +57,7 @@ GTA+ cuesta **$7.99**, **7,99 euros** o **6,99 libras** al mes en PS5 y Xbox Ser
 
 ## ¿Y en GTA Online?
 
-PC Gamer explica que al suscribirte desde GTA 6 también recibes los beneficios de GTA Online: **$500,000 del juego cada mes**, autos exclusivos y descuentos.
+PC Gamer explica que al suscribirte desde GTA 6 también recibes los beneficios de GTA Online: **$500,000 del juego cada mes**, autos exclusivos y descuentos. Hasta el 15 de enero, la suscripción también incluye [NBA 2K27 en PS5 y Xbox Series X|S](../../noticias-y-rumores/nba-2k27-gratis-gta-plus-15-de-enero/).
 
 ## ¿Vale la pena?
 

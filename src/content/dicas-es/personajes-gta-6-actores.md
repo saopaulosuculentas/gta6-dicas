@@ -110,7 +110,7 @@ Algunos solo salen avanzada la historia, así que aquí va únicamente quién lo
 
 - **Bad Bunny** es Mitico Mario y conduce Cocoteo FM como **El Martillo**.
 - **Denzel Curry** es DWNPLY.
-- **Michael Jai White** es Kordell Grant.
+- **Michael Jai White** es Kordell Grant. Contó que [no jugó GTA 6](../../noticias-y-rumores/actor-kordell-michael-jai-white-no-juega-gta-6/).
 - **Bobby Lee** es Andre Ye.
 - **Roselyn Sanchez** es Mia Caminos.
 - **Sergio Castellitto** es Giorgio Gallo.

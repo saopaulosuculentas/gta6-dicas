@@ -10,9 +10,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: oficial, canal: "Suporte da Rockstar", url: "https://support.rockstargames.com/articles/3SZF8cy8dG7lHsLf38uWK1/redeeming-the-one-month-gta-membership-included-with-your-grand-theft-auto-vi-pre-order", titulo: "Redeeming the One-Month GTA+ Membership Included with Your Grand Theft Auto VI Pre-Order", data: "2026-06-24T12:00:00-03:00" }
 descoberto_em: "2026-11-20T10:27:00-03:00"
-atualizado_em: "2026-11-20T10:27:00-03:00"
+atualizado_em: "2026-12-27T01:37:00-03:00"
 historico:
+  - { data: "2026-12-27T01:37:00-03:00", nota: "Entraram o prazo para resgatar o mês grátis em cada console (suporte da Rockstar) e o link do NBA 2K27 incluído na assinatura." }
   - { data: "2026-11-20T10:27:00-03:00", nota: "Publicada como confirmada: a lista de benefícios bate entre o GamesRadar+ e o PC Gamer." }
 perguntas:
   - { p: "O que o GTA+ dá no GTA 6?", r: "Um Annis Venturas Blvd Elegy exclusivo, uma garagem em Crosstown, transporte e aluguéis grátis, corridas mais baratas no RydeMe, 10% a mais na venda de carros e 10% de desconto em várias lojas." }
@@ -49,11 +51,11 @@ Os nomes de carros, apps e lugares estão em inglês, como saíram nas matérias
 
 O GTA+ custa **US$ 7,99**, **7,99 euros** ou **6,99 libras** por mês no PS5 e no Xbox Series. A renovação é mensal e dá para cancelar quando quiser. Você assina pela PlayStation Store, pela Microsoft Store ou pelo menu do próprio GTA 6. No PlayStation Brasil ele aparece por **R$ 42,90** (visto em 22 de dezembro).
 
-Quem fez a pré-venda já tem **um mês grátis**: abra o menu, vá na aba **Loja** e resgate. Depois disso a assinatura **renova sozinha e passa a ser cobrada**, a não ser que você cancele. Os detalhes do mês grátis estão em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).
+Quem comprou a versão digital antes de 20 de novembro ganhou **um mês grátis**: abra o menu, vá na aba **Loja** e resgate. O prazo é **31 de março de 2027 no PlayStation** e **180 dias depois da compra no Xbox**, segundo o suporte da Rockstar. Depois disso a assinatura **renova sozinha e passa a ser cobrada**, a não ser que você cancele. Os detalhes do mês grátis estão em [preço e edições do GTA 6](../gta-6-preco-edicoes-brasil/).
 
 ## E fora do modo história?
 
-Segundo o PC Gamer, quem assina pelo GTA 6 também leva os benefícios do GTA+ no GTA Online, como **500 mil dólares do jogo por mês**, carros exclusivos e descontos.
+Segundo o PC Gamer, quem assina pelo GTA 6 também leva os benefícios do GTA+ no GTA Online, como **500 mil dólares do jogo por mês**, carros exclusivos e descontos. Até 15 de janeiro, a assinatura também inclui o [NBA 2K27 no PS5 e no Xbox Series](../../noticias-e-rumores/nba-2k27-gratis-gta-plus-ate-15-de-janeiro/).
 
 ## Vale a pena?
 
