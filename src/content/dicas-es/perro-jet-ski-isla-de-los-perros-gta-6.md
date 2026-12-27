@@ -26,7 +26,7 @@ perguntas:
 ---
 El perro del jet ski de GTA 6 aparece en **Gambit Bay** cuando estás nadando lejos de la costa y **sin ningún bote cerca**. Lleva chaleco salvavidas y goggles, te recoge y te deja en una isla llena de perros. Si juegas con ellos, uno desentierra dinero: en el video de ZoneX fueron **$1,218**.
 
-ZoneX, ZacCoxTV, T5G e InkTV mostraron el encuentro, y Kotaku también habló del perro que rescata jugadores.
+ZoneX, ZacCoxTV, T5G e InkTV mostraron el encuentro, y Kotaku también habló del perro que rescata jugadores. Sobre la perra de la vida real con la que lo comparan, mira [noticias y rumores](../../noticias-y-rumores/perro-jet-ski-gta-6-loosy-vida-real-rumor/).
 
 ## Cómo hacer que aparezca
 

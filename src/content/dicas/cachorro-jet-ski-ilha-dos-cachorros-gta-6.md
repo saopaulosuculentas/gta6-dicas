@@ -30,7 +30,7 @@ perguntas:
 
 No GTA 6 existe um cachorro que pilota jet ski. Ele usa colete salva-vidas e óculos de natação, aparece quando você está perdido no meio da água e dá carona até uma ilha cheia de cachorros. Se você fizer amizade com eles, um dos cachorros desenterra um dinheiro escondido: no vídeo do ZoneX foram **US$ 1.218**.
 
-Seis canais mostraram o encontro (ZoneX, ZacCoxTV, T5G, InkTV e os brasileiros Gameplayrj e Skorpion Gamer), e o Kotaku também registrou o cachorro que resgata jogadores com o jet ski.
+Seis canais mostraram o encontro (ZoneX, ZacCoxTV, T5G, InkTV e os brasileiros Gameplayrj e Skorpion Gamer), e o Kotaku também registrou o cachorro que resgata jogadores com o jet ski. Sobre a cadela da vida real comparada a ele, veja [notícias e rumores](../../noticias-e-rumores/cachorro-jet-ski-gta-6-loosy-vida-real-rumor/).
 
 ## Como fazer o cachorro aparecer
 

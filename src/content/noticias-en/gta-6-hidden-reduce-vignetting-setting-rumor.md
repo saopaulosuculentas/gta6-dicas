@@ -11,8 +11,11 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/", titulo: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch", data: "2026-12-26T09:56:05-03:00" }
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
+  - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T20:33:00-03:00"
+atualizado_em: "2026-12-26T22:38:00-03:00"
+historico:
+  - { data: "2026-12-26T22:38:00-03:00", nota: "Added more from Tex2, as read out by MrBossFTW: the option would sit under Visual Effects, off by default, and use tweaks that have been in the game since launch." }
 perguntas:
   - { p: "Can you reduce the vignette in GTA 6 now?", r: "Not yet. According to Tex2, a patch already added the option to the game, but it's hidden and doesn't appear in the settings menu." }
   - { p: "Will Reduce Vignetting remove the dark edges completely?", r: "Going by its description, no. It says it softens the effect, and both VICE and GameRant take that to mean weaker, not gone." }
@@ -26,7 +29,10 @@ perguntas:
 - **The name:** Reduce Vignetting.
 - **What it does:** the description, as quoted by Tex2, reads "Softens camera vignetting effects applied to the screen."
 - **Where it came from:** one of the latest patches. Tex2 doesn't say which, and Rockstar's official patch notes don't mention it.
-- **Where it is now:** in the game, but hidden. It **doesn't show up** in the settings menu.
+- **Where it is now:** in the game, but hidden. It **doesn't show up** in the settings menu. If it goes live, it should sit under Visual Effects and be **off by default**.
+- **How long it's been coming:** the tweaks it switches on have reportedly been in the game since launch. Tex2 takes that as a sign Rockstar planned this or knew about the problem.
+
+Those last two details come from a second Tex2 post, read out by YouTuber MrBossFTW.
 
 Vignetting is the shadow that darkens the outer edges of the picture. GameRant calls it one of the more common complaints about how the game looks.
 

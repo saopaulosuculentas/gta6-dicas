@@ -16,14 +16,18 @@ fontes:
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
   - { tipo: site, canal: "KitGuru", url: "https://www.kitguru.net/gaming/joao-silva/2027-bafta-games-awards-list-revealed-with-60-titles-across-17-categories/", titulo: "2027 BAFTA Games Awards list revealed with 60 titles across 17 categories", data: "2026-12-10T13:30:06-03:00" }
   - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/2026-edge-awards-top-10-games-of-the-year-nintendo-wins-publisher-of-the-year-more", titulo: "2026 EDGE awards, top 10 games of the year - Nintendo wins Publisher of the Year, more", data: "2026-12-24T15:15:54-03:00" }
+  - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/annual-new-york-game-awards-nominees-revealed/", titulo: "New York Videogame Critics Circle reveals nominees for 16th annual New York Game Awards", data: "2026-12-15T13:00:19-03:00" }
+  - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/new-york-game-awards-2027-nominees-and-awards/", titulo: "New York Game Awards 2027: All Awards And Nominations", data: "2026-12-15T13:00:20-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T19:31:00-03:00"
+atualizado_em: "2026-12-26T22:38:00-03:00"
 historico:
+  - { data: "2026-12-26T22:38:00-03:00", nota: "Sumamos el próximo premio: GTA 6 tiene ocho nominaciones en los New York Game Awards, con ganadores el 19 de enero." }
   - { data: "2026-12-24T19:31:00-03:00", nota: "La revista británica Edge también eligió a GTA 6 como mejor juego del año y a Rockstar como estudio del año." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Sumamos el próximo premio grande: GTA 6 aparece 12 veces en la lista previa de los BAFTA Games Awards 2027." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Sumamos las listas de fin de año de la prensa: quién puso a GTA 6 primero y quién no." }
 perguntas:
   - { p: "¿Cuántos premios ganó GTA 6 en The Game Awards 2026?", r: "Ocho de nueve nominaciones, según Variety. Solo perdió dirección de arte, que fue para The Legend of Zelda: Ocarina of Time." }
+  - { p: "¿Cuál es el próximo premio que disputa GTA 6?", r: "La próxima gran premiación, según TheGamer, son los New York Game Awards, el 19 de enero de 2027. GTA 6 tiene ocho nominaciones en seis categorías, incluido el Juego del Año." }
   - { p: "¿Rockstar anunció algo nuevo en la gala?", r: "Las notas que leímos no mencionan anuncios de PC, online o DLC. El discurso fue sobre los juegos para un jugador." }
 pt: "gta-6-jogo-do-ano-game-awards-2026"
 ---
@@ -55,7 +59,20 @@ Rob Nelson, jefe de Rockstar North, dijo que la gente todavía quiere "grandes e
 
 Algunos fans lo tomaron como una pista de más historia para GTA 6. Es una interpretación: Nelson no anunció nada. Lo oficial está en [¿GTA 6 tendrá DLC de historia?](../../guia/gta-6-tendra-dlc-historia/).
 
-## Lo que viene: los BAFTA
+## Lo que viene: Nueva York, el 19 de enero
+
+GTA 6 es el juego más nominado de los **New York Game Awards**, los premios de los críticos de videojuegos de Nueva York. Está en **seis de las 16 categorías**, tres más que cualquier otro juego, según TheGamer:
+
+- Juego del Año
+- Mejor mundo
+- Mejor guion
+- Mejor música
+- Mejor actuación: Dylan Rourke (Jason) y Manni L. Perez (Lucia), uno contra el otro
+- Mejor actor de reparto: Bobby Moynihan (Cal) y Stephen Root (Brian)
+
+Como las dos categorías de actuación tienen dos nombres cada una, son **ocho nominaciones**. Los ganadores se anuncian el **19 de enero de 2027**, con transmisión en el YouTube y el Twitch de la asociación y también en IGN, cuenta Polygon.
+
+## Después vienen los BAFTA
 
 GTA 6 aparece **12 veces** en la lista previa de los BAFTA Games Awards 2027, los premios de la academia británica. Son nueve categorías, entre ellas Mejor Juego y Juego Británico, y tres lugares de actuación: Dylan Rourke (Jason), Manni L. Perez (Lucia) y Bobby Moynihan (Cal).
 

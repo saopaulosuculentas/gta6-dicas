@@ -26,7 +26,7 @@ perguntas:
   - { p: "¿Se puede ganar dinero repitiendo misiones en GTA 6?", r: "No. Como la misión no se repite, su pago también llega una sola vez." }
 ---
 
-No. En GTA 6 **no se pueden repetir misiones**: cuando terminas una, no hay un menú para elegirla y jugarla otra vez. ZoneX recuerda que eso cambia respecto a GTA 5, y GamesRadar+ confirma que no existe forma de hacerlo. El único camino es **cargar un guardado manual** anterior.
+No. En GTA 6 **no se pueden repetir misiones**: cuando terminas una, no hay un menú para elegirla y jugarla otra vez. ZoneX recuerda que eso cambia respecto a GTA 5, y GamesRadar+ confirma que no existe forma de hacerlo. El único camino es **cargar un guardado manual** anterior. Por qué Rockstar lo dejó fuera está en [noticias y rumores](../../noticias-y-rumores/gta-6-menu-repetir-misiones-eliminado-rumor/).
 
 ## La única forma: el guardado manual
 

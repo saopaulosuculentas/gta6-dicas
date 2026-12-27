@@ -11,8 +11,11 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/", titulo: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch", data: "2026-12-26T09:56:05-03:00" }
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
+  - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T20:33:00-03:00"
+atualizado_em: "2026-12-26T22:38:00-03:00"
+historico:
+  - { data: "2026-12-26T22:38:00-03:00", nota: "Sumamos más detalles de Tex2, leídos en el video de MrBossFTW: la opción estaría en Visual Effects, apagada, y usaría ajustes que están en el juego desde el lanzamiento." }
 perguntas:
   - { p: "¿Ya se puede reducir la viñeta en GTA 6?", r: "Todavía no. Según Tex2, un parche ya puso la opción en el juego, pero está escondida y no aparece en el menú de configuración." }
   - { p: "¿La opción va a quitar por completo el borde oscuro?", r: "Por la descripción, no: suaviza el efecto. VICE y GameRant entienden que la viñeta quedaría más débil, sin desaparecer." }
@@ -26,7 +29,10 @@ perguntas:
 - **Nombre de la opción:** Reduce Vignetting, algo así como "reducir la viñeta".
 - **Qué hace:** la descripción en inglés, copiada por Tex2, dice que suaviza el efecto de viñeta de la cámara en la pantalla.
 - **De dónde salió:** de uno de los últimos parches. Tex2 no dice cuál, y las notas oficiales de Rockstar no la mencionan.
-- **Dónde está:** dentro del juego, pero escondida. En el menú de configuración **no aparece**.
+- **Dónde está:** dentro del juego, pero escondida. En el menú de configuración **no aparece**. Si la activan, debería estar en Visual Effects (efectos visuales) y venir **apagada** por defecto.
+- **Desde cuándo:** los ajustes que activa ya estarían en el juego desde el lanzamiento. Para Tex2, es señal de que Rockstar ya lo planeaba o conocía el problema.
+
+Los dos últimos detalles vienen de otro mensaje de Tex2, leído por el canal MrBossFTW.
 
 La viñeta es esa sombra que oscurece los bordes de la imagen. Según GameRant, es una de las quejas más comunes sobre el aspecto visual del juego.
 

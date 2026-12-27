@@ -16,14 +16,18 @@ fontes:
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/game-informer-and-polygon-named-gta-6-best-game-of-VzQM9DFyc", titulo: "GTA 6 Is the Best Game of 2026, According to Game Informer and Polygon", data: "2026-12-24T11:32:13-03:00" }
   - { tipo: site, canal: "KitGuru", url: "https://www.kitguru.net/gaming/joao-silva/2027-bafta-games-awards-list-revealed-with-60-titles-across-17-categories/", titulo: "2027 BAFTA Games Awards list revealed with 60 titles across 17 categories", data: "2026-12-10T13:30:06-03:00" }
   - { tipo: site, canal: "Nintendo Everything", url: "https://nintendoeverything.com/2026-edge-awards-top-10-games-of-the-year-nintendo-wins-publisher-of-the-year-more", titulo: "2026 EDGE awards, top 10 games of the year - Nintendo wins Publisher of the Year, more", data: "2026-12-24T15:15:54-03:00" }
+  - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/annual-new-york-game-awards-nominees-revealed/", titulo: "New York Videogame Critics Circle reveals nominees for 16th annual New York Game Awards", data: "2026-12-15T13:00:19-03:00" }
+  - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/new-york-game-awards-2027-nominees-and-awards/", titulo: "New York Game Awards 2027: All Awards And Nominations", data: "2026-12-15T13:00:20-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T19:31:00-03:00"
+atualizado_em: "2026-12-26T22:38:00-03:00"
 historico:
+  - { data: "2026-12-26T22:38:00-03:00", nota: "Entrou o próximo prêmio: o GTA 6 tem oito indicações no New York Game Awards, com vencedores em 19 de janeiro." }
   - { data: "2026-12-24T19:31:00-03:00", nota: "A revista britânica Edge também elegeu o GTA 6 o melhor jogo do ano e deu à Rockstar o prêmio de estúdio do ano." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou o próximo prêmio grande: o GTA 6 aparece 12 vezes na lista prévia do BAFTA Games Awards 2027." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram as listas de fim de ano da imprensa: quem pôs o GTA 6 em primeiro e quem discordou." }
 perguntas:
   - { p: "Quantos prêmios o GTA 6 ganhou no The Game Awards 2026?", r: "Oito, de nove indicações, segundo a Variety. Só perdeu direção de arte, que ficou com The Legend of Zelda: Ocarina of Time." }
+  - { p: "Qual é o próximo prêmio que o GTA 6 disputa?", r: "A próxima grande premiação, segundo o TheGamer, é o New York Game Awards, em 19 de janeiro de 2027. O jogo tem oito indicações em seis categorias, inclusive Jogo do Ano." }
   - { p: "A Rockstar anunciou algo novo na premiação?", r: "As matérias que lemos não citam anúncio de PC, online ou DLC. O discurso foi sobre jogos para um jogador." }
 ---
 
@@ -54,7 +58,20 @@ Rob Nelson, chefe da Rockstar North, disse que as pessoas ainda querem "ótimas 
 
 Alguns fãs leram a frase como pista de mais história para o GTA 6. É interpretação: Nelson não anunciou nada. O que existe de oficial está em [GTA 6 vai ter DLC de história?](../../dica/gta-6-vai-ter-dlc-historia/).
 
-## Próxima parada: BAFTA
+## Próxima parada: Nova York, em 19 de janeiro
+
+O GTA 6 é o jogo mais indicado do **New York Game Awards**, o prêmio dos críticos de games de Nova York. Está em **seis das 16 categorias**, três a mais do que qualquer outro jogo, segundo o TheGamer:
+
+- Jogo do Ano
+- Melhor mundo
+- Melhor roteiro
+- Melhor música
+- Melhor atuação: Dylan Rourke (Jason) e Manni L. Perez (Lucia), um contra o outro
+- Melhor ator coadjuvante: Bobby Moynihan (Cal) e Stephen Root (Brian)
+
+Como as duas categorias de atuação têm dois nomes cada, são **oito indicações**. Os vencedores saem em **19 de janeiro de 2027**, com transmissão no YouTube e na Twitch da associação e também no IGN, conta o Polygon.
+
+## Depois vem o BAFTA
 
 O GTA 6 aparece **12 vezes** na lista prévia do BAFTA Games Awards 2027, o prêmio da academia britânica. São nove categorias, entre elas Melhor Jogo e Jogo Britânico, mais três vagas de atuação: Dylan Rourke (Jason), Manni L. Perez (Lucia) e Bobby Moynihan (Cal).
 

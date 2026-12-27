@@ -25,7 +25,7 @@ perguntas:
   - { p: "Dá para ganhar dinheiro repetindo missão no GTA 6?", r: "Não. Como a missão não se repete, o pagamento dela também vem uma vez só." }
 ---
 
-Não. O GTA 6 **não tem replay de missão**: depois que você termina uma missão, não dá para escolher e jogar de novo. O ZoneX lembra que isso muda em relação ao GTA 5, e o GamesRadar+ confirma que não existe forma de repetir missões. O único caminho é **carregar um save manual** feito antes dela.
+Não. O GTA 6 **não tem replay de missão**: depois que você termina uma missão, não dá para escolher e jogar de novo. O ZoneX lembra que isso muda em relação ao GTA 5, e o GamesRadar+ confirma que não existe forma de repetir missões. O único caminho é **carregar um save manual** feito antes dela. Por que a Rockstar deixou isso de fora está em [notícias e rumores](../../noticias-e-rumores/gta-6-menu-repetir-missoes-cortado-rumor/).
 
 Os nomes de menu estão como aparecem no jogo em inglês. No jogo em português eles podem vir traduzidos.
 

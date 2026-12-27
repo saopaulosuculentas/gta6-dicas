@@ -28,7 +28,7 @@ perguntas:
 
 GTA 6 has a dog that drives a jet ski. It wears a life jacket and goggles, shows up when you're stranded in the water and gives you a ride to an island full of dogs. If you make friends with them, one of the dogs digs up hidden cash: **$1,218** in ZoneX's video.
 
-Four channels showed the encounter (ZoneX, ZacCoxTV, T5G and InkTV), and Kotaku also reported the dog that rescues players with its jet ski.
+Four channels showed the encounter (ZoneX, ZacCoxTV, T5G and InkTV), and Kotaku also reported the dog that rescues players with its jet ski. For the real-life dog people compare it to, see [news and rumors](../../news-and-rumors/gta-6-jet-ski-dog-real-life-loosy-rumor/).
 
 ## How to make the dog show up
 

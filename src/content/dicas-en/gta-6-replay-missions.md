@@ -25,7 +25,7 @@ perguntas:
   - { p: "Can you farm mission payouts in GTA 6?", r: "No. Since finished missions can't be replayed, each mission only pays out once." }
 ---
 
-No, GTA 6 **has no mission replay**. Once you finish a mission, there's no menu that lets you pick it and play it again. ZoneX notes that this is a change from GTA 5, and GamesRadar+ confirms there's no way to replay missions. Your only route back is **loading a manual save** you made before it.
+No, GTA 6 **has no mission replay**. Once you finish a mission, there's no menu that lets you pick it and play it again. ZoneX notes that this is a change from GTA 5, and GamesRadar+ confirms there's no way to replay missions. Your only route back is **loading a manual save** you made before it. Why Rockstar left it out is covered in [news and rumors](../../news-and-rumors/gta-6-cut-mission-replay-story-recap-rumor/).
 
 ## The only way: manual saves
 

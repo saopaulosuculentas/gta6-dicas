@@ -10,8 +10,11 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/", titulo: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch", data: "2026-12-26T09:56:05-03:00" }
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
+  - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T20:33:00-03:00"
+atualizado_em: "2026-12-26T22:38:00-03:00"
+historico:
+  - { data: "2026-12-26T22:38:00-03:00", nota: "Entraram mais detalhes do Tex2, lidos no vídeo do MrBossFTW: a opção ficaria em Visual Effects, desligada, e usaria ajustes que estão no jogo desde o lançamento." }
 perguntas:
   - { p: "Já dá para reduzir a vinheta no GTA 6?", r: "Ainda não. Segundo o Tex2, a opção já foi colocada no jogo por um patch, mas está escondida e não aparece no menu de configurações." }
   - { p: "A opção vai tirar a borda escura do GTA 6 por completo?", r: "Pela descrição, não: ela suaviza o efeito. A VICE e o GameRant entendem que a vinheta fica mais fraca, sem sumir." }
@@ -25,7 +28,10 @@ perguntas:
 - **Nome da opção:** Reduce Vignetting, algo como "reduzir a vinheta".
 - **O que ela faz:** a descrição em inglês, copiada pelo Tex2, diz que ela suaviza o efeito de vinheta da câmera na tela.
 - **De onde veio:** um dos últimos patches. O Tex2 não diz qual, e as notas oficiais da Rockstar não falam dela.
-- **Onde está:** dentro do jogo, mas escondida. No menu de configurações, ela **não aparece**.
+- **Onde está:** dentro do jogo, mas escondida. No menu de configurações, ela **não aparece**. Se for ligada, deve ficar em Visual Effects (efeitos visuais) e vir **desligada** de fábrica.
+- **Desde quando:** os ajustes que ela aciona já estariam no jogo desde o lançamento. Para o Tex2, é sinal de que a Rockstar já planejava isso ou sabia do problema.
+
+Os dois últimos detalhes vêm de outra mensagem do Tex2, lida pelo canal MrBossFTW.
 
 Vinheta é aquela sombra que escurece as bordas da imagem. É uma das reclamações mais comuns sobre o visual do jogo desde o lançamento, segundo o GameRant.
 
