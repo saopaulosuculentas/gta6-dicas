@@ -31,9 +31,11 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-cop-scanner-how-to-get/", titulo: "GTA 6: How to Get the Cop Scanner and Where to Find It on Your Phone", data: "2026-11-24T00:29:41-03:00" }
   - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "The alarm that goes off by itself only applies to cloud cameras, about 4 minutes after they record you (in-game help and TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Cop Scanner, the police radio on your phone (All Things How, GTA 6 Explained and How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "The star table went from five to six: solid gray means they're on the way and blinking gray means they lost you (in-game help screen, shown by TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Added how to duck inside a parked car and what the grey and white arrows mean (All Things How)." }
@@ -78,7 +80,7 @@ Next to your wanted stars you get a row of icons showing what the police have on
 | Your appearance | Put on or take off sunglasses, a hat or a mask. A new haircut works too. |
 | Your vehicle | Ditch it or respray it at a Pay 'n' Spray. |
 | A visible weapon | Put your gun away (GamingBolt). |
-| CCTV footage | Destroy the recording at the scene. GamingBolt warns the alarm will go off sooner or later. |
+| CCTV footage | Regular camera: destroy the recording at the scene. A [cloud camera](../gta-6-security-cameras-cloud-footage/) can't be wiped, and the alarm goes off by itself after about 4 minutes. |
 | Both of you did it | Split Jason and Lucia up. MrDalekJD says this icon shows up later in the game. |
 
 ## What the star colors mean

@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=4x1Z8hOWn_0", titulo: "GTA 6: Wanted System Explained (How to Lose the Cops Easy & ALL Wanted Levels Guide)", minuto: "1:02", data: "2026-11-19T18:59:46-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/", titulo: "GTA 6 Wanted Levels and Heat system explained", data: "2026-10-09T13:16:58-03:00" }
   - { tipo: youtube, canal: "Cynic", url: "https://www.youtube.com/watch?v=rK6MXJpcaIA", titulo: "How GTA 6's Wanted System Actually Works", minuto: "0:45", data: "2026-11-24T13:30:29-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "La fila de la nube ahora incluye la alarma automática a los 4 minutos." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Publicada como confirmada: los seis tipos de estrella se leyeron en la pantalla de ayuda del juego, que muestra TheProfessional. Los íconos también se leyeron en la pantalla de ayuda (14:40) y coinciden con MrRoflWaffles y GamesRadar+. El de helicóptero solo lo muestra TheProfessional." }
 perguntas:
   - { p: "¿Qué significa la estrella gris en GTA 6?", r: "Gris llena: denunciaron el crimen y la policía va en camino. Gris parpadeando: te perdió de vista, pero sigue buscando. Sal de la zona." }
@@ -51,7 +53,7 @@ El propio juego lo explica en **Pausa > Ayuda > Wanted & Heat**.
 | **Arma** | Un arma a la vista | Guárdala. Las armas largas solo se ocultan en el maletero |
 | **Dos personas** | Que son una pareja | Separa a Jason y Lucia: mantén la derecha en la cruceta |
 | **Cámara** | La grabación de la cámara | Borra la grabación en el lugar. Dispararle antes a la cámara evita el ícono |
-| **Nube** | La grabación guardada en la nube | No se puede borrar. Cambia de aspecto y de auto |
+| **Nube** | La grabación guardada en la nube | No se puede borrar, y la alarma suena sola a los [4 minutos más o menos](../camaras-de-seguridad-gta-6-nube-grabacion/). Cambia de aspecto y de auto |
 | **Helicóptero** | Que un helicóptero te está viendo, según TheProfessional | Entra en un túnel o en un garaje techado |
 
 En la pantalla de ayuda se llaman Appearance, Outfit, Vehicle, Visible Weapon, Partner y CCTV (cámara y nube).

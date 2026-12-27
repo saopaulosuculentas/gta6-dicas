@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "The alarm that goes off by itself only applies to cloud cameras, about 4 minutes after they record you (in-game help and TheXclusiveAce)." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Added how to tell, in Focus mode, whether a back door is wired to the alarm (How to Everything)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Added Mr Lawrence's tips (1 or 2 stars, robbing as a couple, stores close after a robbery, explosives damage the safe cash, $200 respray), TheSpazo's clothing store runs ($600 to $900) and Vice City Dispatch (wipe the tapes, plus Forbes saying clothing stores probably aren't worth it)." }
   - { data: "2026-11-19T16:17:00-03:00", nota: "Published as confirmed: store robberies shown by KhrazeGaming, Arekkz Gaming, KultZ, GamingBolt and JoblessGarrett." }
@@ -58,7 +60,7 @@ Be careful with the second one. GamingBolt warns that walking around with machin
 2. Aim at the clerk. The **Threaten** prompt shows up on screen. According to KhrazeGaming, most clerks go along with it and hand over the register cash.
 3. Or do it the Arekkz Gaming way: knock the clerk out with a couple of punches and take whatever is in the register and around the shop. To open the register yourself, Mr Lawrence presses **Triangle (Y on Xbox)**.
 4. **Take every last dollar.** JoblessGarrett found only $300 at first, almost left, and then turned up more cash inside the store.
-5. **Wipe the camera footage.** JoblessGarrett destroyed it inside the shop. GamingBolt points out you can do this at the scene, but the alarm will go off eventually.
+5. **Wipe the camera footage.** JoblessGarrett destroyed it inside the shop. That only works on regular cameras. Footage from a [cloud camera](../gta-6-security-cameras-cloud-footage/) can't be wiped, and the alarm goes off by itself about 4 minutes later.
 
 Vice City Dispatch, which rounds up what the reviews say, puts it in the best order: kill the alarm and the cameras **before** the robbery and nobody calls it in. If a camera already caught you, wipe the tapes in the security room and the police are left without a description.
 

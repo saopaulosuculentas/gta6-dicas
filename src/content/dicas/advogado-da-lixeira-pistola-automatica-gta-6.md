@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "El Dios de los Mancos", url: "https://www.youtube.com/watch?v=mheT5f5KwdE", titulo: "GTA 6 - ¿Cómo hacer que el Abogado del Contenedor de basura te REGALE un arma única?", minuto: "0:00", data: "2026-12-10T08:23:18-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
+  - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Explicado que existe a versão comum da pistola, a Klose K17 MCD, que aceita acessórios (GhillieMaster). A do advogado é a versão única." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: o nome da arma aparece na tela no vídeo do SpookyFairy, e o mesmo encontro está no Maxemilio Gaming, no Ro Diogo e no GamesHorizon." }
 perguntas:
   - { p: "Onde fica o advogado da lixeira no GTA 6?", r: "Não tem lugar fixo. É um encontro aleatório: ele pode sair de várias caçambas de lixo de Vice City. Já apareceu em Washington Island, Ocean Beach, Rockridge e Little Cuba." }
@@ -33,7 +35,7 @@ perguntas:
 cortes: []
 ---
 
-**O advogado da lixeira dá de graça a Dumpster K17 MCD, uma pistola automática que não existe na loja.** Para ganhar, ande perto das caçambas de lixo de **Vice City** com uma **bolsa de roubo** nas costas. Quando ele levantar a tampa e pedir uma parte, aceite.
+**O advogado da lixeira dá de graça a Dumpster K17 MCD, uma versão única da pistola automática K17 MCD.** Para ganhar, ande perto das caçambas de lixo de **Vice City** com uma **bolsa de roubo** nas costas. Quando ele levantar a tampa e pedir uma parte, aceite.
 
 O jogo chama o personagem de **Dumpster Lawyer**. É um senhor de terno e gravata-borboleta que jura ser seu advogado e atende dentro de uma caçamba.
 
@@ -76,7 +78,7 @@ O MetaForge junta relatos de cerca de 20 caçambas, sempre em Vice City, a qualq
 
 ## Vale a pena?
 
-Vale. A pistola atira no automático, tem pente de **40 balas** e ocupa o lugar de arma curta. As outras armas que não estão à venda ficam na lista de [armas únicas do GTA 6](../armas-unicas-onde-achar-gta-6/).
+Vale. A pistola atira no automático, tem pente de **40 balas** e ocupa o lugar de arma curta. Existe também a versão comum, a Klose K17 MCD, que aceita acessórios. A do advogado é grátis, mas [não dá para modificar](../arma-unica-vale-a-pena-gta-6/). As outras versões únicas ficam na lista de [armas únicas do GTA 6](../armas-unicas-onde-achar-gta-6/).
 
 **Não atire na caçamba.** Segundo o GamesHorizon, isso assusta o advogado.
 

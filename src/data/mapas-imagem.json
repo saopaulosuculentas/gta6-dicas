@@ -372,9 +372,10 @@
   ]
  },
  "servico": {
-  "marca": "0446b318",
+  "marca": "d04e5c87",
   "mb": 1.4,
   "pontos": [
+   "oficina-ledford-motorcycle-workshop",
    "trem-grayson",
    "bret-compra-caca",
    "trem-ambrosia",
@@ -383,6 +384,7 @@
    "oficina-wasteland-off-road",
    "trem-port-gellhorn",
    "moses-watkins-auto-parts",
+   "oficina-dirt-merchants",
    "oficina-whisler-motorsport",
    "trem-millport",
    "one-eyed-willie-s-ultimate",
@@ -406,7 +408,10 @@
    "lava-rapido-ron-salton",
    "lava-rapido-park-n-glow-salton",
    "trem-vice-city-central",
+   "oficina-two-wheel-fury-motorsport",
    "lava-rapido-xero-southside",
+   "oficina-stockyard-speedshop",
+   "oficina-vice-vinyl",
    "metro-vice-city-airport-central",
    "balsa-para-dalton-island",
    "trem-snd-data-center",

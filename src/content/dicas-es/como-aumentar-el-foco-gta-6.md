@@ -25,9 +25,13 @@ fontes:
   - { tipo: youtube, canal: "CKX", url: "https://www.youtube.com/watch?v=UFtyqEn1Nzg", titulo: "DICAS PARA INICIANTES NO GTA 6 | Dicas, truques e mais", minuto: "6:09", data: "2026-11-18T18:18:15-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "5:21", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "17:48", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "13:10", data: "2026-12-26T15:16:09-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entró la recarga al instante: un cigarro con máscara completa (TheXclusiveAce, BennyCentral y Fallout Plays)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el favor de Merman Ray en Gambit Bay, que da foco (AlibiGator y PlayStationGrenade)." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -41,6 +45,8 @@ perguntas:
 La forma más rápida de aumentar el foco en GTA 6 es **pescar**: Arekkz Gaming ganó cerca de **5% por pez**, contra 1% o 2% por canasta. También suben el foco alimentar a la serpiente, acariciar animales, comer antes de salir, meditar y hacer favores como el del **ron de Shirley**.
 
 El foco se activa con **L3 + R3** (LS + RS en Xbox). Pone el tiroteo en cámara lenta, muestra los puntos débiles y resalta el botín. Con más nivel, dura más.
+
+**¿Solo quieres llenar la barra ahora?** Ponte una máscara completa y fuma un cigarro: se salta la animación y el foco se llena al instante, a cambio de un poco de vida. Mira [cómo usar el foco sin gastarlo](../foco-gta-6-como-usar-recargar-al-instante/).
 
 ## Cuánto da cada actividad
 

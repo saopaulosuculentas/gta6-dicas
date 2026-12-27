@@ -13,9 +13,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
+  - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "4:42", data: "2026-12-26T15:16:09-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "La cámara en la nube activa la alarma sola a los 4 minutos, según las mediciones de TheXclusiveAce y Fallout Plays." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Enlace a las dos rutas del camión blindado, que ahorran el pago a Yasmani." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -59,7 +62,7 @@ Mira cuánto da cada uno de los [22 bancos](../bancos-para-robar-gta-6-ubicacion
 
 ## Cámaras en la nube
 
-En los lugares de **seguridad alta**, el ícono de cámara con una **nube** quiere decir que la grabación se sube y **no se puede borrar**, según GameSpot. La salida es destruir las cámaras a tu paso. Si una te graba, la policía solo recibe la imagen cuando suena la alarma o cuando te vas.
+En los lugares de **seguridad alta**, el ícono de cámara con una **nube** quiere decir que la grabación se sube y **no se puede borrar**, según GameSpot. La salida es destruir las cámaras a tu paso. Si una te graba, **la alarma suena sola a los 4 minutos más o menos**, aunque no haya testigos. Si sales antes del banco, el delito se reporta en segundos. Al entrar en la bóveda la alarma suena casi al instante, así que abre primero la caja chica. Mira [cómo funcionan las cámaras](../camaras-de-seguridad-gta-6-nube-grabacion/).
 
 ## Trofeos y 100%
 

@@ -71,9 +71,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-ocean-beach-lab-robbery-guide-ba6f", titulo: "GTA 6 Ocean Beach Lab Robbery Guide to the Zodiac Nipper.38 and Safe Loot", data: "2026-11-26T22:55:17-03:00" }
   - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=TcCrTOJZ574", titulo: "GTA 6: How to Get the 'Dumpster Lawyer' Automatic Pistol", minuto: "5:11", data: "2026-11-27T15:50:05-03:00" }
   - { tipo: youtube, canal: "ViceRush", url: "https://www.youtube.com/watch?v=GYUH-uuiB_g", titulo: "GTA 6 La Perle Safe Code 4124: All 5 SAN4SAN Gang Hideouts - Gang Weapons & $20K Car", minuto: "0:19", data: "2026-11-21T19:31:40-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "0:00", data: "2026-12-19T04:32:23-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Added a note that most unique weapons perform like the regular version (TheXclusiveAce and Unknown Player)." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Added the Dumpster K17 MCD and three San4San guns to the table." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Added the Zodiac Nipper .38 from the Ocean Beach Lab." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmed the name and spot of the Soldier's Combat Knife (AlcastHQ and All Things How). Linked all 9 unique melee weapons." }
@@ -107,6 +110,8 @@ GTA 6 has **unique weapons**: special variants with their own wraps and attachme
 When you pick one up, the game tells you it's a **unique weapon variant** and that, if lost, it can be **recovered at the weapon locker** in Ammu-Nation. WiLLiSGaming and YOUNG DIRK back this up: unique guns survive death and come back from the locker or your car's trunk. See [how to store weapons in your trunk](../gta-6-store-weapons-trunk/).
 
 Not every unique gun is hidden: some are **sold in gun stores** (see the section near the end). And if you want an early-game route that grabs guns and cash in one trip, see [GTA 6 secret early items](../gta-6-secret-early-items/).
+
+**Before you go hunting:** most of them are just skins. Unknown Player says about 110 perform like the store version, and TheXclusiveAce's tests agree. See [which ones are worth it](../gta-6-are-unique-weapons-better/).
 
 ## Quick locations by region
 

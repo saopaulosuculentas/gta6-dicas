@@ -23,9 +23,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "1:40", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "5:21", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "17:48", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "13:10", data: "2026-12-26T15:16:09-03:00" }
 descoberto_em: "2026-11-19T16:35:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Added the instant refill: a cigarette with a full-face mask on (TheXclusiveAce, BennyCentral and Fallout Plays)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Merman Ray favor in Gambit Bay, which gives focus (AlibiGator and PlayStationGrenade)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "BennyCentral's second tips video: checking on the snake gives 3% focus, Shirley's favor counts too, fishing is still the quickest way to level it, and water from the fridge buffs stamina and focus. JorRaptor: a Focus +10% pop-up shows on screen during a fishing session." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Added: the Pet prompt only shows up after you praise the animal (icePlaysGTA), and petting Shirley's dog Argula counts as a thoughtful action that can raise focus (GamesRadar+). Linked to the pet guide." }
@@ -40,6 +44,8 @@ perguntas:
 The fastest way to increase focus in GTA 6 is **fishing**: Arekkz Gaming got about **5% focus per fish**, against 1% per basket on the basketball hoop. You can also raise it by feeding Jason's snake, petting dogs and cats, eating before you head out, playing pool or golf, using the shooting range and doing side jobs like Shirley's rum run. This guide pulls together tips from eight English-speaking YouTube channels, Kotaku and GamesRadar+.
 
 Focus is the ability you turn on by clicking **both sticks** (L3 + R3 on PS5, LS + RS on Xbox). It slows time in gunfights, shows enemy weak points and highlights loot. The higher your focus level, the longer you can keep it running, and BennyCentral calls it the stat you want to train the most.
+
+**Just need to refill the meter right now?** Put on a full-face mask and smoke a cigarette. The animation is skipped and Focus fills instantly, at the cost of a little health. See [how to use Focus without draining it](../gta-6-focus-mode-tips-instant-refill/).
 
 ## Fishing: the best method
 

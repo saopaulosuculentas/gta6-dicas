@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=4x1Z8hOWn_0", titulo: "GTA 6: Wanted System Explained (How to Lose the Cops Easy & ALL Wanted Levels Guide)", minuto: "1:02", data: "2026-11-19T18:59:46-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/", titulo: "GTA 6 Wanted Levels and Heat system explained", data: "2026-10-09T13:16:58-03:00" }
   - { tipo: youtube, canal: "Cynic", url: "https://www.youtube.com/watch?v=rK6MXJpcaIA", titulo: "How GTA 6's Wanted System Actually Works", minuto: "0:45", data: "2026-11-24T13:30:29-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "The cloud row now covers the automatic alarm after about 4 minutes." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Published as confirmed: the six star types were read from the in-game help screen shown by TheProfessional. The icons were read from the help screen too (14:40) and match MrRoflWaffles and GamesRadar+. Only TheProfessional shows the helicopter one." }
 perguntas:
   - { p: "What do gray stars mean in GTA 6?", r: "Solid gray: the crime was reported and the cops are on the way. Blinking gray: they lost sight of you but are still looking. Get out of the area." }
@@ -51,7 +53,7 @@ The game explains this itself under **Pause > Help > Wanted & Heat**.
 | **Gun** | A weapon in plain sight | Put it away. Long guns only disappear in the trunk |
 | **Two people** | That you're a pair | Split up Jason and Lucia: hold right on the D-pad |
 | **Camera** | The camera footage | Delete the footage on site. Shooting the camera first avoids the icon |
-| **Cloud** | Footage saved to the cloud | You can't delete it. Change your look and your car |
+| **Cloud** | Footage saved to the cloud | You can't delete it, and the alarm goes off by itself after [about 4 minutes](../gta-6-security-cameras-cloud-footage/). Change your look and your car |
 | **Helicopter** | A helicopter has eyes on you, per TheProfessional | Get into a tunnel or a covered garage |
 
 The help screen calls them Appearance, Outfit, Vehicle, Visible Weapon, Partner and CCTV (camera and cloud).

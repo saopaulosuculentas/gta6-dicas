@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/gta-6-cars/", titulo: "All the best GTA 6 cars and how to get them", data: "2026-11-26T12:53:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "Broughy1322", url: "https://www.youtube.com/watch?v=w4rmgKwYrL4", titulo: "The Fastest Muscle Cars In GTA 6", minuto: "9:13", data: "2026-12-26T13:00:31-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Added the fastest muscle cars from Broughy1322's test of all 26 in the class." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the best car for the free first registration." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: linked the guide with the right container at the port." }
   - { data: "2026-12-03T15:21:00-03:00", nota: "Published as confirmed: GamesRadar+ and PC Gamer agree that Andrew Node's Truffade Thrax is the fastest car and that it costs $70,000 to register; stats from PC Gamer, picks by use from GamesRadar+." }
@@ -81,6 +83,16 @@ Raised suspension and big tires make it the off-road pick for GamesRadar+, and i
 It's in the garage of a **gang hideout northeast of Watson Bay**, in Grassrivers. The front gate is guarded, so go in over the back fence by the blue tarp, take out the gang quietly, hotwire it and drive out the front gate.
 
 Want more dirt options? Here's where to find the [rare off-road trucks](../gta-6-rare-off-road-trucks-locations/).
+
+## Best muscle cars
+
+Broughy1322 ran lap times for all **26 muscle cars** in the game, each fully upgraded. Here's the front of the pack:
+
+1. **Dominator GT:** the fastest and the easiest to control. It drives like a sports car.
+2. **Gauntlet Hellfire:** only a tenth behind. More power, lots of wheelspin.
+3. **Vigero:** the middle ground between those two.
+
+Among the classics, the Ultimate Edition's **Deviant** is best, with the **'68 Stallion** right behind it. The **Slamvan** came last. He's the only one who has timed the whole class so far, so the order could change.
 
 ## Before you go stealing
 

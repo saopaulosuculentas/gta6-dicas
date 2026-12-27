@@ -12,9 +12,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/", titulo: "GTA 6 100% Completion Checklist & Guide", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", titulo: "GTA 6 Safe Codes And Robberies Guide", data: "2026-11-18T08:42:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/", titulo: "GTA 6 That's Where The Money Is... (Wait at the Cafe) Walkthrough", data: "2026-11-18T07:11:43-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
+  - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "4:42", data: "2026-12-26T15:16:09-03:00" }
 descoberto_em: "2026-11-26T04:05:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "A câmera na nuvem toca o alarme sozinha em uns 4 minutos: tempo medido por TheXclusiveAce e Fallout Plays." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Link para as duas rotas do carro-forte, que dispensam pagar o Yasmani." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Entrou o ponto exato em que a missão dos cofres aparece: depois do VCIA Takedown (PowerPyx)." }
   - { data: "2026-11-26T04:05:00-03:00", nota: "Publicada como confirmada: o GameSpot e o PowerPyx descrevem o mesmo método (seguir o carro-forte, dica do Yasmani por US$ 10 mil, entrar quando o cofre abre) e o capítulo em que libera." }
@@ -59,7 +62,7 @@ Veja quanto rende cada um dos [22 bancos](../bancos-para-roubar-gta-6-locais/).
 
 ## Câmeras na nuvem
 
-Nos lugares de **segurança alta**, o ícone de câmera com uma **nuvem** quer dizer que a gravação vai para a nuvem e **não dá para apagar**, segundo o GameSpot. A saída é destruir as câmeras pelo caminho. Se uma te pegar, a polícia só recebe a imagem quando o alarme tocar ou você sair.
+Nos lugares de **segurança alta**, o ícone de câmera com uma **nuvem** quer dizer que a gravação vai para a nuvem e **não dá para apagar**, segundo o GameSpot. A saída é destruir as câmeras pelo caminho. Se uma te pegar, **o alarme toca sozinho em uns 4 minutos**, mesmo sem testemunha. Se você sair do banco antes, o crime é avisado em segundos. No cofre-forte, o alarme toca logo depois que você entra, então abra o cofre pequeno primeiro. Veja [como funcionam as câmeras](../cameras-de-seguranca-gta-6-nuvem-gravacao/).
 
 ## Troféus e 100%
 

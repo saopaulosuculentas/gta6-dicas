@@ -10971,6 +10971,36 @@
    "status": "confirmado"
   },
   {
+   "id": "oficina-dirt-merchants",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Dirt Merchants",
+    "en": "Car shop: Dirt Merchants",
+    "es": "Taller: Dirt Merchants"
+   },
+   "resumo": {
+    "pt": "Motos de trilha, no sul de Port Gellhorn.",
+    "en": "Dirt bikes, in south Port Gellhorn.",
+    "es": "Motos de tierra, al sur de Port Gellhorn."
+   },
+   "bairro": "Port Gellhorn",
+   "condado": "Kelly County",
+   "x": 792,
+   "y": 1464,
+   "aprox": true,
+   "dica": {
+    "pt": "oficinas-de-personalizacao-gta-6-onde-ficam",
+    "en": "gta-6-car-shop-locations-specialties",
+    "es": "talleres-de-personalizacion-gta-6-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma",
+    "en": "All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best",
+    "es": "Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "oficina-euroform-automotive",
    "categoria": "servico",
    "titulo": {
@@ -10997,6 +11027,36 @@
     "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
     "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
     "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-ledford-motorcycle-workshop",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Ledford Motorcycle Workshop",
+    "en": "Car shop: Ledford Motorcycle Workshop",
+    "es": "Taller: Ledford Motorcycle Workshop"
+   },
+   "resumo": {
+    "pt": "Choppers, em Lummox County.",
+    "en": "Choppers, in Lummox County.",
+    "es": "Choppers, en Lummox County."
+   },
+   "bairro": "Grayson",
+   "condado": "Lummox County",
+   "x": 956,
+   "y": 696,
+   "aprox": true,
+   "dica": {
+    "pt": "oficinas-de-personalizacao-gta-6-onde-ficam",
+    "en": "gta-6-car-shop-locations-specialties",
+    "es": "talleres-de-personalizacion-gta-6-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma",
+    "en": "All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best",
+    "es": "Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno"
    },
    "status": "confirmado"
   },
@@ -11031,6 +11091,66 @@
    "status": "confirmado"
   },
   {
+   "id": "oficina-stockyard-speedshop",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Stockyard Speedshop",
+    "en": "Car shop: Stockyard Speedshop",
+    "es": "Taller: Stockyard Speedshop"
+   },
+   "resumo": {
+    "pt": "Hot rods, junto da rodovia.",
+    "en": "Hot rods, by the highway.",
+    "es": "Hot rods, junto a la autopista."
+   },
+   "bairro": "Stockyard",
+   "condado": "Vice-Dale County",
+   "x": 1921,
+   "y": 1613,
+   "aprox": true,
+   "dica": {
+    "pt": "oficinas-de-personalizacao-gta-6-onde-ficam",
+    "en": "gta-6-car-shop-locations-specialties",
+    "es": "talleres-de-personalizacion-gta-6-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma",
+    "en": "All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best",
+    "es": "Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-two-wheel-fury-motorsport",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Two Wheel Fury Motorsport",
+    "en": "Car shop: Two Wheel Fury Motorsport",
+    "es": "Taller: Two Wheel Fury Motorsport"
+   },
+   "resumo": {
+    "pt": "Motos esportivas, no oeste de Southside.",
+    "en": "Sports bikes, in west Southside.",
+    "es": "Motos deportivas, al oeste de Southside."
+   },
+   "bairro": "Southside",
+   "condado": "Vice-Dale County",
+   "x": 1586,
+   "y": 2340,
+   "aprox": true,
+   "dica": {
+    "pt": "oficinas-de-personalizacao-gta-6-onde-ficam",
+    "en": "gta-6-car-shop-locations-specialties",
+    "es": "talleres-de-personalizacion-gta-6-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma",
+    "en": "All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best",
+    "es": "Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "oficina-vice-auto-customs",
    "categoria": "servico",
    "titulo": {
@@ -11057,6 +11177,36 @@
     "pt": "Como rebaixar o carro no GTA 6: suspensão a ar, lowrider e quanto custa",
     "en": "How to lower your car in GTA 6: air suspension, lowriders and prices",
     "es": "Cómo bajar el auto en GTA 6: suspensión de aire, lowrider y precios"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "oficina-vice-vinyl",
+   "categoria": "servico",
+   "titulo": {
+    "pt": "Oficina: Vice Vinyl",
+    "en": "Car shop: Vice Vinyl",
+    "es": "Taller: Vice Vinyl"
+   },
+   "resumo": {
+    "pt": "Envelopamentos, no sul de Stockyard.",
+    "en": "Wraps, in south Stockyard.",
+    "es": "Vinilos, al sur de Stockyard."
+   },
+   "bairro": "Stockyard",
+   "condado": "Vice-Dale County",
+   "x": 1892,
+   "y": 1656,
+   "aprox": true,
+   "dica": {
+    "pt": "oficinas-de-personalizacao-gta-6-onde-ficam",
+    "en": "gta-6-car-shop-locations-specialties",
+    "es": "talleres-de-personalizacion-gta-6-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma",
+    "en": "All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best",
+    "es": "Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno"
    },
    "status": "confirmado"
   },

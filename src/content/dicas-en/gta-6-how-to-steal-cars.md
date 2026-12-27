@@ -20,9 +20,13 @@ fontes:
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "38:50", data: "2026-11-20T00:37:49-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T10:58:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Added what the trunk glow colors mean in focus mode (GrandGecko, BennyCentral and TheXclusiveAce)." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Added Typical Gamer's walkthrough of the La Perle Pay 'n' Spray menu: repair, respray, register ($29,900 for a Progen Royal Ruby Emerus, matching Waink It) and sell. Added the GTA+ car-selling perks from GamesRadar+ and PC Gamer." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Trackers now show both versions: PC Gamer says a standard tracker only blocks mods, while GameSpot says it also blocks registration until you meet whoever removes trackers, after which any Pay 'n' Spray can do it. Added the warning that cars in your own neighborhood can't be stolen (Bombastic and ZoneX)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmed: MrDalekJD and KhrazeGaming show Waink It, alarms, trackers and the story-locked tools. Added when registration unlocks (chapter 2, after the mission Moses, per MrDalekJD) and GamingBolt's monster truck that wouldn't fit in the Pay 'n' Spray." }
@@ -43,6 +47,21 @@ The **Waink It** app tells you what you're dealing with before you touch the car
 KhrazeGaming warns that the pool of easy cars is small early on. Lots of them need a **slim jim** or a **key cloner**, and Waink It tells you which tool each one calls for. The cars you can still just smash and hotwire are mostly older models.
 
 GameSpot adds that the same scan shows the car's **sale value** and what it costs to **register** it as yours.
+
+### Glowing trunks: see what's inside first
+
+Turn on **focus** (L3 + R3) and look at the back of parked cars:
+
+| Glow | What's inside |
+|---|---|
+| **Red** | A weapon |
+| **Green** | Cash |
+| **Purple** | Goods you can sell to a fence, according to BennyCentral |
+| None | Nothing worth the risk |
+
+GrandGecko opened a bunch to check, and every red one had a weapon. Parking lots in wealthy areas are the best place to look.
+
+Nothing glowing? **Switch characters.** In TheXclusiveAce's game, only Lucia could see trunks. For other players it's the other way around. Here are [all the Focus colors](../gta-6-focus-mode-tips-instant-refill/).
 
 ## You can't steal cars in your own neighborhood
 

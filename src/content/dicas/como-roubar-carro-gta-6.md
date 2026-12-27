@@ -22,9 +22,13 @@ fontes:
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "38:50", data: "2026-11-20T00:37:49-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-11-20T10:58:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o que a cor do porta-malas quer dizer no modo foco (GrandGecko, BennyCentral e TheXclusiveAce)." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Menu da Pay 'n' Spray de La Perle pelo Typical Gamer: conserto, pintura, registro (US$ 29.900 para um Progen Royal Ruby Emerus, o mesmo valor do Waink It) e venda. Benefícios do GTA+ para quem vende carro, pelo GamesRadar+ e pelo PC Gamer." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Rastreador mostra as duas versões: para o PC Gamer o comum só impede modificar o carro; para o GameSpot ele também impede o registro até você conhecer quem tira, e depois qualquer Pay 'n' Spray tira. Novos: o que mais o Waink It mostra e que ele só escaneia carro parado ou devagar (BelotoPlays), e o aviso de que carro do seu bairro não pode ser roubado (CH4P4X, Bombastic e ZoneX)." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Confirmada: MrDalekJD, KhrazeGaming e Thalera mostram o Waink It, o alarme, a ligação direta e as ferramentas que a história libera. Novos: registro só a partir do capítulo 2, depois da missão Moses (MrDalekJD); monster truck que não coube na Pay 'n' Spray (GamingBolt); alarme sem testemunha que não chamou a polícia e o Waink It como catálogo (Thalera)." }
@@ -59,6 +63,21 @@ O BelotoPlays mostrou mais coisas na ficha do carro e um limite do app:
 O GameSpot lembra que a mesma ficha traz o **valor de venda** e o **custo para registrar** o carro.
 
 O KhrazeGaming avisa que, no começo, sobram poucos carros fáceis: muitos pedem **slim jim** ou **clonador de chave**, e o Waink It mostra qual ferramenta cada um exige. Os que dá para roubar só quebrando o vidro são, na maioria, os modelos mais velhos.
+
+### Porta-malas brilhando: veja o que tem dentro
+
+Ligue o **modo foco** (L3 + R3) e olhe para a traseira dos carros parados:
+
+| Cor do brilho | O que tem dentro |
+|---|---|
+| **Vermelho** | Arma |
+| **Verde** | Dinheiro |
+| **Roxo** | Mercadoria para vender ao receptador, segundo o BennyCentral |
+| Sem brilho | Nada que valha a pena |
+
+O GrandGecko abriu vários para conferir, e os vermelhos tinham arma todas as vezes. Estacionamento de bairro rico é o melhor lugar para procurar.
+
+Não brilha nada? **Troque de personagem.** No jogo do TheXclusiveAce só a Lucia via os porta-malas. Em outros jogos é o contrário. Veja [todas as cores do foco](../modo-foco-gta-6-como-usar-recarregar/).
 
 ## Carro do seu bairro não dá para roubar
 

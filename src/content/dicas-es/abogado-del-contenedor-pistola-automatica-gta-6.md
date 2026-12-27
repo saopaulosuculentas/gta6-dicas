@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "Six Star Show", url: "https://www.youtube.com/watch?v=WUF4Ift9XPw", titulo: "GTA 6 Dumpster Lawyer: Pay Him or Refuse? (Free K17 MCD Pistol)", minuto: "1:30", data: "2026-12-06T11:45:20-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
+  - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Se aclaró que existe la versión común de la pistola, la Klose K17 MCD, que acepta accesorios (GhillieMaster). La del abogado es la versión única." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: el nombre del arma sale en pantalla en el video de SpookyFairy, y Maxemilio Gaming y GamesHorizon cuentan el mismo encuentro." }
 perguntas:
   - { p: "¿Dónde está el abogado del contenedor en GTA 6?", r: "No tiene un lugar fijo. Es un encuentro aleatorio y puede salir de muchos contenedores de Vice City. Ya apareció en Washington Island, Ocean Beach y Rockridge." }
@@ -33,7 +35,7 @@ perguntas:
 cortes: []
 ---
 
-**El abogado del contenedor te regala la Dumpster K17 MCD, una pistola automática que no se vende en las tiendas.** Para conseguirla, camina cerca de los contenedores de basura de **Vice City** con una **bolsa de botín** encima. Cuando levante la tapa y te pida una parte, acepta.
+**El abogado del contenedor te regala la Dumpster K17 MCD, una versión única de la pistola automática K17 MCD.** Para conseguirla, camina cerca de los contenedores de basura de **Vice City** con una **bolsa de botín** encima. Cuando levante la tapa y te pida una parte, acepta.
 
 En el juego se llama **Dumpster Lawyer**. Es un señor de traje y corbatín que jura ser tu abogado y atiende dentro de la basura.
 
@@ -75,7 +77,7 @@ MetaForge reúne reportes de unos 20 contenedores, todos en Vice City y a cualqu
 
 ## ¿Vale la pena?
 
-Sí. La pistola dispara en automático, tiene cargador de **40 balas** y ocupa el espacio de un arma corta. Las demás armas que no se venden están en la lista de [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/).
+Sí. La pistola dispara en automático, tiene cargador de **40 balas** y ocupa el espacio de un arma corta. También existe la versión común, la Klose K17 MCD, que acepta accesorios. La del abogado es gratis, pero [no se puede modificar](../armas-unicas-valen-la-pena-gta-6/). Las demás versiones únicas están en la lista de [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/).
 
 **No le dispares al contenedor.** Según GamesHorizon, eso lo asusta.
 

@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/gta-6-cars/", titulo: "All the best GTA 6 cars and how to get them", data: "2026-11-26T12:53:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "Broughy1322", url: "https://www.youtube.com/watch?v=w4rmgKwYrL4", titulo: "The Fastest Muscle Cars In GTA 6", minuto: "9:13", data: "2026-12-26T13:00:31-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entraram os muscle mais rápidos, do teste do Broughy1322 com os 26 carros da classe." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia do melhor carro para o primeiro registro grátis." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: link para o guia com o contêiner certo no porto." }
   - { data: "2026-12-03T15:21:00-03:00", nota: "Publicada como confirmada: GamesRadar+ e PC Gamer concordam que o Truffade Thrax do Andrew Node é o carro mais rápido e que custa 70.000 dólares para registrar; notas do PC Gamer, escolhas por uso da GamesRadar+." }
@@ -80,6 +82,16 @@ Suspensão alta e pneus grandes fazem dele a escolha da GamesRadar+ para a terra
 Fica na garagem de um **esconderijo de gangue a nordeste de Watson Bay**, em Grassrivers. O portão da frente tem guardas, então entre pela cerca dos fundos, perto da lona azul, derrube a gangue em silêncio, faça a ligação direta e saia pelo portão da frente.
 
 Quer mais opções para o barro? Veja onde ficam as [picapes e carros off-road raros](../picapes-off-road-raras-onde-achar-gta-6/).
+
+## Melhores muscle cars
+
+O Broughy1322 mediu o tempo de volta dos **26 muscle cars** do jogo, todos com as melhores peças. Os da frente:
+
+1. **Dominator GT:** o mais rápido e o mais fácil de controlar. Anda como um esportivo.
+2. **Gauntlet Hellfire:** só um décimo atrás. Tem mais força e patina muito.
+3. **Vigero:** o meio-termo entre os dois.
+
+Entre os clássicos, o melhor é o **Deviant**, da edição Ultimate, seguido de perto pelo **'68 Stallion**. O **Slamvan** ficou em último. Só ele mediu a classe inteira até agora, então a ordem pode mudar.
 
 ## Antes de sair roubando
 

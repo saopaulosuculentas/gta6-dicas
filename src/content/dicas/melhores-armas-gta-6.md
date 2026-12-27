@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-weapons/", titulo: "Best GTA 6 Weapons, Ranked by Class", data: "2026-11-21T19:30:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/", titulo: "All GTA 6 guns and weapons", data: "2026-11-25T13:00:00-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
 descoberto_em: "2026-12-03T15:23:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o teste do TheXclusiveAce que mostra arma única e comum com o mesmo tiro, quando as peças são iguais." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Link para o guia do silenciador." }
   - { data: "2026-12-22T22:19:00-03:00", nota: "Fontes revistas: a segunda coluna de escolhas agora é do Beebom, com os preços dele. O destaque passou a ser o Duke 556, a arma em que a GameSpot e o Beebom concordam. As armas únicas vêm do PowerPyx e do Beebom." }
   - { data: "2026-12-03T15:23:00-03:00", nota: "Publicada como confirmada, com as escolhas da GameSpot e os tipos de loja da GamesRadar+." }
@@ -60,7 +62,7 @@ Juntando as duas listas, uma combinação que dá conta de quase toda missão:
 
 ## Comprar ou caçar armas únicas?
 
-A GameSpot diz que uma boa **arma única ou lendária** achada pelo mapa costuma ser melhor que a da loja, mas comprar é mais rápido no começo, quando falta dinheiro. Algumas versões únicas:
+A GameSpot diz que uma boa **arma única ou lendária** achada pelo mapa costuma ser melhor que a da loja, mas comprar é mais rápido no começo, quando falta dinheiro. **O teste do TheXclusiveAce mostra outra coisa:** com as mesmas peças, as duas atiram igual, e a única não aceita acessórios. Veja [quando a arma única vale a pena](../arma-unica-vale-a-pena-gta-6/). Algumas versões únicas:
 
 - **Fairview Kalinga .50:** a dourada **Gil's Kalinga .50** sai do cofre da estação da Nicole, no treino de arrombamento da missão Safe Word (Beebom). Dá para perder: o PowerPyx avisa que o treino precisa ser feito antes do fim do capítulo 3.
 - **Kozlov KZ-59:** a **Drug Mule KZ-59** está embaixo d'água, num barco afundado perto de Riquezas Keys (PowerPyx e Beebom).

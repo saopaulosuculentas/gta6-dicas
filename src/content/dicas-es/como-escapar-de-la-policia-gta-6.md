@@ -37,9 +37,11 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-cop-scanner-how-to-get/", titulo: "GTA 6: How to Get the Cop Scanner and Where to Find It on Your Phone", data: "2026-11-24T00:29:41-03:00" }
   - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "La alarma que suena sola es solo de la cámara en la nube, unos 4 minutos después de grabarte (ayuda del juego y TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el Cop Scanner, la radio de la policía en el celular (All Things How, GTA 6 Explained y How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La tabla de estrellas pasó de cinco a seis: gris llena es \"en camino\" y gris parpadeando es \"te perdieron de vista\" (pantalla de ayuda del juego, mostrada por TheProfessional)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Se agregó cómo agacharse dentro de un auto estacionado y qué significan la flecha gris y la blanca (All Things How)." }
@@ -79,7 +81,7 @@ Junto a las estrellas salen íconos que explican por qué todavía te reconocen.
 | Aspecto | Ponte o quítate lentes, gorra o máscara. Un corte de pelo también sirve. |
 | Vehículo | Abandona el auto del crimen o llévalo a pintar. |
 | Arma a la vista | Guárdala (GamingBolt). |
-| Grabación de cámara | Destruye la grabación en el mismo lugar. GamingBolt avisa que tarde o temprano suena la alarma. |
+| Grabación de cámara | Cámara normal: destruye la grabación en el lugar. La de la [cámara en la nube](../camaras-de-seguridad-gta-6-nube-grabacion/) no se borra, y la alarma suena sola a los 4 minutos más o menos. |
 | Jason y Lucia juntos en el crimen | Separa a la pareja. MrDalekJD dice que este ícono aparece más adelante en el juego. |
 
 En el directo de Gameplayrj, un atuendo sencillo en una tienda de ropa costó $59. También puedes guardar ropa en el maletero y cambiarte ahí mismo (más abajo te contamos cómo).

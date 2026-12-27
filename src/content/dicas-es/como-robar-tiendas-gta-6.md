@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "La alarma que suena sola es solo de la cámara en la nube, unos 4 minutos después de grabarte (ayuda del juego y TheXclusiveAce)." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Cómo saber, con el modo Focus, si la puerta trasera está conectada a la alarma (How to Everything)." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -60,7 +62,7 @@ Cuidado con la segunda. GamingBolt avisa que caminar con un arma larga a la vist
 3. Amenázalo otra vez. En el video de Thalera, la caja suelta el dinero de a poco con cada amenaza. Después de varias, el empleado llama a la policía.
 4. Otra forma, de Arekkz Gaming: tumba al empleado con unos golpes y toma lo que haya en la caja y en la tienda. Para abrir la registradora tú mismo, Mr Lawrence presiona **Triángulo (Y en Xbox)**.
 5. **Llévate todo el dinero.** JoblessGarrett encontró solo $300 al principio, casi se va y después halló más en la tienda.
-6. **Destruye la grabación de la cámara.** JoblessGarrett lo hizo dentro de la tienda. GamingBolt recuerda que se puede hacer ahí mismo, pero la alarma termina sonando.
+6. **Destruye la grabación de la cámara.** JoblessGarrett lo hizo dentro de la tienda. Eso solo sirve con la cámara normal. La grabación de la [cámara en la nube](../camaras-de-seguridad-gta-6-nube-grabacion/) no se borra, y la alarma suena sola unos 4 minutos después.
 
 Vice City Dispatch, que resume las reseñas del juego, da el orden ideal: apaga la alarma y las cámaras **antes** del robo y nadie llama a la policía. Si una cámara ya te grabó, borra las cintas en el cuarto de seguridad y se quedan sin tu descripción.
 

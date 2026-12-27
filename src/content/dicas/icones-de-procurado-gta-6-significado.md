@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=4x1Z8hOWn_0", titulo: "GTA 6: Wanted System Explained (How to Lose the Cops Easy & ALL Wanted Levels Guide)", minuto: "1:02", data: "2026-11-19T18:59:46-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/", titulo: "GTA 6 Wanted Levels and Heat system explained", data: "2026-10-09T13:16:58-03:00" }
   - { tipo: youtube, canal: "Cynic", url: "https://www.youtube.com/watch?v=rK6MXJpcaIA", titulo: "How GTA 6's Wanted System Actually Works", minuto: "0:45", data: "2026-11-24T13:30:29-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "A linha da nuvem ganhou o alarme automático de uns 4 minutos." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Publicada como confirmada: os seis tipos de estrela foram lidos na tela de ajuda do jogo, mostrada pelo TheProfessional. Os ícones também foram lidos na tela de ajuda (14:40) e batem com o MrRoflWaffles e o GamesRadar+. O de helicóptero só aparece no vídeo do TheProfessional." }
 perguntas:
   - { p: "O que significa a estrela cinza no GTA 6?", r: "Cinza cheia: o crime foi denunciado e a polícia está a caminho. Cinza piscando: a polícia te perdeu de vista, mas ainda procura. Saia da área." }
@@ -50,7 +52,7 @@ O próprio jogo explica isso em **Pausa > Ajuda > Wanted & Heat**.
 | **Arma** | Uma arma à vista | Guarde. Arma longa só some no porta-malas |
 | **Duas pessoas** | Que vocês são uma dupla | Separe o Jason da Lucia: segure o direcional direito |
 | **Câmera** | A gravação da câmera | Apague a gravação no local. Atirar na câmera antes evita o ícone |
-| **Nuvem** | A gravação salva na nuvem | Não dá para apagar. Mude o visual e o carro |
+| **Nuvem** | A gravação salva na nuvem | Não dá para apagar, e o alarme toca sozinho em [uns 4 minutos](../cameras-de-seguranca-gta-6-nuvem-gravacao/). Mude o visual e o carro |
 | **Helicóptero** | Que um helicóptero está te vendo, segundo o TheProfessional | Entre num túnel ou garagem coberta |
 
 Na tela de ajuda, eles se chamam Appearance, Outfit, Vehicle, Visible Weapon, Partner e CCTV (câmera e nuvem).

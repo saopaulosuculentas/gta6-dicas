@@ -17,9 +17,13 @@ fontes:
   - { tipo: youtube, canal: "JorRaptor", url: "https://www.youtube.com/watch?v=tRZu-sjvyHA", titulo: "GTA 6 Tips And Tricks I Wish I Knew Earlier...", minuto: "1:40", data: "2026-11-19T19:17:00-03:00" }
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: youtube, canal: "PlayStationGrenade", url: "https://www.youtube.com/watch?v=dq2lolT7Lcw", titulo: "20 CRAZY Easter Eggs in GTA 6", minuto: "4:22", data: "2026-12-03T15:05:35-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "5:21", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "17:48", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "13:10", data: "2026-12-26T15:16:09-03:00" }
 descoberto_em: "2026-11-19T16:21:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o jeito de encher a barra na hora: cigarro com máscara de rosto inteiro (TheXclusiveAce, BennyCentral e Fallout Plays)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o favor do Merman Ray em Gambit Bay, que dá foco (AlibiGator e PlayStationGrenade)." }
   - { data: "2026-11-20T10:55:00-03:00", nota: "BennyCentral: dar uma olhada na cobra dá 3% de foco, o favor da Shirley também conta, pescar é o jeito mais rápido de subir a barra, e a água da geladeira dá fôlego e foco. JorRaptor: aviso Focus +10% na tela durante a pesca." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Novo: o carinho só aparece depois de elogiar o animal (icePlaysGTA), e o carinho no Argula, cachorro da Shirley, conta como gesto atencioso que pode subir o foco (GamesRadar+). Link para a página de carinho em animais." }
@@ -34,6 +38,8 @@ perguntas:
 Para aumentar o foco no GTA 6, faça as atividades do dia a dia: tome banho, beba café, jogue basquete, alimente a cobra Dolores, faça carinho em animais, medite e leia revistas. As missões opcionais, que aparecem em roxo no mapa, aumentam o **foco padrão**. O Thalera mostrou quase tudo isso jogando, e o CKX também cita animais e atividades como caminho para subir o foco.
 
 O foco é a barra de habilidade do personagem. Serve, por exemplo, para ouvir conversas de longe e achar peixe. No PS5 ele liga com **L3 + R3** (os dois analógicos; LS + RS no Xbox). Os nomes das opções estão como aparecem no jogo em português.
+
+**Só quer encher a barra agora?** Coloque uma máscara de rosto inteiro e fume um cigarro: a animação não acontece e o foco enche na hora, em troca de um pouco de vida. Veja [como usar o foco sem gastar](../modo-foco-gta-6-como-usar-recarregar/).
 
 ## Na casa do Jason, todo dia
 

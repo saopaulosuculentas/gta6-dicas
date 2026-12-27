@@ -20,9 +20,11 @@ fontes:
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "6:09", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=T5Kwnqjqa6U", titulo: "How To Disable STORE ALARMS In GTA 6", minuto: "0:10", data: "2026-11-21T22:37:32-03:00" }
   - { tipo: youtube, canal: "SimDEX", url: "https://www.youtube.com/watch?v=m5bbv7I6x60", titulo: "HOW TO DISABLE STORE ALARMS in GTA 6 (STEALTH ROBBERY GUIDE)", minuto: "0:10", data: "2026-11-23T12:48:32-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
 descoberto_em: "2026-11-19T16:17:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "O alarme que toca sozinho vale só para a câmera na nuvem, uns 4 minutos depois da gravação (ajuda do jogo e TheXclusiveAce)." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou como saber, pelo modo foco, se a porta dos fundos está ligada ao alarme (How to Everything)." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Entraram as dicas do Mr Lawrence (1 ou 2 estrelas, roubo em casal, loja fechada depois do roubo, explosivo estraga o dinheiro do cofre, pintura de US$ 200), as lojas de roupa do TheSpazo (US$ 600 a 900) e o Vice City Dispatch (apagar as fitas e a Forbes dizendo que loja de roupa não compensa)." }
   - { data: "2026-11-19T16:17:00-03:00", nota: "Publicada como confirmada: o roubo de loja aparece nos vídeos de KhrazeGaming, Arekkz Gaming, KultZ, GamingBolt, JoblessGarrett e Thalera; o valor no mapa vem da live do Combo Infinito." }
@@ -62,7 +64,7 @@ Cuidado com o segundo jeito. O GamingBolt avisa que andar com arma longa à vist
 3. Ameace de novo. No vídeo do Thalera, o caixa solta o dinheiro aos poucos a cada ameaça. Depois de várias, ele liga para a polícia.
 4. Outro jeito, do Arekkz Gaming: derrubar o atendente com uns socos e pegar o que houver no caixa e pela loja. Para abrir a caixa registradora você mesmo, o Mr Lawrence aperta **triângulo (Y no Xbox)**.
 5. **Pegue todo o dinheiro.** O JoblessGarrett achou só US$ 300 de início, quase foi embora e depois encontrou mais dinheiro na loja.
-6. **Destrua a gravação da câmera.** O JoblessGarrett fez isso dentro da loja. O GamingBolt lembra que dá para destruir as imagens no local, mas o alarme acaba tocando.
+6. **Destrua a gravação da câmera.** O JoblessGarrett fez isso dentro da loja. Isso só funciona na câmera comum. A gravação da [câmera na nuvem](../cameras-de-seguranca-gta-6-nuvem-gravacao/) não se apaga, e o alarme toca sozinho uns 4 minutos depois.
 
 O Vice City Dispatch, que resume reviews do jogo, dá a ordem ideal: desligue o alarme e as câmeras **antes** do roubo e ninguém chama a polícia. Se a câmera já pegou você, apague as fitas na sala de segurança, e a polícia fica sem a sua descrição.
 

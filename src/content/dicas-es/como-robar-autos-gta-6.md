@@ -23,9 +23,13 @@ fontes:
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "38:50", data: "2026-11-20T00:37:49-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/", titulo: "All GTA 6 rewards for GTA+ members", data: "2026-11-18T13:36:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-for-gta-6-singleplayer-is-like-subscription-based-horse-armor/", titulo: "GTA+ for GTA 6 singleplayer is like subscription-based horse armor", data: "2026-11-19T22:01:00-03:00" }
+  - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T21:08:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entró qué significa el color del maletero con el foco (GrandGecko, BennyCentral y TheXclusiveAce)." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se roba un auto sin llave en GTA 6?", r: "Con el clonador de llaves, que consigues en el capítulo 3, en la misión 16, Steal the Zorrusso for Randy. Antes de eso, un auto sin llave no arranca haciéndole un puente." }
@@ -57,6 +61,21 @@ BelotoPlays mostró más datos de la ficha y un límite de la app:
 GameSpot recuerda que la misma ficha trae el **valor de venta** y el **costo de registrar** el auto.
 
 KhrazeGaming avisa que al principio hay pocos autos fáciles: muchos piden **slim jim** o **clonador de llaves**. Los que se roban solo rompiendo el vidrio son, en su mayoría, los modelos más viejos.
+
+### Maletero que brilla: mira qué hay adentro
+
+Activa el **foco** (L3 + R3) y mira la parte de atrás de los autos estacionados:
+
+| Color | Qué hay adentro |
+|---|---|
+| **Rojo** | Un arma |
+| **Verde** | Dinero |
+| **Morado** | Mercancía para vender, según BennyCentral |
+| Sin brillo | Nada que valga la pena |
+
+GrandGecko abrió varios para comprobarlo, y los rojos tenían un arma todas las veces. Los estacionamientos de barrios ricos son el mejor lugar para buscar.
+
+¿No brilla nada? **Cambia de personaje.** En la partida de TheXclusiveAce solo Lucia veía los maleteros. A otros jugadores les pasa al revés. Mira [todos los colores del foco](../foco-gta-6-como-usar-recargar-al-instante/).
 
 ## Los autos de tu barrio no se pueden robar
 

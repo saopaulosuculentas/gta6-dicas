@@ -73,9 +73,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-ocean-beach-lab-robbery-guide-ba6f", titulo: "GTA 6 Ocean Beach Lab Robbery Guide to the Zodiac Nipper.38 and Safe Loot", data: "2026-11-26T22:55:17-03:00" }
   - { tipo: youtube, canal: "SpookyFairy", url: "https://www.youtube.com/watch?v=TcCrTOJZ574", titulo: "GTA 6: How to Get the 'Dumpster Lawyer' Automatic Pistol", minuto: "5:11", data: "2026-11-27T15:50:05-03:00" }
   - { tipo: youtube, canal: "ViceRush", url: "https://www.youtube.com/watch?v=GYUH-uuiB_g", titulo: "GTA 6 La Perle Safe Code 4124: All 5 SAN4SAN Gang Hideouts - Gang Weapons & $20K Car", minuto: "0:19", data: "2026-11-21T19:31:40-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
+  - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "0:00", data: "2026-12-19T04:32:23-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o aviso de que a maioria das armas únicas atira igual à comum (TheXclusiveAce e Unknown Player)." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Entraram a Dumpster K17 MCD e as três armas da San4San na tabela." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Entrou a pistola Zodiac Nipper .38, do Ocean Beach Lab." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Confirmados o nome e o lugar da Soldier's Combat Knife (AlcastHQ e All Things How). Link para as 9 armas brancas únicas." }
@@ -109,6 +112,8 @@ O GTA 6 tem **armas únicas**: versões especiais, com pintura e acessórios pr�
 Ao pegar uma, o jogo avisa que se trata de uma **variante única** e que, se você perder, ela pode ser **recuperada no armário de armas** da Ammu-Nation. O WiLLiSGaming e o YOUNG DIRK confirmam: a arma única não some quando você morre e volta pelo armário ou pelo porta-malas do carro. Veja [como guardar armas no carro](../como-guardar-armas-no-carro-gta-6/).
 
 Nem toda arma única fica escondida: algumas são **vendidas nas lojas de armas** (veja a seção no fim da página). E se você quer um roteiro do começo do jogo que junta armas e dinheiro na mesma viagem, veja [itens secretos do começo do GTA 6](../itens-secretos-inicio-gta-6/).
+
+**Antes de sair caçando:** a maioria é só visual. Segundo o Unknown Player, cerca de 110 atiram igual à versão da loja, e o TheXclusiveAce chegou ao mesmo resultado nos testes. Veja [quais valem a pena](../arma-unica-vale-a-pena-gta-6/).
 
 ## Localização rápida, por região
 

@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-weapons/", titulo: "Best GTA 6 Weapons, Ranked by Class", data: "2026-11-21T19:30:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/", titulo: "All GTA 6 guns and weapons", data: "2026-11-25T13:00:00-03:00" }
+  - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
 descoberto_em: "2026-12-03T15:23:00-03:00"
-atualizado_em: "2026-12-23T10:59:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Added TheXclusiveAce's test showing that unique and regular guns shoot the same with matching attachments." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Linked the silencer guide." }
   - { data: "2026-12-22T22:19:00-03:00", nota: "Sources reviewed: the second column of picks is now Beebom's, with its prices. The headline is now the Duke 556, the gun GameSpot and Beebom agree on. Unique guns come from PowerPyx and Beebom." }
   - { data: "2026-12-03T15:23:00-03:00", nota: "Published as confirmed, with GameSpot's picks and store tiers from GamesRadar+." }
@@ -61,7 +63,7 @@ Mixing both lists, a setup that handles almost any mission:
 
 ## Should you buy or hunt for unique guns?
 
-GameSpot says a good **unique or legendary weapon** you find out in the world usually beats the store version, but buying is quicker early on, when money is tight. Some unique versions:
+GameSpot says a good **unique or legendary weapon** you find out in the world usually beats the store version, but buying is quicker early on, when money is tight. **TheXclusiveAce's test says otherwise:** with matching attachments both shoot the same, and you can't modify the unique one. See [when a unique gun is worth it](../gta-6-are-unique-weapons-better/). Some unique versions:
 
 - **Fairview Kalinga .50:** the gold **Gil's Kalinga .50** is in the safe at Nicole's station, which you open in a practice minigame during Safe Word (Beebom). It's missable: PowerPyx warns that you have to do the practice before Chapter 3 ends.
 - **Kozlov KZ-59:** the **Drug Mule KZ-59** is underwater, in a sunken boat off Riquezas Keys (PowerPyx and Beebom).

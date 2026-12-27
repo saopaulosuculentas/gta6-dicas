@@ -148,7 +148,12 @@
     "esconder-hud-minimapa-bussola-gta-6": "Menu do jogo, sem lugar.",
     "usar-policia-limpar-esconderijo-gangue-gta-6": "Vale para qualquer esconderijo de gangue; boliche e bar já têm ponto nas páginas deles.",
     "advogado-da-lixeira-pistola-automatica-gta-6": "Encontro aleatório, sem lugar fixo.",
-    "como-usar-cobertura-atirar-sem-mirar-gta-6": "Guia de controles, sem lugar."
+    "como-usar-cobertura-atirar-sem-mirar-gta-6": "Guia de controles, sem lugar.",
+    "cameras-de-seguranca-gta-6-nuvem-gravacao": "Regra que vale no jogo todo, sem lugar próprio.",
+    "acessorios-de-armas-gta-6-o-que-cada-um-faz": "Vale em qualquer loja de armas, e elas já estão no mapa.",
+    "melhorias-de-carro-gta-6-turbo-ou-supercharger": "Vale em qualquer oficina de carro; os pontos ficam no guia das oficinas.",
+    "modo-foco-gta-6-como-usar-recarregar": "Mecânica que vale no jogo todo, sem lugar próprio.",
+    "arma-unica-vale-a-pena-gta-6": "Página de comparação; os locais já estão nas páginas de armas únicas."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -6918,6 +6923,93 @@
       },
       "x": 1751,
       "y": 1486,
+      "aprox": true
+    }
+  ],
+  "oficinas-de-personalizacao-gta-6-onde-ficam": [
+    {
+      "categoria": "servico",
+      "bairro": "Southside",
+      "titulo": {
+        "pt": "Oficina: Two Wheel Fury Motorsport",
+        "en": "Car shop: Two Wheel Fury Motorsport",
+        "es": "Taller: Two Wheel Fury Motorsport"
+      },
+      "resumo": {
+        "pt": "Motos esportivas, no oeste de Southside.",
+        "en": "Sports bikes, in west Southside.",
+        "es": "Motos deportivas, al oeste de Southside."
+      },
+      "x": 1586,
+      "y": 2340,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Port Gellhorn",
+      "titulo": {
+        "pt": "Oficina: Dirt Merchants",
+        "en": "Car shop: Dirt Merchants",
+        "es": "Taller: Dirt Merchants"
+      },
+      "resumo": {
+        "pt": "Motos de trilha, no sul de Port Gellhorn.",
+        "en": "Dirt bikes, in south Port Gellhorn.",
+        "es": "Motos de tierra, al sur de Port Gellhorn."
+      },
+      "x": 792,
+      "y": 1464,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Grayson",
+      "titulo": {
+        "pt": "Oficina: Ledford Motorcycle Workshop",
+        "en": "Car shop: Ledford Motorcycle Workshop",
+        "es": "Taller: Ledford Motorcycle Workshop"
+      },
+      "resumo": {
+        "pt": "Choppers, em Lummox County.",
+        "en": "Choppers, in Lummox County.",
+        "es": "Choppers, en Lummox County."
+      },
+      "x": 956,
+      "y": 696,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Stockyard",
+      "titulo": {
+        "pt": "Oficina: Stockyard Speedshop",
+        "en": "Car shop: Stockyard Speedshop",
+        "es": "Taller: Stockyard Speedshop"
+      },
+      "resumo": {
+        "pt": "Hot rods, junto da rodovia.",
+        "en": "Hot rods, by the highway.",
+        "es": "Hot rods, junto a la autopista."
+      },
+      "x": 1921,
+      "y": 1613,
+      "aprox": true
+    },
+    {
+      "categoria": "servico",
+      "bairro": "Stockyard",
+      "titulo": {
+        "pt": "Oficina: Vice Vinyl",
+        "en": "Car shop: Vice Vinyl",
+        "es": "Taller: Vice Vinyl"
+      },
+      "resumo": {
+        "pt": "Envelopamentos, no sul de Stockyard.",
+        "en": "Wraps, in south Stockyard.",
+        "es": "Vinilos, al sur de Stockyard."
+      },
+      "x": 1892,
+      "y": 1656,
       "aprox": true
     }
   ]

@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "KingAlexHD", url: "https://www.youtube.com/watch?v=J-AZamc84s0", titulo: "How to Split Up, Regroup & Make Jason or Lucia Drive or Wait in the Car in GTA 6!", minuto: "0:33", data: "2026-11-24T17:07:23-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=KViEwfrTMq8", titulo: "GTA 6 - How to Make Your Partner Follow You in Another Car (Guide)", minuto: "1:31", data: "2026-12-01T18:40:28-03:00" }
   - { tipo: site, canal: "Power Up Gaming", url: "https://powerupgaming.co.uk/2026/11/28/gta-6-most-useful-partner-ai-commands-auto-fencing-tips/", titulo: "GTA 6 Most Useful Partner AI Commands & Auto-Fencing Tips", data: "2026-11-28T10:03:28-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "23:22", data: "2026-12-23T20:00:20-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "The 10% cut now has a second source (BennyCentral), plus a tip to set a waypoint on the fence first." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Published as confirmed: the menu and Hand Over Bag match in PowerPyx, Shacknews and Power Up Gaming. The lower price for loot your partner sells comes from Power Up Gaming only." }
 perguntas:
   - { p: "How do you give a bag to your partner in GTA 6?", r: "Stand near your partner, hold right on the D-pad and press Circle on PS5 or B on Xbox to pick Hand Over Bag." }
@@ -78,7 +80,7 @@ Found a car worth stealing but don't want to leave yours behind? Mature Minded G
 2. With both characters there, open the menu and pick **Fence Goods**.
 3. Your partner drives off, sells and you carry on.
 
-Power Up Gaming says you earn about **10% less** than by delivering it yourself. We only found that number there, so treat it as an estimate. If you'd rather go in person, here are the [fence locations](../gta-6-fence-locations/).
+Power Up Gaming says you earn about **10% less** than by delivering it yourself. BennyCentral also puts it at about 10%. Before you send them, **set a waypoint on the fence you want**. Otherwise they go to the nearest one, which might pay the least. He also says everything in the trunk gets sold, not just the bags your partner is carrying. If you'd rather go in person, here are the [fence locations](../gta-6-fence-locations/).
 
 ## During a chase
 

@@ -20,9 +20,11 @@ fontes:
   - { tipo: youtube, canal: "Six Star Show", url: "https://www.youtube.com/watch?v=WUF4Ift9XPw", titulo: "GTA 6 Dumpster Lawyer: Pay Him or Refuse? (Free K17 MCD Pistol)", minuto: "1:30", data: "2026-12-06T11:45:20-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
+  - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Clarified that a regular version of the pistol exists, the Klose K17 MCD, and it takes attachments (GhillieMaster). The lawyer's is the unique one." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Published as confirmed: the gun's name shows on screen in SpookyFairy's video, and Maxemilio Gaming and GamesHorizon describe the same encounter." }
 perguntas:
   - { p: "Where is the Dumpster Lawyer in GTA 6?", r: "He has no fixed spot. He's a random encounter who can pop out of many dumpsters in Vice City. Players have met him on Washington Island and in Ocean Beach and Rockridge." }
@@ -32,7 +34,7 @@ perguntas:
 cortes: []
 ---
 
-**The Dumpster Lawyer gives you the Dumpster K17 MCD for free. It's a fully automatic pistol you can't buy.** To get it, walk near dumpsters in **Vice City** with a **bag of loot** on you. When he lifts the lid and asks for a share, say yes.
+**The Dumpster Lawyer gives you the Dumpster K17 MCD for free. It's a unique version of the fully automatic K17 MCD pistol.** To get it, walk near dumpsters in **Vice City** with a **bag of loot** on you. When he lifts the lid and asks for a share, say yes.
 
 He's an older guy in a suit and bow tie who swears he's your attorney and runs his practice out of the trash.
 
@@ -72,7 +74,7 @@ MetaForge has gathered reports from about 20 dumpsters, all in Vice City and at 
 
 ## Is it worth it?
 
-Yes. The pistol fires full auto, holds **40 rounds** and still counts as a sidearm. For more guns the stores don't sell, see [every unique weapon location](../gta-6-unique-weapons-locations/).
+Yes. The pistol fires full auto, holds **40 rounds** and still counts as a sidearm. There's also a regular version, the Klose K17 MCD, which takes attachments. The lawyer's is free, but [you can't modify it](../gta-6-are-unique-weapons-better/). For more unique versions, see [every unique weapon location](../gta-6-unique-weapons-locations/).
 
 **Don't shoot the dumpster.** GamesHorizon says that scares him off.
 

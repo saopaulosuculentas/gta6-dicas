@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/gta-6-cars/", titulo: "All the best GTA 6 cars and how to get them", data: "2026-11-26T12:53:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "The fastest cars in GTA 6 worth stealing and where to find them", data: "2026-11-28T00:16:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "37:46", data: "2026-12-24T19:30:24-03:00" }
+  - { tipo: youtube, canal: "Broughy1322", url: "https://www.youtube.com/watch?v=w4rmgKwYrL4", titulo: "The Fastest Muscle Cars In GTA 6", minuto: "9:13", data: "2026-12-26T13:00:31-03:00" }
 descoberto_em: "2026-12-03T15:21:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "Entraron los muscle más rápidos, de la prueba de Broughy1322 con los 26 autos de la clase." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía del mejor auto para el primer registro gratis." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Black Widow Emerus: enlace a la guía con el contenedor correcto del puerto." }
   - { data: "2026-12-22T21:09:00-03:00", nota: "Publicado en español" }
@@ -81,6 +83,16 @@ La suspensión alta y las llantas grandes lo hacen la elección de GamesRadar+ p
 Está en el garaje de un **escondite de una pandilla al noreste de Watson Bay**, en Grassrivers. El portón del frente tiene guardias: entra por la cerca de atrás, junto a la lona azul, elimina a la pandilla en silencio, haz el puente y sal por el portón.
 
 ¿Quieres más opciones para el barro? Mira dónde están las [camionetas todoterreno raras](../camionetas-todoterreno-raras-ubicaciones-gta-6/).
+
+## Mejores muscle cars
+
+Broughy1322 midió el tiempo de vuelta de los **26 muscle cars** del juego, todos con las mejores piezas. Los de adelante:
+
+1. **Dominator GT:** el más rápido y el más fácil de controlar. Se maneja como un deportivo.
+2. **Gauntlet Hellfire:** apenas una décima atrás. Tiene más fuerza y patina mucho.
+3. **Vigero:** el punto medio entre los dos.
+
+Entre los clásicos, el mejor es el **Deviant**, de la edición Ultimate, seguido de cerca por el **'68 Stallion**. El **Slamvan** quedó último. Hasta ahora solo él midió toda la clase, así que el orden puede cambiar.
 
 ## Antes de salir a robar
 

@@ -343,3 +343,14 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Ler inteiros: fvcoec_7srQ (BennyCentral, 50 dicas) e EjRSdJfJ9UM (Pasty GTA). Não lidos: v2HiDAWFThQ, _PFGPUs6lQM, 9Bkb7Ha-P2g, FuhyYdtU_iE, 8uUzvFBIpIY, zowGeMR4z20, WR-rBYLCyes, ilt8suERmw8, 57d_0mPgDTI, 1UmCmSp-Qwo, -tsgWcK-NbU (sem download).
 - Preço de registro da Sandking XT e da Cultivator; nomes das seções do HUD em espanhol.
 - quadros.py pode falhar ao baixar só um trecho (erro do ffmpeg): baixar o vídeo inteiro e usar agente/trabalho/novos33/tmp/fr.py.
+
+## Sobrou da rodada de 26/12, 20h20 (próximas pastas: novos35 e noticias35)
+
+- (feito em 26/12, 20h20: câmeras e nuvem, acessórios de armas, 14 oficinas, turbo ou supercharger, arma única vale a pena, modo foco. Notícias: opção escondida da vinheta (rumor), adesivo da TriMet, trilha com 1 bilhão no Spotify segundo o Chart Data; patch 1.004 atualizada.)
+- Guia não leva rumor: quando o assunto tem rumor, o guia só aponta para a página de Notícias e rumores (foi assim no guia da vinheta).
+- Candidatos a página ou ajuste: pijama de coelho da Lucia no bunker do Freddie (CTPHg-W02Cc, vO8WtaPL-Sk, bkREbPCw8ZM); os dois Schafter S únicos, Nightlight e Lagoon (só Boozineh, 9Bkb7Ha-P2g); esconder-se em caminhão baú (Shattered 5:03, SomosVICEado 5:09); esterco na porta da loja (Shattered 8:13, GTA Assassin 1:58, GrandGecko, Millzaa 5yrTtukNSyg; ver se já temos).
+- Fonte única procurando a segunda: homem da Guardia com carro quebrado (TheProfessional BzQBhlUzasA 5:34); Rally Winner, Pool Streak e tanque pela aba Survival (bmRIw0t43ds); troféu Recorde Pessoal em 45 min (vHOlh1KPi-E); rádios destravadas por cartaz do WAiNK (Shattered 8:41); chapéu do Arthur na Shore Drive (AEG 18:59); Camp Moonflower com senha 23554 (8uUzvFBIpIY, não lida no quadro).
+- Preços só ouvidos, falta ver na tela: transmissão, kit de roda da Capri, nitro e elevação; preço da Klose K17 MCD comum.
+- Das rondas anteriores: preço de Maleek Rivers, Dominic Brizzolato e Quinton Allen Ouro na tela; telefone da placa da Royal Bay Marina; preço de registro da Sandking XT e da Cultivator; nomes do HUD em espanhol.
+- Notícias: James May jogando GTA 6 (vídeo de 9/12) de reserva. A aposta do GameRant para 4/1 está numa página que cita port de fã: não linkar. PlayFront e RockstarINTEL (matérias do patch) agora linkam o assunto parado da marca. O guia da vinheta usa o Beebom, que passou a listar matéria com nome de port de fã: trocar a fonte.
+- Suporte da Rockstar: a página de notas abre pelo link do artigo do patch; o índice deu 404 em 26/12.

@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "KingAlexHD", url: "https://www.youtube.com/watch?v=J-AZamc84s0", titulo: "How to Split Up, Regroup & Make Jason or Lucia Drive or Wait in the Car in GTA 6!", minuto: "0:33", data: "2026-11-24T17:07:23-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=KViEwfrTMq8", titulo: "GTA 6 - How to Make Your Partner Follow You in Another Car (Guide)", minuto: "1:31", data: "2026-12-01T18:40:28-03:00" }
   - { tipo: site, canal: "Power Up Gaming", url: "https://powerupgaming.co.uk/2026/11/28/gta-6-most-useful-partner-ai-commands-auto-fencing-tips/", titulo: "GTA 6 Most Useful Partner AI Commands & Auto-Fencing Tips", data: "2026-11-28T10:03:28-03:00" }
+  - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "23:22", data: "2026-12-23T20:00:20-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-23T19:42:00-03:00"
+atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
+  - { data: "2026-12-26T20:50:00-03:00", nota: "O desconto de 10% ganhou uma segunda fonte (BennyCentral), com a dica de marcar o receptador no mapa antes." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: o menu e o Hand Over Bag batem em PowerPyx, Shacknews e Power Up Gaming. O desconto na venda feita pelo parceiro está só no Power Up Gaming." }
 perguntas:
   - { p: "Como passar a bolsa para o parceiro no GTA 6?", r: "Fique perto do parceiro, segure o direcional para a direita e aperte círculo no PS5 ou B no Xbox, na opção Hand Over Bag (entregar bolsa)." }
@@ -77,7 +79,7 @@ Achou um carro bom para roubar e não quer largar o seu? O Mature Minded Gamers 
 2. Com os dois personagens juntos, abra o menu e escolha **Fence Goods** (vender ao receptador).
 3. O parceiro sai, vende e você continua o que estava fazendo.
 
-O Power Up Gaming diz que assim você ganha uns **10% a menos** do que levando em pessoa. Só achamos esse número lá, então trate como estimativa. Se preferir ir você mesmo, veja [onde vender itens roubados](../onde-vender-itens-roubados-gta-6/).
+O Power Up Gaming diz que assim você ganha uns **10% a menos** do que levando em pessoa. O BennyCentral também fala em uns 10%. Antes de mandar, **marque no mapa o receptador que você quer**: sem isso, ele vai ao mais perto, que pode ser o que paga menos. Pelo teste dele, tudo o que está no porta-malas é vendido, não só as bolsas que o parceiro carrega. Se preferir ir você mesmo, veja [onde vender itens roubados](../onde-vender-itens-roubados-gta-6/).
 
 ## Na fuga da polícia
 
