@@ -23,12 +23,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
 atualizado_em: "2026-12-25T07:48:00-03:00"
 historico:
-  - { data: "2026-12-25T07:48:00-03:00", nota: "The Final Flush: la planta está en Gloriana Key (NoobFeed y Beebom), y agregamos el enlace a la guía de la misión." }
+  - { data: "2026-12-25T07:48:00-03:00", nota: "The Final Flush: la planta está en Gloriana Key (Beebom), y agregamos el enlace a la guía de la misión." }
   - { data: "2026-12-23T19:42:00-03:00", nota: "El contenedor del hongo es naranja con puertas blancas, como se ve en el video. El texto decía amarillo. Se agregó el enlace a la guía de los Backrooms." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La apuesta de las iguanas ya tiene segunda fuente: Shacknews. Dexerto y Shacknews coinciden con los demás aumentos." }
   - { data: "2026-12-22T21:35:00-03:00", nota: "Publicado en español" }

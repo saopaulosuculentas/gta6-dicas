@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=VqEkFUA5lAU&t=447s", titulo: "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!", minuto: "7:27", data: "2026-11-24T23:26:32-03:00" }
   - { tipo: youtube, canal: "Gator Keys", url: "https://www.youtube.com/watch?v=GfJ1Fwf0te8&t=122s", titulo: "Every Underwater Easter EGG Found in GTA VI so far...", minuto: "2:02", data: "2026-12-02T18:19:14-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=D2nOcgWsG1k", titulo: "I Found the Secret Kraken Easter Egg in GTA 6!", minuto: "0:00", data: "2026-11-19T04:45:13-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-wizards-ruin-arcade-location-where-find-gta-online-easter-egg/", titulo: "Where to Find Wizard’s Ruin Arcade in GTA 6 (GTA Online Easter Egg)", data: "2026-12-21T17:47:32-03:00" }
 descoberto_em: "2026-12-15T05:31:00-03:00"
-atualizado_em: "2026-12-15T05:31:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Entrou o fliperama Wizard’s Ruin, no fundo do mar perto do kraken do barco. Só o Game Rant mostra o lugar." }
   - { data: "2026-12-15T05:31:00-03:00", nota: "Publicada como confirmada: MrDalekJD, ZacCoxTV e Gator Keys mostram os mesmos três krakens (bonde, avião e barco). O helicóptero afundado com o esqueleto na maca é mostrado pelo MrDalekJD e pelo ZacCoxTV." }
 perguntas:
   - { p: "Onde fica o kraken no GTA 6?", r: "São três esculturas no fundo do mar. A do bonde fica uns 400 m a leste da ponta sul de Dalton Island, a do avião uns 700 m a sudoeste dessa mesma ponta, e a do barco pouco mais de 1 km ao sul da ponta leste de Gloriana Key." }
@@ -45,6 +47,10 @@ As distâncias são as do MrDalekJD. Marque o ponto no mapa, vá de barco até l
 3. **O do barco** é o melhor dos três para o MrDalekJD. Dá para **nadar por dentro** do barco enquanto os tentáculos fecham em volta. O Robbin Rams achou um barco de mergulhadores parado em cima do ponto, o que ajuda a achar.
 
 O MrDalekJD confere: não tem arma, dinheiro nem troféu em nenhum dos três. É só pelo susto e pela foto.
+
+## Perto do kraken do barco: um fliperama afundado
+
+A sudeste de **Gloriana Key**, um pouco a sudoeste do kraken, há uma máquina do **Wizard’s Ruin**, jogo que os fãs conhecem do GTA Online. O lugar vem só do Game Rant: pare o barco ao lado da **boia verde**, vista a roupa de mergulho, desça e siga a descida do fundo até ver a máquina. Ela **não funciona**. Para jogar de verdade, veja os [fliperamas do GTA 6](../fliperama-gta-6-trofeu-stick-fiddler/).
 
 ## O helicóptero afundado e o esqueleto na maca
 

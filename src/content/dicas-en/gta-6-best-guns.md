@@ -50,7 +50,7 @@ perguntas:
 | Sniper | **Fairview FF-50**, best damage and accuracy; FF-SR for the longest range | Modded **Fairview FF-SR**, $2,950, the best weapon overall; the FF-50 hits harder and costs $3,975 |
 | Launcher | - | **Hauners H-AT**, $16,000; then the Deever Tech GLR40, $15,500 |
 
-**FF-50 or FF-SR?** These are the top two snipers on both lists. By Beebom's numbers, the FF-50 wins on damage (8.5 to 8.0) and the FF-SR wins on accuracy (9 to 7). You can also get the FF-SR for **free**: it's behind some boxes on the west side of **Watson Bay**. That helps, because stores only unlock it after you buy **8 more guns**, and the FF-50 after **13 more**.
+**FF-50 or FF-SR?** These are the top two snipers on both lists. By Beebom's numbers, the FF-50 wins on damage (8.5 to 8.0) and the FF-SR wins on accuracy (9 to 7). You can also get the FF-SR for **free**: it's behind some boxes on the west side of **Watson Bay**. That helps, because stores only unlock it after you buy **8 more guns**, and the FF-50 after **13 more**. For the stores and the other three rifles, see [where to buy a sniper rifle](../gta-6-where-to-buy-sniper-rifle/).
 
 ## A loadout that covers everything
 

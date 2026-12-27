@@ -16,13 +16,16 @@ fontes:
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=PklblcdTDX4", titulo: "GTA 6: How to Give Orders to Your Partner (Partner Commands)", minuto: "0:00", data: "2026-11-20T16:54:09-03:00" }
   - { tipo: youtube, canal: "KingAlexHD", url: "https://www.youtube.com/watch?v=J-AZamc84s0", titulo: "How to Split Up, Regroup & Make Jason or Lucia Drive or Wait in the Car in GTA 6!", minuto: "0:33", data: "2026-11-24T17:07:23-03:00" }
   - { tipo: youtube, canal: "Mature Minded Gamers", url: "https://www.youtube.com/watch?v=KViEwfrTMq8", titulo: "GTA 6 - How to Make Your Partner Follow You in Another Car (Guide)", minuto: "1:31", data: "2026-12-01T18:40:28-03:00" }
-  - { tipo: site, canal: "Power Up Gaming", url: "https://powerupgaming.co.uk/2026/11/28/gta-6-most-useful-partner-ai-commands-auto-fencing-tips/", titulo: "GTA 6 Most Useful Partner AI Commands & Auto-Fencing Tips", data: "2026-11-28T10:03:28-03:00" }
+  - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/what-does-fence-loot-mean-in-gta-6/", titulo: "What Does Fence Loot Mean in GTA 6? How to Use the Partner Command", data: "2026-11-29T12:37:45-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/", titulo: "GTA 6 All Fence Locations (How to Fence Stolen Goods)", data: "2026-11-18T07:02:55-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "23:22", data: "2026-12-23T20:00:20-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
-  - { data: "2026-12-26T20:50:00-03:00", nota: "El descuento del 10% ya tiene una segunda fuente (BennyCentral), con el consejo de marcar antes al comprador en el mapa." }
-  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: el menú y Hand Over Bag coinciden en PowerPyx, Shacknews y Power Up Gaming. El descuento cuando vende el compañero solo está en Power Up Gaming." }
+  - { data: "2026-12-27T05:48:00-03:00", nota: "El botón para pasar la bolsa ya tiene dos fuentes (PowerPyx y GameLeap). La cifra del 10% queda solo con BennyCentral; Vice confirma que en persona se cobra más." }
+  - { data: "2026-12-26T20:50:00-03:00", nota: "BennyCentral también habla de un descuento del 10% y da el consejo de marcar antes al comprador en el mapa." }
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: el menú y Hand Over Bag coinciden en PowerPyx y Shacknews." }
 perguntas:
   - { p: "¿Cómo pasar la bolsa al compañero en GTA 6?", r: "Ponte cerca, mantén la cruceta a la derecha y pulsa círculo en PS5 o B en Xbox, en la opción Hand Over Bag (entregar bolsa)." }
   - { p: "¿Cuántas bolsas se pueden llevar en GTA 6?", r: "Dos por personaje, o sea, cuatro entre Jason y Lucia. La segunda bolsa ocupa una mano y limita las armas que puedes usar." }
@@ -49,7 +52,7 @@ Se desbloquea en el **capítulo 2**, cuando Jason y Lucia empiezan a trabajar ju
 | **Detener el auto** (maneja él) | X | A |
 | Hablar | L2 de cerca | LT de cerca |
 
-El botón para pasar la bolsa viene de una sola fuente, Power Up Gaming. El menú cambia según la escena, así que lee la opción antes de pulsar. El mismo botón hace una cosa a pie y otra en el auto.
+El botón para pasar la bolsa coincide en PowerPyx y GameLeap. El menú cambia según la escena, así que lee la opción antes de pulsar. El mismo botón hace una cosa a pie y otra en el auto.
 
 ¿Quieres cambiar de personaje en vez de dar una orden? Mantén la derecha y pulsa **R1** (RB). Mira [cómo cambiar entre Jason y Lucia](../como-cambiar-de-personaje-gta-6/).
 
@@ -80,7 +83,7 @@ Ayuda mucho al [robar tiendas](../como-robar-tiendas-gta-6/) y llenar la bolsa e
 2. Con los dos personajes juntos, abre el menú y elige **Fence Goods** (vender al comprador).
 3. Tu compañero se va, vende y tú sigues con lo tuyo.
 
-Power Up Gaming dice que así ganas cerca de un **10% menos** que si vas en persona. BennyCentral también habla de un 10%. Antes de mandarlo, **marca en el mapa al comprador que quieres**: si no, va al más cercano, que puede ser el que menos paga. Según él, se vende todo lo que está en el maletero, no solo las bolsas que lleva tu pareja. Si prefieres ir tú, mira [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
+Si vas en persona sueles cobrar más, avisa Vice, que llama a la opción **Fence Loot**. BennyCentral calcula cerca de un **10% menos** con tu compañero, y solo vimos esa cifra en su video. Antes de mandarlo, **marca en el mapa al comprador que quieres**: si no, va al más cercano, que puede ser el que menos paga. Según él, se vende todo lo que está en el maletero, no solo las bolsas que lleva tu pareja. Si prefieres ir tú, mira [dónde vender objetos robados](../donde-vender-objetos-robados-gta-6/).
 
 ## En una persecución
 

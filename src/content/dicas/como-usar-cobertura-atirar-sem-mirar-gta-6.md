@@ -53,7 +53,7 @@ Muita gente chama isso de tiro às cegas. No vídeo do Ash's Tutorials dá para 
 - **Use quando** o inimigo está perto ou você só quer fazer ele se abaixar.
 - **Evite quando** ele está longe. Segure L2 para mirar e solte logo depois do tiro.
 
-De perto, o tiro sem mirar costuma ir no inimigo da frente, segundo o Pasty GTA. É a assistência de mira. Dá para mudar isso nas [configurações](../melhores-configuracoes-gta-6/).
+De perto, o tiro sem mirar costuma ir no inimigo da frente, segundo o Pasty GTA. É a assistência de mira. Dá para mudar isso nas [configurações](../melhores-configuracoes-gta-6/). Com a pistola, esse tiro sai [com uma mão só](../como-atirar-com-uma-mao-gta-6/).
 
 ## A porta do carro vira escudo
 

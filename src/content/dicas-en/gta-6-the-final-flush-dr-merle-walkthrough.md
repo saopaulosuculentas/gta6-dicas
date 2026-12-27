@@ -14,7 +14,6 @@ imagens:
 fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/dont-flush-qr-code-easter-egg/", titulo: "GTA 6 Don't Flush QR code Easter egg: Location and secret mission", data: "2026-11-22T10:56:24-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=V2sjOru-6vE", titulo: "GTA 6 Dr. Merle Guide - No Flushers Quest, Free Bugatti, and Stamina Increase (Strangers and Freaks)", minuto: "0:00", data: "2026-11-27T17:00:22-03:00" }
@@ -27,14 +26,15 @@ fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
   - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
-  - { data: "2026-12-25T10:50:00-03:00", nota: "Chamber choice: Screen Rant and DualShockers, which share an owner, say you miss the stamina boost if you run. NoobFeed disagrees, and nobody has shown it on screen." }
-  - { data: "2026-12-25T07:48:00-03:00", nota: "Published as confirmed: GTA BOOM, NoobFeed, Dexerto and Incredilags all run the same mission, and we read the 00-00-02 code, the 3612 keypad and the stamina message on GTA BOOM's screens." }
+  - { data: "2026-12-27T05:48:00-03:00", nota: "Poster spots: the Nine1Nine club is in central Vice City, not Salton. We added the Dynamix Fitness gym and a bulletin board in Port Gellhorn (Dexerto)." }
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Chamber choice: Screen Rant and DualShockers, which share an owner, say you miss the stamina boost if you run. Nobody has shown it on screen." }
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Published as confirmed: GTA BOOM, Dexerto and Incredilags all run the same mission, and we read the 00-00-02 code, the 3612 keypad and the stamina message on GTA BOOM's screens." }
 perguntas:
   - { p: "How do you start The Final Flush in GTA 6?", r: "Scan a Stop! Don't Flush poster with WAiNK, like the one in the Corsair Key public restroom. Reply TRUTH, then head to Frank's Waffles in Tequesta." }
   - { p: "What is Dr. Merle's code?", r: "00-00-02. It comes by text, and the mission marker on your map shows it too." }
-  - { p: "Do you have to enter the chamber after Dr. Merle?", r: "Yes. It's the only choice where the stamina boost shows up on screen. Screen Rant and DualShockers, which share an owner, say you miss it if you run. NoobFeed says you still get it." }
+  - { p: "Do you have to enter the chamber after Dr. Merle?", r: "Yes. It's the only choice where the stamina boost shows up on screen. Screen Rant and DualShockers, which share an owner, say you miss it if you run." }
   - { p: "What is inside bunker 3612?", r: "The bodies of Dr. Merle, the character you sent into the chamber and an unnamed bald man. There's no reward." }
 cortes: []
 ---
@@ -49,9 +49,11 @@ Look for a **"Stop! Don't Flush"** poster and scan its QR code with **WAiNK**. Y
 
 | Where | Source |
 |---|---|
-| **Corsair Key public restroom**, the only building on the little island | GTA BOOM, Dexerto, NoobFeed |
+| **Corsair Key public restroom**, the only building on the little island | GTA BOOM, Dexerto |
 | A shed in a trailer park, south of Grassrivers | Incredilags |
-| Restroom at the Nine1Nine club in Salton | NoobFeed, Dexerto |
+| Nine1Nine club in central Vice City: last restroom stall, above the toilet | Dexerto |
+| Dynamix Fitness gym in Vice City: toilet stall in the shower area | Dexerto |
+| A bulletin board in Port Gellhorn | Dexerto |
 
 Corsair Key is close to Jason's house, so it's the easy pick early on. Reply **TRUTH** to the text. Frank's Waffles then shows up on your map with the code **00-00-02**.
 
@@ -85,7 +87,7 @@ Merle climbs into the cylinder and asks you to flush him. **Push the button.** G
 
 An alarm goes off and a voice tells you to stay out. **Get in anyway.** You wake up at your safehouse, or right by it, and the screen reads **Max stamina increased**.
 
-**Running isn't worth the risk.** Screen Rant and DualShockers, two sites with the same owner, warn that you'll have the cops on you and **miss out on the stamina boost**. NoobFeed says you still get it. None of them shows the screen after running. ScereBro tried both. The stamina message pops up for the one who went in, but his video cuts away before showing any reward for the one who ran.
+**Running isn't worth the risk.** Screen Rant and DualShockers, two sites with the same owner, warn that you'll have the cops on you and **miss out on the stamina boost**. Neither one shows the screen after running. ScereBro tried both. The stamina message pops up for the one who went in, but his video cuts away before showing any reward for the one who ran.
 
 ## 6. Bunker 3612
 

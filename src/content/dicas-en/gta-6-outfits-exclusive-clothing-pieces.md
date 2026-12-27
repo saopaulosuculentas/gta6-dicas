@@ -90,6 +90,7 @@ Pair the Party Heart tee and boots with the Ferruccio Tucci jacket and Jason is 
 
 ## More clothing guides
 
+- [Tactical, SWAT and military outfits](../gta-6-tactical-swat-military-outfits/): piece by piece, plus a ready-made $96 set.
 - [Secret outfits](../gta-6-secret-outfits-hidden-clothing/): pieces from easter eggs and missions that no store sells.
 - [Clothing, mask and tattoo shop locations](../gta-6-mask-clothes-tattoo-barber-shops/).
 - [Style magazines](../gta-6-style-magazines-tattoos-hairstyles/): they unlock new haircuts and tattoos.

@@ -18,7 +18,7 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-where-to-find-the-backyard-wrestling-encounter", titulo: "GTA 6: Where to Find the Backyard Wrestling Encounter", data: "2026-11-24T15:28:09-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", titulo: "GTA 6 Guide: How to Find Backyard Wrestling", data: "2026-11-24T20:16:10-03:00" }
   - { tipo: site, canal: "Elite Sports", url: "https://www.elitesports.com/blogs/news/gta-6-backyard-wrestling-gentrifier-luchador-mask", titulo: "GTA 6 Backyard Wrestling: Location, Fight & Mask Guide", data: "2026-12-14T05:21:19-03:00" }
-  - { tipo: site, canal: "ShowGamer", url: "https://showgamer.com/en/guides/8638-dvorovyy-restling-v-gta-6-kak-pobedit-chempiona-i-poluchit-masku-luchadora", titulo: "GTA 6 Backyard Wrestling Guide: Beat the Gentrifier and Get the Luchador Mask", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: site, canal: "TroubleChute", url: "https://hub.tcno.co/videos/backyard-wrestling-easter-egg-unlock-luchador-mask-gta-6/", titulo: "Backyard Wrestling Easter Egg | Unlock Luchador Mask | GTA 6", data: "2026-12-17T12:00:00-03:00" }
   - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "12:23", data: "2026-12-24T19:51:00-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
@@ -29,7 +29,7 @@ perguntas:
   - { p: "¿Dónde está la lucha libre de patio en GTA 6?", r: "Detrás de una casa verde y blanca en Grisette Ave, al oeste de Hamlet, justo al este del Boone Speedway. No hay ícono en el mapa." }
   - { p: "El Gentrifier no sale. ¿Qué hago?", r: "Toca dos veces, con unos segundos entre una y otra. Si no pasa nada, aléjate y vuelve más tarde, de día. Si se oye música en el tráiler, está en casa." }
   - { p: "¿Se puede repetir la pelea si pierdes?", r: "Las fuentes no coinciden. Unknown Player dice que vuelve después de unos días del juego; Hakiii, que solo hay una oportunidad. Guarda antes." }
-  - { p: "¿Lucia puede usar la máscara de luchador?", r: "Vice ganó la pelea con Lucia, pero dice que solo Jason puede ponérsela. ShowGamer afirma que sirve para los dos." }
+  - { p: "¿Lucia puede usar la máscara de luchador?", r: "Vice ganó la pelea con Lucia, pero dice que solo Jason puede ponérsela. TroubleChute afirma que sirve para los dos." }
 cortes: []
 ---
 
@@ -71,6 +71,6 @@ Te tapa la cara en un delito y queda en **Accesorios > Máscaras**.
 
 ## ¿Sirve con Lucia?
 
-La pelea sí: el autor de Vice ganó con ella. Ponérsela es otra cosa. Vice y Unknown Player dicen que solo **Jason** puede; ShowGamer dice que cualquiera de los dos.
+La pelea sí: el autor de Vice ganó con ella. Ponérsela es otra cosa. Vice y Unknown Player dicen que solo **Jason** puede; TroubleChute dice que cualquiera de los dos. La confusión tiene motivo: según Unknown Player, el ícono de la máscara muestra a los dos personajes.
 
 ¿Buscas más prendas que no se venden? Mira la [ropa secreta de GTA 6](../ropa-secreta-gta-6/) y las [cartas coleccionables](../cartas-coleccionables-ubicaciones-gta-6/).

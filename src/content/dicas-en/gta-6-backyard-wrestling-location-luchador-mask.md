@@ -18,7 +18,7 @@ fontes:
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-where-to-find-the-backyard-wrestling-encounter", titulo: "GTA 6: Where to Find the Backyard Wrestling Encounter", data: "2026-11-24T15:28:09-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-find-backyard-wrestling-in-gta-6/", titulo: "GTA 6 Guide: How to Find Backyard Wrestling", data: "2026-11-24T20:16:10-03:00" }
   - { tipo: site, canal: "Elite Sports", url: "https://www.elitesports.com/blogs/news/gta-6-backyard-wrestling-gentrifier-luchador-mask", titulo: "GTA 6 Backyard Wrestling: Location, Fight & Mask Guide", data: "2026-12-14T05:21:19-03:00" }
-  - { tipo: site, canal: "ShowGamer", url: "https://showgamer.com/en/guides/8638-dvorovyy-restling-v-gta-6-kak-pobedit-chempiona-i-poluchit-masku-luchadora", titulo: "GTA 6 Backyard Wrestling Guide: Beat the Gentrifier and Get the Luchador Mask", data: "2026-11-30T12:00:00-03:00" }
+  - { tipo: site, canal: "TroubleChute", url: "https://hub.tcno.co/videos/backyard-wrestling-easter-egg-unlock-luchador-mask-gta-6/", titulo: "Backyard Wrestling Easter Egg | Unlock Luchador Mask | GTA 6", data: "2026-12-17T12:00:00-03:00" }
   - { tipo: youtube, canal: "Hakiii", url: "https://www.youtube.com/watch?v=euy_yfLSWDc", titulo: "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!", minuto: "2:44", data: "2026-12-05T12:15:37-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=KpKqbOFSKvg", titulo: "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food", minuto: "12:23", data: "2026-12-24T19:51:00-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
@@ -29,7 +29,7 @@ perguntas:
   - { p: "Where is backyard wrestling in GTA 6?", r: "Behind a green and white house on Grisette Ave in west Hamlet, just east of Boone Speedway. There's no map icon." }
   - { p: "Why won't the Gentrifier come out?", r: "Knock twice, with a few seconds in between. If nothing happens, leave the area and come back later in the day. Music from the trailer means he's home." }
   - { p: "Can you retry the fight if you lose?", r: "Sources disagree. Unknown Player says he comes back after a few in-game days, while Hakiii says you only get one shot. Save first." }
-  - { p: "Can Lucia wear the Luchador Mask?", r: "Vice won the fight as Lucia but says only Jason can wear the mask. ShowGamer says it works for both." }
+  - { p: "Can Lucia wear the Luchador Mask?", r: "Vice won the fight as Lucia but says only Jason can wear the mask. TroubleChute says it works for both." }
 cortes: []
 ---
 
@@ -71,6 +71,6 @@ It hides your face during crimes and shows up under **Accessories > Masks**.
 
 ## Does it work with Lucia?
 
-The fight does, since Vice's writer won it as Lucia. Wearing the mask is less clear. Vice and Unknown Player say only **Jason** can put it on, while ShowGamer says either one can.
+The fight does, since Vice's writer won it as Lucia. Wearing the mask is less clear. Vice and Unknown Player say only **Jason** can put it on, while TroubleChute says either one can. Unknown Player points out why people get mixed up: the icon on the mask shows both characters.
 
 For more gear you can't buy, see [GTA 6 secret outfits](../gta-6-secret-outfits-hidden-clothing/) and the [collectible cards](../gta-6-collectible-cards/).

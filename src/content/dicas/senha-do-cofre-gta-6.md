@@ -44,9 +44,12 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=3Muz8yHKEFA", titulo: "247 Ocean Beach All Safe Codes GTA 6", minuto: "1:12", data: "2026-11-30T16:58:23-03:00" }
   - { tipo: youtube, canal: "Mr ZEUS OK", url: "https://www.youtube.com/watch?v=RoXvpPJpT80", titulo: "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!", minuto: "5:23", data: "2026-12-25T10:00:20-03:00" }
   - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-safe-code-locations/", titulo: "All Safe Code Locations In GTA 6", data: "2026-11-25T08:46:34-03:00" }
+  - { tipo: youtube, canal: "VCNN", url: "https://www.youtube.com/watch?v=r8xcCiI-gGc", titulo: "All GTA 6 Safe Codes & Locations (Every Safe Code + Key Valuables)", minuto: "12:30", data: "2026-11-30T14:00:18-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Entrou o trailer de Prairie Court, em Port Gellhorn: a senha está num bilhete verde e, segundo o TechWiser, muda de um save para outro." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Entraram três senhas: 24/7 de Ocean Beach (1739), garagem de Ocean Beach (02605) e Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: a senha é sorteada (três vídeos, três números). Link para o guia." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Bunker 3612: entrou o lado da ilha e o link para a missão do Dr. Merle. O GTA BOOM mostra a mesma senha no teclado." }
@@ -188,6 +191,8 @@ Isso não quer dizer que todas sejam fixas. Nos roubos comuns de loja e banco, o
 ## Não existe senha que sirva para todo cofre
 
 Cada lugar tem a sua. Os bancos e a loja de penhor **Avery Pawn** sorteiam o número. Na Avery, em Port Gellhorn, um vídeo mostra 1488, mas a sua vai ser outra: pergunte ao atendente. No **Fleeca do VCIA**, saiu 8794 para um jogador e 1641 para outro. O 8794 também abriu um banco menor na live do Combo Infinito, então número repetido não quer dizer senha fixa. Veja os [22 bancos](../bancos-para-roubar-gta-6-locais/).
+
+**No trailer de Prairie Court, em Port Gellhorn, leia o bilhete.** É a casa azul-clara com uma bancada na varanda. O papel verde com a senha está na bancada, e o cofre fica no quarto, em cima da cômoda. O TechWiser achou **5710**, mas avisa que o número muda de um save para outro.
 
 ## Abrindo o cofre
 

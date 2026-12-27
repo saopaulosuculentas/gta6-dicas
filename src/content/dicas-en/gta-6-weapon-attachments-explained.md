@@ -17,7 +17,7 @@ fontes:
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=agIbVSlqU9w", titulo: "The MOST POWERFUL Weapon Attachment You NEED To Be Using in GTA 6! (STEALTH In Depth Guide)", minuto: "1:11", data: "2026-11-22T16:09:00-03:00" }
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "8:35", data: "2026-12-26T15:00:30-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-weapon-modding-guide", titulo: "GTA 6: Weapon Modding Guide - Everything You Need To Know", data: "2026-11-21T03:19:26-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-weapons", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Weapons", data: "2026-11-20T15:00:00-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/", titulo: "How Do Weapons Work in GTA 6? Buying and Storing Guns, Explained", data: "2026-11-18T10:57:10-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
 atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
@@ -39,7 +39,7 @@ cortes: []
 3. Press **X** (A on Xbox) on **Modify**.
 4. Press **R3** to see the stats. Arktix points out that otherwise the menu won't show you what you're giving up.
 
-Bigger stores carry more parts, and spending more unlocks more stock, according to NoobFeed.
+Bigger stores carry more parts, and buying more guns unlocks more of them, according to Insider Gaming.
 
 ## What each attachment does
 

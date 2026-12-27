@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Mask, Clothing, Tattoo and Barber Shop Locations"
 titulo_seo: "GTA 6 Mask, Clothing, Tattoo and Barber Shop Locations"
-resumo: "GTA 6 clothing stores, tattoo parlors and salons are listed under the Style tab of the map index, and they never close. For a mask, the confirmed option is a bandana from Ammu-Nation."
+resumo: "GTA 6 clothing stores, tattoo parlors and salons are listed under the Style tab of the map index, and they never close. For a mask, try Suburban, or grab a bandana at Ammu-Nation."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -28,23 +28,28 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
   - { tipo: youtube, canal: "1UPTips", url: "https://www.youtube.com/watch?v=S-_6Og4Wa0o", titulo: "GTA 6 - How To Remove A Tattoo | How To Change Or Remove Ink Easily", minuto: "0:41", data: "2026-11-19T22:00:11-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=AVhfT6YZYvI", titulo: "How to Remove Tattoos in GTA 6: Tattoo Shop Location and $250 Removal Cost", minuto: "0:23", data: "2026-11-23T12:31:09-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=BGQQ3411Hyg", titulo: "How to Make POLICE, SWAT & TACTICAL OUTFITS in GTA 6!", minuto: "2:36", data: "2026-11-30T15:47:51-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Masks: Suburban in Downtown sells ski masks and hockey masks (read on screen in TJRH's video and also shown by DPJ). We also added the ones at Bargain World and Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "New question: how to remove a tattoo and what it costs." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added where to buy swimwear: De'Luge Swimwear in Ocean Beach (All Things How, one source only) and a store near Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Electronics store name corrected: the game shows Zekes Gadgets. Added links to the shoe stores and headphones guides." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: where the mask is in Chuck's Tackle & Shot and how to pull it up." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Published as confirmed: Style tab from GamesRadar+, clothing and mirror tips from Kotaku, 24-hour stores (Kotaku), bandanas at Ammu-Nation (Arekkz Gaming and Game Rant). A dedicated mask shop is still unconfirmed." }
 perguntas:
-  - { p: "Where do you buy a mask in GTA 6?", r: "The confirmed option is a bandana, usually sold at Ammu-Nation gun stores. No source has shown a dedicated mask shop so far." }
+  - { p: "Where do you buy a mask in GTA 6?", r: "At Suburban in Downtown Vice City, which has ski masks and hockey masks. For something cheaper, Ammu-Nation gun stores usually sell a bandana." }
   - { p: "Where do you get a haircut in GTA 6?", r: "At any salon listed under the Style tab of the map index. The bathroom mirror at home only lets you shave or trim your hair and beard." }
   - { p: "Where is the tattoo shop in GTA 6?", r: "Tattoo parlors are listed under the Style tab of the index. Electric Fang in Stockyard is an Ultimate Edition exclusive." }
   - { p: "Do GTA 6 stores close at night?", r: "No. Rockstar says all of the game's 700-plus stores stay open 24 hours a day, every day." }
   - { p: "How do you remove a tattoo in GTA 6?", r: "Go to a tattoo parlor, select the tattoo you already have in the list and hold the Remove Tattoo button. It costs $250, as 1UPTips and EfiRun show." }
 ---
 
-Every clothing store, tattoo parlor and hair salon in GTA 6 shows up under the **Style** tab of the map index. If you want to hide your face, the one confirmed option is a **bandana**, which you'll usually find at **Ammu-Nation** gun stores. Nobody has found a dedicated mask shop yet.
+Every clothing store, tattoo parlor and hair salon in GTA 6 shows up under the **Style** tab of the map index. If you want to hide your face, pick up a **bandana** at an **Ammu-Nation** gun store or a proper **mask** at **Suburban** in Downtown Vice City.
 
 ## Finding the shops on the map
 
@@ -56,14 +61,14 @@ Opening hours are never a problem. Rockstar told Kotaku the game has **more than
 
 ## Masks: what we know
 
-This is the shakiest part of the guide, so here's exactly what has been confirmed:
-
+- **Real masks at Suburban.** The Downtown Vice City store has a **Masks** section with a black 1 Hole Ski Mask and a hockey mask. The hockey mask is **$89** before the discount in TJRH's video.
+- **Cheaper ones elsewhere.** Dexerto lists hockey masks for **$13 to $19** at **Bargain World** and a 3 Hole Ski Mask for **$41** at the **Quickscope** gun store.
 - **Bandanas at gun stores.** Arekkz Gaming suggests buying a bandana at a gun shop to cover your face during crimes. Game Rant agrees: bandanas are among the first masks you can buy and usually turn up at **Ammu-Nation**, even though accessories aren't on the store's list.
 - **A neck gaiter in the Keys.** Game Rant also found a gaiter for sale at **Chuck's Tackle & Shot** in the Keys.
 - **How to wear it.** It sits in the top slot of the item wheel and has two styles. Around your neck it hides nothing. Pulled up over your face it hides your identity, but walking around like that draws attention, especially from cops.
 - **Take it off late.** Remove it only once you're mostly in the clear. Pull it down too early and the police get a look at you.
 
-What is **not** confirmed: a real mask store selling rubber or costume masks. JoblessGarrett went looking early in the game and couldn't find a mask at a clothing store or anywhere else. We'll update this page if one turns up.
+Nobody has shown a store that sells **only masks**. Want to pair the black ski mask with armor and camo pants? See our [tactical outfits](../gta-6-tactical-swat-military-outfits/).
 
 ### Step by step: buy it and wear it
 

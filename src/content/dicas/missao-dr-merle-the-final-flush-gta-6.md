@@ -13,7 +13,6 @@ imagens:
 fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/dont-flush-qr-code-easter-egg/", titulo: "GTA 6 Don't Flush QR code Easter egg: Location and secret mission", data: "2026-11-22T10:56:24-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=V2sjOru-6vE", titulo: "GTA 6 Dr. Merle Guide - No Flushers Quest, Free Bugatti, and Stamina Increase (Strangers and Freaks)", minuto: "0:00", data: "2026-11-27T17:00:22-03:00" }
@@ -26,15 +25,16 @@ fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
   - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
+  - { data: "2026-12-27T05:48:00-03:00", nota: "Cartaz: a boate Nine1Nine fica no centro de Vice City, não em Salton. Entraram a academia Dynamix Fitness e o quadro de avisos de Port Gellhorn (Dexerto)." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
-  - { data: "2026-12-25T10:50:00-03:00", nota: "Câmara: Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem o fôlego. O NoobFeed diz o contrário, e ninguém mostrou na tela." }
-  - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, NoobFeed, Dexerto e Incredilags fazem a mesma missão, e lemos o código 00-00-02, a senha 3612 e o aviso de fôlego nas telas do GTA BOOM." }
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Câmara: Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem o fôlego. Ninguém mostrou isso na tela." }
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, Dexerto e Incredilags fazem a mesma missão, e lemos o código 00-00-02, a senha 3612 e o aviso de fôlego nas telas do GTA BOOM." }
 perguntas:
   - { p: "Como começar The Final Flush no GTA 6?", r: "Escaneie com o WAiNK um cartaz Stop! Don't Flush, como o do banheiro público de Corsair Key. Responda que quer a verdade e vá ao Frank's Waffles, em Tequesta." }
   - { p: "Qual é o código do Dr. Merle?", r: "00-00-02. Ele chega por mensagem e também aparece na marca da missão no mapa." }
-  - { p: "Preciso entrar na câmara depois do Dr. Merle?", r: "Entre. É o único caminho em que o prêmio de fôlego aparece na tela. Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem ele. O NoobFeed diz o contrário." }
+  - { p: "Preciso entrar na câmara depois do Dr. Merle?", r: "Entre. É o único caminho em que o prêmio de fôlego aparece na tela. Screen Rant e DualShockers, do mesmo grupo, dizem que quem foge fica sem ele." }
   - { p: "O que tem no bunker 3612?", r: "Os corpos do Dr. Merle, do personagem que entrou na câmara e de um homem careca sem nome. Não há prêmio." }
 cortes: []
 ---
@@ -49,9 +49,11 @@ Procure um cartaz **"Stop! Don't Flush"** ("pare, não dê descarga") e escaneie
 
 | Onde | Fonte |
 |---|---|
-| **Banheiro público de Corsair Key**, o único prédio da ilhota | GTA BOOM, Dexerto e NoobFeed |
+| **Banheiro público de Corsair Key**, o único prédio da ilhota | GTA BOOM e Dexerto |
 | Casinha de um parque de trailers, ao sul de Grassrivers | Incredilags e Vandal |
-| Banheiro da boate Nine1Nine, em Salton | NoobFeed e Dexerto |
+| Boate Nine1Nine, no centro de Vice City: última cabine do banheiro, acima da privada | Dexerto |
+| Academia Dynamix Fitness, em Vice City: cabine na área dos chuveiros | Dexerto |
+| Quadro de avisos em Port Gellhorn | Dexerto |
 
 Corsair Key fica perto da casa do Jason, então é o mais fácil no começo. Responda à mensagem com **TRUTH** (verdade). O Frank's Waffles aparece no mapa com o código **00-00-02**.
 
@@ -85,7 +87,7 @@ O Merle entra no cilindro e pede a descarga. **Aperte o botão.** O GTA BOOM avi
 
 Depois toca um alarme e uma voz manda não entrar. **Entre mesmo assim.** Você acorda no seu esconderijo, ou bem perto dele, com o aviso **Max stamina increased**.
 
-**Fugir não vale o risco.** O Screen Rant e o DualShockers, sites do mesmo grupo, avisam que quem corre enfrenta a polícia e **fica sem o aumento de fôlego**. O NoobFeed diz que o prêmio vem do mesmo jeito. Nenhum deles mostra a tela de quem fugiu. O ScereBro testou as duas opções: com quem entrou, o aviso do fôlego aparece na tela; com quem fugiu, o vídeo corta antes de mostrar qualquer prêmio.
+**Fugir não vale o risco.** O Screen Rant e o DualShockers, sites do mesmo grupo, avisam que quem corre enfrenta a polícia e **fica sem o aumento de fôlego**. Nenhum dos dois mostra a tela de quem fugiu. O ScereBro testou as duas opções: com quem entrou, o aviso do fôlego aparece na tela; com quem fugiu, o vídeo corta antes de mostrar qualquer prêmio.
 
 ## 6. O bunker 3612
 

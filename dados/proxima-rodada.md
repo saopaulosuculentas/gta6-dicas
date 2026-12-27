@@ -398,3 +398,17 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **Sem achado até agora:** 5710 (Prairie Court), Quit Mission no Xbox, The Kitty Litter, Lucia ligando às 14h20, preço na tela das cartas Maleek Rivers, Dominic Brizzolato e Quinton Allen, HUD em espanhol, se a senha 0135 é fixa. O 23554 (Camp Moonflower) está certo e já está no ar; o 4417 é erro de legenda, o certo é 44017.
 - (feito em 27/12, 4h20: ritual de Capri, Batmóvel, snorkel, esterco na joalheria, Jackson Strap, pinturas secretas; 156 ajustes, com letreiros CONSUME, sereia do Oceanarium e tabela dos desafios. Notícia: rumor do GTA 6 em disco em dezembro, negado em junho.)
 - Notícias: em 1/1, marcar o rumor do disco com `desfecho: desmentido` se nada sair. Casaco do Red Dead Online vence em 28/12. NBA 2K27 vence em 15/1/2027.
+
+## Sobrou da rodada de 27/12, 5h40 (próximas pastas: novos39 e noticias39)
+
+- **Melhor assunto:** guia do Street Trash 3 (6 engrenagens, elevador, 6 minutos no teto, modo 666). Lidos: Game Rant, GTA 6 Player Tools e How To Video Game. O site só tem a página do troféu Stick Fiddler. ShowGamer barrado.
+- **Missão One for the Road, do Sal (Port Gellhorn):** PowerPyx (27/12), AlcastHQ e Thumb Wars, lidos. Capítulo 2 em diante, só um personagem, sem ponto fixo, e o Kingpin Bowling precisa estar disponível para roubo.
+- **DayOne (playday.one):** linka falha de dinheiro numa das matérias. Está em 12 arquivos no ar: abrir cada matéria e trocar a que linka.
+- **Hypebeast de 7/12 e CNBC de 19/12:** não usar (levam a projetos de port ou a fórum de pirataria).
+- **Guia do Cyberleek (PT e EN):** dá nome a um port e tem fontes antigas sobre ports. Precisa de revisão própria.
+- **SMS-01:** falta saber se a 9ª caçada do Bret entrega o rifle ou só libera a compra.
+- **Mapa das 24 lojas de armas por tipo** (Limited, Standard, Hunting, Expanded): falta medir os pontos no mapa do jogo.
+- WAiNK por condado (GTA BOOM), segunda fonte dos cogumelos de metal em Lummox, terceiro piano na casa do produtor em Capri, imagem do tiro com uma mão, preço da máscara preta da Suburban.
+- Continuam da lista das 4h20: pinturas com asterisco, Zorrusso (dois valores de registro), dica "locked" do Randy, Quit Mission no Xbox, vídeos sem ler.
+- **Estudo de público de fora (27/12):** agente/trabalho/estudo-ext/estudo-publico-exterior.html. Sugestão: 1 ou 2 assuntos novos por ronda e o resto do tempo em páginas EN com muita aparição e pouco clique. Esperar o OK do Luan para mudar o ritmo.
+- (feito em 27/12, 5h40: roupa tática, sniper, atirar com uma mão; 149 ajustes; NoobFeed, ShowGamer, Power Up Gaming, GTA Playbook, Notebookcheck e CNBC fora de todas as páginas.)

@@ -86,4 +86,4 @@ También de TJRH, en un video del 26 de diciembre:
 
 ## Falta la patrulla
 
-Mira [dónde están las patrullas especiales](../vehiculos-policia-law-and-order-gta-6/). Si te gustan las prendas difíciles, hay más en [ropa secreta](../ropa-secreta-gta-6/).
+Mira [dónde están las patrullas especiales](../vehiculos-policia-law-and-order-gta-6/). Si te gustan las prendas difíciles, hay más en [ropa secreta](../ropa-secreta-gta-6/). ¿Prefieres SWAT? Mira la [ropa táctica](../ropa-tactica-militar-swat-gta-6/).

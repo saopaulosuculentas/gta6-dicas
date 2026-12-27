@@ -22,7 +22,6 @@ fontes:
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=T0GwJU1Qhtw", titulo: "GTA 6: SHOOT THIS TV to REVEAL the TRUTH! (GTA 6 Gliding Man Mystery)", minuto: "0:00", data: "2026-12-17T16:22:01-03:00" }
   - { tipo: youtube, canal: "Capone A Gamer", url: "https://www.youtube.com/watch?v=q-5bgPCZdJ8", titulo: "GTA 6 - The Gliding Man Mystery Continued - Secret Images", minuto: "2:45", data: "2026-12-24T18:39:29-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far", titulo: "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far", data: "2026-12-01T17:51:58-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Watchtower Gliding Man Easter Egg", data: "2026-11-30T15:00:00-03:00" }
   - { tipo: youtube, canal: "WantedGator", url: "https://www.youtube.com/watch?v=Jv7aSmlxHKg", titulo: "The Truth About GTA 6's Gliding Man Mystery (DEBUNKED)", minuto: "9:08", data: "2026-12-25T14:37:28-03:00" }
 descoberto_em: "2026-12-25T01:47:00-03:00"
 atualizado_em: "2026-12-26T05:10:00-03:00"

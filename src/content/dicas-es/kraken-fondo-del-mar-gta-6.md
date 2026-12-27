@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=VqEkFUA5lAU&t=447s", titulo: "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!", minuto: "7:27", data: "2026-11-24T23:26:32-03:00" }
   - { tipo: youtube, canal: "Gator Keys", url: "https://www.youtube.com/watch?v=GfJ1Fwf0te8&t=122s", titulo: "Every Underwater Easter EGG Found in GTA VI so far...", minuto: "2:02", data: "2026-12-02T18:19:14-03:00" }
   - { tipo: youtube, canal: "Robbin Rams", url: "https://www.youtube.com/watch?v=D2nOcgWsG1k", titulo: "I Found the Secret Kraken Easter Egg in GTA 6!", minuto: "0:00", data: "2026-11-19T04:45:13-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-wizards-ruin-arcade-location-where-find-gta-online-easter-egg/", titulo: "Where to Find Wizard’s Ruin Arcade in GTA 6 (GTA Online Easter Egg)", data: "2026-12-21T17:47:32-03:00" }
 descoberto_em: "2026-12-15T05:31:00-03:00"
-atualizado_em: "2026-12-15T05:31:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Se agregó la máquina arcade Wizard’s Ruin, hundida cerca del kraken del barco. Solo Game Rant da la ubicación." }
   - { data: "2026-12-15T05:31:00-03:00", nota: "Publicada como confirmada: MrDalekJD, ZacCoxTV y Gator Keys muestran los mismos tres kraken (tranvía, avión y barco). MrDalekJD y ZacCoxTV muestran el helicóptero hundido con el esqueleto en la camilla." }
 perguntas:
   - { p: "¿Dónde está el kraken en GTA 6?", r: "Son tres esculturas en el fondo del mar. La del tranvía está unos 400 m al este de la punta sur de Dalton Island, la del avión unos 700 m al suroeste de esa misma punta y la del barco a poco más de 1 km al sur de la punta este de Gloriana Key." }
@@ -47,6 +49,10 @@ Las distancias son de MrDalekJD. Marca el punto, ve en lancha y baja.
 3. **El del barco** es el mejor de los tres para MrDalekJD. Puedes **nadar por dentro** del barco mientras los tentáculos se cierran a tu alrededor. Robbin Rams encontró un bote de buceo parado justo encima, lo que ayuda a ubicarlo.
 
 MrDalekJD lo comprobó: ninguno de los tres tiene arma, dinero ni trofeo. Es solo por el susto y la foto.
+
+## Cerca del kraken del barco: una máquina arcade hundida
+
+Al sureste de **Gloriana Key**, un poco al suroeste del kraken, hay una máquina de **Wizard’s Ruin**, un juego que los fans conocen de GTA Online. La ubicación viene solo de Game Rant: deja la lancha junto a la **boya verde**, ponte el traje de buceo, sumérgete y sigue la pendiente del fondo hasta verla. **No funciona**. Para jugar de verdad, mira las [máquinas arcade de GTA 6](../arcade-gta-6-trofeo-stick-fiddler/).
 
 ## El helicóptero hundido y el esqueleto en la camilla
 

@@ -19,7 +19,6 @@ fontes:
   - { tipo: youtube, canal: "AR12Gaming", url: "https://www.youtube.com/watch?v=VciglaUzy9k", titulo: "How To Build GTA 6's FASTEST Drag Car!!", minuto: "9:01", data: "2026-12-26T15:09:45-03:00" }
   - { tipo: youtube, canal: "Broughy1322", url: "https://www.youtube.com/watch?v=w4rmgKwYrL4", titulo: "The Fastest Muscle Cars In GTA 6", minuto: "2:28", data: "2026-12-26T13:00:31-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-tuning-guide-best-upgrades/", titulo: "GTA 6: Car Tuning Guide (Best Upgrades)", data: "2026-12-04T14:09:28-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-vehicles", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Vehicles", data: "2026-11-21T15:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
 atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:

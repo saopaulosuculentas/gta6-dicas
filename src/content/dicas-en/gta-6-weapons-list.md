@@ -78,4 +78,4 @@ PC Gamer's list **doesn't say where to find each gun**. Here's what we do know:
 
 - **Ammu-Nation:** the gun store appears in the second trailer, stocked with rifles and SMGs. To store and recover what you buy, see [how to store weapons in your trunk](../gta-6-store-weapons-trunk/).
 - **Police cars:** in a separate guide, PC Gamer shows cop car trunks holding assault rifles, shotguns and even body armor. The steps are in [free guns from cop cars](../gta-6-free-guns-cop-cars/).
-- **Early game:** you can grab a rifle early at the [early money warehouse](../gta-6-early-money-warehouse/), and a sniper rifle from the [Skunk Ape mission](../gta-6-skunk-ape-mission-sniper-rifle/).
+- **Early game:** you can grab a rifle early at the [early money warehouse](../gta-6-early-money-warehouse/), and a sniper rifle from the [Skunk Ape mission](../gta-6-skunk-ape-mission-sniper-rifle/). Want to buy one instead? See [where to buy a sniper rifle](../gta-6-where-to-buy-sniper-rifle/).

@@ -1,7 +1,7 @@
 ---
 titulo: "Dónde comprar máscaras, ropa, tatuajes y cortes de pelo en GTA 6"
 titulo_seo: "Dónde comprar máscaras, ropa y tatuajes en GTA 6"
-resumo: "En GTA 6 la ropa, los tatuajes y las peluquerías están en la pestaña Style del índice, abiertos 24 horas. Para taparte la cara, compra una bandana."
+resumo: "En GTA 6 la ropa, los tatuajes y las peluquerías están en la pestaña Style del índice, abiertos 24 horas. Para taparte la cara, ve a Suburban o compra una bandana."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -28,21 +28,26 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
   - { tipo: youtube, canal: "1UPTips", url: "https://www.youtube.com/watch?v=S-_6Og4Wa0o", titulo: "GTA 6 - How To Remove A Tattoo | How To Change Or Remove Ink Easily", minuto: "0:41", data: "2026-11-19T22:00:11-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=AVhfT6YZYvI", titulo: "How to Remove Tattoos in GTA 6: Tattoo Shop Location and $250 Removal Cost", minuto: "0:23", data: "2026-11-23T12:31:09-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=BGQQ3411Hyg", titulo: "How to Make POLICE, SWAT & TACTICAL OUTFITS in GTA 6!", minuto: "2:36", data: "2026-11-30T15:47:51-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Máscaras: Suburban, en el centro, vende pasamontañas y máscaras de hockey (leído en pantalla en el video de TJRH y mostrado también por DPJ). Agregamos también los modelos de Bargain World y Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Nueva pregunta: cómo quitar un tatuaje y cuánto cuesta." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró dónde comprar ropa de playa: De'Luge Swimwear, en Ocean Beach (All Things How, una sola fuente), y una tienda junto a Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Nombre de la tienda de electrónica corregido: en pantalla es Zekes Gadgets. Se agregaron enlaces a zapaterías y auriculares." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Dónde se compran máscaras en GTA 6?", r: "La opción confirmada es la bandana de las tiendas Ammu-Nation. Cerca de la casa de Jason, Chuck's Tackle & Shot vende una para el cuello que también tapa la cara." }
+  - { p: "¿Dónde se compran máscaras en GTA 6?", r: "En Suburban, en el centro de Vice City, que tiene pasamontañas y máscaras de hockey. Más barata es la bandana de Ammu-Nation o la de cuello de Chuck's Tackle & Shot, cerca de la casa de Jason." }
   - { p: "¿Dónde cortarse el pelo en GTA 6?", r: "En una peluquería de la pestaña Style del índice del mapa. En el espejo de casa solo puedes rasurar o acortar el pelo y la barba." }
   - { p: "¿Dónde hacerse tatuajes en GTA 6?", r: "En los estudios de la pestaña Style del índice. Electric Fang, en Stockyard, es exclusivo de la edición Ultimate." }
   - { p: "¿Las tiendas de GTA 6 cierran de noche?", r: "No. Rockstar dice que las más de 700 tiendas del juego están abiertas las 24 horas, todos los días." }
   - { p: "¿Cómo quitar un tatuaje en GTA 6?", r: "Ve a un estudio de tatuajes, elige en la lista el tatuaje que ya tienes y mantén presionado el botón Remove Tattoo. Cuesta $250, muestran 1UPTips y EfiRun." }
 ---
-En GTA 6 la ropa, los tatuajes, los cortes de pelo y el maquillaje se compran en las tiendas de la pestaña **Style** del índice del mapa. Para taparte la cara, compra una **bandana** en **Ammu-Nation**. Ninguna de las fuentes que revisamos muestra una tienda solo de máscaras.
+En GTA 6 la ropa, los tatuajes, los cortes de pelo y el maquillaje se compran en las tiendas de la pestaña **Style** del índice del mapa. Para taparte la cara, compra una **bandana** en **Ammu-Nation** o una **máscara** en **Suburban**, en el centro de Vice City.
 
 ## Cómo encontrar las tiendas
 
@@ -58,6 +63,9 @@ Ve a la hora que quieras: Rockstar le dijo a Kotaku que hay **más de 700 tienda
 |---|---|
 | Bandana | Ammu-Nation (Arekkz Gaming y Game Rant) |
 | Bandana de cuello | Chuck's Tackle & Shot, en los Cayos, cerca de la casa de Jason |
+| Pasamontañas negro (1 Hole Ski Mask) y máscara de hockey de $89 | Suburban, en el centro de Vice City (visto en el video de TJRH) |
+| Máscara de hockey, de $13 a $19 | Bargain World (Dexerto) |
+| Pasamontañas de tres agujeros, $41 | Quickscope, tienda de armas (Dexerto) |
 
 Para comprar la de **Chuck's Tackle & Shot**, según PC Gamer:
 
@@ -68,7 +76,7 @@ Para comprar la de **Chuck's Tackle & Shot**, según PC Gamer:
 
 **Cuidado:** caminar con la cara tapada llama la atención de la policía. Y no te la quites antes de estar a salvo, porque verán quién eres.
 
-¿Buscas algo más raro? La máscara de luchador no se vende: está en [ropa secreta](../ropa-secreta-gta-6/).
+¿Buscas algo más raro? La máscara de luchador no se vende: está en [ropa secreta](../ropa-secreta-gta-6/). Para combinar el pasamontañas negro, mira la [ropa táctica](../ropa-tactica-militar-swat-gta-6/).
 
 ## Ropa
 

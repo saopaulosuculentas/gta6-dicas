@@ -43,9 +43,12 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=3Muz8yHKEFA", titulo: "247 Ocean Beach All Safe Codes GTA 6", minuto: "1:12", data: "2026-11-30T16:58:23-03:00" }
   - { tipo: youtube, canal: "Mr ZEUS OK", url: "https://www.youtube.com/watch?v=RoXvpPJpT80", titulo: "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!", minuto: "5:23", data: "2026-12-25T10:00:20-03:00" }
   - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-safe-code-locations/", titulo: "All Safe Code Locations In GTA 6", data: "2026-11-25T08:46:34-03:00" }
+  - { tipo: youtube, canal: "VCNN", url: "https://www.youtube.com/watch?v=r8xcCiI-gGc", titulo: "All GTA 6 Safe Codes & Locations (Every Safe Code + Key Valuables)", minuto: "12:30", data: "2026-11-30T14:00:18-03:00" }
 descoberto_em: "2026-12-22T20:04:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Se agregó el tráiler de Prairie Court, en Port Gellhorn: el código está en una nota verde y, según TechWiser, cambia de una partida a otra." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregaron tres códigos: 24/7 de Ocean Beach (1739), garaje de Ocean Beach (02605) y Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: el código es aleatorio (tres videos, tres números). Enlace a la guía." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Búnker 3612: agregamos en qué lado de la isla está y el enlace a la misión del Dr. Merle. GTA BOOM muestra la misma clave en el teclado." }
@@ -141,6 +144,8 @@ También puedes filtrar todo esto, junto con los trucos, en [claves y códigos](
 **Búscalo escrito.** Suele estar en una nota, en un **tablero de la oficina trasera**, o lo lleva un **guardia** que dejaste inconsciente. Activa el **modo Focus** (**L3 y R3** a la vez): resalta las notas con códigos, los enemigos detrás de las paredes y la propia caja fuerte.
 
 **Los bancos y la tienda Avery Pawn usan códigos aleatorios.** En Avery Pawn, en Port Gellhorn, un video muestra 1488, pero el tuyo será otro. En Fleeca VCIA, a un jugador le salió 8794 y a otro 1641. Mira los [22 bancos](../bancos-para-robar-gta-6-ubicaciones/). El de Dolos Exotic Car Rental también es aleatorio: a tres jugadores les salió 7004, 7469 y 8493. Mira [dónde leer el código de Dolos](../dolos-exotic-car-rental-codigo-caja-fuerte-gta-6/).
+
+**En el tráiler de Prairie Court, en Port Gellhorn, lee la nota.** Es la casa celeste con un banco de trabajo en el porche. El papel verde con el código está ahí, y la caja fuerte está en el dormitorio, sobre la cómoda. A TechWiser le salió **5710**, pero avisa que el número cambia de una partida a otra.
 
 **Amenaza a un empleado.** Apúntale con el arma y elige **Safe Code**. En algunos atracos también vacía la caja registradora.
 

@@ -14,7 +14,6 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tow-truck-location/", titulo: "GTA 6: Where to Find a Tow Truck at Peyton's Yard in Hamlet and Anthony's Auto Repair", data: "2026-12-11T05:15:27-03:00" }
   - { tipo: youtube, canal: "Stoic GTA", url: "https://www.youtube.com/watch?v=a3jPtczygR0", titulo: "Where to Find & How to Use a Tow Truck in GTA 6 (Location Guide)", minuto: "0:00", data: "2026-11-22T01:18:48-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-towing/", titulo: "GTA 6 Towing: Car Trailer, Tow Truck Locations and Winch", data: "2026-12-04T04:52:45-03:00" }
-  - { tipo: site, canal: "ShowGamer", url: "https://showgamer.com/en/guides/9261-gde-nayti-evakuator-v-gta-6-vse-mesta-i-upravlenie", titulo: "GTA 6 Tow Truck Locations: Where to Find and How to Use Them", data: "2026-12-09T12:00:00-03:00" }
   - { tipo: site, canal: "ViceCityPedia", url: "https://vicecitypedia.com/en/guides/tow-truck/", titulo: "GTA 6 tow truck locations and free winch trucks (map)", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/tow-truck-location-gta-6/", titulo: "How to Find the Tow Truck Location in GTA 6", data: "2026-12-02T09:27:02-03:00" }
   - { tipo: youtube, canal: "James M Biondi Quality Assurance", url: "https://www.youtube.com/watch?v=0LFCZvYM2Bc", titulo: "GTA VI : Story Mode - Tow Truck Locations", minuto: "2:24", data: "2026-11-24T19:26:31-03:00" }
@@ -22,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
+  - { data: "2026-12-27T05:48:00-03:00", nota: "Vice City: saiu a borracharia do Megamart, que não conseguimos confirmar, e entraram Balsero e a NE 3rd St (ViceCityPedia)." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Registro: agora são duas fontes dizendo que as oficinas não aceitam o guincho (All Things How e KhrazeGaming). Entrou o uso com carro que pede clonador, fonte única." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Publicada como confirmada: o AlcastHQ lista os pátios da polícia e o James M Biondi entra num deles. Ele e o GTA 6 Tutorials mostram o guincho da Chips Bodyshop, em Key Lento. Os comandos foram lidos na tela do Stoic GTA e do JT11 Games." }
 perguntas:
@@ -47,7 +47,7 @@ cortes: []
 | **Hamlet** | Terreno do Peyton, ao lado do Pay 'n' Spray | Yankee azul e uma prancha branca |
 | **Hamlet** | Pátio atrás da delegacia | O guincho da missão Unwanted Attention |
 | **Oeste de Ambrosia** | Pista de pouso em Frogswater, perto da entrada | Vapid '70 Reclaimer branco |
-| **Vice City** | Borracharia em frente ao Megamart, segundo o ShowGamer | O JT11 Games também achou um Vapid '70 Reclaimer numa borracharia da cidade |
+| **Vice City** | Sem ponto fixo conhecido. Rode por **Balsero**, onde o '80 Yankee mais aparece no trânsito (ViceCityPedia) | O JT11 Games achou um Vapid '70 Reclaimer numa borracharia da cidade. Perto das 13h, às vezes passa um guincho na NE 3rd St |
 | **Gellhorn International Raceway** | Na frente da pista de arrancada | Caminhões prancha |
 
 Também passa guincho no **trânsito**, muitas vezes com um carro pendurado. O AlcastHQ cita a **Bastion Street**, em Port Gellhorn, e o James M Biondi manda olhar as avenidas grandes. Oficinas e obras na rua são outras apostas.

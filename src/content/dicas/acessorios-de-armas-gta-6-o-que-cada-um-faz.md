@@ -16,7 +16,7 @@ fontes:
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=agIbVSlqU9w", titulo: "The MOST POWERFUL Weapon Attachment You NEED To Be Using in GTA 6! (STEALTH In Depth Guide)", minuto: "1:11", data: "2026-11-22T16:09:00-03:00" }
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "8:35", data: "2026-12-26T15:00:30-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-weapon-modding-guide", titulo: "GTA 6: Weapon Modding Guide - Everything You Need To Know", data: "2026-11-21T03:19:26-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-weapons", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Weapons", data: "2026-11-20T15:00:00-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/", titulo: "How Do Weapons Work in GTA 6? Buying and Storing Guns, Explained", data: "2026-11-18T10:57:10-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
 atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:
@@ -38,7 +38,7 @@ cortes: []
 3. Aperte **X** (A no Xbox) em **Modify**.
 4. Aperte **R3** para ver os números. Sem isso, o menu esconde o que você está perdendo, avisa o Arktix.
 
-Loja maior tem mais peças. E, quanto mais você gasta, mais estoque aparece, segundo o NoobFeed.
+Loja maior tem mais peças. E, quanto mais armas você compra, mais peças a loja libera, segundo o Insider Gaming.
 
 ## O que cada peça faz
 

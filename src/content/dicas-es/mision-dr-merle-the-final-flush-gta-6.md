@@ -14,7 +14,6 @@ imagens:
 fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809", titulo: "No Flushers Sewerage Bunker in GTA 6: Code 3612, the Route Down and the Three Bodies", data: "2026-12-14T23:02:58-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-final-flush-easter-egg", titulo: "Grand Theft Auto 6 Guide | How to Find Final Flush Easter Egg", data: "2026-12-01T13:53:34-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/dont-flush-qr-code-easter-egg/", titulo: "GTA 6 Don't Flush QR code Easter egg: Location and secret mission", data: "2026-11-22T10:56:24-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-the-final-flush-side-mission/", titulo: "GTA 6 The Final Flush Mission: How to Permanently Increase Stamina", data: "2026-11-29T06:18:10-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=V2sjOru-6vE", titulo: "GTA 6 Dr. Merle Guide - No Flushers Quest, Free Bugatti, and Stamina Increase (Strangers and Freaks)", minuto: "0:00", data: "2026-11-27T17:00:22-03:00" }
@@ -27,14 +26,15 @@ fontes:
   - { tipo: site, canal: "Screen Rant", url: "https://screenrant.com/gta-6-final-flush-chamber-choice/", titulo: "GTA 6: Should You Get In The Chamber In 'The Final Flush'", data: "2026-11-23T14:57:28-03:00" }
   - { tipo: site, canal: "DualShockers", url: "https://www.dualshockers.com/gta-6-how-to-permanently-increase-your-stamina-the-final-flush/", titulo: "GTA 6: How To Permanently Increase Your Stamina (The Final Flush)", data: "2026-11-24T09:15:00-03:00" }
 descoberto_em: "2026-12-25T07:48:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
-  - { data: "2026-12-25T10:50:00-03:00", nota: "Cámara: Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin la resistencia. NoobFeed dice lo contrario, y nadie lo mostró en pantalla." }
-  - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, NoobFeed, Dexerto e Incredilags hacen la misma misión, y leímos el código 00-00-02, la clave 3612 y el aviso de resistencia en las pantallas de GTA BOOM." }
+  - { data: "2026-12-27T05:48:00-03:00", nota: "Cartel: el club Nine1Nine está en el centro de Vice City, no en Salton. Agregamos el gimnasio Dynamix Fitness y el tablón de anuncios de Port Gellhorn (Dexerto)." }
+  - { data: "2026-12-25T10:50:00-03:00", nota: "Cámara: Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin la resistencia. Nadie lo mostró en pantalla." }
+  - { data: "2026-12-25T07:48:00-03:00", nota: "Publicada como confirmada: GTA BOOM, Dexerto e Incredilags hacen la misma misión, y leímos el código 00-00-02, la clave 3612 y el aviso de resistencia en las pantallas de GTA BOOM." }
 perguntas:
   - { p: "¿Cómo empezar The Final Flush en GTA 6?", r: "Escanea con WAiNK un cartel Stop! Don't Flush, como el del baño público de Corsair Key. Responde que quieres la verdad y ve a Frank's Waffles, en Tequesta." }
   - { p: "¿Cuál es el código del Dr. Merle?", r: "00-00-02. Llega por mensaje y también aparece en la marca de la misión en el mapa." }
-  - { p: "¿Hay que entrar en la cámara después del Dr. Merle?", r: "Sí. Es la única opción en la que el aumento de resistencia se ve en pantalla. Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin él. NoobFeed dice lo contrario." }
+  - { p: "¿Hay que entrar en la cámara después del Dr. Merle?", r: "Sí. Es la única opción en la que el aumento de resistencia se ve en pantalla. Screen Rant y DualShockers, del mismo grupo, dicen que quien huye se queda sin él." }
   - { p: "¿Qué hay en el búnker 3612?", r: "Los cuerpos del Dr. Merle, del personaje que entró en la cámara y de un hombre calvo sin nombre. No hay premio." }
 cortes: []
 ---
@@ -49,9 +49,11 @@ Busca un cartel **"Stop! Don't Flush"** ("alto, no jales la palanca") y escanea 
 
 | Dónde | Fuente |
 |---|---|
-| **Baño público de Corsair Key**, el único edificio de la islita | GTA BOOM, Dexerto y NoobFeed |
+| **Baño público de Corsair Key**, el único edificio de la islita | GTA BOOM y Dexerto |
 | Caseta de un parque de tráileres, al sur de Grassrivers | Incredilags y Vandal |
-| Baño del club Nine1Nine, en Salton | NoobFeed y Dexerto |
+| Club Nine1Nine, en el centro de Vice City: último cubículo del baño, encima del inodoro | Dexerto |
+| Gimnasio Dynamix Fitness, en Vice City: cubículo en la zona de duchas | Dexerto |
+| Tablón de anuncios en Port Gellhorn | Dexerto |
 
 Corsair Key queda cerca de la casa de Jason, así que es el más fácil al principio. Contesta el mensaje con **TRUTH** (verdad). Frank's Waffles aparece en el mapa con el código **00-00-02**.
 
@@ -85,7 +87,7 @@ Merle se mete en el cilindro y te pide que lo mandes por el drenaje. **Presiona 
 
 Después suena una alarma y una voz te dice que no entres. **Entra de todos modos.** Despiertas en tu refugio, o muy cerca, con el aviso **Max stamina increased**.
 
-**Huir no vale el riesgo.** Screen Rant y DualShockers, sitios del mismo grupo, avisan que te persigue la policía y **te quedas sin el aumento de resistencia**. NoobFeed dice que el premio llega igual. Ninguno muestra la pantalla de quien huyó. ScereBro probó las dos: con quien entró, el aviso de resistencia sale en pantalla; con quien huyó, el video corta antes de mostrar algún premio.
+**Huir no vale el riesgo.** Screen Rant y DualShockers, sitios del mismo grupo, avisan que te persigue la policía y **te quedas sin el aumento de resistencia**. Ninguno de los dos muestra la pantalla de quien huyó. ScereBro probó las dos: con quien entró, el aviso de resistencia sale en pantalla; con quien huyó, el video corta antes de mostrar algún premio.
 
 ## 6. El búnker 3612
 

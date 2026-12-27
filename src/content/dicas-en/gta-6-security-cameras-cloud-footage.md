@@ -16,7 +16,6 @@ fontes:
   - { tipo: youtube, canal: "Fallout Plays", url: "https://www.youtube.com/watch?v=yqkpZaPrLjI", titulo: "You've Been Robbing Banks All Wrong in GTA 6", minuto: "3:41", data: "2026-12-26T15:16:09-03:00" }
   - { tipo: youtube, canal: "Fresh Gaming", url: "https://www.youtube.com/watch?v=Zmcej9SlH-s", titulo: "GTA 6 ULTIMATE CCTV Security Cameras FULL Guide! (NEVER Get Caught Again)", minuto: "1:15", data: "2026-12-21T14:00:15-03:00" }
   - { tipo: youtube, canal: "Vice Tide", url: "https://www.youtube.com/watch?v=EhIifk0MZ6k", titulo: "How GTA 6's Cloud Cameras REALLY Work", minuto: "2:49", data: "2026-12-25T13:00:15-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-disable-store-alarms-security-cameras", titulo: "Grand Theft Auto 6 Guide | How to Disable Store Alarms and Security Cameras", data: "2026-11-22T15:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
 atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:

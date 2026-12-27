@@ -17,15 +17,17 @@ fontes:
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=B8T0lsVPXG8", titulo: "GTA 6: How to Stealthily Rob a Bank (No Wanted Level)", minuto: "3:40", data: "2026-12-03T19:04:07-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/heist-tips/", titulo: "GTA 6 heist tips: How to rob banks & stores without getting caught | GTA 6 Wiki", data: "2026-12-07T12:32:39-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-best-and-safest-way-to-rob-stores/", titulo: "GTA 6: Best and Safest Way to Rob Stores - GamesFuze", data: "2026-11-20T09:21:32-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-disable-store-alarms-security-cameras", titulo: "Grand Theft Auto 6 Guide | How to Disable Store Alarms and Security Cameras | NoobFeed", data: "2026-11-22T15:00:00-03:00" }
+  - { tipo: site, canal: "GameTyrant", url: "https://gametyrant.com/news/how-to-check-if-building-doors-have-alarms-in-gta-6", titulo: "How to Check if Doors Have Alarms in GTA 6", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: site, canal: "GameLeap", url: "https://www.gameleap.com/articles/gta-6-controls-ps5-xbox", titulo: "GTA 6 Controls Guide: PS5 & Xbox Shortcuts the Game Hides", data: "2026-12-02T15:55:39-03:00" }
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=arFTem4578s", titulo: "How To Stop CAR ALARMS In GTA 6", minuto: "0:00", data: "2026-12-02T14:17:35-03:00" }
   - { tipo: youtube, canal: "HowToDevices", url: "https://www.youtube.com/watch?v=sG8F3V4h1LU", titulo: "GTA 6: How to Shut Off Car Alarm", minuto: "0:14", data: "2026-12-08T00:03:27-03:00" }
   - { tipo: site, canal: "GamingPromax", url: "https://gamingpromax.com/how-to-stop-car-alarms-in-gta-6/", titulo: "How to Stop Car Alarms in GTA 6 (Slim Jim Guide)", data: "2026-11-24T08:25:00-03:00" }
   - { tipo: site, canal: "GameTyrant", url: "https://gametyrant.com/news/how-to-steal-cars-without-setting-off-alarms-in-gta-6", titulo: "How to Steal Cars Without Setting Off Alarms in GTA 6 - GameTyrant", data: "2026-11-22T10:00:00-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", titulo: "GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-26T02:00:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
+  - { data: "2026-12-27T05:48:00-03:00", nota: "A cor do contorno no modo foco agora tem duas fontes (GameTyrant e GameLeap), e entrou o significado do branco." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Publicada confirmada: o aviso Disarm Security System aparece na tela do AZAP e do CovertMF, e HardReset.Info, GamesFuze e Dexerto apontam o mesmo lugar." }
 perguntas:
   - { p: "Onde fica o alarme da loja no GTA 6?", r: "Na sala de segurança ou no escritório, nos fundos. É um teclado ou painel preso na parede. Nem toda loja tem." }
@@ -40,7 +42,7 @@ cortes: []
 ## Alarme de loja e joalheria
 
 1. **Abra o mapa e dê zoom na loja.** Procure uma porta lateral ou nos fundos.
-2. **Ligue o modo foco** apertando os dois analógicos (L3 + R3). Ele destaca as entradas. Segundo o NoobFeed, a porta com contorno **vermelho** está ligada ao alarme.
+2. **Ligue o modo foco** apertando os dois analógicos (L3 + R3). Ele destaca as entradas. O contorno **vermelho** marca a porta ligada ao alarme, e o **branco**, a porta comum (GameTyrant e GameLeap).
 3. **Não quebre a porta.** Isso pode disparar o **alarme silencioso**, que chama a polícia sem fazer barulho. Use a [snap gun](../slim-jim-snap-gun-gta-6/).
 4. **Ache o painel.** Fica na sala dos fundos ou no escritório, na parede.
 5. **Segure triângulo (Y)** até o círculo completar.

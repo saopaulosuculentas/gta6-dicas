@@ -1,7 +1,7 @@
 ---
 titulo: "Onde comprar máscara, roupa, tatuagem e corte de cabelo no GTA 6"
 titulo_seo: "Onde comprar máscara, roupa, tatuagem e cabelo no GTA 6"
-resumo: "No GTA 6, lojas de roupa, tatuagem e salões ficam na aba Estilo do índice do mapa e abrem 24 horas. Para cobrir o rosto, a opção confirmada é a bandana da Ammu-Nation."
+resumo: "No GTA 6, lojas de roupa, tatuagem e salões ficam na aba Estilo do índice do mapa e abrem 24 horas. Para cobrir o rosto, compre bandana na Ammu-Nation ou máscara na Suburban."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -27,23 +27,28 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=pBXkXR-XQ8w", titulo: "GTA 6 - 16 BEST Clothing Stores & Hair Salons You NEED to Visit! (Nike Sneakers, Bikinis & Outfits)", minuto: "8:52", data: "2026-11-22T14:15:09-03:00" }
   - { tipo: youtube, canal: "1UPTips", url: "https://www.youtube.com/watch?v=S-_6Og4Wa0o", titulo: "GTA 6 - How To Remove A Tattoo | How To Change Or Remove Ink Easily", minuto: "0:41", data: "2026-11-19T22:00:11-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=AVhfT6YZYvI", titulo: "How to Remove Tattoos in GTA 6: Tattoo Shop Location and $250 Removal Cost", minuto: "0:23", data: "2026-11-23T12:31:09-03:00" }
+  - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=BGQQ3411Hyg", titulo: "How to Make POLICE, SWAT & TACTICAL OUTFITS in GTA 6!", minuto: "2:36", data: "2026-11-30T15:47:51-03:00" }
+  - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-24T22:57:00-03:00"
+atualizado_em: "2026-12-27T06:02:00-03:00"
 historico:
+  - { data: "2026-12-27T06:02:00-03:00", nota: "Máscaras: a Suburban, no centro, vende gorro de assalto e máscara de hóquei (lido na tela do TJRH e mostrado pelo DPJ). Entraram também os modelos da Bargain World e da Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Nova pergunta: como remover tatuagem e quanto custa." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou onde comprar roupa de banho: De'Luge Swimwear, em Ocean Beach (All Things How, uma fonte só), e uma loja vizinha da Ferruccio Tucci (Arekkz Gaming)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Nome da loja de eletrônicos corrigido: na tela é Zekes Gadgets. Entraram os links das lojas de sapato e do fone." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "PC Gamer: onde fica a máscara no Chuck's Tackle & Shot e como subir no rosto." }
   - { data: "2026-11-19T16:53:00-03:00", nota: "Publicada como confirmada: aba Estilo do índice (GamesRadar+), dicas de roupa e espelho do Kotaku, lojas 24 horas (Kotaku), bandana na Ammu-Nation (Arekkz Gaming e Game Rant). A loja só de máscaras segue sem confirmação." }
 perguntas:
-  - { p: "Onde comprar máscara no GTA 6?", r: "A opção confirmada é a bandana, que costuma estar à venda nas lojas de armas Ammu-Nation. Nenhuma fonte mostrou, até agora, uma loja só de máscaras." }
+  - { p: "Onde comprar máscara no GTA 6?", r: "Na Suburban, no centro de Vice City, que tem gorro de assalto e máscara de hóquei. A bandana, mais barata, costuma estar nas lojas de armas Ammu-Nation." }
   - { p: "Onde cortar o cabelo no GTA 6?", r: "Num salão marcado na aba Estilo do índice do mapa. No espelho do banheiro de casa só dá para raspar ou encurtar o cabelo e a barba." }
   - { p: "Onde fazer tatuagem no GTA 6?", r: "Nos estúdios de tatuagem da aba Estilo do índice. O Electric Fang, em Stockyard, é um estúdio exclusivo da edição Ultimate." }
   - { p: "As lojas do GTA 6 fecham à noite?", r: "Não. Segundo a Rockstar, as mais de 700 lojas do jogo ficam abertas 24 horas, todos os dias." }
   - { p: "Como remover tatuagem no GTA 6?", r: "Vá a um estúdio de tatuagem, escolha na lista a tatuagem que você já tem e segure o botão Remove Tattoo. Custa US$ 250, mostram o 1UPTips e o EfiRun." }
 ---
 
-No GTA 6, roupa, tatuagem, corte de cabelo e maquiagem se compram nas lojas que aparecem na aba **Estilo** do índice do mapa. Para cobrir o rosto, a opção confirmada é a **bandana**, vendida nas lojas de armas **Ammu-Nation**. Uma loja só de máscaras ainda não apareceu em nenhuma fonte.
+No GTA 6, roupa, tatuagem, corte de cabelo e maquiagem se compram nas lojas que aparecem na aba **Estilo** do índice do mapa. Para cobrir o rosto, compre uma **bandana** nas lojas de armas **Ammu-Nation** ou uma **máscara** na **Suburban**, no centro de Vice City.
 
 Os nomes de lojas e menus estão em inglês, como saíram nos sites e vídeos. No jogo em português eles podem aparecer traduzidos.
 
@@ -57,14 +62,14 @@ Não precisa correr contra o relógio. A Rockstar contou ao Kotaku que o jogo te
 
 ## Máscara: o que se sabe
 
-Esta é a parte mais incerta. O que as fontes confirmam:
-
+- **Máscara de verdade na Suburban.** A loja do centro de Vice City tem uma seção **Masks**, com gorro de assalto preto (1 Hole Ski Mask) e máscara de hóquei, que no vídeo do TJRH custa **US$ 89** sem desconto.
+- **Mais barato em outras lojas.** O Dexerto lista máscaras de hóquei de **US$ 13 a 19** na **Bargain World** e um gorro de três furos por **US$ 41** na loja de armas **Quickscope**.
 - **Bandana na loja de armas.** O Arekkz Gaming recomenda comprar uma bandana numa loja de armas para esconder o rosto durante os crimes. O Game Rant diz o mesmo: a bandana é uma das primeiras máscaras à venda e costuma estar na **Ammu-Nation**, mesmo sem acessório aparecer na lista do que a loja vende.
 - **Bandana de pescoço nas Keys.** Ainda segundo o Game Rant, a loja **Chuck's Tackle & Shot**, nas Keys, vende uma bandana de pescoço (gaiter).
 - **Como usar.** Ela vai para o espaço de cima da roda de itens. Tem dois jeitos: no pescoço, ela **não** esconde nada; puxada sobre o rosto, esconde. Andar na rua com o rosto coberto chama atenção, principalmente da polícia.
 - **Tire só depois de fugir.** O Game Rant avisa: se tirar a máscara antes de estar a salvo, a polícia vê quem você é.
 
-O que **não** está confirmado: uma loja de máscaras de verdade, com máscara de borracha ou fantasia. O JoblessGarrett procurou no começo do jogo e não achou máscara nem em loja de roupa. Se alguém achar, esta página é atualizada.
+Uma loja **só de máscaras** ainda não apareceu em nenhuma fonte. Quer combinar o gorro preto com colete e calça camuflada? Veja a [roupa tática](../roupa-tatica-militar-swat-gta-6/).
 
 ### Passo a passo: comprar e vestir
 

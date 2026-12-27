@@ -20,13 +20,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/", titulo: "GTA 6 Vice City Narcos Collectible Card Set Locations", data: "2026-11-27T08:30:43-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/", titulo: "GTA 6 Vice City Manatees Collectible Card Set Locations", data: "2026-11-27T08:00:04-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/", titulo: "GTA 6 Los Santos Panic Collectible Card Set Locations", data: "2026-12-01T05:20:10-03:00" }
-  - { tipo: site, canal: "GTA Playbook", url: "https://gtaplaybook.com/gta6/answers/collectible-cards/", titulo: "GTA 6 collectible cards: all 480 locations in 18 sets", data: "2026-12-03T07:23:45-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules", titulo: "GTA 6: All Collectible Cards Guide (Sets, Locations & 100% Rules)", data: "2026-12-03T09:29:51-03:00" }
   - { tipo: site, canal: "GTA6Resell", url: "https://gta6resell.com/cards", titulo: "GTA 6 Collectible Card Prices: All 480 Cards and Values", data: "2026-12-11T21:00:00-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
 atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
-  - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: $8,500 leído en el menú de la tienda (Neon & Palms) y en el mapa (FlubbyDubzz); lugares revisados en PowerPyx y GTA Playbook. Los precios de una sola fuente están marcados." }
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: $8,500 leído en el menú de la tienda (Neon & Palms) y en el mapa (FlubbyDubzz); lugares revisados en PowerPyx y Gfinity. Los precios de una sola fuente están marcados." }
 perguntas:
   - { p: "¿Cuál es la carta más cara de GTA 6?", r: "Leroy Rook Oro, de la colección Vice City Narcos, se vende por $8,500. Una lista de internet le pone el mismo precio a Maleek Rivers Oro y Quinton Allen Oro, pero todavía no las vimos en la pantalla de la tienda." }
   - { p: "¿Dónde está la carta Leroy Rook Oro?", r: "En una casa color crema con garaje blanco en Harmony Drive, al sur de Belville. Está en una caja fuerte dentro del clóset del dormitorio y no lleva código." }

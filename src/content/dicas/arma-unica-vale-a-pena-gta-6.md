@@ -15,7 +15,7 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "0:00", data: "2026-12-19T04:32:23-03:00" }
   - { tipo: youtube, canal: "Arktix", url: "https://www.youtube.com/watch?v=oEZpvNgoqnc", titulo: "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6", minuto: "0:15", data: "2026-12-14T19:44:41-03:00" }
   - { tipo: youtube, canal: "IGN", url: "https://www.youtube.com/watch?v=yWZjGpmnVic", titulo: "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!", minuto: "0:00", data: "2026-12-26T14:00:32-03:00" }
-  - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-weapons", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Weapons", data: "2026-11-20T15:00:00-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/", titulo: "How Do Weapons Work in GTA 6? Buying and Storing Guns, Explained", data: "2026-11-18T10:57:10-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
 atualizado_em: "2026-12-26T20:50:00-03:00"
 historico:

@@ -87,4 +87,4 @@ Também do TJRH, num vídeo de 26 de dezembro:
 
 ## Falta a viatura
 
-Veja [onde achar as viaturas especiais](../viaturas-secretas-law-and-order-gta-6/). Gosta de coisa difícil de achar? Tem mais nas [roupas secretas](../roupas-secretas-gta-6/).
+Veja [onde achar as viaturas especiais](../viaturas-secretas-law-and-order-gta-6/). Gosta de coisa difícil de achar? Tem mais nas [roupas secretas](../roupas-secretas-gta-6/). E, para trocar a polícia pela SWAT, veja a [roupa tática](../roupa-tatica-militar-swat-gta-6/).

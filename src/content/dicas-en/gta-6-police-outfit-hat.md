@@ -83,4 +83,4 @@ Also from TJRH, in a December 26 video:
 
 ## Now you need the car
 
-Here's [where to find the special police vehicles](../gta-6-law-and-order-police-vehicles-locations/). If you like hard-to-find gear, there's more in [secret outfits](../gta-6-secret-outfits-hidden-clothing/).
+Here's [where to find the special police vehicles](../gta-6-law-and-order-police-vehicles-locations/). If you like hard-to-find gear, there's more in [secret outfits](../gta-6-secret-outfits-hidden-clothing/). Prefer SWAT? Here are the [tactical outfits](../gta-6-tactical-swat-military-outfits/).

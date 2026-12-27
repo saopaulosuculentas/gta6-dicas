@@ -15,7 +15,6 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-tow-truck-location/", titulo: "GTA 6: Where to Find a Tow Truck at Peyton's Yard in Hamlet and Anthony's Auto Repair", data: "2026-12-11T05:15:27-03:00" }
   - { tipo: youtube, canal: "Stoic GTA", url: "https://www.youtube.com/watch?v=a3jPtczygR0", titulo: "Where to Find & How to Use a Tow Truck in GTA 6 (Location Guide)", minuto: "0:00", data: "2026-11-22T01:18:48-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-towing/", titulo: "GTA 6 Towing: Car Trailer, Tow Truck Locations and Winch", data: "2026-12-04T04:52:45-03:00" }
-  - { tipo: site, canal: "ShowGamer", url: "https://showgamer.com/en/guides/9261-gde-nayti-evakuator-v-gta-6-vse-mesta-i-upravlenie", titulo: "GTA 6 Tow Truck Locations: Where to Find and How to Use Them", data: "2026-12-09T12:00:00-03:00" }
   - { tipo: site, canal: "ViceCityPedia", url: "https://vicecitypedia.com/en/guides/tow-truck/", titulo: "GTA 6 tow truck locations and free winch trucks (map)", data: "2026-12-22T12:00:00-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/tow-truck-location-gta-6/", titulo: "How to Find the Tow Truck Location in GTA 6", data: "2026-12-02T09:27:02-03:00" }
   - { tipo: youtube, canal: "James M Biondi Quality Assurance", url: "https://www.youtube.com/watch?v=0LFCZvYM2Bc", titulo: "GTA VI : Story Mode - Tow Truck Locations", minuto: "2:24", data: "2026-11-24T19:26:31-03:00" }
@@ -23,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-25T13:56:00-03:00"
+atualizado_em: "2026-12-27T05:48:00-03:00"
 historico:
+  - { data: "2026-12-27T05:48:00-03:00", nota: "Vice City: we removed the tire shop by the Megamart, which we could not confirm, and added Balsero and NE 3rd St (ViceCityPedia)." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Registration: two sources now say garages won't take a tow truck (All Things How and KhrazeGaming). Added the key cloner use, from a single source." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Published as confirmed: AlcastHQ lists the police impounds and James M Biondi walks into one. He and GTA 6 Tutorials both show the tow truck at Chips Bodyshop in Key Lento. We read the controls on screen in the Stoic GTA and JT11 Games videos." }
 perguntas:
@@ -48,7 +48,7 @@ cortes: []
 | **Hamlet** | Peyton's yard, next to Pay 'n' Spray | Blue Yankee and a white flatbed |
 | **Hamlet** | Impound behind the police station | The truck from Unwanted Attention |
 | **West of Ambrosia** | Frogswater airstrip, near the entrance | White Vapid '70 Reclaimer |
-| **Vice City** | Tire shop across from the Megamart, per ShowGamer | JT11 Games also found a Vapid '70 Reclaimer at a tire shop in the city |
+| **Vice City** | No known fixed spot. Drive around **Balsero**, where the '80 Yankee shows up in traffic most (ViceCityPedia) | JT11 Games found a Vapid '70 Reclaimer at a tire shop in the city. Around 1 PM, a tow truck sometimes appears on NE 3rd St |
 | **Gellhorn International Raceway** | In front of the drag strip | Flatbed trucks |
 
 You'll also see them in **traffic**, often with a car on the hook. AlcastHQ points to **Bastion Street** in Port Gellhorn, and James M Biondi says to watch the major roads. Repair shops and roadworks are worth a look too.

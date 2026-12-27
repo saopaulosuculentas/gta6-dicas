@@ -79,4 +79,4 @@ A lista do PC Gamer **não diz onde achar cada arma**. O que já dá para saber:
 
 - **Ammu-Nation:** a loja de armas aparece no segundo trailer, cheia de fuzis e submetralhadoras. Para guardar e recuperar o que você compra, veja [como guardar armas no carro](../como-guardar-armas-no-carro-gta-6/).
 - **Viatura da polícia:** em outro guia, o PC Gamer mostra que o porta-malas das viaturas guarda fuzil de assalto, escopeta e até colete. O passo a passo está em [armas grátis na viatura](../armas-gratis-viatura-policia-gta-6/).
-- **Começo do jogo:** dá para pegar um fuzil cedo no [galpão com dinheiro e fuzil](../galpao-dinheiro-fuzil-inicio-gta-6/), e um rifle sniper na [missão do Skunk Ape](../missao-skunk-ape-rifle-sniper-gta-6/).
+- **Começo do jogo:** dá para pegar um fuzil cedo no [galpão com dinheiro e fuzil](../galpao-dinheiro-fuzil-inicio-gta-6/), e um rifle sniper na [missão do Skunk Ape](../missao-skunk-ape-rifle-sniper-gta-6/). Prefere comprar? Veja [onde comprar sniper](../onde-comprar-sniper-gta-6/).

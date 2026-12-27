@@ -90,6 +90,7 @@ Junta la camiseta y las botas de Party Heart con el saco de Ferruccio Tucci y Ja
 
 ## Más guías de ropa
 
+- [Ropa táctica, SWAT y militar](../ropa-tactica-militar-swat-gta-6/): prenda por prenda, más el conjunto armado de $96.
 - [Ropa secreta](../ropa-secreta-gta-6/): prendas de easter eggs y misiones que ninguna tienda vende.
 - [Tiendas de ropa, máscaras y tatuajes](../tiendas-mascaras-ropa-tatuajes-peluquerias-gta-6/).
 - [Revistas de estilo](../revistas-de-estilo-tatuajes-peinados-gta-6/): desbloquean peinados y tatuajes.

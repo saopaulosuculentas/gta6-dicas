@@ -89,6 +89,7 @@ A camiseta e as botas de Party Heart casam com o paletó da Ferruccio Tucci e de
 
 ## Veja também
 
+- [Roupa tática, SWAT e militar](../roupa-tatica-militar-swat-gta-6/): peça por peça, mais o conjunto pronto de US$ 96.
 - [Roupas secretas](../roupas-secretas-gta-6/): as que saem de easter eggs e missões, sem passar pelo caixa.
 - [Onde ficam as lojas de roupa, máscara e tatuagem](../lojas-mascara-roupa-tatuagem-cabelo-gta-6/).
 - [Revistas de estilo](../revistas-de-estilo-cabelo-barba-tatuagem-gta-6/): liberam cortes e tatuagens novas.

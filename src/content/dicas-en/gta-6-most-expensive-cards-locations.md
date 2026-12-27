@@ -20,13 +20,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/", titulo: "GTA 6 Vice City Narcos Collectible Card Set Locations", data: "2026-11-27T08:30:43-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/", titulo: "GTA 6 Vice City Manatees Collectible Card Set Locations", data: "2026-11-27T08:00:04-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/", titulo: "GTA 6 Los Santos Panic Collectible Card Set Locations", data: "2026-12-01T05:20:10-03:00" }
-  - { tipo: site, canal: "GTA Playbook", url: "https://gtaplaybook.com/gta6/answers/collectible-cards/", titulo: "GTA 6 collectible cards: all 480 locations in 18 sets", data: "2026-12-03T07:23:45-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules", titulo: "GTA 6: All Collectible Cards Guide (Sets, Locations & 100% Rules)", data: "2026-12-03T09:29:51-03:00" }
   - { tipo: site, canal: "GTA6Resell", url: "https://gta6resell.com/cards", titulo: "GTA 6 Collectible Card Prices: All 480 Cards and Values", data: "2026-12-11T21:00:00-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
 atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
-  - { data: "2026-12-26T07:40:00-03:00", nota: "Published as confirmed: $8,500 read in the shop menu (Neon & Palms) and on the map (FlubbyDubzz), with locations checked against PowerPyx and GTA Playbook. Single-source prices are marked." }
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Published as confirmed: $8,500 read in the shop menu (Neon & Palms) and on the map (FlubbyDubzz), with locations checked against PowerPyx and Gfinity. Single-source prices are marked." }
 perguntas:
   - { p: "What is the most expensive card in GTA 6?", r: "Leroy Rook (Gold) from the Vice City Narcos set sells for $8,500. One online price list gives the same value to Maleek Rivers (Gold) and Quinton Allen (Gold), but we haven't seen those two on the shop screen yet." }
   - { p: "Where is the gold Leroy Rook card?", r: "In a cream house with a white garage on Harmony Drive, in the south of Belville. It's in a safe inside the bedroom closet, and the safe has no code." }

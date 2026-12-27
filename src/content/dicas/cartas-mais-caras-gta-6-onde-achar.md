@@ -19,13 +19,12 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/", titulo: "GTA 6 Vice City Narcos Collectible Card Set Locations", data: "2026-11-27T08:30:43-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/", titulo: "GTA 6 Vice City Manatees Collectible Card Set Locations", data: "2026-11-27T08:00:04-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/", titulo: "GTA 6 Los Santos Panic Collectible Card Set Locations", data: "2026-12-01T05:20:10-03:00" }
-  - { tipo: site, canal: "GTA Playbook", url: "https://gtaplaybook.com/gta6/answers/collectible-cards/", titulo: "GTA 6 collectible cards: all 480 locations in 18 sets", data: "2026-12-03T07:23:45-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules", titulo: "GTA 6: All Collectible Cards Guide (Sets, Locations & 100% Rules)", data: "2026-12-03T09:29:51-03:00" }
   - { tipo: site, canal: "GTA6Resell", url: "https://gta6resell.com/cards", titulo: "GTA 6 Collectible Card Prices: All 480 Cards and Values", data: "2026-12-11T21:00:00-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
 atualizado_em: "2026-12-26T07:40:00-03:00"
 historico:
-  - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: US$ 8.500 lido no menu da loja (Neon & Palms) e no mapa (FlubbyDubzz); locais conferidos no PowerPyx e no GTA Playbook. Preços de uma fonte só estão marcados." }
+  - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: US$ 8.500 lido no menu da loja (Neon & Palms) e no mapa (FlubbyDubzz); locais conferidos no PowerPyx e no Gfinity. Preços de uma fonte só estão marcados." }
 perguntas:
   - { p: "Qual é a carta mais cara do GTA 6?", r: "A Leroy Rook Ouro, da coleção Vice City Narcos, paga US$ 8.500. Uma lista na internet dá o mesmo preço para a Maleek Rivers Ouro e a Quinton Allen Ouro, mas ainda não vimos essas duas na tela da loja." }
   - { p: "Onde fica a Leroy Rook Ouro?", r: "Numa casa creme de garagem branca na Harmony Drive, no sul de Belville. Está num cofre dentro do closet do quarto. O cofre não tem senha." }

@@ -54,7 +54,7 @@ Muchos lo llaman disparo a ciegas, pero en el video de Ash's Tutorials se ve alg
 - **Úsalo** si el enemigo está cerca o si solo quieres que se agache.
 - **Evítalo** a larga distancia. Mantén L2 para apuntar y suéltalo justo después del disparo.
 
-De cerca, el disparo sin apuntar suele irse hacia el enemigo que tienes enfrente, según Pasty GTA. Es la asistencia de puntería, y se cambia en los [ajustes](../mejores-ajustes-gta-6/).
+De cerca, el disparo sin apuntar suele irse hacia el enemigo que tienes enfrente, según Pasty GTA. Es la asistencia de puntería, y se cambia en los [ajustes](../mejores-ajustes-gta-6/). Con la pistola, este disparo sale [con una sola mano](../como-disparar-con-una-mano-gta-6/).
 
 ## La puerta del auto es un escudo
 

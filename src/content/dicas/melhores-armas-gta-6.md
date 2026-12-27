@@ -49,7 +49,7 @@ perguntas:
 | Sniper | **Fairview FF-50**, melhor dano e precisão; FF-SR para o maior alcance | **Fairview FF-SR** modificado, US$ 2.950, a melhor arma no geral; o FF-50 tem mais dano e custa US$ 3.975 |
 | Lançador | - | **Hauners H-AT**, US$ 16.000; depois o Deever Tech GLR40, US$ 15.500 |
 
-**FF-50 ou FF-SR?** São os dois snipers mais bem colocados nas duas listas. Pelos números do Beebom, o FF-50 ganha no dano (8,5 contra 8,0) e o FF-SR ganha na precisão (9 contra 7). O FF-SR também sai **de graça**: está atrás de umas caixas no lado oeste de **Watson Bay**. Isso ajuda, porque na loja ele só libera depois de mais **8 armas compradas**, e o FF-50 depois de mais **13**.
+**FF-50 ou FF-SR?** São os dois snipers mais bem colocados nas duas listas. Pelos números do Beebom, o FF-50 ganha no dano (8,5 contra 8,0) e o FF-SR ganha na precisão (9 contra 7). O FF-SR também sai **de graça**: está atrás de umas caixas no lado oeste de **Watson Bay**. Isso ajuda, porque na loja ele só libera depois de mais **8 armas compradas**, e o FF-50 depois de mais **13**. As lojas e os outros três rifles estão em [onde comprar sniper](../onde-comprar-sniper-gta-6/).
 
 ## Um arsenal que resolve tudo
 

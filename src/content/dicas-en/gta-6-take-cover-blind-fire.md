@@ -54,7 +54,7 @@ People call it blind fire, but the footage from Ash's Tutorials shows something 
 - **Use it** when an enemy is close, or when you just want them to duck.
 - **Skip it** at long range. Hold L2 to aim, then let go right after the shot.
 
-Up close, shots without aiming tend to go to whoever is in front of you, says Pasty GTA. That's shooting assist at work, and you can change it in the [settings](../gta-6-best-settings/).
+Up close, shots without aiming tend to go to whoever is in front of you, says Pasty GTA. That's shooting assist at work, and you can change it in the [settings](../gta-6-best-settings/). With a pistol, this shot comes out [one-handed](../gta-6-how-to-shoot-one-handed/).
 
 ## Your car door is a shield
 

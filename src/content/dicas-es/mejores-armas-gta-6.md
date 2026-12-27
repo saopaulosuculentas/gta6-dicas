@@ -50,7 +50,7 @@ perguntas:
 | Francotirador | **Fairview FF-50**, mejor daño y precisión; FF-SR para el mayor alcance | **Fairview FF-SR** modificado, $2,950, la mejor arma en general; el FF-50 tiene más daño y cuesta $3,975 |
 | Lanzador | - | **Hauners H-AT**, $16,000; después el Deever Tech GLR40, $15,500 |
 
-**¿FF-50 o FF-SR?** Son los dos francotiradores mejor ubicados en las dos listas. Con los números de Beebom, el FF-50 gana en daño (8.5 contra 8.0) y el FF-SR gana en precisión (9 contra 7). El FF-SR también sale **gratis**: está detrás de unas cajas en el lado oeste de **Watson Bay**. Eso ayuda, porque en la tienda solo se desbloquea tras comprar **8 armas más**, y el FF-50 tras **13 más**.
+**¿FF-50 o FF-SR?** Son los dos francotiradores mejor ubicados en las dos listas. Con los números de Beebom, el FF-50 gana en daño (8.5 contra 8.0) y el FF-SR gana en precisión (9 contra 7). El FF-SR también sale **gratis**: está detrás de unas cajas en el lado oeste de **Watson Bay**. Eso ayuda, porque en la tienda solo se desbloquea tras comprar **8 armas más**, y el FF-50 tras **13 más**. Las tiendas y los otros tres rifles están en [dónde comprar un francotirador](../donde-comprar-rifle-francotirador-gta-6/).
 
 ## Un arsenal que sirve para todo
 
