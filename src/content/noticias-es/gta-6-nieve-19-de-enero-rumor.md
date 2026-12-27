@@ -7,7 +7,6 @@ tipo: rumor
 assunto: gta-6
 fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-snow-date-january-19-why/", titulo: "GTA 6 Has the Perfect Day for Snow, and It's Not Christmas", data: "2026-12-22T10:16:14-03:00" }
-  - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-snow-vice-city-january-miami-anniversary-1840634", titulo: "GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History", data: "2026-12-23T11:29:38-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/", titulo: "GTA 6 snow weather found in game files as modder reveals what it looks like", data: "2026-12-07T08:13:21-03:00" }
   - { tipo: site, canal: "National Weather Service", url: "https://www.weather.gov/media/mfl/news/SnowSouthFlorida45th.pdf", titulo: "45th Anniversary of Snow in South Florida", data: "2022-01-19T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6", data: "2026-12-24T09:05:38-03:00" }
@@ -21,7 +20,7 @@ perguntas:
 pt: "gta-6-neve-19-de-janeiro-rumor"
 ---
 
-**Si algún día nieva en GTA 6, Game Rant cree que el 19 de enero sería mejor fecha que Navidad.** El texto es del 22 de diciembre e IBTimes UK lo retomó este miércoles 23. Es una sugerencia del redactor Mohsen Baqery. Rockstar **no anunció** ningún evento de invierno para el juego.
+**Si algún día nieva en GTA 6, Game Rant cree que el 19 de enero sería mejor fecha que Navidad.** El texto es del 22 de diciembre. Es una sugerencia del redactor Mohsen Baqery. Rockstar **no anunció** ningún evento de invierno para el juego.
 
 ## Por qué el 19 de enero
 
@@ -29,17 +28,17 @@ Vice City es la Miami de Rockstar, y ese día de **1977** nevó en el sur de Flo
 
 El servicio meteorológico de Estados Unidos cuenta que los copos cayeron entre las 8:00 y las 9:30 de la mañana y se vieron hasta en Miami Beach. Hay un detalle curioso: el aeropuerto, que hace la medición oficial de la ciudad, no registró la nieve. Como hubo muchos testigos y dos estaciones de la zona anotaron nieve, el día lleva un asterisco en los registros de Miami.
 
-IBTimes UK suma otro punto: para el 19 de enero la nieve de GTA Online ya se habrá ido, así que los dos eventos no chocarían.
+Otro punto: el evento con nieve de GTA Online termina el 6 de enero, así que los dos no chocarían.
 
 ## Dónde tendría más sentido
 
-Para una nevada fuerte, el redactor señala **Port Gellhorn y Yorktown**, en el norte del mapa, que recuerdan a la zona de Pensacola. Allí nevó de verdad en enero de 2025: 8,9 pulgadas, casi 23 centímetros, récord de la ciudad. Aun así, cree más probable que la nieve cubriera todo el mapa, como pasa con la lluvia del juego.
+Para una nevada fuerte, el redactor señala **Port Gellhorn y Yorktown**, que recuerdan a la zona de Pensacola. Allí nevó de verdad en enero de 2025: 8,9 pulgadas, casi 23 centímetros, récord de la ciudad. Aun así, cree más probable que la nieve cubriera todo el mapa, como pasa con la lluvia del juego.
 
 ## ¿Y los videos con nieve que ya circulan?
 
 Son de una versión **modificada** del juego. Dexerto contó el 7 de diciembre que un modder dice haber encontrado el clima de nieve en los archivos y haberlo activado por su cuenta. En el juego normal de PS5 y Xbox no está disponible.
 
-El modder cree que la nieve llegará con el modo en línea de GTA 6, pero es una predicción suya. IBTimes UK no pudo verificar qué hay en los archivos y aclara que eso no prueba ningún plan.
+El modder cree que la nieve llegará con el modo en línea de GTA 6, pero es una predicción suya. Game Rant también menciona a jugadores que dicen haber encontrado archivos de invierno, y aclara que no hay nada confirmado.
 
 ## Lo oficial
 

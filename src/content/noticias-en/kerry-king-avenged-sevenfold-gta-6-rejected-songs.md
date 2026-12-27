@@ -9,13 +9,14 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/27-metal-songs-may-have-been-cut-from-gta-6-after-slayers-kerry-king-admitted-to-vetoing-bands-he-didnt-like/", titulo: "27 Metal Songs May Have Been Cut From 'GTA 6' After Slayer's Kerry King Admitted to Vetoing Bands He Didn't Like", data: "2026-12-24T15:08:29-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/avenged-sevenfold-frontman-claims-they-were-kept-off-gta-6-by-metal-radio-host-3436431/", titulo: "Avenged Sevenfold frontman claims they were kept off GTA 6 by metal radio host", data: "2026-12-14T09:31:10-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band", titulo: "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold", data: "2026-12-15T12:00:46-03:00" }
-  - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
+  - { tipo: site, canal: "Metal Injection", url: "https://metalinjection.net/news/gta-6-metal-station-cut-songs-korn-linkin-park", titulo: "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix", data: "2026-12-24T15:31:36-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/how-gta-6-is-introducing-gen-z-to-heavy-metal/", titulo: "How GTA 6 Is Introducing Gen Z to Heavy Metal", data: "2026-12-07T18:05:21-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-fans-may-have-uncovered-evidence-of-more-nu-metal-songs-coming-to-the-game/", titulo: "'GTA 6' Fans May Have Uncovered Evidence of More Nu-Metal Songs Coming to the Game", data: "2026-12-24T18:13:07-03:00" }
   - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/", titulo: "GTA 6’s Soundtrack Falls Short in One Major Way", data: "2026-12-05T20:01:00-03:00" }
 publicado_em: "2026-12-24T16:34:00-03:00"
-atualizado_em: "2026-12-24T19:31:00-03:00"
+atualizado_em: "2026-12-27T07:35:00-03:00"
 historico:
+  - { data: "2026-12-27T07:35:00-03:00", nota: "We swapped the source for the song count to Metal Injection, which compares the 27 gaps with the 22 songs on the station." }
   - { data: "2026-12-24T19:31:00-03:00", nota: "Added where to hear Korn and Linkin Park: neither is on The Chamber, but both play on the Mud Club's own station." }
 perguntas:
   - { p: "Is Avenged Sevenfold in GTA 6?", r: "Not right now. Singer M. Shadows says the band was paid for its music and likeness, but nothing has shown up in the game so far." }
@@ -41,9 +42,9 @@ In another reply he wrote, "We were paid for music and likeness yet it hasn't sh
 
 ## Where the 27 songs come from
 
-It's the same count behind the claim that [more than 500 songs were cut from the whole game](../gta-6-500-cut-songs-radio-rumor/). GTAForums user MGgames100 added up the unused track numbers for each station.
+It's the same count behind the claim that [more than 500 songs were cut from the whole game](../gta-6-500-cut-songs-radio-rumor/). A GTAForums user added up the empty slots at each station. The 27 on The Chamber outnumber the 22 songs that made it on air, according to Metal Injection.
 
-IBTimes UK spells out the limits. A gap **doesn't prove a song was cut**, and nobody knows why any of them would have been left out. So linking those 27 gaps to the songs King rejected is a guess.
+The same user warns that an empty slot **doesn't prove a song was cut**, the site says, and Rockstar hasn't commented. So linking those 27 gaps to the songs King rejected is a guess.
 
 ## What you can hear today
 
