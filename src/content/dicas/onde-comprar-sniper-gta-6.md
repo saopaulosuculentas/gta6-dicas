@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "3:06", data: "2026-12-19T04:32:23-03:00" }
   - { tipo: youtube, canal: "Arktix", url: "https://www.youtube.com/watch?v=oEZpvNgoqnc", titulo: "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6", minuto: "19:05", data: "2026-12-14T19:44:41-03:00" }
   - { tipo: youtube, canal: "TheGigaDad", url: "https://www.youtube.com/watch?v=avVECaWDoSQ", titulo: "The BEST Guns & Attachments in GTA 6! (Every Budget)", minuto: "6:39", data: "2026-11-21T14:48:16-03:00" }
+  - { tipo: site, canal: "Output Lag", url: "https://outputlag.com/guides/gta-6-hunting-bret-vogel/", titulo: "GTA 6 Hunting: Unlock, Bret Vogel Missions, Legendaries", data: "2026-11-26T18:00:00-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Tirada a dúvida da SMS-01: a 9ª caçada do Bret libera a compra do rifle, não entrega um (Output Lag)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Publicada como confirmada: os cinco preços batem no PowerPyx e no Dexerto, e o da SMS-01 foi lido na tela da loja. A venda da Laird 350 na loja de Key Lento vem do Dexerto." }
 perguntas:
   - { p: "Onde comprar sniper no GTA 6?", r: "Nas seis lojas de armas com estoque Expanded: Big Shots, Woodhatch, Phil's Ammu-Nation, Black Eagle, Iron & Oak e Prestige Firearms. A Laird 350 também está na Chuck's Tackle & Shot." }
@@ -61,7 +63,7 @@ A **munição** custa **US$ 45** por 20 tiros e serve em todos.
 
 ## A SMS-01 está esgotada?
 
-O aviso **Currently sold out** engana: não adianta voltar outro dia. O rifle só libera quando você termina a **9ª encomenda do Bret Vogel**, e até lá são 26 animais, segundo o Unknown Player. O PowerPyx põe a própria SMS-01 entre os prêmios dessa caçada, então olhe o armário de armas antes de gastar US$ 2.150. O caminho está em [pesca e caça](../pesca-e-caca-gta-6/).
+O aviso **Currently sold out** engana: não adianta voltar outro dia. O rifle só libera quando você termina a **9ª encomenda do Bret Vogel**, e até lá são 26 animais, segundo o Unknown Player. A caçada **não dá o rifle de presente**: ela libera a compra, por US$ 2.150, segundo o Output Lag. O caminho está em [pesca e caça](../pesca-e-caca-gta-6/).
 
 Não quer caçar tanto? Há versões únicas da SMS-01 **de graça**: uma está entre os [rifles do atirador do OVNI](../rifles-lendarios-atirador-ovni-gta-6/), em Washington Beach.
 

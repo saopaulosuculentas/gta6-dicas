@@ -11,7 +11,6 @@ imagens:
   - { arquivo: "gangues-gta-6-lista-territorios-esconderijos/menu-illegal-operations.webp", legenda: "O caminho no mapa: Robberies, Targets e Illegal Operations.", canal: "GTA Explainer", url: "https://www.youtube.com/watch?v=QCwlaVVuGQ8", minuto: "19:16" }
 fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gangs-list/", titulo: "GTA 6 Gangs List: Home Turf and Operations for All 9 Gangs", data: "2026-12-24T20:33:47-03:00" }
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/", titulo: "All the Gangs and Criminals in GTA 6", data: "2026-11-18T08:31:00-03:00" }
   - { tipo: site, canal: "EGW-News", url: "https://egw.news/gaming/news/38795/all-9-gangs-in-gta-6-and-where-they-operate-mFjTziI7Q", titulo: "All 9 GTA 6 Gangs, Their Territory and Hideouts", data: "2026-11-28T13:34:48-03:00" }
   - { tipo: site, canal: "GIGA", url: "https://www.giga.de/games/gta-6-alle-40-gang-verstecke-illegale-operationen--01M9ATZPC8CFPMCYWAB5FP29CG", titulo: "GTA 6: Alle 40 Gang-Verstecke & illegalen Operationen", data: "2026-12-18T13:25:10-03:00" }
   - { tipo: site, canal: "FinalBoss", url: "https://finalboss.io/gta-6-gang-operations", titulo: "GTA 6 Gang Operations: 39 Locations and How to Clear Them for 100%", data: "2026-11-20T06:37:40-03:00" }
@@ -20,7 +19,7 @@ fontes:
 descoberto_em: "2026-12-25T22:55:00-03:00"
 atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
-  - { data: "2026-12-25T22:55:00-03:00", nota: "Publicada confirmada: DayOne, EGW-News, FinalBoss, GIGA e All Things How trazem a mesma lista de operações. O caminho no mapa e o cartão foram lidos na tela do vídeo do GTA Explainer." }
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Publicada confirmada: EGW-News, FinalBoss, GIGA e All Things How trazem a mesma lista de operações. O caminho no mapa e o cartão foram lidos na tela do vídeo do GTA Explainer." }
 perguntas:
   - { p: "Quantas gangues tem no GTA 6?", r: "São oito gangues com nome, mais o grupo Other Criminals, que junta 13 pontos sem gangue. No menu do jogo isso dá nove linhas." }
   - { p: "Dá para entrar em uma gangue no GTA 6?", r: "Não na história. Jason e Lucia só roubam das gangues ou brigam com elas." }

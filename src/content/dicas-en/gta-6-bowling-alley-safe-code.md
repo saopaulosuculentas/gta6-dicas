@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=mIq0LtM7D7g", titulo: "GTA 6 - Hit Kingpin Bowling (Kolt & Associates) | Undetected & Non-Lethal", minuto: "11:43", data: "2026-12-09T09:00:34-03:00" }
   - { tipo: youtube, canal: "360GameTV", url: "https://www.youtube.com/watch?v=9XFPQZEGLpo", titulo: "GTA 6 June Warehouse ALL Valuables Locations Guide - Full Stealth - Robbery Opportunity", minuto: "2:40", data: "2026-12-07T18:34:11-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "All GTA 6 illegal operations locations and rewards", data: "2026-12-18T09:28:11-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/", titulo: "GTA 6 One For the Road Walkthrough", data: "2026-12-27T07:19:25-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "The bowling alley is also the setting for Sal's mission, One for the Road, which won't start right after you rob the place (PowerPyx)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "0300 is also on a clipboard at June Warehouse (360GameTV), and the bowling alley is the KX gang spot next to Moses (GamesRadar+)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Shotgun name corrected: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
@@ -36,6 +38,8 @@ This is the **KX gang safe next to Moses' garage**. KX is the Kolt & Associates 
 ## When you can rob it
 
 The alley is the target of **Hit Kingpin Bowling** in Chapter 2, though PC Gamer notes you can hit it earlier as Lucia on her own.
+
+You'll also come back here in Sal's mission, [One for the Road](../gta-6-one-for-the-road-sal-location-chino/), which pays you with a one-off car. It **won't start while the alley is grayed out on the map** after a recent robbery, according to PowerPyx.
 
 ## Where the code is written
 

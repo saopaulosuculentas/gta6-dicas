@@ -391,7 +391,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | **Oubliette Coquette** | La Perle (Vice-Dale) | Contêiner amarelo, num estacionamento |
 | **Peacock Sovereign** | Grassrivers (Mariana) | Garagem atrás de uma loja de conveniência |
 | **Raul's Coquette Classic** | Ocean Beach (Vice-Dale) | Esconderijo do Raul (capítulo 3) ou marina |
-| **Sal's Chino** | Port Gellhorn (Kelly) | Presente do Sal: ajude o ferido e leve-o para casa |
+| **Sal's Chino** | Port Gellhorn (Kelly) | Presente do Sal: [ajude o ferido e leve-o para casa](../one-for-the-road-sal-gta-6-onde-fica/) |
 | **Silver Bullet Mallard** | Wild Hog Point (Kelly) | Hangar, só de dia |
 | **Spiderweb Coquette** | Key Lento (Mariana) | Garagem com senha, casa da festa ([guia](../spiderweb-coquette-senha-garagem-092319-gta-6/)) |
 | **Springtime Sungrazer** | Capri (Mariana) | Rua, na frente de um antiquário |

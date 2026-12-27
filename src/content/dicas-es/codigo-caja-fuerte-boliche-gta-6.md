@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=mIq0LtM7D7g", titulo: "GTA 6 - Hit Kingpin Bowling (Kolt & Associates) | Undetected & Non-Lethal", minuto: "11:43", data: "2026-12-09T09:00:34-03:00" }
   - { tipo: youtube, canal: "360GameTV", url: "https://www.youtube.com/watch?v=9XFPQZEGLpo", titulo: "GTA 6 June Warehouse ALL Valuables Locations Guide - Full Stealth - Robbery Opportunity", minuto: "2:40", data: "2026-12-07T18:34:11-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "All GTA 6 illegal operations locations and rewards", data: "2026-12-18T09:28:11-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/", titulo: "GTA 6 One For the Road Walkthrough", data: "2026-12-27T07:19:25-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "El boliche también es escenario de One for the Road, la misión de Sal, que no empieza justo después de robarlo (PowerPyx)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "El 0300 también está en una planilla de June Warehouse (360GameTV), y el boliche es el lugar de la pandilla KX junto a Moses (GamesRadar+)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Nombre de la escopeta corregido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
@@ -35,6 +37,8 @@ Esta es la caja de la **pandilla KX junto al taller de Moses**. KX es el símbol
 ## Cuándo puedes robarlo
 
 El boliche (o bolera) es el objetivo de **Hit Kingpin Bowling**, en el capítulo 2. PC Gamer aclara que puedes asaltarlo antes, solo con Lucia.
+
+También vuelves al boliche en [One for the Road](../one-for-the-road-sal-gta-6-donde-esta/), la misión de Sal, que te da un auto único. **No empieza si el boliche está en gris en el mapa** por un robo reciente, según PowerPyx.
 
 ## Dónde está escrito el código
 

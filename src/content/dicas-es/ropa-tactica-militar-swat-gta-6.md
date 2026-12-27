@@ -23,9 +23,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/heat-baseball-cap/", titulo: "GTA 6 Heat Baseball Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:18-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-get-the-best-military-and-black-ops-outfits/", titulo: "GTA 6: How to Get the Best Military and Black Ops Outfits", data: "2026-12-04T12:25:00-03:00" }
   - { tipo: site, canal: "GTA 6 Player Tools", url: "https://gta6playertools.com/locations/tactical-outfits", titulo: "GTA 6 Tactical Outfit Locations", data: "2026-12-25T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entró el precio del pasamontañas negro de Suburban: $115, según Beebom. El conjunto completo queda en $609." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Publicada como confirmada: leímos las prendas en la pantalla de las tiendas en el video de TJRH y coinciden con las fichas de Dexerto. El conjunto de $96 de Big Shots está en dos guías escritas." }
 perguntas:
   - { p: "¿Dónde comprar ropa táctica en GTA 6?", r: "En las tiendas de armas. Iron & Oak, en Stockyard, tiene camisa, botas y gorra; Phil's Ammu-Nation, en Southside, tiene el pantalón de camuflaje con rodilleras y el chaleco." }
@@ -47,13 +49,13 @@ En **Big Shots**, ve a los maniquíes y elige **Big Shots Tactical Gear**. Inclu
 
 | Prenda | Tienda | Precio |
 |---|---|---|
-| Pasamontañas **1 Hole Ski Mask**, Black Rib Knit | Suburban, en el centro de Vice City | No sale en el video |
+| Pasamontañas **1 Hole Ski Mask**, Black Rib Knit | Suburban, en el centro de Vice City | $115 (precio en Beebom) |
 | Pantalón **Kneepad Utility Cargos**, Black Camo | Phil's Ammu-Nation | $52 |
 | **Chaleco** negro | Phil's Ammu-Nation | $250 |
 | Camiseta **Basic Jersey**, Faded Black | Iron & Oak | $27 (precio en Bargain World) |
 | Botas **Lightweight Tactical** negras | Iron & Oak | $165 |
 
-Sin el pasamontañas son **$494**.
+Todo junto sale en **$609**. Sin el pasamontañas son **$494**.
 
 **El detalle que lo cambia todo:** en el armario, marca la camiseta y presiona la **cruceta hacia arriba** para meterla en el pantalón.
 

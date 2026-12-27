@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
   - { tipo: youtube, canal: "AdamHartGaming", url: "https://www.youtube.com/watch?v=v2HiDAWFThQ", titulo: "What to Do FIRST in GTA 6 Chapter 3 (17 Things You NEED to Do)", minuto: "6:38", data: "2026-12-26T00:57:32-03:00" }
+  - { tipo: site, canal: "SPACE4GAMES", url: "https://space4games.com/en/games-en/gta-6-randys-wish-list-cars-guide/", titulo: "GTA 6 Randy's Wish List: Cars and how to get paid", data: "2026-11-30T12:30:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entrou o que fazer quando o carro continua trancado mesmo com o clonador (SPACE4GAMES, uma fonte só)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o que fazer quando o Randy não liga (dica do AdamHartGaming, uma fonte só)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Link para a Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Entraram os links dos carros que o Randy pede sem dizer onde estão." }
@@ -65,6 +67,14 @@ Ele diz que não é preciso vender carros antes. **Em verificação:** é a dica
 5. **Segure** nesse ponto até a barra encher.
 
 O carro abre **sem disparar o alarme**. Mesmo assim, faça isso sem ninguém olhando: quem vê ainda pode chamar a polícia.
+
+### O carro continua trancado?
+
+O SPACE4GAMES passou por isso e dá três saídas:
+
+- **O personagem só puxa a maçaneta:** procure **outro carro do mesmo modelo**. Alguns esportivos parados na porta do Jack of Hearts ou expostos em encontros de carros não abrem nem com o clonador.
+- **É o Ocelot Jugular de Gloriana Key:** tente os prédios da **South Ocean Way**, em Ocean Beach, durante o dia.
+- **A opção de clonar está apagada:** veja nas configurações do celular se o aplicativo foi instalado.
 
 ## Clonador não é a mesma coisa que tirar o rastreador
 

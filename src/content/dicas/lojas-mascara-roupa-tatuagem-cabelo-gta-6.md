@@ -31,9 +31,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entrou o preço do gorro de assalto preto da Suburban: US$ 115 (Beebom)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Máscaras: a Suburban, no centro, vende gorro de assalto e máscara de hóquei (lido na tela do TJRH e mostrado pelo DPJ). Entraram também os modelos da Bargain World e da Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Nova pergunta: como remover tatuagem e quanto custa." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou onde comprar roupa de banho: De'Luge Swimwear, em Ocean Beach (All Things How, uma fonte só), e uma loja vizinha da Ferruccio Tucci (Arekkz Gaming)." }
@@ -62,7 +64,7 @@ Não precisa correr contra o relógio. A Rockstar contou ao Kotaku que o jogo te
 
 ## Máscara: o que se sabe
 
-- **Máscara de verdade na Suburban.** A loja do centro de Vice City tem uma seção **Masks**, com gorro de assalto preto (1 Hole Ski Mask) e máscara de hóquei, que no vídeo do TJRH custa **US$ 89** sem desconto.
+- **Máscara de verdade na Suburban.** A loja do centro de Vice City tem uma seção **Masks**, com gorro de assalto preto (1 Hole Ski Mask, **US$ 115** segundo o Beebom) e máscara de hóquei, que no vídeo do TJRH custa **US$ 89** sem desconto.
 - **Mais barato em outras lojas.** O Dexerto lista máscaras de hóquei de **US$ 13 a 19** na **Bargain World** e um gorro de três furos por **US$ 41** na loja de armas **Quickscope**.
 - **Bandana na loja de armas.** O Arekkz Gaming recomenda comprar uma bandana numa loja de armas para esconder o rosto durante os crimes. O Game Rant diz o mesmo: a bandana é uma das primeiras máscaras à venda e costuma estar na **Ammu-Nation**, mesmo sem acessório aparecer na lista do que a loja vende.
 - **Bandana de pescoço nas Keys.** Ainda segundo o Game Rant, a loja **Chuck's Tackle & Shot**, nas Keys, vende uma bandana de pescoço (gaiter).

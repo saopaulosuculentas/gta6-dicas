@@ -32,9 +32,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entró el precio del pasamontañas negro de Suburban: $115 (Beebom)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Máscaras: Suburban, en el centro, vende pasamontañas y máscaras de hockey (leído en pantalla en el video de TJRH y mostrado también por DPJ). Agregamos también los modelos de Bargain World y Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "Nueva pregunta: cómo quitar un tatuaje y cuánto cuesta." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró dónde comprar ropa de playa: De'Luge Swimwear, en Ocean Beach (All Things How, una sola fuente), y una tienda junto a Ferruccio Tucci (Arekkz Gaming)." }
@@ -63,7 +65,7 @@ Ve a la hora que quieras: Rockstar le dijo a Kotaku que hay **más de 700 tienda
 |---|---|
 | Bandana | Ammu-Nation (Arekkz Gaming y Game Rant) |
 | Bandana de cuello | Chuck's Tackle & Shot, en los Cayos, cerca de la casa de Jason |
-| Pasamontañas negro (1 Hole Ski Mask) y máscara de hockey de $89 | Suburban, en el centro de Vice City (visto en el video de TJRH) |
+| Pasamontañas negro (1 Hole Ski Mask), $115 según Beebom, y máscara de hockey de $89 | Suburban, en el centro de Vice City (visto en el video de TJRH) |
 | Máscara de hockey, de $13 a $19 | Bargain World (Dexerto) |
 | Pasamontañas de tres agujeros, $41 | Quickscope, tienda de armas (Dexerto) |
 

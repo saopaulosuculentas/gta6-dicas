@@ -392,7 +392,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Oubliette Coquette** | La Perle (Vice-Dale) | Yellow container, in a parking lot |
 | **Peacock Sovereign** | Grassrivers (Mariana) | Garage behind a convenience store |
 | **Raul's Coquette Classic** | Ocean Beach (Vice-Dale) | Raul's hideout (Chapter 3) or the marina |
-| **Sal's Chino** | Port Gellhorn (Kelly) | Gift from Sal: help the wounded man and drive him home |
+| **Sal's Chino** | Port Gellhorn (Kelly) | Gift from Sal: [help the wounded man and drive him home](../gta-6-one-for-the-road-sal-location-chino/) |
 | **Silver Bullet Mallard** | Wild Hog Point (Kelly) | Hangar, daytime only |
 | **Spiderweb Coquette** | Key Lento (Mariana) | Code-locked garage, party house ([guide](../gta-6-spiderweb-coquette-garage-code-092319/)) |
 | **Springtime Sungrazer** | Capri (Mariana) | Street, outside an antique store |

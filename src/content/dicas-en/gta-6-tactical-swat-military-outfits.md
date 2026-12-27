@@ -22,9 +22,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/heat-baseball-cap/", titulo: "GTA 6 Heat Baseball Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:18-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-get-the-best-military-and-black-ops-outfits/", titulo: "GTA 6: How to Get the Best Military and Black Ops Outfits", data: "2026-12-04T12:25:00-03:00" }
   - { tipo: site, canal: "GTA 6 Player Tools", url: "https://gta6playertools.com/locations/tactical-outfits", titulo: "GTA 6 Tactical Outfit Locations", data: "2026-12-25T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Added the price of Suburban's black ski mask: $115, according to Beebom. The full look comes to $609." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Published as confirmed: we read the pieces on the store screens in TJRH's video, and they match Dexerto's item pages. The $96 Big Shots set comes from two written guides." }
 perguntas:
   - { p: "Where do you buy tactical clothes in GTA 6?", r: "At gun stores. Iron & Oak in Stockyard has the shirt, boots and cap. Phil's Ammu-Nation in Southside has the camo kneepad cargos and body armor." }
@@ -46,13 +48,13 @@ At **Big Shots**, walk up to the mannequins and pick **Big Shots Tactical Gear**
 
 | Piece | Store | Price |
 |---|---|---|
-| **1 Hole Ski Mask**, Black Rib Knit | Suburban, Downtown Vice City | Not shown in the video |
+| **1 Hole Ski Mask**, Black Rib Knit | Suburban, Downtown Vice City | $115 (Beebom price) |
 | **Kneepad Utility Cargos**, Black Camo | Phil's Ammu-Nation | $52 |
 | Black **Body Armor** | Phil's Ammu-Nation | $250 |
 | **Basic Jersey T-Shirt**, Faded Black | Iron & Oak | $27 (Bargain World price) |
 | **Lightweight Tactical Boots**, Black | Iron & Oak | $165 |
 
-That's **$494** before the mask.
+That's **$609** for everything, or **$494** without the mask.
 
 **The touch that sells it:** in your wardrobe, highlight the T-shirt and press **up on the D-pad** to tuck it in.
 

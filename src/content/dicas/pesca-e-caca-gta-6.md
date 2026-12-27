@@ -22,9 +22,11 @@ fontes:
   - { tipo: youtube, canal: "GCROCK XTRA", url: "https://www.youtube.com/watch?v=IvEmmTnUH0I&t=14s", titulo: "GTA 6 - Bret's Complete Hunting Guide (All Animal Locations, Decks & Secrets)", minuto: "0:14", data: "2026-12-16T12:39:14-03:00" }
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
+  - { tipo: site, canal: "Output Lag", url: "https://outputlag.com/guides/gta-6-hunting-bret-vogel/", titulo: "GTA 6 Hunting: Unlock, Bret Vogel Missions, Legendaries", data: "2026-11-26T18:00:00-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Correção: a 9ª caçada libera a compra da SMS-01 na loja de armas, não entrega o rifle (Output Lag)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "A isca candy cane agora leva ao guia do Candy Fish, com o ponto de pesca." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou a isca secreta de Ambrosia, mostrada por dois canais." }
   - { data: "2026-12-22T20:35:00-03:00", nota: "Link para o guia da nútria e das raposas do Bret." }
@@ -123,7 +125,7 @@ Depois da missão **Veteran Hunted**, no capítulo 2, o Bret passa a mandar **en
 |---|---|
 | 1ª (cervos) | Rifle Wortham W-22 |
 | 4ª (cascavel, tatu e raposa dourada) | Conjunto de roupas de caça da Killtelligence, que camufla e faz os animais demorarem mais para te ver |
-| 9ª (tartaruga, iguana azul e lince preto) | Rifle Shrewsberry SMS-01 e uma camisa |
+| 9ª (tartaruga, iguana azul e lince preto) | Uma camisa e a compra do [rifle Shrewsbury SMS-01](../onde-comprar-sniper-gta-6/) liberada, por US$ 2.150 |
 | 13ª, 14ª e 15ª | Animais únicos: pantera de Belpoint Island, coiote ao norte de Belville e raposa branca perto do parque Emerald Springs |
 | 15ª | A picape **Bret's Rebel**, que fica sempre na loja dele se você não registrar |
 

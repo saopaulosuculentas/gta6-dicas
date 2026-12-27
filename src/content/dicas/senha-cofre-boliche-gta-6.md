@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Ardee Artoo", url: "https://www.youtube.com/watch?v=mIq0LtM7D7g", titulo: "GTA 6 - Hit Kingpin Bowling (Kolt & Associates) | Undetected & Non-Lethal", minuto: "11:43", data: "2026-12-09T09:00:34-03:00" }
   - { tipo: youtube, canal: "360GameTV", url: "https://www.youtube.com/watch?v=9XFPQZEGLpo", titulo: "GTA 6 June Warehouse ALL Valuables Locations Guide - Full Stealth - Robbery Opportunity", minuto: "2:40", data: "2026-12-07T18:34:11-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/", titulo: "All GTA 6 illegal operations locations and rewards", data: "2026-12-18T09:28:11-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/", titulo: "GTA 6 One For the Road Walkthrough", data: "2026-12-27T07:19:25-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "O boliche também é palco da missão One for the Road, do Sal, que não começa logo depois de um roubo ali (PowerPyx)." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "O 0300 também está numa prancheta do June Warehouse (360GameTV), e o boliche é o lugar da gangue KX ao lado do Moses (GamesRadar+)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Nome da escopeta corrigido: Gutterball Moreland 850 (Dexerto)." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
@@ -36,6 +38,8 @@ perguntas:
 ## Quando dá para roubar
 
 O boliche faz parte da missão **Hit Kingpin Bowling**, no capítulo 2. O PC Gamer avisa que dá para roubar antes, só com a Lucia. Os nomes podem aparecer traduzidos no jogo em português.
+
+Você também volta ao boliche na missão [One for the Road](../one-for-the-road-sal-gta-6-onde-fica/), do Sal, que dá um carro único. Ela **não aparece se o boliche estiver cinza no mapa** por causa de um roubo recente, segundo o PowerPyx.
 
 ## Onde a senha está anotada
 

@@ -12,7 +12,6 @@ imagens:
   - { arquivo: "gangues-gta-6-lista-territorios-esconderijos/menu-illegal-operations.webp", legenda: "The path on the map: Robberies, Targets, Illegal Operations.", canal: "GTA Explainer", url: "https://www.youtube.com/watch?v=QCwlaVVuGQ8", minuto: "19:16" }
 fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gangs-list/", titulo: "GTA 6 Gangs List: Home Turf and Operations for All 9 Gangs", data: "2026-12-24T20:33:47-03:00" }
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/", titulo: "All the Gangs and Criminals in GTA 6", data: "2026-11-18T08:31:00-03:00" }
   - { tipo: site, canal: "EGW-News", url: "https://egw.news/gaming/news/38795/all-9-gangs-in-gta-6-and-where-they-operate-mFjTziI7Q", titulo: "All 9 GTA 6 Gangs, Their Territory and Hideouts", data: "2026-11-28T13:34:48-03:00" }
   - { tipo: site, canal: "FinalBoss", url: "https://finalboss.io/gta-6-gang-operations", titulo: "GTA 6 Gang Operations: 39 Locations and How to Clear Them for 100%", data: "2026-11-20T06:37:40-03:00" }
   - { tipo: site, canal: "TheGamer", url: "https://www.thegamer.com/grand-theft-auto-6-gang-faction-guide/", titulo: "What Is Every Gang And Faction In GTA 6?", data: "2026-12-25T14:00:18-03:00" }
@@ -20,7 +19,7 @@ fontes:
 descoberto_em: "2026-12-25T22:55:00-03:00"
 atualizado_em: "2026-12-25T22:55:00-03:00"
 historico:
-  - { data: "2026-12-25T22:55:00-03:00", nota: "Published as confirmed: DayOne, EGW-News, FinalBoss and All Things How carry the same list of operations. Map path and card read on screen in GTA Explainer's video." }
+  - { data: "2026-12-25T22:55:00-03:00", nota: "Published as confirmed: EGW-News, FinalBoss and All Things How carry the same list of operations. Map path and card read on screen in GTA Explainer's video." }
 perguntas:
   - { p: "How many gangs are in GTA 6?", r: "Eight named gangs, plus Other Criminals, which covers 13 spots with no gang behind them. That makes nine rows in the in-game menu." }
   - { p: "Can you join a gang in GTA 6?", r: "No. In the story, Jason and Lucia only rob the gangs or fight them." }

@@ -11,7 +11,6 @@ imagens:
   - { arquivo: "como-dar-mortal-na-agua-gta-6/jason-mortal-na-agua.webp", legenda: "Jason cabeza abajo en pleno salto, en el muelle cerca de su casa.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:28" }
   - { arquivo: "como-dar-mortal-na-agua-gta-6/cais-da-casa-do-jason.webp", legenda: "El muelle junto a la casa de Jason: agua profunda y espacio para correr.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:25" }
 fontes:
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/", titulo: "GTA 6: Hidden Controls, Shortcuts and Secret Mechanics You Probably Missed", data: "2026-11-24T08:05:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-chain-jumps-slide-over-hood-swim-dive/", titulo: "GTA 6 PS5 Movement Controls for Chain Jumps, Hood Slides and Diving Tricks", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: youtube, canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", titulo: "Video del canal Checkmark Academy sobre los saltos al agua", minuto: "0:13", data: "2026-11-19T12:10:01-03:00" }
   - { tipo: youtube, canal: "SolveBase", url: "https://www.youtube.com/watch?v=ytkVHEruo5w", titulo: "GTA 6: How To Do Backflip in Water (Backflip Guide)", minuto: "0:14", data: "2026-11-19T11:15:48-03:00" }
@@ -19,7 +18,7 @@ fontes:
 descoberto_em: "2026-12-25T19:56:00-03:00"
 atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
-  - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada como confirmada: DayOne y All Things How traen el comando, y tres videos muestran los saltos. El aviso con los botones de PS5 y Xbox se leyó en pantalla." }
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada como confirmada: All Things How trae el comando, y tres videos muestran los saltos. El aviso con los botones de PS5 y Xbox se leyó en pantalla." }
 perguntas:
   - { p: "¿Qué botón es el mortal en GTA 6?", r: "Corre hasta la orilla y mantén X en PS5 o A en Xbox. Si solo lo pulsas, sale un clavado normal." }
   - { p: "¿Se puede elegir entre mortal hacia atrás y hacia adelante?", r: "No. El juego elige la animación en cada salto. Puede salir un mortal hacia atrás, hacia adelante o una bomba." }

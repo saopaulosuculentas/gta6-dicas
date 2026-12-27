@@ -11,7 +11,6 @@ imagens:
   - { arquivo: "como-dar-mortal-na-agua-gta-6/jason-mortal-na-agua.webp", legenda: "Jason upside down mid-jump, off the dock near his house.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:28" }
   - { arquivo: "como-dar-mortal-na-agua-gta-6/cais-da-casa-do-jason.webp", legenda: "The dock beside Jason's house: deep water and room for a run-up.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:25" }
 fontes:
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/", titulo: "GTA 6: Hidden Controls, Shortcuts and Secret Mechanics You Probably Missed", data: "2026-11-24T08:05:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-chain-jumps-slide-over-hood-swim-dive/", titulo: "GTA 6 PS5 Movement Controls for Chain Jumps, Hood Slides and Diving Tricks", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: youtube, canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", titulo: "Checkmark Academy's video on jumping into water", minuto: "0:13", data: "2026-11-19T12:10:01-03:00" }
   - { tipo: youtube, canal: "SolveBase", url: "https://www.youtube.com/watch?v=ytkVHEruo5w", titulo: "GTA 6: How To Do Backflip in Water (Backflip Guide)", minuto: "0:14", data: "2026-11-19T11:15:48-03:00" }
@@ -19,7 +18,7 @@ fontes:
 descoberto_em: "2026-12-25T19:56:00-03:00"
 atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
-  - { data: "2026-12-25T19:56:00-03:00", nota: "Published as confirmed: DayOne and All Things How list the control, and three videos show the jumps. The prompt with the PS5 and Xbox buttons was read on screen." }
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Published as confirmed: All Things How lists the control, and three videos show the jumps. The prompt with the PS5 and Xbox buttons was read on screen." }
 perguntas:
   - { p: "What button is the backflip in GTA 6?", r: "Run to the water's edge and hold X on PS5 or A on Xbox. A quick tap gives you a plain dive." }
   - { p: "Can you choose between a backflip and a front flip?", r: "No. The game picks the animation each time. You can get a backflip, a front flip or a cannonball." }

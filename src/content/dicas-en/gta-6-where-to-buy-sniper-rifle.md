@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "3:06", data: "2026-12-19T04:32:23-03:00" }
   - { tipo: youtube, canal: "Arktix", url: "https://www.youtube.com/watch?v=oEZpvNgoqnc", titulo: "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6", minuto: "19:05", data: "2026-12-14T19:44:41-03:00" }
   - { tipo: youtube, canal: "TheGigaDad", url: "https://www.youtube.com/watch?v=avVECaWDoSQ", titulo: "The BEST Guns & Attachments in GTA 6! (Every Budget)", minuto: "6:39", data: "2026-11-21T14:48:16-03:00" }
+  - { tipo: site, canal: "Output Lag", url: "https://outputlag.com/guides/gta-6-hunting-bret-vogel/", titulo: "GTA 6 Hunting: Unlock, Bret Vogel Missions, Legendaries", data: "2026-11-26T18:00:00-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "SMS-01 question settled: Bret's ninth hunt unlocks the rifle for purchase, it doesn't give you one (Output Lag)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Published as confirmed: all five prices match in PowerPyx and Dexerto, and we read the SMS-01's price on the store screen. The Laird 350 being sold in Key Lento comes from Dexerto." }
 perguntas:
   - { p: "Where can you buy a sniper rifle in GTA 6?", r: "At the six Expanded gun stores: Big Shots, Woodhatch, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms. Chuck's Tackle & Shot also sells the Laird 350." }
@@ -62,7 +64,7 @@ The ones tied to purchases open up over time. Beebom's store asked for **8 more 
 
 ## Is the SMS-01 really sold out?
 
-Not really. The **Currently sold out** message makes it sound like a restock is coming, but waiting won't help. The rifle unlocks when you finish **Bret Vogel's ninth hunting order**, and Unknown Player counts 26 animals to get there. PowerPyx lists the SMS-01 itself as a reward for that hunt, so check your weapon locker before you spend $2,150. See our [hunting guide](../gta-6-fishing-hunting/).
+Not really. The **Currently sold out** message makes it sound like a restock is coming, but waiting won't help. The rifle unlocks when you finish **Bret Vogel's ninth hunting order**, and Unknown Player counts 26 animals to get there. The hunt **doesn't hand you the rifle**: it lets you buy it, for $2,150, according to Output Lag. See our [hunting guide](../gta-6-fishing-hunting/).
 
 Not up for that much hunting? You can find unique SMS-01s for **free**. One is part of the [UFO sniper trio](../gta-6-legendary-sniper-rifles-ufo-assassin/) in Washington Beach.
 

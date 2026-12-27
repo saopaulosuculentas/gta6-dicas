@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
   - { tipo: youtube, canal: "AdamHartGaming", url: "https://www.youtube.com/watch?v=v2HiDAWFThQ", titulo: "What to Do FIRST in GTA 6 Chapter 3 (17 Things You NEED to Do)", minuto: "6:38", data: "2026-12-26T00:57:32-03:00" }
+  - { tipo: site, canal: "SPACE4GAMES", url: "https://space4games.com/en/games-en/gta-6-randys-wish-list-cars-guide/", titulo: "GTA 6 Randy's Wish List: Cars and how to get paid", data: "2026-11-30T12:30:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entró qué hacer cuando el auto sigue cerrado aun con el clonador (SPACE4GAMES, una sola fuente)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó qué hacer cuando Randy no llama (consejo de AdamHartGaming, una sola fuente)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Enlace a Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumaron los enlaces a los autos que Randy pide sin decir dónde están." }
@@ -66,6 +68,14 @@ Dice que no hace falta vender autos antes. **Sin verificar:** es el consejo de u
 5. **Mantén** esa posición hasta que se llene la barra.
 
 El auto se abre **sin activar la alarma**. Igual hazlo cuando nadie mire: los testigos pueden llamar a la policía.
+
+### ¿El auto sigue cerrado?
+
+A SPACE4GAMES le pasó y da tres salidas:
+
+- **El personaje solo jala la manija:** busca **otro auto del mismo modelo**. Algunos deportivos estacionados frente al Jack of Hearts o expuestos en reuniones de autos no se abren ni con el clonador.
+- **Es el Ocelot Jugular de Gloriana Key:** prueba en los edificios de **South Ocean Way**, en Ocean Beach, durante el día.
+- **La opción de clonar aparece apagada:** revisa en la configuración del celular si la aplicación está instalada.
 
 ## El clonador no quita el rastreador
 

@@ -14,17 +14,18 @@ fontes:
   - { tipo: youtube, canal: "guide2play", url: "https://www.youtube.com/watch?v=vlHpnn4HwA0", titulo: "Where To Get (Unlimited) Adrenaline & Zombix in GTA 6!", minuto: "0:20", data: "2026-11-30T17:46:40-03:00" }
   - { tipo: youtube, canal: "Solo_Armie", url: "https://www.youtube.com/watch?v=gOSlha_kUSM", titulo: "How to Find Adrenaline Shots in GTA 6 (Full Stock Guide)", minuto: "2:03", data: "2026-11-24T21:38:07-03:00" }
   - { tipo: youtube, canal: "Joe Hammer Gaming", url: "https://www.youtube.com/watch?v=VRSzTues1y8", titulo: "The FASTEST Way to Find Adrenaline in GTA 6", minuto: "0:00", data: "2026-11-28T11:09:09-03:00" }
-  - { tipo: site, canal: "PlayDay", url: "https://playday.one/2026/11/19/gta-6-zombix-adrenaline-locations/", titulo: "Where to Find Zombix and Adrenaline in GTA 6", data: "2026-11-19T12:50:54-03:00" }
   - { tipo: youtube, canal: "PikaStu", url: "https://www.youtube.com/watch?v=3o-BM0sphgU", titulo: "GTA 6 - How To Get More Zombix and Adrenaline | Zombix and Adrenaline Buying Locations", minuto: "0:45", data: "2026-11-25T22:30:35-03:00" }
   - { tipo: youtube, canal: "Trophy Guides", url: "https://www.youtube.com/watch?v=IF33hm28SI4", titulo: "Grand Theft Auto 6 - How to Get Adrenaline (+ Commentary)", minuto: "0:20", data: "2026-11-18T12:00:29-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-complete-healing-guide/", titulo: "GTA 6: Complete Healing Guide", data: "2026-11-24T12:00:00-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-sals-chino/", titulo: "GTA 6 Sal's Chino: How to Get It in One for the Road", data: "2026-12-15T15:46:03-03:00" }
 descoberto_em: "2026-12-24T15:22:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
-  - { data: "2026-12-24T15:22:00-03:00", nota: "Publicada como confirmada: guide2play, Solo_Armie y Joe Hammer Gaming sacan adrenalina de ambulancias, y PlayDay y PikaStu dicen que no se vende en tiendas." }
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entró Sal, de la misión One for the Road, que pide adrenalina (AlcastHQ). Salió una fuente." }
+  - { data: "2026-12-24T15:22:00-03:00", nota: "Publicada como confirmada: guide2play, Solo_Armie y Joe Hammer Gaming sacan adrenalina de ambulancias, y GamesFuze y PikaStu dicen que no se vende en tiendas." }
 perguntas:
   - { p: "¿Dónde comprar adrenalina en GTA 6?", r: "En ningún lado: las tiendas venden Zombix, no adrenalina. La consigues gratis en ambulancias, hospitales y botiquines." }
-  - { p: "¿Cuánta adrenalina puedes llevar?", r: "Tres por personaje, según PlayDay y GamesFuze. Jason y Lucia tienen reservas separadas." }
+  - { p: "¿Cuánta adrenalina puedes llevar?", r: "Tres por personaje, según GamesFuze. Jason y Lucia tienen reservas separadas." }
   - { p: "¿Cómo usar la adrenalina en GTA 6?", r: "Mantén L1 en PS5 o LB en Xbox y presiona triángulo o Y. Sube vida, resistencia y Focus por encima de lo normal un rato." }
   - { p: "¿Cómo abrir la ambulancia sin que suene la alarma?", r: "Usa el slim jim en la puerta de adelante, no te subas y ve a abrir las puertas traseras." }
 cortes: []
@@ -77,6 +78,6 @@ El botiquín no siempre trae adrenalina. Y el cuarto trasero es solo para emplea
 | Cuánto cabe | 3 | 5 |
 | Qué hace | Sube vida, resistencia y Focus por encima de lo normal un rato | Recupera vida |
 
-Usa el **Zombix** a diario y guarda la **adrenalina** para los tiroteos de misión. Para usarla, mantén **L1** (LB) y presiona **triángulo** (Y).
+Usa el **Zombix** a diario y guarda la **adrenalina** para los tiroteos de misión. Deja una también para [Sal, el herido de Port Gellhorn](../one-for-the-road-sal-gta-6-donde-esta/): según AlcastHQ, sin ella muere y pierdes el auto que regala. Para usarla, mantén **L1** (LB) y presiona **triángulo** (Y).
 
 Hay más opciones en [cómo curarse](../como-curarse-gta-6/). Para mejoras permanentes, mira [vida, resistencia y Focus](../aumentar-vida-resistencia-foco-gta-6/).

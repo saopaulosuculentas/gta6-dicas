@@ -10,7 +10,6 @@ imagens:
   - { arquivo: "como-dar-mortal-na-agua-gta-6/jason-mortal-na-agua.webp", legenda: "O Jason de cabeça para baixo no meio do salto, no cais perto da casa dele.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:28" }
   - { arquivo: "como-dar-mortal-na-agua-gta-6/cais-da-casa-do-jason.webp", legenda: "O cais ao lado da casa do Jason: a água é funda e há espaço para correr.", canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", minuto: "0:25" }
 fontes:
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/", titulo: "GTA 6: Hidden Controls, Shortcuts and Secret Mechanics You Probably Missed", data: "2026-11-24T08:05:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-chain-jumps-slide-over-hood-swim-dive/", titulo: "GTA 6 PS5 Movement Controls for Chain Jumps, Hood Slides and Diving Tricks", data: "2026-11-25T12:00:00-03:00" }
   - { tipo: youtube, canal: "Checkmark Academy", url: "https://www.youtube.com/watch?v=I8kaZ6jpMDQ", titulo: "Vídeo do canal Checkmark Academy sobre os saltos na água", minuto: "0:13", data: "2026-11-19T12:10:01-03:00" }
   - { tipo: youtube, canal: "SolveBase", url: "https://www.youtube.com/watch?v=ytkVHEruo5w", titulo: "GTA 6: How To Do Backflip in Water (Backflip Guide)", minuto: "0:14", data: "2026-11-19T11:15:48-03:00" }
@@ -18,7 +17,7 @@ fontes:
 descoberto_em: "2026-12-25T19:56:00-03:00"
 atualizado_em: "2026-12-25T19:56:00-03:00"
 historico:
-  - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada confirmada: o DayOne e o All Things How trazem o comando, e três vídeos mostram os saltos. O aviso com os botões do PS5 e do Xbox foi lido na tela." }
+  - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada confirmada: o All Things How traz o comando, e três vídeos mostram os saltos. O aviso com os botões do PS5 e do Xbox foi lido na tela." }
 perguntas:
   - { p: "Qual é o botão do mortal no GTA 6?", r: "Corra até a beira da água e segure X no PS5 ou A no Xbox. Se você só apertar, sai um mergulho comum." }
   - { p: "Dá para escolher entre mortal para trás e para a frente?", r: "Não. O jogo sorteia a animação a cada salto. Pode sair mortal para trás, para a frente ou uma bomba." }

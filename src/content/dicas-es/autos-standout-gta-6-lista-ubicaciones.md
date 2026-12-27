@@ -392,7 +392,7 @@ Tres se pueden conducir pero **no registrar**, según AlcastHQ: Gravekeeper Walt
 | **Oubliette Coquette** | La Perle (Vice-Dale) | Contenedor amarillo, en un estacionamiento |
 | **Peacock Sovereign** | Grassrivers (Mariana) | Garaje detrás de una tienda |
 | **Raul's Coquette Classic** | Ocean Beach (Vice-Dale) | Guarida de Raul (capítulo 3) o la marina |
-| **Sal's Chino** | Port Gellhorn (Kelly) | Regalo de Sal: ayuda al herido y llévalo a su casa |
+| **Sal's Chino** | Port Gellhorn (Kelly) | Regalo de Sal: [ayuda al herido y llévalo a su casa](../one-for-the-road-sal-gta-6-donde-esta/) |
 | **Silver Bullet Mallard** | Wild Hog Point (Kelly) | Hangar, solo de día |
 | **Spiderweb Coquette** | Key Lento (Mariana) | Garaje con código, casa de la fiesta ([guía](../codigo-garaje-spiderweb-coquette-092319-gta-6/)) |
 | **Springtime Sungrazer** | Capri (Mariana) | Calle, frente a un anticuario |

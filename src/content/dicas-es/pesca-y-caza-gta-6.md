@@ -24,9 +24,11 @@ fontes:
   - { tipo: youtube, canal: "Thalera - Dicas GTA 6", url: "https://www.youtube.com/watch?v=pTApeSMIw8k", titulo: "As MELHORES DICAS PRA COMEÇAR BEM no GTA 6!", minuto: "10:58", data: "2026-11-18T22:26:16-03:00" }
   - { tipo: youtube, canal: "Ape Knight Gaming", url: "https://www.youtube.com/watch?v=bxjQJlDmPqQ", titulo: "GTA 6 Candy Cane Lure Location Guide. How to Get Candy Cane Lure and Anti Sugar Residence Location", minuto: "0:21", data: "2026-11-20T22:43:24-03:00" }
   - { tipo: youtube, canal: "Mon Facts", url: "https://www.youtube.com/watch?v=KIGWASy3xs4", titulo: "GTA 6 Candy Cane Lure Location + How to Catch the Candy Fish (Rare Fish, Lake Leonida)", minuto: "0:00", data: "2026-11-26T23:33:51-03:00" }
+  - { tipo: site, canal: "Output Lag", url: "https://outputlag.com/guides/gta-6-hunting-bret-vogel/", titulo: "GTA 6 Hunting: Unlock, Bret Vogel Missions, Legendaries", data: "2026-11-26T18:00:00-03:00" }
 descoberto_em: "2026-11-19T16:49:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Corrección: la 9.ª cacería desbloquea la compra de la SMS-01 en la tienda de armas, no regala el rifle (Output Lag)." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "El señuelo candy cane ahora lleva a la guía del Candy Fish, con el punto de pesca." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el señuelo secreto de Ambrosia, mostrado por dos canales." }
   - { data: "2026-12-22T21:56:00-03:00", nota: "Publicado en español" }
@@ -99,7 +101,7 @@ Los más valiosos son los [animales legendarios](../animales-legendarios-gta-6/)
 |---|---|
 | 1 (ciervos) | Rifle Wortham W-22 |
 | 4 (cascabel, armadillo y zorro dorado) | Ropa de caza Killtelligence: los animales tardan más en verte |
-| 9 (tortuga, iguana azul y lince negro) | Rifle Shrewsberry SMS-01 y una camisa |
+| 9 (tortuga, iguana azul y lince negro) | Una camisa y la compra del [rifle Shrewsbury SMS-01](../donde-comprar-rifle-francotirador-gta-6/) desbloqueada, por $2,150 |
 | 13, 14 y 15 | Son animales únicos: pantera en Belpoint Island, coyote al norte de Belville y zorro blanco cerca del parque Emerald Springs |
 | 15 | La pickup **Bret's Rebel** |
 

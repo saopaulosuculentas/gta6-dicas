@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
   - { tipo: youtube, canal: "AdamHartGaming", url: "https://www.youtube.com/watch?v=v2HiDAWFThQ", titulo: "What to Do FIRST in GTA 6 Chapter 3 (17 Things You NEED to Do)", minuto: "6:38", data: "2026-12-26T00:57:32-03:00" }
+  - { tipo: site, canal: "SPACE4GAMES", url: "https://space4games.com/en/games-en/gta-6-randys-wish-list-cars-guide/", titulo: "GTA 6 Randy's Wish List: Cars and how to get paid", data: "2026-11-30T12:30:00-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Added what to do when a car stays locked even with the Key Cloner (SPACE4GAMES only)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Added what to try when Randy never calls (a tip from AdamHartGaming, one source)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Linked Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added links to the cars Randy asks for without giving a location." }
@@ -66,6 +68,14 @@ He says you don't need to sell any cars first. **Unverified:** this tip comes fr
 5. **Hold** it there until the bar fills.
 
 The door opens **without setting off the alarm**. Still, do it when nobody's watching. Witnesses can call the police.
+
+### Car still locked?
+
+SPACE4GAMES ran into this and has three fixes:
+
+- **Your character just tugs on the handle:** find **another car of the same model**. Some sports cars parked outside the Jack of Hearts or on display at car meets won't open, cloner or not.
+- **It's the Ocelot Jugular on Gloriana Key:** try the apartments on **South Ocean Way** in Ocean Beach during the day.
+- **Clone Key is grayed out:** check your phone's settings to make sure the plug-in is installed.
 
 ## The cloner doesn't remove trackers
 

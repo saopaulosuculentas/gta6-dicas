@@ -32,9 +32,11 @@ fontes:
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=6n_NmMcxu-8", titulo: "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)", minuto: "3:39", data: "2026-12-06T16:49:57-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/hockey-mask/", titulo: "GTA 6 Hockey Mask: Colors, Price & Where to Buy", data: "2026-12-08T07:42:36-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/3-hole-ski-mask/", titulo: "GTA 6 3 Hole Ski Mask: Colors, Price & Where to Buy", data: "2026-12-11T11:48:29-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-11-19T16:53:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Added the price of Suburban's black ski mask: $115 (Beebom)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Masks: Suburban in Downtown sells ski masks and hockey masks (read on screen in TJRH's video and also shown by DPJ). We also added the ones at Bargain World and Quickscope (Dexerto)." }
   - { data: "2026-12-24T22:57:00-03:00", nota: "New question: how to remove a tattoo and what it costs." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added where to buy swimwear: De'Luge Swimwear in Ocean Beach (All Things How, one source only) and a store near Ferruccio Tucci (Arekkz Gaming)." }
@@ -61,7 +63,7 @@ Opening hours are never a problem. Rockstar told Kotaku the game has **more than
 
 ## Masks: what we know
 
-- **Real masks at Suburban.** The Downtown Vice City store has a **Masks** section with a black 1 Hole Ski Mask and a hockey mask. The hockey mask is **$89** before the discount in TJRH's video.
+- **Real masks at Suburban.** The Downtown Vice City store has a **Masks** section with a black 1 Hole Ski Mask (**$115**, according to Beebom) and a hockey mask. The hockey mask is **$89** before the discount in TJRH's video.
 - **Cheaper ones elsewhere.** Dexerto lists hockey masks for **$13 to $19** at **Bargain World** and a 3 Hole Ski Mask for **$41** at the **Quickscope** gun store.
 - **Bandanas at gun stores.** Arekkz Gaming suggests buying a bandana at a gun shop to cover your face during crimes. Game Rant agrees: bandanas are among the first masks you can buy and usually turn up at **Ammu-Nation**, even though accessories aren't on the store's list.
 - **A neck gaiter in the Keys.** Game Rant also found a gaiter for sale at **Chuck's Tackle & Shot** in the Keys.

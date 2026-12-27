@@ -12,13 +12,12 @@ imagens:
   - { arquivo: "backrooms-gta-6-onde-fica-como-sair/sala-dos-conteineres.webp", legenda: "A sala dos contêineres, onde é preciso pular de um para o outro.", canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", minuto: "2:26" }
 fontes:
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/12/01/gta-6-backrooms-location-stamina-boost-guide/", titulo: "GTA 6 Backrooms Guide: How to Escape the Maze and Get a Permanent Stamina Boost", data: "2026-12-01T06:23:43-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c", titulo: "GTA 6 Mushroom Trip: Location, Maze Walkthrough and Stamina Boost", data: "2026-12-01T09:04:29-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/mushroom-trip-maze-guide/", titulo: "GTA 6 Mushroom Trip Maze Guide: How to Unlock Perma Stamina Boost", data: "2026-12-01T22:41:16-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
 atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
-  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: lugar, caminho e prêmio batem em TroubleChute Basics, DayOne, GTA BOOM e GAMES.GG." }
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: lugar, caminho e prêmio batem em TroubleChute Basics, GTA BOOM e GAMES.GG." }
 perguntas:
   - { p: "Onde fica o Backrooms no GTA 6?", r: "Dentro de um contêiner laranja, num pequeno canteiro na margem sudeste do Lake Tallaloko, logo ao norte de Millport, no condado de Lummox. Não aparece ícone no mapa." }
   - { p: "O que ganha terminando o labirinto do cogumelo?", r: "Fôlego máximo maior para sempre, só para o personagem que fez, e a tatuagem Mind Maze, que passa a ser vendida nos estúdios." }

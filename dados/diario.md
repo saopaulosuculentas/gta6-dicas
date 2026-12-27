@@ -84,3 +84,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **27/12/2026 02:02** · 421 dicas no ar · 660 vídeos lidos · Ronda de 27/12, 1h20: finais, término do casal, bomba adesiva esgotada, joias e grillz, em que capítulo estou, tapa e dedo do meio; 158 ajustes
 - **27/12/2026 05:06** · 427 dicas no ar · 660 vídeos lidos · Ronda de 27/12 4h20: ritual de Capri, Batmovel, snorkel, esterco na joalheria, Jackson Strap, 19 pinturas secretas; 156 ajustes; rumor do disco
 - **27/12/2026 06:18** · 430 dicas no ar · 660 vídeos lidos · Ronda 27/12 5h40: roupa tatica, sniper, atirar com uma mao; troca de fontes
+- **27/12/2026 07:58** · 432 dicas no ar · 660 vídeos lidos · Ronda 27/12 7h20: Street Trash 3, One for the Road; DayOne fora; Cyberleek refeito

@@ -22,9 +22,11 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/hats/heat-baseball-cap/", titulo: "GTA 6 Heat Baseball Cap: Colors, Price & Where to Buy", data: "2026-12-04T07:39:18-03:00" }
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-how-to-get-the-best-military-and-black-ops-outfits/", titulo: "GTA 6: How to Get the Best Military and Black Ops Outfits", data: "2026-12-04T12:25:00-03:00" }
   - { tipo: site, canal: "GTA 6 Player Tools", url: "https://gta6playertools.com/locations/tactical-outfits", titulo: "GTA 6 Tactical Outfit Locations", data: "2026-12-25T12:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mask-location-buy-equip/", titulo: "How to Get a Mask in GTA 6", data: "2026-11-25T08:35:30-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Entrou o preço da máscara preta da Suburban: US$ 115, segundo o Beebom. O visual completo fica em US$ 609." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Publicada como confirmada: as peças foram lidas na tela das lojas no vídeo do TJRH e batem com as fichas do Dexerto. O conjunto de US$ 96 da Big Shots está em duas fontes escritas." }
 perguntas:
   - { p: "Onde comprar roupa tática no GTA 6?", r: "Nas lojas de armas. A Iron & Oak, em Stockyard, tem camisa, bota e boné; a Phil's Ammu-Nation, em Southside, tem a calça camuflada com joelheira e o colete." }
@@ -46,13 +48,13 @@ Na **Big Shots**, vá aos manequins e escolha **Big Shots Tactical Gear**. Vêm 
 
 | Peça | Loja | Preço |
 |---|---|---|
-| Máscara **1 Hole Ski Mask**, Black Rib Knit | Suburban, no centro de Vice City | Não aparece no vídeo |
+| Máscara **1 Hole Ski Mask**, Black Rib Knit | Suburban, no centro de Vice City | US$ 115 (preço no Beebom) |
 | Calça **Kneepad Utility Cargos**, Black Camo | Phil's Ammu-Nation | US$ 52 |
 | **Colete** preto | Phil's Ammu-Nation | US$ 250 |
 | Camiseta **Basic Jersey**, Faded Black | Iron & Oak | US$ 27 (preço na Bargain World) |
 | Bota **Lightweight Tactical**, preta | Iron & Oak | US$ 165 |
 
-Sem a máscara, são **US$ 494**.
+Tudo junto sai por **US$ 609**. Sem a máscara, são **US$ 494**.
 
 **O detalhe que muda tudo:** no guarda-roupa, marque a camiseta e aperte **direcional para cima**. Ela vai para dentro da calça.
 

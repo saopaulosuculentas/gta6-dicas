@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "3:06", data: "2026-12-19T04:32:23-03:00" }
   - { tipo: youtube, canal: "Arktix", url: "https://www.youtube.com/watch?v=oEZpvNgoqnc", titulo: "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6", minuto: "19:05", data: "2026-12-14T19:44:41-03:00" }
   - { tipo: youtube, canal: "TheGigaDad", url: "https://www.youtube.com/watch?v=avVECaWDoSQ", titulo: "The BEST Guns & Attachments in GTA 6! (Every Budget)", minuto: "6:39", data: "2026-11-21T14:48:16-03:00" }
+  - { tipo: site, canal: "Output Lag", url: "https://outputlag.com/guides/gta-6-hunting-bret-vogel/", titulo: "GTA 6 Hunting: Unlock, Bret Vogel Missions, Legendaries", data: "2026-11-26T18:00:00-03:00" }
 descoberto_em: "2026-12-27T06:02:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-27T07:51:00-03:00"
 historico:
+  - { data: "2026-12-27T07:51:00-03:00", nota: "Duda resuelta sobre la SMS-01: la 9.ª cacería de Bret desbloquea la compra del rifle, no lo regala (Output Lag)." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Publicada como confirmada: los cinco precios coinciden en PowerPyx y Dexerto, y el de la SMS-01 lo leímos en la pantalla de la tienda. La venta de la Laird 350 en Key Lento viene de Dexerto." }
 perguntas:
   - { p: "¿Dónde comprar un francotirador en GTA 6?", r: "En las seis tiendas de armas con surtido Expanded: Big Shots, Woodhatch, Phil's Ammu-Nation, Black Eagle, Iron & Oak y Prestige Firearms. Chuck's Tackle & Shot también vende la Laird 350." }
@@ -62,7 +64,7 @@ La **munición** cuesta **$45** por 20 balas y sirve para todos.
 
 ## ¿La SMS-01 está agotada?
 
-El aviso **Currently sold out** confunde: de nada sirve volver otro día. El rifle se desbloquea cuando terminas el **9.º encargo de Bret Vogel**, y para llegar ahí hacen falta 26 animales, según Unknown Player. PowerPyx pone la propia SMS-01 entre los premios de esa cacería, así que revisa el armario de armas antes de gastar $2,150. Te lo explicamos en [pesca y caza](../pesca-y-caza-gta-6/).
+El aviso **Currently sold out** confunde: de nada sirve volver otro día. El rifle se desbloquea cuando terminas el **9.º encargo de Bret Vogel**, y para llegar ahí hacen falta 26 animales, según Unknown Player. La cacería **no te regala el rifle**: te deja comprarlo, por $2,150, según Output Lag. Te lo explicamos en [pesca y caza](../pesca-y-caza-gta-6/).
 
 ¿No quieres cazar tanto? Hay versiones únicas de la SMS-01 **gratis**: una está entre los [rifles del francotirador del ovni](../rifles-francotirador-legendarios-ovni-gta-6/), en Washington Beach.
 

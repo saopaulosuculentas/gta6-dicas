@@ -13,13 +13,12 @@ imagens:
   - { arquivo: "backrooms-gta-6-onde-fica-como-sair/sala-dos-conteineres.webp", legenda: "La sala de los contenedores, donde hay que saltar de uno a otro.", canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", minuto: "2:26" }
 fontes:
   - { tipo: youtube, canal: "TroubleChute Basics", url: "https://www.youtube.com/watch?v=kpcDVHJidUA", titulo: "Mushroom Maze (Permanent Max Stamina Boost) | GTA 6 Guide", minuto: "0:16", data: "2026-12-01T01:53:31-03:00" }
-  - { tipo: site, canal: "DayOne", url: "https://playday.one/2026/12/01/gta-6-backrooms-location-stamina-boost-guide/", titulo: "GTA 6 Backrooms Guide: How to Escape the Maze and Get a Permanent Stamina Boost", data: "2026-12-01T06:23:43-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c", titulo: "GTA 6 Mushroom Trip: Location, Maze Walkthrough and Stamina Boost", data: "2026-12-01T09:04:29-03:00" }
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/mushroom-trip-maze-guide/", titulo: "GTA 6 Mushroom Trip Maze Guide: How to Unlock Perma Stamina Boost", data: "2026-12-01T22:41:16-03:00" }
 descoberto_em: "2026-12-23T19:42:00-03:00"
 atualizado_em: "2026-12-23T19:42:00-03:00"
 historico:
-  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: el lugar, la ruta y el premio coinciden en TroubleChute Basics, DayOne, GTA BOOM y GAMES.GG." }
+  - { data: "2026-12-23T19:42:00-03:00", nota: "Publicada como confirmada: el lugar, la ruta y el premio coinciden en TroubleChute Basics, GTA BOOM y GAMES.GG." }
 perguntas:
   - { p: "¿Dónde están los Backrooms en GTA 6?", r: "Dentro de un contenedor naranja, en una pequeña obra de la orilla sureste del Lake Tallaloko, justo al norte de Millport, en el condado de Lummox. No hay icono en el mapa." }
   - { p: "¿Qué ganas al terminar el laberinto del hongo?", r: "Más resistencia máxima para siempre, solo para el personaje que lo hizo, y el tatuaje Mind Maze, que pasa a venderse en los estudios." }

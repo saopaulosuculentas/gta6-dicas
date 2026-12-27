@@ -412,3 +412,17 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Continuam da lista das 4h20: pinturas com asterisco, Zorrusso (dois valores de registro), dica "locked" do Randy, Quit Mission no Xbox, vídeos sem ler.
 - **Estudo de público de fora (27/12):** agente/trabalho/estudo-ext/estudo-publico-exterior.html. Sugestão: 1 ou 2 assuntos novos por ronda e o resto do tempo em páginas EN com muita aparição e pouco clique. Esperar o OK do Luan para mudar o ritmo.
 - (feito em 27/12, 5h40: roupa tática, sniper, atirar com uma mão; 149 ajustes; NoobFeed, ShowGamer, Power Up Gaming, GTA Playbook, Notebookcheck e CNBC fora de todas as páginas.)
+
+## Sobrou da rodada de 27/12, 7h20 (próximas pastas: novos40 e noticias40)
+
+- **Regra de fontes (decidida nesta ronda):** barra o que está DENTRO da matéria citada (port, vazamento, pirataria, passo a passo de falha, nudez, assunto parado da marca). Link automático de menu, rodapé ou lateral de site grande não barra: Dexerto, Beebom, GAMES.GG e Thumb Wars continuam, matéria a matéria. DayOne/PlayDay e The Tab de 22/12 (lista de músicas dos arquivos) barrados. IBTimes UK: abrir cada matéria.
+- **Vídeos sem ler (o YouTube pediu verificação de robô):** 1mrvZyUBZHo, yGjv9UTx6lE, 0abEEWl9mTs, A0QX47uMPIM (Street Trash), qeN1VekDV34 (Sal), mais a lista das 4h20.
+- **Terceiro teclado, em Capri:** TposeGaming e Gamingdeputy França contam como uma fonte. Falta outra.
+- **Zorrusso:** registro resolvido (US$ 87.400). Falta saber se o pneu de terra tira a proteção contra tiro.
+- **Quit Mission no Xbox:** o caminho pelo menu de pausa está no guia; o botão da tela de falha segue sem fonte.
+- **Placa Gellhorn International Raceway:** trancada até ficar entre os 3 primeiros nas corridas de supercarro; só o NiaMeowDB.
+- **Lojas de armas:** o LibertyCity fala em 26, não 24. Não copiar a lista.
+- **Natal no GTA Online:** a matéria do IBTimes UK que citamos linka outra sobre falha da câmera; só o preço de GTA$ 1.485.000 depende dela.
+- Continuam: pinturas com asterisco, WAiNK por condado, cogumelos de metal em Lummox, dica "locked" do Randy, imagem do tiro com uma mão.
+- Datas: casaco do Red Dead Online vence em 28/12; descontos do Game Pass vencem em 29/12 às 6h59; patch 1.004 é aposta do GamePro para 28/12.
+- (feito em 27/12, 7h20: Street Trash 3, One for the Road; 157 ajustes; DayOne fora de 12 arquivos; Cyberleek refeito em PT e EN; notícias das 500 músicas, Kerry King e neve com fontes trocadas.)
