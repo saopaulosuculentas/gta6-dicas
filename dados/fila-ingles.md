@@ -6,7 +6,7 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 ## A fazer
 
 - gta-6-gun-store-unique-weapons: 12 / 541
-- gta-6-unlocks-by-chapter: 10 / 537
+- página /en/unlocks-by-chapter/ (não é guia, é página especial): 10 / 537
 - As mais abertas a partir do ChatGPT (conferir se a primeira frase responde sozinha): yellow-shipping-containers-cutting-tool, mugging-spree-how-to-rob-people, meerwunder-wreck-loot, donnies-stash-sbw-hangar-location, early-money-warehouse, leonida-bay-shipwreck-safe-code-0521
 - Toda página EN sem `descricao_seo`, começando pelas de "onde fica" (`grep -L descricao_seo src/content/dicas-en/*.md`)
 
