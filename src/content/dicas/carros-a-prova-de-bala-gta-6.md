@@ -14,20 +14,24 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/", titulo: "How to get the Devil's Rope Gauntlet in GTA 6", data: "2026-12-11T03:04:45-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/", titulo: "GTA 6 Ripped & Shredded Standout Vehicle Locations", data: "2026-12-12T12:00:00-03:00" }
   - { tipo: youtube, canal: "Mic Fury", url: "https://www.youtube.com/watch?v=iHnfpMZiC5k&t=72s", titulo: "GTA 6 - HOW TO GET THE DEVIL'S ROPE GAUNTLET & FINAL CHAPTER SHORTSTRAW!", minuto: "1:12", data: "2026-11-30T17:00:24-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou o quarto carro, o Emancipator Stallion, e o aviso sobre trocar peças (GAMES.GG, RankedBoost e All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "A escopeta Final Chapter Shortstraw ganhou a segunda fonte: o Mic Fury mostra a arma atrás do Gauntlet, na garagem do esconderijo, e o PC Gamer também lista a escopeta no esconderijo." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: o PC Gamer e o PowerPyx põem o carro no esconderijo da Final Chapter em Ambrosia, como o CONE 11. Entrou a entrada pela claraboia, a fuga pelo portão norte e o que mais tem para pegar no esconderijo." }
   - { data: "2026-12-14T13:05:00-03:00", nota: "Publicada como confirmada: o CONE 11 e o Caspahz mostram o Bourbon Windsor no estúdio de Stockyard e o Tsunami Zorrusso na garagem de Peacock Estates. O Devil's Rope Gauntlet, por enquanto, só o CONE 11 mostrou." }
 perguntas:
-  - { p: "Tem carro blindado no GTA 6?", r: "Tem, mas nenhum é indestrutível. O Bourbon Windsor e o Devil's Rope Gauntlet têm vidros à prova de bala, e o Tsunami Zorrusso tem pneus que aguentam tiro. Explosão destrói todos." }
+  - { p: "Tem carro blindado no GTA 6?", r: "Tem, mas nenhum é indestrutível. O Bourbon Windsor e o Devil's Rope Gauntlet têm vidros à prova de bala, o Tsunami Zorrusso tem pneus que aguentam tiro, e o Emancipator Stallion tem os dois. Explosão destrói todos." }
   - { p: "Onde fica o Rolls-Royce blindado no GTA 6?", r: "É o Buckingham Bourbon Windsor, no estúdio de fotos do estúdio de gravação Sound4Sound, em Stockyard, Vice City. Não tem rastreador e o registro custa US$ 9.500." }
   - { p: "Qual o melhor carro à prova de bala para roubos no GTA 6?", r: "O CONE 11 escolhe o Devil's Rope Gauntlet: rápido, registro barato (US$ 8.500), já vem com nitro e tem teto fixo. Os pneus ainda furam com tiro." }
 cortes: []
 ---
 
-**O GTA 6 tem alguns carros que aguentam tiro muito melhor que o normal.** Dois deles foram mostrados por dois canais: o **Buckingham Bourbon Windsor**, um conversível no estilo Rolls-Royce dentro de um estúdio de gravação em **Stockyard**, e o **Granforma Tsunami Zorrusso**, um superesportivo com **pneus resistentes a tiro** numa garagem de **Peacock Estates**. O terceiro, o **Bravado Devil's Rope Gauntlet**, fica num esconderijo de gangue em **Ambrosia** e foi mostrado pelo CONE 11 e descrito pelo PC Gamer e pelo PowerPyx.
+**O GTA 6 tem alguns carros que aguentam tiro muito melhor que o normal.** Dois deles foram mostrados por dois canais: o **Buckingham Bourbon Windsor**, um conversível no estilo Rolls-Royce dentro de um estúdio de gravação em **Stockyard**, e o **Granforma Tsunami Zorrusso**, um superesportivo com **pneus resistentes a tiro** numa garagem de **Peacock Estates**. O terceiro, o **Bravado Devil's Rope Gauntlet**, fica num esconderijo de gangue em **Ambrosia** e foi mostrado pelo CONE 11 e descrito pelo PC Gamer e pelo PowerPyx. O quarto é o **Classique Emancipator Stallion**, num galpão com senha perto dali.
 
 Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amassa, e explosão acaba com qualquer um.
 
@@ -38,6 +42,7 @@ Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amass
 | Buckingham Bourbon Windsor | Estúdio Sound4Sound, Stockyard (Vice City) | Vidros (feche a capota) | US$ 9.500, sem rastreador |
 | Granforma Tsunami Zorrusso | Mansão amarela da Paladia Lane, Peacock Estates | Pneus | US$ 87.400, rastreador avançado |
 | Bravado Devil's Rope Gauntlet | Hog Stars Garage, atrás do Big Joe's Car Wash, Ambrosia | Lataria e vidros (os pneus não) | US$ 8.500, sem rastreador |
+| Classique Emancipator Stallion | Galpão com senha, a oeste de Ambrosia | Vidros e pneus (o teto não) | US$ 10.650, sem rastreador |
 
 ## Buckingham Bourbon Windsor (Stockyard)
 
@@ -48,7 +53,7 @@ Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amass
 
 **Feche a capota e suba os vidros** antes do tiroteio. A capota é de lona, então continua sendo o ponto fraco. O Caspahz parou na frente de dois policiais por alguns minutos e o vidro não quebrou.
 
-**Pneus:** o Caspahz diz que também são à prova de bala, mas o CONE 11 conta que viu relatos diferentes. Não conte com eles.
+**Pneus:** as fontes divergem. O Caspahz, o GAMES.GG e o RankedBoost dizem que também seguram tiro. O CONE 11 viu relatos contrários, e o All Things How diz que ainda podem furar. Não conte só com eles.
 
 ## Granforma Tsunami Zorrusso (Peacock Estates)
 
@@ -73,6 +78,21 @@ O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda fura
 **Aproveite o esconderijo:** lá dentro fica a escopeta única **Final Chapter Shortstraw**. No vídeo do Mic Fury ela está encostada **atrás do carro**, na garagem. O PC Gamer também lista a escopeta no esconderijo, com sacos de mercadoria na mesa de centro perto dela, e um **cofre** com alguns milhares de dólares num escritório ao lado da mesa de pôquer.
 
 **Cuidado com o Randy:** ele aceita este Gauntlet no lugar do Hellfire comum da [lista de carros raros](../carros-raros-lista-do-randy-gta-6/). Se você entregar, perde o carro para sempre: o PC Gamer confirma que ele não aparece de novo. Leve um Hellfire comum.
+
+## Classique Emancipator Stallion (oeste de Ambrosia)
+
+1. Vá à fazenda logo a **oeste de Ambrosia**. O carro fica num **galpão de madeira separado**, ao lado da casa.
+2. Tem gente armada no quintal. Dá para ir direto ao galpão, sem entrar na casa.
+3. Digite **120113** no teclado da porta. A senha vem do [túnel da prisão](../tunel-secreto-prisao-codigo-garagem-gta-6/).
+4. O registro custa **US$ 10.650**.
+
+**Vidros e pneus** seguram tiro, segundo o GAMES.GG e o RankedBoost. O ponto fraco é o **teto**: cuidado com quem atira de cima. E não confie só nos pneus: o All Things How cita jogadores que dizem que eles ainda podem furar.
+
+## Não perca a proteção
+
+- **Não troque a lataria nem o tipo de pneu.** O RankedBoost avisa que um kit de carroceria ou um pneu de outro tipo pode tirar a proteção. O GAMES.GG manda salvar antes de trocar kit, roda ou vidro.
+- **Não dá para blindar um carro comum.** Nenhuma oficina vende vidro ou pneu à prova de bala, segundo o GAMES.GG e o RankedBoost.
+- **A Gunrunner Kamacho não conta.** Ela aparece em algumas listas, mas o GAMES.GG diz que nenhum teste confirmou.
 
 ## Qual escolher
 

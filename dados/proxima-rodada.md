@@ -369,3 +369,19 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - (feito em 26/12, 22h20: trocar de roupa e traje descartável, roupa de policial, nadar e mergulhar, jogar granada e bomba adesiva, pular cena e sair da missão, bolsa de valores não existe; preços de peças de carro lidos na tela; vinheta sem o Beebom. Notícias: menu de repetir missões cortado (rumor), Loosy e o cachorro do jet ski (rumor); Jogo do Ano e vinheta atualizadas.)
 - Das rondas anteriores, ainda abertos: preço de Maleek Rivers, Dominic Brizzolato e Quinton Allen Ouro; telefone da placa da Royal Bay Marina; registro da Sandking XT e da Cultivator; Klose K17 MCD comum; nomes do HUD em espanhol; Camp Moonflower (23554) no quadro.
 - Notícias: New York Game Awards sai em 19/1/2027 (atualizar a página do Jogo do Ano). Não linkar o X nem o YouTube do Speclizer. James May e atriz da Mandy seguem de reserva. O Google Notícias pediu verificação de robô: espaçar as buscas.
+
+## Sobrou da rodada de 27/12, 1h20 (próximas pastas: novos37 e noticias37)
+
+- **Clonador de chave com o Randy "locked":** o AdamHartGaming (v2HiDAWFThQ, 6:38 a 7:39) manda sair da região e voltar até ele ligar. Falta 2ª fonte.
+- **Carros à prova de bala:** achar teste de tiro nos pneus do Bourbon Windsor e do Emancipator Stallion. No Stallion, o GAMES.GG fala em alarme e no vídeo do SubscribeForTacos não havia. Só o ComicBook diz que a Cultivator Sandking é à prova de bala.
+- **Bomba adesiva:** conferir em vídeo se aparece à venda logo depois de Car Services (Game8 Japão) ou só em Credit Check.
+- **Final do pântano:** a condição exata não é conhecida (no teste do PC Gamer o Jason atirou mesmo com o acordo escolhido).
+- **Desenhos de carro** liberados com o WAiNK: falta a lista.
+- **The Kitty Litter:** só o Dexerto. **Lucia ligando do ônibus** perto das 14h20, no capítulo 1. **Conjunto WRATH:** onde fica o moletom.
+- **Quit Mission na tela de falha:** falta a lista de missões e o botão do Xbox.
+- **Letreiros que formam CONSUME:** pista achada pelo agente de notícias; o site ainda não tem.
+- **Gravekeeper Walton e Cheshire Rebel:** se dá para registrar (o AlcastHQ dá erro 403).
+- **Sem fonte até agora:** senhas 23554 (Camp Moonflower) e 5710 (Prairie Court), arma de choque em Hamlet, roupa da SWAT.
+- **Vídeos sem legenda lida:** a lista está em agente/trabalho/novos36/conferencia.md. O YouTube pediu verificação de robô.
+- (feito em 27/12, 1h20: Jason e Lucia podem terminar, todos os finais, bomba adesiva esgotada, joias e grillz, em que capítulo estou, tapa e dedo do meio; 4º carro à prova de bala; missão Clock Out; busca do site não mostra mais o texto das partes de spoiler. Notícias: ator do Kordell não jogou, NBA 2K27 no GTA+ até 15/1; prazo do mês de GTA+ corrigido, PlayStation até 31/3/2027 e Xbox 180 dias depois da compra. Soulja Boy caiu.)
+- Notícias: a do NBA 2K27 vence em 15/1/2027. Casaco do Red Dead Online vence em 28/12.

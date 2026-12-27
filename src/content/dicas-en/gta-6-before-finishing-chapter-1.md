@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
   - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Clock Out now says how to avoid missing it (PowerPyx)." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Added Donnie's hangar stash, which doesn't vanish when the chapter ends." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "Added PowerPyx and Game Rant as sources for the point of no return. New: the $5,000 and photos at the burned house, and a note that savings can't be withdrawn." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Beebom and GameRiv both name Tourist Trap as the cutoff and agree on the house, the money, the revolver, the sunglasses and Shirley's favors. Items from only one source are marked." }
@@ -78,7 +80,7 @@ These come from one source each:
 
 - **Shirley's two favors**, right next to [Jason's house](../gta-6-jasons-house-things-to-do/).
 - **The five errands before Coming Home.** GameRiv says they give you a better start with Lucia. They include groceries, flowers and Lucia's clothes. The early missions are in the [Chapter 1 walkthrough](../gta-6-chapter-1-walkthrough/).
-- **Clock Out**, when Jason picks Lucia up from work.
+- **Clock Out**, when Jason picks Lucia up from work. Accept her call and get there before 4 pm, or you lose it. Here is [how it works](../gta-6-romance-jason-lucia/).
 - **[Find the Lost Drugs](../gta-6-donnies-lost-drugs-locations/)**, after Down to Earth: packages in four areas of Mariana County. Sell them to Donnie before Swamped, while he's still buying.
 - **Ring the Bell!** Cal texts you about drinks after Day Release.
 

@@ -55,7 +55,7 @@ GTA 6 tiene muchas funciones que no explica: **enderezar un auto volcado con las
 |---|---|
 | Encender o apagar la radio | Cruceta a la **izquierda**, dos veces |
 | Cambiar las luces del auto | **Círculo** (Kotaku habla de dos toques) |
-| Gritarle a otro conductor | Clic en **R3** |
+| Gritarle a otro conductor | Clic en **R3**. Mira también [cómo sacar el dedo y dar cachetadas](../como-dar-cachetadas-sacar-el-dedo-gta-6/) |
 | Dejar el motor y la radio encendidos | **Triángulo**, dos veces, al bajarte |
 | Caminar por un barco en marcha | **Triángulo**, dos veces, mientras manejas |
 | Tomar dinero y joyas en un robo | **Mantén triángulo**, sin apretar varias veces |

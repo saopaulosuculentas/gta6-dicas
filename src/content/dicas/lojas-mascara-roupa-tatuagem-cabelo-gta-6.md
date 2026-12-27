@@ -98,6 +98,10 @@ Essas informações vêm só do All Things How. Confira o preço na loja.
 
 O Arekkz Gaming também achou biquíni numa loja de roupa ali perto, vizinha da Ferruccio Tucci.
 
+### Corrente, brinco, relógio e grillz
+
+Joalheria não vende corrente nem brinco. As joias ficam nas lojas de roupa, e os grillz, nos estúdios de tatuagem. Veja [onde comprar cada um e o preço](../onde-comprar-joias-corrente-grillz-gta-6/).
+
 ## Corte de cabelo, barba e maquiagem
 
 - **No espelho de casa:** o Kotaku explica que no banheiro de casa dá para raspar a barba e a cabeça, mas não trocar o estilo. O MrBossFTW completa: o Jason muda alguns cortes e a barba, a Lucia muda a maquiagem e o cabelo, e para um penteado diferente é preciso ir a um salão.

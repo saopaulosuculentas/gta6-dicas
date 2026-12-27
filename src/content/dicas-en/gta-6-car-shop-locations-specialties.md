@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "GamingBolt", url: "https://gamingbolt.com/gta-6-guide-all-14-mod-shop-locations-to-customize-vehicles", titulo: "GamingBolt guide to all 14 custom shops", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-mod-shops-guide-all-locations-upgrades-and-specialties", titulo: "Gfinity guide to all 14 custom shops", data: "2026-11-25T22:05:34-03:00" }
   - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-mod-shop-locations", titulo: "MetaForge guide to all 14 custom shops", data: "2026-11-24T01:02:07-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-new-livery-available/", titulo: "What New Livery Available Means in GTA 6", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "TPose Gaming", url: "https://tposegaming.com/gta-6-liveries/", titulo: "GTA 6 Liveries Guide: Rare Designs and How to Unlock Them", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added what the New livery available notice means (All Things How and TPose Gaming)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Published as confirmed: names and specialties were read from each shop's card on the in-game map (Digital Car Addict) and match GAMES.GG, GamingBolt, Gfinity and MetaForge." }
 perguntas:
   - { p: "How many custom shops are in GTA 6?", r: "There are 14: 11 for cars and 3 for bikes. Two of them, Rideout Customs and One-Eyed Willie's, need the Ultimate Edition." }
@@ -59,6 +62,16 @@ cortes: []
 A highlight isn't always an exclusive. Vice Vinyl also sells underglow and colored flames, for example, and Capri Classic has a drag stance too.
 
 **Willie's Creations** is a mystery paint job. It costs **$995** ($895 with the discount in the video), and you only see it after paying.
+
+### It says "New livery available". Now what?
+
+You've unlocked a **new design for your car**, but you still have to buy it. The notice pops up when you scan a car with a unique paint job using [WAiNK](../gta-6-hidden-features/), or when you pick up certain special cars. It doesn't say which design you got.
+
+1. Take the car to **Vice Vinyl**.
+2. Open **Cosmetics**, then **Curated Wraps**.
+3. Pick the design and pay. BuckMe Premium takes 10% off.
+
+Not every design fits every car, so check the preview before you pay.
 
 ## Bike shops
 

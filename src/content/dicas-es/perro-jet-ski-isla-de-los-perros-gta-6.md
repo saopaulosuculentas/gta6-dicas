@@ -16,9 +16,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030", titulo: "GTA 6 Launch Live Updates", data: "2026-11-18T19:17:00-03:00" }
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página de Game Informer sobre el perro del jet ski en GTA 6", data: "2026-11-25T13:56:23-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron los lentes oscuros que hay en una caja de la isla (Game Informer y RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Ya no es una duda: según Game Informer, puedes aceptar el paseo con Lucia o con Jason." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -51,6 +53,8 @@ El perro da vueltas por la bahía antes de ir a la isla. Quédate arriba hasta q
 3. Cava y desentierra el dinero.
 
 A ZacCoxTV le pasó algo un poco distinto: un perro lo llevó a una **billetera escondida**. Puede que el premio cambie de una partida a otra.
+
+**No te vayas sin los lentes.** Junto al **bote volteado** hay una caja negra con unos lentes oscuros deportivos. RankedBoost da el lugar, y Game Informer también los encontró en un cofre de la isla.
 
 Después de la primera visita puedes volver en bote. ZoneX enseña el punto exacto en el mapa a partir del minuto 1:10 de su video.
 

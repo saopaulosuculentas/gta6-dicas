@@ -187,7 +187,7 @@ Kotaku rounded these up:
 
 - **Radio:** double-tap **left on the d-pad** to turn it on or off.
 - **Headlights:** in a car, tap **circle** (B on Xbox) to cycle off, low and high beams. Kotaku describes a double-tap, but the game's control menu lists a single press.
-- **Yell at drivers:** click **R3**.
+- **Yell at drivers:** click **R3**. You can also [flip people off and slap them](../gta-6-how-to-slap-middle-finger-yell/).
 - **Walk around a moving boat:** while driving one, double-tap **triangle** (Y on Xbox) to stand up and walk the deck as the boat keeps going.
 - **Grab cash and jewelry:** during a robbery, **hold triangle** (Y on Xbox) instead of tapping it. It works on safes too.
 - **Throw a grenade while aiming:** with your gun up, **hold R1** (RB on Xbox). No weapon wheel needed.

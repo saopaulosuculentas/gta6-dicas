@@ -32,6 +32,8 @@ cortes: []
 
 **Stay in late Chapter 4**, after **VCIA Takedown** and **before you pick up the note at the Y Hotel front desk**. It's the earliest point where you have everything at once: the tools, both characters, any car registered in your name and the big bank vaults.
 
+Not sure which chapter you're in? Here's [how to check in the menu](../gta-6-what-chapter-am-i-in/).
+
 What you gain and lose is fact. The best place to stop is a **recommendation**, and it's the one most guides we read land on.
 
 **Light spoilers:** this page names missions up to Chapter 5, mentions a heist and a stretch where the couple is apart. It doesn't give away the ending.

@@ -15,9 +15,13 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/bargain-world-ensemble/", titulo: "Bargain World Ensemble", data: "2026-12-08T07:46:45-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/ferruccio-tucci-finery/", titulo: "Ferruccio Tucci Finery", data: "2026-12-14T13:57:53-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-jason-outfits/", titulo: "5 Best Outfits for Jason in GTA 6", data: "2026-11-28T06:54:00-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151745/jason-gray-sweatpants-gta6", titulo: "Where to buy gray sweatpants for Jason in GTA 6", data: "2026-12-18T04:15:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/wrath-football-merch/", titulo: "Wrath Football Merch", data: "2026-12-11T11:46:41-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-endzone-clothing-store/", titulo: "Every Endzone Price for Jason and Lucia in GTA 6 (Washington Beach Location)", data: "2026-12-05T12:00:00-03:00" }
 descoberto_em: "2026-12-22T22:52:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added Jason's gray sweatpants, which only come with Endzone's Wrath Football Merch set (Shacknews, Dexerto and All Things How)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Published as unconfirmed: only 3 of the 10 outfits have a second source (store, price and name match in TJRH's video and Dexerto's entries). The other 7 come from TJRH alone." }
 perguntas:
   - { p: "Can you wear one piece from a full outfit in GTA 6?", r: "Yes. Once you've bought the mannequin outfit, open your wardrobe and pick each item from its own category. TJRH shows it with Lucia's black cargos." }
@@ -47,6 +51,12 @@ Store and price match between TJRH's video and Dexerto's entries. Dexerto's clot
 | **Ferruccio Tucci**, Ocean Beach | Jason: Fitted Suit & Brogues | $2,899 | **Black fitted suit jacket**, black dress pants, champagne satin shirt |
 
 The suit costs a lot, but the jacket goes with nearly everything. Beebom uses it on its own for one of its Jason looks, with shoes from Callus instead.
+
+### Jason's gray sweatpants
+
+These weren't in TJRH's video. The low-cut gray sweatpants everyone asks about aren't on the rack at **Endzone**. They come with the **Wrath Football Merch** set, on the mannequin by the entrance. It costs **$415**, or $373 with the discount on the tag.
+
+Back home, open the wardrobe, go to **Pants, Sports**, and put on only the **Liberty City Wrath Track Pants**. The tip comes from Shacknews, and Dexerto and All Things How back up the price. Endzone is on the Vice City beachfront: one site says Ocean Beach, another says Washington Beach.
 
 ## Sets with one source so far
 

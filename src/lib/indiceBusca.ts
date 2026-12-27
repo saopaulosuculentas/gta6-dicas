@@ -20,6 +20,17 @@ const semMarcacao = (s: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+/** Tira o texto das partes marcadas como spoiler: a busca mostra o subtítulo, nunca o que acontece. */
+const semSpoiler = (corpo: string): string[] => {
+  let nivel = 0;
+  return corpo.split(/\r?\n/).filter((linha) => {
+    const titulo = /^\s{0,3}(#{1,6})\s(.*)/.exec(linha);
+    if (!titulo) return !nivel;
+    if (!nivel || titulo[1].length <= nivel) nivel = /spoiler/i.test(titulo[2]) && !/(sem|sin|no|without|free of) spoilers?|spoiler-free/i.test(titulo[2]) ? titulo[1].length : 0;
+    return true;
+  });
+};
+
 /** Perguntas prontas da página: viram a "Resposta rápida" da busca. */
 const prontas = (lista: { p: string; r: string }[]): Item['q'] => (lista.length ? lista.map((q) => [semMarcacao(q.p), semMarcacao(q.r)]) : undefined);
 
@@ -29,7 +40,7 @@ async function partes(dica: Dica): Promise<Item['p']> {
   const d = dica.data;
   const saida: Item['p'] = [{ l: [] }];
   let n = 0;
-  for (const bruta of (dica.body ?? '').split(/\r?\n/)) {
+  for (const bruta of semSpoiler(dica.body ?? '')) {
     if (/^\s{0,3}#{1,6}\s/.test(bruta)) {
       const titulo = headings[n++];
       saida.push({ a: titulo?.slug, h: titulo?.text, l: [] });
@@ -77,7 +88,7 @@ export async function indiceBusca(lang: Lang): Promise<Response> {
   // verbetes da enciclopédia também entram na busca
   for (const v of await todosVerbetes(lang)) {
     const d = v.data;
-    const linhas = (v.body ?? '').split('\n').map((l) => l.trim()).filter((l) => l && !/^[|:\- ]+$/.test(l)).map(semMarcacao).filter(Boolean);
+    const linhas = semSpoiler(v.body ?? '').map((l) => l.trim()).filter((l) => l && !/^[|:\- ]+$/.test(l)).map(semMarcacao).filter(Boolean);
     itens.push({
       t: `${d.nome} (${lang === 'en' ? 'Encyclopedia' : 'Enciclopédia'})`,
       r: d.resumo,

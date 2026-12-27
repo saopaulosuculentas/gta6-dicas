@@ -33,7 +33,7 @@ perguntas:
   - { p: "What is the first mission in GTA 6?", r: "Prologue, which starts with Lucia in prison. Jason shows up in the second one, Gone Fishing." }
 ---
 
-GTA 6's main story is made up of **91 missions** spread over **5 chapters**, based on the list PC Gamer put together. Chapter 3 is the big one with 26 missions, while Chapter 5 has only 7 and closes out the game.
+GTA 6's main story is made up of **91 missions** spread over **5 chapters**, based on the list PC Gamer put together. Chapter 3 is the big one with 26 missions, while Chapter 5 has only 7 and closes out the game. To see where you are, here's [how to check your chapter](../gta-6-what-chapter-am-i-in/).
 
 PC Gamer kept **3 mission names** off the list to avoid spoilers: one in Chapter 1, the last one in Chapter 4, and the finale. The notes below are written to give nothing important away either.
 

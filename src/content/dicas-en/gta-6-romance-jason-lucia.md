@@ -16,9 +16,14 @@ fontes:
   - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
   - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Video by Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
+  - { tipo: site, canal: "Gamer Tweak", url: "https://gamertweak.com/how-to-hold-hands-gta-6/", titulo: "How to Hold Hands in GTA 6", data: "2026-12-21T17:35:13-03:00" }
+  - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-25T22:55:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added the buttons to hold hands, hug and kiss, a shortcut to check the level, and what happens at 2/4 or lower. Also added the optional Clock Out mission." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Added the wishing well at Lovers Lookout on Mount Kalaga, and the painting that shows up days later." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Now confirmed: GameSpot and GamesRadar+ back up that the relationship rises and falls with how you treat your partner and can be maxed out. Answered what 4/4 versus 1/4 changes (the ending, per GameSpot, and story scenes, per Rockstar via GamesRadar+) and added that no one else is romanceable (PC Gamer). The level names and the list of actions still come from PC Gamer." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Published as unverified. Source: PC Gamer's romance guide." }
@@ -46,7 +51,9 @@ Your level moves with how you play and what you choose, in story missions, in ra
 
 PC Gamer lists these, and says there are plenty more:
 
-- **Affection:** holding hands, a hug or a kiss (look for the prompt with a heart), greeting your partner when you meet up, and complimenting new clothes or a new haircut.
+- **Affection:** holding hands, a hug or a kiss (look for the prompt with a heart), greeting your partner when you meet up, and complimenting new clothes or a new haircut. The buttons:
+  - **Hold hands:** walk side by side and **hold R2** (RT) when **Hold Hands** shows up.
+  - **Hug or kiss:** hold **L2** (LT) on your partner and press **Square** (X) at the heart. If another heart appears during the hug, **Triangle** (Y) turns it into a kiss, according to Nerds Chalk.
 - **At home:** going to bed at the same time, hanging out on the couch, starting a conversation, and picking **Go Out** when you're both home.
 - **Dates:** getting your hair done together, minigolf, scuba diving, dancing at a club, and jumping out of a plane together with a [parachute](../gta-6-parachute-location/).
 - **Gifts:** buying food or drinks and handing them over, or buying clothing accessories for each other. Both of you have to be at the store.
@@ -55,6 +62,8 @@ PC Gamer lists these, and says there are plenty more:
 - **Money and crime:** successful joint crimes and deposits into the **Buck Me** savings account.
 
 For more early game advice, including fixing up the house, see our [beginner tips](../gta-6-beginner-tips/). Shopping together also comes up in [hidden features](../gta-6-hidden-features/).
+
+**Where to see your level:** hold **right on the D-pad**, or open the Jason & Lucia section of the pause menu, according to Gamer Tweak.
 
 ## What costs hearts
 
@@ -83,11 +92,21 @@ They each have solo missions, storylines and activities, and some of those are r
 
 This page used to say nobody knew yet, because PC Gamer had played the story once and kept the relationship high almost the whole way. Part of the answer is in now:
 
-- **It shapes your ending.** GameSpot says the best ending needs the couple at the top relationship level **and** their shared savings maxed out at **$2 million**. Max out the relationship but not the savings and you get a good ending, though not the best one. What a low relationship leads to is still being tested, and GameSpot expects one ending is tied to hitting neither goal.
+- **It shapes your ending.** GameSpot says the best ending needs the couple at the top relationship level **and** their shared savings maxed out at **$2 million**. Max out the relationship but not the savings and you get a good ending, though not the best one. At **2/4 or lower**, the game even lets you [break the couple up](../gta-6-can-jason-and-lucia-break-up/) in Chapter 5, and the best ending is out of reach.
 - **Some scenes play out differently.** Rockstar senior design director Luke Howard told Game Informer that a number of story scenes were recorded in more than one version, depending on the relationship and your [criminal profile](../gta-6-criminal-profile-explained/). GamesRadar+ reports the changes go from small touches to bigger differences. In one case, Jason takes Lucia aside after a robbery to see how she's doing, and the feel of that talk depends on where the two of them stand.
 - **A cold relationship doesn't cost you any story.** If the romance fades, Jason and Lucia stay partners in crime and you still play the whole thing. The more romantic versions of scenes are layered on top.
 
 For how many endings there are and what each one needs, see [how many endings GTA 6 has](../gta-6-how-many-endings/). To fill the savings account, see [how to deposit at the bank](../gta-6-bank-atm-deposit/).
+
+## Clock Out: an easy mission to miss
+
+In Chapter 1, after Day Release, Lucia may call and ask for a ride home from work.
+
+1. **Accept the call.** Turn her down and the mission is gone.
+2. Take a **car or bike** to the **Key Lento Community Center**. She won't walk home.
+3. Get there **before 4 pm** in-game and drive her home. The relationship goes up.
+
+**She didn't call?** PowerPyx says the relationship may need to be at **3/4** first. Carry on with the story, since the mission is optional.
 
 ## The wishing well: a secret stop for two
 

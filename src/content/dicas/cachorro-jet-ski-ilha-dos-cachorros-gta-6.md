@@ -17,9 +17,11 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: youtube, canal: "Skorpion Gamer", url: "https://www.youtube.com/watch?v=i9aYt1QoOC0", titulo: "DESCOBRI O PRIMEIRO EASTER-EAG DO GTA 6!!", minuto: "18:50", data: "2026-11-19T15:45:20-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página do Game Informer sobre o cachorro do jet ski no GTA 6", data: "2026-11-25T13:56:23-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os óculos escuros que ficam numa caixa na ilha (Game Informer e RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Saiu das dúvidas se o cachorro aparece com os dois personagens: segundo o Game Informer, dá para pegar a carona com a Lucia ou com o Jason." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Mais dois canais resgatados pelo cachorro: InkTV e Skorpion Gamer." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Quarto canal: o Gameplayrj também foi resgatado pelo cachorro e ganhou dinheiro e habilidade na ilha." }
@@ -57,6 +59,8 @@ O passeio termina numa ilha com um grupo de cachorros na praia.
 3. Ele cava e desenterra o dinheiro. No vídeo do ZoneX apareceram **+ US$ 1.218** na tela.
 
 O ZacCoxTV conta a mesma história com uma diferença: o cachorro levou ele até uma **carteira escondida com dinheiro**. Pode ser que o prêmio mude de uma vez para outra.
+
+**Não esqueça os óculos.** Ao lado do **barco virado** há uma caixa preta com um par de óculos escuros esportivos. O RankedBoost dá o lugar, e o Game Informer também achou os óculos num baú da ilha.
 
 Depois da primeira vez, a ilha fica conhecida e dá para voltar de barco. O ZoneX mostra o ponto no mapa no fim do vídeo, a partir de 1:10.
 

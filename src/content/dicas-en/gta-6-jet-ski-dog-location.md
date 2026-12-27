@@ -16,9 +16,11 @@ fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030", titulo: "GTA 6 Launch Live Updates", data: "2026-11-18T19:17:00-03:00" }
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Game Informer page on the GTA 6 jet ski dog", data: "2026-11-25T13:56:23-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added the sunglasses you can grab from a box on the island (Game Informer and RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "No longer an open question: according to Game Informer, either Lucia or Jason can take the ride." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Fourth channel: InkTV got rescued by the jet ski dog too." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: ZoneX, ZacCoxTV and T5G all show the jet ski dog, and Kotaku reported it. The $1,218 payout was checked on the video frame." }
@@ -55,6 +57,8 @@ The ride ends at an island with a pack of dogs on the beach.
 3. It digs up the cash. ZoneX got **+$1,218** on screen.
 
 ZacCoxTV tells the same story with one difference: a dog led him to a **hidden wallet filled with money**. The reward may vary.
+
+**Don't leave without the shades.** There's a black box next to the **overturned boat** with a pair of sporty sunglasses inside. RankedBoost gives the spot, and Game Informer also found the shades in a chest on the island.
 
 Once you've been there, the island is on your map and you can come back by boat. ZoneX shows the exact spot at the end of his video, from 1:10.
 

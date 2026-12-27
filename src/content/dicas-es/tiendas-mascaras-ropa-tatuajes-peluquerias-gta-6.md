@@ -93,6 +93,10 @@ Estos datos vienen solo de All Things How. Confirma el precio en la tienda.
 
 Arekkz Gaming también encontró un bikini en una tienda de ropa cercana, junto a Ferruccio Tucci.
 
+### Cadenas, aretes, relojes y grillz
+
+Las joyerías no venden cadenas ni aretes. Las joyas están en las tiendas de ropa y los grillz en los estudios de tatuaje. Mira [dónde comprar cada cosa y el precio](../donde-comprar-joyas-cadenas-grillz-gta-6/).
+
 ## Pelo, barba y maquillaje
 
 - **En el espejo de casa:** Jason cambia algunos cortes y la barba, y Lucia el maquillaje y el pelo. Para un peinado nuevo necesitas una peluquería.

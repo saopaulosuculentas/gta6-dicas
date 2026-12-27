@@ -35,6 +35,8 @@ cortes: []
 
 **Pare no fim do capítulo 4**, depois da missão **VCIA Takedown** e **antes de pegar o recado na recepção do Y Hotel**. É o primeiro momento da história em que você tem tudo ao mesmo tempo: as ferramentas, os dois personagens, qualquer carro no seu nome e os cofres dos bancos grandes.
 
+Não sabe em qual capítulo está? Veja [como conferir no menu](../como-saber-em-que-capitulo-estou-gta-6/).
+
 O que se ganha e o que se perde é fato do jogo. O melhor lugar para parar é **recomendação**, e a maioria dos guias que lemos escolhe este.
 
 **Aviso de spoiler leve:** a página cita nomes de missões até o capítulo 5, um assalto e um período em que o casal fica separado. O final não é contado.

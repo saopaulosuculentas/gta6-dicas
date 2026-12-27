@@ -12,9 +12,12 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: youtube, canal: "Arkay Gaming Tv", url: "https://www.youtube.com/watch?v=jJWqzvLdkvo", titulo: "GTA 6: TÚNEL SECRETO con un ARMA y un COCHE ÚNICOS (Ubicación)", minuto: "0:22", data: "2026-12-06T19:00:29-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
-atualizado_em: "2026-12-07T19:58:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "O carro do galpão tem vidros e pneus à prova de bala (GAMES.GG e RankedBoost)." }
   - { data: "2026-12-07T19:58:00-03:00", nota: "Publicada como confirmada: o SubscribeForTacos e o Arkay Gaming Tv mostram o mesmo túnel, a mesma pistola e o mesmo galpão com teclado. Nome da pistola, nome do carro, preços e o começo e o fim do código conferidos nos quadros." }
 perguntas:
   - { p: "Qual o código da garagem do túnel da prisão no GTA 6?", r: "120113. Está escrito no verso de um cartão que fica no fim do túnel, e abre um galpão com teclado perto de Ambrosia." }
@@ -57,4 +60,4 @@ Na volta, você ouve os presos que fugiram conversando lá em cima sobre o amigo
 3. Digite **120113**. O SubscribeForTacos encontrou uns moradores hostis por ali e preferiu derrubar todos antes.
 4. Abra a porta do galpão: o **Emancipator Stallion** (Classique) está lá dentro.
 
-No vídeo, o carro estava **destrancado**, com **alarme desativado** e **sem rastreador**. Valor de venda: **US$ 3.190**. Custo para registrar: **US$ 10.650**. Se preferir vender, veja [como vender carro](../como-vender-carro-gta-6/). Outras senhas de portas e cofres estão em [senha do cofre](../senha-do-cofre-gta-6/).
+No vídeo, o carro estava **destrancado**, com **alarme desativado** e **sem rastreador**. Valor de venda: **US$ 3.190**. Custo para registrar: **US$ 10.650**. Vale guardar: os vidros e os pneus **seguram tiro**, segundo o GAMES.GG, e ele está entre os [carros à prova de bala](../carros-a-prova-de-bala-gta-6/). Se preferir vender, veja [como vender carro](../como-vender-carro-gta-6/). Outras senhas de portas e cofres estão em [senha do cofre](../senha-do-cofre-gta-6/).

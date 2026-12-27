@@ -34,6 +34,8 @@ cortes: []
 
 **Quédate al final del capítulo 4**, después de la misión **VCIA Takedown** y **antes de recoger el mensaje en la recepción del Y Hotel**. Es el primer momento en que lo tienes todo a la vez: las herramientas, a los dos personajes, cualquier auto a tu nombre y las bóvedas de los bancos grandes.
 
+¿No sabes en qué capítulo vas? Mira [cómo revisarlo en el menú](../como-saber-en-que-capitulo-voy-gta-6/).
+
 Lo que ganas y lo que pierdes es un hecho del juego. El mejor lugar para quedarse es una **recomendación**, y es la que elige la mayoría de las guías que leímos.
 
 **Spoilers leves:** hay nombres de misiones hasta el capítulo 5, un golpe y una etapa en que la pareja está separada. No contamos el final.

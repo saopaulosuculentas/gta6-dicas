@@ -14,9 +14,13 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/bargain-world-ensemble/", titulo: "Bargain World Ensemble", data: "2026-12-08T07:46:45-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/ferruccio-tucci-finery/", titulo: "Ferruccio Tucci Finery", data: "2026-12-14T13:57:53-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/best-gta-6-jason-outfits/", titulo: "5 Best Outfits for Jason in GTA 6", data: "2026-11-28T06:54:00-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151745/jason-gray-sweatpants-gta6", titulo: "Where to buy gray sweatpants for Jason in GTA 6", data: "2026-12-18T04:15:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/wrath-football-merch/", titulo: "Wrath Football Merch", data: "2026-12-11T11:46:41-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-endzone-clothing-store/", titulo: "Every Endzone Price for Jason and Lucia in GTA 6 (Washington Beach Location)", data: "2026-12-05T12:00:00-03:00" }
 descoberto_em: "2026-12-22T22:52:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou a calça de moletom cinza do Jason, que só vem no conjunto Wrath Football Merch da Endzone (Shacknews, Dexerto e All Things How)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Publicada em verificação: só 3 dos 10 conjuntos têm segunda fonte (loja, preço e nome batem no vídeo do TJRH e nas fichas do Dexerto). Os outros 7 só apareceram no TJRH." }
 perguntas:
   - { p: "Dá para usar só uma peça de um conjunto no GTA 6?", r: "Dá. Depois de comprar o manequim completo, abra o guarda-roupa e escolha cada peça na categoria dela. O TJRH mostra isso com a calça cargo preta da Lucia." }
@@ -46,6 +50,12 @@ A loja e o preço batem no vídeo do TJRH e nas fichas do Dexerto. O catálogo d
 | **Ferruccio Tucci**, Ocean Beach | Jason: Fitted Suit & Brogues | US$ 2.899 | **Paletó preto ajustado**, calça social preta e camisa de cetim champanhe |
 
 O terno é caro, mas combina com quase tudo. O Beebom usa só o paletó para montar um visual do Jason e troca os sapatos por outros da Callus.
+
+### Calça de moletom cinza do Jason
+
+Esta não estava no vídeo do TJRH. A calça cinza de cintura baixa, muito procurada, não fica na arara da **Endzone**. Ela vem no conjunto **Wrath Football Merch**, no manequim perto da entrada. Custa **US$ 415**, ou US$ 373 com o desconto da etiqueta.
+
+Em casa, abra o guarda-roupa, vá em **calças, esportivas**, e vista só a **Liberty City Wrath Track Pants**. A dica é do Shacknews, e o preço bate no Dexerto e no All Things How. A Endzone fica na praia de Vice City: um site diz Ocean Beach, outro diz Washington Beach.
 
 ## Conjuntos com uma fonte só
 

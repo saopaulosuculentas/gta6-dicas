@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "GamingBolt", url: "https://gamingbolt.com/gta-6-guide-all-14-mod-shop-locations-to-customize-vehicles", titulo: "Guía de GamingBolt con los 14 talleres de personalización", data: "2026-11-27T12:00:00-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-mod-shops-guide-all-locations-upgrades-and-specialties", titulo: "Guía de Gfinity con los 14 talleres de personalización", data: "2026-11-25T22:05:34-03:00" }
   - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-mod-shop-locations", titulo: "Guía de MetaForge con los 14 talleres de personalización", data: "2026-11-24T01:02:07-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-new-livery-available/", titulo: "What New Livery Available Means in GTA 6", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "TPose Gaming", url: "https://tposegaming.com/gta-6-liveries/", titulo: "GTA 6 Liveries Guide: Rare Designs and How to Unlock Them", data: "2026-12-08T12:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregó qué significa el aviso New livery available (All Things How y TPose Gaming)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Publicada como confirmada: nombres y especialidades leídos en la ficha de cada taller en el mapa del juego (Digital Car Addict), iguales en GAMES.GG, GamingBolt, Gfinity y MetaForge." }
 perguntas:
   - { p: "¿Cuántos talleres de personalización hay en GTA 6?", r: "Son 14: 11 de autos y 3 de motos. Dos de ellos, Rideout Customs y One-Eyed Willie's, piden la edición Ultimate." }
@@ -59,6 +62,16 @@ cortes: []
 Destacado no quiere decir exclusivo. Vice Vinyl también vende neón y fuego de color, por ejemplo, y Capri Classic también tiene postura de arrancones.
 
 **Willie's Creations** es una pintura sorpresa. Cuesta **$995** ($895 con el descuento del video) y solo la ves después de pagar.
+
+### Salió "New livery available". ¿Y ahora?
+
+Desbloqueaste un **diseño nuevo para el auto**, pero todavía hay que comprarlo. El aviso sale cuando escaneas con [WAiNK](../funciones-ocultas-gta-6/) un auto con pintura única, o cuando consigues ciertos autos especiales. No dice cuál diseño es.
+
+1. Lleva el auto a **Vice Vinyl**.
+2. Abre **Cosmetics** y luego **Curated Wraps**.
+3. Elige el diseño y paga. BuckMe Premium da 10% de descuento.
+
+No todos los diseños sirven en todos los autos. Mira la vista previa antes de pagar.
 
 ## Talleres de motos
 

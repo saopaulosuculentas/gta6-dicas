@@ -33,7 +33,7 @@ perguntas:
   - { p: "¿Cuál es la primera misión de GTA 6?", r: "Prologue, que empieza con Lucia en prisión. Jason aparece en la segunda, Gone Fishing." }
 ---
 
-La historia principal de GTA 6 tiene **91 misiones** repartidas en **5 capítulos**, según la lista que armó PC Gamer. El capítulo 3 es el más grande, con 26 misiones, mientras que el capítulo 5 tiene solo 7 y cierra el juego.
+La historia principal de GTA 6 tiene **91 misiones** repartidas en **5 capítulos**, según la lista que armó PC Gamer. El capítulo 3 es el más grande, con 26 misiones, mientras que el capítulo 5 tiene solo 7 y cierra el juego. Para saber dónde vas, mira [cómo ver tu capítulo](../como-saber-en-que-capitulo-voy-gta-6/).
 
 PC Gamer dejó **3 nombres de misiones** fuera de la lista para evitar spoilers: una del capítulo 1, la última del capítulo 4 y el final. Las notas de abajo tampoco revelan nada importante.
 

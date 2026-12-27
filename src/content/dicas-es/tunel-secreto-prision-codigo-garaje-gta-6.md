@@ -13,9 +13,12 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards", titulo: "GTA 6: How to Find the Secret Prison Tunnel (Safe Code & Rewards)", data: "2026-12-02T05:46:30-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "El auto del cobertizo tiene ventanas y llantas a prueba de balas (GAMES.GG y RankedBoost)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Ahora confirmado: Gfinity Esports probó el mismo camino (cobertizo al norte de la prisión, túnel, pistola y tarjeta) y abrió el garaje al oeste de Ambrosia con 120113, con el Emancipator Stallion adentro. Gfinity también dice que la puerta lateral solo se abre con un personaje: si Jason y Lucia están juntos, sepáralos antes." }
   - { data: "2026-12-07T19:58:00-03:00", nota: "Publicado en verificación con el video de SubscribeForTacos. Nombre de la pistola, nombre del auto, precios y el inicio y el final del código comprobados en los cuadros del video." }
 perguntas:
@@ -60,4 +63,4 @@ De regreso escuchas arriba a los presos que se escaparon hablando del amigo que 
 3. Escribe **120113**. SubscribeForTacos se topó con algunos vecinos hostiles y prefirió derribarlos primero.
 4. Abre la puerta del cobertizo: el **Emancipator Stallion** (Classique) está adentro.
 
-En el video, el auto estaba **abierto**, con la **alarma desactivada** y **sin rastreador**. Valor de venta: **3190 dólares**. Costo de registro: **10 650 dólares**.
+En el video, el auto estaba **abierto**, con la **alarma desactivada** y **sin rastreador**. Valor de venta: **3190 dólares**. Costo de registro: **10 650 dólares**. Vale la pena guardarlo: las ventanas y las llantas **aguantan disparos**, según GAMES.GG, y está entre los [autos blindados](../autos-blindados-gta-6/).

@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/weapon/klose-k17-mcd/", titulo: "Klose K17 MCD in GTA 6", data: "2026-12-07T21:15:04-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added the price of the regular K17 MCD: $1,700, according to RankedBoost." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Clarified that a regular version of the pistol exists, the Klose K17 MCD, and it takes attachments (GhillieMaster). The lawyer's is the unique one." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Published as confirmed: the gun's name shows on screen in SpookyFairy's video, and Maxemilio Gaming and GamesHorizon describe the same encounter." }
 perguntas:
@@ -74,7 +76,7 @@ MetaForge has gathered reports from about 20 dumpsters, all in Vice City and at 
 
 ## Is it worth it?
 
-Yes. The pistol fires full auto, holds **40 rounds** and still counts as a sidearm. There's also a regular version, the Klose K17 MCD, which takes attachments. The lawyer's is free, but [you can't modify it](../gta-6-are-unique-weapons-better/). For more unique versions, see [every unique weapon location](../gta-6-unique-weapons-locations/).
+Yes. The pistol fires full auto, holds **40 rounds** and still counts as a sidearm. There's also a regular version, the Klose K17 MCD, which takes attachments and costs **$1,700** at Ammu-Nation, according to RankedBoost. The lawyer's is free, but [you can't modify it](../gta-6-are-unique-weapons-better/). For more unique versions, see [every unique weapon location](../gta-6-unique-weapons-locations/).
 
 **Don't shoot the dumpster.** GamesHorizon says that scares him off.
 

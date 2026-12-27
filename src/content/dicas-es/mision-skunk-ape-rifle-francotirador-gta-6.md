@@ -20,9 +20,12 @@ fontes:
   - { tipo: youtube, canal: "RageGamingVideos", url: "https://www.youtube.com/watch?v=TCS0gEjVTig", titulo: "GTA 6 - Best PERFECT Start Tips - 14 Secret Items, Early Unique Guns, Fast Money, OP Unlocks & More!", minuto: "8:19", data: "2026-11-19T21:00:01-03:00" }
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-mister-manguezal-edjogos.ghtml", titulo: "Pé Grande em GTA 6: saiba como resolver mistério do Mister Manguezal", data: "2026-11-20T00:01:00-03:00" }
   - { tipo: youtube, canal: "MKP Studios", url: "https://www.youtube.com/watch?v=PoDwQtPOl04", titulo: "GTA 6 SECRET HIDDEN LOCATIONS! (SCARY GTA 6)", minuto: "1:25", data: "2026-11-20T15:19:03-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-skunk-ape-effigies/", titulo: "GTA 6 Skunk Ape Tree Effigy Locations and Kirk's Mr. Mangrove Hunt", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-skunk-ape-effigy-tree-locations-in-gta-6/", titulo: "GTA 6 Skunk Ape Effigy & Poster Locations: Fastest 3", data: "2026-11-24T20:57:12-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron tres lugares de las efigies, que señalan All Things How y GAMES.GG." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la bruja del pantano." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -66,6 +69,14 @@ Kirk paga **$1,000** y promete llamarte.
 ## Paso 4: las tres efigies
 
 Se marca una zona rosa en el mapa. Según TechTudo hay **nueve efigies**, pero basta con **tres**. Recorre la zona en **bote** con el **modo foco**, que las resalta. Toma unos 10 minutos.
+
+**Dónde buscar primero.** All Things How y GAMES.GG señalan estas tres. La referencia es el marcador de Kirk en el mapa, con las letras **KK**:
+
+1. **Al norte del marcador**, en Gullet Marsh, a la orilla del agua, entre árboles bajos. Está en el centro de la zona rosa.
+2. **Al noreste**, al otro lado del canal, al este del nombre Gullet Marsh. All Things How la encontró en un árbol grande y seco, solo en el pasto.
+3. **En la punta noroeste**, justo al sur del campamento con puesto de vigía, al otro lado de un canal angosto. La efigie tiene un cuchillo de carnicero en el hombro.
+
+**Ve de noche:** brillan y se ven más fácil, según GAMES.GG. Acércate a pie y mantén **L2** (LT) para examinarlas. Pasar cerca no cuenta.
 
 ## Paso 5: el helicóptero
 

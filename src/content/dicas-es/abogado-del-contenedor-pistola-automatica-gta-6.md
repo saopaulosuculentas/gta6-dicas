@@ -22,9 +22,11 @@ fontes:
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/weapon/klose-k17-mcd/", titulo: "Klose K17 MCD in GTA 6", data: "2026-12-07T21:15:04-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregó el precio de la K17 MCD común: $1,700, según RankedBoost." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Se aclaró que existe la versión común de la pistola, la Klose K17 MCD, que acepta accesorios (GhillieMaster). La del abogado es la versión única." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: el nombre del arma sale en pantalla en el video de SpookyFairy, y Maxemilio Gaming y GamesHorizon cuentan el mismo encuentro." }
 perguntas:
@@ -77,7 +79,7 @@ MetaForge reúne reportes de unos 20 contenedores, todos en Vice City y a cualqu
 
 ## ¿Vale la pena?
 
-Sí. La pistola dispara en automático, tiene cargador de **40 balas** y ocupa el espacio de un arma corta. También existe la versión común, la Klose K17 MCD, que acepta accesorios. La del abogado es gratis, pero [no se puede modificar](../armas-unicas-valen-la-pena-gta-6/). Las demás versiones únicas están en la lista de [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/).
+Sí. La pistola dispara en automático, tiene cargador de **40 balas** y ocupa el espacio de un arma corta. También existe la versión común, la Klose K17 MCD, que acepta accesorios y cuesta **$1,700** en Ammu-Nation, según RankedBoost. La del abogado es gratis, pero [no se puede modificar](../armas-unicas-valen-la-pena-gta-6/). Las demás versiones únicas están en la lista de [armas únicas de GTA 6](../armas-unicas-ubicaciones-gta-6/).
 
 **No le dispares al contenedor.** Según GamesHorizon, eso lo asusta.
 

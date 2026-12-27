@@ -21,15 +21,17 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-sticky-bombs-in-gta-6/", titulo: "GTA 6 Sticky Bombs: Where to Buy and Get Them Free", data: "2026-12-03T21:58:09-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-ammu-nation-prices-gun-stats/", titulo: "GTA 6 Ammu-Nation Prices and Gun Stats at Chuck's Tackle & Shot", data: "2026-12-10T12:00:00-03:00" }
   - { tipo: youtube, canal: "Justdazaa", url: "https://www.youtube.com/watch?v=posUZP3su08", titulo: "14 GTA 5 Hidden Features Tested In GTA 6 | Do they Still Work?", minuto: "0:51", data: "2026-12-26T21:03:33-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/", titulo: "GTA 6 safe codes and how to find them", data: "2026-11-21T11:26:23-03:00" }
 descoberto_em: "2026-12-26T22:49:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "La bomba adhesiva ya tiene segunda fuente (GamesRadar+) para el desbloqueo en Credit Check y una página propia." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Publicada como confirmada: All Things How, Shacknews e iHazGuides dan los mismos botones, y la opción Projectile Arc se leyó en pantalla en dos videos." }
 perguntas:
   - { p: "¿Cómo se lanza una granada en GTA 6?", r: "Mantén L1 y elige la granada, mantén L2 para apuntar y presiona R2. En Xbox son LB, LT y RT. Sale cuando sueltas el gatillo." }
   - { p: "¿Cómo veo dónde va a caer la granada?", r: "Presiona R3 (RS en Xbox) mientras apuntas. Para dejarlo fijo, ve a Settings, UI, Projectile Arc y elige Always On." }
   - { p: "¿Cómo se detona la bomba adhesiva en GTA 6?", r: "Presiona la cruceta hacia la derecha, en PS5 y en Xbox." }
-  - { p: "¿Por qué la bomba adhesiva está agotada en GTA 6?", r: "Se vende después de la misión Credit Check, en el capítulo 3, según GAMES.GG. Cuesta $185." }
+  - { p: "¿Se pueden pegar más de 5 bombas adhesivas en el mismo lugar?", r: "Justdazaa lo hizo en video: colocó las cinco, compró más y contó 15. Solo lo vimos ahí." }
   - { p: "¿Se puede lanzar una granada sin cambiar de arma?", r: "Sí. Mientras apuntas con tu arma, mantén R1 (RB en Xbox). Lanza el último explosivo que tenías equipado." }
 cortes: []
 ---
@@ -68,7 +70,7 @@ Se lanzan igual, se pegan y esperan. Aléjate y presiona la **cruceta hacia la d
 
 ### ¿Por qué aparecen agotadas?
 
-Porque todavía no se desbloquean. Según GAMES.GG, se venden después de **Credit Check**, la misión de Raul en el **capítulo 3**. Antes, Ammu-Nation las muestra como "sold out".
+Porque todavía no se desbloquean. Según GAMES.GG y GamesRadar+, se venden más o menos desde **Credit Check**, la misión de Raul en el **capítulo 3**. Mira [dónde comprarlas y dónde hay gratis](../bomba-adhesiva-gta-6-agotada-donde-comprar/). Antes, Ammu-Nation las muestra como "sold out".
 
 - **Precio:** $185 cada una, o $166 con descuento.
 - **Límite:** 5 por personaje.

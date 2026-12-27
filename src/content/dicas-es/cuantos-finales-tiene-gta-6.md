@@ -2,7 +2,7 @@
 titulo: "¿Cuántos finales tiene GTA 6 y qué decide cuál te toca?"
 titulo_seo: "¿Cuántos finales tiene GTA 6? Cómo conseguir el mejor"
 descricao_seo: "Cuántos finales tiene GTA 6, qué decide cuál ves (relación, ahorros y perfil criminal) y cómo ver otro final, sin spoilers de la historia."
-resumo: "GTA 6 tiene al menos 4 finales. El mejor pide la relación al máximo y $2 millones en los ahorros. Mira qué pesa en cada uno, sin spoilers."
+resumo: "GTA 6 tiene de 7 a 13 finales, según cómo se cuenten las variaciones. El mejor pide la relación al máximo y $2 millones en los ahorros. Mira qué pesa en cada uno, sin spoilers."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -18,12 +18,16 @@ fontes:
   - { tipo: youtube, canal: "GTA6Digest", url: "https://www.youtube.com/watch?v=zUL819omPZI", titulo: "GTA 6.  Don't Make These 10 Mistakes in Chapter 5", minuto: "3:54", data: "2026-11-24T18:41:04-03:00" }
   - { tipo: youtube, canal: "Doguinho_GTA", url: "https://www.youtube.com/watch?v=7URQqxnTVfM", titulo: "Como pegar TODOS os 11 FINAIS de GTA 6 (passo a passo)", minuto: "7:21", data: "2026-11-25T15:30:25-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-benedict-halifax-character/", titulo: "GTA 6 Benedict Halifax (Character)", data: "2026-11-20T23:02:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-endings/", titulo: "GTA 6 All Endings Guide", data: "2026-11-24T16:25:41-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-endings/", titulo: "How to get all GTA 6 endings", data: "2026-12-11T11:28:36-03:00" }
+  - { tipo: site, canal: "The Loadout", url: "https://theloadout.com/gta-6/endings", titulo: "GTA 6 Endings: Every Ending and How to Get It", data: "2026-12-24T08:27:19-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-12-22T21:12:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Número de finales actualizado: 7 para GamesRadar+, 8 principales para The Loadout y 13 o más, con variaciones, para PowerPyx." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
-  - { p: "¿Cuántos finales tiene GTA 6?", r: "Al menos 4, según jugadores y periodistas que ya lo terminaron, citados por GameSpot. TechTudo contó 7 el 24 de noviembre. Rockstar confirmó que hay más de uno." }
+  - { p: "¿Cuántos finales tiene GTA 6?", r: "De 7 a 13, según cómo se cuenten las variaciones. GamesRadar+ cuenta 7, The Loadout 8 principales y PowerPyx al menos 13. Rockstar solo confirmó que hay más de uno." }
   - { p: "¿Cómo se consigue el mejor final de GTA 6?", r: "Según GameSpot, llega al final con Jason y Lucia en el nivel más alto de relación y con los ahorros de la pareja al máximo, $2 millones. Otros tres canales suman una tercera condición: los dos en el perfil Professional." }
   - { p: "¿El perfil criminal cambia el final de GTA 6?", r: "Según Survitt Studios, GTA6Digest y Doguinho_GTA, sí: el mejor final pide a los dos en Professional. TechTudo liga los perfiles Psycho e Irredeemable a los finales malos. Rockstar no confirmó las condiciones." }
   - { p: "¿Se puede ver otro final sin empezar de nuevo?", r: "Sí. Después de los créditos, el juego vuelve a antes de la misión final, y su marcador sigue en el mapa." }
@@ -31,14 +35,19 @@ perguntas:
 
 **Sin spoilers de la historia:** esta página solo habla de cuántos finales existen y de qué sistemas del juego pesan. Nada sobre lo que pasa.
 
-GTA 6 tiene **al menos 4 finales**, según periodistas y jugadores que ya terminaron la historia, citados por GameSpot. La propia Rockstar le confirmó al sitio que hay **más de un final**. Lo que más pesa es la **relación de Jason y Lucia** y el **dinero en los ahorros de la pareja**.
+GTA 6 tiene **de 7 a 13 finales**, según cómo cuenta cada sitio las variaciones. Rockstar solo le confirmó a GameSpot que hay **más de uno**. Lo que más pesa es la **relación de Jason y Lucia** y el **dinero en los ahorros de la pareja**.
 
 ## Cuántos finales se han visto
 
 - **Rockstar:** le confirmó a GameSpot que hay finales distintos, sin decir cuántos.
 - **GameSpot:** su equipo terminó el juego y vio **2 finales**. Sumando lo que contaron otros jugadores, llega a **al menos 4**.
 - **Kotaku:** su periodista también vio **2 finales** y cuenta que van por caminos muy distintos.
-- **TechTudo:** el 24 de noviembre contó **7 finales** descubiertos por los jugadores, **4 de ellos los más comunes**. La nota avisa que las condiciones exactas todavía no están claras.
+- **TechTudo:** el 24 de noviembre contó **7 finales** descubiertos por los jugadores, **4 de ellos los más comunes**. La nota avisa que las condiciones exactas todavía no estaban claras.
+- **GamesRadar+:** 7 finales y 9 epílogos.
+- **The Loadout:** 8 finales principales.
+- **PowerPyx:** al menos 13, contando cada variación.
+
+No se contradicen: muchas veces la escena final es la misma y lo que cambia es lo que viene después. ¿Quieres los pasos de cada uno, con los spoilers marcados? Mira [todos los finales de GTA 6](../todos-los-finales-gta-6-como-conseguirlos/).
 
 ## Qué decide el final
 
@@ -52,7 +61,7 @@ GameSpot señala los dos primeros sistemas; el tercero viene de otros canales:
 |---|---|
 | El mejor | Relación al máximo, ahorros llenos ($2 millones) y los dos en el perfil Professional |
 | Uno bueno | Relación al máximo, sin llenar los ahorros |
-| Los demás | Todavía en prueba. GameSpot cree que uno sale al no cumplir ninguna de las dos metas |
+| Los demás | Relación baja, mal perfil criminal u otras decisiones en la última misión. Mira [la lista completa](../todos-los-finales-gta-6-como-conseguirlos/) |
 
 Para subir la relación, mira [la relación de Jason y Lucia](../relacion-jason-y-lucia-gta-6/). Para juntar los $2 millones, mira [cómo ganar dinero](../como-ganar-dinero-gta-6/) y acuérdate de depositar en el banco lo que ganes.
 

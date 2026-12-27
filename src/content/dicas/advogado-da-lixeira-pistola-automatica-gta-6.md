@@ -22,9 +22,11 @@ fontes:
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=KoRwy6yQNjo", titulo: "GTA 6 - DUMPSTER LAWYER RETURNS for Third Vice City Encounter | Rescuing From Police Pursuit", minuto: "0:28", data: "2026-12-07T22:20:01-03:00" }
   - { tipo: youtube, canal: "Maxemilio Gaming", url: "https://www.youtube.com/watch?v=1arkPunqiVw", titulo: "GTA 6 - Dumpster Lawyer Location & Encounter (Washington Island) | Should You Give Him Pills?", minuto: "2:10", data: "2026-11-23T18:34:44-03:00" }
   - { tipo: youtube, canal: "GhillieMaster", url: "https://www.youtube.com/watch?v=1KmzF4NVDM0", titulo: "What is The BEST Pistol in GTA 6? (In Depth Guide)", minuto: "6:23", data: "2026-12-26T15:00:30-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/weapon/klose-k17-mcd/", titulo: "Klose K17 MCD in GTA 6", data: "2026-12-07T21:15:04-03:00" }
 descoberto_em: "2026-12-26T07:40:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou o preço da K17 MCD comum: US$ 1.700, segundo o RankedBoost." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Explicado que existe a versão comum da pistola, a Klose K17 MCD, que aceita acessórios (GhillieMaster). A do advogado é a versão única." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Publicada como confirmada: o nome da arma aparece na tela no vídeo do SpookyFairy, e o mesmo encontro está no Maxemilio Gaming, no Ro Diogo e no GamesHorizon." }
 perguntas:
@@ -78,7 +80,7 @@ O MetaForge junta relatos de cerca de 20 caçambas, sempre em Vice City, a qualq
 
 ## Vale a pena?
 
-Vale. A pistola atira no automático, tem pente de **40 balas** e ocupa o lugar de arma curta. Existe também a versão comum, a Klose K17 MCD, que aceita acessórios. A do advogado é grátis, mas [não dá para modificar](../arma-unica-vale-a-pena-gta-6/). As outras versões únicas ficam na lista de [armas únicas do GTA 6](../armas-unicas-onde-achar-gta-6/).
+Vale. A pistola atira no automático, tem pente de **40 balas** e ocupa o lugar de arma curta. Existe também a versão comum, a Klose K17 MCD, que aceita acessórios e custa **US$ 1.700** na Ammu-Nation, segundo o RankedBoost. A do advogado é grátis, mas [não dá para modificar](../arma-unica-vale-a-pena-gta-6/). As outras versões únicas ficam na lista de [armas únicas do GTA 6](../armas-unicas-onde-achar-gta-6/).
 
 **Não atire na caçamba.** Segundo o GamesHorizon, isso assusta o advogado.
 

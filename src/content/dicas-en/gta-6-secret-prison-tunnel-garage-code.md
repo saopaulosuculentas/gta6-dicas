@@ -13,9 +13,12 @@ imagens:
 fontes:
   - { tipo: youtube, canal: "SubscribeForTacos", url: "https://www.youtube.com/watch?v=AwDUVxx0k48", titulo: "GTA 6 - Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!", minuto: "0:12", data: "2026-12-07T11:00:26-03:00" }
   - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards", titulo: "GTA 6: How to Find the Secret Prison Tunnel (Safe Code & Rewards)", data: "2026-12-02T05:46:30-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
 descoberto_em: "2026-12-07T19:58:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "The car in the shed has bulletproof windows and tires (GAMES.GG and RankedBoost)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Now confirmed: Gfinity Esports tested the same route (shed north of the prison, tunnel, pistol and business card) and opened the garage west of Ambrosia with 120113, with the Emancipator Stallion inside. Gfinity also says the side door only opens with one character: if Jason and Lucia are together, split them up first." }
   - { data: "2026-12-07T19:58:00-03:00", nota: "Published as unverified with SubscribeForTacos' video. Pistol name, car name, car prices and the start and end of the code checked on frames. A Spanish-language channel showed the same tunnel, pistol and shed, which confirms it on the Portuguese page; this page is waiting for a second English source." }
 perguntas:
@@ -60,4 +63,4 @@ On the way back you'll hear the escaped inmates talking upstairs about the frien
 3. Type **120113**. SubscribeForTacos ran into a few hostile locals there and took them out first.
 4. Open the shed door and the **Emancipator Stallion** (Classique) is inside.
 
-In the video the car was **unlocked**, with **security deactivated** and **no tracker**. Sell value: **$3,190**. Cost to register: **$10,650**. Here's [how to sell cars](../gta-6-how-to-sell-cars/) if you'd rather cash it in.
+In the video the car was **unlocked**, with **security deactivated** and **no tracker**. Sell value: **$3,190**. Cost to register: **$10,650**. It is worth keeping: the windows and tires **stop bullets**, according to GAMES.GG, which puts it among the [bulletproof cars](../gta-6-bulletproof-cars-locations/). Here's [how to sell cars](../gta-6-how-to-sell-cars/) if you'd rather cash it in.

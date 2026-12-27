@@ -18,9 +18,14 @@ fontes:
   - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
   - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Video del canal Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
+  - { tipo: site, canal: "Gamer Tweak", url: "https://gamertweak.com/how-to-hold-hands-gta-6/", titulo: "How to Hold Hands in GTA 6", data: "2026-12-21T17:35:13-03:00" }
+  - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-25T22:55:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron los botones para tomarse de la mano, abrazarse y besarse, el atajo para ver el nivel y qué pasa con la relación en 2/4 o menos. También se agregó la misión opcional Clock Out." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el pozo de los deseos de Lovers Lookout, en el Mount Kalaga, y la pintura que aparece días después." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -48,7 +53,9 @@ El nivel cambia según cómo juegas y lo que decides, en las misiones de la hist
 
 PC Gamer hizo esta lista y avisa que hay muchas más:
 
-- **Cariño:** tomarse de la mano, abrazarse o besarse (sale un botón con un corazón), saludar a tu pareja al encontrarse y elogiar su ropa o su corte de pelo nuevo. Thalera mostró que, con Lucia cerca, basta con presionar **L2** en PS5 para besarla o abrazarla.
+- **Cariño:** tomarse de la mano, abrazarse o besarse (sale un botón con un corazón), saludar a tu pareja al encontrarse y elogiar su ropa o su corte de pelo nuevo. Los botones:
+  - **Tomarse de la mano:** camina a su lado y **mantén R2** (RT) cuando salga **Hold Hands**.
+  - **Abrazar o besar:** mantén **L2** (LT) sobre tu pareja y presiona **cuadrado** (X) en el corazón. Si durante el abrazo sale otro corazón, **triángulo** (Y) lo convierte en beso, según Nerds Chalk.
 - **En casa:** irse a dormir a la misma hora, quedarse juntos en el sofá, conversar y elegir **Go Out** cuando los dos están en casa.
 - **Salidas:** cortarse el pelo juntos, minigolf, buceo, bailar en un club y saltar juntos de un avión con [paracaídas](../paracaidas-donde-conseguir-gta-6/).
 - **Regalos:** comprar comida o bebida y dársela, o comprarse accesorios de ropa. En la tienda tienen que estar los dos.
@@ -70,7 +77,7 @@ Según él, Lucia llega, ve la casa arreglada y la relación sube mucho de una v
 
 ## Dónde ver el nivel
 
-Además del **+♥** que sale en el momento, el nivel actual está en el menú del juego. En el video de Thalera, la relación estaba en **3/4**. Al presionar el botón para cambiar de personaje también salió un corazón pequeño abajo, señal de que la pareja está junta.
+Además del **+♥** que sale en el momento, el nivel actual está en el menú del juego. Lo más rápido es mantener la **cruceta a la derecha**, según Gamer Tweak. En el video de Thalera, la relación estaba en **3/4**. Al presionar el botón para cambiar de personaje también salió un corazón pequeño abajo, señal de que la pareja está junta.
 
 ## Qué hace perder corazones
 
@@ -97,11 +104,21 @@ Los dos tienen misiones y actividades propias, así que puedes jugar bastante co
 
 **Sin spoilers:** esta parte solo dice qué cambia la relación, sin contar la historia.
 
-- **Pesa en el final.** Según GameSpot, el mejor final pide a la pareja en el nivel máximo **y** los ahorros llenos, con **$2 millones**. Con la relación al máximo, pero sin llenar los ahorros, llegas a un final bueno, no al mejor. Qué pasa con la relación baja todavía está en prueba. GameSpot cree que hay un final para quien no cumple ninguna de las dos metas.
+- **Pesa en el final.** Según GameSpot, el mejor final pide a la pareja en el nivel máximo **y** los ahorros llenos, con **$2 millones**. Con la relación al máximo, pero sin llenar los ahorros, llegas a un final bueno, no al mejor. Con la relación en **2/4 o menos**, el juego hasta te deja [separar a la pareja](../jason-y-lucia-pueden-terminar-gta-6/) en el capítulo 5, y el mejor final queda fuera de alcance.
 - **Algunas escenas cambian.** Luke Howard, director sénior de diseño de Rockstar, le contó a Game Informer que varias escenas se grabaron en versiones distintas según la relación y el perfil criminal. Según GamesRadar+, van de detalles pequeños a diferencias mayores. En un ejemplo, después de un golpe, Jason lleva aparte a Lucia para saber cómo está, y el tono depende de cómo se llevan.
 - **Con una relación fría no pierdes historia.** Si el romance se apaga, siguen siendo socios y juegas la historia completa.
 
 Cuántos finales existen y qué pide cada uno está en [cuántos finales tiene GTA 6](../cuantos-finales-tiene-gta-6/).
+
+## Clock Out: una misión fácil de perder
+
+En el capítulo 1, después de la misión Day Release, Lucia puede llamar para pedirte que la recojas del trabajo.
+
+1. **Acepta la llamada.** Si la rechazas, la misión desaparece.
+2. Ve en **auto o moto** al **Key Lento Community Center**. A pie no acepta.
+3. Llega **antes de las 4 p. m.**, en el reloj del juego, y llévala a casa. La relación sube.
+
+**¿No llamó?** Según PowerPyx, puede que la relación tenga que estar en **3/4**. Sigue con la historia, porque la misión es opcional.
 
 ## El pozo de los deseos: el paseo secreto de la pareja
 

@@ -17,9 +17,14 @@ fontes:
   - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-wishing-well-easter-egg-lovers-lookout/", titulo: "GTA 6 Wishing Well Easter Egg Location (Lover's Lookout) - TechWiser", data: "2026-12-25T07:03:20-03:00" }
   - { tipo: youtube, canal: "Xcel Blaze", url: "https://www.youtube.com/watch?v=F1AbXN9xnAQ", titulo: "Jason & Lucia wish came True! Wishing Well Location/Easter Egg (GTA 6)", minuto: "0:48", data: "2026-12-23T13:00:15-03:00" }
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=CuuoHXpd6p0", titulo: "Vídeo do canal Dan Allen Gaming", minuto: "0:22", data: "2026-12-06T15:26:44-03:00" }
+  - { tipo: site, canal: "Gamer Tweak", url: "https://gamertweak.com/how-to-hold-hands-gta-6/", titulo: "How to Hold Hands in GTA 6", data: "2026-12-21T17:35:13-03:00" }
+  - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-25T22:55:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os botões para dar a mão, abraçar e beijar, o atalho para ver o nível e o que acontece com a relação em 2/4 ou menos. Entrou também a missão opcional Clock Out." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Entrou o poço dos desejos de Lovers Lookout, no Mount Kalaga, e a pintura que aparece dias depois." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Respondida a dúvida do nível 4 contra o nível 1: o relacionamento pesa no final, segundo o GameSpot, e muda cenas da história, segundo a Rockstar ao Game Informer (via GamesRadar+). Entrou também que não há romance com outra pessoa (PC Gamer), com links para os finais e para a Mandy." }
   - { data: "2026-11-19T16:10:00-03:00", nota: "Publicada confirmada: níveis, ganhos e perdas de corações segundo o PC Gamer; beijo e abraço com L2, consertos na casa, flores e chocolate antes de buscar a Lucia e nível no menu segundo dois vídeos do Thalera." }
@@ -49,7 +54,9 @@ O nível muda conforme o jeito que você joga e as escolhas que faz, tanto nas m
 
 O PC Gamer listou várias ações que dão coração e avisa que existem muitas outras:
 
-- **Carinho:** dar a mão, abraçar ou beijar (aparece um botão com um coração), cumprimentar o parceiro quando vocês se encontram e elogiar roupa ou cabelo novo. O Thalera mostrou que, com a Lucia perto, basta apertar **L2** no PS5 para beijar ou abraçar.
+- **Carinho:** dar a mão, abraçar ou beijar (aparece um botão com um coração), cumprimentar o parceiro quando vocês se encontram e elogiar roupa ou cabelo novo. Os botões:
+  - **Dar a mão:** ande ao lado e **segure R2** (RT) quando aparecer **Hold Hands**.
+  - **Abraçar ou beijar:** segure **L2** (LT) no parceiro e aperte **quadrado** (X) no coração. Se durante o abraço surgir outro coração, **triângulo** (Y) vira beijo, segundo o Nerds Chalk.
 - **Em casa:** ir dormir na mesma hora, ficar juntos no sofá, puxar conversa e escolher **Go Out** quando os dois estão em casa.
 - **Passeios:** cortar o cabelo juntos, minigolfe, mergulho, dançar numa balada e saltar de [paraquedas](../paraquedas-gta-6-onde-pegar/) de um avião juntos.
 - **Presentes:** comprar comida ou bebida e entregar ao parceiro, ou comprar acessórios de roupa um para o outro. Na loja, os dois precisam estar juntos.
@@ -69,7 +76,7 @@ Segundo ele, a Lucia chega, vê a casa arrumada e o relacionamento ganha um aume
 
 ## Onde ver o nível
 
-Além do **+♥** que aparece na hora, o nível atual fica no menu do jogo. No vídeo do Thalera, o relacionamento estava em **3/4**, que ele chamou de apaixonado. Quando ele apertou o botão de trocar de personagem, apareceu também um coraçãozinho embaixo, sinal de que o casal está junto.
+Além do **+♥** que aparece na hora, o nível atual fica no menu do jogo. O caminho mais rápido é segurar o **direcional para a direita**, segundo o Gamer Tweak. No vídeo do Thalera, o relacionamento estava em **3/4**, que ele chamou de apaixonado. Quando ele apertou o botão de trocar de personagem, apareceu também um coraçãozinho embaixo, sinal de que o casal está junto.
 
 ## O que faz perder corações
 
@@ -98,11 +105,21 @@ Cada um tem missões e atividades que faz sozinho, então dá para jogar bastant
 
 Esta página dizia que a diferença ainda não era conhecida, porque o PC Gamer jogou a história uma vez só, sempre com a relação alta. Agora já existe parte da resposta:
 
-- **O relacionamento pesa no final.** Segundo o GameSpot, o melhor final pede o casal no nível máximo **e** a poupança do casal cheia, com **US$ 2 milhões**. Com a relação no máximo mas sem encher a poupança, você chega a um final bom, mas não ao melhor. O que acontece com a relação baixa ainda está em teste. O GameSpot acredita que existe um final para quem não cumpre nenhuma das duas metas.
+- **O relacionamento pesa no final.** Segundo o GameSpot, o melhor final pede o casal no nível máximo **e** a poupança do casal cheia, com **US$ 2 milhões**. Com a relação no máximo mas sem encher a poupança, você chega a um final bom, mas não ao melhor. Com a relação em **2/4 ou menos**, o jogo deixa até [separar o casal](../jason-e-lucia-podem-terminar-separar-gta-6/) no capítulo 5, e o melhor final fica fora de alcance.
 - **Algumas cenas mudam no caminho.** Luke Howard, diretor sênior de design da Rockstar, contou ao Game Informer que várias cenas foram gravadas em versões diferentes, conforme o relacionamento e o [perfil criminal](../perfil-criminal-honra-gta-6/). Segundo o GamesRadar+, a mudança vai de detalhes pequenos a diferenças maiores. Num exemplo, depois de um assalto, o Jason chama a Lucia de lado para saber como ela está, e o tom da conversa muda conforme a relação.
 - **Com a relação fraca, a história não perde nada.** Se o romance esfriar, Jason e Lucia continuam parceiros no crime e você joga a história inteira. As versões mais românticas das cenas entram por cima disso.
 
 Quantos finais existem e o que cada um pede está em [quantos finais tem o GTA 6](../quantos-finais-gta-6/). Para encher a poupança, veja [como depositar no banco](../banco-caixa-eletronico-gta-6/).
+
+## Clock Out: uma missão fácil de perder
+
+No capítulo 1, depois da missão Curtindo a Liberdade (Day Release), a Lucia pode ligar pedindo carona do trabalho.
+
+1. **Aceite a ligação.** Se recusar, a missão some.
+2. Vá de **carro ou moto** ao **Key Lento Community Center**. A pé ela não aceita.
+3. Chegue **antes das 16h**, no relógio do jogo, e leve a Lucia para casa. A relação sobe.
+
+**Ela não ligou?** Segundo o PowerPyx, talvez a relação precise estar em **3/4**. Siga a história sem se preocupar, porque a missão é opcional.
 
 ## Poço dos desejos: o passeio secreto do casal
 

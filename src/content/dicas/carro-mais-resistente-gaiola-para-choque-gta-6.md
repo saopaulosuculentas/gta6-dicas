@@ -17,9 +17,13 @@ fontes:
   - { tipo: youtube, canal: "EenGamer", url: "https://www.youtube.com/watch?v=5DjY0Q6L7DE", titulo: "Nobody knows how Strength works in GTA 6", minuto: "5:27", data: "2026-11-27T15:59:30-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=u0-XlhAG-AA", titulo: "GTA 6 - How To Make ANY CAR Overpowered! (Speed, Strength & Handling)", minuto: "3:31", data: "2026-12-11T16:16:41-03:00" }
   - { tipo: youtube, canal: "SixStash", url: "https://www.youtube.com/watch?v=l16wD_8_nG8", titulo: "GTA 6 Car Durability: Bash Bars, Roll Cages and the Upgrades That Stop Crash Damage", minuto: "2:33", data: "2026-12-06T11:32:24-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-toughest-cars-strength/", titulo: "Toughest Cars in GTA 6 Ranked by Strength", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os carros raros que já vêm mais resistentes de fábrica (All Things How e GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada confirmada: a VICE e o Tpose Gaming dão a mesma oficina para a gaiola, e o Digital Car Addict e o EenGamer mostram os ganhos na tela. Preços e notas foram lidos no menu." }
 perguntas:
   - { p: "Onde comprar a gaiola (Roll Cage) no GTA 6?", r: "Na oficina especialista do seu carro, na aba Interior. Para carros de luxo e esportivos, é a Euroform Automotive, em Little Cuba. A Pay 'n' Spray não vende." }
@@ -75,6 +79,13 @@ Na Wasteland Off-Road, some os dois para-choques e a gaiola de caçamba. O Carac
 **Não confunda com o bull bar.** Ele parece reforçado, mas o EenGamer mediu só **+0,2**. Confira o número antes de comprar.
 
 Outra peça útil é o **snorkel**, que deixa a picape andar em água funda. E o guincho serve para [roubar caixa eletrônico](../roubar-caixa-eletronico-guincho-gta-6/).
+
+## Carros que já vêm resistentes
+
+Alguns [carros raros](../picapes-off-road-raras-onde-achar-gta-6/) já saem com nota alta, sem você comprar nada. O All Things How comparou as fichas:
+
+- **Para registrar e guardar:** Truth & Justice Caracara, com **6,3**, a maior nota, ou Gunrunner Kamacho, com **5,4**. A Caracara chega a **7,2** com as peças da Wasteland, segundo o GAMES.GG, e o registro custa US$ 5.550 no Moses.
+- **Só para usar na hora:** Gravekeeper Walton, com **5,5**, ou Cheshire Rebel, com **5,0**. Essas duas não podem ser registradas, segundo o AlcastHQ.
 
 ## A Strength não conta tudo
 

@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "The Easter Egg Hunter", url: "https://www.youtube.com/watch?v=WjQ86LH2hMY", titulo: "GTA VI Skunk Ape Easter Egg (Bigfoot) Part 2/3", minuto: "0:00", data: "2026-11-19T12:01:40-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/", titulo: "Where to have a bona fide bigfoot (skunk ape) sighting in GTA 6", data: "2026-11-19T17:12:34-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-skunk-ape-effigies/", titulo: "GTA 6 Skunk Ape Tree Effigy Locations and Kirk's Mr. Mangrove Hunt", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-skunk-ape-effigy-tree-locations-in-gta-6/", titulo: "GTA 6 Skunk Ape Effigy & Poster Locations: Fastest 3", data: "2026-11-24T20:57:12-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added three effigy locations that both All Things How and GAMES.GG point to." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the Swamp Witch." }
   - { data: "2026-12-17T12:40:00-03:00", nota: "Verified: PowerPyx walks through the final mission the same way JFM showed it (helicopter, shack, frog and fly, the choice at the end). Added the rifle's name, the Mister Mangrove Laird 350 tranquilizer rifle, and what each ending gives: $10,000 only if you shoot Mr. Mangrove. Kirk hands you the rifle before the final choice." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Step 3 fixed: the old text said you run from a giant ball, which was likely a caption error. Now it just says something huge chases you back to the truck." }
@@ -78,9 +81,17 @@ In The Easter Egg Hunter's video, the call goes to **voicemail**. In the message
 
 ## Step 4: the three effigies
 
-A large area is then marked in pink on the map. Inside it there are **three effigies** to find.
+A large area is then marked in pink on the map. Inside it you need to find **three effigies**. GAMES.GG says there are nine in all, and any three count.
 
 JFM's tip: grab a **boat** and cruise the area with **Focus mode** on. The effigies light up in Focus. It takes about 10 minutes.
+
+**Where to look first.** All Things How and GAMES.GG both point to these three. Use Kirk's **KK** marker on the map as your reference:
+
+1. **North of the marker**, in Gullet Marsh, at the water's edge among low trees. It's in the middle of the pink area.
+2. **To the northeast**, across the channel and east of the Gullet Marsh label. All Things How found this one on a big bare tree standing alone in the grass.
+3. **On the northwest edge**, just south of the camp with the lookout post, across a narrow channel. This effigy has a cleaver in its shoulder.
+
+**Go at night:** they glow, so they're easier to spot, according to GAMES.GG. Walk up and hold **L2** (LT) to inspect each one. Just passing by doesn't count.
 
 ## Step 5: the helicopter and the ending
 

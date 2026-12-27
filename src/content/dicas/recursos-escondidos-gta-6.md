@@ -78,7 +78,7 @@ O Kotaku listou estes:
 
 - **Rádio:** toque duas vezes para a **esquerda no direcional** para ligar ou desligar.
 - **Faróis:** no carro, toque em **bolinha** (B no Xbox) para alternar entre apagado, baixo e alto. A Kotaku fala em dois toques; o menu de controles do jogo mostra um toque só.
-- **Gritar com motorista:** clique o **R3** (analógico direito).
+- **Gritar com motorista:** clique o **R3** (analógico direito). Também dá para [mostrar o dedo do meio e dar tapa](../como-dar-tapa-dedo-do-meio-xingar-gta-6/).
 - **Andar no barco em movimento:** pilotando, toque duas vezes em **triângulo** (Y no Xbox): o personagem levanta e anda pelo convés com o barco seguindo.
 - **Pegar dinheiro e joias:** no roubo, **segure triângulo** (Y no Xbox). Não precisa apertar várias vezes. Vale para cofre também.
 - **Jogar granada mirando:** com a arma apontada, **segure R1** (RB no Xbox). Não precisa abrir a roda de armas.

@@ -18,9 +18,13 @@ fontes:
   - { tipo: youtube, canal: "EenGamer", url: "https://www.youtube.com/watch?v=5DjY0Q6L7DE", titulo: "Nobody knows how Strength works in GTA 6", minuto: "5:27", data: "2026-11-27T15:59:30-03:00" }
   - { tipo: youtube, canal: "DPJ", url: "https://www.youtube.com/watch?v=u0-XlhAG-AA", titulo: "GTA 6 - How To Make ANY CAR Overpowered! (Speed, Strength & Handling)", minuto: "3:31", data: "2026-12-11T16:16:41-03:00" }
   - { tipo: youtube, canal: "SixStash", url: "https://www.youtube.com/watch?v=l16wD_8_nG8", titulo: "GTA 6 Car Durability: Bash Bars, Roll Cages and the Upgrades That Stop Crash Damage", minuto: "2:33", data: "2026-12-06T11:32:24-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-toughest-cars-strength/", titulo: "Toughest Cars in GTA 6 Ranked by Strength", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Added the rare cars that come tougher from the start (All Things How and GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Published as confirmed: VICE and Tpose Gaming give the same shop for the roll cage, and Digital Car Addict and EenGamer show the gains on screen. Prices and ratings were read in the menu." }
 perguntas:
   - { p: "Where do you get a Roll Cage in GTA 6?", r: "At your car's specialty shop, under the Interior tab. For luxury and sports cars that's Euroform Automotive in Little Cuba. Pay 'n' Spray doesn't sell it." }
@@ -76,6 +80,13 @@ At Wasteland Off-Road, stack both bumpers and the bed cage. The Caracara in the 
 **Don't settle for the bull bar.** It looks sturdy, but EenGamer measured only **+0.2**. Check the number before you buy.
 
 The **snorkel** is worth a look as well, since it lets a truck drive through deep water. And the winch is what you need to [steal ATMs](../gta-6-steal-atm-tow-truck-winch/).
+
+## Cars that are already tough
+
+Some [rare vehicles](../gta-6-rare-off-road-trucks-locations/) have a high rating before you buy anything. All Things How compared the stat cards:
+
+- **To register and keep:** the Truth & Justice Caracara at **6.3**, the highest rating, or the Gunrunner Kamacho at **5.4**. The Caracara reaches **7.2** with Wasteland parts, according to GAMES.GG, and Moses charges $5,550 to register it.
+- **To use on the spot:** the Gravekeeper Walton at **5.5** or the Cheshire Rebel at **5.0**. Neither can be registered, according to AlcastHQ.
 
 ## Strength doesn't tell the whole story
 

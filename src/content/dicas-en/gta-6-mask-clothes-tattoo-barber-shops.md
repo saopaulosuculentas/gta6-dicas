@@ -97,6 +97,10 @@ All of this comes from All Things How only, so check the price in the store.
 
 Arekkz Gaming also found a bikini at a clothing store nearby, close to Ferruccio Tucci.
 
+### Chains, earrings, watches and grillz
+
+Jewelry stores don't sell chains or earrings. Clothing stores carry the jewelry, and tattoo parlors have the grillz. See [where to buy each one and the price](../gta-6-where-to-buy-jewelry-chains-grillz/).
+
 ## Haircuts, beards and makeup
 
 - **At home:** Kotaku says the bathroom mirror lets you shave your beard and your head, but you can't pick a new style there. MrBossFTW adds that Jason can swap a few cuts and his facial hair, and Lucia can change her makeup and hair, but anything new needs a salon.

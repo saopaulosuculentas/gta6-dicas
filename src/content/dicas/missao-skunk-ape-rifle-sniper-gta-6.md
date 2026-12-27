@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-mister-manguezal-edjogos.ghtml", titulo: "Pé Grande em GTA 6: saiba como resolver mistério do Mister Manguezal", data: "2026-11-20T00:01:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/", titulo: "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "MKP Studios", url: "https://www.youtube.com/watch?v=PoDwQtPOl04", titulo: "GTA 6 SECRET HIDDEN LOCATIONS! (SCARY GTA 6)", minuto: "1:25", data: "2026-11-20T15:19:03-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-skunk-ape-effigies/", titulo: "GTA 6 Skunk Ape Tree Effigy Locations and Kirk's Mr. Mangrove Hunt", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-skunk-ape-effigy-tree-locations-in-gta-6/", titulo: "GTA 6 Skunk Ape Effigy & Poster Locations: Fastest 3", data: "2026-11-24T20:57:12-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram três lugares das efígies que o All Things How e o GAMES.GG apontam." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a bruxa do pântano." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Prêmio e finais corrigidos: são três finais, e só atirar no Mr. Mangrove paga, US$ 10 mil segundo o PowerPyx. Antes a página trazia os US$ 30 mil do TechTudo." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Virou confirmada: o guia do TechTudo descreve a missão inteira (Skunk Apeology 101) igual ao JFM, até a escolha final. Entraram onde ficam os cartazes (bar Rusty Anchor, em Key Lento), o encontro perto da Thorpe Adventures por volta das 22h, os US$ 1.000 da primeira caçada, as 3 de 9 efígies, o Noah no helicóptero e o prêmio dos dois finais: US$ 30 mil e o rifle. A bola enorme do passo 3 era um javali gigante, segundo o TechTudo: corrigido." }
@@ -82,6 +85,14 @@ Segundo o TechTudo, o Kirk espalhou **mais de 20 cartazes** pelos Leonida Keys, 
 Depois disso, o Kirk manda uma mensagem (a Lucia também recebe) e uma área grande fica marcada em rosa no mapa. Segundo o TechTudo, há **nove efígies** no pântano, mas você só precisa achar **três**, e quais você acha não muda nada.
 
 A dica do JFM: pegue um **barco** e ande pela área usando o **modo foco**. As efígies aparecem destacadas no foco. Leva uns 10 minutos.
+
+**Onde olhar primeiro.** O All Things How e o GAMES.GG apontam estas três. A referência é o marcador do Kirk no mapa, com as letras **KK**:
+
+1. **Ao norte do marcador**, em Gullet Marsh, na beira da água, entre árvores baixas. Fica no centro da área rosa.
+2. **A nordeste**, do outro lado do canal, a leste do nome Gullet Marsh. O All Things How achou a dela numa árvore grande e seca, sozinha no capim.
+3. **Na ponta noroeste**, logo ao sul do acampamento com posto de vigia, do outro lado de um canal estreito. A efígie tem um cutelo no ombro.
+
+**Vá à noite:** elas brilham e ficam mais fáceis de ver, segundo o GAMES.GG. Chegue a pé e segure **L2** (LT) para examinar. Só passar perto não conta.
 
 ## Passo 5: helicóptero e o final
 

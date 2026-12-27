@@ -20,9 +20,11 @@ fontes:
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/", titulo: "Things to Do Before Completing Chapter 1 of GTA 6", data: "2026-11-20T11:31:22-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-burnt-house-money-chapter-1/", titulo: "PSA: All GTA 6 Players Should Do This After Completing Chapter 1", data: "2026-11-23T14:00:15-03:00" }
   - { tipo: youtube, canal: "Jacob Fox", url: "https://www.youtube.com/watch?v=DRyqUKwkfrY", titulo: "GTA 6: DONNIE'S SECRET $12,800 STASH! (SBW Hangar Location & Chapter 3 Money Trick)", minuto: "0:00", data: "2026-12-08T21:12:43-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
 descoberto_em: "2026-11-24T07:35:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-27T01:50:00-03:00"
 historico:
+  - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregó la misión opcional Clock Out, que desaparece si rechazas la llamada de Lucia (PowerPyx)." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el escondite de Donnie en el hangar, que no desaparece al final del capítulo." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corregido: el límite de la cuenta sube con la historia, no con la meta de ahorro." }
   - { data: "2026-12-22T23:28:00-03:00", nota: "PowerPyx y Game Rant ahora son fuente del punto sin retorno y del dinero. Nuevo: los $5,000 y las fotos en la casa quemada." }
@@ -89,6 +91,7 @@ Cómo hacer cada cosa está en la [casa de Jason](../casa-de-jason-que-hacer-gta
 Las mencionan Killão y Beebom:
 
 - **Ring the Bell!:** después de Day Release, contesta la llamada para ir al **Rusty Anchor**. Abre una camiseta y una gorra del lugar para comprar.
+- **Clock Out:** después de Day Release, Lucia puede pedirte que la recojas del trabajo. Acepta y llega antes de las 4 p. m., o la pierdes. Mira [cómo hacerla](../relacion-jason-y-lucia-gta-6/). Esta viene de PowerPyx.
 - **Las dos misiones de la droga perdida:** una te lleva a cuatro zonas del pantano y la otra, a un barco hundido.
 
 ## 7. Guarda antes del punto sin retorno
