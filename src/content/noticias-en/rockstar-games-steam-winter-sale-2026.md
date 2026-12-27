@@ -8,7 +8,7 @@ assunto: rockstar
 fontes:
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/", titulo: "Red Dead Redemption 2 on Steam", data: "2026-12-23T13:20:00-03:00" }
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/", titulo: "Grand Theft Auto V Enhanced on Steam", data: "2026-12-23T13:20:00-03:00" }
-  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html", titulo: "Steam Winter Sale 2026: five big games worth your holiday binge", data: "2026-12-20T00:33:00-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/steam-winter-sale-2026-live/", titulo: "The Steam Winter Sale returns for 2026", data: "2026-12-17T15:01:07-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
 atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
@@ -43,7 +43,7 @@ On console? See [Rockstar's PS Store and Xbox deals](../rockstar-games-ps-store-
 ## Two things to know first
 
 - **Red Dead Redemption 2 already includes Red Dead Online.** The online mode is also sold on its own, for $9.99 in this sale. If you buy the full game, you don't need it.
-- **The sale closes at 10 a.m. Pacific** on January 4, according to the Valve schedule quoted by Notebookcheck.
+- **The sale closes at 10 a.m. Pacific** (1 p.m. ET) on January 4, according to PC Gamer.
 
 ## GTA 6 isn't on the list
 

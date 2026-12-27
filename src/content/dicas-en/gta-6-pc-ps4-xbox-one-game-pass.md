@@ -20,7 +20,6 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
   - { tipo: oficial, canal: "Xbox Wire", url: "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/", titulo: "Play Grand Theft Auto VI on Your Samsung Smart TV", data: "2026-12-08T15:00:00-03:00" }
-  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
 atualizado_em: "2026-12-23T11:51:00-03:00"
 historico:
@@ -73,7 +72,7 @@ The official Xbox FAQ answers this one directly: GTA 6 isn't available with Game
 
 Rockstar hasn't announced a PC version. In takedown notices sent on December 1, Take-Two referred to its own "commercial release" of GTA 6 on PC, according to PC Gamer. That's legal wording, but the site read it as a sign that a PC version is planned. Rockstar's support page only lists PS5 and Xbox Series X|S. On launch day, Kotaku still described a PC port as only a rumor, so there's no official version or date. Rockstar does say the game supports Remote Play on PlayStation and Xbox, which streams from a console you already own. According to GameSpot, Microsoft has now confirmed Xbox Remote Play support.
 
-**What about the videos of GTA 6 running on PC?** On November 23, the leaker Cyberleek released the executable for the leaked Xbox build, and fan groups worked to get it running. According to CNBC, some of those builds now run, at just under 30 frames per second. None is official, they all rely on leaked files, and Take-Two is having them taken down. Every "GTA 6 PC" download is a scam or piracy. Full story in [GTA 6 on PC: the Cyberleek leak explained](../gta-6-pc-leak-cyberleek-port/).
+**What about the videos of GTA 6 running on PC?** On November 23, the leaker Cyberleek released the executable for the leaked Xbox build, and fan groups worked to get it running. None is official, they all rely on leaked files, and Take-Two is having them taken down. Every "GTA 6 PC" download is a scam or piracy. Full story in [GTA 6 on PC: the Cyberleek leak explained](../gta-6-pc-leak-cyberleek-port/).
 
 ## Before you buy
 

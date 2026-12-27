@@ -7,15 +7,18 @@ tipo: noticia
 assunto: rockstar
 fontes:
   - { tipo: site, canal: "Shmuplations", url: "https://shmuplations.com/westerngames/", titulo: "Japanese Devs Talk Western Games (2008)", data: "2026-12-16T08:08:18-03:00" }
-  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.org/Shinji-Mikami-creador-de-Resident-Evil-grabo-GTA-III-en-VHS-para-suplicarle-al-presidente-de-Capcom-que-lo-lanzara-en-Japon.1487212.0.html", titulo: "Shinji Mikami, creador de Resident Evil, grabó GTA III en VHS para suplicarle al presidente de Capcom que lo lanzara en Japón", data: "2026-12-23T12:10:00-03:00" }
+  - { tipo: site, canal: "Animation Magazine", url: "https://animationmagazine.net/2003/06/rockstar-capcom-to-release-grand-theft-auto-3-in-japan", titulo: "Rockstar, Capcom to Release Grand Theft Auto 3 in Japan", data: "2003-06-16T02:00:00-03:00" }
+  - { tipo: site, canal: "Game Developer", url: "https://www.gamedeveloper.com/game-platforms/latest-japanese-sales-charts-week-ending-september-28", titulo: "Latest Japanese Sales Charts: Week Ending September 28", data: "2003-10-06T12:00:00-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcom-to-bring-it-to-japan", titulo: "'Resident Evil' Creator Shinji Mikami Loved 'GTA 3' So Much He Begged Capcom to Bring It to Japan", data: "2026-12-24T19:19:24-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/", titulo: "Resident Evil creator Shinji Mikami loved GTA 3 so much he \"begged\" Capcom's president to localize it for Japan", data: "2026-12-19T14:00:00-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/capcom-to-release-gta-iii-in-japan/1100-6030083/", titulo: "Capcom to release GTA III in Japan", data: "2003-06-16T14:21:03-03:00" }
 publicado_em: "2026-12-24T19:31:00-03:00"
-atualizado_em: "2026-12-24T19:31:00-03:00"
+atualizado_em: "2026-12-27T05:59:00-03:00"
+historico:
+  - { data: "2026-12-27T05:59:00-03:00", nota: "Cambiamos una fuente. Salieron la cifra de ventas del estreno y el relato sobre quién buscó a quién, que no pudimos comprobar en su origen. Entraron el puesto del juego en la lista de ventas de la semana y quiénes hablaron en el anuncio de 2003." }
 perguntas:
   - { p: "¿Quién lanzó GTA 3 en Japón?", r: "Capcom lanzó la versión adaptada, por un acuerdo con Rockstar anunciado en junio de 2003. En PS2 salió el 25 de septiembre de ese año." }
-  - { p: "¿Shinji Mikami llevó GTA a Japón?", r: "No se puede asegurar. Dice que rogó por el juego, pero no cuenta qué le respondieron. Otro relato habla de una negociación de Rockstar y Take-Two con Capcom." }
+  - { p: "¿Shinji Mikami llevó GTA a Japón?", r: "No se puede asegurar. Dice que rogó por el juego, pero no cuenta qué le respondieron. Lo que está documentado es el acuerdo entre Rockstar y Capcom, anunciado en junio de 2003." }
 pt: "shinji-mikami-gta-3-japao-capcom-fita-vhs"
 ---
 
@@ -29,14 +32,17 @@ Trabajaba en Capcom y había importado el juego. Le pareció tan divertido que s
 
 ## Entonces, ¿GTA llegó a Japón gracias a él?
 
-Con calma. Notebookcheck recuerda un reportaje de 2024 de Time Extension que cuenta otra parte: Rockstar y Take-Two ya querían entrar en Japón y fueron ellas las que **se acercaron a Capcom**. En ese relato Mikami no aparece, según Notebookcheck. Las dos historias pueden ser ciertas.
+Con calma. GamesRadar+ supone que la charla causó alguna impresión, porque Capcom lanzó el juego en 2003. Es una **deducción del sitio**, no algo que Mikami afirme.
+
+Lo que está documentado es el acuerdo entre las empresas. En la nota de Animation Magazine de junio de 2003 hablan Sam Houser, por Rockstar, y Kenzo Tsujimoto, por Capcom. El texto no menciona a Mikami.
 
 ## La línea de tiempo
 
 - **Octubre de 2001:** GTA 3 sale en Estados Unidos y Europa.
-- **Junio de 2002:** la versión de PC llega a Japón en inglés, según VICE. Ese mismo mes, el país crea CERO, el organismo que clasifica los juegos por edad. Kenzo Tsujimoto, de Capcom, fue uno de los que impulsaron la idea.
+- **Junio de 2002:** la versión de PC llega a Japón en inglés, según VICE.
+- **Antes del lanzamiento de Capcom:** el país crea CERO, el organismo que clasifica los juegos por edad. Kenzo Tsujimoto, de Capcom, fue uno de los que impulsaron la idea, cuenta GamesRadar+.
 - **Junio de 2003:** Rockstar y Capcom anuncian el acuerdo.
-- **25 de septiembre de 2003:** la versión de PS2 llega a las tiendas japonesas. Habría vendido 122.899 copias en su primera semana, según Notebookcheck.
+- **25 de septiembre de 2003:** la versión de PS2 llega a las tiendas japonesas y debuta en el **segundo puesto** de los más vendidos de la semana, según Game Developer.
 
 Tetsu Takahashi, productor de Capcom, dijo que CERO tenía que existir antes de que GTA 3 pudiera salir. La frase es de una entrevista con Time Extension que cita GamesRadar+. Según él, el juego ayudó a dar forma a la industria japonesa de hoy.
 

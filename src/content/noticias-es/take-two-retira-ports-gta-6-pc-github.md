@@ -7,12 +7,11 @@ tipo: noticia
 assunto: ports
 fontes:
   - { tipo: site, canal: "GTA6 Times", url: "https://gta6times.com/news/take-two-dmca-gta-6-pc-port-takedowns-december", titulo: "Take-Two files 39 GTA 6 takedowns on GitHub in December", data: "2026-12-23T00:20:15-03:00" }
-  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
-  - { tipo: site, canal: "TechJuice", url: "https://www.techjuice.pk/take-two-sends-cease-and-desist-notices-to-gta-6-pc-port-developers/", titulo: "Take-Two Sends Cease-and-Desist Notices to GTA 6 PC Port Developers", data: "2026-12-21T12:44:43-03:00" }
-  - { tipo: site, canal: "XDA", url: "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/", titulo: "Rockstar's biggest GTA 6 DMCA takedown yet wipes 7,800 unofficial PC ports off GitHub", data: "2026-12-01T22:31:18-03:00" }
+  - { tipo: site, canal: "GTA6 Times", url: "https://gta6times.com/news/take-two-dmca-gta-6-pc-port-3007-github-repositories", titulo: "Take-Two DMCA removes GTA 6 PC port and 3,007 GitHub repos", data: "2026-11-25T08:34:10-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-23T12:11:00-03:00"
+atualizado_em: "2026-12-27T05:59:00-03:00"
 historico:
+  - { data: "2026-12-27T05:59:00-03:00", nota: "Cambiamos tres fuentes. La tanda del 1 de diciembre pasó de 7.800 a unos 7.900 repositorios, y sumamos la del día 3. Salieron la previsión de un analista y el relato sobre dos desarrolladores, que quedaron sin fuente." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Se sumaron las tandas anteriores: 3.007 repositorios en noviembre y unos 7.800 a comienzos de diciembre (XDA)." }
 perguntas:
   - { p: "¿Take-Two confirmó GTA 6 para PC?", r: "No dio fecha ni hizo un anuncio. El pedido habla de una versión hecha antes de cualquier lanzamiento oficial en la plataforma, sin decir cuándo sería." }
@@ -28,19 +27,15 @@ El texto sostiene que, desde alrededor del 20 de noviembre, terceros obtuvieron 
 
 Algunos de esos proyectos dicen que no entregan el juego y piden que cada persona use sus propios archivos. Take-Two no acepta ese argumento: para la empresa, esos archivos solo pueden ser los filtrados.
 
-GitHub bajó la red completa porque superaba las 100 copias y la empresa alegó que todas, o la mayoría, tenían el mismo problema. El mismo documento apunta a otros proyectos, incluso de multijugador.
+GitHub aplicó el pedido a una red completa de 2.441 repositorios. El mismo documento reúne ocho avisos y nombra nueve repositorios, incluso de proyectos de multijugador.
 
 ## No fue la primera vez
 
-En noviembre, un pedido parecido bajó 3.007 repositorios, según XDA. A comienzos de diciembre, otra tanda de 11 pedidos quitó unos 7.800. Algunos equipos lo discuten y dicen que no usaron código de Rockstar.
-
-## La presión llegó a las personas
-
-Según TechJuice, dos desarrolladores de otro port dejaron su proyecto tras recibir notificaciones de Take-Two. El dato salió del servidor del grupo y la empresa no hizo comentarios.
+En noviembre, un pedido parecido bajó 3.007 repositorios. El 1 de diciembre salieron otros 11 pedidos, que alcanzaron a unos 7.900, y el día 3 otros 10, con cerca de 3.000. La cuenta es de GTA6 Times, con los números que publicó el propio GitHub.
 
 ## ¿Cambia algo para la versión oficial?
 
-El pedido habla de una copia hecha antes de "cualquier lanzamiento comercial oficial" en la plataforma. Es lenguaje legal, **no un anuncio**. Los pedidos del 1 de diciembre tenían una frase parecida, sobre el lanzamiento comercial de la propia Take-Two, y parte de la prensa la leyó como señal de que habrá versión de PC. Doug Creutz, analista de TD Cowen, dijo a CNBC que espera un efecto insignificante de los ports de fans en las ventas oficiales de PC.
+El pedido habla de una copia hecha antes de "cualquier lanzamiento comercial oficial" en la plataforma. Es lenguaje legal, **no un anuncio**. Los pedidos del 1 de diciembre tenían una frase parecida, sobre el lanzamiento comercial de la propia Take-Two, y parte de la prensa la leyó como señal de que habrá versión de PC.
 
 La postura de Rockstar es la misma: GTA 6 solo está en PS5 y Xbox Series. Mira [en qué plataformas funciona el juego](../../guia/gta-6-ps4-xbox-one-pc/).
 

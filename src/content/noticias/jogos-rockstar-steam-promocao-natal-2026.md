@@ -9,7 +9,7 @@ fontes:
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/", titulo: "Red Dead Redemption 2 na Steam", data: "2026-12-23T13:20:00-03:00" }
   - { tipo: site, canal: "Steam", url: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/", titulo: "Grand Theft Auto V Enhanced na Steam", data: "2026-12-23T13:20:00-03:00" }
   - { tipo: site, canal: "Critical Hits", url: "https://criticalhits.com.br/ofertas/steam-coloca-jogos-da-rockstar-em-oferta-com-ate-75-de-desconto/", titulo: "Steam coloca jogos da Rockstar em oferta com até 75% de desconto", data: "2026-12-22T21:38:25-03:00" }
-  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Steam-Winter-Sale-2026-five-big-games-worth-your-holiday-binge.1484017.0.html", titulo: "Steam Winter Sale 2026: five big games worth your holiday binge", data: "2026-12-20T00:33:00-03:00" }
+  - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/steam-winter-sale-2026-live/", titulo: "The Steam Winter Sale returns for 2026", data: "2026-12-17T15:01:07-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
 atualizado_em: "2026-12-24T16:34:00-03:00"
 historico:
@@ -42,7 +42,7 @@ Joga no console? Veja [os preços da Rockstar na PS Store e no Xbox](../jogos-ro
 ## Dois detalhes antes de comprar
 
 - **Red Dead Redemption 2 já vem com o Red Dead Online.** O modo online também é vendido sozinho, por R$ 55,99 na promoção. Quem compra o jogo completo não precisa dele.
-- **A promoção acaba às 15h de Brasília** do dia 4. O Notebookcheck cita o calendário da Valve, que marca o fim para as 10h no horário do Pacífico.
+- **A promoção acaba às 15h de Brasília** do dia 4. O PC Gamer informa o fim às 10h no horário do Pacífico, que é a mesma hora.
 
 ## GTA 6 não está na lista
 

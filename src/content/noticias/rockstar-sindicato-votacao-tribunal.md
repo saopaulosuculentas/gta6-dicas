@@ -8,7 +8,7 @@ assunto: rockstar
 fontes:
   - { tipo: site, canal: "Engadget", url: "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/", titulo: "Workers at GTA 6 studio Rockstar Games vote overwhelmingly against union recognition", data: "2026-11-26T13:53:58-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/", titulo: "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded", data: "2026-12-02T18:53:55-03:00" }
-  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/Rockstar-s-union-busting-tribunal-ends-on-the-eve-of-GTA-6-with-the-judge-promising-a-verdict-as-quickly-as-I-possibly-can.1456103.0.html", titulo: "Rockstar's union-busting tribunal ends on the eve of GTA 6", data: "2026-11-21T16:50:00-03:00" }
+  - { tipo: site, canal: "ITV News", url: "https://www.itv.com/news/2026-11-18/staff-sacked-by-grand-theft-auto-developer-were-caught-red-handed-tribunal", titulo: "Staff sacked by Grand Theft Auto developer ‘were caught red-handed’: tribunal", data: "2026-11-18T14:26:00-03:00" }
   - { tipo: site, canal: "Eurogamer", url: "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes", titulo: "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?", data: "2026-12-15T12:43:10-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
 atualizado_em: "2026-12-23T16:30:00-03:00"
@@ -35,7 +35,7 @@ Jennifer Kolbe, chefe de publicação da Rockstar, disse que o resultado mostra 
 
 Em outubro de 2025, a Rockstar demitiu **34 pessoas** no Reino Unido e no Canadá. A empresa fala em falta grave por compartilhar informação confidencial. O IWGB, que representa 23 delas, diz que foi perseguição por atividade sindical.
 
-As audiências em Glasgow terminaram em 18 de novembro, segundo o Notebookcheck, e a sentença pode levar de semanas a meses. Procuramos de novo na tarde de 23 de dezembro e **não encontramos decisão**.
+As audiências em Glasgow terminaram em 18 de novembro, segundo a ITV News. A juíza Lucy Wiseman disse que não podia dar um prazo para a sentença, e o Eurogamer avisou que ela ainda podia levar semanas ou meses. Procuramos de novo na tarde de 23 de dezembro e **não encontramos decisão**.
 
 Em 15 de dezembro, o Eurogamer publicou a opinião de um advogado que acompanha o caso e a de um dos demitidos:
 

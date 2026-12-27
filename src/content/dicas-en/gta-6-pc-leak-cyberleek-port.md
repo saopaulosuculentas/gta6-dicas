@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 on PC: What We Know About the Cyberleek Xbox Leak and Why You Shouldn't Download It"
 titulo_seo: "Is GTA 6 Running on PC? The Cyberleek Leak Explained"
-resumo: "Cyberleek released the Xbox build's executable and fans are racing to run GTA 6 on PC. CNBC says some builds now run, but they use leaked files and are being taken down. Here's the official way to play."
+resumo: "Cyberleek released the Xbox build's executable and fans are racing to run GTA 6 on PC. Fan-made builds use leaked files and are being taken down. Here's the official way to play."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -20,7 +20,6 @@ fontes:
   - { tipo: youtube, canal: "WiLLiSGaming", url: "https://www.youtube.com/watch?v=1sD3O9fe3Gw", titulo: "GTA 6 News - The PC Port Is Playable… and Rockstar Is Coming!", minuto: "3:01", data: "2026-11-24T10:38:22-03:00" }
   - { tipo: youtube, canal: "ApTreX", url: "https://www.youtube.com/watch?v=WyJ5S9xHj50", titulo: "GTA 6 PC PORT IS FINALLY PLAYABLE! (BUT THERE'S A CATCH)", minuto: "2:42", data: "2026-11-25T04:00:10-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
-  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
 descoberto_em: "2026-11-24T11:50:00-03:00"
 atualizado_em: "2026-12-23T11:51:00-03:00"
 historico:
@@ -29,21 +28,20 @@ historico:
   - { data: "2026-11-25T05:00:00-03:00", nota: "Update: Project Leonida was taken down and its creator quit (GamesRadar+ and Optimus); a private group says it can walk around the map with broken graphics (WiLLiSGaming and ApTreX). Still no playable public build." }
   - { data: "2026-11-24T11:50:00-03:00", nota: "Published as news: the executable leak and project status come from GameSpot and GamesRadar+; the stages and fake clips from Code Bear's fact check. No download links or instructions." }
 perguntas:
-  - { p: "Can you play GTA 6 on PC yet?", r: "Officially, only by streaming from your console. According to CNBC, fan-made builds now run on PC at just under 30 fps, but they rely on leaked files and Take-Two is having them taken down." }
+  - { p: "Can you play GTA 6 on PC yet?", r: "Officially, only by streaming from your console. What exists are fan-made builds that rely on leaked files, and Take-Two is having them taken down." }
   - { p: "What did Cyberleek release?", r: "The executable (.exe) for the Xbox build they had already leaked. It was the missing file needed to start the game, and it came out on November 23." }
   - { p: "Is it safe to download GTA 6 for PC?", r: "No. There's no official PC version, so any download is a scam or a copy made from leaked files, and many carry malware. It's also piracy." }
   - { p: "When is the official GTA 6 PC release?", r: "There's no date. In its December 1 takedown notices, Take-Two mentioned its own commercial release, which PC Gamer read as a sign of a PC version. According to GameSpot, rumors point to early 2027." }
   - { p: "How can you play GTA 6 on PC officially?", r: "Through Remote Play, streaming from your own Xbox Series X|S or PS5 to your PC or phone. You need the console and the game." }
 ---
 
-**GTA 6 has no official PC version.** According to CNBC, builds made by fans from leaked files now run on PC, and Take-Two is having them taken down. It started on **November 23**, the leaker **Cyberleek** released the executable for the Xbox build they had leaked, and fan groups raced to get it running on PC.
+**GTA 6 has no official PC version.** Fans have made builds from leaked files, and Take-Two is having them taken down. It started on **November 23**, the leaker **Cyberleek** released the executable for the Xbox build they had leaked, and fan groups raced to get it running on PC.
 
 Rockstar **hasn't announced** a PC version. This page is news only: **no links, no instructions**, and here's why you shouldn't download anything that promises GTA 6 on PC.
 
 ## Update, December 23: it runs, but it isn't official
 
-- On **December 19**, CNBC described the game running on a strong PC at **just under 30 frames per second**, with driving and a shootout. It doesn't say who measured that, and notes results vary by build and hardware.
-- At least one of these projects **stopped in early December**, and Take-Two had GitHub take down several. The latest is in [Take-Two takes down GTA 6 PC ports](../../news-and-rumors/take-two-takedown-gta-6-pc-ports-github/).
+- Take-Two had GitHub take down several of these projects. The latest is in [Take-Two takes down GTA 6 PC ports](../../news-and-rumors/take-two-takedown-gta-6-pc-ports-github/).
 - They all start from the game's **leaked files**, so they're still piracy even when they work.
 
 The rest of this page covers how the story began in November.

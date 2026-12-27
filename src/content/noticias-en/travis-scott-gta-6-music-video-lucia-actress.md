@@ -8,8 +8,8 @@ assunto: gta-6
 fontes:
   - { tipo: site, canal: "BBC", url: "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo", titulo: "Travis Scott teases GTA 6 music video with Lucia actress", data: "2026-12-23T07:38:28-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/the-travis-scott-video-reportedly-shot-in-little-haiti-is-real-and-lu-confirmed-a-december-23-release-f3fb", titulo: "The Travis Scott Video Reportedly Shot in Little Haiti Is Real and \"Lu\" Confirmed a December 23 Release", data: "2026-12-22T19:13:00-03:00" }
-  - { tipo: site, canal: "Notebookcheck", url: "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html", titulo: "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans", data: "2026-12-23T08:43:00-03:00" }
-  - { tipo: site, canal: "IBTimes UK", url: "https://www.ibtimes.co.uk/gta-6-datamine-empty-radio-song-slots-1840628", titulo: "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM", data: "2026-12-23T10:20:26-03:00" }
+  - { tipo: site, canal: "SPIN", url: "https://www.spinmagazine.com/2026/12/travis-scott-grand-theft-auto-video/", titulo: "Travis Scott Brings ‘Grand Theft Auto’ To Life In New Video", data: "2026-12-24T12:28:12-03:00" }
+  - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/2026/11/30/grand-theft-auto-vi-breaking-music-records-too-first-game-soundtrack-to-top-the", titulo: "Grand Theft Auto VI Breaking Music Records Too, First Game Soundtrack To Top The Billboard 200 Albums Chart", data: "2026-11-30T12:16:00-03:00" }
   - { tipo: site, canal: "NME", url: "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830", titulo: "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Sh*t Down' music video", data: "2026-12-23T13:41:52-03:00" }
   - { tipo: youtube, canal: "Travis Scott", url: "https://www.youtube.com/watch?v=vpx3xSFXfSo", titulo: "Travis Scott - Burn This Shit Down (from GTAVI: The Album)", data: "2026-12-23T17:00:07-03:00" }
   - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/", titulo: "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez", data: "2026-12-23T17:38:55-03:00" }
@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/24/every-gta-6-reference-in-travis-scotts-new-music-video-with-side-by-side-pictures", titulo: "Every GTA 6 reference in Travis Scott's new music video, with side-by-side pictures", data: "2026-12-24T07:38:29-03:00" }
   - { tipo: oficial, canal: "Rockstar Games", url: "https://x.com/RockstarGames/status/2136153565055832318", titulo: "Rockstar reposts Travis Scott's music video announcement", data: "2026-12-24T14:34:32-03:00" }
 publicado_em: "2026-12-23T13:30:00-03:00"
-atualizado_em: "2026-12-24T22:35:00-03:00"
+atualizado_em: "2026-12-27T05:59:00-03:00"
 historico:
+  - { data: "2026-12-27T05:59:00-03:00", nota: "The answer about Jason's role now says who makes the claim (SPIN and The Tab). We removed the line about fan jokes on Reddit, and the Billboard record now cites Game Informer." }
   - { data: "2026-12-24T22:35:00-03:00", nota: "Rockstar's official X account reposted the video announcement on December 24. We also updated the view count." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added two more nods to the game spotted by The Tab, plus the view count from the first day." }
   - { data: "2026-12-23T19:33:00-03:00", nota: "Correction: we had said the game never appears. It does for about two seconds, on a TV, according to RockstarINTEL. We also added the GTA 6 references, the director and the filming location (RockstarINTEL and IGN)." }
@@ -59,7 +60,7 @@ Just over a day after the premiere, the video had passed **5.1 million views** o
 
 ## Is he playing Jason?
 
-It looks that way, according to Notebookcheck, and Reddit had fun with it. Some fans would rather have seen Dylan Rourke, who plays Jason in the game. Rourke isn't in the video, RockstarINTEL says.
+SPIN and The Tab say so: both describe Scott as taking on Jason's role. Dylan Rourke, who plays Jason in the game, isn't in the video, according to SPIN and RockstarINTEL.
 
 There's less doubt about her. Both IGN and RockstarINTEL describe the character as **Lucia herself**, in live action. Even so, **we haven't found Scott or Perez explaining the roles**.
 
@@ -73,4 +74,4 @@ Watch out for uploads from other accounts with "official" in the title. YouTube 
 
 ## A soundtrack that became a hit
 
-The song is on the deluxe edition of the GTA 6 album. The standard album debuted at **number one on the Billboard 200**, a first for a video game soundtrack, according to IBTimes UK. To see what plays on each station, check [our list of GTA 6 radio stations and songs](../../tip/gta-6-radio-stations-songs/).
+The song is on the deluxe edition of the GTA 6 album. The standard album debuted at **number one on the Billboard 200**, a first for a video game soundtrack, according to Game Informer. To see what plays on each station, check [our list of GTA 6 radio stations and songs](../../tip/gta-6-radio-stations-songs/).

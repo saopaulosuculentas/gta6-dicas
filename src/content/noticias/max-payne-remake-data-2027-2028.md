@@ -7,13 +7,15 @@ tipo: rumor
 assunto: rockstar
 fontes:
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/39377/max-payne-1-2-remake-will-have-the-same-graphics-a-4oNijB3BU", titulo: "Insider Claims Max Payne 1 & 2 Remake's Graphics Will Be the Same as in Alan Wake II", data: "2026-12-22T15:03:14-03:00" }
-  - { tipo: site, canal: "GameGPU", url: "https://en.gamegpu.com/news/igry/glavnye-proekty-rockstar-games-na-2027-god-vklyuchayut-gta-6-online-i-dva-remejka-max-payne", titulo: "Rockstar Games' top projects for 2027 include GTA 6 Online and two Max Payne remakes", data: "2026-12-14T00:15:58-03:00" }
+  - { tipo: site, canal: "The News", url: "https://www.thenews.com.pk/latest/1427608-rockstar-games-may-have-two-big-surprises-planned-beyond-gta-6-for-2027", titulo: "Rockstar Games may have two big surprises planned beyond GTA 6 for 2027", data: "2026-12-14T04:13:00-03:00" }
   - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/39135/players-think-max-payne-1-2-remake-was-delayed-to--6Lk3Dl3c6", titulo: "Max Payne 1 & 2 Remake Could Be Postponed to 2028 Because of GTA 6", data: "2026-12-13T10:10:31-03:00" }
-  - { tipo: site, canal: "Power Up Gaming", url: "https://powerupgaming.co.uk/2026/11/03/the-max-payne-1-2-remakes-are-still-in-full-production-no-release-date-yet/", titulo: "The Max Payne 1 & 2 Remakes Are Still In Full Production, No Release Date Yet", data: "2026-11-03T12:57:13-03:00" }
+  - { tipo: site, canal: "Remedy", url: "https://mfn.se/all/a/remedy-entertainment/remedy-entertainment-plc-business-review-january-september-2026-control-resonant-launched-received-excellent-player-reception-and-became-the-fastest-selling-remedy-game-to-date-49b5d247", titulo: "Remedy Entertainment Plc: Business Review January to September 2026", data: "2026-11-03T04:00:00-03:00" }
+  - { tipo: site, canal: "EGW.News", url: "https://egw.news/gaming/news/31492/max-payne-12-remake-will-release-in-2027-Oinn5q0aF4", titulo: "Max Payne 1&2 Remake Will Release In 2027", data: "2025-12-28T17:23:07-03:00" }
   - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/noticia/1350792198/max-payne-1-2-remake-sigue-adelante-pero-remedy-recuerda-su-promocion-depende-de-rockstar/", titulo: "Max Payne 1 & 2 Remake sigue adelante pero Remedy recuerda: su promoción depende de Rockstar", data: "2026-08-12T04:27:00-03:00" }
 publicado_em: "2026-12-23T12:11:00-03:00"
-atualizado_em: "2026-12-26T01:43:00-03:00"
+atualizado_em: "2026-12-27T05:59:00-03:00"
 historico:
+  - { data: "2026-12-27T05:59:00-03:00", nota: "Trocamos duas fontes. A situação da produção agora vem direto do relatório da Remedy, e entrou um palpite mais antigo sobre 2027: um post de dezembro de 2025 que também previa um trailer para o fim de 2026." }
   - { data: "2026-12-26T01:43:00-03:00", nota: "Trocamos a fonte sobre quem publica o remake pelo Vandal e tiramos uma estimativa de data." }
 perguntas:
   - { p: "Quando sai o remake de Max Payne?", r: "Não há data oficial. Os palpites vão de 2027 a 2028, e quem decide quando anunciar é a Rockstar, que publica o jogo." }
@@ -27,12 +29,14 @@ perguntas:
 
 - O jogo existe. Foi anunciado em abril de 2022 e junta os dois primeiros Max Payne em **um título só**, para PC, PS5 e Xbox Series X|S.
 - Quem desenvolve é a finlandesa Remedy, com dinheiro da Rockstar.
-- O relatório da Remedy de 3 de novembro lista o projeto em **produção plena**, sem prazo, segundo o Power Up Gaming.
+- O relatório da Remedy de 3 de novembro lista o projeto em **produção plena**. O documento não dá prazo de lançamento.
 - A publicação é da Rockstar. A Remedy disse isso a investidores em agosto, segundo o Vandal.
 
 ## De onde vem 2027
 
-Em 14 de dezembro, o GameGPU repassou uma lista do perfil TCMFGames com os planos da Rockstar para 2027: o GTA 6 Online e o remake. O site chama os projetos de oficiais, mas **não mostra anúncio nenhum com esse ano**. O Vandal também acha que não veremos imagens do jogo antes de 2027.
+O palpite já tem pelo menos um ano. Em 28 de dezembro de 2025, o EGW.News repassou um post do MaxPayneRemake, perfil do X que acompanha o projeto: jogo em 2027, com trailer no fim de 2026. **Esse trailer não tinha aparecido até 22 de dezembro**, segundo o mesmo site.
+
+Em 14 de dezembro, o jornal paquistanês The News repassou uma lista do perfil TCMFGames que põe o remake e o GTA 6 Online em 2027. O texto **não mostra anúncio nenhum com esse ano**. Já o Vandal, em agosto, achava que não veríamos imagens do jogo antes de 2027.
 
 ## De onde vem 2028
 

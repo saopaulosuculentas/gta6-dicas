@@ -22,7 +22,6 @@ fontes:
   - { tipo: site, canal: "TechTudo", url: "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-quando-e-o-lancamento-horario-no-brasil-e-o-que-voce-precisa-saber-edjogos.ghtml", titulo: "GTA 6: lançamento e horário no Brasil", data: "2026-11-16T12:39:00-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/gta-6-wont-get-a-60-fps-mode-even-on-ps5-pro-because-its-not-powerful-enough-2000755979", titulo: "GTA 6 sem modo de 60 FPS", data: "2026-11-18T10:00:00-03:00" }
   - { tipo: oficial, canal: "Xbox Wire em Português", url: "https://news.xbox.com/pt-br/2026/12/08/grand-theft-auto-vi-smart-tv-samsung/", titulo: "Jogue Grand Theft Auto VI na sua Smart TV Samsung sem a necessidade de console", data: "2026-12-08T15:00:42-03:00" }
-  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
 descoberto_em: "2026-11-18T16:11:00-03:00"
 atualizado_em: "2026-12-23T11:51:00-03:00"
 historico:
@@ -73,7 +72,7 @@ Las preguntas frecuentes de Xbox lo dicen claro: GTA 6 no está disponible con G
 
 Rockstar no anunció una versión de PC. En avisos enviados el 1 de diciembre, Take-Two habló de su propio "lanzamiento comercial" de GTA 6 en PC, según PC Gamer. Es lenguaje legal, pero el sitio lo leyó como señal de que la versión de PC está en los planes. Lo que se rumorea está en [la fecha de GTA 6 en PC](../../noticias-y-rumores/gta-6-pc-fecha-rumor-marzo-2027/).
 
-**Cuidado con las descargas:** no existe una versión de PC oficial. Según CNBC, algunas versiones hechas por fans ya corren, pero usan archivos filtrados y Take-Two las está haciendo retirar. Todo lo que se ofrece como "GTA 6 PC" es estafa o piratería, así que no lo descargues.
+**Cuidado con las descargas:** no existe una versión de PC oficial. Las versiones hechas por fans usan archivos filtrados y Take-Two las está haciendo retirar. Todo lo que se ofrece como "GTA 6 PC" es estafa o piratería, así que no lo descargues.
 
 **La forma oficial:** si tienes PS5 o Xbox Series, puedes transmitir el juego desde tu consola a la computadora o al celular con **Remote Play**.
 

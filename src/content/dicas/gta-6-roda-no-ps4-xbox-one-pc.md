@@ -15,7 +15,6 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-to-play-gta-6-on-your-pc-or-phone-via-remote-play-on-xbox/", titulo: "How To Play GTA 6 On Your PC Or Phone Via Remote Play On Xbox", data: "2026-11-24T10:45:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/", titulo: "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC", data: "2026-12-03T20:00:00-03:00" }
   - { tipo: oficial, canal: "Xbox Wire em Português", url: "https://news.xbox.com/pt-br/2026/12/08/grand-theft-auto-vi-smart-tv-samsung/", titulo: "Jogue Grand Theft Auto VI na sua Smart TV Samsung sem a necessidade de console", data: "2026-12-08T15:00:42-03:00" }
-  - { tipo: site, canal: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html", titulo: "Bootleg console-only GTA VI is now running on PC, thanks in part to AI", data: "2026-12-19T06:46:52-03:00" }
 descoberto_em: "2026-11-18T16:11:00-03:00"
 atualizado_em: "2026-12-23T11:51:00-03:00"
 historico:
@@ -53,7 +52,7 @@ O console antigo da Microsoft não roda o jogo instalado. Segundo o TechTudo, el
 
 A Rockstar não anunciou versão de PC. Nos pedidos de remoção enviados em 1º de dezembro a Take-Two falou do próprio "lançamento comercial" do GTA 6 no PC, segundo a PC Gamer. É linguagem jurídica, mas o site leu como sinal de que a versão de PC está nos planos. Segundo o GameSpot, os rumores falam no começo de 2027.
 
-**E os vídeos do GTA 6 rodando no PC?** Em 23/11, o vazador Cyberleek soltou o executável da versão de Xbox que ele tinha vazado, e grupos de fãs trabalharam para fazer o jogo rodar no computador. Segundo a CNBC, algumas dessas versões já rodam, a quase 30 quadros. Nenhuma é oficial, todas usam arquivos vazados, e a Take-Two está mandando derrubar. Todo download de "GTA 6 PC" é golpe ou pirataria. Explicamos tudo em [GTA 6 no PC: a build vazada do Cyberleek](../gta-6-pc-build-vazada-cyberleek/).
+**E os vídeos do GTA 6 rodando no PC?** Em 23/11, o vazador Cyberleek soltou o executável da versão de Xbox que ele tinha vazado, e grupos de fãs trabalharam para fazer o jogo rodar no computador. Nenhuma é oficial, todas usam arquivos vazados, e a Take-Two está mandando derrubar. Todo download de "GTA 6 PC" é golpe ou pirataria. Explicamos tudo em [GTA 6 no PC: a build vazada do Cyberleek](../gta-6-pc-build-vazada-cyberleek/).
 
 **Jeito oficial:** quem tem PS5 ou Xbox Series pode transmitir o jogo do próprio console para o PC ou o celular pelo **Remote Play**.
 
