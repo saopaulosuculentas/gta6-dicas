@@ -1,6 +1,6 @@
 ---
 titulo: "GTA 6 BURG Underwater Facilities: Safe Code and All 5 Locations"
-titulo_seo: "GTA 6 Underwater Base: Safe Code and All 5 BURG Labs"
+titulo_seo: "BURG Facility 1 in GTA 6: Safe Code, Way In and All 5 Labs"
 descricao_seo: "How to find the 5 BURG labs on the GTA 6 seabed, get inside Facility 1 and open the safe, with the code seen on the keypad and what is in it."
 resumo: "The safe code in the GTA 6 underwater BURG facility is 80085. There are 5 labs on the seabed under yellow buoys, and the safe in BURG Facility 1 holds a meteorite."
 categoria: segredos-e-locais
@@ -16,10 +16,12 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=hzoLNz2vBis&t=1388s", titulo: "42 UNDERWATER GTA 6 Easter Eggs & Secrets NO ONE Knew Existed!", minuto: "23:08", data: "2026-12-14T19:32:57-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/", titulo: "GTA 6 All Underwater Discoveries Locations", data: "2026-11-25T00:06:48-03:00" }
 descoberto_em: "2026-12-16T08:42:00-03:00"
-atualizado_em: "2026-12-16T08:42:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "A common question added. No facts changed." }
   - { data: "2026-12-16T08:42:00-03:00", nota: "Published as confirmed: Robbin Rams and MrDalekJD both open the BURG Facility 1 safe with 80085 (the number shows on the safe display). PowerPyx lists all 5 facilities among the underwater discoveries." }
 perguntas:
+  - { p: "Where is the safe in BURG Facility 1?", r: "Right next to the laptop on the desk, inside the facility. Swim in from underneath, through the open grate in the floor." }
   - { p: "What is the underwater base safe code in GTA 6?", r: "80085. The safe is in BURG Facility 1, on the seabed west of the Mile Zero Air Station military base, and it holds a meteorite." }
   - { p: "Where are the underwater facilities in GTA 6?", r: "There are 5, each under a yellow buoy: three in Mariana County (around the military base and Key Lento), one in Kelly County near Port Gellhorn, and one in Leonard County, south of the Little Hardin Island lighthouse." }
   - { p: "How do you get inside the underwater base in GTA 6?", r: "Dive to the seabed with scuba gear. The way in isn't on the side: swim underneath the facility and come up through the open grate or hatch in the floor." }

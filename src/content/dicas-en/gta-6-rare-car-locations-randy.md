@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Rare Car Locations: Every Car on Randy's Wish List"
-titulo_seo: "GTA 6 Secret & Rare Car Locations (Randy's List)"
+titulo_seo: "GTA 6 Rare Car Locations: Randy's Wish List, Spots and Times"
+descricao_seo: "Where Randy's rare cars are in GTA 6, what time each one shows up, how to steal them, what he pays and the one bar where 10 of them were parked."
 resumo: "Where to find every car on Randy's wish list in GTA 6: Jugular, Jubilee, Windsor Drop, Baller ST-D, Itali RSX, Banshee, Infernus, Furia and more, with times, payouts and how to steal each."
 categoria: segredos-e-locais
 status: confirmado

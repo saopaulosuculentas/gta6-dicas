@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Crashing or Stuck on Loading Screen: How to Fix"
-titulo_seo: "GTA 6 Crashing or Stuck on Loading Screen: How to Fix"
+titulo_seo: "GTA 6 Stuck on Loading Screen or Crashing? PS5 & Xbox Fixes"
+descricao_seo: "GTA 6 stuck, frozen or crashing on the loading screen? The official steps for PS5 and Xbox, in order, from the quickest check to contacting support."
 resumo: "If GTA 6 crashes, freezes or won't load, check PlayStation or Xbox server status and restart the game first. On PS5, restore your licenses; on Xbox, fully power cycle the console."
 categoria: guias
 status: confirmado
@@ -20,21 +21,23 @@ fontes:
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/games-apps/troubleshooting/serviceoutage", titulo: "Service outage message appears when you try to play a game", data: "2026-12-22T22:52:00-03:00" }
   - { tipo: oficial, canal: "Xbox", url: "https://support.xbox.com/en-US/help/hardware-network/connect-network/using-xbox-one-offline", titulo: "Using your XBOX console offline", data: "2026-12-22T22:52:00-03:00" }
 descoberto_em: "2026-11-19T16:55:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster and a common question added. No facts changed." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the fix for a stuck story, as opposed to a crashing game." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added Xbox Support's steps for playing the story offline when the service is down." }
   - { data: "2026-11-23T20:05:00-03:00", nota: "Added the first GTA 6 patch (November 23), which fixes several crashes according to Kotaku. The notes don't mention CE-108255-1. Linked to the patch notes page." }
   - { data: "2026-11-20T10:48:00-03:00", nota: "Added the PS5 error CE-108255-1, which crashes the game after early story scenes and survives the usual fixes, per GamesRadar+. Linked to the error page." }
   - { data: "2026-11-19T16:55:00-03:00", nota: "Published as confirmed: steps from PlayStation's GTA VI support pages, Xbox Support and Rockstar Support." }
 perguntas:
+  - { p: "Why is GTA 6 stuck on the loading screen?", r: "Rule out the simple causes first: check the server status, install the latest patch and restart the game. If it still hangs, restore licenses on PS5 or power cycle the Xbox." }
   - { p: "What do I do if GTA 6 won't launch on PS5?", r: "Make sure you're on the account that bought it, then go to Settings > Users and Accounts > Other > Restore Licenses. If the download failed, delete it and download again from your Game Library." }
   - { p: "How do I fix GTA 6 freezing on Xbox?", r: "Quit the game from the guide and restart it. If that doesn't work, hold the Xbox button on the console for 10 seconds to fully power cycle it." }
   - { p: "Why won't my GTA 6 code work?", r: "PS5 codes are tied to the region of your PlayStation account, according to Rockstar. Xbox codes aren't region-locked. If it says the code was already used, check your order history." }
   - { p: "Does GTA 6 need the internet to play?", r: "Not to play the story. PlayStation lists offline play as enabled, and Xbox Support has a guide for playing single-player games offline. On PS5, the console has to confirm your license online once." }
 ---
 
-If GTA 6 is crashing, freezing or stuck on a loading screen, start simple: check whether PlayStation Network or Xbox services are down, then restart the game. If that doesn't do it, the official fix on **PS5** is to **restore your licenses**, and on **Xbox** it's a **full power cycle**, holding the console's power button for 10 seconds.
+**GTA 6 stuck on the loading screen, freezing or crashing? Check whether PlayStation Network or Xbox services are down, then restart the game.** If that doesn't do it, the official fix on **PS5** is to **restore your licenses**, and on **Xbox** it's a **full power cycle**, holding the console's power button for 10 seconds.
 
 Rockstar hasn't published its own list of GTA 6 errors. Its support page points console errors to Sony's and Microsoft's help pages, so every step below comes from those official pages.
 

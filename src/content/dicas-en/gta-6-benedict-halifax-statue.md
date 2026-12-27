@@ -1,7 +1,7 @@
 ---
 titulo: "Should You Give the Statue to Benedict Halifax in GTA 6?"
-titulo_seo: "GTA 6: Give the Statue or Not? What You Can Miss for Good"
-descricao_seo: "Give Benedict Halifax the statue: you get his Crowex watch and the mission moves on. Reject and never call, and you lose parts 2 and 3. Trust him? Kill him?"
+titulo_seo: "Give or Reject the Statue in GTA 6? What Each Choice Does"
+descricao_seo: "Give or reject the bronze statue in GTA 6: what Benedict Halifax hands you, what you can miss for good, and whether it touches the ending."
 resumo: "Give Benedict Halifax the statue: you get his watch and the statue comes back at the end. Reject it and never call, and you lose parts 2 and 3."
 categoria: guias
 status: confirmado
@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-halifax-mission-choices/", titulo: "All GTA 6 Halifax Mission Choices: Which Option to Pick", data: "2026-12-15T08:12:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-benedict-halifax-character/", titulo: "GTA 6 Benedict Halifax (Character)", data: "2026-11-20T23:02:00-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-22T22:27:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-22T22:27:00-03:00", nota: "Sources double-checked: the page now says who recommends trusting him (Beebom, with PowerPyx tying it to part 3) and who recommends not trusting him (GamesRadar+ and Dexerto)." }
   - { data: "2026-12-22T22:16:00-03:00", nota: "Sources reviewed: the walkthrough now comes from PowerPyx, and trust, kill or spare come from GamesRadar+, Dexerto and Beebom. The page now recommends sparing him, shows that sources split on not trusting him, and no longer says the watch is only offered the first time." }
   - { data: "2026-12-03T15:27:00-03:00", nota: "Added what happens after the choice checked against PowerPyx: the watch, parts 2 and 3, trust him or not, the chase, kill or spare and the rewards." }
@@ -35,7 +36,7 @@ perguntas:
   - { p: "Does giving Halifax the statue change the ending?", r: "No. PowerPyx says the choice has no impact on the story outcome, because you always end up with the statue again." }
 ---
 
-**Yes, give the statue to Benedict Halifax.** You get his **Crowex watch** right away, the mission moves on and the statue comes back to you at the end. If you reject it and never call him back, **parts 2 and 3 of the mission disappear when Chapter 3 ends**, according to PowerPyx. PC Gamer, GamesRadar+, Dexerto and Beebom also recommend handing it over.
+**Give the statue, don't reject it.** When Benedict Halifax asks for it, choose Give: you get his **Crowex watch** right away, the mission moves on and the statue comes back to you at the end. If you reject it and never call him back, **parts 2 and 3 of the mission disappear when Chapter 3 ends**, according to PowerPyx. PC Gamer, GamesRadar+, Dexerto and Beebom also recommend handing it over.
 
 The choice comes up in **Dubious Provenance**, the 4th mission of Chapter 3.
 

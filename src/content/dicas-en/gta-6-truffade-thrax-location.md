@@ -1,7 +1,7 @@
 ---
 titulo: "Where to Find the Truffade Thrax in GTA 6, the Fastest Car: Locations and Registration Cost"
-titulo_seo: "GTA 6 Truffade Thrax Location: Where to Find the Fastest Car"
-descricao_seo: "Every Truffade Thrax in GTA 6: Andrew Node's (the one you can keep), Randy's and the lucky Boone Speedway spawn, plus the registration cost."
+titulo_seo: "Truffade Thrax in GTA 6: Every Location and How to Keep It"
+descricao_seo: "Every Truffade Thrax location in GTA 6: Andrew Node's mansion, Randy's and the Boone Speedway spawn. Which one you can register and what it costs."
 resumo: "The Truffade Thrax is the fastest stock car in GTA 6. Here's where to find Andrew Node's, the one you can register, plus Randy's and the one that can spawn by luck near Boone Speedway."
 categoria: segredos-e-locais
 status: confirmado

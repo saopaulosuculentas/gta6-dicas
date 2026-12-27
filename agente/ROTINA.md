@@ -205,6 +205,13 @@ powershell -ExecutionPolicy Bypass -File publicar.ps1 "3 dicas novas, 1 confirma
 ### 7. Pautas
 `dados/pautas.md` (se existir) lista os assuntos que mais deram audiência no GTA V e a página equivalente para o GTA 6. Quando já houver dicas suficientes de um assunto (5 ou mais), junte-as numa página-lista da categoria `dicas` ou da categoria do assunto, com link para cada dica. Página-lista só cita dica que já está no ar.
 
+## Ritmo de cada rodada (decisão do Luan em 27/12/2026)
+- **1 ou 2 assuntos novos de guia por rodada**, e só com busca de verdade e fonte. Pode ser nenhum. A preferência é "onde fica" e "como fazer", com mapa e foto, porque é o que traz gente de fora.
+- **O resto do tempo vai para página que já aparece no Google.** A fila está em `dados/fila-ingles.md`: pegue de 5 a 10 por rodada, de cima para baixo, e risque as feitas.
+- Melhorar uma página é: a resposta na primeira frase, em negrito, com as palavras da busca; `titulo_seo` com a frase exata que a pessoa digita (até 60 letras); `descricao_seo` própria (até 160); pergunta que aparece nas buscas entra em `perguntas`; foto ou ponto no mapa se faltar; link para as páginas vizinhas. Nada de prometer no título o que a página não tem.
+- Só mude `atualizado_em` se o texto da página mudou. Trocar só o título não conta.
+- Notícias e rumores continuam em toda rodada, sem mudança.
+
 ## Limites de cada rodada
 - No máximo 10 vídeos por rodada. O que sobrar fica para a próxima.
 - Se um comando falhar duas vezes do mesmo jeito, pule esse vídeo e anote em `fechar.py`.

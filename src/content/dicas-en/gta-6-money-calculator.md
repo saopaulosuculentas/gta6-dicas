@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Money Calculator: What Each Job Pays and How Many You Need for Your Goal"
-titulo_seo: "GTA 6 Money Calculator: Payouts and How Many Jobs You Need"
-descricao_seo: "Free GTA 6 money calculator: add up what labs, derbies, robberies and bank vaults pay, and see how many jobs you need for a garage or any goal."
+titulo_seo: "GTA 6 Money Calculator: How Much You Can Make in Story Mode"
+descricao_seo: "Free GTA 6 money calculator: pick labs, derbies, robberies and bank vaults, get the low and high total, and see how many jobs your next garage takes."
 resumo: "Set how many labs, derbies, robberies or bank vaults you plan to do in GTA 6, see the low and high total, and how many more you need for a garage."
 categoria: dinheiro
 status: confirmado

@@ -64,6 +64,12 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
+      // Um mapa por língua (sitemap-en-0.xml e sitemap-es-0.xml; o português fica em sitemap-pages-0.xml).
+      // O índice continua no mesmo endereço e lista os três; assim o Search Console mostra quantas de cada língua entraram.
+      chunks: {
+        en: (item) => (new URL(item.url).pathname.replace(SITE.provisorio.base, '').startsWith('/en/') ? item : undefined),
+        es: (item) => (new URL(item.url).pathname.replace(SITE.provisorio.base, '').startsWith('/es/') ? item : undefined),
+      },
       filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/embed/') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/') && !/\/(entrar|sign-in|conta|account|cuenta|perfil|profile)\/$/.test(url) && !/\/(mural|feed|muro)\/$/.test(url),
       serialize(item) {
         const caminho = new URL(item.url).pathname.replace(SITE.provisorio.base, '');

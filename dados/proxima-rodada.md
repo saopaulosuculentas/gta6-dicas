@@ -2,6 +2,10 @@
 
 Leia este arquivo no começo da rodada. Ao terminar um item, apague a linha dele.
 
+## Ritmo novo desde 27/12/2026 (OK do Luan; não apagar)
+
+- 1 ou 2 assuntos novos de guia por rodada, no máximo. O resto do tempo melhora página que já aparece no Google, pela fila de `dados/fila-ingles.md`. Regras em "Ritmo de cada rodada", na ROTINA.md.
+
 ## Em TODA rodada, desde 23/12/2026: alimentar Notícias e rumores (não apagar)
 
 - Pedido do Luan: seção com novidade fresca sobre GTA 6, GTA Online, ports, Rockstar e Take-Two. Ali uma fonte basta e rumor pode entrar, sempre com etiqueta e o nome de quem publicou. Regras no passo 1c da ROTINA.md.

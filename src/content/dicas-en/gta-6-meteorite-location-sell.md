@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Meteorites: 50+ Locations, What They Sell For and Who Buys"
-titulo_seo: "GTA 6 Meteorite Locations (50+), Price and Best Buyers"
-descricao_seo: "50+ GTA 6 meteorite locations in two tables, what each one sells for, who pays for them and why night is the best time to look."
+titulo_seo: "GTA 6 Meteorite Price, Where to Sell and 50+ Locations"
+descricao_seo: "What a GTA 6 meteorite is worth, who buys it, and 50+ locations in two tables, with the easiest one to reach and the best time of day to look."
 resumo: "Each GTA 6 meteorite sells for $50, to Kenton or at a pawn shop. See 50+ locations in two tables: 17 shown by two sources, the rest as tips."
 categoria: segredos-e-locais
 status: confirmado
@@ -29,8 +29,9 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=eqlVpKTACZc", titulo: "DON'T Leave Key Lento in GTA 6 Until You Find These 10 Hidden Secrets", minuto: "4:06", data: "2026-12-23T14:00:30-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=uWGqxHrGwwY", titulo: "GTA 6 Fatal Incursion Jet Location: Underwater Plane Wreck, Meteorite & Clown Band Memorial Plaque", minuto: "0:30", data: "2026-11-29T05:37:19-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "A common question added. No facts changed." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the meteorite inside the Fatal Incursion band jet on the sea floor. It is the same crashed plane that was in the one source list, so it moved tables and the count went from 16 to 17." }
   - { data: "2026-12-22T11:05:00-03:00", nota: "Checked against the videos: two spots east of Key Lento, the old boat near Capri and the Sands of Time pond moved to the two-source table. One duplicate is gone, and three more spots on the South Kelly County coast were added." }
   - { data: "2026-12-22T10:30:00-03:00", nota: "Added two tables with more than 50 locations from the Koes, Mature Minded Gamers, KR GameTube, Freaky's Game Room and GosuNoob videos, separating the ones shown by two sources from the ones with a single channel." }
@@ -39,6 +40,7 @@ historico:
   - { data: "2026-11-20T11:01:00-03:00", nota: "Three more meteorites, one beside each strange creature carcass in Mariana County (Abismo Key, Goose Key and Wetman Bay), from GameSpot." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Published as confirmed: Robbin Rams and Milo both show the meteorite campsite; selling on the Lifeinvader marketplace and at a pawn shop comes from ZacCoxTV." }
 perguntas:
+  - { p: "Is there a best place to sell meteorites in GTA 6?", r: "No. Kenton in Key Lento and the pawn shops that take collectibles all pay the same $50, so go to whichever is closer." }
   - { p: "Where is the meteorite in GTA 6?", r: "In a wrecked campsite on the east side of Mount Kalaga, in Lummox County at the top of the map. There's another one under the bed in the UFO house in Belville." }
   - { p: "How much is a meteorite worth in GTA 6?", r: "$50 each. GamesRadar+ says Kenton and every pawn shop pay the same, and Koes sold the 19 meteorites from his route to Kenton for $950." }
   - { p: "Where do you sell meteorites in GTA 6?", r: "To Kenton at his dive shop in Key Lento (after the Island Dreams mission), or at a pawn shop that buys collectibles, on the collectible items tab." }

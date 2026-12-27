@@ -1,7 +1,7 @@
 ---
 titulo: "Should You Help Mattia in GTA 6? What Happens in VC Baby"
-titulo_seo: "Should You Help Mattia in GTA 6? (VC Baby Choice)"
-descricao_seo: "Help Mattia or refuse him in GTA 6? Helping unlocks the VC Baby hospital drive and the better outcome for him and Kat. What each choice does."
+titulo_seo: "GTA 6 VC Baby Mission: Help or Refuse Mattia? Both Outcomes"
+descricao_seo: "VC Baby in GTA 6: what happens if you help Mattia, what happens if you refuse, how the hospital drive works and which choice we'd make. Spoilers inside."
 resumo: "Help Mattia: it unlocks the VC Baby hospital drive and the better outcome for him and Kat. Refusing ends the mission there. Neither choice pays cash."
 categoria: guias
 status: confirmado

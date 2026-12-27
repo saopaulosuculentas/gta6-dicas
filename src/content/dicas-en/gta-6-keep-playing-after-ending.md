@@ -1,6 +1,7 @@
 ---
 titulo: "Can You Keep Playing GTA 6 After the Ending? How the Post-Game Works"
-titulo_seo: "GTA 6 After the Ending: Free Roam and Replay the Finale"
+titulo_seo: "Can You Still Play GTA 6 After the Ending, or Redo It?"
+descricao_seo: "Yes, free roam stays open after you beat GTA 6. How the game rewinds, what unlocks after the credits, and how to redo the ending for a different one."
 resumo: "Yes, you can keep playing. After the credits, GTA 6 rewinds to just before the last mission: roam free, chase 100%, unlock cheats and replay the finale for another ending."
 categoria: guias
 status: confirmado
@@ -18,14 +19,16 @@ fontes:
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working", titulo: "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working", data: "2026-12-22T18:01:23-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/why-is-there-no-postgame-in-gta-6/", titulo: "Why Is There No Postgame in GTA 6? Reasons Explained", data: "2026-12-23T07:37:41-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-23T07:47:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster and a common question added. No facts changed." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the page on whether story DLC is coming. Beebom, on December 23, describes the same return to before the finale." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added Rockstar's reason for rewinding to before the finale (VGC interview, also at IGN), with a spoiler warning." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Now confirmed: vAnother Level shows the same return to before the final mission. Added what stays available, the 4 cheats that unlock on finishing (PowerPyx) and how to see another ending without a new save." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Added GameSpot: Rockstar confirmed there's more than one ending, the count is at least 4, and the best one needs a maxed relationship plus $2 million in savings. Linked the endings page. The rewind to before the final mission still rests on Kotaku alone, so the page stays unverified." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: how the game handles its ending, according to Kotaku, which has already played to the end." }
 perguntas:
+  - { p: "Can you redo the ending in GTA 6?", r: "Yes. After the credits you are back before the finale and its marker stays on the map. vAnother Level says replaying the last two missions is enough to see another ending, with no new save." }
   - { p: "Why does GTA 6 go back to before the ending?", r: "Rockstar told VGC it tried carrying the story on past the last mission, but it wasn't working, so the game rewinds instead." }
   - { p: "Does GTA 6 end after the final mission?", r: "No. After the credits, the game takes you back to the moment before the finale and you carry on as Jason and Lucia." }
   - { p: "Can you get a different ending in GTA 6?", r: "Yes. The final mission marker stays on the map, and the ending you get depends on the choices you made." }
@@ -33,7 +36,7 @@ perguntas:
   - { p: "How long does it take to reach the end of GTA 6?", r: "Kotaku's reviewer needed roughly 90 hours to reach the final mission." }
 ---
 
-Yes, you can keep playing GTA 6 after the ending. Once the credits finish, the game drops you back at **the moment right before the final mission**, and from there the whole map is open to you. Kotaku, which has already played through to the end, laid out how it works without spoiling the story.
+**Yes, you can still play GTA 6 after you beat it, and you can redo the ending too.** Once the credits finish, the game drops you back at **the moment right before the final mission**, with the whole map open for free roam. The finale marker stays there, so you can play it again for a different ending. Kotaku, which has already played through to the end, laid out how it works without spoiling the story.
 
 ## How the ending works
 

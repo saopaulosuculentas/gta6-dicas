@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Collectible Cards: Locations and How Much They Sell For"
-titulo_seo: "GTA 6 Collectible Cards: Locations and Sell Price"
+titulo_seo: "GTA 6 Collectible Cards: the $6,000 One and Should You Sell?"
+descricao_seo: "Where to find GTA 6 collectible cards, including the $6,000 one you can grab early, where to sell them, and whether selling hurts your 100%."
 resumo: "GTA 6 collectible cards hide in safes and stashes and sell at pawn shops. The one in the early warehouse fetches $6,000 in Hamlet. Here are the confirmed locations and whether you should sell."
 categoria: segredos-e-locais
 status: confirmado
@@ -35,21 +36,23 @@ fontes:
   - { tipo: youtube, canal: "FlubbyDubzz", url: "https://www.youtube.com/watch?v=j63URd-nXNk", titulo: "99% Of GTA 6 Players Walk Past These 10 Valuable Cards", minuto: "1:00", data: "2026-11-22T17:18:40-03:00" }
   - { tipo: youtube, canal: "Neon & Palms", url: "https://www.youtube.com/watch?v=IH3nrKKDf8Y", titulo: "GTA 6: Where to Find the MOST EXPENSIVE Cards (Real Shop Price)", minuto: "5:58", data: "2026-12-10T20:00:29-03:00" }
 descoberto_em: "2026-11-19T16:54:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster and a common question added. No facts changed." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Total confirmed: 480 cards in 18 sets. Selling doesn't remove a card from your collection. Added the gold Leroy Rook price ($8,500) and the most expensive cards guide." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Added the three cards at the MacAlister Gold Mine in Lummox County, with names read on screen." }
   - { data: "2026-11-21T11:33:00-03:00", nota: "Two more prices from RaidAway: $150 for a backyard wrestling card and $50 for a comic card." }
   - { data: "2026-11-20T11:05:00-03:00", nota: "Added the warehouse card's name (Leroy Rook Silver) and the size of the Vice City Narcos set (24 cards), the 2 cards on the Key Lento radio tower (Millzaa, Arekkz Gaming, Rodwenn, BennyCentral), the swamp trailer card that sold for $1,350 (RageGamingVideos), the cards in a Vespucci Island garage (Imack Studios) and how to check card values from the map." }
   - { data: "2026-11-19T16:54:00-03:00", nota: "Published as confirmed: the warehouse card selling for $6,000 in Hamlet (DooDooPoo, GrandTheftIntel, Musty Sky); the UFO house card (ZacCoxTV); card challenges from PC Gamer and GamesRadar+. No full map published yet." }
 perguntas:
+  - { p: "Where is the $6,000 card in GTA 6?", r: "In the office safe of the abandoned warehouse in southern Vice-Dale County, near Jason's house. It's the silver Leroy Rook, and the safe has no code." }
   - { p: "Where do you sell collectible cards in GTA 6?", r: "At a pawn shop. Hamlet Pawn, near Jason's house, paid $6,000 for the warehouse card in videos from DooDooPoo, GrandTheftIntel and Musty Sky." }
   - { p: "How many collectible cards are in GTA 6?", r: "There are 480 cards across 18 sets, according to PowerPyx and GamesFuze. Each color counts as its own card. You need 15 sets for 100% and 3 for the trophy." }
   - { p: "Should I sell collectible cards in GTA 6?", r: "Yes. Selling a card doesn't remove it from your collection. It still counts for the trophy and for 100%." }
   - { p: "Where is the early game collectible card?", r: "In the office safe of an abandoned warehouse in southern Vice-Dale County, a short drive from Jason's house. Spin the right stick to open it." }
 ---
 
-GTA 6 collectible cards are tucked away in **safes and stashes** around the map, and you can sell them at a **pawn shop**. The easiest one sits in a warehouse safe near Jason's house and goes for **about $6,000** at **Hamlet Pawn**. There are **480 cards in 18 sets**, and selling them doesn't hurt your progress. For the ones that pay the most, see [the most expensive GTA 6 cards](../gta-6-most-expensive-cards-locations/).
+**The $6,000 card in GTA 6 is in a warehouse safe near Jason's house, and yes, you can sell it.** It goes for about that much at **Hamlet Pawn**, and selling cards doesn't hurt your progress. The rest are tucked away in **safes and stashes** around the map, **480 cards in 18 sets**, and you sell them at a **pawn shop**. For the ones that pay the most, see [the most expensive GTA 6 cards](../gta-6-most-expensive-cards-locations/).
 
 ## Confirmed locations
 

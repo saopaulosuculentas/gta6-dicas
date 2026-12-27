@@ -1,6 +1,7 @@
 ---
 titulo: "What to Do Before Finishing Chapter 3 in GTA 6: Missable Weapons, Cars and Missions"
-titulo_seo: "GTA 6: What to Do Before Finishing Chapter 3"
+titulo_seo: "What to Do Before Finishing Chapter 3 in GTA 6: Checklist"
+descricao_seo: "Checklist for the end of GTA 6 Chapter 3: a gold pistol, a mission, a race and a car you should sort out first, plus what stays available later."
 resumo: "Before you wrap up Chapter 3, grab the golden Monty's 1922, don't turn Halifax down for good, run the Yago race before it expires and claim the pink Growler. Here's what you lose and what stays."
 categoria: dicas
 status: confirmado

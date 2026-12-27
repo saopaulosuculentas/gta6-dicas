@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Criminal Profile Explained: The Honor System and All 5 Levels"
-titulo_seo: "GTA 6 Criminal Profile Explained: All 5 Levels"
-descricao_seo: "All 5 criminal profile levels in GTA 6, what each one gives you, why Irredeemable is permanent and how to stay Professional while robbing."
+titulo_seo: "GTA 6 Devil Icon Colors: All 5 Criminal Profile Levels"
+descricao_seo: "What the yellow, orange, purple and gray devil icons mean in GTA 6, how to move up or down the 5 criminal profile levels, and the one you can't undo."
 resumo: "GTA 6's criminal profile tracks how many people you kill. There are 5 levels, from Professional to Irredeemable, each with its own bonus. Jason and Lucia have separate profiles, and the last one sticks."
 categoria: guias
 status: confirmado
@@ -18,8 +18,9 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/does-gta-6-have-multiple-endings/", titulo: "Does GTA 6 Have Multiple Endings?", data: "2026-11-19T16:34:00-03:00" }
   - { tipo: youtube, canal: "Trojan", url: "https://www.youtube.com/watch?v=PKQIi9Yxu3s", titulo: "How To Get Professional Criminal Profile In GTA 6", minuto: "3:13", data: "2026-11-22T12:46:14-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster and a common question added. No facts changed." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the new stealth guide." }
   - { data: "2026-12-22T21:42:00-03:00", nota: "The ending section now matches the endings guide: two channels ask for both characters on Professional, not confirmed by Rockstar." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "Added Trojan: how to climb to Professional fast by repeating clean robberies." }
@@ -27,13 +28,14 @@ historico:
   - { data: "2026-11-20T10:22:00-03:00", nota: "Now confirmed: GameSpot describes the same five tiers and the permanent Irredeemable rank. Added that both characters start at Hardened, that traffic deaths count, which acts earn focus, and the split in the Psycho icon that warns you Irredeemable is close." }
   - { data: "2026-11-19T16:11:00-03:00", nota: "Published as unverified: levels and rules from PC Gamer's criminal profile guide. The profile line shows up in a frame from TheUntouchableWolf's video." }
 perguntas:
+  - { p: "What does the yellow devil mean in GTA 6?", r: "Yellow is Professional, the cleanest criminal profile. When it pops up after a job, it means you were careful: few kills, or you got away without being spotted." }
   - { p: "What are the criminal profile levels in GTA 6?", r: "There are five: Professional, Hardened, Violent, Psycho and Irredeemable. Jason and Lucia both start at Hardened, according to GameSpot. The more people you kill, the further down you go." }
   - { p: "Is the Irredeemable profile permanent in GTA 6?", r: "Yes. You land there by staying Psycho for too long, and you can't climb back out. A split showing up in the Psycho icon means you're close. The other four levels move up and down as you play." }
   - { p: "How do you keep a Professional profile in GTA 6?", r: "Keep violence to what's necessary, incapacitate enemies instead of killing them and stay undetected. Don't kill cops or civilians for no reason." }
   - { p: "Do Jason and Lucia share a criminal profile?", r: "No. Each of them has a criminal profile of their own." }
 ---
 
-GTA 6's criminal profile is the system that tracks **how you treat people in the world**, much like the honor system in Red Dead Redemption 2. It comes down almost entirely to **how often you kill**. Wounding or incapacitating enemies keeps your profile clean, while killing cops, civilians and defenseless animals drags it down. **Jason and Lucia each have their own profile**, and according to GameSpot both of them **start at Hardened**. Playing non-lethally lifts you to Professional, while a high body count drags you to Violent, then Psycho, and finally Irredeemable.
+**The devil icon in GTA 6 shows your criminal profile.** Yellow is Professional, orange is Hardened, purple is Violent, light gray is Psycho and dark gray is Irredeemable, the one you can't undo. The profile tracks **how you treat people in the world**, much like the honor system in Red Dead Redemption 2. It comes down almost entirely to **how often you kill**. Wounding or incapacitating enemies keeps your profile clean, while killing cops, civilians and defenseless animals drags it down. **Jason and Lucia each have their own profile**, and according to GameSpot both of them **start at Hardened**. Playing non-lethally lifts you to Professional, while a high body count drags you to Violent, then Psycho, and finally Irredeemable.
 
 ## The five levels
 

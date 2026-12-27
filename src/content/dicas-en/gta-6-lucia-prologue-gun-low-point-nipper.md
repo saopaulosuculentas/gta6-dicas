@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 Lucia's Prologue Gun: Where to Find the Low Point Nipper .38 on the Payday Loans Roof"
-titulo_seo: "GTA 6 Lucia's Prologue Gun (Low Point Nipper .38)"
-descricao_seo: "The gun Lucia throws on a roof in the GTA 6 prologue is still there. Go back to the Payday Loans store in Little Cuba as Lucia to get the Low Point Nipper .38."
+titulo_seo: "Where Did Lucia Throw Her Gun in GTA 6? Exact Roof Spot"
+descricao_seo: "Lucia's prologue gun is still on the Payday Loans roof in Little Cuba. Exact spot with a photo, why Jason can't grab it, and what the pistol is."
 resumo: "The pistol Lucia ditches on a roof after the Payday Loans robbery in the prologue is still there. Go back to the store in Little Cuba as Lucia, climb to the roof and pick up the Low Point Nipper .38 from a round vent."
 categoria: segredos-e-locais
 status: confirmado
@@ -17,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=ucDAx-Yltg0", titulo: "32 MINDBLOWING GTA 6 Tips & Secrets I Wish I Knew Sooner", minuto: "20:13", data: "2026-12-01T16:54:08-03:00" }
   - { tipo: youtube, canal: "GRAVE GAMING", url: "https://www.youtube.com/watch?v=nxyVLNyxdNU", titulo: "GTA 6: Find Lucia's Lost Pistol + Secret Trophy", minuto: "0:00", data: "2026-12-01T20:00:10-03:00" }
 descoberto_em: "2026-12-04T10:10:00-03:00"
-atualizado_em: "2026-12-25T01:47:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the trophy you can get at the store next door." }
   - { data: "2026-12-04T10:10:00-03:00", nota: "Published as confirmed: four channels go to the same roof (Captain Eggcellent, RageGamingVideos, MrDalekJD and Millzaa). The name Low Point Nipper .38 is on screen in Captain Eggcellent's prompt and in RageGamingVideos' weapon locker." }
 perguntas:
@@ -28,7 +29,7 @@ perguntas:
   - { p: "When can you get the Low Point Nipper .38?", r: "Once you can play as Lucia in Vice City again. MrDalekJD says it's easiest in Chapter 3." }
 ---
 
-**It's still on the roof.** In the prologue, Lucia robs the **Payday Loans** store in **Little Cuba** and, during the escape, throws her pistol onto a roof. That gun never goes away: go back as Lucia and you can pick it up. It's a unique pistol, the **Low Point Nipper .38**. Four channels went to the same spot, and two of them show the name on screen.
+**Lucia threw her gun onto the roof of the Payday Loans in Little Cuba, and it's still there.** It sits in a round metal vent on the canal side, next to the AC units. She ditches it during the prologue escape, and it never goes away: go back as Lucia and you can pick it up. It's a unique pistol, the **Low Point Nipper .38**. Four channels went to the same spot, and two of them show the name on screen.
 
 ## Where it is
 

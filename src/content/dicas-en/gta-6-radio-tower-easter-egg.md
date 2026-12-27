@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Radio Tower Easter Egg: Where the Egg Is and What Happens When You Throw It"
-titulo_seo: "GTA 6 Radio Tower Easter Egg Location"
+titulo_seo: "GTA 6 Radio Tower Easter Egg: Which Tower and What It Does"
+descricao_seo: "Which GTA 6 radio tower has the Easter egg, how long the climb takes, what happens when you throw it, and who is waiting at the top. With photos."
 resumo: "At the top of the tallest radio tower in GTA 6 there's a nest with a literal Easter egg. The climb takes about six minutes, and throwing the egg off the top triggers a secret cutscene."
 categoria: easter-eggs
 status: confirmado
@@ -19,8 +20,9 @@ fontes:
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=fwQa5kmCJIc", titulo: "1 Hour of GTA 6 Free Roam! Rare Cars & Planes (No Spoilers)", minuto: "11:03", data: "2026-11-20T00:37:49-03:00" }
   - { tipo: youtube, canal: "ZacCoxTV", url: "https://www.youtube.com/watch?v=6u0O7tqhczs", titulo: "I Jumped off the TALLEST Tower in GTA 6 (EASTER EGG)", minuto: "8:14", data: "2026-11-18T16:59:43-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-27T08:45:00-03:00"
 historico:
+  - { data: "2026-12-27T08:45:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Added InkTV (the tower just north of Hamlet, clouds at the top and the influencer up there) and Typical Gamer (only one egg to grab). New section on the base jump at the very top, shown by Typical Gamer and ZacCoxTV, with a link to the base jump locations." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: T5G and ZacCoxTV both show the egg in the nest, and Kotaku reported the find." }
   - { data: "2026-11-19T11:58:00-03:00", nota: "Added MrDalekJD: location next to Hamlet, parachute tip, and how to throw the egg so the cutscene plays." }
@@ -31,7 +33,7 @@ perguntas:
   - { p: "Who is the woman at the top of the GTA 6 radio tower?", r: "An influencer who got there before you. In InkTV's video she says she got there first and you'll have to wait, and they trade a few jabs. There's no mission attached." }
 ---
 
-GTA 6 has a literal Easter egg. At the top of the **tallest radio tower in the game** there's a bird's nest with a colorful egg in it. You can stash the egg in your inventory or throw it off the tower, and throwing it triggers a **secret cutscene**.
+**The Easter egg is at the top of the tallest radio tower in GTA 6, right next to Hamlet.** It's a literal one: a colorful egg in a bird's nest. You can stash the egg in your inventory or throw it off the tower, and throwing it triggers a **secret cutscene**.
 
 T5G, ZacCoxTV, MrDalekJD, InkTV and Typical Gamer all showed the egg on video, and Kotaku reported a player's find on launch day.
 
