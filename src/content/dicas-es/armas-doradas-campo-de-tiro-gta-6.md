@@ -15,9 +15,12 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el encuentro con Jackson Strap, que sale después de los oros en Griffin." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Se agregó cómo reconocer Rodgers Ranch desde la carretera: un cartel rojo en la entrada de tierra." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicado como confirmado: Beebom y GamesFuze muestran que Gold Plating se desbloquea con los 42 oros, y PowerPyx da los mismos 12 retos. La mayoría de los consejos de tiro son de PowerPyx y los pasos en la tienda, de Beebom." }
 perguntas:
@@ -41,6 +44,8 @@ En cada uno, habla con el empleado de la tienda y compra el **pase de $5**. Nece
 **¿No tienes el arma que piden?** Renta una ahí mismo por **$10**. PowerPyx dice que las rentadas sirven para todos los oros. GamesFuze prefiere llevar las propias, con **cargador ampliado**, a Rodgers Ranch, para recargar menos.
 
 ## Griffin: gana la velocidad
+
+**Extra:** tres oros en un mismo reto pueden hacer aparecer a [Jackson Strap](../jackson-strap-calzoncillos-antibalas-gta-6/), que paga hasta $10,000.
 
 Recorres un circuito disparando a blancos, y lo que cuenta es el **tiempo**.
 

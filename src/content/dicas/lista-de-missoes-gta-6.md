@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/", titulo: "Should you spare Arnold in GTA 6?", data: "2026-11-19T13:39:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/should-you-take-boobies-red-bag-in-gta-6-bricked-up/", titulo: "Should You Take Boobie's Red Bag in GTA 6 Bricked Up?", data: "2026-12-27T03:20:21-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-bricked-up-walkthrough-bb73", titulo: "How to Complete Bricked Up in GTA 6 and Escape the Police Raid", data: "2026-11-26T06:22:58-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou a bolsa vermelha da missão Bricked Up (TechWiser e GTA BOOM)." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia da missão de planejamento que trava antes dos assaltos." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Link para o guia de quando nenhuma missão aparece." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Link para a lista com os nomes das missões no jogo em português." }
@@ -127,7 +130,7 @@ As 7 primeiras estão explicadas passo a passo no [detonado do capítulo 1](../d
 | 21 | The Missing Link | A Lucia vai a uma briga de galos. |
 | 22 | Safe Word | A Lucia aprende uma habilidade nova. |
 | 23 | Cooties | A Lucia grava um clipe. |
-| 24 | Bricked Up | Jason e Lucia fazem um serviço para o Boobie. |
+| 24 | Bricked Up | Jason e Lucia fazem um serviço para o Boobie. Pegue a **bolsa vermelha** na mesa da primeira sala: ela rende mais US$ 3.500. |
 | 25 | Hidden Charges | Jason e Lucia cuidam dos preparativos. |
 | 26 | The Cartel Heist | Jason e Lucia assaltam um banco. |
 

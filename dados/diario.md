@@ -82,3 +82,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **26/12/2026 20:59** · 409 dicas no ar · 660 vídeos lidos · 26/12, 20h20: cameras e nuvem, acessorios de armas, 14 oficinas, turbo ou supercharger, arma unica, modo foco; noticias da vinheta, TriMet e Spotify
 - **26/12/2026 23:01** · 415 dicas no ar · 660 vídeos lidos · Guias: trocar de roupa, roupa de policial, nadar e mergulhar, granada, pular cena, bolsa de valores; preços da oficina lidos na tela
 - **27/12/2026 02:02** · 421 dicas no ar · 660 vídeos lidos · Ronda de 27/12, 1h20: finais, término do casal, bomba adesiva esgotada, joias e grillz, em que capítulo estou, tapa e dedo do meio; 158 ajustes
+- **27/12/2026 05:06** · 427 dicas no ar · 660 vídeos lidos · Ronda de 27/12 4h20: ritual de Capri, Batmovel, snorkel, esterco na joalheria, Jackson Strap, 19 pinturas secretas; 156 ajustes; rumor do disco

@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "Rare Thief", url: "https://rarethief.com/gta-vi-bulletproof-cars-guide/", titulo: "GTA VI Bulletproof Cars: What Holds and What Breaks", data: "2026-12-08T00:26:20-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó la prueba de tiro de Rare Thief en las llantas del Windsor y del Stallion y en el vidrio del Zorrusso, más el enlace al Batimóvil." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregó el cuarto auto, el Emancipator Stallion, y el aviso sobre cambiar piezas (GAMES.GG, RankedBoost y All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "La escopeta Final Chapter Shortstraw sumó la segunda fuente: Mic Fury la muestra detrás del Gauntlet, en el garaje del escondite, y PC Gamer también la incluye en el escondite." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: PC Gamer y PowerPyx lo ubican en el escondite de Final Chapter en Ambrosia, igual que CONE 11. Se agregó la entrada por el tragaluz, la salida por el portón norte y el botín extra del escondite." }
@@ -54,7 +56,7 @@ Ninguno te hace invencible. Los vidrios y las llantas aguantan, pero el auto se 
 
 **Cierra el techo y sube las ventanas** antes de un tiroteo. El techo es de tela, así que sigue siendo un punto débil. Caspahz se estacionó frente a dos policías un par de minutos y el vidrio nunca se rompió.
 
-**Llantas:** las fuentes no coinciden. Caspahz, GAMES.GG y RankedBoost dicen que también aguantan los disparos. CONE 11 vio reportes distintos, y All Things How dice que todavía se pueden pinchar. No confíes solo en ellas.
+**Llantas:** las fuentes no coinciden. Caspahz, GAMES.GG y RankedBoost dicen que también aguantan los disparos. CONE 11 vio reportes distintos, y All Things How dice que todavía se pueden pinchar. En la prueba de Rare Thief, decenas de tiros de pistola no la desinflaron, y un juego nuevo comprado en el taller siguió siendo blindado. Aun así, no confíes solo en ellas.
 
 ## Granforma Tsunami Zorrusso (Peacock Estates)
 
@@ -63,7 +65,7 @@ Ninguno te hace invencible. Los vidrios y las llantas aguantan, pero el auto se 
 3. Necesitas el **clonador de llave** (de la misión de Randy en el **capítulo 3**). Tiene alarma y **rastreador avanzado**, así que solo se registra a partir del **capítulo 4**.
 4. El registro cuesta **87.400 $**; el escáner muestra un valor de venta de **11.000 $**. Cuenta para la colección **Street Racer**.
 
-Lo especial son las **llantas**: Caspahz pasó por encima de los picos de la policía y siguió manejando normal unos 10 minutos. Los vidrios, en cambio, no son tan fuertes como los del Gauntlet.
+Lo especial son las **llantas**: Caspahz pasó por encima de los picos de la policía y siguió manejando normal unos 10 minutos. Los vidrios, en cambio, no son tan fuertes como los del Gauntlet. En la prueba de Rare Thief, el vidrio lateral se rompió con el **tercer tiro** y las balas atravesaron el parabrisas.
 
 ## Bravado Devil's Rope Gauntlet (Ambrosia)
 
@@ -87,7 +89,7 @@ Lo fuerte es que la **carrocería y las ventanas** aguantan las balas. Las **lla
 3. Escribe **120113** en el teclado. El código sale del [túnel de la prisión](../tunel-secreto-prision-codigo-garaje-gta-6/).
 4. Registrarlo cuesta **10.650 $**.
 
-Las **ventanas y las llantas** aguantan los disparos, según GAMES.GG y RankedBoost. El punto débil es el **techo**: cuidado con quien dispare desde arriba. Tampoco confíes solo en las llantas: All Things How cita a jugadores que dicen que aún se pueden pinchar.
+Las **ventanas y las llantas** aguantan los disparos, según GAMES.GG y RankedBoost. El punto débil es el **techo**: cuidado con quien dispare desde arriba. Tampoco confíes solo en las llantas: All Things How cita a jugadores que dicen que aún se pueden pinchar. En la prueba de Rare Thief, el vidrio se agrietó pero aguantó, y las llantas no se desinflaron.
 
 ## No pierdas la protección
 
@@ -98,6 +100,8 @@ Las **ventanas y las llantas** aguantan los disparos, según GAMES.GG y RankedBo
 ## Cuál elegir
 
 Para robos y persecuciones, CONE 11 prefiere el **Gauntlet**: rápido, barato de registrar, con nitro y techo fijo. El **Windsor** es más de colección y el **Zorrusso** es un superauto rápido cuya ventaja real son las llantas.
+
+El Zorrusso también es la base del [Batimóvil](../batimovil-gta-6-como-hacerlo/).
 
 ## Ver también
 

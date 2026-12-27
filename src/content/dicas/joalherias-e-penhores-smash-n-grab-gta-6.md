@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "Vicenet", url: "https://www.youtube.com/watch?v=X3RoeWbukAk", titulo: "GTA 6 All Stick Ups + Smash and Grabs for 100% (Don't Get Stuck at 99%)", minuto: "0:24", data: "2026-11-29T17:00:21-03:00" }
   - { tipo: youtube, canal: "Dragonsubmann", url: "https://www.youtube.com/watch?v=N5ImcPEK3rI", titulo: "GTA 6 - ALL 35 Pawn Shop & Jewelry Store Locations! (Smash 'n' Grab Guide)", minuto: "0:40", data: "2026-12-03T14:34:44-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/pawn-shop-and-fence-locations/", titulo: "All Pawn Shop and Fence Locations in GTA 6", data: "2026-11-24T12:47:25-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/", titulo: "GTA 6 Manure Spreader Location", data: "2026-12-15T09:06:46-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o truque do esterco para esvaziar a loja." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: a lista e os valores são do PowerPyx, e o Dragonsubmann entra nas mesmas 35 lojas. Lemos o valor (Take Value) de 30 lojas na ficha do mapa do jogo, e todos batem. O total de 34 aparece na tela de estatísticas do jogo." }
 perguntas:
   - { p: "Quantas joalherias tem no GTA 6?", r: "São 20 joalherias e 15 casas de penhor, 35 lojas no total. Para os 100% bastam 34." }
@@ -53,6 +55,8 @@ O número exato fica em **Progresso > Estatísticas**, na lista dos 100%, que s�
 6. Fuja e venda tudo num [receptador](../onde-vender-itens-roubados-gta-6/).
 
 **Troféu Sneakthief:** roube uma joalheria sem ser visto. Os guias usam a **Richardson Jewelry & Diamonds**. As senhas das lojas da missão do Yasmani estão em [senhas das joalherias](../senhas-joalherias-yasmani-gta-6/). Para as outras não publicamos número, porque os guias discordam se ele é igual em todo jogo.
+
+**Quer a loja vazia?** Um trator com esterco na porta espanta clientes e quase todos os guardas. Veja o [truque do esterco](../esterco-joalheria-truque-trator-gta-6/).
 
 ## As 20 joalherias
 

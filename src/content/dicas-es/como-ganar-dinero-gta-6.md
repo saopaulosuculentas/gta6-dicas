@@ -30,9 +30,12 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "12:06", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el encuentro con Jackson Strap, que paga hasta $10,000." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó que GTA 6 no tiene bolsa de valores, con el enlace a la guía." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el aserradero de Stone Hills y el yate Undaunted." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el escondite de Donnie en el hangar SBW." }
@@ -76,6 +79,10 @@ WiLLiSGaming, que ya pasó el capítulo 2, avisa que **tu efectivo vuelve a cero
 | Truco de dinero (después de la historia) | $250,000 | GamesRadar+, PC Gamer |
 
 ## Inicio del juego (capítulo 1)
+
+### Jackson Strap y los calzoncillos antibalas
+
+Gana oro en el campo de tiro Griffin, en Balsero, y un inventor te pide ayuda con una demostración. Paga **hasta $10,000** por unos minutos, si le das al lugar correcto. Mira [cómo hacerlo](../jackson-strap-calzoncillos-antibalas-gta-6/).
 
 ### Buceo en naufragios con Kenton
 Kenton, un instructor de buceo, te manda por mensaje ubicaciones de naufragios. Bucea con su equipo y un detector de metales, junta el tesoro y véndeselo a él. Hasta $4,000 por inmersión, y paga más cuanto más haces. Aquí están [los naufragios y sus tesoros](../tesoro-fondo-del-mar-gta-6/).

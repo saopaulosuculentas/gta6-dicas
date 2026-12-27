@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/", titulo: "GTA 6 Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
+  - { tipo: youtube, canal: "AdamHartGaming", url: "https://www.youtube.com/watch?v=v2HiDAWFThQ", titulo: "What to Do FIRST in GTA 6 Chapter 3 (17 Things You NEED to Do)", minuto: "6:38", data: "2026-12-26T00:57:32-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added what to try when Randy never calls (a tip from AdamHartGaming, one source)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Linked Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added links to the cars Randy asks for without giving a location." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Linked the Banshee trophy." }
@@ -44,6 +46,16 @@ It opens up after **Crosstown Traffic**. The in-game objective reads **Steal the
 6. Park it in the garage. It pays **$21,250**, plus **$10,000** if the car arrives in good shape, according to PowerPyx.
 
 Randy then shows you his wish list. See [Randy's rare car locations](../gta-6-rare-car-locations-randy/). Two that are easy to miss: the [Ocelot Jugular](../gta-6-ocelot-jugular-location/) and the [Jubilee and Windsor Drop](../gta-6-buckingham-jubilee-windsor-drop-location/).
+
+### Randy hasn't called?
+
+Sometimes the mission building shows up **locked** and the call never comes. This is how AdamHartGaming got past it:
+
+1. Leave the region. He set a marker on **Waxman Island**.
+2. Drive back to the mission spot. It should be open now.
+3. Take Randy's call and install the Key Cloner.
+
+He says you don't need to sell any cars first. **Unverified:** this tip comes from one channel.
 
 ## How to use the Key Cloner
 

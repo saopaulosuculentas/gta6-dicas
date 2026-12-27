@@ -165,7 +165,12 @@
     "bomba-adesiva-gta-6-esgotada-onde-comprar": "Vende em qualquer Ammu-Nation, que já aparece no mapa do jogo; os esconderijos citados têm página própria.",
     "onde-comprar-joias-corrente-grillz-gta-6": "Várias lojas em bairros diferentes; não lemos a posição delas no mapa do jogo.",
     "como-saber-em-que-capitulo-estou-gta-6": "Menu do jogo, sem lugar.",
-    "como-dar-tapa-dedo-do-meio-xingar-gta-6": "Comando de botão, sem lugar."
+    "como-dar-tapa-dedo-do-meio-xingar-gta-6": "Comando de botão, sem lugar.",
+    "batmovel-gta-6-como-fazer": "Os dois carros já têm ponto na página dos carros à prova de bala, e as oficinas já estão no mapa.",
+    "snorkel-carro-gta-6-atravessar-agua": "A Wasteland Off-Road já está no mapa.",
+    "esterco-joalheria-truque-trator-gta-6": "A fazenda ao norte de Belville não foi vista no mapa do jogo; as joalherias já estão no mapa.",
+    "jackson-strap-cueca-a-prova-de-balas-gta-6": "O Griffin Shooting Range já está no mapa.",
+    "pinturas-secretas-vice-vinyl-gta-6": "A Vice Vinyl e os veículos Standout já estão no mapa."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -7022,6 +7027,25 @@
       },
       "x": 1892,
       "y": 1656,
+      "aprox": true
+    }
+  ],
+  "ritual-capri-demonio-galpao-gta-6": [
+    {
+      "categoria": "easter-egg",
+      "bairro": "Capri",
+      "titulo": {
+        "pt": "Ritual do demônio",
+        "en": "Demon ritual",
+        "es": "Ritual del demonio"
+      },
+      "resumo": {
+        "pt": "Galpão abandonado a noroeste do Tortoise Lake. Leve alguém desmaiado ao pentagrama e use fogo.",
+        "en": "Abandoned warehouse northwest of Tortoise Lake. Bring an unconscious person to the pentagram and use fire.",
+        "es": "Almacén abandonado al noroeste de Tortoise Lake. Lleva a alguien inconsciente al pentagrama y usa fuego."
+      },
+      "x": 753,
+      "y": 1878,
       "aprox": true
     }
   ]

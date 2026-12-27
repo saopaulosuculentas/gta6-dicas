@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Vicenet", url: "https://www.youtube.com/watch?v=X3RoeWbukAk", titulo: "GTA 6 All Stick Ups + Smash and Grabs for 100% (Don't Get Stuck at 99%)", minuto: "0:24", data: "2026-11-29T17:00:21-03:00" }
   - { tipo: youtube, canal: "Dragonsubmann", url: "https://www.youtube.com/watch?v=N5ImcPEK3rI", titulo: "GTA 6 - ALL 35 Pawn Shop & Jewelry Store Locations! (Smash 'n' Grab Guide)", minuto: "0:40", data: "2026-12-03T14:34:44-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/pawn-shop-and-fence-locations/", titulo: "All Pawn Shop and Fence Locations in GTA 6", data: "2026-11-24T12:47:25-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/", titulo: "GTA 6 Manure Spreader Location", data: "2026-12-15T09:06:46-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el truco del estiércol para vaciar la tienda." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: la lista y los montos son de PowerPyx, y Dragonsubmann entra en las mismas 35 tiendas. Leímos el valor (Take Value) de 30 tiendas en la ficha del mapa del juego, y todos coinciden. El total de 34 aparece en la pantalla de estadísticas del juego." }
 perguntas:
   - { p: "¿Cuántas joyerías hay en GTA 6?", r: "Hay 20 joyerías y 15 casas de empeño, 35 tiendas en total. Para el 100% bastan 34." }
@@ -54,6 +56,8 @@ El número exacto está en **Progreso > Estadísticas**, en la lista del 100%, q
 6. Escapa y vende todo a un [comprador de objetos robados](../donde-vender-objetos-robados-gta-6/).
 
 **Trofeo Sneakthief:** roba una joyería sin que te detecten. Las guías usan **Richardson Jewelry & Diamonds**. Los códigos de las tiendas de la misión de Yasmani están en [códigos de las joyerías](../codigos-joyerias-yasmani-gta-6/). De las demás no publicamos números, porque las guías no coinciden en si son iguales en cada partida.
+
+**¿Quieres la tienda vacía?** Un tractor con estiércol en la puerta espanta a los clientes y a casi todos los guardias. Mira el [truco del estiércol](../truco-estiercol-joyeria-tractor-gta-6/).
 
 ## Las 20 joyerías
 

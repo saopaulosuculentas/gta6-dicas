@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Enlace a la guía del snorkel." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron los autos raros que ya vienen más resistentes (All Things How y GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada como confirmada: VICE y Tpose Gaming dan el mismo taller para la jaula, y Digital Car Addict y EenGamer muestran las mejoras en pantalla. Precios y notas se leyeron en el menú." }
 perguntas:
@@ -79,7 +80,7 @@ En Wasteland Off-Road, suma las dos defensas y la jaula de la caja. El Caracara 
 
 **No te quedes con el bull bar.** Parece fuerte, pero EenGamer midió solo **+0.2**. Revisa el número antes de comprar.
 
-Otra pieza útil es el **snorkel**, que deja a la camioneta andar en agua profunda. Y el cabrestante sirve para [robar cajeros automáticos](../robar-cajeros-automaticos-gta-6/).
+Otra pieza útil es el [snorkel](../snorkel-auto-gta-6-cruzar-agua/), que deja a la camioneta andar en agua profunda. Y el cabrestante sirve para [robar cajeros automáticos](../robar-cajeros-automaticos-gta-6/).
 
 ## Autos que ya vienen resistentes
 

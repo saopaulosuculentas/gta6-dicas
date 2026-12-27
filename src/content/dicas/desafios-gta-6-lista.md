@@ -21,9 +21,12 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
   - { tipo: youtube, canal: "GAMINGwithTZ", url: "https://www.youtube.com/watch?v=09ENUJQ9aZo", titulo: "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)", minuto: "7:02", data: "2026-12-24T09:59:04-03:00" }
   - { tipo: youtube, canal: "Glimtrax", url: "https://www.youtube.com/watch?v=dtGlwCdTipg", titulo: "Break the CITY in GTA 6 With 37+ Wild Experiments (Train vs Excavator, Drawbridge + Airport)", minuto: "4:42", data: "2026-12-09T11:20:39-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-challenges/", titulo: "All 80 GTA 6 Challenges, Rewards and How to Complete Them", data: "2026-11-26T12:37:43-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=bmRIw0t43ds", titulo: "I Completed All 80 Challenges in GTA 6. Here's What You Actually Get", minuto: "0:44", data: "2026-12-26T10:00:11-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou a tabela do que cada categoria libera com 5 e com 10 desafios (AlcastHQ e IAMLEGEND091)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou como levantar a ponte levadiça pela sala de controle no Drawbridge Jump (PowerPyx, IAMLEGEND091, GAMINGwithTZ e Glimtrax)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Correção no Mugging Spree: saquear conta, como mostram o IAMLEGEND091 e o GuideRealm. Balanced Workout também foi concluído com o Jason. Os dois ganharam guia próprio." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Links para os guias novos: Train Jump, Oceanarium Jump, Waning Sands Run e as 100 cestas de basquete." }
@@ -190,6 +193,25 @@ Não precisa esperar a ponte abrir. Ela tem uma **cabine de controle**, e dá pa
 4. Pule de um lado para o outro **3 vezes com o mesmo veículo**. Moto é mais fácil.
 
 O PowerPyx e o IAMLEGEND091 fecharam o desafio assim. O GAMINGwithTZ e o Glimtrax também mostram a sala.
+
+## O que cada categoria libera
+
+Cada categoria dá dois **códigos de veículo**: um com 5 desafios e outro com os 10.
+
+| Categoria | Com 5 | Com os 10 |
+| --- | --- | --- |
+| **Combate** | Speeder 700 GT | Bravado Banshee |
+| **Crime** | Maibatsu Sanchez | Western Zombie Bobber |
+| **Exploração** | Sea Sparrow | Nagasaki Carbon RS |
+| **Exercício** | Tuff BMX | '65 Vapid Dominator |
+| **Compras** | Maibatsu Boomazoom | Truffade Thrax |
+| **Esportes** | Stanier G2 Taxi | Brimstone Golfer |
+| **Sobrevivência** | Airboat 09 | Hauners Rhino |
+| **Veículos** | Lapwing Mallard | Progen Emerus |
+
+Fechando **os 80**, sai o código do jato **P-996 Lazer**. Pular um desafio custa o segundo código daquela categoria e também o do jato.
+
+Os códigos só funcionam depois da história. As sequências estão em [carros](../codigos-de-carros-gta-6/), [aeronaves](../codigo-aviao-jato-helicoptero-gta-6/) e [tanque](../codigo-tanque-gta-6/).
 
 ## Quais 10 pular
 

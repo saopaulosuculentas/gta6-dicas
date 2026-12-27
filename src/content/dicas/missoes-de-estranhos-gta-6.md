@@ -31,9 +31,11 @@ fontes:
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/", titulo: "GTA 6 Manure Spreader Location", data: "2026-12-15T09:06:46-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou um segundo uso para o trator do Caleb." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entrou o link para o guia da missão do Dr. Merle." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link para a lista de eventos aleatórios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Novo encontro na rua: Caleb, o bêbado do trator, que dá o boné Stanley Engines (Dexerto e Sally Plays; botões do esterco pelo GamesRadar+)." }
@@ -115,7 +117,7 @@ Estes aparecem do nada no mapa. Não se sabe se contam para o troféu.
 - **Todd e o sniper:** a oeste da rodovia que vai para Hamlet, perto de Grassrivers, você ouve um tiro. São dois caçadores, um deles o **Todd**, com um sniper caído no chão. Leve os dois ao hospital e um deles **dá o rifle** para você, segundo o KhrazeGaming. Mais em [armas únicas](../armas-unicas-onde-achar-gta-6/).
 - **O homem que perdeu a esposa:** um homem parado com o carro no meio do nada pede ajuda para achar a mulher, que sumiu depois de uma noite de festa. O Kotaku e o Thalera citam o mesmo encontro. Segundo o Thalera, esses pedidos rendem um dinheirinho a mais.
 - **Jimmy, o bêbado do arpão:** segundo o BennyCentral, num ponto que ele mostra no mapa (o nome do lugar não ficou claro na fala), um bêbado chamado **Jimmy**, de **quepe de capitão** e com um arpão **Bullhead**, tenta assaltar você. Não brigue logo de cara. Siga o Jimmy até a **piscina** e, enquanto ele se distrai, pegue o arpão, que é ótimo para mergulhar. Se quiser o quepe também, derrube o Jimmy e pegue do chão. São dois itens de graça no mesmo encontro.
-- **Caleb, o bêbado do trator:** no capítulo 2, repare num trator ziguezagueando na estrada que vai do motel Starlet para **Frogswater**, em Kelly County. O Dexerto marca três pontos possíveis, e a Sally Plays achou o Caleb de manhã bem cedo. Aceite dirigir no lugar dele até a fazenda Howe, da ex-chefe Stacey, e espalhe esterco na casa, no carro e na piscina. Segundo o GamesRadar+, segure **L1** (LB), escolha **Manure Spray** e segure **R1** (RB); o jato sai só pelo **lado direito** do trator. Deixe o Caleb onde ele pedir e você ganha o **boné Stanley Engines**.
+- **Caleb, o bêbado do trator:** no capítulo 2, repare num trator ziguezagueando na estrada que vai do motel Starlet para **Frogswater**, em Kelly County. O Dexerto marca três pontos possíveis, e a Sally Plays achou o Caleb de manhã bem cedo. Aceite dirigir no lugar dele até a fazenda Howe, da ex-chefe Stacey, e espalhe esterco na casa, no carro e na piscina. Segundo o GamesRadar+, segure **L1** (LB), escolha **Manure Spray** e segure **R1** (RB); o jato sai só pelo **lado direito** do trator. Deixe o Caleb onde ele pedir e você ganha o **boné Stanley Engines**. O trator também serve para [esvaziar joalherias](../esterco-joalheria-truque-trator-gta-6/).
 - **Rosebud, a da orca:** no protesto na frente do Vice City Oceanarium. Veja [a missão da orca](../missao-orca-sisters-of-the-sea-gta-6/).
 
 ## Outras sequências na lista de troféus

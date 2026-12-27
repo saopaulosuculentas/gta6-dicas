@@ -2964,6 +2964,36 @@
    "status": "confirmado"
   },
   {
+   "id": "ritual-do-demonio",
+   "categoria": "easter-egg",
+   "titulo": {
+    "pt": "Ritual do demônio",
+    "en": "Demon ritual",
+    "es": "Ritual del demonio"
+   },
+   "resumo": {
+    "pt": "Galpão abandonado a noroeste do Tortoise Lake. Leve alguém desmaiado ao pentagrama e use fogo.",
+    "en": "Abandoned warehouse northwest of Tortoise Lake. Bring an unconscious person to the pentagram and use fire.",
+    "es": "Almacén abandonado al noroeste de Tortoise Lake. Lleva a alguien inconsciente al pentagrama y usa fuego."
+   },
+   "bairro": "Capri",
+   "condado": "Mariana County",
+   "x": 753,
+   "y": 1878,
+   "aprox": true,
+   "dica": {
+    "pt": "ritual-capri-demonio-galpao-gta-6",
+    "en": "gta-6-capri-ritual-demon-warehouse",
+    "es": "ritual-capri-demonio-almacen-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Ritual do demônio em Capri no GTA 6: onde fica o galpão e como sair vivo",
+    "en": "GTA 6 Capri Ritual: Where the Demon Warehouse Is and How to Survive It",
+    "es": "Ritual del demonio en Capri en GTA 6: dónde está el almacén y cómo salir vivo"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "ritual-do-inferno-satanas",
    "categoria": "easter-egg",
    "titulo": {

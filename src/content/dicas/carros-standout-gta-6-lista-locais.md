@@ -59,9 +59,11 @@ fontes:
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-flower-powered-rancher/", titulo: "GTA 6 Declasse Flower Powered Rancher: Location and Stats", data: "2026-12-15T10:09:59-03:00" }
+  - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-secret-vice-vinyl-liveries", titulo: "GTA 6 Secret Vice Vinyl Liveries: All 18 and How to Unlock Them", data: "2026-12-23T15:43:13-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o aviso de que alguns veículos liberam pintura na Vice Vinyl." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Links para os guias da Christine e da Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Flower Powered Rancher com o lado do lago e o preço do registro (AlcastHQ). Bloodless Jugular ganhou guia próprio." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Driveshaft Marshall: pede clonador de chave e não dá para registrar, segundo o Swifterrs." }
@@ -92,6 +94,8 @@ Se você só quer dois para começar, vá atrás dos que **somem com a história
 - **Não vale para os 100%.** É coleção à parte. O que conta está no [checklist dos 100%](../checklist-100-por-cento-gta-6/).
 
 O condado aparece entre parênteses: Vice-Dale, Mariana, Kelly, Leonard ou Lummox. Os nomes ficam em inglês, como no jogo.
+
+**Alguns também liberam pintura.** Escaneie com o WAiNK os que têm desenho próprio, e ele entra à venda na Vice Vinyl. Veja [quais são](../pinturas-secretas-vice-vinyl-gta-6/).
 
 ## Os 10 que nem todo mundo pode pegar
 

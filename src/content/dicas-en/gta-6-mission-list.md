@@ -16,9 +16,12 @@ fontes:
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/", titulo: "Should you spare Arnold in GTA 6?", data: "2026-11-19T13:39:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic/", titulo: "Is Niko Bellic in GTA 6?", data: "2026-11-20T09:44:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/", titulo: "GTA 6 Full Walkthrough: All Missions", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/should-you-take-boobies-red-bag-in-gta-6-bricked-up/", titulo: "Should You Take Boobie's Red Bag in GTA 6 Bricked Up?", data: "2026-12-27T03:20:21-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-bricked-up-walkthrough-bb73", titulo: "How to Complete Bricked Up in GTA 6 and Escape the Police Raid", data: "2026-11-26T06:22:58-03:00" }
 descoberto_em: "2026-11-19T16:11:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the red bag in Bricked Up (TechWiser and GTA BOOM)." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the heist planning mission that holds up the heists." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Linked the guide for when no missions show up." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked Child's Play to the new guide on where Rafa is." }
@@ -124,7 +127,7 @@ The first 7 are covered step by step in our [Chapter 1 walkthrough](../gta-6-cha
 | 21 | The Missing Link | Lucia goes to a cockfight. |
 | 22 | Safe Word | Lucia picks up a new skill. |
 | 23 | Cooties | Lucia shoots a music video. |
-| 24 | Bricked Up | Jason and Lucia do a job for Boobie. |
+| 24 | Bricked Up | Jason and Lucia do a job for Boobie. Grab the **red bag** on the table in the first room. It's worth an extra $3,500. |
 | 25 | Hidden Charges | Jason and Lucia handle the prep. |
 | 26 | The Cartel Heist | Jason and Lucia hit a bank. |
 

@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=dan3ExtK8iY", titulo: "Vapid Jason's Sandking XT Location Guide | Best Pickup Truck in GTA 6", minuto: "0:03", data: "2026-11-30T11:01:07-03:00" }
   - { tipo: youtube, canal: "Horizon Gaming", url: "https://www.youtube.com/watch?v=g2ByofVgP3U", titulo: "GTA 6 How to Find Vapid Sandking XL - Pickups #14 Location Guide - Grand Theft Auto VI", minuto: "0:05", data: "2026-11-29T15:03:55-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/", titulo: "GTA 6 All-Terrain Standout Vehicle Locations", data: "2026-12-13T14:02:34-03:00" }
+  - { tipo: site, canal: "Tpose Gaming", url: "https://tposegaming.com/gta-6-snorkel/", titulo: "GTA 6 Snorkel (w/ Maps): How to Get It & Compatible Cars", data: "2026-12-26T11:05:00-03:00" }
 descoberto_em: "2026-12-26T05:10:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Linked the snorkel guide." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Published as confirmed: the XL price was read on the in-game card, two channels give the XT's and only rom7 gives the Cultivator's. Two or more channels show where the XT and Cultivator are. The Qwick-Fix spot comes from rom7 alone and Sunrise RV Park from CODY-SEVEN2 alone, and the text says so." }
 perguntas:
   - { p: "Where is the Sandking XT in GTA 6?", r: "Under a stilt house on Pennywort Street in Port Gellhorn, next to a boat. It costs $21,000 to register." }
@@ -48,7 +50,7 @@ Register them at a **Pay 'n' Spray**. The Cultivator price is what rom7 paid. Ga
 
 ### Sandking XT
 
-People live on that street and they can call the cops, so just get in and go. The truck is so tall that the **snorkel snaps off** on the way out. Repair it at a garage or take it off.
+People live on that street and they can call the cops, so just get in and go. The truck is so tall that the **snorkel snaps off** on the way out. Repair it at a garage or take it off. Tpose Gaming says it comes fitted, which lets you [drive through deep water](../gta-6-snorkel-drive-through-water/).
 
 ### Sandking XL
 

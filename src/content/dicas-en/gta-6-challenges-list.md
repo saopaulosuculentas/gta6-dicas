@@ -22,9 +22,12 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
   - { tipo: youtube, canal: "GAMINGwithTZ", url: "https://www.youtube.com/watch?v=09ENUJQ9aZo", titulo: "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)", minuto: "7:02", data: "2026-12-24T09:59:04-03:00" }
   - { tipo: youtube, canal: "Glimtrax", url: "https://www.youtube.com/watch?v=dtGlwCdTipg", titulo: "Break the CITY in GTA 6 With 37+ Wild Experiments (Train vs Excavator, Drawbridge + Airport)", minuto: "4:42", data: "2026-12-09T11:20:39-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-challenges/", titulo: "All 80 GTA 6 Challenges, Rewards and How to Complete Them", data: "2026-11-26T12:37:43-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=bmRIw0t43ds", titulo: "I Completed All 80 Challenges in GTA 6. Here's What You Actually Get", minuto: "0:44", data: "2026-12-26T10:00:11-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the table of what each category unlocks at 5 and 10 challenges (AlcastHQ and IAMLEGEND091)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added how to raise the drawbridge from its control room for Drawbridge Jump (PowerPyx, IAMLEGEND091, GAMINGwithTZ and Glimtrax)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Mugging Spree corrected: looting does count, as IAMLEGEND091 and GuideRealm show. Balanced Workout has also been finished as Jason. Both now have their own guide." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guides for Train Jump, Oceanarium Jump, Waning Sands Run and the 100 basketball hoops." }
@@ -191,6 +194,25 @@ You don't have to wait for the bridge to open. It has a **control room** you can
 4. Jump back and forth **3 times in the same vehicle**. A motorcycle makes it easier.
 
 That's how PowerPyx and IAMLEGEND091 finished the challenge. GAMINGwithTZ and Glimtrax also show the room.
+
+## What each category unlocks
+
+Every category gives you two **vehicle cheats**: one at 5 challenges and another at all 10.
+
+| Category | At 5 | At all 10 |
+| --- | --- | --- |
+| **Combat** | Speeder 700 GT | Bravado Banshee |
+| **Criminal** | Maibatsu Sanchez | Western Zombie Bobber |
+| **Exploration** | Sea Sparrow | Nagasaki Carbon RS |
+| **Fitness** | Tuff BMX | '65 Vapid Dominator |
+| **Shopping** | Maibatsu Boomazoom | Truffade Thrax |
+| **Sports** | Stanier G2 Taxi | Brimstone Golfer |
+| **Survival** | Airboat 09 | Hauners Rhino |
+| **Vehicle** | Lapwing Mallard | Progen Emerus |
+
+Finish **all 80** and you get the **P-996 Lazer** jet cheat. Skipping a challenge costs you that category's second cheat, and the jet too.
+
+Cheats only work after the story. The button codes are in [cars](../gta-6-car-cheats/), [aircraft](../gta-6-plane-jet-helicopter-cheats/) and [tank](../gta-6-tank-cheat/).
 
 ## Which 10 to skip
 

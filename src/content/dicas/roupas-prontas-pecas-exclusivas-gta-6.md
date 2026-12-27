@@ -17,9 +17,12 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151745/jason-gray-sweatpants-gta6", titulo: "Where to buy gray sweatpants for Jason in GTA 6", data: "2026-12-18T04:15:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/wrath-football-merch/", titulo: "Wrath Football Merch", data: "2026-12-11T11:46:41-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-endzone-clothing-store/", titulo: "Every Endzone Price for Jason and Lucia in GTA 6 (Washington Beach Location)", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jason-gray-sweatpants-location-viral/", titulo: "Where to Find Jason's Infamous Low-Cut Gray Sweatpants in GTA 6", data: "2026-12-22T09:21:13-03:00" }
+  - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-meat-shield-jackson-strap-encounter", titulo: "GTA 6: How to Find the 'Meat Shield' Jackson Strap Encounter", data: "2026-12-15T06:16:36-03:00" }
 descoberto_em: "2026-12-22T22:52:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou qual das duas Endzone tem a calça cinza (Game Rant) e a sunga que o Jackson Strap libera." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou a calça de moletom cinza do Jason, que só vem no conjunto Wrath Football Merch da Endzone (Shacknews, Dexerto e All Things How)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Publicada em verificação: só 3 dos 10 conjuntos têm segunda fonte (loja, preço e nome batem no vídeo do TJRH e nas fichas do Dexerto). Os outros 7 só apareceram no TJRH." }
 perguntas:
@@ -55,7 +58,9 @@ O terno é caro, mas combina com quase tudo. O Beebom usa só o paletó para mon
 
 Esta não estava no vídeo do TJRH. A calça cinza de cintura baixa, muito procurada, não fica na arara da **Endzone**. Ela vem no conjunto **Wrath Football Merch**, no manequim perto da entrada. Custa **US$ 415**, ou US$ 373 com o desconto da etiqueta.
 
-Em casa, abra o guarda-roupa, vá em **calças, esportivas**, e vista só a **Liberty City Wrath Track Pants**. A dica é do Shacknews, e o preço bate no Dexerto e no All Things How. A Endzone fica na praia de Vice City: um site diz Ocean Beach, outro diz Washington Beach.
+Em casa, abra o guarda-roupa, vá em **calças, esportivas**, e vista só a **Liberty City Wrath Track Pants**. A dica é do Shacknews, e o preço bate no Dexerto e no All Things How. Há **duas Endzone** na praia. A certa, segundo o Game Rant, fica logo abaixo do nome **Ocean Beach** no mapa.
+
+A **sunga** do Jason é outra peça escondida: ela só aparece depois que você [ajuda o Jackson Strap](../jackson-strap-cueca-a-prova-de-balas-gta-6/).
 
 ## Conjuntos com uma fonte só
 

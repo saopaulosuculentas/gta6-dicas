@@ -32,9 +32,11 @@ fontes:
   - { tipo: youtube, canal: "Sally Plays", url: "https://www.youtube.com/watch?v=otDaIIJ4K-0", titulo: "GTA 6 Just Gave Us a Secret Money Mechanic", minuto: "0:20", data: "2026-12-22T19:43:07-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader/", titulo: "How to get a GTA 6 manure spreader for robberies", data: "2026-12-16T14:33:06-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-no-flusher-easter-egg-the-final-flush-walkthrough-7e6c", titulo: "GTA 6 The Final Flush Walkthrough: Dr. Merle, the Cloning Chamber and the Permanent Max Stamina Boost", data: "2026-12-14T23:02:52-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/", titulo: "GTA 6 Manure Spreader Location", data: "2026-12-15T09:06:46-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó otro uso para el tractor de Caleb." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el enlace a la guía de la misión del Dr. Merle." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a la lista de eventos aleatorios." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Nuevo encuentro en la calle: Caleb, el borracho del tractor, que regala la gorra Stanley Engines (Dexerto y Sally Plays; botones del estiércol según GamesRadar+)." }
@@ -111,7 +113,7 @@ Estos aparecen de repente en el mapa. No se sabe si cuentan para el trofeo.
 - **Todd y el francotirador:** al oeste de la autopista que va a Hamlet, cerca de Grassrivers, vas a oír un disparo. Son dos cazadores, uno de ellos **Todd**, con un rifle de francotirador en el suelo. Llévalos al hospital y uno de ellos **te regala el rifle**, según KhrazeGaming. Más en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
 - **La esposa desaparecida:** un hombre parado con su auto en medio de la nada pide ayuda para encontrar a su esposa, que desapareció después de una noche de fiesta. Kotaku y Thalera cuentan el mismo encuentro. Según Thalera, estos encargos dejan un poco de dinero extra.
 - **Jimmy y el arpón:** BennyCentral describe a un borracho llamado **Jimmy**, con **gorra de capitán** y un arpón **Bullhead**, que intenta asaltarte en un punto que él marca en el mapa (el nombre del lugar no se entiende bien en el audio). No pelees de entrada. Síguelo hasta la **piscina** y, mientras está distraído, toma el arpón, que es ideal para bucear. Si también quieres la gorra, noquéalo y recógela del suelo. Son dos objetos gratis en un solo encuentro.
-- **Caleb, el borracho del tractor:** en el capítulo 2, busca un tractor que va en zigzag por la carretera del motel Starlet hacia **Frogswater**, en Kelly County. Dexerto marca tres puntos posibles y Sally Plays lo encontró muy temprano en la mañana. Acepta manejar por él hasta la granja Howe, de su exjefa Stacey, y rocía estiércol sobre la casa, el auto y la piscina. Según GamesRadar+, mantén **L1** (LB), elige **Manure Spray** y mantén **R1** (RB); solo sale por el **lado derecho**. Deja a Caleb donde te pida y te regala la **gorra Stanley Engines**.
+- **Caleb, el borracho del tractor:** en el capítulo 2, busca un tractor que va en zigzag por la carretera del motel Starlet hacia **Frogswater**, en Kelly County. Dexerto marca tres puntos posibles y Sally Plays lo encontró muy temprano en la mañana. Acepta manejar por él hasta la granja Howe, de su exjefa Stacey, y rocía estiércol sobre la casa, el auto y la piscina. Según GamesRadar+, mantén **L1** (LB), elige **Manure Spray** y mantén **R1** (RB); solo sale por el **lado derecho**. Deja a Caleb donde te pida y te regala la **gorra Stanley Engines**. El tractor también sirve para [vaciar joyerías](../truco-estiercol-joyeria-tractor-gta-6/).
 - **Rosebud y la orca:** está en la protesta frente al Vice City Oceanarium. Mira [la misión de la orca](../mision-orca-sisters-of-the-sea-gta-6/).
 
 ## Otras líneas en la lista de trofeos

@@ -15,9 +15,12 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the Jackson Strap encounter, which can follow your golds at Griffin." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added how to spot Rodgers Ranch from the road: a red billboard by a dirt entrance." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Published as confirmed: Beebom and GamesFuze both show Gold Plating unlocking with all 42 golds, and PowerPyx lists the same 12 challenges. Most shooting tips come from PowerPyx and the store steps from Beebom." }
 perguntas:
@@ -41,6 +44,8 @@ At each one, talk to the clerk in the store and buy the **$5 waiver**. You need 
 **Don't have the right gun?** Rent one on the spot for **$10**. PowerPyx says the rentals are fine for every gold. GamesFuze would rather bring its own guns with **extended magazines** to Rodgers Ranch, so you reload less.
 
 ## Griffin: speed wins
+
+**Bonus:** three golds in one challenge can bring out [Jackson Strap](../gta-6-jackson-strap-bulletproof-underwear/), who pays up to $10,000.
 
 You run a course and shoot targets as you go, and it all comes down to **time**.
 

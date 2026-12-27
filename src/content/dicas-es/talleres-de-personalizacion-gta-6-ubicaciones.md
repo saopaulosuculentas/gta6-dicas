@@ -22,9 +22,11 @@ fontes:
   - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-mod-shop-locations", titulo: "Guía de MetaForge con los 14 talleres de personalización", data: "2026-11-24T01:02:07-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-new-livery-available/", titulo: "What New Livery Available Means in GTA 6", data: "2026-12-27T00:00:00-03:00" }
   - { tipo: site, canal: "TPose Gaming", url: "https://tposegaming.com/gta-6-liveries/", titulo: "GTA 6 Liveries Guide: Rare Designs and How to Unlock Them", data: "2026-12-08T12:00:00-03:00" }
+  - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-secret-vice-vinyl-liveries", titulo: "GTA 6 Secret Vice Vinyl Liveries: All 18 and How to Unlock Them", data: "2026-12-23T15:43:13-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Enlace a la lista de los 19 diseños secretos." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregó qué significa el aviso New livery available (All Things How y TPose Gaming)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Publicada como confirmada: nombres y especialidades leídos en la ficha de cada taller en el mapa del juego (Digital Car Addict), iguales en GAMES.GG, GamingBolt, Gfinity y MetaForge." }
 perguntas:
@@ -71,7 +73,7 @@ Desbloqueaste un **diseño nuevo para el auto**, pero todavía hay que comprarlo
 2. Abre **Cosmetics** y luego **Curated Wraps**.
 3. Elige el diseño y paga. BuckMe Premium da 10% de descuento.
 
-No todos los diseños sirven en todos los autos. Mira la vista previa antes de pagar.
+No todos los diseños sirven en todos los autos. Mira la vista previa antes de pagar. Dónde está cada uno: [diseños secretos](../disenos-secretos-vice-vinyl-gta-6/).
 
 ## Talleres de motos
 

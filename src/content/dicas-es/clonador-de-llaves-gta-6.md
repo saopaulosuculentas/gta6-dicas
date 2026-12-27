@@ -14,9 +14,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/", titulo: "GTA 6 Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=5CgDpeQcYJg", titulo: "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...", minuto: "12:37", data: "2026-11-23T15:53:45-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:46", data: "2026-11-22T19:00:05-03:00" }
+  - { tipo: youtube, canal: "AdamHartGaming", url: "https://www.youtube.com/watch?v=v2HiDAWFThQ", titulo: "What to Do FIRST in GTA 6 Chapter 3 (17 Things You NEED to Do)", minuto: "6:38", data: "2026-12-26T00:57:32-03:00" }
 descoberto_em: "2026-12-22T21:42:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó qué hacer cuando Randy no llama (consejo de AdamHartGaming, una sola fuente)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Enlace a Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumaron los enlaces a los autos que Randy pide sin decir dónde están." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Enlace al trofeo del Banshee." }
@@ -44,6 +46,16 @@ Aparece después de **Crosstown Traffic**. En el juego, el objetivo es **Steal t
 6. Entrégalo en el garaje. Paga **$21,250**, más **$10,000** si llega en buen estado, según PowerPyx.
 
 Al final, Randy te muestra su lista de autos. Mira [dónde están los autos de la lista de Randy](../autos-raros-lista-de-randy-gta-6/). Dos que cuestan encontrar: el [Ocelot Jugular](../ocelot-jugular-ubicacion-gta-6/) y los [Jubilee y Windsor Drop](../buckingham-jubilee-windsor-drop-ubicacion-gta-6/).
+
+### ¿Randy no te llamó?
+
+A veces el edificio de la misión sale **cerrado** y la llamada no llega. AdamHartGaming lo resolvió así:
+
+1. Sal de la región. Él marcó un punto en **Waxman Island**.
+2. Vuelve al lugar de la misión. Ya debería estar abierto.
+3. Contesta a Randy e instala el clonador.
+
+Dice que no hace falta vender autos antes. **Sin verificar:** es el consejo de un solo canal.
 
 ## Cómo usar el clonador
 

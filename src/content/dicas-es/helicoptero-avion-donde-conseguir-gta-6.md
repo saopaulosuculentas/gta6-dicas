@@ -18,9 +18,12 @@ fontes:
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-register-helicopters-in-gta-6/", titulo: "How to Register Helicopters in GTA 6", data: "2026-12-21T08:59:00-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
+  - { tipo: site, canal: "GTA Vice Guides", url: "https://gtaviceguides.com/guides/gta-6-cruise-ship-helicopter-port-vice-city/", titulo: "GTA 6 Cruise Ship: Port Vice City Helicopter Location", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn't Know Were Possible", minuto: "18:31", data: "2026-12-26T12:00:23-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el helicóptero del crucero en Port Vice City (GTA Vice Guides y Shattered)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la respuesta sobre el registro: las aeronaves no se pueden registrar ni guardar (Beebom, 21/12, y Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos el jet privado al norte de Belville que no da nivel de búsqueda (GamesRadar+ y TheGamingRevolution), con enlace a la guía nueva." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Se agregó el enlace a los trucos de aeronaves." }
@@ -84,6 +87,17 @@ Agrega estos lugares:
 ## Helipuertos en Vice City
 
 LunarGaming deja la ciudad fuera de su lista. Según él, la mayoría de los edificios altos y hoteles grandes de Vice City tienen un helipuerto en el techo, y ya están marcados en el mapa. PowerPyx explica cómo subir: entra por la recepción del edificio y toma el elevador hasta el techo. También menciona hidroaviones y helicópteros repartidos por la costa, alrededor de Lake Leonida y en Grassrivers.
+
+### El helicóptero del crucero
+
+En **Port Vice City**, el crucero **Lazaretto** tiene un helipuerto en la proa con un **Buckingham Swift** blanco y rojo.
+
+1. Ve a la terminal de cruceros. El barco está en el muelle norte.
+2. Sube por la escalera fija al **techo de la terminal**.
+3. Corre por los techos blancos y salta a la cubierta.
+4. Ve hasta la proa y súbete.
+
+Hay tripulación a bordo y las estrellas llegan poco después de despegar. Vuela bajo para llamar menos la atención.
 
 ## El avión fumigador
 

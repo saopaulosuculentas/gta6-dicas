@@ -18,9 +18,12 @@ fontes:
   - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151745/jason-gray-sweatpants-gta6", titulo: "Where to buy gray sweatpants for Jason in GTA 6", data: "2026-12-18T04:15:00-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/clothing/outfits/wrath-football-merch/", titulo: "Wrath Football Merch", data: "2026-12-11T11:46:41-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-endzone-clothing-store/", titulo: "Every Endzone Price for Jason and Lucia in GTA 6 (Washington Beach Location)", data: "2026-12-05T12:00:00-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jason-gray-sweatpants-location-viral/", titulo: "Where to Find Jason's Infamous Low-Cut Gray Sweatpants in GTA 6", data: "2026-12-22T09:21:13-03:00" }
+  - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-meat-shield-jackson-strap-encounter", titulo: "GTA 6: How to Find the 'Meat Shield' Jackson Strap Encounter", data: "2026-12-15T06:16:36-03:00" }
 descoberto_em: "2026-12-22T22:52:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added which of the two Endzone stores has the gray sweatpants (Game Rant) and the speedos you unlock through Jackson Strap." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added Jason's gray sweatpants, which only come with Endzone's Wrath Football Merch set (Shacknews, Dexerto and All Things How)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Published as unconfirmed: only 3 of the 10 outfits have a second source (store, price and name match in TJRH's video and Dexerto's entries). The other 7 come from TJRH alone." }
 perguntas:
@@ -56,7 +59,9 @@ The suit costs a lot, but the jacket goes with nearly everything. Beebom uses it
 
 These weren't in TJRH's video. The low-cut gray sweatpants everyone asks about aren't on the rack at **Endzone**. They come with the **Wrath Football Merch** set, on the mannequin by the entrance. It costs **$415**, or $373 with the discount on the tag.
 
-Back home, open the wardrobe, go to **Pants, Sports**, and put on only the **Liberty City Wrath Track Pants**. The tip comes from Shacknews, and Dexerto and All Things How back up the price. Endzone is on the Vice City beachfront: one site says Ocean Beach, another says Washington Beach.
+Back home, open the wardrobe, go to **Pants, Sports**, and put on only the **Liberty City Wrath Track Pants**. The tip comes from Shacknews, and Dexerto and All Things How back up the price. There are **two Endzone stores** by the beach. Game Rant says the right one sits just below the words **Ocean Beach** on the map.
+
+Jason's **speedos** are hidden too. They only show up after you [help Jackson Strap](../gta-6-jackson-strap-bulletproof-underwear/).
 
 ## Sets with one source so far
 

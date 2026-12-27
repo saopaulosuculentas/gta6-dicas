@@ -60,9 +60,11 @@ fontes:
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-flower-powered-rancher/", titulo: "GTA 6 Declasse Flower Powered Rancher: Location and Stats", data: "2026-12-15T10:09:59-03:00" }
+  - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-secret-vice-vinyl-liveries", titulo: "GTA 6 Secret Vice Vinyl Liveries: All 18 and How to Unlock Them", data: "2026-12-23T15:43:13-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-25T19:56:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el aviso de que algunos vehículos desbloquean un diseño en Vice Vinyl." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Enlaces a las guías de Christine y de Dolos Exotic Car Rental." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Flower Powered Rancher con el lado del lago y el precio del registro (AlcastHQ). El Bloodless Jugular tiene su propia guía." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Driveshaft Marshall: pide clonador de llaves y no se puede registrar, según Swifterrs." }
@@ -93,6 +95,8 @@ cortes: []
 - **No cuentan para el 100%.** Lo que sí cuenta está en la [checklist del 100%](../checklist-100-por-ciento-gta-6/).
 
 El condado va entre paréntesis: Vice-Dale, Mariana, Kelly, Leonard o Lummox. Los nombres están en inglés, como en el juego.
+
+**Algunos también desbloquean pintura.** Escanea con WAiNK los que tienen diseño propio y quedará a la venta en Vice Vinyl. Mira [cuáles son](../disenos-secretos-vice-vinyl-gta-6/).
 
 ## Los 10 que no todos pueden tener
 

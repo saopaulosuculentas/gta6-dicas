@@ -20,9 +20,12 @@ fontes:
   - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
   - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
+  - { tipo: youtube, canal: "BS Media", url: "https://www.youtube.com/watch?v=oZ5QAXR5qXw", titulo: "17 SECRET Activities in GTA 6 Most Players Haven't Discovered!", minuto: "21:40", data: "2026-12-26T14:27:09-03:00" }
+  - { tipo: site, canal: "Gamers Heroes", url: "https://www.gamersheroes.com/game-guides/most-romantic-dating-spots-for-jason-lucia-in-gta-6/", titulo: "Most Romantic Dating Spots for Jason & Lucia In GTA 6", data: "2026-11-25T19:03:43-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the hidden conversation on the downtown Ferris wheel (BS Media and Gamers Heroes)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the buttons to hold hands, hug and kiss, a shortcut to check the level, and what happens at 2/4 or lower. Also added the optional Clock Out mission." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Added the wishing well at Lovers Lookout on Mount Kalaga, and the painting that shows up days later." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Now confirmed: GameSpot and GamesRadar+ back up that the relationship rises and falls with how you treat your partner and can be maxed out. Answered what 4/4 versus 1/4 changes (the ending, per GameSpot, and story scenes, per Rockstar via GamesRadar+) and added that no one else is romanceable (PC Gamer). The level names and the list of actions still come from PC Gamer." }
@@ -118,6 +121,16 @@ At **Lovers Lookout**, a viewpoint on **Mount Kalaga**, there's a well where Jas
 4. **Scan the arch** with WAiNK. TechWiser says it counts toward 100%, like the other [curiosities](../gta-6-waink-curiosities-landmarks/).
 
 **The wish does something.** A few in-game days later, a finger painting turns up at your safehouse. Who sent it ties into Lucia's story, so we won't spoil it. Xcel Blaze's video shows both the wish and the painting. TechWiser adds that it raises your relationship level, but it's the only source for that.
+
+## The Ferris wheel: a talk most players skip
+
+On the downtown Vice City pier, near the arena, the Ferris wheel has a hidden conversation between the two.
+
+1. Get to **level 4/4** (Hot Together).
+2. Bring **both** of them. BS Media says to go **at night**.
+3. Get in a cabin and let the conversation start.
+
+They talk about an old date Lucia never showed up for. There's no reward, just a nice bit of story.
 
 ## Can you romance anyone else?
 

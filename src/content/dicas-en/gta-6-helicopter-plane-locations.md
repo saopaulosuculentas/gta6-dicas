@@ -18,9 +18,12 @@ fontes:
   - { tipo: youtube, canal: "TheGamingRevolution", url: "https://www.youtube.com/watch?v=vkG_s3hidVw", titulo: "GTA 6 Secret Free Jet Location (No Wanted Stars)", minuto: "1:01", data: "2026-11-30T01:09:38-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-register-helicopters-in-gta-6/", titulo: "How to Register Helicopters in GTA 6", data: "2026-12-21T08:59:00-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
+  - { tipo: site, canal: "GTA Vice Guides", url: "https://gtaviceguides.com/guides/gta-6-cruise-ship-helicopter-port-vice-city/", titulo: "GTA 6 Cruise Ship: Port Vice City Helicopter Location", data: "2026-11-20T12:00:00-03:00" }
+  - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn't Know Were Possible", minuto: "18:31", data: "2026-12-26T12:00:23-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the cruise ship helicopter in Port Vice City (GTA Vice Guides and Shattered)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Added the registration answer: aircraft can't be registered or stored (Beebom, Dec 21, and Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Added the private jet north of Belville that doesn't give a wanted level (GamesRadar+ and TheGamingRevolution), with a link to the new guide." }
   - { data: "2026-12-22T21:14:00-03:00", nota: "Added a section on the helicopter and planes near Port Gellhorn." }
@@ -93,6 +96,17 @@ It adds these spots:
 ## Helipads in Vice City
 
 LunarGaming leaves the city out of his list. According to him, most tall buildings and big hotels in Vice City have a helipad on the roof, and they're already marked on the map. PowerPyx explains how to get up there: walk into the lobby and take the elevator to the roof. He also mentions seaplanes and helicopters scattered along the coast, around Lake Leonida and in Grassrivers.
+
+### The cruise ship helicopter
+
+In **Port Vice City**, the **Lazaretto** cruise ship has a helipad on the bow with a white and red **Buckingham Swift**.
+
+1. Head to the cruise terminal. The ship is docked at the north pier.
+2. Take the fixed ladder up to the **terminal roof**.
+3. Run across the white roofs and drop onto the deck.
+4. Go to the bow and get in.
+
+There's crew on board, and you'll get stars soon after takeoff. Fly low to draw less attention.
 
 ## The crop duster
 

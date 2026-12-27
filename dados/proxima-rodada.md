@@ -385,3 +385,16 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **Vídeos sem legenda lida:** a lista está em agente/trabalho/novos36/conferencia.md. O YouTube pediu verificação de robô.
 - (feito em 27/12, 1h20: Jason e Lucia podem terminar, todos os finais, bomba adesiva esgotada, joias e grillz, em que capítulo estou, tapa e dedo do meio; 4º carro à prova de bala; missão Clock Out; busca do site não mostra mais o texto das partes de spoiler. Notícias: ator do Kordell não jogou, NBA 2K27 no GTA+ até 15/1; prazo do mês de GTA+ corrigido, PlayStation até 31/3/2027 e Xbox 180 dias depois da compra. Soulja Boy caiu.)
 - Notícias: a do NBA 2K27 vence em 15/1/2027. Casaco do Red Dead Online vence em 28/12.
+
+## Sobrou da rodada de 27/12, 4h20 (próximas pastas: novos38 e noticias38)
+
+- **Fontes reprovadas que ainda estão em páginas no ar (prioridade: abrir o HTML de cada matéria e trocar a fonte, ou cortar o que só ela diz):** NoobFeed (24 links: alarmes e câmeras, Final Flush, upgrade de veículos e de armas, homem do planador), Notebookcheck (12, só em notícias: Travis Scott, Shinji Mikami, julgamento do sindicato, promoção do Steam), ShowGamer (6: luta livre e guincho), Power Up Gaming (6: Max Payne e comandos do parceiro), GTA Playbook (3: cartas mais caras; o topo do site leva para o assunto parado da marca). Não usar em página nova, nem pro-gamer.gg e GTA6BUGS.
+- **Pinturas secretas:** segunda fonte para as que levam asterisco (Live Fast Drive Faster!, Blingin', Tune In Drop Out, Psychedelia, Paradisal Keys, Death Metal, MyWays Fanatic, All-Stars, Artist 1010).
+- **Zorrusso:** o registro aparece com dois valores nas fontes (US$ 87.400 e US$ 67.400). Falta saber se o pneu de terra tira a proteção contra tiro.
+- **Randy que não liga:** a dica está em verificação, só com o AdamHartGaming (6:38).
+- **Carro que lembra a Olivia Rodrigo:** só no PT, com uma fonte. Falta a segunda.
+- **Ideias sem página:** tema de Vice City no piano de Vespucci Island, fliperama submerso Wizard's Ruin, ilha de lixo de Draper Bay, picape Sheriff Construction Bison, Ratman, roupa da SWAT (9C8HstrGyjI, BGQQ3411Hyg, UHlv9UvnAz0).
+- **Vídeos sem ler (o YouTube pediu verificação de robô):** jQOkV_JY3dE, Ltij1Mp7hWY, Z95ya--60C0, x-bl64r2G5Q, -5SFNt0LKYE, 7hQZhXQ3M78, oEbfiFBbTuI, zIiLTkhhQbU, RJ-XNccR9Ow, edqbcy1XVmQ, TyEKl5XrpMw, 4j9E41eED_0, qngsuu2o8nc, BofGnvnNbvE, Fbp_yi_8igc.
+- **Sem achado até agora:** 5710 (Prairie Court), Quit Mission no Xbox, The Kitty Litter, Lucia ligando às 14h20, preço na tela das cartas Maleek Rivers, Dominic Brizzolato e Quinton Allen, HUD em espanhol, se a senha 0135 é fixa. O 23554 (Camp Moonflower) está certo e já está no ar; o 4417 é erro de legenda, o certo é 44017.
+- (feito em 27/12, 4h20: ritual de Capri, Batmóvel, snorkel, esterco na joalheria, Jackson Strap, pinturas secretas; 156 ajustes, com letreiros CONSUME, sereia do Oceanarium e tabela dos desafios. Notícia: rumor do GTA 6 em disco em dezembro, negado em junho.)
+- Notícias: em 1/1, marcar o rumor do disco com `desfecho: desmentido` se nada sair. Casaco do Red Dead Online vence em 28/12. NBA 2K27 vence em 15/1/2027.

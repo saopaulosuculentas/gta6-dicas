@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "Rare Thief", url: "https://rarethief.com/gta-vi-bulletproof-cars-guide/", titulo: "GTA VI Bulletproof Cars: What Holds and What Breaks", data: "2026-12-08T00:26:20-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added Rare Thief's shooting tests on the Windsor and Stallion tires and the Zorrusso glass, plus a link to the Batmobile build." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the fourth car, the Emancipator Stallion, and a warning about swapping parts (GAMES.GG, RankedBoost and All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "The Final Chapter Shortstraw shotgun got its second source: Mic Fury shows it behind the Gauntlet in the hideout garage, and PC Gamer also lists it in the hideout." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmed: PC Gamer and PowerPyx both place it in the Final Chapter hideout in Ambrosia, like CONE 11. Added the skylight entry, the north gate escape and the extra loot in the hideout." }
@@ -55,7 +57,7 @@ None of them makes you invincible. Glass and tires hold up, but the cars can sti
 
 **Close the roof and roll up the windows** before a shootout. The roof is fabric, so it's still a weak spot. Caspahz parked in front of two officers for a couple of minutes and the glass never broke.
 
-**Tires:** sources disagree. Caspahz, GAMES.GG and RankedBoost say they stop bullets too. CONE 11 mentions mixed reports, and All Things How says they may still go flat. Don't rely on them alone.
+**Tires:** sources disagree. Caspahz, GAMES.GG and RankedBoost say they stop bullets too. CONE 11 mentions mixed reports, and All Things How says they may still go flat. In Rare Thief's test, dozens of pistol rounds didn't flatten one, and a new set bought at a shop was still bulletproof. Even so, don't rely on them alone.
 
 ## Granforma Tsunami Zorrusso (Peacock Estates)
 
@@ -64,7 +66,7 @@ None of them makes you invincible. Glass and tires hold up, but the cars can sti
 3. You need the **key cloner** (from Randy's mission in **chapter 3**). The car is alarmed and has an **advanced tracker**, so you can only register it from **chapter 4**.
 4. Registration costs **$87,400**; the scanner shows a sell value of **$11,000**. It counts for the **Street Racer** collection.
 
-Its special feature is the **tires**: Caspahz drove over police spike strips and kept driving normally for about 10 minutes. The glass, on the other hand, is not as tough as the Gauntlet's. Caspahz also says this one comes with **all-wheel drive** and higher strength than other supercars.
+Its special feature is the **tires**: Caspahz drove over police spike strips and kept driving normally for about 10 minutes. The glass, on the other hand, is not as tough as the Gauntlet's. Caspahz also says this one comes with **all-wheel drive** and higher strength than other supercars. In Rare Thief's test, the side window broke on the **third shot**, and bullets went straight through the windshield.
 
 ## Bravado Devil's Rope Gauntlet (Ambrosia)
 
@@ -88,7 +90,7 @@ Its strength is taking bullets on the **body and windows**. The **tires can stil
 3. Enter **120113** on the keypad. The code comes from the [prison tunnel](../gta-6-secret-prison-tunnel-garage-code/).
 4. It costs **$10,650** to register.
 
-The **windows and tires** stop bullets, according to GAMES.GG and RankedBoost. The weak spot is the **roof**, so watch for anyone shooting from above. Don't lean on the tires alone either: All Things How cites players who say they can still go flat.
+The **windows and tires** stop bullets, according to GAMES.GG and RankedBoost. The weak spot is the **roof**, so watch for anyone shooting from above. Don't lean on the tires alone either: All Things How cites players who say they can still go flat. In Rare Thief's test, the glass was damaged but held, and the tires never went flat.
 
 ## Don't lose the protection
 
@@ -99,6 +101,8 @@ The **windows and tires** stop bullets, according to GAMES.GG and RankedBoost. T
 ## Which one to pick
 
 For robberies and police chases, CONE 11 prefers the **Gauntlet**: fast, cheap to register, nitrous and a solid roof. The **Windsor** is more of a collector's car, and the **Zorrusso** is a fast supercar whose real perk is the tires.
+
+The Zorrusso is also the car people use for the [Batmobile build](../gta-6-batmobile-build/).
 
 ## See also
 

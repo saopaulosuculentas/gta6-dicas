@@ -18,9 +18,11 @@ fontes:
   - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=dan3ExtK8iY", titulo: "Vapid Jason's Sandking XT Location Guide | Best Pickup Truck in GTA 6", minuto: "0:03", data: "2026-11-30T11:01:07-03:00" }
   - { tipo: youtube, canal: "Horizon Gaming", url: "https://www.youtube.com/watch?v=g2ByofVgP3U", titulo: "GTA 6 How to Find Vapid Sandking XL - Pickups #14 Location Guide - Grand Theft Auto VI", minuto: "0:05", data: "2026-11-29T15:03:55-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/", titulo: "GTA 6 All-Terrain Standout Vehicle Locations", data: "2026-12-13T14:02:34-03:00" }
+  - { tipo: site, canal: "Tpose Gaming", url: "https://tposegaming.com/gta-6-snorkel/", titulo: "GTA 6 Snorkel (w/ Maps): How to Get It & Compatible Cars", data: "2026-12-26T11:05:00-03:00" }
 descoberto_em: "2026-12-26T05:10:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Link para o guia do snorkel." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Publicado como confirmado: o preço da XL foi lido na ficha do jogo, o da XT foi dito por dois canais e o da Cultivator vem só do rom7. Os lugares da XT e da Cultivator aparecem em dois ou mais canais. A vaga do Qwick-Fix vem só do rom7 e a do Sunrise RV Park, só do CODY-SEVEN2, e o texto diz isso." }
 perguntas:
   - { p: "Onde achar a Sandking XT no GTA 6?", r: "Embaixo de uma casa sobre estacas na Pennywort Street, em Port Gellhorn, ao lado de um barco. O registro custa US$ 21.000." }
@@ -47,7 +49,7 @@ O registro é no **Pay 'n' Spray**. O preço da Cultivator é o que o rom7 pagou
 
 ### Sandking XT
 
-Há vizinhos na rua, e eles podem chamar a polícia. O jeito mais simples é entrar e sair dirigindo. Ela é tão alta que o **snorkel quebra** no teto ao sair: conserte na oficina ou tire a peça.
+Há vizinhos na rua, e eles podem chamar a polícia. O jeito mais simples é entrar e sair dirigindo. Ela é tão alta que o **snorkel quebra** no teto ao sair: conserte na oficina ou tire a peça. Segundo o Tpose Gaming, ela já vem com ele, e isso deixa você [atravessar água funda](../snorkel-carro-gta-6-atravessar-agua/).
 
 ### Sandking XL
 

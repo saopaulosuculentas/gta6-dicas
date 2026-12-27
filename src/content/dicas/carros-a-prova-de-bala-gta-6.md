@@ -17,9 +17,11 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/", titulo: "GTA 6 Bulletproof Cars: All 4 Locations and Weak Spots", data: "2026-12-08T17:39:11-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
+  - { tipo: site, canal: "Rare Thief", url: "https://rarethief.com/gta-vi-bulletproof-cars-guide/", titulo: "GTA VI Bulletproof Cars: What Holds and What Breaks", data: "2026-12-08T00:26:20-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o teste de tiro do Rare Thief nos pneus do Windsor e do Stallion e no vidro do Zorrusso, mais o link do Batmóvel." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou o quarto carro, o Emancipator Stallion, e o aviso sobre trocar peças (GAMES.GG, RankedBoost e All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "A escopeta Final Chapter Shortstraw ganhou a segunda fonte: o Mic Fury mostra a arma atrás do Gauntlet, na garagem do esconderijo, e o PC Gamer também lista a escopeta no esconderijo." }
   - { data: "2026-12-15T05:22:00-03:00", nota: "Devil's Rope Gauntlet confirmado: o PC Gamer e o PowerPyx põem o carro no esconderijo da Final Chapter em Ambrosia, como o CONE 11. Entrou a entrada pela claraboia, a fuga pelo portão norte e o que mais tem para pegar no esconderijo." }
@@ -53,7 +55,7 @@ Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amass
 
 **Feche a capota e suba os vidros** antes do tiroteio. A capota é de lona, então continua sendo o ponto fraco. O Caspahz parou na frente de dois policiais por alguns minutos e o vidro não quebrou.
 
-**Pneus:** as fontes divergem. O Caspahz, o GAMES.GG e o RankedBoost dizem que também seguram tiro. O CONE 11 viu relatos contrários, e o All Things How diz que ainda podem furar. Não conte só com eles.
+**Pneus:** as fontes divergem. O Caspahz, o GAMES.GG e o RankedBoost dizem que também seguram tiro. O CONE 11 viu relatos contrários, e o All Things How diz que ainda podem furar. No teste do Rare Thief, dezenas de tiros de pistola não esvaziaram o pneu, e um jogo novo comprado na oficina continuou à prova de bala. Ainda assim, não conte só com eles.
 
 ## Granforma Tsunami Zorrusso (Peacock Estates)
 
@@ -62,7 +64,7 @@ Nenhum deixa você invencível. Vidro e pneu aguentam, mas a lataria ainda amass
 3. Precisa do **clonador de chave** (vem na missão do Randy no **capítulo 3**). Ele tem alarme e **rastreador avançado**, então só dá para registrar a partir do **capítulo 4**.
 4. O registro custa **US$ 87.400**; o scanner mostra venda por **US$ 11 mil**. Ele conta para a coleção **Street Racer**.
 
-O trunfo dele são os **pneus**: o Caspahz passou por cima do tapete de pregos da polícia e seguiu dirigindo normal por uns 10 minutos. Os vidros, por outro lado, não seguram tanto quanto os do Gauntlet. O Caspahz também diz que esse Zorrusso tem **tração nas quatro rodas** e resistência maior que a dos outros superesportivos.
+O trunfo dele são os **pneus**: o Caspahz passou por cima do tapete de pregos da polícia e seguiu dirigindo normal por uns 10 minutos. Os vidros, por outro lado, não seguram tanto quanto os do Gauntlet. O Caspahz também diz que esse Zorrusso tem **tração nas quatro rodas** e resistência maior que a dos outros superesportivos. No teste do Rare Thief, o vidro lateral quebrou no **terceiro tiro**, e as balas passaram pelo para-brisa.
 
 ## Bravado Devil's Rope Gauntlet (Ambrosia)
 
@@ -86,7 +88,7 @@ O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda fura
 3. Digite **120113** no teclado da porta. A senha vem do [túnel da prisão](../tunel-secreto-prisao-codigo-garagem-gta-6/).
 4. O registro custa **US$ 10.650**.
 
-**Vidros e pneus** seguram tiro, segundo o GAMES.GG e o RankedBoost. O ponto fraco é o **teto**: cuidado com quem atira de cima. E não confie só nos pneus: o All Things How cita jogadores que dizem que eles ainda podem furar.
+**Vidros e pneus** seguram tiro, segundo o GAMES.GG e o RankedBoost. O ponto fraco é o **teto**: cuidado com quem atira de cima. E não confie só nos pneus: o All Things How cita jogadores que dizem que eles ainda podem furar. No teste do Rare Thief, o vidro trincou, mas segurou, e os pneus não esvaziaram.
 
 ## Não perca a proteção
 
@@ -97,6 +99,8 @@ O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda fura
 ## Qual escolher
 
 Para roubo e fuga da polícia, o CONE 11 prefere o **Gauntlet**: rápido, registro barato, nitro e teto fixo. O **Windsor** é mais carro de coleção, e o **Zorrusso** é um superesportivo rápido cuja vantagem de verdade são os pneus.
+
+O Zorrusso também serve de base para o [Batmóvel](../batmovel-gta-6-como-fazer/).
 
 > O Caspahz também mostra um jeito de levar carro trancado sem o clonador, usando o guincho de um reboque. Não ensinamos: é um atalho que pode deixar de funcionar com uma atualização.
 

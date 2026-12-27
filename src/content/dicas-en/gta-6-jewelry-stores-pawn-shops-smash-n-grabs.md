@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Vicenet", url: "https://www.youtube.com/watch?v=X3RoeWbukAk", titulo: "GTA 6 All Stick Ups + Smash and Grabs for 100% (Don't Get Stuck at 99%)", minuto: "0:24", data: "2026-11-29T17:00:21-03:00" }
   - { tipo: youtube, canal: "Dragonsubmann", url: "https://www.youtube.com/watch?v=N5ImcPEK3rI", titulo: "GTA 6 - ALL 35 Pawn Shop & Jewelry Store Locations! (Smash 'n' Grab Guide)", minuto: "0:40", data: "2026-12-03T14:34:44-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/pawn-shop-and-fence-locations/", titulo: "All Pawn Shop and Fence Locations in GTA 6", data: "2026-11-24T12:47:25-03:00" }
+  - { tipo: site, canal: "Vice", url: "https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/", titulo: "GTA 6 Manure Spreader Location", data: "2026-12-15T09:06:46-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Added the manure trick for emptying a store." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: the list and payouts come from PowerPyx, and Dragonsubmann walks into the same 35 stores. We read the Take Value of 30 stores on the in-game map card, and all of them match. The total of 34 shows on the game's stats screen." }
 perguntas:
   - { p: "How many jewelry stores are in GTA 6?", r: "20 jewelry stores and 15 pawn shops, 35 in all. You need 34 for 100%." }
@@ -54,6 +56,8 @@ The exact number is under **Progress > Stats**, in the 100% list, which only sho
 6. Get away and sell it all to a [fence](../gta-6-fence-locations/).
 
 **Sneakthief trophy:** rob a jewelry store without being detected. Guides use **Richardson Jewelry & Diamonds**. Codes for the stores in Yasmani's mission are on our [jewelry safe codes](../gta-6-yasmani-jewelry-safe-codes/) page. We don't list numbers for the others, because guides disagree on whether they're the same in every save.
+
+**Want the store empty?** A tractor spraying manure at the door clears out customers and most of the guards. See the [manure trick](../gta-6-manure-trick-jewelry-store/).
 
 ## All 20 jewelry stores
 

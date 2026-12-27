@@ -37,9 +37,12 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "12:06", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o encontro com o Jackson Strap, que paga até US$ 10 mil." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Corrigido: a página dizia que não se sabia se existe bolsa de valores. Não existe, e agora há um guia sobre isso." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram a serraria de Stone Hills e o iate Undaunted." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar SBW." }
@@ -216,6 +219,10 @@ No capítulo 3 você ganha uma ferramenta para abrir fechaduras. A partir daí, 
 - **Telhados:** quase sempre tem um cofrinho com algum dinheiro.
 - **Tesouro no fundo do mar:** rende pouco e demora, mas é divertido.
 - **Caixa eletrônico:** com um guincho na caminhonete dá para arrancar o caixa da parede, mas faz barulho e atrai muita polícia.
+
+### Jackson Strap, a cueca à prova de balas
+
+Ganhe ouro no estande Griffin, em Balsero, e um inventor pede sua ajuda numa demonstração. Rende **até US$ 10.000** em poucos minutos, se você acertar o alvo certo. Veja [como fazer](../jackson-strap-cueca-a-prova-de-balas-gta-6/).
 
 ### Mergulho em naufrágios com o Kenton
 

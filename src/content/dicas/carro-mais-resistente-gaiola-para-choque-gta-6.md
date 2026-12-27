@@ -21,8 +21,9 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Link para o guia do snorkel." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os carros raros que já vêm mais resistentes de fábrica (All Things How e GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Publicada confirmada: a VICE e o Tpose Gaming dão a mesma oficina para a gaiola, e o Digital Car Addict e o EenGamer mostram os ganhos na tela. Preços e notas foram lidos no menu." }
 perguntas:
@@ -78,7 +79,7 @@ Na Wasteland Off-Road, some os dois para-choques e a gaiola de caçamba. O Carac
 
 **Não confunda com o bull bar.** Ele parece reforçado, mas o EenGamer mediu só **+0,2**. Confira o número antes de comprar.
 
-Outra peça útil é o **snorkel**, que deixa a picape andar em água funda. E o guincho serve para [roubar caixa eletrônico](../roubar-caixa-eletronico-guincho-gta-6/).
+Outra peça útil é o [snorkel](../snorkel-carro-gta-6-atravessar-agua/), que deixa a picape andar em água funda. E o guincho serve para [roubar caixa eletrônico](../roubar-caixa-eletronico-guincho-gta-6/).
 
 ## Carros que já vêm resistentes
 

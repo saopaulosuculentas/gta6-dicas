@@ -19,9 +19,11 @@ fontes:
   - { tipo: youtube, canal: "GPSOLVED", url: "https://www.youtube.com/watch?v=dan3ExtK8iY", titulo: "Vapid Jason's Sandking XT Location Guide | Best Pickup Truck in GTA 6", minuto: "0:03", data: "2026-11-30T11:01:07-03:00" }
   - { tipo: youtube, canal: "Horizon Gaming", url: "https://www.youtube.com/watch?v=g2ByofVgP3U", titulo: "GTA 6 How to Find Vapid Sandking XL - Pickups #14 Location Guide - Grand Theft Auto VI", minuto: "0:05", data: "2026-11-29T15:03:55-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/", titulo: "GTA 6 All-Terrain Standout Vehicle Locations", data: "2026-12-13T14:02:34-03:00" }
+  - { tipo: site, canal: "Tpose Gaming", url: "https://tposegaming.com/gta-6-snorkel/", titulo: "GTA 6 Snorkel (w/ Maps): How to Get It & Compatible Cars", data: "2026-12-26T11:05:00-03:00" }
 descoberto_em: "2026-12-26T05:10:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Enlace a la guía del snorkel." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Publicado como confirmado: el precio de la XL se leyó en la ficha del juego, el de la XT lo dan dos canales y el de la Cultivator viene solo de rom7. Los lugares de la XT y la Cultivator salen en dos o más canales. El lugar de Qwick-Fix viene solo de rom7 y el de Sunrise RV Park, solo de CODY-SEVEN2, y el texto lo dice." }
 perguntas:
   - { p: "¿Dónde está la Sandking XT en GTA 6?", r: "Debajo de una casa sobre pilotes en Pennywort Street, en Port Gellhorn, junto a un bote. Registrarla cuesta $21,000." }
@@ -48,7 +50,7 @@ Se registran en el **Pay 'n' Spray**. El precio de la Cultivator es el que pagó
 
 ### Sandking XT
 
-Hay vecinos en la calle y pueden llamar a la policía. Lo más simple es subirte y arrancar. Es tan alta que el **snorkel se rompe** al salir: repáralo en un taller o quítalo.
+Hay vecinos en la calle y pueden llamar a la policía. Lo más simple es subirte y arrancar. Es tan alta que el **snorkel se rompe** al salir: repáralo en un taller o quítalo. Según Tpose Gaming, ya lo trae de fábrica, y con él puedes [cruzar agua profunda](../snorkel-auto-gta-6-cruzar-agua/).
 
 ### Sandking XL
 

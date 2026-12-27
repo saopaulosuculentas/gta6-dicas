@@ -22,9 +22,12 @@ fontes:
   - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
   - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
+  - { tipo: youtube, canal: "BS Media", url: "https://www.youtube.com/watch?v=oZ5QAXR5qXw", titulo: "17 SECRET Activities in GTA 6 Most Players Haven't Discovered!", minuto: "21:40", data: "2026-12-26T14:27:09-03:00" }
+  - { tipo: site, canal: "Gamers Heroes", url: "https://www.gamersheroes.com/game-guides/most-romantic-dating-spots-for-jason-lucia-in-gta-6/", titulo: "Most Romantic Dating Spots for Jason & Lucia In GTA 6", data: "2026-11-25T19:03:43-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó la conversación escondida en la rueda de la fortuna del centro (BS Media y Gamers Heroes)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron los botones para tomarse de la mano, abrazarse y besarse, el atajo para ver el nivel y qué pasa con la relación en 2/4 o menos. También se agregó la misión opcional Clock Out." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Se agregó el pozo de los deseos de Lovers Lookout, en el Mount Kalaga, y la pintura que aparece días después." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
@@ -130,6 +133,16 @@ En **Lovers Lookout**, un mirador del **Mount Kalaga**, hay un pozo donde Jason 
 4. **Escanea el arco** con WAiNK. Según TechWiser, cuenta para el 100%, como las otras [curiosidades](../curiosidades-lugares-emblematicos-waink-gta-6/).
 
 **El deseo tiene resultado.** Unos días después, en el reloj del juego, aparece en tu casa una pintura hecha con las manos. Quién la mandó tiene que ver con la historia de Lucia, así que no lo contamos aquí. El video de Xcel Blaze muestra el deseo y la pintura. TechWiser dice que también sube el nivel de la relación, pero es la única fuente.
+
+## La rueda de la fortuna: la charla que casi todos se saltan
+
+En el muelle del centro de Vice City, cerca de la arena, la rueda de la fortuna esconde una conversación de la pareja.
+
+1. Llega al **nivel 4/4** (Hot Together).
+2. Ve con los **dos**. BS Media recomienda ir **de noche**.
+3. Súbete a una cabina y deja que empiece la charla.
+
+Hablan de una vieja cita a la que Lucia nunca llegó. No hay premio, es solo por la historia.
 
 ## ¿Se puede tener romance con otra persona?
 

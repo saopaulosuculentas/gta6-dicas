@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/how-to-unlock-gold-gun-camo-in-gta-6/", titulo: "How to Unlock Gold Gun Camo in GTA 6", data: "2026-12-04T13:36:27-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-griffin-shooting-range-rodgers-ranch-location/", titulo: "GTA 6 Shooting Range Locations: Griffin Shooting Range in Balsero and Rodgers Ranch", data: "2026-12-17T12:18:49-03:00" }
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/where-find-rodgers-ranch-shooting-range-gta-6/", titulo: "GTA 6 Rodgers Ranch & Shooting Range Walkthrough: Location, Driving, and Entry Steps", data: "2026-11-22T19:58:19-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
 descoberto_em: "2026-12-22T23:08:00-03:00"
-atualizado_em: "2026-12-23T01:46:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o encontro com o Jackson Strap, que aparece depois dos ouros no Griffin." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Local do Rodgers Ranch acertado: fica a nordeste de Port Gellhorn, fora da cidade." }
   - { data: "2026-12-22T23:08:00-03:00", nota: "Publicada confirmada: Beebom e GamesFuze mostram que o Gold Plating libera com os 42 ouros, e o PowerPyx lista os mesmos 12 desafios. A maioria das dicas de tiro é do PowerPyx e o passo a passo na loja é do Beebom." }
 perguntas:
@@ -40,6 +43,8 @@ Em cada um, fale com o atendente da loja e compre o **passe de US$ 5**. É um pa
 **Sem a arma certa?** Alugue por **US$ 10** ali mesmo. O PowerPyx diz que as alugadas bastam para todos os ouros. Já o GamesFuze prefere levar as próprias, com **carregador estendido**, ao Rodgers Ranch, para recarregar menos.
 
 ## Griffin: aqui vale a velocidade
+
+**Bônus:** três ouros no mesmo desafio podem chamar o [Jackson Strap](../jackson-strap-cueca-a-prova-de-balas-gta-6/), que paga até US$ 10.000.
 
 Você corre por um circuito atirando em alvos, e o que conta é o **tempo**.
 

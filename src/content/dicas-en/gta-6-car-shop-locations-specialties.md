@@ -22,9 +22,11 @@ fontes:
   - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-mod-shop-locations", titulo: "MetaForge guide to all 14 custom shops", data: "2026-11-24T01:02:07-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-new-livery-available/", titulo: "What New Livery Available Means in GTA 6", data: "2026-12-27T00:00:00-03:00" }
   - { tipo: site, canal: "TPose Gaming", url: "https://tposegaming.com/gta-6-liveries/", titulo: "GTA 6 Liveries Guide: Rare Designs and How to Unlock Them", data: "2026-12-08T12:00:00-03:00" }
+  - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-secret-vice-vinyl-liveries", titulo: "GTA 6 Secret Vice Vinyl Liveries: All 18 and How to Unlock Them", data: "2026-12-23T15:43:13-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Linked the list of all 19 secret liveries." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added what the New livery available notice means (All Things How and TPose Gaming)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Published as confirmed: names and specialties were read from each shop's card on the in-game map (Digital Car Addict) and match GAMES.GG, GamingBolt, Gfinity and MetaForge." }
 perguntas:
@@ -71,7 +73,7 @@ You've unlocked a **new design for your car**, but you still have to buy it. The
 2. Open **Cosmetics**, then **Curated Wraps**.
 3. Pick the design and pay. BuckMe Premium takes 10% off.
 
-Not every design fits every car, so check the preview before you pay.
+Not every design fits every car, so check the preview before you pay. For where to find each one, see [secret liveries](../gta-6-secret-liveries-vice-vinyl/).
 
 ## Bike shops
 

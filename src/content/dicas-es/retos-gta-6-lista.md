@@ -22,9 +22,12 @@ fontes:
   - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=czD-t6_2ev8", titulo: "The Easiest Way to Complete Balanced Workout in GTA 6 (Challenge Guide)", minuto: "3:22", data: "2026-12-05T09:45:12-03:00" }
   - { tipo: youtube, canal: "GAMINGwithTZ", url: "https://www.youtube.com/watch?v=09ENUJQ9aZo", titulo: "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)", minuto: "7:02", data: "2026-12-24T09:59:04-03:00" }
   - { tipo: youtube, canal: "Glimtrax", url: "https://www.youtube.com/watch?v=dtGlwCdTipg", titulo: "Break the CITY in GTA 6 With 37+ Wild Experiments (Train vs Excavator, Drawbridge + Airport)", minuto: "4:42", data: "2026-12-09T11:20:39-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-challenges/", titulo: "All 80 GTA 6 Challenges, Rewards and How to Complete Them", data: "2026-11-26T12:37:43-03:00" }
+  - { tipo: youtube, canal: "IAMLEGEND091", url: "https://www.youtube.com/watch?v=bmRIw0t43ds", titulo: "I Completed All 80 Challenges in GTA 6. Here's What You Actually Get", minuto: "0:44", data: "2026-12-26T10:00:11-03:00" }
 descoberto_em: "2026-12-23T04:56:00-03:00"
-atualizado_em: "2026-12-24T16:44:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó la tabla de lo que desbloquea cada categoría con 5 y con 10 retos (AlcastHQ e IAMLEGEND091)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró cómo levantar el puente levadizo desde la sala de control en Drawbridge Jump (PowerPyx, IAMLEGEND091, GAMINGwithTZ y Glimtrax)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Corrección en Mugging Spree: saquear sí cuenta, como muestran IAMLEGEND091 y GuideRealm. Balanced Workout también se completó con Jason. Los dos tienen guía propia." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Enlaces a las guías nuevas: Train Jump, Oceanarium Jump, Waning Sands Run y las 100 canastas de baloncesto." }
@@ -191,6 +194,25 @@ No hace falta esperar a que el puente se abra. Tiene una **sala de control** y s
 4. Salta de un lado al otro **3 veces con el mismo vehículo**. En moto es más fácil.
 
 Así cerraron el reto PowerPyx e IAMLEGEND091. GAMINGwithTZ y Glimtrax también muestran la sala.
+
+## Qué desbloquea cada categoría
+
+Cada categoría da dos **trucos de vehículos**: uno con 5 retos y otro con los 10.
+
+| Categoría | Con 5 | Con los 10 |
+| --- | --- | --- |
+| **Combate** | Speeder 700 GT | Bravado Banshee |
+| **Crimen** | Maibatsu Sanchez | Western Zombie Bobber |
+| **Exploración** | Sea Sparrow | Nagasaki Carbon RS |
+| **Ejercicio** | Tuff BMX | '65 Vapid Dominator |
+| **Compras** | Maibatsu Boomazoom | Truffade Thrax |
+| **Deportes** | Stanier G2 Taxi | Brimstone Golfer |
+| **Supervivencia** | Airboat 09 | Hauners Rhino |
+| **Vehículos** | Lapwing Mallard | Progen Emerus |
+
+Si completas **los 80**, sale el truco del jet **P-996 Lazer**. Saltarte un reto te cuesta el segundo truco de esa categoría y también el del jet.
+
+Los trucos solo funcionan después de la historia. Los botones están en [autos](../trucos-de-autos-gta-6/), [aeronaves](../truco-avion-jet-helicoptero-gta-6/) y [tanque](../truco-tanque-gta-6/).
 
 ## Cuáles 10 saltarte
 

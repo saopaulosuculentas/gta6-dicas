@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Linked the snorkel guide." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the rare cars that come tougher from the start (All Things How and GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Published as confirmed: VICE and Tpose Gaming give the same shop for the roll cage, and Digital Car Addict and EenGamer show the gains on screen. Prices and ratings were read in the menu." }
 perguntas:
@@ -79,7 +80,7 @@ At Wasteland Off-Road, stack both bumpers and the bed cage. The Caracara in the 
 
 **Don't settle for the bull bar.** It looks sturdy, but EenGamer measured only **+0.2**. Check the number before you buy.
 
-The **snorkel** is worth a look as well, since it lets a truck drive through deep water. And the winch is what you need to [steal ATMs](../gta-6-steal-atm-tow-truck-winch/).
+The [snorkel](../gta-6-snorkel-drive-through-water/) is worth a look as well, since it lets a truck drive through deep water. And the winch is what you need to [steal ATMs](../gta-6-steal-atm-tow-truck-winch/).
 
 ## Cars that are already tough
 

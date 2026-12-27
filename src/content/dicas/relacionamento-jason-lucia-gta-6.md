@@ -21,9 +21,12 @@ fontes:
   - { tipo: site, canal: "Nerds Chalk", url: "https://nerdschalk.com/kiss-lucia-gta-6/", titulo: "Can You Kiss Lucia in GTA 6?", data: "2026-12-09T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-clock-out-walkthrough/", titulo: "GTA 6 Clock Out Walkthrough", data: "2026-11-18T07:52:22-03:00" }
   - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/", titulo: "GTA 6: How to Complete the Secret Clock Out Mission With Lucia", data: "2026-12-01T03:12:53-03:00" }
+  - { tipo: youtube, canal: "BS Media", url: "https://www.youtube.com/watch?v=oZ5QAXR5qXw", titulo: "17 SECRET Activities in GTA 6 Most Players Haven't Discovered!", minuto: "21:40", data: "2026-12-26T14:27:09-03:00" }
+  - { tipo: site, canal: "Gamers Heroes", url: "https://www.gamersheroes.com/game-guides/most-romantic-dating-spots-for-jason-lucia-in-gta-6/", titulo: "Most Romantic Dating Spots for Jason & Lucia In GTA 6", data: "2026-11-25T19:03:43-03:00" }
 descoberto_em: "2026-11-19T16:10:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-27T04:45:00-03:00"
 historico:
+  - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou a conversa escondida na roda-gigante do centro (BS Media e Gamers Heroes)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os botões para dar a mão, abraçar e beijar, o atalho para ver o nível e o que acontece com a relação em 2/4 ou menos. Entrou também a missão opcional Clock Out." }
   - { data: "2026-12-25T22:55:00-03:00", nota: "Entrou o poço dos desejos de Lovers Lookout, no Mount Kalaga, e a pintura que aparece dias depois." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Respondida a dúvida do nível 4 contra o nível 1: o relacionamento pesa no final, segundo o GameSpot, e muda cenas da história, segundo a Rockstar ao Game Informer (via GamesRadar+). Entrou também que não há romance com outra pessoa (PC Gamer), com links para os finais e para a Mandy." }
@@ -131,6 +134,16 @@ Em **Lovers Lookout**, um mirante no **Mount Kalaga**, há um poço em que Jason
 4. **Escaneie o arco** com o WAiNK. Segundo o TechWiser, ele conta para o 100%, como as outras [curiosidades](../curiosidades-pontos-turisticos-waink-gta-6/).
 
 **O pedido dá resultado.** Alguns dias depois, no relógio do jogo, uma pintura feita com as mãos aparece no esconderijo. Quem mandou tem a ver com a história da Lucia, então não vamos contar aqui. O vídeo do Xcel Blaze mostra o pedido e a pintura. O TechWiser diz que ela também sobe o nível da relação, mas só ele conta isso.
+
+## Roda-gigante: a conversa que quase todo mundo pula
+
+No píer do centro de Vice City, perto da arena, a roda-gigante guarda uma conversa do casal.
+
+1. Chegue ao **nível 4/4** (Hot Together).
+2. Vá com os **dois**. O BS Media recomenda ir **à noite**.
+3. Entre na cabine e deixe a conversa começar.
+
+Eles falam de um encontro antigo em que a Lucia não apareceu. Não há prêmio, é só pela história.
 
 ## Dá para namorar outra pessoa?
 
