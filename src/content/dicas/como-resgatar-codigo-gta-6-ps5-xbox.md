@@ -78,6 +78,7 @@ Também dá pelo site xbox.com/redeem. Segundo o Xbox, o **aplicativo de celular
 
 - **Libere espaço.** O PlayStation pede pelo menos **212 GB** livres no PS5, segundo o Technobezz. Veja [o tamanho do download](../gta-6-tamanho-download/).
 - **A caixa é sempre a edição Standard**, diz o Technobezz. O upgrade vem depois, pelo QR code ou pela loja. Veja [o que a Ultimate acrescenta](../bonus-edicao-ultimate-como-pegar-gta-6/).
+- **Pensou em esperar um disco?** Não há nenhum anunciado, e [o rumor de dezembro foi negado](../../noticias-e-rumores/gta-6-midia-fisica-disco-dezembro-rumor/).
 - **Travou na tela de carregamento?** Tente as [soluções para travamento](../gta-6-travando-como-resolver/).
 - **Primeira vez em Leonida?** Comece pelas [dicas para iniciantes](../dicas-para-iniciantes-gta-6/).
 

@@ -79,6 +79,7 @@ También se puede en xbox.com/redeem. Según Xbox, la **app del celular no acept
 
 - **Libera espacio.** PlayStation pide al menos **212 GB** libres en PS5, según Technobezz. Mira [cuánto pesa GTA 6](../cuanto-pesa-gta-6-descarga/).
 - **La caja siempre es la edición Standard**, dice Technobezz. La mejora viene después, con el código QR o desde la tienda. Mira [qué agrega la Ultimate](../bonos-edicion-ultimate-preventa-gta-6/).
+- **¿Pensabas esperar un disco?** No hay ninguno anunciado, y [el rumor de diciembre fue negado](../../noticias-y-rumores/gta-6-edicion-fisica-disco-diciembre-rumor/).
 - **¿Se queda en la pantalla de carga?** Prueba las [soluciones para los cierres](../gta-6-se-cierra-no-abre-solucion/).
 - **¿Primera vez en Leonida?** Empieza por los [consejos para principiantes](../consejos-para-principiantes-gta-6/).
 

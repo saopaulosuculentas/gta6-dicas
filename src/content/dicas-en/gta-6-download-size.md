@@ -60,6 +60,8 @@ Rockstar confirms that the physical version of GTA 6 only contains a **download 
 - the boxed version only exists for the Standard Edition, and Standard owners can upgrade to Ultimate later in the PlayStation or Microsoft store;
 - PS5 codes are tied to the region of your PlayStation account, while Xbox codes aren't region-locked.
 
+Waiting for a disc version? [The December rumor was disputed](../../news-and-rumors/gta-6-disc-version-december-rumor/), and nothing has been announced.
+
 ## How to get ready
 
 1. **Free up space first.** On PS5, check what you have under Settings > Storage. To see the exact size the game needs, open it in your Game Library, go to "..." > **View Product**, and the required space shows on the right.

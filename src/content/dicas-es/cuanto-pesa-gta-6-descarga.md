@@ -65,6 +65,8 @@ La versión física de GTA 6 trae un **código de descarga** y, según TechTudo,
 - la caja solo existe para la **edición Standard**. Después puedes pasar a la Ultimate desde la tienda de tu consola;
 - el código de **PS5 funciona solo en la región** de tu cuenta de PlayStation. El de **Xbox no tiene bloqueo de región**.
 
+¿Y una versión en disco más adelante? [El rumor de diciembre fue negado](../../noticias-y-rumores/gta-6-edicion-fisica-disco-diciembre-rumor/) y no hay nada anunciado.
+
 ¿Dudas entre ediciones? Mira [qué edición comprar](/es/que-edicion-comprar/).
 
 ## Cómo descargarlo sin problemas

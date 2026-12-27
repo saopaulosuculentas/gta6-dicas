@@ -56,6 +56,8 @@ Quem compra em loja física leva uma caixa com um código de download e um pôst
 - a caixa só existe na edição Standard;
 - o código é resgatado na PlayStation Store ou na Microsoft Store.
 
+E uma versão em disco mais para a frente? [O rumor de dezembro foi negado](../../noticias-e-rumores/gta-6-midia-fisica-disco-dezembro-rumor/), e nada foi anunciado.
+
 ## Como se preparar
 
 1. **Abra espaço antes.** Apague jogos que você não usa ou mova **os outros** para um HD externo.

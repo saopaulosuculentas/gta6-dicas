@@ -79,6 +79,7 @@ You can also redeem at xbox.com/redeem. According to Xbox, the **mobile app does
 
 - **Free up space.** PlayStation asks for at least **212 GB** free on PS5, says Technobezz. See [the GTA 6 download size](../gta-6-download-size/).
 - **The box is always the Standard Edition**, says Technobezz. The upgrade comes later, through the QR code or the store. Here's [what the Ultimate Edition adds](../gta-6-ultimate-edition-bonuses/).
+- **Thinking of holding out for a disc?** None has been announced, and [the December rumor was disputed](../../news-and-rumors/gta-6-disc-version-december-rumor/).
 - **Won't get past the loading screen?** Try the [crash fixes](../gta-6-crashing-loading-screen-fix/).
 - **First time in Leonida?** Start with the [beginner tips](../gta-6-beginner-tips/).
 
