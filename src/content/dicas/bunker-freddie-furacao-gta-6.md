@@ -13,9 +13,13 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "1:05", data: "2026-11-24T16:41:10-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
+  - { tipo: youtube, canal: "Jay Dunna", url: "https://www.youtube.com/watch?v=FUYuWqYZrqU", titulo: "FREDDIE'S SECRET BUNKER Guide in GTA 6 (BONUS Rewards & Unlock Hurricane)", minuto: "2:28", data: "2026-12-05T03:20:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-02T04:34:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou o pijama de coelho da Lucia, que só sai se você fizer a segunda visita com ela e ficar na festa (LunarGaming, Swifterrs e Jay Dunna). E o aviso de que a escada da caixa d'água some se você subir nela na primeira visita." }
   - { data: "2026-12-02T04:34:00-03:00", nota: "O Typical Gamer mostrou o prêmio (US$ 10 mil e o Dubsta dourado), a venda do carro ao Randy, o furacão imediato ao ir embora e outro jeito de entrar na 2ª invasão." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o GameSpot e o AFGuidesHD mostram as duas invasões (minas, drones, mensagem do Freddie), a festa e a tempestade. O caminho de entrada (trator, esgoto e caixa d'água) e os furacões depois vêm do GameSpot." }
 perguntas:
@@ -50,6 +54,7 @@ Pode levar **alguns dias de jogo**. Não fique esperando ali: siga jogando. Quan
 1. Agora tem **minas perto do portão** e o caminho antigo está fechado.
 2. Dê a volta por fora do complexo até a **caixa d'água**. Suba um nível e pule no telhado logo abaixo, ou suba até o topo e entre de **paraquedas**. Cuidado com as minas.
    - **Outro jeito:** o Typical Gamer usou o trator para empurrar uma **caçamba** até o **portão** e pulou a cerca por cima dela.
+   - **A escada sumiu?** O Freddie tira quando você já subiu por ela na primeira visita, conta o Jay Dunna. Use o trator.
 3. Derrube os **drones** no caminho até a porta.
 4. A maçaneta dá **choque**, mas desta vez o Freddie abre a porta e sai com uns amigos.
 
@@ -61,6 +66,12 @@ Pode levar **alguns dias de jogo**. Não fique esperando ali: siga jogando. Quan
 - O Typical Gamer ficou para a festa e saiu com **US$ 10.000** e o **Dubsta dourado** do Freddie. Depois entregou o carro ao [Randy](../carros-raros-lista-do-randy-gta-6/) por **US$ 14.500**, mais **US$ 5.000 de bônus** por estar sem nenhum arranhão.
 - Se você **escolher ir embora** quando o alerta aparece, o Freddie ainda te dá dinheiro, e o **furacão começa na hora**, segundo o Typical Gamer.
 - Lá fora, o céu fecha e o vento aperta. O parceiro pode mandar mensagem perguntando se está tudo bem.
+
+## Vá com a Lucia e ganhe o pijama de coelho
+
+Faça a **segunda visita com a Lucia** e escolha **Stay** (ficar, no quadrado do PS5) quando o alerta aparecer. Ela sai com um **pijama de coelho**, blusa e short, que vai para o guarda-roupa. Com o Jason, você recebe o resto, mas nenhuma roupa. LunarGaming, Swifterrs e Jay Dunna mostram isso.
+
+**Ficar tem um custo:** a relação com o parceiro cai, porque ele fica sem notícia sua no furacão. O LunarGaming evitou isso **ligando para o Jason de dentro do bunker** antes de decidir. O Jay Dunna tentou por mensagem e não conseguiu.
 
 ## Troféu
 

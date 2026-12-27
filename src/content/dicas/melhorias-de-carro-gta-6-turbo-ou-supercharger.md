@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-tuning-guide-best-upgrades/", titulo: "GTA 6: Car Tuning Guide (Best Upgrades)", data: "2026-12-04T14:09:28-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-vehicles", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Vehicles", data: "2026-11-21T15:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Transmissão nível 3, Classic Muscle Setup, elevação e nitro: os quatro preços, que vinham só da fala, foram conferidos no menu da oficina nos vídeos do Swedish Vice e do Survitt Studios. Todos batem." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Publicada como confirmada: EenGamer e R-Byte Gaming Hub mediram separados. O turbo ganha na velocidade final e o supercharger responde antes, mas os canais discordam sobre qual usar no geral. Os preços do turbo e do supercharger foram lidos no menu da oficina." }
 perguntas:
   - { p: "Turbo ou supercharger no GTA 6?", r: "Turbo para velocidade final e arrancada, acelerando parado antes de largar. Supercharger para resposta na hora e para carro que derrapa fácil. O resultado muda de carro para carro." }
@@ -69,6 +70,8 @@ Nas largadas diretas do EenGamer, o supercharger só ganhou na VSTR, que tem mot
 3. **Turbo ou supercharger.** US$ 5.400 ou US$ 4.800. O blower que sai pelo capô, da Capri Classic, dá o mesmo ganho do supercharger comum, segundo o Broughy1322. A diferença é só o visual.
 4. **Classic Muscle Setup, da Capri Classic.** É um kit de roda de **US$ 4.000** que serve até em esportivo. No Comet e no Jugular, subiu velocidade, aceleração, asfalto e off-road ao mesmo tempo.
 5. **Pneu, por último.** O kit de roda troca o seu pneu, então quem compra pneu antes paga duas vezes.
+
+Os preços desta página foram **lidos no menu da oficina**, nos vídeos. O seu pode mudar um pouco conforme o carro.
 
 Bate muito? Ponha antes disso a [gaiola ou o para-choque reforçado](../carro-mais-resistente-gaiola-para-choque-gta-6/).
 

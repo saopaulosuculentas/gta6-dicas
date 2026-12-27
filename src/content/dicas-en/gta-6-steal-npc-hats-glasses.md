@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/save-found-headwear-wardrobe-gta-6/", titulo: "GTA 6 Found Headwear Saving: Location, Wardrobe Access, and Save Prompt", data: "2026-11-24T12:00:00-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories", titulo: "These are the exact locations to find GTA 6's rare NPC-only hats, glasses and accessories", data: "2026-12-21T13:17:59-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=qZjrSXmFvl0", titulo: "10 Hidden Clothing Items You Can Steal in GTA 6!", minuto: "0:14", data: "2026-12-25T14:16:49-03:00" }
+  - { tipo: youtube, canal: "Jaysassin", url: "https://www.youtube.com/watch?v=sA2-B9cQxlQ", titulo: "How to Get the Police Outfit and Sheriff Truck in GTA 6", minuto: "1:45", data: "2026-12-14T01:54:14-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added the exception for police hats, which you can keep by saving the full outfit (Jaysassin)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Added four new items and the switch-character tip from TJRH, who also confirms three of The Tab's items." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Published as confirmed: EPICTREASURE shows the theft and the save prompt, and NerdsChalk shows the same prompt at the wardrobe. The save prompt and the limit of 11 glasses were read on the game screen." }
 perguntas:
@@ -54,6 +56,8 @@ The game warns you itself: found items **can be lost**. Until you've saved it:
 Look under **Accessories > Eyewear** or **Headwear > Found**. You can keep **11 found glasses** at most: the screen shows the count, such as 9 / 11. Full? Delete one to make room.
 
 Jason and Lucia have **separate** collections.
+
+**Police hats are different.** The game restricts some of them, so you may not be able to save one by itself. Save the **full outfit** with the hat on instead: see [the police outfit](../gta-6-police-outfit-hat/).
 
 ## Where to find rare ones
 

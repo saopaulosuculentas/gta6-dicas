@@ -16,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=BgS97FUMfGI", titulo: "GTA 6 - Cachorro de JET SKI easter egg", minuto: "3:08", data: "2026-11-18T20:03:50-03:00" }
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: youtube, canal: "Skorpion Gamer", url: "https://www.youtube.com/watch?v=i9aYt1QoOC0", titulo: "DESCOBRI O PRIMEIRO EASTER-EAG DO GTA 6!!", minuto: "18:50", data: "2026-11-19T15:45:20-03:00" }
+  - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página do Game Informer sobre o cachorro do jet ski no GTA 6", data: "2026-11-25T13:56:23-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Saiu das dúvidas se o cachorro aparece com os dois personagens: segundo o Game Informer, dá para pegar a carona com a Lucia ou com o Jason." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Mais dois canais resgatados pelo cachorro: InkTV e Skorpion Gamer." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Quarto canal: o Gameplayrj também foi resgatado pelo cachorro e ganhou dinheiro e habilidade na ilha." }
   - { data: "2026-11-19T08:21:00-03:00", nota: "Publicada como confirmada: o cachorro do jet ski aparece em vídeos do ZoneX, do ZacCoxTV e do T5G, e no Kotaku. O valor de US$ 1.218 foi conferido no quadro do vídeo do ZoneX." }
@@ -39,6 +41,8 @@ Seis canais mostraram o encontro (ZoneX, ZacCoxTV, T5G, InkTV e os brasileiros G
 3. Fique nadando e espere. Depois de um tempo, o cachorro chega de jet ski e começa a latir.
 4. Quando ele chegar, o jogo dá a opção de **elogiar** ou **brigar** com ele. Elogie.
 5. Suba na garupa do jet ski.
+
+Segundo o Game Informer, dá para pegar essa carona com a **Lucia ou com o Jason**.
 
 ## Não desça antes da hora
 
@@ -70,6 +74,5 @@ Se o cachorro não aparecer, afaste-se mais da costa.
 ## O que ainda não se sabe
 
 - Se o dinheiro pode ser pego mais de uma vez.
-- Se o cachorro aparece com Lucia e com Jason.
 
 Para mais jeitos de fazer dinheiro no começo, veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/). Outros segredos estão na [lista de easter eggs do GTA 6](../easter-eggs-gta-6-lista/).

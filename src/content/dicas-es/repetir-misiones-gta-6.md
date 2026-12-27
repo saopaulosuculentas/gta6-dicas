@@ -14,9 +14,11 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "0:13", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "9:04", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
+  - { tipo: youtube, canal: "Fix369", url: "https://www.youtube.com/watch?v=gZE4ZNvKG1o", titulo: "GTA 6: How to Skip a Failed Mission Checkpoint on PS5 | Xbox!", minuto: "0:17", data: "2026-12-14T03:30:27-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó que la pantalla de fallo deja saltar un tramo de la misión (Fix369), con el enlace a la guía." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Enlace a las escenas secretas." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -43,7 +45,7 @@ Para cargar se usa el mismo menú. El paso a paso completo está en [cómo guard
 
 ## Reiniciar la misión que estás jugando
 
-Durante una misión **no puedes guardar**. Aun así, GamesRadar+ explica que puedes **reiniciarla** desde el menú (Start), desde el principio o desde el último punto de control. Sirve para repetir una parte que salió mal antes de terminar. Cuando la misión acaba, ya no vuelve.
+Durante una misión **no puedes guardar**. Aun así, GamesRadar+ explica que puedes **reiniciarla** desde el menú (Start), desde el principio o desde el último punto de control. Sirve para repetir una parte que salió mal antes de terminar. Cuando la misión acaba, ya no vuelve. Si fallas varias veces en el mismo punto, la pantalla **Failed** también te deja [saltar ese tramo](../saltar-escenas-salir-de-mision-gta-6/).
 
 ## Cómo usar los 15 espacios
 

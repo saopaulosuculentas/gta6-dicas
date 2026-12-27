@@ -37,8 +37,9 @@ fontes:
   - { tipo: youtube, canal: "HowToDevices", url: "https://www.youtube.com/watch?v=C2yf6zWUgI8", titulo: "GTA 6: How to Change Camera View", minuto: "0:24", data: "2026-11-18T22:13:50-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=PeslozkIu2M", titulo: "How to Change Car Camera View in GTA 6 - All Angles", minuto: "0:28", data: "2026-11-22T08:00:33-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregaron los botones para nadar y lanzar granadas, con enlaces a las guías." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "El panel táctil de PS5 puede cambiar la cámara: la opción se llama Touch Pad Button." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Se sumó el enlace a la guía de capota, luces, direccionales y bocina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Añadimos el botón de recargar: Cuadrado en PS5 y X en Xbox (Ash's Tutorials y EfiRun)." }
@@ -110,6 +111,11 @@ Fuera del combate, comer y dormir en casa también recuperan vida.
 - **Empujar:** si te quedas atascado o [sin gasolina](../como-cargar-gasolina-reparar-auto-gta-6/), bájate, ponte detrás del auto y camina hacia él.
 
 En **helicóptero** ya no giras sobre tu eje con los botones superiores, como en GTA 5. Ahora mantén **Cuadrado** (X) para girar a la izquierda y **Círculo** (B) para girar a la derecha. **R2** (RT) sube y **L2** (LT) baja, según Shacknews y Outsider Gaming. Para despegar y aterrizar, mira [cómo pilotar helicóptero y avión](../como-pilotar-helicoptero-avion-gta-6/).
+
+## En el agua y con granadas
+
+- **Nadar rápido:** L3 (LS). **Sumergirte:** mantén R1 (RB). **Subir:** X (A). El truco para no cansarte está en [cómo nadar rápido y bucear](../como-nadar-rapido-bucear-gta-6/).
+- **Lanzar una granada:** apunta con L2 y suelta R2 (LT y RT). Presiona R3 al apuntar para ver dónde va a caer. Para dejar la línea fija, mira [cómo lanzar granadas](../como-lanzar-granadas-gta-6/).
 
 ## Cámara: distancia, altura y primera persona
 

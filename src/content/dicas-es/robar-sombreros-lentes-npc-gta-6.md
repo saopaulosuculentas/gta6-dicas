@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/save-found-headwear-wardrobe-gta-6/", titulo: "GTA 6 Found Headwear Saving: Location, Wardrobe Access, and Save Prompt", data: "2026-11-24T12:00:00-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories", titulo: "These are the exact locations to find GTA 6's rare NPC-only hats, glasses and accessories", data: "2026-12-21T13:17:59-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=qZjrSXmFvl0", titulo: "10 Hidden Clothing Items You Can Steal in GTA 6!", minuto: "0:14", data: "2026-12-25T14:16:49-03:00" }
+  - { tipo: youtube, canal: "Jaysassin", url: "https://www.youtube.com/watch?v=sA2-B9cQxlQ", titulo: "How to Get the Police Outfit and Sheriff Truck in GTA 6", minuto: "1:45", data: "2026-12-14T01:54:14-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó la excepción de la gorra de policía, que se conserva guardando el atuendo completo (Jaysassin)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Se agregaron cuatro prendas nuevas y el consejo de cambiar de personaje, de TJRH, que también confirma tres prendas de The Tab." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: EPICTREASURE muestra el robo y el aviso para guardar, y NerdsChalk muestra el mismo aviso en el armario. El aviso para guardar y el límite de 11 lentes se leyeron en la pantalla del juego." }
 perguntas:
@@ -54,6 +56,8 @@ El propio juego avisa: lo encontrado **se puede perder**. Hasta guardarlo:
 Busca en **Accesorios > Lentes** o **Sombreros > Found**. Puedes tener **11 lentes encontrados** como máximo: la pantalla muestra la cuenta, como 9 / 11. ¿Está lleno? Borra uno para hacer lugar.
 
 Jason y Lucia tienen colecciones **separadas**.
+
+**La gorra de policía es distinta.** El juego restringe algunas y puede no dejarte guardarla sola. Guarda el **atuendo completo** con ella puesta: mira [el uniforme de policía](../uniforme-de-policia-gta-6-gorra/).
 
 ## Dónde encontrar prendas raras
 

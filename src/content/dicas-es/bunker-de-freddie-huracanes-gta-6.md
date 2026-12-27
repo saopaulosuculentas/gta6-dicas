@@ -14,9 +14,13 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "1:05", data: "2026-11-24T16:41:10-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
+  - { tipo: youtube, canal: "Jay Dunna", url: "https://www.youtube.com/watch?v=FUYuWqYZrqU", titulo: "FREDDIE'S SECRET BUNKER Guide in GTA 6 (BONUS Rewards & Unlock Hurricane)", minuto: "2:28", data: "2026-12-05T03:20:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó el pijama de conejo de Lucia, que solo sale si ella hace la segunda visita y se queda (LunarGaming, Swifterrs y Jay Dunna). También el aviso de que la escalera del tanque desaparece si la usaste en la primera visita." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se activan los huracanes en GTA 6?", r: "Entra dos veces al búnker de Freddie, en el norte de Leonard County. La segunda vez te invita a una fiesta, sale una alerta de huracán en la TV y desde entonces pueden llegar en cualquier momento." }
@@ -51,7 +55,7 @@ Puede tardar **varios días del juego**, así que sigue con lo tuyo. Cuando escr
 3. Derriba los **drones** de camino a la puerta.
 4. La manija te da una **descarga**, pero esta vez Freddie abre y sale con unos amigos.
 
-**Otra forma de entrar:** Typical Gamer empujó un **contenedor de basura** con el tractor hasta el **portón** y saltó la cerca desde arriba.
+**Otra forma de entrar:** Typical Gamer empujó un **contenedor de basura** con el tractor hasta el **portón** y saltó la cerca desde arriba. Te sirve si ya no está la **escalera del tanque**: Freddie la quita cuando la usaste en la primera visita, cuenta Jay Dunna.
 
 ## La fiesta, el huracán y el premio
 
@@ -65,6 +69,12 @@ Freddie te muestra el búnker, que según él resiste **inundaciones y bombas nu
 En el video de AFGuidesHD, Lucia también recibe dinero y el auto. Typical Gamer se lo entregó después a [Randy](../autos-raros-lista-de-randy-gta-6/) por **$14,500**, más **$5,000 extra** por llevarlo sin un rasguño.
 
 Afuera el cielo se oscurece y sopla el viento. Tu pareja puede escribirte para saber si estás bien.
+
+## Ve con Lucia y llévate el pijama de conejo
+
+Haz la **segunda visita con Lucia** y elige **Stay** (quedarte, con Cuadrado en PS5) cuando salga la alerta. Se va con un **pijama de conejo**, blusa y short, que queda en su armario. Jason recibe lo demás, pero no la ropa. Lo muestran LunarGaming, Swifterrs y Jay Dunna.
+
+**Quedarte tiene un costo:** baja la relación con tu pareja, porque no sabe de ti durante el huracán. LunarGaming lo evitó **llamando a Jason desde el búnker** antes de decidir. Jay Dunna lo intentó por mensaje y no pudo.
 
 ## Cuenta para un trofeo
 

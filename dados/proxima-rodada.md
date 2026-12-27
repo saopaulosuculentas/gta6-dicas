@@ -354,3 +354,18 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Das rondas anteriores: preço de Maleek Rivers, Dominic Brizzolato e Quinton Allen Ouro na tela; telefone da placa da Royal Bay Marina; preço de registro da Sandking XT e da Cultivator; nomes do HUD em espanhol.
 - Notícias: James May jogando GTA 6 (vídeo de 9/12) de reserva. A aposta do GameRant para 4/1 está numa página que cita port de fã: não linkar. PlayFront e RockstarINTEL (matérias do patch) agora linkam o assunto parado da marca. O guia da vinheta usa o Beebom, que passou a listar matéria com nome de port de fã: trocar a fonte.
 - Suporte da Rockstar: a página de notas abre pelo link do artigo do patch; o índice deu 404 em 26/12.
+
+## Sobrou da rodada de 26/12, 22h20 (próximas pastas: novos36 e noticias36)
+
+- **Bomba adesiva:** falta uma 2ª fonte para a missão Credit Check. Com ela, dá para fazer página própria ("por que está esgotada").
+- **Mais de 5 bombas plantadas** e **Zombix debaixo da água:** só o Justdazaa (posUZP3su08, 1:42 e 9:00).
+- **Quit Mission na tela de falha:** falta ver o botão do Xbox e em quais missões aparece.
+- (feito) Localizador de botões ligado aos guias de nadar e de granada.
+- **Roupa tática e SWAT:** Grand Mosquer (9C8HstrGyjI) e TJRH (BGQQ3411Hyg) mostram peça por peça.
+- **Cachorro do jet ski:** o Game Informer cita um óculos Wraparound Shades num baú da ilha. Falta 2ª fonte.
+- **Fonte única:** pistola de choque na delegacia de Hamlet, boné de segurança em Starfish Island e registro da picape do xerife por US$ 8.250.
+- **Não lidos:** v2HiDAWFThQ (17 coisas para fazer no capítulo 3) e bmRIw0t43ds (80 desafios e o jato).
+- **Relacionamento:** IGN dNR8rJsg8nc mostra cenas quando o Jason ignora a Lucia. Comparar com a página.
+- (feito em 26/12, 22h20: trocar de roupa e traje descartável, roupa de policial, nadar e mergulhar, jogar granada e bomba adesiva, pular cena e sair da missão, bolsa de valores não existe; preços de peças de carro lidos na tela; vinheta sem o Beebom. Notícias: menu de repetir missões cortado (rumor), Loosy e o cachorro do jet ski (rumor); Jogo do Ano e vinheta atualizadas.)
+- Das rondas anteriores, ainda abertos: preço de Maleek Rivers, Dominic Brizzolato e Quinton Allen Ouro; telefone da placa da Royal Bay Marina; registro da Sandking XT e da Cultivator; Klose K17 MCD comum; nomes do HUD em espanhol; Camp Moonflower (23554) no quadro.
+- Notícias: New York Game Awards sai em 19/1/2027 (atualizar a página do Jogo do Ano). Não linkar o X nem o YouTube do Speclizer. James May e atriz da Mandy seguem de reserva. O Google Notícias pediu verificação de robô: espaçar as buscas.

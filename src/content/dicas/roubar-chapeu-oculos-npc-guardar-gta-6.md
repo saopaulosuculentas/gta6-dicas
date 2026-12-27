@@ -14,9 +14,12 @@ fontes:
   - { tipo: site, canal: "NerdsChalk", url: "https://nerdschalk.com/save-found-headwear-wardrobe-gta-6/", titulo: "GTA 6 Found Headwear Saving: Location, Wardrobe Access, and Save Prompt", data: "2026-11-24T12:00:00-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories", titulo: "These are the exact locations to find GTA 6's rare NPC-only hats, glasses and accessories", data: "2026-12-21T13:17:59-03:00" }
   - { tipo: youtube, canal: "TJRH", url: "https://www.youtube.com/watch?v=qZjrSXmFvl0", titulo: "10 Hidden Clothing Items You Can Steal in GTA 6!", minuto: "0:14", data: "2026-12-25T14:16:49-03:00" }
+  - { tipo: youtube, canal: "Sueder Games", url: "https://www.youtube.com/watch?v=esWMBMYjuJQ", titulo: "GTA 6: TODAS as ROUPAS TÁTICAS, MÁSCARAS SECRETAS e Como SALVAR o BONÉ DA POLÍCIA!", minuto: "4:17", data: "2026-12-18T10:00:33-03:00" }
+  - { tipo: youtube, canal: "Jaysassin", url: "https://www.youtube.com/watch?v=sA2-B9cQxlQ", titulo: "How to Get the Police Outfit and Sheriff Truck in GTA 6", minuto: "1:45", data: "2026-12-14T01:54:14-03:00" }
 descoberto_em: "2026-12-23T13:52:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou a exceção do boné da polícia, que só fica salvo junto com o traje completo (Sueder Games e Jaysassin)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Entraram quatro peças novas e a dica de trocar de personagem, do TJRH, que também confirma três peças do The Tab." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Publicada como confirmada: o EPICTREASURE mostra o roubo e o aviso para salvar, e o NerdsChalk mostra o mesmo aviso no guarda-roupa. O aviso para salvar e o limite de 11 óculos foram lidos na tela do jogo." }
 perguntas:
@@ -53,6 +56,8 @@ O próprio jogo avisa: peça achada **pode ser perdida**. Até salvar:
 Procure em **Acessórios > Óculos** ou **Chapéus > Found**. São **11 óculos achados** no máximo: a tela mostra a conta, como 9 / 11. Lotou? Apague um para abrir vaga.
 
 Jason e Lucia têm coleções **separadas**.
+
+**Boné da polícia é diferente.** O jogo pode tratar como acessório restrito e não deixar salvar sozinho. Salve o **traje completo** com ele na cabeça: veja [a roupa de policial](../roupa-de-policial-gta-6-bone-da-policia/).
 
 ## Onde achar peças raras
 

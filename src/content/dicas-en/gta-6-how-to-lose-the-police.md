@@ -32,9 +32,13 @@ fontes:
   - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
+  - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
+  - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added how to hide in the back of a truck or van (Dafty, Shattered and The Tab) and a link to the clothes guide." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "The alarm that goes off by itself only applies to cloud cameras, about 4 minutes after they record you (in-game help and TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Cop Scanner, the police radio on your phone (All Things How, GTA 6 Explained and How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "The star table went from five to six: solid gray means they're on the way and blinking gray means they lost you (in-game help screen, shown by TheProfessional)." }
@@ -116,7 +120,7 @@ KhrazeGaming turns this into a trick before a robbery: he walks around with a lo
 1. **Get out of the search circle** and stay out until your heat fades.
 2. **Check the icons** next to your stars to see what they have on you.
 3. **Change the car:** take it to a **Pay 'n' Spray** and pick **Respray** in a different color. According to MrDalekJD, a fresh paint job is enough for patrol cars to drive by without noticing you. Mr Lawrence says a respray costs **$200**, which can wipe out most of a small store robbery's take. Swapping cars costs nothing.
-4. **Change your outfit:** a clothing store or Ammu-Nation works, sunglasses and hats included.
+4. **Change your outfit:** a clothing store or Ammu-Nation works, sunglasses and hats included. Nowhere near one? A [throwaway outfit](../gta-6-how-to-change-clothes-outfits/) comes off anywhere.
 5. **Change your face:** get a haircut at a salon or a tattoo. GamingBolt also suggests a mask.
 6. **On the spot:** hold **L1 (LB on Xbox) and press R1 (RB)** to take off pieces like your hat or change how you wear them, DPJ showed. MrDalekJD uses the same shortcut.
 7. **Put the gun away** and, if Lucia is with you, split up.
@@ -135,6 +139,18 @@ Check your arrow on the map, says All Things How:
 - **White:** they know where you are.
 
 This hides **you, not the car**. If they're looking for that car, use a different one. It won't work for long against police dogs, so keep moving.
+
+## Or shut yourself in the back of a truck
+
+A truck or van with a rear door and **no windows** hides you better than a car. Dafty, Shattered and The Tab all show the same trick:
+
+1. Break line of sight with the cops first.
+2. Open the back door, climb in and **close it**.
+3. Sit still until your stars are gone. In Dafty's test, cops walked right past without opening it.
+
+**Where you park decides it.** Inside the **small, brighter circle** on the map, right where the crime happened, Dafty was found and shot twice. With the truck just outside that circle, it worked.
+
+**Police dogs ruin this.** Shattered warns that they can sniff you out in there.
 
 ## Up to three outfit changes in one chase
 

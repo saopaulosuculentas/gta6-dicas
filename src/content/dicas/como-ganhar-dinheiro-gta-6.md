@@ -38,8 +38,9 @@ fontes:
   - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Corrigido: a página dizia que não se sabia se existe bolsa de valores. Não existe, e agora há um guia sobre isso." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram a serraria de Stone Hills e o iate Undaunted." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Entrou o esconderijo do Donnie no hangar SBW." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Links para o guia do que comprar primeiro." }
@@ -273,4 +274,4 @@ Outros gastos que pegam de surpresa: no GTA 6 o carro **quebra** e precisa de **
 
 ## O que ainda falta descobrir
 
-Ainda não sabemos qual atividade paga melhor por hora, nem se existe investimento, como a bolsa de valores do GTA 5. A tabela do começo da página é atualizada conforme os canais mostram valores.
+Ainda não sabemos qual atividade paga melhor por hora. Já a **bolsa de valores do GTA 5 não voltou**: veja [o que dá para fazer com o dinheiro investido](../bolsa-de-valores-investir-gta-6/). A tabela do começo da página é atualizada conforme os canais mostram valores.

@@ -28,9 +28,12 @@ fontes:
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
   - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Stealthy Gaming gloves guide", data: "2026-12-24T08:21:38-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added Lucia's bunny pajamas from Freddie's bunker (LunarGaming and Swifterrs)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Gloves answer rewritten with The Tab and Stealthy Gaming: the mission is Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Second spot for the surgical mask: the hospital in Rockridge, from JumpmanGerm and Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correction: the street is Grisette Ave, as shown on the in-game map in IGN's video. Added the conflicting reports about retrying the fight and a link to the full guide." }
@@ -141,6 +144,12 @@ A black leather jacket with a skeleton and a palm tree on the back. You get it a
 3. **Save the outfit right away.** Stop at a clothing store and save Lucia's look **before you go back to the motel** after Girls' Trip, early in Chapter 2. Players report the jacket disappearing at that point. Saving usually helps, but it isn't guaranteed.
 
 Shown by: Grand Theft Guides and Beebom.
+
+### Bunny pajamas (Lucia, Freddie's bunker)
+
+A bunny print top and shorts that only Lucia can get, on your **second visit to Freddie's bunker**. When the hurricane alert comes on, choose to **stay**. The set goes to her wardrobe. Here's [how to get into the bunker](../gta-6-hurricane-freddie-bunker/) and how to avoid upsetting Jason over it.
+
+Shown by: LunarGaming and Swifterrs.
 
 ## Rod's Racing Cap and Double Bridge Aviators (Lucia)
 

@@ -36,9 +36,13 @@ fontes:
   - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
+  - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
+  - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou como se esconder no baú de um caminhão ou van (Dafty, Shattered e The Tab) e o link para o guia de troca de roupa." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "O alarme que toca sozinho vale só para a câmera na nuvem, uns 4 minutos depois da gravação (ajuda do jogo e TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o Cop Scanner, o rádio da polícia no celular (All Things How, GTA 6 Explained e How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "A tabela das estrelas passou de cinco para seis: cinza cheia é \"a caminho\" e cinza piscando é \"perderam de vista\" (tela de ajuda do jogo, mostrada pelo TheProfessional)." }
@@ -153,7 +157,7 @@ BennyCentral, KultZ, KhrazeGaming e GamingBolt dão a mesma dica: deixe roupas r
 - **No guarda-roupa de casa:** monte o traje e salve num espaço com **triângulo**. Segurar triângulo apaga o traje salvo. Apertar **quadrado** manda o traje para o porta-malas, e ele ganha um ícone de carrinho.
 - **No porta-malas do carro:** segure **L1** para abrir o inventário, vá em **Itens** e depois em **Trajes**. Troque de opção com **L2 e R2** e escolha **Usar**: o Jason e a Lucia trocam de roupa juntos.
 
-Segundo o BennyCentral, dá para organizar os trajes do porta-malas em qualquer loja de roupa que tenha provador. Mais coisas para fazer em casa estão em [tudo que dá para fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
+Segundo o BennyCentral, dá para organizar os trajes do porta-malas em qualquer loja de roupa que tenha provador. Longe de tudo, existe o [traje descartável](../como-trocar-de-roupa-gta-6-guarda-roupa-porta-malas/), que você troca em qualquer lugar. Mais coisas para fazer em casa estão em [tudo que dá para fazer na casa do Jason](../casa-do-jason-o-que-fazer-gta-6/).
 
 ## Rastreador no carro roubado
 
@@ -182,6 +186,18 @@ Olhe a sua seta no mapa, diz o All Things How:
 - **Branca:** eles sabem onde você está.
 
 Isso esconde **você, não o carro**. Se estão procurando aquele carro, use outro. Com cachorro da polícia na busca, não fique parado muito tempo.
+
+## Ou se tranque no baú de um caminhão
+
+Um caminhão ou van com porta atrás e **sem janela** esconde melhor que um carro. Dafty, Shattered e The Tab mostram o mesmo truque:
+
+1. Quebre a linha de visão da polícia primeiro.
+2. Abra a porta de trás, entre e **feche**.
+3. Fique parado até as estrelas sumirem. No teste do Dafty, os policiais passaram do lado sem abrir.
+
+**O lugar decide tudo.** Dentro do **círculo pequeno e mais forte** do mapa, bem onde foi o crime, o Dafty foi achado e baleado duas vezes. Com o caminhão um pouco fora desse círculo, deu certo.
+
+**Cachorro da polícia estraga o plano.** O Shattered avisa que eles sentem o seu cheiro lá dentro.
 
 ## Até três trocas de roupa na mesma fuga
 

@@ -14,9 +14,13 @@ fontes:
   - { tipo: youtube, canal: "Jojo Gaming Guides", url: "https://www.youtube.com/watch?v=to4yUIJ4lh0", titulo: "How To Get The Strangers & Freaks Trophy - All 8 Starter Points Of The Missions You Need! - GTA 6", minuto: "1:05", data: "2026-11-24T16:41:10-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "Typical Gamer", url: "https://www.youtube.com/watch?v=7WkUv9MILOM", titulo: "I Opened the Secret Bunker in GTA 6!", minuto: "18:33", data: "2026-12-01T18:56:57-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
+  - { tipo: youtube, canal: "Jay Dunna", url: "https://www.youtube.com/watch?v=FUYuWqYZrqU", titulo: "FREDDIE'S SECRET BUNKER Guide in GTA 6 (BONUS Rewards & Unlock Hurricane)", minuto: "2:28", data: "2026-12-05T03:20:00-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-02T04:34:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added Lucia's bunny pajamas, which you only get if she makes the second visit and stays (LunarGaming, Swifterrs and Jay Dunna). Also: the water tower ladder is gone if you climbed it on your first visit." }
   - { data: "2026-12-02T04:34:00-03:00", nota: "Typical Gamer showed the reward ($10,000 and the gold Dubsta), the sale to Randy, the instant hurricane if you leave, and another way into the second break-in." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as confirmed: GameSpot and AFGuidesHD both show the two break-ins (mines, drones, Freddie's text), the party and the storm. The way in (tractor, sewer and water tower) and the hurricanes afterward come from GameSpot." }
 perguntas:
@@ -51,6 +55,7 @@ It can take **a few in-game days**. Don't wait around: keep playing. When he tex
 1. Now there are **mines near the gate**, and the old route is closed.
 2. Go around the outside of the compound to the **water tower**. Climb one level and jump onto the roof just below, or climb to the top and **parachute** in. Watch out for mines.
    - **Another way in:** Typical Gamer used the tractor to push a **dumpster** up to the **gate** and jumped the fence from on top of it.
+   - **Ladder gone?** Freddie removes it if you already climbed it on your first visit, says Jay Dunna. Use the tractor.
 3. Take down the **drones** on your way to the door.
 4. The door handle gives you a **shock**, but this time Freddie opens the door and comes out with some friends.
 
@@ -62,6 +67,12 @@ It can take **a few in-game days**. Don't wait around: keep playing. When he tex
 - Typical Gamer stayed for the party and walked out with **$10,000** and Freddie's **gold Dubsta**. He later delivered it to [Randy](../gta-6-rare-car-locations-randy/) for **$14,500**, plus a **$5,000 bonus** for bringing it in without a scratch.
 - If you **choose to leave** when the alert comes on, Freddie still hands you some cash, and the **hurricane starts right away**, according to Typical Gamer.
 - Outside, the sky goes dark and the wind picks up. Your partner may text to check that you're okay.
+
+## Go as Lucia for the bunny pajamas
+
+Do the **second visit as Lucia** and pick **Stay** (Square on PS5) when the alert comes on. She leaves with **bunny pajamas**, a top and shorts that go straight to her wardrobe. Jason gets everything else but no clothes. LunarGaming, Swifterrs and Jay Dunna all show it.
+
+**Staying has a cost:** your relationship takes a hit, since your partner doesn't hear from you during the hurricane. LunarGaming got around it by **calling Jason from inside the bunker** before choosing. Jay Dunna tried texting and couldn't.
 
 ## Trophy
 

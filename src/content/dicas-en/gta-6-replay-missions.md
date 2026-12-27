@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "ZoneX", url: "https://www.youtube.com/watch?v=gcC0XGLDO30", titulo: "GTA 6 Beginner’s Guide Everything You Need To Know (No Timewasting)", minuto: "0:13", data: "2026-11-18T19:13:06-03:00" }
   - { tipo: youtube, canal: "Vice City Dispatch", url: "https://www.youtube.com/watch?v=in0rg1FNcGA", titulo: "15 Ways to Make Money in GTA 6, Ranked Worst to Best", minuto: "9:04", data: "2026-11-18T16:59:54-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", titulo: "GTA 6: How to save your game", data: "2026-11-18T21:00:00-03:00" }
+  - { tipo: youtube, canal: "Fix369", url: "https://www.youtube.com/watch?v=gZE4ZNvKG1o", titulo: "GTA 6: How to Skip a Failed Mission Checkpoint on PS5 | Xbox!", minuto: "0:17", data: "2026-12-14T03:30:27-03:00" }
 descoberto_em: "2026-11-19T18:09:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added that the fail screen lets you skip part of a mission (Fix369), with a link to the guide." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the secret cutscenes." }
   - { data: "2026-11-19T18:09:00-03:00", nota: "Published as confirmed: no mission replay according to ZoneX, GamesRadar+ and Vice City Dispatch; restarting from the start or a checkpoint according to GamesRadar+." }
 perguntas:
@@ -42,7 +44,7 @@ Loading works from the same menu. The full walkthrough is in [how to save in GTA
 
 ## Restarting the mission you're in
 
-You **can't save during a mission**. GamesRadar+ explains that you can still **restart the mission** from the menu (Start), either from the beginning or from the last checkpoint. That's handy for retrying a section that went wrong before you wrap it up. After the mission ends, it's locked in.
+You **can't save during a mission**. GamesRadar+ explains that you can still **restart the mission** from the menu (Start), either from the beginning or from the last checkpoint. That's handy for retrying a section that went wrong before you wrap it up. After the mission ends, it's locked in. If you fail a few times at the same spot, the **Failed** screen also lets you [skip that section](../gta-6-skip-cutscenes-quit-mission/).
 
 ## Making 15 slots count
 

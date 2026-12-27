@@ -28,8 +28,9 @@ fontes:
   - { tipo: youtube, canal: "Ash's Tutorials", url: "https://www.youtube.com/watch?v=7RIutNCucJg", titulo: "How To Reload In Gta 6 (Easy Guide)", minuto: "0:26", data: "2026-11-21T05:43:59-03:00" }
   - { tipo: youtube, canal: "EfiRun", url: "https://www.youtube.com/watch?v=G4C6KUyd2cs", titulo: "How to Reload in GTA 6 on PS5 and Xbox When Your Magazine Runs Low", minuto: "0:14", data: "2026-11-25T11:44:27-03:00" }
 descoberto_em: "2026-12-22T23:25:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Linked the swimming, grenade and cutscene guides." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Added a link to the guide on the roof, headlights, turn signals and horn." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Added the reload button: Square on PS5 and X on Xbox (Ash's Tutorials and EfiRun)." }
   - { data: "2026-12-23T07:47:00-03:00", nota: "Linked the new guide on how to fly." }
@@ -89,6 +90,8 @@ Sitting and leaning depends on where you stand: grass and sand get a sit, walls 
 
 Dropkicks, suplexes and chokes are combos built on the grab. They have their own page: [GTA 6 fighting moves](../gta-6-fighting-moves-dropkick-suplex-controls/).
 
+Press R3 (RS) while aiming a grenade to see where it'll land. To keep that line on, see [how to throw grenades](../gta-6-how-to-throw-grenades/).
+
 ## Driving: cars, motorcycles and boats
 
 The game puts all three in one category, so the buttons don't change when you jump on a boat.
@@ -142,6 +145,8 @@ If you played GTA 5, this is the big one: **turning a helicopter is no longer on
 | Go back up | X (A) | Square (X) |
 
 The phone doesn't work in the water.
+
+Tired halfway across? Diving uses a separate bar: see [how to swim faster and dive](../gta-6-how-to-swim-faster-dive/).
 
 ## Phone, map and menus
 

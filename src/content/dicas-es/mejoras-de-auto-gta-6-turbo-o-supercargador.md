@@ -21,8 +21,9 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-tuning-guide-best-upgrades/", titulo: "GTA 6: Car Tuning Guide (Best Upgrades)", data: "2026-12-04T14:09:28-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-vehicles", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Vehicles", data: "2026-11-21T15:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Transmisión nivel 3, Classic Muscle Setup, elevación y nitro: esos cuatro precios solo se habían escuchado en los videos. Se revisaron en la pantalla del taller, en los videos de Swedish Vice y Survitt Studios, y coinciden." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Publicada como confirmada: EenGamer y R-Byte Gaming Hub midieron por separado. El turbo gana en velocidad máxima y el supercargador responde antes, pero los canales no coinciden en cuál usar en general. Los precios del turbo y del supercargador se leyeron en el menú del taller." }
 perguntas:
   - { p: "¿Turbo o supercargador en GTA 6?", r: "Turbo para velocidad máxima y arrancones, si aceleras parado antes de salir. Supercargador para respuesta inmediata y autos que derrapan fácil. El resultado cambia según el auto." }
@@ -70,6 +71,8 @@ En las salidas normales de EenGamer, el supercargador solo ganó en el VSTR, que
 3. **Turbo o supercargador.** $5,400 o $4,800. El blower que sale por el capó, de Capri Classic, rinde igual que el supercargador normal, según Broughy1322. Solo cambia el aspecto.
 4. **Classic Muscle Setup, de Capri Classic.** Es un kit de ruedas de **$4,000** que sirve hasta en deportivos. En el Comet y el Jugular subió velocidad, aceleración, asfalto y todoterreno a la vez.
 5. **Las llantas, al final.** El kit de ruedas cambia tus llantas, así que comprarlas antes es pagar dos veces.
+
+Los precios de esta página se **leyeron en el menú del taller**, en los videos. El tuyo puede variar un poco según el auto.
 
 ¿Chocas mucho? Pon antes la [jaula o el parachoques reforzado](../auto-mas-resistente-jaula-antivuelco-gta-6/).
 

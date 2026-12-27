@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "5:55", data: "2026-11-18T22:01:31-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030", titulo: "GTA 6 Launch Live Updates", data: "2026-11-18T19:17:00-03:00" }
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
+  - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página de Game Informer sobre el perro del jet ski en GTA 6", data: "2026-11-25T13:56:23-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Ya no es una duda: según Game Informer, puedes aceptar el paseo con Lucia o con Jason." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el perro del jet ski en GTA 6?", r: "Aparece en Gambit Bay. Ve al centro de la bahía, salta al agua, deja el bote atrás y sigue nadando hasta que llegue." }
@@ -34,7 +36,7 @@ ZoneX, ZacCoxTV, T5G e InkTV mostraron el encuentro, y Kotaku también habló de
 2. En medio de la bahía, **salta al agua y deja el bote atrás**. ZoneX dice que tienes que estar perdido de verdad.
 3. Nada y espera. Después de un rato, el perro llega en jet ski y empieza a ladrar.
 4. El juego te deja **elogiarlo** o **regañarlo**. Elógialo.
-5. Súbete atrás.
+5. Súbete atrás. Según Game Informer, funciona con **Lucia o con Jason**.
 
 **¿No aparece?** Aléjate más de la costa.
 
@@ -55,7 +57,6 @@ Después de la primera visita puedes volver en bote. ZoneX enseña el punto exac
 ## Lo que no se sabe
 
 - Si el dinero se puede tomar más de una vez.
-- Si el perro aparece con Jason y también con Lucia.
 
 InkTV tiene una teoría: el perro sería la ayuda del juego para quien pasa demasiado tiempo atrapado en el agua.
 

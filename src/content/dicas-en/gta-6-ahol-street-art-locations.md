@@ -15,13 +15,15 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/", titulo: "GTA 6 Fine Art Standout Vehicle Locations", data: "2026-12-13T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-garage-locations/", titulo: "GTA 6 All Garage Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=C0_LHnR2iyw", titulo: "GTA 6 - All 112 Ahol Street Art Geographies Of Trash Locations", minuto: "0:40", data: "2026-12-11T17:28:57-03:00" }
+  - { tipo: youtube, canal: "WIZARD SPONGE", url: "https://www.youtube.com/watch?v=bLBIF4by3y8", titulo: "GTA 6: How to get the AHOL Blista (all 112 AHOL tags)", minuto: "32:10", data: "2026-12-02T10:15:36-03:00" }
 descoberto_em: "2026-12-17T12:48:00-03:00"
-atualizado_em: "2026-12-17T12:48:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "The reward includes $25,000: WIZARD SPONGE's balance goes up by that amount after the last scan. The livery also goes on sale at Vice Vinyl." }
   - { data: "2026-12-17T12:48:00-03:00", nota: "Published as verified: PowerPyx and WoW Quests show the same 112 pieces in 11 sets, all in Vice City, and the Ahol Blista reward, which appears in the game's vehicle menu in WoW Quests' video." }
 perguntas:
   - { p: "How many Ahol street art pieces are in GTA 6?", r: "112 pieces in 11 sets: mattresses, tires, wheels, fridges, armchairs, TVs, containers, cones, buckets, pallets and chairs. They're all in Vice City." }
-  - { p: "What do you get for scanning all Ahol street art in GTA 6?", r: "The Ahol Blista, a one-of-a-kind 1985 Dinka Blista in the artist's paint job. It waits in a garage in the Salton district, which becomes yours." }
+  - { p: "What do you get for scanning all Ahol street art in GTA 6?", r: "The Ahol Blista, a one-of-a-kind 1985 Dinka Blista in the artist's paint job. It waits in a garage in the Salton district, which becomes yours. You also get $25,000." }
   - { p: "Does Ahol street art count for 100% in GTA 6?", r: "No. According to PowerPyx it doesn't count for 100% or any trophy, and it isn't part of the 100 WAiNK locations either." }
 cortes: []
 ---
@@ -61,6 +63,10 @@ WoW Quests shows each piece with the neighborhood name on screen (like the South
 ## The reward: the Ahol Blista
 
 Once you scan the last piece, the reward garage opens up. PowerPyx says it's in the **Salton district** and it's called **Diablo Roofing**, with one parking spot. Inside is the **Ahol Blista**: the game's menu describes it as a **one-of-a-kind 1985 Dinka Blista with an "Ahol Sniffs Glue" design**, awarded for finding the whole Geographies of Trash series. It sits in the **Fine Art** category of standout vehicles.
+
+**You also get $25,000.** It lands in your account right after the last scan: WIZARD SPONGE went from $194,231 to $219,231. Then an unknown number texts you the location.
+
+The Ahol livery also goes on sale at **[Vice Vinyl](../gta-6-car-shop-locations-specialties/)**.
 
 The garage stays yours, so you also get one more spot to store a car. See the rest in [GTA 6 garage locations and prices](../gta-6-garage-locations-prices/).
 

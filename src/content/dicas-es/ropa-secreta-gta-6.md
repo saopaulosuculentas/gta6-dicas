@@ -28,9 +28,12 @@ fontes:
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
   - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Guía de guantes de Stealthy Gaming", data: "2026-12-24T08:21:38-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó el pijama de conejo de Lucia, del búnker de Freddie (LunarGaming y Swifterrs)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Respuesta sobre guantes rehecha con The Tab y Stealthy Gaming: la misión es Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar de la mascarilla quirúrgica: el hospital de Rockridge, por JumpmanGerm y Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Corrección: la calle se llama Grisette Ave, como sale en el mapa del juego en el video de IGN. Se sumó la duda sobre repetir la pelea y el enlace a la guía propia." }
@@ -132,6 +135,12 @@ Chaqueta de cuero negra con un esqueleto y una palmera en la espalda. Se consigu
 3. **Guarda el atuendo enseguida.** Entra a una tienda de ropa y guarda el look de Lucia **antes de volver al motel** después de Girls' Trip, al inicio del capítulo 2. Varios jugadores cuentan que ahí desaparece. Guardarlo suele servir, pero no es seguro.
 
 Lo mostraron: Grand Theft Guides y Beebom.
+
+### Pijama de conejo (Lucia, búnker de Freddie)
+
+Blusa y short con dibujo de conejo. Solo lo consigue Lucia, en la **segunda visita al búnker de Freddie**: cuando salga la alerta de huracán, elige **quedarte**. Queda en su armario. Mira [cómo entrar al búnker](../bunker-de-freddie-huracanes-gta-6/) y cómo evitar que Jason se moleste.
+
+Lo mostraron: LunarGaming y Swifterrs.
 
 ## Gorra Rod's Racing y lentes Double Bridge (Lucia)
 

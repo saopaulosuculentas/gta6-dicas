@@ -31,8 +31,9 @@ fontes:
   - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó que GTA 6 no tiene bolsa de valores, con el enlace a la guía." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Agregamos el aserradero de Stone Hills y el yate Undaunted." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el escondite de Donnie en el hangar SBW." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Enlaces a las guías de qué comprar y de pagos pendientes." }
@@ -159,5 +160,7 @@ En el capítulo 3 consigues una herramienta para forzar cerraduras. Desde ahí, 
 ## Protege tu dinero
 
 Si mueres o te arrestan con efectivo en el bolsillo, [lo pierdes](../pierdes-dinero-al-morir-gta-6/). Guárdalo en casa. Cuando el banco se desbloquea en la misión Buck Me del capítulo 1, MrDalekJD también pasa por un cajero antes de cada trabajo, porque el dinero en tu cuenta está seguro; solo puedes depositar en un cajero, no desde el teléfono.
+
+¿Buscabas acciones? **GTA 6 no tiene bolsa de valores**: mira [qué puedes hacer en su lugar](../bolsa-de-valores-invertir-gta-6/).
 
 ¿Ya tienes el dinero? Mira [en qué gastarlo](../en-que-gastar-dinero-gta-6/). Y si un pago no llega, lee [dinero pendiente y límite de BuckMe](../dinero-pendiente-limite-buckme-gta-6/).

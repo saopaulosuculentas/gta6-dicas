@@ -31,8 +31,9 @@ fontes:
   - { tipo: youtube, canal: "TheThirdMeteorite", url: "https://www.youtube.com/watch?v=B6RyC77bQ5s", titulo: "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!", minuto: "1:23", data: "2026-12-03T10:00:14-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added that GTA 6 has no stock market, with a link to the guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Stone Hills Sawmill and the Undaunted yacht." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Added Donnie's stash in the SBW hangar." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Linked the guides on what to buy and pending payments." }
@@ -161,5 +162,7 @@ In chapter 3 you get a tool to pick locks. From then on, pick stores with a **ba
 ## Protect your money
 
 If you die or get busted with cash in your pocket, you lose it. Stash it at home. Once the bank unlocks in the chapter 1 mission Buck Me, MrDalekJD also stops at an ATM before every job, since money in your account is safe; you can only deposit at an ATM, not from your phone. See [do you lose money when you die in GTA 6](../gta-6-lose-money-when-you-die/).
+
+Looking for stocks? **GTA 6 has no stock market**, so here is [what you can do instead](../gta-6-stock-market-invest-money/).
 
 Got the cash? Here are the [best things to buy](../gta-6-best-things-to-buy/). And if a payment is stuck, see [pending payments and the BuckMe limit](../gta-6-pending-payments-buckme-limit/).

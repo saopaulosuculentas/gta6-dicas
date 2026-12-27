@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=ildd0aaWpcQ", titulo: "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide", minuto: "1:03", data: "2026-11-24T03:54:09-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-sticky-bombs-in-gta-6/", titulo: "GTA 6 Sticky Bombs: Where to Buy and Get Them Free", data: "2026-12-03T21:58:09-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó cuándo se venden las bombas adhesivas y su precio (GAMES.GG)." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Se sumó el enlace a la guía de dónde encontrar una grúa." }
   - { data: "2026-12-22T21:37:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -32,7 +34,7 @@ perguntas:
 |---|---|
 | **Camioneta con cabrestante** (winch) | Bravado Bison 1800 o Vapid Montagne, por ejemplo. Una [grúa](../grua-ubicacion-como-usar-gta-6/) de la ciudad también sirve, pero es lenta para huir |
 | **Bloqueador de tinta** (Dye Pack Jammer) | Capítulo 3, al terminar **Credit Check**. Queda activo para siempre en los dos personajes |
-| **Bombas adhesivas** | Ammu-Nation. Unknown Player encontró unas **gratis** en el cuarto detrás de Yasmani |
+| **Bombas adhesivas** | Ammu-Nation, a $185, después de la misión **Credit Check** del capítulo 3, según GAMES.GG. Antes salen [agotadas](../como-lanzar-granadas-gta-6/). Unknown Player encontró unas **gratis** en el cuarto detrás de Yasmani |
 
 Sin el bloqueador, los billetes pueden traer **tinta rosa** que explota, los arruina y te marca para la policía. Se pueden robar cajeros antes, pero conviene **esperar al capítulo 3**.
 

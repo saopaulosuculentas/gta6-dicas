@@ -21,8 +21,9 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/guides/gta-6-car-tuning-guide-best-upgrades/", titulo: "GTA 6: Car Tuning Guide (Best Upgrades)", data: "2026-12-04T14:09:28-03:00" }
   - { tipo: site, canal: "NoobFeed", url: "https://www.noobfeed.com/articles/gta-6-upgrade-vehicles", titulo: "Grand Theft Auto 6 Guide | How to Upgrade Vehicles", data: "2026-11-21T15:00:00-03:00" }
 descoberto_em: "2026-12-26T20:50:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Level 3 transmission, Classic Muscle Setup, lift kit and nitrous: all four prices had only been heard in the videos. They were checked on the shop screen in the Swedish Vice and Survitt Studios videos, and they match." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Published as confirmed: EenGamer and R-Byte Gaming Hub ran separate tests. Turbo wins on top speed and the supercharger responds sooner, but the channels disagree on which to use overall. Turbo and supercharger prices were read from the in-game shop menu." }
 perguntas:
   - { p: "Is turbo or supercharger better in GTA 6?", r: "Turbo for top speed and drag runs, as long as you rev it before launching. Supercharger for instant response and cars that slide easily. Results vary by car." }
@@ -70,6 +71,8 @@ On EenGamer's normal launches, the supercharger only won in the VSTR, which has 
 3. **Turbo or supercharger.** $5,400 or $4,800. The big blower that sticks out of the hood at Capri Classic performs the same as a plain supercharger, according to Broughy1322. You're only paying for looks.
 4. **Classic Muscle Setup from Capri Classic.** This **$4,000** wheel kit even fits sports cars. On the Comet and the Jugular it raised speed, acceleration, asphalt and off-road at once.
 5. **Tires last.** The wheel kit replaces your tires, so buying them first means paying twice.
+
+The prices on this page were **read from the shop menu** in the videos. Yours may differ a little depending on the car.
 
 Crash a lot? Put a [roll cage or bash bars](../gta-6-roll-cage-bash-bars-car-strength/) ahead of all this.
 

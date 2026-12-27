@@ -38,9 +38,13 @@ fontes:
   - { tipo: youtube, canal: "GTA 6 Explained", url: "https://www.youtube.com/watch?v=aoLg-Y2S-K8", titulo: "How to Use the COP SCANNER in GTA 6! (Easy Guide)", minuto: "0:20", data: "2026-11-19T05:14:25-03:00" }
   - { tipo: youtube, canal: "How To Video Game", url: "https://www.youtube.com/watch?v=ypef36omRW4", titulo: "GTA 6: How to Get the Police Scanner", minuto: "0:00", data: "2026-11-19T05:41:53-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=VegInUMJ9S0", titulo: "How Cloud CCTV REALLY Works in GTA 6!", minuto: "2:43", data: "2026-12-20T15:00:31-03:00" }
+  - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
+  - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
+  - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó cómo esconderse en la caja de un camión o una van (Dafty, Shattered y The Tab) y el enlace a la guía para cambiarse de ropa." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "La alarma que suena sola es solo de la cámara en la nube, unos 4 minutos después de grabarte (ayuda del juego y TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el Cop Scanner, la radio de la policía en el celular (All Things How, GTA 6 Explained y How To Video Game)." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "La tabla de estrellas pasó de cinco a seis: gris llena es \"en camino\" y gris parpadeando es \"te perdieron de vista\" (pantalla de ayuda del juego, mostrada por TheProfessional)." }
@@ -149,7 +153,7 @@ BennyCentral, KultZ, KhrazeGaming y GamingBolt dan el mismo consejo: deja ropa e
 - **En el armario de casa:** arma el atuendo y guárdalo en un espacio con **Triángulo**. Si mantienes Triángulo, borras el que estaba guardado. Con **Cuadrado** mandas el atuendo al maletero, y le sale un ícono de auto.
 - **En el maletero:** mantén **L1** para abrir el inventario, entra en los artículos y después en los atuendos. Cambia de opción con **L2 y R2** y elige usarlo: Jason y Lucia se cambian a la vez.
 
-Según BennyCentral, puedes organizar la ropa del maletero en cualquier tienda que tenga probador.
+Según BennyCentral, puedes organizar la ropa del maletero en cualquier tienda que tenga probador. ¿Estás lejos de todo? Existe el [atuendo desechable](../como-cambiar-de-ropa-gta-6/), que te quitas en cualquier lugar.
 
 ## Rastreador en el auto robado
 
@@ -178,6 +182,18 @@ Mira tu flecha en el mapa, dice All Things How:
 - **Blanca:** saben dónde estás.
 
 Esto te esconde **a ti, no al auto**. Si buscan ese auto, usa otro. Con perros de la policía en la búsqueda, no te quedes quieto mucho tiempo.
+
+## O enciérrate en la caja de un camión
+
+Un camión o una van con puerta trasera y **sin ventanas** te esconde mejor que un auto. Dafty, Shattered y The Tab muestran el mismo truco:
+
+1. Primero haz que la policía te pierda de vista.
+2. Abre la puerta de atrás, súbete y **ciérrala**.
+3. Quédate quieto hasta que se vayan las estrellas. En la prueba de Dafty, los policías pasaron al lado sin abrir.
+
+**El lugar lo decide todo.** Dentro del **círculo pequeño y más intenso** del mapa, justo donde fue el crimen, a Dafty lo encontraron y le dispararon dos veces. Con el camión un poco afuera de ese círculo, funcionó.
+
+**Los perros de la policía lo arruinan.** Shattered avisa que te huelen ahí adentro.
 
 ## Hasta tres cambios de ropa en la misma fuga
 

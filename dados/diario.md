@@ -80,3 +80,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **26/12/2026 05:19** · 399 dicas no ar · 660 vídeos lidos · Ronda 26/12 4h20: em qual capitulo ficar, esconder HUD e minimapa, Sandking, cofres de Ocean Beach e Royal Bay, Zodiac Nipper, policia contra gangue
 - **26/12/2026 07:57** · 403 dicas no ar · 660 vídeos lidos · 26/12, 7h: advogado da lixeira, gangue San4San, cartas mais caras, cobertura e tiro sem mirar; cartas corrigidas para 480 em 18 colecoes; noticias da licenca no PS5 e do jogo de Dan Houser
 - **26/12/2026 20:59** · 409 dicas no ar · 660 vídeos lidos · 26/12, 20h20: cameras e nuvem, acessorios de armas, 14 oficinas, turbo ou supercharger, arma unica, modo foco; noticias da vinheta, TriMet e Spotify
+- **26/12/2026 23:01** · 415 dicas no ar · 660 vídeos lidos · Guias: trocar de roupa, roupa de policial, nadar e mergulhar, granada, pular cena, bolsa de valores; preços da oficina lidos na tela

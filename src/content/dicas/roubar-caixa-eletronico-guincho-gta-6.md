@@ -10,9 +10,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=ildd0aaWpcQ", titulo: "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide", minuto: "1:03", data: "2026-11-24T03:54:09-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-sticky-bombs-in-gta-6/", titulo: "GTA 6 Sticky Bombs: Where to Buy and Get Them Free", data: "2026-12-03T21:58:09-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou quando a bomba adesiva passa a vender e o preço (GAMES.GG)." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Entrou o link para o guia de onde achar guincho." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Publicada como confirmada: o GameSpot e o Unknown Player mostram o mesmo método (picape com guincho, arrancar o caixa e abrir com explosivo) e o bloqueador de tinta da missão Credit Check." }
 perguntas:
@@ -28,7 +30,7 @@ perguntas:
 
 - **Um veículo com guincho.** O [guincho de reboque](../guincho-onde-achar-como-usar-gta-6/) que anda pela cidade funciona, mas é lento na fuga. O melhor é uma **picape com guincho** (winch), como a Bravado Bison 1800 ou a Vapid Montagne.
 - **O bloqueador de tinta** (Dye Pack Jammer). Sem ele, as notas podem vir com **pacote de tinta rosa**, que explode, estraga o dinheiro e te pinta para a polícia. Ele libera no **capítulo 3**, ao terminar a missão **Credit Check**. Depois disso, fica ativo para sempre, nos dois personagens.
-- **Bombas adesivas** (sticky bombs). Vendem na Ammu-Nation. Segundo o Unknown Player, na oficina do **Yasmani**, na sala atrás dele, tem uma mesa com bombas **de graça**.
+- **Bombas adesivas** (sticky bombs). Vendem na Ammu-Nation por US$ 185, mas só depois da missão **Credit Check**, no capítulo 3, segundo o GAMES.GG. Antes, aparecem [esgotadas](../como-jogar-granada-explosivo-gta-6/). Segundo o Unknown Player, na oficina do **Yasmani**, na sala atrás dele, tem uma mesa com bombas **de graça**.
 
 O Unknown Player diz que dá para fazer desde o começo do jogo, mas que fica bem melhor a partir do capítulo 3.
 

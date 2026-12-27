@@ -36,8 +36,9 @@ fontes:
   - { tipo: youtube, canal: "HowToDevices", url: "https://www.youtube.com/watch?v=C2yf6zWUgI8", titulo: "GTA 6: How to Change Camera View", minuto: "0:24", data: "2026-11-18T22:13:50-03:00" }
   - { tipo: youtube, canal: "Tutorialy", url: "https://www.youtube.com/watch?v=PeslozkIu2M", titulo: "How to Change Car Camera View in GTA 6 - All Angles", minuto: "0:28", data: "2026-11-22T08:00:33-03:00" }
 descoberto_em: "2026-11-18T18:18:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entraram os botões de nadar e de jogar granada, com link para os guias." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "O touchpad do PS5 pode trocar a câmera: a opção se chama Touch Pad Button." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Entrou o link para o guia de capota, farol, seta e buzina." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Entrou o botão de recarregar: quadrado no PS5 e X no Xbox (Ash's Tutorials e EfiRun)." }
@@ -145,6 +146,11 @@ No meio de um tiroteio, a cura sai pela roda de armas:
 - **Capota, farol e pisca-alerta:** estão em [comandos do carro](../capota-farol-seta-buzina-comandos-carro-gta-6/).
 - **Buzina:** dirigindo, clique o **analógico esquerdo** (L3). Segundo o MrBossFTW, insistir na buzina pode fazer o carro da frente sair, ou deixar o motorista bravo a ponto de descer para brigar.
 - **Empurrar:** se o carro atolar ou ficar sem gasolina, desça, vá para trás dele e ande na direção do carro. O personagem começa a empurrar.
+
+## Na água e com granada
+
+- **Nadar rápido:** L3 (LS). **Mergulhar:** segure R1 (RB). **Subir:** X (A). O truque para não cansar está em [como nadar rápido e mergulhar](../como-nadar-rapido-mergulhar-gta-6/).
+- **Jogar granada:** mire com L2 e solte R2 (LT e RT). Aperte R3 mirando para ver onde vai cair. Para deixar a linha sempre ligada, veja [como jogar granada](../como-jogar-granada-explosivo-gta-6/).
 
 ## Helicóptero
 

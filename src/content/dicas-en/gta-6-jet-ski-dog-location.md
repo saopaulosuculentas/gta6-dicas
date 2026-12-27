@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "T5G", url: "https://www.youtube.com/watch?v=V9JgeA64VYE", titulo: "30 Secrets & Easter Eggs In GTA 6!", minuto: "5:55", data: "2026-11-18T22:01:31-03:00" }
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030", titulo: "GTA 6 Launch Live Updates", data: "2026-11-18T19:17:00-03:00" }
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
+  - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Game Informer page on the GTA 6 jet ski dog", data: "2026-11-25T13:56:23-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "No longer an open question: according to Game Informer, either Lucia or Jason can take the ride." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Fourth channel: InkTV got rescued by the jet ski dog too." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: ZoneX, ZacCoxTV and T5G all show the jet ski dog, and Kotaku reported it. The $1,218 payout was checked on the video frame." }
 perguntas:
@@ -37,6 +39,8 @@ Four channels showed the encounter (ZoneX, ZacCoxTV, T5G and InkTV), and Kotaku 
 3. Keep swimming and wait. After a while the dog arrives on a jet ski and starts barking.
 4. The game lets you **praise** or **scold** it. Praise it.
 5. Climb on the back of the jet ski.
+
+According to Game Informer, you can take the ride as **either Lucia or Jason**.
 
 ## Don't get off early
 
@@ -61,6 +65,5 @@ InkTV got picked up by the dog as well, and he has a theory: the jet ski dog wor
 ## Still unknown
 
 - Whether you can collect the money more than once.
-- Whether the dog shows up for both Jason and Lucia.
 
 For more early-game cash, see [how to make money fast in GTA 6](../gta-6-how-to-make-money/). More secrets are in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).

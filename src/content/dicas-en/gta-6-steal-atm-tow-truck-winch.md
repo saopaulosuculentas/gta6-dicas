@@ -12,9 +12,11 @@ imagens:
 fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/gta-6-steal-atm-tow-trucks/", titulo: "How To Tow Away And Steal ATMs In GTA 6", data: "2026-11-24T09:34:00-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=ildd0aaWpcQ", titulo: "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide", minuto: "1:03", data: "2026-11-24T03:54:09-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/how-to-get-sticky-bombs-in-gta-6/", titulo: "GTA 6 Sticky Bombs: Where to Buy and Get Them Free", data: "2026-12-03T21:58:09-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-25T10:50:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Added when sticky bombs go on sale and what they cost (GAMES.GG)." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Added a link to the tow truck locations guide." }
   - { data: "2026-11-25T05:00:00-03:00", nota: "Published as confirmed: GameSpot and Unknown Player show the same method (winch pickup, pull the ATM out, open it with explosives) and the Dye Pack Jammer from Credit Check." }
 perguntas:
@@ -30,7 +32,7 @@ perguntas:
 
 - **A vehicle with a winch.** [Tow trucks](../gta-6-tow-truck-location-how-to-use/) driving around the city work, but they're slow to escape in. The better pick is a **pickup with a winch**, like the Bravado Bison 1800 or the Vapid Montagne.
 - **The Dye Pack Jammer.** Without it, the bills can come with a **pink dye pack** that explodes, ruins the cash and marks you for the cops. It unlocks in **Chapter 3** when you finish the **Credit Check** mission, and it stays active for good on both characters.
-- **Sticky bombs.** Ammu-Nation sells them. According to Unknown Player, there's a table of **free** sticky bombs in the room behind **Yasmani** at his shop.
+- **Sticky bombs.** Ammu-Nation sells them for $185, but only after the Chapter 3 mission **Credit Check**, according to GAMES.GG. Until then they show up as [sold out](../gta-6-how-to-throw-grenades/). According to Unknown Player, there's a table of **free** sticky bombs in the room behind **Yasmani** at his shop.
 
 Unknown Player says you can do this from early in the game, but it gets much better from Chapter 3.
 

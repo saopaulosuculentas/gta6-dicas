@@ -26,9 +26,12 @@ fontes:
   - { tipo: youtube, canal: "JumpmanGerm", url: "https://www.youtube.com/watch?v=sfC8ftVyvmo", titulo: "GTA 6 Rare Covid Facemask location", minuto: "0:16", data: "2026-11-27T19:41:37-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/23/theres-only-one-pair-of-gloves-in-gta-6-and-this-is-how-to-get-them", titulo: "There's only one pair of gloves in GTA 6 and this is how to get them", data: "2026-12-23T12:20:13-03:00" }
   - { tipo: site, canal: "Stealthy Gaming", url: "https://stealthygaming.com/gta-6-gloves/", titulo: "Guia de luvas do Stealthy Gaming", data: "2026-12-24T08:21:38-03:00" }
+  - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
+  - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T05:10:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou o pijama de coelho da Lucia, do bunker do Freddie (LunarGaming e Swifterrs)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Resposta sobre luvas refeita com o The Tab e o Stealthy Gaming: a missão é a Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Segundo lugar da máscara cirúrgica: o hospital de Rockridge, por JumpmanGerm e Unknown Player." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Correção: a rua se chama Grisette Ave, como aparece no mapa do jogo no vídeo da IGN. Entrou a dúvida sobre repetir a luta e o link para o guia próprio." }
@@ -140,6 +143,12 @@ Jaqueta de couro preta com um esqueleto e uma palmeira nas costas. Sai no fim do
 3. **Salve a roupa logo.** Entre numa loja de roupa e guarde o visual da Lucia **antes de voltar ao motel** depois da missão Girls' Trip, no começo do capítulo 2. Jogadores contam que a jaqueta some nessa hora. Salvar costuma resolver, mas não é garantido.
 
 Mostraram: Grand Theft Guides e Beebom.
+
+### Pijama de coelho (Lucia, bunker do Freddie)
+
+Blusa e short com desenho de coelho. Só a Lucia ganha, na **segunda visita ao bunker do Freddie**: quando o alerta de furacão aparecer, escolha **ficar**. A peça vai para o guarda-roupa dela. Veja [como entrar no bunker](../bunker-freddie-furacao-gta-6/) e como não brigar com o Jason por causa disso.
+
+Mostraram: LunarGaming e Swifterrs.
 
 ## Boné Rod's Racing e óculos Double Bridge (Lucia)
 

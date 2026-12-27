@@ -15,13 +15,16 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/", titulo: "GTA 6 Fine Art Standout Vehicle Locations", data: "2026-12-13T12:00:00-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-garage-locations/", titulo: "GTA 6 All Garage Locations", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=C0_LHnR2iyw", titulo: "GTA 6 - All 112 Ahol Street Art Geographies Of Trash Locations", minuto: "0:40", data: "2026-12-11T17:28:57-03:00" }
+  - { tipo: youtube, canal: "WIZARD SPONGE", url: "https://www.youtube.com/watch?v=bLBIF4by3y8", titulo: "GTA 6: How to get the AHOL Blista (all 112 AHOL tags)", minuto: "32:10", data: "2026-12-02T10:15:36-03:00" }
+  - { tipo: youtube, canal: "Rayi19", url: "https://www.youtube.com/watch?v=BN0-iFtP844", titulo: "GTA 6: Cómo conseguir el COCHE y el GARAJE SECRETO de AHOL | 112 ubicaciones", minuto: "30:13", data: "2026-12-26T11:15:05-03:00" }
 descoberto_em: "2026-12-17T12:48:00-03:00"
-atualizado_em: "2026-12-17T12:48:00-03:00"
+atualizado_em: "2026-12-26T22:49:00-03:00"
 historico:
+  - { data: "2026-12-26T22:49:00-03:00", nota: "El premio incluye $25,000: el saldo sube esa cantidad en dos videos (WIZARD SPONGE y Rayi19). El diseño también queda a la venta en Vice Vinyl." }
   - { data: "2026-12-17T12:48:00-03:00", nota: "Publicada como confirmada: PowerPyx y WoW Quests muestran las 112 piezas en 11 conjuntos, solo en Vice City, y el Ahol Blista de premio, que aparece en el menú de vehículos del juego en el video de WoW Quests." }
 perguntas:
   - { p: "¿Cuántas piezas de arte de Ahol hay en GTA 6?", r: "Son 112 piezas en 11 conjuntos: colchones, neumáticos, ruedas, refrigeradores, sillones, televisores, contenedores, conos, baldes, palés y sillas. Todas están en Vice City." }
-  - { p: "¿Qué ganas al escanear todo el arte de Ahol en GTA 6?", r: "El Ahol Blista, un Dinka Blista de 1985 único con la pintura del artista. Está en un garaje del distrito de Salton, que pasa a ser tuyo." }
+  - { p: "¿Qué ganas al escanear todo el arte de Ahol en GTA 6?", r: "El Ahol Blista, un Dinka Blista de 1985 único con la pintura del artista. Está en un garaje del distrito de Salton, que pasa a ser tuyo. También recibes $25,000." }
   - { p: "¿El arte de Ahol cuenta para el 100% de GTA 6?", r: "No. Según PowerPyx, no cuenta para el 100% ni para trofeos, y tampoco entra en los 100 lugares de WAiNK." }
 cortes: []
 ---
@@ -61,6 +64,10 @@ WoW Quests muestra cada pieza con el nombre del barrio en pantalla (como los con
 ## El premio: el Ahol Blista
 
 Al escanear la última pieza se libera el garaje del premio. PowerPyx dice que está en el **distrito de Salton** y se llama **Diablo Roofing**, con un espacio. Adentro está el **Ahol Blista**: el menú del juego lo describe como un **Dinka Blista de 1985 único con el diseño "Ahol Sniffs Glue"**, para quien encuentra toda la serie Geographies of Trash. Está en la categoría **Fine Art** de los vehículos especiales.
+
+**También recibes $25,000.** Llegan a tu cuenta al escanear la última pieza: el saldo de WIZARD SPONGE pasó de $194,231 a $219,231, y el de Rayi19 subió lo mismo. Después un número desconocido te manda la ubicación.
+
+El diseño de Ahol queda además a la venta en **[Vice Vinyl](../talleres-de-personalizacion-gta-6-ubicaciones/)**.
 
 El garaje queda como tuyo, así que también ganas un espacio más para guardar un auto.
 
