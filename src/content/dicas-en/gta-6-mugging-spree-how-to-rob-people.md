@@ -1,6 +1,6 @@
 ---
 titulo: "GTA 6 Mugging Spree: How to Get $500 From Pedestrians With One Man"
-titulo_seo: "GTA 6 Mugging Spree Guide: $500 From One Man"
+titulo_seo: "GTA 6 Mugging Spree: $500 Fast From One Man"
 descricao_seo: "How to finish Mugging Spree in GTA 6: where to find the $1,000 bet guy in Vice Beach who carries $1,053, plus how to rob people and survive a mugging."
 resumo: "The shirtless guy in the park south of Vice Beach carries $1,053, double what Mugging Spree asks for. Go around noon."
 categoria: guias
@@ -16,10 +16,12 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-muggings-how-to-rob-people-get-mugged/", titulo: "GTA 6 Muggings: How to Rob People and Get Mugged", data: "2026-12-13T12:00:00-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-robbery-guide-how-to-rob-stores-banks-and-npcs", titulo: "GTA 6 Robbery Guide: How to Rob Stores, Banks, and NPCs", data: "2026-11-20T13:55:28-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-23T10:58:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster and a common question added. No facts changed." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Published as confirmed: IAMLEGEND091 and GuideRealm both finished the challenge with the same man in the same park. The map (0:33) and the $1,053 pickup were read from frames in both videos. The challenge rule comes from PowerPyx." }
 perguntas:
+  - { p: "Does looting a knocked-out person count for Mugging Spree?", r: "Yes. IAMLEGEND091 and GuideRealm both finished the challenge by taking the cash from a man who was already down." }
   - { p: "How do you complete Mugging Spree in GTA 6?", r: "Take $500 from pedestrians in one day without dying or getting arrested. The fastest way is the shirtless guy in the park at the south end of Vice Beach: he carries $1,053." }
   - { p: "Where is the $1,000 bet guy in GTA 6?", r: "In the big park at the southern tip of Vice Beach, on the grass near the two ponds, around noon. He's a random encounter, so he won't always be there." }
   - { p: "How do you rob people on the street in GTA 6?", r: "Aim with L2 (LT) and press Triangle (Y) on ROB. They may hand over the cash, run or fight back, and anyone watching can call the cops." }
@@ -27,7 +29,9 @@ perguntas:
 cortes: []
 ---
 
-**The shortcut for Mugging Spree is one man.** In the park at the southern tip of Vice Beach, a shirtless guy bets you **$1,000** that you can't choke him out. Take the bet, hold on to the end and loot him for **$1,053**. The challenge only asks for **$500**.
+**To finish Mugging Spree in GTA 6, go to the park at the southern tip of Vice Beach around noon and take $1,053 from the shirtless man there.** The challenge only asks for **$500 in one day**, so he covers it by himself.
+
+He bets you **$1,000** that you can't choke him out. Take the bet, hold on to the end and loot him.
 
 IAMLEGEND091 and GuideRealm both did it this way, in separate videos.
 

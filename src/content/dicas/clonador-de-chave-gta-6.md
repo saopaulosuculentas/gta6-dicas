@@ -97,4 +97,4 @@ O resto dos jeitos de levar um carro está em [como roubar carro](../como-roubar
 
 **Já tem o clonador?** Ele é a chave de um troféu rápido: roube a [Banshee azul da concessionária de Southside](../trofeu-infracao-capital-capital-offense-gta-6/).
 
-Um bom lugar para estrear: a [Dolos Exotic Car Rental](../dolos-exotic-car-rental-senha-cofre-gta-6/), em Crosstown, tem quatro carros de luxo que pedem o clonador.
+Um bom lugar para estrear: a [Dolos Exotic Car Rental](../dolos-exotic-car-rental-senha-cofre-gta-6/), em Crosstown, tem quatro carros de luxo que pedem o clonador. Outras lojas estão em [concessionárias do GTA 6](../concessionarias-gta-6-comprar-carro/).

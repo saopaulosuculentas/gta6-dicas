@@ -98,4 +98,4 @@ Other ways to take a car are in [how to steal cars](../gta-6-how-to-steal-cars/)
 
 **Got the cloner?** It opens the way to a quick trophy: steal the [blue Banshee from the Southside dealership](../gta-6-capital-offense-trophy-banshee-location/).
 
-A good place to try it: [Dolos Exotic Car Rental](../gta-6-dolos-exotic-car-rental-safe-code/) in Crosstown has four exotic cars that need the cloner.
+A good place to try it: [Dolos Exotic Car Rental](../gta-6-dolos-exotic-car-rental-safe-code/) in Crosstown has four exotic cars that need the cloner. For more showrooms, see [car dealership locations](../gta-6-car-dealership-locations/).

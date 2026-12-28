@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Black Eagle Import M306 Location (Free Suppressed Rifle)"
 titulo_seo: "GTA 6 Black Eagle M306 Location: Suppressed Rifle"
+descricao_seo: "The Black Eagle M306 in GTA 6 is in the warehouse next to the Black Eagle gun store in Balsero. Both ways into the hidden room, step by step."
 resumo: "The Black Eagle Import M306 TMR is hidden in the warehouse beside the Black Eagle gun store, near Griffin Shooting Range. Here are both ways into the room."
 categoria: segredos-e-locais
 status: confirmado
@@ -15,8 +16,9 @@ fontes:
   - { tipo: youtube, canal: "HarryNinetyFour", url: "https://www.youtube.com/watch?v=cVBUlscWYR0", titulo: "GTA 6 - Black Eagle Warehouse Walkthrough (All Codes)", minuto: "1:08", data: "2026-11-28T23:29:05-03:00" }
   - { tipo: youtube, canal: "ConCon", url: "https://www.youtube.com/watch?v=Z0iVAxOqaJk", titulo: "How to Open Black Eagle Door and Safe with Codes | Black Eagle Import Kalinga .50 Pistol", minuto: "2:31", data: "2026-11-22T17:09:03-03:00" }
 descoberto_em: "2026-11-22T10:40:00-03:00"
-atualizado_em: "2026-12-17T08:55:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-17T08:55:00-03:00", nota: "Added the office door code (789987) and the safe code (031462) with the Black Eagle Import Kalinga .50 pistol, read on the keypad in the HarryNinetyFour video; ConCon shows the target clue and the same safe opening." }
   - { data: "2026-11-22T10:40:00-03:00", nota: "Published as confirmed: WiLLiSGaming, Arekkz Gaming and Vexies all picked up this rifle." }
 perguntas:
@@ -25,7 +27,9 @@ perguntas:
   - { p: "Does the Black Eagle M306 have a suppressor?", r: "Yes, it comes with a suppressor and a scope already fitted." }
 ---
 
-The **Black Eagle Import M306 TMR** is in a hidden room inside the **warehouse next to the Black Eagle gun store**, west of Vice City. It's a semi-auto marksman rifle with a **suppressor and scope** already attached. WiLLiSGaming, Arekkz Gaming and Vexies have all picked it up.
+**The Black Eagle Import M306 in GTA 6 is in a hidden room inside the warehouse next to the Black Eagle gun store, in Balsero, west of Vice City.** It's free, and it's a semi-auto marksman rifle with a **suppressor and scope** already attached. A **rocket launcher** sits in the same room.
+
+WiLLiSGaming, Arekkz Gaming and Vexies have all picked it up.
 
 ## Map location
 

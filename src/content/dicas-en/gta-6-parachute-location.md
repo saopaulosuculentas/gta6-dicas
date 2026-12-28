@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Parachute Location: Where to Buy One, Free Spots and How to Use It"
 titulo_seo: "GTA 6 Parachute Location: Where to Buy and Use It"
+descricao_seo: "Where to get a parachute in GTA 6: buy one at an Ammu-Nation with the shirt icon, or grab a free one at any of the 25 base jump spots. Plus the buttons."
 resumo: "In GTA 6 you buy a parachute once at an Ammu-Nation that sells clothes. Free ones wait at all 25 base jump spots, on the Key Lento radio tower, on some skyscraper roofs and on Mount Kalaga."
 categoria: dicas
 status: confirmado
@@ -16,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "4:04", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=5ap9-onXybw", titulo: "GTA 6 - 7 Secret Items, Weapons & Hidden Money You Won't Want to Miss!", minuto: "15:52", data: "2026-11-19T18:00:22-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-22T20:02:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-22T20:02:00-03:00", nota: "Added the parachute cheat." }
   - { data: "2026-11-20T11:06:00-03:00", nota: "Now confirmed: GameSpot and Typical Gamer show the free parachute at every base jump spot, and Millzaa and Arekkz Gaming grab and use the single-use one on the Key Lento radio tower. Added the jump controls and a link to the base jump locations." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as unverified. Source: PC Gamer." }
@@ -28,7 +30,9 @@ perguntas:
   - { p: "Is there a parachute cheat in GTA 6?", r: "Yes. It unlocks after 50 skydives or base jumps from 300 feet or higher, after beating the story. The sequence is Right, Up, Left, Up, Right, Up, Left, Up, Right." }
 ---
 
-In GTA 6 you **only buy a parachute once**, at an Ammu-Nation that sells clothing. You can also find free ones at every base jump spot and on top of some buildings. PC Gamer explained where to buy one, GameSpot covered the base jump spots and controls, and Millzaa and Arekkz Gaming grabbed and used the free one on the Key Lento radio tower.
+**To get a parachute in GTA 6, go to an Ammu-Nation with the shirt icon on the map and take one from the rack.** You only pay once. For a free one, climb to any of the **25 base jump spots**, or to the top of the **Key Lento radio tower**, close to Jason's house.
+
+PC Gamer explained where to buy one, GameSpot covered the base jump spots and controls, and Millzaa and Arekkz Gaming used the free one on the radio tower.
 
 ## Where to buy one
 

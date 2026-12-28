@@ -5,16 +5,11 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 
 ## A fazer
 
-- gta-6-gun-store-unique-weapons: 12 / 541
-- página /en/unlocks-by-chapter/ (não é guia, é página especial): 10 / 537
-- As mais abertas a partir do ChatGPT (conferir se a primeira frase responde sozinha): yellow-shipping-containers-cutting-tool, mugging-spree-how-to-rob-people, meerwunder-wreck-loot, donnies-stash-sbw-hangar-location, early-money-warehouse, leonida-bay-shipwreck-safe-code-0521
 - Toda página EN sem `descricao_seo`, começando pelas de "onde fica" (`grep -L descricao_seo src/content/dicas-en/*.md`)
 
 ## Pistas das buscas (precisam de fonte antes de escrever)
 
-- "gta 6 vodka stuck on loading screen": 10 aparições. Parece travamento numa missão ou cena com vodca. Achar fonte e pôr na página do travamento.
 - "gta 6 how long does it take for valentina to call back": a página diz só "a while". Achar o tempo.
-- "how much money do you get for the hard drive gta 6": quanto se recebe pelo HD. Conferir se já temos.
 - "how much money do you have at the end of gta 6": idem.
 - "belleville randy car": carro do Randy em Belville. A página tem o Jugular; ver se dá para responder mais rápido.
 
@@ -37,6 +32,15 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 | crashing-loading-screen-fix | 10 | 857 | 8,6 |
 | rare-car-locations-randy | 4 | 634 | 14,7 |
 | radio-tower-easter-egg | 7 | 584 | 9,9 |
+
+## Feitas em 28/12 (reconferir cliques a partir de 6/1/2027)
+
+- gta-6-gun-store-unique-weapons (12 / 541): de 5 para as 28 armas.
+- página /en/unlocks-by-chapter/ (10 / 537, posição 6,4): título, abertura e pergunta "What locks after each chapter".
+- gta-6-rocket-launcher-location (erro corrigido: dá para comprar) e gta-6-red-hulk.
+- yellow-shipping-containers-cutting-tool, mugging-spree-how-to-rob-people, early-money-warehouse, leonida-bay-shipwreck-safe-code-0521 (as mais abertas pelo ChatGPT). Meerwunder e o esconderijo do Donnie já respondiam na primeira frase.
+- military-base-location, parachute-location, black-eagle-m306-location.
+- Tiradas da fila: "vodka" (é nome de port não oficial de PC, nunca em guia) e o disco rígido (o PowerPyx lista a missão sem recompensa).
 
 ## O que já se sabe
 

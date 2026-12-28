@@ -75,7 +75,7 @@ No cash. You can keep the crystal and, according to PowerPyx, take Rosebud's Spe
 1. **Bring Out the Chimp**, with Noah in Southside
 2. **Sisters of the Sea**, with Rosebud
 3. **Twin Flames**, with Tyler, Lucia only and after the first two
-4. **Dodo, Rise!**, which pays **$5,000**, according to PowerPyx
+4. **Dodo, Rise!**, which pays **$5,000**, according to PowerPyx. See [where the asset is in the park](../gta-6-dodo-rise-asset-location/)
 
 See more [Strangers and Freaks missions](../gta-6-strangers-and-freaks/). If you'd rather see animals without breaking the law, there's the [zoo](../gta-6-zoo-location-animals/).
 

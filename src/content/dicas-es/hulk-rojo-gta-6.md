@@ -1,6 +1,7 @@
 ---
-titulo: "Hulk rojo en GTA 6: quién es Kyle y de dónde sale"
-titulo_seo: "Hulk rojo en GTA 6: Kyle y la misión de las fresas"
+titulo: "Hulk rojo en GTA 6: dónde está la granja de Kyle, sus 3 misiones y la fresa"
+titulo_seo: "Hulk rojo en GTA 6: dónde está y sus 3 misiones"
+descricao_seo: "El Hulk rojo de GTA 6 es Kyle, en McKittrick Farm, Kelly County. Cómo empezar sus 3 misiones, si conviene comer la fresa y los dos finales."
 resumo: "El Hulk rojo de GTA 6 es Kyle, un granjero que se transforma por usar químicos en sus fresas gigantes. Al final puedes abrazarlo y ganar foco."
 categoria: easter-eggs
 status: confirmado
@@ -11,16 +12,48 @@ imagens:
 fontes:
   - { tipo: site, canal: "Kotaku", url: "https://kotaku.com/are-we-going-too-crazy-heres-why-rockstar-put-a-red-hulk-in-gta-6-2000758505", titulo: "'Are We Going Too Crazy?' Here's Why Rockstar Put A Red Hulk In GTA 6", data: "2026-11-19T18:00:00-03:00" }
   - { tipo: youtube, canal: "Aaraz Gaming", url: "https://www.youtube.com/watch?v=q33rR8_-yw4", titulo: "Hulk in GTA 6. (Kyle the hulk)", minuto: "0:27", data: "2026-11-20T06:11:36-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/", titulo: "GTA 6 Collect Chemicals for Kyle Walkthrough", data: "2026-12-07T19:40:12-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/", titulo: "GTA 6 Buddy? (Check on Kyle) Walkthrough", data: "2026-12-07T19:40:13-03:00" }
+  - { tipo: site, canal: "FinalBoss", url: "https://finalboss.io/gta-6-kyle-questline", titulo: "GTA 6 Kyle Questline: McKittrick Farm & Buddy? Choice", data: "2026-12-01T15:50:47-03:00" }
+  - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-mckittrick-giant-strawberry/", titulo: "GTA 6: How to Get Kyle's Mutated Strawberry for Max Stamina", data: "2026-12-09T12:00:00-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6", titulo: "All permanent stat upgrades in GTA 6", data: "2026-12-16T09:20:00-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/", titulo: "GTA 6 permanent stat upgrades: Every way to boost Health, Stamina & Focus", data: "2026-11-24T13:24:56-03:00" }
 descoberto_em: "2026-11-20T10:47:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Se agregan el lugar de la granja, las tres misiones y cómo empezarlas, los dos finales y qué hace la fresa (PowerPyx, FinalBoss, Shacknews, Dexerto y All Things How)." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Dónde está el Hulk rojo en GTA 6?", r: "En McKittrick Farm, en Kelly County. Solo se transforma en la tercera misión, Buddy? (Check on Kyle)." }
+  - { p: "¿Se puede comer la fresa de Kyle en GTA 6?", r: "Sí, es segura. Ninguna guía reporta un efecto malo. No coinciden en la mejora: Shacknews y Dexerto hablan de resistencia permanente, y PowerPyx y FinalBoss dicen que es temporal." }
   - { p: "¿Hay un Hulk en GTA 6?", r: "Hay un gigante rojo muy parecido. Es Kyle, un granjero que cultiva fresas y se transforma después de usar químicos en la plantación." }
   - { p: "¿Cómo se convierte el granjero en el Hulk rojo?", r: "Según Kotaku, usa químicos dudosos para que las fresas crezcan enormes, y la transformación es el resultado." }
   - { p: "¿Se puede abrazar al Hulk rojo en GTA 6?", r: "Sí. Al final de la escena aparece la opción de abrazar a Kyle (Triángulo en PS5), y el abrazo te da un refuerzo de foco." }
 ---
-El Hulk rojo de GTA 6 es **Kyle**, un granjero que se convierte en un gigante de piel roja. Según Kotaku, sale en una **misión secundaria** en la que ayudas a cultivar **fresas enormes**: Kyle usa **químicos dudosos** para lograrlo y termina transformado.
+**El Hulk rojo de GTA 6 es Kyle McKittrick, y está en McKittrick Farm, en Kelly County.** Es un granjero que se vuelve un gigante rojo por usar químicos dudosos en sus **fresas enormes**. Solo lo ves así en la última de sus **tres misiones**.
+
+## Cómo empezar las misiones de Kyle
+
+1. **Check Out McKittrick Farm** (capítulo 2). Lee el folleto de piloto en la pared de la recepción del **Starlet Motel**. Marca la granja en el mapa. Pilotas la avioneta y fumigas los campos. Paga **$400**.
+2. **Collect Chemicals for Kyle.** Te escribe más o menos **un día del juego** después. Busca la camioneta blanca en un complejo de una banda en **Leonard County** y déjala en el granero. Piden **$5,000**, pero PowerPyx dice que puedes negarte, pelear y llevártela. Paga **$1,000**.
+3. **Buddy? (Check on Kyle).** Es la del Hulk rojo. El mensaje tarda mucho más: a PowerPyx le llegó **a mitad del capítulo 3**, aunque dice que puede llegar en el 2 si sigues jugando.
+
+## ¿Conviene comer la fresa?
+
+**Sí, es segura.** Kyle la ofrece al final de la segunda misión: **Triángulo** (Y) para tomarla, **Cuadrado** (X) para rechazarla, y luego mantén **R1** (RB) para morderla. A All Things How le salió **"Max stamina increased"**, y Shacknews y Dexerto la listan como mejora permanente. **PowerPyx y FinalBoss no coinciden** y dicen que es temporal. Nadie vio nada malo.
+
+## Los dos finales (spoiler)
+
+Para aquí si quieres llevarte la sorpresa de la tercera misión.
+
+En la tercera misión, la policía rodea la granja. **Guarda antes de acercarte.**
+
+| Qué haces | Qué pasa | Premio |
+|---|---|---|
+| Te quedas lejos y esperas | Kyle escapa y derriba a los policías. Después puedes hablarle y abrazarlo | Nada |
+| Le dices a la policía **Kyle's friend** y luego **I'm fine** | Te pones el traje de protección y debes derribar a Kyle antes de que mate a los agentes | **$5,000** |
+
+Los dos cierran la línea de Kyle.
 
 ## Quién es Kyle
 

@@ -157,4 +157,4 @@ O registro não saiu porque faltou dinheiro. Ele tinha US$ 25.392 no banco e US$
 
 **Com GTA+:** segundo o GamesRadar+ e o PC Gamer, quem assina o GTA+ ganha **10% a mais** ao vender na Pay 'n' Spray um carro que já é seu. O GamesRadar+ avisa que os carros que vêm com a edição Ultimate **não podem ser vendidos**. O resto da lista está em [o que o GTA+ libera no GTA 6](../gta-plus-gta-6-o-que-libera/).
 
-O Waink It avisa se o carro serve para o Moses ou para o Randy. Vender carro é um dos jeitos que mais rende dinheiro no capítulo 2; veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/). E para despistar a polícia depois de um roubo, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/).
+O Waink It avisa se o carro serve para o Moses ou para o Randy. Vender carro é um dos jeitos que mais rende dinheiro no capítulo 2; veja [como ganhar dinheiro no GTA 6](../como-ganhar-dinheiro-gta-6/). E para despistar a polícia depois de um roubo, veja [como fugir da polícia](../como-fugir-da-policia-gta-6/). Quer saber se dá para comprar? Veja as [concessionárias do GTA 6](../concessionarias-gta-6-comprar-carro/).

@@ -155,4 +155,4 @@ No pudo pagarlo: tenía $25,392 en el banco y $9,671 en efectivo. En la imagen, 
 
 **Con GTA+:** según GamesRadar+ y PC Gamer, quien tiene GTA+ gana **10% más** al vender en Pay 'n' Spray un auto que ya es suyo. GamesRadar+ avisa que los autos de la edición Ultimate **no se pueden vender**.
 
-WAiNK It indica si el auto le sirve a Moses o a Randy. Los detalles de precios están en [cómo vender autos](../como-vender-autos-gta-6/). Para despistar a la policía después del robo, mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/).
+WAiNK It indica si el auto le sirve a Moses o a Randy. Los detalles de precios están en [cómo vender autos](../como-vender-autos-gta-6/). Para despistar a la policía después del robo, mira [cómo escapar de la policía](../como-escapar-de-la-policia-gta-6/). ¿Quieres saber si se pueden comprar? Mira las [concesionarias de GTA 6](../concesionarias-gta-6-comprar-autos/).

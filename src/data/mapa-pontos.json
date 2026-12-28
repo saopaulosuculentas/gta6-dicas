@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "categorias": [
   {
    "id": "colecionavel",
@@ -7216,9 +7216,9 @@
     "es": "lanzacohetes-ubicacion-gta-6"
    },
    "dica_titulo": {
-    "pt": "Onde achar lança-foguetes no GTA 6",
-    "en": "Where to Find a Rocket Launcher in GTA 6",
-    "es": "Dónde encontrar el lanzacohetes en GTA 6 (búnker del deshuesadero)"
+    "pt": "Onde achar lança-foguetes no GTA 6: de graça no porão ou por US$ 16 mil",
+    "en": "GTA 6 Rocket Launcher Location: Free in a Bunker or $16,000 in Stores",
+    "es": "Dónde encontrar el lanzacohetes en GTA 6: gratis en un sótano o por $16,000"
    },
    "status": "confirmado"
   },
@@ -12372,6 +12372,36 @@
     "pt": "Missão do Skunk Ape (Mr. Mangrove) no GTA 6: como começar e ganhar o rifle sniper camuflado",
     "en": "GTA 6 Bigfoot (Skunk Ape) Mission: How to Start It and Get the Camo Sniper Rifle",
     "es": "Misión del Skunk Ape en GTA 6: cómo empezarla, los 3 finales y el rifle camuflado"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "dodo-rise-ovo-de-dodo",
+   "categoria": "missao",
+   "titulo": {
+    "pt": "Dodo, Rise! (ovo de dodô)",
+    "en": "Dodo, Rise! (dodo egg)",
+    "es": "Dodo, Rise! (huevo de dodo)"
+   },
+   "resumo": {
+    "pt": "Começa na entrada do parque. O ovo fica na casinha de vidro da ilha central.",
+    "en": "Starts at the park entrance. The egg is in the glass building on the central island.",
+    "es": "Empieza en la entrada del parque. El huevo está en la caseta de vidrio de la isla central."
+   },
+   "bairro": "Emerald Springs",
+   "condado": "Kelly County",
+   "x": 1190,
+   "y": 1517,
+   "aprox": true,
+   "dica": {
+    "pt": "dodo-rise-ativo-no-parque-gta-6",
+    "en": "gta-6-dodo-rise-asset-location",
+    "es": "dodo-rise-activo-en-el-parque-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Dodo, Rise! no GTA 6: onde fica o ativo no parque (o ovo de dodô)",
+    "en": "GTA 6 Dodo, Rise! Asset Location: Where to Find the Egg in the Park",
+    "es": "Dodo, Rise! en GTA 6: dónde está el activo en el parque (el huevo de dodo)"
    },
    "status": "confirmado"
   },

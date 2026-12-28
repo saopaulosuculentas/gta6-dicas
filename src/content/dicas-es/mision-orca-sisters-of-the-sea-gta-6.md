@@ -75,7 +75,7 @@ Dinero, nada. Puedes guardar el cristal y, según PowerPyx, llevarte la camionet
 1. **Bring Out the Chimp**, con Noah, en Southside
 2. **Sisters of the Sea**, con Rosebud
 3. **Twin Flames**, con Tyler, solo con Lucia y después de las dos primeras
-4. **Dodo, Rise!**, que paga **$5,000**, según PowerPyx
+4. **Dodo, Rise!**, que paga **$5,000**, según PowerPyx. Mira [dónde está el activo en el parque](../dodo-rise-activo-en-el-parque-gta-6/)
 
 Mira otras [misiones de extraños](../misiones-de-extranos-gta-6/). Si prefieres ver animales sin romper la ley, está el [zoológico](../zoologico-gta-6-donde-esta-animales/).
 

@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Early Money Warehouse: Where It Is and What to Loot"
 titulo_seo: "GTA 6 Early Money Warehouse: $10K, a Rifle and a Safe"
+descricao_seo: "The early money warehouse in GTA 6 is near Hamlet, in the south of Vice-Dale County. How to get there, what to loot and how to open the safe with no code."
 resumo: "South of Vice-Dale County, close to Jason's house, an abandoned warehouse holds a cash bag, a rifle, an SMG, contraband and a safe with a collectible card. You can go right after the prologue."
 categoria: dinheiro
 status: confirmado
@@ -20,8 +21,9 @@ fontes:
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "3:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=od4yuK67yhk", titulo: "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)", minuto: "0:47", data: "2026-11-19T20:45:16-03:00" }
 descoberto_em: "2026-11-19T14:36:00-03:00"
-atualizado_em: "2026-12-26T07:40:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Fixed: selling the card doesn't remove it from your collection." }
   - { data: "2026-11-20T11:03:00-03:00", nota: "Four more channels at the same warehouse (Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral). Added the card's name (Leroy Rook Silver, from the 24-card Vice City Narcos set), $400 per drug brick, FuriousFade's $11,600 sale at Donnie's and the tip to compare Donnie and Brian before selling." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Two more channels at the same warehouse (DooDooPoo and YTLukeyy); Brian's lockup code 7700 and the drug bag selling for $10,000." }
@@ -33,7 +35,9 @@ perguntas:
   - { p: "How do you open the warehouse safe in GTA 6?", r: "There's no code. Slowly turn the right stick until the circle fills quickly, and the lock breaks." }
 ---
 
-Early in GTA 6 you can leave Jason's house and come back with **over $10,000**, a **rifle** and an **SMG**. It's all in an abandoned warehouse in the south of **Vice-Dale County**. Whoever was inside is already dead, so there's **no shootout**: walk in and take it. GrandTheftIntel, DPJ, LoDj1c, DooDooPoo, YTLukeyy, Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral all showed the same spot.
+**The early money warehouse in GTA 6 is a red building near Hamlet, in the south of Vice-Dale County, next to a quarry.** You can go **right after the prologue**, and there's **no shootout**: everyone inside is already dead. You leave with around **$10,000** in cash and goods, a **rifle** and an **SMG**. The safe has no code: turn the right stick slowly until the lock breaks.
+
+GrandTheftIntel, DPJ, LoDj1c, DooDooPoo, YTLukeyy, Arekkz Gaming, FuriousFade, Rodwenn and BennyCentral all showed the same spot.
 
 ## Where it is
 

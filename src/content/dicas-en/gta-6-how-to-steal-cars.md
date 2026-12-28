@@ -135,4 +135,4 @@ He couldn't afford it in the end. He had $25,392 in the bank and $9,671 in cash,
 
 **With GTA+:** according to GamesRadar+ and PC Gamer, GTA+ members get **10% more** when they sell a car they own at a Pay 'n' Spray. GamesRadar+ adds that the cars that come with the Ultimate Edition **can't be sold** at all. The full list of perks is in [every GTA+ reward in GTA 6](../gta-6-gta-plus-rewards/).
 
-Waink It tells you if a car suits Moses or Randy. Selling cars is one of the best earners in chapter 2: see [how to make money fast](../gta-6-how-to-make-money/). To shake the cops after a theft, see [how to lose the police](../gta-6-how-to-lose-the-police/).
+Waink It tells you if a car suits Moses or Randy. Selling cars is one of the best earners in chapter 2: see [how to make money fast](../gta-6-how-to-make-money/). To shake the cops after a theft, see [how to lose the police](../gta-6-how-to-lose-the-police/). Wondering if you can just buy one? See [car dealerships in GTA 6](../gta-6-car-dealership-locations/).

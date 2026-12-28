@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Leonida Bay Shipwreck: Safe Code 0521, Captain's Hat and Rocket Launcher"
 titulo_seo: "GTA 6 Shipwreck Safe Code 0521 (Leonida Bay)"
+descricao_seo: "The GTA 6 shipwreck safe code is 0521. Where the Leonida Bay wreck is, how to reach the safe on the bridge, and where the hat and rocket launcher are."
 resumo: "The Leonida Bay shipwreck safe code in GTA 6 is 0521. The half-sunk cargo ship also has a captain's hat and a rocket launcher down in the hold."
 categoria: segredos-e-locais
 status: confirmado
@@ -14,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "TheRetroManiac", url: "https://www.youtube.com/watch?v=WULLsVBJcI0&t=279s", titulo: "Grand Theft Auto VI Secret Captain's Hat & Hidden Safe Inside Sunken Ship Wreckage!", minuto: "4:39", data: "2026-11-29T12:00:00-03:00" }
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=yRhsRWkyq_0&t=294s", titulo: "GTA 6 Secret Cargo Shipwreck - Captain's Hat, Rocket Launcher, and Cash Location (Cargo Ships)", minuto: "4:54", data: "2026-12-06T12:00:00-03:00" }
 descoberto_em: "2026-12-22T20:38:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Published as confirmed: the safe display reads 0521 in the TheRetroManiac and Incredilags videos, and it opens in both. Where the number comes from (marks on the hull) has a single source." }
 perguntas:
   - { p: "What is the shipwreck safe code in GTA 6?", r: "0521. The safe is on the bridge, in the back room next to the charts." }
@@ -23,7 +25,7 @@ perguntas:
   - { p: "What's inside the GTA 6 shipwreck?", r: "Cash in the safe, a captain's hat on the bridge and, down in the flooded hold, cocaine and a rocket launcher. There's a shark nearby." }
 ---
 
-**The Leonida Bay shipwreck safe code is 0521.** The wreck is a half-sunk cargo ship, and the safe is on the part that's still dry: the bridge. Don't skip the zero, since the code has four digits.
+**The shipwreck safe code in GTA 6 is 0521.** The wreck is in **Leonida Bay**, off the west coast of Mariana County, north of Mile Zero Air Station. The safe is on the **bridge**, in the back room, above the water. Don't skip the zero, since the code has four digits.
 
 The display reads 0521 in both the TheRetroManiac and Incredilags videos, and the safe opens in each one.
 

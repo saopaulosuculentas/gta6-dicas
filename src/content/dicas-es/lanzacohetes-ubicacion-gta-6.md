@@ -1,6 +1,7 @@
 ---
-titulo: "Dónde encontrar el lanzacohetes en GTA 6 (búnker del deshuesadero)"
+titulo: "Dónde encontrar el lanzacohetes en GTA 6: gratis en un sótano o por $16,000"
 titulo_seo: "Lanzacohetes en GTA 6: dónde encontrarlo gratis"
+descricao_seo: "Dónde está el lanzacohetes en GTA 6: el gratis bajo un tráiler en Balsero, las tiendas que venden el H-AT por $16,000 y dónde comprar cohetes."
 resumo: "El lanzacohetes de GTA 6 está en un sótano secreto bajo un tráiler, frente al Griffin Shooting Range, en Balsero. Hay otro en un almacén de Black Eagle."
 categoria: segredos-e-locais
 status: confirmado
@@ -16,18 +17,25 @@ fontes:
   - { tipo: youtube, canal: "Millzaa", url: "https://www.youtube.com/watch?v=GDOev2tWm78", titulo: "Get RICH Early in GTA 6 With THESE INSANE Secret Money Spots + Legendary Guns", minuto: "15:15", data: "2026-11-19T20:00:17-03:00" }
   - { tipo: youtube, canal: "Rodwenn", url: "https://www.youtube.com/watch?v=MFODY60097U", titulo: "DO NOT MISS These SECRET EARLY GAME ITEMS In GTA 6 (Secret Guns, Car and $30,000)", minuto: "5:22", data: "2026-11-19T14:40:50-03:00" }
   - { tipo: youtube, canal: "FuriousFade", url: "https://www.youtube.com/watch?v=rPA0QpIjEHA", titulo: "FINDING HIDDEN STASHES WITH CRAZY LOOT IN GTA 6!", minuto: "6:24", data: "2026-11-19T18:46:12-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-get-grenade-launcher-rocket-launcher/", titulo: "GTA 6 How to Get Grenade Launcher & Rocket Launcher", data: "2026-11-19T00:44:35-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-24-ammu-nation-locations-and-stock/", titulo: "GTA 6 Ammu-Nation Locations: All 24 and the Best Gun Store", data: "2026-12-22T04:30:52-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/where-to-find-rocket-launcher-in-gta-6/", titulo: "GTA 6 Guide: Where to Find Rocket Launcher", data: "2026-11-20T18:10:16-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/", titulo: "GTA 6 Hauners H-AT: Stats, Price & How to Get It", data: "2026-11-25T13:09:00-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-22T20:23:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Corregido: los cohetes sí se compran. PowerPyx y Dexerto dicen que las tiendas Expanded venden el Hauners H-AT por $16,000, y PowerPyx y GAMES.GG agregan que tienen la munición. Se suman cuatro lanzacohetes gratis más." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el lanzacohetes en GTA 6?", r: "En un sótano bajo un tráiler viejo, cruzando la calle desde el Griffin Shooting Range, en Balsero, al oeste de Vice City. Hay un segundo en un almacén de Black Eagle." }
   - { p: "¿Cuántos cohetes trae el lanzacohetes del deshuesadero?", r: "Cuatro: uno cargado y tres de reserva, como muestra la rueda de armas en el video." }
   - { p: "¿Pierdes el lanzacohetes si mueres en GTA 6?", r: "Sí. WiLLiSGaming dice que no es un arma única, así que desaparece si mueres." }
-  - { p: "¿Se pueden comprar cohetes en GTA 6?", r: "Según WiLLiSGaming, no. Por eso recomienda guardarlos para cuando de verdad los necesites." }
+  - { p: "¿Se pueden comprar cohetes en GTA 6?", r: "Sí. Las seis tiendas de armas Expanded venden el Hauners H-AT por $16,000 y también su munición, según PowerPyx y GAMES.GG." }
 ---
 
-El lanzacohetes más fácil de conseguir en GTA 6 está escondido en un **sótano bajo un tráiler viejo**, justo cruzando la calle desde el **Griffin Shooting Range**, un campo de tiro de **Balsero**, al oeste de Vice City. Abajo hay un lanzacohetes con **4 cohetes**, algunas granadas y la pistola ametralladora única **Conspiracist Type 9**. Cinco canales ya fueron al lugar: WiLLiSGaming, Milo, Millzaa, Rodwenn y FuriousFade. WiLLiSGaming encontró además un segundo lanzacohetes en un **almacén de Black Eagle**.
+**El lanzacohetes gratis de GTA 6 está en un sótano bajo un tráiler viejo, cruzando la calle desde el Griffin Shooting Range, en Balsero, al oeste de Vice City.** Trae **4 cohetes**. Si prefieres pagar, las tiendas de armas Expanded venden el mismo **Hauners H-AT** por **$16,000**.
+
+En el sótano también hay granadas y la pistola ametralladora única **Conspiracist Type 9**. Cinco canales fueron al lugar: WiLLiSGaming, Milo, Millzaa, Rodwenn y FuriousFade.
 
 ## Dónde está: frente al Griffin Shooting Range
 
@@ -53,14 +61,25 @@ En el video de FuriousFade, el aviso en pantalla llama al arma **H-AT Launcher**
 ## Cuántos cohetes trae
 
 - **4 cohetes.** La rueda de armas en el video de WiLLiSGaming muestra 1 cargado y 3 de reserva.
-- WiLLiSGaming dice que los cohetes no se compran, así que guárdalos para la parte final de la historia o para una emergencia de verdad.
+- **Puedes comprar más.** Las tiendas Expanded tienen la munición, según PowerPyx y GAMES.GG. Ninguna fuente muestra el precio de cada cohete.
 - **El lanzacohetes no es un arma única.** Si mueres con él, lo pierdes, así que no lo saques hasta que lo necesites.
 
-WiLLiSGaming menciona otros lanzacohetes en el mapa, pero no dice dónde están, aparte del de Black Eagle.
+## Otros lanzacohetes gratis
+
+- **Brooks Boatworks**, cerca de Port Gellhorn: en un cuarto del **tercer nivel** del almacén principal, según GAMES.GG. El lugar tiene guardias. Mira la [guía de Brooks Boatworks](../codigo-caja-fuerte-brooks-boatworks-gta-6/).
+- **Barco hundido de Leonida Bay:** en la bodega inundada. Mira la [guía del barco](../barco-hundido-leonida-bay-codigo-0521-gta-6/).
+- **Casa Guardia:** en el techo, según Beebom. Mira la [guía de Casa Guardia](../casa-guardia-gta-6-codigo-caja-fuerte-1965/).
+- **Casa en la costa de Key Lento:** en la bañera, en la casa con el cuarto secreto de Dexter que encontró IGN. Mira la [guía de Dexter](../apartamento-de-dexter-morgan-gta-6/).
+
+## Dónde comprar el lanzacohetes
+
+El **Hauners H-AT** cuesta **$16,000** y solo lo venden las tiendas con inventario **Expanded**. PowerPyx y GAMES.GG nombran las mismas seis: **Big Shots** (Hamlet), **Woodhatch** (Capri), **Black Eagle** (Balsero), y **Iron & Oak**, **Phil's** y **Prestige Firearms** en Vice City.
+
+Ahí también hay dos lanzagranadas: el Hillinger Boomer por $12,000 y el Deever Tech GLR40 por $15,500. Mira qué más tiene cada una en [armas únicas de las tiendas](../armas-exclusivas-tiendas-de-armas-gta-6/).
 
 ## El segundo: el almacén de Black Eagle
 
-En el almacén de Black Eagle, donde está el rifle **Black Eagle Import M306 TMR**, hay otro lanzacohetes. Con los dos, según su cuenta, son **2 lanzacohetes y 8 cohetes**. WiLLiSGaming no muestra dónde está el almacén en el mapa, y entrar es complicado: solo Lucia cabe por el hueco que lleva al rifle. Los detalles están en la guía del [rifle Black Eagle M306](../rifle-black-eagle-m306-ubicacion-gta-6/) y en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
+En el almacén de Black Eagle, donde está el rifle **Black Eagle Import M306 TMR**, hay otro lanzacohetes. Con los dos, según la cuenta de WiLLiSGaming, son **2 lanzacohetes y 8 cohetes**. Él no muestra dónde está el almacén en el mapa, y entrar es complicado: solo Lucia cabe por el hueco que lleva al rifle. Los detalles están en la guía del [rifle Black Eagle M306](../rifle-black-eagle-m306-ubicacion-gta-6/) y en [armas únicas](../armas-unicas-ubicaciones-gta-6/).
 
 ## El arma que viene con él
 

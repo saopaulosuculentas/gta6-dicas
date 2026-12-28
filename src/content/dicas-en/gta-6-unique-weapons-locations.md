@@ -477,7 +477,7 @@ RaidAway doesn't name the guns. The names come from GAMES.GG, and the 556 shows 
 
 ## Unique weapons you can buy
 
-Every gun store sells one or two exclusive variants, marked with the golden gun icon. Chuck's Tackle & Shot in Key Lento has the **Mahi Nipper .38** for **$1,160**, and Big Shots in Hamlet has **The Silver 1922** for **$2,210**: Arekkz Gaming and BennyCentral show the same prices. The full list, with bundles, is in [GTA 6 gun store unique weapons](../gta-6-gun-store-unique-weapons/).
+Every gun store sells one or two exclusive variants, marked with the golden gun icon. Chuck's Tackle & Shot in Key Lento has the **Mahi Nipper .38** for **$1,160**, and Big Shots in Hamlet has **The Silver 1922** for **$2,210**: Arekkz Gaming and BennyCentral show the same prices. All 28 store exclusives, with prices, are in [GTA 6 gun store unique weapons](../gta-6-gun-store-unique-weapons/).
 
 ## Super 400, Twin's Laird 350 and Gun Nut SMS-01
 

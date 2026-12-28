@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Yellow Shipping Containers: What's Inside and Where to Use the Cutting Tool"
-titulo_seo: "GTA 6 Shipping Containers: Loot, Guns and Cars"
+titulo_seo: "GTA 6 Yellow Containers: How to Open Them and Loot"
+descricao_seo: "How to open the yellow containers in GTA 6: which mission gives you the cutting tool, where the best ones are and what guns, cash and cars are inside."
 resumo: "Once you get the cutting tool in Chapter 3, GTA 6's yellow shipping containers turn into loot boxes: machine guns, a legendary rifle, $10,000 and a luxury watch, even unique cars."
 categoria: segredos-e-locais
 status: confirmado
@@ -18,8 +19,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=F64GfiO3d94", titulo: "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!", minuto: "13:09", data: "2026-12-24T19:30:24-03:00" }
   - { tipo: youtube, canal: "TheProfessional", url: "https://www.youtube.com/watch?v=nQHwbGcymFg", titulo: "How To Rob The Docks In GTA 6, All Scoop Crates, How To Get 2 Unique Guns And A Rare Super Car", minuto: "0:00", data: "2026-11-26T01:05:58-03:00" }
 descoberto_em: "2026-12-02T04:40:00-03:00"
-atualizado_em: "2026-12-25T07:48:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the two Stone Hills Sawmill containers and a link to the port guide." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Dexerto counts 186 containers on the map and lists five more finds: the Cargo H&L .38 revolver, Monster Futo, Annis Pixel Elegy, Lagoon Schafter and Oubliette Coquette." }
   - { data: "2026-12-17T05:37:00-03:00", nota: "Karpo Gaming shows the same high container just outside Millport, golf clubs included, and also calls the rifle the Copperhead W14. Added the truck step." }
@@ -31,7 +33,9 @@ perguntas:
   - { p: "Are there cars inside containers in GTA 6?", r: "Yes. SubscribeForTacos found a matte black car with a gold stripe that sold for $18,000, and Zancudo lists a Blazer, a Sovereign motorcycle and an Albany Hermes in containers around Port Gellhorn." }
 ---
 
-**In GTA 6, yellow shipping containers can be cut open with the cutting tool.** What's inside ranges from cheap jewelry to machine guns, a legendary rifle, cash with a luxury watch and even **unique cars**. SubscribeForTacos and Zancudo both show containers being opened.
+**To open the yellow containers in GTA 6, you need the cutting tool, which you get in Chapter 3 during the mission Meet the Heders.** The best ones are at the **Port of Vice City**, on **Draper Island** by Port Gellhorn and in the yards near **Millport**. Inside there are machine guns, a legendary rifle, about **$10,000** with a luxury watch, and even **unique cars**.
+
+SubscribeForTacos and Zancudo both show containers being opened.
 
 ## Before you start
 

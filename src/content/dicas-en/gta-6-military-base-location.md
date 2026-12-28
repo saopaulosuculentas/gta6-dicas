@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Military Base Location: How to Get Into Mile Zero Air Station"
 titulo_seo: "GTA 6 Military Base Location and How to Get In"
+descricao_seo: "The GTA 6 military base is on Goose Key, in the southwest corner of the map. The ramp that gets you in, where the tanks and jets are, and what to bring."
 resumo: "The GTA 6 military base is Mile Zero Air Station on Goose Key, in the southwest corner of the map. The easiest way in is the stunt jump ramp on the southeast side. Inside: jets, tanks and helicopters."
 categoria: segredos-e-locais
 status: confirmado
@@ -17,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=E1gMkGMnGAY", titulo: "GTA 6 - How To Get a TANK & Fighter JET! (Location & Achievement Guide)", minuto: "2:52", data: "2026-11-18T15:15:08-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-28T10:00:00-03:00"
 historico:
+  - { data: "2026-12-28T10:00:00-03:00", nota: "Opening rewritten to answer faster. No facts changed." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Where the Rhinos are parked inside, plus how to get in and fire, from Maka91Productions and Arekkz Gaming. The Goose Key Carcass and its meteorite on the base's northeast shore, from GameSpot." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "TGG: dirt bike over the ramp, armor, Zombix and save first; jet has missiles and a tracker; the tank brings six stars." }
   - { data: "2026-11-19T11:54:00-03:00", nota: "Third source (RageGamingVideos): highway exit to the ramp, row of jets, tanks and APCs, and the permanent tracker on military vehicles." }
@@ -30,7 +32,9 @@ perguntas:
   - { p: "Where are the tanks inside the GTA 6 military base?", r: "After the ramp, go left: Maka91Productions finds the Rhinos beside a huge building just past the fence. Arekkz Gaming found another row tucked into a back corner of the base, past the jets." }
 ---
 
-The GTA 6 military base is **Mile Zero Air Station**, and it's the easiest place to grab a **fighter jet, a tank or a military helicopter**. The simplest way in is a **stunt jump ramp** that launches you over the fence. PC Gamer and T5G both showed it.
+**The GTA 6 military base is Mile Zero Air Station, on Goose Key, in the southwest corner of the map.** It's in Mariana County, close to Jason's first house in Key Lento. The easiest way in is the **stunt jump ramp** on the southeast side, which launches you over the fence. Inside you'll find **fighter jets, tanks and military helicopters**.
+
+PC Gamer and T5G both showed this route.
 
 ## Where it is
 

@@ -430,3 +430,17 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Continuam: pinturas com asterisco, WAiNK por condado, cogumelos de metal em Lummox, dica "locked" do Randy, imagem do tiro com uma mão.
 - Datas: casaco do Red Dead Online vence em 28/12; descontos do Game Pass vencem em 29/12 às 6h59; patch 1.004 é aposta do GamePro para 28/12.
 - (feito em 27/12, 7h20: Street Trash 3, One for the Road; 157 ajustes; DayOne fora de 12 arquivos; Cyberleek refeito em PT e EN; notícias das 500 músicas, Kerry King e neve com fontes trocadas.)
+
+## Sobrou da rodada de 28/12, 9h30 (próximas pastas: novos41 e noticias41)
+
+- **Vídeos sem ler (o YouTube pediu verificação de robô em todas as tentativas):** 5qtQLEUii0w (Dodo, Rise! inteira), 1mrvZyUBZHo, Qkk8ABW_Kj0, _qqZbEyTGb4, vvED1iMN_bU, m8hc1ruWvuE, rvT0Rf4ALHM, d6HalVnPRBA, HwihhdGUgPM, 5NAkPUXYEhI, 58JNa2I8SME, vEdVF7vSRrE, 0mdXTCzUKhc, GPKKxhXZNJk, caIzIOkJfYA, xlxqbSdFCcs, cHCWuWQxDbw, WVtMtZd5qZM, Hi3HAIuKr7c, 59zLK0qAcMo, mais a lista de 27/12, 7h20.
+- **All Things How pediu verificação de robô na conferência:** reler quando abrir. Dependem só dele: Übermacht, Fontana, preços de aluguel, números do Growler, registro do Baller ST-D, preço 10% menor no BuckMe e a mensagem "Max stamina increased". Procurar segunda fonte.
+- **Mapa:** medir no mapa do jogo a casinha de vidro da Dodo, Rise! (o ponto atual marca o parque) e as lojas Übermacht, Gallivanter e Fontana.
+- **Randy (página congelada até 5/1):** pôr a Marlin Motors na linha do Growler; juntar o GTA BOOM na questão dos pneus do Bourbon Windsor.
+- **Tempo para zerar:** a GTA BOOM traz número novo de quem terminou no PS5 (PSNProfiles, 27/12). Conferir e atualizar `quanto-tempo-para-zerar-gta-6`.
+- **GTA 2.5 em inglês:** só com fonte em inglês que não linke o assunto parado da marca (o GamesRadar+ linka).
+- **`/en/unlocks-by-chapter/` melhorada em 28/12:** título, abertura e a pergunta "What locks after each chapter". Base: 10 cliques, 537 aparições, posição 6,4 em 28 dias. As pessoas digitam "what locks after chapter 2/3/4" e "what do you unlock in chapter 2/4/5".
+- **Queda no Google desde 25/12, a investigar:** 24/12 teve 91 cliques e 4.357 aparições; 25/12, 44 e 1.669; 26/12, 11 e 1.824 (pode ser dado incompleto ou Natal). Reler em 30/12, junto com a fila.
+- **`aplicar_lote.py --teste` agora confere** categoria e os limites de título, resumo e descrição.
+- Datas: descontos do Game Pass vencem em 29/12 às 6h59 (o bloco vira passado na página da promoção); casaco do Red Dead Online venceu em 28/12; patch 1.004 não saiu até 28/12, 10h27.
+- (feito em 28/12, 9h30: Dodo, Rise!, concessionárias e aluguel; 28 armas de loja; lança-foguetes corrigido em guia e enciclopédia; Red Hulk; 7 páginas EN com abertura e descrição; 4 notícias.)

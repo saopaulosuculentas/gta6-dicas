@@ -175,7 +175,8 @@
     "como-atirar-com-uma-mao-gta-6": "É comando de controle, não lugar.",
     "onde-comprar-sniper-gta-6": "As seis lojas Expanded e a Chuck's não foram medidas no mapa do jogo nesta ronda. A torre de Key Lento já aparece na página dos itens do começo.",
     "street-trash-3-dezombifier-gta-6-como-zerar": "É um videogame dentro do jogo. A casa do Jason já tem ponto; as 16 máquinas do Dexerto e a loja Game Horde não foram medidas no mapa do jogo.",
-    "one-for-the-road-sal-gta-6-onde-fica": "É encontro aleatório, sem ponto fixo (PowerPyx). O Kingpin Bowling já tem ponto na página da senha 0300."
+    "one-for-the-road-sal-gta-6-onde-fica": "É encontro aleatório, sem ponto fixo (PowerPyx). O Kingpin Bowling já tem ponto na página da senha 0300.",
+    "concessionarias-gta-6-comprar-carro": "Status Auto Imports e as lojas de Southside já estão no mapa (Jubilee e Windsor Drop, Pfister Growler, Banshee azul). Übermacht, Gallivanter, Fontana e o aluguel de Stockyard não foram medidos no mapa do jogo."
   },
   "apartamento-dexter-gta-6": [
     {
@@ -7051,6 +7052,25 @@
       },
       "x": 753,
       "y": 1878,
+      "aprox": true
+    }
+  ],
+  "dodo-rise-ativo-no-parque-gta-6": [
+    {
+      "categoria": "missao",
+      "bairro": "Emerald Springs",
+      "titulo": {
+        "pt": "Dodo, Rise! (ovo de dodô)",
+        "en": "Dodo, Rise! (dodo egg)",
+        "es": "Dodo, Rise! (huevo de dodo)"
+      },
+      "resumo": {
+        "pt": "Começa na entrada do parque. O ovo fica na casinha de vidro da ilha central.",
+        "en": "Starts at the park entrance. The egg is in the glass building on the central island.",
+        "es": "Empieza en la entrada del parque. El huevo está en la caseta de vidrio de la isla central."
+      },
+      "x": 1190,
+      "y": 1517,
       "aprox": true
     }
   ]
