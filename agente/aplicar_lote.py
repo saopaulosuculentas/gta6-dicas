@@ -11,6 +11,23 @@ def wr(p, s):
         io.open(p, 'w', encoding='utf-8', newline='\n').write(s)
 
 
+CATEGORIAS = {'codigos', 'easter-eggs', 'segredos-e-locais', 'dinheiro', 'dicas', 'guias'}
+LIMITES = {'titulo': 95, 'titulo_seo': 60, 'descricao_seo': 160, 'resumo': 220}
+
+
+def limites(texto, onde):
+    # Limites que o build recusa ou que o Google corta (desde 28/12/2026).
+    for campo, teto in LIMITES.items():
+        for v in re.findall(rf'^{campo}: "(.*)"\s*$', texto, re.M):
+            if len(v.replace('\\"', '"')) > teto:
+                erros.append(f'{campo} com {len(v)} letras (máx. {teto}): {onde}')
+    for v in re.findall(r'^categoria: "?([^"\s]+)"?\s*$', texto, re.M):
+        if v not in CATEGORIAS:
+            erros.append(f'categoria "{v}" não existe: {onde}')
+        elif v == 'codigos' and onde.endswith('.md') and not re.search(r'^codigo:', texto, re.M):
+            erros.append(f'categoria codigos sem o campo codigo: {onde}')
+
+
 erros, guias = [], 0
 for lingua, destino in (('pt', 'dicas'), ('en', 'dicas-en'), ('es', 'dicas-es')):
     for f in sorted(glob.glob(f'{pasta}/{lingua}/*.md')):
@@ -21,6 +38,7 @@ for lingua, destino in (('pt', 'dicas'), ('en', 'dicas-en'), ('es', 'dicas-es'))
         elif re.search('[—–]', s):
             erros.append(f'travessão: {f}')
         else:
+            limites(s, f)
             wr(alvo, s)
             guias += 1
 
@@ -33,6 +51,7 @@ for c in json.loads(rd(f'{pasta}/ajustes.json')) if os.path.exists(f'{pasta}/aju
     elif re.search('[—–]', para):
         erros.append(f'travessão no ajuste de {arq}')
     else:
+        limites(para, f'ajuste de {arq}')
         mudados[arq] = s.replace(de, para)
         n += 1
 for arq, s in mudados.items():

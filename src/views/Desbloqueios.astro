@@ -45,15 +45,23 @@ const SIGLA_LINGUA: Record<Lang, string> = { pt: 'PT', en: 'EN', es: 'ES' };
 const linkDe = (slug: string) => alvoDica(slug)?.href;
 
 const titulo = L({ pt: 'O que desbloqueia em cada capítulo do GTA 6', en: 'What unlocks in each GTA 6 chapter', es: 'Qué se desbloquea en cada capítulo de GTA 6' });
-const tituloSeo = L({ pt: 'GTA 6: o que desbloqueia em cada capítulo', en: 'GTA 6 Unlocks by Chapter (and What You Can Miss)', es: 'GTA 6: qué se desbloquea en cada capítulo' });
+const tituloSeo = L({ pt: 'GTA 6: o que desbloqueia em cada capítulo', en: 'What Unlocks and Locks in Each GTA 6 Chapter: Full List', es: 'GTA 6: qué se desbloquea en cada capítulo' });
 const descricao = L({
   pt: `Linha do tempo do GTA 6 por capítulo: ${itens.length} desbloqueios e coisas perdíveis (${nPerde}), como garagem, Randy, registro de carro e ferramentas, com filtro sem spoiler.`,
-  en: `GTA 6 timeline by chapter: ${itens.length} unlocks and missables (${nPerde}), like garages, Randy, car registration and tools, with a spoiler-free filter.`,
+  en: `What you unlock in each GTA 6 chapter and what locks after it: ${itens.length} entries, ${nPerde} of them missable. Tools, Randy, car registration, spoiler filter.`,
   es: `Línea de tiempo de GTA 6 por capítulo: ${itens.length} desbloqueos y cosas perdibles (${nPerde}), como garaje, Randy, registro de coches y herramientas, con filtro sin spoilers.`,
 });
 const alt = { pt: u(ROTAS_DESBLOQUEIOS.pt), en: u(ROTAS_DESBLOQUEIOS.en), es: u(ROTAS_DESBLOQUEIOS.es) };
 
 const perguntas = [
+  {
+    p: L({ pt: 'O que some depois de cada capítulo do GTA 6?', en: 'What locks after each chapter in GTA 6?', es: '¿Qué se bloquea después de cada capítulo de GTA 6?' }),
+    r: L({
+      pt: 'Depois do capítulo 1 somem os favores da Shirley e a picape do Jason, e só a poupança passa adiante. Depois do 2, o Starlet Motel fica lacrado, com duas cartas colecionáveis dentro. No 3 dá para perder a garagem de La Perle, a missão do Halifax e a pistola Monty’s 1922. No 4, o trabalho Bad Driver some quando você começa a Power Play.',
+      en: 'After chapter 1 you lose Shirley’s favors and Jason’s pickup, and only Family Savings carries over. After chapter 2 the Starlet Motel is boarded up, with two collectible cards inside. In chapter 3 you can miss the La Perle garage, Halifax’s mission and the Monty’s 1922 pistol. In chapter 4 the Bad Driver job is gone once you start Power Play.',
+      es: 'Después del capítulo 1 desaparecen los favores de Shirley y la camioneta de Jason, y solo pasa el ahorro familiar. Después del 2, el Starlet Motel queda tapiado, con dos cartas coleccionables dentro. En el 3 puedes perder el garaje de La Perle, la misión de Halifax y la pistola Monty’s 1922. En el 4, el trabajo Bad Driver desaparece al empezar Power Play.',
+    }),
+  },
   {
     p: L({ pt: 'Como desbloquear o registro de carro no GTA 6?', en: 'How do you unlock car registration in GTA 6?', es: '¿Cómo se desbloquea el registro de coches en GTA 6?' }),
     r: L({
@@ -105,9 +113,9 @@ const jsonld = [
   <main class="miolo desbl" data-desbl>
     <section class="texto">
       <p>{L({
-        pt: `Esta linha do tempo junta, capítulo por capítulo, o que o GTA 6 abre para você e o que some quando a história avança. São ${itens.length} itens: ferramentas, receptadores, compradores de carro, apps, garagem e metas da poupança, e ${nPerde} coisas perdíveis. Cada item vem de uma dica nossa confirmada, com o selo e o link para o passo a passo.`,
-        en: `This timeline lists, chapter by chapter, what GTA 6 opens up for you and what disappears as the story moves on. There are ${itens.length} entries: tools, fences, car buyers, apps, a garage and savings goals, plus ${nPerde} missable things. Each entry comes from one of our confirmed guides, with its badge and a link to the walkthrough.`,
-        es: `Esta línea de tiempo reúne, capítulo a capítulo, lo que GTA 6 te abre y lo que desaparece cuando la historia avanza. Son ${itens.length} entradas: herramientas, peristas, compradores de coches, apps, un garaje y metas de ahorro, y ${nPerde} cosas perdibles. Cada una sale de una guía nuestra confirmada, con su sello y el enlace al paso a paso.`,
+        pt: `No GTA 6, o capítulo 1 abre a conta BuckMe, o app RydeMe e o Waink It; o 2, o slim jim e o registro de carro; o 3, a ferramenta de corte, a snap gun, o clonador de chave e o Randy; o 4, um carro grátis para o Jason e outro para a Lucia. Os códigos de trapaça ficam para depois da história. A lista abaixo mostra também o que some quando cada capítulo acaba. São ${itens.length} itens: ferramentas, receptadores, compradores de carro, apps, garagem e metas da poupança, e ${nPerde} coisas perdíveis. Cada item vem de uma dica nossa confirmada, com o selo e o link para o passo a passo.`,
+        en: `In GTA 6, chapter 1 unlocks the BuckMe account, the RydeMe app and Waink It; chapter 2, the slim jim and car registration; chapter 3, the cutting tool, snap gun, key cloner and Randy; chapter 4, a free car each for Jason and Lucia. Cheat codes come after the story. The list below also shows what locks when each chapter ends. There are ${itens.length} entries: tools, fences, car buyers, apps, a garage and savings goals, plus ${nPerde} missable things. Each entry comes from one of our confirmed guides, with its badge and a link to the walkthrough.`,
+        es: `En GTA 6, el capítulo 1 abre la cuenta BuckMe, la app RydeMe y Waink It; el 2, el slim jim y el registro de coches; el 3, la herramienta de corte, la snap gun, el clonador de llaves y a Randy; el 4, un coche gratis para Jason y otro para Lucia. Los trucos quedan para después de la historia. La lista de abajo muestra también lo que desaparece cuando acaba cada capítulo. Son ${itens.length} entradas: herramientas, peristas, compradores de coches, apps, un garaje y metas de ahorro, y ${nPerde} cosas perdibles. Cada una sale de una guía nuestra confirmada, con su sello y el enlace al paso a paso.`,
       })}</p>
       <p>{L({
         pt: 'Escolha em que capítulo você está e a página esconde o que vem depois, para não estragar a história. Os itens marcados como perdível são os que mais importam: o GTA 6 não deixa repetir missão, então faça antes de fechar o capítulo e salve num espaço separado. Se um item não diz a missão, é porque a dica de origem também não diz.',
@@ -128,7 +136,7 @@ const jsonld = [
       <>
         <section class="desbl__cap" data-cap={b.cap} id={`cap-${b.cap}`}>
           <h2>{nomeCap(b.cap)}</h2>
-          {[{ lista: b.abre, nome: L({ pt: 'O que abre', en: 'What unlocks', es: 'Qué se abre' }) }, { lista: b.perde, nome: L({ pt: 'O que dá para perder', en: 'What you can miss', es: 'Qué se puede perder' }) }]
+          {[{ lista: b.abre, nome: L({ pt: 'O que abre', en: 'What unlocks', es: 'Qué se abre' }) }, { lista: b.perde, nome: L({ pt: 'O que dá para perder', en: 'What locks or can be missed', es: 'Qué se puede perder' }) }]
             .filter((g) => g.lista.length > 0)
             .map((g) => (
               <>

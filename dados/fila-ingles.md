@@ -42,3 +42,7 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 
 - Tirar a resposta do título (meteoritos e BURG, em 22/12) não aumentou o clique nos 3 primeiros dias: 1 clique em 1.473 aparições nos meteoritos.
 - BURG, pistola da Lucia e VC Baby aparecem em posição 2 a 4 para perguntas soltas ("where is the safe", "show me", "i can't find it"). É gente conversando com a IA do Google. Título muda pouco ali; o que pode puxar clique é foto e mapa.
+
+## Mapas por língua no Search Console (27/12/2026)
+
+Os 3 mapas foram enviados com o OK do Luan e aceitos no mesmo dia: sitemap-en-0.xml 680 páginas, sitemap-es-0.xml 556, sitemap-pages-0.xml (português) 696. Para ver quantas páginas de cada língua o Google aceitou: Search Console > Pages > filtro de mapa do site. Ler a primeira vez em 30/12, junto com a fila (só leitura). Não precisa enviar de novo.
