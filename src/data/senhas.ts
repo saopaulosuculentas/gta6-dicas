@@ -278,12 +278,12 @@ export const SENHAS: LinhaSenha[] = [
     id: 'cabana-talaloco', tipo: 'porta', dica: 'misterio-quatro-cavaleiros-faca-gta-6', valor: '7304', ponto: 'cabana-do-lago-talaloco-7304',
     oQue: { pt: 'Quarto secreto da cabana do lago Tallaloko (Quatro Cavaleiros)', en: 'Secret room in the Lake Tallaloko cabin (Four Horsemen)', es: 'Cuarto secreto de la cabaña del lago Tallaloko (Cuatro Jinetes)' },
     onde: { pt: 'Andar de cima da cabana, no lado oeste do lago', en: 'Upstairs in the cabin, on the west side of the lake', es: 'Piso de arriba de la cabaña, en el lado oeste del lago' },
-    nota: { pt: 'Só aceita depois que você lê o e-mail da cifra.', en: 'Only accepted after you read the cipher email.', es: 'Solo funciona después de leer el correo del cifrado.' },
+    nota: { pt: 'Antes, fotografe os dois e-mails: o da base no fundo do mar e o da loja Popper\'s.', en: 'First, photograph both emails: the one in the underwater base and the one at Popper\'s.', es: 'Antes, fotografía los dos correos: el de la base submarina y el de Popper\'s.' },
   },
   {
     id: 'garagem-1010', tipo: 'porta', dica: 'murais-1010-grotti-cheetah-gta-6', valor: '1010', ponto: 'garagem-do-1010-senha-1010',
     oQue: { pt: 'Garagem do 1010 (Grotti Cheetah), depois dos 5 murais', en: '1010 garage (Grotti Cheetah), after the 5 murals', es: 'Garaje de 1010 (Grotti Cheetah), después de los 5 murales' },
-    onde: { pt: 'Sudoeste de Tequesta', en: 'Southwest Tequesta', es: 'Suroeste de Tequesta' },
+    onde: { pt: 'Southside Storage, no sul de Salton', en: 'Southside Storage, southern Salton', es: 'Southside Storage, en el sur de Salton' },
   },
   {
     id: 'deposito-brian', tipo: 'porta', dica: 'onde-vender-itens-roubados-gta-6', valor: '7700', ponto: 'deposito-do-brian-7700',

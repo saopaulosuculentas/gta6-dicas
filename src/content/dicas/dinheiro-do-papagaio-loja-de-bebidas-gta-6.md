@@ -14,9 +14,12 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "3:46", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:34", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d", titulo: "GTA 6 Early Money Guide to the Three Sheets Liquor Parrot Stash", data: "2026-11-19T15:47:28-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-how-to-find-the-secret-money-stash-revealed-by-a-talking-parrot/", titulo: "GTA 6: How to Find the Secret Money Stash Revealed by a Talking Parrot", data: "2026-11-22T20:18:11-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-20T11:10:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Entrou o aviso de que a missão do rum da Shirley é perdível, mas o roubo funciona sem ela (GTA BOOM e GameRiv)." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "Entrou o guia do GamesRadar+: o nome oficial da operação (Exotic Animals Front), a loja ao norte da Pay 'n' Spray de Key Lento, 5 ou 6 capangas armados, as garrafas para atrair um de cada vez, as falas \"Cash?\" e \"Where's the cash?\", o duto branco ao lado do gerador com US$ 1.263 e as aves para estudar." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Mais 3 canais mostraram o mesmo roubo: Arekkz Gaming (duto atrás do gerador, US$ 1.200), KultZ (Key Lento, US$ 1.300) e KhrazeGaming." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Publicada como confirmada: o mesmo roubo aparece nos vídeos de TheProfessional e vassillios16." }
@@ -38,7 +41,7 @@ O dinheiro do papagaio fica na loja de bebidas **Three Sheets**, a mesma onde a 
 
 **Dica do caminho:** antes de sair para a loja, faça carinho no **Argula**, o cachorro da Shirley. O GamesRadar+ diz que isso conta como ação atenciosa e pode aumentar a barra de foco, dependendo do seu perfil criminal. Veja [como fazer carinho nos animais](../fazer-carinho-animais-gta-6/).
 
-Não precisa fazer a missão da Shirley. O vassillios16 foi direto, logo depois do prólogo. Se a loja não aparecer, procure as lojas de bebidas no [índice do mapa](../indice-do-mapa-como-achar-missoes-gta-6/).
+Não precisa fazer a missão da Shirley. O vassillios16 foi direto, logo depois do prólogo, e o GTA BOOM e o GameRiv confirmam. Se quiser fazer a missão, entregue o rum **antes de começar Tourist Trap**: o GTA BOOM diz que depois ela some. Se a loja não aparecer, procure as lojas de bebidas no [índice do mapa](../indice-do-mapa-como-achar-missoes-gta-6/).
 
 ## Como entrar
 

@@ -106,7 +106,7 @@ In **Port Vice City**, the **Lazaretto** cruise ship has a helipad on the bow wi
 3. Run across the white roofs and drop onto the deck.
 4. Go to the bow and get in.
 
-There's crew on board, and you'll get stars soon after takeoff. Fly low to draw less attention.
+There's crew on board, and you'll get stars soon after takeoff. Fly low to draw less attention. What else you can do on the ship is in the [cruise ship guide](../gta-6-cruise-ship-location-inside/).
 
 ## The crop duster
 

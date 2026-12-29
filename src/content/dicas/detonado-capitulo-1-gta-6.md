@@ -120,7 +120,7 @@ Mais senhas estão na página da [senha do cofre](../senha-do-cofre-gta-6/).
 **Objetivo:** cobrar o aluguel da Mandy, que só paga se o Jason fizer um conserto.
 
 - O Brian liga: atenda com **cima** no direcional.
-- A casa da Mandy fica perto da casa do Jason. Procure o **carro verde na entrada** e a **bandeira dos EUA**.
+- A casa da Mandy fica perto da casa do Jason. Procure a **casa azul-clara com o carro verde na entrada**, na Peach Palm Drive. A da **bandeira dos EUA** é a do lado.
 - Lá dentro, mire nela com **L2 / LT** e peça um desentupidor com **quadrado / X**.
 - O desentupidor está ao lado do vaso, no banheiro. Pegue com **triângulo / Y** e vá até a pia da cozinha.
 - Aperte **R3** várias vezes para desentupir. Depois o Jason entra embaixo da pia: segure **R2** para girar a chave inglesa, cinco vezes. O que sai de lá é nojento. Depois disso, é só ir embora.

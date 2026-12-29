@@ -405,7 +405,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | Vehicle | Area | Where it is |
 |---|---|---|
 | **Anarchist Dominator** | Crosstown (Vice-Dale) | Rooftop of a multi-level parking garage |
-| **Blazin' Phoenix** | Story or reward | Reward for Cal's fishing challenges |
+| **Blazin' Phoenix** | Story or reward | Reward for [Cal's fishing challenges](../gta-6-cal-fishing-challenges/) |
 | **Bloodbath Phoenix** | Salton (Vice-Dale) | Gang hideout: Slator Towing Inc |
 | **Bullion Gauntlet** | Millport (Lummox) | Yellow container, below a red one |
 | **Cherry Bomb Chino** | Little Cuba (Vice-Dale) | Gang hideout: Saber Shipping Yard |

@@ -97,7 +97,7 @@ En **Port Vice City**, el crucero **Lazaretto** tiene un helipuerto en la proa c
 3. Corre por los techos blancos y salta a la cubierta.
 4. Ve hasta la proa y súbete.
 
-Hay tripulación a bordo y las estrellas llegan poco después de despegar. Vuela bajo para llamar menos la atención.
+Hay tripulación a bordo y las estrellas llegan poco después de despegar. Vuela bajo para llamar menos la atención. Lo que más puedes hacer a bordo está en la [guía del crucero](../crucero-gta-6-donde-esta-como-subir/).
 
 ## El avión fumigador
 

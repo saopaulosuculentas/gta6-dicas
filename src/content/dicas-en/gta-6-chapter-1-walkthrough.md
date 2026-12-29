@@ -118,7 +118,7 @@ More codes are on our [GTA 6 safe codes](../gta-6-safe-codes/) page, and selling
 **Goal:** collect rent from Mandy, who only pays if Jason fixes something first.
 
 - Brian calls: answer with **up** on the D-pad.
-- Mandy's place is close to Jason's house. Look for the **green car in the driveway** and the **American flag**.
+- Mandy's place is close to Jason's house. Look for the **light blue house with a green car in the driveway**, on Peach Palm Drive. The one with the **American flag** is next door.
 - Inside, target her with **L2 / LT** and ask for a plunger with **Square / X**.
 - The plunger sits next to the toilet. Grab it with **Triangle / Y** and go to the kitchen sink.
 - Tap **R3** over and over to plunge. Then Jason crawls under the sink: hold **R2** to turn the wrench, five times. What comes out is gross. Then you're free to leave.

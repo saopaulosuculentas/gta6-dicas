@@ -74,7 +74,7 @@ DPJ recomienda el modo 2. Si la palanca no hace nada, revisa esta opción.
 ## Qué ganas pescando
 
 - **Foco:** Arekkz cuenta un **5% por pez**, mucho más que con el baloncesto. Compara todas las formas en [cómo aumentar el foco](../como-aumentar-el-foco-gta-6/).
-- **Trofeo Baited My Tackle:** vence a **Cal** en un desafío de pesca.
+- **Trofeo Baited My Tackle:** vence a **Cal** en un desafío de pesca. Mira [los cinco desafíos y el auto gratis del final](../desafios-de-pesca-de-cal-gta-6/).
 - **Truco Fisheye:** se desbloquea con **100 peces**. Los [trucos](../como-usar-trucos-gta-6/) solo funcionan después de terminar la historia.
 
 ## Cómo funciona la caza

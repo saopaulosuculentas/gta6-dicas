@@ -20,9 +20,11 @@ fontes:
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
   - { tipo: site, canal: "Rare Thief", url: "https://rarethief.com/gta-vi-bulletproof-cars-guide/", titulo: "GTA VI Bulletproof Cars: What Holds and What Breaks", data: "2026-12-08T00:26:20-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/ranking-every-fully-bulletproof-car-in-gta-6-worth-keeping-249f", titulo: "Ranking Every Bulletproof Car in GTA 6 Worth Keeping", data: "2026-12-28T07:01:29-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Added GTA BOOM's test: a Full Kit removes the protection for good, while wheels, tint, engine and paint leave it intact." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Added Rare Thief's shooting tests on the Windsor and Stallion tires and the Zorrusso glass, plus a link to the Batmobile build." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the fourth car, the Emancipator Stallion, and a warning about swapping parts (GAMES.GG, RankedBoost and All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "The Final Chapter Shortstraw shotgun got its second source: Mic Fury shows it behind the Gauntlet in the hideout garage, and PC Gamer also lists it in the hideout." }
@@ -95,6 +97,7 @@ The **windows and tires** stop bullets, according to GAMES.GG and RankedBoost. T
 ## Don't lose the protection
 
 - **Leave the body and tire type alone.** RankedBoost warns that a body kit or a different type of tire can remove the protection. GAMES.GG says to save before fitting a kit, wheels or windows.
+- **Never fit a Full Kit.** GTA BOOM tested it on December 28: a kit from **Pro Builds > Full Kits** strips the bulletproofing **for good**, and you can't undo it. In the same test, wheel kits, window tint, engine, transmission, nitrous, single parts and paint all kept the protection.
 - **You can't bulletproof a regular car.** No garage in the game sells bulletproof glass or tires, according to GAMES.GG and RankedBoost.
 - **The Gunrunner Kamacho doesn't count.** It shows up on some lists, but GAMES.GG says no test has confirmed it.
 

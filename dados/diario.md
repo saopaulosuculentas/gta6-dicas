@@ -87,3 +87,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **27/12/2026 07:58** · 432 dicas no ar · 660 vídeos lidos · Ronda 27/12 7h20: Street Trash 3, One for the Road; DayOne fora; Cyberleek refeito
 - **27/12/2026 08:47** · 432 dicas no ar · 660 vídeos lidos · 15 paginas EN com titulo e abertura novos, mapa do site por lingua, ritmo novo das rondas
 - **28/12/2026 10:31** · 434 dicas no ar · 660 vídeos lidos · Ronda de 28/12, 9h30: Dodo, Rise!, concessionarias e aluguel; 28 armas de loja; lanca-foguetes corrigido; Red Hulk e 7 paginas EN melhoradas; 4 noticias
+- **29/12/2026 04:00** · 436 dicas no ar · 660 vídeos lidos · Desafios de pesca do Cal e navio de cruzeiro, 11 páginas em inglês melhoradas, correções em garagens, 1010, casa da Mandy, chapéu do Arthur e laboratório alien

@@ -11,7 +11,7 @@ ficha:
   - { k: "Type", v: "90s classic sports car" }
   - { k: "Look", v: "Red and white, retro-futuristic livery" }
   - { k: "Free", v: "Reward for the five 1010 murals" }
-  - { k: "Reward garage", v: "Southwest Tequesta, code 1010" }
+  - { k: "Reward garage", v: "Southside Storage, southern Salton, code 1010" }
   - { k: "Ultimate Edition", v: "Chapter 5 bonus" }
 relacionados: ["grotti", "vice-city", "snapmatic", "ultimate-edition"]
 dicas: ["gta-6-1010-murals-grotti-cheetah", "gta-6-ultimate-edition-bonuses", "gta-6-cars-list"]
@@ -23,12 +23,15 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses/", titulo: "How to collect your GTA 6 Ultimate Edition bonuses", data: "2026-11-18T08:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/", titulo: "How to unlock GTA 6 Ultimate Edition and pre-order bonuses", data: "2026-11-18T12:38:24-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/", titulo: "GTA 6 cars list", data: "2023-12-07T14:16:51-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-1010-mural-locations/", titulo: "GTA 6 1010 Mural Locations: How to Get Free '95 Grotti Cheetah", data: "2026-11-28T09:20:51-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/?p=375679", titulo: "GTA 6 All 1010 Mural Locations", data: "2026-11-22T15:39:47-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Correction: the 1010 garage is in southern Salton, not Tequesta (Beebom and PowerPyx)." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Entry created." }
 perguntas:
-  - { p: "How do you get the free Grotti Cheetah in GTA 6?", r: "Photograph the five murals by the artist 1010 in Vice City with your phone camera. 1010 then texts you a garage in southwest Tequesta, which opens with the code 1010. The Cheetah is inside." }
+  - { p: "How do you get the free Grotti Cheetah in GTA 6?", r: "Photograph the five murals by the artist 1010 in Vice City with your phone camera. 1010 then texts you a garage in southern Salton, which opens with the code 1010. The Cheetah is inside." }
   - { p: "Is the Grotti Cheetah registered when you get it?", r: "It depends on the source. Caspahz says it comes registered. Maka91Productions got it unregistered: $30,000 to register it, or $20,000 if you sell it. Check yours before you spend." }
   - { p: "Is the Grotti Cheetah an Ultimate Edition car?", r: "The '95 Grotti Cheetah is on the Ultimate Edition bonus list, unlocked in Chapter 5 in a garage under the Pegassi Residences building. The 1010 murals give a Cheetah to any player." }
 ---
@@ -41,7 +44,7 @@ perguntas:
 
 1. Read the **1010** post on Snapmatic, which mentions a partnership with Grotti.
 2. Find the **five murals** around Vice City. Stand on the 1010 mark (your controller vibrates) and take the photo with your phone camera.
-3. After the fifth photo, 1010 texts you the reward location: a garage in **southwest Tequesta**.
+3. After the fifth photo, 1010 texts you the reward location: a garage in **southern Salton**, Southside Storage.
 4. Enter **1010** on the keypad. The Cheetah is inside and the **garage becomes yours**.
 
 Caspahz got the car registered; Maka91Productions got it unregistered and was asked $30,000 to register it. Full steps and every mural in [1010 murals and the Grotti Cheetah](../../tip/gta-6-1010-murals-grotti-cheetah/).

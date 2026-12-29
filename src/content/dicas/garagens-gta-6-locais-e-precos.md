@@ -18,16 +18,19 @@ fontes:
   - { tipo: youtube, canal: "AlibiGator", url: "https://www.youtube.com/watch?v=qlZqZp2pGqE&t=130s", titulo: "DON'T Buy Garages in GTA 6 Until You Unlock These Secret Free Ones…", minuto: "2:10", data: "2026-12-16T14:00:08-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-safehouse-locations/", titulo: "All Safehouse Locations in GTA 6", data: "2026-11-24T18:35:33-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/", titulo: "Best things to buy in GTA 6: What to spend your money on", data: "2026-11-20T14:00:13-03:00" }
+  - { tipo: site, canal: "Item Level Gaming", url: "https://itemlevel.net/gta-6-free-garage-locations-how-to-unlock-all-21-garages/", titulo: "GTA 6: FREE Garage Locations (How To UNLOCK ALL 21 Garages)", data: "2026-12-19T01:35:28-03:00" }
+  - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-garages/", titulo: "GTA 6 Garages: All 20 Locations, Prices and Free Garages", data: "2026-12-02T09:08:28-03:00" }
 descoberto_em: "2026-11-19T09:22:00-03:00"
-atualizado_em: "2026-12-26T02:00:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Entrou a garagem da Scuttlebutt Drive, prêmio dos desafios de pesca do Cal, que faltava aqui: são 21 garagens e 25 vagas (Item Level Gaming). Entraram também quando a Store 'N' Bolt começa a ser vendida e onde fica a Southside Storage." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Nome corrigido como está no site de imóveis do jogo: Mitchel Auto Center, com um L." }
   - { data: "2026-12-23T10:59:00-03:00", nota: "Resposta fechada: casa não se compra no GTA 6 (Beebom e Dexerto). Entrou o link para o guia das 5 casas." }
   - { data: "2026-12-17T12:33:00-03:00", nota: "Confirmada. A tabela misturava preço cheio e preço com desconto: agora tem as duas colunas. O AlibiGator mostra na tela o preço cheio de cada garagem e o preço com os 20% do BuckMe Gold (200 mil contra 160 mil no total); o PowerPyx dá os mesmos preços com desconto e os mesmos 160 mil, e o GameSpot dá o preço cheio de Persistence Road (9.500) e Vela Rota (30.000). Entraram as garagens de graça (história, murais 1010, Randy, notebook, Ahol) e o número de vagas." }
   - { data: "2026-11-20T11:00:00-03:00", nota: "Entrou a garagem exclusiva do GTA+, de uma vaga, em Crosstown, que vem com o Annis Venturas Blvd Elegy dos anos 90 (GamesRadar+ e PC Gamer). Link para o Grotti Itali RSX, carro raro de Vespucci Island." }
   - { data: "2026-11-19T09:22:00-03:00", nota: "Publicada em verificação. Lista de garagens e preços do GameSpot; compra pelo app de imóveis também citada pelo PC Gamer." }
 perguntas:
-  - { p: "Quantas garagens tem no GTA 6?", r: "São 20, pela contagem do PowerPyx: 8 à venda no app Vice City Real Estate e 12 que vêm de graça pela história e por segredos." }
+  - { p: "Quantas garagens tem no GTA 6?", r: "São 21, com 25 vagas: 8 à venda no app Vice City Real Estate e 13 que vêm da história, de segredos, das edições especiais e do GTA+. O PowerPyx conta 20 porque deixa a Scuttlebutt Drive de fora." }
   - { p: "Como comprar garagem no GTA 6?", r: "Pelo app Vice City Real Estate do celular ou indo até a garagem. Algumas vêm de graça pela história." }
   - { p: "Qual a garagem mais barata do GTA 6?", r: "A Mitchel Auto Center, no condado de Kelly: US$ 5.000, ou US$ 4.000 com o BuckMe Gold. Várias outras vêm de graça pela história e por segredos." }
   - { p: "Quanto custam todas as garagens do GTA 6?", r: "As 8 garagens à venda somam US$ 200 mil. Com o BuckMe Gold, que dá 20% de desconto, o total cai para US$ 160 mil." }
@@ -35,7 +38,7 @@ perguntas:
   - { p: "Dá para comprar casa no GTA 6?", r: "Não. As 5 casas do GTA 6 liberam com a história, uma por capítulo. O que você compra no app de imóveis são garagens." }
 ---
 
-O GTA 6 tem **8 garagens à venda** no app **Vice City Real Estate**, do celular. Juntas elas custam **US$ 200 mil**. Com o **BuckMe Gold**, todas ficam **20% mais baratas** e o total cai para **US$ 160 mil**. Além delas, há várias garagens que você ganha **de graça** pela história e por segredos.
+O GTA 6 tem **21 garagens**, e **8 delas estão à venda** no app **Vice City Real Estate**, do celular, por **US$ 5 mil a US$ 50 mil**. Juntas, as 8 custam **US$ 200 mil**. Com o **BuckMe Gold**, todas ficam **20% mais baratas** e o total cai para **US$ 160 mil**. As outras 13 vêm da história, de segredos, das edições especiais e do GTA+.
 
 Garagem serve para guardar carro sem perder: cada vaga de garagem deixa você registrar mais um veículo. As 8 à venda têm **uma vaga cada**.
 
@@ -46,6 +49,8 @@ Garagem serve para guardar carro sem perder: cada vaga de garagem deixa você re
 3. Escolha a garagem e compre.
 
 Comprar as 8 libera o troféu **Little Boxes**.
+
+**A Store 'N' Bolt não aparece?** Ela só começa a ser vendida depois da missão **Dubious Provenance**, no capítulo 3.
 
 ## As 8 garagens à venda e os preços
 
@@ -71,7 +76,7 @@ Se quiser uma vaga já no capítulo 2, a dica dele é comprar só a Mitchel Auto
 
 ## Garagens de graça
 
-O PowerPyx conta **20 garagens** no total. Além das 8 à venda:
+O Item Level Gaming conta **21 garagens, com 25 vagas**. O PowerPyx lista 20 e deixa a Scuttlebutt Drive de fora. Além das 8 à venda:
 
 | Garagem | Vagas | Como ganhar |
 |---|---|---|
@@ -79,7 +84,8 @@ O PowerPyx conta **20 garagens** no total. Além das 8 à venda:
 | Thompson Court Garage | 2 | História: missão Company Cars, capítulo 4 |
 | NE 15th Street Garage | 2 | História: missão Operation Savage Glory, capítulo 5 |
 | Pegassi Residences Garage | 3 | História: missão Operation Savage Glory, capítulo 5 |
-| Southside Storage | 1 | Ache os 5 [murais 1010](../murais-1010-grotti-cheetah-gta-6/): vem com o Grotti Cheetah único |
+| Southside Storage | 1 | No sul de Salton. Ache os 5 [murais 1010](../murais-1010-grotti-cheetah-gta-6/): vem com o Grotti Cheetah único |
+| Scuttlebutt Drive Garage | 1 | Em Key Lento. Vença os [cinco desafios de pesca do Cal](../desafios-de-pesca-do-cal-gta-6/): vem com o Blazin' Phoenix |
 | Del Rio Boulevard Garage | 1 | Senha 92665, tirada do [notebook do apartamento do capítulo 3](../senha-notebook-capitulo-3-gta-6/) |
 | Domestic Timbers | 1 | Termine a [lista do Randy](../carros-raros-lista-do-randy-gta-6/): vem com o Tempesta |
 | Diablo Roofing | 1 | Escaneie as 112 [artes de rua do Ahol](../arte-de-rua-ahol-gta-6/): vem com o Ahol Blista |

@@ -1,7 +1,8 @@
 ---
 titulo: "Mandy in GTA 6: Where Is Mandy's House and How to Collect Her Rent"
 titulo_seo: "Where Is Mandy's House in GTA 6? Mandy Rent Mission Guide"
-resumo: "Mandy's house is a short drive from Jason's place: look for the green car in the driveway and the American flag. Here's how to find it in the index and finish Pipework."
+descricao_seo: "Mandy's house in GTA 6 is on Peach Palm Drive, in northern Key Lento, just north of Jason's place. The route, what it looks like and how to collect her rent."
+resumo: "Mandy's house is on Peach Palm Drive, in northern Key Lento: a light blue bungalow with a green convertible out front. Here's the route, the Pipework mission and what happens if you go back."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -17,20 +18,24 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/can-you-romance-mandy-in-gta-6/", titulo: "Can You Romance Mandy In GTA 6?", data: "2026-11-18T19:09:00-03:00" }
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me/", titulo: "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'", data: "2026-11-20T09:26:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mandy-house-location/", titulo: "Where Is Mandy's House in GTA 6? Location and What Happens If You Go There", data: "2026-11-22T11:39:59-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mandy-house-location-key-lento/", titulo: "GTA 6 Mandy House Location: Map Route, Clues & Return", data: "2026-11-21T07:17:38-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-11-20T11:01:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Added the street, Peach Palm Drive, and the route from Jason's house (Beebom and GAMES.GG). Correction: the American flag is on the yellow house next door, not on Mandy's. Added what happens if you go back." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Sink: added PC Gamer's reading (it looks like a finger, and Mandy takes it from Jason)." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Added what comes out of the sink: in Apex Films' video, a small grimy object you can't identify, with the wrench prompt on the Xbox RT button. From GameSpot, how the mission wraps up (Mandy asks Jason to stay and he leaves) and going back to her place later. Linked the page on romancing Mandy." }
   - { data: "2026-11-19T16:36:00-03:00", nota: "Published as confirmed: house landmarks and the Pipework walkthrough from GamesRadar+; the green car shows up in GTA Series Videos' playthrough; KultZ confirms the kitchen sink ending; mission order from PC Gamer." }
 perguntas:
-  - { p: "Where is Mandy's house in GTA 6?", r: "A short drive from Jason's house. Look for the green car in the driveway and the American flag, or set the mission as your destination from the map index." }
+  - { p: "Can you go back to Mandy's house in GTA 6?", r: "Yes, as Jason. She has a short chat with him during Chapter 1 and another one on the porch later. The house has no map icon after Pipework, and she never shows up for Lucia." }
+  - { p: "Where is Mandy's house in GTA 6?", r: "On Peach Palm Drive, in northern Key Lento, just north of Jason's house. It's a light blue wooden bungalow with a green convertible in the driveway, next to a yellow house flying an American flag." }
   - { p: "What is Mandy's mission in GTA 6?", r: "It's Pipework, in Chapter 1. Brian sends Jason to collect Mandy's overdue rent, and she only pays once he unclogs her kitchen sink." }
   - { p: "Where is the plunger in Mandy's house?", r: "In the bathroom across the hall, right next to the toilet. Grab it with Triangle (Y on Xbox) and take it to the kitchen sink." }
   - { p: "What comes out of Mandy's sink in GTA 6?", r: "A small, filthy object stuck in the kitchen pipe. Jason pulls it out, looks at it up close and pulls a face, but you can't make out what it is. GameSpot just calls it a curious item." }
 ---
 
-Mandy's house is a **short drive from Jason's place**. GamesRadar+ gives two landmarks: a **green car in the driveway** and an **American flag** flying outside. None of our sources name the street, so the quickest way there is to set the mission as your destination from the map index.
+**Mandy's house in GTA 6 is on Peach Palm Drive, in northern Key Lento, just north of Jason's house.** Leave Jason's place, take the **first left** and drive north. Hers is the **light blue wooden bungalow** with a white porch railing, a low chain-link fence and a **green convertible** out front. The **American flag** you'll see is on the yellow house next door, say Beebom and GAMES.GG.
 
 Mandy is the tenant in **Pipework**, a Chapter 1 mission where Brian sends Jason to collect her overdue rent.
 
@@ -72,7 +77,7 @@ For a closer look at the scene with screenshots, and why nobody has confirmed wh
 ## After Mandy
 
 - **How the visit ends:** GameSpot says that once the sink is sorted, Mandy makes one more attempt to get Jason to stay. He says no and walks out, and the game gives you no say in it.
-- **Going back later:** according to GameSpot, passing by Mandy's house on foot, by bike or by car can kick off more conversations with her. She still isn't a romance option, though. See [can you romance Mandy?](../gta-6-cheat-on-lucia-romance-mandy/).
+- **Going back later:** the map marker disappears after Pipework, so drop your own on the house. According to GameSpot, passing by on foot, by bike or by car can kick off more conversations with her. Beebom saw two: a short chat **before the end of Chapter 1** and another on the porch **after Jason's house is gone**. Go as **Jason, alone**, since she never appears for Lucia. She still isn't a romance option, though. See [can you romance Mandy?](../gta-6-cheat-on-lucia-romance-mandy/).
 - **What's next:** with the rent paid, GamesRadar+ points you to Cal's texts, which lead into the next mission.
 - **How much it pays:** none of the sources say what Jason earns from this job.
 - **A plane crash:** Arekkz Gaming says that once you've progressed the story and met Mandy, crossing a bridge he marks on the map can trigger a small plane crashing into the nearby swamp. The wreck has valuables you can sell, but enemies show up if you hang around too long.

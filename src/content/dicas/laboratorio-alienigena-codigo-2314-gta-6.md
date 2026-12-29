@@ -1,6 +1,7 @@
 ---
 titulo: "Laboratório alienígena do GTA 6: onde fica, a senha do sonho e como libertar o alien"
 titulo_seo: "Laboratório alien do GTA 6: local, senha e passo a passo"
+descricao_seo: "O laboratório alien do GTA 6 fica no South Point Airfield, em Hamlet. Como ler a sua senha (muda de jogo para jogo), a ordem do painel e a porta a evitar."
 resumo: "O laboratório secreto fica no South Point Airfield, em Hamlet. A senha da porta aparece no sonho depois da abdução e muda de um jogo para outro: já apareceram 2134, 3124 e 2314."
 categoria: easter-eggs
 status: confirmado
@@ -16,19 +17,23 @@ fontes:
   - { tipo: youtube, canal: "Gameplayrj", url: "https://www.youtube.com/watch?v=gCLE3We-zZE", titulo: "GTA 6 - ALIEN EGG easter egg", minuto: "6:36", data: "2026-11-19T20:06:58-03:00" }
   - { tipo: youtube, canal: "Cross", url: "https://www.youtube.com/watch?v=EMziAGMTRjs", titulo: "GTA 6: INSANO!! RESGATEI UM ALIEN REAL NA AREA 51 E PEGUEI O CHAPEU DO ARTHUR MORGAN! (EASTER EGG)", minuto: "5:20", data: "2026-11-19T17:52:34-03:00" }
   - { tipo: youtube, canal: "Nobreza Games", url: "https://www.youtube.com/watch?v=nfb0FTvHuSQ", titulo: "ENCONTREI um ALIEN SECRETO em GTA 6! (Easter Egg)", minuto: "0:25", data: "2026-11-19T18:17:50-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-quest-dream-code-rescue/", titulo: "GTA 6 Alien Dream: Egg Puzzle, Keypad Code and Bunker", data: "2026-11-25T16:26:22-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/", titulo: "Where is the 'Alien Building' in GTA 6? Alien Bunker Code & Puzzle, Explained", data: "2026-12-04T08:28:21-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-11-20T10:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Correção: a porta do meio é uma armadilha com radiação, então pule (GAMES.GG e Insider Gaming). Entraram a ordem dos botões do painel, como abrir o portão, a senha salva em Notas e o aumento permanente de atributos no final." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Confirmada (GameSpot, Skill Games, Gameplayrj, Cross e Nobreza Games). Correção: a senha não é fixa, vem do sonho depois da abdução (2134, 3124 ou 2314). Entraram o nome do local, o caminho pelo telhado, o gás tóxico, o resgate com a Lucia e a garrafa de leite (antes a página dizia copo)." }
   - { data: "2026-11-19T08:21:00-03:00", nota: "Publicada em verificação. Mostrada pelo ZacCoxTV, que credita a descoberta a The Truth Hurts. Local conferido no quadro do mapa." }
 perguntas:
-  - { p: "Qual a senha do laboratório do GTA 6?", r: "Não existe uma senha fixa. Ela aparece no sonho que o personagem abduzido tem depois do disco voador, em barras de luz acima de um teclado. Já apareceram 2134, 3124 e 2314." }
+  - { p: "O que você ganha por libertar o alien no GTA 6?", r: "Um aumento permanente da vida, do fôlego e do foco máximos, segundo o GAMES.GG. E uma cena em que o disco voador destrói os carros dos agentes." }
+  - { p: "Qual a senha do laboratório do GTA 6?", r: "Ela muda de jogo para jogo: são os números 1, 2, 3 e 4 em ordem diferente. Conte as barras de luz acima do teclado no sonho, da esquerda para a direita. Já apareceram 2134, 3124 e 2314. Depois de acertar no sonho, ela fica salva nas Notas do celular." }
   - { p: "Onde fica o laboratório alienígena do GTA 6?", r: "No South Point Airfield, em Hamlet, segundo o GameSpot. É um prédio cercado com torres de rádio, a leste de Pelican Valley, no fim da Boundary Rd." }
   - { p: "Dá para fazer o laboratório alien com a Lucia?", r: "Dá. O Cross libertou o alien jogando com a Lucia, e no final o disco voador apareceu e destruiu os carros dos agentes do mesmo jeito." }
   - { p: "Tem alien no GTA 6?", r: "Tem. Num laboratório abandonado em Hamlet há um pequeno alien cinza que você pode libertar. Também há abdução por disco voador, um sonho com ovos alienígenas e meteoritos pelo mapa." }
 ---
 
-O GTA 6 tem um laboratório secreto do governo com experimentos em alienígenas. Ele fica debaixo de um prédio abandonado no **South Point Airfield**, em Hamlet, e no fundo dele há um pequeno **alien cinza** que você pode libertar. A senha da porta **não é a mesma para todo mundo**: ela aparece no [sonho do alien](../sonho-do-alien-gta-6/), que o personagem abduzido tem depois do disco voador. O ZacCoxTV foi o primeiro a mostrar o resgate (e dá o crédito da descoberta a um jogador chamado The Truth Hurts), o GameSpot publicou o caminho completo, e o Cross e o Nobreza Games também libertaram o alien.
+**O laboratório alienígena do GTA 6 fica debaixo de um prédio abandonado no South Point Airfield, em Hamlet, e a senha muda de um jogo para outro.** Ela usa os números **1, 2, 3 e 4, uma vez cada**, na ordem que aparece no [sonho do alien](../sonho-do-alien-gta-6/), depois da abdução. No fundo há um pequeno **alien cinza** que você pode libertar, e isso aumenta **a vida, o fôlego e o foco para sempre**. O ZacCoxTV foi o primeiro a mostrar o resgate (e dá o crédito da descoberta a um jogador chamado The Truth Hurts), e o Cross e o Nobreza Games também libertaram o alien.
 
 ## Antes de ir: abdução e sonho
 
@@ -50,7 +55,7 @@ Esta página dizia que a senha era **2314**, o número que o ZacCoxTV usou. Só 
 | Gameplayrj | Lucia | **3124** |
 | ZacCoxTV | Jason | **2314** |
 
-Para achar a sua, conte as barras de luz de cada grupo acima do teclado do sonho, da esquerda para a direita. Cada grupo vale um número. O GameSpot diz que costuma dar 2134 e que, no laboratório, o número também fica marcado na parede, à esquerda do teclado. O Nobreza Games achou vários números riscados nas paredes perto do teclado e foi testando combinações até a porta abrir.
+Para achar a sua, conte as barras de luz de cada grupo acima do teclado do sonho, da esquerda para a direita. Cada grupo vale um número. Nenhum se repete, então só existem **24 senhas possíveis**, segundo o GAMES.GG. Depois que você acerta no sonho, ela fica salva nas **Notas** do celular. O GameSpot diz que costuma dar 2134 e que, no laboratório, o número também fica marcado na parede, à esquerda do teclado. O Nobreza Games achou vários números riscados nas paredes perto do teclado e foi testando combinações até a porta abrir.
 
 ## Onde fica
 
@@ -62,13 +67,13 @@ Lá você encontra um prédio velho pichado e cercado, com **torres de rádio en
 
 ## Passo a passo
 
-1. **Entre na área.** O portão fica trancado. Segundo o GameSpot, um trecho da cerca do lado esquerdo dá para escalar.
+1. **Entre na área.** Atire no cadeado e chute o portão, ou bata nele com o carro, diz o GAMES.GG. O GameSpot escalou um trecho da cerca do lado esquerdo.
 2. **Suba no telhado.** Use a escada do outro lado do prédio e entre pela **escotilha aberta**. Desça a escada lá dentro.
 3. **Digite a senha** no teclado ao lado da porta com a placa vermelha de área restrita. Use a senha do seu sonho. A luz fica verde e a porta abre.
 4. **Desça de elevador** até o subsolo. Lá embaixo está o laboratório abandonado, com esqueletos de funcionários, de militares e até de vacas, e teias de aranha por todo lado.
-5. **Resolva o painel da sala de controle.** Segundo o GameSpot, nessa sala há uma fita que explica por que os alienígenas levam tanto gado. Aperte os botões do painel até **todas as luzes ficarem verdes** e puxe a **alavanca** para destrancar as portas.
-6. **Passe pelas três portas na ordem certa.** O GameSpot descreve assim:
-   - a **do meio** tem restos de radiação que vão tirando a sua vida, então passe rápido;
+5. **Resolva o painel da sala de controle.** Segundo o GameSpot, nessa sala há uma fita que explica por que os alienígenas levam tanto gado. Aperte o botão grande da direita para ligar o painel. Depois aperte os pequenos nesta ordem, do GAMES.GG: **o último da direita, o do centro à direita, o último da esquerda, o do centro à direita, o último da direita**. Com **as quatro luzes iguais**, puxe a **alavanca**.
+6. **Entre na porta da esquerda e depois na da direita.**
+   - **Pule a do meio.** É uma armadilha: a radiação lá dentro tira a sua vida;
    - pela **da esquerda**, um corredor leva a uma mesa com uma **garrafa de leite**; pegue;
    - volte à sala de controle e entre na **da direita**: ali há uma **cápsula** onde você coloca o leite. Ela abre e mostra o alien.
 7. **Pegue o alien e corra.** Quando você levanta o alien, o lugar solta um **gás tóxico**. Volte depressa ao elevador e suba.
@@ -79,6 +84,8 @@ A garrafa de leite aparecia aqui como "copo de leite". O GameSpot fala em garraf
 ## O que acontece no final
 
 Do lado de fora, o alien acorda e olha para o personagem antes de ser puxado por um disco voador. Em seguida chegam carros de agentes do governo. O disco some, volta e destrói os veículos. Parece um agradecimento por você ter salvado o alien.
+
+Você também ganha um **aumento permanente de vida, fôlego e foco**.
 
 O Cross viu o disco explodir os carros dos agentes, e o Nobreza Games ainda recolheu as armas que os agentes deixaram, entre elas uma escopeta.
 

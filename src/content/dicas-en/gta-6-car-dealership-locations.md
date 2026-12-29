@@ -23,9 +23,12 @@ fontes:
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-car-rental/", titulo: "How to Rent a Car at GTA 6 Stockyard Speedshop Rentals (Prices and Rules)", data: "2026-12-18T12:00:00-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gallivanter-dealership-location/", titulo: "Where to Find the Gallivanter Dealership in GTA 6", data: "2026-12-24T12:00:00-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=R6MCesiLJv0", titulo: "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide", minuto: "0:32", data: "2026-11-22T19:00:05-03:00" }
+  - { tipo: site, canal: "FandomWire", url: "https://fandomwire.com/gta-6-all-car-dealership-locations/", titulo: "GTA 6: All Car Dealership Locations", data: "2026-12-28T17:31:13-03:00" }
+  - { tipo: site, canal: "HotCars", url: "https://www.hotcars.com/gta-6-all-car-dealership-locations/", titulo: "Every Car Dealership in GTA 6 and Where to Find Them", data: "2026-12-25T23:00:14-03:00" }
 descoberto_em: "2026-12-28T10:00:00-03:00"
-atualizado_em: "2026-12-28T10:00:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Added three dealerships that were missing: Coil, Vapid and Karin. Übermacht and Fontana now have a second source, and Fontana's cars are listed (FandomWire and HotCars)." }
   - { data: "2026-12-28T10:00:00-03:00", nota: "Published as confirmed: MetaForge and GameLeap say you can't buy cars from dealerships, and Beebom and iGeeksBlog say the same about Status Auto Imports. Rental prices, Übermacht and Fontana come only from All Things How, and the page says so." }
 perguntas:
   - { p: "Can you buy cars in GTA 6?", r: "No. You steal a car and pay to register it. The only exception is the Chapter 4 mission Company Cars, where Jason and Lucia each get one." }
@@ -45,10 +48,13 @@ perguntas:
 | **Sunrise Premium Autos** | North Southside, black and red front | Blue Banshee |
 | **Übermacht Dealers** | Southside, further south on the same road | Übermacht coupes and SUVs. Open 9 am to 6 pm |
 | **Gallivanter** | Southside, across from Peewee's, by the raised highway | Ballers |
-| **Fontana Motorsports** | Capri, east of Tortoise Lake | Not listed |
+| **Vapid** | Southside, across from Gator Plaza, under a clock tower with the logo | Vapid cars |
+| **Karin** | Southside, beside the I-97 overpass | Karin cars |
+| **Coil** | Decor District, near the Stockyard: a white building with a round display area | Electric Coil Raidens |
+| **Fontana Motorsports** | Capri, east of Tortoise Lake: a low white building with red roof trim | Toros, Comet S2 and a '64 Coquette around the back |
 | **Leonida Auto World** | Balsero | Randy's shop: he buys cars, he doesn't sell them |
 
-PC Gamer also places Marlin and Gallivanter in Southside, and Sunrise is on the map in Maka91Productions' video. For **Übermacht** and **Fontana**, we only have All Things How, so check the map in your game.
+PC Gamer also places Marlin and Gallivanter in Southside, and Sunrise is on the map in Maka91Productions' video. FandomWire confirms Übermacht and Fontana, and puts Marlin, Sunrise, Übermacht and Gallivanter all on **El Joven Boulevard**, from north to south. HotCars lists Vapid too. Karin and Coil come only from FandomWire.
 
 ## How to steal a car from a dealership
 

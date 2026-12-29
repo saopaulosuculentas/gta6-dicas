@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "categorias": [
   {
    "id": "colecionavel",
@@ -188,8 +188,8 @@
    },
    "bairro": "Buckskin Swamp",
    "condado": "Kelly County",
-   "x": 1229,
-   "y": 1738,
+   "x": 1251,
+   "y": 1683,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -278,8 +278,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1471,
-   "y": 3090,
+   "x": 1462,
+   "y": 3071,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -638,8 +638,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1448,
-   "y": 3085,
+   "x": 1467,
+   "y": 3094,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -698,8 +698,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1466,
-   "y": 3067,
+   "x": 1484,
+   "y": 3077,
    "aprox": true,
    "dica": {
     "pt": "esculturas-waink-gta-6",
@@ -1058,8 +1058,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1556,
-   "y": 2979,
+   "x": 1572,
+   "y": 2992,
    "aprox": true,
    "dica": {
     "pt": "revistas-livros-quadrinhos-gta-6",
@@ -1268,8 +1268,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1435,
-   "y": 3126,
+   "x": 1432,
+   "y": 3128,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1358,8 +1358,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1417,
-   "y": 3143,
+   "x": 1415,
+   "y": 3145,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1628,8 +1628,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1412,
-   "y": 3120,
+   "x": 1410,
+   "y": 3122,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -1868,8 +1868,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1453,
-   "y": 3108,
+   "x": 1444,
+   "y": 3088,
    "aprox": true,
    "dica": {
     "pt": "easter-eggs-gta-6-lista",
@@ -2378,8 +2378,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1507,
-   "y": 3055,
+   "x": 1497,
+   "y": 3037,
    "aprox": true,
    "dica": {
     "pt": "kraken-fundo-do-mar-gta-6",
@@ -2798,8 +2798,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1489,
-   "y": 3073,
+   "x": 1479,
+   "y": 3054,
    "aprox": true,
    "dica": {
     "pt": "homem-da-torre-key-lento-gta-6",
@@ -3038,8 +3038,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1358,
-   "y": 3173,
+   "x": 1357,
+   "y": 3174,
    "aprox": true,
    "dica": {
     "pt": "apartamento-dexter-gta-6",
@@ -3128,8 +3128,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1561,
-   "y": 3002,
+   "x": 1549,
+   "y": 2986,
    "aprox": true,
    "dica": {
     "pt": "portal-vice-city-ps2-easter-egg-gta-6",
@@ -4250,6 +4250,36 @@
     "pt": "Navio encalhado Meerwunder no GTA 6: onde fica e tudo que dá para pegar",
     "en": "GTA 6 Wreck of the Meerwunder: Location and Everything You Can Loot",
     "es": "Barco encallado Meerwunder en GTA 6: dónde está y todo lo que puedes llevarte"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "navio-de-cruzeiro-reef-clipper-ii",
+   "categoria": "segredo",
+   "titulo": {
+    "pt": "Navio de cruzeiro Reef Clipper II",
+    "en": "Reef Clipper II cruise ship",
+    "es": "Crucero Reef Clipper II"
+   },
+   "resumo": {
+    "pt": "Suba pelo telhado do terminal. Helicóptero Buckingham Swift na proa. Guarde a arma: os guardas atiram.",
+    "en": "Get on over the terminal roof. Buckingham Swift helicopter on the bow. Put your gun away: guards shoot.",
+    "es": "Sube por el techo de la terminal. Helicóptero Buckingham Swift en la proa. Guarda el arma: los guardias disparan."
+   },
+   "bairro": "Port Vice City",
+   "condado": "Vice-Dale County",
+   "x": 2162,
+   "y": 2038,
+   "aprox": true,
+   "dica": {
+    "pt": "navio-de-cruzeiro-gta-6",
+    "en": "gta-6-cruise-ship-location-inside",
+    "es": "crucero-gta-6-donde-esta-como-subir"
+   },
+   "dica_titulo": {
+    "pt": "Navio de cruzeiro do GTA 6: onde fica, como subir a bordo e o que tem dentro",
+    "en": "GTA 6 Cruise Ship: Where It Is, How to Get On Board and What's Inside",
+    "es": "Crucero de GTA 6: dónde está, cómo subir a bordo y qué hay dentro"
    },
    "status": "confirmado"
   },
@@ -6203,6 +6233,36 @@
    "status": "confirmado"
   },
   {
+   "id": "premio-do-cal-blazin-phoenix",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Prêmio do Cal: Blazin' Phoenix",
+    "en": "Cal's prize: Blazin' Phoenix",
+    "es": "Premio de Cal: Blazin' Phoenix"
+   },
+   "resumo": {
+    "pt": "Fale com o Joey na Coastal Auto Care depois dos 5 desafios. Vem com a garagem Scuttlebutt Drive.",
+    "en": "Talk to Joey at Coastal Auto Care after all 5 challenges. Comes with the Scuttlebutt Drive garage.",
+    "es": "Habla con Joey en Coastal Auto Care después de los 5 desafíos. Trae el garaje Scuttlebutt Drive."
+   },
+   "bairro": "Key Lento",
+   "condado": "Mariana County",
+   "x": 1427,
+   "y": 3105,
+   "aprox": true,
+   "dica": {
+    "pt": "desafios-de-pesca-do-cal-gta-6",
+    "en": "gta-6-cal-fishing-challenges",
+    "es": "desafios-de-pesca-de-cal-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Desafios de pesca do Cal no GTA 6: os 5 peixes, as iscas e o Phoenix de graça",
+    "en": "GTA 6 Cal's Fishing Challenges: All 5 Fish, Lures and the Free Phoenix",
+    "es": "Desafíos de pesca de Cal en GTA 6: los 5 peces, los señuelos y el Phoenix gratis"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "sandking-xl",
    "categoria": "veiculo",
    "titulo": {
@@ -6997,8 +7057,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1376,
-   "y": 3156,
+   "x": 1375,
+   "y": 3157,
    "aprox": true,
    "dica": {
     "pt": "armas-unicas-onde-achar-gta-6",
@@ -7567,7 +7627,7 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1381,
+   "x": 1380,
    "y": 3179,
    "aprox": true,
    "dica": {
@@ -7657,8 +7717,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1484,
-   "y": 3050,
+   "x": 1502,
+   "y": 3060,
    "aprox": true,
    "dica": {
     "pt": "itens-secretos-inicio-gta-6",
@@ -7927,8 +7987,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1430,
-   "y": 3103,
+   "x": 1450,
+   "y": 3111,
    "aprox": true,
    "dica": {
     "pt": "dinheiro-do-papagaio-loja-de-bebidas-gta-6",
@@ -8063,6 +8123,36 @@
    "status": "confirmado"
   },
   {
+   "id": "1o-desafio-do-cal-parrotfish",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "1º desafio do Cal: parrotfish",
+    "en": "Cal's 1st challenge: parrotfish",
+    "es": "1.er desafío de Cal: parrotfish"
+   },
+   "resumo": {
+    "pt": "Pegue um de mais de 0,9 kg com a isca Small Saltwater, do lado da casa do Jason.",
+    "en": "Land one over 2 lb with the Small Saltwater lure, right by Jason's house.",
+    "es": "Pesca uno de más de 0.9 kg con el señuelo Small Saltwater, junto a la casa de Jason."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1459,
+   "y": 2943,
+   "aprox": true,
+   "dica": {
+    "pt": "desafios-de-pesca-do-cal-gta-6",
+    "en": "gta-6-cal-fishing-challenges",
+    "es": "desafios-de-pesca-de-cal-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Desafios de pesca do Cal no GTA 6: os 5 peixes, as iscas e o Phoenix de graça",
+    "en": "GTA 6 Cal's Fishing Challenges: All 5 Fish, Lures and the Free Phoenix",
+    "es": "Desafíos de pesca de Cal en GTA 6: los 5 peces, los señuelos y el Phoenix gratis"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "3-lojas-vizinhas-para-o-retail-therapy",
    "categoria": "atividade",
    "titulo": {
@@ -8089,6 +8179,36 @@
     "pt": "Troféu Retail Therapy no GTA 6: como pegar",
     "en": "GTA 6 Retail Therapy Trophy: How to Unlock It",
     "es": "Trofeo Retail Therapy en GTA 6: cómo conseguirlo con 3 tiendas seguidas"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "3o-desafio-do-cal-channel-catfish",
+   "categoria": "atividade",
+   "titulo": {
+    "pt": "3º desafio do Cal: channel catfish",
+    "en": "Cal's 3rd challenge: channel catfish",
+    "es": "3.er desafío de Cal: channel catfish"
+   },
+   "resumo": {
+    "pt": "Pegue um de mais de 2,8 kg com a isca Medium Freshwater.",
+    "en": "Land one over 6 lb 2 oz with the Medium Freshwater lure.",
+    "es": "Pesca uno de más de 2.8 kg con el señuelo Medium Freshwater."
+   },
+   "bairro": "Buckskin Swamp",
+   "condado": "Kelly County",
+   "x": 1229,
+   "y": 1738,
+   "aprox": true,
+   "dica": {
+    "pt": "desafios-de-pesca-do-cal-gta-6",
+    "en": "gta-6-cal-fishing-challenges",
+    "es": "desafios-de-pesca-de-cal-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Desafios de pesca do Cal no GTA 6: os 5 peixes, as iscas e o Phoenix de graça",
+    "en": "GTA 6 Cal's Fishing Challenges: All 5 Fish, Lures and the Free Phoenix",
+    "es": "Desafíos de pesca de Cal en GTA 6: los 5 peces, los señuelos y el Phoenix gratis"
    },
    "status": "confirmado"
   },
@@ -9067,8 +9187,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1597,
-   "y": 2967,
+   "x": 1584,
+   "y": 2952,
    "aprox": true,
    "dica": {
     "pt": "tesouro-fundo-do-mar-gta-6",
@@ -9127,8 +9247,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1538,
-   "y": 2997,
+   "x": 1554,
+   "y": 3009,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -9277,8 +9397,8 @@
    },
    "bairro": "Buckskin Swamp",
    "condado": "Kelly County",
-   "x": 1251,
-   "y": 1683,
+   "x": 1275,
+   "y": 1756,
    "aprox": true,
    "dica": {
     "pt": "pontos-de-meditacao-gta-6",
@@ -9847,8 +9967,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1579,
-   "y": 2984,
+   "x": 1566,
+   "y": 2969,
    "aprox": true,
    "dica": {
     "pt": "saltos-acrobaticos-gta-6",
@@ -10267,8 +10387,8 @@
    },
    "bairro": "Buckskin Swamp",
    "condado": "Kelly County",
-   "x": 1275,
-   "y": 1756,
+   "x": 1197,
+   "y": 1711,
    "aprox": true,
    "dica": {
     "pt": "sinuca-gta-6-onde-jogar",
@@ -10327,8 +10447,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1574,
-   "y": 2961,
+   "x": 1589,
+   "y": 2975,
    "aprox": true,
    "dica": {
     "pt": "sinuca-gta-6-onde-jogar",
@@ -10595,8 +10715,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1394,
-   "y": 3138,
+   "x": 1392,
+   "y": 3140,
    "aprox": true,
    "dica": {
     "pt": "como-personalizar-carro-gta-6",
@@ -10625,8 +10745,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1520,
-   "y": 3014,
+   "x": 1537,
+   "y": 3026,
    "aprox": true,
    "dica": {
     "pt": "onde-vender-itens-roubados-gta-6",
@@ -11465,8 +11585,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1543,
-   "y": 3020,
+   "x": 1531,
+   "y": 3003,
    "aprox": true,
    "dica": {
     "pt": "onde-vender-itens-roubados-gta-6",
@@ -11944,8 +12064,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1399,
-   "y": 3161,
+   "x": 1397,
+   "y": 3162,
    "aprox": true,
    "dica": {
     "pt": "casa-do-jason-o-que-fazer-gta-6",
@@ -12026,14 +12146,14 @@
     "es": "Garaje del 1010 (clave 1010)"
    },
    "resumo": {
-    "pt": "No sudoeste de Tequesta; com as 5 fotos dos murais, guarda o '95 Grotti Cheetah.",
-    "en": "In southwest Tequesta; with the 5 mural photos it holds the '95 Grotti Cheetah.",
-    "es": "Al suroeste de Tequesta; con las 5 fotos de los murales guarda el Grotti Cheetah del 95."
+    "pt": "Southside Storage, no sul de Salton, ao norte da Slator Towing; guarda o '95 Grotti Cheetah.",
+    "en": "Southside Storage, southern Salton, north of Slator Towing; it holds the '95 Grotti Cheetah.",
+    "es": "Southside Storage, al sur de Salton, al norte de Slator Towing; guarda el '95 Grotti Cheetah."
    },
-   "bairro": "Tequesta",
+   "bairro": "Salton",
    "condado": "Vice-Dale County",
-   "x": 1773,
-   "y": 2250,
+   "x": 1672,
+   "y": 2014,
    "aprox": true,
    "dica": {
     "pt": "murais-1010-grotti-cheetah-gta-6",
@@ -12300,8 +12420,8 @@
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1525,
-   "y": 3037,
+   "x": 1514,
+   "y": 3020,
    "aprox": true,
    "dica": {
     "pt": "missao-skunk-ape-rifle-sniper-gta-6",
@@ -12324,14 +12444,14 @@
     "es": "Casa de Mandy (Pipework)"
    },
    "resumo": {
-    "pt": "Perto da casa do Jason: carro verde na entrada e bandeira dos EUA.",
-    "en": "Near Jason's house: green car in the driveway and a US flag.",
-    "es": "Cerca de la casa de Jason: coche verde en la entrada y bandera de EE. UU."
+    "pt": "Peach Palm Drive: casa azul-clara com carro verde na entrada, ao lado da amarela com bandeira.",
+    "en": "Peach Palm Drive: light blue house with a green car, next to the yellow one with the flag.",
+    "es": "Peach Palm Drive: casa celeste con auto verde, al lado de la amarilla con bandera."
    },
    "bairro": "Key Lento",
    "condado": "Mariana County",
-   "x": 1502,
-   "y": 3032,
+   "x": 1519,
+   "y": 3043,
    "aprox": true,
    "dica": {
     "pt": "mandy-gta-6-casa-aluguel",

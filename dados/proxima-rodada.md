@@ -444,3 +444,19 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **`aplicar_lote.py --teste` agora confere** categoria e os limites de título, resumo e descrição.
 - Datas: descontos do Game Pass vencem em 29/12 às 6h59 (o bloco vira passado na página da promoção); casaco do Red Dead Online venceu em 28/12; patch 1.004 não saiu até 28/12, 10h27.
 - (feito em 28/12, 9h30: Dodo, Rise!, concessionárias e aluguel; 28 armas de loja; lança-foguetes corrigido em guia e enciclopédia; Red Hulk; 7 páginas EN com abertura e descrição; 4 notícias.)
+
+## Sobrou da rodada de 29/12, 3h30 (próximas pastas: novos42 e noticias42)
+
+- **Melhor assunto novo: as 6 mensagens em garrafas das Shoeless Keys** (história do Yordanis Castillo Perez). Não temos. Cinco fontes já lidas (Item Level Gaming, Roonby, ActuGaming, Patch Crazy, GamesHorizon), textos em agente/trabalho/novos41/tmp/w/ (bott, roon, actu, patchc, gh). Ficam na areia, cada uma ao lado de um objeto; é preciso quebrar a garrafa; não há prêmio.
+- **Túmulos:** Wilson (Náufrago) e Payne Genesis, no cemitério perto de onde o jogo começa (GAMES.GG). Lee Everett só no EGW, sem local.
+- **EN sem descricao_seo de boa procura:** first-plane-and-helicopter (falta o Bottcher Duster perto da Boundary Road, Beebom) e slim-jim-snap-gun.
+- **Garagens:** um vídeo do Incredilags (28/12) fala em 22 garagens e 32 vagas; nossa página diz 21 e 25. Ver o vídeo quando o YouTube abrir.
+- **Navio de cruzeiro:** está sem imagem; tirar um quadro quando o YouTube abrir. Procura no Google ainda não provada: reler em 2 semanas.
+- **Fonte única:** Karin e Coil (FandomWire), caminho pelo telhado do navio, Full Kit que tira a blindagem, rum perdível, ordem dos botões do laboratório alien, telefone público do Mr. Black, preços de aluguel, chapéu acima do armazém do minigolfe.
+- **Quatro cavaleiros:** as fontes divergem sobre qual e-mail fotografar; o texto manda tirar as duas fotos. Resolver com vídeo.
+- **Ligação da Nancy na torre de Manifest Canyon** (PlayStation LifeStyle, 21/12): ver o que já temos. Corte Rainbow Kitsch Buzz Cut: sem fonte que abra.
+- **Vídeos sem ler (o YouTube pediu verificação de robô a ronda toda):** 6K6hD9Zf61Y, thvBB6RiTzs, 5qtQLEUii0w, cPeu2e7q7fY, QTr6Cv3VKWU, mais as listas anteriores.
+- **Notícias:** o rumor de DLC em episódios do Tex2 caiu: o comentário é de 20/10/2023. O processo do ator George Anthony Richardson (Boobie Ike) pode ter resposta da Rockstar: acompanhar. A entrevista da VGC com Rob Nelson não abriu.
+- **Patch 1.004:** não saiu até 29/12, 3h50. As atualizações anteriores começaram por volta das 7h.
+- **Queda no Google desde 25/12:** o Luan liberou a leitura em 28/12, mas o Chrome da Pardinho Cortes não estava conectado. Ler assim que ele conectar, no máximo em 30/12.
+- (feito em 29/12, 3h30: desafios de pesca do Cal e navio de cruzeiro; 11 páginas EN; correções em 1010, casa da Mandy, chapéu do Arthur, laboratório alien, quatro cavaleiros, garagens e speedrun; 2 notícias novas e 9 atualizadas.)

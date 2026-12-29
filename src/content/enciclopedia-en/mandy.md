@@ -22,9 +22,12 @@ fontes:
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/", titulo: "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivations' of Jason and Lucia's story", data: "2026-11-19T10:44:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mandy-house-location/", titulo: "Where Is Mandy's House in GTA 6? Location and What Happens If You Go There", data: "2026-11-22T11:39:59-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mandy-house-location-key-lento/", titulo: "GTA 6 Mandy House Location: Map Route, Clues & Return", data: "2026-11-21T07:17:38-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Correction: the American flag belongs to the yellow house next door, not Mandy's. Added the street, Peach Palm Drive (Beebom and GAMES.GG)." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Who is Mandy in GTA 6?", r: "Jason's ex. She rents a house from the drug runner Brian Heder, a short drive from Jason's place, and she's behind on rent." }
@@ -38,7 +41,7 @@ perguntas:
 ## In the game
 
 - **Pipework:** in Chapter 1, Brian sends Jason to collect Mandy's overdue rent. She only pays if he helps with a repair: unclogging the kitchen sink. See [Mandy's house and the rent mission](../../tip/gta-6-mandy-house-rent-mission/).
-- **Finding her house:** according to GamesRadar+, look for the **green car in the driveway** and the **American flag** outside.
+- **Finding her house:** it's on **Peach Palm Drive**, in Key Lento, just north of Jason's. Look for the light blue house with the **green car in the driveway**. The American flag is on the yellow house next door, according to Beebom and GAMES.GG.
 - **The sink:** a small, filthy object comes out of the pipe. GameSpot just calls it a curious item, and Rockstar hasn't explained it.
 - **Going back:** according to GameSpot, passing by her house later can trigger new conversations.
 

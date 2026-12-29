@@ -3573,16 +3573,16 @@
   "murais-1010-grotti-cheetah-gta-6": [
     {
       "categoria": "propriedade",
-      "bairro": "Tequesta",
+      "bairro": "Salton",
       "titulo": {
         "pt": "Garagem do 1010 (senha 1010)",
         "en": "1010 garage (code 1010)",
         "es": "Garaje del 1010 (clave 1010)"
       },
       "resumo": {
-        "pt": "No sudoeste de Tequesta; com as 5 fotos dos murais, guarda o '95 Grotti Cheetah.",
-        "en": "In southwest Tequesta; with the 5 mural photos it holds the '95 Grotti Cheetah.",
-        "es": "Al suroeste de Tequesta; con las 5 fotos de los murales guarda el Grotti Cheetah del 95."
+        "pt": "Southside Storage, no sul de Salton, ao norte da Slator Towing; guarda o '95 Grotti Cheetah.",
+        "en": "Southside Storage, southern Salton, north of Slator Towing; it holds the '95 Grotti Cheetah.",
+        "es": "Southside Storage, al sur de Salton, al norte de Slator Towing; guarda el '95 Grotti Cheetah."
       }
     },
     {
@@ -3700,9 +3700,9 @@
         "es": "Casa de Mandy (Pipework)"
       },
       "resumo": {
-        "pt": "Perto da casa do Jason: carro verde na entrada e bandeira dos EUA.",
-        "en": "Near Jason's house: green car in the driveway and a US flag.",
-        "es": "Cerca de la casa de Jason: coche verde en la entrada y bandera de EE. UU."
+        "pt": "Peach Palm Drive: casa azul-clara com carro verde na entrada, ao lado da amarela com bandeira.",
+        "en": "Peach Palm Drive: light blue house with a green car, next to the yellow one with the flag.",
+        "es": "Peach Palm Drive: casa celeste con auto verde, al lado de la amarilla con bandera."
       }
     }
   ],
@@ -7072,6 +7072,66 @@
       "x": 1190,
       "y": 1517,
       "aprox": true
+    }
+  ],
+  "desafios-de-pesca-do-cal-gta-6": [
+    {
+      "categoria": "atividade",
+      "bairro": "Gambit Bay",
+      "titulo": {
+        "pt": "1º desafio do Cal: parrotfish",
+        "en": "Cal's 1st challenge: parrotfish",
+        "es": "1.er desafío de Cal: parrotfish"
+      },
+      "resumo": {
+        "pt": "Pegue um de mais de 0,9 kg com a isca Small Saltwater, do lado da casa do Jason.",
+        "en": "Land one over 2 lb with the Small Saltwater lure, right by Jason's house.",
+        "es": "Pesca uno de más de 0.9 kg con el señuelo Small Saltwater, junto a la casa de Jason."
+      }
+    },
+    {
+      "categoria": "atividade",
+      "bairro": "Buckskin Swamp",
+      "titulo": {
+        "pt": "3º desafio do Cal: channel catfish",
+        "en": "Cal's 3rd challenge: channel catfish",
+        "es": "3.er desafío de Cal: channel catfish"
+      },
+      "resumo": {
+        "pt": "Pegue um de mais de 2,8 kg com a isca Medium Freshwater.",
+        "en": "Land one over 6 lb 2 oz with the Medium Freshwater lure.",
+        "es": "Pesca uno de más de 2.8 kg con el señuelo Medium Freshwater."
+      }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Key Lento",
+      "titulo": {
+        "pt": "Prêmio do Cal: Blazin' Phoenix",
+        "en": "Cal's prize: Blazin' Phoenix",
+        "es": "Premio de Cal: Blazin' Phoenix"
+      },
+      "resumo": {
+        "pt": "Fale com o Joey na Coastal Auto Care depois dos 5 desafios. Vem com a garagem Scuttlebutt Drive.",
+        "en": "Talk to Joey at Coastal Auto Care after all 5 challenges. Comes with the Scuttlebutt Drive garage.",
+        "es": "Habla con Joey en Coastal Auto Care después de los 5 desafíos. Trae el garaje Scuttlebutt Drive."
+      }
+    }
+  ],
+  "navio-de-cruzeiro-gta-6": [
+    {
+      "categoria": "segredo",
+      "bairro": "Port Vice City",
+      "titulo": {
+        "pt": "Navio de cruzeiro Reef Clipper II",
+        "en": "Reef Clipper II cruise ship",
+        "es": "Crucero Reef Clipper II"
+      },
+      "resumo": {
+        "pt": "Suba pelo telhado do terminal. Helicóptero Buckingham Swift na proa. Guarde a arma: os guardas atiram.",
+        "en": "Get on over the terminal roof. Buckingham Swift helicopter on the bow. Put your gun away: guards shoot.",
+        "es": "Sube por el techo de la terminal. Helicóptero Buckingham Swift en la proa. Guarda el arma: los guardias disparan."
+      }
     }
   ]
 }

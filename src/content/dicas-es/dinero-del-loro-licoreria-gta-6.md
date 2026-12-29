@@ -15,9 +15,12 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "3:46", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:34", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d", titulo: "GTA 6 Early Money Guide to the Three Sheets Liquor Parrot Stash", data: "2026-11-19T15:47:28-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-how-to-find-the-secret-money-stash-revealed-by-a-talking-parrot/", titulo: "GTA 6: How to Find the Secret Money Stash Revealed by a Talking Parrot", data: "2026-11-22T20:18:11-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-22T22:22:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Se agregó que el encargo del ron de Shirley se puede perder, pero el robo funciona sin él (GTA BOOM y GameRiv)." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Dónde está el dinero del loro en GTA 6?", r: "En la licorería Three Sheets, en Key Lento, la misma donde Shirley te manda a buscar ron. El loro repite \"generador\": el dinero está detrás de la rejilla que hay junto al generador." }
@@ -36,7 +39,7 @@ Lo mostraron TheProfessional, vassillios16, Arekkz Gaming, KultZ y KhrazeGaming,
 3. Al salir, el lugar queda en el mapa como **"Strange Noises"**.
 4. Si llevas el ron de Shirley, **guárdalo en el maletero** antes de ir atrás (GamesRadar+).
 
-No necesitas el encargo de Shirley: vassillios16 fue directo después del prólogo. Si no ves la tienda, búscala en el [índice del mapa](../indice-del-mapa-encontrar-misiones-gta-6/).
+No necesitas el encargo de Shirley: vassillios16 fue directo después del prólogo, y GTA BOOM y GameRiv lo confirman. Si quieres hacerlo, lleva el ron **antes de empezar Tourist Trap**: GTA BOOM dice que después desaparece. Si no ves la tienda, búscala en el [índice del mapa](../indice-del-mapa-encontrar-misiones-gta-6/).
 
 **De paso:** acaricia a **Argula**, el perro de Shirley. GamesRadar+ dice que cuenta como buena acción y puede subirte el foco, según tu perfil. Mira [cómo acariciar animales](../acariciar-animales-gta-6/).
 

@@ -13,15 +13,19 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", titulo: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", data: "2026-12-09T11:59:36-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/", titulo: "This Secret GTA 6 Cabin Holds $70,000 and a Legendary Knife; Here's How to Find It", data: "2026-12-03T11:35:52-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/", titulo: "GTA 6 Lake Tallaloko Locked Cabin Easter Egg Walkthrough", data: "2026-12-25T06:25:04-03:00" }
 descoberto_em: "2026-11-30T19:22:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "As fontes não batem sobre qual e-mail fotografar: o PowerPyx pede os dois, o Gfinity só cita o da base no fundo do mar, e o Beebom, só o da loja Popper's. A página agora manda tirar as duas fotos. Entrou o que fazer se a senha 7304 não funcionar." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Entrou o nome da cabana, Evergreen Cabin, e o aviso de que ela só abre depois do capítulo 2 (Gfinity)." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Publicada como confirmada: MrDalekJD e Incredilags fazem o mesmo caminho e digitam 7304 (o número aparece no teclado nos dois vídeos). MrRoflWaffles e WhizL mostram a charada, o e-mail com a cifra e o quarto." }
 perguntas:
+  - { p: "Por que a senha 7304 não funciona no GTA 6?", r: "Deve faltar uma foto. O PowerPyx diz que precisa dos dois e-mails, o Gfinity só cita o poema da base no fundo do mar, e o Beebom, só a cifra da loja Popper's. Tire as duas para garantir." }
   - { p: "Qual a senha do quarto secreto dos Quatro Cavaleiros no GTA 6?", r: "7304. O teclado fica no andar de cima de uma cabana de madeira de dois andares no lado oeste do lago Tallaloko, no norte do mapa. Ele só aceita a senha depois que você lê o e-mail da cifra." }
   - { p: "O que tem no quarto secreto do GTA 6?", r: "A faca Tallaloko, uma versão única da faca de combate com símbolos no cabo, e um cofre com cerca de US$ 67 mil em joias para vender a um receptador." }
-  - { p: "Precisa escanear os 4 símbolos para abrir o quarto?", r: "Não. Os símbolos só servem para descobrir a senha, e ela é a mesma no jogo de todo mundo. O que não dá para pular é ler o e-mail da cifra no computador da loja Popper's." }
+  - { p: "Precisa escanear os 4 símbolos para abrir o quarto?", r: "Não. Os símbolos só servem para descobrir a senha, e ela é a mesma no jogo de todo mundo. O que não vale pular é a foto dos e-mails: um na base do fundo do mar, outro na loja Popper's." }
   - { p: "O mistério dos Quatro Cavaleiros acabou?", r: "Ainda não. A porta de bronze nos túneis de Dalton Island continua fechada e ninguém achou o próximo passo. Por enquanto, o prêmio é a faca e as joias." }
 ---
 
@@ -43,7 +47,7 @@ O MrDalekJD e o Incredilags fizeram o caminho inteiro e digitaram a mesma senha,
 1. Pegue um **equipamento de mergulho**. O MrDalekJD indica o barco do **Kenton**, em Key Lento, onde ele sempre aparece. Vista antes de sair, porque o mergulho é fundo.
 2. Vá de barco para o **sudoeste**, depois da base militar, até mar aberto, e mergulhe até o fundo.
 3. Procure uma **base enferrujada e coberta de musgo**, com placas de aviso. A entrada é **por baixo**: nade sob a base e suba pela grade aberta.
-4. No **notebook** da mesa, leia os e-mails até o **último** (R1 no PS5, RB no Xbox).
+4. No **notebook** da mesa, leia os e-mails até o **último** (R1 no PS5, RB no Xbox). É um poema de quatro linhas: **tire foto dele**. O PowerPyx e o Gfinity dizem que ela é necessária para abrir o quarto.
 
 ### 2. Fotografe o e-mail da cifra na loja Popper's
 
@@ -52,7 +56,7 @@ O MrDalekJD e o Incredilags fizeram o caminho inteiro e digitaram a mesma senha,
 3. No computador da salinha, abra os e-mails e procure o de **Marcus Fielding**, com uma cifra.
 4. **Tire foto do e-mail** (X no PS5, A no Xbox). A foto vai para a galeria do celular, numa aba de conspirações.
 
-O Incredilags avisa que **sem essa foto o quarto não abre**. O MrDalekJD diz que é preciso ler os e-mails dos dois lugares. Faça os dois e salve o jogo num espaço novo.
+O Incredilags avisa que **sem essa foto o quarto não abre**. O MrDalekJD diz que é preciso ler os e-mails dos dois lugares. O Beebom só precisou do e-mail da Popper's, mas tire as duas fotos para garantir e salve o jogo num espaço novo.
 
 ### 3. Os símbolos (opcional)
 

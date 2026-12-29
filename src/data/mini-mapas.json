@@ -41,7 +41,7 @@
   ]
  },
  "apartamento-dexter-gta-6": {
-  "marca": "6e2f596e",
+  "marca": "98809f17",
   "pontos": [
    "predio-do-dexter",
    "sala-de-plastico-do-dexter"
@@ -58,7 +58,7 @@
   ]
  },
  "armas-unicas-onde-achar-gta-6": {
-  "marca": "434ac9d7",
+  "marca": "b1dc138a",
   "pontos": [
    "cabana-do-pantano-swamp-bait-e-cruel-huntsman",
    "deposito-acima-de-tequesta",
@@ -254,7 +254,7 @@
   ]
  },
  "casa-do-jason-o-que-fazer-gta-6": {
-  "marca": "b1dcf1d3",
+  "marca": "1e9430a8",
   "pontos": [
    "casa-do-jason"
   ]
@@ -303,7 +303,7 @@
   ]
  },
  "como-personalizar-carro-gta-6": {
-  "marca": "b377ecfd",
+  "marca": "4ac54252",
   "pontos": [
    "coastal-auto-care-oficina-do-joey"
   ]
@@ -324,7 +324,7 @@
   ]
  },
  "curiosidades-pontos-turisticos-waink-gta-6": {
-  "marca": "4c9f112c",
+  "marca": "87a90d9d",
   "pontos": [
    "waink-abismo-key-carcass",
    "waink-aqua-stadium",
@@ -354,6 +354,14 @@
    "delegacia-de-vice-city"
   ]
  },
+ "desafios-de-pesca-do-cal-gta-6": {
+  "marca": "e96ce538",
+  "pontos": [
+   "premio-do-cal-blazin-phoenix",
+   "1o-desafio-do-cal-parrotfish",
+   "3o-desafio-do-cal-channel-catfish"
+  ]
+ },
  "detonado-capitulo-1-gta-6": {
   "marca": "67baab7b",
   "pontos": [
@@ -361,7 +369,7 @@
   ]
  },
  "dinheiro-do-papagaio-loja-de-bebidas-gta-6": {
-  "marca": "a3d1abee",
+  "marca": "9d997b1c",
   "pontos": [
    "papagaio-da-three-sheets"
   ]
@@ -412,7 +420,7 @@
   ]
  },
  "easter-eggs-gta-6-lista": {
-  "marca": "25e6fa91",
+  "marca": "6e13c6dd",
   "pontos": [
    "barco-do-michael",
    "estrada-musical-bipe-do-gta-3",
@@ -433,7 +441,7 @@
   ]
  },
  "esculturas-waink-gta-6": {
-  "marca": "4ef870fe",
+  "marca": "0adc1f66",
   "pontos": [
    "escultura-arma-vermelha",
    "escultura-blanco-memorial",
@@ -569,7 +577,7 @@
   ]
  },
  "homem-da-torre-key-lento-gta-6": {
-  "marca": "27346534",
+  "marca": "ab3f1357",
   "pontos": [
    "o-homem-da-torre"
   ]
@@ -594,7 +602,7 @@
   ]
  },
  "itens-secretos-inicio-gta-6": {
-  "marca": "845a858f",
+  "marca": "e30fefc4",
   "pontos": [
    "torre-badger-r-d-sniper-cartas-e-paraquedas"
   ]
@@ -612,7 +620,7 @@
   ]
  },
  "kraken-fundo-do-mar-gta-6": {
-  "marca": "d5a3ce8f",
+  "marca": "4cdef231",
   "pontos": [
    "helicoptero-afundado-e-esqueleto-na-maca",
    "kraken-do-aviao",
@@ -689,7 +697,7 @@
   ]
  },
  "mandy-gta-6-casa-aluguel": {
-  "marca": "d884936a",
+  "marca": "ae940404",
   "pontos": [
    "casa-da-mandy-pipework"
   ]
@@ -755,7 +763,7 @@
   ]
  },
  "missao-skunk-ape-rifle-sniper-gta-6": {
-  "marca": "8368ca5c",
+  "marca": "da4f92e2",
   "pontos": [
    "cartaz-do-kirk-skunk-ape",
    "cacada-ao-skunk-ape"
@@ -788,12 +796,18 @@
   ]
  },
  "murais-1010-grotti-cheetah-gta-6": {
-  "marca": "b3e10e98",
+  "marca": "a77cd6bd",
   "pontos": [
    "mural-1010-compliance-theater",
    "mural-1010-extraction-service",
    "mural-1010-loophole-architecture",
    "garagem-do-1010-senha-1010"
+  ]
+ },
+ "navio-de-cruzeiro-gta-6": {
+  "marca": "53902a9a",
+  "pontos": [
+   "navio-de-cruzeiro-reef-clipper-ii"
   ]
  },
  "navio-meerwunder-featherstone-islands-gta-6": {
@@ -825,7 +839,7 @@
   ]
  },
  "onde-vender-itens-roubados-gta-6": {
-  "marca": "ec30891e",
+  "marca": "afc28352",
   "pontos": [
    "deposito-do-brian-7700",
    "dunk-receptador",
@@ -901,7 +915,7 @@
   ]
  },
  "pontos-de-meditacao-gta-6": {
-  "marca": "92d909d1",
+  "marca": "9d234719",
   "pontos": [
    "meditacao-ascent",
    "meditacao-jason-s-house",
@@ -916,7 +930,7 @@
   ]
  },
  "portal-vice-city-ps2-easter-egg-gta-6": {
-  "marca": "943b4813",
+  "marca": "ca8ae512",
   "pontos": [
    "torre-do-portal-da-vice-city-do-ps2"
   ]
@@ -971,7 +985,7 @@
   ]
  },
  "revistas-livros-quadrinhos-gta-6": {
-  "marca": "7b7399d3",
+  "marca": "11399b19",
   "pontos": [
    "revista-rx-men-loja-24-7"
   ]
@@ -1007,7 +1021,7 @@
   ]
  },
  "saltos-acrobaticos-gta-6": {
-  "marca": "a21fbd30",
+  "marca": "b40d80a6",
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
    "salto-acrobatico-dalton-island-sculpture-park",
@@ -1120,7 +1134,7 @@
   ]
  },
  "sinuca-gta-6-onde-jogar": {
-  "marca": "eab51923",
+  "marca": "ea3633cc",
   "pontos": [
    "sinuca-delights-cabaret",
    "sinuca-kowaachobee-cafe-bar",
@@ -1172,7 +1186,7 @@
   ]
  },
  "tesouro-fundo-do-mar-gta-6": {
-  "marca": "55cf4232",
+  "marca": "0771ac51",
   "pontos": [
    "loja-de-mergulho-do-kenton"
   ]

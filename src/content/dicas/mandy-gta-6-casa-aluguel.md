@@ -1,8 +1,8 @@
 ---
 titulo: "Mandy no GTA 6: onde fica a casa dela e como cobrar o aluguel"
 titulo_seo: "Casa da Mandy no GTA 6: onde fica no mapa e a missão"
-descricao_seo: "Onde fica a casa da Mandy no GTA 6, como achar pelo índice, o passo a passo para cobrar o aluguel e o que sai da pia dela."
-resumo: "A casa da Mandy fica perto da casa do Jason: procure o carro verde na entrada e a bandeira dos EUA. Veja como achar pelo índice e o passo a passo da missão Pipework."
+descricao_seo: "A casa da Mandy no GTA 6 fica na Peach Palm Drive, no norte de Key Lento, logo acima da casa do Jason. Veja o caminho e como cobrar o aluguel."
+resumo: "A casa da Mandy fica na Peach Palm Drive, no norte de Key Lento: um bangalô azul-claro com um conversível verde na frente. Veja o caminho, a missão Pipework e o que acontece se você voltar lá."
 categoria: guias
 status: confirmado
 plataformas: [ps5, xbox]
@@ -17,22 +17,26 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/can-you-romance-mandy-in-gta-6/", titulo: "Can You Romance Mandy In GTA 6?", data: "2026-11-18T19:09:00-03:00" }
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me/", titulo: "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'", data: "2026-11-20T09:26:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mandy-house-location/", titulo: "Where Is Mandy's House in GTA 6? Location and What Happens If You Go There", data: "2026-11-22T11:39:59-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mandy-house-location-key-lento/", titulo: "GTA 6 Mandy House Location: Map Route, Clues & Return", data: "2026-11-21T07:17:38-03:00" }
 descoberto_em: "2026-11-19T16:36:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Entraram a rua, Peach Palm Drive, e o caminho saindo da casa do Jason (Beebom e GAMES.GG). Correção: a bandeira dos EUA é da casa amarela ao lado, não da Mandy. Entrou o que acontece se você voltar lá." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-22T21:14:00-03:00", nota: "Entrou o mapa com a região da casa." }
   - { data: "2026-11-20T11:01:00-03:00", nota: "Pia: entrou a leitura do PC Gamer (parece um dedo, e a Mandy toma o objeto do Jason)." }
   - { data: "2026-11-20T10:56:00-03:00", nota: "Entrou o que sai da pia: no vídeo do Apex Films, um objeto pequeno e sujo que não dá para identificar, com o aviso da chave inglesa no RT do Xbox. Pelo GameSpot, o fim da missão (a Mandy tenta fazer o Jason ficar e ele vai embora) e a volta à casa dela depois. Link para a página sobre namorar a Mandy." }
   - { data: "2026-11-19T16:36:00-03:00", nota: "Publicada confirmada: casa, sinais e passo a passo da Pipework pelo GamesRadar+; a chegada ao carro verde aparece no vídeo do GTA Series Videos; KultZ confirma o fim embaixo da pia; posição na lista de missões pelo PC Gamer." }
 perguntas:
-  - { p: "Onde fica a casa da Mandy no GTA 6?", r: "Perto da casa do Jason, a uma viagem curta de carro. Procure o carro verde na entrada e a bandeira dos EUA, ou marque a missão como destino no índice do mapa." }
+  - { p: "Dá para voltar à casa da Mandy no GTA 6?", r: "Dá, com o Jason. Há uma conversa curta ainda no capítulo 1 e outra na varanda, mais tarde. Depois da Pipework a casa não tem ícone no mapa, e a Mandy nunca aparece para a Lucia." }
+  - { p: "Onde fica a casa da Mandy no GTA 6?", r: "Na Peach Palm Drive, no norte de Key Lento, logo ao norte da casa do Jason. É um bangalô de madeira azul-claro com um conversível verde na entrada, ao lado de uma casa amarela com a bandeira dos EUA." }
   - { p: "Qual é a missão da Mandy no GTA 6?", r: "É a Pipework, do capítulo 1. O Brian manda o Jason cobrar o aluguel dela, e a Mandy só paga depois que ele desentope a pia da cozinha." }
   - { p: "Onde está o desentupidor na casa da Mandy?", r: "No banheiro do outro lado do corredor, ao lado do vaso sanitário. Pegue com triângulo (Y no Xbox) e leve até a pia da cozinha." }
   - { p: "O que sai da pia da Mandy no GTA 6?", r: "Um objeto pequeno e imundo, preso no cano da cozinha. O Jason tira, olha de perto e faz careta, mas não dá para identificar o que é. O GameSpot só fala em item curioso." }
 ---
 
-A casa da Mandy fica em **Key Lento**, **perto da casa do Jason**, a uma viagem curta de carro. O mapa desta página mostra a região. O sinal para reconhecer é o **carro verde parado na entrada** e a **bandeira dos EUA** hasteada, segundo o GamesRadar+. Nenhuma das fontes dá o nome da rua, então o jeito mais rápido de chegar é marcar a missão como destino no índice do mapa.
+**A casa da Mandy no GTA 6 fica na Peach Palm Drive, no norte de Key Lento, logo ao norte da casa do Jason.** Saia da casa dele, vire na **primeira à esquerda** e siga para o norte. A dela é o **bangalô de madeira azul-claro**, com grade branca na varanda, cerca baixa de arame e um **conversível verde** na frente. A **bandeira dos EUA** que aparece ali é da casa amarela ao lado, segundo o Beebom e o GAMES.GG. O mapa desta página mostra a região.
 
 A Mandy aparece na missão **Pipework**, do capítulo 1: o Brian manda o Jason cobrar o aluguel atrasado dela. No jogo em português, a missão se chama **Vê se Desencana**. Os outros nomes estão em [missões em português](../nomes-das-missoes-gta-6-em-portugues/).
 
@@ -74,7 +78,7 @@ A cena explicada com imagens, e por que ninguém confirmou ainda o que é o obje
 ## Depois da Mandy
 
 - **O fim da conversa:** segundo o GameSpot, depois da pia a Mandy faz uma última tentativa para o Jason ficar. Ele recusa e vai embora, e o jogo não deixa você escolher outra coisa.
-- **Voltar à casa dela:** o GameSpot diz que, mais tarde, passar perto da casa da Mandy a pé, de bicicleta ou de carro pode abrir novas conversas. Mesmo assim, ela não é opção de romance. Veja [dá para namorar a Mandy?](../trair-lucia-namorar-mandy-gta-6/).
+- **Voltar à casa dela:** o marcador some do mapa depois da Pipework, então ponha o seu na casa. O GameSpot diz que, mais tarde, passar perto a pé, de bicicleta ou de carro pode abrir novas conversas. O Beebom viu duas: um papo curto **antes do fim do capítulo 1** e outro na varanda, **depois que a casa do Jason deixa de existir**. Vá com o **Jason, sozinho**, porque ela nunca aparece para a Lucia. Mesmo assim, ela não é opção de romance. Veja [dá para namorar a Mandy?](../trair-lucia-namorar-mandy-gta-6/).
 - **Próximo passo:** com o aluguel pago, o GamesRadar+ manda ver as mensagens do Cal, que levam à missão seguinte.
 - **Quanto rende:** nenhuma das fontes diz quanto o Jason ganha nessa cobrança.
 - **Avião caindo:** o Arekkz Gaming conta que, depois de avançar na história e conhecer a Mandy, atravessar uma ponte que ele marca no mapa pode disparar a queda de um avião pequeno no pântano. Lá há coisas de valor para vender. Veja em [avião caindo](../aviao-caindo-evento-aleatorio-gta-6/).

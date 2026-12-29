@@ -21,13 +21,15 @@ fontes:
   - { tipo: youtube, canal: "Incredilags", url: "https://www.youtube.com/watch?v=PEfuLO8xbRc", titulo: "GTA 6 - Tallaloka Knife and $67,200 Cash Reward Easter Egg Guide (Four Horsemen Mystery)", minuto: "0:23", data: "2026-11-27T15:00:11-03:00" }
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/", titulo: "GTA 6 Lake Tallaloko Locked Cabin Easter Egg Walkthrough", data: "2026-12-25T06:25:04-03:00" }
 descoberto_em: "2026-11-30T19:45:00-03:00"
-atualizado_em: "2026-11-30T19:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "PowerPyx asks for photos of both emails, not just the one at Popper's. The page now says to take both." }
   - { data: "2026-11-30T19:45:00-03:00", nota: "Entry created." }
 perguntas:
   - { p: "Where is the Tallaloko knife in GTA 6?", r: "In a locked room upstairs in a two-story log cabin on the west side of Lake Tallaloko, at the top of the map. The door opens with code 7304." }
-  - { p: "Do you need to solve the whole mystery to get the knife?", r: "You don't need to scan the symbols, since the code is the same for everyone. But you do need to read the emails at the seabed base and photograph the cipher email at Popper's, or the keypad won't take the code." }
+  - { p: "Do you need to solve the whole mystery to get the knife?", r: "You don't need to scan the symbols, since the code is the same for everyone. But photograph the last email at the seabed base and the cipher email at Popper's first, or the keypad may not take the code." }
   - { p: "Can you customize the Tallaloko knife?", r: "No. It's a unique variant of the combat knife and comes with its gold handle and engraved symbols." }
 ---
 
@@ -37,7 +39,7 @@ perguntas:
 
 - **Place:** a two-story log cabin with a deck and a white umbrella on the **west side** of Lake Tallaloko. It's private land with **security guards**.
 - **Room:** upstairs, behind a door with a keypad. The code is **7304**, the same in everyone's game.
-- **Before you go:** read the emails on the laptop of a rusty base on the seabed, and photograph the cipher email on the computer at **Popper's**, north of Watson Bay. Without that photo, the keypad won't open.
+- **Before you go:** photograph two emails: the last one on the laptop of a rusty base on the seabed, and the cipher email on the computer at **Popper's**, north of Watson Bay. PowerPyx says you need both. Other guides name only one, so take both photos.
 - **Getting in:** the [Snap Gun](../snap-gun/) opens the cabin door quietly. Breaking it down sets off the alarm.
 
 The full walkthrough is in [the Four Horsemen mystery](../../tip/gta-6-four-horsemen-mystery-knife/).

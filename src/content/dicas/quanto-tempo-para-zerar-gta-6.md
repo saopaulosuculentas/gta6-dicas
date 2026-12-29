@@ -1,6 +1,7 @@
 ---
 titulo: "Quanto tempo leva para zerar o GTA 6: horas da história e do 100%"
 titulo_seo: "Quanto tempo para zerar o GTA 6? Horas da história e 100%"
+descricao_seo: "Zerar o GTA 6 leva de 45 a 90 horas. Com todas as missões opcionais, de 80 a 100; para o 100%, mais de 200. Veja também quanta gente já zerou."
 resumo: "A história do GTA 6 leva de 45 a 90 horas para zerar, conforme o quanto você explora. Com todas as missões opcionais, de 80 a 100 horas. Para fazer tudo, mais de 200."
 categoria: guias
 status: confirmado
@@ -25,15 +26,18 @@ fontes:
   - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/zg5xv0dy", titulo: "Grand Theft Auto VI: Any% by HazelPietro, 19:46:21", data: "2026-12-20T11:14:07-03:00" }
   - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/znno9xvz", titulo: "Grand Theft Auto VI: Any% by EBen, 19:50:23", data: "2026-12-23T08:09:52-03:00" }
   - { tipo: site, canal: "iXBT Games", url: "https://ixbt.games/en/news/2026/12/21/first-full-speedruns-of-gta-vi-emerge-the-game-completed-in-under-24-hours.html", titulo: "First full speedruns of GTA VI emerge: the game completed in under 24 hours", data: "2026-12-20T20:54:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/fewer-than-1-in-5-tracked-ps5-players-have-finished-gta-6-more-than-five-weeks-after-launch-c0f9", titulo: "Fewer Than 1 in 5 Tracked PS5 Players Have Finished GTA 6 More Than Five Weeks After Launch", data: "2026-12-27T09:22:34-03:00" }
+  - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/zx1g7rqy", titulo: "Grand Theft Auto VI: Any% by Bdud5, 17:39:00", data: "2026-12-26T13:34:35-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Novo recorde de speedrun (17 horas e 39 minutos, Bdud5) e números novos do PSNProfiles, pelo GTA BOOM. Correção: os 11% são de toda a rede PlayStation, não de quem usa site de troféus." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Recorde de speedrun atualizado: 19 horas, 46 minutos e 21 segundos (HazelPietro), conferido no speedrun.com. A marca antiga era de 21 horas e 38 minutos." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Entraram os capítulos 1 e 2 na tabela de progresso, o recorde de velocidade de 21 h 38 min (Dexerto) e a leitura diferente do Xbox no Beebom." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Entrou o bloco sobre quanta gente já zerou, um mês depois do lançamento, com dados do PSNProfiles e do TrueAchievements citados pelo GameSpot, Eurogamer, MeuPS e Adrenaline." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Publicada como confirmada: horas de quem zerou no Kotaku, no PC Gamer, no GamesRadar+ e no IGN (via PC Gamer), mais a estimativa do GamesRadar+ para história, missões opcionais e 100%." }
 perguntas:
-  - { p: "Quantas pessoas já zeraram o GTA 6?", r: "Cerca de 11% dos jogadores com perfil nos sites de troféus terminaram a história no primeiro mês. A conta não inclui quem não usa esses sites." }
+  - { p: "Quantas pessoas já zeraram o GTA 6?", r: "Em 27/12, 19,75% dos 166.720 donos do jogo acompanhados pelo PSNProfiles tinham terminado a história, segundo o GTA BOOM. Em toda a rede PlayStation, a taxa era de cerca de 11% em 21/12." }
   - { p: "Quantas horas tem a história do GTA 6?", r: "Entre 45 e 90 horas, segundo quem já zerou. O GamesRadar+ estima de 60 a 80 horas para a história principal." }
   - { p: "Quanto tempo para fazer 100% no GTA 6?", r: "Mais de 200 horas, pela estimativa do GamesRadar+ para achar todos os colecionáveis e fazer todas as atividades." }
   - { p: "Quantas missões tem o GTA 6?", r: "São 91 missões na história principal, divididas em 5 capítulos, segundo a lista do PC Gamer." }
@@ -42,7 +46,7 @@ perguntas:
 
 Zerar a história do GTA 6 leva **de 45 a 90 horas**, dependendo de quanto você para no caminho. Com todas as missões opcionais, conte **de 80 a 100 horas**. Para achar tudo e fazer todas as atividades, **mais de 200 horas**. Esses números vêm de quem já terminou o jogo para as reviews e da estimativa do GamesRadar+.
 
-E correndo muito? O recorde é de **19 horas, 46 minutos e 21 segundos**, do jogador **HazelPietro**, na categoria sem pular missões. Na que permite pular missões, **EBen** fez **19 horas, 50 minutos e 23 segundos**. Os dois tempos estão verificados no speedrun.com, conferidos em 23 de dezembro. A primeira marca abaixo de 24 horas foi do EBen, com 21 horas e 38 minutos. O ranking está em [recorde de speedrun do GTA 6](../../noticias-e-rumores/gta-6-speedrun-recorde-menos-de-20-horas/), e ele muda rápido.
+E correndo muito? O recorde é de **17 horas e 39 minutos**, do jogador **Bdud5**, no PS5, na categoria sem pular missões. O segundo lugar é do HazelPietro, com 19 horas, 46 minutos e 21 segundos. Na categoria que permite pular missões, quem lidera é o **EBen**, com **19 horas, 50 minutos e 23 segundos**. Os três tempos estão verificados no speedrun.com, conferidos em 29 de dezembro. A história de como a marca caiu abaixo de 20 horas está em [recorde de speedrun do GTA 6](../../noticias-e-rumores/gta-6-speedrun-recorde-menos-de-20-horas/).
 
 Os nomes de lugares e missões estão em inglês, como saíram nos sites. No jogo em português eles podem aparecer traduzidos.
 
@@ -84,19 +88,20 @@ O Kotaku lembra que, pelo site HowLongToBeat, o GTA 5 leva **32 horas** para zer
 
 ## Quanta gente já zerou
 
-Pouca. Um mês depois do lançamento, **cerca de 11%** dos jogadores acompanhados pelos sites de troféus tinham terminado a história. No PlayStation, segundo o GameSpot e o Dexerto:
+Menos de um em cada cinco, mesmo entre quem acompanha os próprios troféus. A primeira coluna é do **PSNProfiles** em 27/12, com 166.720 donos do jogo, pelo GTA BOOM. A segunda é de **toda a rede PlayStation**, por volta de 21/12, pelo GameSpot e pelo Dexerto:
 
-| Até onde chegou | Jogadores |
-|---|---|
-| Terminou o capítulo 1 | 65,7% |
-| Terminou o capítulo 2 | 57,3% |
-| Terminou o capítulo 3 | 28,2% |
-| Terminou o capítulo 4 | 13,2% |
-| Terminou a história | Cerca de 11% |
+| Até onde chegou | Membros do PSNProfiles | Toda a rede PlayStation |
+|---|---|---|
+| Terminou o capítulo 1 | 82,89% | 65,7% |
+| Terminou o capítulo 2 | 70,33% | 57,3% |
+| Terminou o capítulo 3 | 35,77% | 28,2% |
+| Terminou o capítulo 4 | 21,61% | 13,2% |
+| Terminou a história | 19,75% | Cerca de 11% |
+| Fez 100% | 2,02% | Não informado |
 
-A platina estava com cerca de **2.100 pessoas**. No Xbox, as fontes não batem: o GameSpot e o Dexerto falam em 11%, o MeuPS, em pouco mais de 12%, e o Beebom, em 19%.
+Cerca de **3.300 pessoas** do PSNProfiles já tinham a platina. A maior queda é no **capítulo 3**: metade de quem termina o 2 ainda não passou dele. No Xbox, as fontes não batem: o GameSpot e o Dexerto falam em 11%, o MeuPS, em pouco mais de 12%, e o Beebom, em 19%.
 
-Leia esses números com calma. Eles vêm de perfis públicos em dois sites de troféus, o **PSNProfiles** e o **TrueAchievements**, e não de todo mundo que comprou o jogo. Se você ainda não fechou o capítulo 3, está com mais de 70% desses jogadores.
+Leia esses números com calma. Quem se cadastra num site de troféus costuma jogar mais, e por isso a coluna do PSNProfiles é mais alta. A Rockstar não divulgou números próprios. Se você ainda não fechou o capítulo 3, está com mais de 70% de quem joga no PlayStation.
 
 ## Depois dos créditos
 

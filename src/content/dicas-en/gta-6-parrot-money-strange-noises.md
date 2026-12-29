@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Parrot Money: How to Rob the \"Strange Noises\" Liquor Store"
 titulo_seo: "GTA 6 Parrot Money Location (Strange Noises Robbery)"
+descricao_seo: "The GTA 6 parrot money is in a wall vent next to the generator, behind Three Sheets Liquor in Key Lento. How to get in, talk to the parrot and open the safe."
 resumo: "The Three Sheets liquor store hides over $2,000 in its Exotic Animals Front (\"Strange Noises\") operation: a safe, the register and a stash only the parrot gives away, in the vent by the generator."
 categoria: dinheiro
 status: confirmado
@@ -15,9 +16,12 @@ fontes:
   - { tipo: youtube, canal: "KultZ", url: "https://www.youtube.com/watch?v=cq4NflwkCjM", titulo: "GTA 6 Beginner Tips & Tricks - Make Money Early", minuto: "3:46", data: "2026-11-19T02:20:57-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=Dwe1TB8Y5A0", titulo: "GTA 6 - 15 Tips For The PERFECT Start!", minuto: "7:34", data: "2026-11-19T09:16:55-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/exotic-animals-front-illegal-operation-gta-6/", titulo: "How to complete the Exotic Animals Front illegal operation in GTA 6", data: "2026-11-20T08:47:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d", titulo: "GTA 6 Early Money Guide to the Three Sheets Liquor Parrot Stash", data: "2026-11-19T15:47:28-03:00" }
+  - { tipo: site, canal: "GameRiv", url: "https://gameriv.com/gta-6-how-to-find-the-secret-money-stash-revealed-by-a-talking-parrot/", titulo: "GTA 6: How to Find the Secret Money Stash Revealed by a Talking Parrot", data: "2026-11-22T20:18:11-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-11-20T11:10:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "The answer now comes first. Added that you can miss Shirley's rum errand but still rob the place without it (GTA BOOM and GameRiv)." }
   - { data: "2026-11-20T11:10:00-03:00", nota: "Added GamesRadar+'s guide: the operation's official name (Exotic Animals Front), the store just north of the Key Lento Pay 'n' Spray, five or six armed guards, using bottles to lure them out one at a time, the \"Cash?\" and \"Where's the cash?\" dialogue, the white vent by the generator with $1,263 and the birds you can study." }
   - { data: "2026-11-19T16:22:00-03:00", nota: "Three more channels showed the same robbery: Arekkz Gaming (vent behind the generator, $1,200), KultZ (Key Lento, $1,300) and KhrazeGaming." }
   - { data: "2026-11-19T16:20:00-03:00", nota: "Published as confirmed: the same robbery shows up in videos by TheProfessional and vassillios16." }
@@ -28,7 +32,9 @@ perguntas:
   - { p: "How do you talk to the parrot in GTA 6?", r: "Once the guards are down, walk up to the cage, press LT (L2 on PS5) and pick \"Cash?\" and then \"Where's the cash?\". It tells you the money is by the generator." }
 ---
 
-The parrot money is at the **Three Sheets** liquor store, the same one where Jason's neighbor Shirley sends you to pick up rum. The back room runs an exotic animal smuggling racket with **over $2,000** lying around, and the best part sits in a stash only the **parrot** gives away. Five channels showed the same robbery: TheProfessional, vassillios16, Arekkz Gaming, KultZ and KhrazeGaming. GamesRadar+ has since published a full guide and gives the official name: in game it's the **Exotic Animals Front** illegal operation. The store is in **Key Lento**, just **north of the Pay 'n' Spray** there.
+**The parrot money in GTA 6 is inside a wall vent next to the generator, behind the Three Sheets liquor store in Key Lento.** The vent holds about **$1,300**. With the safe and the money counter in the back, you leave with **over $2,000**, and you can do it early in Chapter 1.
+
+The store is just **north of the Pay 'n' Spray** in Key Lento. The back lot is an exotic animal smuggling front, which the game calls **Exotic Animals Front**. TheProfessional, vassillios16, Arekkz Gaming, KultZ and KhrazeGaming all show the robbery, and GamesRadar+, GTA BOOM and GameRiv have written guides to it.
 
 ## How the robbery shows up
 
@@ -39,7 +45,7 @@ The parrot money is at the **Three Sheets** liquor store, the same one where Jas
 
 **On the way:** before you leave for the store, give Shirley's dog **Argula** a pet. GamesRadar+ says it counts as a thoughtful action and can raise your focus bar, depending on your criminal profile. See [how to pet animals](../gta-6-how-to-pet-animals/).
 
-You don't need Shirley's job for this. vassillios16 went straight there after the prologue. If you can't see the store, look up liquor stores in the [map index](../gta-6-index-find-missions/).
+You don't need Shirley's job for this. vassillios16 went straight there after the prologue, and GTA BOOM and GameRiv say the same. If you do want the errand, bring her the rum **before you start Tourist Trap**: GTA BOOM says it's gone after that. If you can't see the store, look up liquor stores in the [map index](../gta-6-index-find-missions/).
 
 ## Getting in
 

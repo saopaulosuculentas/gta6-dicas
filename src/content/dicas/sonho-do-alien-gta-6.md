@@ -46,7 +46,7 @@ O sonho só vem para quem foi abduzido. Se você ainda não fez essa parte, veja
 5. **Um painel de controle** cheio de luzes. O Gameplayrj apertou os botões até as luzes ficarem da mesma cor, e aí chegou às portas.
 6. **Três portas.** Na do meio, a Lucia levou um choque de energia azul e a vida caiu. Atrás da outra porta lateral há uma sala branca com **vacas** e uma mesa com uma **garrafa de leite**. Com o leite na mão, a última porta pede para inserir o leite.
 
-Tudo isso é um ensaio. Segundo o GameSpot, no laboratório de verdade a porta do meio tem radiação, a da esquerda leva ao leite e a da direita à cápsula do alien.
+Tudo isso é um ensaio. Segundo o GameSpot, no laboratório de verdade a porta do meio tem radiação (pule essa), a da esquerda leva ao leite e a da direita à cápsula do alien.
 
 ## Como ler a senha
 

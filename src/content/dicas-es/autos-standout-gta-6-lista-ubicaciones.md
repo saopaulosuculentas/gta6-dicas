@@ -405,7 +405,7 @@ Tres se pueden conducir pero **no registrar**, según AlcastHQ: Gravekeeper Walt
 | Vehículo | Zona | Dónde está |
 |---|---|---|
 | **Anarchist Dominator** | Crosstown (Vice-Dale) | Azotea de un estacionamiento de varios pisos |
-| **Blazin' Phoenix** | Historia o premio | Premio por completar los retos de pesca de Cal |
+| **Blazin' Phoenix** | Historia o premio | Premio por completar los [retos de pesca de Cal](../desafios-de-pesca-de-cal-gta-6/) |
 | **Bloodbath Phoenix** | Salton (Vice-Dale) | Guarida de banda: Slator Towing Inc |
 | **Bullion Gauntlet** | Millport (Lummox) | Contenedor amarillo, debajo de uno rojo |
 | **Cherry Bomb Chino** | Little Cuba (Vice-Dale) | Guarida de banda: Saber Shipping Yard |

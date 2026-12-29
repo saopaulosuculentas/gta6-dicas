@@ -89,7 +89,7 @@ O DPJ mostra o que olhar depois de fisgar:
 
 - **Foco:** é um dos melhores jeitos de treinar o foco. O Arekkz diz que **cada peixe dá 5%**, bem mais que o basquete. O BennyCentral e o GamingBolt também recomendam. Veja [como aumentar o foco](../como-aumentar-o-foco-gta-6/).
 - **Coleção:** os peixes que você pega entram numa coleção, segundo o Thalera.
-- **Troféu Baited My Tackle:** vencer o **Cal** num desafio de pesca.
+- **Troféu Baited My Tackle:** vencer o **Cal** num desafio de pesca. Veja [os cinco desafios e o carro grátis do final](../desafios-de-pesca-do-cal-gta-6/).
 - **Código Fisheye:** liberado ao pescar **100 peixes**. Os códigos só funcionam depois de terminar a história.
 
 E vender peixe? **Nenhuma fonte mostrou venda de peixe** até agora.

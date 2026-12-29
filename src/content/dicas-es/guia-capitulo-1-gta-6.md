@@ -123,7 +123,7 @@ Bombastic y Musty Sky usaron los mismos códigos en sus partidas. Hay más en lo
 ## 6. Pipework
 
 1. Contesta la llamada de Brian con la cruceta hacia **arriba**.
-2. Busca la casa de Mandy, cerca de la de Jason: **auto verde en la entrada** y **bandera de Estados Unidos**.
+2. Busca la casa de Mandy, cerca de la de Jason: casa celeste con un **auto verde en la entrada**, en Peach Palm Drive. La de la **bandera de Estados Unidos** es la de al lado.
 3. Mírala con **L2 / LT** y pídele un destapacaños con **Cuadrado / X**. Está junto al inodoro.
 4. En el fregadero, presiona **R3** varias veces. Después mantén **R2 / RT** para girar la llave, cinco veces.
 

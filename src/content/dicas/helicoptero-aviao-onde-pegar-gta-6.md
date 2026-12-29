@@ -97,7 +97,7 @@ Em **Port Vice City**, o navio **Lazaretto** tem um heliponto na proa com um **B
 3. Corra pelos telhados brancos e pule para o convés.
 4. Siga até a proa e entre no helicóptero.
 
-Há tripulação a bordo, e as estrelas vêm logo depois da decolagem. Voe baixo para chamar menos atenção.
+Há tripulação a bordo, e as estrelas vêm logo depois da decolagem. Voe baixo para chamar menos atenção. O que mais dá para fazer a bordo está no [guia do navio de cruzeiro](../navio-de-cruzeiro-gta-6/).
 
 ## O avião pulverizador
 

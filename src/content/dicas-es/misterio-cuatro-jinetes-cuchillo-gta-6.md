@@ -14,15 +14,19 @@ fontes:
   - { tipo: youtube, canal: "MrRoflWaffles", url: "https://www.youtube.com/watch?v=wvBrdsGDDDI", titulo: "Investigating the new GTA 6 SUPER EASTER EGG (Mount Chiliad 2.0)", minuto: "4:48", data: "2026-11-27T10:15:39-03:00" }
   - { tipo: youtube, canal: "WhizL", url: "https://www.youtube.com/watch?v=xSNA5XDQxgs", titulo: "GTA 6: Four Horsemen Mystery - MASSIVE BREAKTHROUGH! (Doomsday, Decoded Symbols & More!)", minuto: "0:13", data: "2026-11-28T18:26:45-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife", titulo: "GTA 6: How to Open the Evergreen Cabin & Get the Tallaloko Knife", data: "2026-12-09T11:59:36-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/", titulo: "This Secret GTA 6 Cabin Holds $70,000 and a Legendary Knife; Here's How to Find It", data: "2026-12-03T11:35:52-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/", titulo: "GTA 6 Lake Tallaloko Locked Cabin Easter Egg Walkthrough", data: "2026-12-25T06:25:04-03:00" }
 descoberto_em: "2026-12-22T20:23:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Las fuentes no coinciden en qué correo fotografiar: PowerPyx pide los dos, Gfinity solo menciona el de la base submarina y Beebom solo el de Popper's. La página ahora pide tomar las dos fotos. Se agregó qué hacer si el código 7304 no funciona." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Se agregó el nombre de la cabaña, Evergreen Cabin, y el aviso de que solo abre después del capítulo 2 (Gfinity)." }
   - { data: "2026-12-22T20:23:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Por qué no funciona el código 7304 en GTA 6?", r: "Seguramente te falta una foto. PowerPyx dice que necesitas los dos correos, Gfinity solo menciona el poema de la base submarina y Beebom solo el cifrado de Popper's. Toma las dos para ir a lo seguro." }
   - { p: "¿Cuál es el código del cuarto secreto de los Cuatro Jinetes en GTA 6?", r: "7304. El teclado está en el piso de arriba de una cabaña de troncos de dos pisos, en el lado oeste de Lake Tallaloko, en el norte del mapa. Solo acepta el código después de que lees el correo del cifrado." }
   - { p: "¿Qué hay en el cuarto secreto del ritual de GTA 6?", r: "El cuchillo Tallaloko, una versión única del cuchillo de combate con símbolos en el mango, y una caja fuerte con unos $67,000 en joyas para venderle a un perista." }
-  - { p: "¿Hay que escanear los cuatro símbolos?", r: "No. Los símbolos solo revelan el código, y es el mismo en la partida de todos. Lo que no puedes saltarte es leer el correo del cifrado en la computadora de Popper's." }
+  - { p: "¿Hay que escanear los cuatro símbolos?", r: "No. Los símbolos solo revelan el código, y es el mismo en la partida de todos. Lo que no conviene saltarse es la foto de los correos: uno en la base submarina y otro en Popper's." }
   - { p: "¿Ya se resolvió el misterio de los Cuatro Jinetes?", r: "No del todo. La puerta de bronce de los túneles de Dalton Island sigue cerrada y nadie ha encontrado el siguiente paso. Por ahora, el premio son el cuchillo y las joyas." }
 ---
 
@@ -44,7 +48,7 @@ MrDalekJD e Incredilags hicieron la ruta completa y escribieron el mismo código
 1. Consigue **equipo de buceo**. MrDalekJD señala el bote de **Kenton**, en Key Lento, donde siempre aparece. Póntelo antes de salir, porque la inmersión es profunda.
 2. Ve en bote hacia el **suroeste**, más allá de la base militar, hasta mar abierto, y baja hasta el fondo.
 3. Busca una **instalación oxidada y cubierta de musgo**, con letreros de advertencia. La entrada está **por debajo**: nada bajo ella y sube por la rejilla abierta.
-4. En la **laptop** de la mesa, lee los correos hasta el **último** (R1 en PS5, RB en Xbox).
+4. En la **laptop** de la mesa, lee los correos hasta el **último** (R1 en PS5, RB en Xbox). Es un poema de cuatro líneas: **tómale una foto**. PowerPyx y Gfinity dicen que hace falta para abrir el cuarto.
 
 La [guía de las bases submarinas BURG](../bases-submarinas-burg-codigo-caja-fuerte-gta-6/) tiene más sobre este lugar.
 
@@ -55,7 +59,7 @@ La [guía de las bases submarinas BURG](../bases-submarinas-burg-codigo-caja-fue
 3. En la computadora de la oficina, abre los correos y busca el de **Marcus Fielding**, que trae un cifrado.
 4. **Tómale una foto al correo** (X en PS5, A en Xbox). Se guarda en la galería del teléfono, en una pestaña de conspiraciones.
 
-Incredilags avisa que **el cuarto no se abre sin esa foto**. MrDalekJD dice que hay que leer los correos de los dos lugares. Haz las dos cosas y guarda la partida en un espacio nuevo.
+Incredilags avisa que **el cuarto no se abre sin esa foto**. MrDalekJD dice que hay que leer los correos de los dos lugares. A Beebom le bastó el de Popper's, pero toma las dos fotos para asegurarte y guarda la partida en un espacio nuevo.
 
 ### 3. Los símbolos (opcional)
 

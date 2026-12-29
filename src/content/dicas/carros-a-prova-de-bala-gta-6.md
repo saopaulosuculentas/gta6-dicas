@@ -18,9 +18,11 @@ fontes:
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/bulletproof-cars/", titulo: "GTA 6 Bulletproof Cars and Where to Find Them", data: "2026-12-14T19:39:22-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-bulletproof-car-location/", titulo: "Where to Find the Bulletproof Car in GTA 6", data: "2026-12-27T00:00:00-03:00" }
   - { tipo: site, canal: "Rare Thief", url: "https://rarethief.com/gta-vi-bulletproof-cars-guide/", titulo: "GTA VI Bulletproof Cars: What Holds and What Breaks", data: "2026-12-08T00:26:20-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/ranking-every-fully-bulletproof-car-in-gta-6-worth-keeping-249f", titulo: "Ranking Every Bulletproof Car in GTA 6 Worth Keeping", data: "2026-12-28T07:01:29-03:00" }
 descoberto_em: "2026-12-14T13:05:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Entrou o teste do GTA BOOM: o Full Kit tira a proteção de vez, mas roda, insulfilme, motor e pintura não mexem nela." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o teste de tiro do Rare Thief nos pneus do Windsor e do Stallion e no vidro do Zorrusso, mais o link do Batmóvel." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entrou o quarto carro, o Emancipator Stallion, e o aviso sobre trocar peças (GAMES.GG, RankedBoost e All Things How)." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "A escopeta Final Chapter Shortstraw ganhou a segunda fonte: o Mic Fury mostra a arma atrás do Gauntlet, na garagem do esconderijo, e o PC Gamer também lista a escopeta no esconderijo." }
@@ -93,6 +95,7 @@ O forte dele é aguentar tiro na **lataria e nos vidros**. Os **pneus ainda fura
 ## Não perca a proteção
 
 - **Não troque a lataria nem o tipo de pneu.** O RankedBoost avisa que um kit de carroceria ou um pneu de outro tipo pode tirar a proteção. O GAMES.GG manda salvar antes de trocar kit, roda ou vidro.
+- **Nunca instale um Full Kit.** O GTA BOOM testou em 28/12: um kit de **Pro Builds > Full Kits** tira a blindagem **de vez**, e não dá para desfazer. No mesmo teste, kit de rodas, insulfilme, motor, câmbio, nitro, peças avulsas e pintura mantiveram a proteção.
 - **Não dá para blindar um carro comum.** Nenhuma oficina vende vidro ou pneu à prova de bala, segundo o GAMES.GG e o RankedBoost.
 - **A Gunrunner Kamacho não conta.** Ela aparece em algumas listas, mas o GAMES.GG diz que nenhum teste confirmou.
 

@@ -1,6 +1,6 @@
 {
  "easter-egg": {
-  "marca": "1b1587e5",
+  "marca": "16a2d8a7",
   "mb": 1.4,
   "pontos": [
    "gato-preto-e-cemiterio-de-bichos",
@@ -53,7 +53,7 @@
   ]
  },
  "segredo": {
-  "marca": "c7bc48b3",
+  "marca": "66386788",
   "mb": 1.4,
   "pontos": [
    "navio-meerwunder",
@@ -88,6 +88,7 @@
    "cofre-do-24-7-1739",
    "galpao-das-marcas-no-flusher-8554013",
    "cofre-da-garagem-02605",
+   "navio-de-cruzeiro-reef-clipper-ii",
    "delegacia-de-vice-city",
    "cofre-do-iate-de-belpoint-731997",
    "cofre-do-palmer-fishing-warehouse-1886",
@@ -101,7 +102,7 @@
   ]
  },
  "veiculo": {
-  "marca": "f3f1e422",
+  "marca": "51451d63",
   "mb": 1.5,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -175,6 +176,7 @@
    "barco-de-policia-cold-case-l35p",
    "guincho-da-chips-bodyshop",
    "guincho-do-patio-de-key-lento",
+   "premio-do-cal-blazin-phoenix",
    "tanque-rhino",
    "base-militar-mile-zero",
    "hidroavioes-e-helicoptero-livres",
@@ -183,7 +185,7 @@
   ]
  },
  "arma": {
-  "marca": "73ce113e",
+  "marca": "f8635ff8",
   "mb": 1.4,
   "pontos": [
    "dirty-drifter-mirante",
@@ -225,7 +227,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "6a254f18",
+  "marca": "badcd6d7",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -266,9 +268,9 @@
    "escultura-the-grand-turkey-of-capri",
    "waink-goose-key-carcass",
    "revista-rx-men-loja-24-7",
+   "escultura-fatal-incursion-plaque",
    "escultura-triangler-sculpture",
    "escultura-the-wonder-whale",
-   "escultura-fatal-incursion-plaque",
    "waink-plunge-masters-deep-sea-chalet",
    "waink-badger-r-d-tower",
    "waink-christmas-house",
@@ -286,8 +288,8 @@
   ]
  },
  "atividade": {
-  "marca": "c3fc37b9",
-  "mb": 1.4,
+  "marca": "4bf6b7ef",
+  "mb": 1.5,
   "pontos": [
    "salto-acrobatico-bonanza-harbor",
    "animal-lendario-cervo",
@@ -300,9 +302,10 @@
    "salto-acrobatico-mount-kalaga-visitor-center",
    "meditacao-jutting-cliff",
    "derby-do-ambrosia-raceway",
-   "meditacao-swamp",
-   "animal-lendario-jacare-do-pantano",
    "sinuca-kowaachobee-cafe-bar",
+   "animal-lendario-jacare-do-pantano",
+   "3o-desafio-do-cal-channel-catfish",
+   "meditacao-swamp",
    "salto-acrobatico-draper-island",
    "meditacao-worn-stone",
    "salto-acrobatico-gellhorn-international-raceway",
@@ -361,11 +364,12 @@
    "meditacao-smooth-sand",
    "barco-afundado-do-donnie",
    "animal-lendario-jacare",
+   "1o-desafio-do-cal-parrotfish",
    "pacotes-do-donnie-burned-houses",
    "pacotes-do-donnie-recreation-area",
-   "sinuca-the-rusty-anchor",
    "loja-de-mergulho-do-kenton",
    "salto-acrobatico-key-lento-bridge",
+   "sinuca-the-rusty-anchor",
    "meditacao-jason-s-house",
    "pacotes-do-donnie-pelican-valley",
    "animal-lendario-urso-negro",
@@ -373,7 +377,7 @@
   ]
  },
  "servico": {
-  "marca": "d04e5c87",
+  "marca": "c00f5c3f",
   "mb": 1.4,
   "pontos": [
    "oficina-ledford-motorcycle-workshop",
@@ -418,13 +422,13 @@
    "trem-snd-data-center",
    "trem-capri",
    "oficina-capri-classic",
-   "deposito-do-brian-7700",
    "trailer-do-donnie",
+   "deposito-do-brian-7700",
    "coastal-auto-care-oficina-do-joey"
   ]
  },
  "propriedade": {
-  "marca": "f0bc681b",
+  "marca": "845f7aa2",
   "mb": 1.4,
   "pontos": [
    "garagem-store-n-bolt",

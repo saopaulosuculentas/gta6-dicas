@@ -404,7 +404,7 @@ Três podem ser dirigidos, mas **não registrados**, segundo o AlcastHQ: Graveke
 | Veículo | Região | Onde fica |
 |---|---|---|
 | **Anarchist Dominator** | Crosstown (Vice-Dale) | Último andar de um edifício-garagem |
-| **Blazin' Phoenix** | História ou prêmio | Prêmio por completar os desafios de pesca do Cal |
+| **Blazin' Phoenix** | História ou prêmio | Prêmio por completar os [desafios de pesca do Cal](../desafios-de-pesca-do-cal-gta-6/) |
 | **Bloodbath Phoenix** | Salton (Vice-Dale) | Esconderijo de gangue: Slator Towing Inc |
 | **Bullion Gauntlet** | Millport (Lummox) | Contêiner amarelo, embaixo de um vermelho |
 | **Cherry Bomb Chino** | Little Cuba (Vice-Dale) | Esconderijo de gangue: Saber Shipping Yard |

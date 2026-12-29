@@ -1,7 +1,8 @@
 ---
 titulo: "How to Make Money Fast in GTA 6: Best Early and Late Game Methods"
 titulo_seo: "How to Make Money Fast in GTA 6 (Story Mode)"
-resumo: "The fastest ways to make money in GTA 6: Kenton's shipwreck dives (up to $4,000), Dog Island, Donnie's packages, robbing other criminals, selling stolen cars and the Ambrosia demolition derby."
+descricao_seo: "The fastest way to make money in GTA 6 is robbing bank vaults, up to $205,000 each, from the end of Chapter 4. The best method for each chapter before that."
+resumo: "The best way to make money in each chapter of GTA 6: early stashes, stolen cars for Moses, jewelry stores, Randy's supercars and bank vaults worth up to $205,000. Plus what each smaller job pays."
 categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
@@ -32,9 +33,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/", titulo: "GTA 6 Money Guide - How to Get Money Fast", data: "2026-11-18T06:47:45-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/", titulo: "How to make money fast in GTA 6: Best ways to earn cash", data: "2026-11-19T18:48:18-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Added the best method for each chapter, with bank vaults, jewelry stores and Randy's cars, which were missing here (PowerPyx and Dexerto)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Added the Jackson Strap encounter, which pays up to $10,000." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Added that GTA 6 has no stock market, with a link to the guide." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Added the Stone Hills Sawmill and the Undaunted yacht." }
@@ -46,13 +50,25 @@ historico:
   - { data: "2026-11-19T11:56:00-03:00", nota: "Added DPJ (loot warehouse in South Vice-Dale County) and RageGamingVideos (shark and cargo random event east of Key Lento). Linked the fence guide." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Guide published from PC Gamer, WiLLiSGaming, JoblessGarrett, ZoneX and LoDj1c." }
 perguntas:
-  - { p: "What is the fastest way to make money in GTA 6?", r: "Early on, Kenton's shipwreck dives and Dog Island. Later, according to PC Gamer, robbing other criminals mid-heist, selling stolen cars and the Ambrosia Raceway demolition derby, which pays up to $6,300 a win." }
+  - { p: "What is the fastest way to make money in GTA 6?", r: "Large bank vaults, up to $205,000 each, but they only open at the end of Chapter 4. In Chapter 3 it's jewelry stores ($10,000 to $25,000) and Randy's cars. In Chapter 2, sell stolen cars to Moses." }
   - { p: "Does your money reset in GTA 6 chapter 2?", r: "According to WiLLiSGaming, yes: your cash goes back to zero when chapter 2 starts. Only the family savings, the $5,000 in the BuckMe app, carries over." }
   - { p: "Is there a money cheat in GTA 6?", r: "Yes, it gives $250,000, but it only works after you beat the story." }
   - { p: "Can you race for money in GTA 6?", r: "Yes. MrRoflWaffles races at Gellhorn Raceway, marked with an icon on the map: renting a car costs about $500, a win pays up to $4,000 and each race takes about five minutes." }
 ---
 
-Money is tight at the start of GTA 6, and there's no shortcut: the [$250,000 money cheat](../gta-6-money-cheat/) only works after you beat the story. Until then, these are the methods players have shown working, with how much each one paid. For a route of early stashes packed with cash and guns, see [GTA 6 secret early items](../gta-6-secret-early-items/).
+**The fastest way to make money in GTA 6 is robbing the vaults of the large banks, which pay up to $205,000 each.** They only open at the end of **Chapter 4**, so until then it depends on where you are in the story. The [$250,000 money cheat](../gta-6-money-cheat/) only works after you beat it. For a route of early stashes packed with cash and guns, see [GTA 6 secret early items](../gta-6-secret-early-items/).
+
+## The best way in each chapter
+
+| Chapter | What pays best | How much |
+|---|---|---|
+| 1 | Early stashes and Kenton's dives. Don't grind: the cash resets | Up to $4,000 per dive |
+| 2 | [Stolen cars without a tracker, sold to Moses](../gta-6-how-to-sell-cars/) | $1,000 or more per car |
+| 3 | [Jewelry stores](../gta-6-jewelry-stores-pawn-shops-smash-n-grabs/), after Yasmani's Jewelry Jobs | $10,000 to $25,000 per store |
+| 3, second half | [Supercars from Randy's list](../gta-6-rare-car-locations-randy/) | Often $30,000 or more, in perfect shape |
+| End of 4 | [Bank vaults](../gta-6-how-to-rob-bank-vaults/), after That's Where The Money Is... | Up to $205,000 per vault |
+
+The order comes from PowerPyx and Dexerto. The $205,000 figure is from PowerPyx; Dexerto says up to $200,000. The dive payout is from WiLLiSGaming and JoblessGarrett. Take the jewelry and the marked bills to **Yasmani**, who pays the most. The story also hands you **$120,000** at the end of Chapter 3, says PowerPyx.
 
 ## First: chapter 1 money resets
 

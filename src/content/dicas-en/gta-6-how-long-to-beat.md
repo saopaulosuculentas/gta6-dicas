@@ -1,6 +1,7 @@
 ---
 titulo: "How Long to Beat GTA 6: Story and 100%"
 titulo_seo: "How Long to Beat GTA 6: Story Length and 100% Time"
+descricao_seo: "How long to beat GTA 6: 45 to 90 hours for the story, 80 to 100 with every optional mission and 200+ for 100%. Plus how many players have finished it."
 resumo: "GTA 6's story takes about 45 to 90 hours to beat, depending on how much you explore. Add every optional mission and it's 80 to 100 hours. Doing everything takes 200-plus."
 categoria: guias
 status: confirmado
@@ -24,24 +25,27 @@ fontes:
   - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/zg5xv0dy", titulo: "Grand Theft Auto VI: Any% by HazelPietro, 19:46:21", data: "2026-12-20T11:14:07-03:00" }
   - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/znno9xvz", titulo: "Grand Theft Auto VI: Any% by EBen, 19:50:23", data: "2026-12-23T08:09:52-03:00" }
   - { tipo: site, canal: "iXBT Games", url: "https://ixbt.games/en/news/2026/12/21/first-full-speedruns-of-gta-vi-emerge-the-game-completed-in-under-24-hours.html", titulo: "First full speedruns of GTA VI emerge: the game completed in under 24 hours", data: "2026-12-20T20:54:00-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/fewer-than-1-in-5-tracked-ps5-players-have-finished-gta-6-more-than-five-weeks-after-launch-c0f9", titulo: "Fewer Than 1 in 5 Tracked PS5 Players Have Finished GTA 6 More Than Five Weeks After Launch", data: "2026-12-27T09:22:34-03:00" }
+  - { tipo: site, canal: "speedrun.com", url: "https://www.speedrun.com/gtavi/runs/zx1g7rqy", titulo: "Grand Theft Auto VI: Any% by Bdud5, 17:39:00", data: "2026-12-26T13:34:35-03:00" }
 descoberto_em: "2026-11-19T16:56:00-03:00"
-atualizado_em: "2026-12-23T16:48:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "New speedrun record (17 hours and 39 minutes, Bdud5) and fresh PSNProfiles numbers from GTA BOOM. Correction: the 11% figure is for the whole PlayStation Network, not for trophy site members." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "Speedrun record updated to 19 hours, 46 minutes and 21 seconds (HazelPietro), checked on speedrun.com. The old mark was 21 hours and 38 minutes." }
   - { data: "2026-12-23T01:46:00-03:00", nota: "Added Chapters 1 and 2 to the progress table, the verified 21h 38m speedrun (Dexerto) and the split over Xbox numbers (Beebom)." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Added how many players have finished the story one month after launch, using PSNProfiles and TrueAchievements data reported by GameSpot and Eurogamer." }
   - { data: "2026-11-19T16:56:00-03:00", nota: "Published as confirmed: completion times from Kotaku, PC Gamer, GamesRadar+ and IGN (via PC Gamer), plus the GamesRadar+ estimate for story, optional missions and 100%." }
 perguntas:
-  - { p: "How many people have beaten GTA 6?", r: "About 11% of players tracked by trophy sites finished the story in the first month. That leaves out anyone who doesn't use those sites." }
+  - { p: "How many people have beaten GTA 6?", r: "On December 27, 19.75% of the 166,720 owners tracked by PSNProfiles had finished the story, according to GTA BOOM. Across the whole PlayStation Network the rate was about 11% on December 21." }
   - { p: "How many hours is GTA 6's story?", r: "Between 45 and 90 hours, based on reviewers who finished it. GamesRadar+ puts the main story at 60 to 80 hours." }
   - { p: "How long does it take to 100% GTA 6?", r: "More than 200 hours, according to the GamesRadar+ estimate for finding every collectible and finishing every activity." }
   - { p: "How many missions are in GTA 6?", r: "The main story has 91 missions across 5 chapters, according to PC Gamer's mission list." }
   - { p: "How long is Chapter 1 in GTA 6?", r: "About 6 to 10 hours, according to MrDalekJD. It ends with the mission where you play as Lucia for the first time." }
 ---
 
-Beating GTA 6's story takes **roughly 45 to 90 hours**, depending on how often you wander off. If you clear every optional mission as well, plan on **80 to 100 hours**. Finding every collectible and finishing every activity pushes it **past 200 hours**. Those numbers come from critics who finished the game for review and from the GamesRadar+ estimate.
+**GTA 6 takes about 45 to 90 hours to beat**, depending on how often you wander off. If you clear every optional mission as well, plan on **80 to 100 hours**. Finding every collectible and finishing every activity pushes it **past 200 hours**. Those numbers come from critics who finished the game for review and from the GamesRadar+ estimate.
 
-And at full speed? The record is **19 hours, 46 minutes and 21 seconds**, set by **HazelPietro** in the category without mission skips. In the one that allows skipping missions, **EBen** clocked **19 hours, 50 minutes and 23 seconds**. Both runs are verified on speedrun.com, checked on December 23. EBen also had the first run under 24 hours, at 21 hours and 38 minutes. See the ranking in our [GTA 6 speedrun record](../../news-and-rumors/gta-6-speedrun-record-under-20-hours/) story, and expect it to keep moving.
+And at full speed? The record is **17 hours and 39 minutes**, set by **Bdud5** on PS5 in the category without mission skips. HazelPietro is second there, at 19 hours, 46 minutes and 21 seconds. In the category that allows skipping missions, **EBen** leads with **19 hours, 50 minutes and 23 seconds**. All three runs are verified on speedrun.com, checked on December 29. For how the time first dropped below 20 hours, see our [GTA 6 speedrun record](../../news-and-rumors/gta-6-speedrun-record-under-20-hours/) story, and expect it to keep moving.
 
 ## How long reviewers took
 
@@ -81,19 +85,20 @@ Kotaku points out that GTA 5 takes **32 hours** to rush through the story, per H
 
 ## How many players have finished it
 
-Not many. One month after launch, **about 11%** of the players tracked by trophy sites had finished the story. On PlayStation, according to GameSpot and Dexerto:
+Fewer than one in five, even among people who track their trophies. The first column is **PSNProfiles** on December 27, among 166,720 owners, as reported by GTA BOOM. The second is the **whole PlayStation Network** around December 21, from GameSpot and Dexerto:
 
-| How far they got | Players |
-|---|---|
-| Finished Chapter 1 | 65.7% |
-| Finished Chapter 2 | 57.3% |
-| Finished Chapter 3 | 28.2% |
-| Finished Chapter 4 | 13.2% |
-| Finished the story | About 11% |
+| How far they got | PSNProfiles members | All of PlayStation |
+|---|---|---|
+| Finished Chapter 1 | 82.89% | 65.7% |
+| Finished Chapter 2 | 70.33% | 57.3% |
+| Finished Chapter 3 | 35.77% | 28.2% |
+| Finished Chapter 4 | 21.61% | 13.2% |
+| Finished the story | 19.75% | About 11% |
+| Reached 100% | 2.02% | Not listed |
 
-Around **2,100 people** had the platinum trophy. On Xbox, sources disagree: Dexerto says about 11% finished the story, Beebom says about 19%.
+About **3,300 people** on PSNProfiles had the platinum trophy. The biggest drop is in **Chapter 3**: half of those who finish Chapter 2 haven't got through it yet. On Xbox, sources disagree: Dexerto says about 11% finished the story, Beebom says about 19%.
 
-Take these numbers with some care. They come from public profiles on two tracking sites, **PSNProfiles** and **TrueAchievements**, not from everyone who bought the game. If you haven't finished Chapter 3 yet, neither have more than 70% of those players.
+Take these numbers with some care. People who sign up to track trophies tend to play more, which is why the PSNProfiles column runs higher. Rockstar hasn't published its own figures. If you haven't finished Chapter 3 yet, neither have more than 70% of PlayStation players.
 
 ## After the credits
 

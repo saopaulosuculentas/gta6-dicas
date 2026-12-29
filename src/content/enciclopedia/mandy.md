@@ -22,9 +22,12 @@ fontes:
   - { tipo: youtube, canal: "Apex Films", url: "https://www.youtube.com/watch?v=kB5MeJWLH_U", titulo: "Can You Romance Mandy in GTA 6? (And the Creepy Secret Inside Her Sink)", minuto: "1:10", data: "2026-11-19T15:00:30-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/you-cant-cheat-on-lucia-in-gta-6-with-mandy-or-strippers-because-rockstar-doesnt-believe-thats-complementary-to-the-feeling-and-motivations-of-jason-and-lucias-story/", titulo: "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivations' of Jason and Lucia's story", data: "2026-11-19T10:44:00-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/", data: "2026-11-18T08:00:00-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-mandy-house-location/", titulo: "Where Is Mandy's House in GTA 6? Location and What Happens If You Go There", data: "2026-11-22T11:39:59-03:00" }
+  - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mandy-house-location-key-lento/", titulo: "GTA 6 Mandy House Location: Map Route, Clues & Return", data: "2026-11-21T07:17:38-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Correção: a bandeira dos EUA é da casa amarela ao lado, não da Mandy. Entrou a rua, Peach Palm Drive (Beebom e GAMES.GG)." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Quem é a Mandy no GTA 6?", r: "É a ex do Jason. Ela mora numa casa do traficante Brian Heder, perto da casa do Jason, e está com o aluguel atrasado." }
@@ -38,7 +41,7 @@ perguntas:
 ## No jogo
 
 - **Pipework:** no capítulo 1, o Brian manda o Jason cobrar o aluguel atrasado da Mandy. Ela só paga se ele ajudar num conserto: desentupir a pia da cozinha. Veja [a casa da Mandy e a missão do aluguel](../../dica/mandy-gta-6-casa-aluguel/).
-- **Onde mora:** segundo o GamesRadar+, a casa fica a uma viagem curta da casa do Jason. Procure o **carro verde na entrada** e a **bandeira dos EUA**.
+- **Onde mora:** na **Peach Palm Drive**, em Key Lento, logo ao norte da casa do Jason. Procure a casa azul-clara com o **carro verde na entrada**. A bandeira dos EUA é da casa amarela ao lado, segundo o Beebom e o GAMES.GG.
 - **A pia:** do cano sai um objeto pequeno e imundo. O GameSpot só fala em item curioso, e a Rockstar não explicou o que é.
 - **Voltar lá:** segundo o GameSpot, passar perto da casa dela mais tarde pode abrir novas conversas.
 

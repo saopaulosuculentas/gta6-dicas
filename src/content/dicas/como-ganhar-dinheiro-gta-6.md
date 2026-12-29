@@ -1,7 +1,8 @@
 ---
 titulo: "Como ganhar dinheiro no GTA 6: o que já foi visto funcionando"
 titulo_seo: "Como ganhar dinheiro no GTA 6 (modo história)"
-resumo: "No começo do GTA 6, o dinheiro rápido vem de ataques de gangue (US$ 2.130), corridas (até US$ 1.900), cobrança de aluguel para o Brian, naufrágios e da ilha dos cachorros. E guarde em casa: morrer zera a carteira."
+descricao_seo: "O que mais dá dinheiro no GTA 6 é o cofre dos bancos grandes, até US$ 205 mil cada, no fim do capítulo 4. Veja o melhor jeito em cada capítulo antes disso."
+resumo: "O melhor jeito de ganhar dinheiro em cada capítulo do GTA 6: esconderijos, carros para o Moses, joalherias, supercarros do Randy e cofres de até US$ 205 mil. E guarde em casa: morrer zera a carteira."
 categoria: dinheiro
 status: confirmado
 plataformas: [ps5, xbox]
@@ -39,9 +40,12 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-double-cross-vatra-smg-location-5b0b", titulo: "Where to Find the Double Cross Vatra SMG and the $12,800 Yacht Stash in GTA 6", data: "2026-12-21T05:54:30-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-jackson-character/", titulo: "GTA 6 Jackson (Character)", data: "2026-11-20T23:35:24-03:00" }
   - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-jackson-strap-location-choices/", titulo: "How to Find & Help Jackson Strap in GTA 6", data: "2026-11-28T16:20:31-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/", titulo: "GTA 6 Money Guide - How to Get Money Fast", data: "2026-11-18T06:47:45-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/", titulo: "How to make money fast in GTA 6: Best ways to earn cash", data: "2026-11-19T18:48:18-03:00" }
 descoberto_em: "2026-11-18T17:29:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T03:49:00-03:00"
 historico:
+  - { data: "2026-12-29T03:49:00-03:00", nota: "Entrou o melhor jeito em cada capítulo, com cofre de banco, joalheria e carros do Randy, que faltavam aqui (PowerPyx e Dexerto)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o encontro com o Jackson Strap, que paga até US$ 10 mil." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Corrigido: a página dizia que não se sabia se existe bolsa de valores. Não existe, e agora há um guia sobre isso." }
   - { data: "2026-12-25T07:48:00-03:00", nota: "Entraram a serraria de Stone Hills e o iate Undaunted." }
@@ -58,7 +62,7 @@ historico:
   - { data: "2026-11-18T17:29:00-03:00", nota: "Guia publicado, em verificação. Gameplay do Gameplayrj e código do TechTudo." }
 perguntas:
   - { p: "O dinheiro some no capítulo 2 do GTA 6?", r: "Segundo o WiLLiSGaming, sim: o dinheiro volta a zero quando o capítulo 2 começa. Só fica a poupança da família, os US$ 5.000 do app BuckMe." }
-  - { p: "Qual a melhor forma de ganhar dinheiro no GTA 6?", r: "No começo, ataques de gangue e corridas. Mais para frente, segundo o PC Gamer, roubar outros criminosos em fuga, vender carros roubados e o derby de demolição do Ambrosia Raceway, que paga até US$ 6.300 por vitória." }
+  - { p: "Qual a melhor forma de ganhar dinheiro no GTA 6?", r: "O cofre dos bancos grandes, até US$ 205 mil cada, mas ele só libera no fim do capítulo 4. No capítulo 3, joalherias (US$ 10 mil a US$ 25 mil) e os carros do Randy. No 2, carro roubado vendido ao Moses." }
   - { p: "Qual o jeito mais rápido de ganhar dinheiro no começo do GTA 6?", r: "Ataques de gangue marcados no mapa e corridas: no vídeo do Ikoma Games, uma bolsa de espólios rendeu US$ 2.130 e cada corrida paga de US$ 1.500 a US$ 1.900." }
   - { p: "Perde dinheiro quando morre no GTA 6?", r: "Perde. O dinheiro da carteira zera quando você morre. Guarde o que não precisa no estoque da casa." }
   - { p: "Dá para vender coisas no GTA 6?", r: "Dá. Colecionáveis e meteoritos podem ser vendidos numa loja de penhores, e os meteoritos também no marketplace do celular." }
@@ -67,7 +71,19 @@ perguntas:
   - { p: "Dá para ganhar dinheiro real jogando GTA 6?", r: "Não. O GTA 6 não tem modo online no lançamento e o dinheiro do jogo não vale nada fora dele. Site que promete dinheiro do GTA 6 em troca do seu login é golpe." }
 ---
 
-No começo do GTA 6 o dinheiro é curto, e não existe atalho: o [código de US$ 250 mil](../codigo-dinheiro-gta-6/) só funciona depois que você zera a história. Até lá, o que mais rende é **ataque de gangue, corrida, cobrança de aluguel para o Brian e evento aleatório**. E a regra número 1: **guarde o dinheiro em casa**, porque morrer zera a carteira.
+**O que mais dá dinheiro no GTA 6 é roubar o cofre dos bancos grandes: até US$ 205 mil cada.** Só que ele libera no fim do **capítulo 4**, então até lá depende de onde você está na história. O [código de US$ 250 mil](../codigo-dinheiro-gta-6/) só funciona depois de zerar. E a regra número 1: **guarde o dinheiro em casa**, porque morrer zera a carteira.
+
+## O melhor jeito em cada capítulo
+
+| Capítulo | O que mais rende | Quanto |
+|---|---|---|
+| 1 | Esconderijos do começo e mergulhos do Kenton. Não acumule: o dinheiro zera | Até US$ 4 mil por mergulho |
+| 2 | [Carro roubado sem rastreador, vendido ao Moses](../como-vender-carro-gta-6/) | US$ 1 mil ou mais por carro |
+| 3 | [Joalherias](../joalherias-e-penhores-smash-n-grab-gta-6/), depois da missão Yasmani's Jewelry Jobs | US$ 10 mil a US$ 25 mil por loja |
+| 3, segunda metade | [Supercarros da lista do Randy](../carros-raros-lista-do-randy-gta-6/) | Muitas vezes US$ 30 mil ou mais, com o carro inteiro |
+| Fim do 4 | [Cofre de banco](../como-roubar-cofre-de-banco-gta-6/), depois da missão That's Where The Money Is... | Até US$ 205 mil por cofre |
+
+A ordem é do PowerPyx e do Dexerto. Os US$ 205 mil são do PowerPyx; o Dexerto fala em até US$ 200 mil. O valor dos mergulhos é do WiLLiSGaming e do JoblessGarrett. Leve as joias e as notas marcadas para a **Yasmani**, que paga mais. A história ainda dá **US$ 120 mil** no fim do capítulo 3, segundo o PowerPyx.
 
 Esta página junta o que já foi mostrado em gameplay e vai crescendo conforme os jogadores avançam. Para um roteiro de esconderijos com dinheiro e armas logo no começo, veja [itens secretos do começo do GTA 6](../itens-secretos-inicio-gta-6/).
 

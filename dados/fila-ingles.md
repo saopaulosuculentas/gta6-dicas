@@ -42,6 +42,10 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 - military-base-location, parachute-location, black-eagle-m306-location.
 - Tiradas da fila: "vodka" (é nome de port não oficial de PC, nunca em guia) e o disco rígido (o PowerPyx lista a missão sem recompensa).
 
+## Feitas em 29/12 (reconferir cliques a partir de 7/1/2027)
+
+- how-long-to-beat, 1010-murals-grotti-cheetah, mandy-house-rent-mission, garage-locations-prices, arthur-morgan-hat, alien-lab-code-2314, parrot-money-strange-noises, how-to-get-a-tank, moses-drop-off-locations, four-horsemen-mystery-knife, how-to-make-money.
+
 ## O que já se sabe
 
 - Tirar a resposta do título (meteoritos e BURG, em 22/12) não aumentou o clique nos 3 primeiros dias: 1 clique em 1.473 aparições nos meteoritos.

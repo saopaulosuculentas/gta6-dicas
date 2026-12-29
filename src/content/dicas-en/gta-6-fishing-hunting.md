@@ -86,7 +86,7 @@ DPJ breaks down what to watch once a fish is on the line:
 ## What fishing gets you
 
 - **Focus:** Arekkz says **each fish gives a 5% focus bonus**, far more than the 1% per basket from basketball. BennyCentral calls fishing the most effective way to train focus, and GamingBolt lists it among the activities that permanently raise it.
-- **Baited My Tackle trophy:** beat **Cal** in a fishing challenge.
+- **Baited My Tackle trophy:** beat **Cal** in a fishing challenge. Here are [all five and the free car at the end](../gta-6-cal-fishing-challenges/).
 - **Fisheye cheat:** unlocked by catching **100 fish**. Cheats only work after you finish the main story.
 
 What about selling fish? **No source has shown fish being sold** so far.
