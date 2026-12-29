@@ -45,6 +45,7 @@ Risque (mova para "Feitas") depois de melhorar. A lista é refeita pela conversa
 ## Feitas em 29/12 (reconferir cliques a partir de 7/1/2027)
 
 - how-long-to-beat, 1010-murals-grotti-cheetah, mandy-house-rent-mission, garage-locations-prices, arthur-morgan-hat, alien-lab-code-2314, parrot-money-strange-noises, how-to-get-a-tank, moses-drop-off-locations, four-horsemen-mystery-knife, how-to-make-money.
+- Segunda ronda do dia: first-plane-and-helicopter, slim-jim-snap-gun, how-to-steal-cars, how-to-lose-the-police, airport-steal-plane, jet-ski-dog-location, free-tank-secret-bunker, how-many-endings, unique-weapons-locations, 100-percent-completion-checklist.
 
 ## O que já se sabe
 

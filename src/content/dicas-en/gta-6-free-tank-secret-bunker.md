@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Free Tank: The Secret Bunker Mission and Door Codes"
-titulo_seo: "GTA 6 Secret Bunker: Free Tank and Door Codes"
+titulo_seo: "GTA 6 Bunker Codes: Free Tank and Both Doors"
+descricao_seo: "GTA 6 bunker codes: 010317 opens the island bunker, 2975 its safe and 085355 the woods bunker with the free tank. Where both are and how to do the quest."
 resumo: "A hidden quest that starts at a Vice City memorial leads to two bunkers. You walk away with the legendary Russo's 1922 pistol, the Cold War 556 rifle and a free tank. Codes 010317 and 085355."
 categoria: segredos-e-locais
 status: confirmado
@@ -16,8 +17,9 @@ fontes:
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=zqeATur5aBE&t=673s", titulo: "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!", minuto: "11:13", data: "2026-12-02T12:00:00-03:00" }
   - { tipo: youtube, canal: "Sidequest Select", url: "https://www.youtube.com/watch?v=8aZeQkFDyOQ&t=189s", titulo: "How to Get the FREE Tank in GTA 6: All Bunker Codes (Full Walkthrough)", minuto: "3:09", data: "2026-11-27T12:00:00-03:00" }
 descoberto_em: "2026-11-24T07:30:00-03:00"
-atualizado_em: "2026-12-22T20:38:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "New opening with the three codes and a table of where each one goes." }
   - { data: "2026-12-22T20:38:00-03:00", nota: "Correction: this page said the tank always respawns. PowerPyx says it seems to disappear after one ride, while the videos say it comes back, so we now give both versions. The rifle has a name and a spot (Cold War 556), and there's a note about the 5297 you hear on the radio." }
   - { data: "2026-11-26T04:07:00-03:00", nota: "GameSpot places the second bunker west of Big Pine, in Grassrivers." }
   - { data: "2026-11-26T03:59:00-03:00", nota: "Added GameSpot: the safe code is 2975 (the recording's numbers in Protocol 2 order), the tank is a Hauners Ridgway and it can't be saved as a personal vehicle. Link to Project Rumba, the follow-up." }
@@ -25,11 +27,17 @@ historico:
 perguntas:
   - { p: "I heard 5297 on the bunker radio. What is the code?", r: "The safe code is 2975. 5-2-9-7 is just the recording: Protocol 2 tells you to use the 2nd, 3rd, 4th and 1st numbers." }
   - { p: "How do you get a free tank in GTA 6?", r: "Do the hidden quest that starts with a man at the memorial in east downtown Vice City. It runs through a bunker on an island north of Waning Sands and ends in a hidden bunker in the woods, where the tank is parked." }
-  - { p: "What is the bunker code in GTA 6?", r: "The island bunker door opens with 010317. The second bunker's hatch, on a keypad attached to a tree, opens with 085355. The safe code in the first bunker is on a classified document in the president's desk drawer." }
+  - { p: "What is the bunker code in GTA 6?", r: "The island bunker door opens with 010317 and its safe with 2975. The second bunker's hatch, on a keypad attached to a tree, opens with 085355." }
   - { p: "Does the bunker tank respawn in GTA 6?", r: "Most likely yes. KackisHD, Dan Allen, GhillieMaster and GameSpot say it comes back to the hangar. PowerPyx says it seems to disappear after one ride, and GhillieMaster warns it can bug out. Save your game before you drive it out." }
 ---
 
-GTA 6 hides a **secret quest** that ends with a **free tank**. It starts with a man at a Vice City memorial, runs through an apartment full of clues about a president's assassination and ends in **two secret bunkers**. Along the way you pick up the legendary **Russo's 1922** pistol and the **Cold War 556** rifle.
+**The GTA 6 bunker codes are 010317 for the island bunker door, 2975 for the safe inside and 085355 for the woods bunker, where the free tank is parked.** They're the same for everyone. The hidden quest starts with a man at a Vice City memorial and also gets you the legendary **Russo's 1922** pistol and the **Cold War 556** rifle.
+
+| Code | What it opens | Where |
+|---|---|---|
+| **010317** | First bunker's door | Shark Tooth Island, north of Waning Sands |
+| **2975** | Safe in the president's office | Inside the first bunker |
+| **085355** | Second bunker's hatch, keypad on a tree | Woods west of Big Pine |
 
 **KackisHD** (YouTube) and **MrDalekJD** (TikTok, over a million views) both followed the same route. The door codes show on the in-game keypad display in KackisHD's video.
 

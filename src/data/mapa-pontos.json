@@ -744,6 +744,186 @@
    "status": "confirmado"
   },
   {
+   "id": "garrafa-1-balde-rosa",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 1: balde rosa",
+    "en": "Bottle 1: pink bucket",
+    "es": "Botella 1: cubeta rosa"
+   },
+   "resumo": {
+    "pt": "Ao lado do balde rosa, na ilha mais a oeste.",
+    "en": "Next to the pink bucket, on the westernmost island.",
+    "es": "Junto a la cubeta rosa, en la isla más al oeste."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1279,
+   "y": 3034,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garrafa-2-pedalinho-azul",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 2: pedalinho azul",
+    "en": "Bottle 2: blue pedal boat",
+    "es": "Botella 2: bote de pedales azul"
+   },
+   "resumo": {
+    "pt": "Do lado do pedalinho azul.",
+    "en": "Next to the blue pedal boat.",
+    "es": "Junto al bote de pedales azul."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1385,
+   "y": 3058,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garrafa-3-nadadeira-amarela",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 3: nadadeira amarela",
+    "en": "Bottle 3: yellow swim fin",
+    "es": "Botella 3: aleta amarilla"
+   },
+   "resumo": {
+    "pt": "Perto da nadadeira amarela, na areia.",
+    "en": "Near the yellow swim fin, on the sand.",
+    "es": "Cerca de la aleta amarilla, en la arena."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1438,
+   "y": 3000,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garrafa-4-bola-de-volei",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 4: bola de vôlei",
+    "en": "Bottle 4: volleyball",
+    "es": "Botella 4: balón de voleibol"
+   },
+   "resumo": {
+    "pt": "Entre as pedras, perto da bola de vôlei.",
+    "en": "Among the rocks, near the volleyball.",
+    "es": "Entre las rocas, cerca del balón de voleibol."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1446,
+   "y": 2971,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garrafa-5-pa-azul",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 5: pá azul",
+    "en": "Bottle 5: blue shovel",
+    "es": "Botella 5: pala azul"
+   },
+   "resumo": {
+    "pt": "Do lado da pá azul de brinquedo.",
+    "en": "Next to the blue toy shovel.",
+    "es": "Junto a la pala azul de juguete."
+   },
+   "bairro": "Gambit Bay",
+   "condado": "Mariana County",
+   "x": 1500,
+   "y": 2902,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "garrafa-6-frisbee-rosa",
+   "categoria": "colecionavel",
+   "titulo": {
+    "pt": "Garrafa 6: frisbee rosa",
+    "en": "Bottle 6: pink frisbee",
+    "es": "Botella 6: frisbee rosa"
+   },
+   "resumo": {
+    "pt": "Do lado do frisbee rosa, na ilha mais ao norte.",
+    "en": "Next to the pink frisbee, on the northernmost island.",
+    "es": "Junto al frisbee rosa, en la isla más al norte."
+   },
+   "bairro": "Shoeless Keys",
+   "condado": "Mariana County",
+   "x": 1603,
+   "y": 2821,
+   "aprox": true,
+   "dica": {
+    "pt": "mensagens-em-garrafas-gta-6",
+    "en": "gta-6-messages-in-bottles-locations",
+    "es": "mensajes-en-botellas-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Mensagens em garrafas no GTA 6: onde estão as 6 garrafas das Shoeless Keys",
+    "en": "GTA 6 Messages in Bottles: All 6 Bottle Locations in the Shoeless Keys",
+    "es": "Mensajes en botellas en GTA 6: dónde están las 6 botellas de los Shoeless Keys"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "marcas-no-flusher-rota-das-10",
    "categoria": "colecionavel",
    "titulo": {
@@ -4760,6 +4940,36 @@
     "pt": "Bonnie e Clyde no GTA 6: onde achar o carro e as armas de Martha e Lyle",
     "en": "GTA 6 Bonnie and Clyde Easter Egg: Martha and Lyle's Car and Weapons Location",
     "es": "Bonnie y Clyde en GTA 6: dónde están el auto y las armas de Martha y Lyle"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "bottcher-duster-aviao-mais-perto",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Bottcher Duster (avião mais perto)",
+    "en": "Bottcher Duster (closest plane)",
+    "es": "Bottcher Duster (avión más cercano)"
+   },
+   "resumo": {
+    "pt": "Avião agrícola na pista da Boundary Road, a 1,4 km da casa do Jason. Sem polícia.",
+    "en": "Crop duster on the airstrip off Boundary Road, about 1.4 km from Jason's house. No cops.",
+    "es": "Avión fumigador en la pista de Boundary Road, a 1.4 km de la casa de Jason. Sin policía."
+   },
+   "bairro": "South Point Airfield",
+   "condado": "Mariana County",
+   "x": 1459,
+   "y": 2743,
+   "aprox": true,
+   "dica": {
+    "pt": "primeiro-aviao-e-helicoptero-gta-6",
+    "en": "gta-6-first-plane-and-helicopter",
+    "es": "primer-avion-y-helicoptero-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Onde pegar o primeiro avião e helicóptero no GTA 6 (perto da casa do Jason)",
+    "en": "GTA 6: Where to Find Your First Plane and Helicopter (Near Jason's House)",
+    "es": "Dónde está el primer avión y helicóptero de GTA 6 (cerca de la casa de Jason)"
    },
    "status": "confirmado"
   },

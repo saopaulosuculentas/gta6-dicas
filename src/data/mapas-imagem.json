@@ -102,7 +102,7 @@
   ]
  },
  "veiculo": {
-  "marca": "51451d63",
+  "marca": "0271968d",
   "mb": 1.5,
   "pontos": [
    "bonnie-e-clyde-o-carro-no-celeiro",
@@ -179,6 +179,7 @@
    "premio-do-cal-blazin-phoenix",
    "tanque-rhino",
    "base-militar-mile-zero",
+   "bottcher-duster-aviao-mais-perto",
    "hidroavioes-e-helicoptero-livres",
    "black-moth-kamacho",
    "mountain-yosemite"
@@ -227,7 +228,7 @@
   ]
  },
  "colecionavel": {
-  "marca": "badcd6d7",
+  "marca": "15a013a5",
   "mb": 1.4,
   "pontos": [
    "outdoor-do-peewees-lummox",
@@ -266,6 +267,11 @@
    "outdoor-do-peewees-mariana",
    "waink-halloween-house",
    "escultura-the-grand-turkey-of-capri",
+   "garrafa-5-pa-azul",
+   "garrafa-4-bola-de-volei",
+   "garrafa-3-nadadeira-amarela",
+   "garrafa-1-balde-rosa",
+   "garrafa-2-pedalinho-azul",
    "waink-goose-key-carcass",
    "revista-rx-men-loja-24-7",
    "escultura-fatal-incursion-plaque",
@@ -280,6 +286,7 @@
    "waink-beach-party-site",
    "waink-riquezas-key-radome",
    "waink-desert-island-piano",
+   "garrafa-6-frisbee-rosa",
    "camera-do-fotografo-dslr",
    "escultura-grassrivers-visitor-center-statue",
    "waink-celeiro-disco-voador",

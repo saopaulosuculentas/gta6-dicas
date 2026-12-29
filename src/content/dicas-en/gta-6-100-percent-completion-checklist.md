@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 100% Completion Checklist: Everything That Counts and What You Can Skip"
 titulo_seo: "GTA 6 100% Completion Checklist: Full List"
+descricao_seo: "The full GTA 6 100% completion checklist: what counts, how much of each item you need, where to track it and the collectibles you can skip."
 resumo: "GTA 6's 100% is lighter than it looks: most items only need part of the total. Here's the full checklist, where to track it in the menu and what's worth doing during the story."
 categoria: guias
 status: confirmado
@@ -15,8 +16,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Added the messages in bottles as an example of a set that isn't on the list, with a link to the new guide. Correction: the 2 unique playlists and the 4 video games are also required in full (PowerPyx)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Links to the new guides: jewelry stores, magazine styles and drone races." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Links to the new guides: banks, Payday Loans, underwater discoveries, race challenges, mini golf and the 80 Challenges." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
@@ -42,7 +44,9 @@ The checklist comes from PowerPyx, and vAnother Level's video shows the same ite
 
 ## What needs everything
 
-Only five things require full completion: **robberies** (gang operations, banks, Payday Loans and bank vaults), all **33 underwater discoveries**, **shooting ranges**, **drone races** and **Bret's 15 hunting quests**. Everything else only needs part of the total.
+Besides the story, these require full completion: **robberies** (gang operations, banks, Payday Loans and bank vaults), all **33 underwater discoveries**, **shooting ranges**, **drone races** and **Bret's 15 hunting quests**. You also need both **unique playlists** and all **4 video games**. Everything else only needs part of the total.
+
+**Not on the list at all:** some collections, like the [six messages in bottles](../gta-6-messages-in-bottles-locations/), only show up under Exploration. Do them for fun.
 
 ## The full checklist
 

@@ -1,6 +1,7 @@
 ---
 titulo: "Cómo robar autos en GTA 6: puente, slim jim, clonador de llaves y rastreador"
 titulo_seo: "Cómo robar autos en GTA 6 (y carros sin llave)"
+descricao_seo: "Cómo robar autos en GTA 6: romper el vidrio y hacer el puente, slim jim en el capítulo 2 y clonador en el 3. Cómo funcionan los rastreadores y el registro."
 resumo: "Robar autos cambió en GTA 6: hay alarmas, carros sin llave y rastreadores. Mira cuándo consigues el slim jim y el clonador de llaves."
 categoria: dicas
 status: confirmado
@@ -26,19 +27,23 @@ fontes:
   - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6", titulo: "How to Disable Trackers in GTA 6", data: "2026-12-01T04:00:04-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Resuelta la duda del rastreador: el común se abre en el capítulo 3 y el avanzado después de la misión ¡Dale Mamba!, en el capítulo 4 (Shacknews, Gfinity y PowerPyx)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Entró qué significa el color del maletero con el foco (GrandGecko, BennyCentral y TheXclusiveAce)." }
   - { data: "2026-12-22T21:08:00-03:00", nota: "Publicado en español" }
 perguntas:
   - { p: "¿Cómo se roba un auto sin llave en GTA 6?", r: "Con el clonador de llaves, que consigues en el capítulo 3, en la misión 16, Steal the Zorrusso for Randy. Antes de eso, un auto sin llave no arranca haciéndole un puente." }
   - { p: "¿Cómo se consigue el slim jim en GTA 6?", r: "Llega en el capítulo 2, en la quinta misión, llamada Moses. El mecánico Moses te da la herramienta y te enseña a usarla." }
-  - { p: "¿Cómo se quita el rastreador de un auto en GTA 6?", r: "Según GameSpot, solo más adelante en la historia, cuando conoces a quien los quita; desde ahí, cualquier Pay 'n' Spray lo hace. Hasta entonces, con un rastreador avanzado maneja rápido: si frenas, pita y tienes pocos segundos para acelerar." }
+  - { p: "¿Cómo se quita el rastreador de un auto en GTA 6?", r: "Tú no puedes quitarlo. Con el avanzado, no bajes la velocidad. Pay 'n' Spray acepta autos con rastreador común desde el capítulo 3, y con el avanzado después de la misión ¡Dale Mamba!, en el capítulo 4." }
   - { p: "¿Cómo me quedo con un auto robado en GTA 6?", r: "Regístralo en un Pay 'n' Spray. Eso se abre en el capítulo 2, después de la misión Moses; en el capítulo 1 te quedas con el auto inicial. La app WAiNK It muestra cuánto cuesta." }
 ---
 
-Robar un auto en GTA 6 ya no es solo romper el vidrio e irte. Casi todos tienen **alarma**, los autos **sin llave** no arrancan haciéndoles un puente y algunos llevan un **rastreador** que llama a la policía. A medida que avanza la historia consigues herramientas para todo eso. PC Gamer ubicó en qué misión llega cada una, y los videos de MrDalekJD, KhrazeGaming y Thalera muestran el sistema en acción.
+**Para robar un auto en GTA 6, acércate a la puerta del conductor, presiona interactuar, rompe el vidrio y haz el puente con las palancas.** Desde el capítulo 2, el **slim jim** lo abre sin ruido, y los autos **sin llave** solo se abren con el **clonador** del capítulo 3. Antes, escanéalo con la app WAiNK It: algunos llevan un **rastreador** que llama a la policía.
 
 ## Antes de robar: escanea el auto
 
@@ -115,12 +120,20 @@ Para clonar: párate junto a la puerta, presiona interactuar, elige **Clone Key*
 
 ## Rastreadores
 
-- **Rastreador común:** no llama a la policía. Para PC Gamer, solo impide modificar el auto en el taller hasta que lo registres. GameSpot dice otra cosa: con rastreador común **tampoco puedes registrarlo** hasta conocer, en la historia, a quien los quita.
+- **Rastreador común:** no llama a la policía. Impide modificar el auto, y no puedes registrarlo antes del **capítulo 3**.
 - **Rastreador avanzado:** avisa a la policía y muestra dónde estás. Según GameSpot, manda una señal cada cierto tiempo cuando te alejas del lugar del robo. Para que no la mande, **maneja rápido**. Si frenas, un medidor en la esquina empieza a llenarse y tienes pocos segundos para acelerar.
 
 ### Cómo quitar el rastreador
 
-Según GameSpot, durante la historia conoces personajes que quitan los dos tipos. Cuando aceptan ayudarte, **cualquier Pay 'n' Spray** lo quita. Hasta entonces, ni los peristas ni Pay 'n' Spray compran autos con rastreador. El video no dice en qué misión se abre.
+Nunca lo quitas tú. Los **Pay 'n' Spray** empiezan a aceptar esos autos a medida que avanza la historia, en dos pasos. Shacknews, Gfinity y PowerPyx coinciden en el orden:
+
+| Rastreador | Cuándo puedes registrar el auto |
+|---|---|
+| Ninguno | Capítulo 2, después de la misión **Moses** |
+| Común | Principio del capítulo 3, en cualquier Pay 'n' Spray (según Shacknews, cuando ya conoces a **Randy**) |
+| Avanzado | Capítulo 4, después de la misión **¡Dale Mamba!** y la llamada de Randy |
+
+Antes de eso, el taller no registra ni compra el auto. El paso a paso está en [cómo registrar autos con rastreador avanzado](../rastreador-avanzado-registrar-autos-gta-6/).
 
 Thalera lo resume más simple: la alarma atrae a la policía y el rastreador revela dónde estás. PC Gamer separa los dos tipos, y el que avisa es el avanzado. En la práctica, Thalera busca un auto sin alarma o, al menos, sin rastreador. Para MrDalekJD, uno con rastreador avanzado sirve para salir corriendo del lugar, pero si quieres desaparecer un rato, elige otro.
 
@@ -130,7 +143,7 @@ Thalera lo resume más simple: la alarma atrae a la policía y el rastreador rev
 - **Se abre en el capítulo 2**, después de la misión principal **Moses**, en Port Gellhorn.
 - **Dónde:** en un **Pay 'n' Spray**. GamingBolt avisa que no todo cabe: un monster truck que encontró explorando no entró en el taller y no se pudo registrar.
 
-Sobre el rastreador y el registro hay dos versiones. MrDalekJD dice que puedes registrar los autos que **no tienen rastreador**, y GameSpot coincide: con cualquiera de los dos tipos, solo después de conocer a quien los quita. PC Gamer, en cambio, dice que el común solo impide modificar el auto hasta registrarlo. Si dudas, elige uno sin rastreador.
+**En el capítulo 2, elige un auto sin rastreador.** Moses solo registra esos, y [el primero es gratis](../mejor-auto-registrar-moses-gta-6/).
 
 ### Cómo es el registro en el Pay 'n' Spray de La Perle
 
@@ -148,7 +161,7 @@ No pudo pagarlo: tenía $25,392 en el banco y $9,671 en efectivo. En la imagen, 
 
 ## Venderlo o quedártelo
 
-- **Pay 'n' Spray:** compra autos robados, con un límite de **3 por día**. También es donde los **registras**, desde el capítulo 2. Según GameSpot, no acepta autos con rastreador hasta más adelante en la historia.
+- **Pay 'n' Spray:** compra autos robados, con un límite de **3 por día**. También es donde los **registras**, desde el capítulo 2. Los que tienen rastreador común esperan al capítulo 3, y los del avanzado, al 4.
 - **Moses** (capítulo 2): compra autos viejos y discretos, y suele decirte dónde están los que busca. Después de una venta tarda un poco en aceptar otro.
 - **Randy** (capítulo 3): paga más, pero solo quiere autos caros y llamativos.
 - **Guardarlo:** en un [garaje](../garajes-ubicaciones-precios-gta-6/) comprado en la app de bienes raíces del celular (un auto por garaje) o frente a tu casa.

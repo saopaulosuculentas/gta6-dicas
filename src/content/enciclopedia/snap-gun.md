@@ -23,9 +23,12 @@ fontes:
   - { tipo: youtube, canal: "Nerpah", url: "https://www.youtube.com/watch?v=8Ost1vByu3s", titulo: "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)", minuto: "3:31", data: "2026-11-20T17:00:37-03:00" }
   - { tipo: youtube, canal: "How to Everything", url: "https://www.youtube.com/watch?v=y_gVt2Q52Pk", titulo: "ALL RARE CAR LOCATIONS - GTA 6", minuto: "0:25", data: "2026-11-19T11:38:01-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-paul-walker-fast-and-furious-car/", titulo: "How to get Paul Walker's 1995 Fast and Furious Mitsubishi in GTA 6", data: "2026-11-20T08:55:40-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-get-and-use-the-snap-gun-in-gta-6", titulo: "How to Get and Use the Snap Gun in GTA 6", data: "2026-11-27T13:10:06-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-snap-gun-gta-6/", titulo: "When Do You Get the Snap Gun in GTA 6?", data: "2026-12-17T17:05:27-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Correção: ela não vem da Dubious Provenance, que é a missão da estátua do Halifax. Gfinity e Beebom confirmam que uma das joalherias do Yasmani já basta." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
   - { p: "Como pegar a snap gun no GTA 6?", r: "No capítulo 3, nas joalherias do Yasmani. Entregue a primeira peça a ele e você ganha a snap gun." }
@@ -38,7 +41,8 @@ perguntas:
 ## Como pegar
 
 - O PowerPyx coloca a snap gun na missão **Yasmani's Jewelry Jobs**, no capítulo 3: entregue a primeira peça ao Yasmani e ele te dá a ferramenta. O GameSpot confirma o capítulo.
-- O PC Gamer diz que ela chega depois do roubo da joalheria da missão **Dubious Provenance**.
+- A missão abre depois de **Boobie Time**. Gfinity e Beebom dizem que **uma** das três lojas já basta: leve a peça ao Yasmani e a ferramenta fica em cima da mesa dele.
+- Um guia antigo do PC Gamer dava o nome da missão como **Dubious Provenance**. Essa é a da [estátua do Halifax](../../dica/estatua-benedict-halifax-gta-6/).
 
 Mais em [slim jim e snap gun](../../dica/slim-jim-snap-gun-gta-6/) e em [todos os equipamentos](../../dica/equipamentos-gta-6/).
 

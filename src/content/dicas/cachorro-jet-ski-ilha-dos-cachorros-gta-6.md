@@ -18,9 +18,12 @@ fontes:
   - { tipo: youtube, canal: "Skorpion Gamer", url: "https://www.youtube.com/watch?v=i9aYt1QoOC0", titulo: "DESCOBRI O PRIMEIRO EASTER-EAG DO GTA 6!!", minuto: "18:50", data: "2026-11-19T15:45:20-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página do Game Informer sobre o cachorro do jet ski no GTA 6", data: "2026-11-25T13:56:23-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
+  - { tipo: site, canal: "Dot Esports", url: "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward", titulo: "Find the Jet Ski Dog in GTA 6: Location & rewards", data: "2026-11-30T03:35:35-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/", titulo: "How to find the Jet Ski Dog in GTA 6: Easter egg guide", data: "2026-11-22T09:15:23-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Entrou o que fazer quando o cachorro não vem, com o encontro em Leonida Bay (Dot Esports e Dexerto)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Entraram os óculos escuros que ficam numa caixa na ilha (Game Informer e RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Saiu das dúvidas se o cachorro aparece com os dois personagens: segundo o Game Informer, dá para pegar a carona com a Lucia ou com o Jason." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Mais dois canais resgatados pelo cachorro: InkTV e Skorpion Gamer." }
@@ -68,7 +71,13 @@ Depois da primeira vez, a ilha fica conhecida e dá para voltar de barco. O Zone
 
 O Gameplayrj fez o mesmo caminho: ficou boiando no meio do mar até ouvir um barulho. Primeiro não aconteceu nada, e ele precisou ir **mais longe da costa**, passando de um navio grande. Aí o cachorro apareceu. Na ilha, um cachorro trouxe uma **carteira com uns US$ 1.000**, outro levou até uma caixa para abrir, e ele brincou de frisbee com eles. No fim, o jogo deu **dinheiro e habilidade**.
 
-Se o cachorro não aparecer, afaste-se mais da costa.
+## O cachorro não aparece?
+
+- **Nade para mais longe** do barco, da costa e de qualquer outro barco. Dexerto e Dot Esports dizem a mesma coisa.
+- **Espere alguns minutos.** Primeiro você ouve latidos, depois música.
+- **Mude de lugar.** Para o Dot Esports ele nunca veio em Gambit Bay, mas veio em **Leonida Bay**. Esse passeio terminou numa praia de **Bobcat Key**.
+
+Já que está em Gambit Bay, aproveite para pegar as [seis mensagens em garrafas](../mensagens-em-garrafas-gta-6/).
 
 ## Mais resgates
 

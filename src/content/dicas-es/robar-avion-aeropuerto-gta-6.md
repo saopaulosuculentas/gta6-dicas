@@ -15,11 +15,16 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/", titulo: "GTA 6 airport location", data: "2026-11-18T18:52:00-03:00" }
   - { tipo: youtube, canal: "Milo", url: "https://www.youtube.com/watch?v=WETztjepZqM", titulo: "Testing GTA 6 Secrets You SHOULD Know!", minuto: "4:37", data: "2026-11-20T03:44:43-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-helicopter-plane-locations/", titulo: "GTA 6 Helicopter & Plane Locations", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/catch-me-if-you-can-trophy-gta-6/", titulo: "Catch Me If You Can Walkthrough in GTA 6: Trophy & Achievement Location & Solution, Explained", data: "2026-11-27T10:06:04-03:00" }
+  - { tipo: site, canal: "GamesHorizon", url: "https://gameshorizon.com/guides/gta-6-how-to-make-an-unscheduled-departure-at-vcia/", titulo: "GTA 6 - How To Make An Unscheduled Departure At VCIA", data: "2026-11-27T04:45:55-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-22T21:36:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregó el trofeo Catch Me If You Can: qué avión cuenta, paso a paso (PowerPyx, Insider Gaming y GamesHorizon; la terminal E3/E4 viene de PowerPyx)." }
   - { data: "2026-12-22T21:36:00-03:00", nota: "Publicado en español" }
 perguntas:
+  - { p: "¿Qué avión cuenta para el trofeo Catch Me If You Can?", r: "Uno de los aviones grandes conectados a la pasarela de embarque. PowerPyx dice que el más fácil es el de la terminal E3/E4. Los que están en la pista no cuentan." }
   - { p: "¿Dónde está el aeropuerto en GTA 6?", r: "Es Vice City International Airport, en el lado oeste de Vice-Dale County, al suroeste de la ciudad. Se reconoce por sus dos pistas grandes en forma de cuña." }
   - { p: "¿Se puede robar un avión en el aeropuerto de GTA 6?", r: "Sí. Los jets de la pista no tienen seguro: acércate a la puerta, sube con Triángulo (Y en Xbox) y despega. Al entrar al aeropuerto recibes 3 estrellas." }
   - { p: "¿Cómo escapo de los cazas en GTA 6?", r: "Vuela bajo para que te vean menos. Si ves luces azules en el cielo, prepárate para saltar en paracaídas, porque disparan misiles." }
@@ -42,6 +47,21 @@ Queda al **suroeste de la ciudad** y es enorme: lo reconoces por sus **dos pista
 6. **Despega** y **recoge el tren de aterrizaje**.
 
 Polex GTA 6 empezó con un avión pequeño y después tomó un jet, mucho más rápido para huir. Saimon dice que también se puede entrar **sin estrellas**, con sigilo y mucha paciencia.
+
+## El avión que da el trofeo
+
+**Catch Me If You Can** pide una salida no programada en VCIA. No sirve cualquiera: tiene que ser un **avión grande conectado a la pasarela de embarque**, no uno estacionado en la pista.
+
+1. **Guarda la partida** antes.
+2. Llega por el **lado sur**, atraviesa la cerca en auto y ve a la terminal **E3/E4**, la más fácil según PowerPyx.
+3. Sube la **escalera junto a la pasarela** y entra por la puerta.
+4. Ve al **piso de arriba**, entra en la cabina y toma el mando.
+5. Pon **reversa** para salir de la terminal, alinéate con la pista y despega.
+6. Vuela hasta quedar a **1 km** del aeropuerto. El trofeo tarda un poco en salir.
+
+**Con menos policía:** GamesHorizon aterriza un helicóptero junto al avión en vez de atravesar la cerca. Nadie reacciona hasta que tocas el suelo.
+
+Los demás trofeos están en la [guía de platino](../guia-platino-gta-6/).
 
 ## Qué pasa en el aire
 
@@ -75,6 +95,6 @@ En la terminal central también hay muchos **cajeros automáticos**, según PC G
 
 PowerPyx recomienda saltarse el aeropuerto y buscar un avión en una pista sin vigilancia:
 
-- **Sin policía:** hay hidroaviones y un helicóptero en Southwind, cerca de la casa de Jason. Mira [el primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/).
+- **Sin policía:** hay un avión fumigador a 1.4 km de la casa de Jason, y en Southwind hay hidroaviones y un helicóptero. Mira [el primer avión y helicóptero](../primer-avion-y-helicoptero-gta-6/).
 - **Más lugares:** la lista completa está en [dónde conseguir helicóptero y avión](../helicoptero-avion-donde-conseguir-gta-6/).
 - **Un caza:** la [base militar](../base-militar-como-entrar-gta-6/) tiene el Hauners P-996 Lazer.

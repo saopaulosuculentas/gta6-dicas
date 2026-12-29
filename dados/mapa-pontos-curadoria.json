@@ -1514,6 +1514,22 @@
         "en": "Near Sherwin Boatworks and Chicki's Tiki Bar; you can take them with no wanted stars.",
         "es": "Cerca de Sherwin Boatworks y Chicki's Tiki Bar; se pueden llevar sin estrellas."
       }
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "South Point Airfield",
+      "x": 1459,
+      "y": 2743,
+      "titulo": {
+        "pt": "Bottcher Duster (avião mais perto)",
+        "en": "Bottcher Duster (closest plane)",
+        "es": "Bottcher Duster (avión más cercano)"
+      },
+      "resumo": {
+        "pt": "Avião agrícola na pista da Boundary Road, a 1,4 km da casa do Jason. Sem polícia.",
+        "en": "Crop duster on the airstrip off Boundary Road, about 1.4 km from Jason's house. No cops.",
+        "es": "Avión fumigador en la pista de Boundary Road, a 1.4 km de la casa de Jason. Sin policía."
+      }
     }
   ],
   "base-militar-gta-6-como-entrar": [
@@ -7131,6 +7147,104 @@
         "pt": "Suba pelo telhado do terminal. Helicóptero Buckingham Swift na proa. Guarde a arma: os guardas atiram.",
         "en": "Get on over the terminal roof. Buckingham Swift helicopter on the bow. Put your gun away: guards shoot.",
         "es": "Sube por el techo de la terminal. Helicóptero Buckingham Swift en la proa. Guarda el arma: los guardias disparan."
+      }
+    }
+  ],
+  "mensagens-em-garrafas-gta-6": [
+    {
+      "categoria": "colecionavel",
+      "bairro": "Gambit Bay",
+      "x": 1279,
+      "y": 3034,
+      "titulo": {
+        "pt": "Garrafa 1: balde rosa",
+        "en": "Bottle 1: pink bucket",
+        "es": "Botella 1: cubeta rosa"
+      },
+      "resumo": {
+        "pt": "Ao lado do balde rosa, na ilha mais a oeste.",
+        "en": "Next to the pink bucket, on the westernmost island.",
+        "es": "Junto a la cubeta rosa, en la isla más al oeste."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Gambit Bay",
+      "x": 1385,
+      "y": 3058,
+      "titulo": {
+        "pt": "Garrafa 2: pedalinho azul",
+        "en": "Bottle 2: blue pedal boat",
+        "es": "Botella 2: bote de pedales azul"
+      },
+      "resumo": {
+        "pt": "Do lado do pedalinho azul.",
+        "en": "Next to the blue pedal boat.",
+        "es": "Junto al bote de pedales azul."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Gambit Bay",
+      "x": 1438,
+      "y": 3000,
+      "titulo": {
+        "pt": "Garrafa 3: nadadeira amarela",
+        "en": "Bottle 3: yellow swim fin",
+        "es": "Botella 3: aleta amarilla"
+      },
+      "resumo": {
+        "pt": "Perto da nadadeira amarela, na areia.",
+        "en": "Near the yellow swim fin, on the sand.",
+        "es": "Cerca de la aleta amarilla, en la arena."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Gambit Bay",
+      "x": 1446,
+      "y": 2971,
+      "titulo": {
+        "pt": "Garrafa 4: bola de vôlei",
+        "en": "Bottle 4: volleyball",
+        "es": "Botella 4: balón de voleibol"
+      },
+      "resumo": {
+        "pt": "Entre as pedras, perto da bola de vôlei.",
+        "en": "Among the rocks, near the volleyball.",
+        "es": "Entre las rocas, cerca del balón de voleibol."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Gambit Bay",
+      "x": 1500,
+      "y": 2902,
+      "titulo": {
+        "pt": "Garrafa 5: pá azul",
+        "en": "Bottle 5: blue shovel",
+        "es": "Botella 5: pala azul"
+      },
+      "resumo": {
+        "pt": "Do lado da pá azul de brinquedo.",
+        "en": "Next to the blue toy shovel.",
+        "es": "Junto a la pala azul de juguete."
+      }
+    },
+    {
+      "categoria": "colecionavel",
+      "bairro": "Shoeless Keys",
+      "x": 1603,
+      "y": 2821,
+      "titulo": {
+        "pt": "Garrafa 6: frisbee rosa",
+        "en": "Bottle 6: pink frisbee",
+        "es": "Botella 6: frisbee rosa"
+      },
+      "resumo": {
+        "pt": "Do lado do frisbee rosa, na ilha mais ao norte.",
+        "en": "Next to the pink frisbee, on the northernmost island.",
+        "es": "Junto al frisbee rosa, en la isla más al norte."
       }
     }
   ]

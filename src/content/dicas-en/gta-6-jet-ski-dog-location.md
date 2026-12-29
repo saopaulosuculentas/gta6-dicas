@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Jet Ski Dog Location: How to Find Dog Island and Get $1,200"
 titulo_seo: "GTA 6 Jet Ski Dog Location and Dog Island Money"
+descricao_seo: "The GTA 6 jet ski dog shows up in Gambit Bay, west of Key Lento, when you swim far from any boat. How long to wait, what to do if it won't come and the $1,218."
 resumo: "In GTA 6, if you swim with no boat in the middle of Gambit Bay, a dog in a life jacket and goggles shows up on a jet ski. It takes you to Dog Island, where a dog digs up about $1,200."
 categoria: segredos-e-locais
 status: confirmado
@@ -17,20 +18,23 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Game Informer page on the GTA 6 jet ski dog", data: "2026-11-25T13:56:23-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
+  - { tipo: site, canal: "Dot Esports", url: "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward", titulo: "Find the Jet Ski Dog in GTA 6: Location & rewards", data: "2026-11-30T03:35:35-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/", titulo: "How to find the Jet Ski Dog in GTA 6: Easter egg guide", data: "2026-11-22T09:15:23-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "New opening with the short answer. Added how long the wait is, what to do if the dog doesn't come and that it also works in Leonida Bay (Dot Esports and Dexerto)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the sunglasses you can grab from a box on the island (Game Informer and RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "No longer an open question: according to Game Informer, either Lucia or Jason can take the ride." }
   - { data: "2026-11-20T10:45:00-03:00", nota: "Fourth channel: InkTV got rescued by the jet ski dog too." }
   - { data: "2026-11-19T10:05:00-03:00", nota: "Published as confirmed: ZoneX, ZacCoxTV and T5G all show the jet ski dog, and Kotaku reported it. The $1,218 payout was checked on the video frame." }
 perguntas:
-  - { p: "Where is the jet ski dog in GTA 6?", r: "It shows up in Gambit Bay. Head to the middle of the bay, jump in the water, leave your boat behind and keep swimming until it arrives." }
+  - { p: "Where is the jet ski dog in GTA 6?", r: "In Gambit Bay, west of Key Lento. Jump off your boat in open water, swim away from it and wait a few minutes. Dot Esports also met it in Leonida Bay." }
   - { p: "How much money do you get from Dog Island in GTA 6?", r: "In ZoneX's video the dog dug up $1,218. ZacCoxTV was led to a hidden wallet with cash instead." }
   - { p: "Should you praise or scold the jet ski dog?", r: "Praise it. When it arrives the game gives you both options, and praising it is what gets you the ride." }
 ---
 
-GTA 6 has a dog that drives a jet ski. It wears a life jacket and goggles, shows up when you're stranded in the water and gives you a ride to an island full of dogs. If you make friends with them, one of the dogs digs up hidden cash: **$1,218** in ZoneX's video.
+**The jet ski dog in GTA 6 shows up in Gambit Bay, west of Key Lento, when you're swimming in open water with no boat nearby.** It usually takes a few minutes. The dog, called **Cool Dog**, wears a life jacket and goggles and gives you a ride to an island full of dogs, where one of them digs up **$1,218**.
 
 Four channels showed the encounter (ZoneX, ZacCoxTV, T5G and InkTV), and Kotaku also reported the dog that rescues players with its jet ski. For the real-life dog people compare it to, see [news and rumors](../../news-and-rumors/gta-6-jet-ski-dog-real-life-loosy-rumor/).
 
@@ -43,6 +47,14 @@ Four channels showed the encounter (ZoneX, ZacCoxTV, T5G and InkTV), and Kotaku 
 5. Climb on the back of the jet ski.
 
 According to Game Informer, you can take the ride as **either Lucia or Jason**.
+
+## The dog won't show up?
+
+- **Swim farther from your boat.** It has to be well away, along with the shore and any other boat. Dexerto and Dot Esports both say so.
+- **Give it time.** Dot Esports says it can take several minutes. Listen for barking, then music.
+- **Try another spot.** It never came for Dot Esports in Gambit Bay, but it did in **Leonida Bay**. That ride ended on a beach at **Bobcat Key**.
+
+While you're in Gambit Bay, you can also pick up the [six messages in bottles](../gta-6-messages-in-bottles-locations/).
 
 ## Don't get off early
 

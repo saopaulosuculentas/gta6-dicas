@@ -39,9 +39,13 @@ fontes:
   - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
   - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9", titulo: "How to Lose the Cops in GTA 6: Every Way to Shake the Police", data: "2026-11-20T03:22:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6s-police-can-be-harder-to-shake-off-than-before-but-its-fun-because-it-forces-you-to-think-more/", titulo: "Rockstar boss says GTA 6's police 'can be harder' to shake off than before, 'but it's fun' because it forces you 'to think more'", data: "2026-09-15T07:26:49-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Entraram o modo foco para achar a polícia (Rob Nelson, da Rockstar, via GamesRadar+, e GTA BOOM) e as duas versões sobre o rastreador amarelo." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Entrou como se esconder no baú de um caminhão ou van (Dafty, Shattered e The Tab) e o link para o guia de troca de roupa." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "O alarme que toca sozinho vale só para a câmera na nuvem, uns 4 minutos depois da gravação (ajuda do jogo e TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entrou o Cop Scanner, o rádio da polícia no celular (All Things How, GTA 6 Explained e How To Video Game)." }
@@ -74,6 +78,8 @@ No GTA 6, fugir da polícia não termina quando as sirenes somem. A polícia con
 ## A polícia não aparece no minimapa
 
 Quem vem do GTA 5 estranha: as viaturas **não aparecem mais no minimapa**, então não dá para desviar delas olhando o radar. Segundo o MrDalekJD, a polícia agora te encontra por **testemunhas e câmeras**. Antes de cometer um crime, olhe em volta: quantas pessoas estão por perto e se tem câmera no prédio. Quanto menos gente vir, menos pistas a polícia tem. O Mr Lawrence dá o mesmo aviso: sem as viaturas no radar, a fuga fica mais difícil.
+
+**Use o modo foco para achar a polícia.** Aperte **L3 + R3** e os policiais ficam destacados. O Rob Nelson, da Rockstar, explicou isso antes do lançamento. O GTA BOOM diz que funciona até através da parede e usa para escolher por onde sair.
 
 ## Tire o celular da mão de quem vai ligar
 
@@ -161,8 +167,8 @@ Segundo o BennyCentral, dá para organizar os trajes do porta-malas em qualquer 
 
 ## Rastreador no carro roubado
 
-- **Rastreador amarelo:** a polícia acha o carro se você parar por alguns segundos.
-- **Rastreador vermelho:** avisa a polícia se você andar devagar. Mantenha o pé no acelerador.
+- **Rastreador vermelho (avançado):** avisa a polícia se você andar devagar. Mantenha o pé no acelerador.
+- **Rastreador amarelo (comum):** as fontes discordam. O DPJ diz que a polícia acha o carro se você parar por alguns segundos. Shacknews e PC Gamer dizem que ele não te entrega, só impede de modificar e registrar. Na dúvida, não pare perto do lugar do roubo.
 
 Carro roubado continua roubado até você registrar. Veja [como roubar carro no GTA 6](../como-roubar-carro-gta-6/).
 

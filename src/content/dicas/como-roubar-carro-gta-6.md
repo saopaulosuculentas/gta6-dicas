@@ -1,6 +1,7 @@
 ---
 titulo: "Como roubar carro no GTA 6: ligação direta, slim jim, clonador de chave e rastreador"
 titulo_seo: "Como roubar carro no GTA 6 (e carro sem chave)"
+descricao_seo: "Como roubar carro no GTA 6: quebrar o vidro e fazer ligação direta, slim jim no capítulo 2 e clonador no 3. Como funciona o rastreador e quando registrar."
 resumo: "No GTA 6 roubar carro mudou: vários carros têm alarme, os sem chave não pegam na ligação direta e alguns têm rastreador. Veja quando você ganha o slim jim e o clonador de chave."
 categoria: dicas
 status: confirmado
@@ -25,9 +26,13 @@ fontes:
   - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6", titulo: "How to Disable Trackers in GTA 6", data: "2026-12-01T04:00:04-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T08:51:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Resolvida a dúvida do rastreador: o comum libera no capítulo 3 e o avançado depois da missão ¡Dale Mamba!, no capítulo 4 (Shacknews, Gfinity e PowerPyx)." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o que a cor do porta-malas quer dizer no modo foco (GrandGecko, BennyCentral e TheXclusiveAce)." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Menu da Pay 'n' Spray de La Perle pelo Typical Gamer: conserto, pintura, registro (US$ 29.900 para um Progen Royal Ruby Emerus, o mesmo valor do Waink It) e venda. Benefícios do GTA+ para quem vende carro, pelo GamesRadar+ e pelo PC Gamer." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Rastreador mostra as duas versões: para o PC Gamer o comum só impede modificar o carro; para o GameSpot ele também impede o registro até você conhecer quem tira, e depois qualquer Pay 'n' Spray tira. Novos: o que mais o Waink It mostra e que ele só escaneia carro parado ou devagar (BelotoPlays), e o aviso de que carro do seu bairro não pode ser roubado (CH4P4X, Bombastic e ZoneX)." }
@@ -36,11 +41,11 @@ historico:
 perguntas:
   - { p: "Como roubar carro sem chave no GTA 6?", r: "Com o clonador de chave, que você ganha no capítulo 3, na missão 16, Steal the Zorrusso for Randy. Antes disso, carro sem chave não pega na ligação direta." }
   - { p: "Como pegar o slim jim no GTA 6?", r: "Ele vem no capítulo 2, na quinta missão, chamada Moses. O mecânico Moses dá a ferramenta e ensina a usar." }
-  - { p: "Como tirar o rastreador do carro no GTA 6?", r: "Segundo o GameSpot, só mais adiante na história, quando você conhece quem tira rastreador; a partir daí qualquer Pay 'n' Spray tira. Até lá, com rastreador avançado, dirija rápido: se diminuir, ele apita e você tem poucos segundos para acelerar." }
+  - { p: "Como tirar o rastreador do carro no GTA 6?", r: "Você não tira sozinho. Com o avançado, não pare de correr. A Pay 'n' Spray aceita carro com rastreador comum a partir do capítulo 3, e com o avançado depois da missão ¡Dale Mamba!, no capítulo 4." }
   - { p: "Como ficar com um carro roubado no GTA 6?", r: "Registrando o carro numa Pay 'n' Spray. Isso só libera no capítulo 2, depois da missão Moses; no capítulo 1 você fica com o carro inicial. O app Waink It mostra quanto custa o registro." }
 ---
 
-Roubar carro no GTA 6 não é mais só quebrar o vidro e sair. Quase todo carro tem **alarme**, os carros **sem chave** não pegam na ligação direta e alguns têm **rastreador** que chama a polícia. Conforme a história avança, você ganha ferramentas para isso. O PC Gamer mapeou em que missão cada ferramenta aparece, e os vídeos do MrDalekJD, do KhrazeGaming e do Thalera mostram o sistema funcionando.
+**Para roubar um carro no GTA 6, chegue na porta do motorista, aperte interagir, quebre o vidro e faça a ligação direta com os analógicos.** A partir do capítulo 2, o **slim jim** abre sem barulho, e carro **sem chave** só abre com o **clonador** do capítulo 3. Antes de tudo, escaneie com o app Waink It: alguns carros têm **rastreador** que chama a polícia.
 
 ## Antes de roubar: escaneie o carro
 
@@ -117,12 +122,20 @@ Para clonar: pare do lado da porta, aperte interagir, escolha **Clonar chave** e
 
 ## Rastreadores
 
-- **Rastreador comum:** não chama a polícia. Para o PC Gamer, ele só impede de modificar o carro na oficina até você registrar o carro como seu. O GameSpot diz outra coisa: carro com rastreador comum **também não pode ser registrado** até você conhecer, na história, quem tira o rastreador.
+- **Rastreador comum:** não chama a polícia. Ele impede de modificar o carro, e não dá para registrar antes do **capítulo 3**.
 - **Rastreador avançado:** avisa a polícia e mostra onde você está. Segundo o GameSpot, ele manda sinal de tempos em tempos quando você se afasta do lugar onde pegou o carro. Para ele não mandar sinal, **dirija rápido**. Se diminuir, um medidor no canto da tela começa a encher e você tem poucos segundos para acelerar.
 
 ### Como tirar o rastreador
 
-Segundo o GameSpot, ao longo da história você conhece personagens que tiram os dois tipos de rastreador. Depois que eles topam ajudar, **qualquer Pay 'n' Spray** tira o rastreador do carro. Até lá, nem os receptadores nem a Pay 'n' Spray compram carro com rastreador. O vídeo não diz em que missão isso libera.
+Você nunca tira sozinho. A **Pay 'n' Spray** passa a aceitar esses carros com o avanço da história, em duas etapas. Shacknews, Gfinity e PowerPyx concordam na ordem:
+
+| Rastreador | Quando dá para registrar o carro |
+|---|---|
+| Nenhum | Capítulo 2, depois da missão **Moses** |
+| Comum | Começo do capítulo 3, em qualquer Pay 'n' Spray (segundo o Shacknews, depois que você conhece o **Randy**) |
+| Avançado | Capítulo 4, depois da missão **¡Dale Mamba!** e da ligação do Randy |
+
+Antes disso, a oficina não registra nem compra o carro. O passo a passo está em [como registrar carro com rastreador avançado](../rastreador-avancado-como-registrar-gta-6/).
 
 O Thalera resume de um jeito mais simples: alarme chama a polícia, rastreador entrega onde você está. O PC Gamer separa os dois tipos, e é o rastreador avançado que avisa a polícia. Na prática, o Thalera procura um carro sem alarme ou, pelo menos, sem rastreador. Para o MrDalekJD, carro com rastreador avançado até serve para sair correndo do local, mas, se a ideia é sumir por um tempo, escolha outro.
 
@@ -132,7 +145,7 @@ O Thalera resume de um jeito mais simples: alarme chama a polícia, rastreador e
 - **O registro libera no capítulo 2**, depois da missão principal **Moses**, em Port Gellhorn.
 - **Onde:** leve o carro a uma **Pay 'n' Spray**. O GamingBolt avisa que nem todo veículo passa: um monster truck que ele achou explorando não coube na oficina e não pôde ser registrado.
 
-Rastreador e registro ainda têm duas versões. O MrDalekJD diz que, depois de liberado, dá para registrar os carros que **não têm rastreador**, e o GameSpot vai na mesma linha: carro com rastreador, comum ou avançado, só é registrado depois que você conhece quem tira o rastreador. Já o PC Gamer diz que o rastreador comum só impede de modificar o carro até você registrar. Na dúvida, escolha um carro sem rastreador para ficar.
+**No capítulo 2, escolha um carro sem rastreador.** O Moses só registra esses, e [o primeiro sai de graça](../melhor-carro-registrar-moses-gta-6/).
 
 ### Como é o registro na Pay 'n' Spray de La Perle
 
@@ -150,7 +163,7 @@ O registro não saiu porque faltou dinheiro. Ele tinha US$ 25.392 no banco e US$
 
 ## Vender ou ficar com o carro
 
-- **Pay 'n' Spray:** vende carro roubado, com limite de **3 por dia**. Também é onde você **registra** o carro para ficar com ele, a partir do capítulo 2. Segundo o GameSpot, carro com rastreador não é aceito até mais adiante na história.
+- **Pay 'n' Spray:** vende carro roubado, com limite de **3 por dia**. Também é onde você **registra** o carro para ficar com ele, a partir do capítulo 2. Carro com rastreador comum espera até o capítulo 3, e com o avançado, até o 4.
 - **Moses** (capítulo 2): compra carros mais velhos e discretos, e costuma dizer onde estão os que ele procura. Depois de uma venda, demora um tempo para aceitar outra.
 - **Randy** (capítulo 3): paga mais, mas só quer carros caros e chamativos.
 - **Guardar:** numa garagem comprada pelo app de imóveis do celular (uma vaga por garagem) ou nas vagas da frente da sua casa.

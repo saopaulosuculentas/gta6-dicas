@@ -115,7 +115,7 @@ export const REGIOES: Regiao[] = [
     },
     perguntas: [
       { p: { pt: 'Onde começa o GTA 6?', en: 'Where does GTA 6 start?', es: '¿Dónde empieza GTA 6?' }, r: { pt: 'Depois do prólogo com a Lucia, o capítulo 1 começa com o Jason em Key Lento, nas Leonida Keys.', en: 'After the prologue with Lucia, chapter 1 starts with Jason in Key Lento, in the Leonida Keys.', es: 'Tras el prólogo con Lucia, el capítulo 1 empieza con Jason en Key Lento, en las Leonida Keys.' } },
-      { p: { pt: 'Onde pegar o primeiro avião?', en: 'Where do you get your first plane?', es: '¿Dónde conseguir el primer avión?' }, r: { pt: 'Em Southwind, nas Keys, há hidroaviões e um helicóptero sem ninguém tomando conta.', en: 'In Southwind, in the Keys, there are unguarded seaplanes and a helicopter.', es: 'En Southwind, en las Keys, hay hidroaviones y un helicóptero sin vigilancia.' } },
+      { p: { pt: 'Onde pegar o primeiro avião?', en: 'Where do you get your first plane?', es: '¿Dónde conseguir el primer avión?' }, r: { pt: 'O mais perto da casa do Jason é um Bottcher Duster na pista da Boundary Road, a 1,4 km. Em Southwind, nas Keys, há hidroaviões e um helicóptero sem ninguém tomando conta.', en: 'The closest to Jason’s house is a Bottcher Duster on the airstrip off Boundary Road, about 1.4 km away. In Southwind, in the Keys, there are unguarded seaplanes and a helicopter.', es: 'El más cercano a la casa de Jason es un Bottcher Duster en la pista de Boundary Road, a 1.4 km. En Southwind, en las Keys, hay hidroaviones y un helicóptero sin vigilancia.' } },
     ],
   },
   {

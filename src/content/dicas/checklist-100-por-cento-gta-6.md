@@ -14,8 +14,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Entraram as mensagens em garrafas como exemplo de coleção que fica fora da lista, com link para o guia novo. Correção: as 2 playlists únicas e os 4 videogames também são exigidos por inteiro (PowerPyx)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Links para os guias novos: joalherias, visuais de revista e corridas de drone." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Links para os guias novos: bancos, Payday Loans, descobertas subaquáticas, desafios de corrida, minigolfe e os 80 desafios." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Entrou uma imagem do jogo no lugar da foto ilustrativa." }
@@ -41,7 +42,9 @@ A lista é do PowerPyx, e o vídeo do vAnother Level mostra os mesmos itens na t
 
 ## O que exige tudo
 
-Só cinco coisas pedem 100% de verdade: os **roubos** (operações de gangue, bancos, Payday Loans e cofres de banco), as **33 descobertas subaquáticas**, os **estandes de tiro**, as **corridas de drone** e as **15 caçadas do Bret**. O resto pede só uma parte.
+Fora a história, estas pedem 100% de verdade: os **roubos** (operações de gangue, bancos, Payday Loans e cofres de banco), as **33 descobertas subaquáticas**, os **estandes de tiro**, as **corridas de drone** e as **15 caçadas do Bret**. Entram também as **2 playlists únicas** e os **4 videogames**. O resto pede só uma parte.
+
+**Fora da lista:** algumas coleções, como as [seis mensagens em garrafas](../mensagens-em-garrafas-gta-6/), só aparecem em Exploração. Faça por diversão.
 
 ## A lista completa
 

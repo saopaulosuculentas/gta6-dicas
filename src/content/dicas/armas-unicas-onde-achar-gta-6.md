@@ -76,8 +76,9 @@ fontes:
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "0:00", data: "2026-12-19T04:32:23-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Total resolvido: o PowerPyx também conta 130 variantes únicas, o mesmo número do BennyCentral." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Entrou o aviso de que a maioria das armas únicas atira igual à comum (TheXclusiveAce e Unknown Player)." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Entraram a Dumpster K17 MCD e as três armas da San4San na tabela." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Entrou a pistola Zodiac Nipper .38, do Ocean Beach Lab." }
@@ -101,13 +102,13 @@ historico:
   - { data: "2026-11-19T16:18:00-03:00", nota: "Publicada em verificação: cada local foi mostrado por um canal (KhrazeGaming, DPJ, BennyCentral, Arekkz Gaming e Milo)." }
 perguntas:
   - { p: "Por que o estojo do Gun Nut SMS-01 está vazio no GTA 6?", r: "Porque o dono não está em casa. Afaste-se, não mate o homem na rua e volte mais tarde, ou tente a outra casa de Key Lento." }
-  - { p: "O que são armas únicas no GTA 6?", r: "São variantes especiais de armas, com pintura e acessórios próprios, escondidas pelo mapa, dadas em missões ou vendidas nas lojas de armas. Não aceitam modificação. O BennyCentral conta 130; o WiLLiSGaming fala em centenas." }
+  - { p: "O que são armas únicas no GTA 6?", r: "São variantes especiais de armas, com pintura e acessórios próprios, escondidas pelo mapa, dadas em missões ou vendidas nas lojas de armas. São 130, segundo o PowerPyx e o BennyCentral, e não aceitam modificação." }
   - { p: "Perdi uma arma única no GTA 6. Dá para recuperar?", r: "Dá. Ao pegar uma, o jogo avisa que, se você perder, ela pode ser recuperada no armário de armas da Ammu-Nation. Lança-granadas e lança-foguetes comuns não entram nessa regra." }
   - { p: "Como pegar o revólver do Donnie no GTA 6?", r: "No fim do capítulo 1, na missão Don Gone, você leva o carro do Donnie para destruir. Abra o porta-malas antes: o revólver H&L 38 está lá. Se destruir o carro, perde a arma." }
   - { p: "Onde pegar um sniper no começo do GTA 6?", r: "O Hunter's Laird 350 vem de um evento aleatório perto de Grassrivers, a oeste da rodovia para Hamlet. O Kingfishers Laird 350 fica no Manatee Motel, logo ao sul de Hamlet. Também há um sniper único numa cabana do pântano de Pelican Valley e um comum no alto da torre de rádio de Key Lento." }
 ---
 
-O GTA 6 tem **armas únicas**: versões especiais, com pintura e acessórios próprios, que você não teria dinheiro para montar no começo. Segundo o BennyCentral, são **130** espalhadas por Leonida; o WiLLiSGaming fala em "centenas". Algumas estão bem perto do início do jogo.
+O GTA 6 tem **armas únicas**: versões especiais, com pintura e acessórios próprios, que você não teria dinheiro para montar no começo. São **130** no total, pela conta do PowerPyx e do BennyCentral. Algumas estão bem perto do início do jogo.
 
 Ao pegar uma, o jogo avisa que se trata de uma **variante única** e que, se você perder, ela pode ser **recuperada no armário de armas** da Ammu-Nation. O WiLLiSGaming e o YOUNG DIRK confirmam: a arma única não some quando você morre e volta pelo armário ou pelo porta-malas do carro. Veja [como guardar armas no carro](../como-guardar-armas-no-carro-gta-6/).
 

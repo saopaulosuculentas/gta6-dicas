@@ -17,9 +17,12 @@ fontes:
   - { tipo: youtube, canal: "InkTV", url: "https://www.youtube.com/watch?v=9sBE_lGWzkE", titulo: "5 Insane GTA 6 Easter Eggs!", minuto: "13:06", data: "2026-11-19T18:18:46-03:00" }
   - { tipo: site, canal: "Game Informer", url: "https://gameinformer.com/tips-tricks/2026/11/25/grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet-them", titulo: "Página de Game Informer sobre el perro del jet ski en GTA 6", data: "2026-11-25T13:56:23-03:00" }
   - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/jet-ski-dog/", titulo: "GTA 6 Jet Ski Dog (Cool Dog) Location and Rewards", data: "2026-12-13T15:12:20-03:00" }
+  - { tipo: site, canal: "Dot Esports", url: "https://dotesports.com/gta/guides/gta-6-jet-ski-dog-location-reward", titulo: "Find the Jet Ski Dog in GTA 6: Location & rewards", data: "2026-11-30T03:35:35-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/", titulo: "How to find the Jet Ski Dog in GTA 6: Easter egg guide", data: "2026-11-22T09:15:23-03:00" }
 descoberto_em: "2026-11-19T08:21:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregó qué hacer cuando el perro no viene, con el encuentro en Leonida Bay (Dot Esports y Dexerto)." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Se agregaron los lentes oscuros que hay en una caja de la isla (Game Informer y RankedBoost)." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Ya no es una duda: según Game Informer, puedes aceptar el paseo con Lucia o con Jason." }
   - { data: "2026-12-22T22:22:00-03:00", nota: "Publicado en español" }
@@ -40,7 +43,13 @@ ZoneX, ZacCoxTV, T5G e InkTV mostraron el encuentro, y Kotaku también habló de
 4. El juego te deja **elogiarlo** o **regañarlo**. Elógialo.
 5. Súbete atrás. Según Game Informer, funciona con **Lucia o con Jason**.
 
-**¿No aparece?** Aléjate más de la costa.
+## ¿El perro no aparece?
+
+- **Nada más lejos** de tu bote, de la costa y de cualquier otro bote. Dexerto y Dot Esports dicen lo mismo.
+- **Espera unos minutos.** Primero se oyen ladridos y después música.
+- **Cambia de lugar.** A Dot Esports nunca le salió en Gambit Bay, pero sí en **Leonida Bay**. Ese paseo terminó en una playa de **Bobcat Key**.
+
+Ya que estás en Gambit Bay, junta también los [seis mensajes en botellas](../mensajes-en-botellas-gta-6/).
 
 ## No te bajes antes de tiempo
 

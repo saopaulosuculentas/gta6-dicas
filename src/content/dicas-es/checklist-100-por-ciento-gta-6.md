@@ -15,8 +15,9 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/", titulo: "GTA 6 (Grand Theft Auto VI) Trophy Guide & Roadmap", data: "2026-11-18T12:00:00-03:00" }
   - { tipo: youtube, canal: "vAnother Level", url: "https://www.youtube.com/watch?v=SFeGsOUCiwo", titulo: "What Happens After You Beat GTA 6? Post-Game Explained: Cheats, 100%, Cal's Drive (Spoilers)", minuto: "4:57", data: "2026-11-20T17:54:22-03:00" }
 descoberto_em: "2026-11-25T04:55:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregaron los mensajes en botellas como ejemplo de colección que no está en la lista, con enlace a la guía nueva. Corrección: las 2 listas de reproducción únicas y los 4 videojuegos también se piden completos (PowerPyx)." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Enlaces a las guías nuevas: joyerías, estilos de revista y carreras de drones." }
   - { data: "2026-12-23T04:56:00-03:00", nota: "Enlaces a las guías nuevas: bancos, Payday Loans, descubrimientos submarinos, retos de carrera, minigolf y los 80 retos." }
   - { data: "2026-12-22T21:13:00-03:00", nota: "Publicado en español" }
@@ -40,7 +41,9 @@ La lista es de PowerPyx, y el video de vAnother Level muestra los mismos puntos 
 
 ## Lo que sí hay que hacer completo
 
-Solo cinco cosas piden el 100% de verdad: los **robos** (operaciones de pandillas, bancos, Payday Loans y bóvedas de banco), los **33 descubrimientos submarinos**, los **campos de tiro**, las **carreras de drones** y las **15 cacerías de Bret**. Lo demás solo pide una parte.
+Además de la historia, estas piden el 100% de verdad: los **robos** (operaciones de pandillas, bancos, Payday Loans y bóvedas de banco), los **33 descubrimientos submarinos**, los **campos de tiro**, las **carreras de drones** y las **15 cacerías de Bret**. También cuentan las **2 listas de reproducción únicas** y los **4 videojuegos**. Lo demás solo pide una parte.
+
+**Fuera de la lista:** algunas colecciones, como los [seis mensajes en botellas](../mensajes-en-botellas-gta-6/), solo aparecen en Exploración. Hazlas por gusto.
 
 ## La lista completa
 

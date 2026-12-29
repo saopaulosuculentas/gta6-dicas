@@ -1,6 +1,7 @@
 ---
 titulo: "How to Steal Cars in GTA 6: Hotwiring, Slim Jim, Key Cloner and Trackers"
 titulo_seo: "How to Steal Cars in GTA 6 (Keyless Cars Too)"
+descricao_seo: "How to steal a car in GTA 6: smash and hotwire, slim jim from Chapter 2, key cloner from Chapter 3. How trackers work and when you can register each car."
 resumo: "Stealing cars changed in GTA 6: most cars have alarms, keyless cars can't be hotwired and some have trackers. Here's when you get the slim jim and the key cloner, and how to beat trackers."
 categoria: dicas
 status: confirmado
@@ -23,9 +24,13 @@ fontes:
   - { tipo: youtube, canal: "GrandGecko", url: "https://www.youtube.com/watch?v=F7BSEb4fzPw", titulo: "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6", minuto: "3:16", data: "2026-12-24T12:36:25-03:00" }
   - { tipo: youtube, canal: "BennyCentral", url: "https://www.youtube.com/watch?v=fvcoec_7srQ", titulo: "GTA 6 - 50+ GAME CHANGING Tips I Wish I Knew Sooner (400 Hours)", minuto: "5:02", data: "2026-12-23T20:00:20-03:00" }
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=EWbe3wSh6GU", titulo: "Are You Using FOCUS Wrong in GTA 6?!", minuto: "9:20", data: "2026-12-14T17:00:11-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6", titulo: "How to Disable Trackers in GTA 6", data: "2026-12-01T04:00:04-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/", titulo: "GTA 6 How to Register Advanced Tracker Cars", data: "2026-11-25T12:00:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Settled the tracker question: standard trackers can be registered from Chapter 3 and advanced ones after the Dale Mamba mission in Chapter 4 (Shacknews, Gfinity and PowerPyx). New opening with the short answer." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Added what the trunk glow colors mean in focus mode (GrandGecko, BennyCentral and TheXclusiveAce)." }
   - { data: "2026-11-20T10:58:00-03:00", nota: "Added Typical Gamer's walkthrough of the La Perle Pay 'n' Spray menu: repair, respray, register ($29,900 for a Progen Royal Ruby Emerus, matching Waink It) and sell. Added the GTA+ car-selling perks from GamesRadar+ and PC Gamer." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Trackers now show both versions: PC Gamer says a standard tracker only blocks mods, while GameSpot says it also blocks registration until you meet whoever removes trackers, after which any Pay 'n' Spray can do it. Added the warning that cars in your own neighborhood can't be stolen (Bombastic and ZoneX)." }
@@ -34,11 +39,11 @@ historico:
 perguntas:
   - { p: "How do you steal a keyless car in GTA 6?", r: "With the key cloner, which you get in chapter 3, mission 16, Steal the Zorrusso for Randy. Before that, keyless cars can't be hotwired." }
   - { p: "How do you get the slim jim in GTA 6?", r: "It comes in chapter 2, in the fifth mission, Moses. The mechanic Moses gives you the tool and shows you how to use it." }
-  - { p: "How do you beat a car tracker in GTA 6?", r: "According to GameSpot, you'll meet people later in the story who remove trackers, and after that any Pay 'n' Spray can pull one. Until then, drive fast with an advanced tracker: slow down and it beeps, giving you a few seconds to speed up." }
+  - { p: "How do you beat a car tracker in GTA 6?", r: "You can't pull it out yourself. With an advanced tracker, keep driving fast. Pay 'n' Spray takes cars with a standard tracker from Chapter 3, and with an advanced one after the mission ¡Dale Mamba! in Chapter 4." }
   - { p: "How do you keep a stolen car in GTA 6?", r: "Register it at a Pay 'n' Spray. That unlocks in chapter 2, after the story mission Moses; in chapter 1 you're stuck with the starter car. The Waink It app shows how much registration costs." }
 ---
 
-Stealing a car in GTA 6 isn't just smashing a window and driving off anymore. Almost every car has an **alarm**, **keyless** cars won't hotwire, and some have **trackers** that call the police. As the story moves on you get tools for all of that. PC Gamer mapped which mission gives you each tool, and MrDalekJD and KhrazeGaming show the system in their beginner videos.
+**To steal a car in GTA 6, walk up to the driver's door, press interact, smash the window and hotwire it with the sticks.** From Chapter 2 the **slim jim** does it without the noise, and **keyless** cars only open with the **key cloner** from Chapter 3. Scan the car with the Waink It app first, because some have **trackers** that call the police.
 
 ## Scan it first
 
@@ -95,12 +100,20 @@ To clone a key: stand by the door, press interact, pick **Clone Key** and use th
 
 ## Trackers
 
-- **Standard tracker:** doesn't call the cops. PC Gamer says it just stops you modifying the car at a customization shop until you register it. GameSpot says otherwise: a car with a standard tracker **can't be registered at all** until you meet, in the story, someone willing to remove it.
+- **Standard tracker:** doesn't call the cops. It stops you modifying the car, and you can't register it before **Chapter 3**.
 - **Advanced tracker:** alerts the police and pinpoints you. According to GameSpot, it pings the cops every so often once you get too far from where you took the car. Keep your speed up so it can't send a signal. Slow down and a meter in the corner starts filling, and you have a few seconds to speed up again.
 
 ### Getting a tracker removed
 
-GameSpot explains that you meet characters who can remove both kinds of tracker as the story goes on. Once they've agreed to help, **any Pay 'n' Spray** can take the tracker off. Until then, neither fences nor Pay 'n' Spray will buy a car that still has one. The video doesn't say which mission unlocks this.
+You never remove it yourself. The **Pay 'n' Spray** shops start taking these cars as the story goes on, in two steps. Shacknews, Gfinity and PowerPyx agree on the order:
+
+| Tracker | When you can register the car |
+|---|---|
+| None | Chapter 2, after the mission **Moses** |
+| Standard | Early in Chapter 3, at any Pay 'n' Spray (Shacknews: once you've met **Randy**) |
+| Advanced | Chapter 4, after the mission **¡Dale Mamba!** and Randy's call |
+
+Before that, the shop won't register or buy the car. The full steps are in [how to register cars with an advanced tracker](../gta-6-advanced-tracker-register-cars/).
 
 In MrDalekJD's view, an advanced tracker is no problem for a short dash away from the scene, but pick another car if you plan to stay hidden for a while.
 
@@ -110,7 +123,7 @@ In MrDalekJD's view, an advanced tracker is no problem for a short dash away fro
 - **Registration unlocks in chapter 2**, after the main story mission **Moses** in Port Gellhorn.
 - **Where:** drive the car into a **Pay 'n' Spray**. GamingBolt warns that not everything fits: a monster truck they found while exploring was too big to get inside, so it couldn't be registered.
 
-Trackers and registration still come in two versions. MrDalekJD says that once it unlocks you can register cars that **don't have a tracker**, and GameSpot backs that up: a car with either kind of tracker can only be registered after you've met whoever removes them. PC Gamer, on the other hand, says a standard tracker only stops you modifying the car until it's registered. Until someone tests it properly, pick a car without a tracker if you want to keep it.
+**In Chapter 2, pick a car with no tracker.** Moses only registers those, and he does [the first one for free](../gta-6-best-first-car-to-register-moses/).
 
 ### What registering looks like at the La Perle Pay 'n' Spray
 
@@ -128,7 +141,7 @@ He couldn't afford it in the end. He had $25,392 in the bank and $9,671 in cash,
 
 ## Sell it or keep it
 
-- **Pay 'n' Spray:** sells stolen cars, with a limit of **3 per day**. It's also where you **register** a car to make it yours, from chapter 2 on. According to GameSpot, it won't take a car that still has a tracker until later in the story.
+- **Pay 'n' Spray:** sells stolen cars, with a limit of **3 per day**. It's also where you **register** a car to make it yours, from chapter 2 on. Cars with a standard tracker have to wait for Chapter 3, and cars with an advanced one for Chapter 4.
 - **Moses** (chapter 2): buys older, low-profile cars and often tells you where the ones he wants are. After a sale he needs a while before taking another.
 - **Randy** (chapter 3): pays more, but only wants flashy, expensive cars.
 - **Storage:** a garage bought through the real estate app on your phone (one car per garage), or the parking spots outside your safehouse. See [every garage and price](../gta-6-garage-locations-prices/).

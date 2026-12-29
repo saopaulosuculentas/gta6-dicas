@@ -1,6 +1,7 @@
 ---
 titulo: "How Many Endings Does GTA 6 Have and What Decides Them"
-titulo_seo: "How Many Endings Does GTA 6 Have? What Changes the Ending"
+titulo_seo: "How Many Endings Does GTA 6 Have? (No Spoilers)"
+descricao_seo: "GTA 6 has 7 to 13 endings, depending on who's counting. What decides yours, what the best one needs and how to see another. No story spoilers."
 resumo: "GTA 6 has 7 to 13 endings, depending on how you count the variations. The best one needs a maxed-out relationship and $2 million in the couple's savings. No story spoilers."
 categoria: guias
 status: confirmado
@@ -17,9 +18,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-endings/", titulo: "GTA 6 All Endings Guide", data: "2026-11-24T16:25:41-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-endings/", titulo: "How to get all GTA 6 endings", data: "2026-12-11T11:28:36-03:00" }
   - { tipo: site, canal: "The Loadout", url: "https://theloadout.com/gta-6/endings", titulo: "GTA 6 Endings: Every Ending and How to Get It", data: "2026-12-24T08:27:19-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/", titulo: "All GTA 6 Endings Explained & How to Get The Best Ending", data: "2026-12-15T14:22:29-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "The answer now comes first, ahead of the spoiler notice. Added Insider Gaming's count (almost twenty with every nuance) and its best-ending requirements." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Updated the number of endings: 7 for GamesRadar+, 8 main ones for The Loadout, and 13 or more with variations for PowerPyx." }
   - { data: "2026-12-22T21:15:00-03:00", nota: "Fixed the criminal profile question, which contradicted the text, and the statue note, with what PowerPyx says." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Added the third best-ending condition: Jason and Lucia both on the Professional criminal profile (Survitt Studios and GTA6Digest)." }
@@ -31,9 +34,9 @@ perguntas:
   - { p: "Can you see another ending without starting over?", r: "Yes. After the credits, the game takes you back to just before the final mission, and its marker stays on the map." }
 ---
 
-**No story spoilers:** this page only covers how many endings exist and which game systems drive them. Nothing about what actually happens.
+**GTA 6 has 7 to 13 endings, depending on how each site counts the variations.** Insider Gaming gets to almost 20 by counting every small difference. Rockstar has only confirmed to GameSpot that there's **more than one**. Two things matter most: **Jason and Lucia's relationship** and **how much money sits in the couple's savings account**.
 
-GTA 6 has **7 to 13 endings**, depending on how each site counts the variations. Rockstar has only confirmed to GameSpot that there's **more than one**. The two things that matter most are **Jason and Lucia's relationship** and **how much money sits in the couple's savings account**.
+**No story spoilers here.** We only cover how many endings there are and what drives them.
 
 ## How many endings people have seen
 
@@ -46,6 +49,7 @@ GTA 6 has **7 to 13 endings**, depending on how each site counts the variations.
 - **GamesRadar+:** 7 endings and 9 epilogues.
 - **The Loadout:** 8 main endings.
 - **PowerPyx:** at least 13, counting every variation.
+- **Insider Gaming:** almost 10 core endings, and almost 20 with every nuance.
 
 They don't contradict each other. The final scene is often the same, and what changes is what you see after it. Want the steps for each one, with spoilers marked? See [all GTA 6 endings](../gta-6-all-endings-how-to-get/).
 
@@ -67,7 +71,7 @@ To raise the relationship, see [Jason and Lucia's romance guide](../gta-6-romanc
 
 ## What isn't confirmed yet
 
-- **How much the criminal profile weighs.** Two channels list a clean [criminal profile](../gta-6-criminal-profile-explained/) among the best-ending conditions, but Rockstar hasn't confirmed it. The Loadout says the good endings are gone once either character drops to Violent.
+- **How much the criminal profile weighs.** Insider Gaming and two channels list a clean [criminal profile](../gta-6-criminal-profile-explained/) among the best-ending conditions, but Rockstar hasn't confirmed it. The Loadout says the good endings are gone once either character drops to Violent.
 - **Mission choices.** GameSpot says some story decisions could matter at the end, such as [whether you give the statue to Benedict Halifax](../gta-6-benedict-halifax-statue/). On the statue, PowerPyx says the choice has no impact on the story outcome, because you get it back either way.
 
 ## Scenes change along the way, too

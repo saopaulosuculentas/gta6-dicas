@@ -721,6 +721,17 @@
    "charred-toros"
   ]
  },
+ "mensagens-em-garrafas-gta-6": {
+  "marca": "7edb59ed",
+  "pontos": [
+   "garrafa-1-balde-rosa",
+   "garrafa-2-pedalinho-azul",
+   "garrafa-3-nadadeira-amarela",
+   "garrafa-4-bola-de-volei",
+   "garrafa-5-pa-azul",
+   "garrafa-6-frisbee-rosa"
+  ]
+ },
  "meteorito-onde-achar-vender-gta-6": {
   "marca": "85027f98",
   "pontos": [
@@ -943,8 +954,9 @@
   ]
  },
  "primeiro-aviao-e-helicoptero-gta-6": {
-  "marca": "d73a842d",
+  "marca": "d2344d2d",
   "pontos": [
+   "bottcher-duster-aviao-mais-perto",
    "hidroavioes-e-helicoptero-livres"
   ]
  },

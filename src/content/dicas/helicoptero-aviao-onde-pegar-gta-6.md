@@ -18,9 +18,12 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
   - { tipo: site, canal: "GTA Vice Guides", url: "https://gtaviceguides.com/guides/gta-6-cruise-ship-helicopter-port-vice-city/", titulo: "GTA 6 Cruise Ship: Port Vice City Helicopter Location", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn't Know Were Possible", minuto: "18:31", data: "2026-12-26T12:00:23-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-plane-in-gta-6/", titulo: "How to Get a Plane Early in GTA 6", data: "2026-11-18T15:31:24-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/vehicle/duster/", titulo: "GTA 6 Duster Location and How to Get It", data: "2026-12-24T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Entrou o Bottcher Duster da pista da Boundary Road, o avião pulverizador mais perto da casa do Jason (Beebom e RankedBoost)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Entrou o helicóptero do navio de cruzeiro em Port Vice City (GTA Vice Guides e Shattered)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Entrou a resposta sobre registro: aeronave não pode ser registrada nem guardada (Beebom, 21/12, e Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Entrou o jato particular sem nível de procurado, ao norte de Belville (GamesRadar+ e TheGamingRevolution), com link para o guia novo." }
@@ -29,7 +32,7 @@ historico:
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicada em verificação: os locais foram lidos no mapa que aparece no vídeo do LunarGaming, que só fala na introdução. O ZoneX entra como apoio sobre o avião pulverizador." }
 perguntas:
   - { p: "Onde pegar helicóptero sem polícia no GTA 6?", r: "Num heliponto marcado no mapa, como o do píer de Southwind ou o da ponta norte de Vice Beach. Segundo o LunarGaming, eles quase sempre têm helicóptero e ninguém chama a polícia." }
-  - { p: "Onde tem avião pulverizador no GTA 6?", r: "Numa pista de grama a leste de Port Gellhorn, com o logo da McKittrick Farm no avião. Lá alguém pergunta se você veio para um trabalho de pulverização." }
+  - { p: "Onde tem avião pulverizador no GTA 6?", r: "Em dois lugares. O mais perto da casa do Jason é um Bottcher Duster na pista da Boundary Road, logo ao sul de Hamlet. O da McKittrick Farm fica numa pista de grama a leste de Port Gellhorn." }
   - { p: "Pegar avião no aeroporto dá procurado no GTA 6?", r: "Dá. Segundo o LunarGaming, o aeroporto internacional, a base militar e os postos de salva-vidas dão nível de procurado." }
   - { p: "Vale a pena voar no começo do GTA 6?", r: "Vale para explorar. Segundo o ZoneX, voar tira a névoa do mapa bem mais rápido que dirigir." }
 ---
@@ -48,7 +51,7 @@ Na ordem do vídeo:
 |---|---|---|
 | Southwind, ao lado da Mile Zero Air Station | Heliponto num píer | Helicóptero |
 | Perto da T.H. Power Station | Heliponto | Helicóptero verde |
-| Na Boundary Rd | Aeródromo | Biplano azul |
+| Na Boundary Rd, ao sul de Hamlet | Aeródromo | Biplano azul (Bottcher Duster) |
 | A leste de Port Gellhorn | Aeródromo de grama | Avião pulverizador da McKittrick Farm |
 | Norte de Lummox County | Heliponto | Helicóptero |
 | Leonard County | Aeródromo | Avião Lapwing Mammatus, num caminho asfaltado entre casas |
@@ -101,7 +104,8 @@ Há tripulação a bordo, e as estrelas vêm logo depois da decolagem. Voe baixo
 
 ## O avião pulverizador
 
-- Fica no ponto a leste de Port Gellhorn. O avião tem o logo da **McKittrick Farm** na cauda e uma barra de pulverização embaixo da asa.
+- **O mais perto da casa do Jason:** o biplano da pista da **Boundary Road** é um **Bottcher Duster**, a 1,4 km segundo o Beebom. Veja [como chegar](../primeiro-aviao-e-helicoptero-gta-6/).
+- **O da McKittrick Farm:** fica no ponto a leste de Port Gellhorn. O avião tem o logo da **McKittrick Farm** na cauda e uma barra de pulverização embaixo da asa.
 - Quando o personagem chega, um homem pergunta se ele veio para o trabalho de pulverização (o "dusting job"). O vídeo não mostra esse trabalho.
 - O ZoneX também indica pegar um avião pulverizador numa pista para voar no começo. Voar [tira a névoa do mapa](../tirar-nevoa-do-mapa-gta-6/) bem mais rápido que dirigir, e um jato tirado da base é perseguido para ser derrubado. Ele não diz o nome da pista.
 - No menu de veículos que aparece no vídeo, o **Lapwing 300-H** é descrito como um avião leve feito para pulverizar plantação, que também serve para acrobacia.

@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Legendary and Unique Weapons: All the Locations Found So Far"
 titulo_seo: "GTA 6 Legendary Weapons Locations (Unique Guns)"
+descricao_seo: "GTA 6 has 130 unique weapons. Where to find the best ones by region, the easy ones to grab in Chapter 1 and how to get a lost one back."
 resumo: "GTA 6 legendary and unique weapon locations by region: suppressed M306, gold KZ59, Assassin Nipper .38, Smuggler Gorse 425, Dirty Drifter, snipers and more."
 categoria: segredos-e-locais
 status: confirmado
@@ -74,8 +75,9 @@ fontes:
   - { tipo: youtube, canal: "TheXclusiveAce", url: "https://www.youtube.com/watch?v=wd9oHN1geBw", titulo: "Are Weapon Variants Actually Better in GTA 6?", minuto: "1:58", data: "2026-12-22T16:00:09-03:00" }
   - { tipo: youtube, canal: "Unknown Player", url: "https://www.youtube.com/watch?v=u5vckRkSsdQ", titulo: "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting", minuto: "0:00", data: "2026-12-19T04:32:23-03:00" }
 descoberto_em: "2026-11-19T16:18:00-03:00"
-atualizado_em: "2026-12-26T20:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "The total is settled: PowerPyx also counts 130 unique variants, the same number as BennyCentral. New opening with the short answer." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "Added a note that most unique weapons perform like the regular version (TheXclusiveAce and Unknown Player)." }
   - { data: "2026-12-26T07:40:00-03:00", nota: "Added the Dumpster K17 MCD and three San4San guns to the table." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Added the Zodiac Nipper .38 from the Ocean Beach Lab." }
@@ -99,13 +101,15 @@ historico:
   - { data: "2026-11-19T16:18:00-03:00", nota: "Published as unverified: each location comes from one channel (KhrazeGaming, DPJ, BennyCentral, Arekkz Gaming and Milo)." }
 perguntas:
   - { p: "Why is the Gun Nut SMS-01 case empty in GTA 6?", r: "Because the owner is not home. Back off, do not kill him in the street and come back later, or try the other Key Lento house." }
-  - { p: "What are unique weapons in GTA 6?", r: "Special weapon variants with their own wraps and attachments, hidden around the map, handed out in missions or sold in gun stores. They can't be modified. BennyCentral counts 130 of them, while WiLLiSGaming talks about hundreds." }
+  - { p: "What are unique weapons in GTA 6?", r: "Special weapon variants with their own wraps and attachments, hidden around the map, handed out in missions or sold in gun stores. There are 130, according to PowerPyx and BennyCentral, and they can't be modified." }
   - { p: "Can you get a lost unique weapon back in GTA 6?", r: "Yes. When you pick one up, the game says that if it's lost, all owned weapons can be recovered at the Ammu-Nation locker. Regular grenade and rocket launchers you find don't count: you lose those when you die." }
   - { p: "How do you get Donnie's revolver in GTA 6?", r: "At the end of Chapter 1, in the mission Don Gone, you drive Donnie's car out to destroy it. Open the trunk first: the H&L 38 revolver is inside. Destroy the car and the gun is gone." }
   - { p: "Where can you get a sniper early in GTA 6?", r: "The Hunter's Laird 350 comes from a random event near Grassrivers, west of the highway to Hamlet. The Kingfishers Laird 350 is at the Manatee Motel, just south of Hamlet. There's also a unique sniper in a Pelican Valley swamp cabin and a regular one at the top of the Key Lento radio tower." }
 ---
 
-GTA 6 has **unique weapons**: special variants with their own wraps and attachments that you couldn't afford to build early on. BennyCentral says there are **130** spread across Leonida, while WiLLiSGaming talks about "hundreds". Some are close to the start of the game.
+**GTA 6 has 130 unique weapons, and you can get your first ones in Chapter 1.** The easiest are around Key Lento and Hamlet: the **Kingfishers Laird 350** sniper at the Manatee Motel, the **Swamp Bait** revolver in the swamp cabin and **Donnie's H&L 38** in his trunk. The table below has the rest by region.
+
+They come with their own wraps and attachments, which you couldn't afford early on. PowerPyx and BennyCentral both count **130**.
 
 When you pick one up, the game tells you it's a **unique weapon variant** and that, if lost, it can be **recovered at the weapon locker** in Ammu-Nation. WiLLiSGaming and YOUNG DIRK back this up: unique guns survive death and come back from the locker or your car's trunk. See [how to store weapons in your trunk](../gta-6-store-weapons-trunk/).
 

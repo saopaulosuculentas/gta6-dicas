@@ -21,9 +21,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-endings/", titulo: "GTA 6 All Endings Guide", data: "2026-11-24T16:25:41-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-endings/", titulo: "How to get all GTA 6 endings", data: "2026-12-11T11:28:36-03:00" }
   - { tipo: site, canal: "The Loadout", url: "https://theloadout.com/gta-6/endings", titulo: "GTA 6 Endings: Every Ending and How to Get It", data: "2026-12-24T08:27:19-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/", titulo: "All GTA 6 Endings Explained & How to Get The Best Ending", data: "2026-12-15T14:22:29-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregó la cuenta de Insider Gaming: casi diez finales principales y casi veinte con todas las variaciones." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Número de finales actualizado: 7 para GamesRadar+, 8 principales para The Loadout y 13 o más, con variaciones, para PowerPyx." }
   - { data: "2026-12-22T21:12:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -46,6 +48,7 @@ GTA 6 tiene **de 7 a 13 finales**, según cómo cuenta cada sitio las variacione
 - **GamesRadar+:** 7 finales y 9 epílogos.
 - **The Loadout:** 8 finales principales.
 - **PowerPyx:** al menos 13, contando cada variación.
+- **Insider Gaming:** casi 10 finales principales, y casi 20 con cada pequeña diferencia.
 
 No se contradicen: muchas veces la escena final es la misma y lo que cambia es lo que viene después. ¿Quieres los pasos de cada uno, con los spoilers marcados? Mira [todos los finales de GTA 6](../todos-los-finales-gta-6-como-conseguirlos/).
 

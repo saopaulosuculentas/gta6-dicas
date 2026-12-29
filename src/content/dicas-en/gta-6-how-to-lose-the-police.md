@@ -1,6 +1,7 @@
 ---
 titulo: "How to Lose the Police in GTA 6: Heat, Search Zones and Disguises"
-titulo_seo: "How to Lose the Police in GTA 6 (Heat and Wanted)"
+titulo_seo: "GTA 6: How to Lose the Police and Clear Your Stars"
+descricao_seo: "How to lose the police in GTA 6: break line of sight, leave the search zone, then change your outfit, look and car. What each star color and icon means."
 resumo: "To lose the cops in GTA 6, get out of the search zone and stop matching your description: respray your car at Pay 'n' Spray, change outfits or get a haircut. Watch out for stolen car trackers."
 categoria: dicas
 status: confirmado
@@ -35,9 +36,13 @@ fontes:
   - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
   - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9", titulo: "How to Lose the Cops in GTA 6: Every Way to Shake the Police", data: "2026-11-20T03:22:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6s-police-can-be-harder-to-shake-off-than-before-but-its-fun-because-it-forces-you-to-think-more/", titulo: "Rockstar boss says GTA 6's police 'can be harder' to shake off than before, 'but it's fun' because it forces you 'to think more'", data: "2026-09-15T07:26:49-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "New opening with the short answer. Added how to spot cops with Focus (Rockstar's Rob Nelson, via GamesRadar+, and GTA BOOM) and both versions of what a standard tracker does." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Added how to hide in the back of a truck or van (Dafty, Shattered and The Tab) and a link to the clothes guide." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "The alarm that goes off by itself only applies to cloud cameras, about 4 minutes after they record you (in-game help and TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Added the Cop Scanner, the police radio on your phone (All Things How, GTA 6 Explained and How To Video Game)." }
@@ -52,11 +57,11 @@ historico:
 perguntas:
   - { p: "How do you lose your wanted level in GTA 6?", r: "Stay outside the search zone until your heat drops, and change your look: respray the car at Pay 'n' Spray, change clothes, or get a haircut or tattoo." }
   - { p: "What is heat in GTA 6?", r: "It's what the police know about you: your look, outfit and car. They radio out your description, and the more you match it, the longer they keep looking." }
-  - { p: "How do you get rid of trackers in GTA 6?", r: "You can't remove them on the spot. With a yellow tracker, don't stop; with a red one, keep your speed up so it can't ping the police." }
+  - { p: "How do you get rid of trackers in GTA 6?", r: "You can't remove them on the spot. With a red (advanced) tracker, keep your speed up so it can't ping the police, or switch cars. Pay 'n' Spray deals with trackers later in the story." }
   - { p: "What do hollow stars mean in GTA 6?", r: "According to KhrazeGaming, hollow stars (just the outline, red or white) mean the police don't have your description. You can stay in the area as long as you don't act suspicious." }
 ---
 
-The police in GTA 6 don't just chase you: they **learn what you look like**. They remember your car, your weapon and your outfit, and keep searching the area until you stop matching that description. Losing them means getting out of the search zone and changing your look. GameSpot, PC Gamer and DPJ explained how it works, and MrDalekJD, KhrazeGaming and GamingBolt showed how to wipe each clue.
+**To lose the police in GTA 6, break their line of sight, get out of the search zone on your map and change what they know about you: outfit, look and car.** Outrunning them isn't enough. Cops **remember what you look like** and keep searching until you stop matching the description.
 
 ## How the search works
 
@@ -69,6 +74,8 @@ MrBossFTW frames the colors a little differently: the zone stays **blue** while 
 ## The cops aren't on your minimap
 
 If you're used to GTA 5, this one hurts: patrol cars **no longer show up on the minimap**, so you can't just steer around them. According to MrDalekJD, the police now track you down through **witnesses and cameras**. Before you do something shady, look around: how many people can see you, and is there a camera on that building? The fewer eyes on you, the less the cops have to work with. Mr Lawrence makes the same point: with no patrol cars on the radar, every getaway gets a bit harder.
+
+**Use Focus to find them.** Click **L3 + R3** and officers light up. Rockstar's Rob Nelson explained it before launch. GTA BOOM says it works through walls too, and uses it to pick a gap and slip out.
 
 ## Slap the phone out of their hand
 
@@ -190,8 +197,8 @@ BennyCentral, KultZ, KhrazeGaming and GamingBolt all give the same advice: keep 
 
 A stolen car stays stolen until you register it, DPJ reminds. Some come with trackers:
 
-- **Yellow tracker:** the cops locate the car if you stop for a few seconds.
-- **Red tracker:** it pings the police if you slow down. Keep your foot down.
+- **Red (advanced) tracker:** it pings the police if you slow down. Keep your foot down.
+- **Yellow (standard) tracker:** sources disagree here. DPJ says police find the car if you stop for a few seconds. Shacknews and PC Gamer say it never gives you away and only blocks mods and registration. To be safe, don't park near the scene.
 
 PC Gamer adds that a red (advanced) tracker beeps when you slow down and gives you a few seconds to speed back up. See [how to steal cars in GTA 6](../gta-6-how-to-steal-cars/).
 

@@ -19,9 +19,11 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-endings/", titulo: "GTA 6 All Endings Guide", data: "2026-11-24T16:25:41-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-endings/", titulo: "How to get all GTA 6 endings", data: "2026-12-11T11:28:36-03:00" }
   - { tipo: site, canal: "The Loadout", url: "https://theloadout.com/gta-6/endings", titulo: "GTA 6 Endings: Every Ending and How to Get It", data: "2026-12-24T08:27:19-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/", titulo: "All GTA 6 Endings Explained & How to Get The Best Ending", data: "2026-12-15T14:22:29-03:00" }
 descoberto_em: "2026-11-20T10:44:00-03:00"
-atualizado_em: "2026-12-27T01:50:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Entrou a conta do Insider Gaming: quase dez finais principais e quase vinte com todas as variações." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Número de finais atualizado: 7 para o GamesRadar+, 8 principais para o The Loadout e 13 ou mais, com variações, para o PowerPyx." }
   - { data: "2026-12-22T21:15:00-03:00", nota: "Corrigida a pergunta sobre o perfil criminal, que contradizia o texto, e a parte da estátua, com o que diz o PowerPyx." }
   - { data: "2026-11-30T19:22:00-03:00", nota: "Entrou a terceira condição do melhor final: Jason e Lucia no perfil criminal Professional (Survitt, GTA6Digest e Doguinho_GTA)." }
@@ -49,6 +51,7 @@ O GTA 6 tem **de 7 a 13 finais**, conforme cada site conta as variações. A Roc
 - **GamesRadar+:** 7 finais e 9 epílogos.
 - **The Loadout:** 8 finais principais.
 - **PowerPyx:** pelo menos 13, contando cada variação.
+- **Insider Gaming:** quase 10 finais principais, e quase 20 com cada diferença pequena.
 
 Não é contradição: muitas vezes a cena final é a mesma, e o que muda é o que vem depois dela. Quer o passo a passo de cada um, com spoiler marcado? Veja [todos os finais do GTA 6](../todos-os-finais-gta-6-como-conseguir/).
 
@@ -72,7 +75,7 @@ Para subir o relacionamento, veja [relacionamento entre Jason e Lucia](../relaci
 
 ## O que ainda não está confirmado
 
-- **Quanto o perfil criminal pesa.** Três canais colocam o [perfil criminal](../perfil-criminal-honra-gta-6/) limpo entre as condições do melhor final, mas a Rockstar não confirmou. Para o The Loadout, com um dos dois em Violent ou pior os finais bons somem.
+- **Quanto o perfil criminal pesa.** O Insider Gaming e três canais colocam o [perfil criminal](../perfil-criminal-honra-gta-6/) limpo entre as condições do melhor final, mas a Rockstar não confirmou. Para o The Loadout, com um dos dois em Violent ou pior os finais bons somem.
 - **Escolhas nas missões.** O GameSpot diz que é possível que algumas decisões da história pesem no fim, como [dar ou não a estátua para o Benedict Halifax](../estatua-benedict-halifax-gta-6/). No caso da estátua, o PowerPyx diz que a escolha não muda o rumo da história, porque ela volta para você de qualquer jeito.
 
 ## Cenas que mudam no caminho

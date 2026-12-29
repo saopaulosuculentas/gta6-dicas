@@ -20,9 +20,12 @@ fontes:
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "9:28", data: "2026-12-01T18:00:15-03:00" }
   - { tipo: site, canal: "GTA Vice Guides", url: "https://gtaviceguides.com/guides/gta-6-cruise-ship-helicopter-port-vice-city/", titulo: "GTA 6 Cruise Ship: Port Vice City Helicopter Location", data: "2026-11-20T12:00:00-03:00" }
   - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn't Know Were Possible", minuto: "18:31", data: "2026-12-26T12:00:23-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-plane-in-gta-6/", titulo: "How to Get a Plane Early in GTA 6", data: "2026-11-18T15:31:24-03:00" }
+  - { tipo: site, canal: "RankedBoost", url: "https://rankedboost.com/gta/vehicle/duster/", titulo: "GTA 6 Duster Location and How to Get It", data: "2026-12-24T12:00:00-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregó el Bottcher Duster de la pista de Boundary Road, el avión fumigador más cercano a la casa de Jason (Beebom y RankedBoost)." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Se agregó el helicóptero del crucero en Port Vice City (GTA Vice Guides y Shattered)." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Agregamos la respuesta sobre el registro: las aeronaves no se pueden registrar ni guardar (Beebom, 21/12, y Arekkz Gaming)." }
   - { data: "2026-12-22T21:44:00-03:00", nota: "Agregamos el jet privado al norte de Belville que no da nivel de búsqueda (GamesRadar+ y TheGamingRevolution), con enlace a la guía nueva." }
@@ -31,7 +34,7 @@ historico:
   - { data: "2026-11-19T18:13:00-03:00", nota: "Publicado sin verificar: ubicaciones leídas en el mapa del juego que aparece en el video de LunarGaming, que solo tiene narración en la introducción. ZoneX respalda el consejo del avión fumigador." }
 perguntas:
   - { p: "¿Dónde consigo un helicóptero sin la policía en GTA 6?", r: "En cualquier helipuerto marcado en el mapa, como el muelle de Southwind o la punta norte de Vice Beach. LunarGaming dice que casi siempre tienen un helicóptero y nadie llama a la policía." }
-  - { p: "¿Dónde está el avión fumigador en GTA 6?", r: "En un aeródromo de pasto al este de Port Gellhorn, con el logo de McKittrick Farm en el avión. Ahí alguien te pregunta si vienes por un trabajo de fumigación." }
+  - { p: "¿Dónde está el avión fumigador en GTA 6?", r: "En dos lugares. El más cercano a la casa de Jason es un Bottcher Duster en la pista de Boundary Road, justo al sur de Hamlet. El de McKittrick Farm está en un aeródromo de pasto al este de Port Gellhorn." }
   - { p: "¿Robar un avión en el aeropuerto da nivel de búsqueda en GTA 6?", r: "Sí. LunarGaming dice que el aeropuerto internacional, la base militar y los puestos de salvavidas te dan nivel de búsqueda." }
   - { p: "¿Vale la pena volar temprano en GTA 6?", r: "Para explorar, sí. ZoneX dice que volar quita la niebla del mapa mucho más rápido que manejar." }
 ---
@@ -48,7 +51,7 @@ En el orden en que aparecen en el video:
 |---|---|---|
 | Southwind, al lado de Mile Zero Air Station | Helipuerto en un muelle | Helicóptero |
 | Cerca de T.H. Power Station | Helipuerto | Helicóptero verde |
-| En Boundary Rd | Aeródromo | Biplano azul |
+| En Boundary Rd, al sur de Hamlet | Aeródromo | Biplano azul (Bottcher Duster) |
 | Al este de Port Gellhorn | Aeródromo de pasto | Avión fumigador de McKittrick Farm |
 | Norte de Lummox County | Helipuerto | Helicóptero |
 | Leonard County | Aeródromo | Lapwing Mammatus, estacionado en un camino pavimentado entre casas |
@@ -101,7 +104,8 @@ Hay tripulación a bordo y las estrellas llegan poco después de despegar. Vuela
 
 ## El avión fumigador
 
-- Está en el lugar al este de Port Gellhorn. El avión tiene el logo de **McKittrick Farm** en la cola y una barra de rociado bajo el ala.
+- **El más cercano a la casa de Jason:** el biplano de la pista de **Boundary Road** es un **Bottcher Duster**, a 1.4 km según Beebom. Mira [cómo llegar](../primer-avion-y-helicoptero-gta-6/).
+- **El de McKittrick Farm:** está en el lugar al este de Port Gellhorn. El avión tiene el logo de **McKittrick Farm** en la cola y una barra de rociado bajo el ala.
 - Cuando te acercas, un hombre te pregunta si vienes por el "trabajo de fumigación". El video no muestra ese trabajo.
 - ZoneX también sugiere tomar un avión fumigador de una pista para los primeros vuelos. Volar quita la niebla del mapa mucho más rápido que manejar, y a un jet sacado de la base lo persiguen y le disparan. No dice el nombre de la pista.
 - En el menú de vehículos que aparece en el video, el **Lapwing 300-H** se describe como un avión ligero hecho para fumigar cultivos que también sirve para acrobacias aéreas.

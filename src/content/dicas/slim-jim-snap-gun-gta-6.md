@@ -1,6 +1,7 @@
 ---
 titulo: "Slim jim e snap gun no GTA 6: o que são e em que missão você ganha"
 titulo_seo: "Slim jim e snap gun no GTA 6: em que missão ganha"
+descricao_seo: "Em que missão você ganha o slim jim (Moses, capítulo 2) e a snap gun (Yasmani, capítulo 3) no GTA 6, os comandos e o que cada ferramenta abre."
 resumo: "O slim jim abre carro trancado sem quebrar o vidro e vem do Moses, na missão Moses do capítulo 2. A snap gun abre porta trancada sem alarme e vem do Yasmani, no capítulo 3."
 categoria: guias
 status: confirmado
@@ -12,21 +13,26 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun/", titulo: "How to get the snap gun in GTA 6", data: "2026-11-18T15:29:10-03:00" }
   - { tipo: youtube, canal: "GameSpot", url: "https://www.youtube.com/watch?v=dOm2fmIqBYk", titulo: "GTA 6 - How To Become A Carjacking Pro (Everything You Need To Know)", minuto: "1:14", data: "2026-11-19T14:00:35-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/", titulo: "GTA 6 Snap Gun: How to get the locking device", data: "2026-11-21T13:20:00-03:00" }
+  - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-get-and-use-the-snap-gun-in-gta-6", titulo: "How to Get and Use the Snap Gun in GTA 6", data: "2026-11-27T13:10:06-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-snap-gun-gta-6/", titulo: "When Do You Get the Snap Gun in GTA 6?", data: "2026-12-17T17:05:27-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/", titulo: "GTA 6 Boobie Time (Talk to Boobie) Walkthrough", data: "2026-11-18T12:00:00-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151411/how-get-slim-jim-gta6", titulo: "How to get the Slim Jim in GTA 6", data: "2026-11-18T15:45:00-03:00" }
 descoberto_em: "2026-11-19T16:08:00-03:00"
-atualizado_em: "2026-12-25T16:56:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Correção: a snap gun vem das joalherias do Yasmani, e não da missão Dubious Provenance, que é a da estátua do Halifax. Uma loja basta (Gfinity e Beebom). Entrou o detalhe do porta-malas (Shacknews)." }
   - { data: "2026-12-25T16:56:00-03:00", nota: "Entrou o nome da missão no jogo em português." }
   - { data: "2026-12-17T12:40:00-03:00", nota: "Confirmada: o GamesRadar+ também diz que a snap gun vem do Yasmani no capítulo 3, para os roubos de joalheria, e descreve o mesmo uso (analógico esquerdo e gatilho direito). Agora são duas fontes para cada ferramenta." }
   - { data: "2026-11-19T18:04:00-03:00", nota: "Entrou o vídeo do GameSpot: o Moses entrega o slim jim no capítulo 2, e ele é o único jeito de abrir carro velho estacionado sem alarme. A snap gun segue só com o PC Gamer, por isso a página continua em verificação." }
   - { data: "2026-11-19T16:08:00-03:00", nota: "Publicada em verificação: dois guias do PC Gamer (contam como uma fonte). A opção do slim jim aparece no quadro do vídeo do The Useful Stranger." }
 perguntas:
   - { p: "Em que missão ganha o slim jim no GTA 6?", r: "Na missão Moses, do capítulo 2, logo depois de Girls' Trip. Quem entrega a ferramenta é o próprio Moses." }
-  - { p: "Como pegar a snap gun no GTA 6?", r: "O Yasmani entrega no capítulo 3, depois que você faz o roubo da joalheria na missão Dubious Provenance." }
+  - { p: "Como pegar a snap gun no GTA 6?", r: "Termine Boobie Time, no capítulo 3, roube uma das três joalherias do Yasmani e leve a peça que ele pediu. Ele deixa a snap gun em cima da mesa." }
   - { p: "O slim jim liga carro sem chave no GTA 6?", r: "Não. Ele só destranca a porta. Carro sem chave precisa do clonador de chave." }
   - { p: "A snap gun desliga o alarme da loja?", r: "Não. Ela abre a porta sem disparar o alarme, mas ele continua ligado. Para desligar de vez, entre pelos fundos e vá até o escritório." }
 ---
 
-O **slim jim** abre carro trancado sem quebrar o vidro e chega no **capítulo 2, na missão Moses**. A **snap gun** abre porta trancada sem fazer barulho e chega no **capítulo 3, depois da missão Dubious Provenance** (Procedência Duvidosa no jogo em português). As duas só aparecem conforme a história avança, então não dá para usar nas primeiras missões.
+**O slim jim vem do Moses, no capítulo 2, na missão Moses. A snap gun vem do Yasmani, no capítulo 3, depois que você rouba uma das três joalherias dele.** O slim jim abre carro trancado sem quebrar o vidro, e a snap gun abre porta trancada sem barulho. Nenhum dos dois está à venda, e servem para o Jason e para a Lucia.
 
 Os nomes das missões e das ferramentas estão em inglês, como saíram no site em inglês. No jogo em português eles podem aparecer traduzidos.
 
@@ -35,7 +41,7 @@ Os nomes das missões e das ferramentas estão em inglês, como saíram no site 
 | Ferramenta | Para que serve | Quem entrega | Quando |
 |---|---|---|---|
 | **Slim jim** | Destrancar carro sem quebrar o vidro e sem alarme | Moses | Capítulo 2, missão Moses |
-| **Snap gun** | Abrir porta trancada em silêncio | Yasmani | Capítulo 3, depois de Dubious Provenance |
+| **Snap gun** | Abrir porta trancada em silêncio | Yasmani | Capítulo 3, na primeira joalheria do Yasmani |
 
 ## Slim jim
 
@@ -58,14 +64,21 @@ Segundo o GameSpot, no **capítulo 1** o único jeito de entrar num carro tranca
 ### O que ele faz e o que não faz
 
 - **Abre carro velho sem disparar o alarme.** Segundo o GameSpot, é o único jeito de entrar num carro mais antigo estacionado sem fazer o alarme tocar. Com ele, você entra em silêncio em qualquer carro que não exija o clonador de chave.
-- **Abre o porta-malas sem alarme.** Vale olhar: dá para achar armas, drogas ou dinheiro lá dentro.
+- **Abre o porta-malas sem alarme.** Use na **porta do motorista**, diz o Shacknews: isso desliga o alarme e destranca o porta-malas também. Dá para esvaziar tudo e deixar o carro. Lá dentro pode ter arma, droga ou dinheiro.
 - **Não liga carro sem chave.** Ele só destranca. Alguns carros pegam na ligação direta depois de destrancados, mas os **sem chave** precisam do **clonador de chave**. O GameSpot conta que o clonador chega no capítulo 3, com o Randy, e que os carros abertos com ele nem precisam de ligação direta.
 
 ## Snap gun
 
 ### Como ganhar
 
-O **Yasmani** entrega a snap gun no **capítulo 3**, depois que você termina o roubo da joalheria da missão **Dubious Provenance** (o GamesRadar+ chama essa parte de "Yasmani's Jewelry Jobs"). O GamesRadar+ conta do mesmo jeito: o Yasmani, o receptador que paga bem por joia roubada, aparece no capítulo 3 e dá a ferramenta para o Jason e a Lucia ajudarem nos roubos de joalheria de Vice City. Segundo o site, isso vem depois da missão **Boobie Time**.
+1. Avance no capítulo 3 até terminar **Boobie Time**. É nela que o Jason conhece o **Yasmani**, um receptador de **Little Cuba**.
+2. Espere ele ligar. A missão se chama **Yasmani's Jewelry Jobs** e dá três lojas.
+3. Roube **uma delas** e leve a peça que ele quer. Comece pela [Casa de Empeño, senha 1680](../senhas-joalherias-yasmani-gta-6/), que é a menor.
+4. Volte à loja dele. A snap gun fica **em cima da mesa**. Pegue e ela é sua para sempre.
+
+**Não precisa das três lojas.** Gfinity e Beebom dizem que a primeira entrega já basta.
+
+**Não espere pela Dubious Provenance** (Procedência Duvidosa). Um guia antigo do PC Gamer ligava a ferramenta a essa missão, mas ela é a da [estátua do Halifax](../estatua-benedict-halifax-gta-6/).
 
 O GamesRadar+ também avisa que algumas portas de lugares com muito dinheiro não abrem com a snap gun: se a porta pedir explosivo, só com bomba adesiva ou granada, e aí o alarme dispara.
 

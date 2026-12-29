@@ -41,9 +41,13 @@ fontes:
   - { tipo: youtube, canal: "Dafty", url: "https://www.youtube.com/watch?v=84mG7w13hRg", titulo: "Can I Hide In A Truck Outside The Bank I Just Robbed in GTA 6?", minuto: "8:55", data: "2026-12-23T19:52:02-03:00" }
   - { tipo: youtube, canal: "Shattered", url: "https://www.youtube.com/watch?v=QTr6Cv3VKWU", titulo: "GTA 6 - 25 INSANE Things You Didn’t Know Were Possible", minuto: "5:03", data: "2026-12-26T12:00:23-03:00" }
   - { tipo: site, canal: "The Tab", url: "https://thetab.com/2026/12/08/six-foolproof-ways-to-lose-the-police-in-gta-6-when-you-have-a-high-wanted-level", titulo: "Six foolproof ways to lose the police in GTA 6, when you have a high wanted level", data: "2026-12-08T09:55:23-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9", titulo: "How to Lose the Cops in GTA 6: Every Way to Shake the Police", data: "2026-11-20T03:22:19-03:00" }
+  - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6s-police-can-be-harder-to-shake-off-than-before-but-its-fun-because-it-forces-you-to-think-more/", titulo: "Rockstar boss says GTA 6's police 'can be harder' to shake off than before, 'but it's fun' because it forces you 'to think more'", data: "2026-09-15T07:26:49-03:00" }
+  - { tipo: site, canal: "Shacknews", url: "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6", titulo: "How to disable vehicle trackers in GTA 6", data: "2026-11-19T00:15:00-03:00" }
 descoberto_em: "2026-11-18T18:05:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Se agregó cómo ubicar a la policía con el foco (Rob Nelson, de Rockstar, vía GamesRadar+, y GTA BOOM) y las dos versiones sobre el rastreador amarillo." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Se agregó cómo esconderse en la caja de un camión o una van (Dafty, Shattered y The Tab) y el enlace a la guía para cambiarse de ropa." }
   - { data: "2026-12-26T20:50:00-03:00", nota: "La alarma que suena sola es solo de la cámara en la nube, unos 4 minutos después de grabarte (ayuda del juego y TheXclusiveAce)." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Entró el Cop Scanner, la radio de la policía en el celular (All Things How, GTA 6 Explained y How To Video Game)." }
@@ -70,6 +74,8 @@ En GTA 6, escapar de la policía no termina cuando dejas de oír las sirenas. Si
 ## La policía no sale en el minimapa
 
 Si vienes de GTA 5 te va a extrañar: las patrullas **ya no aparecen en el minimapa**, así que no puedes esquivarlas mirando el radar. Según MrDalekJD, ahora te encuentran por **testigos y cámaras**. Antes de cometer un crimen mira alrededor: cuánta gente hay y si el edificio tiene cámara. Mientras menos gente te vea, menos pistas tienen. Mr Lawrence opina igual: sin patrullas en el radar, cada fuga cuesta más.
+
+**Usa el foco para ubicarlos.** Presiona **L3 + R3** y los policías quedan resaltados. Rob Nelson, de Rockstar, lo explicó antes del lanzamiento. GTA BOOM dice que funciona incluso a través de las paredes y lo usa para elegir por dónde salir.
 
 ## Tírale el celular a quien va a llamar
 
@@ -157,8 +163,8 @@ Según BennyCentral, puedes organizar la ropa del maletero en cualquier tienda q
 
 ## Rastreador en el auto robado
 
-- **Rastreador amarillo:** la policía encuentra el auto si te detienes unos segundos.
-- **Rastreador rojo:** avisa a la policía si vas despacio. No sueltes el acelerador.
+- **Rastreador rojo (avanzado):** avisa a la policía si vas despacio. No sueltes el acelerador.
+- **Rastreador amarillo (común):** las fuentes no coinciden. DPJ dice que la policía encuentra el auto si te detienes unos segundos. Shacknews y PC Gamer dicen que no te delata, solo impide modificarlo y registrarlo. Por si acaso, no te detengas cerca del robo.
 
 PC Gamer añade que el rojo (avanzado) pita cuando frenas y te da unos segundos para volver a acelerar. Un auto robado sigue siendo robado hasta que lo registras. Mira [cómo robar autos en GTA 6](../como-robar-autos-gta-6/).
 

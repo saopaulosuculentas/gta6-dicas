@@ -460,3 +460,13 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **Patch 1.004:** não saiu até 29/12, 3h50. As atualizações anteriores começaram por volta das 7h.
 - **Queda no Google desde 25/12:** o Luan liberou a leitura em 28/12, mas o Chrome da Pardinho Cortes não estava conectado. Ler assim que ele conectar, no máximo em 30/12.
 - (feito em 29/12, 3h30: desafios de pesca do Cal e navio de cruzeiro; 11 páginas EN; correções em 1010, casa da Mandy, chapéu do Arthur, laboratório alien, quatro cavaleiros, garagens e speedrun; 2 notícias novas e 9 atualizadas.)
+
+## Sobrou da rodada de 29/12, 4h20 (próximas pastas: novos43 e noticias43)
+
+- **Sem assunto novo forte na fila.** Candidatos: Pantera da gangue (Beaded Leonida Panther, Frampton Islands, até US$ 13.000 com o Bret; só Item Level Gaming, 25/12, falta segunda fonte); túmulos do Wilson e do Payne Genesis (sem lugar exato).
+- **Comparar com os nossos:** armas para furtividade e Baller ST-D (TheGamer, 29/12), carros à prova de bala (GTA BOOM, 28/12), caça (Polygon, 28/12).
+- **`src/data/veiculos.ts`:** falta entrada para o Bottcher Duster (usar o id do ponto novo do mapa).
+- **Fonte única:** terminal E3/E4 e 1 km do troféu Catch Me If You Can (PowerPyx), Karin e Coil (FandomWire), se o registro de carro só aceita saldo do banco, telefone público do Mr. Black. Rastreador amarelo: as fontes discordam.
+- **Navio de cruzeiro:** segue sem foto. Total de garagens (Incredilags diz 22 e 32): ver o vídeo quando o YouTube abrir. O YouTube pediu verificação de robô nas 5 tentativas.
+- **Notícias:** nenhuma nova entre 3h40 e 4h32. Conferir em 30/12 se os bônus do GTA Online batem com o calendário da página; acompanhar a resposta da Rockstar ao processo do ator; reabrir o suporte a partir das 7h (patch 1.004 não saiu até 4h31).
+- (feito em 29/12, 4h20: mensagens em garrafas; 10 páginas EN; correções do Bottcher Duster, snap gun, rastreadores, aeroporto e checklist do 100%; nenhuma notícia.)

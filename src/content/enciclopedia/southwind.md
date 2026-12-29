@@ -21,16 +21,19 @@ fontes:
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/all-waink-curiosities-in-gta-6/", titulo: "All WAiNK Curiosities In GTA 6", data: "2026-11-20T06:05:00-03:00" }
   - { tipo: youtube, canal: "MrDalekJD", url: "https://www.youtube.com/watch?v=iO_WVL3jVx8", titulo: "GTA 6 - How to Get a TANK & FIGHTER JET! Military Base Location (6 Star Wanted Level)", minuto: "1:32", data: "2026-11-18T19:01:21-03:00" }
   - { tipo: youtube, canal: "Vexies", url: "https://www.youtube.com/watch?v=WH8IfSdpB0w", titulo: "15 Secret Weapons NOBODY Told Me About (GTA 6)", minuto: "4:00", data: "2026-11-21T14:55:42-03:00" }
+  - { tipo: site, canal: "Beebom", url: "https://beebom.com/how-to-get-plane-in-gta-6/", titulo: "How to Get a Plane Early in GTA 6", data: "2026-11-18T15:31:24-03:00" }
+  - { tipo: site, canal: "Dot Esports", url: "https://dotesports.com/gta/guides/all-types-of-aircraft-in-gta-6-planes-jets-choppers", titulo: "GTA 6 Aircraft Guide: All Plane, Jet, and Helicopter Locations", data: "2026-12-01T16:05:17-03:00" }
 descoberto_em: "2026-12-01T05:20:00-03:00"
-atualizado_em: "2026-12-01T05:20:00-03:00"
+atualizado_em: "2026-12-29T04:40:00-03:00"
 historico:
+  - { data: "2026-12-29T04:40:00-03:00", nota: "Correção: Southwind tem os hidroaviões e o helicóptero mais próximos da casa do Jason, mas não o avião mais perto. Esse é o Bottcher Duster da Boundary Road (Beebom e Dot Esports)." }
   - { data: "2026-12-01T05:20:00-03:00", nota: "Verbete criado." }
 perguntas:
-  - { p: "Onde tem avião perto da casa do Jason no GTA 6?", r: "Em Southwind, a uns 4 km para o sudoeste. Os hidroaviões ficam num hangar ao lado do estacionamento da Sherwin Boatworks e do Chicki's Tiki Bar." }
+  - { p: "Onde tem avião perto da casa do Jason no GTA 6?", r: "Na pista da Boundary Road, ao norte de Key Lento: um Bottcher Duster, a 1,4 km da casa. Southwind, a uns 4 km para o sudoeste, tem hidroaviões e um helicóptero." }
   - { p: "Roubar avião em Southwind dá estrela?", r: "Não. Os aviões e o helicóptero ficam sem ninguém tomando conta, e dá para levar sem nível de procurado." }
 ---
 
-**Southwind** é um lugar das [Leonida Keys](../leonida-keys/), a uns **4 km** a sudoeste da casa do Jason, em [Key Lento](../key-lento/). Fica do lado da base militar e é o jeito mais fácil de conseguir o primeiro avião do jogo.
+**Southwind** é um lugar das [Leonida Keys](../leonida-keys/), a uns **4 km** a sudoeste da casa do Jason, em [Key Lento](../key-lento/). Fica do lado da base militar e tem os primeiros hidroaviões e o primeiro helicóptero que dá para levar sem polícia. Se qualquer avião servir, existe [um mais perto](../../dica/primeiro-aviao-e-helicoptero-gta-6/).
 
 ## Como chegar
 
