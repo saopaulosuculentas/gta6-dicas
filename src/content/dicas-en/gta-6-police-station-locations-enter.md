@@ -90,7 +90,7 @@ So **don't copy a code from the internet**. Look at your own note: once you read
 
 What helps the most, according to Gfinity and the videos:
 
-- Wear a **mask** and keep your gun holstered.
+- Wear a **mask** and keep your gun holstered. Want to dress the part? Here's [how to get a police outfit](../gta-6-police-outfit-hat/).
 - Make some **noise far away** first, so the officers leave.
 - Use the [snap gun](../gta-6-slim-jim-snap-gun/) on doors. Breaking them sets off the alarm.
 - For the armored truck, bring a [key cloner](../gta-6-key-cloner-how-to-get/). It has a tracker.

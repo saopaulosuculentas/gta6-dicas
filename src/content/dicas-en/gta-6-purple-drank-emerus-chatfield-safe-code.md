@@ -50,6 +50,7 @@ Maxemilio Gaming shows the route and the code. LunarGaming shows the location an
 
 ## See also
 
+- [Coquette D10 for Randy](../gta-6-coquette-d10-location-randy/), in this same yard
 - [Legendary weapon loot locations](../gta-6-legendary-weapon-loot-locations/), with more gang hideouts
 - [How to sell and register cars](../gta-6-how-to-sell-cars/)
 - [Truffade Thrax, the fastest car](../gta-6-truffade-thrax-location/)

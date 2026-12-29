@@ -91,7 +91,7 @@ Treat these as tips: we saw them on video, but a second source is still missing.
 | Riquezas Keys | Mangrove on the north tip, west of Mile Zero | Koes 18:30 |
 | Leonida Bay | Islet with an iron tower | Koes 14:39 |
 | Wetman Bay | Southern island | Koes 16:00 |
-| South Kelly County coast | Two on the same beach (in the grass and in the shallow water); under the trees at the edge of the sand; by the beached whale; rocks at the tip of Borrachero Sound | Koes part 2 44:04 (both), 45:36, 46:05 and 46:22 |
+| South Kelly County coast | Two on the same beach (in the grass and in the shallow water); under the trees at the edge of the sand; by the [beached whale](../gta-6-exploding-whale-location/); rocks at the tip of Borrachero Sound | Koes part 2 44:04 (both), 45:36, 46:05 and 46:22 |
 | Grayson | Two in the small pond east of town | Koes 31:59 and 32:24 |
 | Around Grayson | Stone bridge wall; under the bridge to the south; trail in the woods to the east | Koes part 2 0:46, 1:23 and 2:28 |
 | Mount Kalaga | Flat rock with red flowers; stone piles; base jump lookout | Koes part 2 3:51, 4:46 and 5:45 |

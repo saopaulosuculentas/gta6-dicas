@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Ahol Street Art: All 112 Pieces, Where to Look and the Ahol Blista Reward"
 titulo_seo: "GTA 6 Ahol Street Art Locations and Ahol Blista"
+descricao_seo: "All 112 Ahol street art pieces in GTA 6 are in Vice City, mostly by the sidewalk. How to find them with WAiNK, the 11 sets and where the Ahol Blista is."
 resumo: "The artist Ahol painted eyes on 112 pieces of trash around Vice City. Scan them all with WAiNK to get the Ahol Blista, a one-of-a-kind Dinka Blista, in a garage in Salton."
 categoria: segredos-e-locais
 status: confirmado
@@ -17,18 +18,20 @@ fontes:
   - { tipo: youtube, canal: "WoW Quests", url: "https://www.youtube.com/watch?v=C0_LHnR2iyw", titulo: "GTA 6 - All 112 Ahol Street Art Geographies Of Trash Locations", minuto: "0:40", data: "2026-12-11T17:28:57-03:00" }
   - { tipo: youtube, canal: "WIZARD SPONGE", url: "https://www.youtube.com/watch?v=bLBIF4by3y8", titulo: "GTA 6: How to get the AHOL Blista (all 112 AHOL tags)", minuto: "32:10", data: "2026-12-02T10:15:36-03:00" }
 descoberto_em: "2026-12-17T12:48:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now says where the pieces are and what you get. Added where the Ahol Blista is and a link to the secret liveries." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "The reward includes $25,000: WIZARD SPONGE's balance goes up by that amount after the last scan. The livery also goes on sale at Vice Vinyl." }
   - { data: "2026-12-17T12:48:00-03:00", nota: "Published as verified: PowerPyx and WoW Quests show the same 112 pieces in 11 sets, all in Vice City, and the Ahol Blista reward, which appears in the game's vehicle menu in WoW Quests' video." }
 perguntas:
+  - { p: "Where is the Ahol Blista in GTA 6?", r: "At the Diablo Roofing garage in Salton, Vice City. It opens after you scan all 112 pieces." }
   - { p: "How many Ahol street art pieces are in GTA 6?", r: "112 pieces in 11 sets: mattresses, tires, wheels, fridges, armchairs, TVs, containers, cones, buckets, pallets and chairs. They're all in Vice City." }
   - { p: "What do you get for scanning all Ahol street art in GTA 6?", r: "The Ahol Blista, a one-of-a-kind 1985 Dinka Blista in the artist's paint job. It waits in a garage in the Salton district, which becomes yours. You also get $25,000." }
   - { p: "Does Ahol street art count for 100% in GTA 6?", r: "No. According to PowerPyx it doesn't count for 100% or any trophy, and it isn't part of the 100 WAiNK locations either." }
 cortes: []
 ---
 
-**The artist Ahol left 112 pieces of art on the sidewalks of Vice City.** They're pieces of junk (an old mattress, a tire, a fridge, a traffic barrel) with **eyes painted on them**. The series is called **Geographies of Trash**. Scan them all with the **WAiNK** app and you get the **Ahol Blista**, a one-of-a-kind car, parked in a garage that becomes yours.
+**All 112 Ahol street art pieces are in Vice City, on the sidewalks and in alleys and parking lots, and scanning every one with WAiNK gets you the Ahol Blista and $25,000.** The car waits at the **Diablo Roofing** garage in **Salton**, which becomes yours. Each piece is junk (an old mattress, a tire, a fridge, a traffic barrel) with **eyes painted on it**. The series is called **Geographies of Trash**.
 
 PowerPyx lists all 112, and WoW Quests goes through every one on video, with the reward car on screen at the end.
 
@@ -66,7 +69,7 @@ Once you scan the last piece, the reward garage opens up. PowerPyx says it's in 
 
 **You also get $25,000.** It lands in your account right after the last scan: WIZARD SPONGE went from $194,231 to $219,231. Then an unknown number texts you the location.
 
-The Ahol livery also goes on sale at **[Vice Vinyl](../gta-6-car-shop-locations-specialties/)**.
+The Ahol livery also goes on sale at **Vice Vinyl**. It's one of the [19 secret liveries](../gta-6-secret-liveries-vice-vinyl/).
 
 The garage stays yours, so you also get one more spot to store a car. See the rest in [GTA 6 garage locations and prices](../gta-6-garage-locations-prices/).
 

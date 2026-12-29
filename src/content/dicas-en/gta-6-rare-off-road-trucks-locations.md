@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/standout-vehicle-locations/", titulo: "All Standout Vehicle Locations in GTA 6 (Map)", data: "2026-12-11T12:05:35-03:00" }
   - { tipo: youtube, canal: "Arekkz Gaming", url: "https://www.youtube.com/watch?v=VPav9d5LhZY", titulo: "GTA 6 - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)", minuto: "8:52", data: "2026-12-01T18:00:15-03:00" }
 descoberto_em: "2026-12-22T22:52:00-03:00"
-atualizado_em: "2026-12-22T22:52:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now names the two top-rated trucks and where each one is parked." }
   - { data: "2026-12-22T22:52:00-03:00", nota: "Published as confirmed: every vehicle in the tables is listed by both PowerPyx and Dexerto, and many also show up in Zancudo's videos. The Swamp Blaster and Venomous Marshall are kept separate, with the reason why." }
 checklist: true
 perguntas:
@@ -34,7 +35,7 @@ perguntas:
 cortes: []
 ---
 
-**GTA 6's best dirt trucks are around Port Gellhorn and Watson Bay.** The Truth & Justice Caracara and the Black Moth Kamacho have the top ratings here, and both are parked inside gang hideouts. Want something without a firefight? Go for the **Blood Moon Bandito** at the Hamlet speedway, or the **Gator Shack Bison**, which has a whole alligator lying in the bed.
+**The best rare off-road truck in GTA 6 is the Truth & Justice Caracara, at June Warehouse in Port Gellhorn, rated 8.4 off-road.** Next is the **Black Moth Kamacho** (8.3), in a garage at the La Polilla Negra hideout, in north Watson Bay. Both are inside gang hideouts. Want something without a firefight? Go for the **Blood Moon Bandito** at Boone Speedway, near Hamlet, or the **Gator Shack Bison**, which has a whole alligator lying in the bed.
 
 Everything is sorted by county. The **off-road rating** is the one on the vehicle's in-game card, out of 10, as collected by Dexerto. Tick off each row as you go.
 

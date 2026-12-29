@@ -57,7 +57,7 @@ GamesFuze warns that some cars keep a worn look even after all that.
 
 ## How to tow a dead car
 
-In a tow truck, **lower the arm**, back up until it **hooks on**, then **raise it**. The left stick moves the arm.
+The full list of trucks and controls is in [tow truck locations](../gta-6-tow-truck-location-how-to-use/). In short: **lower the arm**, back up until it **hooks on**, then **raise it**. The left stick moves the arm.
 
 | What | Where |
 |---|---|

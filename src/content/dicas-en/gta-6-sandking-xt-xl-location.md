@@ -21,11 +21,13 @@ fontes:
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/", titulo: "GTA 6 All-Terrain Standout Vehicle Locations", data: "2026-12-13T14:02:34-03:00" }
   - { tipo: site, canal: "Tpose Gaming", url: "https://tposegaming.com/gta-6-snorkel/", titulo: "GTA 6 Snorkel (w/ Maps): How to Get It & Compatible Cars", data: "2026-12-26T11:05:00-03:00" }
 descoberto_em: "2026-12-26T05:10:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now gives the exact spot and registration price of the XT and XL. Added a question about the Cultivator." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Linked the snorkel guide." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Published as confirmed: the XL price was read on the in-game card, two channels give the XT's and only rom7 gives the Cultivator's. Two or more channels show where the XT and Cultivator are. The Qwick-Fix spot comes from rom7 alone and Sunrise RV Park from CODY-SEVEN2 alone, and the text says so." }
 perguntas:
+  - { p: "Where is the Cultivator Sandking in GTA 6?", r: "In the garage of a gang's grow house in North Mariana County, near the airport. Use the north door. It costs $6,300 to register." }
   - { p: "Where is the Sandking XT in GTA 6?", r: "Under a stilt house on Pennywort Street in Port Gellhorn, next to a boat. It costs $21,000 to register." }
   - { p: "Where is the Sandking XL in GTA 6?", r: "Parked outside Qwick-Fix Autocare in Port Gellhorn. It costs $14,750 to register. A kitted-out one sits in Sunrise RV Park." }
   - { p: "Which Sandking is the best in GTA 6?", r: "The Cultivator. It won rom7's test of all three fully built, and it's the cheapest to register at $6,300." }
@@ -33,7 +35,7 @@ perguntas:
 cortes: []
 ---
 
-**GTA 6 has three Vapid Sandking pickups.** The **XT** is under a house and the **XL** is outside a garage, both in **Port Gellhorn**. The third, the **Cultivator**, is a rare camo version inside a gang's grow house, and it's the best of the lot.
+**The Sandking XT is under a stilt house on Pennywort Street and the Sandking XL is outside Qwick-Fix Autocare, both in Port Gellhorn, Kelly County.** They cost **$21,000** and **$14,750** to register. The third, the **Cultivator**, is a rare camo version inside a gang's grow house near the airport in North Mariana County, and it's the best of the lot.
 
 ## Where each one is
 

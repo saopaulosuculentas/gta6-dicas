@@ -294,7 +294,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Erotic Journey** | Watson Bay (Mariana) | RV park to the east, flamingo on the roof |
 | **Flamingo Bobcat** | Belpoint (Mariana) | Beach at the south of the island |
 | **Finns Reclaimer** | Millport (Lummox) | Roadside, by a "Diner" sign |
-| **Ghosts Exposed Parkland** | Capri (Mariana) | Black house with Halloween decorations |
+| **Ghosts Exposed Parkland** | Capri (Mariana) | Black house with Halloween decorations, Fortuna Street ([guide](../gta-6-ghostbusters-car-location/)) |
 | **Lowrider Boomazoom** | Vinewood Beach (Leonard) | Apartment door, in Dwindle Wood |
 | **Lowrider Caddy** | Vinewood Beach (Leonard) | Outside a house, in Dwindle Wood |
 | **Monster Futo** | Port Gellhorn (Kelly) | Yellow container, by Kingpin Bowling |
@@ -497,7 +497,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Atlantic Volatus** | VCIA (Vice-Dale) | Hangar, to the northeast |
 | **Avalanche Supervolito** | Tequesta (Vice-Dale) | Roof of Neo Paloma Apartments |
 | **Cellerica Shamal** | Belville (Leonard) | Up north, after Andy's missions |
-| **Dante's Vitello** | Starfish Island (Vice-Dale) | Dante Fresh's garage |
+| **Dante's Vitello** | Starfish Island (Vice-Dale) | Dante Fresh's garage ([guide](../gta-6-dantes-vitello-location/)) |
 | **Diamond Jubilee** | Capri (Mariana) | Garage, side door |
 | **Dolce Vita RSX** | Vespucci Island (Vice-Dale) | Mansion garage, open |
 | **Dragonfly Volatus** | Downtown (Vice-Dale) | New Quay Plaza helipad |

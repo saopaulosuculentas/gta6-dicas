@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 UFO Assassin Easter Egg: Where to Get the 3 Unique Sniper Rifles"
 titulo_seo: "GTA 6 UFO Assassin: 3 Unique Sniper Rifle Locations"
+descricao_seo: "The UFO sniper scene is in a Washington Beach parking garage at night. Which rooftop has each of the 3 unique sniper rifles, and how to get up there."
 resumo: "At night in a Washington Beach parking garage, a man gets shot and a UFO shows up. The rooftops around it hold 3 unique rifles: Internal Affairs FF-SR, IAA SMS-01 and FIB SM-69. Here's the full route."
 categoria: easter-eggs
 status: confirmado
@@ -18,8 +19,9 @@ fontes:
   - { tipo: site, canal: "GamesFuze", url: "https://gamesfuze.com/locations/gta-6-silenced-sniper-rifle-location/", titulo: "GTA 6: Silenced Sniper Rifle Location", data: "2026-12-04T17:25:01-03:00" }
   - { tipo: site, canal: "Patch Crazy", url: "https://patchcrazy.co.uk/all-unique-and-legendary-weapons-in-gta-6/", titulo: "All Unique and Legendary Weapons in GTA 6", data: "2026-12-07T10:53:18-03:00" }
 descoberto_em: "2026-11-30T20:05:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now says which rooftop has each rifle. Linked where to buy a sniper rifle." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "The buildings now have names: the IAA rifle is on Aichi Condominiums (PowerPyx, GAMES.GG and Patch Crazy) and the FIB one on Wash Haus, a name only GAMES.GG gives. PowerPyx says the scene can happen in any chapter." }
   - { data: "2026-12-22T22:25:00-03:00", nota: "Added how to tell the buildings apart. The videos agree: they just visited the last two in a different order." }
   - { data: "2026-11-30T20:05:00-03:00", nota: "Published as confirmed: CovertMF, SubscribeForTacos and Robbin Rams show the same scene. All three rifle names were checked on the in-game screen." }
@@ -29,7 +31,7 @@ perguntas:
   - { p: "Do you keep the UFO sniper rifles?", r: "Yes. They're unique weapons and stay in your arsenal once you pick them up." }
 ---
 
-**At night, in a Washington Beach parking garage, a man gets shot and a UFO shows up in the sky.** The snipers behind that scene are on the rooftops around it, and with them **3 unique sniper rifles**: the **Internal Affairs FF-SR**, the **IAA SMS-01** and the **FIB SM-69**. Each name shows on screen when you pick it up.
+**The 3 unique sniper rifles are on rooftops around a multi-story parking garage in Washington Beach, Vice City: the Internal Affairs FF-SR on Crimson Palms, the IAA SMS-01 on Aichi Condominiums and the FIB SM-69 on Wash Haus.** Go at night: the guides got it between 9:30 PM and midnight. On the garage's top floor a man gets shot, and a **UFO** shows up in the sky.
 
 CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF recorded it in Chapter 3. PowerPyx says it can happen in **any chapter**, with Jason or Lucia alone, around **midnight**.
 
@@ -61,4 +63,5 @@ CovertMF, SubscribeForTacos and Robbin Rams all show the same scene. CovertMF re
 ## See also
 
 - [Unique weapon locations](../gta-6-unique-weapons-locations/)
+- [Where to buy a sniper rifle](../gta-6-where-to-buy-sniper-rifle/)
 - [Four Horsemen mystery](../gta-6-four-horsemen-mystery-knife/)

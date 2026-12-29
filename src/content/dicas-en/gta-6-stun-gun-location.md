@@ -20,8 +20,9 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/", titulo: "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars", data: "2026-11-19T07:11:46-03:00" }
   - { tipo: youtube, canal: "SortnSolve", url: "https://www.youtube.com/watch?v=_MLsFkztcT8", titulo: "How to Get the Taser Gun in GTA 6 | Get Stun Gun in GTA 6", minuto: "1:47", data: "2026-11-28T15:02:32-03:00" }
 descoberto_em: "2026-12-23T12:20:00-03:00"
-atualizado_em: "2026-12-23T13:52:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now gives the street, the landmark and the way up. Added how to find the station on the map." }
   - { data: "2026-12-23T13:52:00-03:00", nota: "Reloading the stun gun: SortnSolve says stores don't sell cartridges. Single source, unverified." }
   - { data: "2026-12-23T12:20:00-03:00", nota: "Published as confirmed: three channels grab the stun gun in the same room of the Hamlet police station. We checked the weapon name (Shocker Stun Gun), the place name (Hamlet Police Dept.) and the map position on the frames." }
 perguntas:
@@ -32,13 +33,13 @@ perguntas:
 cortes: []
 ---
 
-**You can get a free stun gun in the Hamlet police station**, on a table upstairs in a room that's always unlocked. **Ammu-Nation doesn't sell it.** The game calls it the **Shocker Stun Gun**, and guides also use the name **Coil Shocker**.
+**You can get a free stun gun in the Hamlet police station, on Palmetto Ave just west of the highway, north of Key Lento.** It's on a table upstairs, in an unlocked room you reach by the ladder on the side of the building. You can go in any chapter, and **Ammu-Nation doesn't sell it.** The game calls it the **Shocker Stun Gun**, and guides also use the name **Coil Shocker**.
 
 ## The surest spot: Hamlet police station
 
 Hamlet is **north of Key Lento**, on the way to Vice City, and you can go there in any chapter. GTA 6 Tutorials, AIMSKE and Streamelves all grabbed the stun gun in the same place.
 
-1. Mark the **Hamlet police station**. It's west of the highway, in the south part of town.
+1. Mark the **Hamlet police station**. It's west of the highway, in the south part of town, just north of the impound lot. It isn't in the map list, so here's [how to spot police stations](../gta-6-police-station-locations-enter/).
 2. Skip the front door. Go around to the **side** and jump the fence.
 3. Climb the **ladder** to the roof, then drop down to the upstairs terrace.
 4. Look through the glass first. If the room is empty, open the **glass door**. It isn't locked, so you don't need a Snap Gun.

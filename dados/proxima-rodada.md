@@ -479,3 +479,9 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **Meta do Luan:** 10 mil por semana (1.430 por dia). Hoje são cerca de 2.100 por semana.
 - **Medir em 5/1 e 12/1/2027:** Search Console (cliques, páginas indexadas) e Analytics (ChatGPT por dia). O Google pode levar semanas para reler tudo.
 - Não pedir indexação em massa, não trocar de domínio para fugir do filtro.
+
+## Lote inglês de 29/12, noite (próximas pastas: novos44 e noticias44)
+
+- Entraram 8 guias só em inglês, pensados para o ChatGPT (fora do Google): carro dos Caça-Fantasmas, Vitello do Dante, Coquette D10, baleia que explode, Tartarugas Ninja, Gold Blammer, Nile monitor, 9ª lista do Bret. 44 ajustes em 22 arquivos.
+- **Próximos assuntos, já com mais de uma fonte:** Queen Bee Paragon, Police Impaler, válvulas de Twin Flames, colar da Lucia, tênis Dwnply. Uma fonte só: Mad Max, Pantera da gangue, The Office. John Wick: as fontes citam modelos diferentes.
+- Modelo do pedido: agente/trabalho/briefs/chatgpt-en.md. Medir as visitas do ChatGPT nesses 8 a partir de 5/1/2027.

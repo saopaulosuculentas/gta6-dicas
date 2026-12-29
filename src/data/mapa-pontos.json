@@ -5304,6 +5304,36 @@
    "status": "confirmado"
   },
   {
+   "id": "coquette-d10-chatfield-storage",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Coquette D10 (Chatfield Storage)",
+    "en": "Coquette D10 (Chatfield Storage)",
+    "es": "Coquette D10 (Chatfield Storage)"
+   },
+   "resumo": {
+    "pt": "Encostado num contêiner vermelho, na beira da água do pátio da Chatfield. Área com guardas. Posição aproximada.",
+    "en": "Against a red container at the water's edge in the Chatfield yard. Armed guards. Approximate spot.",
+    "es": "Junto a un contenedor rojo, a la orilla del agua en el patio de Chatfield. Hay guardias. Posición aproximada."
+   },
+   "bairro": "Waxman Island",
+   "condado": "Vice-Dale County",
+   "x": 1988,
+   "y": 1902,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-raros-lista-do-randy-gta-6",
+    "en": "gta-6-rare-car-locations-randy",
+    "es": "autos-raros-lista-de-randy-gta-6"
+   },
+   "dica_titulo": {
+    "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
+    "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
+    "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
    "id": "cuban-hermes-conteiner",
    "categoria": "veiculo",
    "titulo": {
@@ -5540,6 +5570,36 @@
     "pt": "Carros raros do GTA 6: onde achar os carros da lista do Randy",
     "en": "GTA 6 Rare Car Locations: Every Car on Randy's Wish List",
     "es": "Ubicaciones de autos raros en GTA 6: todos los autos de la lista de deseos de Randy"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "ghosts-exposed-parkland-carro-dos-caca-fantasmas",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Ghosts Exposed Parkland (carro dos Caça-Fantasmas)",
+    "en": "Ghosts Exposed Parkland (Ghostbusters car)",
+    "es": "Ghosts Exposed Parkland (auto de los Cazafantasmas)"
+   },
+   "resumo": {
+    "pt": "Na entrada da casa de Halloween da Fortuna Street, ao norte da loja de armas Woodhatch. Destrancado. Posição aproximada.",
+    "en": "In the driveway of the Halloween house on Fortuna Street, north of the Woodhatch gun store. Unlocked. Approximate spot.",
+    "es": "En la entrada de la casa de Halloween de Fortuna Street, al norte de la armería Woodhatch. Sin llave. Posición aproximada."
+   },
+   "bairro": "Capri",
+   "condado": "Mariana County",
+   "x": 748,
+   "y": 1961,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-standout-gta-6-lista-locais",
+    "en": "gta-6-all-standout-vehicles-locations",
+    "es": "autos-standout-gta-6-lista-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "Todos os 281 carros Standout do GTA 6: lista com o local de cada um",
+    "en": "All 281 GTA 6 Standout Vehicles: Full List and Locations",
+    "es": "Los 281 autos Standout de GTA 6: lista con la ubicación de cada uno"
    },
    "status": "confirmado"
   },
@@ -6949,6 +7009,36 @@
     "pt": "Love Fist no GTA 6: onde pegar a van e o jato da banda no aeroporto",
     "en": "GTA 6 Love Fist Van and Jet: Where to Find Both at the Airport",
     "es": "Love Fist en GTA 6: dónde conseguir la camioneta y el jet de la banda"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "vitello-do-dante",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Vitello do Dante",
+    "en": "Dante's Vitello",
+    "es": "Vitello de Dante"
+   },
+   "resumo": {
+    "pt": "Garagem da mansão do Dante Fresh, no sudoeste da ilha. Precisa do clonador de chaves. Posição aproximada.",
+    "en": "Garage of Dante Fresh's mansion, southwest side of the island. Needs the Key Cloner. Approximate spot.",
+    "es": "Garaje de la mansión de Dante Fresh, al suroeste de la isla. Necesita el clonador de llaves. Posición aproximada."
+   },
+   "bairro": "Starfish Island",
+   "condado": "Vice-Dale County",
+   "x": 2072,
+   "y": 1898,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-standout-gta-6-lista-locais",
+    "en": "gta-6-all-standout-vehicles-locations",
+    "es": "autos-standout-gta-6-lista-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "Todos os 281 carros Standout do GTA 6: lista com o local de cada um",
+    "en": "All 281 GTA 6 Standout Vehicles: Full List and Locations",
+    "es": "Los 281 autos Standout de GTA 6: lista con la ubicación de cada uno"
    },
    "status": "confirmado"
   },

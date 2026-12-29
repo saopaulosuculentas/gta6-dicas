@@ -69,6 +69,7 @@ You don't have to hand them over: you can keep the car instead. For where Randy 
 | [Piccia Furia](../gta-6-piccia-furia-location/) | Mansion on Palomino Lane, Peacock Estates, Peacock Bay. Also on Vespucci Island (PowerPyx) and outside NINE1NINE (PC Gamer) | Any time |
 | Pegassi Toros | Outside the Pegassi Residence, Bayside Drive, Tequesta Retreat (west of Gloriana Key) | 6:30 to 7:30 p.m. |
 | Pfister Growler | Top level of the multi-story car park on Fig Street, Ocean Beach | Around 5 p.m. |
+| [Invetero Coquette D10](../gta-6-coquette-d10-location-randy/) | Chatfield Storage yard, Waxman Island, by a red container | Any time, unless you've already robbed the yard (Insider Gaming) |
 
 ## Cars Randy gives no location for
 

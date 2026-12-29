@@ -219,11 +219,12 @@
   ]
  },
  "carros-raros-lista-do-randy-gta-6": {
-  "marca": "b5bfc091",
+  "marca": "383c2e4d",
   "pontos": [
    "ascot-paragon-banana-hole",
    "bravado-banshee-sweet-bay-inn",
    "bravado-gauntlet-hellfire-m7",
+   "coquette-d10-chatfield-storage",
    "furia-palomino-lane",
    "mamba-gt-mansao-de-leaf-links",
    "pegassi-infernus-delegacia",
@@ -231,6 +232,13 @@
    "pegassi-vitello-mansao",
    "pfister-growler-fig-street",
    "pfister-growler-concessionaria"
+  ]
+ },
+ "carros-standout-gta-6-lista-locais": {
+  "marca": "a431d9f4",
+  "pontos": [
+   "ghosts-exposed-parkland-carro-dos-caca-fantasmas",
+   "vitello-do-dante"
   ]
  },
  "cartas-colecionaveis-gta-6": {

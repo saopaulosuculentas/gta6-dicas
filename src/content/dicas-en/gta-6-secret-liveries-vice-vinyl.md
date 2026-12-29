@@ -47,7 +47,7 @@ A \* means only MetaForge ties that vehicle to the design. The vehicle is real a
 
 **Capri and Hamlet**
 
-- **Spooked Out:** Ghosts Exposed Parkland, at the Halloween house in Capri.
+- **Spooked Out:** [Ghosts Exposed Parkland](../gta-6-ghostbusters-car-location/), at the Halloween house in Capri.
 - **Pixel Overdose:** Pixel Elegy, in a yellow container on a Capri building site. GTA BOOM says it unlocks as soon as you open the container.
 - **Painted:** Splattered Vitello, beside the paint-splashed mansion in Capri. Sometimes the car isn't there.
 - **Treasured Hustler**\*: Red Hot Hustler, behind a beach hotel in Capri.

@@ -88,4 +88,4 @@ To count her in your progress, just drive her or scan her with WAiNK.
 
 Christine is Stephen King's novel, filmed by John Carpenter in 1983. The original is a **1958 Plymouth Fury**. Opinions differ on the one in the game: Dexerto says it's based on the Fury itself, while GRAVE GAMING thinks it's a **1959 Cadillac Eldorado**. That's why the plate matters so much.
 
-It isn't the only King nod: see [the clown in the elevator](../gta-6-it-pennywise-clown-elevator/). More one-off cars are in the [standout vehicles list](../gta-6-all-standout-vehicles-locations/), and her pink sister is at the [Barbie house](../gta-6-barbie-house-location-pink-cadillac/).
+It isn't the only King nod: see [the clown in the elevator](../gta-6-it-pennywise-clown-elevator/). More one-off cars are in the [standout vehicles list](../gta-6-all-standout-vehicles-locations/), the [Ghostbusters wagon](../gta-6-ghostbusters-car-location/) is in Capri, and her pink sister is at the [Barbie house](../gta-6-barbie-house-location-pink-cadillac/).

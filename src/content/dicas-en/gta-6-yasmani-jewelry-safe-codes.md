@@ -76,4 +76,5 @@ You can go in any order, but PowerPyx recommends **Casa de Empeño** first:
 
 ## See also
 
+- [Steal the Gold Blammer: all 4 necklace spots](../gta-6-gold-blammer-necklace-location/)
 - [GTA 6 safe codes: the fixed ones and how to find the rest](../gta-6-safe-codes/)

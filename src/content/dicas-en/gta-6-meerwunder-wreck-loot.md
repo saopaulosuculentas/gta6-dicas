@@ -46,6 +46,8 @@ Scan it with **WAiNK** while you're there, since it counts as a [curiosity](../g
 5. Up there you'll find the **silver Mona Lisa card** (spelled **Monali$a** in game, from the Jack of Hearts set) and about **$1,600** of cocaine.
 6. **Head back down and wade in.** The **meteorite** is on a rock right under the hull. Vice Cuts says it glows red at night.
 
+If you like searching wrecks, try the [Leonida Bay shipwreck](../gta-6-leonida-bay-shipwreck-safe-code-0521/) and its safe next.
+
 What to do with it all: [sell the meteorite](../gta-6-meteorite-location-sell/) and [use the style magazines](../gta-6-style-magazines-tattoos-hairstyles/).
 
 ## The flamingos at the wreck

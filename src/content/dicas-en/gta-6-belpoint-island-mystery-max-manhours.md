@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Belpoint Island Mystery: The Massacre and Max Manhours Bro"
 titulo_seo: "GTA 6 Belpoint Island Mystery: Max Manhours Bro"
+descricao_seo: "Belpoint is the island west of Capri in GTA 6. Where to find Max Manhours Bro's cabin, the massacre clues, the phone video and the yacht safe."
 resumo: "Belpoint, the island west of Capri, hides a beach party that ended in a massacre. Here are the clues, the phone video, the fire that makes you hallucinate and how to talk to Max Manhours Bro."
 categoria: easter-eggs
 status: confirmado
@@ -14,8 +15,9 @@ fontes:
   - { tipo: youtube, canal: "Secret Locations Hub", url: "https://www.youtube.com/watch?v=w7A8Yf7XDiM", titulo: "ALL SECRETS of Belpoint Island in GTA 6 (What Really Happened?)", minuto: "11:39", data: "2026-11-27T13:26:09-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/", titulo: "GTA 6 All Cocaine Flamingo Locations", data: "2026-12-01T12:00:00-03:00" }
 descoberto_em: "2026-12-19T06:31:00-03:00"
-atualizado_em: "2026-12-19T06:31:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now says where the cabin is and how to get there. Added the Flamingo Bobcat." }
   - { data: "2026-12-19T06:31:00-03:00", nota: "Published as confirmed: Postmode's video shows each spot on screen, and Secret Locations Hub covers the same clues." }
 perguntas:
   - { p: "Where is Belpoint Island in GTA 6?", r: "On the west side of the map, off the coast west of Capri in Mariana County. Go by boat or jet ski." }
@@ -24,7 +26,7 @@ perguntas:
 cortes: []
 ---
 
-**Belpoint hides one of the darkest mysteries in GTA 6.** A hustle culture retreat on the beach ended in a massacre, and one man is left to talk about it: **Max Manhours Bro**, locked in a cabin. There's no marker and no mission. You show up, find the clues and piece it together.
+**Max Manhours Bro is locked in a wooden cabin at the northern tip of Belpoint, the island off the coast west of Capri, in Mariana County.** Go by boat or jet ski. He's the one survivor you can talk to after a hustle culture retreat on the beach **ended in a massacre**. There's no marker and no mission. You show up, find the clues and piece it together.
 
 **Heads up:** this page describes what's on the island.
 
@@ -52,6 +54,7 @@ He rambles about discipline, hustle and networking while letting slip what happe
 ## Before you leave
 
 - Look for the **meteorite** on the north side, the kind Kenton buys. See [where to sell meteorites](../gta-6-meteorite-location-sell/).
-- Pick up the flamingos: PowerPyx counts **10** on Belpoint alone.
+- Pick up the flamingos: PowerPyx counts **10** on Belpoint alone. Here's [how to spot the ones with packages](../gta-6-cocaine-flamingo-locations/).
+- On the beach at the south end sits the **Flamingo Bobcat**, a one-off pickup. It's in [rare off-road trucks](../gta-6-rare-off-road-trucks-locations/).
 
 More secrets like this one are in the [GTA 6 easter eggs list](../gta-6-easter-eggs-list/).

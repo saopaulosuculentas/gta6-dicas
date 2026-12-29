@@ -22,8 +22,9 @@ fontes:
   - { tipo: youtube, canal: "JT11 Games", url: "https://www.youtube.com/watch?v=wAy8o4UH6J0", titulo: "How to Get & Use Tow-Trucks on GTA 6 (Tow Truck Location)", minuto: "0:42", data: "2026-12-05T10:16:41-03:00" }
   - { tipo: youtube, canal: "KhrazeGaming", url: "https://www.youtube.com/watch?v=AjDgWRAO9oE", titulo: "All NEW Secret Vehicles You Can Register In GTA 6", minuto: "2:43", data: "2026-12-08T19:06:34-03:00" }
 descoberto_em: "2026-12-25T10:50:00-03:00"
-atualizado_em: "2026-12-27T05:48:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now starts with a tow truck you can get in Chapter 1, at the Key Lento impound." }
   - { data: "2026-12-27T05:48:00-03:00", nota: "Vice City: we removed the tire shop by the Megamart, which we could not confirm, and added Balsero and NE 3rd St (ViceCityPedia)." }
   - { data: "2026-12-25T13:56:00-03:00", nota: "Registration: two sources now say garages won't take a tow truck (All Things How and KhrazeGaming). Added the key cloner use, from a single source." }
   - { data: "2026-12-25T10:50:00-03:00", nota: "Published as confirmed: AlcastHQ lists the police impounds and James M Biondi walks into one. He and GTA 6 Tutorials both show the tow truck at Chips Bodyshop in Key Lento. We read the controls on screen in the Stoic GTA and JT11 Games videos." }
@@ -35,7 +36,7 @@ perguntas:
 cortes: []
 ---
 
-**The most reliable way to find a tow truck in GTA 6 is to check a police impound or Peyton's yard, right beside the Hamlet Pay 'n' Spray.** To use it, back up to a car and the hook **grabs on its own**. To let go, press **right on the D-pad**.
+**You can get a tow truck in GTA 6 as early as Chapter 1, at the Key Lento police impound, south of Nifty Threads Island Wear.** Later on, check Peyton's yard, right beside the Hamlet Pay 'n' Spray, or the impound in Port Gellhorn. To use it, back up to a car and the hook **grabs on its own**. To let go, press **right on the D-pad**.
 
 ## Tow truck locations
 

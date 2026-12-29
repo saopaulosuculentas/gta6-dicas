@@ -122,7 +122,7 @@ After **Veteran Hunted** in Chapter 2, Bret starts **texting you hunting orders*
 |---|---|
 | 1st (deer) | Wortham W-22 rifle |
 | 4th (rattlesnake, armadillo, golden fox) | Killtelligence hunting outfit, which camouflages you so animals take longer to spot you |
-| 9th (box turtle, blue iguana and black bobcat) | A shirt, and the [Shrewsbury SMS-01 rifle](../gta-6-where-to-buy-sniper-rifle/) goes on sale for $2,150 |
+| 9th ([box turtle, blue iguana and black bobcat](../gta-6-gulf-coast-box-turtle-blue-iguana-black-bobcat/)) | A shirt, and the [Shrewsbury SMS-01 rifle](../gta-6-where-to-buy-sniper-rifle/) goes on sale for $2,150 |
 | 13th, 14th and 15th | Unique animals: a panther on Belpoint Island, a coyote north of Belville and a white fox near Emerald Springs park |
 | 15th | The **Bret's Rebel** truck, which always waits at his shop if you don't register it |
 

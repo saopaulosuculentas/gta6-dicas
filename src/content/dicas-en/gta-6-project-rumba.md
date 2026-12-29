@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Project Rumba: The Bunker Secret That Permanently Boosts Focus, Step by Step"
 titulo_seo: "GTA 6 Project Rumba Walkthrough and Codes"
+descricao_seo: "How to start Project Rumba in GTA 6, the 09-06-07 keypad code, the 0612 computer password and where the Brainwasher 1922 pistol appears."
 resumo: "After President Russo's bunkers, a chair sends you into a looping secret facility. Here are the 09-06-07 and 0612 codes, the order of the choices, the Brainwasher 1922 pistol and the focus boost at the end."
 categoria: easter-eggs
 status: confirmado
@@ -17,8 +18,9 @@ fontes:
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=djdUW6cRWfE&t=654s", titulo: "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide", minuto: "10:54", data: "2026-12-13T13:39:32-03:00" }
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=BvsLbcr1Dhg&t=10s", titulo: "GTA 6 Secret President Russo Ending, Jose Bermudez Reveals the Truth at The Steel Drop (Lucia)", minuto: "0:10", data: "2026-12-04T15:56:22-03:00" }
 descoberto_em: "2026-11-26T04:09:00-03:00"
-atualizado_em: "2026-12-16T08:47:00-03:00"
+atualizado_em: "2026-12-29T18:40:00-03:00"
 historico:
+  - { data: "2026-12-29T18:40:00-03:00", nota: "The opening now says where it starts and gives both codes. The pistol is listed with the rewards." }
   - { data: "2026-12-16T08:47:00-03:00", nota: "Added the bar epilogue: Dan Allen Gaming and Postmode both show José Bermudez in a bar outside the city after he gets the Project Rumba file. It is not Russo, as was first said." }
   - { data: "2026-12-07T20:08:00-03:00", nota: "Added the legendary Brainwasher 1922 pistol, which shows up next to the TV after the ending (name checked on MrDalekJD's frame; Typical Gamer got the same one). The Duke 1922 from loop 4 is a regular pistol." }
   - { data: "2026-11-26T04:09:00-03:00", nota: "Published as confirmed: GameSpot and WhizL show the same route through the facility, the codes and the reward." }
@@ -29,7 +31,7 @@ perguntas:
   - { p: "What do you get for Project Rumba?", r: "A permanent focus boost and the Brainwash tattoo for both Jason and Lucia. Plus the legendary Brainwasher 1922 pistol, which appears next to the TV when you leave the program." }
 ---
 
-**Project Rumba is the follow-up to the President Russo bunker secret.** A conditioning chair sends you into a secret facility that **loops**, and a clock lets you travel between the **past** (clean and well lit) and the **present** (in ruins). At the end you get a **permanent focus boost** and the **Brainwash** tattoo.
+**Project Rumba starts in President Russo's second bunker, the one in the woods with the tank, once you've finished both bunkers: press the control room console button, go back to the hallway by the hatch and sit in the chair.** The keypad code is **09-06-07** and the computer password is **0612**. You land in a secret facility that **loops**, and a clock lets you travel between the **past** (clean and well lit) and the **present** (in ruins). At the end you get a **permanent focus boost**, the **Brainwash** tattoo and the **Brainwasher 1922** pistol.
 
 GameSpot and WhizL both show the full route. **This page spoils** the mystery.
 

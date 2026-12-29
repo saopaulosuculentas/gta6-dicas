@@ -58,7 +58,7 @@ A nutria, also called a coypu, is a rodent that looks like a giant rat the size 
 - **Gun:** the **Wortham W-22** small game rifle, which you get from Bret after the first deck.
 - **Watch out:** there are gators all over the area, so keep an eye on the water.
 
-PC Gamer also found the deck's other two animals, the Nile monitor and the cane toad, in the same swamp. You can clear it in one trip.
+PC Gamer also found the deck's other two animals, the [Nile monitor](../gta-6-nile-monitor-location/) and the cane toad, in the same swamp. You can clear it in one trip.
 
 ## Golden fox: check every fox you see
 
