@@ -9,8 +9,11 @@ fontes:
   - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/noticia/2026362012/descubren-posible-contenido-recortado-de-gta-6-una-parodia-de-airbnb-para-alquilar-apartamentos-temporales/", titulo: "Descubren posible contenido recortado de GTA 6: una parodia de Airbnb para alquilar apartamentos temporales", data: "2026-12-28T08:39:00-03:00" }
   - { tipo: site, canal: "Tech4Gamers", url: "https://tech4gamers.com/gta-6-player-discovers-fully-developed-airbnb/", titulo: "GTA 6 Player Discovers Fully Developed Airbnb Clones That Were Cut From The Game", data: "2026-12-28T07:32:09-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-players-discover-abandoned-airbnb-style-locations/", titulo: "GTA 6 Players Discover Abandoned Airbnb-Style Locations That Rockstar Never Used", data: "2026-12-28T06:33:05-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/", titulo: "GTA 6 players think Airbnb feature was scrapped after finding clues", data: "2026-12-28T12:14:00-03:00" }
 publicado_em: "2026-12-28T10:27:00-03:00"
-atualizado_em: "2026-12-28T10:27:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "O Dexerto contou que não dá para dormir nas camas da CribCrash e que o post original no Reddit foi apagado." }
 perguntas:
   - { p: "O que é a CribCrash no GTA 6?", r: "É a paródia do Airbnb dentro do jogo. O nome aparece em placas de apartamentos mobiliados espalhados por Leonida." }
   - { p: "Dá para alugar apartamento da CribCrash no GTA 6?", r: "Não. Segundo o Tech4Gamers, dá para entrar neles, mas não existe opção de alugar." }
@@ -26,7 +29,7 @@ perguntas:
 - **O apartamento:** o das fotos fica em **Little Cuba**. Tem toalhas dobradas na cama, telefone fixo, máquina de lavar e malas por todo lado.
 - **Onde mais:** o jogador diz ter achado a marca em mais de um ponto do mapa. As matérias não trazem uma lista de endereços.
 
-Segundo o Tech4Gamers, dá para **entrar** nesses apartamentos. Alugar, não.
+Segundo o Tech4Gamers, dá para **entrar** nesses apartamentos. Alugar, não. O Dexerto acrescenta que as camas não servem para dormir e que nada prova que a função foi retirada. O post original no Reddit já foi apagado.
 
 ## O que é palpite
 

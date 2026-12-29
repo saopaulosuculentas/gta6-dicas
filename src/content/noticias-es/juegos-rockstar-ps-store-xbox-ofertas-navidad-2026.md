@@ -12,7 +12,9 @@ fontes:
   - { tipo: site, canal: "Xbox", url: "https://www.xbox.com/es-MX/games/store/x/9P8RQH67TTT1", titulo: "Grand Theft Auto V en la tienda de Xbox", data: "2026-12-24T16:25:00-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/playstation-store-holiday-sale-2026-deals-revealed/", titulo: "PlayStation Store Holiday Sale 2026 Deals Revealed with Games like 007 First Light and More", data: "2026-12-21T10:44:00-03:00" }
 publicado_em: "2026-12-24T16:34:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Los descuentos solo para Game Pass (Bully y los tres Max Payne) terminan el 29 de diciembre a la 1:59, hora del Pacífico. Sumamos el precio normal. Las demás ofertas de Xbox siguen hasta el 7 de enero." }
 perguntas:
   - { p: "¿Hasta cuándo duran las ofertas de Rockstar en PS Store?", r: "Hasta el 8 de enero de 2027 a las 23:59, hora del Pacífico. Las demás ofertas de la tienda siguen hasta el 20 de enero." }
   - { p: "¿GTA 6 está en oferta en Navidad?", r: "No. En Xbox sigue a 79.99 dólares, y Beebom cuenta que tampoco entró en las ofertas de PS Store." }
@@ -52,11 +54,16 @@ En Xbox también encontramos la **Ultimate Edition de RDR2** a 19.99 dólares (3
 
 ## Solo con Game Pass
 
-En Xbox hay descuentos que piden una suscripción a Game Pass (la tienda menciona el plan Essential) y terminan antes, el **29 de diciembre**:
+Estos descuentos de Xbox pedían una suscripción a Game Pass (la tienda menciona el plan Essential) y tenían un plazo más corto: valían **solo hasta el 29 de diciembre a la 1:59, hora del Pacífico** (3:59 en Ciudad de México). Después de esa hora, cuenta con el precio normal:
 
-- **Bully:** 8.99 dólares (179.40 pesos)
-- **Max Payne 3:** 6.99 dólares (139.65 pesos)
-- **Max Payne** y **Max Payne 2:** 8.99 dólares cada uno (179.40 pesos)
+| Juego | Con Game Pass, hasta el 29/12 | Precio normal |
+|---|---|---|
+| Bully | 8.99 dólares (179.40 pesos) | **14.99 dólares (299 pesos)** |
+| Max Payne 3 | 6.99 dólares (139.65 pesos) | **19.99 dólares (399 pesos)** |
+| Max Payne | 8.99 dólares (179.40 pesos) | **14.99 dólares (299 pesos)** |
+| Max Payne 2 | 8.99 dólares (179.40 pesos) | **14.99 dólares (299 pesos)** |
+
+Las demás ofertas de Xbox no cambian: siguen hasta el 7 de enero y no piden suscripción.
 
 ## Antes de pagar
 

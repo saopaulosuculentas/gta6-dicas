@@ -2,7 +2,7 @@
 titulo: "El parche 1.004 de GTA 6 todavía no salió: la versión actual es la 1.003.001"
 titulo_seo: "Parche 1.004 de GTA 6: no salió. Cuál es la versión actual"
 descricao_seo: "Circulan notas de un parche 1.004 de GTA 6, pero la página oficial de Rockstar se queda en el 8 de diciembre, con la versión 1.003.001. Así la revisas."
-resumo: "En redes circulan listas de un parche 1.004 de GTA 6, pero no había salido al 28 de diciembre. La página oficial de Rockstar se queda en la versión 1.003.001."
+resumo: "En redes circulan listas de un parche 1.004 de GTA 6, pero no había salido al 29 de diciembre. La página oficial de Rockstar se queda en la versión 1.003.001."
 tipo: noticia
 assunto: gta-6
 fontes:
@@ -13,22 +13,23 @@ fontes:
   - { tipo: site, canal: "PSINFO", url: "https://www.playstationinfo.de/2026/12/17/gta-6-naechstes-update-laesst-auf-sich-warten-und-rockstar-bricht-mit-einer-bisherigen-gewohnheit/", titulo: "GTA 6 Update 1.004: Wann erscheint der nächste große Patch?", data: "2026-12-17T10:09:35-03:00" }
   - { tipo: site, canal: "TheClick", url: "https://www.theclick.gg/gta-6-update-1-004/", titulo: "GTA 6 Update 1.004: Is the Next Patch Out Yet?", data: "2026-12-24T03:22:55-03:00" }
 publicado_em: "2026-12-24T22:35:00-03:00"
-atualizado_em: "2026-12-28T10:27:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "El 28, la apuesta de GamePro, pasó sin parche. Volvimos a abrir la página de Rockstar la madrugada del 29 de diciembre: nada nuevo." }
   - { data: "2026-12-28T10:27:00-03:00", nota: "Volvimos a abrir la página de Rockstar la mañana del 28 de diciembre, el día por el que apostaba GamePro: nada nuevo." }
   - { data: "2026-12-26T20:33:00-03:00", nota: "Volvimos a abrir la página de Rockstar la noche del 26 de diciembre: nada nuevo. Se agregó la apuesta de GameRant, que espera actualizaciones en enero." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Volvimos a abrir la página de Rockstar la mañana del 26 de diciembre: nada nuevo. GamePro lo ve improbable el fin de semana y apuesta por el lunes 28 de diciembre." }
   - { data: "2026-12-25T19:39:00-03:00", nota: "Volvimos a abrir la página de Rockstar la noche del 25 de diciembre: nada nuevo. GamePro ahora ve improbable que el parche salga antes de la próxima semana." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Volvimos a abrir la página de notas de Rockstar la mañana del 25 de diciembre: nada nuevo, el último cambio sigue siendo el del 8 de diciembre." }
 perguntas:
-  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Hasta la mañana del 28 de diciembre, no. El último cambio en la página de notas de Rockstar sigue siendo el del 8 de diciembre, que es la versión 1.003.001." }
-  - { p: "¿Cuándo sale el parche 1.004 de GTA 6?", r: "No hay fecha oficial. GamePro apostaba por el lunes 28 de diciembre y GameRant, por algún momento de enero. Las dos son apuestas de los sitios, no de Rockstar." }
+  - { p: "¿Ya salió el parche 1.004 de GTA 6?", r: "Hasta la madrugada del 29 de diciembre, no. El último cambio en la página de notas de Rockstar sigue siendo el del 8 de diciembre, que es la versión 1.003.001." }
+  - { p: "¿Cuándo sale el parche 1.004 de GTA 6?", r: "No hay fecha oficial. GamePro apostaba por el lunes 28 de diciembre, y el día pasó sin parche. GameRant habla de algún momento de enero. Son apuestas de los sitios, no de Rockstar." }
   - { p: "¿Cuál es la versión más nueva de GTA 6?", r: "En PS5 es la 01.003.001 y en Xbox Series X y S es la 1.0.3.1. Las dos son el mismo parche, del 8 de diciembre." }
   - { p: "¿Existe un parche 1.004 de GTA 6 para PC?", r: "No. Rockstar no lanzó el juego en PC. Univers Simu avisa que un archivo con ese nombre es una estafa o un programa malicioso." }
 pt: "gta-6-patch-1-004-nao-saiu"
 ---
 
-**El parche 1.004 de GTA 6 no había salido hasta la mañana del 28 de diciembre.** El sitio francés Univers Simu contó el 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Volvimos a abrir la página de notas de Rockstar el 28 a las 7:27 de la mañana de Ciudad de México y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
+**El parche 1.004 de GTA 6 no había salido hasta la madrugada del 29 de diciembre.** El sitio francés Univers Simu contó el 24 de diciembre que desde el día 20 circulan en redes listas enormes de correcciones con ese número, y que son falsas. Volvimos a abrir la página de notas de Rockstar el 29 a las 0:50 de la madrugada, hora de Ciudad de México, y el último cambio sigue siendo el del **8 de diciembre**. El número 1.004 no aparece.
 
 ## Cuál es la versión correcta
 
@@ -47,7 +48,7 @@ El número es una suposición de la prensa, no de Rockstar. El 17, PSINFO aclar�
 
 ## ¿Viene un parche nuevo?
 
-Es probable, pero no hay fecha. El sitio alemán GamePro lo sigue en vivo desde el día 17. En su última actualización, del sábado 26, apostó por el **lunes 28 de diciembre**, porque los parches anteriores llegaron en días hábiles. Llegó la mañana del 28 y no había nada nuevo en la página de Rockstar. El estadounidense GameRant es menos optimista: como el estudio estaría de descanso, cree que las actualizaciones vuelven en algún momento de **enero**.
+Es probable, pero no hay fecha. El sitio alemán GamePro lo sigue en vivo desde el día 17. En su última actualización, del sábado 26, apostó por el **lunes 28 de diciembre**, porque los parches anteriores llegaron en días hábiles. **El 28 pasó y no salió nada:** la página de Rockstar seguía igual en la madrugada del 29. El estadounidense GameRant es menos optimista: como el estudio estaría de descanso, cree que las actualizaciones vuelven en algún momento de **enero**.
 
 Todo esto son apuestas: Rockstar no dio fecha ni lista de cambios, y 1.004 es solo el número probable.
 

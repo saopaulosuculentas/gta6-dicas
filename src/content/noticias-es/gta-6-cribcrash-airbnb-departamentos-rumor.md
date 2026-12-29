@@ -10,8 +10,11 @@ fontes:
   - { tipo: site, canal: "Vandal", url: "https://vandal.elespanol.com/noticia/2026362012/descubren-posible-contenido-recortado-de-gta-6-una-parodia-de-airbnb-para-alquilar-apartamentos-temporales/", titulo: "Descubren posible contenido recortado de GTA 6: una parodia de Airbnb para alquilar apartamentos temporales", data: "2026-12-28T08:39:00-03:00" }
   - { tipo: site, canal: "Tech4Gamers", url: "https://tech4gamers.com/gta-6-player-discovers-fully-developed-airbnb/", titulo: "GTA 6 Player Discovers Fully Developed Airbnb Clones That Were Cut From The Game", data: "2026-12-28T07:32:09-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-players-discover-abandoned-airbnb-style-locations/", titulo: "GTA 6 Players Discover Abandoned Airbnb-Style Locations That Rockstar Never Used", data: "2026-12-28T06:33:05-03:00" }
+  - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/", titulo: "GTA 6 players think Airbnb feature was scrapped after finding clues", data: "2026-12-28T12:14:00-03:00" }
 publicado_em: "2026-12-28T10:27:00-03:00"
-atualizado_em: "2026-12-28T10:27:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Dexerto cuenta que no se puede dormir en las camas de CribCrash y que la publicación original en Reddit fue borrada." }
 perguntas:
   - { p: "¿Qué es CribCrash en GTA 6?", r: "Es la parodia de Airbnb dentro del juego. El nombre aparece en carteles de departamentos amueblados repartidos por Leonida." }
   - { p: "¿Se puede alquilar un departamento de CribCrash en GTA 6?", r: "No. Según Tech4Gamers, se puede entrar, pero no hay opción para alquilarlos." }
@@ -28,6 +31,8 @@ perguntas:
 - **Dónde más:** el jugador dice que encontró la marca en más de un punto del mapa. Las notas no traen una lista de direcciones.
 
 Según Tech4Gamers, se puede **entrar** en esos departamentos. Alquilarlos, no.
+
+Dexerto agrega que hay camas, pero no se puede dormir en ellas, y que no hay pruebas de un recorte. La publicación original en Reddit ya fue borrada.
 
 ## Lo que es teoría
 

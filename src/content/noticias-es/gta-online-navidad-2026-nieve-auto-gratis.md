@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "En Red Dead Online, el abrigo Washwood Fur Coat terminó el 28 de diciembre. Hasta el 4 de enero siguen el gesto Beckon y la variante del Evans Repeater." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Sumamos el camión de regalos Happy Holidays Hauler. Solo gta.guide confirma que volvió este año." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Sumamos las misiones de venta de cocaína y los traficantes callejeros, que pagan el doble (RockstarINTEL, gta.guide y GTA BOOM). En los modos festivos las fuentes siguen sin coincidir." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Sumamos lo que cambia en la última semana, del 30/12 al 6/1 (gta.guide). Los modos festivos pasaron de x2 a x2 o x3, porque las fuentes no coinciden." }
@@ -32,7 +33,7 @@ perguntas:
 pt: "gta-online-natal-2026-neve-carro-gratis"
 ---
 
-**La nieve ya cubre Los Santos: Rockstar renovó los bonos de GTA Online este miércoles 23 de diciembre y la fiesta sigue hasta el 6 de enero.** La lista de la semana la publicó RockstarINTEL. El calendario del mes es el que Rockstar dio a conocer el día 3.
+**La nieve ya cubre Los Santos: Rockstar renovó los bonos de GTA Online el miércoles 23 de diciembre y la fiesta sigue hasta el 6 de enero.** La lista de la semana la publicó RockstarINTEL. El calendario del mes es el que Rockstar dio a conocer el día 3.
 
 ## Qué te llevas gratis
 
@@ -105,9 +106,9 @@ Las pizzas siguen pagando x5, así que puedes ir aprendiendo las rutas.
 
 Ahí también hay regalos. Worthplaying publicó el calendario de Rockstar:
 
-- **Hasta el 28 de diciembre:** entra al juego y llévate el abrigo **Washwood Fur Coat**.
 - **Del 29 de diciembre al 4 de enero:** llega a la oleada 5 de A Merry Call to Arms y gana el gesto **Beckon**.
 - **Hasta el 4 de enero:** juega una vez para recibir la variante de invierno del rifle Evans Repeater.
+- **Ya terminó:** el abrigo **Washwood Fur Coat** era para quienes entraron al juego del 22 al 28 de diciembre.
 
 A Merry Call to Arms también paga el triple de RDO$, oro y XP.
 

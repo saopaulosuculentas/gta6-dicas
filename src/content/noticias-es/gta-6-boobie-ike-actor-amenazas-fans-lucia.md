@@ -10,7 +10,9 @@ fontes:
   - { tipo: site, canal: "IGN", url: "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs", titulo: "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia", data: "2026-12-23T08:30:45-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/", titulo: "Boobie Ike actor says Lucia fans sent death threats over how his character treats her in GTA 6", data: "2026-12-23T08:37:48-03:00" }
 publicado_em: "2026-12-23T16:30:00-03:00"
-atualizado_em: "2026-12-23T16:30:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Sumamos el enlace a la demanda de otro actor, George Anthony Richardson, contra Rockstar por Boobie Ike." }
 perguntas:
   - { p: "¿Quién es el actor de Boobie Ike en GTA 6?", r: "Mike Forbs. Él mismo contó lo ocurrido en una entrevista con Young Deuces, de WatchMojo." }
   - { p: "¿Rockstar comentó las amenazas?", r: "Las notas que leímos no incluyen una respuesta de Rockstar, y no encontramos ninguna al 23 de diciembre." }
@@ -33,6 +35,10 @@ Es el relato del propio actor. Las notas se basan en la entrevista y no hablan d
 IGN recuerda a Laura Bailey, atacada por su personaje en The Last of Us Part 2, y a Ned Luke, el Michael de GTA 5, que también sufrió acoso.
 
 Parece obvio, pero hay que decirlo: las frases las escribe el guion. Que Boobie te caiga mal es parte del juego. Amenazar a quien lo interpreta no lo es.
+
+## El personaje también llegó a la Justicia
+
+El 28 de diciembre, TMZ contó que otro actor, George Anthony Richardson, demandó a Rockstar: dice que Boobie usa su apariencia. Las notas no acusan de nada a Forbs. Lee [qué se sabe de la demanda](../actor-demanda-rockstar-boobie-ike-gta-6/).
 
 ## Quién es quién en el elenco
 

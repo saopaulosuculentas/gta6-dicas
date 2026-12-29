@@ -1,7 +1,7 @@
 ---
 titulo: "GTA 6 update 1.004 isn't out yet: the latest patch is still 1.003.001, from December 8"
 titulo_seo: "GTA 6 update 1.004 isn't out yet: the current version"
-descricao_seo: "Is GTA 6 update 1.004 out? Not as of December 28. Rockstar's official patch notes stop at December 8 and version 1.003.001. Here's where the number came from."
+descricao_seo: "Is GTA 6 update 1.004 out? Not as of December 29. Rockstar's official patch notes stop at December 8 and version 1.003.001. Here's where the number came from."
 resumo: "People keep asking about GTA 6 update 1.004. Rockstar's official notes stop at December 8, with version 1.003.001, and no date has been given for the next one."
 tipo: noticia
 assunto: gta-6
@@ -12,22 +12,23 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/", titulo: "GTA 6 Update 1.003.001 Is Live Today, December 8 Patch Notes", data: "2026-12-08T08:05:05-03:00" }
   - { tipo: site, canal: "The FINANCIAL", url: "https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/", titulo: "Rockstar Has Not Announced a GTA VI Snow Update as Holiday Clips Spread", data: "2026-12-22T19:34:07-03:00" }
 publicado_em: "2026-12-24T22:35:00-03:00"
-atualizado_em: "2026-12-28T10:27:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Rockstar's notes page checked again early on December 29: still nothing newer than December 8." }
   - { data: "2026-12-28T10:27:00-03:00", nota: "Rockstar's notes page checked again on the morning of December 28: still nothing newer than December 8." }
   - { data: "2026-12-26T20:33:00-03:00", nota: "Rockstar's notes page checked again on the evening of December 26: still nothing newer than December 8. Added GameRant's guess that updates return in January." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Rockstar's notes page checked again on the morning of December 26: still nothing newer than December 8." }
   - { data: "2026-12-25T19:39:00-03:00", nota: "Rockstar's notes page checked again on the evening of December 25: still nothing newer than December 8." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Rockstar's notes page checked again on the morning of December 25: nothing new, the latest entry is still December 8." }
 perguntas:
-  - { p: "Is GTA 6 update 1.004 out?", r: "Not as of the morning of December 28. The newest entry on Rockstar's official notes page is still the one from December 8, which is version 1.003.001." }
+  - { p: "Is GTA 6 update 1.004 out?", r: "Not as of early December 29. The newest entry on Rockstar's official notes page is still the one from December 8, which is version 1.003.001." }
   - { p: "When will GTA 6 update 1.004 come out?", r: "There's no official date. GameRant thinks more updates could arrive sometime in January, after the holidays. That's the site's guess, not Rockstar's." }
   - { p: "What is the latest version of GTA 6?", r: "It's 01.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S. Both are the same December 8 patch." }
   - { p: "Is there a GTA 6 1.004 patch for PC?", r: "No. Rockstar hasn't released GTA 6 on PC, so there is nothing to patch. Don't download a file that claims otherwise." }
 pt: "gta-6-patch-1-004-nao-saiu"
 ---
 
-**GTA 6 update 1.004 isn't out yet.** We checked Rockstar's official patch notes again on the morning of December 28 (8:27 a.m. Eastern), and the newest entry is still dated **December 8**. The number 1.004 doesn't appear anywhere on that page, so a list of "1.004 fixes" isn't from Rockstar's notes.
+**GTA 6 update 1.004 isn't out yet.** We checked Rockstar's official patch notes again early on December 29 (1:50 a.m. Eastern), and the newest entry is still dated **December 8**. The number 1.004 doesn't appear anywhere on that page, so a list of "1.004 fixes" isn't from Rockstar's notes.
 
 ## The version you should have
 
@@ -40,7 +41,7 @@ VICE reported both version numbers on the day the patch went out. For everything
 
 ## Where the number came from
 
-It's a guess, not a Rockstar number. On December 24, TheClick pointed out that 1.004 is the number people expect next, not a name Rockstar has confirmed. Four days later there was still no patch, and we found no date from Rockstar.
+It's a guess, not a Rockstar number. On December 24, TheClick pointed out that 1.004 is the number people expect next, not a name Rockstar has confirmed. As of December 29 there was still no patch, and we found no date from Rockstar.
 
 The expectation made some sense. Rockstar's page lists fixes for November 30 and December 8, about a week apart, and nothing since. Another patch is likely at some point, but its number and contents are unknown.
 

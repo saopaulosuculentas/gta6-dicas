@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "No Red Dead Online, o casaco Washwood Fur Coat saiu de cena em 28 de dezembro. O que vale agora, até 4 de janeiro, é o emote Beckon e a variante do Evans Repeater." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Entrou o caminhão de presentes Happy Holidays Hauler. Só o gta.guide confirma que ele voltou este ano." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Entraram as missões de venda de cocaína e os traficantes de rua, que pagam em dobro (RockstarINTEL, gta.guide e GTA BOOM). O pagamento dos modos festivos continua sem consenso." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Entrou o que muda na última semana do evento, de 30/12 a 6/1 (gta.guide). Os modos festivos passaram de 2x para 2x ou 3x, porque as fontes discordam." }
@@ -31,7 +32,7 @@ perguntas:
   - { p: "O GTA 6 também tem evento de Natal?", r: "Não. A festa é só do GTA Online, o modo online do GTA 5. A Rockstar não anunciou evento de Natal para o GTA 6." }
 ---
 
-**Tem neve em Los Santos: a Rockstar trocou os bônus do GTA Online nesta quarta, 23 de dezembro, e a festa de fim de ano segue até 6 de janeiro.** Os detalhes da semana foram listados pelo RockstarINTEL. O calendário do mês é o que a Rockstar divulgou no dia 3.
+**Tem neve em Los Santos: a Rockstar trocou os bônus do GTA Online na quarta, 23 de dezembro, e a festa de fim de ano segue até 6 de janeiro.** Os detalhes da semana foram listados pelo RockstarINTEL. O calendário do mês é o que a Rockstar divulgou no dia 3.
 
 ## O que pegar de graça
 
@@ -104,9 +105,9 @@ A pizza continua pagando 5x, então dá para treinar o caminho desde já.
 
 Lá também tem presente. O Worthplaying publicou o calendário da Rockstar:
 
-- **Até 28 de dezembro:** entre no jogo e ganhe o casaco **Washwood Fur Coat**.
 - **De 29 de dezembro a 4 de janeiro:** chegue à onda 5 do modo A Merry Call to Arms e ganhe o emote **Beckon**.
 - **Até 4 de janeiro:** jogue uma vez para receber a variante de inverno do rifle Evans Repeater.
+- **Encerrado:** o casaco **Washwood Fur Coat** era para quem entrou no jogo de 22 a 28 de dezembro.
 
 O A Merry Call to Arms também paga 3x em dinheiro, ouro e XP.
 

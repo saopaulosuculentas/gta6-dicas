@@ -13,7 +13,9 @@ fontes:
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/playstation-store-holiday-sale-2026-deals-revealed/", titulo: "PlayStation Store Holiday Sale 2026 Deals Revealed with Games like 007 First Light and More", data: "2026-12-21T10:44:00-03:00" }
   - { tipo: site, canal: "Techloy", url: "https://www.techloy.com/playstation-store-holiday-sale-2026-ps5-deals/", titulo: "PlayStation Store Holiday Sale 2026: 15 Best PS5 Deals", data: "2026-12-22T07:58:00-03:00" }
 publicado_em: "2026-12-24T16:34:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "The Game Pass-only discounts (Bully and the three Max Payne games) end December 29 at 1:59 a.m. Pacific. Regular prices are now listed too. The other Xbox deals run until January 7." }
 perguntas:
   - { p: "When does the Rockstar sale on the PS Store end?", r: "The Rockstar deals end on January 8, 2027, at 11:59 p.m. Pacific. The wider PS Store sale keeps going until January 20." }
   - { p: "Is GTA 6 on sale for the holidays?", r: "No. It's still $79.99 on Xbox, and Beebom reports that GTA 6 isn't part of the PS Store sale either." }
@@ -48,11 +50,16 @@ We couldn't find the Trilogy's PS Store price, so it isn't in the comparison. As
 
 ## Game Pass members only
 
-A few Xbox discounts require a Game Pass subscription (the store lists the Essential plan) and end sooner, on **December 29 at 1:59 a.m. Pacific**:
+A few Xbox discounts required a Game Pass subscription (the store lists the Essential plan) and had a shorter window: they were good **only until December 29 at 1:59 a.m. Pacific** (4:59 a.m. Eastern). After that, expect the regular price:
 
-- **Bully:** $8.99, down from $14.99
-- **Max Payne 3:** $6.99, down from $19.99
-- **Max Payne** and **Max Payne 2:** $8.99 each, down from $14.99
+| Game | Game Pass price, until Dec 29 | Regular price |
+|---|---|---|
+| Bully | $8.99 | **$14.99** |
+| Max Payne 3 | $6.99 | **$19.99** |
+| Max Payne | $8.99 | **$14.99** |
+| Max Payne 2 | $8.99 | **$14.99** |
+
+The other Xbox deals aren't affected. They run until January 7 and don't need a subscription.
 
 ## Before you pay
 

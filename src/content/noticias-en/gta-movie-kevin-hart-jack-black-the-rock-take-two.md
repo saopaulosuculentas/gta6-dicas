@@ -11,8 +11,11 @@ fontes:
   - { tipo: site, canal: "Complex", url: "https://www.complex.com/pop-culture/a/tracewilliamcowen/the-rock-grand-theft-auto-movie", titulo: "Dwayne 'The Rock' Johnson on Possible 'Grand Theft Auto' Movie: 'I Would Run Towards That'", data: "2026-12-17T13:57:10-03:00" }
   - { tipo: site, canal: "Variety", url: "https://variety.com/2026/gaming/news/gta-6-movie-grand-theft-auto-games-adapted-1236952350/", titulo: "Why 'GTA' Has Never Been Adapted for Film or TV: 'We Prefer to Control Our Own Destiny,' Take-Two CEO Says", data: "2026-11-18T21:29:08-03:00" }
   - { tipo: site, canal: "Polygon", url: "https://www.polygon.com/gta-hollywood-adaptation-red-dead-redemption/", titulo: "A Rockstar game could be coming to Hollywood, and it's not GTA 6", data: "2026-11-19T07:59:47-03:00" }
+  - { tipo: site, canal: "ComingSoon", url: "https://www.comingsoon.net/movies/news/2252625-gta-6-movie-hopes-actor-revelation", titulo: "Potential Grand Theft Auto Movie Takes Big Hit After GTA 6 Star's Candid Revelation", data: "2026-12-28T19:26:26-03:00" }
 publicado_em: "2026-12-26T04:40:00-03:00"
-atualizado_em: "2026-12-26T04:40:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Added Eddie Martinez's story: the Andrés de León actor asked Rockstar's Rod Edge for a GTA movie and was told there was no interest (ComingSoon)." }
 perguntas:
   - { p: "Is there going to be a GTA movie?", r: "None has been announced. In November 2026 Take-Two's CEO said the company doesn't rule it out but is very selective." }
   - { p: "Is The Rock making a GTA movie?", r: "No. Dwayne Johnson only said he would love it if the chance came up. No film has been announced." }
@@ -43,6 +46,10 @@ CEO Strauss Zelnick was asked about it on The David Rubenstein Show on November 
 - There is always a risk of failure.
 
 Variety points out that he has given the same answer for years, and that he has used the 2024 Borderlands movie as an example of what can go wrong. Unnamed sources told Variety that Rockstar is more focused on building out the GTA world in games.
+
+## Someone at Rockstar said no, too
+
+Eddie Martinez, who plays Andrés de León in GTA 6, told Dan Allen that he spent years asking for a movie. He was asking **Rod Edge**, Rockstar's senior vice president of performance production. The answer, as Martinez remembers it: "I have no interest. It's not going to translate." ComingSoon published the story on December 28. It's an actor recalling a conversation, not an official statement from the studio.
 
 ## What about Red Dead Redemption?
 

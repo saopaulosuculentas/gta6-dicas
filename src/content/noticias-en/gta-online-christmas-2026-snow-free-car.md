@@ -17,8 +17,9 @@ fontes:
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-26T07:15:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "In Red Dead Online, the Washwood Fur Coat giveaway ended December 28. The Beckon emote and the Evans Repeater variant are available until January 4." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Added the Happy Holidays Hauler gift truck. Only gta.guide confirms it's back this year." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Added Cocaine Sell Missions and Street Dealers, both paying double (RockstarINTEL, gta.guide and GTA BOOM). Sources still disagree on the festive modes." }
   - { data: "2026-12-25T07:29:00-03:00", nota: "Added what changes in the final week, December 30 to January 6 (gta.guide). The festive modes went from 2x to 2x or 3x because the sources disagree." }
@@ -105,9 +106,9 @@ Pizza Deliveries keep paying 5x, so you can learn the routes now.
 
 There are gifts there too. Worthplaying has Rockstar's calendar:
 
-- **Until December 28:** log in to get the **Washwood Fur Coat**.
 - **December 29 to January 4:** reach wave 5 in A Merry Call to Arms to get the **Beckon** emote.
 - **Until January 4:** play once to receive the winter variant of the Evans Repeater.
+- **Ended:** the **Washwood Fur Coat** was for anyone who logged in between December 22 and 28.
 
 A Merry Call to Arms is also paying triple RDO$, Gold and XP.
 

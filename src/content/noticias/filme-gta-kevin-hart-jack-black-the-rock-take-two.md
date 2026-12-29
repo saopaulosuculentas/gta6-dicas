@@ -12,8 +12,11 @@ fontes:
   - { tipo: site, canal: "Variety", url: "https://variety.com/2026/gaming/news/gta-6-movie-grand-theft-auto-games-adapted-1236952350/", titulo: "Why 'GTA' Has Never Been Adapted for Film or TV: 'We Prefer to Control Our Own Destiny,' Take-Two CEO Says", data: "2026-11-18T21:29:08-03:00" }
   - { tipo: site, canal: "Notícias da TV (UOL)", url: "https://noticiasdatv.uol.com.br/noticia/filmes-na-tv/gta-6-no-cinema-chefao-da-rockstar-impoe-condicao-para-levar-franquia-as-telas-159725", titulo: "GTA 6 no cinema? Chefão da Rockstar impõe condição para levar franquia às telas", data: "2026-11-19T15:10:00-03:00" }
   - { tipo: site, canal: "Infobae", url: "https://www.infobae.com/tecno/2026/11/25/rockstar-dice-no-a-una-pelicula-de-gta-pero-no-descarta-algo-como-red-dead-redemption/", titulo: "Rockstar dice 'no' a una película de GTA, pero no descarta algo como Red Dead Redemption", data: "2026-11-25T14:21:35-03:00" }
+  - { tipo: site, canal: "ComingSoon", url: "https://www.comingsoon.net/movies/news/2252625-gta-6-movie-hopes-actor-revelation", titulo: "Potential Grand Theft Auto Movie Takes Big Hit After GTA 6 Star's Candid Revelation", data: "2026-12-28T19:26:26-03:00" }
 publicado_em: "2026-12-26T04:40:00-03:00"
-atualizado_em: "2026-12-26T04:40:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Entrou o relato de Eddie Martinez, o Andrés de León: ele pediu um filme de GTA a Rod Edge, da Rockstar, e ouviu que não havia interesse (ComingSoon)." }
 perguntas:
   - { p: "Vai ter filme de GTA?", r: "Não há nenhum anunciado. O chefe da Take-Two disse em novembro de 2026 que não descarta, mas que a empresa é muito seletiva." }
   - { p: "The Rock vai fazer um filme de GTA?", r: "Não. Dwayne Johnson só disse que adoraria se o convite aparecesse. Nenhum filme foi anunciado." }
@@ -43,6 +46,10 @@ Strauss Zelnick, presidente da Take-Two, tratou do tema no programa do David Rub
 - Sempre existe o risco de dar errado.
 
 A resposta é a mesma há anos, nota a Variety. Em 2024, ele citou o filme de Borderlands, outra série da empresa, como exemplo do que pode dar errado. Fontes sem nome ouvidas pela Variety dizem que a Rockstar está mais focada em expandir o mundo de GTA nos jogos.
+
+## Dentro da Rockstar, a resposta também foi não
+
+Eddie Martinez, o Andrés de León do GTA 6, contou a Dan Allen que passou anos pedindo um filme a **Rod Edge**, que comanda a área de atuação da Rockstar. A resposta, segundo o ator: não tinha interesse, porque o jogo não funcionaria nas telas. O ComingSoon publicou a história em 28 de dezembro. É a lembrança de uma conversa, não uma posição oficial do estúdio.
 
 ## E Red Dead Redemption?
 

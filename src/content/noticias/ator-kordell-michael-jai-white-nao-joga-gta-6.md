@@ -8,8 +8,11 @@ assunto: gta-6
 fontes:
   - { tipo: site, canal: "Yahoo (texto da Forbes)", url: "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gta-6-actor-michael-jai-020118093.html", titulo: "'GTA 6' Actor Michael Jai White Says He Hasn't Played The Game, And Called Playing As A Grown Man \"the Definition Of Wasted Time\"", data: "2026-12-26T23:01:18-03:00" }
   - { tipo: youtube, canal: "VladTV", url: "https://www.youtube.com/watch?v=9MBjM3nwY6k", titulo: "Michael Jai White on How He Got the Role of Kordell Grant in GTA 6 (Part 3)", data: "2026-12-18T17:45:27-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/michael-jai-white-says-gta-6-started-as-a-two-week-job-and-kept-him-for-three-years-0045", titulo: "Michael Jai White Says GTA 6 Started as a Two-Week Job and Kept Him for Three Years", data: "2026-12-28T08:14:00-03:00" }
 publicado_em: "2026-12-27T01:37:00-03:00"
-atualizado_em: "2026-12-27T01:37:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
+historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Entraram os bastidores da mesma entrevista resumidos pelo GTA BOOM: ele não sabia que era GTA, recusou o segundo teste e trocava gírias do roteiro." }
 perguntas:
   - { p: "Quem faz o Kordell no GTA 6?", r: "Michael Jai White, ator e artista marcial conhecido por Spawn e Black Dynamite. No jogo, o nome completo do personagem é Kordell Grant." }
   - { p: "O ator do Kordell jogou o GTA 6?", r: "Não. Segundo a Forbes, Michael Jai White disse ao VladTV que não tinha jogado nem um minuto do GTA 6." }
@@ -26,6 +29,13 @@ O "para mim" faz diferença: ele falou do próprio gosto, e a própria Forbes de
 ## De duas semanas para três anos
 
 White achava que o trabalho no GTA 6 duraria **duas semanas**. Acabou levando cerca de **três anos**, segundo a Forbes.
+
+O GTA BOOM resumiu outros bastidores da mesma entrevista em 28 de dezembro:
+
+- **Ele não sabia que era GTA.** Só entendeu ao chegar ao set de Nova York e ver os pôsteres da Rockstar.
+- **Recusou o segundo teste.** Mandou a equipe rever a primeira audição.
+- **Mexeu nas falas.** Os roteiristas, ingleses, punham "mate" no texto, e ele trocava por gíria de Nova York.
+- **Gravou respostas alternativas** e também as cenas de luta.
 
 Também não foi o primeiro game dele. White fez o Blade em **Marvel's Midnight Suns**, de 2022, e contou ao VladTV que ficou mais de dois anos naquele projeto.
 

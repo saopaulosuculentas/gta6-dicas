@@ -13,9 +13,11 @@ fontes:
   - { tipo: site, canal: "GGRecon", url: "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/", titulo: "GTA 6 made $3.79 billion on day one, Take-Two confirms", data: "2026-11-21T04:45:00-03:00" }
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/", titulo: "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update", data: "2026-12-16T10:01:11-03:00" }
   - { tipo: site, canal: "Twisted Voxel", url: "https://twistedvoxel.com/gta-vi-sales-2026-alinea-analytics/", titulo: "GTA VI Sales Estimated at 61.8 Million, Making It the Best-Selling New Game of 2026", data: "2026-12-19T06:08:39-03:00" }
+  - { tipo: site, canal: "Alinea Analytics", url: "https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console", titulo: "Insights from our PC & Console Year in Review", data: "2026-12-18T17:05:03-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-24T16:34:00-03:00"
+atualizado_em: "2026-12-29T03:51:00-03:00"
 historico:
+  - { data: "2026-12-29T03:51:00-03:00", nota: "Sumamos la estimación de Alinea sobre horas de juego: más de 1,2 millones de personas pasaron de las 100 horas. También la comparación con GTA 5 hasta los 60 millones de copias." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Se sumó la cuenta más reciente de Alinea, hasta el 16 de diciembre: 61,8 millones de copias, el estreno más vendido de 2026 (Twisted Voxel)." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Se sumó el total que Alinea calculó hasta el 14 de diciembre (61,4 millones de copias y US$ 5.400 millones), con el reparto entre PS5 y Xbox, según VICE." }
 perguntas:
@@ -49,6 +51,12 @@ Twisted Voxel publicó la lista de Alinea con los juegos que salieron este año,
 3. **EA Sports FC 27:** 15,1 millones
 
 La cuenta suma Steam, PlayStation y Xbox, sin incluir a quienes jugaron por suscripción. Call of Duty no entró en el análisis, según aclaró la cuenta oficial de la serie.
+
+## Más de 1,2 millones de personas pasaron de las 100 horas
+
+En su balance de fin de año, publicado el 18 de diciembre, Alinea también estimó cuánto se juega: **más de 1,2 millones de jugadores** ya habían pasado de las 100 horas en GTA 6. En cuatro semanas, son unas tres horas y media por día.
+
+La firma calcula además que el juego tardó **21 días** en llegar a 60 millones de copias. GTA 5 necesitó 869, según los hitos que publicó Take-Two.
 
 ## Qué es oficial
 
