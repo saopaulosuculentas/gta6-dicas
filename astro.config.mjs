@@ -9,6 +9,8 @@ import { SITE, temDominio } from './site.config.mjs';
 const CAT_EN = { cheats: 'codigos', 'easter-eggs': 'easter-eggs', 'secrets-and-locations': 'segredos-e-locais', money: 'dinheiro', tips: 'dicas', guides: 'guias' };
 // Seções em espanhol
 const CAT_ES = { trucos: 'codigos', 'easter-eggs': 'easter-eggs', 'secretos-y-ubicaciones': 'segredos-e-locais', dinero: 'dinheiro', consejos: 'dicas', guias: 'guias' };
+// Só entram no mapa do site as páginas liberadas para o Google (dados/google-fica.json).
+const FICA = new Set(JSON.parse(readFileSync(new URL('./dados/google-fica.json', import.meta.url), 'utf8')).paginas);
 const atualizacoes = {};
 const categoriaDe = {};
 // Imagens de cada dica (quadros e mini mapa), para a busca por imagens do Google.
@@ -70,7 +72,7 @@ export default defineConfig({
         en: (item) => (new URL(item.url).pathname.replace(SITE.provisorio.base, '').startsWith('/en/') ? item : undefined),
         es: (item) => (new URL(item.url).pathname.replace(SITE.provisorio.base, '').startsWith('/es/') ? item : undefined),
       },
-      filter: (url) => !url.includes('/dica/exemplo') && !url.includes('/embed/') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/') && !/\/(entrar|sign-in|conta|account|cuenta|perfil|profile)\/$/.test(url) && !/\/(mural|feed|muro)\/$/.test(url),
+      filter: (url) => FICA.has(new URL(url).pathname.replace(temDominio ? '' : SITE.provisorio.base, '')) && !url.includes('/dica/exemplo') && !url.includes('/embed/') && !url.includes('/salvas/') && !url.includes('/en/saved/') && !url.includes('/es/guardados/') && !/\/(entrar|sign-in|conta|account|cuenta|perfil|profile)\/$/.test(url) && !/\/(mural|feed|muro)\/$/.test(url),
       serialize(item) {
         const caminho = new URL(item.url).pathname.replace(SITE.provisorio.base, '');
         const ingles = caminho.startsWith('/en/');

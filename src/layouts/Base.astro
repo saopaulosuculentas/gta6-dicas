@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Pesquisa from '../components/Pesquisa.astro';
 import Analytics from '../components/Analytics.astro';
 import { SITE, INDEXAR, CATEGORIAS } from '../../site.config.mjs';
+import { noGoogle } from '../lib/googleFica';
 import { u, todasDicas, ultimaRodada, videosLidos, dataHora, langDaUrl } from '../lib/util';
 import { linkAba } from '../lib/estilo';
 import { ROTAS_NOTICIAS, TN } from '../lib/noticias';
@@ -59,6 +60,9 @@ const abs = (p: string) => new URL(p, Astro.site).href;
 // versões da página: a atual e, se existir, a da outra língua
 const versoes: Partial<Record<Lang, string>> = { ...alternativa, [lang]: Astro.url.pathname };
 const outras = LANGS.filter((l) => l !== lang);
+// só o Google fica sem as páginas fracas; as versões de língua anunciadas são só as que ele pode mostrar
+const liberada = noGoogle(Astro.url.pathname);
+const versoesNoGoogle = Object.fromEntries(Object.entries(versoes).filter(([, v]) => v && noGoogle(v))) as Partial<Record<Lang, string>>;
 const linkLingua = (l: Lang) => versoes[l] ?? u(PAGINAS.inicio[l]);
 const temEnc = lang !== 'es';
 const linkEnc = u(lang === 'en' ? '/en/wiki/' : '/enciclopedia/');
@@ -89,6 +93,7 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
         ? <meta name="robots" content="noindex, nofollow" />
         : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     }
+    {INDEXAR && !noindex && !liberada && <meta name="googlebot" content="noindex, follow" />}
     <meta name="theme-color" content="#0d0916" />
     <link rel="manifest" href={u('/site.webmanifest')} />
     <link rel="apple-touch-icon" href={u('/icone-192.png')} />
@@ -105,8 +110,8 @@ const cfgContas = SITE.contas?.ligado ? JSON.stringify({ url: SITE.votos.url, ch
     <meta name="twitter:title" content={titulo ?? SITE.nome} />
     <meta name="twitter:description" content={descricao} />
     <meta name="twitter:image" content={imagem} />
-    {LANGS.map((l) => versoes[l] && <link rel="alternate" hreflang={HREFLANG[l]} href={abs(versoes[l]!)} />)}
-    {versoes.pt && versoes.en && <link rel="alternate" hreflang="x-default" href={abs(versoes.en)} />}
+    {liberada && LANGS.map((l) => versoesNoGoogle[l] && <link rel="alternate" hreflang={HREFLANG[l]} href={abs(versoesNoGoogle[l]!)} />)}
+    {liberada && versoesNoGoogle.pt && versoesNoGoogle.en && <link rel="alternate" hreflang="x-default" href={abs(versoesNoGoogle.en)} />}
     {SITE.googleVerificacao && <meta name="google-site-verification" content={SITE.googleVerificacao} />}
     {SITE.bingVerificacao && <meta name="msvalidate.01" content={SITE.bingVerificacao} />}
     <link rel="icon" type="image/svg+xml" href={u('/favicon.svg')} />

@@ -470,3 +470,12 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - **Navio de cruzeiro:** segue sem foto. Total de garagens (Incredilags diz 22 e 32): ver o vídeo quando o YouTube abrir. O YouTube pediu verificação de robô nas 5 tentativas.
 - **Notícias:** nenhuma nova entre 3h40 e 4h32. Conferir em 30/12 se os bônus do GTA Online batem com o calendário da página; acompanhar a resposta da Rockstar ao processo do ator; reabrir o suporte a partir das 7h (patch 1.004 não saiu até 4h31).
 - (feito em 29/12, 4h20: mensagens em garrafas; 10 páginas EN; correções do Bottcher Duster, snap gun, rastreadores, aeroporto e checklist do 100%; nenhuma notícia.)
+
+## Virada de 29/12, noite: menos Google, mais ChatGPT (ler antes de qualquer ronda)
+
+- **Rondas automáticas pausadas** por ordem do Luan. Só voltam quando ele pedir.
+- **Google:** em 25/12 as páginas internas saíram do índice (91 cliques em 24/12, 1 nas últimas 24 horas em 29/12). Hoje só 344 páginas ficam liberadas; 1.619 levam noindex só para o Googlebot. Lista e critério em dados/enxugamento-google.md. Página nova nasce fora do Google: só entra com `agente/google_fica.py entra`, e só se tiver prova de uso.
+- **ChatGPT:** 60 visitas por dia de 22 a 24/12, 191 de 26 a 28/12 (63% do site). Total do site: 238 por dia virou 302. Quase tudo guia EN de "onde fica" e "como pegar". O ChatGPT busca pelo Bing: nunca pôr noindex geral nem bloquear o Bing.
+- **Meta do Luan:** 10 mil por semana (1.430 por dia). Hoje são cerca de 2.100 por semana.
+- **Medir em 5/1 e 12/1/2027:** Search Console (cliques, páginas indexadas) e Analytics (ChatGPT por dia). O Google pode levar semanas para reler tudo.
+- Não pedir indexação em massa, não trocar de domínio para fugir do filtro.

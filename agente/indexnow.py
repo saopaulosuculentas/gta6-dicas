@@ -3,11 +3,13 @@
 Roda sozinho no fim do publicar.ps1. Manda só o que mudou nas últimas 24 horas, mais a capa e as seções.
 O Google não usa IndexNow; para ele vale o mapa do site (sitemap) com as datas de atualização.
 
-Uso:  python agente/indexnow.py
+Uso:  python agente/indexnow.py            (só o que mudou em 24 horas)
+      python agente/indexnow.py --tudo     (o site inteiro, para o Bing e o ChatGPT; usar raramente)
 """
 import datetime
 import json
 import re
+import sys
 import urllib.request
 
 import yaml
@@ -25,6 +27,17 @@ def endereco_base():
     site = re.search(r"site:\s*'([^']+)'", cfg).group(1)
     base = re.search(r"base:\s*'([^']+)'", cfg).group(1)
     return site.rstrip("/") + base.rstrip("/")
+
+
+def tudo(base):
+    """Todas as páginas do site montado, menos as de conta e as que ninguém pode indexar."""
+    urls = []
+    for arq in (RAIZ / "dist").rglob("index.html"):
+        if 'name="robots" content="noindex' in arq.read_text(encoding="utf-8")[:8000]:
+            continue
+        rel = arq.parent.relative_to(RAIZ / "dist").as_posix()
+        urls.append(f"{base}/" if rel == "." else f"{base}/{rel}/")
+    return urls
 
 
 def main():
@@ -69,6 +82,11 @@ def main():
                 novas.append(f"{base}/{rota}/{arq.stem}/")
         if novas:
             urls += [f"{base}/{rota}/"] + novas
+    if "--tudo" in sys.argv:
+        urls = tudo(base)
+    if "--teste" in sys.argv:
+        print(len(urls), "endereços, sem enviar", urls[:3])
+        return
     host = re.sub(r"^https?://", "", base).split("/")[0]
     corpo = {"host": host, "key": CHAVE, "keyLocation": f"{base}/{CHAVE}.txt", "urlList": urls}
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(corpo).encode("utf-8"),

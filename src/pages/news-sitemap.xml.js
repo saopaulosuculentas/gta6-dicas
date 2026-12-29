@@ -2,6 +2,7 @@
 // contadas a partir do momento do build (o Google ignora o que for mais velho que 2 dias).
 // Sem dica nova nesse intervalo, sai um urlset vazio, que continua válido.
 import { SITE } from '../../site.config.mjs';
+import { noGoogle } from '../lib/googleFica';
 import { todasDicas, linkDica, langDe } from '../lib/util';
 import { todasNoticias, linkNoticia, langDaNoticia } from '../lib/noticias';
 
@@ -23,6 +24,7 @@ export async function GET(context) {
     .map((n) => ({ link: linkNoticia(n), lang: langDaNoticia(n), data: n.data.publicado_em, titulo: n.data.titulo }));
 
   const itens = [...noticias, ...dicas]
+    .filter((d) => noGoogle(d.link))
     .filter((d) => d.data.getTime() <= agora && agora - d.data.getTime() <= JANELA_MS)
     .sort((a, b) => b.data.getTime() - a.data.getTime())
     .map((d) => {
