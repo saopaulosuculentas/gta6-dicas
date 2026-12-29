@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/ator-processa-rockstar-boobie-ike-gta-6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Ator processa a Rockstar e diz que o Boobie Ike do GTA 6 usa a aparência dele</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-sem-motosserra-dardos-tenis-rockstar-explica/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Por que o GTA 6 não tem motosserra, dardos, tênis nem parque: a Rockstar explicou</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/actor-sues-rockstar-boobie-ike-gta-6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Actor sues Rockstar, claiming GTA 6&apos;s Boobie Ike was based on his likeness</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/why-gta-6-has-no-chainsaw-darts-tennis-bowling/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Why GTA 6 has no chainsaw, darts, tennis or theme park, according to Rockstar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/actor-demanda-rockstar-boobie-ike-gta-6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Un actor demanda a Rockstar y dice que Boobie Ike, de GTA 6, usa su apariencia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-sin-motosierra-dardos-tenis-rockstar-explica/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:51:00Z</news:publication_date>
+      <news:title>Por qué GTA 6 no tiene motosierra, dardos, tenis ni parque: Rockstar lo explicó</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-cribcrash-airbnb-apartamentos-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
+      <news:title>Rumor: aluguel de apartamentos no estilo Airbnb teria sido cortado do GTA 6</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-melhores-missoes-notas-jogadores/</loc>
     <news:news>
       <news:publication>
@@ -23,17 +100,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-cribcrash-airbnb-apartamentos-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
-      <news:title>Rumor: aluguel de apartamentos no estilo Airbnb teria sido cortado do GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-portal-red-dead-redemption-3-mentira-inocentes/</loc>
     <news:news>
       <news:publication>
@@ -42,6 +108,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
       <news:title>GTA 6 não tem portal para Red Dead Redemption 3: a história parece piada de 28 de dezembro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-cribcrash-airbnb-rentals-rumor/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Macetes GTA 6</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
+      <news:title>Rumor: GTA 6 may have cut Airbnb-style rentals, but the apartments are still there</news:title>
     </news:news>
   </url>
   <url>
@@ -56,14 +133,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-cribcrash-airbnb-rentals-rumor/</loc>
+    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-cribcrash-airbnb-departamentos-rumor/</loc>
     <news:news>
       <news:publication>
         <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
+        <news:language>es</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 may have cut Airbnb-style rentals, but the apartments are still there</news:title>
+      <news:title>Rumor: GTA 6 habría eliminado los alquileres al estilo Airbnb</news:title>
     </news:news>
   </url>
   <url>
@@ -86,17 +163,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
       <news:title>GTA 2.5: Rockstar empezó un GTA en Miami antes de Vice City y lo canceló</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-cribcrash-airbnb-departamentos-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:27:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 habría eliminado los alquileres al estilo Airbnb</news:title>
     </news:news>
   </url>
   <url>
@@ -570,831 +636,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T07:37:00Z</news:publication_date>
       <news:title>¿GTA 6 en disco en diciembre? El rumor fue negado ya en junio y la caja solo trae un código</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/jason-e-lucia-podem-terminar-separar-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>Jason e Lucia podem terminar no GTA 6? Quando dá para separar o casal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/todos-os-finais-gta-6-como-conseguir/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>Todos os finais do GTA 6 e como conseguir cada um (com aviso de spoiler)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-all-endings-how-to-get/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>All GTA 6 Endings and How to Get Each One (Spoilers Marked)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-can-jason-and-lucia-break-up/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>Can Jason and Lucia Break Up in GTA 6? When You Can Split Them Up</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/jason-y-lucia-pueden-terminar-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>¿Jason y Lucia pueden terminar en GTA 6? Cuándo se puede separar a la pareja</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/todos-los-finales-gta-6-como-conseguirlos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:49:00Z</news:publication_date>
-      <news:title>Todos los finales de GTA 6 y cómo conseguir cada uno (con aviso de spoiler)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/bomba-adesiva-gta-6-esgotada-onde-comprar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:44:00Z</news:publication_date>
-      <news:title>Bomba adesiva esgotada no GTA 6: quando libera, onde comprar e onde pegar de graça</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-sticky-bombs-sold-out-where-to-buy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:44:00Z</news:publication_date>
-      <news:title>GTA 6 Sticky Bombs Sold Out? When They Unlock, Where to Buy and Free Locations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/bomba-adhesiva-gta-6-agotada-donde-comprar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:44:00Z</news:publication_date>
-      <news:title>Bomba adhesiva agotada en GTA 6: cuándo se desbloquea, dónde comprarla y cómo tenerla gratis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/onde-comprar-joias-corrente-grillz-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:38:00Z</news:publication_date>
-      <news:title>Onde comprar joias no GTA 6: corrente, colar, brinco, anel, relógio e grillz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-where-to-buy-jewelry-chains-grillz/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:38:00Z</news:publication_date>
-      <news:title>Where to Buy Jewelry in GTA 6: Chains, Necklaces, Rings, Watches and Grillz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/donde-comprar-joyas-cadenas-grillz-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:38:00Z</news:publication_date>
-      <news:title>Dónde comprar joyas en GTA 6: cadenas, collares, anillos, relojes y grillz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/nba-2k27-gratis-gta-plus-ate-15-de-janeiro/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>Assina o GTA+? O NBA 2K27 está liberado sem custo extra, mas só até 15 de janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/ator-kordell-michael-jai-white-nao-joga-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>Ator do Kordell diz que não jogou o GTA 6 e que videogame, para ele, é tempo perdido</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/nba-2k27-free-gta-plus-january-15/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>Got GTA+? NBA 2K27 is included at no extra cost, but only until January 15</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/kordell-actor-michael-jai-white-has-not-played-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>Kordell actor says he hasn&apos;t played GTA 6 and calls gaming wasted time, for him</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/nba-2k27-gratis-gta-plus-15-de-enero/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>¿Tienes GTA+? NBA 2K27 está incluido sin costo extra, pero solo hasta el 15 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/actor-kordell-michael-jai-white-no-juega-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:37:00Z</news:publication_date>
-      <news:title>El actor de Kordell dice que no jugó GTA 6 y que, para él, los videojuegos son tiempo perdido</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-dar-tapa-dedo-do-meio-xingar-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:36:00Z</news:publication_date>
-      <news:title>Como dar tapa, mostrar o dedo do meio e xingar no GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-how-to-slap-middle-finger-yell/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:36:00Z</news:publication_date>
-      <news:title>How to Slap People, Give the Middle Finger and Yell in GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-dar-cachetadas-sacar-el-dedo-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:36:00Z</news:publication_date>
-      <news:title>Cómo dar cachetadas, sacar el dedo del medio e insultar en GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-saber-em-que-capitulo-estou-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:35:00Z</news:publication_date>
-      <news:title>Como saber em que capítulo você está no GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-what-chapter-am-i-in/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:35:00Z</news:publication_date>
-      <news:title>What Chapter Am I In? How to Check Your Chapter in GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-saber-en-que-capitulo-voy-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:35:00Z</news:publication_date>
-      <news:title>Cómo saber en qué capítulo vas en GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-jogar-granada-explosivo-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Como jogar granada no GTA 6: arremesso rápido, detonar bomba e ligar a linha da mira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/bolsa-de-valores-investir-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Tem bolsa de valores no GTA 6? O que dá para fazer com o dinheiro investido</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-nadar-rapido-mergulhar-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Como nadar mais rápido e mergulhar no GTA 6: botões no PS5 e no Xbox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/como-trocar-de-roupa-gta-6-guarda-roupa-porta-malas/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Como trocar de roupa no GTA 6: guarda-roupa, porta-malas e o traje descartável</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/pular-cena-sair-da-missao-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Como pular cena, sair da missão e pular um trecho difícil no GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/roupa-de-policial-gta-6-bone-da-policia/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Roupa de policial no GTA 6: como pegar o boné da polícia e montar a farda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-how-to-throw-grenades/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>How to Throw Grenades in GTA 6: Quick Throw, Detonate and Show the Throw Arc</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-how-to-change-clothes-outfits/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>How to Change Clothes in GTA 6: Wardrobe, Car Trunk and Throwaway Outfits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-how-to-swim-faster-dive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>How to Swim Faster and Dive in GTA 6: PS5 and Xbox Controls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-police-outfit-hat/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>GTA 6 Police Outfit: How to Get the Police Hat and Build the Uniform</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-skip-cutscenes-quit-mission/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>How to Skip Cutscenes, Quit a Mission and Skip a Checkpoint in GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-stock-market-invest-money/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Is There a Stock Market in GTA 6? What You Can Do With Your Money Instead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-lanzar-granadas-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Cómo lanzar granadas en GTA 6: lanzamiento rápido, detonar y ver la trayectoria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/bolsa-de-valores-invertir-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>¿Hay bolsa de valores en GTA 6? Qué puedes hacer con tu dinero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-cambiar-de-ropa-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Cómo cambiarse de ropa en GTA 6: armario, maletero y el atuendo desechable</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/como-nadar-rapido-bucear-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Cómo nadar más rápido y bucear en GTA 6: botones en PS5 y Xbox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/saltar-escenas-salir-de-mision-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Cómo saltar escenas, salir de una misión y saltarse una parte difícil en GTA 6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/uniforme-de-policia-gta-6-gorra/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:49:00Z</news:publication_date>
-      <news:title>Uniforme de policía en GTA 6: cómo conseguir la gorra y armar el atuendo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/cachorro-jet-ski-gta-6-loosy-vida-real-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: o cachorro do jet ski do GTA 6 seria inspirado na Loosy, uma golden da Flórida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-menu-repetir-missoes-cortado-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 teria um menu para repetir missões que ficou de fora, diz modder</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-jet-ski-dog-real-life-loosy-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6&apos;s jet ski dog may be based on Loosy, a real golden retriever from Florida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-cut-mission-replay-story-recap-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 was going to have a mission replay menu called Story Recap, modder says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/perro-jet-ski-gta-6-loosy-vida-real-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: el perro del jet ski de GTA 6 estaría inspirado en Loosy, una golden de Florida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-menu-repetir-misiones-eliminado-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:38:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 tendría un menú para repetir misiones que quedó fuera, según un modder</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/oficinas-de-personalizacao-gta-6-onde-ficam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>As 14 oficinas de personalização do GTA 6: onde ficam e a especialidade de cada uma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/melhorias-de-carro-gta-6-turbo-ou-supercharger/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Turbo ou supercharger no GTA 6? O teste e as melhorias de carro que valem o dinheiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/acessorios-de-armas-gta-6-o-que-cada-um-faz/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Acessórios de armas no GTA 6: o que cada um faz e o que comprar primeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/arma-unica-vale-a-pena-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Arma única é melhor que a comum no GTA 6? O teste e as poucas que valem a busca</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/cameras-de-seguranca-gta-6-nuvem-gravacao/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Câmeras de segurança no GTA 6: a nuvem, o alarme de 4 minutos e como não ser gravado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/dica/modo-foco-gta-6-como-usar-recarregar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Modo foco no GTA 6: como usar sem gastar, o que cada cor quer dizer e como encher na hora</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-car-shop-locations-specialties/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>All 14 Custom Car and Bike Shops in GTA 6: Locations and What Each One Does Best</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-turbo-vs-supercharger-best-car-upgrades/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>GTA 6 Turbo vs Supercharger: Which Is Better, and Which Car Upgrades Are Worth It</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-are-unique-weapons-better/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Are Unique Weapons Better in GTA 6? The Test, the Stat Bug and the Few Worth Getting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-focus-mode-tips-instant-refill/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>GTA 6 Focus Mode: How to Refill It Instantly, What the Colors Mean and When It Drains</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-security-cameras-cloud-footage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>GTA 6 Security Cameras: Cloud Footage, the 4-Minute Alarm and How to Beat Them</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/tip/gta-6-weapon-attachments-explained/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>GTA 6 Weapon Attachments Explained: What Each One Does and What to Buy First</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/talleres-de-personalizacion-gta-6-ubicaciones/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Los 14 talleres de personalización de GTA 6: dónde están y la especialidad de cada uno</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/mejoras-de-auto-gta-6-turbo-o-supercargador/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>¿Turbo o supercargador en GTA 6? La prueba y las mejoras de auto que valen la pena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/accesorios-de-armas-gta-6-que-hace-cada-uno/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Accesorios de armas en GTA 6: qué hace cada uno y cuál comprar primero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/armas-unicas-valen-la-pena-gta-6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>¿Las armas únicas son mejores en GTA 6? La prueba y las pocas que valen la pena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/camaras-de-seguridad-gta-6-nube-grabacion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>Cámaras de seguridad en GTA 6: la nube, la alarma de 4 minutos y cómo evitarlas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/guia/foco-gta-6-como-usar-recargar-al-instante/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:50:00Z</news:publication_date>
-      <news:title>El foco en GTA 6: cómo recargarlo al instante, qué significa cada color y cuándo se gasta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-opcao-escondida-reduzir-vinheta-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 já teria a opção de suavizar a borda escura da tela, mas ela está escondida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/trilha-gta-6-1-bilhao-spotify/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Trilha do GTA 6 passou de 1 bilhão de execuções no Spotify, diz o Chart Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/noticias-e-rumores/gta-6-onibus-adesivo-real-trimet-portland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Ônibus do GTA 6 tem adesivo de uma empresa real, que brincou com a Rockstar no Instagram</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-hidden-reduce-vignetting-setting-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 already has a setting to soften the dark screen edges, but it&apos;s hidden</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-soundtrack-1-billion-spotify-streams/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>GTA 6 soundtrack has passed 1 billion Spotify streams, Chart Data says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/en/news-and-rumors/gta-6-bus-real-trimet-sticker-portland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>A GTA 6 bus has a real Portland transit sticker, and TriMet is joking with Rockstar about it</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-opcion-oculta-reducir-vineta-rumor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Rumor: GTA 6 ya tendría la opción de suavizar el borde oscuro, pero está escondida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/banda-sonora-gta-6-mil-millones-spotify/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>La banda sonora de GTA 6 pasó los 1.000 millones en Spotify, según Chart Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://macetesgta6.com.br/es/noticias-y-rumores/gta-6-autobus-calcomania-real-trimet-portland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Macetes GTA 6</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:33:00Z</news:publication_date>
-      <news:title>Un autobús de GTA 6 lleva la calcomanía de una empresa real, que bromeó con Rockstar</news:title>
     </news:news>
   </url>
 </urlset>
