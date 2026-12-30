@@ -15,9 +15,11 @@ fontes:
   - { tipo: site, canal: "ConquestCapped", url: "https://conquestcapped.com/guides/gta-6/best-cars-to-register/", titulo: "How to Register Cars in GTA 6 and Best Cars to Register", data: "2026-12-10T21:00:00-03:00" }
   - { tipo: site, canal: "Gfinity Esports", url: "https://www.gfinityesports.com/article/gta-6-best-vehicles-to-register-first", titulo: "GTA 6: Best Vehicles to Register First", data: "2026-12-04T09:05:51-03:00" }
   - { tipo: site, canal: "Beebom", url: "https://beebom.com/gta-6-best-cars-to-register-with-moses/", titulo: "Best Cars to Register with Moses in GTA 6 Chapter 2", data: "2026-11-24T03:26:41-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/where-to-find-jasons-vapid-ganado-in-gta-6-778a", titulo: "Where to Find Jason's '70 Vapid Ganado (Again) in GTA 6", data: "2026-11-26T01:14:19-03:00" }
 descoberto_em: "2026-12-25T18:52:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Added the second Vapid Ganado, east of Capri, and what it costs to register." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Published as confirmed: GAMES.GG and ConquestCapped agree on Moses' rules and on the free registration. Which car is best is opinion: GAMES.GG ranks the Firebug first, and Gfinity has it among four picks." }
 perguntas:
   - { p: "What is the best car to register with Moses in GTA 6?", r: "GAMES.GG picks the Firebug Dominator at La Cascara Motel in Port Gellhorn. It has no tracker, comes with nitrous and is close to the shop. If you want trunk space, take the Black Moth Kamacho." }
@@ -77,6 +79,7 @@ The mission is **Lucia's** and opens after Girl's Trip. The shop is **Watkins Au
 
 - **Gunrunner Kamacho:** has a winch and holds 6 bags. It's in a [warehouse in Balsero](../gta-6-gunrunner-kamacho-location/).
 - **Vapid Caracara:** a pickup with 6 bags that spawns in Port Gellhorn.
+- **Vapid Ganado:** Jason's Chapter 1 pickup has a twin in a driveway east of Capri. GTA BOOM was quoted **$6,500** to register it at Moses' shop. Here's [where it is](../gta-6-jason-vapid-ganado-get-back-after-chapter-1/).
 - **Devil's Rope Gauntlet:** in the Hog Stars garage in Ambrosia. The fee is $8,500.
 
 From Chapter 3, any Pay 'n' Spray registers cars with a standard tracker. [Advanced trackers](../gta-6-advanced-tracker-register-cars/) have to wait for Chapter 4. Every registered car takes up a slot, so see [garages and prices](../gta-6-garage-locations-prices/). With the whole game open, compare the [best cars in GTA 6](../gta-6-best-cars/).

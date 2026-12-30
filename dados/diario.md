@@ -89,3 +89,4 @@ Uma linha por rodada: quando rodou e o que mudou no site.
 - **28/12/2026 10:31** · 434 dicas no ar · 660 vídeos lidos · Ronda de 28/12, 9h30: Dodo, Rise!, concessionarias e aluguel; 28 armas de loja; lanca-foguetes corrigido; Red Hulk e 7 paginas EN melhoradas; 4 noticias
 - **29/12/2026 04:00** · 436 dicas no ar · 660 vídeos lidos · Desafios de pesca do Cal e navio de cruzeiro, 11 páginas em inglês melhoradas, correções em garagens, 1010, casa da Mandy, chapéu do Arthur e laboratório alien
 - **29/12/2026 04:54** · 437 dicas no ar · 660 vídeos lidos · Mensagens em garrafas, 10 páginas em inglês melhoradas e correções no primeiro avião, snap gun, rastreadores e checklist do 100%
+- **30/12/2026 11:54** · 437 dicas no ar · 660 vídeos lidos · 8 guias em inglês para o ChatGPT, rumor do relacionamento, semana de Ano Novo do GTA Online e correções

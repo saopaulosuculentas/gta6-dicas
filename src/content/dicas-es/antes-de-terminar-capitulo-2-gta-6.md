@@ -13,9 +13,11 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", titulo: "DON'T Finish Chapter 2 in GTA 6 Until You Do THIS!", minuto: "0:22", data: "2026-11-22T13:00:31-03:00" }
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=M-PwPtXVxxI", titulo: "NÃO termine o capítulo 2 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "0:47", data: "2026-11-23T17:15:06-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-time-passes-in-gta-6-and-all-missable-content/", titulo: "How Time Passes In GTA 6 And All Missable Content", data: "2026-11-20T11:13:00-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-overnight-charges-give-necklace-grand-theft-auto-6/", titulo: "Should You Give the Necklace to Linda in GTA 6? (Overnight Charges)", data: "2026-11-21T05:39:40-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T12:40:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Corregido: la multa de Linda es del 20%, no del 10%. La cuenta pasa de $900 a $1,080 (Game Rant)." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corregido: el límite de la cuenta sube con la historia, no con la meta de ahorro." }
   - { data: "2026-12-22T21:33:00-03:00", nota: "Publicado en español" }
 perguntas:
@@ -53,7 +55,7 @@ Las misiones [no se repiten](../repetir-misiones-gta-6/). Con un guardado manual
 
 ### 2. Págale a Linda
 
-Si compraste el **collar de Lucia** en el capítulo 1 y te atrasaste con la renta, **Linda** lo tiene como garantía y cobra **10% de multa**. Paga y lo recuperas. Con el motel cerrado, ya no puedes.
+Si compraste el **collar de Lucia** en el capítulo 1 y te atrasaste con la renta, **Linda** lo tiene como garantía. La cuenta empieza en **$900** y sube a **$1,080** (20% más) si haces las compras antes de hablar con ella, según Game Rant. Paga y lo recuperas. Con el motel cerrado, ya no puedes.
 
 ### 3. Toma las dos cartas del motel
 

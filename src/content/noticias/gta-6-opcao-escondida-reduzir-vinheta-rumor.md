@@ -11,17 +11,20 @@ fontes:
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/", titulo: "GTA VI's Unreleased Reduce Vignetting Setting Shown in Action", data: "2026-12-29T19:46:22-03:00" }
+  - { tipo: site, canal: "Nima, no X", url: "https://x.com/nima02l/status/2137566415750111628", titulo: "Here's the working version of GTA 6's unreleased Reduce Vignetting option", data: "2026-12-28T12:08:42-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T22:38:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "Apareceu um vídeo da opção ligada: a pé, a borda escura some; em alta velocidade no carro, só diminui (Nima, no X, via RockstarINTEL)." }
   - { data: "2026-12-26T22:38:00-03:00", nota: "Entraram mais detalhes do Tex2, lidos no vídeo do MrBossFTW: a opção ficaria em Visual Effects, desligada, e usaria ajustes que estão no jogo desde o lançamento." }
 perguntas:
   - { p: "Já dá para reduzir a vinheta no GTA 6?", r: "Ainda não. Segundo o Tex2, a opção já foi colocada no jogo por um patch, mas está escondida e não aparece no menu de configurações." }
-  - { p: "A opção vai tirar a borda escura do GTA 6 por completo?", r: "Pela descrição, não: ela suaviza o efeito. A VICE e o GameRant entendem que a vinheta fica mais fraca, sem sumir." }
+  - { p: "A opção vai tirar a borda escura do GTA 6 por completo?", r: "A pé, parece que sim, segundo um vídeo publicado por Nima, da comunidade de GTA. No carro em alta velocidade, ela só diminui. A opção ainda não está pronta e pode mudar." }
   - { p: "Quando a opção Reduce Vignetting chega ao GTA 6?", r: "Não há data. O Tex2 diz que a Rockstar pode ligar a opção pelos servidores, mas a empresa não anunciou nada." }
 ---
 
-**A opção para suavizar a borda escura da tela do GTA 6 já estaria dentro do jogo, só que escondida.** Quem diz isso é o Tex2, conhecido por vasculhar os arquivos dos jogos da Rockstar. Ele publicou a descoberta no X neste sábado, 26 de dezembro. A Rockstar **não confirmou**.
+**A opção para suavizar a borda escura da tela do GTA 6 já estaria dentro do jogo, só que escondida.** Quem diz isso é o Tex2, conhecido por vasculhar os arquivos dos jogos da Rockstar. Ele publicou a descoberta no X em 26 de dezembro. A Rockstar **não confirmou**.
 
 ## O que ele encontrou
 
@@ -37,7 +40,14 @@ Vinheta é aquela sombra que escurece as bordas da imagem. É uma das reclamaç�
 
 ## Vai tirar a sombra de vez?
 
-Provavelmente não. A descrição fala em **suavizar**. A VICE e o GameRant leem do mesmo jeito: o efeito ficaria mais fraco, sem sumir. Só dá para saber o tamanho da diferença quando a opção aparecer.
+**A pé, parece que sim. No carro, só em parte.** Nima, integrante da comunidade de GTA, publicou no X, em 28 de dezembro, um vídeo com a opção funcionando. O RockstarINTEL contou o caso no dia seguinte:
+
+- **A pé:** a borda escura some por completo.
+- **Dirigindo em alta velocidade:** ela continua lá, só que bem mais fraca.
+
+Nima avisa que a opção **não está pronta** e pode mudar até a Rockstar liberar. Um exemplo: na véspera, em 27 de dezembro, ele tinha mostrado uma versão que só agia no carro e não funcionava a pé. Nem ele nem a matéria explicam como a opção foi ligada.
+
+Antes do vídeo, a VICE e o GameRant achavam, pela descrição, que o efeito só ficaria mais fraco, sem sumir.
 
 ## Quando chega?
 

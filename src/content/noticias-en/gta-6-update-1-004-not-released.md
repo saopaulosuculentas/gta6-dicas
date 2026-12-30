@@ -60,7 +60,7 @@ GTA 6 has no official PC version, so a file called "1.004 for PC" can't be real.
 
 ## What about snow?
 
-Same story. The FINANCIAL checked Rockstar's notices through December 22 and found no winter event, Christmas update or snow switch for GTA 6. The snowy Vice City clips come from modified copies. The real snow is [in GTA Online until January 6](../gta-online-christmas-2026-snow-free-car/). For the theory about next month, read [snow on January 19?](../gta-6-snow-january-19-rumor/)
+Same story. The FINANCIAL checked Rockstar's notices through December 22 and found no winter event, Christmas update or snow switch for GTA 6. The snowy Vice City clips come from modified copies. The real snow was [in GTA Online, and it left on December 30](../gta-online-christmas-2026-snow-free-car/). For the theory about next month, read [snow on January 19?](../gta-6-snow-january-19-rumor/)
 
 There's also a rumor about [a hidden option that softens the dark screen edges](../gta-6-hidden-reduce-vignetting-setting-rumor/), which may not need this patch at all.
 

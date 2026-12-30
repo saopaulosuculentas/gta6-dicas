@@ -485,3 +485,11 @@ Publicado (novos22 e noticias22; próximas pastas: novos23 e noticias23): resgat
 - Entraram 8 guias só em inglês, pensados para o ChatGPT (fora do Google): carro dos Caça-Fantasmas, Vitello do Dante, Coquette D10, baleia que explode, Tartarugas Ninja, Gold Blammer, Nile monitor, 9ª lista do Bret. 44 ajustes em 22 arquivos.
 - **Próximos assuntos, já com mais de uma fonte:** Queen Bee Paragon, Police Impaler, válvulas de Twin Flames, colar da Lucia, tênis Dwnply. Uma fonte só: Mad Max, Pantera da gangue, The Office. John Wick: as fontes citam modelos diferentes.
 - Modelo do pedido: agente/trabalho/briefs/chatgpt-en.md. Medir as visitas do ChatGPT nesses 8 a partir de 5/1/2027.
+
+## Rodada de 30/12, manhã (próximas pastas: novos45 e noticias45)
+
+- 8 guias só em inglês (fora do Google): Queen Bee Paragon, Police Impaler, válvulas da Twin Flames, colar da Lucia, tênis Dwnply, Ganado do Jason, Crowex Watch (1632, 0502, 7256), Industrial Weed Grow. 57 ajustes em 22 arquivos. Correções nas páginas antigas: Twin Flames também dá com o Jason; multa da Linda é de 20%, não 10%.
+- Notícias: rumor do relacionamento mais difícil (Tex2) e 4 páginas atualizadas. A neve do GTA Online saiu em 30/12: datas acertadas em 6 páginas antigas.
+- **Próximos assuntos com mais de uma fonte:** Class Act Comet, Slator Towing e os outros listados em agente/trabalho/novos44/relatorio.md. Pôr a Chronic Vatra em unique-weapons-locations quando sair da medição.
+- Patch 1.004 não saiu até 30/12, 11h42 (suporte da Rockstar). A IGN espera resposta da Rockstar sobre o relacionamento só em meados de janeiro. O evento do GTA Online acaba em 6/1.
+- O painel do navegador interno chega ao limite de abas: abrir uma só e fechar no fim.

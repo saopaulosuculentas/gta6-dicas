@@ -15,9 +15,11 @@ fontes:
   - { tipo: youtube, canal: "Dan Allen Gaming", url: "https://www.youtube.com/watch?v=jf-IUwPELks", titulo: "GTA 6 - Breaking into Seaworld & Freeing the Orca from Captivity", minuto: "14:35", data: "2026-11-21T16:36:06-03:00" }
   - { tipo: youtube, canal: "Gacha Chief", url: "https://www.youtube.com/watch?v=6tHALr8p4XE", titulo: "GTA 6 - Sisters of the Sea | Help Rosebud free Orca Complete Walkthrough", minuto: "13:03", data: "2026-12-09T08:30:34-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/", titulo: "GTA 6 Dodo, Rise! (Meet With the Dodos' Contact) Walkthrough", data: "2026-11-24T23:21:10-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-twin-flames-walkthrough-76b8", titulo: "The Lower Pink Line Leads to the Second Valve in GTA 6 Twin Flames", data: "2026-12-06T04:43:17-03:00" }
 descoberto_em: "2026-12-24T15:22:00-03:00"
-atualizado_em: "2026-12-24T15:22:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Correção: a Twin Flames não é só com a Lucia. O GTA BOOM joga com o Jason." }
   - { data: "2026-12-24T15:22:00-03:00", nota: "Publicada como confirmada: PowerPyx e All Things How descrevem o mesmo caminho, e dois vídeos sem corte mostram a missão inteira. As fontes só divergem na hora de tirar os trabalhadores do caminhão; o texto explica." }
 perguntas:
   - { p: "Como começar a missão da orca no GTA 6?", r: "Vá ao protesto na frente do Vice City Oceanarium, em Catalan Key, fale com a Rosebud, que está no chão, e aceite passar seu contato. Ela liga em até um dia no jogo." }
@@ -73,7 +75,7 @@ Dinheiro, nada. Dá para guardar o cristal e, segundo o PowerPyx, levar a van Sp
 
 1. **Bring Out the Chimp**, com o Noah, em Southside
 2. **Sisters of the Sea**, com a Rosebud
-3. **Twin Flames**, com o Tyler, só com a Lucia e depois das duas primeiras
+3. **Twin Flames**, com o Tyler, depois das duas primeiras. O PowerPyx joga com a Lucia e o GTA BOOM, com o Jason
 4. **Dodo, Rise!**, que paga **US$ 5.000**, segundo o PowerPyx. Veja [onde fica o ativo no parque](../dodo-rise-ativo-no-parque-gta-6/)
 
 Veja outras [missões de estranhos](../missoes-de-estranhos-gta-6/). Se o que você quer é ver bicho sem crime, tem o [zoológico](../zoologico-gta-6-onde-fica-animais/).

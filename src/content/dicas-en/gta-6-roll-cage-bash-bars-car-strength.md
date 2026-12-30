@@ -22,8 +22,9 @@ fontes:
   - { tipo: site, canal: "GAMES.GG", url: "https://games.gg/grand-theft-auto-vi/guides/vapid-truth-justice-caracara-location-in-gta-6/", titulo: "GTA 6 Truth & Justice Caracara: Location, Customization", data: "2026-12-22T19:12:15-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-standout-vehicles/", titulo: "All GTA 6 Standout Vehicles: 281 Rare Car Locations by Set", data: "2026-12-18T06:32:05-03:00" }
 descoberto_em: "2026-12-25T19:56:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The opening now names the shop for each type of car, plus a sample price." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Linked the snorkel guide." }
   - { data: "2026-12-27T01:50:00-03:00", nota: "Added the rare cars that come tougher from the start (All Things How and GAMES.GG)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Published as confirmed: VICE and Tpose Gaming give the same shop for the roll cage, and Digital Car Addict and EenGamer show the gains on screen. Prices and ratings were read in the menu." }
@@ -35,7 +36,7 @@ perguntas:
 cortes: []
 ---
 
-**To make a car stronger in GTA 6, fit a Roll Cage at its specialty shop, under the Interior tab.** Ultimate Edition owners can add front and rear bash bars. If you want the toughest ride, buy a **pickup**: three parts take its Strength from 3.0 to 6.2.
+**To make a car stronger in GTA 6, fit a Roll Cage under the Interior tab at its specialty shop: Euroform Automotive in Little Cuba for sports and luxury cars, Vice Auto Customs for tuners, Capri Classic for muscle cars.** It's **$2,775** on a Comet S2 and adds 0.9 Strength. Ultimate Edition owners can add front and rear bash bars. If you want the toughest ride, buy a **pickup**: three parts take its Strength from 3.0 to 6.2.
 
 ## Prices and what each part adds
 

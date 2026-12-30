@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Wyman's Classic Car Collection: All 15 Part Locations, Cost and the Free Jacket"
 titulo_seo: "GTA 6 Wyman Classic Car Part Locations"
+descricao_seo: "Where to find all 15 wrecks for Wyman's 5 classic cars in GTA 6: three in Port Gellhorn first, then the Riata, Mamba GT and Reynolds parts. Costs too."
 resumo: "With the Ultimate Edition, Wyman builds 5 classic cars from 15 wrecks you scan around the map. Here is every location, what it costs and why you should finish before Chapter 4."
 categoria: segredos-e-locais
 status: confirmado
@@ -15,8 +16,9 @@ fontes:
   - { tipo: site, canal: "Clips Leonida (TikTok)", url: "https://www.tiktok.com/@clipsleonida/video/7711039647089954061", titulo: "You asked where all 15 of Wyman's classic car parts are in GTA 6", data: "2026-11-22T13:52:32-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/", titulo: "GTA 6 Find Cars for Wyman Walkthrough - All Wyman Car Locations", data: "2026-11-30T12:00:00-03:00" }
 descoberto_em: "2026-11-24T07:45:00-03:00"
-atualizado_em: "2026-12-17T12:42:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The opening now says where the first three wrecks are and how many each car needs." }
   - { data: "2026-12-17T12:42:00-03:00", nota: "Verified by PowerPyx: the same 15 parts (3, 3, 4 and 5), $1,500 per car, the fifth car (Deviant) for $1,000 and the cutting tool container. The table now uses PowerPyx's landmarks and the finished car names. Added the warning that the mission can break from Chapter 4 on." }
   - { data: "2026-11-25T09:27:00-03:00", nota: "Added an in-game image ahead of the illustrative photo." }
   - { data: "2026-11-24T07:45:00-03:00", nota: "Published as unverified: the guide is LunarGaming's, and Clips Leonida's part locations video uses his footage. We still need a second independent channel." }
@@ -27,7 +29,7 @@ perguntas:
   - { p: "Do you need a tool for Wyman's car parts?", r: "Yes. One part sits inside a shipping container that only opens with the cutting tool, which unlocks midway through Chapter 3." }
 ---
 
-**Wyman**, the mechanic from the Thrillbilly Mud Club, builds **5 classic cars** for you. You just have to find and **scan 15 wrecks with the WAiNK app** around the map. The mission is called **Find Cars for Wyman** and it's an **Ultimate Edition exclusive**: without it, Wyman never texts you about the cars.
+**Start in Port Gellhorn: all three wrecks for Wyman's first car, the '67 Transgressor, are there.** The '70 Riata has 3 more, the '64 Mamba GT has 4 and the Reynolds Kit Car has 5, for **15 wrecks** in total. You don't tow anything. **Scan each one with WAiNK** and Wyman, the mechanic from the Thrillbilly Mud Club, builds the cars for you. The mission is called **Find Cars for Wyman** and it's an **Ultimate Edition exclusive**: without it, Wyman never texts you about the cars.
 
 The full guide is **LunarGaming's**, and **PowerPyx** walks through the same chain, with the same 15 parts and the same prices.
 

@@ -12,13 +12,16 @@ fontes:
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/", titulo: "GTA VI's Unreleased Reduce Vignetting Setting Shown in Action", data: "2026-12-29T19:46:22-03:00" }
+  - { tipo: site, canal: "Nima on X", url: "https://x.com/nima02l/status/2137566415750111628", titulo: "Here's the working version of GTA 6's unreleased Reduce Vignetting option", data: "2026-12-28T12:08:42-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T22:38:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "A clip now shows the option switched on: the dark edges vanish on foot and only fade while driving fast (Nima on X, via RockstarINTEL)." }
   - { data: "2026-12-26T22:38:00-03:00", nota: "Added more from Tex2, as read out by MrBossFTW: the option would sit under Visual Effects, off by default, and use tweaks that have been in the game since launch." }
 perguntas:
   - { p: "Can you reduce the vignette in GTA 6 now?", r: "Not yet. According to Tex2, a patch already added the option to the game, but it's hidden and doesn't appear in the settings menu." }
-  - { p: "Will Reduce Vignetting remove the dark edges completely?", r: "Going by its description, no. It says it softens the effect, and both VICE and GameRant take that to mean weaker, not gone." }
+  - { p: "Will Reduce Vignetting remove the dark edges completely?", r: "On foot, it looks like it, according to a clip shared by GTA community member Nima. While driving at high speed it only gets weaker. The option isn't finished and could change." }
   - { p: "When will the GTA 6 Reduce Vignetting option be available?", r: "There's no date. Tex2 says Rockstar can switch it on from its servers, but the company hasn't announced anything." }
 ---
 
@@ -38,7 +41,14 @@ Vignetting is the shadow that darkens the outer edges of the picture. GameRant c
 
 ## Will it remove the shadow?
 
-Probably not. The description says **softens**, and VICE and GameRant both read it the same way: the effect would get weaker, not disappear. How much weaker is anyone's guess until the option goes live.
+**On foot, it looks like it. In a car, only partly.** Nima, a member of the GTA community, shared a clip on X on December 28 of the option working. RockstarINTEL covered it the next day:
+
+- **On foot:** the dark edges disappear completely.
+- **Driving at high speed:** they're still there, but much weaker.
+
+Nima says the option is **still a work in progress** and may change before Rockstar releases it. Case in point: a day earlier, on December 27, the same account showed a version that only worked while driving and did nothing on foot. Neither the post nor the article explains how it was switched on.
+
+Before the clip, VICE and GameRant both expected, from the description alone, that the effect would get weaker rather than disappear.
 
 ## When is it coming?
 

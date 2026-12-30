@@ -50,7 +50,7 @@ It's the last of four Dodos Rising missions:
 
 1. **Bring Out the Chimp**
 2. [**Sisters of the Sea**](../gta-6-free-the-orca-sisters-of-the-sea/), the one with the orca
-3. **Twin Flames**
+3. [**Twin Flames**](../gta-6-twin-flames-correct-valves-fracking-site/), the one with the valves
 4. **Dodo, Rise!**, shown on the map as **Meet with the Dodos Contact**
 
 Finish Twin Flames and wait for the message. Then go to **Emerald Springs**, in Kelly County, east of Port Gellhorn. The contact is a **security guard by the entrance**. Talk to him and he gives you a red bag.

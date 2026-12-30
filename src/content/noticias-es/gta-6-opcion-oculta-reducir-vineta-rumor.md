@@ -12,17 +12,20 @@ fontes:
   - { tipo: site, canal: "GameRant", url: "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/", titulo: "GTA 6 Update Quietly Added Hidden Feature Not Mentioned in Patch Notes", data: "2026-12-26T11:36:01-03:00" }
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/", titulo: "GTA 6 patch add long-requested vignette setting but it's hidden from players", data: "2026-12-26T12:36:09-03:00" }
   - { tipo: youtube, canal: "MrBossFTW", url: "https://www.youtube.com/watch?v=qtwWAOF2dks", titulo: "This GTA 6 Update Is HUGE - Reduce/Remove Vignette Effect, NEW Weather Fixes & MORE!", minuto: "1:05", data: "2026-12-26T12:00:27-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/", titulo: "GTA VI's Unreleased Reduce Vignetting Setting Shown in Action", data: "2026-12-29T19:46:22-03:00" }
+  - { tipo: site, canal: "Nima, en X", url: "https://x.com/nima02l/status/2137566415750111628", titulo: "Here's the working version of GTA 6's unreleased Reduce Vignetting option", data: "2026-12-28T12:08:42-03:00" }
 publicado_em: "2026-12-26T20:33:00-03:00"
-atualizado_em: "2026-12-26T22:38:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "Apareció un video con la opción activada: a pie, el borde oscuro desaparece; en auto a alta velocidad, solo baja (Nima, en X, vía RockstarINTEL)." }
   - { data: "2026-12-26T22:38:00-03:00", nota: "Sumamos más detalles de Tex2, leídos en el video de MrBossFTW: la opción estaría en Visual Effects, apagada, y usaría ajustes que están en el juego desde el lanzamiento." }
 perguntas:
   - { p: "¿Ya se puede reducir la viñeta en GTA 6?", r: "Todavía no. Según Tex2, un parche ya puso la opción en el juego, pero está escondida y no aparece en el menú de configuración." }
-  - { p: "¿La opción va a quitar por completo el borde oscuro?", r: "Por la descripción, no: suaviza el efecto. VICE y GameRant entienden que la viñeta quedaría más débil, sin desaparecer." }
+  - { p: "¿La opción va a quitar por completo el borde oscuro?", r: "A pie, parece que sí, según un video que publicó Nima, de la comunidad de GTA. En auto a alta velocidad solo baja. La opción no está terminada y puede cambiar." }
   - { p: "¿Cuándo llega la opción Reduce Vignetting a GTA 6?", r: "No hay fecha. Tex2 dice que Rockstar puede activarla desde sus servidores, pero la empresa no anunció nada." }
 ---
 
-**La opción para suavizar el borde oscuro de la pantalla ya estaría dentro de GTA 6, pero escondida.** Lo dice Tex2, conocido por revisar los archivos de los juegos de Rockstar, que publicó el hallazgo en X este sábado 26 de diciembre. Rockstar **no lo confirmó**.
+**La opción para suavizar el borde oscuro de la pantalla ya estaría dentro de GTA 6, pero escondida.** Lo dice Tex2, conocido por revisar los archivos de los juegos de Rockstar, que publicó el hallazgo en X el 26 de diciembre. Rockstar **no lo confirmó**.
 
 ## Qué encontró
 
@@ -38,7 +41,14 @@ La viñeta es esa sombra que oscurece los bordes de la imagen. Según GameRant, 
 
 ## ¿Va a quitar la sombra del todo?
 
-Probablemente no. La descripción habla de **suavizar**. VICE y GameRant lo leen igual: el efecto quedaría más débil, sin desaparecer. Cuánto cambia solo se sabrá cuando la opción se active.
+**A pie, parece que sí. En auto, solo en parte.** Nima, integrante de la comunidad de GTA, publicó en X, el 28 de diciembre, un video con la opción funcionando. RockstarINTEL lo contó al día siguiente:
+
+- **A pie:** el borde oscuro desaparece por completo.
+- **Manejando a alta velocidad:** sigue ahí, pero mucho más débil.
+
+Nima aclara que la opción **no está terminada** y puede cambiar antes de que Rockstar la libere. Un ejemplo: el día anterior, el 27 de diciembre, mostró una versión que solo actuaba en el auto y no funcionaba a pie. Ni la publicación ni la nota explican cómo la activaron.
+
+Antes del video, VICE y GameRant creían, por la descripción, que el efecto solo quedaría más débil, sin desaparecer.
 
 ## ¿Cuándo llega?
 

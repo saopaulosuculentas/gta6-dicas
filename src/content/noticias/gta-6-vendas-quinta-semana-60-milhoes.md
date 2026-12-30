@@ -1,8 +1,8 @@
 ---
-titulo: "Estimativa: GTA 6 vendeu 1,5 milhão de cópias na quinta semana e já passa de 60 milhões"
-titulo_seo: "GTA 6 passou de 60 milhões de cópias, diz estimativa"
-descricao_seo: "A Alinea Analytics estima 1,5 milhão de cópias do GTA 6 na quinta semana e mais de 60 milhões no total. Veja o que é oficial e o que é conta de fora."
-resumo: "A Alinea Analytics calcula 1,5 milhão de cópias do GTA 6 só na quinta semana. O número não é da Take-Two, que não atualiza as vendas desde novembro."
+titulo: "Estimativa: GTA 6 vende 2,5 milhões de cópias na semana do Natal e chega a 65,4 milhões"
+titulo_seo: "GTA 6 chega a 65,4 milhões de cópias, diz estimativa"
+descricao_seo: "A Alinea Analytics estima 2,5 milhões de cópias do GTA 6 na semana do Natal e 65,4 milhões no total. Veja o que é oficial e o que é conta de fora."
+resumo: "A Alinea Analytics calcula 2,5 milhões de cópias do GTA 6 de 22 a 28 de dezembro. O número não é da Take-Two, que não atualiza as vendas desde novembro."
 tipo: rumor
 assunto: gta-6
 fontes:
@@ -14,18 +14,30 @@ fontes:
   - { tipo: site, canal: "VICE", url: "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/", titulo: "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update", data: "2026-12-16T10:01:11-03:00" }
   - { tipo: site, canal: "Twisted Voxel", url: "https://twistedvoxel.com/gta-vi-sales-2026-alinea-analytics/", titulo: "GTA VI Sales Estimated at 61.8 Million, Making It the Best-Selling New Game of 2026", data: "2026-12-19T06:08:39-03:00" }
   - { tipo: site, canal: "Alinea Analytics", url: "https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console", titulo: "Insights from our PC & Console Year in Review", data: "2026-12-18T17:05:03-03:00" }
+  - { tipo: site, canal: "Alinea Analytics", url: "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation", titulo: "Who won holiday week on Xbox, PlayStation, and Steam?", data: "2026-12-29T11:24:50-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/", titulo: "GTA VI Had a Ridiculous Christmas And Here's How Many Copies It Sold", data: "2026-12-29T14:34:02-03:00" }
+  - { tipo: site, canal: "GameDev Reports", url: "https://gamedevreports.substack.com/p/ampere-analysis-more-than-350000", titulo: "Ampere Analysis: More Than 350,000 PS4 Owners Upgraded to PS5 in the 12 Days After GTA VI's Release", data: "2026-12-28T05:30:52-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-29T03:51:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "Entrou a semana do Natal, de 22 a 28 de dezembro: 2,5 milhões de cópias, total estimado de 65,4 milhões e média de 17,4 milhões de jogadores por dia só no PS5 (Alinea Analytics). Entraram também as trocas de PS4 por PS5 (Ampere, via GameDev Reports)." }
   - { data: "2026-12-29T03:51:00-03:00", nota: "Entrou a estimativa da Alinea sobre tempo de jogo: mais de 1,2 milhão de pessoas passaram de 100 horas. Também a comparação com o GTA 5 até os 60 milhões de cópias." }
   - { data: "2026-12-24T16:34:00-03:00", nota: "Entrou a conta mais recente da Alinea, até 16 de dezembro: 61,8 milhões de cópias, o lançamento mais vendido de 2026 (Twisted Voxel)." }
   - { data: "2026-12-23T12:11:00-03:00", nota: "Entrou o total que a Alinea calculou até 14 de dezembro (61,4 milhões de cópias e US$ 5,4 bilhões), com a divisão entre PS5 e Xbox, segundo a VICE." }
 perguntas:
-  - { p: "Quantas cópias o GTA 6 vendeu até agora?", r: "A Alinea estima 61,8 milhões até 16 de dezembro. O número oficial da Take-Two é de 32,5 milhões, contando só o que vendeu antes do lançamento." }
+  - { p: "Quantas cópias o GTA 6 vendeu até agora?", r: "A Alinea estima 65,4 milhões até 28 de dezembro. O número oficial da Take-Two é de 32,5 milhões, contando só o que vendeu antes do lançamento." }
+  - { p: "Quantas pessoas jogam GTA 6 por dia?", r: "Na semana do Natal, a média estimada foi de 17,4 milhões por dia no PS5 e 5,4 milhões no Xbox, segundo a Alinea. A Take-Two não divulga esse número." }
   - { p: "O GTA 6 vendeu mais no PS5 ou no Xbox?", r: "No PS5. Pela conta da Alinea, 78,4% das cópias da quinta semana foram do console da Sony." }
 ---
 
-**Um mês depois do lançamento, o GTA 6 ainda vendeu cerca de 1,5 milhão de cópias em uma semana, segundo a empresa de análise Alinea Analytics.** O dado foi divulgado pelo analista Rhys Elliott e publicado pelo Tech4Gamers em 22 de dezembro.
+**O GTA 6 vendeu cerca de 2,5 milhões de cópias na semana do Natal, de 22 a 28 de dezembro, e chegou a 65,4 milhões no total, estima a empresa de análise Alinea Analytics.** É um salto de 67% sobre a semana anterior. O balanço, assinado pelo analista Rhys Elliott, saiu em 29 de dezembro. É conta de fora, não da Take-Two.
+
+## A semana do Natal
+
+- **O dia forte foi 26 de dezembro:** 751 mil cópias e US$ 61,7 milhões, duas vezes e meia o que o jogo rendeu no dia 25.
+- **Na semana inteira:** US$ 203,9 milhões, mais que o triplo da soma dos outros quatro jogos do top 5 de PlayStation e Xbox. Call of Duty ficou fora dessa conta.
+- **Gente jogando:** em média, **17,4 milhões de pessoas por dia no PS5** e **5,4 milhões no Xbox**, também na estimativa da Alinea. O Fortnite, segundo colocado no PlayStation, teve 9,2 milhões.
+- **O dia mais vazio foi o próprio Natal.** Aconteceu também com Fortnite e Call of Duty.
 
 ## Os números da Alinea
 
@@ -33,13 +45,20 @@ perguntas:
 |---|---|
 | Primeira semana | 53 milhões de cópias |
 | Total até 14 de dezembro | 61,4 milhões de cópias |
-| Total até 16 de dezembro | **61,8 milhões de cópias** |
+| Total até 16 de dezembro | 61,8 milhões de cópias |
+| Total até 28 de dezembro | **65,4 milhões de cópias** |
 | Faturamento até 14 de dezembro | US$ 5,4 bilhões |
+| Faturamento até 28 de dezembro | US$ 5,7 bilhões |
 | Quinta semana | mais de 1,5 milhão de cópias |
 | Faturamento na quinta semana | quase US$ 125 milhões |
 | Fatia do PS5 na quinta semana | 78,4% |
+| Semana de 22 a 28 de dezembro | 2,5 milhões de cópias |
 
-O Tech4Gamers fala em **mais de 60 milhões** no total. A Alinea já calculava 60 milhões nas três primeiras semanas, segundo o Gadget Review. Até 14 de dezembro, seriam 46,8 milhões no PS5 e 14,6 milhões no Xbox Series, de acordo com a VICE. Para comparar, a Alinea diz que o jogo rendeu mais nessa única semana do que Marathon e Gears of War: E-Day juntos desde que saíram.
+Os dados da quinta semana saíram no Tech4Gamers em 22 de dezembro. A Alinea já calculava 60 milhões nas três primeiras semanas, segundo o Gadget Review. Até 14 de dezembro, seriam 46,8 milhões no PS5 e 14,6 milhões no Xbox Series, de acordo com a VICE. Para comparar, a Alinea diz que o jogo rendeu mais só na quinta semana do que Marathon e Gears of War: E-Day juntos desde que saíram.
+
+## Mais de 350 mil trocaram o PS4 pelo PS5
+
+Outra empresa, a Ampere Analysis, contou quem ligou um PS5 novo vindo do PS4. Foram **mais de 350 mil pessoas** nos cerca de 12 dias depois do lançamento, 70% a mais que no mesmo período de 2024 e de 2025, segundo o GameDev Reports. O site lembra que a Black Friday já puxa essas trocas todo ano. Quem comprou o primeiro PlayStation não entra na conta.
 
 ## O lançamento mais vendido de 2026
 

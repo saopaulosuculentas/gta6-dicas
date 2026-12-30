@@ -69,7 +69,7 @@ GTA 6 no tiene versión oficial de PC. Univers Simu lo dice sin vueltas: un arch
 
 ## ¿Y la nieve?
 
-Pasa algo parecido. Los videos de Leonida nevada vienen de un juego modificado, y Rockstar no anunció nieve en GTA 6. Si quieres nieve estas fiestas, está en [GTA Online, hasta el 6 de enero](../gta-online-navidad-2026-nieve-auto-gratis/). Sobre la apuesta para el mes que viene, mira [¿nieve el 19 de enero?](../gta-6-nieve-19-de-enero-rumor/)
+Pasa algo parecido. Los videos de Leonida nevada vienen de un juego modificado, y Rockstar no anunció nieve en GTA 6. La nieve de verdad de estas fiestas fue la de [GTA Online, que se fue el 30 de diciembre](../gta-online-navidad-2026-nieve-auto-gratis/). Sobre la apuesta para el mes que viene, mira [¿nieve el 19 de enero?](../gta-6-nieve-19-de-enero-rumor/)
 
 También circula un rumor sobre [una opción escondida para suavizar el borde oscuro](../gta-6-opcion-oculta-reducir-vineta-rumor/). No depende necesariamente de este parche.
 

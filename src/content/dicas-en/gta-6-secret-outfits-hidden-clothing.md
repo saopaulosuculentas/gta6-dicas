@@ -31,8 +31,9 @@ fontes:
   - { tipo: youtube, canal: "LunarGaming", url: "https://www.youtube.com/watch?v=CTPHg-W02Cc", titulo: "GTA 6 - Freddie Bunker Mission Guide (UNLOCK BUNNY PAJAMAS & HURRICANES)", minuto: "3:00", data: "2026-12-03T13:00:10-03:00" }
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=vO8WtaPL-Sk", titulo: "How to Unlock Lucia's SECRET BUNNY PAJAMAS in GTA 6! (RARE OUTFIT)", minuto: "1:52", data: "2026-12-06T12:43:55-03:00" }
 descoberto_em: "2026-12-15T05:35:00-03:00"
-atualizado_em: "2026-12-26T22:49:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The opening now says where the Luchador Mask is and how to win it." }
   - { data: "2026-12-26T22:49:00-03:00", nota: "Added Lucia's bunny pajamas from Freddie's bunker (LunarGaming and Swifterrs)." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Gloves answer rewritten with The Tab and Stealthy Gaming: the mission is Mall Rats." }
   - { data: "2026-12-26T02:00:00-03:00", nota: "Second spot for the surgical mask: the hospital in Rockridge, from JumpmanGerm and Unknown Player." }
@@ -52,7 +53,7 @@ perguntas:
 cortes: []
 ---
 
-**GTA 6 has clothing that no store sells.** It comes from easter eggs, fights, side activities and even a trip to hell. The newest one on the list is the **Luchador Mask**, which you win by taking down a backyard wrestler in Hamlet. Below: how to get the mask, and where the other secret items with their own guides are.
+**No store in GTA 6 sells the Luchador Mask: beat the Gentrifier, a backyard wrestler, on Grisette Ave in west Hamlet, then take it from the kitchen table in his trailer.** The rest of the hidden clothing comes from easter eggs, missions and side activities, and some of it is **missable**. It's all below, with where to go for each piece.
 
 ## Luchador Mask (beat the Gentrifier)
 

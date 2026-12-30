@@ -19,8 +19,9 @@ fontes:
   - { tipo: site, canal: "Dexerto", url: "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/", titulo: "GTA 6 La Polilla Negra VF-G1: Location, Stats & How to Get It", data: "2026-11-22T01:08:31-03:00" }
   - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/", titulo: "GTA 6 All Weapon Variants Locations", data: "2026-12-15T01:15:16-03:00" }
 descoberto_em: "2026-12-23T10:58:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The opening now names the stores." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "Link to the new stealth guide." }
   - { data: "2026-12-23T10:58:00-03:00", nota: "Published as confirmed: All Things How and Fix369 buy the silencer through the same menu, and Gfinity shows how to toggle it. The Laird 350 price was read from frames in Fix369's video (1:06 and 1:16). The list of 12 guns is from Arekkz Gaming, and PowerPyx confirms the name and location of every one." }
 perguntas:
@@ -31,7 +32,7 @@ perguntas:
 cortes: []
 ---
 
-**You buy silencers at the gun store counter, one gun at a time.** For the ES9 pistol it's **$765** or **$895**. Don't want to pay? Some unique guns **come with one built in** and cost nothing. The list is further down.
+**You buy silencers at any gun store counter, such as Big Shots in Hamlet, Gellhorn Outfitters in Port Gellhorn or Ammu-Nation, one gun at a time.** For the ES9 pistol it's **$765** or **$895**. Don't want to pay? Some unique guns **come with one built in** and cost nothing. The list is further down.
 
 ## How to buy one
 

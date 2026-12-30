@@ -68,7 +68,7 @@ O GTA 6 não tem versão oficial de PC. O Univers Simu é direto: arquivo chamad
 
 ## E a neve?
 
-É parecido. Os vídeos de Leonida nevada vêm de um jogo modificado, e a Rockstar não anunciou neve no GTA 6. Quem quer neve neste fim de ano encontra no [GTA Online, até 6 de janeiro](../gta-online-natal-2026-neve-carro-gratis/). Sobre a aposta para o mês que vem, veja [neve em 19 de janeiro?](../gta-6-neve-19-de-janeiro-rumor/).
+É parecido. Os vídeos de Leonida nevada vêm de um jogo modificado, e a Rockstar não anunciou neve no GTA 6. A neve de verdade deste fim de ano foi a do [GTA Online, que saiu em 30 de dezembro](../gta-online-natal-2026-neve-carro-gratis/). Sobre a aposta para o mês que vem, veja [neve em 19 de janeiro?](../gta-6-neve-19-de-janeiro-rumor/).
 
 Também corre um rumor sobre [uma opção escondida para suavizar a borda escura da tela](../gta-6-opcao-escondida-reduzir-vinheta-rumor/). Ela não depende necessariamente deste patch.
 

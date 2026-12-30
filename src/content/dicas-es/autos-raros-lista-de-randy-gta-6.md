@@ -28,9 +28,13 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/", titulo: "How to get the Gallivanter Baller ST-D in GTA 6", data: "2026-12-04T02:24:23-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/", titulo: "How to steal the Grotti Itali RSX in GTA 6", data: "2026-12-01T12:19:04-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gallivanter-baller-st-d-location/", titulo: "Gallivanter Baller ST-D Location in GTA 6", data: "2026-12-22T01:52:25-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/", titulo: "GTA 6 Steal the Coquette D10 Walkthrough", data: "2026-11-25T17:55:45-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-randys-wish-list-coquette-d10-location-and-payout-5dec", titulo: "GTA 6 Coquette D10 Location: How to Steal It for Randy", data: "2026-12-02T18:47:54-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/where-to-find-the-invetero-coquette-d10-in-gta-6/", titulo: "Where to Find The Invetero Coquette D10 Supercar in GTA 6", data: "2026-11-23T10:01:32-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Se agregó el Coquette D10, con PowerPyx, GTA BOOM e Insider Gaming." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Los autos que faltaban ya tienen lugar: Jugular, Jubilee, Windsor Drop, Itali RSX, Dubsta y Baller ST-D, con PowerPyx, PC Gamer, All Things How y AlcastHQ. Entraron los pagos, el atajo del Ocean View Poolside Bar y la regla correcta para quedarte con el auto." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Agregamos el Banshee de Sunrise Premium Autos, el trofeo que da y un tercer punto en Kelly County (GamesRadar+)." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "La Furia es de la marca Piccia, no Pegassi, según la ficha del juego. Se sumaron Vespucci Island (PowerPyx), NINE1NINE (PC Gamer) y el enlace a su propia guía." }
@@ -62,6 +66,7 @@ No tienes que entregarlos: puedes quedarte con el auto. Para saber dónde está 
 | Pegassi Tempesta | NE 3rd Street, Vice City (Vice-Dale County), durante un evento de grúa | Cerca de la 1 p. m. |
 | Pegassi Infernus | Piso 7 del estacionamiento de la estación de policía de Crosstown (NW 9th Street) | A cualquier hora |
 | Pegassi Vitello (los videos lo llaman Vacca) | Villa en Flamingo Parkway, Waning Sands, al este de Belville (Leonard County) | A cualquier hora |
+| Invetero Coquette D10 | Patio de Chatfield Storage, al oeste de Waxman Island, junto a un contenedor rojo a la orilla del agua | Ninguna guía habla de horario. No robes el patio antes (Insider Gaming) |
 | Bravado Gauntlet Hellfire | Deshuesadero de los M7 al este de Boone Speedway, saliendo de Galerina St, Hamlet | A cualquier hora |
 | Mamba GT | Mansión en Leaf Links, Vice Beach | Se agrega a la lista en la misión Dale Mamba |
 | Ascot Paragon | Afuera del bar Banana Hole, Shore Drive, Ocean Beach | Cerca de las 6 p. m. |

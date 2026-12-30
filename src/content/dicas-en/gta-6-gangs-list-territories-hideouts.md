@@ -60,7 +60,7 @@ A few sites sit outside the main neighborhood. San4San's **Parlor Apartments** a
 
 - **Slator Towing Inc:** Salton
 - **Vespucci Mansion:** Rialto Islands
-- **Industrial Weed Grow:** northern Mariana
+- **[Industrial Weed Grow](../gta-6-industrial-weed-grow-chronic-vatra-location/):** northern Mariana
 - **Leonida Carrier Warehouse:** Balsero
 - **Backroom Weed Front:** Port Gellhorn
 - **Gas Station Meth Front:** Emerald Springs

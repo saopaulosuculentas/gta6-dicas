@@ -1,8 +1,8 @@
 ---
-titulo: "Natal no GTA Online: neve, carro de graça e GTA$ 200 mil no desafio da semana, até 6 de janeiro"
-titulo_seo: "GTA Online no Natal 2026: neve, carro grátis e prêmios"
-descricao_seo: "Evento de Natal do GTA Online vai até 6 de janeiro: neve em Los Santos, Maibatsu MonstroCiti grátis e desafio de GTA$ 200 mil. Veja o que muda na semana."
-resumo: "O evento de fim de ano da Rockstar no GTA Online vai até 6/1, com neve, MonstroCiti grátis e desafio semanal de GTA$ 200 mil."
+titulo: "Ano Novo no GTA Online: a neve saiu, mas tem carro grátis e GTA$ 200 mil até 6 de janeiro"
+titulo_seo: "GTA Online no Ano Novo 2027: carro grátis e bônus"
+descricao_seo: "A neve saiu do GTA Online em 30/12, mas o evento vai até 6 de janeiro: Maibatsu MonstroCiti grátis e GTA$ 200 mil por 10 entregas de pizza. Veja os bônus."
+resumo: "O evento de fim de ano do GTA Online vai até 6/1, com MonstroCiti grátis e desafio de GTA$ 200 mil. A neve, segundo o RockstarINTEL, saiu do mapa em 30/12."
 tipo: oficial
 assunto: gta-online
 fontes:
@@ -16,9 +16,12 @@ fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/", titulo: "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)", data: "2026-12-30T07:11:54-03:00" }
+  - { tipo: site, canal: "The Click GG", url: "https://www.theclick.gg/gta-online-snow-2026/", titulo: "GTA Online Snow 2026: When Does Snow Start and End?", data: "2026-12-30T08:13:30-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-29T03:51:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "A última semana do evento começou: o desafio agora é entregar 10 pizzas e o Golpe do Kortz Center ganhou alvos novos. A neve saiu do mapa uma semana antes do fim da festa (RockstarINTEL e The Click GG). Saíram os bônus que venceram em 29 de dezembro." }
   - { data: "2026-12-29T03:51:00-03:00", nota: "No Red Dead Online, o casaco Washwood Fur Coat saiu de cena em 28 de dezembro. O que vale agora, até 4 de janeiro, é o emote Beckon e a variante do Evans Repeater." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Entrou o caminhão de presentes Happy Holidays Hauler. Só o gta.guide confirma que ele voltou este ano." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Entraram as missões de venda de cocaína e os traficantes de rua, que pagam em dobro (RockstarINTEL, gta.guide e GTA BOOM). O pagamento dos modos festivos continua sem consenso." }
@@ -27,12 +30,17 @@ historico:
   - { data: "2026-12-24T15:10:00-03:00", nota: "Entraram o passo a passo do MonstroCiti, os itens grátis da Gun Van, os carros do cassino e da LS Car Meet e os presentes do Red Dead Online." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Entraram o Vapid Clique com a placa rara de Liberty City, a pizza com pagamento 5x, o mata-mata com 3x e o desconto de 40% nas melhorias do Hao." }
 perguntas:
+  - { p: "Por que a neve sumiu do GTA Online?", r: "Ela saiu na troca semanal de 30 de dezembro, segundo o RockstarINTEL e o The Click GG. O evento continua até 6 de janeiro, sem a neve no mapa. A Rockstar só tinha prometido neve no fim de dezembro." }
   - { p: "Como achar o caminhão de Natal do GTA Online?", r: "Fique no modo livre, na rua, com pelo menos mais um jogador na sessão. Depois de uma hora de sessão ele pode aparecer perto da Legion Square, com ícone no mapa. É o que diz o gta.guide; a Rockstar não citou o caminhão no aviso deste ano." }
   - { p: "Até quando dá para pegar o MonstroCiti grátis?", r: "Até 6 de janeiro de 2027, no site Southern San Andreas Super Autos, dentro do GTA Online." }
   - { p: "O GTA 6 também tem evento de Natal?", r: "Não. A festa é só do GTA Online, o modo online do GTA 5. A Rockstar não anunciou evento de Natal para o GTA 6." }
 ---
 
-**Tem neve em Los Santos: a Rockstar trocou os bônus do GTA Online na quarta, 23 de dezembro, e a festa de fim de ano segue até 6 de janeiro.** Os detalhes da semana foram listados pelo RockstarINTEL. O calendário do mês é o que a Rockstar divulgou no dia 3.
+**A última semana da festa de fim de ano do GTA Online começou em 30 de dezembro e vai até 6 de janeiro, com carro de graça e um desafio de GTA$ 200 mil, mas sem neve.** Os detalhes da semana foram listados pelo RockstarINTEL. O calendário do mês é o que a Rockstar divulgou em 3 de dezembro.
+
+## A neve já saiu
+
+Se você entrou hoje e achou as ruas limpas, não é defeito. O RockstarINTEL diz que a neve foi retirada **uma semana antes do fim do evento**, e o The Click GG relata o mesmo. A Rockstar não publicou aviso sobre a retirada. No calendário de 3 de dezembro, ela falava em neve no fim de dezembro, sem dia marcado para acabar.
 
 ## O que pegar de graça
 
@@ -48,26 +56,28 @@ perguntas:
 3. Ache o Maibatsu MonstroCiti, escolha a cor e compre por GTA$ 0.
 4. Escolha a garagem. Deixe uma vaga livre antes.
 
-## Bônus de 23 a 29 de dezembro
+## Bônus de 30 de dezembro a 6 de janeiro
 
 | O quê | Quanto |
 |---|---|
-| Vencer 5 partidas de mata-mata com bola de neve | GTA$ 200 mil, e a partida já paga 3x |
-| Entregar pizza | GTA$ e RP 5x |
+| Completar 10 entregas de pizza | GTA$ 200 mil, e cada entrega já paga 5x |
+| Mata-mata com bola de neve | GTA$ e RP 3x |
 | Modos Entourage (versão festiva) e Beast vs. Slasher | GTA$ e RP 2x ou 3x (as fontes discordam) |
 | Missões de venda de cocaína | GTA$ e RP 2x |
 | Vender para traficantes de rua (Street Dealers) | GTA$ 2x |
 | Golpe do Kortz Center sem morrer | GTA$ 400 mil a mais |
-| Arquivo prioritário do FIB (Project Breakaway) | pagamento em dobro |
+| Arquivo prioritário do FIB | pagamento em dobro |
 | Melhorias Hao's Special Works (PS5, Xbox Series e PC Enhanced) | 40% de desconto |
 
-O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti também voltaram.
+A lista é do RockstarINTEL, publicada em 30 de dezembro. O desafio da pizza também rende 10 mil de RP, segundo o gta.guide.
 
-O pagamento 5x da pizza, o 3x do mata-mata e o desconto do Hao são do Screen Rant. Nos modos Entourage e Beast vs. Slasher, o RockstarINTEL diz 2x, e o GTA BOOM e o gta.guide dizem 3x. Na Community Series, a lista de partidas feitas por jogadores, acontece a mesma coisa. O aviso oficial da Rockstar não traz esse número. Na dúvida, olhe o multiplicador que aparece no menu do jogo antes de entrar na partida.
+Três avisos antes de entrar:
 
-As vendas de cocaína e os traficantes de rua estão nas listas do RockstarINTEL, do gta.guide e do GTA BOOM, com o mesmo valor. A própria Rockstar avisou no dia 3 que os dois pagariam mais entre 17 de dezembro e 6 de janeiro, sem dizer quanto.
+- **Modos festivos:** o RockstarINTEL diz 2x, e o gta.guide diz 3x. Com a Community Series, a lista de partidas feitas por jogadores, acontece a mesma coisa. Olhe o multiplicador no menu do jogo antes de começar.
+- **Arquivo do FIB:** o gta.guide lista o The Black Box File para esta semana, e o RockstarINTEL ainda mostra o Project Breakaway, o da semana passada. Quem fala no pagamento em dobro é o RockstarINTEL.
+- **Kortz Center:** o golpe trocou de alvos principais, e o bônus de primeira conclusão voltou a valer.
 
-O desafio do mata-mata também rende 10 mil de RP. No cassino, o carro do pódio é o **Nagasaki Shinobi**, e o prêmio da LS Car Meet é o **Übermacht SC1**, segundo o IBTimes UK.
+O Gooch, o tiroteio na Weazel Plaza e a caça ao Yeti fazem parte do evento até 6 de janeiro, no calendário da Rockstar. No cassino, o carro do pódio segue sendo o **Nagasaki Shinobi**. O prêmio da LS Car Meet é o **Übermacht SC1**: fique entre os quatro primeiros por três dias seguidos.
 
 ## O caminhão que solta presentes
 
@@ -85,21 +95,11 @@ Vá atrás e espere a porta do baú abrir: cai um presente a cada minuto e meio,
 
 O passeio dura até 30 minutos, e o próximo só começa pelo menos uma hora depois do início do anterior. Atirar não adianta: o caminhão é indestrutível.
 
-## A placa rara de Liberty City
+## Carro para guardar no ferro-velho
 
-Quem tem um ferro-velho (Salvage Yard) pode ficar com um **Vapid Clique** que vem com a **placa de Liberty City**, que não aparecia desde o Natal passado. Faça o roubo **The Podium Robbery** até 29 de dezembro e fique com o veículo por GTA$ 20 mil, ou GTA$ 10 mil se você já comprou o escritório de falsificação de documentos.
+Quem tem um ferro-velho (Salvage Yard) pode ficar com o **Pfister Comet Safari** nesta semana, no roubo **The Gangbanger Robbery**. O RockstarINTEL e o gta.guide listam o mesmo carro. Na semana passada, a taxa para ficar com o veículo era de GTA$ 20 mil, ou GTA$ 10 mil para quem já comprou o escritório de falsificação de documentos, segundo o RockstarINTEL. Confira o valor no jogo.
 
-O modelo vem do Screen Rant e do calendário do gta.guide. O RockstarINTEL chegou a listar o Pegassi Torero, mas esse era o carro da missão na semana anterior, de 17 a 22.
-
-## De 30 de dezembro a 6 de janeiro
-
-O calendário do gta.guide já mostra a última semana:
-
-- **Desafio:** complete **10 entregas de pizza** e ganhe mais GTA$ 200 mil.
-- **Carro para guardar no ferro-velho:** o **Pfister Comet Safari**, no roubo The Gangbanger Robbery.
-- **Arquivo prioritário do FIB:** The Black Box File.
-
-A pizza continua pagando 5x, então dá para treinar o caminho desde já.
+A **placa rara de Liberty City**, que vinha no Vapid Clique do roubo The Podium Robbery, saiu em 29 de dezembro.
 
 ## Joga Red Dead Online?
 

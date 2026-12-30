@@ -551,7 +551,10 @@
         "pt": "Albany Cereza Manana ao lado de uma rampa de barcos, com a camisa havaiana no porta-malas.",
         "en": "An Albany Cereza Manana by a boat ramp, with the Hawaiian shirt in the trunk.",
         "es": "Albany Cereza Manana junto a una rampa de barcos, con la camisa hawaiana en el maletero."
-      }
+      },
+      "x": 2046,
+      "y": 1966,
+      "aprox": true
     }
   ],
   "chapeu-arthur-morgan-gta-6": [
@@ -1217,7 +1220,10 @@
         "pt": "Supercarro destrancado e sem rastreador nas docas, com pistola lendária e cofre 5800.",
         "en": "An unlocked, tracker-free supercar at the docks, with a legendary pistol and safe 5800.",
         "es": "Superdeportivo sin cerrar ni rastreador en los muelles, con pistola legendaria y caja 5800."
-      }
+      },
+      "x": 1997,
+      "y": 1907,
+      "aprox": true
     }
   ],
   "truffade-thrax-onde-achar-gta-6": [
@@ -1289,7 +1295,10 @@
         "pt": "No porto sul de Waxman Island, a balsa até a ilha de resort custa US$ 50.",
         "en": "At the south port of Waxman Island, the ferry to the resort island costs $50.",
         "es": "En el puerto sur de Waxman Island, el ferry a la isla resort cuesta US$ 50."
-      }
+      },
+      "x": 2068,
+      "y": 1911,
+      "aprox": true
     }
   ],
   "carros-raros-lista-do-randy-gta-6": [
@@ -2479,7 +2488,10 @@
         "pt": "Peru gigante no parque à beira d'água.",
         "en": "Giant turkey in the waterfront park.",
         "es": "Pavo gigante en el parque junto al agua."
-      }
+      },
+      "x": 772,
+      "y": 1947,
+      "aprox": true
     },
     {
       "categoria": "colecionavel",
@@ -2789,7 +2801,10 @@
         "pt": "Casa de Halloween no centro de Capri.",
         "en": "A Halloween house in central Capri.",
         "es": "Casa de Halloween en el centro de Capri."
-      }
+      },
+      "x": 754,
+      "y": 1955,
+      "aprox": true
     },
     {
       "categoria": "colecionavel",
@@ -2850,7 +2865,10 @@
         "pt": "Ilhota de areia na costa oeste de Capri.",
         "en": "A sand islet off Capri's west coast.",
         "es": "Islote de arena en la costa oeste de Capri."
-      }
+      },
+      "x": 729,
+      "y": 2004,
+      "aprox": true
     },
     {
       "categoria": "atividade",
@@ -3720,7 +3738,10 @@
         "pt": "Missão Dubious Provenance, do capítulo 3: a estátua e o relógio do Halifax.",
         "en": "Dubious Provenance, chapter 3: Halifax's statue and watch.",
         "es": "Misión Dubious Provenance, capítulo 3: la estatua y el reloj de Halifax."
-      }
+      },
+      "x": 631,
+      "y": 1952,
+      "aprox": true
     }
   ],
   "mandy-gta-6-casa-aluguel": [
@@ -3798,7 +3819,10 @@
         "pt": "Garagem de Capri por US$ 30.000.",
         "en": "Capri garage for $30,000.",
         "es": "Garaje de Capri por US$ 30.000."
-      }
+      },
+      "x": 625,
+      "y": 1877,
+      "aprox": true
     }
   ],
   "verbete:ocean-beach": [
@@ -3926,7 +3950,10 @@
         "pt": "Renda-se à polícia de Capri para abrir a cadeia escondida e pegar a escopeta CPD Moreland 850.",
         "en": "Surrender to Capri police to reach the hidden jail and grab the CPD Moreland 850 shotgun.",
         "es": "Ríndete a la policía de Capri para llegar a la cárcel oculta y llevarte la escopeta CPD Moreland 850."
-      }
+      },
+      "x": 738,
+      "y": 1848,
+      "aprox": true
     }
   ],
   "resgate-furry-no-paws-clause-gta-6": [
@@ -4099,7 +4126,10 @@
         "pt": "No pedestal em frente à delegacia. Clonador de chave; não pode ser registrado.",
         "en": "On the pedestal outside the station. Key cloner; can't be registered.",
         "es": "En el pedestal frente a la comisaría. Clonador de llave; no se puede registrar."
-      }
+      },
+      "x": 795,
+      "y": 1902,
+      "aprox": true
     },
     {
       "categoria": "veiculo",
@@ -7298,6 +7328,23 @@
       },
       "x": 2072,
       "y": 1898,
+      "aprox": true
+    },
+    {
+      "categoria": "veiculo",
+      "bairro": "Waning Sands",
+      "titulo": {
+        "pt": "Queen Bee Paragon",
+        "en": "Queen Bee Paragon",
+        "es": "Queen Bee Paragon"
+      },
+      "resumo": {
+        "pt": "Do lado de fora das garagens da mansão com quadra de tênis, logo ao norte da casa rosa. Precisa do clonador de chaves. Posição aproximada.",
+        "en": "Outside the garages of the villa with a tennis court, just north of the pink house. Needs the Key Cloner. Approximate spot.",
+        "es": "Afuera de los garajes de la mansión con cancha de tenis, justo al norte de la casa rosa. Necesita el clonador de llaves. Posición aproximada."
+      },
+      "x": 2112,
+      "y": 1318,
       "aprox": true
     }
   ]

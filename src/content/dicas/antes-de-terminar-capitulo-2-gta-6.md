@@ -11,9 +11,11 @@ fontes:
   - { tipo: youtube, canal: "ABTW", url: "https://www.youtube.com/watch?v=yfrAG7Qh__k", titulo: "DON'T Finish Chapter 2 in GTA 6 Until You Do THIS!", minuto: "0:22", data: "2026-11-22T13:00:31-03:00" }
   - { tipo: youtube, canal: "Modo Secreto", url: "https://www.youtube.com/watch?v=M-PwPtXVxxI", titulo: "NÃO termine o capítulo 2 do GTA 6 antes de fazer isso (sem spoilers)", minuto: "0:47", data: "2026-11-23T17:15:06-03:00" }
   - { tipo: site, canal: "GameSpot", url: "https://www.gamespot.com/articles/how-time-passes-in-gta-6-and-all-missable-content/", titulo: "How Time Passes In GTA 6 And All Missable Content", data: "2026-11-20T11:13:00-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-overnight-charges-give-necklace-grand-theft-auto-6/", titulo: "Should You Give the Necklace to Linda in GTA 6? (Overnight Charges)", data: "2026-11-21T05:39:40-03:00" }
 descoberto_em: "2026-11-25T05:00:00-03:00"
-atualizado_em: "2026-12-23T12:40:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Corrigido: a multa da Linda é de 20%, não de 10%. A conta vai de US$ 900 para US$ 1.080 (Game Rant)." }
   - { data: "2026-12-23T12:40:00-03:00", nota: "Corrigido: o limite da conta sobe com a história, não com a meta da poupança." }
   - { data: "2026-11-25T09:05:00-03:00", nota: "Link para a página do capítulo 3." }
   - { data: "2026-11-25T08:59:00-03:00", nota: "Entrou o GameSpot: ao terminar o capítulo 2, o esconderijo dele fica inacessível, como no capítulo 1." }
@@ -41,7 +43,7 @@ O GTA 6 **não deixa repetir missão**. Antes de pegar a mala, faça um **save m
 
 ## 2. Pague a Linda e recupere o colar
 
-Se você comprou o **colar da Lucia** no capítulo 1 e deixou o aluguel atrasado, a **Linda** fica com ele como garantia e cobra **10% de multa**. Pague antes de ir embora e o colar volta. Depois que o motel fecha, não tem como.
+Se você comprou o **colar da Lucia** no capítulo 1 e deixou o aluguel atrasado, a **Linda** fica com ele como garantia. A conta começa em **US$ 900** e sobe para **US$ 1.080** (20% a mais) se você fizer as compras antes de falar com ela, segundo o Game Rant. Pague antes de ir embora e o colar volta. Depois que o motel fecha, não tem como.
 
 ## 3. As duas cartas do motel
 

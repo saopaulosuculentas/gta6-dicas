@@ -122,7 +122,7 @@ The first 7 are covered step by step in our [Chapter 1 walkthrough](../gta-6-cha
 | 16 | Steal the Zorrusso for Randy | Jason and Lucia take a high-end car. |
 | 17 | Sinfrontera National Bank | Jason and Lucia set up a heist. |
 | 18 | Security Expert | Jason and Lucia meet Nicole. |
-| 19 | Ride or Die | Jason backs up Dre'Quan. |
+| 19 | [Ride or Die](../gta-6-dwnply-sneakers-ride-or-die-location/) | Jason backs up Dre'Quan. |
 | 20 | Company Property | Jason and Lucia help move a weapons shipment. |
 | 21 | The Missing Link | Lucia goes to a cockfight. |
 | 22 | Safe Word | Lucia picks up a new skill. |

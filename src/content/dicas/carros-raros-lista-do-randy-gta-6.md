@@ -30,9 +30,13 @@ fontes:
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/", titulo: "How to get the Gallivanter Baller ST-D in GTA 6", data: "2026-12-04T02:24:23-03:00" }
   - { tipo: site, canal: "PC Gamer", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/", titulo: "How to steal the Grotti Itali RSX in GTA 6", data: "2026-12-01T12:19:04-03:00" }
   - { tipo: site, canal: "All Things How", url: "https://allthings.how/gta-6-gallivanter-baller-st-d-location/", titulo: "Gallivanter Baller ST-D Location in GTA 6", data: "2026-12-22T01:52:25-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/", titulo: "GTA 6 Steal the Coquette D10 Walkthrough", data: "2026-11-25T17:55:45-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-randys-wish-list-coquette-d10-location-and-payout-5dec", titulo: "GTA 6 Coquette D10 Location: How to Steal It for Randy", data: "2026-12-02T18:47:54-03:00" }
+  - { tipo: site, canal: "Insider Gaming", url: "https://insider-gaming.com/where-to-find-the-invetero-coquette-d10-in-gta-6/", titulo: "Where to Find The Invetero Coquette D10 Supercar in GTA 6", data: "2026-11-23T10:01:32-03:00" }
 descoberto_em: "2026-11-19T16:20:00-03:00"
-atualizado_em: "2026-12-25T18:52:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "O Coquette D10 está confirmado: PowerPyx, GTA BOOM e Insider Gaming acham o carro no mesmo pátio que o TechTudo indicava. Entraram o caminho pela água, o botão do portão e o pagamento." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Os carros que faltavam ganharam lugar: Jugular, Jubilee, Windsor Drop, Itali RSX, Dubsta e Baller ST-D, com PowerPyx, PC Gamer, All Things How e AlcastHQ. Entraram os valores (e o pagamento por carro foi corrigido), o atalho do Ocean View Poolside Bar e a regra certa para ficar com o carro." }
   - { data: "2026-12-25T01:47:00-03:00", nota: "Banshee da Sunrise Premium Autos confirmada por mais canais, com link para o troféu e um terceiro ponto em Kelly County (GamesRadar+)." }
   - { data: "2026-12-23T16:48:00-03:00", nota: "A Furia ganhou guia próprio e o nome certo da marca, Piccia, lido na ficha do carro. A NINE1NINE tem agora a confirmação do PC Gamer, e entrou o ponto de Vespucci Island (PowerPyx)." }
@@ -64,7 +68,7 @@ Entregar ao Randy é opcional: dá para ficar com o carro. Veja onde fica o Rand
 | Pegassi Tempesta | NE 3rd Street, Vice City (Vice-Dale County), num evento de guincho. Outro ponto (TechTudo): oeste do Lago Tallaloko, na entrada da garagem de uma cabana de madeira | Por volta das 13h (no guincho) |
 | Pegassi Infernus | 7º andar do estacionamento da delegacia de Crosstown (NW 9th Street) | Qualquer hora |
 | Pegassi Vitello (os vídeos chamam de Vacca) | Mansão na Flamingo Parkway, Waning Sands, a leste de Belville (Leonard County). Também na NINE1NINE (TechTudo) | Qualquer hora; na NINE1NINE, à noite |
-| Invetero Coquette D10 | Lado oeste das docas de Waxman Island, num depósito com cerca azul (TechTudo) | Não informado |
+| Invetero Coquette D10 | Pátio da Chatfield Storage, no lado oeste de Waxman Island, encostado num contêiner vermelho na beira da água | Nenhum guia fala em horário. Não roube o pátio antes (Insider Gaming) |
 | Bravado Gauntlet Hellfire | Ferro-velho M7, a leste da Boone Speedway, na Galerina St, Hamlet | Qualquer hora |
 | Mamba GT | Mansão em Leaf Links, Vice Beach | Entra na lista na missão Dale Mamba |
 | Ascot Paragon | Na frente do bar Banana Hole, Shore Drive, Ocean Beach. Outro ponto (TechTudo): mansão sem muro no norte de Belville | Por volta das 18h (no bar) |
@@ -89,7 +93,13 @@ Os outros pontos, segundo o TechTudo:
 No guincho é um **evento aleatório**: um guincho está levando o carro do dono. Ameace o dono para ele sair de cena, solte o Tempesta do guincho e vá embora. O app Waink It mostra o valor de venda. Se o evento não aparecer, o TechTudo indica o outro ponto: o lado oeste do Lago Tallaloko, perto de uma cabaninha de madeira.
 
 ### Coquette D10: as docas de Waxman Island
-Segundo o TechTudo, ele fica no **lado oeste das docas de Waxman Island**, numa área de depósito cercada por **grade azul**. Pule a cerca pelo lado esquerdo e procure o **carro amarelo perto de um contêiner vermelho**.
+Ele fica no pátio da **Chatfield Storage**, no **lado oeste de Waxman Island**. PowerPyx, GTA BOOM, Insider Gaming e TechTudo apontam o mesmo lugar: é o **carro amarelo encostado num contêiner vermelho**, na beira da água.
+
+1. **Entre pelo lado da água**, longe do portão da frente. O TechTudo pula a cerca pelo lado esquerdo.
+2. Siga agachado entre os contêineres e a margem. O pátio tem guardas armados.
+3. Abra com o clonador. Para sair, aperte o **botão da guarita**, ao lado do portão (PowerPyx).
+
+**Não roube o pátio antes:** o Insider Gaming avisa que, depois do assalto, o carro não está mais lá. O Randy paga **US$ 8.500** mais o bônus, segundo o PowerPyx. O GTA BOOM recebeu US$ 8.255 mais US$ 5.000. No mesmo pátio fica o [Emerus roxo](../emerus-roxo-gratis-chatfield-gta-6/).
 
 ### Infernus: dentro da delegacia
 1. Vá à **delegacia de Crosstown**, na NW 9th Street, em Vice City, e espere um policial abrir o **portão**.

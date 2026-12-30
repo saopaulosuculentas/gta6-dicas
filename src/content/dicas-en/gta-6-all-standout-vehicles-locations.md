@@ -61,9 +61,11 @@ fontes:
   - { tipo: youtube, canal: "Swifterrs", url: "https://www.youtube.com/watch?v=HDcHktoDhPQ", titulo: "GTA 6 FREE Monster Truck Location (How to UNLOCK Secret Vapid Marshall Car in GTA 6)", minuto: "0:10", data: "2026-12-24T19:32:30-03:00" }
   - { tipo: site, canal: "AlcastHQ", url: "https://alcasthq.com/gta-6-flower-powered-rancher/", titulo: "GTA 6 Declasse Flower Powered Rancher: Location and Stats", data: "2026-12-15T10:09:59-03:00" }
   - { tipo: site, canal: "MetaForge", url: "https://metaforge.app/gta-6/gta-6-secret-vice-vinyl-liveries", titulo: "GTA 6 Secret Vice Vinyl Liveries: All 18 and How to Unlock Them", data: "2026-12-23T15:43:13-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-ascot-queen-bee-paragon-location-1c50", titulo: "Where to Find the Ascot Queen Bee Paragon (Unique Vehicle)", data: "2026-12-18T22:13:49-03:00" }
 descoberto_em: "2026-12-23T16:48:00-03:00"
-atualizado_em: "2026-12-27T04:45:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The Queen Bee Paragon row has a better landmark and a link to its guide." }
   - { data: "2026-12-27T04:45:00-03:00", nota: "Added a note that some vehicles unlock a Vice Vinyl design." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Links to the Christine and Dolos Exotic Car Rental guides." }
   - { data: "2026-12-25T18:52:00-03:00", nota: "Flower Powered Rancher now says which side of the lake and the registration fee (AlcastHQ). The Bloodless Jugular has its own guide." }
@@ -145,7 +147,7 @@ Three can be driven but **not registered**, according to AlcastHQ: the Gravekeep
 | **Lustrous Toros** | Casanova Island (Vice-Dale) | Garage, south of the island |
 | **Nugget Boomazoom** | Catalan Island (Vice-Dale) | Front door of a mansion |
 | **Pink Sunset Baller** | Belville (Leonard) | Garage, down south |
-| **Queen Bee Paragon** | Vinewood Beach (Leonard) | Outside a mansion, down south |
+| **[Queen Bee Paragon](../gta-6-queen-bee-paragon-location/)** | Vinewood Beach (Leonard) | Outside a villa with a tennis court, down south, just north of the pink house |
 | **Red Queen Dubsta** | Leaf Links (Vice-Dale) | Mansion garage, west side, guarded |
 
 ### Chopper (7)

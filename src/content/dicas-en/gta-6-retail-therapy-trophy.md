@@ -1,6 +1,7 @@
 ---
 titulo: "GTA 6 Retail Therapy Trophy: How to Unlock It"
 titulo_seo: "GTA 6 Retail Therapy Trophy: How to Unlock It"
+descricao_seo: "For GTA 6's Retail Therapy trophy, rob 3 stores in a row with Jason and Lucia without losing your stars. The easiest trio is side by side in Port Gellhorn."
 resumo: "To unlock Retail Therapy, rob 3 shops back to back with Jason and Lucia together while you're still wanted. It can't be done before Chapter 2."
 categoria: guias
 status: confirmado
@@ -15,9 +16,11 @@ fontes:
   - { tipo: youtube, canal: "Musty Sky", url: "https://www.youtube.com/watch?v=UzFtMo_ZDAo", titulo: "How to Make $20,000+ in 3 Minutes Early in GTA 6! *Easy* (2 Insane Methods/Guides)", minuto: "5:09", data: "2026-11-19T04:20:15-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/", titulo: "Complete GTA 6 Trophy and Achievement list", data: "2026-11-18T10:45:15-03:00" }
   - { tipo: youtube, canal: "Maka91Productions", url: "https://www.youtube.com/watch?v=ur-9SNXKno8", titulo: "GTA 6 - Retail Therapy Achievement/Trophy - Rob 3 Shops Back-to-Back with Your Partner", minuto: "0:02", data: "2026-11-21T13:21:39-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-steal-the-crowex-watch-yasmani-robbery-acd4", titulo: "GTA 6 Crowex Watch Guide With All 3 Safe Codes and Yasmani's Payout", data: "2026-12-14T00:21:33-03:00" }
 descoberto_em: "2026-11-19T18:13:00-03:00"
-atualizado_em: "2026-12-22T09:15:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "The opening now names the easiest three stores. Added the Yasmani job that uses the same jewelry stores." }
   - { data: "2026-12-22T09:15:00-03:00", nota: 'Added a note that the trophy does not pop the moment the third store is done: Maka91Productions says it unlocks once the game registers all three robberies and you are escaping.' }
   - { data: "2026-12-19T06:34:00-03:00", nota: "Confirmed: Maka91Productions does the trophy on a different route, three neighboring stores in Port Gellhorn with Lucia along, and the rule matches PowerPyx. New route added." }
   - { data: "2026-11-19T18:13:00-03:00", nota: "Published as unverified: the route comes only from PowerPyx's video, which has no voiceover and was read from the on-screen text. Store rules from Mr Lawrence, Keys stores from Musty Sky." }
@@ -28,7 +31,7 @@ perguntas:
   - { p: "Which stores should you rob for Retail Therapy?", r: "The simplest set is the trio in Port Gellhorn: Dale's Shopwell, Asian Fusion and Pearl House Hair Salon. PowerPyx used three jewelry stores: Covgari, Blanc & Giroux and Roval Jewelry." }
 ---
 
-To unlock the **Retail Therapy** trophy in GTA 6, rob **3 shops back to back** with **Jason and Lucia together**, and don't let the Wanted Level drop between robberies. It's a bronze trophy worth 20G on Xbox, according to the GamesRadar+ [trophy list](../gta-6-trophies-achievements-list/).
+**To unlock Retail Therapy in GTA 6, rob 3 stores back to back with Jason and Lucia together, without losing your Wanted Level.** The easiest trio is side by side in **Port Gellhorn**: Dale's Shopwell, Asian Fusion and Pearl House Hair Salon. It's a bronze trophy worth 20G on Xbox, according to the GamesRadar+ [trophy list](../gta-6-trophies-achievements-list/).
 
 ## When you can do it
 
@@ -61,6 +64,8 @@ What shows up on screen during the run:
 5. The stars keep climbing from store to store. By the third one, the video shows 4 stars and police at the door.
 
 With no commentary, the video never says why he went for jewelry stores over convenience stores.
+
+**Do you have Yasmani's Crowex Watch job?** It sends you to these same three stores and gives you their safe codes. See [Steal the Crowex Watch](../gta-6-steal-the-crowex-watch-safe-codes/).
 
 ## The easier route: 3 stores side by side in Port Gellhorn
 

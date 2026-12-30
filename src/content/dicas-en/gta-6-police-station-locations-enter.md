@@ -21,9 +21,11 @@ fontes:
   - { tipo: youtube, canal: "Postmode", url: "https://www.youtube.com/watch?v=1UDZBRcjH3M", titulo: "GTA 6 Inside Vice City Police Station: Vice Squad Easter Egg, 1986 Plaque & K-9 Officer (VCPD)", minuto: "0:27", data: "2026-11-23T02:57:39-03:00" }
   - { tipo: youtube, canal: "ShawnP", url: "https://www.youtube.com/watch?v=a_VdGQzGqjE", titulo: "I Robbed GTA 6's Police Department: Then Found the DIRTY Cops", minuto: "2:29", data: "2026-12-20T14:00:04-03:00" }
   - { tipo: site, canal: "Gfinity", url: "https://www.gfinityesports.com/article/how-to-rob-police-stations-in-gta-6-locations-evidence-room-loot-guide", titulo: "How to Rob Police Stations in GTA 6: Locations & Evidence Room Loot Guide", data: "2026-12-21T13:58:03-03:00" }
+  - { tipo: site, canal: "PowerPyx", url: "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/", titulo: "GTA 6 The Impaler (Steal the Impaler) Walkthrough", data: "2026-11-18T08:38:07-03:00" }
 descoberto_em: "2026-12-24T16:44:00-03:00"
-atualizado_em: "2026-12-24T19:39:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Added what's in the Ambrosia impound, from PowerPyx." }
   - { data: "2026-12-24T19:39:00-03:00", nota: "The plaque in the lobby leads to the Shelby Hotel: link added." }
   - { data: "2026-12-24T16:44:00-03:00", nota: "Published as confirmed: the All Things How list matches the videos by Qoolen, JumpmanGerm and Ace2k7. The Hamlet safe codes 8670, 3582 and 5224 were read on screen in two videos and show that the code changes. The sheriff offices and the two Vice Beach stations were checked on the in-game map in the Qoolen and Ace2k7 videos." }
 perguntas:
@@ -58,7 +60,7 @@ Police stations are **not in the list** on the left side of the map. Look for th
 | Capri | Vela Rota Dr, southwest of the round park | No |
 | Key Lento | West of the highway, next to the impound lot | No |
 | Port Gellhorn | Butternut Rd, low brick building | No |
-| Ambrosia | West of the main road, across from Cpt. Starlings Barber | No |
+| Ambrosia | West of the main road, across from Cpt. Starlings Barber | No, but you can climb into its impound, where the [Police Impaler](../gta-6-police-impaler-location-steal-the-impaler/) from Billy's job is parked |
 | Belville | North of the main road, next to the clinic | We haven't seen anyone enter |
 | Waning Sands | East of the highway, by the Xero gas station | No |
 | Leonard County Sheriff | Waning Sands, north of the mall, west of the highway | We haven't seen anyone enter |

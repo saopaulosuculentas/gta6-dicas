@@ -45,9 +45,12 @@ fontes:
   - { tipo: youtube, canal: "PerfectParadox", url: "https://www.youtube.com/watch?v=lh5PyCoh6e8", titulo: "Royal Bay Marina Safe Code | GTA 6 (Grand Theft Auto VI)", minuto: "1:18", data: "2026-11-30T18:58:12-03:00" }
   - { tipo: site, canal: "TechWiser", url: "https://techwiser.com/gta-6-safe-code-locations/", titulo: "All Safe Code Locations In GTA 6", data: "2026-11-25T08:46:34-03:00" }
   - { tipo: youtube, canal: "VCNN", url: "https://www.youtube.com/watch?v=r8xcCiI-gGc", titulo: "All GTA 6 Safe Codes & Locations (Every Safe Code + Key Valuables)", minuto: "12:30", data: "2026-11-30T14:00:18-03:00" }
+  - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-6-steal-the-crowex-watch-yasmani-robbery-acd4", titulo: "GTA 6 Crowex Watch Guide With All 3 Safe Codes and Yasmani's Payout", data: "2026-12-14T00:21:33-03:00" }
+  - { tipo: site, canal: "Game Rant", url: "https://gamerant.com/gta-6-crowex-watch-yasmani-how-steal-blanc-giroux-roval-jewelry-covgari/", titulo: "How to Steal the Crowex Watch in GTA 6", data: "2026-11-29T13:34:22-03:00" }
 descoberto_em: "2026-11-19T10:05:00-03:00"
-atualizado_em: "2026-12-27T06:02:00-03:00"
+atualizado_em: "2026-12-30T11:42:00-03:00"
 historico:
+  - { data: "2026-12-30T11:42:00-03:00", nota: "Added the three codes for Yasmani's Crowex Watch job: 1632, 0502 and 7256, read on the in-game map cards." }
   - { data: "2026-12-27T06:02:00-03:00", nota: "Added the Prairie Court trailer in Port Gellhorn: the code is on a green note and, according to TechWiser, changes between saves." }
   - { data: "2026-12-26T05:10:00-03:00", nota: "Added three codes: Ocean Beach 24/7 (1739), Ocean Beach garage (02605) and Royal Bay Marina (0135)." }
   - { data: "2026-12-25T19:56:00-03:00", nota: "Dolos Exotic Car Rental: the code is random (three videos, three numbers). Linked the guide." }
@@ -106,6 +109,9 @@ Each code below comes from one of our guides, where you'll find the sources and 
 | Casa de Empeño (Yasmani) | **1680** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Richardson Jewelry (Yasmani) | **6815** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
 | Donovan Banks & Co. (Yasmani) | **0104** | Jewelry store safe | [Yasmani's jewelry jobs](../gta-6-yasmani-jewelry-safe-codes/) |
+| Blanc & Giroux (Steal the Crowex Watch only) | **1632** | Jewelry store safe, Decor District | [Crowex Watch](../gta-6-steal-the-crowex-watch-safe-codes/) |
+| Covgari (Steal the Crowex Watch only) | **0502** | Jewelry store safe, Decor District | [Crowex Watch](../gta-6-steal-the-crowex-watch-safe-codes/) |
+| Roval Jewelry (Steal the Crowex Watch only) | **7256** | Jewelry store safe, Decor District | [Crowex Watch](../gta-6-steal-the-crowex-watch-safe-codes/) |
 | Chatfield Storage, Waxman Island | **5800** | Safe next to the purple Emerus | [Purple Drank Emerus](../gta-6-purple-drank-emerus-chatfield-safe-code/) |
 | Black Eagle warehouse, Balsero | **789987** | Office door | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |
 | Black Eagle warehouse, Balsero | **031462** | Office safe, with the Kalinga .50 pistol | [Black Eagle M306](../gta-6-black-eagle-m306-location/) |

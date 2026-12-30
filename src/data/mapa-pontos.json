@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "categorias": [
   {
    "id": "colecionavel",
@@ -1748,8 +1748,8 @@
    },
    "bairro": "Capri",
    "condado": "Mariana County",
-   "x": 671,
-   "y": 1861,
+   "x": 754,
+   "y": 1955,
    "aprox": true,
    "dica": {
     "pt": "curiosidades-pontos-turisticos-waink-gta-6",
@@ -5468,8 +5468,8 @@
    },
    "bairro": "Waxman Island",
    "condado": "Vice-Dale County",
-   "x": 2065,
-   "y": 1948,
+   "x": 1997,
+   "y": 1907,
    "aprox": true,
    "dica": {
     "pt": "emerus-roxo-gratis-chatfield-gta-6",
@@ -6529,6 +6529,36 @@
     "pt": "Desafios de pesca do Cal no GTA 6: os 5 peixes, as iscas e o Phoenix de graça",
     "en": "GTA 6 Cal's Fishing Challenges: All 5 Fish, Lures and the Free Phoenix",
     "es": "Desafíos de pesca de Cal en GTA 6: los 5 peces, los señuelos y el Phoenix gratis"
+   },
+   "status": "confirmado"
+  },
+  {
+   "id": "queen-bee-paragon",
+   "categoria": "veiculo",
+   "titulo": {
+    "pt": "Queen Bee Paragon",
+    "en": "Queen Bee Paragon",
+    "es": "Queen Bee Paragon"
+   },
+   "resumo": {
+    "pt": "Do lado de fora das garagens da mansão com quadra de tênis, logo ao norte da casa rosa. Precisa do clonador de chaves. Posição aproximada.",
+    "en": "Outside the garages of the villa with a tennis court, just north of the pink house. Needs the Key Cloner. Approximate spot.",
+    "es": "Afuera de los garajes de la mansión con cancha de tenis, justo al norte de la casa rosa. Necesita el clonador de llaves. Posición aproximada."
+   },
+   "bairro": "Waning Sands",
+   "condado": "Leonard County",
+   "x": 2112,
+   "y": 1318,
+   "aprox": true,
+   "dica": {
+    "pt": "carros-standout-gta-6-lista-locais",
+    "en": "gta-6-all-standout-vehicles-locations",
+    "es": "autos-standout-gta-6-lista-ubicaciones"
+   },
+   "dica_titulo": {
+    "pt": "Todos os 281 carros Standout do GTA 6: lista com o local de cada um",
+    "en": "All 281 GTA 6 Standout Vehicles: Full List and Locations",
+    "es": "Los 281 autos Standout de GTA 6: lista con la ubicación de cada uno"
    },
    "status": "confirmado"
   },

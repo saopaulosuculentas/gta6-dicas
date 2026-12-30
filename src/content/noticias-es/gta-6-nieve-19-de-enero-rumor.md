@@ -11,11 +11,12 @@ fontes:
   - { tipo: site, canal: "National Weather Service", url: "https://www.weather.gov/media/mfl/news/SnowSouthFlorida45th.pdf", titulo: "45th Anniversary of Snow in South Florida", data: "2022-01-19T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6", data: "2026-12-24T09:05:38-03:00" }
 publicado_em: "2026-12-23T19:33:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-30T11:55:00-03:00"
 historico:
+  - { data: "2026-12-30T11:55:00-03:00", nota: "La nieve de GTA Online se fue el 30 de diciembre, una semana antes del final del evento (RockstarINTEL y The Click GG)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "Navidad sin nieve en Leonida, según GamesRadar+. Sumamos lo navideño que sí tiene el juego." }
 perguntas:
-  - { p: "¿Va a nevar en GTA 6 en Navidad?", r: "Rockstar no lo anunció. La nieve de este fin de año es de GTA Online, en Los Santos, hasta el 6 de enero." }
+  - { p: "¿Va a nevar en GTA 6 en Navidad?", r: "Rockstar no lo anunció. La nieve de este fin de año fue de GTA Online, en Los Santos, y se fue el 30 de diciembre." }
   - { p: "¿Son reales los videos con nieve en Vice City?", r: "Salen de una versión modificada del juego. En el GTA 6 normal de PS5 y Xbox la nieve no está disponible." }
 pt: "gta-6-neve-19-de-janeiro-rumor"
 ---
@@ -28,7 +29,7 @@ Vice City es la Miami de Rockstar, y ese día de **1977** nevó en el sur de Flo
 
 El servicio meteorológico de Estados Unidos cuenta que los copos cayeron entre las 8:00 y las 9:30 de la mañana y se vieron hasta en Miami Beach. Hay un detalle curioso: el aeropuerto, que hace la medición oficial de la ciudad, no registró la nieve. Como hubo muchos testigos y dos estaciones de la zona anotaron nieve, el día lleva un asterisco en los registros de Miami.
 
-Otro punto: el evento con nieve de GTA Online termina el 6 de enero, así que los dos no chocarían.
+Otro punto: la nieve de GTA Online se fue el 30 de diciembre, así que los dos no chocarían.
 
 ## Dónde tendría más sentido
 
@@ -42,7 +43,7 @@ El modder cree que la nieve llegará con el modo en línea de GTA 6, pero es una
 
 ## Lo oficial
 
-- Nieve este fin de año: solo en **GTA Online**, hasta el 6 de enero. Mira [los regalos y bonos del evento](../gta-online-navidad-2026-nieve-auto-gratis/).
+- Nieve este fin de año: solo en **GTA Online**, hasta el 30 de diciembre. Mira [los regalos y bonos del evento](../gta-online-navidad-2026-nieve-auto-gratis/).
 - En GTA 6: nada anunciado. GamesRadar+ escribió el 24 de diciembre que Leonida **no verá nieve** esta Navidad. Lo que sí hay es una casa decorada que está todo el año, con un caniche festivo y una lancha llena de luces afuera. Mira [dónde queda la casa navideña](../../guia/gta-6-navidad-nieve-evento/).
 
 Si llega el 19 de enero y no pasa nada, lo contamos aquí.

@@ -11,11 +11,12 @@ fontes:
   - { tipo: site, canal: "National Weather Service", url: "https://www.weather.gov/media/mfl/news/SnowSouthFlorida45th.pdf", titulo: "45th Anniversary of Snow in South Florida", data: "2022-01-19T12:00:00-03:00" }
   - { tipo: site, canal: "GamesRadar+", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/", titulo: "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6", data: "2026-12-24T09:05:38-03:00" }
 publicado_em: "2026-12-23T19:33:00-03:00"
-atualizado_em: "2026-12-24T15:10:00-03:00"
+atualizado_em: "2026-12-30T11:55:00-03:00"
 historico:
+  - { data: "2026-12-30T11:55:00-03:00", nota: "The snow in GTA Online left on December 30, a week before the event ends (RockstarINTEL and The Click GG)." }
   - { data: "2026-12-24T15:10:00-03:00", nota: "No snow in Leonida this Christmas, according to GamesRadar+. Added what the game does have for the holidays." }
 perguntas:
-  - { p: "Will it snow in GTA 6 on Christmas?", r: "Rockstar hasn't announced it. This year's holiday snow belongs to GTA Online, in Los Santos, through January 6." }
+  - { p: "Will it snow in GTA 6 on Christmas?", r: "Rockstar hasn't announced it. This year's holiday snow was in GTA Online, in Los Santos, and it left on December 30." }
   - { p: "Are the clips of snow in Vice City real?", r: "They come from a modified version of the game. Snow isn't available in the regular PS5 and Xbox release." }
 pt: "gta-6-neve-19-de-janeiro-rumor"
 ---
@@ -28,7 +29,7 @@ Vice City is Rockstar's Miami, and on that day in **1977** snow fell in South Fl
 
 The National Weather Service says flurries came down between 8 and 9:30 a.m. and were even seen on Miami Beach. There's an odd footnote: the airport, which is the city's official weather site, didn't report any snow. Because so many people saw it, and two nearby stations logged a trace, Miami's records carry an asterisk for the day.
 
-The snowy event in GTA Online also ends on January 6, so the two wouldn't compete.
+The snow in GTA Online also left on December 30, so the two wouldn't compete.
 
 ## Where it would fit
 
@@ -42,7 +43,7 @@ The modder expects snow to arrive with GTA 6's online mode, but that is his own 
 
 ## What's official
 
-- Holiday snow this year: **GTA Online** only, through January 6. See [the event's gifts and bonuses](../gta-online-christmas-2026-snow-free-car/).
+- Holiday snow this year: **GTA Online** only, until December 30. See [the event's gifts and bonuses](../gta-online-christmas-2026-snow-free-car/).
 - GTA 6: nothing announced. GamesRadar+ wrote on December 24 that Leonida **won't be seeing any snow** this Christmas. What the game does have is a decorated house that stays up all year, with a festive poodle and a speedboat covered in lights outside. See [where to find the Christmas House](../../tip/gta-6-christmas-event-snow-christmas-house/).
 
 If January 19 comes and goes without a flake, we'll say so here.

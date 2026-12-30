@@ -62,7 +62,7 @@ To swap later, open your wardrobe and go to **Accessories**. See [how to change 
 - **Body chain:** the Bejeweled Body Chains, also at De'Luge, start at $5,150. Sources disagree on the top version: $6,400 at Dexerto, $8,400 at The Tab.
 - **Cheap:** large hoops at **MID** for $45 to $50. At Nola, a pair of earrings already costs over $600.
 
-**The mission necklace is a different one.** The engraved gift Jason buys for Lucia in Chapter 1 is at **The Siren's Chest**, in the south of Key Lento, for **$475**. PowerPyx says it improves [their relationship](../gta-6-romance-jason-lucia/).
+**The mission necklace is a different one.** The engraved gift Jason buys for Lucia in Chapter 1 is at **The Siren's Chest**, in the south of Key Lento, for **$475**. PowerPyx says it improves [their relationship](../gta-6-romance-jason-lucia/). Did Linda take it? Here's [how to get it back](../gta-6-lucias-necklace-buy-get-back-linda/).
 
 If you own the **Ultimate Edition**, **Stock 305** in Stockyard has more earrings and necklaces in the back room. You need to be playing as Lucia.
 

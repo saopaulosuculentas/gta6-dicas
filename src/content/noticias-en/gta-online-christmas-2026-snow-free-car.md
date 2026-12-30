@@ -1,8 +1,8 @@
 ---
-titulo: "GTA Online Christmas event: snow, a free car and a GTA$200,000 challenge through January 6"
-titulo_seo: "GTA Online Christmas 2026: snow, free car and bonuses"
-descricao_seo: "GTA Online's holiday event runs through January 6 with snow, a free Maibatsu MonstroCiti and a GTA$200,000 weekly challenge. Here is what changed this week."
-resumo: "Rockstar's GTA Online holiday event runs through January 6, with snow, a free MonstroCiti and a GTA$200,000 weekly challenge."
+titulo: "GTA Online New Year event: snow is gone, but the free car and GTA$200,000 stay until Jan 6"
+titulo_seo: "GTA Online New Year 2027: free car and weekly bonuses"
+descricao_seo: "Snow left GTA Online on December 30, but the event runs through January 6 with a free Maibatsu MonstroCiti and GTA$200,000 for 10 Pizza Deliveries."
+resumo: "GTA Online's holiday event runs through January 6, with a free MonstroCiti and a GTA$200,000 challenge. The snow was removed on December 30, RockstarINTEL reports."
 tipo: oficial
 assunto: gta-online
 fontes:
@@ -16,9 +16,12 @@ fontes:
   - { tipo: oficial, canal: "Rockstar Games", url: "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti", titulo: "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti", data: "2026-12-03T12:00:00-03:00" }
   - { tipo: site, canal: "GTA BOOM", url: "https://www.gtaboom.com/gta-online-christmas-week-2-adds-a-claimable-clique-and-keeps-the-free-monstrociti-through-january-6-0e0d", titulo: "GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free MonstroCiti Through January 6", data: "2026-12-25T04:26:18-03:00" }
   - { tipo: site, canal: "gta.guide", url: "https://gta.guide/gta-online/guides/happy-holidays-hauler", titulo: "Happy Holidays Hauler in GTA Online: Spawn and Presents", data: "2026-12-25T09:22:00-03:00" }
+  - { tipo: site, canal: "RockstarINTEL", url: "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/", titulo: "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)", data: "2026-12-30T07:11:54-03:00" }
+  - { tipo: site, canal: "The Click GG", url: "https://www.theclick.gg/gta-online-snow-2026/", titulo: "GTA Online Snow 2026: When Does Snow Start and End?", data: "2026-12-30T08:13:30-03:00" }
 publicado_em: "2026-12-23T11:49:00-03:00"
-atualizado_em: "2026-12-29T03:51:00-03:00"
+atualizado_em: "2026-12-30T11:50:00-03:00"
 historico:
+  - { data: "2026-12-30T11:50:00-03:00", nota: "The event's final week is live: the challenge is now 10 Pizza Deliveries and the Kortz Center Heist has new targets. The snow was removed a week before the event ends (RockstarINTEL and The Click GG). Bonuses that ended on December 29 were removed." }
   - { data: "2026-12-29T03:51:00-03:00", nota: "In Red Dead Online, the Washwood Fur Coat giveaway ended December 28. The Beckon emote and the Evans Repeater variant are available until January 4." }
   - { data: "2026-12-26T07:15:00-03:00", nota: "Added the Happy Holidays Hauler gift truck. Only gta.guide confirms it's back this year." }
   - { data: "2026-12-25T10:39:00-03:00", nota: "Added Cocaine Sell Missions and Street Dealers, both paying double (RockstarINTEL, gta.guide and GTA BOOM). Sources still disagree on the festive modes." }
@@ -27,13 +30,18 @@ historico:
   - { data: "2026-12-24T15:10:00-03:00", nota: "Added steps to claim the MonstroCiti, the Gun Van freebies, the casino and LS Car Meet cars, and the Red Dead Online gifts." }
   - { data: "2026-12-23T16:30:00-03:00", nota: "Added the Vapid Clique with the rare Liberty City plate, 5x pizza deliveries, 3x Snowball Deathmatch and 40% off Hao's upgrades." }
 perguntas:
+  - { p: "Why is the snow gone in GTA Online?", r: "It was removed with the December 30 weekly rotation, according to RockstarINTEL and The Click GG. The event itself runs through January 6, just without snow on the map. Rockstar had only promised snowfall in late December." }
   - { p: "How do you find the Christmas truck in GTA Online?", r: "Stay outdoors in Freemode with at least one other player in the session. Once the session is an hour old, the truck can appear near Legion Square with its own map icon. That's per gta.guide; Rockstar's post this year doesn't mention the truck." }
   - { p: "How long is the free MonstroCiti available?", r: "Through January 6, 2027, from the Southern San Andreas Super Autos site inside GTA Online." }
   - { p: "Does GTA 6 have a Christmas event too?", r: "No. The event is only in GTA Online, the online mode of GTA 5. Rockstar hasn't announced a holiday event for GTA 6." }
 pt: "gta-online-natal-2026-neve-carro-gratis"
 ---
 
-**Rockstar refreshed GTA Online's bonuses on Wednesday, December 23, with snow covering Los Santos and the holiday event running through January 6.** RockstarINTEL has the full list for the week. The month's schedule is the one Rockstar laid out on December 3.
+**The final week of GTA Online's holiday event started on December 30 and runs through January 6, with a free car and a GTA$200,000 challenge, but no more snow.** RockstarINTEL has the full list for the week. The month's schedule is the one Rockstar laid out on December 3.
+
+## The snow is already gone
+
+If you logged in today and found clear roads, nothing is broken. RockstarINTEL says the snow was removed **a week before the event ends**, and The Click GG reports the same. Rockstar hasn't posted a notice about it. Its December 3 schedule promised snowfall "in late December" and gave no end date for it.
 
 ## Free stuff to grab
 
@@ -49,26 +57,28 @@ pt: "gta-online-natal-2026-neve-carro-gratis"
 3. Find the Maibatsu MonstroCiti, pick a color and buy it for GTA$0.
 4. Choose a garage. Make sure you have a free space first.
 
-## Bonuses for December 23 to 29
+## Bonuses for December 30 to January 6
 
 | What | Reward |
 |---|---|
-| Win five Snowball Deathmatches | GTA$200,000, and the mode itself pays 3x |
-| Pizza Deliveries | 5x GTA$ and RP |
+| Complete 10 Pizza Deliveries | GTA$200,000, and each delivery already pays 5x |
+| Snowball Deathmatches | 3x GTA$ and RP |
 | Entourage (Festive Remix) and Beast vs. Slasher | 2x or 3x GTA$ and RP (sources disagree) |
 | Cocaine Sell Missions | 2x GTA$ and RP |
 | Street Dealers | 2x GTA$ |
 | Finish the Kortz Center Heist without dying | extra GTA$400,000 |
-| FIB Priority File (Project Breakaway) | double pay |
+| FIB Priority File | double pay |
 | Hao's Special Works upgrades (PS5, Xbox Series, PC Enhanced) | 40% off |
 
-The Gooch, the Weazel Plaza Shootout and Yeti Hunt are back as well.
+The list comes from RockstarINTEL, published December 30. The pizza challenge also gives you 10,000 RP, according to gta.guide.
 
-The 5x pizza pay, the 3x deathmatch pay and Hao's discount come from Screen Rant. For Entourage and Beast vs. Slasher, RockstarINTEL lists 2x, while GTA BOOM and gta.guide say 3x. The Community Series, a playlist of player-made jobs, has the same split. Rockstar's own post doesn't give a number, so check the multiplier in the in-game menu before you join.
+Three things to know before you jump in:
 
-RockstarINTEL, gta.guide and GTA BOOM all list Cocaine Sell Missions and Street Dealers at the same rate. Rockstar itself said on December 3 that both would get boosted payouts between December 17 and January 6, without giving a number.
+- **Festive modes:** RockstarINTEL says 2x and gta.guide says 3x. The Community Series, a playlist of player-made jobs, has the same split. Check the multiplier in the in-game menu first.
+- **FIB file:** gta.guide has The Black Box File for this week, while RockstarINTEL still shows Project Breakaway, last week's file. The double pay comes from RockstarINTEL.
+- **Kortz Center:** the heist has new Primary Targets, and its first-completion bonus has been reset.
 
-The deathmatch challenge also pays 10,000 RP. The casino podium car is the **Nagasaki Shinobi**, and the LS Car Meet prize ride is the **Übermacht SC1**, per IBTimes UK.
+The Gooch, the Weazel Plaza Shootout and Yeti Hunt are part of the event through January 6 on Rockstar's schedule. The casino podium car is still the **Nagasaki Shinobi**. The LS Car Meet prize ride is the **Übermacht SC1**: finish in the top four three days in a row.
 
 ## The truck that drops presents
 
@@ -86,21 +96,11 @@ Get behind it and wait for the trailer doors to open. A present falls out roughl
 
 Each run lasts up to 30 minutes, and the next one starts no sooner than an hour after the last one began. Don't bother shooting: the truck can't be destroyed.
 
-## The rare Liberty City plate
+## A car to keep from the Salvage Yard
 
-If you own a Salvage Yard, you can get a **Vapid Clique** with a **Liberty City license plate**, last available a year ago. Complete **The Podium Robbery** by December 29 and keep the vehicle for GTA$20,000, or GTA$10,000 if you own the Document Forgery office.
+If you own a Salvage Yard, you can keep the **Pfister Comet Safari** this week by completing **The Gangbanger Robbery**. RockstarINTEL and gta.guide list the same car. Last week the fee to keep the vehicle was GTA$20,000, or GTA$10,000 if you had already bought a Document Forgery office, per RockstarINTEL. Check the price in the game.
 
-Screen Rant and gta.guide's event calendar both name the Clique. RockstarINTEL listed the Pegassi Torero, but that was the job's car the week before, December 17 to 22.
-
-## December 30 to January 6
-
-gta.guide's calendar already lists the final week:
-
-- **Challenge:** complete **10 Pizza Deliveries** for another GTA$200,000.
-- **Salvage Yard vehicle you can keep:** the **Pfister Comet Safari**, from The Gangbanger Robbery.
-- **FIB Priority File:** The Black Box File.
-
-Pizza Deliveries keep paying 5x, so you can learn the routes now.
+The **rare Liberty City plate**, which came on the Vapid Clique from The Podium Robbery, left on December 29.
 
 ## Playing Red Dead Online?
 
